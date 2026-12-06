@@ -1359,6 +1359,222 @@
         "en": "Mainland Chinese state media; used only for the population figure.",
         "zh": "中国大陆官方媒体；只用其中的人口数字。"
       }
+    },
+    {
+      "id": "S907",
+      "text": {
+        "en": "Hsi-sheng Ch'i, The Chinese Warlord System: 1916 to 1928, Center for Research in Social Systems, American University, Washington DC, Feb 1969 (DTIC AD0683470, approved for public release), read 2026-12-07: p. 16 (provinces that declared against Yuan Shikai in 1916 and those he could still count on), pp. 33–34 (provinces of each clique in the first half of 1920 and after the Zhili–Anhui War).",
+        "zh": "齐锡生《中国军阀体制：1916—1928》（美国大学社会系统研究中心，华盛顿，1969 年 2 月；美国国防技术信息中心 AD0683470，已公开），2026-12-07 查阅：第 16 页（1916 年反袁各省与袁仍能依靠的各省），第 33—34 页（1920 年上半年及直皖战争后各派控制的省份）。"
+      },
+      "url": "https://archive.org/details/DTIC_AD0683470",
+      "note": {
+        "en": "Map source for K1 and K2 province allegiance.",
+        "zh": "K1、K2 各省归属的依据。"
+      }
+    },
+    {
+      "id": "S908",
+      "text": {
+        "en": "Edward A. McCord, The Power of the Gun: The Emergence of Modern Chinese Warlordism, University of California Press, 1993 (UC Press E-Books Collection, free full text), read 2026-12-07: pp. 210–223 (Yunnan, Hubei, Guizhou, Guangxi, Hunan in the National Protection War), p. 300 (Zhang Jingyao leaves Changsha, June 1920).",
+        "zh": "麦科德《枪杆子的力量：近代中国军阀主义的兴起》（加州大学出版社，1993；加州大学电子书库免费全文），2026-12-07 查阅：第 210—223 页（护国战争中的云南、湖北、贵州、广西、湖南），第 300 页（1920 年 6 月张敬尧退出长沙）。"
+      },
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/the-power-of-the-gun-the-emergence-of-modern-chinese-warlordism.html",
+      "note": {
+        "en": "Map source for K1 and K2 province allegiance.",
+        "zh": "K1、K2 各省归属的依据。"
+      }
+    },
+    {
+      "id": "S909",
+      "text": {
+        "en": "H. T. Montague Bell and H. G. W. Woodhead (eds.), The China Year Book 1916, Routledge, London, preface (unpaginated): seven provinces have declared independence of Peking, listing Kiangsi among them; chronology of December 1915 (Yunnan declares independence). Internet Archive china-year-book-1916, read 2026-12-07.",
+        "zh": "贝尔、伍德海德编《中国年鉴》1916 年版（伦敦 Routledge），序言（无页码）：七省已宣布脱离北京独立，其中列有江西；1915 年 12 月大事记（云南宣布独立）。互联网档案馆 china-year-book-1916，2026-12-07 查阅。"
+      },
+      "url": "https://archive.org/details/china-year-book-1916",
+      "note": {
+        "en": "Written before Yuan Shikai died; its inclusion of Jiangxi is not borne out by other sources, so Jiangxi in K1 is drawn approximate.",
+        "zh": "成书于袁世凯去世之前；其中把江西列入独立各省，与其他来源不符，故 K1 中江西标为近似。"
+      }
+    },
+    {
+      "id": "S910",
+      "text": {
+        "en": "H. G. W. Woodhead and H. T. M. Bell (eds.), The China Year Book 1919, Tientsin Press / Routledge: provincial officials list pp. 307–308, Who's Who pp. 526–564. Internet Archive chinayearbook1919shan, read 2026-12-07.",
+        "zh": "伍德海德、贝尔编《中国年鉴》1919 年版：各省官员表第 307—308 页，人物志第 526—564 页。互联网档案馆 chinayearbook1919shan，2026-12-07 查阅。"
+      },
+      "url": "https://archive.org/details/chinayearbook1919shan",
+      "note": {
+        "en": "Map source for K1 and K2 (Jiangxi, Guizhou governors).",
+        "zh": "K1、K2（江西、贵州长官）的依据。"
+      }
+    },
+    {
+      "id": "S911",
+      "text": {
+        "en": "Who's Who in China, Millard's Review, Shanghai, 1918–19, read 2026-12-07 (Lu Rongting, p. 61).",
+        "zh": "《中国名人录》（上海密勒氏评论报，1918—1919），2026-12-07 查阅（陆荣廷，第 61 页）。"
+      },
+      "url": "https://archive.org/details/whos-who-in-china-1918-1919",
+      "note": {
+        "en": "Check only: dates Guangxi's break with Yuan to February 1916, against 15 March in S908; the map keeps the province anti-Yuan either way.",
+        "zh": "仅作核对：把广西反袁定在 1916 年 2 月，S908 作 3 月 15 日；两者都不影响地图归属。"
+      }
+    },
+    {
+      "id": "S912",
+      "text": {
+        "en": "Who's Who in China, 3rd ed., The China Weekly Review, Shanghai (c. 1925–26), read 2026-12-07: biographies with dated tenures, e.g. Zhang Zuolin pp. 65–66, Chen Shufan pp. 133–134, Qi Xieyuan p. 158, Liu Zhenhua p. 524, Lu Yongxiang pp. 581–582, Ma Fuxiang p. 586, Sun Chuanfang pp. 660–661, Tan Yankai pp. 702–703, Tang Jiyao pp. 704–705 (held Chengdu July–Sept 1920), Yang Zengxin pp. 912–913, Yuan Zuming p. 964.",
+        "zh": "《中国名人录》第三版（上海密勒氏评论报，约 1925—1926），2026-12-07 查阅：含任职年月的人物传，如张作霖第 65—66 页、陈树藩第 133—134 页、齐燮元第 158 页、刘镇华第 524 页、卢永祥第 581—582 页、马福祥第 586 页、孙传芳第 660—661 页、谭延闿第 702—703 页、唐继尧第 704—705 页（1920 年 7—9 月据成都）、杨增新第 912—913 页、袁祖铭第 964 页。"
+      },
+      "url": "https://archive.org/details/whos-who-in-china.-3rd-ed",
+      "note": {
+        "en": "Map source for K1–K3 province allegiance.",
+        "zh": "K1—K3 各省归属的依据。"
+      }
+    },
+    {
+      "id": "S913",
+      "text": {
+        "en": "H. G. W. Woodhead (ed.), The China Year Book 1924-5, Tientsin Press, 'Personnel and Distribution of Chinese Army' tables pp. 929–937 (compiled about mid-1924). Internet Archive china-year-book-1924-5, read 2026-12-07.",
+        "zh": "伍德海德编《中国年鉴》1924—1925 年版「中国陆军人员与驻地」表第 929—937 页（约 1924 年年中编成）。互联网档案馆 china-year-book-1924-5，2026-12-07 查阅。"
+      },
+      "url": "https://archive.org/details/china-year-book-1924-5",
+      "note": {
+        "en": "Map source for K3 (Guizhou, Gansu, Ningxia, Qinghai); the affiliation column is partly illegible in the scan.",
+        "zh": "K3（贵州、甘肃、宁夏、青海）的依据；扫描件中派系一栏部分难以辨认。"
+      }
+    },
+    {
+      "id": "S914",
+      "text": {
+        "en": "H. G. W. Woodhead (ed.), The China Year Book 1925-6, Tientsin Press, ch. XXXVII 'Defence': factions at the end of 1924 p. 1127, military operations in 1924 pp. 1128–1137 (Beijing coup 22–23 Oct, Shandong neutral 1 Nov, Fengtian corps in Rehe by 28 Oct, Guangdong and Guangxi), provincial officials and tutung p. 1013 (about mid-1925). Internet Archive china-year-book-1925-6, read 2026-12-07.",
+        "zh": "伍德海德编《中国年鉴》1925—1926 年版第三十七章「国防」：1924 年底各派第 1127 页，1924 年军事行动第 1128—1137 页（10 月 22—23 日北京政变、11 月 1 日山东中立、10 月 28 日前奉军入热河、粤桂情况），各省长官与都统表第 1013 页（约 1925 年年中）。互联网档案馆 china-year-book-1925-6，2026-12-07 查阅。"
+      },
+      "url": "https://archive.org/details/china-year-book-1925-6",
+      "note": {
+        "en": "Map source for K3.",
+        "zh": "K3 的依据。"
+      }
+    },
+    {
+      "id": "S915",
+      "text": {
+        "en": "H. G. W. Woodhead (ed.), The China Year Book 1926-7, Tientsin Press, ch. XXVII 'Army': invasion of Hunan pp. 1040–1042 (Ye Kaixin at Changsha 4 May – 11 Jul 1926), personnel and distribution of the armies 'at this writing' (about May–June 1926) pp. 1067–1085; ch. XXXI provincial officials pp. 1247–1248. Internet Archive china-year-book-1926-7, read 2026-12-07.",
+        "zh": "伍德海德编《中国年鉴》1926—1927 年版第二十七章「陆军」：湖南战事第 1040—1042 页（叶开鑫 1926 年 5 月 4 日至 7 月 11 日据长沙），成书时（约 1926 年 5—6 月）各军人员与驻地第 1067—1085 页；第三十一章各省长官第 1247—1248 页。互联网档案馆 china-year-book-1926-7，2026-12-07 查阅。"
+      },
+      "url": "https://archive.org/details/china-year-book-1926-7",
+      "note": {
+        "en": "Map source for K4 (and K5 for Guangxi, Ningxia, Qinghai, Yunnan).",
+        "zh": "K4（及 K5 的广西、宁夏、青海、云南）的依据。"
+      }
+    },
+    {
+      "id": "S916",
+      "text": {
+        "en": "H. G. W. Woodhead (ed.), The China Year Book 1928, Tientsin Press, ch. XXVI provincial officials pp. 1238–1240 (late 1927); ch. XXVII 'Defence' pp. 1263–1273 (fighting Aug 1926 – Nov 1927: Hangzhou 18 Feb, Shanghai 22 Mar, Nanjing 24 Mar 1927, Fengtian troops in Henan) and estimated military strength as of 1 Oct 1927 pp. 1287–1288. Internet Archive china-year-book-1928, read 2026-12-07.",
+        "zh": "伍德海德编《中国年鉴》1928 年版第二十六章各省长官第 1238—1240 页（1927 年底）；第二十七章「国防」第 1263—1273 页（1926 年 8 月至 1927 年 11 月战事：2 月 18 日杭州、3 月 22 日上海、3 月 24 日南京，奉军入河南）及 1927 年 10 月 1 日兵力估计第 1287—1288 页。互联网档案馆 china-year-book-1928，2026-12-07 查阅。"
+      },
+      "url": "https://archive.org/details/china-year-book-1928",
+      "note": {
+        "en": "Map source for K5. Its narrative says little is known of Sichuan, Guangxi, Guizhou and Yunnan in 1926–27.",
+        "zh": "K5 的依据。书中说 1926—1927 年四川、广西、贵州、云南情况所知甚少。"
+      }
+    },
+    {
+      "id": "S917",
+      "text": {
+        "en": "H. G. W. Woodhead (ed.), The China Year Book 1929-30, Tientsin Press: ch. XVII provincial chairmen pp. 696–697 (mid-1929); ch. XVIII fighting in 1927–29 pp. 725–734; ch. XXI Who's Who pp. 919–997 (chairmen's tenures); ch. XXVI pp. 1173 (factions and their provinces, Feb 1928), 1180 (Beijing in Yan Xishan's hands), 1193 (Muslim revolt in Gansu; Nationalist flag at Mukden 29 Dec 1928), 1196 (Hunan chairman dismissed Feb 1929). Internet Archive china-year-book-1929-30, read 2026-12-07.",
+        "zh": "伍德海德编《中国年鉴》1929—1930 年版：第十七章各省主席第 696—697 页（1929 年年中）；第十八章 1927—1929 年战事第 725—734 页；第二十一章人物志第 919—997 页（各省主席任期）；第二十六章第 1173 页（1928 年 2 月各派及其省份）、第 1180 页（北京归阎锡山）、第 1193 页（甘肃回民起事；1928 年 12 月 29 日奉天易帜）、第 1196 页（1929 年 2 月湖南主席被免）。互联网档案馆 china-year-book-1929-30，2026-12-07 查阅。"
+      },
+      "url": "https://archive.org/details/china-year-book-1929-30",
+      "note": {
+        "en": "Map source for K6.",
+        "zh": "K6 的依据。"
+      }
+    },
+    {
+      "id": "S918",
+      "text": {
+        "en": "Papers Relating to the Foreign Relations of the United States, 1930, vol. II (US Government Printing Office), China: Mukden consul general, 10 Sept 1930 (doc. 20, pp. 32–33); Minister Johnson's monthly political reports for Sept–Dec 1930 (docs. 25–28, pp. 39–78: Hebei chairman Wang Shuchang; Han Fuju in Shandong; Xi'an taken 27 Oct; Yan Xishan's circular of 4 Nov on Shanxi, Chahar, Suiyuan, Shaanxi, Gansu, Qinghai; 'Yunnan controls the province of Kweichow'; Nanning besieged). Read 2026-12-07 on history.state.gov.",
+        "zh": "《美国对外关系文件》1930 年第二卷（美国政府印刷局）中国部分：奉天总领事 1930 年 9 月 10 日报告（第 20 号，第 32—33 页）；詹森公使 1930 年 9—12 月政情月报（第 25—28 号，第 39—78 页：河北主席王树常；韩复榘主鲁；10 月 27 日西安易手；阎锡山 11 月 4 日关于晋、察、绥、陕、甘、青的通电；「云南控制贵州」；南宁被围）。2026-12-07 于 history.state.gov 查阅。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1930v02/d25",
+      "note": {
+        "en": "Public domain (US Government work). Map source for K7.",
+        "zh": "公有领域（美国政府作品）。K7 的依据。"
+      }
+    },
+    {
+      "id": "S919",
+      "text": {
+        "en": "Who's Who in China (Biographies of Chinese), Supplement to the Fourth Edition, The China Weekly Review, Shanghai, 1933, read 2026-12-07 (Chen Jitang, Xu Yongchang, Tang Yulin and others).",
+        "zh": "《中国名人录》第四版补编（上海密勒氏评论报，1933），2026-12-07 查阅（陈济棠、徐永昌、汤玉麟等）。"
+      },
+      "url": "https://archive.org/details/whoswhoinchinabi00shan",
+      "note": {
+        "en": "Map source for K8.",
+        "zh": "K8 的依据。"
+      }
+    },
+    {
+      "id": "S920",
+      "text": {
+        "en": "Who's Who in China: Biographies of Chinese Leaders, 5th ed., The China Weekly Review, Shanghai, 1936, read 2026-12-07: dated tenures of provincial chairmen and commanders, e.g. Jin Shuren p. 52, Fu Zuoyi p. 76, Han Fuju p. 78, He Jian p. 80, Huang Xuchu p. 112, Ku Zhutong p. 124, Li Du p. 149, Liu Xiang p. 166, Liu Wenhui p. 173, Long Yun p. 182, Ma Zhanshan p. 183, Ma Hongkui p. 184, Ma Lin p. 185, Shao Lizi pp. 200–201 (chairman of Kansu 1932), Song Zheyuan p. 214, Tang Yulin p. 224, Wang Shuchang p. 252, Yang Aiyuan p. 267, Yang Hucheng p. 270.",
+        "zh": "《中国名人录》第五版（上海密勒氏评论报，1936），2026-12-07 查阅：各省主席与将领任职年月，如金树仁第 52 页、傅作义第 76 页、韩复榘第 78 页、何键第 80 页、黄旭初第 112 页、顾祝同第 124 页、李杜第 149 页、刘湘第 166 页、刘文辉第 173 页、龙云第 182 页、马占山第 183 页、马鸿逵第 184 页、马麟第 185 页、邵力子第 200—201 页（1932 年任甘肃主席）、宋哲元第 214 页、汤玉麟第 224 页、王树常第 252 页、杨爱源第 267 页、杨虎城第 270 页。"
+      },
+      "url": "https://archive.org/details/5edwhoswhoinchina00shanuoft",
+      "note": {
+        "en": "Map source for K7–K9.",
+        "zh": "K7—K9 的依据。"
+      }
+    },
+    {
+      "id": "S921",
+      "text": {
+        "en": "H. G. W. Woodhead (ed.), The China Year Book 1936, 'Provincial Governments (June 30, 1936)' pp. 158–161 (with the July 1936 Guangdong appointments and the Manchukuo provinces) and ch. XXV 'Army', distribution of troops May–June 1936, pp. 424–427. Internet Archive china-year-book-1936, read 2026-12-07.",
+        "zh": "伍德海德编《中国年鉴》1936 年版「各省政府（1936 年 6 月 30 日）」第 158—161 页（含 1936 年 7 月广东新任命及划入满洲国的各省）及第二十五章「陆军」1936 年 5—6 月驻军第 424—427 页。互联网档案馆 china-year-book-1936，2026-12-07 查阅。"
+      },
+      "url": "https://archive.org/details/china-year-book-1936",
+      "note": {
+        "en": "Map source for K9.",
+        "zh": "K9 的依据。"
+      }
+    },
+    {
+      "id": "S922",
+      "text": {
+        "en": "Wikipedia (Chinese), lists of provincial chairmen 贵州省政府主席, 河南省政府主席, 宁夏省政府主席, 甘肃省政府主席, read 2026-12-07.",
+        "zh": "维基百科中文版「贵州省政府主席」「河南省政府主席」「宁夏省政府主席」「甘肃省政府主席」列表，2026-12-07 查阅。"
+      },
+      "url": "https://zh.wikipedia.org/wiki/贵州省政府主席",
+      "note": {
+        "en": "Wikipedia, used as an index only; the lists cite no sources and the Gansu list contradicts itself. The only source for Guizhou and Henan in K8.",
+        "zh": "维基百科，仅作索引；列表未注出处，甘肃列表前后矛盾。K8 中贵州、河南仅有此来源。"
+      }
+    },
+    {
+      "id": "S923",
+      "text": {
+        "en": "Wikipedia (English), Ma Qi, read 2026-12-07: commander at Xining from 1915 to 1928.",
+        "zh": "维基百科英文版「Ma Qi（马麒）」条目，2026-12-07 查阅：1915—1928 年为西宁镇守使。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Ma_Qi",
+      "note": {
+        "en": "Wikipedia, used as an index only; no year book read names the Xining commander for 1916 or 1920.",
+        "zh": "维基百科，仅作索引；所读年鉴均未列出 1916、1920 年的西宁镇守使。"
+      }
+    },
+    {
+      "id": "S924",
+      "text": {
+        "en": "Wikipedia (Chinese), 彭汉章 (Peng Hanzhang), read 2026-12-07: governor of Guizhou from Feb 1925, succeeded by Zhou Xicheng in June 1926.",
+        "zh": "维基百科中文版「彭汉章」条目，2026-12-07 查阅：1925 年 2 月任贵州省长，1926 年 6 月由周西成接任。"
+      },
+      "url": "https://zh.wikipedia.org/wiki/彭汉章",
+      "note": {
+        "en": "Wikipedia, used as an index only; it cites 《民国职官年表》 (Zhonghua, 1995), not opened.",
+        "zh": "维基百科，仅作索引；其所引《民国职官年表》（中华书局 1995）未查阅。"
+      }
     }
   ]
 }

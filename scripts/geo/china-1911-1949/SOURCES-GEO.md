@@ -122,7 +122,220 @@ For the background chapter (its `state.time` 1911-10-09 is before K0). **Recipe:
 
 **Entities added** (`entities.json`): `national-protection` (Anti-Yuan provinces, K1 only; window 1915-12-25 → 1916-07-14), `hunan-army` (Hunan provincial army, K2–K4; 1920-06 → 1926-07-11), `xinjiang-gov` (Xinjiang provincial rulers Yang Zengxin, Jin Shuren, Sheng Shicai; K1–K11; 1912-05 → 1944-09). Entities that end before a frame cannot hold it (the engine greys a holder outside its `joined`/`left` window): Zhang Xueliang's Northeastern Army is `fengtian-clique` up to K6 (1928-12-29, the entity's `left`) and `kmt-gov` with a label from K7; `anhui-clique` ends 1924-10-13, so Shandong in K3 (Zheng Shiqi) is `beiyang-gov` with a label; `sichuan-armies` ends 1935-02, so Sichuan in K9 is `kmt-gov` (approximate).
 
-**Sources** (`data/sources.json` S900–S906; all read 2026-12-07; Wikipedia used as an index only, the works it cites not opened unless said):
+**Sources (second pass, 2026-12-07): every province × frame cell checked against a text actually read.** The first pass (S900–S906, mostly Wikipedia) is kept only as an index. The texts are the China Year Book (CYB) and *Who's Who in China* (WW) full-text OCR of the Internet Archive items, downloaded to the gitignored `raw/cyb/` (`curl https://archive.org/download/<item>/<file>_djvu.txt`; items in each source's URL), plus FRUS 1930 on history.state.gov and two scholarly books with free full text. Page numbers are the printed pages read off the OCR running heads (may be one page off). Year-book officials tables are compiled lists dated a few months from a frame; where the frame date falls between two lists, a dated event in a chronology or a biography's tenure dates decides. Each step in `sources.json` carries its S-numbers in `src`, and they pass through to the `src` of each feature in `control.json`. The CYB 1932 (`chinayearbook1930000hgww_y9v2`) is lending-restricted and could not be read; CYB 1931, 1933, 1934 are not on the Internet Archive.
+
+| source | what it gives |
+|---|---|
+| S907 Ch'i 1969 (DTIC) | p. 16 declarations of 1916; pp. 33–34 provinces of each clique, first half of 1920 and after the war |
+| S908 McCord 1993 | pp. 210–223 the 1916 provinces; p. 300 Changsha June 1920 |
+| S909 CYB 1916 | preface: seven provinces independent (incl. "Kiangsi"); chronology Dec 1915 |
+| S910 CYB 1919 | pp. 307–308 provincial officials; Who's Who pp. 526–564 |
+| S902 CYB 1921-22 | Who's Who pp. 878–960; historical sketch pp. 849–851; Tibet pp. 611–613; Mongolia pp. 622–627 |
+| S911 WW 1918-19 | p. 61 Lu Rongting (check only) |
+| S912 WW 3rd ed. (c. 1925–26) | tenure dates of governors 1912–1926 |
+| S913 CYB 1924-5 | pp. 929–937 army distribution, mid-1924 |
+| S914 CYB 1925-6 | pp. 1127–1137 operations of 1924; p. 1013 officials, mid-1925 |
+| S915 CYB 1926-7 | pp. 1040–1042 Hunan 1926; pp. 1067–1085 army survey, May–June 1926; pp. 1247–1248 officials |
+| S916 CYB 1928 | pp. 1238–1240 officials, late 1927; pp. 1263–1273 operations Aug 1926 – Nov 1927; pp. 1287–1288 strength 1 Oct 1927 |
+| S917 CYB 1929-30 | pp. 696–697 chairmen, mid-1929; pp. 725–734 operations 1927–29; Who's Who pp. 919–997; pp. 1173, 1180, 1193, 1196 |
+| S918 FRUS 1930 vol. II | docs. 20, 25–28, pp. 32–78: Legation monthly reports Sept–Dec 1930 |
+| S919 WW suppl. to 4th ed. (1933) | Chen Jitang, Xu Yongchang, Tang Yulin |
+| S920 WW 5th ed. (1936) | tenure dates of chairmen 1928–1936 |
+| S921 CYB 1936 | pp. 158–161 provincial governments 30 Jun 1936; pp. 424–427 army May–June 1936 |
+| S922–S924 Wikipedia | index only (chairmen lists; Ma Qi; Peng Hanzhang) |
+
+Abbreviations below: units are the 1947 [G5] units; "NE" = the nine north-eastern units (Manchuria); "app." = `certainty: approximate`; **changed** = holder or certainty changed in this pass.
+
+**K1 · 1916-06-06**
+
+| unit | holder | source |
+|---|---|---|
+| Yunnan | national-protection | S908 p. 210 (declaration 25 Dec 1915); S912 pp. 704–705 |
+| Guizhou | national-protection | S907 p. 16; S908 p. 219 |
+| Guangxi | national-protection | S908 p. 221 (15 Mar 1916); S911 p. 61 gives Feb 1916 |
+| Guangdong | national-protection | S907 p. 16 (April); S909 preface |
+| Zhejiang | national-protection | S907 p. 16; S902 p. 896 |
+| Shaanxi | national-protection | S912 pp. 133–134 (Chen Shufan declared independence, drove out Lu Jianzhang) |
+| Sichuan, Hunan | national-protection | S907 p. 16 ("followed suit in May"); Hunan S908 p. 223 (29 May) |
+| Zhili, Henan, Anhui | beiyang-gov | S907 p. 16 (Yuan could still count on them) |
+| Hubei | beiyang-gov | S908 p. 212 (Wang Zhanyuan did not declare) |
+| Jiangsu | beiyang-gov | S907 p. 16 (Feng Guozhang ambiguous) |
+| **Jiangxi** | beiyang-gov, **app. (changed)** | S910 p. 528 (Li Chun, Beijing appointee) and S907 p. 16 (not among the declaring provinces) against S909 preface (lists "Kiangsi") |
+| Shandong | beiyang-gov | S912 pp. 41–42 (Zhang Huaizhi, May 1916) |
+| Fujian | beiyang-gov | S902 p. 913 (Li Houji) |
+| Gansu | beiyang-gov | S912 pp. 47–48 (Zhang Guangjian) |
+| Chahar | beiyang-gov | S912 p. 42 (Zhang Huaizhi tutung to May 1916) |
+| Rehe, Suiyuan | beiyang-gov | S907 p. 16 (no declaration); no governor named in what was read |
+| Ningxia | beiyang-gov | S902 p. 923 (Ma Fuxiang, Beijing's commissioner) |
+| Qinghai | beiyang-gov | S923 (index only) |
+| NE | beiyang-gov | S912 pp. 65–66 (Zhang Zuolin, Apr 1916), pp. 604–605 (Meng Enyuan, Jilin); Heilongjiang: no declaration (S907 p. 16) |
+| Shanxi | shanxi-clique | S902 p. 958 (Yan Xishan supported the central government) |
+| Xinjiang | xinjiang-gov | S912 pp. 912–913 |
+| Xikang | beiyang-gov, app. | S902 p. 612 (Chinese garrisons in the Marches until 1917–18) |
+| Outer Mongolia | mongolia | S902 p. 623 (1915 Kyakhta agreement) |
+
+**K2 · 1920-07-19**
+
+| unit | holder | source |
+|---|---|---|
+| Zhili, Henan, Hubei, Jiangsu, Jiangxi | zhili-clique | S907 pp. 33–34; S902 pp. 851, 886, 890, 514 |
+| Shandong, Anhui | zhili-clique, app. | S907 pp. 33–34 (Anhui side before, lost after); S902 p. 937 (Tian Zhongyu); S902 p. 925 (Ni Sichong in Anhui to Oct 1920) |
+| Zhejiang, Fujian | anhui-clique | S907 p. 34 (Anhui kept only these two); S912 pp. 581–582; S902 p. 913 |
+| **Shaanxi** | anhui-clique, **app. (changed: own step)** | S912 pp. 133–134 (Chen Shufan in office to May 1921) against S907 p. 34 |
+| NE | fengtian-clique | S907 p. 33; S912 pp. 65–66, 630–631; S902 p. 931 |
+| Rehe, Chahar, Suiyuan | beiyang-gov, app. | S907 p. 33 (Anhui side before the war); S912 pp. 21–22 (Fengtian's Zhang Jinghui to Chahar only Sept 1920) |
+| Gansu | beiyang-gov | S912 pp. 47–48 (Zhang Guangjian to Dec 1920) |
+| Ningxia | northwest-ma | S902 p. 923 (Ma Fuxiang) |
+| Qinghai | northwest-ma | S923 (index only) |
+| Shanxi | shanxi-clique | S907 p. 33; S902 p. 958 |
+| Hunan | hunan-army | S908 p. 300 (Zhang Jingyao fled 11 Jun); S912 pp. 702–703 |
+| Guangdong, Guangxi | guangxi-clique | S902 pp. 850, 924 (Mo Rongxin, Lu Rongting's nominee, until Chen Jiongming's return in 1920) |
+| Yunnan | yunnan-clique | S902 p. 934; S912 pp. 704–705 |
+| Guizhou | yunnan-clique, app. | S912 p. 555; S910 p. 308 (Liu Xianshi); S907 p. 33 |
+| **Sichuan** | **yunnan-clique, app. (changed from sichuan-armies)** | S912 pp. 704–705: Tang Jiyao "in July 1920 … drove out General Hsiung Ke-wu from Chengtu", was driven out in Sept 1920 |
+| Xikang | sichuan-armies, app. | S902 p. 612 (1918 truce, Chinese at Kantze) |
+| Xinjiang | xinjiang-gov | S912 pp. 912–913 |
+| Outer Mongolia | beiyang-gov, app. | S902 p. 627 (autonomy cancelled 22 Nov 1919) |
+
+**K3 · 1924-11-03**
+
+| unit | holder | source |
+|---|---|---|
+| Zhili | guominjun, app. | S914 pp. 1131–1132 (Feng's troops in Beijing 22 Oct; Fengtian army at Qinhuangdao 30 Oct) |
+| Chahar, Suiyuan | guominjun, app. | S914 p. 1013 (Feng's men tutung, mid-1925); nothing dated 3 Nov |
+| NE, Rehe | fengtian-clique | S914 pp. 1128–1131 (Fengtian corps through Rehe by 28 Oct); p. 1013 |
+| Hubei, Jiangsu, Jiangxi, Anhui, Zhejiang, Fujian, Shaanxi | zhili-clique | S914 pp. 1129, 1132, 1137; S912 pp. 158, 660–661, 524 |
+| **Gansu** | zhili-clique, **app. (changed)** | S914 p. 1013, S913 p. 937: Lu Hongtao Beijing's governor; his faction is not stated |
+| Henan | zhili-clique, app. | S914 p. 1132 |
+| Shandong | beiyang-gov, app. | S914 p. 1131 (Shandong declared neutral 1 Nov) |
+| Shanxi | shanxi-clique | S914 p. 1013 |
+| Hunan | hunan-army | S914 p. 1128; S912 p. 88 (Zhao Hengti) |
+| Guangdong | kmt-gov, app. | S914 pp. 1135–1136 (Sun at Canton; Chen Jiongming in the east) |
+| Guangxi | guangxi-clique, app. | S914 p. 1137 (Li Zongren, Huang Shaohong at Nanning; Shen Hongying at Guilin) |
+| Yunnan | yunnan-clique | S914 pp. 1128, 1013 |
+| Guizhou | zhili-clique, app. | S913 p. 929 (Yuan Zuming's division, Wu Peifu's party; OCR partly illegible); S912 p. 964 |
+| **Sichuan** | **zhili-clique, app. (changed from sichuan-armies)** | S914 p. 1128 (Wu Peifu "succeeded in conquering Szechwan" 1922–24); S912 p. 964 |
+| Xikang | sichuan-armies, app. | **unsourced** (no text read names the frontier commander in 1924) |
+| Ningxia, Qinghai | northwest-ma | S913 p. 937 (Ma brigades in Gansu; affiliation column not legible) |
+| Xinjiang | xinjiang-gov | S912 p. 913 |
+
+**K4 · 1926-07-01** (S915 = CYB 1926-7, army survey written about May–June 1926)
+
+| unit | holder | source |
+|---|---|---|
+| Guangdong, Guangxi | kmt-gov | S915 p. 1068 (Canton "controls Kwangtung and Kwangsi"), p. 1040 |
+| **Guizhou** | **yunnan-clique, app. (changed from kmt-gov)** | S915 p. 1248 (Wang Tianpei tupan, Peng Hanzhang governor), pp. 1068, 1085 (Tang Jiyao claims authority over Guizhou); S924 (index) Zhou Xicheng from June 1926; no text read puts Guizhou in the NRA on 1 Jul |
+| **Hunan** | **zhili-clique, app. (changed from hunan-army)** | S915 pp. 1040–1042 (Ye Kaixin held Changsha 4 May – 11 Jul 1926; Tang Shengzhi in the south), p. 1070 (Hunanese under Wu's command) |
+| Hubei, Henan | zhili-clique | S915 pp. 1070–1071, 1247 |
+| Jiangsu, Zhejiang, Anhui, Jiangxi, Fujian | zhili-clique | S915 pp. 1068, 1078, 1247 (Sun Chuanfang) |
+| Zhili, NE, Rehe | fengtian-clique | S915 pp. 1067, 1069, 1247–1248 |
+| Shandong | fengtian-clique | S915 pp. 1069, 1248 (Zhang Zongchang) |
+| Chahar, Suiyuan | guominjun | S915 p. 1073 |
+| **Gansu** | guominjun, **app. (changed)** | S915 p. 1073 (Gansu troops "on the point of revolt against Kuominchun control") |
+| Shaanxi | zhili-clique, app. | S915 pp. 1070, 1076, 1248 (Liu Zhenhua besieging Xi'an) |
+| Ningxia, Qinghai | northwest-ma, app. | S915 p. 1075 |
+| Shanxi | shanxi-clique | S915 p. 1067 |
+| Yunnan | yunnan-clique | S915 p. 1068 |
+| **Sichuan** | sichuan-armies, **app. (changed)** | S915 p. 1068 ("total confusion"), p. 1070 (Yang Sen with Wu's force) |
+| Xikang | sichuan-armies, app. | **unsourced** (as K3) |
+| Xinjiang | xinjiang-gov | S915 p. 1073 |
+
+**K5 · 1927-04-12** — no holder changed.
+
+| unit | holder | source |
+|---|---|---|
+| Guangdong, Guangxi, Hunan, Hubei, Jiangxi, Fujian, Zhejiang | kmt-gov | S916 pp. 1264–1267, 1272, 1287–1288; S915 p. 1067 |
+| Jiangsu, Anhui | kmt-gov, app. | S916 pp. 1265–1266 (Shanghai 22 Mar, Nanjing 24 Mar; Zhang Zongchang at Bengbu and Xuzhou) |
+| Guizhou | kmt-gov, app. | S917 p. 726 (Zhou Xicheng's 9th Army in the NRA); S916 p. 1288 ("not participating") |
+| Zhili, Chahar, Rehe, NE | fengtian-clique | S916 pp. 1239, 1263, 1268–1269, 1287; S917 p. 979 (Tang Yulin) |
+| Shandong | fengtian-clique | S916 pp. 1239, 1266 |
+| Henan | fengtian-clique, app. | S916 pp. 1266–1267 |
+| Shaanxi, Gansu | guominjun | S916 p. 1264 (Xi'an relieved 28 Nov 1926) |
+| Ningxia, Qinghai | northwest-ma, app. | S915 p. 1075; S916 p. 1264 (mid/late-1926 statements) |
+| Shanxi, Suiyuan | shanxi-clique | S916 pp. 1239, 1263–1264 (Shang Zhen tutung of Suiyuan) |
+| Yunnan | yunnan-clique | S915 p. 1067; S916 p. 1273 (Tang Jiyao deposed by his generals in 1927; label changed: the earlier "Feb 1927" is not in the sources) |
+| Sichuan | sichuan-armies | S916 pp. 1239, 1288 |
+| Xikang | sichuan-armies, app. | S917 p. 956 (Li Jiayu, Sichuan frontier commander) |
+| Xinjiang | xinjiang-gov | S916 p. 1239 |
+
+**K6 · 1928-12-29** (S917 = CYB 1929-30)
+
+| unit | holder | source |
+|---|---|---|
+| Jiangsu, Zhejiang, Jiangxi, Fujian, Anhui | kmt-gov | S917 pp. 970, 921, 937, 996, 1173 |
+| **Guangdong** | kmt-gov, **app. (changed)** | S917 p. 927 (Chen Mingshu chairman Nov 1928, pro-Nanjing) against pp. 956, 1173, 733 (Li Jishen's Canton council, counted with the Guangxi group) |
+| Guizhou | kmt-gov, app. | S917 p. 734 (Zhou Xicheng an ally of the Guangxi faction; label changed) |
+| Guangxi, Hubei | guangxi-clique | S917 pp. 959, 919, 731–734 |
+| **Hunan** | guangxi-clique, **app. (changed)** | S917 p. 1196 (chairman Lu Diping a Chiang supporter, dismissed by the Wuhan council Feb 1929) |
+| Shaanxi, Henan | guominjun | S917 pp. 976, 962 |
+| **Gansu, Ningxia, Qinghai** | guominjun, **app. (changed)** | S917 pp. 968, 697, 728 (Feng's appointees) and p. 1193 (Muslim revolt from Apr 1928, reached Ningxia) |
+| Shandong | guominjun, app. | S917 pp. 731, 733, 1180 |
+| Hebei, Shanxi, Chahar, Suiyuan | shanxi-clique | S917 pp. 1180, 933, 984, 729, 995, 924, 697 |
+| NE, Rehe | fengtian-clique | S917 pp. 730, 1193, 922, 979 |
+| Yunnan | yunnan-clique | S917 pp. 966, 725 |
+| Sichuan | sichuan-armies | S917 pp. 965, 730 |
+| Xikang | sichuan-armies, app. | S917 pp. 956, 697 |
+| Xinjiang | xinjiang-gov | S917 p. 697 (Jin Shuren; label no longer gives "from July 1928", which was not in the source) |
+
+**K7 · 1930-11-04** (S918 = FRUS 1930 vol. II; S920 = WW 1936)
+
+| unit | holder | source |
+|---|---|---|
+| Hebei, Rehe, NE | kmt-gov (Zhang Xueliang) | S918 pp. 32–33, 42, 54; S920 p. 224 |
+| **Chahar** | **shanxi-clique, app. (changed from kmt-gov)** | S918 p. 61 (Yan's circular of 4 Nov hands over "Shansi, Chahar, Suiyuan …"), p. 74 (Yang Aiyuan "former Chairman of Chahar" by Dec); S920 p. 267 |
+| **Shandong** | kmt-gov, **app. (changed)** | S918 p. 45 (Han Fuju appointed; Liu Zhennian holds the north-east) |
+| Henan | kmt-gov | S918 pp. 43–44; S920 pp. 10–11 |
+| Shaanxi | kmt-gov, app. | S918 p. 56 (Xi'an taken 27 Oct); S920 p. 270 |
+| Shanxi, Suiyuan | shanxi-clique | S918 pp. 61, 75 |
+| Gansu, Ningxia, Qinghai | northwest-ma, app. | S918 p. 61 (Yan still claimed Gansu, Qinghai on 4 Nov); S920 pp. 184–185 |
+| **Guangxi** | guangxi-clique, **app. (changed)** | S918 p. 46 (Nanning besieged; Cantonese at Wuzhou); S920 p. 112 |
+| **Guizhou** | **yunnan-clique, app. (changed from kmt-gov)** | S918 p. 46: "Yunnan controls the province of Kweichow" |
+| Yunnan | yunnan-clique | S920 p. 182; S918 p. 46 |
+| Guangdong, Hunan, Hubei, Jiangxi, Anhui, Fujian, Jiangsu, Zhejiang | kmt-gov | S918 pp. 58, 62; S920 pp. 31, 80, 193; S917 pp. 696–697 |
+| Sichuan, Xikang | sichuan-armies (Xikang app.) | S920 pp. 166, 173 |
+| Xinjiang | xinjiang-gov | S920 p. 52 |
+
+**K8 · 1932-03-01** (no source dated early 1932 could be read; CYB 1932 is restricted, so these rest on WW tenure dates)
+
+| unit | holder | source |
+|---|---|---|
+| **NE** | manchukuo, **app. (changed)** | S920 pp. 183, 149, 229 (Ma Zhanshan, Li Du, Ding Chao still fighting) |
+| Rehe, Hebei, Chahar | kmt-gov | S920 pp. 224, 252, 214; S919 |
+| Shandong, Shaanxi | kmt-gov | S920 pp. 78, 270 |
+| Henan | kmt-gov | S922 (index only: Liu Zhi, Oct 1930 – Dec 1935) |
+| Jiangsu, Hunan | kmt-gov | S920 pp. 124, 80 |
+| Zhejiang, Anhui, Jiangxi, Hubei, Fujian | kmt-gov | continuity: Nanjing-held in K7 (S918) and K9 (S921); no 1932-dated text read |
+| Guangdong | kmt-gov, app. | S920 p. 31 (Chen Mingshu ousted by Chen Jitang 1931); S919 (Chen Jitang dominant in the south-west since 1931) |
+| Guizhou | kmt-gov, app. | S922 (index only: Mao Guangxiang, then Wang Jialie from Mar 1932) |
+| Shanxi, Suiyuan | shanxi-clique | S919; S920 pp. 101, 76 |
+| **Gansu** | **kmt-gov, app. (changed from northwest-ma)** | S920 p. 201 (Shao Lizi "Chairman of Kansu Province, 1932"), p. 185 (Ma Hongbin at Lanzhou before); S922 (index) |
+| Ningxia, Qinghai | northwest-ma, app. | S920 pp. 184, 185 (Ma Hongkui, Ma Lin); S922 |
+| Guangxi | guangxi-clique | S920 p. 112 |
+| Yunnan | yunnan-clique | S920 p. 182 |
+| Sichuan, Xikang | sichuan-armies (Xikang app.) | S920 pp. 166, 173 |
+| Xinjiang | xinjiang-gov | S920 p. 52 |
+
+**K9 · 1936-12-12** (S921 = CYB 1936, governments of 30 Jun 1936 and the July Guangdong appointments)
+
+| unit | holder | source |
+|---|---|---|
+| NE, Rehe | manchukuo | S921 pp. 158–160 ("Included in Manchoukuo"); S920 p. 224 (Chengde lost 3 Mar 1933) |
+| Jiangsu, Zhejiang, Anhui, Jiangxi, Hubei, Hunan, Henan, Fujian | kmt-gov | S921 pp. 158–160 |
+| Guangdong | kmt-gov | S921 p. 160 (appointments of 28 Jul 1936), pp. 426–427 |
+| Guizhou | kmt-gov | S921 p. 160 (Wu Zhongxin), pp. 425–426 |
+| Shandong | kmt-gov | S921 p. 160 |
+| Hebei, Chahar | kmt-gov, app. | S921 pp. 158–159; S920 p. 214 |
+| Shaanxi, Gansu | kmt-gov, app. | S921 pp. 159–160, 425; S920 p. 200 |
+| Sichuan, Xikang | kmt-gov, app. | S921 p. 161 |
+| Shanxi, Suiyuan | shanxi-clique | S921 pp. 160–161, 426–427 |
+| Ningxia, Qinghai | northwest-ma | S921 pp. 158, 160, 426 (label changed: Qinghai's chairman was Ma Lin, Ma Bufang commanded the army) |
+| Guangxi | guangxi-clique | S921 pp. 160, 427 |
+| Yunnan | yunnan-clique | S921 p. 161 |
+| Xinjiang | xinjiang-gov | S921 pp. 161, 426–427 (Sheng Shicai, border defence commissioner) |
+
+The Xi'an and Lanzhou points of the K9 label still rest on [S906] (index).
+
+**First pass, superseded** (`data/sources.json` S900–S906; all read 2026-12-07; Wikipedia used as an index only, the works it cites not opened unless said):
 
 | K | date | holders (province units) | sources |
 |---|---|---|---|
@@ -165,7 +378,7 @@ Check images `geo-K13.png` … `geo-K15.png` (each beside its flattened panel).
 
 ### Simplification, 18 frames
 
-`simplify.ts` with the automatic interval (all planned frames built; `plannedKeyframes` 18): focus box = the plate, **1.5 km** DP inside, 50 km outside, quantisation 400000, coast clipped to the plate land. Output **965 KB as written by simplify, 931 KB after `finalize-control.ts`** (budget 2560 KB = 2.5 MB × 18/18; no budget change needed), 7633 arcs, **rings: 2815, zero-area 0, self-crossing 0** (re-checked by `finalize-control.ts`, which marks 47 features approximate). Deviation of the original focus-box vertices from the written boundary: p50 0.46, p95 6.18, p99 7.66, max 43.59 km (as K0: the coast step). `colour-holders.ts --write`: 26 holders, 111 neighbouring pairs, eight tokens, no conflict.
+`simplify.ts` with the automatic interval (all planned frames built; `plannedKeyframes` 18): focus box = the plate, **1.5 km** DP inside, 50 km outside, quantisation 400000, coast clipped to the plate land. Output (after the K1–K9 second pass) **971 KB as written by simplify** (budget 2560 KB = 2.5 MB × 18/18; no budget change needed), 7627 arcs, **rings: 2824, zero-area 0, self-crossing 0** (re-checked by `finalize-control.ts`, which marks 62 features approximate). Deviation of the original focus-box vertices from the written boundary: p50 0.46, p95 6.18, p99 7.66, max 43.59 km (as K0: the coast step). `colour-holders.ts --write`: 26 holders, 111 neighbouring pairs, eight tokens, no conflict.
 
 ### K18 · 1949-12-14 (two governments)
 
@@ -197,12 +410,12 @@ Because China (GW 710) is first coloured `ccp` and only P12's white areas are ta
 
 ## Unverified
 
-- **K1–K9 allegiances:** apart from the points listed in the K1–K9 table with an S-number, the faction of each province on each date is from general knowledge of the period, checked only for consistency across frames; it is **not sourced**. In particular: K2 Hunan (Tan Yankai, June 1920), Shaanxi (Chen Shufan), Guangdong under the Old Guangxi clique, Outer Mongolia under Chinese garrison; K3 Hunan, Guangxi, Guizhou, Chahar/Suiyuan, Henan; K4 Guizhou, Hunan split, the siege of Xi'an, Chahar/Suiyuan/Gansu under the Guominjun; K5 Henan, Chahar, Suiyuan, Yunnan; K6 Guangdong (Li Jishen), Guizhou, Yunnan, Xinjiang; K7 everything except the points from S905; K8 the whole list; K9 Fu Zuoyi, Ma Hongkui, Ma Bufang, Sheng Shicai, Rehe in Manchukuo. These should be checked against a standard work (Cambridge History of China vol. 12–13; Sheridan, *China in Disintegration*; the China Year Book provincial-officials tables for each year, Internet Archive) before the chapters are final. All of S900–S906 are Wikipedia (index) except S902.
+- **K1–K9 allegiances** (after the second pass, §K1–K9): cells resting only on Wikipedia as an index: Qinghai in K1 and K2 (S923; no year book read names the Xining commander), Henan and Guizhou in K8 (S922); K1 Rehe and Suiyuan rest on the absence of any declaration (S907 p. 16), no governor named; K8 Zhejiang, Anhui, Jiangxi, Hubei, Fujian on continuity between K7 and K9 (no 1932-dated text read; CYB 1932 restricted); **Xikang in K3 and K4 is unsourced** (drawn `sichuan-armies`, approximate, as in K2 and K5, which are sourced). Labels' names and dates that go beyond the cited pages: K1 declaration dates of Guizhou, Guangdong, Zhejiang, Shaanxi, Sichuan (S900, index; S907 gives months only).
 - K10/K11: the 1940 front stands for 31 Dec 1940 and 1 Jun 1942; the Wang Jingwei regime's area is the occupied part of three provinces, not a mapped boundary.
 - K12: CShapes gives Taiwan and Karafuto only to 13 Aug 1945; used for 15 Aug.
 - [G8] city control points read by eye from 220-px crops (±3 px ≈ ±4 km).
 
 - Henriot / Virtual Shanghai province layer: site unreachable (see §1); licence and basis not read.
 - K0 allegiance: the per-province citations are those of Wikipedia's "1911 Revolution"; the books and articles themselves were not opened. Shanxi's Dec 1911 loss of Taiyuan comes from a search summary of the Wikipedia article "Shanxi Provincial Military Government". Hulunbuir and the Kham frontier are not sourced. These should be checked against a standard work (e.g. the Cambridge History of China vol. 11–12, or 《辛亥革命史地圖集》 1991 as a check only, it is copyrighted) before the chapter is final.
-- Colours (`entities.json`, explicit, no two neighbours alike; `colour-holders.ts` reports no conflict): `japan` holder-1 indigo, `qing` holder-2 sand, `ccp` holder-3 rose, `revolutionaries` holder-4 teal, `mongolia` holder-5 olive, `kmt-gov` holder-6 sky, `foreign-leases` / `british-hk` / `portuguese-macau` holder-7 wine (never adjacent to each other), `tibet` holder-8 green.
+- Colours (`entities.json`, written by `colour-holders.ts --write` after the K1–K9 second pass, 2026-12-07; 26 holders, 111 neighbouring pairs, no conflict): `beiyang-gov` holder-7, `anhui-clique` holder-1, `zhili-clique` holder-2, `fengtian-clique` holder-8, `guominjun` holder-3, `shanxi-clique` holder-6, `guangxi-clique` holder-5, `yunnan-clique` holder-8, `sichuan-armies` holder-4, `northwest-ma` holder-5, `kmt-gov` holder-1, `ccp` holder-7, `japan` holder-3, `manchukuo` holder-8, `wang-regime` holder-2, `mongolia` holder-4, `soviet-union` holder-3, `british-hk` holder-2, `portuguese-macau` holder-6, `foreign-leases` holder-4, `qing` holder-5, `revolutionaries` holder-7, `tibet` holder-2, `national-protection` holder-1, `hunan-army` holder-3, `xinjiang-gov` holder-6.
 - City control points of 10743 were read by eye from 260-px crops (±3 px ≈ ±3 km); Guilin's 24.6 km is the largest residual.

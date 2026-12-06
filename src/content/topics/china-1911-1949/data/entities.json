@@ -74,7 +74,7 @@
     "bloc": "neutral",
     "joined": "1916-03",
     "left": "1937-07-07",
-    "color": "token:holder-7"
+    "color": "token:holder-5"
   },
   {
     "id": "yunnan-clique",
@@ -85,7 +85,7 @@
     "bloc": "neutral",
     "joined": "1915-12",
     "left": "1937-07-07",
-    "color": "token:holder-3"
+    "color": "token:holder-8"
   },
   {
     "id": "sichuan-armies",
@@ -127,7 +127,7 @@
     },
     "bloc": "neutral",
     "joined": "1927-08-01",
-    "color": "token:holder-8"
+    "color": "token:holder-7"
   },
   {
     "id": "japan",
@@ -148,7 +148,7 @@
     "bloc": "neutral",
     "joined": "1932-03-01",
     "left": "1945-08-18",
-    "color": "token:holder-7"
+    "color": "token:holder-8"
   },
   {
     "id": "wang-regime",
@@ -200,7 +200,7 @@
     },
     "bloc": "neutral",
     "joined": "1887-12-01",
-    "color": "token:holder-4"
+    "color": "token:holder-6"
   },
   {
     "id": "foreign-leases",
@@ -210,7 +210,7 @@
     },
     "bloc": "neutral",
     "joined": "1898-03-06",
-    "color": "token:holder-5"
+    "color": "token:holder-4"
   },
   {
     "id": "qing",
@@ -221,7 +221,7 @@
     "bloc": "neutral",
     "joined": "1644",
     "left": "1912-03-10",
-    "color": "token:holder-6"
+    "color": "token:holder-5"
   },
   {
     "id": "revolutionaries",
@@ -232,7 +232,7 @@
     "bloc": "neutral",
     "joined": "1911-10-10",
     "left": "1912-03-10",
-    "color": "token:holder-8"
+    "color": "token:holder-7"
   },
   {
     "id": "tibet",
@@ -264,7 +264,7 @@
     "bloc": "neutral",
     "joined": "1920-06",
     "left": "1926-07-11",
-    "color": "token:holder-5"
+    "color": "token:holder-3"
   },
   {
     "id": "xinjiang-gov",

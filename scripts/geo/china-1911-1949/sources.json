@@ -5104,7 +5104,7 @@
       "method": "Province units traced from the 1947 State Department map [G5] (as K0) inside the CShapes 1916 outline of China; each province coloured by whether it had declared independence from Yuan Shikai by his death on 6 Jun 1916 (one source per province, SOURCES-GEO.md); Outer Mongolia, leases, Hong Kong and Macau from OHM; Tibet, Japan, Korea, Taiwan, Karafuto from CShapes.",
       "steps": [
         {
-          "note": "Provinces still under the Beijing government at Yuan Shikai's death (hopeh, honan, shantung, kiangsu, anhwei, kiangsi, hupeh, fukien, kansu, ningsia, tsinghai, suiyuan, chahar, jehol)",
+          "note": "Provinces still under the Beijing government at Yuan Shikai's death (hopeh, honan, shantung, kiangsu, anhwei, hupeh, fukien, kansu, ningsia, tsinghai, suiyuan, chahar, jehol)",
           "holder": "beiyang-gov",
           "label": {
             "en": "Provinces still under the Beijing government at Yuan Shikai's death",
@@ -5112,7 +5112,12 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S912",
+            "S908",
+            "S902",
+            "S923"
           ],
           "from": {
             "raster": "provinces",
@@ -5122,7 +5127,6 @@
               "shantung",
               "kiangsu",
               "anhwei",
-              "kiangsi",
               "hupeh",
               "fukien",
               "kansu",
@@ -5140,6 +5144,33 @@
           }
         },
         {
+          "note": "Jiangxi (Li Chun, Beijing appointee); one 1916 account counts it among the independent provinces (kiangsi)",
+          "holder": "beiyang-gov",
+          "label": {
+            "en": "Jiangxi (Li Chun, Beijing appointee); one 1916 account counts it among the independent provinces",
+            "zh": "江西（李纯，北京任命）；1916 年一种记载把它列入独立各省"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "S907",
+            "S909",
+            "S910"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
           "note": "Manchuria (Zhang Zuolin governor of Fengtian from April 1916) (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan)",
           "holder": "beiyang-gov",
           "label": {
@@ -5148,7 +5179,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -5179,7 +5212,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
@@ -5202,7 +5237,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
@@ -5226,7 +5263,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -5249,7 +5288,10 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S908",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -5272,7 +5314,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S908"
           ],
           "from": {
             "raster": "provinces",
@@ -5295,7 +5339,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S908"
           ],
           "from": {
             "raster": "provinces",
@@ -5318,7 +5364,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S909"
           ],
           "from": {
             "raster": "provinces",
@@ -5341,7 +5389,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
@@ -5364,7 +5414,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -5387,7 +5439,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907"
           ],
           "from": {
             "raster": "provinces",
@@ -5410,7 +5463,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S908"
           ],
           "from": {
             "raster": "provinces",
@@ -5601,7 +5656,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
@@ -5628,7 +5685,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
@@ -5645,22 +5704,24 @@
           "certainty": "approximate"
         },
         {
-          "note": "Anhui clique governors still in office (Lu Yongxiang, Li Houji, Chen Shufan) (chekiang, fukien, shensi)",
+          "note": "Anhui clique governors still in office (Lu Yongxiang, Li Houji) (chekiang, fukien)",
           "holder": "anhui-clique",
           "label": {
-            "en": "Anhui clique governors still in office (Lu Yongxiang, Li Houji, Chen Shufan)",
-            "zh": "仍在任的皖系督军（卢永祥、李厚基、陈树藩）"
+            "en": "Anhui clique governors still in office (Lu Yongxiang, Li Houji)",
+            "zh": "仍在任的皖系督军（卢永祥、李厚基）"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S912",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
             "class": [
               "chekiang",
-              "fukien",
-              "shensi"
+              "fukien"
             ]
           },
           "clip": {
@@ -5668,6 +5729,32 @@
               710
             ]
           }
+        },
+        {
+          "note": "Shaanxi (Chen Shufan, Anhui clique, in office until May 1921); counted as lost to the Anhui side after the war (shensi)",
+          "holder": "anhui-clique",
+          "label": {
+            "en": "Shaanxi (Chen Shufan, Anhui clique, in office until May 1921); counted as lost to the Anhui side after the war",
+            "zh": "陕西（陈树藩，皖系，任至 1921 年 5 月）；也有记载说战后已不归皖系"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "S907",
+            "S912"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shensi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Fengtian clique (Zhang Zuolin): the three north-eastern provinces (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan)",
@@ -5678,7 +5765,10 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S912",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
@@ -5709,7 +5799,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -5735,7 +5827,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -5758,7 +5852,10 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S902",
+            "S923"
           ],
           "from": {
             "raster": "provinces",
@@ -5782,7 +5879,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
@@ -5805,7 +5904,10 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S908",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -5828,7 +5930,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
@@ -5852,7 +5956,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
@@ -5875,7 +5981,10 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S912",
+            "S910"
           ],
           "from": {
             "raster": "provinces",
@@ -5891,15 +6000,17 @@
           "certainty": "approximate"
         },
         {
-          "note": "Sichuan armies (szechwan)",
-          "holder": "sichuan-armies",
+          "note": "Sichuan: Tang Jiyao's Yunnan forces held Chengdu from July to September 1920 (szechwan)",
+          "holder": "yunnan-clique",
           "label": {
-            "en": "Sichuan armies",
-            "zh": "川军各部"
+            "en": "Sichuan: Tang Jiyao's Yunnan forces held Chengdu from July to September 1920",
+            "zh": "四川：1920 年 7 月至 9 月唐继尧的滇军控制成都"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S912",
+            "S907"
           ],
           "from": {
             "raster": "provinces",
@@ -5911,7 +6022,8 @@
             "cshapes": [
               710
             ]
-          }
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled (sikang)",
@@ -5922,7 +6034,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S902"
           ],
           "from": {
             "raster": "provinces",
@@ -5946,7 +6060,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S907",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -6145,7 +6261,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914"
           ],
           "from": {
             "raster": "provinces",
@@ -6169,7 +6286,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914"
           ],
           "from": {
             "raster": "provinces",
@@ -6194,7 +6312,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914"
           ],
           "from": {
             "raster": "provinces",
@@ -6218,7 +6337,7 @@
           }
         },
         {
-          "note": "Zhili clique governors (Xiao Yaonan, Qi Xieyuan, Sun Chuanfang and others) (hupeh, kiangsu, kiangsi, anhwei, fukien, chekiang, shensi, kansu)",
+          "note": "Zhili clique governors (Xiao Yaonan, Qi Xieyuan, Sun Chuanfang and others) (hupeh, kiangsu, kiangsi, anhwei, fukien, chekiang, shensi)",
           "holder": "zhili-clique",
           "label": {
             "en": "Zhili clique governors (Xiao Yaonan, Qi Xieyuan, Sun Chuanfang and others)",
@@ -6226,7 +6345,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -6237,8 +6358,7 @@
               "anhwei",
               "fukien",
               "chekiang",
-              "shensi",
-              "kansu"
+              "shensi"
             ]
           },
           "clip": {
@@ -6246,6 +6366,32 @@
               710
             ]
           }
+        },
+        {
+          "note": "Gansu (Lu Hongtao, Beijing appointee; faction not stated) (kansu)",
+          "holder": "zhili-clique",
+          "label": {
+            "en": "Gansu (Lu Hongtao, Beijing appointee; faction not stated)",
+            "zh": "甘肃（陆洪涛，北京任命；派系不明）"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "S914",
+            "S913"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kansu"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Henan: Zhili governor; Guominjun 2nd Army moving in (honan)",
@@ -6256,7 +6402,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914"
           ],
           "from": {
             "raster": "provinces",
@@ -6280,7 +6427,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914"
           ],
           "from": {
             "raster": "provinces",
@@ -6304,7 +6452,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914"
           ],
           "from": {
             "raster": "provinces",
@@ -6327,7 +6476,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -6350,7 +6501,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914"
           ],
           "from": {
             "raster": "provinces",
@@ -6374,7 +6526,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914"
           ],
           "from": {
             "raster": "provinces",
@@ -6398,7 +6551,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914"
           ],
           "from": {
             "raster": "provinces",
@@ -6421,7 +6575,10 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914",
+            "S913",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -6437,15 +6594,17 @@
           "certainty": "approximate"
         },
         {
-          "note": "Sichuan armies (szechwan)",
-          "holder": "sichuan-armies",
+          "note": "Sichuan: commanders aligned with Wu Peifu (Yang Sen, Yuan Zuming) held Chengdu; other Sichuan armies the rest (szechwan)",
+          "holder": "zhili-clique",
           "label": {
-            "en": "Sichuan armies",
-            "zh": "川军各部"
+            "en": "Sichuan: commanders aligned with Wu Peifu (Yang Sen, Yuan Zuming) held Chengdu; other Sichuan armies the rest",
+            "zh": "四川：倒向吴佩孚的将领（杨森、袁祖铭）据成都，其余地区由川军各部控制"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -6457,7 +6616,8 @@
             "cshapes": [
               710
             ]
-          }
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled (sikang)",
@@ -6468,7 +6628,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914"
           ],
           "from": {
             "raster": "provinces",
@@ -6492,7 +6653,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914",
+            "S913"
           ],
           "from": {
             "raster": "provinces",
@@ -6516,7 +6679,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S914",
+            "S912"
           ],
           "from": {
             "raster": "provinces",
@@ -6681,7 +6846,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6697,15 +6863,17 @@
           }
         },
         {
-          "note": "Guizhou: commanders joining the National Revolutionary Army (kweichow)",
-          "holder": "kmt-gov",
+          "note": "Guizhou: Guizhou army (Wang Tianpei, Peng Hanzhang); Tang Jiyao claimed authority; its commanders joined the NRA later in 1926 (kweichow)",
+          "holder": "yunnan-clique",
           "label": {
-            "en": "Guizhou: commanders joining the National Revolutionary Army",
-            "zh": "贵州：将领陆续加入国民革命军"
+            "en": "Guizhou: Guizhou army (Wang Tianpei, Peng Hanzhang); Tang Jiyao claimed authority; its commanders joined the NRA later in 1926",
+            "zh": "贵州：黔军（王天培、彭汉章）；唐继尧自称节制贵州；黔军将领 1926 年稍后加入国民革命军"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915",
+            "S924"
           ],
           "from": {
             "raster": "provinces",
@@ -6721,15 +6889,16 @@
           "certainty": "approximate"
         },
         {
-          "note": "Hunan split: Tang Shengzhi (joined the NRA, 2 Jun 1926) in the south, Wu Peifu's allies at Changsha until 11 Jul (hunan)",
-          "holder": "hunan-army",
+          "note": "Hunan split: Wu Peifu's ally Ye Kaixin held Changsha (4 May – 11 Jul 1926); Tang Shengzhi, with the NRA, in the south (hunan)",
+          "holder": "zhili-clique",
           "label": {
-            "en": "Hunan split: Tang Shengzhi (joined the NRA, 2 Jun 1926) in the south, Wu Peifu's allies at Changsha until 11 Jul",
-            "zh": "湖南分裂：南部为唐生智（1926 年 6 月 2 日加入国民革命军），长沙由吴佩孚一方守至 7 月 11 日"
+            "en": "Hunan split: Wu Peifu's ally Ye Kaixin held Changsha (4 May – 11 Jul 1926); Tang Shengzhi, with the NRA, in the south",
+            "zh": "湖南分裂：吴佩孚的盟友叶开鑫据长沙（1926 年 5 月 4 日至 7 月 11 日）；唐生智随国民革命军据湘南"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6753,7 +6922,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6777,7 +6947,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6804,7 +6975,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6837,7 +7009,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6852,7 +7025,7 @@
           }
         },
         {
-          "note": "Guominjun (Feng Yuxiang's armies): Chahar, Suiyuan, Gansu (chahar, suiyuan, kansu)",
+          "note": "Guominjun (Feng Yuxiang's armies): Chahar, Suiyuan, Gansu (chahar, suiyuan)",
           "holder": "guominjun",
           "label": {
             "en": "Guominjun (Feng Yuxiang's armies): Chahar, Suiyuan, Gansu",
@@ -6860,14 +7033,14 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
             "class": [
               "chahar",
-              "suiyuan",
-              "kansu"
+              "suiyuan"
             ]
           },
           "clip": {
@@ -6875,6 +7048,31 @@
               710
             ]
           }
+        },
+        {
+          "note": "Gansu: Guominjun, with local troops near revolt (kansu)",
+          "holder": "guominjun",
+          "label": {
+            "en": "Gansu: Guominjun, with local troops near revolt",
+            "zh": "甘肃：国民军控制，地方部队濒于反叛"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "S915"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kansu"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Shaanxi contested: Liu Zhenhua (allied with Wu Peifu) besieging Guominjun troops in Xi'an, Apr–Nov 1926 (shensi)",
@@ -6885,7 +7083,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6909,7 +7108,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6934,7 +7134,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6957,7 +7158,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6972,15 +7174,16 @@
           }
         },
         {
-          "note": "Sichuan armies (szechwan)",
+          "note": "Sichuan armies (in confusion; Yang Sen leading Wu Peifu's force) (szechwan)",
           "holder": "sichuan-armies",
           "label": {
-            "en": "Sichuan armies",
-            "zh": "川军各部"
+            "en": "Sichuan armies (in confusion; Yang Sen leading Wu Peifu's force)",
+            "zh": "川军各部（局势混乱；杨森率吴佩孚一方部队）"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -6992,7 +7195,8 @@
             "cshapes": [
               710
             ]
-          }
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled (sikang)",
@@ -7003,7 +7207,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -7027,7 +7232,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -7192,7 +7398,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -7221,7 +7429,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916"
           ],
           "from": {
             "raster": "provinces",
@@ -7246,7 +7455,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7270,7 +7481,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7304,7 +7517,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916"
           ],
           "from": {
             "raster": "provinces",
@@ -7327,7 +7541,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916"
           ],
           "from": {
             "raster": "provinces",
@@ -7351,7 +7566,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916"
           ],
           "from": {
             "raster": "provinces",
@@ -7375,7 +7591,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916",
+            "S915"
           ],
           "from": {
             "raster": "provinces",
@@ -7400,7 +7618,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916"
           ],
           "from": {
             "raster": "provinces",
@@ -7416,15 +7635,17 @@
           }
         },
         {
-          "note": "Yunnan (generals' coup against Tang Jiyao, Feb 1927) (yunnan)",
+          "note": "Yunnan (Tang Jiyao, deposed by his own generals in 1927) (yunnan)",
           "holder": "yunnan-clique",
           "label": {
-            "en": "Yunnan (generals' coup against Tang Jiyao, Feb 1927)",
-            "zh": "云南（1927 年 2 月将领倒唐）"
+            "en": "Yunnan (Tang Jiyao, deposed by his own generals in 1927)",
+            "zh": "云南（唐继尧，1927 年被部将推翻）"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S915",
+            "S916"
           ],
           "from": {
             "raster": "provinces",
@@ -7447,7 +7668,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916"
           ],
           "from": {
             "raster": "provinces",
@@ -7470,7 +7692,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7494,7 +7718,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S916"
           ],
           "from": {
             "raster": "provinces",
@@ -7659,7 +7884,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7678,15 +7904,16 @@
           }
         },
         {
-          "note": "Guangdong (Li Jishen, under Nanjing) (kwangtung)",
+          "note": "Guangdong (Chen Mingshu chairman, under Nanjing; Li Jishen's Canton council, close to the Guangxi clique) (kwangtung)",
           "holder": "kmt-gov",
           "label": {
-            "en": "Guangdong (Li Jishen, under Nanjing)",
-            "zh": "广东（李济深，归南京）"
+            "en": "Guangdong (Chen Mingshu chairman, under Nanjing; Li Jishen's Canton council, close to the Guangxi clique)",
+            "zh": "广东（陈铭枢任主席，归南京；李济深主持广州政治分会，与桂系接近）"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7698,18 +7925,20 @@
             "cshapes": [
               710
             ]
-          }
+          },
+          "certainty": "approximate"
         },
         {
-          "note": "Guizhou (Zhou Xicheng), nominally under Nanjing (kweichow)",
+          "note": "Guizhou (Zhou Xicheng), nominally under Nanjing, allied with the Guangxi clique (kweichow)",
           "holder": "kmt-gov",
           "label": {
-            "en": "Guizhou (Zhou Xicheng), nominally under Nanjing",
-            "zh": "贵州（周西成），名义上归南京"
+            "en": "Guizhou (Zhou Xicheng), nominally under Nanjing, allied with the Guangxi clique",
+            "zh": "贵州（周西成），名义上归南京，与桂系结盟"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7725,7 +7954,7 @@
           "certainty": "approximate"
         },
         {
-          "note": "Guangxi clique (Li Zongren, Bai Chongxi): Guangxi, Hunan, Hubei (kwangsi, hunan, hupeh)",
+          "note": "Guangxi clique (Li Zongren, Bai Chongxi): Guangxi, Hunan, Hubei (kwangsi, hupeh)",
           "holder": "guangxi-clique",
           "label": {
             "en": "Guangxi clique (Li Zongren, Bai Chongxi): Guangxi, Hunan, Hubei",
@@ -7733,13 +7962,13 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
             "class": [
               "kwangsi",
-              "hunan",
               "hupeh"
             ]
           },
@@ -7750,21 +7979,70 @@
           }
         },
         {
-          "note": "Feng Yuxiang's Guominjun (Northwest Army): Shaanxi, Henan, Gansu, Ningxia, Qinghai (shensi, honan, kansu, ningsia, tsinghai)",
-          "holder": "guominjun",
+          "note": "Hunan (chairman Lu Diping, a Chiang supporter, under the Guangxi clique's Wuhan council until Feb 1929) (hunan)",
+          "holder": "guangxi-clique",
           "label": {
-            "en": "Feng Yuxiang's Guominjun (Northwest Army): Shaanxi, Henan, Gansu, Ningxia, Qinghai",
-            "zh": "冯玉祥的国民军（西北军）：陕西、河南、甘肃、宁夏、青海"
+            "en": "Hunan (chairman Lu Diping, a Chiang supporter, under the Guangxi clique's Wuhan council until Feb 1929)",
+            "zh": "湖南（主席鲁涤平亲蒋，受桂系武汉政治分会节制，1929 年 2 月被免）"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hunan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Feng Yuxiang's Guominjun (Northwest Army): Shaanxi, Henan (shensi, honan)",
+          "holder": "guominjun",
+          "label": {
+            "en": "Feng Yuxiang's Guominjun (Northwest Army): Shaanxi, Henan",
+            "zh": "冯玉祥的国民军（西北军）：陕西、河南"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
             "class": [
               "shensi",
-              "honan",
+              "honan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Gansu, Ningxia, Qinghai: Feng Yuxiang's appointees; Muslim revolt since April 1928 (kansu, ningsia, tsinghai)",
+          "holder": "guominjun",
+          "label": {
+            "en": "Gansu, Ningxia, Qinghai: Feng Yuxiang's appointees; Muslim revolt since April 1928",
+            "zh": "甘肃、宁夏、青海：冯玉祥任命的主席；1928 年 4 月起回民起事"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "S917"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
               "kansu",
               "ningsia",
               "tsinghai"
@@ -7774,7 +8052,8 @@
             "cshapes": [
               710
             ]
-          }
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Shandong: Guominjun and Nanjing troops; Japanese troops at Jinan until May 1929 (shantung)",
@@ -7785,7 +8064,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7809,7 +8089,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7835,7 +8116,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7867,7 +8149,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7890,7 +8173,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7913,7 +8197,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -7929,15 +8214,16 @@
           "certainty": "approximate"
         },
         {
-          "note": "Xinjiang (Jin Shuren from July 1928) (sinkiang)",
+          "note": "Xinjiang (Jin Shuren) (sinkiang)",
           "holder": "xinjiang-gov",
           "label": {
-            "en": "Xinjiang (Jin Shuren from July 1928)",
-            "zh": "新疆（1928 年 7 月起金树仁）"
+            "en": "Xinjiang (Jin Shuren)",
+            "zh": "新疆（金树仁）"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -8102,7 +8388,10 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920",
+            "S917"
           ],
           "from": {
             "raster": "provinces",
@@ -8125,15 +8414,17 @@
           }
         },
         {
-          "note": "Shandong (Han Fuju, under Nanjing) (shantung)",
+          "note": "Shandong (Han Fuju, under Nanjing; Liu Zhennian in the north-east) (shantung)",
           "holder": "kmt-gov",
           "label": {
-            "en": "Shandong (Han Fuju, under Nanjing)",
-            "zh": "山东（韩复榘，归南京）"
+            "en": "Shandong (Han Fuju, under Nanjing; Liu Zhennian in the north-east)",
+            "zh": "山东（韩复榘，归南京；刘珍年据胶东）"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8145,7 +8436,8 @@
             "cshapes": [
               710
             ]
-          }
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Shaanxi: Yang Hucheng took Xi'an for Nanjing, Oct 1930 (shensi)",
@@ -8156,7 +8448,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8172,15 +8466,17 @@
           "certainty": "approximate"
         },
         {
-          "note": "Zhang Xueliang's Northeastern Army (sided with Nanjing in Sept 1930): Manchuria, Rehe, Hebei, Chahar (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol, hopeh, chahar)",
+          "note": "Zhang Xueliang's Northeastern Army (sided with Nanjing in Sept 1930): Manchuria, Rehe, Hebei (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol, hopeh)",
           "holder": "kmt-gov",
           "label": {
-            "en": "Zhang Xueliang's Northeastern Army (sided with Nanjing in Sept 1930): Manchuria, Rehe, Hebei, Chahar",
-            "zh": "张学良的东北军（1930 年 9 月站到南京一边）：东北、热河、河北、察哈尔"
+            "en": "Zhang Xueliang's Northeastern Army (sided with Nanjing in Sept 1930): Manchuria, Rehe, Hebei",
+            "zh": "张学良的东北军（1930 年 9 月站到南京一边）：东北、热河、河北"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8195,8 +8491,7 @@
               "nunkiang",
               "hsingan",
               "jehol",
-              "hopeh",
-              "chahar"
+              "hopeh"
             ]
           },
           "clip": {
@@ -8206,15 +8501,43 @@
           }
         },
         {
-          "note": "Guizhou: local commanders, nominally under Nanjing (kweichow)",
-          "holder": "kmt-gov",
+          "note": "Chahar: Shanxi army (chairman Yang Aiyuan) on 4 Nov 1930, handing over to Zhang Xueliang's men (chahar)",
+          "holder": "shanxi-clique",
           "label": {
-            "en": "Guizhou: local commanders, nominally under Nanjing",
-            "zh": "贵州：地方将领，名义上归南京"
+            "en": "Chahar: Shanxi army (chairman Yang Aiyuan) on 4 Nov 1930, handing over to Zhang Xueliang's men",
+            "zh": "察哈尔：1930 年 11 月 4 日仍由晋军（主席杨爱源）控制，正移交张学良部"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "chahar"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Guizhou: controlled by Yunnan (US Legation, Sept 1930) (kweichow)",
+          "holder": "yunnan-clique",
+          "label": {
+            "en": "Guizhou: controlled by Yunnan (US Legation, Sept 1930)",
+            "zh": "贵州：受云南控制（美国驻华使馆 1930 年 9 月报告）"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8238,7 +8561,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8262,7 +8587,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8280,15 +8607,17 @@
           "certainty": "approximate"
         },
         {
-          "note": "Guangxi clique (opposed to Nanjing) (kwangsi)",
+          "note": "Guangxi clique (opposed to Nanjing; Nanning under siege) (kwangsi)",
           "holder": "guangxi-clique",
           "label": {
-            "en": "Guangxi clique (opposed to Nanjing)",
-            "zh": "桂系（与南京对立）"
+            "en": "Guangxi clique (opposed to Nanjing; Nanning under siege)",
+            "zh": "桂系（反南京；南宁被围）"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8300,7 +8629,8 @@
             "cshapes": [
               710
             ]
-          }
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Yunnan (Long Yun) (yunnan)",
@@ -8311,7 +8641,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8334,7 +8666,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8357,7 +8691,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8381,7 +8717,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S918",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8532,7 +8870,11 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920",
+            "S918",
+            "S921",
+            "S922"
           ],
           "from": {
             "raster": "provinces",
@@ -8563,7 +8905,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8586,7 +8929,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920",
+            "S919"
           ],
           "from": {
             "raster": "provinces",
@@ -8611,7 +8956,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920",
+            "S919"
           ],
           "from": {
             "raster": "provinces",
@@ -8627,15 +8974,17 @@
           "certainty": "approximate"
         },
         {
-          "note": "Guizhou: local commanders, nominally under Nanjing (kweichow)",
+          "note": "Guizhou: local commanders (Mao Guangxiang, then Wang Jialie), nominally under Nanjing (kweichow)",
           "holder": "kmt-gov",
           "label": {
-            "en": "Guizhou: local commanders, nominally under Nanjing",
-            "zh": "贵州：地方将领，名义上归南京"
+            "en": "Guizhou: local commanders (Mao Guangxiang, then Wang Jialie), nominally under Nanjing",
+            "zh": "贵州：地方将领（毛光翔，后为王家烈），名义上归南京"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S922",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8659,7 +9008,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920",
+            "S919"
           ],
           "from": {
             "raster": "provinces",
@@ -8675,22 +9026,49 @@
           }
         },
         {
-          "note": "Gansu, Ningxia, Qinghai: Ma commanders (kansu, ningsia, tsinghai)",
+          "note": "Ningxia, Qinghai: Ma commanders (Ma Hongkui, Ma Lin) (ningsia, tsinghai)",
           "holder": "northwest-ma",
           "label": {
-            "en": "Gansu, Ningxia, Qinghai: Ma commanders",
-            "zh": "甘肃、宁夏、青海：马家将领"
+            "en": "Ningxia, Qinghai: Ma commanders (Ma Hongkui, Ma Lin)",
+            "zh": "宁夏、青海：马家将领（马鸿逵、马麟）"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920",
+            "S922"
           ],
           "from": {
             "raster": "provinces",
             "class": [
-              "kansu",
               "ningsia",
               "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Gansu: Nanjing appointee Shao Lizi chairman (1932); Ma commanders held much of the province (kansu)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Gansu: Nanjing appointee Shao Lizi chairman (1932); Ma commanders held much of the province",
+            "zh": "甘肃：南京任命邵力子为主席（1932）；马家将领控制省内大片地区"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "S920",
+            "S922"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kansu"
             ]
           },
           "clip": {
@@ -8709,7 +9087,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8732,7 +9111,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8755,7 +9135,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8778,7 +9159,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8802,7 +9184,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8825,7 +9208,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -8845,7 +9229,8 @@
             "cshapes": [
               710
             ]
-          }
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Kwantung Leased Territory (OHM)",
@@ -8984,7 +9369,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921"
           ],
           "from": {
             "raster": "provinces",
@@ -9016,7 +9402,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921"
           ],
           "from": {
             "raster": "provinces",
@@ -9039,7 +9426,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -9064,7 +9453,9 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921",
+            "S920"
           ],
           "from": {
             "raster": "provinces",
@@ -9089,7 +9480,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921"
           ],
           "from": {
             "raster": "provinces",
@@ -9114,7 +9506,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921"
           ],
           "from": {
             "raster": "provinces",
@@ -9130,15 +9523,16 @@
           }
         },
         {
-          "note": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang) (ningsia, tsinghai)",
+          "note": "Ningxia (Ma Hongkui), Qinghai (chairman Ma Lin; Ma Bufang's army) (ningsia, tsinghai)",
           "holder": "northwest-ma",
           "label": {
-            "en": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang)",
-            "zh": "宁夏（马鸿逵）、青海（马步芳）"
+            "en": "Ningxia (Ma Hongkui), Qinghai (chairman Ma Lin; Ma Bufang's army)",
+            "zh": "宁夏（马鸿逵）、青海（主席马麟；马步芳的军队）"
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921"
           ],
           "from": {
             "raster": "provinces",
@@ -9162,7 +9556,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921"
           ],
           "from": {
             "raster": "provinces",
@@ -9185,7 +9580,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921"
           ],
           "from": {
             "raster": "provinces",
@@ -9208,7 +9604,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921"
           ],
           "from": {
             "raster": "provinces",
@@ -9231,7 +9628,8 @@
           },
           "src": [
             "G1",
-            "G5"
+            "G5",
+            "S921"
           ],
           "from": {
             "raster": "provinces",
