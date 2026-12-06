@@ -1,0 +1,32 @@
+---
+# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
+# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
+# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
+id: background
+order: 0
+kind: background
+title: { en: "Background", zh: "背景" }
+sensitive: false
+state:
+  camera: { center: [20, 25], zoom: 1.6 }
+  layers: [base, control]
+  summary:
+    en: "One sentence: what a reader needs to know before chapter 01."
+    zh: "一句话：读第 01 章之前需要知道什么。"
+  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
+  note:
+    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
+    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+---
+
+<Lang en>
+
+The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+
+</Lang>
+
+<Lang zh>
+
+背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+
+</Lang>

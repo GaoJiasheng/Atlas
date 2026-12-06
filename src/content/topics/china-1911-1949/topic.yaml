@@ -1,0 +1,15 @@
+# China's Struggle and Renewal. Content spec: write it first (skill atlas-history-topic, references/spec-template.md).
+id: china-1911-1949
+title: { en: "China's Struggle and Renewal", zh: "中国的抗争与新生" }
+subtitle: { en: "1911–1949", zh: "1911–1949" }
+subject: history
+mode: time
+engine: time-scene
+stage: geo
+theme: paper
+sensitivity: open
+status: draft
+# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
+# blocLabels:
+#   axis: { en: "Central Powers", zh: "同盟国" }
+#   allied: { en: "Allies (Entente)", zh: "协约国" }
