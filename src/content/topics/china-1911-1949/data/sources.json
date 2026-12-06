@@ -1575,6 +1575,74 @@
         "en": "Wikipedia, used as an index only; it cites 《民国职官年表》 (Zhonghua, 1995), not opened.",
         "zh": "维基百科，仅作索引；其所引《民国职官年表》（中华书局 1995）未查阅。"
       }
+    },
+    {
+      "id": "S400",
+      "text": {
+        "en": "Office of the Historian, US Department of State, Foreign Relations of the United States, 1950, vol. VI, document 376: Department of State aide-mémoire to the British Embassy, Washington, 30 December 1950: Tibet in 1912, after the Chinese Revolution, expelled the Chinese troops by force and declared its independence the same year; Tibet has exercised de facto autonomy since the fall of the Manchu dynasty, particularly since the Simla Conference of 1914, to the present date; the Chinese claim rested on rights exercised by the Manchu dynasty.",
+        "zh": "美国国务院历史文献办公室《美国对外关系文件》1950 年第六卷第 376 号：美国国务院致英国大使馆备忘录（华盛顿，1950 年 12 月 30 日）：辛亥革命后，西藏于 1912 年以武力驱逐了中国军队，同年宣布独立；自清朝灭亡、尤其是 1914 年西姆拉会议以来，直到当时，西藏事实上自治；中国的主张以清朝行使过的权利为依据。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1950v06/d376",
+      "note": {
+        "en": "A US government view written in December 1950; the Chinese governments in Beijing and Taipei both held that Tibet was part of China. Used only for the 1912 expulsion and the fact that Lhasa, not a Chinese government, ran Tibet until 1950.",
+        "zh": "这是美国政府 1950 年 12 月的看法；北京和台北的中国政府都认为西藏是中国的一部分。这里只用它说明 1912 年清军被逐，以及直到 1950 年西藏由拉萨而不是中国政府管理。"
+      }
+    },
+    {
+      "id": "S401",
+      "text": {
+        "en": "Steven I. Dutch, 'Chinese Forces Break Yellow River Levees', EBSCO Research Starters (2021): official Chinese figures put the death toll at about 890,000; most published estimates claim half a million to one million lives lost; it is extremely hard to separate the effects of the flood from overall civilian loss of life in the war.",
+        "zh": "Steven I. Dutch《中国军队掘开黄河大堤》，EBSCO Research Starters（2021）：中国官方数字为死亡约 89 万；大多数已发表的估计在 50 万到 100 万之间；洪水造成的死亡极难与战争中其他平民死亡分开。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/chinese-forces-break-yellow-river-levees",
+      "note": {
+        "en": "A reference summary, used for the range of later estimates next to the 1948 survey [S206].",
+        "zh": "参考性综述，用来给出 1948 年调查 [S206] 之外的后来估计区间。"
+      }
+    },
+    {
+      "id": "S402",
+      "text": {
+        "en": "Asian Women's Fund, Digital Museum 'The Comfort Women Issue and the Asian Women's Fund', page 'Number of comfort stations and comfort women': no survey or comprehensive documents exist, so all figures are researchers' estimates: Hata Ikuhiko (1999) 20,000; Hata (1993) 90,000; Yoshimi Yoshiaki (1995) 45,000 or 200,000; Su Zhiliang (1999) 360,000 or 410,000; comfort stations are listed in Yangtze cities including Shanghai, Nanjing and Hankou. The museum's introduction defines comfort women as women taken to Japanese military installations such as comfort stations and forced to provide sexual services to officers and soldiers.",
+        "zh": "亚洲妇女基金《慰安妇问题与亚洲妇女基金》数字纪念馆，“慰安所与慰安妇的人数”页：没有调查或完整文献，所有数字都是研究者的推算：秦郁彦（1999）2 万；秦郁彦（1993）9 万；吉见义明（1995）4.5 万或 20 万；苏智良（1999）36 万或 41 万；列出了上海、南京、汉口等长江流域城市的慰安所。纪念馆导言把慰安妇定义为被带到慰安所等日军设施、被迫向官兵提供性服务的妇女。"
+      },
+      "url": "https://www.awf.or.jp/e1/facts-07.html",
+      "note": {
+        "en": "The fund was set up with the support of Japan's government (1995–2007). The page lists the low and high estimates side by side and disputes Su's method; this topic gives the full range without choosing.",
+        "zh": "该基金在日本政府支持下设立（1995–2007）。页面并列了最低和最高的推算，并对苏智良的方法提出质疑；本主题给出完整区间，不作取舍。"
+      }
+    },
+    {
+      "id": "S403",
+      "text": {
+        "en": "Wikipedia, 'Unit 731' (read 2026-12-07): over 3,000 people were killed in experiments at the Pingfang facility in 1940–1945, not counting branch units (citing the Materials on the Trial of Former Servicemen of the Japanese Army Charged with Manufacturing and Employing Bacteriological Weapons, Moscow 1950); estimates of deaths from Japanese biological warfare run from 200,000 to 300,000 (citing Barenblatt); twelve members were tried by the USSR at Khabarovsk in 1949; the United States granted immunity in exchange for research data; most victims were Chinese, others Russian, Mongolian and Korean; in August 2002 the Tokyo District Court found that the unit used bacteriological weapons on Chinese civilians in Quzhou, Ningbo and Changde between 1940 and 1942, but rejected compensation; the Japanese government has never officially acknowledged its biological warfare.",
+        "zh": "维基百科“731 部队”条目（2026-12-07 查阅）：1940–1945 年在平房本部的试验中被害者 3,000 多人，不含支队（引苏联 1950 年出版的伯力审判材料）；日本细菌战造成的死亡估计为 20 万至 30 万（引 Barenblatt）；1949 年苏联在哈巴罗夫斯克审判 12 名成员；美国以研究资料换取豁免；受害者多为中国人，也有俄国人、蒙古人、朝鲜人；2002 年 8 月东京地方法院认定该部队 1940–1942 年在衢州、宁波、常德对中国平民使用细菌武器，但驳回赔偿；日本政府从未正式承认细菌战。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Unit_731",
+      "note": {
+        "en": "Wikipedia, used as an index; the trial materials and Barenblatt's book were not opened. The 200,000 figure is the low end of its 200,000–300,000 estimate and is contested.",
+        "zh": "维基百科，仅作索引；伯力审判材料和 Barenblatt 的书未查阅。20 万是其 20–30 万估计的下限，有争议。"
+      }
+    },
+    {
+      "id": "S404",
+      "text": {
+        "en": "Voice of America, 'Japanese court acknowledges germ warfare', 27 August 2002: a Tokyo district court for the first time accepted testimony on Japan's germ warfare in China as believable, but dismissed the suit filed in 1997 by 180 Chinese plaintiffs, who said thousands died in outbreaks of cholera, dysentery, anthrax and typhoid, ruling that foreigners cannot seek compensation from the Japanese government under international law.",
+        "zh": "美国之音《日本法院承认细菌战》，2002 年 8 月 27 日：东京地方法院首次认定有关日本在华细菌战的证词可信，但驳回 180 名中国原告 1997 年提起的诉讼；原告称数以千计的人死于霍乱、痢疾、炭疽和伤寒的流行；法院认为外国人不能依国际法向日本政府索赔。"
+      },
+      "url": "https://www.voanews.com/a/a-13-a-2002-08-27-22-japanese-67436567/384472.html"
+    },
+    {
+      "id": "S405",
+      "text": {
+        "en": "James Carter, 'The great China floods of 1931', The China Project, 26 August 2020: perhaps 150,000 people drowned and as many as two million died; perhaps 50 million people were affected; Wuhan was flooded and more than 400,000 of its residents left homeless.",
+        "zh": "James Carter《1931 年中国大水》，The China Project，2020 年 8 月 26 日：约 15 万人淹死，死亡总数可能多达 200 万；受灾约 5,000 万人；武汉被淹，40 多万居民无家可归。"
+      },
+      "url": "https://thechinaproject.com/2020/08/26/the-great-china-floods-of-1931/",
+      "note": {
+        "en": "A historian's summary drawing on Chris Courtney's The Nature of Disaster in China (2018); Chinese historians working from press reports give lower totals. Atlas has not read those directly.",
+        "zh": "历史学者的综述，依据 Chris Courtney《中国灾害的本质》（2018）；中国学者依据当时报刊统计的总数较低，本书未直接查阅。"
+      }
     }
   ]
 }

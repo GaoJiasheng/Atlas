@@ -320,11 +320,12 @@
       "zh": "宣统帝溥仪退位；孙中山辞职，南京参议院选举袁世凯为临时大总统。"
     },
     "detail": {
-      "en": "The abdication edict was issued on 12 February 1912. Sun resigned on 14 February, the Senate in Nanjing elected Yuan unanimously the next day, and Yuan took office in Beijing on 10 March. The Republic claimed all the territory of the Qing, including Mongolia and Tibet, and kept the Qing's treaties with the powers.",
-      "zh": "1912 年 2 月 12 日颁布退位诏书。孙中山 2 月 14 日辞职，次日南京参议院一致选举袁世凯为临时大总统，3 月 10 日袁世凯在北京就职。民国继承清朝版图（包括蒙古、西藏），也继承了清朝与列强的条约。"
+      "en": "The abdication edict was issued on 12 February 1912. Sun resigned on 14 February, the Senate in Nanjing elected Yuan unanimously the next day, and Yuan took office in Beijing on 10 March. The Republic claimed all the territory of the Qing, including Mongolia and Tibet, and kept the Qing's treaties with the powers. In 1912 Tibetans drove the Qing troops out of Lhasa and declared independence; until 1950 Tibet was governed from Lhasa, outside Chinese control.",
+      "zh": "1912 年 2 月 12 日颁布退位诏书。孙中山 2 月 14 日辞职，次日南京参议院一致选举袁世凯为临时大总统，3 月 10 日袁世凯在北京就职。民国继承清朝版图（包括蒙古、西藏），也继承了清朝与列强的条约。1912 年藏人把清军逐出拉萨，宣布独立；此后直到 1950 年，西藏由拉萨管理，不受中国政府控制。"
     },
     "sources": [
-      "S2"
+      "S2",
+      "S400"
     ]
   },
   {
@@ -907,7 +908,7 @@
     "importance": 2,
     "title": {
       "en": "Fall of Nanjing",
-      "zh": "南京保卫战"
+      "zh": "南京失守"
     },
     "summary": {
       "en": "More than 100,000 Japanese troops attack the capital, defended by about 150,000 Chinese troops; the city falls on 13 December.",
@@ -1072,7 +1073,7 @@
       "zh": "中国共产党成立"
     },
     "summary": {
-      "en": "Twelve delegates, speaking for some 50 members, open the First Congress of the Chinese Communist Party in the French Concession of Shanghai; the last session moves to a boat at Jiaxing.",
+      "en": "Twelve delegates, speaking for more than 50 members, open the First Congress of the Chinese Communist Party in the French Concession of Shanghai; the last session moves to a boat at Jiaxing.",
       "zh": "12 名代表代表全国 50 多名党员，在上海法租界召开中国共产党第一次全国代表大会；最后一次会议转到嘉兴南湖的游船上举行。"
     },
     "sources": [
@@ -1197,7 +1198,7 @@
     "t": "1927-09",
     "at": [
       113.95,
-      28.0
+      28
     ],
     "kind": "political",
     "importance": 1,
@@ -1240,7 +1241,7 @@
     "t": "1928-05-03",
     "until": "1928-05-11",
     "at": [
-      117.0,
+      117,
       36.67
     ],
     "kind": "atrocity",
@@ -1437,6 +1438,33 @@
     "sources": [
       "S115",
       "S114"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "flood-1931",
+    "t": "1931-07",
+    "until": "1931-10",
+    "at": [
+      114.3,
+      30.58
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "title": {
+      "en": "Central China floods",
+      "zh": "1931 年江淮大水"
+    },
+    "summary": {
+      "en": "Floods on the Yangtze and Huai rivers cover much of central China, Wuhan among the cities under water; perhaps 150,000 people drown and as many as 2 million may die with the hunger and disease that follow.",
+      "zh": "长江、淮河泛滥，华中大片地区被淹，武汉也在其中；约 15 万人被淹死，加上随后的饥荒和疫病，死亡可能多达 200 万人。"
+    },
+    "detail": {
+      "en": "Perhaps 50 million people were affected, and more than 400,000 people in Wuhan lost their homes. The point marks Wuhan; the flooded area stretched across several provinces.",
+      "zh": "受灾约 5,000 万人，武汉有 40 多万人无家可归。图上的点标在武汉，受灾范围横跨数省。"
+    },
+    "sources": [
+      "S405"
     ],
     "sensitive": true
   },
@@ -1773,7 +1801,7 @@
     "importance": 2,
     "title": {
       "en": "Luding bridge",
-      "zh": "飞夺泸定桥"
+      "zh": "红军夺取泸定桥"
     },
     "summary": {
       "en": "Late in May 1935 Red Army troops seize the iron-chain bridge over the Dadu River at Luding; that evening the leaders decide to go north over the snow mountains and grasslands.",
@@ -1990,15 +2018,16 @@
     },
     "summary": {
       "en": "On Chiang Kai-shek's orders, Chinese troops break the Yellow River dike to halt the Japanese; floods in Henan, Anhui and Jiangsu kill about 890,000 people by 1947.",
-      "zh": "国民政府军队奉蒋介石之命掘开黄河大堤阻敌，此后河南、安徽、江苏的洪水到 1947 年共造成约 89 万人死亡。"
+      "zh": "国民政府军队奉蒋介石之命掘开黄河大堤阻挡日军，此后河南、安徽、江苏的洪水到 1947 年共造成约 89 万人死亡。"
     },
     "detail": {
-      "en": "The breach was made by Chinese troops, not by nature; it is marked as a disaster because the deaths came from the flood that followed over nine years. A 1948 survey by Han Qitong and Nan Zhongwan counted 893,303 dead (Henan 325,589, Anhui 407,514, Jiangsu 160,200) and 3,911,354 people who fled. The government blamed Japanese bombing during the war. Japanese records date the breach to 11 June. The river was turned back into its old bed in 1946–47.",
-      "zh": "决口是中国军队挖开的，不是天灾；这里用“灾难”标记，是因为死亡来自此后九年的洪泛。韩启桐、南钟万 1948 年的调查统计死亡 893,303 人（河南 325,589 人、安徽 407,514 人、江苏 160,200 人），外逃 3,911,354 人。战时政府把决口归咎于日军轰炸。日方记录把决堤日期记为 6 月 11 日。黄河在 1946–1947 年堵口复归故道。"
+      "en": "The breach was made by Chinese troops, not by nature; it is marked as a disaster because the deaths came from the flood that followed over nine years. A 1948 survey by Han Qitong and Nan Zhongwan counted 893,303 dead (Henan 325,589, Anhui 407,514, Jiangsu 160,200) and 3,911,354 people who fled; most later published estimates run from about 500,000 to 1 million dead. The government blamed Japanese bombing during the war. Japanese records date the breach to 11 June. The river was turned back into its old bed in 1946–47.",
+      "zh": "决口是中国军队挖开的，不是天灾；这里用“灾难”标记，是因为死亡来自此后九年的洪泛。韩启桐、南钟万 1948 年的调查统计死亡 893,303 人（河南 325,589 人、安徽 407,514 人、江苏 160,200 人），外逃 3,911,354 人；后来发表的估计大多在 50 万到 100 万之间。战时政府把决口归咎于日军轰炸。日方记录把决堤日期记为 6 月 11 日。黄河在 1946–1947 年堵口复归故道。"
     },
     "sources": [
       "S206",
-      "S204"
+      "S204",
+      "S401"
     ],
     "sensitive": true
   },
@@ -2153,7 +2182,7 @@
     },
     "detail": {
       "en": "The fires were set by the city's own garrison before any Japanese troops arrived; it is marked as a disaster because it was not a Japanese attack. A telegram from Chiang Kai-shek's headquarters on 12 November ordered the city burned if it fell. 80–90 per cent of houses burned. Garrison commander Feng Ti, regiment commander Xu Kun and police chief Wen Chongfu were executed on 20 November; Governor Zhang Zhizhong was dismissed but kept in post.",
-      "zh": "火是长沙自己的守军在日军到来之前放的；这里用“灾难”标记，是因为它不是敌方的攻击。11 月 12 日蒋介石侍从室来电，命令长沙如失陷务将全城焚毁。全城八九成房屋被焚。长沙警备司令酆悌、警备第二团团长徐昆、省会警察局长文重孚 11 月 20 日被枪决；省主席张治中革职留任。"
+      "zh": "火是长沙自己的守军在日军到来之前放的；这里用“灾难”标记，是因为它不是日军的攻击。11 月 12 日蒋介石侍从室来电，命令长沙如失陷务将全城焚毁。全城八九成房屋被焚。长沙警备司令酆悌、警备第二团团长徐昆、省会警察局长文重孚 11 月 20 日被枪决；省主席张治中革职留任。"
     },
     "sources": [
       "S207",
@@ -2216,6 +2245,34 @@
     "sources": [
       "S220"
     ]
+  },
+  {
+    "id": "unit-731",
+    "t": "1940",
+    "until": "1945-08",
+    "at": [
+      126.63,
+      45.61
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Unit 731 and germ warfare",
+      "zh": "731 部队与细菌战"
+    },
+    "summary": {
+      "en": "At Pingfang near Harbin, the Kwantung Army's Unit 731 tests germs and weapons on prisoners; from 1940 to 1942 Japanese forces spread plague and other diseases among civilians in Zhejiang and Hunan.",
+      "zh": "在哈尔滨附近的平房，关东军第 731 部队用被俘者做细菌和武器试验；1940 至 1942 年，日军在浙江、湖南向平民散布鼠疫等病菌。"
+    },
+    "detail": {
+      "en": "Records of the Soviet trial at Khabarovsk in 1949 give more than 3,000 people killed in experiments at Pingfang between 1940 and 1945, not counting branch units. In 2002 the Tokyo District Court found that the unit used germ weapons on civilians in Quzhou, Ningbo and Changde, but rejected compensation for 180 Chinese plaintiffs. Estimates of deaths from the germ attacks go as high as 200,000 and are disputed. The point marks Pingfang.",
+      "zh": "1949 年苏联哈巴罗夫斯克审判的记录显示，1940 至 1945 年仅平房本部的试验就害死 3,000 多人，分支部队不计在内。2002 年东京地方法院认定该部队在衢州、宁波、常德对平民使用细菌武器，但驳回了 180 名中国原告的赔偿要求。细菌战的死亡人数估计最高达 20 万，有争议。图上的点标在平房。"
+    },
+    "sources": [
+      "S403",
+      "S404"
+    ],
+    "sensitive": true
   },
   {
     "id": "wang-regime-founded",
@@ -2431,7 +2488,7 @@
     },
     "summary": {
       "en": "Nationalist troops surround and destroy the headquarters column of the Communist-led New Fourth Army near Jingxian, south of the Yangtze.",
-      "zh": "国民党军队在长江以南的泾县一带围歼新四军军部及所属部队。"
+      "zh": "国民党军队在长江以南的泾县一带包围并击溃新四军军部及所属部队。"
     },
     "detail": {
       "en": "The Communist account: about 9,000 men set out north on 4 January as ordered and were attacked by seven divisions, more than 80,000 men; 2,000–3,000 broke out; Ye Ting was held when he went to negotiate, and Xiang Ying was killed. The Nationalist account: the army had refused orders to move north of the Yellow River and had attacked government troops, so it was in mutiny. On 17 January the Military Commission abolished the New Fourth Army; the Communists rebuilt its headquarters on 20–25 January.",
@@ -2450,7 +2507,7 @@
     "t": "1941-01",
     "at": [
       118.2,
-      40.0
+      40
     ],
     "kind": "massacre",
     "importance": 2,
@@ -2656,7 +2713,7 @@
     "until": "1944",
     "at": [
       113.3,
-      34.0
+      34
     ],
     "kind": "disaster",
     "importance": 3,
@@ -2809,7 +2866,7 @@
     "importance": 2,
     "title": {
       "en": "Siege of Hengyang",
-      "zh": "衡阳保卫战"
+      "zh": "衡阳之战"
     },
     "summary": {
       "en": "The Nationalist 10th Army holds Hengyang, cut off, for more than 40 days before the city falls on 8 August 1944.",
@@ -2935,7 +2992,7 @@
     },
     "summary": {
       "en": "After crossing the Salween in May 1944, Chinese troops fight their way to Tengchong and take it on 14 September, destroying its garrison.",
-      "zh": "1944 年 5 月强渡怒江后，中国远征军进攻腾冲，9 月 14 日全歼守军，收复该城。"
+      "zh": "1944 年 5 月强渡怒江后，中国远征军进攻腾冲，9 月 14 日攻克该城，日本守军覆没。"
     },
     "sources": [
       "S201"
@@ -3263,7 +3320,7 @@
     "importance": 3,
     "title": {
       "en": "Attack on the Central Plains area",
-      "zh": "中原突围"
+      "zh": "中原之战（中共称“中原突围”）"
     },
     "summary": {
       "en": "Nationalist armies attack the Communist Central Plains base on the Hubei–Henan border, and its troops break out of the encirclement. The Communist Party dates the full-scale civil war from this day.",
@@ -3363,7 +3420,7 @@
     },
     "summary": {
       "en": "In the hills of central Shandong, Communist forces surround and destroy the Nationalist Reorganised 74th Division, one of the government's best-equipped units, more than 32,000 men by the Communist count.",
-      "zh": "在鲁中山区，中共军队包围并全歼国民政府装备最好的部队之一——整编第七十四师，据中共统计三万二千余人。"
+      "zh": "在鲁中山区，中共军队包围国民政府装备最好的部队之一——整编第七十四师，该师全军覆没，据中共统计有三万二千余人。"
     },
     "sources": [
       "S304"
@@ -3388,11 +3445,11 @@
     "importance": 2,
     "title": {
       "en": "Liu–Deng army crosses the Yellow River",
-      "zh": "刘邓大军强渡黄河"
+      "zh": "刘伯承、邓小平部渡过黄河"
     },
     "summary": {
-      "en": "About 120,000 men under Liu Bocheng and Deng Xiaoping cross the Yellow River into south-west Shandong, carrying the war into Nationalist-held country.",
-      "zh": "刘伯承、邓小平率约 12 万人渡过黄河进入鲁西南，把战争打进国民政府控制区。"
+      "en": "About 120,000 men by the Communist count, under Liu Bocheng and Deng Xiaoping, cross the Yellow River into south-west Shandong, carrying the war into Nationalist-held country.",
+      "zh": "据中共统计，刘伯承、邓小平率约 12 万人渡过黄河进入鲁西南，把战争打进国民政府控制区。"
     },
     "detail": {
       "en": "They crossed on the night of 30 June 1947 between Zhangqiu town and Linpuji. After a month of fighting in south-west Shandong they marched south in August, without a supply base, through the flooded plain left by the breach of the Yellow River dikes in 1938, across the Huai on 27 August and into the Dabie Mountains between Hubei, Henan and Anhui. Their losses over the following months were heavy.",
@@ -3423,7 +3480,7 @@
     },
     "detail": {
       "en": "About 400,000 residents and 100,000 soldiers and officials were inside when the blockade closed in June 1948. The garrison kept the food for the army; the besiegers would not let civilians through their lines, and in August up to 80,000 people were stranded between the two sides. From 11 September those who wished to leave were let out. The garrison surrendered between 17 and 21 October. Estimates of the dead range from 58,063, the figure of a Jilin writer who defends the besiegers, to about 150,000, the figure of a PLA officer whose book was banned in 1990; the New York Times put it at at least 160,000.",
-      "zh": "1948 年 6 月封锁合围时，城里约有 40 万居民和 10 万军政人员。守军把粮食留给军队；围城一方不放平民通过封锁线，8 月间最多有 8 万人困在两军之间。9 月 11 日起，愿意出城的人才被放行。守军在 10 月 17 日至 21 日间起义、投降。死亡人数的估计，从为围城一方辩护的吉林作家给出的 58,063 人，到 1990 年被禁的解放军军官著作给出的约 15 万人；《纽约时报》称至少 16 万人。"
+      "zh": "1948 年 6 月封锁合围时，城里约有 40 万居民和 10 万军政人员。守军把粮食留给军队；围城一方不放平民通过封锁线，8 月间最多有 8 万人困在两军之间。9 月 11 日起，愿意出城的人才被放行。守军在 10 月 17 日至 21 日间起义、投降。死亡人数的估计，从为围城一方辩护的吉林作家给出的 58,063 人，到 1990 年被禁的中国人民解放军军官著作给出的约 15 万人；《纽约时报》称至少 16 万人。"
     },
     "sources": [
       "S324",
@@ -3489,8 +3546,8 @@
       "zh": "淮海战役（徐蚌会战）"
     },
     "summary": {
-      "en": "In 66 days on the plains around Xuzhou, Communist armies encircle and destroy the main Nationalist field armies north of the Yangtze.",
-      "zh": "在徐州周围的平原上，中共军队用 66 天包围并歼灭了长江以北的国民党军主力。"
+      "en": "By the Communist count, in 66 days on the plains around Xuzhou, Communist armies encircle and destroy the main Nationalist field armies north of the Yangtze.",
+      "zh": "据中共统计，在徐州周围的平原上，中共军队用 66 天包围并歼灭了长江以北的国民党军主力。"
     },
     "detail": {
       "en": "The Communist side calls it the Huaihai campaign, the Nationalist side the Battle of Xuzhou–Bengbu. By the Communist count about 800,000 Nationalist and 600,000 Communist troops took part; the Communists suffered 130,000 casualties and put 555,000 Nationalist troops out of action, and 5.43 million civilians were mobilised to carry supplies for the Communist armies. A Taiwanese army journal puts Nationalist losses in this and the Pingjin campaign together at about 1.5 million.",
@@ -3725,8 +3782,8 @@
       "zh": "中华民国政府迁往台北"
     },
     "summary": {
-      "en": "The Nationalist government announces that it is moving its seat to Taipei; the Executive Yuan meets there from 9 December, and Chiang Kai-shek flies from Chengdu to Taiwan on 10 December.",
-      "zh": "国民政府宣布迁往台北；行政院 12 月 9 日起在台北办公，蒋介石 12 月 10 日从成都飞往台湾。"
+      "en": "The government of the Republic of China announces that it is moving its seat to Taipei; the Executive Yuan meets there from 9 December, and Chiang Kai-shek flies from Chengdu to Taiwan on 10 December.",
+      "zh": "中华民国政府宣布迁往台北；行政院 12 月 9 日起在台北办公，蒋介石 12 月 10 日从成都飞往台湾。"
     },
     "detail": {
       "en": "Between 1948 and 1950 about 1 million soldiers and civilians, by one count, moved from the mainland to Taiwan, an island of about 6 million; other estimates go as high as 2.5 million.",
