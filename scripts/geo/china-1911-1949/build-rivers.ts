@@ -19,7 +19,7 @@ import type { Feature, FeatureCollection, LineString, MultiLineString, Position 
 import { mapshaperApi, writeJson } from '../lib/common';
 
 const DIR = 'scripts/geo/china-1911-1949';
-const BOX = [73, 15, 146, 54];
+const BOX = [73, 5, 146, 54];
 /** Huayuankou, where the Nationalist army breached the Yellow River dyke on 9 June 1938. */
 const HUAYUANKOU_LNG = 113.68;
 

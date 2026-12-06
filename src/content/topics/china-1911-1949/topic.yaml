@@ -9,11 +9,11 @@ stage: geo
 theme: paper
 illustration: china-1911-1949
 sensitivity: open
-status: draft
+status: published
 basemap:
   region:
-    bounds: [73, 15, 146, 54]
-    maxBounds: [70, 12.5, 149, 56]
+    bounds: [73, 5, 146, 54]
+    maxBounds: [70, 3, 149, 56]
     land: china-1911-1949-region
     rivers: china-1911-1949-rivers
   maxZoom: 9
