@@ -8,7 +8,7 @@
     "bloc": "neutral",
     "joined": "1912-02-12",
     "left": "1928-06-08",
-    "color": "token:holder-1"
+    "color": "token:holder-7"
   },
   {
     "id": "anhui-clique",
@@ -19,7 +19,7 @@
     "bloc": "neutral",
     "joined": "1916-06-06",
     "left": "1924-10-13",
-    "color": "token:holder-2"
+    "color": "token:holder-1"
   },
   {
     "id": "zhili-clique",
@@ -30,7 +30,7 @@
     "bloc": "neutral",
     "joined": "1916-06-06",
     "left": "1928-06-08",
-    "color": "token:holder-3"
+    "color": "token:holder-2"
   },
   {
     "id": "fengtian-clique",
@@ -41,7 +41,7 @@
     "bloc": "neutral",
     "joined": "1916-06-06",
     "left": "1928-12-29",
-    "color": "token:holder-4"
+    "color": "token:holder-8"
   },
   {
     "id": "guominjun",
@@ -52,7 +52,7 @@
     "bloc": "neutral",
     "joined": "1924-10-23",
     "left": "1930-11-04",
-    "color": "token:holder-5"
+    "color": "token:holder-3"
   },
   {
     "id": "shanxi-clique",
@@ -85,7 +85,7 @@
     "bloc": "neutral",
     "joined": "1915-12",
     "left": "1937-07-07",
-    "color": "token:holder-8"
+    "color": "token:holder-3"
   },
   {
     "id": "sichuan-armies",
@@ -96,7 +96,7 @@
     "bloc": "neutral",
     "joined": "1916-06-06",
     "left": "1935-02",
-    "color": "token:holder-1"
+    "color": "token:holder-4"
   },
   {
     "id": "northwest-ma",
@@ -107,7 +107,7 @@
     "bloc": "neutral",
     "joined": "1916-06-06",
     "left": "1949-09",
-    "color": "token:holder-2"
+    "color": "token:holder-5"
   },
   {
     "id": "kmt-gov",
@@ -117,7 +117,7 @@
     },
     "bloc": "neutral",
     "joined": "1917-09",
-    "color": "token:holder-6"
+    "color": "token:holder-1"
   },
   {
     "id": "ccp",
@@ -127,7 +127,7 @@
     },
     "bloc": "neutral",
     "joined": "1927-08-01",
-    "color": "token:holder-3"
+    "color": "token:holder-8"
   },
   {
     "id": "japan",
@@ -137,7 +137,7 @@
     },
     "bloc": "neutral",
     "joined": "1895-04-17",
-    "color": "token:holder-1"
+    "color": "token:holder-3"
   },
   {
     "id": "manchukuo",
@@ -148,7 +148,7 @@
     "bloc": "neutral",
     "joined": "1932-03-01",
     "left": "1945-08-18",
-    "color": "token:holder-6"
+    "color": "token:holder-7"
   },
   {
     "id": "wang-regime",
@@ -159,7 +159,7 @@
     "bloc": "neutral",
     "joined": "1940-03-30",
     "left": "1945-08-16",
-    "color": "token:holder-7"
+    "color": "token:holder-2"
   },
   {
     "id": "mongolia",
@@ -169,7 +169,7 @@
     },
     "bloc": "neutral",
     "joined": "1911-12",
-    "color": "token:holder-5"
+    "color": "token:holder-4"
   },
   {
     "id": "soviet-union",
@@ -180,7 +180,7 @@
     "bloc": "neutral",
     "joined": "1945-08-09",
     "left": "1946-05",
-    "color": "token:holder-1"
+    "color": "token:holder-3"
   },
   {
     "id": "british-hk",
@@ -190,7 +190,7 @@
     },
     "bloc": "neutral",
     "joined": "1842-08-29",
-    "color": "token:holder-7"
+    "color": "token:holder-2"
   },
   {
     "id": "portuguese-macau",
@@ -200,7 +200,7 @@
     },
     "bloc": "neutral",
     "joined": "1887-12-01",
-    "color": "token:holder-7"
+    "color": "token:holder-4"
   },
   {
     "id": "foreign-leases",
@@ -210,7 +210,7 @@
     },
     "bloc": "neutral",
     "joined": "1898-03-06",
-    "color": "token:holder-7"
+    "color": "token:holder-5"
   },
   {
     "id": "qing",
@@ -221,7 +221,7 @@
     "bloc": "neutral",
     "joined": "1644",
     "left": "1912-03-10",
-    "color": "token:holder-2"
+    "color": "token:holder-6"
   },
   {
     "id": "revolutionaries",
@@ -232,7 +232,7 @@
     "bloc": "neutral",
     "joined": "1911-10-10",
     "left": "1912-03-10",
-    "color": "token:holder-4"
+    "color": "token:holder-8"
   },
   {
     "id": "tibet",
@@ -242,6 +242,39 @@
     },
     "bloc": "neutral",
     "joined": "1912",
-    "color": "token:holder-8"
+    "color": "token:holder-2"
+  },
+  {
+    "id": "national-protection",
+    "name": {
+      "en": "Anti-Yuan provinces (National Protection War)",
+      "zh": "护国诸省（反袁宣布独立）"
+    },
+    "bloc": "neutral",
+    "joined": "1915-12-25",
+    "left": "1916-07-14",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "hunan-army",
+    "name": {
+      "en": "Hunan provincial army",
+      "zh": "湘军（湖南自治）"
+    },
+    "bloc": "neutral",
+    "joined": "1920-06",
+    "left": "1926-07-11",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "xinjiang-gov",
+    "name": {
+      "en": "Xinjiang provincial rulers",
+      "zh": "新疆地方当局"
+    },
+    "bloc": "neutral",
+    "joined": "1912-05",
+    "left": "1944-09",
+    "color": "token:holder-6"
   }
 ]

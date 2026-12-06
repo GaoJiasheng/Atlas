@@ -49,6 +49,126 @@
       "author": "Department of State, Map Division (US Government)",
       "license": "Public domain (US Government work; NARA)",
       "role": "one flat colour per 1947 province, from the map's red provincial boundary lines (seeded watershed); registered with the control points of raster.p10743"
+    },
+    "p9-10745": {
+      "ref": "G8",
+      "title": "China: Communist Controlled Areas, 1945-1947 (Department of State, Map Division, map 10745, August 1947); NARA scan via DPLA",
+      "file": "P9.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/China_Communist_Controlled_Areas%2C_1945-1947_-_DPLA_-_fcf9e57e32bee59c1519defdd8d46e43.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:China_Communist_Controlled_Areas,_1945-1947_-_DPLA_-_fcf9e57e32bee59c1519defdd8d46e43.jpg",
+      "author": "Department of State, Map Division, map 10745, August 1947 (NARA 159081626; Commons credits the CIA as holding agency)",
+      "license": "Public domain (US Government work; NARA)",
+      "role": "six dated panels of the Communist-controlled area in north China and Manchuria; four are cut out as the panel files below"
+    },
+    "p9-1945-08-15": {
+      "ref": "G8",
+      "title": "Panel '1945-08-15' of map 10745, cut out of P9.jpg and flat-coloured by flatten-p9.py (derived file, not downloaded; same pixel frame for all four panels)",
+      "file": "P9-1945-08-15-flat.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/China_Communist_Controlled_Areas%2C_1945-1947_-_DPLA_-_fcf9e57e32bee59c1519defdd8d46e43.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:China_Communist_Controlled_Areas,_1945-1947_-_DPLA_-_fcf9e57e32bee59c1519defdd8d46e43.jpg",
+      "author": "Department of State, Map Division, map 10745, August 1947 (NARA 159081626; Commons credits the CIA as holding agency)",
+      "license": "Public domain (US Government work; NARA)",
+      "role": "K12: Communist-controlled area on 15 Aug 1945"
+    },
+    "p9-1946-01-15": {
+      "ref": "G8",
+      "title": "Panel '1946-01-15' of map 10745, cut out of P9.jpg and flat-coloured by flatten-p9.py (derived file, not downloaded; same pixel frame for all four panels)",
+      "file": "P9-1946-01-15-flat.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/China_Communist_Controlled_Areas%2C_1945-1947_-_DPLA_-_fcf9e57e32bee59c1519defdd8d46e43.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:China_Communist_Controlled_Areas,_1945-1947_-_DPLA_-_fcf9e57e32bee59c1519defdd8d46e43.jpg",
+      "author": "Department of State, Map Division, map 10745, August 1947 (NARA 159081626; Commons credits the CIA as holding agency)",
+      "license": "Public domain (US Government work; NARA)",
+      "role": "K13: Communist-controlled area and the area 'occupied by U.S.S.R.' on 15 Jan 1946"
+    },
+    "p9-1946-08-01": {
+      "ref": "G8",
+      "title": "Panel '1946-08-01' of map 10745, cut out of P9.jpg and flat-coloured by flatten-p9.py (derived file, not downloaded; same pixel frame for all four panels)",
+      "file": "P9-1946-08-01-flat.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/China_Communist_Controlled_Areas%2C_1945-1947_-_DPLA_-_fcf9e57e32bee59c1519defdd8d46e43.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:China_Communist_Controlled_Areas,_1945-1947_-_DPLA_-_fcf9e57e32bee59c1519defdd8d46e43.jpg",
+      "author": "Department of State, Map Division, map 10745, August 1947 (NARA 159081626; Commons credits the CIA as holding agency)",
+      "license": "Public domain (US Government work; NARA)",
+      "role": "K14: Communist-controlled area on 1 Aug 1946"
+    },
+    "p9-1947-07-01": {
+      "ref": "G8",
+      "title": "Panel '1947-07-01' of map 10745, cut out of P9.jpg and flat-coloured by flatten-p9.py (derived file, not downloaded; same pixel frame for all four panels)",
+      "file": "P9-1947-07-01-flat.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/China_Communist_Controlled_Areas%2C_1945-1947_-_DPLA_-_fcf9e57e32bee59c1519defdd8d46e43.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:China_Communist_Controlled_Areas,_1945-1947_-_DPLA_-_fcf9e57e32bee59c1519defdd8d46e43.jpg",
+      "author": "Department of State, Map Division, map 10745, August 1947 (NARA 159081626; Commons credits the CIA as holding agency)",
+      "license": "Public domain (US Government work; NARA)",
+      "role": "K15: Communist-controlled area on 1 Jul 1947"
+    },
+    "p4-usma-1940": {
+      "ref": "G9",
+      "title": "Japanese Occupation, 1940 (US Military Academy, Department of History, China 1900-1949 map 4); original USMA raster",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Japanese_Occupation_-_Map.jpg",
+      "file": "Japanese_Occupation_-_Map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Occupation_-_Map.jpg",
+      "author": "US Military Academy, Department of History; cartography Edward J. Krasnoborski / Frank Martini",
+      "license": "Public domain (US Government work)",
+      "role": "K10, K11: Japanese-occupied China, 1940 (same file and control points as ww2 G23)"
+    },
+    "p5-usma-1945": {
+      "ref": "G10",
+      "title": "Situation at the End of World War II (US Military Academy, Department of History, China 1900-1949 map 5)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Situation_at_the_End_of_World_War_Two.PNG",
+      "file": "Situation_at_the_End_of_World_War_Two.PNG",
+      "page": "https://commons.wikimedia.org/wiki/File:Situation_at_the_End_of_World_War_Two.PNG",
+      "author": "US Military Academy, Department of History (West Point atlas, Chinese Civil War series)",
+      "license": "Public domain (US Government work)",
+      "role": "K12: Japanese-occupied China at the end of the war (same file and control points as ww2 G19)"
+    },
+    "henriot-1912-1921": {
+      "ref": "G7",
+      "title": "Provinces in Republican China, layer 1912-1921 (Christian Henriot, cartography Pierre-Henri Dubois; ENP-China, Virtual Shanghai map collection 2210)",
+      "url": "https://www.virtualshanghai.net/Maps/Collection?ID=2210",
+      "file": "henriot-1912_1921.geojson",
+      "page": "https://web.archive.org/web/20250101165618/https://www.virtualshanghai.net/Maps/Collection?ID=2210",
+      "author": "Christian Henriot (ENP-China, ERC grant 788476)",
+      "license": "CC0 1.0 (as read on the archived collection page)",
+      "role": "independent check of the province layout of the period (drawn beside the frame by check.ts; not traced, no geometry taken)"
+    },
+    "henriot-1922-1928": {
+      "ref": "G7",
+      "title": "Provinces in Republican China, layer 1922-1928 (Christian Henriot, cartography Pierre-Henri Dubois; ENP-China, Virtual Shanghai map collection 2210)",
+      "url": "https://www.virtualshanghai.net/Maps/Collection?ID=2210",
+      "file": "henriot-1922_1928.geojson",
+      "page": "https://web.archive.org/web/20250101165618/https://www.virtualshanghai.net/Maps/Collection?ID=2210",
+      "author": "Christian Henriot (ENP-China, ERC grant 788476)",
+      "license": "CC0 1.0 (as read on the archived collection page)",
+      "role": "independent check of the province layout of the period (drawn beside the frame by check.ts; not traced, no geometry taken)"
+    },
+    "henriot-1928-1945": {
+      "ref": "G7",
+      "title": "Provinces in Republican China, layer 1928-1945 (Christian Henriot, cartography Pierre-Henri Dubois; ENP-China, Virtual Shanghai map collection 2210)",
+      "url": "https://www.virtualshanghai.net/Maps/Collection?ID=2210",
+      "file": "henriot-1928_1945.geojson",
+      "page": "https://web.archive.org/web/20250101165618/https://www.virtualshanghai.net/Maps/Collection?ID=2210",
+      "author": "Christian Henriot (ENP-China, ERC grant 788476)",
+      "license": "CC0 1.0 (as read on the archived collection page)",
+      "role": "independent check of the province layout of the period (drawn beside the frame by check.ts; not traced, no geometry taken)"
+    },
+    "henriot-1945-1946": {
+      "ref": "G7",
+      "title": "Provinces in Republican China, layer 1945-1946 (Christian Henriot, cartography Pierre-Henri Dubois; ENP-China, Virtual Shanghai map collection 2210)",
+      "url": "https://www.virtualshanghai.net/Maps/Collection?ID=2210",
+      "file": "henriot-1945_1946.geojson",
+      "page": "https://web.archive.org/web/20250101165618/https://www.virtualshanghai.net/Maps/Collection?ID=2210",
+      "author": "Christian Henriot (ENP-China, ERC grant 788476)",
+      "license": "CC0 1.0 (as read on the archived collection page)",
+      "role": "independent check of the province layout of the period (drawn beside the frame by check.ts; not traced, no geometry taken)"
+    },
+    "henriot-1947-1949": {
+      "ref": "G7",
+      "title": "Provinces in Republican China, layer 1947-1949 (Christian Henriot, cartography Pierre-Henri Dubois; ENP-China, Virtual Shanghai map collection 2210)",
+      "url": "https://www.virtualshanghai.net/Maps/Collection?ID=2210",
+      "file": "henriot-1947_1949.geojson",
+      "page": "https://web.archive.org/web/20250101165618/https://www.virtualshanghai.net/Maps/Collection?ID=2210",
+      "author": "Christian Henriot (ENP-China, ERC grant 788476)",
+      "license": "CC0 1.0 (as read on the archived collection page)",
+      "role": "independent check of the province layout of the period (drawn beside the frame by check.ts; not traced, no geometry taken)"
     }
   },
   "ohm": {
@@ -83,6 +203,126 @@
         "2889933": "Kwangchowan",
         "2848211": "British Weihaiwei",
         "2889899": "Kiautschou Bay Leased Territory"
+      }
+    },
+    "k1": {
+      "date": "1916-06-06",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2971055": "Japanese occupation of Kiaochow",
+        "2848211": "British Weihaiwei",
+        "2889933": "Kwangchowan",
+        "2694575": "British Hong Kong",
+        "2694462": "Portuguese Macau",
+        "2957591": "Outer Mongolia"
+      }
+    },
+    "k2": {
+      "date": "1920-07-19",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2971055": "Japanese occupation of Kiaochow",
+        "2848211": "British Weihaiwei",
+        "2889933": "Kwangchowan",
+        "2694575": "British Hong Kong",
+        "2694462": "Portuguese Macau",
+        "2957591": "Outer Mongolia"
+      }
+    },
+    "k3": {
+      "date": "1924-11-03",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2848211": "British Weihaiwei",
+        "2889933": "Kwangchowan",
+        "2694575": "British Hong Kong",
+        "2694462": "Portuguese Macau"
+      }
+    },
+    "k4": {
+      "date": "1926-07-01",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2848211": "British Weihaiwei",
+        "2889933": "Kwangchowan",
+        "2694575": "British Hong Kong",
+        "2694462": "Portuguese Macau"
+      }
+    },
+    "k5": {
+      "date": "1927-04-12",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2848211": "British Weihaiwei",
+        "2889933": "Kwangchowan",
+        "2694575": "British Hong Kong",
+        "2694462": "Portuguese Macau"
+      }
+    },
+    "k7": {
+      "date": "1930-11-04",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2889933": "Kwangchowan",
+        "2694575": "British Hong Kong",
+        "2694462": "Portuguese Macau"
+      }
+    },
+    "k8": {
+      "date": "1932-03-01",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2889933": "Kwangchowan",
+        "2694575": "British Hong Kong",
+        "2694462": "Portuguese Macau"
+      }
+    },
+    "k9": {
+      "date": "1936-12-12",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2889933": "Kwangchowan",
+        "2694575": "British Hong Kong",
+        "2694462": "Portuguese Macau"
+      }
+    },
+    "k11": {
+      "date": "1942-06-01",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2889933": "Kwangchowan",
+        "2694574": "Hong Kong Occupied Territory",
+        "2694462": "Portuguese Macau"
+      }
+    },
+    "k12": {
+      "date": "1945-08-15",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2889933": "Kwangchowan",
+        "2694574": "Hong Kong Occupied Territory",
+        "2694462": "Portuguese Macau"
+      }
+    },
+    "k13": {
+      "date": "1946-01-15",
+      "relations": {
+        "2694460": "British Hong Kong",
+        "2694462": "Portuguese Macau"
+      }
+    },
+    "k14": {
+      "date": "1946-08-01",
+      "relations": {
+        "2694460": "British Hong Kong",
+        "2694462": "Portuguese Macau"
+      }
+    },
+    "k15": {
+      "date": "1947-07-01",
+      "relations": {
+        "2694460": "British Hong Kong",
+        "2694462": "Portuguese Macau"
       }
     }
   },
@@ -1422,6 +1662,1798 @@
             5668
           ]
         }
+      ]
+    },
+    "p4-1940": {
+      "dataset": "p4-usma-1940",
+      "projection": "auto",
+      "palette": {
+        "#eef6f4": "land",
+        "#a8dfe9": "_sea",
+        "#e5acd1": "occupied",
+        "#ff8d0d": "foreign"
+      },
+      "tolerance": 28,
+      "land": [
+        "land",
+        "occupied",
+        "foreign"
+      ],
+      "sea": [
+        "_sea"
+      ],
+      "exclude": [
+        [
+          0,
+          0,
+          242,
+          121
+        ]
+      ],
+      "minRegionPx": 25,
+      "maxResidualKm": 60,
+      "controlPoints": [
+        {
+          "name": "Lhasa",
+          "lnglat": [
+            91.117,
+            29.65
+          ],
+          "svg": [
+            52,
+            560
+          ]
+        },
+        {
+          "name": "Xining",
+          "lnglat": [
+            101.778,
+            36.617
+          ],
+          "svg": [
+            373,
+            342
+          ]
+        },
+        {
+          "name": "Lanzhou",
+          "lnglat": [
+            103.834,
+            36.061
+          ],
+          "svg": [
+            430,
+            359
+          ]
+        },
+        {
+          "name": "Yinchuan",
+          "lnglat": [
+            106.231,
+            38.487
+          ],
+          "svg": [
+            491,
+            270
+          ]
+        },
+        {
+          "name": "Xi'an",
+          "lnglat": [
+            108.94,
+            34.341
+          ],
+          "svg": [
+            575,
+            410
+          ]
+        },
+        {
+          "name": "Chengdu",
+          "lnglat": [
+            104.066,
+            30.657
+          ],
+          "svg": [
+            456,
+            547
+          ]
+        },
+        {
+          "name": "Chongqing",
+          "lnglat": [
+            106.551,
+            29.563
+          ],
+          "svg": [
+            514,
+            581
+          ]
+        },
+        {
+          "name": "Kunming",
+          "lnglat": [
+            102.712,
+            25.04
+          ],
+          "svg": [
+            405,
+            737
+          ]
+        },
+        {
+          "name": "Guiyang",
+          "lnglat": [
+            106.713,
+            26.578
+          ],
+          "svg": [
+            527,
+            681
+          ]
+        },
+        {
+          "name": "Guilin",
+          "lnglat": [
+            110.29,
+            25.274
+          ],
+          "svg": [
+            643,
+            715
+          ]
+        },
+        {
+          "name": "Nanning",
+          "lnglat": [
+            108.32,
+            22.817
+          ],
+          "svg": [
+            590,
+            804
+          ]
+        },
+        {
+          "name": "Guangzhou",
+          "lnglat": [
+            113.264,
+            23.129
+          ],
+          "svg": [
+            748,
+            779
+          ]
+        },
+        {
+          "name": "Changsha",
+          "lnglat": [
+            112.939,
+            28.228
+          ],
+          "svg": [
+            721,
+            609
+          ]
+        },
+        {
+          "name": "Hankou",
+          "lnglat": [
+            114.27,
+            30.583
+          ],
+          "svg": [
+            746,
+            514
+          ]
+        },
+        {
+          "name": "Xiamen",
+          "lnglat": [
+            118.089,
+            24.479
+          ],
+          "svg": [
+            910,
+            695
+          ]
+        },
+        {
+          "name": "Wenzhou",
+          "lnglat": [
+            120.672,
+            28
+          ],
+          "svg": [
+            950,
+            573
+          ]
+        },
+        {
+          "name": "Shanghai",
+          "lnglat": [
+            121.473,
+            31.23
+          ],
+          "svg": [
+            955,
+            455
+          ]
+        },
+        {
+          "name": "Qingdao",
+          "lnglat": [
+            120.383,
+            36.067
+          ],
+          "svg": [
+            893,
+            296
+          ]
+        },
+        {
+          "name": "Jinan",
+          "lnglat": [
+            117,
+            36.675
+          ],
+          "svg": [
+            793,
+            297
+          ]
+        },
+        {
+          "name": "Beijing",
+          "lnglat": [
+            116.397,
+            39.907
+          ],
+          "svg": [
+            759,
+            190
+          ]
+        },
+        {
+          "name": "Taiyuan",
+          "lnglat": [
+            112.549,
+            37.87
+          ],
+          "svg": [
+            670,
+            277
+          ]
+        },
+        {
+          "name": "Kaifeng",
+          "lnglat": [
+            114.307,
+            34.797
+          ],
+          "svg": [
+            728,
+            376
+          ]
+        },
+        {
+          "name": "Zhangjiakou",
+          "lnglat": [
+            114.884,
+            40.811
+          ],
+          "svg": [
+            710,
+            170
+          ]
+        },
+        {
+          "name": "Shenyang",
+          "lnglat": [
+            123.431,
+            41.805
+          ],
+          "svg": [
+            921,
+            94
+          ]
+        },
+        {
+          "name": "Seoul",
+          "lnglat": [
+            126.978,
+            37.566
+          ],
+          "svg": [
+            1040,
+            204
+          ]
+        },
+        {
+          "name": "Dalian",
+          "lnglat": [
+            121.614,
+            38.914
+          ],
+          "svg": [
+            895,
+            198
+          ]
+        },
+        {
+          "name": "Taipei",
+          "lnglat": [
+            121.565,
+            25.033
+          ],
+          "svg": [
+            997,
+            669
+          ]
+        },
+        {
+          "name": "Mandalay",
+          "lnglat": [
+            96.084,
+            21.975
+          ],
+          "svg": [
+            187,
+            837
+          ]
+        },
+        {
+          "name": "Myitkyina",
+          "lnglat": [
+            97.395,
+            25.383
+          ],
+          "svg": [
+            247,
+            710
+          ]
+        }
+      ]
+    },
+    "p5-1945": {
+      "dataset": "p5-usma-1945",
+      "projection": "auto",
+      "palette": {
+        "#ffffff": "land",
+        "#c4e0f5": "_sea",
+        "#fed18b": "foreign",
+        "#f7a087": "occupied"
+      },
+      "tolerance": 14,
+      "land": [
+        "land",
+        "foreign",
+        "occupied"
+      ],
+      "sea": [
+        "_sea"
+      ],
+      "maxResidualKm": 60,
+      "controlPoints": [
+        {
+          "name": "Changchun",
+          "lnglat": [
+            125.32,
+            43.88
+          ],
+          "svg": [
+            763.6,
+            16.6
+          ]
+        },
+        {
+          "name": "Shenyang",
+          "lnglat": [
+            123.43,
+            41.8
+          ],
+          "svg": [
+            728.6,
+            83.6
+          ]
+        },
+        {
+          "name": "Jinzhou",
+          "lnglat": [
+            121.13,
+            41.1
+          ],
+          "svg": [
+            690.6,
+            110.6
+          ]
+        },
+        {
+          "name": "Beijing",
+          "lnglat": [
+            116.4,
+            39.91
+          ],
+          "svg": [
+            603.6,
+            158.6
+          ]
+        },
+        {
+          "name": "Tianjin",
+          "lnglat": [
+            117.2,
+            39.13
+          ],
+          "svg": [
+            623.4,
+            175.4
+          ]
+        },
+        {
+          "name": "Xi'an",
+          "lnglat": [
+            108.94,
+            34.34
+          ],
+          "svg": [
+            461.6,
+            326.6
+          ]
+        },
+        {
+          "name": "Nanjing",
+          "lnglat": [
+            118.8,
+            32.06
+          ],
+          "svg": [
+            690.6,
+            356.4
+          ]
+        },
+        {
+          "name": "Shanghai",
+          "lnglat": [
+            121.47,
+            31.23
+          ],
+          "svg": [
+            752.5,
+            364.5
+          ]
+        },
+        {
+          "name": "Hankou",
+          "lnglat": [
+            114.27,
+            30.58
+          ],
+          "svg": [
+            592.5,
+            410
+          ]
+        },
+        {
+          "name": "Wuchang",
+          "lnglat": [
+            114.31,
+            30.55
+          ],
+          "svg": [
+            595.4,
+            415.6
+          ]
+        },
+        {
+          "name": "Nanchang",
+          "lnglat": [
+            115.86,
+            28.68
+          ],
+          "svg": [
+            640.5,
+            460.5
+          ]
+        },
+        {
+          "name": "Chongqing",
+          "lnglat": [
+            106.55,
+            29.56
+          ],
+          "svg": [
+            412.6,
+            462.6
+          ]
+        },
+        {
+          "name": "Changsha",
+          "lnglat": [
+            112.94,
+            28.23
+          ],
+          "svg": [
+            572.6,
+            483.6
+          ]
+        },
+        {
+          "name": "Guangzhou",
+          "lnglat": [
+            113.26,
+            23.13
+          ],
+          "svg": [
+            594.5,
+            618
+          ]
+        },
+        {
+          "name": "Kunming",
+          "lnglat": [
+            102.71,
+            25.04
+          ],
+          "svg": [
+            327.5,
+            581.5
+          ]
+        },
+        {
+          "name": "Zunyi",
+          "lnglat": [
+            106.93,
+            27.7
+          ],
+          "svg": [
+            421.5,
+            507.5
+          ]
+        }
+      ],
+      "exclude": [
+        [
+          0,
+          0,
+          210,
+          100
+        ],
+        [
+          210,
+          15,
+          410,
+          100
+        ]
+      ],
+      "minRegionPx": {
+        "_sea": 40,
+        "default": 30
+      }
+    },
+    "p9-1945-08-15": {
+      "dataset": "p9-1945-08-15",
+      "projection": "auto",
+      "palette": {
+        "#b76c4d": "ccp",
+        "#fcfef1": "other"
+      },
+      "tolerance": 4,
+      "land": [
+        "ccp",
+        "other"
+      ],
+      "sea": [],
+      "maxResidualKm": 60,
+      "controlPoints": [
+        {
+          "name": "Manzhouli",
+          "lnglat": [
+            117.43,
+            49.6
+          ],
+          "svg": [
+            1075,
+            542
+          ]
+        },
+        {
+          "name": "Hailar",
+          "lnglat": [
+            119.74,
+            49.21
+          ],
+          "svg": [
+            1221,
+            580
+          ]
+        },
+        {
+          "name": "Qiqihar",
+          "lnglat": [
+            123.95,
+            47.34
+          ],
+          "svg": [
+            1514,
+            750
+          ]
+        },
+        {
+          "name": "Harbin",
+          "lnglat": [
+            126.63,
+            45.75
+          ],
+          "svg": [
+            1705,
+            904
+          ]
+        },
+        {
+          "name": "Jiamusi",
+          "lnglat": [
+            130.36,
+            46.81
+          ],
+          "svg": [
+            1947,
+            761
+          ]
+        },
+        {
+          "name": "Changchun",
+          "lnglat": [
+            125.32,
+            43.88
+          ],
+          "svg": [
+            1621,
+            1104
+          ]
+        },
+        {
+          "name": "Shenyang",
+          "lnglat": [
+            123.43,
+            41.8
+          ],
+          "svg": [
+            1498,
+            1314
+          ]
+        },
+        {
+          "name": "Siping",
+          "lnglat": [
+            124.35,
+            43.17
+          ],
+          "svg": [
+            1561,
+            1172
+          ]
+        },
+        {
+          "name": "Dandong",
+          "lnglat": [
+            124.39,
+            40.13
+          ],
+          "svg": [
+            1576,
+            1476
+          ]
+        },
+        {
+          "name": "Chengde",
+          "lnglat": [
+            117.94,
+            40.97
+          ],
+          "svg": [
+            1086,
+            1413
+          ]
+        },
+        {
+          "name": "Chifeng",
+          "lnglat": [
+            118.96,
+            42.27
+          ],
+          "svg": [
+            1164,
+            1272
+          ]
+        },
+        {
+          "name": "Baoding",
+          "lnglat": [
+            115.46,
+            38.87
+          ],
+          "svg": [
+            908,
+            1616
+          ]
+        },
+        {
+          "name": "Jinan",
+          "lnglat": [
+            117.0,
+            36.65
+          ],
+          "svg": [
+            1016,
+            1849
+          ]
+        },
+        {
+          "name": "Weifang",
+          "lnglat": [
+            119.1,
+            36.71
+          ],
+          "svg": [
+            1178,
+            1843
+          ]
+        },
+        {
+          "name": "Nanjing",
+          "lnglat": [
+            118.78,
+            32.06
+          ],
+          "svg": [
+            1163,
+            2317
+          ]
+        },
+        {
+          "name": "Zhenjiang",
+          "lnglat": [
+            119.45,
+            32.2
+          ],
+          "svg": [
+            1200,
+            2305
+          ]
+        },
+        {
+          "name": "Hangzhou",
+          "lnglat": [
+            120.16,
+            30.27
+          ],
+          "svg": [
+            1268,
+            2497
+          ]
+        },
+        {
+          "name": "Hankou",
+          "lnglat": [
+            114.28,
+            30.59
+          ],
+          "svg": [
+            780,
+            2472
+          ]
+        },
+        {
+          "name": "Kaifeng",
+          "lnglat": [
+            114.31,
+            34.8
+          ],
+          "svg": [
+            795,
+            2035
+          ]
+        },
+        {
+          "name": "Xian",
+          "lnglat": [
+            108.94,
+            34.26
+          ],
+          "svg": [
+            353,
+            2056
+          ]
+        },
+        {
+          "name": "Taiyuan",
+          "lnglat": [
+            112.55,
+            37.87
+          ],
+          "svg": [
+            677,
+            1712
+          ]
+        },
+        {
+          "name": "Hohhot",
+          "lnglat": [
+            111.65,
+            40.82
+          ],
+          "svg": [
+            629,
+            1405
+          ]
+        },
+        {
+          "name": "Yinchuan",
+          "lnglat": [
+            106.27,
+            38.47
+          ],
+          "svg": [
+            200,
+            1599
+          ]
+        },
+        {
+          "name": "Chongqing",
+          "lnglat": [
+            106.55,
+            29.56
+          ],
+          "svg": [
+            102,
+            2509
+          ]
+        }
+      ],
+      "minRegionPx": {
+        "ccp": 400,
+        "other": 150,
+        "default": 300
+      },
+      "exclude": [
+        [
+          1440,
+          2230,
+          2357,
+          2835
+        ],
+        [
+          1750,
+          0,
+          2357,
+          330
+        ],
+        [
+          0,
+          2740,
+          2357,
+          2835
+        ]
+      ]
+    },
+    "p9-1946-01-15": {
+      "dataset": "p9-1946-01-15",
+      "projection": "auto",
+      "palette": {
+        "#b76c4d": "ccp",
+        "#fcfef1": "other",
+        "#f1e0d3": "ussr"
+      },
+      "tolerance": 4,
+      "land": [
+        "ccp",
+        "other",
+        "ussr"
+      ],
+      "sea": [],
+      "maxResidualKm": 60,
+      "controlPoints": [
+        {
+          "name": "Manzhouli",
+          "lnglat": [
+            117.43,
+            49.6
+          ],
+          "svg": [
+            1075,
+            542
+          ]
+        },
+        {
+          "name": "Hailar",
+          "lnglat": [
+            119.74,
+            49.21
+          ],
+          "svg": [
+            1221,
+            580
+          ]
+        },
+        {
+          "name": "Qiqihar",
+          "lnglat": [
+            123.95,
+            47.34
+          ],
+          "svg": [
+            1514,
+            750
+          ]
+        },
+        {
+          "name": "Harbin",
+          "lnglat": [
+            126.63,
+            45.75
+          ],
+          "svg": [
+            1705,
+            904
+          ]
+        },
+        {
+          "name": "Jiamusi",
+          "lnglat": [
+            130.36,
+            46.81
+          ],
+          "svg": [
+            1947,
+            761
+          ]
+        },
+        {
+          "name": "Changchun",
+          "lnglat": [
+            125.32,
+            43.88
+          ],
+          "svg": [
+            1621,
+            1104
+          ]
+        },
+        {
+          "name": "Shenyang",
+          "lnglat": [
+            123.43,
+            41.8
+          ],
+          "svg": [
+            1498,
+            1314
+          ]
+        },
+        {
+          "name": "Siping",
+          "lnglat": [
+            124.35,
+            43.17
+          ],
+          "svg": [
+            1561,
+            1172
+          ]
+        },
+        {
+          "name": "Dandong",
+          "lnglat": [
+            124.39,
+            40.13
+          ],
+          "svg": [
+            1576,
+            1476
+          ]
+        },
+        {
+          "name": "Chengde",
+          "lnglat": [
+            117.94,
+            40.97
+          ],
+          "svg": [
+            1086,
+            1413
+          ]
+        },
+        {
+          "name": "Chifeng",
+          "lnglat": [
+            118.96,
+            42.27
+          ],
+          "svg": [
+            1164,
+            1272
+          ]
+        },
+        {
+          "name": "Baoding",
+          "lnglat": [
+            115.46,
+            38.87
+          ],
+          "svg": [
+            908,
+            1616
+          ]
+        },
+        {
+          "name": "Jinan",
+          "lnglat": [
+            117.0,
+            36.65
+          ],
+          "svg": [
+            1016,
+            1849
+          ]
+        },
+        {
+          "name": "Weifang",
+          "lnglat": [
+            119.1,
+            36.71
+          ],
+          "svg": [
+            1178,
+            1843
+          ]
+        },
+        {
+          "name": "Nanjing",
+          "lnglat": [
+            118.78,
+            32.06
+          ],
+          "svg": [
+            1163,
+            2317
+          ]
+        },
+        {
+          "name": "Zhenjiang",
+          "lnglat": [
+            119.45,
+            32.2
+          ],
+          "svg": [
+            1200,
+            2305
+          ]
+        },
+        {
+          "name": "Hangzhou",
+          "lnglat": [
+            120.16,
+            30.27
+          ],
+          "svg": [
+            1268,
+            2497
+          ]
+        },
+        {
+          "name": "Hankou",
+          "lnglat": [
+            114.28,
+            30.59
+          ],
+          "svg": [
+            780,
+            2472
+          ]
+        },
+        {
+          "name": "Kaifeng",
+          "lnglat": [
+            114.31,
+            34.8
+          ],
+          "svg": [
+            795,
+            2035
+          ]
+        },
+        {
+          "name": "Xian",
+          "lnglat": [
+            108.94,
+            34.26
+          ],
+          "svg": [
+            353,
+            2056
+          ]
+        },
+        {
+          "name": "Taiyuan",
+          "lnglat": [
+            112.55,
+            37.87
+          ],
+          "svg": [
+            677,
+            1712
+          ]
+        },
+        {
+          "name": "Hohhot",
+          "lnglat": [
+            111.65,
+            40.82
+          ],
+          "svg": [
+            629,
+            1405
+          ]
+        },
+        {
+          "name": "Yinchuan",
+          "lnglat": [
+            106.27,
+            38.47
+          ],
+          "svg": [
+            200,
+            1599
+          ]
+        },
+        {
+          "name": "Chongqing",
+          "lnglat": [
+            106.55,
+            29.56
+          ],
+          "svg": [
+            102,
+            2509
+          ]
+        }
+      ],
+      "minRegionPx": {
+        "ccp": 400,
+        "other": 150,
+        "default": 300
+      },
+      "exclude": [
+        [
+          1440,
+          2230,
+          2357,
+          2835
+        ],
+        [
+          1750,
+          0,
+          2357,
+          330
+        ],
+        [
+          0,
+          2740,
+          2357,
+          2835
+        ]
+      ]
+    },
+    "p9-1946-08-01": {
+      "dataset": "p9-1946-08-01",
+      "projection": "auto",
+      "palette": {
+        "#b76c4d": "ccp",
+        "#fcfef1": "other"
+      },
+      "tolerance": 4,
+      "land": [
+        "ccp",
+        "other"
+      ],
+      "sea": [],
+      "maxResidualKm": 60,
+      "controlPoints": [
+        {
+          "name": "Manzhouli",
+          "lnglat": [
+            117.43,
+            49.6
+          ],
+          "svg": [
+            1075,
+            542
+          ]
+        },
+        {
+          "name": "Hailar",
+          "lnglat": [
+            119.74,
+            49.21
+          ],
+          "svg": [
+            1221,
+            580
+          ]
+        },
+        {
+          "name": "Qiqihar",
+          "lnglat": [
+            123.95,
+            47.34
+          ],
+          "svg": [
+            1514,
+            750
+          ]
+        },
+        {
+          "name": "Harbin",
+          "lnglat": [
+            126.63,
+            45.75
+          ],
+          "svg": [
+            1705,
+            904
+          ]
+        },
+        {
+          "name": "Jiamusi",
+          "lnglat": [
+            130.36,
+            46.81
+          ],
+          "svg": [
+            1947,
+            761
+          ]
+        },
+        {
+          "name": "Changchun",
+          "lnglat": [
+            125.32,
+            43.88
+          ],
+          "svg": [
+            1621,
+            1104
+          ]
+        },
+        {
+          "name": "Shenyang",
+          "lnglat": [
+            123.43,
+            41.8
+          ],
+          "svg": [
+            1498,
+            1314
+          ]
+        },
+        {
+          "name": "Siping",
+          "lnglat": [
+            124.35,
+            43.17
+          ],
+          "svg": [
+            1561,
+            1172
+          ]
+        },
+        {
+          "name": "Dandong",
+          "lnglat": [
+            124.39,
+            40.13
+          ],
+          "svg": [
+            1576,
+            1476
+          ]
+        },
+        {
+          "name": "Chengde",
+          "lnglat": [
+            117.94,
+            40.97
+          ],
+          "svg": [
+            1086,
+            1413
+          ]
+        },
+        {
+          "name": "Chifeng",
+          "lnglat": [
+            118.96,
+            42.27
+          ],
+          "svg": [
+            1164,
+            1272
+          ]
+        },
+        {
+          "name": "Baoding",
+          "lnglat": [
+            115.46,
+            38.87
+          ],
+          "svg": [
+            908,
+            1616
+          ]
+        },
+        {
+          "name": "Jinan",
+          "lnglat": [
+            117.0,
+            36.65
+          ],
+          "svg": [
+            1016,
+            1849
+          ]
+        },
+        {
+          "name": "Weifang",
+          "lnglat": [
+            119.1,
+            36.71
+          ],
+          "svg": [
+            1178,
+            1843
+          ]
+        },
+        {
+          "name": "Nanjing",
+          "lnglat": [
+            118.78,
+            32.06
+          ],
+          "svg": [
+            1163,
+            2317
+          ]
+        },
+        {
+          "name": "Zhenjiang",
+          "lnglat": [
+            119.45,
+            32.2
+          ],
+          "svg": [
+            1200,
+            2305
+          ]
+        },
+        {
+          "name": "Hangzhou",
+          "lnglat": [
+            120.16,
+            30.27
+          ],
+          "svg": [
+            1268,
+            2497
+          ]
+        },
+        {
+          "name": "Hankou",
+          "lnglat": [
+            114.28,
+            30.59
+          ],
+          "svg": [
+            780,
+            2472
+          ]
+        },
+        {
+          "name": "Kaifeng",
+          "lnglat": [
+            114.31,
+            34.8
+          ],
+          "svg": [
+            795,
+            2035
+          ]
+        },
+        {
+          "name": "Xian",
+          "lnglat": [
+            108.94,
+            34.26
+          ],
+          "svg": [
+            353,
+            2056
+          ]
+        },
+        {
+          "name": "Taiyuan",
+          "lnglat": [
+            112.55,
+            37.87
+          ],
+          "svg": [
+            677,
+            1712
+          ]
+        },
+        {
+          "name": "Hohhot",
+          "lnglat": [
+            111.65,
+            40.82
+          ],
+          "svg": [
+            629,
+            1405
+          ]
+        },
+        {
+          "name": "Yinchuan",
+          "lnglat": [
+            106.27,
+            38.47
+          ],
+          "svg": [
+            200,
+            1599
+          ]
+        },
+        {
+          "name": "Chongqing",
+          "lnglat": [
+            106.55,
+            29.56
+          ],
+          "svg": [
+            102,
+            2509
+          ]
+        }
+      ],
+      "minRegionPx": {
+        "ccp": 400,
+        "other": 150,
+        "default": 300
+      },
+      "exclude": [
+        [
+          1440,
+          2230,
+          2357,
+          2835
+        ],
+        [
+          1750,
+          0,
+          2357,
+          330
+        ],
+        [
+          0,
+          2740,
+          2357,
+          2835
+        ]
+      ]
+    },
+    "p9-1947-07-01": {
+      "dataset": "p9-1947-07-01",
+      "projection": "auto",
+      "palette": {
+        "#b76c4d": "ccp",
+        "#fcfef1": "other"
+      },
+      "tolerance": 4,
+      "land": [
+        "ccp",
+        "other"
+      ],
+      "sea": [],
+      "maxResidualKm": 60,
+      "controlPoints": [
+        {
+          "name": "Manzhouli",
+          "lnglat": [
+            117.43,
+            49.6
+          ],
+          "svg": [
+            1075,
+            542
+          ]
+        },
+        {
+          "name": "Hailar",
+          "lnglat": [
+            119.74,
+            49.21
+          ],
+          "svg": [
+            1221,
+            580
+          ]
+        },
+        {
+          "name": "Qiqihar",
+          "lnglat": [
+            123.95,
+            47.34
+          ],
+          "svg": [
+            1514,
+            750
+          ]
+        },
+        {
+          "name": "Harbin",
+          "lnglat": [
+            126.63,
+            45.75
+          ],
+          "svg": [
+            1705,
+            904
+          ]
+        },
+        {
+          "name": "Jiamusi",
+          "lnglat": [
+            130.36,
+            46.81
+          ],
+          "svg": [
+            1947,
+            761
+          ]
+        },
+        {
+          "name": "Changchun",
+          "lnglat": [
+            125.32,
+            43.88
+          ],
+          "svg": [
+            1621,
+            1104
+          ]
+        },
+        {
+          "name": "Shenyang",
+          "lnglat": [
+            123.43,
+            41.8
+          ],
+          "svg": [
+            1498,
+            1314
+          ]
+        },
+        {
+          "name": "Siping",
+          "lnglat": [
+            124.35,
+            43.17
+          ],
+          "svg": [
+            1561,
+            1172
+          ]
+        },
+        {
+          "name": "Dandong",
+          "lnglat": [
+            124.39,
+            40.13
+          ],
+          "svg": [
+            1576,
+            1476
+          ]
+        },
+        {
+          "name": "Chengde",
+          "lnglat": [
+            117.94,
+            40.97
+          ],
+          "svg": [
+            1086,
+            1413
+          ]
+        },
+        {
+          "name": "Chifeng",
+          "lnglat": [
+            118.96,
+            42.27
+          ],
+          "svg": [
+            1164,
+            1272
+          ]
+        },
+        {
+          "name": "Baoding",
+          "lnglat": [
+            115.46,
+            38.87
+          ],
+          "svg": [
+            908,
+            1616
+          ]
+        },
+        {
+          "name": "Jinan",
+          "lnglat": [
+            117.0,
+            36.65
+          ],
+          "svg": [
+            1016,
+            1849
+          ]
+        },
+        {
+          "name": "Weifang",
+          "lnglat": [
+            119.1,
+            36.71
+          ],
+          "svg": [
+            1178,
+            1843
+          ]
+        },
+        {
+          "name": "Nanjing",
+          "lnglat": [
+            118.78,
+            32.06
+          ],
+          "svg": [
+            1163,
+            2317
+          ]
+        },
+        {
+          "name": "Zhenjiang",
+          "lnglat": [
+            119.45,
+            32.2
+          ],
+          "svg": [
+            1200,
+            2305
+          ]
+        },
+        {
+          "name": "Hangzhou",
+          "lnglat": [
+            120.16,
+            30.27
+          ],
+          "svg": [
+            1268,
+            2497
+          ]
+        },
+        {
+          "name": "Hankou",
+          "lnglat": [
+            114.28,
+            30.59
+          ],
+          "svg": [
+            780,
+            2472
+          ]
+        },
+        {
+          "name": "Kaifeng",
+          "lnglat": [
+            114.31,
+            34.8
+          ],
+          "svg": [
+            795,
+            2035
+          ]
+        },
+        {
+          "name": "Xian",
+          "lnglat": [
+            108.94,
+            34.26
+          ],
+          "svg": [
+            353,
+            2056
+          ]
+        },
+        {
+          "name": "Taiyuan",
+          "lnglat": [
+            112.55,
+            37.87
+          ],
+          "svg": [
+            677,
+            1712
+          ]
+        },
+        {
+          "name": "Hohhot",
+          "lnglat": [
+            111.65,
+            40.82
+          ],
+          "svg": [
+            629,
+            1405
+          ]
+        },
+        {
+          "name": "Yinchuan",
+          "lnglat": [
+            106.27,
+            38.47
+          ],
+          "svg": [
+            200,
+            1599
+          ]
+        },
+        {
+          "name": "Chongqing",
+          "lnglat": [
+            106.55,
+            29.56
+          ],
+          "svg": [
+            102,
+            2509
+          ]
+        }
+      ],
+      "minRegionPx": {
+        "ccp": 400,
+        "other": 150,
+        "default": 300
+      },
+      "exclude": [
+        [
+          1440,
+          2230,
+          2357,
+          2835
+        ],
+        [
+          1750,
+          0,
+          2357,
+          330
+        ],
+        [
+          0,
+          2740,
+          2357,
+          2835
+        ]
       ]
     }
   },
@@ -3029,6 +5061,5621 @@
       ]
     },
     {
+      "id": "K1",
+      "t": "1916-06-06",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        }
+      },
+      "ohm": "k1",
+      "method": "Province units traced from the 1947 State Department map [G5] (as K0) inside the CShapes 1916 outline of China; each province coloured by whether it had declared independence from Yuan Shikai by his death on 6 Jun 1916 (one source per province, SOURCES-GEO.md); Outer Mongolia, leases, Hong Kong and Macau from OHM; Tibet, Japan, Korea, Taiwan, Karafuto from CShapes.",
+      "steps": [
+        {
+          "note": "Provinces still under the Beijing government at Yuan Shikai's death (hopeh, honan, shantung, kiangsu, anhwei, kiangsi, hupeh, fukien, kansu, ningsia, tsinghai, suiyuan, chahar, jehol)",
+          "holder": "beiyang-gov",
+          "label": {
+            "en": "Provinces still under the Beijing government at Yuan Shikai's death",
+            "zh": "袁世凯去世时仍归北京政府的各省"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hopeh",
+              "honan",
+              "shantung",
+              "kiangsu",
+              "anhwei",
+              "kiangsi",
+              "hupeh",
+              "fukien",
+              "kansu",
+              "ningsia",
+              "tsinghai",
+              "suiyuan",
+              "chahar",
+              "jehol"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Manchuria (Zhang Zuolin governor of Fengtian from April 1916) (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan)",
+          "holder": "beiyang-gov",
+          "label": {
+            "en": "Manchuria (Zhang Zuolin governor of Fengtian from April 1916)",
+            "zh": "东北（1916 年 4 月起张作霖督奉天）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shanxi (Yan Xishan, loyal to Beijing in 1916) (shansi)",
+          "holder": "shanxi-clique",
+          "label": {
+            "en": "Shanxi (Yan Xishan, loyal to Beijing in 1916)",
+            "zh": "山西（阎锡山，1916 年仍听命于北京）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan–Tibet frontier (Chuanbian); control unsettled (sikang)",
+          "holder": "beiyang-gov",
+          "label": {
+            "en": "Sichuan–Tibet frontier (Chuanbian); control unsettled",
+            "zh": "川边；控制不稳"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Xinjiang (Yang Zengxin) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Yang Zengxin)",
+            "zh": "新疆（杨增新）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Yunnan: declared independence 25 Dec 1915 (Tang Jiyao, Cai E) (yunnan)",
+          "holder": "national-protection",
+          "label": {
+            "en": "Yunnan: declared independence 25 Dec 1915 (Tang Jiyao, Cai E)",
+            "zh": "云南：1915 年 12 月 25 日宣布独立（唐继尧、蔡锷）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guizhou: declared independence 27 Jan 1916 (kweichow)",
+          "holder": "national-protection",
+          "label": {
+            "en": "Guizhou: declared independence 27 Jan 1916",
+            "zh": "贵州：1916 年 1 月 27 日宣布独立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guangxi: declared independence 15 Mar 1916 (Lu Rongting) (kwangsi)",
+          "holder": "national-protection",
+          "label": {
+            "en": "Guangxi: declared independence 15 Mar 1916 (Lu Rongting)",
+            "zh": "广西：1916 年 3 月 15 日宣布独立（陆荣廷）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guangdong: declared independence 6 Apr 1916 (kwangtung)",
+          "holder": "national-protection",
+          "label": {
+            "en": "Guangdong: declared independence 6 Apr 1916",
+            "zh": "广东：1916 年 4 月 6 日宣布独立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangtung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Zhejiang: declared independence 12 Apr 1916 (chekiang)",
+          "holder": "national-protection",
+          "label": {
+            "en": "Zhejiang: declared independence 12 Apr 1916",
+            "zh": "浙江：1916 年 4 月 12 日宣布独立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "chekiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shaanxi: declared independence 9 May 1916 (Chen Shufan) (shensi)",
+          "holder": "national-protection",
+          "label": {
+            "en": "Shaanxi: declared independence 9 May 1916 (Chen Shufan)",
+            "zh": "陕西：1916 年 5 月 9 日宣布独立（陈树藩）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shensi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan: declared independence 22 May 1916 (Chen Yi) (szechwan)",
+          "holder": "national-protection",
+          "label": {
+            "en": "Sichuan: declared independence 22 May 1916 (Chen Yi)",
+            "zh": "四川：1916 年 5 月 22 日宣布独立（陈宧）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Hunan: declared independence 29 May 1916 (Tang Xiangming) (hunan)",
+          "holder": "national-protection",
+          "label": {
+            "en": "Hunan: declared independence 29 May 1916 (Tang Xiangming)",
+            "zh": "湖南：1916 年 5 月 29 日宣布独立（汤芗铭）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hunan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Outer Mongolia (OHM r2957591) inside CShapes China",
+          "holder": "mongolia",
+          "label": {
+            "en": "Outer Mongolia (autonomous under the 1915 Kyakhta agreement)",
+            "zh": "外蒙古（1915 年《恰克图协约》后自治）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2957591
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Jiaozhou Bay under Japanese occupation (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Qingdao (Jiaozhou Bay): German lease taken by Japan in Nov 1914, returned to China in Dec 1922",
+            "zh": "青岛（胶州湾）：1914 年 11 月日本从德国手中夺取，1922 年 12 月交还中国"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2971055
+          }
+        },
+        {
+          "note": "Weihaiwei (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Weihaiwei (British lease, returned 1 Oct 1930)",
+            "zh": "威海卫（英国租借地，1930 年 10 月 1 日交还）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2848211
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "henriot-1912-1921"
+        },
+        {
+          "name": "east",
+          "center": [
+            114,
+            31
+          ],
+          "zoom": 4.2,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
+      "id": "K2",
+      "t": "1920-07-19",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        }
+      },
+      "ohm": "k2",
+      "method": "Province units [G5] (as K0) inside the CShapes 1920 outline; each province coloured by the clique of its military governor just after the Zhili–Anhui War (14–18 Jul 1920), from the sources in SOURCES-GEO.md; small factions merged; Outer Mongolia, leases, Hong Kong, Macau from OHM.",
+      "steps": [
+        {
+          "note": "Zhili clique and its allies (Cao Kun, Wu Peifu) (hopeh, honan, hupeh, kiangsu, kiangsi)",
+          "holder": "zhili-clique",
+          "label": {
+            "en": "Zhili clique and its allies (Cao Kun, Wu Peifu)",
+            "zh": "直系及其盟友（曹锟、吴佩孚）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hopeh",
+              "honan",
+              "hupeh",
+              "kiangsu",
+              "kiangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shandong and Anhui: under Zhili oversight after the war (shantung, anhwei)",
+          "holder": "zhili-clique",
+          "label": {
+            "en": "Shandong and Anhui: under Zhili oversight after the war",
+            "zh": "山东、安徽：战后归直系节制"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shantung",
+              "anhwei"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Anhui clique governors still in office (Lu Yongxiang, Li Houji, Chen Shufan) (chekiang, fukien, shensi)",
+          "holder": "anhui-clique",
+          "label": {
+            "en": "Anhui clique governors still in office (Lu Yongxiang, Li Houji, Chen Shufan)",
+            "zh": "仍在任的皖系督军（卢永祥、李厚基、陈树藩）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "chekiang",
+              "fukien",
+              "shensi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Fengtian clique (Zhang Zuolin): the three north-eastern provinces (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan)",
+          "holder": "fengtian-clique",
+          "label": {
+            "en": "Fengtian clique (Zhang Zuolin): the three north-eastern provinces",
+            "zh": "奉系（张作霖）：东三省"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Rehe, Chahar, Suiyuan special districts (Beijing appointees) (jehol, chahar, suiyuan)",
+          "holder": "beiyang-gov",
+          "label": {
+            "en": "Rehe, Chahar, Suiyuan special districts (Beijing appointees)",
+            "zh": "热河、察哈尔、绥远特别区（北京任命）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "jehol",
+              "chahar",
+              "suiyuan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Gansu (governor Zhang Guangjian, Beijing appointee) (kansu)",
+          "holder": "beiyang-gov",
+          "label": {
+            "en": "Gansu (governor Zhang Guangjian, Beijing appointee)",
+            "zh": "甘肃（督军张广建，北京任命）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kansu"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Ningxia and Xining districts: Ma commanders (Ma Fuxiang, Ma Qi) (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia and Xining districts: Ma commanders (Ma Fuxiang, Ma Qi)",
+            "zh": "宁夏、西宁：马家将领（马福祥、马麒）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shanxi (Yan Xishan) (shansi)",
+          "holder": "shanxi-clique",
+          "label": {
+            "en": "Shanxi (Yan Xishan)",
+            "zh": "山西（阎锡山）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Hunan: Hunan army (Tan Yankai) took Changsha in June 1920 (hunan)",
+          "holder": "hunan-army",
+          "label": {
+            "en": "Hunan: Hunan army (Tan Yankai) took Changsha in June 1920",
+            "zh": "湖南：1920 年 6 月湘军（谭延闿）进入长沙"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hunan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Old Guangxi clique (Lu Rongting), holding Guangdong until Oct 1920 (kwangtung, kwangsi)",
+          "holder": "guangxi-clique",
+          "label": {
+            "en": "Old Guangxi clique (Lu Rongting), holding Guangdong until Oct 1920",
+            "zh": "旧桂系（陆荣廷），控制广东至 1920 年 10 月"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangtung",
+              "kwangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Yunnan (Tang Jiyao) (yunnan)",
+          "holder": "yunnan-clique",
+          "label": {
+            "en": "Yunnan (Tang Jiyao)",
+            "zh": "云南（唐继尧）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guizhou (Liu Xianshi, allied with Yunnan) (kweichow)",
+          "holder": "yunnan-clique",
+          "label": {
+            "en": "Guizhou (Liu Xianshi, allied with Yunnan)",
+            "zh": "贵州（刘显世，与滇系结盟）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Sichuan armies (szechwan)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan armies",
+            "zh": "川军各部"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled (sikang)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled",
+            "zh": "川边（川军驻防）；控制不稳"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Xinjiang (Yang Zengxin) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Yang Zengxin)",
+            "zh": "新疆（杨增新）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Outer Mongolia (OHM r2957591) inside CShapes China",
+          "holder": "beiyang-gov",
+          "label": {
+            "en": "Outer Mongolia: autonomy revoked Nov 1919, Chinese garrison at Urga until Feb 1921",
+            "zh": "外蒙古：1919 年 11 月撤销自治，中国军队驻库伦至 1921 年 2 月"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2957591
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Jiaozhou Bay under Japanese occupation (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Qingdao (Jiaozhou Bay): German lease taken by Japan in Nov 1914, returned to China in Dec 1922",
+            "zh": "青岛（胶州湾）：1914 年 11 月日本从德国手中夺取，1922 年 12 月交还中国"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2971055
+          }
+        },
+        {
+          "note": "Weihaiwei (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Weihaiwei (British lease, returned 1 Oct 1930)",
+            "zh": "威海卫（英国租借地，1930 年 10 月 1 日交还）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2848211
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "henriot-1912-1921"
+        },
+        {
+          "name": "east",
+          "center": [
+            114,
+            31
+          ],
+          "zoom": 4.2,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
+      "id": "K3",
+      "t": "1924-11-03",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        }
+      },
+      "ohm": "k3",
+      "method": "Province units [G5] inside the CShapes 1924 outline; each province coloured by who held it on 3 Nov 1924, after the Beijing Coup (23 Oct) and the Zhili defeat at Shanhaiguan, from the sources in SOURCES-GEO.md; contested provinces approximate; leases, Hong Kong, Macau from OHM; Mongolia, Tibet from CShapes.",
+      "steps": [
+        {
+          "note": "Beijing and Zhili: Guominjun after the Beijing Coup (23 Oct 1924); Fengtian armies advancing from the north-east (hopeh)",
+          "holder": "guominjun",
+          "label": {
+            "en": "Beijing and Zhili: Guominjun after the Beijing Coup (23 Oct 1924); Fengtian armies advancing from the north-east",
+            "zh": "北京与直隶：北京政变（1924 年 10 月 23 日）后归国民军；奉军自东北南下"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hopeh"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Chahar and Suiyuan: passing to the Guominjun (chahar, suiyuan)",
+          "holder": "guominjun",
+          "label": {
+            "en": "Chahar and Suiyuan: passing to the Guominjun",
+            "zh": "察哈尔、绥远：转入国民军之手"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "chahar",
+              "suiyuan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Fengtian clique (Zhang Zuolin): Manchuria and Rehe (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol)",
+          "holder": "fengtian-clique",
+          "label": {
+            "en": "Fengtian clique (Zhang Zuolin): Manchuria and Rehe",
+            "zh": "奉系（张作霖）：东北与热河"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan",
+              "jehol"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Zhili clique governors (Xiao Yaonan, Qi Xieyuan, Sun Chuanfang and others) (hupeh, kiangsu, kiangsi, anhwei, fukien, chekiang, shensi, kansu)",
+          "holder": "zhili-clique",
+          "label": {
+            "en": "Zhili clique governors (Xiao Yaonan, Qi Xieyuan, Sun Chuanfang and others)",
+            "zh": "直系督军（萧耀南、齐燮元、孙传芳等）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hupeh",
+              "kiangsu",
+              "kiangsi",
+              "anhwei",
+              "fukien",
+              "chekiang",
+              "shensi",
+              "kansu"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Henan: Zhili governor; Guominjun 2nd Army moving in (honan)",
+          "holder": "zhili-clique",
+          "label": {
+            "en": "Henan: Zhili governor; Guominjun 2nd Army moving in",
+            "zh": "河南：直系督军；国民二军进入"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "honan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Shandong (Zheng Shiqi, siding with Duan Qirui) (shantung)",
+          "holder": "beiyang-gov",
+          "label": {
+            "en": "Shandong (Zheng Shiqi, siding with Duan Qirui)",
+            "zh": "山东（郑士琦，倒向段祺瑞）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shantung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Shanxi (Yan Xishan) (shansi)",
+          "holder": "shanxi-clique",
+          "label": {
+            "en": "Shanxi (Yan Xishan)",
+            "zh": "山西（阎锡山）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Hunan (Zhao Hengti's provincial government) (hunan)",
+          "holder": "hunan-army",
+          "label": {
+            "en": "Hunan (Zhao Hengti's provincial government)",
+            "zh": "湖南（赵恒惕省政府）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hunan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guangdong: Sun Yat-sen's government at Guangzhou; Chen Jiongming held the east (kwangtung)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Guangdong: Sun Yat-sen's government at Guangzhou; Chen Jiongming held the east",
+            "zh": "广东：孙中山的广州政府；陈炯明据东江"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangtung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Guangxi: new Guangxi clique (Li Zongren, Huang Shaohong) taking over (kwangsi)",
+          "holder": "guangxi-clique",
+          "label": {
+            "en": "Guangxi: new Guangxi clique (Li Zongren, Huang Shaohong) taking over",
+            "zh": "广西：新桂系（李宗仁、黄绍竑）统一中"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Yunnan (Tang Jiyao) (yunnan)",
+          "holder": "yunnan-clique",
+          "label": {
+            "en": "Yunnan (Tang Jiyao)",
+            "zh": "云南（唐继尧）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guizhou (Yuan Zuming, aligned with Wu Peifu) (kweichow)",
+          "holder": "zhili-clique",
+          "label": {
+            "en": "Guizhou (Yuan Zuming, aligned with Wu Peifu)",
+            "zh": "贵州（袁祖铭，与吴佩孚结盟）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Sichuan armies (szechwan)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan armies",
+            "zh": "川军各部"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled (sikang)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled",
+            "zh": "川边（川军驻防）；控制不稳"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Ningxia and Xining districts: Ma commanders (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia and Xining districts: Ma commanders",
+            "zh": "宁夏、西宁：马家将领"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xinjiang (Yang Zengxin) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Yang Zengxin)",
+            "zh": "新疆（杨增新）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Weihaiwei (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Weihaiwei (British lease, returned 1 Oct 1930)",
+            "zh": "威海卫（英国租借地，1930 年 10 月 1 日交还）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2848211
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "henriot-1922-1928"
+        },
+        {
+          "name": "east",
+          "center": [
+            114,
+            31
+          ],
+          "zoom": 4.2,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
+      "id": "K4",
+      "t": "1926-07-01",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        }
+      },
+      "ohm": "k4",
+      "method": "Province units [G5] inside the CShapes 1926 outline; each province coloured by who held it on 1 Jul 1926, the eve of the Northern Expedition (sources in SOURCES-GEO.md); contested provinces approximate; leases, Hong Kong, Macau from OHM.",
+      "steps": [
+        {
+          "note": "Nationalist government (Guangzhou), with Guangxi joined as the 7th Army (kwangtung, kwangsi)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Guangzhou), with Guangxi joined as the 7th Army",
+            "zh": "国民政府（广州），广西部队编为第七军"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangtung",
+              "kwangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guizhou: commanders joining the National Revolutionary Army (kweichow)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Guizhou: commanders joining the National Revolutionary Army",
+            "zh": "贵州：将领陆续加入国民革命军"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Hunan split: Tang Shengzhi (joined the NRA, 2 Jun 1926) in the south, Wu Peifu's allies at Changsha until 11 Jul (hunan)",
+          "holder": "hunan-army",
+          "label": {
+            "en": "Hunan split: Tang Shengzhi (joined the NRA, 2 Jun 1926) in the south, Wu Peifu's allies at Changsha until 11 Jul",
+            "zh": "湖南分裂：南部为唐生智（1926 年 6 月 2 日加入国民革命军），长沙由吴佩孚一方守至 7 月 11 日"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hunan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Wu Peifu (Hubei, Henan) (hupeh, honan)",
+          "holder": "zhili-clique",
+          "label": {
+            "en": "Wu Peifu (Hubei, Henan)",
+            "zh": "吴佩孚（湖北、河南）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hupeh",
+              "honan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sun Chuanfang's League of Five Provinces (kiangsu, chekiang, anhwei, kiangsi, fukien)",
+          "holder": "zhili-clique",
+          "label": {
+            "en": "Sun Chuanfang's League of Five Provinces",
+            "zh": "孙传芳的五省联军"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsu",
+              "chekiang",
+              "anhwei",
+              "kiangsi",
+              "fukien"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Fengtian clique (Zhang Zuolin): Manchuria, Rehe, Zhili (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol, hopeh)",
+          "holder": "fengtian-clique",
+          "label": {
+            "en": "Fengtian clique (Zhang Zuolin): Manchuria, Rehe, Zhili",
+            "zh": "奉系（张作霖）：东北、热河、直隶"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan",
+              "jehol",
+              "hopeh"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shandong (Zhang Zongchang, allied with Zhang Zuolin) (shantung)",
+          "holder": "fengtian-clique",
+          "label": {
+            "en": "Shandong (Zhang Zongchang, allied with Zhang Zuolin)",
+            "zh": "山东（张宗昌，与张作霖结盟）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shantung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guominjun (Feng Yuxiang's armies): Chahar, Suiyuan, Gansu (chahar, suiyuan, kansu)",
+          "holder": "guominjun",
+          "label": {
+            "en": "Guominjun (Feng Yuxiang's armies): Chahar, Suiyuan, Gansu",
+            "zh": "国民军（冯玉祥部）：察哈尔、绥远、甘肃"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "chahar",
+              "suiyuan",
+              "kansu"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shaanxi contested: Liu Zhenhua (allied with Wu Peifu) besieging Guominjun troops in Xi'an, Apr–Nov 1926 (shensi)",
+          "holder": "zhili-clique",
+          "label": {
+            "en": "Shaanxi contested: Liu Zhenhua (allied with Wu Peifu) besieging Guominjun troops in Xi'an, Apr–Nov 1926",
+            "zh": "陕西争夺中：刘镇华（与吴佩孚结盟）围攻国民军据守的西安（1926 年 4—11 月）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shensi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Ningxia and Xining districts: Ma commanders (under Guominjun oversight) (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia and Xining districts: Ma commanders (under Guominjun oversight)",
+            "zh": "宁夏、西宁：马家将领（受国民军节制）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Shanxi (Yan Xishan) (shansi)",
+          "holder": "shanxi-clique",
+          "label": {
+            "en": "Shanxi (Yan Xishan)",
+            "zh": "山西（阎锡山）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Yunnan (Tang Jiyao) (yunnan)",
+          "holder": "yunnan-clique",
+          "label": {
+            "en": "Yunnan (Tang Jiyao)",
+            "zh": "云南（唐继尧）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan armies (szechwan)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan armies",
+            "zh": "川军各部"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled (sikang)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled",
+            "zh": "川边（川军驻防）；控制不稳"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Xinjiang (Yang Zengxin) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Yang Zengxin)",
+            "zh": "新疆（杨增新）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Weihaiwei (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Weihaiwei (British lease, returned 1 Oct 1930)",
+            "zh": "威海卫（英国租借地，1930 年 10 月 1 日交还）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2848211
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "henriot-1922-1928"
+        },
+        {
+          "name": "east",
+          "center": [
+            114,
+            31
+          ],
+          "zoom": 4.2,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
+      "id": "K5",
+      "t": "1927-04-12",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        }
+      },
+      "ohm": "k5",
+      "method": "Province units [G5] inside the CShapes 1927 outline; each province coloured by who held its capital on 12 Apr 1927 (sources in SOURCES-GEO.md); provinces split along the Yangtze approximate; the Wuhan and Nanjing Nationalist centres are one holder; leases, Hong Kong, Macau from OHM.",
+      "steps": [
+        {
+          "note": "National Revolutionary Army (Nationalist centres at Wuhan and, from 18 Apr, Nanjing) (kwangtung, kwangsi, hunan, hupeh, kiangsi, fukien, chekiang)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "National Revolutionary Army (Nationalist centres at Wuhan and, from 18 Apr, Nanjing)",
+            "zh": "国民革命军（国民党武汉、南京两个中心）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangtung",
+              "kwangsi",
+              "hunan",
+              "hupeh",
+              "kiangsi",
+              "fukien",
+              "chekiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Jiangsu and Anhui: NRA south of the Yangtze (Nanjing, Shanghai); Sun Chuanfang and Zhang Zongchang north of it (kiangsu, anhwei)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Jiangsu and Anhui: NRA south of the Yangtze (Nanjing, Shanghai); Sun Chuanfang and Zhang Zongchang north of it",
+            "zh": "江苏、安徽：长江以南（南京、上海）为国民革命军，以北为孙传芳、张宗昌"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsu",
+              "anhwei"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Guizhou (commanders joined the NRA) (kweichow)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Guizhou (commanders joined the NRA)",
+            "zh": "贵州（将领已加入国民革命军）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Fengtian clique (Zhang Zuolin's Anguojun) (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol, hopeh, chahar)",
+          "holder": "fengtian-clique",
+          "label": {
+            "en": "Fengtian clique (Zhang Zuolin's Anguojun)",
+            "zh": "奉系（张作霖的安国军）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan",
+              "jehol",
+              "hopeh",
+              "chahar"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shandong (Zhang Zongchang, Anguojun) (shantung)",
+          "holder": "fengtian-clique",
+          "label": {
+            "en": "Shandong (Zhang Zongchang, Anguojun)",
+            "zh": "山东（张宗昌，安国军）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shantung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Henan: Fengtian armies against Wu Peifu's remnants; Guominjun advancing from the west (honan)",
+          "holder": "fengtian-clique",
+          "label": {
+            "en": "Henan: Fengtian armies against Wu Peifu's remnants; Guominjun advancing from the west",
+            "zh": "河南：奉军与吴佩孚残部交战，国民军自西推进"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "honan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Guominjun (Feng Yuxiang): Shaanxi, Gansu (shensi, kansu)",
+          "holder": "guominjun",
+          "label": {
+            "en": "Guominjun (Feng Yuxiang): Shaanxi, Gansu",
+            "zh": "国民军（冯玉祥）：陕西、甘肃"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shensi",
+              "kansu"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Ningxia and Xining districts: Ma commanders (under Guominjun oversight) (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia and Xining districts: Ma commanders (under Guominjun oversight)",
+            "zh": "宁夏、西宁：马家将领（受国民军节制）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Shanxi clique (Yan Xishan): Shanxi, Suiyuan (shansi, suiyuan)",
+          "holder": "shanxi-clique",
+          "label": {
+            "en": "Shanxi clique (Yan Xishan): Shanxi, Suiyuan",
+            "zh": "晋系（阎锡山）：山西、绥远"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi",
+              "suiyuan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Yunnan (generals' coup against Tang Jiyao, Feb 1927) (yunnan)",
+          "holder": "yunnan-clique",
+          "label": {
+            "en": "Yunnan (generals' coup against Tang Jiyao, Feb 1927)",
+            "zh": "云南（1927 年 2 月将领倒唐）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan armies (nominally joined the NRA) (szechwan)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan armies (nominally joined the NRA)",
+            "zh": "川军各部（名义上归附国民革命军）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled (sikang)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan–Tibet frontier (Sichuan garrisons); control unsettled",
+            "zh": "川边（川军驻防）；控制不稳"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Xinjiang (Yang Zengxin) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Yang Zengxin)",
+            "zh": "新疆（杨增新）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Weihaiwei (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Weihaiwei (British lease, returned 1 Oct 1930)",
+            "zh": "威海卫（英国租借地，1930 年 10 月 1 日交还）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2848211
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "henriot-1922-1928"
+        },
+        {
+          "name": "east",
+          "center": [
+            114,
+            31
+          ],
+          "zoom": 4.2,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
+      "id": "K6",
+      "t": "1928-12-29",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        }
+      },
+      "ohm": "k5",
+      "method": "Province units [G5] inside the CShapes 1928 outline; each province coloured by the army group that held it on 29 Dec 1928, the day Manchuria declared allegiance to Nanjing (sources in SOURCES-GEO.md): all nominally under the Nationalist government; leases, Hong Kong, Macau from OHM (relation set of K5, valid on this date).",
+      "steps": [
+        {
+          "note": "Nationalist government (Nanjing): Chiang Kai-shek's provinces (kiangsu, chekiang, anhwei, kiangsi, fukien)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Nanjing): Chiang Kai-shek's provinces",
+            "zh": "国民政府（南京）：蒋介石直接控制的各省"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsu",
+              "chekiang",
+              "anhwei",
+              "kiangsi",
+              "fukien"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guangdong (Li Jishen, under Nanjing) (kwangtung)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Guangdong (Li Jishen, under Nanjing)",
+            "zh": "广东（李济深，归南京）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangtung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guizhou (Zhou Xicheng), nominally under Nanjing (kweichow)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Guizhou (Zhou Xicheng), nominally under Nanjing",
+            "zh": "贵州（周西成），名义上归南京"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Guangxi clique (Li Zongren, Bai Chongxi): Guangxi, Hunan, Hubei (kwangsi, hunan, hupeh)",
+          "holder": "guangxi-clique",
+          "label": {
+            "en": "Guangxi clique (Li Zongren, Bai Chongxi): Guangxi, Hunan, Hubei",
+            "zh": "桂系（李宗仁、白崇禧）：广西、湖南、湖北"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangsi",
+              "hunan",
+              "hupeh"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Feng Yuxiang's Guominjun (Northwest Army): Shaanxi, Henan, Gansu, Ningxia, Qinghai (shensi, honan, kansu, ningsia, tsinghai)",
+          "holder": "guominjun",
+          "label": {
+            "en": "Feng Yuxiang's Guominjun (Northwest Army): Shaanxi, Henan, Gansu, Ningxia, Qinghai",
+            "zh": "冯玉祥的国民军（西北军）：陕西、河南、甘肃、宁夏、青海"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shensi",
+              "honan",
+              "kansu",
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shandong: Guominjun and Nanjing troops; Japanese troops at Jinan until May 1929 (shantung)",
+          "holder": "guominjun",
+          "label": {
+            "en": "Shandong: Guominjun and Nanjing troops; Japanese troops at Jinan until May 1929",
+            "zh": "山东：国民军与南京部队；日军驻济南至 1929 年 5 月"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shantung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Yan Xishan: Shanxi, Hebei (Beiping, Tianjin), Chahar, Suiyuan (shansi, hopeh, chahar, suiyuan)",
+          "holder": "shanxi-clique",
+          "label": {
+            "en": "Yan Xishan: Shanxi, Hebei (Beiping, Tianjin), Chahar, Suiyuan",
+            "zh": "阎锡山：山西、河北（北平、天津）、察哈尔、绥远"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi",
+              "hopeh",
+              "chahar",
+              "suiyuan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Manchuria and Rehe: Zhang Xueliang, declared allegiance to Nanjing on 29 Dec 1928 (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol)",
+          "holder": "fengtian-clique",
+          "label": {
+            "en": "Manchuria and Rehe: Zhang Xueliang, declared allegiance to Nanjing on 29 Dec 1928",
+            "zh": "东北与热河：张学良，1928 年 12 月 29 日宣布服从南京"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan",
+              "jehol"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Yunnan (Long Yun) (yunnan)",
+          "holder": "yunnan-clique",
+          "label": {
+            "en": "Yunnan (Long Yun)",
+            "zh": "云南（龙云）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan armies (Liu Xiang, Liu Wenhui and others) (szechwan)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan armies (Liu Xiang, Liu Wenhui and others)",
+            "zh": "川军各部（刘湘、刘文辉等）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xikang (Sichuan garrisons); control unsettled (sikang)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Xikang (Sichuan garrisons); control unsettled",
+            "zh": "西康（川军驻防）；控制不稳"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Xinjiang (Jin Shuren from July 1928) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Jin Shuren from July 1928)",
+            "zh": "新疆（1928 年 7 月起金树仁）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Weihaiwei (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Weihaiwei (British lease, returned 1 Oct 1930)",
+            "zh": "威海卫（英国租借地，1930 年 10 月 1 日交还）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2848211
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "henriot-1928-1945"
+        },
+        {
+          "name": "east",
+          "center": [
+            114,
+            31
+          ],
+          "zoom": 4.2,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
+      "id": "K7",
+      "t": "1930-11-04",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        }
+      },
+      "ohm": "k7",
+      "method": "Province units [G5] inside the CShapes 1930 outline; each province coloured by who held it on 4 Nov 1930, when Yan Xishan and Feng Yuxiang gave up their posts after the Central Plains War (sources in SOURCES-GEO.md). The Communist soviet areas (Jiangxi–Fujian and others) are not drawn: no public-domain map gives their extent. Leases, Hong Kong, Macau from OHM.",
+      "steps": [
+        {
+          "note": "Nationalist government (Nanjing) (kiangsu, chekiang, anhwei, kiangsi, fukien, hupeh, hunan, honan, kwangtung)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Nanjing)",
+            "zh": "国民政府（南京）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsu",
+              "chekiang",
+              "anhwei",
+              "kiangsi",
+              "fukien",
+              "hupeh",
+              "hunan",
+              "honan",
+              "kwangtung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shandong (Han Fuju, under Nanjing) (shantung)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Shandong (Han Fuju, under Nanjing)",
+            "zh": "山东（韩复榘，归南京）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shantung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shaanxi: Yang Hucheng took Xi'an for Nanjing, Oct 1930 (shensi)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Shaanxi: Yang Hucheng took Xi'an for Nanjing, Oct 1930",
+            "zh": "陕西：1930 年 10 月杨虎城为南京进入西安"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shensi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Zhang Xueliang's Northeastern Army (sided with Nanjing in Sept 1930): Manchuria, Rehe, Hebei, Chahar (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol, hopeh, chahar)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Zhang Xueliang's Northeastern Army (sided with Nanjing in Sept 1930): Manchuria, Rehe, Hebei, Chahar",
+            "zh": "张学良的东北军（1930 年 9 月站到南京一边）：东北、热河、河北、察哈尔"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan",
+              "jehol",
+              "hopeh",
+              "chahar"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guizhou: local commanders, nominally under Nanjing (kweichow)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Guizhou: local commanders, nominally under Nanjing",
+            "zh": "贵州：地方将领，名义上归南京"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Shanxi army (Yan Xishan resigned 4 Nov 1930; his commanders kept Shanxi and Suiyuan) (shansi, suiyuan)",
+          "holder": "shanxi-clique",
+          "label": {
+            "en": "Shanxi army (Yan Xishan resigned 4 Nov 1930; his commanders kept Shanxi and Suiyuan)",
+            "zh": "晋军（阎锡山 1930 年 11 月 4 日下野，部将仍据山西、绥远）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi",
+              "suiyuan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Gansu, Ningxia, Qinghai: Ma commanders after the Northwest Army's collapse (kansu, ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Gansu, Ningxia, Qinghai: Ma commanders after the Northwest Army's collapse",
+            "zh": "甘肃、宁夏、青海：西北军瓦解后的马家将领"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kansu",
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Guangxi clique (opposed to Nanjing) (kwangsi)",
+          "holder": "guangxi-clique",
+          "label": {
+            "en": "Guangxi clique (opposed to Nanjing)",
+            "zh": "桂系（与南京对立）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Yunnan (Long Yun) (yunnan)",
+          "holder": "yunnan-clique",
+          "label": {
+            "en": "Yunnan (Long Yun)",
+            "zh": "云南（龙云）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan armies (szechwan)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan armies",
+            "zh": "川军各部"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xikang (Liu Wenhui's Sichuan army); control unsettled (sikang)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Xikang (Liu Wenhui's Sichuan army); control unsettled",
+            "zh": "西康（刘文辉川军）；控制不稳"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Xinjiang (Jin Shuren) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Jin Shuren)",
+            "zh": "新疆（金树仁）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "henriot-1928-1945"
+        },
+        {
+          "name": "east",
+          "center": [
+            114,
+            31
+          ],
+          "zoom": 4.2,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
+      "id": "K8",
+      "t": "1932-03-01",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        }
+      },
+      "ohm": "k8",
+      "method": "Province units [G5] inside the CShapes 1932 outline; Manchukuo = the 1947 north-eastern units (the three provinces of 1931), proclaimed 1 Mar 1932; the rest coloured by who held each province (sources in SOURCES-GEO.md); leases, Hong Kong, Macau from OHM.",
+      "steps": [
+        {
+          "note": "Nationalist government (Nanjing) (kiangsu, chekiang, anhwei, kiangsi, fukien, hupeh, hunan, honan, shensi)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Nanjing)",
+            "zh": "国民政府（南京）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsu",
+              "chekiang",
+              "anhwei",
+              "kiangsi",
+              "fukien",
+              "hupeh",
+              "hunan",
+              "honan",
+              "shensi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shandong (Han Fuju, under Nanjing) (shantung)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Shandong (Han Fuju, under Nanjing)",
+            "zh": "山东（韩复榘，归南京）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shantung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Hebei, Chahar, Rehe: Zhang Xueliang's Northeastern Army, under Nanjing (Rehe taken by Japan in Mar 1933) (hopeh, chahar, jehol)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Hebei, Chahar, Rehe: Zhang Xueliang's Northeastern Army, under Nanjing (Rehe taken by Japan in Mar 1933)",
+            "zh": "河北、察哈尔、热河：张学良东北军，归南京（热河 1933 年 3 月被日本占领）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hopeh",
+              "chahar",
+              "jehol"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guangdong (Chen Jitang), autonomous within the Southwest Political Council (kwangtung)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Guangdong (Chen Jitang), autonomous within the Southwest Political Council",
+            "zh": "广东（陈济棠），属西南政务委员会，半自治"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangtung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Guizhou: local commanders, nominally under Nanjing (kweichow)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Guizhou: local commanders, nominally under Nanjing",
+            "zh": "贵州：地方将领，名义上归南京"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Shanxi clique (Yan Xishan): Shanxi, Suiyuan (shansi, suiyuan)",
+          "holder": "shanxi-clique",
+          "label": {
+            "en": "Shanxi clique (Yan Xishan): Shanxi, Suiyuan",
+            "zh": "晋系（阎锡山）：山西、绥远"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi",
+              "suiyuan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Gansu, Ningxia, Qinghai: Ma commanders (kansu, ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Gansu, Ningxia, Qinghai: Ma commanders",
+            "zh": "甘肃、宁夏、青海：马家将领"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kansu",
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Guangxi clique (kwangsi)",
+          "holder": "guangxi-clique",
+          "label": {
+            "en": "Guangxi clique",
+            "zh": "桂系"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Yunnan (Long Yun) (yunnan)",
+          "holder": "yunnan-clique",
+          "label": {
+            "en": "Yunnan (Long Yun)",
+            "zh": "云南（龙云）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan armies (szechwan)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Sichuan armies",
+            "zh": "川军各部"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xikang (Liu Wenhui's Sichuan army); control unsettled (sikang)",
+          "holder": "sichuan-armies",
+          "label": {
+            "en": "Xikang (Liu Wenhui's Sichuan army); control unsettled",
+            "zh": "西康（刘文辉川军）；控制不稳"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Xinjiang (Jin Shuren; Kumul rebellion from 1931) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Jin Shuren; Kumul rebellion from 1931)",
+            "zh": "新疆（金树仁；1931 年起哈密事变）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Manchukuo (Japanese-backed), proclaimed 1 Mar 1932; resistance armies still in parts of Jilin and Heilongjiang (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan)",
+          "holder": "manchukuo",
+          "label": {
+            "en": "Manchukuo (Japanese-backed), proclaimed 1 Mar 1932; resistance armies still in parts of Jilin and Heilongjiang",
+            "zh": "满洲国（日本扶植），1932 年 3 月 1 日成立；吉林、黑龙江部分地区仍有抗日义勇军"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "henriot-1928-1945"
+        },
+        {
+          "name": "east",
+          "center": [
+            114,
+            31
+          ],
+          "zoom": 4.2,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
+      "id": "K9",
+      "t": "1936-12-12",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        }
+      },
+      "ohm": "k9",
+      "method": "Province units [G5] inside the CShapes 1936 outline; Manchukuo = the north-eastern units and Rehe (from Mar 1933); the rest coloured by who held each province on 12 Dec 1936, the day of the Xi'an Incident (sources in SOURCES-GEO.md). Not drawn, for lack of a public-domain map: the Communist base in northern Shaanxi, the East Hebei council, the Japanese-backed Mongol government in northern Chahar (said in labels). Leases, Hong Kong, Macau from OHM.",
+      "steps": [
+        {
+          "note": "Nationalist government (Nanjing) (kiangsu, chekiang, anhwei, kiangsi, fukien, hupeh, hunan, honan, kwangtung, kweichow)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Nanjing)",
+            "zh": "国民政府（南京）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsu",
+              "chekiang",
+              "anhwei",
+              "kiangsi",
+              "fukien",
+              "hupeh",
+              "hunan",
+              "honan",
+              "kwangtung",
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shandong (Han Fuju, under Nanjing) (shantung)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Shandong (Han Fuju, under Nanjing)",
+            "zh": "山东（韩复榘，归南京）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shantung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Hebei and Chahar: Hebei–Chahar Political Council (Song Zheyuan), semi-autonomous; Japanese-backed East Hebei council and Mongol forces in northern Chahar not drawn (hopeh, chahar)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Hebei and Chahar: Hebei–Chahar Political Council (Song Zheyuan), semi-autonomous; Japanese-backed East Hebei council and Mongol forces in northern Chahar not drawn",
+            "zh": "河北、察哈尔：冀察政务委员会（宋哲元），半自治；日本扶植的冀东政权和察北蒙古军未画出"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hopeh",
+              "chahar"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Shaanxi and Gansu: Northeastern Army (Zhang Xueliang) and Northwestern Army (Yang Hucheng), who detained Chiang Kai-shek at Xi'an on 12 Dec 1936; Communist base in northern Shaanxi not drawn (shensi, kansu)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Shaanxi and Gansu: Northeastern Army (Zhang Xueliang) and Northwestern Army (Yang Hucheng), who detained Chiang Kai-shek at Xi'an on 12 Dec 1936; Communist base in northern Shaanxi not drawn",
+            "zh": "陕西、甘肃：东北军（张学良）与西北军（杨虎城），1936 年 12 月 12 日在西安扣押蒋介石；陕北中共根据地未画出"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shensi",
+              "kansu"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Sichuan and Xikang (Liu Xiang, Liu Wenhui), under the central government since 1935 (szechwan, sikang)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Sichuan and Xikang (Liu Xiang, Liu Wenhui), under the central government since 1935",
+            "zh": "四川、西康（刘湘、刘文辉），1935 年起归中央"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan",
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Shanxi clique (Yan Xishan; Fu Zuoyi in Suiyuan) (shansi, suiyuan)",
+          "holder": "shanxi-clique",
+          "label": {
+            "en": "Shanxi clique (Yan Xishan; Fu Zuoyi in Suiyuan)",
+            "zh": "晋系（阎锡山；绥远傅作义）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi",
+              "suiyuan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang) (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang)",
+            "zh": "宁夏（马鸿逵）、青海（马步芳）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guangxi clique (Li Zongren, Bai Chongxi) (kwangsi)",
+          "holder": "guangxi-clique",
+          "label": {
+            "en": "Guangxi clique (Li Zongren, Bai Chongxi)",
+            "zh": "桂系（李宗仁、白崇禧）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Yunnan (Long Yun) (yunnan)",
+          "holder": "yunnan-clique",
+          "label": {
+            "en": "Yunnan (Long Yun)",
+            "zh": "云南（龙云）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xinjiang (Sheng Shicai, backed by the Soviet Union) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Sheng Shicai, backed by the Soviet Union)",
+            "zh": "新疆（盛世才，受苏联支持）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Manchukuo (Japanese-backed), with Rehe from March 1933 (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol)",
+          "holder": "manchukuo",
+          "label": {
+            "en": "Manchukuo (Japanese-backed), with Rehe from March 1933",
+            "zh": "满洲国（日本扶植），1933 年 3 月起含热河"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan",
+              "jehol"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "henriot-1928-1945"
+        },
+        {
+          "name": "east",
+          "center": [
+            114,
+            31
+          ],
+          "zoom": 4.2,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "t": "1940-12-31",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        },
+        "710": {
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Chongqing) and the unoccupied provinces",
+            "zh": "国民政府（重庆）与未被占领的各省"
+          }
+        }
+      },
+      "ohm": "k9",
+      "method": "CShapes 1940 outline; China held by the Nationalist government except: the Japanese-occupied area traced from the US Military Academy map 'Japanese Occupation, 1940' [G9] (same file and control points as ww2 G23), its part inside Jiangsu, Zhejiang and Anhui given to the Wang Jingwei regime (approximate); Manchukuo = north-eastern units and Rehe [G5]; Ningxia, Qinghai, Xinjiang by province [G5]. Communist base areas are not drawn: no public-domain map of 1940–42 gives them.",
+      "steps": [
+        {
+          "note": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under Chongqing (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under Chongqing",
+            "zh": "宁夏（马鸿逵）、青海（马步芳），归重庆"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xinjiang (Sheng Shicai, Soviet-backed until 1942) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Sheng Shicai, Soviet-backed until 1942)",
+            "zh": "新疆（盛世才，1942 年前受苏联支持）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Japanese-occupied China (p4-1940)",
+          "holder": "japan",
+          "label": {
+            "en": "Japanese-occupied China (front of 1940, US Military Academy map), incl. the North China Political Council and Mengjiang",
+            "zh": "日占区（据美国西点军校 1940 年地图），含华北政务委员会和蒙疆"
+          },
+          "src": [
+            "G1",
+            "G9"
+          ],
+          "from": {
+            "raster": "p4-1940",
+            "class": "occupied",
+            "coastFillKm": 40
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Occupied area inside Jiangsu, Zhejiang, Anhui (Wang Jingwei regime)",
+          "holder": "wang-regime",
+          "label": {
+            "en": "Wang Jingwei regime (Japanese-backed, Nanjing, from 30 Mar 1940): occupied parts of Jiangsu, Zhejiang, Anhui",
+            "zh": "汪精卫政权（日本扶植，南京，1940 年 3 月 30 日起）：江苏、浙江、安徽的日占部分"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "G9"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "raster": "p4-1940",
+                "class": "occupied",
+                "coastFillKm": 40
+              },
+              {
+                "raster": "provinces",
+                "class": [
+                  "kiangsu",
+                  "chekiang",
+                  "anhwei"
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Manchukuo (Japanese-backed), with Rehe (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol)",
+          "holder": "manchukuo",
+          "label": {
+            "en": "Manchukuo (Japanese-backed), with Rehe",
+            "zh": "满洲国（日本扶植），含热河"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan",
+              "jehol"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            108,
+            33
+          ],
+          "zoom": 2.9,
+          "source": "p4-usma-1940"
+        },
+        {
+          "name": "east",
+          "center": [
+            115,
+            31
+          ],
+          "zoom": 4.3,
+          "source": "p4-usma-1940"
+        }
+      ]
+    },
+    {
+      "id": "K11",
+      "t": "1942-06-01",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        },
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        },
+        "710": {
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Chongqing) and the unoccupied provinces",
+            "zh": "国民政府（重庆）与未被占领的各省"
+          }
+        }
+      },
+      "ohm": "k11",
+      "method": "CShapes 1942 outline; China held by the Nationalist government except: the Japanese-occupied area traced from the US Military Academy map 'Japanese Occupation, 1940' [G9] (same file and control points as ww2 G23), its part inside Jiangsu, Zhejiang and Anhui given to the Wang Jingwei regime (approximate); Manchukuo = north-eastern units and Rehe [G5]; Ningxia, Qinghai, Xinjiang by province [G5]. Communist base areas are not drawn: no public-domain map of 1940–42 gives them. Burma from CShapes.",
+      "steps": [
+        {
+          "note": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under Chongqing (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under Chongqing",
+            "zh": "宁夏（马鸿逵）、青海（马步芳），归重庆"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xinjiang (Sheng Shicai, turning from the Soviet Union to Chongqing in 1942) (sinkiang)",
+          "holder": "xinjiang-gov",
+          "label": {
+            "en": "Xinjiang (Sheng Shicai, turning from the Soviet Union to Chongqing in 1942)",
+            "zh": "新疆（盛世才，1942 年由亲苏转向重庆）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Japanese-occupied China (p4-1940)",
+          "holder": "japan",
+          "label": {
+            "en": "Japanese-occupied China (front of 1940, US Military Academy map), incl. the North China Political Council and Mengjiang; the Zhejiang–Jiangxi campaign of May–Sept 1942 is not drawn",
+            "zh": "日占区（据美国西点军校 1940 年地图），含华北政务委员会和蒙疆；1942 年 5—9 月浙赣会战未画出"
+          },
+          "src": [
+            "G1",
+            "G9"
+          ],
+          "from": {
+            "raster": "p4-1940",
+            "class": "occupied",
+            "coastFillKm": 40
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Occupied area inside Jiangsu, Zhejiang, Anhui (Wang Jingwei regime)",
+          "holder": "wang-regime",
+          "label": {
+            "en": "Wang Jingwei regime (Japanese-backed, Nanjing, from 30 Mar 1940): occupied parts of Jiangsu, Zhejiang, Anhui",
+            "zh": "汪精卫政权（日本扶植，南京，1940 年 3 月 30 日起）：江苏、浙江、安徽的日占部分"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "G9"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "raster": "p4-1940",
+                "class": "occupied",
+                "coastFillKm": 40
+              },
+              {
+                "raster": "provinces",
+                "class": [
+                  "kiangsu",
+                  "chekiang",
+                  "anhwei"
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Manchukuo (Japanese-backed), with Rehe (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol)",
+          "holder": "manchukuo",
+          "label": {
+            "en": "Manchukuo (Japanese-backed), with Rehe",
+            "zh": "满洲国（日本扶植），含热河"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan",
+              "jehol"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Burma (CShapes GW 775), occupied by Japan by May 1942",
+          "holder": "japan",
+          "label": {
+            "en": "Burma (British colony), occupied by Japan, Jan–May 1942",
+            "zh": "缅甸（英国殖民地），1942 年 1—5 月被日本占领"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "cshapes": [
+              775
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "Japanese-occupied Hong Kong (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Hong Kong (occupied by Japan, 25 Dec 1941 – 30 Aug 1945)",
+            "zh": "香港（1941 年 12 月 25 日至 1945 年 8 月 30 日被日本占领）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694574
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            108,
+            33
+          ],
+          "zoom": 2.9,
+          "source": "p4-usma-1940"
+        },
+        {
+          "name": "east",
+          "center": [
+            115,
+            31
+          ],
+          "zoom": 4.3,
+          "source": "p4-usma-1940"
+        }
+      ]
+    },
+    {
+      "id": "K12",
+      "t": "1945-08-15",
+      "base": {
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        },
+        "710": {
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Chongqing) and the unoccupied provinces",
+            "zh": "国民政府（重庆）与未被占领的各省"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "731": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony; Soviet troops in the north from 12 Aug 1945)",
+            "zh": "朝鲜（日本殖民地；1945 年 8 月 12 日起苏军进入北部）"
+          }
+        },
+        "732": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony; Soviet troops in the north from 12 Aug 1945)",
+            "zh": "朝鲜（日本殖民地；1945 年 8 月 12 日起苏军进入北部）"
+          }
+        }
+      },
+      "ohm": "k12",
+      "method": "CShapes 1945-08-15 outline; China held by the Nationalist government except: the Japanese-occupied area traced from the US Military Academy map 'Situation at the End of World War II' [G10] (ww2 G19 registration), its part inside Jiangsu, Zhejiang, Anhui given to the Wang Jingwei regime (approximate); Manchukuo = north-eastern units and Rehe [G5]; the Communist-controlled area traced from the 15 Aug 1945 panel of State Department map 10745 [G8] (north and east China only; south China guerrilla areas not on the map); Taiwan and Karafuto from CShapes of 13 Aug 1945.",
+      "steps": [
+        {
+          "note": "Taiwan (CShapes GW 713 on 1945-08-13; Japanese until 25 Oct 1945)",
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony until 25 Oct 1945)",
+            "zh": "台湾（日本殖民地，至 1945 年 10 月 25 日）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "cshapes": [
+              713
+            ],
+            "at": "1945-08-13"
+          }
+        },
+        {
+          "note": "Karafuto (CShapes GW 7351 on 1945-08-13)",
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (Soviet offensive from 11 Aug 1945)",
+            "zh": "桦太（1945 年 8 月 11 日起苏军进攻）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "cshapes": [
+              7351
+            ],
+            "at": "1945-08-13"
+          }
+        },
+        {
+          "note": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under Chongqing (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under Chongqing",
+            "zh": "宁夏（马鸿逵）、青海（马步芳），归重庆"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Japanese-occupied China (p5-1945)",
+          "holder": "japan",
+          "label": {
+            "en": "Japanese-occupied China at the surrender (US Military Academy map), incl. the Ichi-Go corridor",
+            "zh": "投降时的日占区（据美国西点军校地图），含一号作战打通的走廊"
+          },
+          "src": [
+            "G1",
+            "G10"
+          ],
+          "from": {
+            "raster": "p5-1945",
+            "class": "occupied",
+            "coastFillKm": 40
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Occupied area inside Jiangsu, Zhejiang, Anhui (Wang Jingwei regime)",
+          "holder": "wang-regime",
+          "label": {
+            "en": "Wang Jingwei regime (Japanese-backed; dissolved 16 Aug 1945): occupied parts of Jiangsu, Zhejiang, Anhui",
+            "zh": "汪精卫政权（日本扶植；1945 年 8 月 16 日解散）：江苏、浙江、安徽的日占部分"
+          },
+          "src": [
+            "G1",
+            "G5",
+            "G10"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "raster": "p5-1945",
+                "class": "occupied",
+                "coastFillKm": 40
+              },
+              {
+                "raster": "provinces",
+                "class": [
+                  "kiangsu",
+                  "chekiang",
+                  "anhwei"
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Manchukuo (Japanese-backed), with Rehe; Soviet offensive from 9 Aug 1945 (liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang, hsingan, jehol)",
+          "holder": "manchukuo",
+          "label": {
+            "en": "Manchukuo (Japanese-backed), with Rehe; Soviet offensive from 9 Aug 1945",
+            "zh": "满洲国（日本扶植），含热河；1945 年 8 月 9 日起苏军进攻"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang",
+              "hsingan",
+              "jehol"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Communist-controlled area, P9 panel 15 Aug 1945",
+          "holder": "ccp",
+          "label": {
+            "en": "Communist-controlled areas (State Department map, 15 Aug 1945)",
+            "zh": "中共控制区（据美国国务院地图，1945 年 8 月 15 日）"
+          },
+          "src": [
+            "G1",
+            "G8"
+          ],
+          "from": {
+            "raster": "p9-1945-08-15",
+            "class": "ccp"
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan)",
+            "zh": "关东州（日本租借地）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Guangzhouwan (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Guangzhouwan (French lease, occupied by Japan since Feb 1943)",
+            "zh": "广州湾（法国租借地，1943 年 2 月起被日本占领）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "Japanese-occupied Hong Kong (OHM)",
+          "holder": "japan",
+          "label": {
+            "en": "Hong Kong (occupied by Japan, 25 Dec 1941 – 30 Aug 1945)",
+            "zh": "香港（1941 年 12 月 25 日至 1945 年 8 月 30 日被日本占领）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694574
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            110,
+            33
+          ],
+          "zoom": 2.9,
+          "source": "p5-usma-1945"
+        },
+        {
+          "name": "north",
+          "center": [
+            115,
+            37
+          ],
+          "zoom": 4.2,
+          "source": "p9-1945-08-15"
+        }
+      ]
+    },
+    {
+      "id": "K13",
+      "t": "1946-01-15",
+      "base": {
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        },
+        "710": {
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Nanjing from May 1946), incl. Taiwan from 25 Oct 1945",
+            "zh": "国民政府（1946 年 5 月起回南京），1945 年 10 月 25 日起含台湾"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan (under Allied occupation)",
+            "zh": "日本（盟军占领下）"
+          }
+        }
+      },
+      "ohm": "k13",
+      "method": "CShapes 1946-01-15 outline; China held by the Nationalist government except the area 'occupied by U.S.S.R.' and the Communist-controlled areas, both traced from the 15 Jan 1946 panel of State Department map 10745 [G8]; Ningxia, Qinghai, Xinjiang by province [G5]; Hong Kong and Macau from OHM.",
+      "steps": [
+        {
+          "note": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under the Nationalist government (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under the Nationalist government",
+            "zh": "宁夏（马鸿逵）、青海（马步芳），归国民政府"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xinjiang (provincial government; the Three Districts around Ili held by the East Turkestan Republic, not drawn) (sinkiang)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Xinjiang (provincial government; the Three Districts around Ili held by the East Turkestan Republic, not drawn)",
+            "zh": "新疆（省政府；伊犁等三区为东突厥斯坦共和国所据，未画出）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Area occupied by the USSR, P9 panel 15 Jan 1946",
+          "holder": "soviet-union",
+          "label": {
+            "en": "Manchuria occupied by Soviet troops (withdrawal March–May 1946)",
+            "zh": "苏军占领的东北（1946 年 3—5 月撤出）"
+          },
+          "src": [
+            "G1",
+            "G8"
+          ],
+          "from": {
+            "raster": "p9-1946-01-15",
+            "class": "ussr"
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Communist-controlled area, P9 panel 1946-01-15",
+          "holder": "ccp",
+          "label": {
+            "en": "Communist-controlled areas (State Department map, 15 Jan 1946)",
+            "zh": "中共控制区（据美国国务院地图，1946 年 1 月 15 日）"
+          },
+          "src": [
+            "G1",
+            "G8"
+          ],
+          "from": {
+            "raster": "p9-1946-01-15",
+            "class": "ccp"
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694460
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            108,
+            35
+          ],
+          "zoom": 2.8,
+          "source": "p9-1946-01-15"
+        },
+        {
+          "name": "north",
+          "center": [
+            118,
+            40
+          ],
+          "zoom": 4.0,
+          "source": "p9-1946-01-15"
+        }
+      ]
+    },
+    {
+      "id": "K14",
+      "t": "1946-08-01",
+      "base": {
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        },
+        "710": {
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Nanjing from May 1946), incl. Taiwan from 25 Oct 1945",
+            "zh": "国民政府（1946 年 5 月起回南京），1945 年 10 月 25 日起含台湾"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan (under Allied occupation)",
+            "zh": "日本（盟军占领下）"
+          }
+        }
+      },
+      "ohm": "k14",
+      "method": "CShapes 1946-08-01 outline; China held by the Nationalist government except the Communist-controlled areas traced from the 1 Aug 1946 panel of State Department map 10745 [G8] (north and east China and Manchuria; south China guerrilla areas are not on the map); Ningxia, Qinghai, Xinjiang by province [G5]; Hong Kong and Macau from OHM.",
+      "steps": [
+        {
+          "note": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under the Nationalist government (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under the Nationalist government",
+            "zh": "宁夏（马鸿逵）、青海（马步芳），归国民政府"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xinjiang (provincial government; the Three Districts around Ili held by the East Turkestan Republic, not drawn) (sinkiang)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Xinjiang (provincial government; the Three Districts around Ili held by the East Turkestan Republic, not drawn)",
+            "zh": "新疆（省政府；伊犁等三区为东突厥斯坦共和国所据，未画出）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Communist-controlled area, P9 panel 1946-08-01",
+          "holder": "ccp",
+          "label": {
+            "en": "Communist-controlled areas (State Department map, 1 Aug 1946)",
+            "zh": "中共控制区（据美国国务院地图，1946 年 8 月 1 日）"
+          },
+          "src": [
+            "G1",
+            "G8"
+          ],
+          "from": {
+            "raster": "p9-1946-08-01",
+            "class": "ccp"
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694460
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            108,
+            35
+          ],
+          "zoom": 2.8,
+          "source": "p9-1946-08-01"
+        },
+        {
+          "name": "north",
+          "center": [
+            118,
+            40
+          ],
+          "zoom": 4.0,
+          "source": "p9-1946-08-01"
+        }
+      ]
+    },
+    {
+      "id": "K15",
+      "t": "1947-07-01",
+      "base": {
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolia (Mongolian People's Republic from 1924)",
+            "zh": "蒙古（1924 年起为蒙古人民共和国）"
+          }
+        },
+        "710": {
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Nationalist government (Nanjing from May 1946), incl. Taiwan from 25 Oct 1945",
+            "zh": "国民政府（1946 年 5 月起回南京），1945 年 10 月 25 日起含台湾"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan (under Allied occupation)",
+            "zh": "日本（盟军占领下）"
+          }
+        }
+      },
+      "ohm": "k15",
+      "method": "CShapes 1947-07-01 outline; China held by the Nationalist government except the Communist-controlled areas traced from the 1 Jul 1947 panel of State Department map 10745 [G8] (north and east China and Manchuria; south China guerrilla areas are not on the map); Ningxia, Qinghai, Xinjiang by province [G5]; Hong Kong and Macau from OHM.",
+      "steps": [
+        {
+          "note": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under the Nationalist government (ningsia, tsinghai)",
+          "holder": "northwest-ma",
+          "label": {
+            "en": "Ningxia (Ma Hongkui), Qinghai (Ma Bufang), under the Nationalist government",
+            "zh": "宁夏（马鸿逵）、青海（马步芳），归国民政府"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "ningsia",
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xinjiang (provincial government; the Three Districts around Ili held by the East Turkestan Republic, not drawn) (sinkiang)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Xinjiang (provincial government; the Three Districts around Ili held by the East Turkestan Republic, not drawn)",
+            "zh": "新疆（省政府；伊犁等三区为东突厥斯坦共和国所据，未画出）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "certainty": "approximate"
+        },
+        {
+          "note": "Communist-controlled area, P9 panel 1947-07-01",
+          "holder": "ccp",
+          "label": {
+            "en": "Communist-controlled areas (State Department map, 1 Jul 1947)",
+            "zh": "中共控制区（据美国国务院地图，1947 年 7 月 1 日）"
+          },
+          "src": [
+            "G1",
+            "G8"
+          ],
+          "from": {
+            "raster": "p9-1947-07-01",
+            "class": "ccp"
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694460
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            108,
+            35
+          ],
+          "zoom": 2.8,
+          "source": "p9-1947-07-01"
+        },
+        {
+          "name": "north",
+          "center": [
+            118,
+            40
+          ],
+          "zoom": 4.0,
+          "source": "p9-1947-07-01"
+        }
+      ]
+    },
+    {
       "id": "K18",
       "t": "1949-12-14",
       "base": {
@@ -3249,7 +10896,7 @@
     }
   ],
   "pipeline": {
-    "plannedKeyframes": 19,
+    "plannedKeyframes": 18,
     "budgetMB": 2.5,
     "focus": [
       [

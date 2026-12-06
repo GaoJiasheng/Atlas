@@ -287,6 +287,90 @@
         "en": "Routes copied from the Second World War topic, which traced them from this map.",
         "zh": "路线沿用二战主题按此图描摹的结果。"
       }
+    },
+    {
+      "id": "S900",
+      "text": {
+        "en": "Wikipedia (Chinese), 护国战争 (National Protection War), read 2026-12-07: provinces that declared independence from Yuan Shikai and their dates — Yunnan 25 Dec 1915, Guizhou 27 Jan, Guangxi 15 Mar, Guangdong 6 Apr, Zhejiang 12 Apr, Shaanxi 9 May, Sichuan 22 May, Hunan 29 May 1916.",
+        "zh": "维基百科中文版「护国战争」条目（2026-12-07 查阅）：宣布反袁独立的各省及日期——云南 1915 年 12 月 25 日，贵州 1916 年 1 月 27 日，广西 3 月 15 日，广东 4 月 6 日，浙江 4 月 12 日，陕西 5 月 9 日，四川 5 月 22 日，湖南 5 月 29 日。"
+      },
+      "url": "https://zh.wikipedia.org/wiki/护国战争",
+      "note": {
+        "en": "Wikipedia, used as an index only; the works it cites were not opened. For Shaanxi, Sichuan and Hunan it cites 袁大衛、陸迪河《中國歷史問題精解》; for Yunnan 庾恩暘《雲南首義擁護共和始末記》.",
+        "zh": "维基百科，仅作索引；其所引原书未查阅。陕西、四川、湖南三省引袁大衛、陸迪河《中國歷史問題精解》；云南引庾恩暘《雲南首義擁護共和始末記》。"
+      }
+    },
+    {
+      "id": "S901",
+      "text": {
+        "en": "Wikipedia (Chinese), 直皖战争 (Zhili–Anhui War), read 2026-12-07: after the war Cao Kun became inspector-general of Zhili, Shandong and Henan; the Zhili clique 'managed' Zhili, Shandong, Henan, Jiangsu, Anhui, Jiangxi and Zhang Zuolin held Fengtian, Jilin and Heilongjiang (citing Minguo Ribao, Shanghai, 18 Dec 1920); Lu Yongxiang (Zhejiang) named among the Anhui clique's supporters.",
+        "zh": "维基百科中文版「直皖战争」条目（2026-12-07 查阅）：战后曹锟任直鲁豫巡阅使；「直系則勉強地管理直隸、山東、河南、江蘇、安徽、江西」，张作霖控制奉天、吉林、黑龙江（引上海《民国日报》1920 年 12 月 18 日）；浙江卢永祥列为皖系助力。"
+      },
+      "url": "https://zh.wikipedia.org/wiki/直皖战争",
+      "note": {
+        "en": "Wikipedia, used as an index only; the works it cites were not opened.",
+        "zh": "维基百科，仅作索引；其所引原书未查阅。"
+      }
+    },
+    {
+      "id": "S902",
+      "text": {
+        "en": "The China Year Book 1922 (ed. H. G. W. Woodhead, Tientsin Press), section 'Tuchuns — Military Education', table of provincial Tuchuns and civil governors as of the book's compilation (1921–22), Internet Archive item chinayearbook1922shan, read 2026-12-07.",
+        "zh": "《中国年鉴》1922 年版（伍德海德编，天津出版社）「督军—军事教育」一节所附各省督军与省长表（编纂时即 1921—1922 年的在任者），互联网档案馆 chinayearbook1922shan，2026-12-07 查阅。"
+      },
+      "url": "https://archive.org/details/chinayearbook1922shan",
+      "note": {
+        "en": "Used to confirm the governors named for K2 that were still in office in 1921–22 (Lu Yongxiang, Li Houji, Chen Guangyuan, Zhao Ti, Yan Xishan, Yang Zengxin, Zhang Zuolin); it is a later list, not a 19 July 1920 one.",
+        "zh": "仅用于核对 K2 中到 1921—1922 年仍在任的督军（卢永祥、李厚基、陈光远、赵倜、阎锡山、杨增新、张作霖）；这是稍后的名单，不是 1920 年 7 月 19 日当天的。"
+      }
+    },
+    {
+      "id": "S903",
+      "text": {
+        "en": "Wikipedia (Chinese), 第二次直奉战争 (Second Zhili–Fengtian War), read 2026-12-07: Sun Chuanfang kept Jiangsu and Zhejiang for the Zhili side; after the Beijing Coup the capital passed to Feng Yuxiang's Guominjun; Zheng Shiqi (Shandong) sided with Duan Qirui; Fengtian troops took Chifeng (Rehe) on 9 Oct 1924.",
+        "zh": "维基百科中文版「第二次直奉战争」条目（2026-12-07 查阅）：孙传芳一派保全江浙；北京政变后政权落入国民军手中；山东郑士琦倒向段祺瑞；奉军 1924 年 10 月 9 日占赤峰（热河）。"
+      },
+      "url": "https://zh.wikipedia.org/wiki/第二次直奉战争",
+      "note": {
+        "en": "Wikipedia, used as an index only; the works it cites were not opened.",
+        "zh": "维基百科，仅作索引；其所引原书未查阅。"
+      }
+    },
+    {
+      "id": "S904",
+      "text": {
+        "en": "Wikipedia (English), Northern Expedition, read 2026-12-07: in mid-1926 Wu Peifu held northern Hunan, Hubei and Henan, Sun Chuanfang Fujian, Zhejiang, Jiangsu, Anhui and Jiangxi, Zhang Zuolin Manchuria, Shandong and Zhili; by April 1927 the NRA held Hunan, Hubei, Jiangxi, Fujian, Zhejiang and took Shanghai (22 Mar) and Nanjing (24 Mar); at the end of 1928 the Guangxi clique held Hubei, Hunan, Guangxi, Feng Yuxiang Shaanxi, Henan and parts of Shandong, Yan Xishan Shanxi, Beijing and Tianjin, and Zhang Xueliang declared allegiance to Nanjing on 29 Dec 1928.",
+        "zh": "维基百科英文版「Northern Expedition」条目（2026-12-07 查阅）：1926 年中吴佩孚据湘北、湖北、河南，孙传芳据闽浙苏皖赣，张作霖据东北、山东、直隶；到 1927 年 4 月国民革命军已控制湘鄂赣闽浙，3 月 22 日取上海、24 日入南京；1928 年底桂系据鄂湘桂，冯玉祥据陕豫及鲁冀一部，阎锡山据晋及平津，张学良 1928 年 12 月 29 日宣布服从南京。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Northern_Expedition",
+      "note": {
+        "en": "Wikipedia, used as an index only; the works it cites were not opened.",
+        "zh": "维基百科，仅作索引；其所引原书未查阅。"
+      }
+    },
+    {
+      "id": "S905",
+      "text": {
+        "en": "Wikipedia (English), Central Plains War, read 2026-12-07: the Nanjing government won; Zhang Xueliang's Northeast Army entered north China and took Beijing; Yan Xishan's army withdrew north of the Yellow River; Yan and Feng Yuxiang resigned on 4 Nov 1930; the Guangxi clique withdrew to its home province; the Ma generals stayed loyal to Nanjing.",
+        "zh": "维基百科英文版「Central Plains War」条目（2026-12-07 查阅）：南京获胜；张学良东北军入关取北平；阎锡山部退至黄河以北；阎、冯 1930 年 11 月 4 日通电下野；桂系退回广西；马家将领站在南京一边。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Central_Plains_War",
+      "note": {
+        "en": "Wikipedia, used as an index only; the works it cites were not opened. It gives no province-by-province list after the war; the K7 allegiances beyond these points are not sourced (SOURCES-GEO.md, Unverified).",
+        "zh": "维基百科，仅作索引；其所引原书未查阅。条目没有战后逐省归属；K7 中超出以上几点的省份归属没有来源（见 SOURCES-GEO.md「未核实」）。"
+      }
+    },
+    {
+      "id": "S906",
+      "text": {
+        "en": "Wikipedia (English), Xi'an Incident, read 2026-12-07: on 12 Dec 1936 Zhang Xueliang's Northeastern Army and Yang Hucheng's Northwestern Army held Xi'an; Zhang's 51st Army took Lanzhou; the Communists held a base in northern Shaanxi; Song Zheyuan (Hebei–Chahar) and Liu Xiang (Sichuan) publicly loyal to the central government; the Guangxi clique supported the rebels.",
+        "zh": "维基百科英文版「Xi'an Incident」条目（2026-12-07 查阅）：1936 年 12 月 12 日张学良东北军与杨虎城西北军控制西安，东北军第五十一军控制兰州；中共据陕北根据地；宋哲元（冀察）、刘湘（四川）公开表示效忠中央；桂系支持兵谏一方。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_Incident",
+      "note": {
+        "en": "Wikipedia, used as an index only; the works it cites were not opened. Some of these points cite Wu Tien-wei, The Sian Incident (1976), pp. 93, 115–119.",
+        "zh": "维基百科，仅作索引；其所引原书未查阅。部分内容引吴天威《西安事变》（1976）第 93、115—119 页。"
+      }
     }
   ]
 }
