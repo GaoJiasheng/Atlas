@@ -1,1 +1,614 @@
-[]
+[
+  {
+    "id": "massalia-founded",
+    "t": "-0600",
+    "at": [5.37, 43.3],
+    "kind": "milestone",
+    "importance": 2,
+    "title": { "en": "Greek settlers found Massalia", "zh": "希腊移民建立马萨利亚" },
+    "summary": {
+      "en": "Around 600 BCE Greeks from Phocaea in Asia Minor found Massalia, today Marseille, one of many Greek cities on the coasts of the Mediterranean and the Black Sea.",
+      "zh": "约公元前 600 年，小亚细亚福西亚城的希腊人建立马萨利亚（今法国马赛），它是地中海和黑海沿岸众多希腊城市之一。"
+    },
+    "detail": {
+      "en": "Greek cities sent out settlers to found new cities from the 700s BCE onwards, from Spain to the Crimea. Each new city governed itself; the links with the mother city were religion, kinship and trade. Massalia traded up the Rhône valley with the peoples of Gaul.",
+      "zh": "从公元前 8 世纪起，希腊各城邦派出移民，从西班牙到克里米亚建立新城。新城自己管理自己，与母邦的联系是宗教、亲缘和贸易。马萨利亚沿罗讷河谷与高卢各族做生意。"
+    }
+  },
+  {
+    "id": "alesia-52bce",
+    "t": "-0052",
+    "at": [4.5, 47.54],
+    "kind": "siege",
+    "importance": 2,
+    "sensitive": true,
+    "title": { "en": "Siege of Alesia", "zh": "阿莱西亚之围" },
+    "summary": {
+      "en": "Julius Caesar's army besieges the Gallic leader Vercingetorix at Alesia and forces him to surrender, ending the last great revolt against Rome's conquest of Gaul.",
+      "zh": "尤利乌斯·恺撒的军队在阿莱西亚围困高卢首领维钦托利，迫其投降，高卢反抗罗马征服的最后一次大起义就此失败。"
+    },
+    "detail": {
+      "en": "Caesar's wars in Gaul ran from 58 to 50 BCE. Plutarch, writing more than a century later, claimed Caesar fought three million men there, killed one million and enslaved as many again. Such literary totals show how contemporaries imagined the cost of conquest; historians do not treat them as counts.",
+      "zh": "恺撒在高卢的战争从公元前 58 年打到前 50 年。一百多年后，普鲁塔克写道，恺撒在那里先后与 300 万人交战，杀死 100 万人，又俘虏了同样多的人。这类文献数字反映的是当时人对征服代价的想象，历史学家不把它当作统计。"
+    },
+    "sources": ["S2", "S3"]
+  },
+  {
+    "id": "jerusalem-70",
+    "t": "0070-04",
+    "until": "0070-09",
+    "at": [35.23, 31.78],
+    "kind": "siege",
+    "importance": 2,
+    "sensitive": true,
+    "title": { "en": "Siege and destruction of Jerusalem", "zh": "耶路撒冷围城与毁灭" },
+    "summary": {
+      "en": "Roman legions under Titus take Jerusalem after a siege of several months and destroy the Temple, crushing a Jewish revolt that began in 66.",
+      "zh": "提图斯率领的罗马军团围城数月后攻下耶路撒冷，焚毁圣殿，镇压了始于公元 66 年的犹太起义。"
+    },
+    "detail": {
+      "en": "Josephus, a Jewish commander who had gone over to the Romans and watched the siege from their camp, wrote that 1.1 million people died during the siege and 97,000 were taken captive in the whole war. Modern historians regard ancient totals like these as impressions of scale rather than counts. Many captives were sold into slavery.",
+      "zh": "约瑟夫斯原是犹太军队的将领，后来投向罗马，在罗马营中目睹了围城。他写道，围城期间死亡 110 万人，整场战争被俘 9.7 万人。现代历史学家把这类古代总数看作规模的印象，而不是统计。许多俘虏被卖为奴隶。"
+    },
+    "sources": ["S1", "S3"]
+  },
+  {
+    "id": "roman-empire-117",
+    "t": "0117-08-08",
+    "at": [12.48, 41.89],
+    "kind": "milestone",
+    "importance": 3,
+    "title": { "en": "The Roman Empire at its largest", "zh": "罗马帝国版图最大" },
+    "summary": {
+      "en": "When the emperor Trajan dies in August 117, Rome rules from northern Britain to the Persian Gulf; his successor Hadrian soon gives up the newest conquests in Mesopotamia.",
+      "zh": "117 年 8 月图拉真皇帝去世时，罗马的统治从不列颠北部延伸到波斯湾；继位的哈德良不久就放弃了美索不达米亚的新征服地。"
+    },
+    "detail": {
+      "en": "Trajan died at Selinus on the south coast of Asia Minor on his way back from the war against Parthia. Estimates of the empire's population at its peak in the 160s run from about 59 million to 72 million.",
+      "zh": "图拉真在对帕提亚的战争中回师途中，死于小亚细亚南岸的塞利努斯。对帝国在 160 年代人口高峰的估计，约在 5900 万到 7200 万之间。"
+    },
+    "sources": ["S4"]
+  },
+  {
+    "id": "edict-of-milan-313",
+    "t": "0313",
+    "at": [9.19, 45.46],
+    "kind": "political",
+    "importance": 2,
+    "title": { "en": "Christianity allowed: the agreement at Milan", "zh": "米兰敕令：基督教获准自由信仰" },
+    "summary": {
+      "en": "Meeting at Milan, the emperors Constantine and Licinius agree that Christians, and everyone else, may worship freely, and that confiscated church property be returned.",
+      "zh": "君士坦丁和李锡尼两位皇帝在米兰会面，同意基督徒和其他所有人都可以自由信仰，被没收的教会财产予以归还。"
+    }
+  },
+  {
+    "id": "christianity-state-380",
+    "t": "0380-02-27",
+    "at": [22.94, 40.64],
+    "kind": "political",
+    "importance": 2,
+    "title": { "en": "Christianity becomes the official religion", "zh": "基督教成为国教" },
+    "summary": {
+      "en": "At Thessalonica the emperor Theodosius I declares the Christianity of the Nicene Creed the faith all his subjects must follow; in the following years pagan sacrifices are banned.",
+      "zh": "狄奥多西一世皇帝在帖撒罗尼迦颁布敕令，规定所有臣民都要信奉《尼西亚信经》的基督教；此后几年，异教献祭被禁止。"
+    }
+  },
+  {
+    "id": "division-395",
+    "t": "0395-01-17",
+    "at": [28.98, 41.01],
+    "kind": "political",
+    "importance": 2,
+    "title": { "en": "The empire divided between east and west", "zh": "帝国分为东西两部" },
+    "summary": {
+      "en": "When Theodosius I dies, his sons divide the empire: Arcadius rules the east from Constantinople, Honorius the west. The two halves are never united under one emperor again.",
+      "zh": "狄奥多西一世去世后，他的两个儿子分治帝国：阿卡狄乌斯在君士坦丁堡统治东部，霍诺留统治西部。此后东西两部再也没有统一在一位皇帝之下。"
+    }
+  },
+  {
+    "id": "wittenberg-1517",
+    "t": "1517-10-31",
+    "at": [12.65, 51.87],
+    "kind": "milestone",
+    "importance": 3,
+    "title": { "en": "Luther's ninety-five theses", "zh": "路德的《九十五条论纲》" },
+    "summary": {
+      "en": "In Wittenberg in Saxony, the monk and professor Martin Luther sends out ninety-five theses against the sale of indulgences; printed copies spread across the German lands within weeks.",
+      "zh": "萨克森的维滕堡，修士兼大学教授马丁·路德发出《九十五条论纲》，反对出售赎罪券；几周之内，印本传遍德意志各地。"
+    },
+    "detail": {
+      "en": "Luther was excommunicated by the pope in 1521 and declared an outlaw by the emperor the same year, but the Elector of Saxony protected him. His German translation of the Bible, and the printing press, carried his ideas far beyond the universities.",
+      "zh": "1521 年，路德被教宗开除教籍，同年被皇帝宣布为“法外之人”，但萨克森选帝侯保护了他。他的德文《圣经》译本和印刷术，把他的思想带到了大学之外的广大人群中。"
+    }
+  },
+  {
+    "id": "act-of-supremacy-1534",
+    "t": "1534-11",
+    "at": [-0.13, 51.5],
+    "kind": "political",
+    "importance": 1,
+    "title": { "en": "England breaks with Rome", "zh": "英格兰脱离罗马教廷" },
+    "summary": {
+      "en": "The Act of Supremacy makes King Henry VIII head of the Church of England, after the pope refused to annul his first marriage.",
+      "zh": "教宗拒绝宣告亨利八世的第一次婚姻无效之后，《至尊法案》规定国王为英格兰教会的最高首脑。"
+    }
+  },
+  {
+    "id": "trent-1545",
+    "t": "1545-12-13",
+    "until": "1563-12-04",
+    "at": [11.12, 46.07],
+    "kind": "political",
+    "importance": 1,
+    "title": { "en": "Council of Trent", "zh": "特伦托会议" },
+    "summary": {
+      "en": "Bishops of the Catholic Church meet at Trent, on and off for eighteen years, to restate Catholic teaching against the Protestants and reform the training and conduct of the clergy.",
+      "zh": "天主教会的主教们在特伦托断断续续开会十八年，针对新教重申天主教教义，并整顿神职人员的培养和操守。"
+    }
+  },
+  {
+    "id": "augsburg-1555",
+    "t": "1555-09-25",
+    "at": [10.9, 48.37],
+    "kind": "political",
+    "importance": 3,
+    "title": { "en": "Peace of Augsburg", "zh": "《奥格斯堡和约》" },
+    "summary": {
+      "en": "The princes of the Holy Roman Empire and the emperor's brother Ferdinand agree that each ruler may choose the Catholic or the Lutheran faith for his lands; subjects who disagree may emigrate.",
+      "zh": "神圣罗马帝国的诸侯与皇帝的弟弟斐迪南议定：各地统治者可以为自己的领地选择天主教或路德宗，不同意的臣民可以迁走。"
+    },
+    "detail": {
+      "en": "The rule was later summed up in Latin as cuius regio, eius religio: whose realm, his religion. Calvinists were left out of the peace, one cause of the war that began in 1618.",
+      "zh": "这条原则后来被概括为一句拉丁语：“教随君定”（谁的领地，信谁的宗教）。加尔文宗被排除在和约之外，这是 1618 年那场战争的起因之一。"
+    }
+  },
+  {
+    "id": "dutch-revolt",
+    "t": "1568-05-23",
+    "until": "1648-01-30",
+    "at": [4.3, 52.08],
+    "kind": "political",
+    "importance": 2,
+    "title": { "en": "The Dutch Revolt", "zh": "尼德兰起义" },
+    "summary": {
+      "en": "Provinces of the Netherlands rise against the rule of Philip II of Spain over taxes, local rights and the persecution of Protestants; the northern provinces become the Dutch Republic, which Spain recognises in 1648.",
+      "zh": "尼德兰各省因赋税、地方特权和对新教徒的迫害，起兵反抗西班牙国王腓力二世的统治；北部诸省成为尼德兰联省共和国，1648 年获西班牙承认。"
+    },
+    "detail": {
+      "en": "The war lasted eighty years with a truce from 1609 to 1621. Both sides killed civilians: Spanish troops sacked rebel towns, and rebel forces killed Catholic clergy. The south, today's Belgium, stayed under Spain and Catholic.",
+      "zh": "这场战争打了八十年，其间 1609 至 1621 年停战。双方都杀害平民：西班牙军队洗劫起义的城镇，起义军也杀害天主教神职人员。南部（今比利时）仍归西班牙，信天主教。"
+    }
+  },
+  {
+    "id": "st-bartholomew",
+    "t": "1572-08-24",
+    "until": "1572-10",
+    "at": [2.35, 48.86],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": { "en": "St Bartholomew's Day massacre", "zh": "圣巴托洛缪大屠杀" },
+    "summary": {
+      "en": "Days after a royal wedding meant to reconcile Catholics and Protestants, Catholic soldiers and crowds kill Protestant leaders and then thousands of Protestants in Paris; the killing spreads to other French towns until October.",
+      "zh": "一场意在调和天主教徒与新教徒的王室婚礼刚过几天，天主教士兵和民众先杀害新教领袖，继而在巴黎杀害数千名新教徒；屠杀蔓延到法国其他城镇，一直持续到 10 月。"
+    },
+    "detail": {
+      "en": "Estimates for Paris are about 2,000 to 3,000 dead; the city paid workmen to bury 1,100 bodies taken from the Seine in a single week. Modern estimates for all of France range from 5,000 to 30,000.",
+      "zh": "对巴黎死亡人数的估计约为 2,000 到 3,000 人；巴黎市政府曾付钱让工人在一周内从塞纳河捞起并掩埋 1,100 具尸体。现代对全法国死亡人数的估计从 5,000 到 3 万不等。"
+    },
+    "sources": ["S8"]
+  },
+  {
+    "id": "armada",
+    "t": "1588-08-08",
+    "at": [2.13, 51.0],
+    "kind": "milestone",
+    "importance": 2,
+    "title": { "en": "The Spanish Armada fails", "zh": "西班牙无敌舰队失败" },
+    "summary": {
+      "en": "A Spanish fleet sent to carry an army from the Netherlands to invade England is driven off Gravelines by English ships and fireships; sailing home around Scotland and Ireland, it loses many ships in storms.",
+      "zh": "西班牙派出舰队，要把驻尼德兰的军队运去进攻英格兰；舰队在格拉沃利讷外海被英格兰战舰和火船击退，绕道苏格兰、爱尔兰返航时又在风暴中损失了许多船只。"
+    }
+  },
+  {
+    "id": "edict-of-nantes",
+    "t": "1598-04-13",
+    "at": [-1.55, 47.22],
+    "kind": "political",
+    "importance": 2,
+    "title": { "en": "Edict of Nantes", "zh": "《南特敕令》" },
+    "summary": {
+      "en": "King Henry IV, a Protestant who had become Catholic, ends the French wars of religion by giving Protestants freedom of conscience, worship in many places and fortified towns of their own.",
+      "zh": "由新教改宗天主教的国王亨利四世颁布敕令，结束法国宗教战争：新教徒获得信仰自由，可在许多地方礼拜，并拥有自己设防的城镇。"
+    }
+  },
+  {
+    "id": "prague-1618",
+    "t": "1618-05-23",
+    "at": [14.4, 50.09],
+    "kind": "political",
+    "importance": 3,
+    "title": { "en": "Defenestration of Prague", "zh": "布拉格掷窗事件" },
+    "summary": {
+      "en": "Protestant nobles of Bohemia, fearing for their rights under the Habsburgs, throw three Habsburg officials out of a window of Prague Castle. All three survive; the revolt begins the Thirty Years' War.",
+      "zh": "波希米亚的新教贵族担心哈布斯堡统治下的权利不保，把三名哈布斯堡官员从布拉格城堡的窗口扔了出去。三人都活了下来；这场反叛揭开了三十年战争的序幕。"
+    },
+    "sources": ["S5"]
+  },
+  {
+    "id": "magdeburg",
+    "t": "1631-05-20",
+    "at": [11.63, 52.13],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": { "en": "Sack of Magdeburg", "zh": "马格德堡之劫" },
+    "summary": {
+      "en": "Imperial and Catholic League troops storm the Protestant city of Magdeburg; most of the city burns and most of its people are killed or die afterwards.",
+      "zh": "帝国军和天主教联盟军队攻破新教城市马格德堡；全城大部被焚，多数居民被杀或在之后死去。"
+    },
+    "detail": {
+      "en": "Of about 30,000 inhabitants, perhaps two-thirds were killed or died later of hunger and exposure; one historian puts the dead of the two days at between 20,000 and 40,000. The best-known eyewitness account is by the city councillor Otto Guericke.",
+      "zh": "全城约 3 万居民，大约三分之二被杀，或在之后死于饥饿和露宿；有历史学家估计这两天里的死者在 2 万到 4 万之间。最著名的目击记录出自市议员奥托·格里克。"
+    },
+    "sources": ["S6", "S7"]
+  },
+  {
+    "id": "westphalia",
+    "t": "1648-10-24",
+    "at": [7.63, 51.96],
+    "kind": "political",
+    "importance": 3,
+    "title": { "en": "Peace of Westphalia", "zh": "《威斯特伐利亚和约》" },
+    "summary": {
+      "en": "Treaties signed at Münster and Osnabrück end the Thirty Years' War in the Empire: Sweden gains lands on the Baltic and North Sea coasts, France part of Alsace, and Calvinism is recognised alongside Lutheranism and Catholicism.",
+      "zh": "在明斯特和奥斯纳布吕克签订的和约结束了帝国境内的三十年战争：瑞典得到波罗的海和北海沿岸的土地，法国得到阿尔萨斯的一部分，加尔文宗与路德宗、天主教一起获得承认。"
+    },
+    "detail": {
+      "en": "In January 1648, also at Münster, Spain had recognised the Dutch Republic. The war between France and Spain went on until 1659.",
+      "zh": "1648 年 1 月，西班牙同样在明斯特承认了尼德兰联省共和国。法国与西班牙之间的战争则一直打到 1659 年。"
+    },
+    "sources": ["S5"]
+  },
+  {
+    "id": "wall-falls",
+    "t": "1989-11-09",
+    "at": [13.38, 52.52],
+    "kind": "political",
+    "importance": 3,
+    "title": { "en": "The Berlin Wall opens", "zh": "柏林墙开放" },
+    "summary": {
+      "en": "After weeks of mass protest and emigration, East German border guards open the crossings in the Berlin Wall; crowds pass freely between East and West Berlin.",
+      "zh": "经过数周的大规模抗议和出走潮，东德边防人员打开柏林墙的关卡，人群在东西柏林之间自由往来。"
+    }
+  },
+  {
+    "id": "romania-1989",
+    "t": "1989-12-16",
+    "until": "1989-12-25",
+    "at": [26.1, 44.43],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": { "en": "Revolution in Romania", "zh": "罗马尼亚革命" },
+    "summary": {
+      "en": "Protests that begin in Timișoara spread to Bucharest; security forces fire on crowds, the army changes sides, and Nicolae Ceaușescu is executed on 25 December after a summary trial.",
+      "zh": "蒂米什瓦拉开始的抗议蔓延到布加勒斯特；安全部队向人群开枪，军队倒戈，尼古拉·齐奥塞斯库在 12 月 25 日经过草率审判后被处决。"
+    },
+    "detail": {
+      "en": "Romania's institute for the revolution counts 1,165 people killed in all. It was the only country of the Soviet bloc where the change of 1989 was this violent.",
+      "zh": "罗马尼亚革命研究所统计共有 1,165 人被杀。在苏联阵营各国中，只有这里的 1989 年变局流了这么多血。"
+    },
+    "sources": ["S32"]
+  },
+  {
+    "id": "german-reunification",
+    "t": "1990-10-03",
+    "at": [13.4, 52.51],
+    "displayOffset": [0, 22],
+    "kind": "political",
+    "importance": 2,
+    "title": { "en": "Germany reunited", "zh": "德国统一" },
+    "summary": {
+      "en": "The German Democratic Republic joins the Federal Republic of Germany, forty-one years after the country was divided.",
+      "zh": "德意志民主共和国并入德意志联邦共和国，距德国分裂已 41 年。"
+    }
+  },
+  {
+    "id": "ussr-ends",
+    "t": "1991-12-25",
+    "at": [37.62, 55.75],
+    "kind": "political",
+    "importance": 3,
+    "title": { "en": "The Soviet Union ends", "zh": "苏联解体" },
+    "summary": {
+      "en": "Mikhail Gorbachev resigns and the Soviet flag over the Kremlin is lowered for the last time; the Baltic states, already independent, and twelve other republics are now separate countries.",
+      "zh": "米哈伊尔·戈尔巴乔夫辞职，克里姆林宫上空的苏联国旗最后一次降下；此前已独立的波罗的海三国和另外 12 个共和国，如今都是独立的国家。"
+    },
+    "sources": ["S33"]
+  },
+  {
+    "id": "maastricht",
+    "t": "1992-02-07",
+    "at": [5.69, 50.85],
+    "kind": "political",
+    "importance": 2,
+    "title": { "en": "Maastricht Treaty", "zh": "《马斯特里赫特条约》" },
+    "summary": {
+      "en": "Twelve members of the European Community sign the treaty that creates the European Union, in force from 1 November 1993, and plans a common currency.",
+      "zh": "欧洲共同体 12 个成员国签订条约，建立欧洲联盟（1993 年 11 月 1 日生效），并规划统一货币。"
+    }
+  },
+  {
+    "id": "vukovar-1991",
+    "t": "1991-08-25",
+    "until": "1991-11-21",
+    "at": [19.0, 45.35],
+    "kind": "siege",
+    "importance": 2,
+    "sensitive": true,
+    "title": { "en": "Siege of Vukovar and the Ovčara killings", "zh": "武科瓦尔之围与奥夫恰拉屠杀" },
+    "summary": {
+      "en": "The Yugoslav People's Army and Serb forces besiege and destroy the Croatian town of Vukovar; after it falls, prisoners taken from the town hospital are murdered at a farm at Ovčara.",
+      "zh": "南斯拉夫人民军和塞族武装围攻并摧毁克罗地亚城镇武科瓦尔；城破之后，从城中医院带走的俘虏在奥夫恰拉的一座农场被杀害。"
+    },
+    "detail": {
+      "en": "The ICTY established that 194 identified victims were murdered at Ovčara on 20–21 November 1991 and convicted two Yugoslav army officers.",
+      "zh": "前南刑庭认定，1991 年 11 月 20 日至 21 日有 194 名身份确认的受害者在奥夫恰拉被杀害，两名南斯拉夫人民军军官被定罪。"
+    },
+    "sources": ["S20", "S23"]
+  },
+  {
+    "id": "sarajevo-siege",
+    "t": "1992-04-05",
+    "until": "1996-02-29",
+    "at": [18.41, 43.86],
+    "kind": "siege",
+    "importance": 2,
+    "sensitive": true,
+    "title": { "en": "Siege of Sarajevo", "zh": "萨拉热窝之围" },
+    "summary": {
+      "en": "Bosnian Serb forces surround Sarajevo and shell and snipe at the city for nearly four years; the ICTY convicted their commanders of spreading terror among its civilians.",
+      "zh": "波斯尼亚塞族武装包围萨拉热窝，近四年间不断炮击和狙击城市；前南刑庭判定其指挥官犯有对平民实施恐怖的罪行。"
+    },
+    "sources": ["S21"]
+  },
+  {
+    "id": "srebrenica",
+    "t": "1995-07-11",
+    "at": [19.3, 44.1],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": { "en": "Srebrenica genocide", "zh": "斯雷布雷尼察种族灭绝" },
+    "summary": {
+      "en": "Bosnian Serb forces take Srebrenica, a town the UN had declared a safe area, and in the following days kill more than 8,000 Bosniak men and boys.",
+      "zh": "波斯尼亚塞族武装攻占联合国宣布的“安全区”斯雷布雷尼察，此后数日杀害 8,000 多名波什尼亚克族男子和少年。"
+    },
+    "detail": {
+      "en": "The ICTY and the International Court of Justice both found that genocide was committed. Ratko Mladić, the Bosnian Serb army commander, was sentenced to life imprisonment; the ICJ found that Serbia had failed to prevent the genocide but had not committed it.",
+      "zh": "前南刑庭和国际法院都认定这是种族灭绝。波斯尼亚塞族军队司令姆拉迪奇被判终身监禁；国际法院认定塞尔维亚未能防止这场种族灭绝，但没有实施它。"
+    },
+    "sources": ["S20", "S21", "S22"]
+  },
+  {
+    "id": "operation-storm",
+    "t": "1995-08-04",
+    "until": "1995-08-07",
+    "at": [16.2, 44.04],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": { "en": "Operation Storm", "zh": "“风暴行动”" },
+    "summary": {
+      "en": "The Croatian army retakes the Krajina, held by Croatian Serb forces since 1991; tens of thousands of Serbs flee or are driven out.",
+      "zh": "克罗地亚军队收复 1991 年以来由克罗地亚塞族武装控制的克拉伊纳；数以万计的塞族人出逃或被赶走。"
+    },
+    "detail": {
+      "en": "In 2011 the ICTY convicted two Croatian generals, Ante Gotovina and Mladen Markač, of crimes against Serb civilians; in 2012 the Appeals Chamber acquitted both, finding that the shelling of four towns had not been shown to be unlawful.",
+      "zh": "2011 年前南刑庭判克罗地亚将军戈托维纳、马尔卡奇对塞族平民犯罪；2012 年上诉分庭认定对四座城镇的炮击非法未获证明，改判两人无罪。"
+    },
+    "sources": ["S20", "S24"]
+  },
+  {
+    "id": "velvet-divorce",
+    "t": "1993-01-01",
+    "at": [17.11, 48.15],
+    "kind": "political",
+    "importance": 1,
+    "title": { "en": "Czechoslovakia divides peacefully", "zh": "捷克斯洛伐克和平分家" },
+    "summary": {
+      "en": "By agreement between their governments, Czechoslovakia becomes two states, the Czech Republic and Slovakia, without a vote of the people and without violence.",
+      "zh": "经两国政府商定，捷克斯洛伐克分为捷克共和国和斯洛伐克两个国家，没有举行全民投票，也没有发生暴力。"
+    }
+  },
+  {
+    "id": "kosovo-1999",
+    "t": "1999-03-24",
+    "until": "1999-06-10",
+    "at": [21.17, 42.66],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": { "en": "War in Kosovo and NATO bombing", "zh": "科索沃战争与北约空袭" },
+    "summary": {
+      "en": "After a year of fighting between Serbian forces and the Kosovo Liberation Army, NATO bombs Yugoslavia for 78 days; Serbian forces drive hundreds of thousands of Albanians out; in June Serbia accepts UN administration of Kosovo.",
+      "zh": "塞尔维亚军警与科索沃解放军交战一年后，北约对南斯拉夫轰炸 78 天；塞尔维亚军警把数十万阿尔巴尼亚族人赶出家园；6 月，塞尔维亚接受联合国对科索沃的管理。"
+    },
+    "detail": {
+      "en": "From 1998 to 2000, 13,535 people were killed or disappeared in and around the war: 10,812 Albanians, 2,197 Serbs and 526 Roma and others. NATO bombing killed between 488 and 527 civilians, by Human Rights Watch's count. After the war about 100,000 Serbs left Kosovo.",
+      "zh": "1998 至 2000 年，战争中和战争前后有 13,535 人被杀或失踪：阿尔巴尼亚族 10,812 人，塞尔维亚族 2,197 人，罗姆人等 526 人。据人权观察统计，北约轰炸造成 488 到 527 名平民死亡。战后约 10 万塞族人离开科索沃。"
+    },
+    "sources": ["S20", "S28", "S29"]
+  },
+  {
+    "id": "euro-2002",
+    "t": "2002-01-01",
+    "at": [8.68, 50.11],
+    "kind": "milestone",
+    "importance": 1,
+    "title": { "en": "Euro notes and coins", "zh": "欧元现钞流通" },
+    "summary": {
+      "en": "Euro notes and coins become legal tender in twelve EU countries, replacing francs, marks, lire and other currencies.",
+      "zh": "欧元纸币和硬币在 12 个欧盟国家成为法定货币，取代法郎、马克、里拉等货币。"
+    },
+    "sources": ["S34"]
+  },
+  {
+    "id": "eu-2004",
+    "t": "2004-05-01",
+    "at": [21.01, 52.23],
+    "kind": "political",
+    "importance": 3,
+    "title": { "en": "Ten countries join the EU", "zh": "十国加入欧盟" },
+    "summary": {
+      "en": "Cyprus, Malta and eight former communist states of central and eastern Europe, from Estonia to Slovenia, join the European Union.",
+      "zh": "塞浦路斯、马耳他和从爱沙尼亚到斯洛文尼亚的八个中东欧前社会主义国家加入欧洲联盟。"
+    },
+    "detail": {
+      "en": "The eight were Czechia, Estonia, Hungary, Latvia, Lithuania, Poland, Slovakia and Slovenia. Bulgaria and Romania followed in 2007 and Croatia in 2013. The marker stands at Warsaw, capital of the largest new member.",
+      "zh": "这八国是捷克、爱沙尼亚、匈牙利、拉脱维亚、立陶宛、波兰、斯洛伐克和斯洛文尼亚。2007 年保加利亚、罗马尼亚加入，2013 年克罗地亚加入。地图上的标记放在最大的新成员国的首都华沙。"
+    },
+    "sources": ["S34", "S35"]
+  },
+  {
+    "id": "kosovo-independence-2008",
+    "t": "2008-02-17",
+    "at": [21.17, 42.66],
+    "displayOffset": [0, 22],
+    "kind": "political",
+    "importance": 2,
+    "title": { "en": "Kosovo declares independence", "zh": "科索沃宣布独立" },
+    "summary": {
+      "en": "Kosovo's assembly declares independence from Serbia. Serbia rejects it; some states recognise Kosovo and others do not.",
+      "zh": "科索沃议会宣布脱离塞尔维亚独立。塞尔维亚拒不接受；有的国家承认科索沃，有的不承认。"
+    },
+    "detail": {
+      "en": "In 2010 the International Court of Justice found, by 10 votes to 4, that the declaration did not violate international law; the opinion did not say whether Kosovo is a state. Counts of recognising states differ: about 110 of 193 UN members by third-party counts at the end of 2025, 120 by Kosovo's, 84 by Serbia's.",
+      "zh": "2010 年国际法院以 10 票对 4 票认定独立宣言不违反国际法；咨询意见没有就科索沃是不是国家作出判断。承认国数目说法不一：2025 年底第三方统计为 193 个联合国会员国中约 110 个，科索沃方面说 120 个，塞尔维亚方面说 84 个。"
+    },
+    "sources": ["S30", "S31"]
+  },
+  {
+    "id": "crimea-2014",
+    "t": "2014-03-18",
+    "at": [34.1, 44.95],
+    "kind": "political",
+    "importance": 3,
+    "title": { "en": "Russia annexes Crimea", "zh": "俄罗斯吞并克里米亚" },
+    "summary": {
+      "en": "After Russian forces take control of Crimea and a vote is held there under their control on 16 March, Russia annexes the peninsula; the UN General Assembly declares the vote invalid.",
+      "zh": "俄军控制克里米亚，3 月 16 日在其控制下举行投票，随后俄罗斯吞并半岛；联合国大会宣布这次投票无效。"
+    },
+    "detail": {
+      "en": "Resolution 68/262 of 27 March 2014 passed by 100 votes to 11, with 58 abstentions. Russia calls the vote a referendum and the annexation the 'reunification' of Crimea with Russia; Ukraine and most UN members regard Crimea as part of Ukraine.",
+      "zh": "2014 年 3 月 27 日的第 68/262 号决议以 100 票赞成、11 票反对、58 票弃权通过。俄罗斯称这次投票为“公投”，称吞并为克里米亚与俄罗斯“重新统一”；乌克兰和大多数联合国会员国认为克里米亚属于乌克兰。"
+    },
+    "sources": ["S12", "S13"]
+  },
+  {
+    "id": "donbas-2014",
+    "t": "2014-04-14",
+    "until": "2022-02-24",
+    "at": [37.8, 48.0],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": { "en": "War in Donetsk and Luhansk", "zh": "顿涅茨克、卢甘斯克战事" },
+    "summary": {
+      "en": "Fighting breaks out between Ukrainian forces and Russian-backed armed groups that seize parts of the Donetsk and Luhansk regions; it continues at a lower level under ceasefires until 2022.",
+      "zh": "乌克兰军队与俄罗斯支持的武装团体交战，后者占据顿涅茨克州、卢甘斯克州的部分地区；停火之下战事时断时续，一直持续到 2022 年。"
+    },
+    "detail": {
+      "en": "The UN counted at least 3,404 civilians killed from April 2014 to the end of 2021, including the 298 people on Malaysia Airlines flight MH17, shot down over the area on 17 July 2014.",
+      "zh": "联合国统计，2014 年 4 月至 2021 年底至少 3,404 名平民死亡，其中包括 2014 年 7 月 17 日在该地区上空被击落的马航 MH17 航班上的 298 人。"
+    },
+    "sources": ["S16"]
+  },
+  {
+    "id": "brexit",
+    "t": "2020-01-31",
+    "at": [-0.13, 51.51],
+    "kind": "political",
+    "importance": 2,
+    "title": { "en": "The United Kingdom leaves the EU", "zh": "英国退出欧盟" },
+    "summary": {
+      "en": "Three and a half years after a referendum in which 51.9% of voters chose to leave, the United Kingdom leaves the European Union.",
+      "zh": "在 51.9% 的投票者选择“脱欧”的公投过去三年半之后，英国退出欧洲联盟。"
+    },
+    "detail": {
+      "en": "In the referendum of 23 June 2016, 51.9% voted to leave and 48.1% to remain, on a turnout of 72.2%; majorities in Scotland and Northern Ireland voted to remain.",
+      "zh": "在 2016 年 6 月 23 日的公投中，51.9% 投“脱欧”，48.1% 投“留欧”，投票率 72.2%；苏格兰和北爱尔兰多数投“留欧”。"
+    },
+    "sources": ["S36"]
+  },
+  {
+    "id": "invasion-2022",
+    "t": "2022-02-24",
+    "at": [30.52, 50.45],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": { "en": "Russia's full-scale invasion of Ukraine", "zh": "俄罗斯全面入侵乌克兰" },
+    "summary": {
+      "en": "Russian forces attack Ukraine from the north, east and south. Russia's government calls it a 'special military operation'; the UN General Assembly deplores it as aggression and demands Russia's withdrawal.",
+      "zh": "俄军从北、东、南三面进攻乌克兰。俄罗斯政府称之为“特别军事行动”；联合国大会谴责这是侵略，要求俄罗斯撤军。"
+    },
+    "detail": {
+      "en": "On 2 March 2022 the General Assembly voted 141 to 5, with 35 abstentions. Russian forces withdrew from around Kyiv at the end of March. By the end of October 2025 the UN had verified 14,534 civilians killed since the invasion began.",
+      "zh": "2022 年 3 月 2 日，联合国大会以 141 票赞成、5 票反对、35 票弃权通过决议。3 月底俄军从基辅周边撤出。到 2025 年 10 月底，联合国核实入侵以来平民死亡 14,534 人。"
+    },
+    "sources": ["S10", "S14"]
+  },
+  {
+    "id": "bucha-2022",
+    "t": "2022-03",
+    "at": [30.21, 50.54],
+    "displayOffset": [-18, -14],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": { "en": "Killings in Bucha and around Kyiv", "zh": "布恰及基辅周边的杀戮" },
+    "summary": {
+      "en": "During the Russian occupation of Bucha and other places around Kyiv in March 2022, civilians are executed, detained and tortured; a UN commission of inquiry found Russian forces responsible for the vast majority of the violations it identified.",
+      "zh": "2022 年 3 月俄军占领布恰等基辅周边地区期间，平民遭处决、关押和酷刑；联合国调查委员会认定，已查明的违法行为绝大多数由俄军所为。"
+    },
+    "detail": {
+      "en": "The same commission found that Ukrainian forces had also committed violations, including two incidents that qualify as war crimes.",
+      "zh": "同一调查委员会也认定乌克兰军队有违法行为，其中两起构成战争罪。"
+    },
+    "sources": ["S18"]
+  },
+  {
+    "id": "mariupol-2022",
+    "t": "2022-02-24",
+    "until": "2022-05-20",
+    "at": [37.55, 47.1],
+    "kind": "siege",
+    "importance": 2,
+    "sensitive": true,
+    "title": { "en": "Siege of Mariupol", "zh": "马里乌波尔之围" },
+    "summary": {
+      "en": "Russian forces besiege and take the port city of Mariupol after nearly three months of shelling and street fighting.",
+      "zh": "俄军经过近三个月的炮击和巷战，围攻并占领港口城市马里乌波尔。"
+    },
+    "detail": {
+      "en": "By June 2022 the UN had verified 1,348 civilians killed directly in the fighting in Mariupol, 70 of them children, and said the real toll was likely thousands higher.",
+      "zh": "到 2022 年 6 月，联合国核实马里乌波尔有 1,348 名平民直接死于战斗，其中儿童 70 名，并表示实际死亡人数可能高出数千。"
+    },
+    "sources": ["S17"]
+  },
+  {
+    "id": "finland-sweden-nato",
+    "t": "2023-04-04",
+    "until": "2024-03-07",
+    "at": [24.94, 60.17],
+    "kind": "political",
+    "importance": 2,
+    "title": { "en": "Finland and Sweden join NATO", "zh": "芬兰、瑞典加入北约" },
+    "summary": {
+      "en": "After Russia's invasion of Ukraine, Finland and Sweden, long outside military alliances, apply to join NATO; Finland joins in April 2023 and Sweden in March 2024.",
+      "zh": "俄罗斯入侵乌克兰后，长期不加入军事同盟的芬兰和瑞典申请加入北约；芬兰于 2023 年 4 月、瑞典于 2024 年 3 月成为成员国。"
+    }
+  }
+]

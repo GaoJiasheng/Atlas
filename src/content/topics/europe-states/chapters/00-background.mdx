@@ -1,32 +1,124 @@
 ---
-# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
-# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
-# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
 id: background
 order: 0
 kind: background
-title: { en: "Background", zh: "背景" }
-sensitive: false
+title: { en: "Background: Greece and Rome", zh: "背景：希腊与罗马" }
+sensitive: true
 state:
-  camera: { center: [20, 25], zoom: 1.6 }
-  layers: [base, control]
+  time: "0117-08-08"
+  camera: { center: [18, 42], zoom: 3.0 }
+  layers: [base, control, movements, battles]
+  highlight: [roman-empire, roman-empire-117, jerusalem-70]
+  index: [massalia-founded, alesia-52bce, jerusalem-70, roman-empire-117, edict-of-milan-313, christianity-state-380, division-395]
   summary:
-    en: "One sentence: what a reader needs to know before chapter 01."
-    zh: "一句话：读第 01 章之前需要知道什么。"
-  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
+    en: "Long before today's states, Greek cities spread around the Mediterranean, and Rome conquered an empire that by 117 reached from Britain to the Persian Gulf. It left roads, cities, languages, law and, later, Christianity."
+    zh: "远在今天的各国出现以前，希腊城邦已遍布地中海沿岸；罗马靠征服建立起帝国，到 117 年从不列颠延伸到波斯湾。它留下了道路、城市、语言、法律，后来还有基督教。"
   note:
-    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
-    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+    en: "This topic follows Europe's states from the end of Roman rule in the west to the end of 2025, and looks at them from outside as well: from the peoples they conquered, ruled or traded with. Colours on the map show who actually controlled an area at that date, not who claimed it or who had the right to it; where a border is known only roughly, as for most borders before 1815, it is drawn dashed. Dates are shown as years. Places carry the name used at the time, with today's name the first time. Numbers are rounded and each has a source; where sources disagree, a range is given with a source for each end. Names one side used for others, such as 'barbarians', appear only in quotation, and the glossary explains them. Events are written up to 31 December 2025."
+    zh: "本主题讲欧洲各国从罗马在西部的统治结束，一直到 2025 年底的变迁，也从外面看它们：从被它们征服、统治或与之贸易的人们的角度看。地图上的颜色表示某一时刻一个地方实际由谁控制，不表示谁宣称拥有、谁有权拥有；只知道大致走向的边界（1815 年以前的多数边界都是如此）画成虚线。日期只显示年份。地名用当时的叫法，第一次出现时附今天的名字。数字取整，每个数字都有来源；来源不一致时列出区间，两端各注来源。某一方对别人的称呼，例如“蛮族”，只在引语中出现，名词表另作解释。本主题写到 2025 年 12 月 31 日为止。"
+  beats:
+    - t: "-0600"
+      camera: { center: [18, 40], zoom: 3.6 }
+      highlight: [massalia-founded]
+      caption:
+        en: "About 600 BCE: Greeks from Asia Minor found Massalia, today Marseille, one of many Greek cities along the Mediterranean and Black Sea coasts. The map has no coloured areas yet; its first frame is the Roman Empire of 117 CE."
+        zh: "约公元前 600 年：来自小亚细亚的希腊人建立马萨利亚，就是今天的马赛，它是地中海和黑海沿岸众多希腊城市之一。地图上还没有着色的区域，第一幅版图是公元 117 年的罗马帝国。"
+    - t: "-0052"
+      camera: { center: [3.5, 46.5], zoom: 5.2 }
+      highlight: [alesia-52bce]
+      caption:
+        en: "52 BCE: at Alesia in central Gaul, Julius Caesar's army besieges the Gallic leader Vercingetorix and forces him to surrender, ending the last great revolt against Rome's conquest of Gaul."
+        zh: "公元前 52 年：在高卢中部的阿莱西亚，尤利乌斯·恺撒的军队围困高卢首领维钦托利，迫使他投降，高卢反抗罗马征服的最后一次大起义就此失败。"
+    - t: "0070-08"
+      camera: { center: [35.2, 31.8], zoom: 6.4 }
+      highlight: [jerusalem-70]
+      caption:
+        en: "70 CE: Roman legions take Jerusalem after a siege of several months and destroy its Temple, crushing a Jewish revolt that began four years earlier."
+        zh: "公元 70 年：罗马军团围城数月后攻下耶路撒冷，焚毁圣殿，镇压了四年前开始的犹太起义。"
+    - t: "0117-08-08"
+      camera: { center: [18, 42], zoom: 3.0 }
+      highlight: [roman-empire-117]
+      caption:
+        en: "117 CE: the emperor Trajan dies. The coloured area is the Roman Empire at its largest, from northern Britain to the Persian Gulf, and from the Rhine and the Danube to the edge of the Sahara."
+        zh: "公元 117 年：图拉真皇帝去世。着色的区域是版图最大时的罗马帝国，从不列颠北部到波斯湾，从莱茵河、多瑙河到撒哈拉沙漠的边缘。"
 ---
 
 <Lang en>
 
-The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+Most of the states in this topic grew up in a world shaped by Greece and Rome. From the 700s BCE Greek cities sent out settlers to found new cities around the Mediterranean and the Black Sea, from Massalia (today Marseille) to Byzantion (later Constantinople, today Istanbul). These <Term id="colony">colonies</Term> governed themselves; the Greeks shared a language and gods but never formed one state.
+
+Rome grew from a city into an empire by conquest. Its wars brought between <Num s="S3">2 million</Num> and <Num s="S3">4 million</Num> enslaved captives into Italy in the last two centuries BCE. Conquest also killed on a vast scale: Julius Caesar's wars in Gaul (58–50 BCE) ended with the siege of Alesia, and in 70 CE Roman legions destroyed Jerusalem and its Temple after a Jewish revolt.
+
+When the emperor Trajan died in 117, the empire was at its largest, from northern Britain to the Persian Gulf. At its peak in the 160s perhaps <Num s="S4">59 million</Num> to <Num s="S4">72 million</Num> people lived in it, linked by paved roads, by cities with forums, baths and theatres, by Latin in the west and Greek in the east, and by Roman law. Beyond the frontiers lived Germanic-speaking peoples, Sarmatians and many others with their own kingdoms and alliances: not empty land.
+
+Christianity, once persecuted, was allowed in 313 and made the official religion in 380. When Theodosius I died in 395 his two sons divided the empire, one ruling from Constantinople in the east, the other in the west. How the western half broke into kingdoms is the story of chapter 01. Greece and Rome themselves are told in <TopicLink slug="ancient-civilisations" ch="greece-and-rome">Ancient civilisations</TopicLink>.
+
+<More title={{ en: "Where does Europe end?", zh: "欧洲的边界在哪里？" }}>
+
+The name Europe comes from ancient Greek, and Greek geographers already argued about where it ended in the east: some put the line at the River Phasis in the Caucasus, others at the River Tanais, today the Don. The line along the Ural Mountains, the Caucasus and the Bosporus that most atlases draw today was proposed only in the 1700s. It is a convention, not a fact of nature, and the states in this topic never kept to it: Rome ruled Egypt and Syria, the Ottomans ruled south-eastern Europe from Asia Minor, and Russia stretches to the Pacific. The map here shows the Mediterranean, Asia Minor and the lands to the Urals, and in four chapters the whole world.
+
+</More>
+
+<More title={{ en: "Who were the Romans?", zh: "“罗马人”是谁？" }}>
+
+By 117 being Roman had little to do with being born in Rome. Trajan himself came from Italica in Spain, near today's Seville. Later emperors came from all over the empire: Septimius Severus from Leptis Magna in today's Libya, Philip from the Roman province of Arabia, Constantine from Naissus, today Niš in Serbia. In 212 the emperor Caracalla made almost all free people in the empire Roman citizens. The people of the eastern half went on calling themselves Romans for more than a thousand years after the west had fallen away.
+
+</More>
+
+<More title={{ en: "Slaves and the conquered", zh: "奴隶与被征服者" }}>
+
+Rome's wealth rested partly on people taken in war. One modern estimate is that between <Num s="S3">2 million</Num> and <Num s="S3">4 million</Num> enslaved people were brought into Italy in the last two centuries BCE, and that at its height the slave population of Italy was <Num s="S3">1 million</Num> to <Num s="S3">1.5 million</Num>. Enslaved people worked on farms, in mines and in households; they could be sold, beaten and separated from their children, and some were later freed.
+
+Ancient writers recorded the cost of conquest in huge round numbers. Plutarch, writing more than a century later, said Caesar fought <Num s="S2">three million</Num> men in Gaul, killed <Num s="S2">one million</Num> and enslaved <Num s="S2">one million</Num> more. Josephus, who watched the siege of Jerusalem from the Roman camp, wrote that <Num s="S1">1.1 million</Num> people died there and <Num s="S1">97,000</Num> were taken captive in the whole war. Historians do not treat such figures as counts, but they show how people at the time understood what conquest meant.
+
+These people are remembered because most of what was written about them was written by those who conquered or owned them, and because the roads and cities Rome left behind were built partly by their labour.
+
+</More>
+
+<More title={{ en: "Europe's languages today", zh: "欧洲今天的语言" }}>
+
+Most of Europe's languages belong to one large family, Indo-European. The Romance languages, Italian, French, Spanish, Portuguese and Romanian among them, grew out of the Latin spoken in the Roman provinces. The Germanic languages, such as German, Dutch, English and the Scandinavian languages, and the Slavic languages, such as Polish, Czech, Russian, Ukrainian and Serbo-Croatian, spread with peoples who moved and founded kingdoms in the centuries after Rome; chapters 01 to 03 follow them. Greek, Albanian, the Celtic and the Baltic languages are other branches. Some languages are from other families altogether: Basque, older than all of them in its corner of Spain; Hungarian, Finnish and Estonian; Turkish; and Maltese, which is related to Arabic.
+
+</More>
 
 </Lang>
 
 <Lang zh>
 
-背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+本主题里的多数国家，都是在希腊和罗马塑造的世界里成长起来的。从公元前 8 世纪起，希腊各城邦派出移民，在地中海和黑海沿岸建立新城，西到马萨利亚（今法国马赛），东到拜占庭（后来的君士坦丁堡，今伊斯坦布尔）。这些<Term id="colony">殖民地</Term>自己管理自己；希腊人语言相通、神祇相同，却从未结成一个国家。
+
+罗马从一座城市起家，靠征服成为帝国。公元前最后两个世纪，它的战争把 <Num s="S3">200 万</Num>到 <Num s="S3">400 万</Num>名被奴役的俘虏带进了意大利。征服也意味着大规模杀戮：尤利乌斯·恺撒在高卢的战争（公元前 58—前 50 年）以阿莱西亚之围告终；公元 70 年，罗马军团镇压犹太起义，摧毁了耶路撒冷和圣殿。
+
+117 年图拉真皇帝去世时，帝国的版图达到最大，从不列颠北部一直延伸到波斯湾。到 160 年代人口高峰时，帝国境内大约有 <Num s="S4">5900 万</Num>到 <Num s="S4">7200 万</Num>人。把他们连在一起的，是铺石的大道，是都有广场、浴场和剧场的城市，是西部的拉丁语和东部的希腊语，还有罗马法。边境之外住着说日耳曼语的各族、萨尔马提亚人和许多别的人群，他们有自己的王国和联盟，那里并不是一片空地。
+
+基督教曾受迫害，313 年获准自由信仰，380 年成为国教。395 年狄奥多西一世去世，两个儿子分治帝国，一个在东部的君士坦丁堡，一个在西部。西部怎样分裂成许多王国，是第 01 章要讲的故事。希腊和罗马本身的历史，见<TopicLink slug="ancient-civilisations" ch="greece-and-rome">古代文明</TopicLink>主题。
+
+<More title={{ en: "Where does Europe end?", zh: "欧洲的边界在哪里？" }}>
+
+“欧罗巴”这个名字来自古希腊语。早在那时，希腊地理学家就在争论欧洲的东界：有人说是高加索的法西斯河，有人说是塔奈斯河，也就是今天的顿河。今天多数地图集采用的乌拉尔山、高加索山和博斯普鲁斯海峡一线，直到 18 世纪才有人提出。这是一种约定，不是天然的事实，本主题里的国家也从未守过这条线：罗马统治过埃及和叙利亚，奥斯曼帝国从小亚细亚统治东南欧，俄罗斯一直延伸到太平洋。这里的地图画出地中海、小亚细亚和乌拉尔山以西的土地，有四章画出整个世界。
+
+</More>
+
+<More title={{ en: "Who were the Romans?", zh: "“罗马人”是谁？" }}>
+
+到 117 年，做一个罗马人，已经和是否生在罗马城没多大关系。图拉真本人就来自西班牙的意大利卡（今塞维利亚附近）。后来的皇帝来自帝国各地：塞普蒂米乌斯·塞维鲁生于今利比亚的大莱普提斯，菲利普来自阿拉伯行省，君士坦丁生于纳伊苏斯，也就是今天塞尔维亚的尼什。212 年，卡拉卡拉皇帝把帝国境内几乎所有自由人都定为罗马公民。帝国东部的人，在西部早已分崩离析之后，又自称“罗马人”一千多年。
+
+</More>
+
+<More title={{ en: "Slaves and the conquered", zh: "奴隶与被征服者" }}>
+
+罗马的财富，有一部分建立在战争掳来的人身上。现代学者的一种估计是：公元前最后两个世纪，有 <Num s="S3">200 万</Num>到 <Num s="S3">400 万</Num>名被奴役者被带进意大利，意大利的奴隶人口最多时有 <Num s="S3">100 万</Num>到 <Num s="S3">150 万</Num>。他们在农庄、矿山和家宅里劳作，可以被买卖、被鞭打、被迫与子女分离，也有一些人后来获得自由。
+
+古代作者记录征服的代价，用的是巨大的整数。一百多年后，普鲁塔克写道，恺撒在高卢先后与 <Num s="S2">300 万</Num>人交战，杀死 <Num s="S2">100 万</Num>人，又俘虏了 <Num s="S2">100 万</Num>人。在罗马营中目睹耶路撒冷围城的约瑟夫斯写道，城中死了 <Num s="S1">110 万</Num>人，整场战争被俘 <Num s="S1">9.7 万</Num>人。历史学家不把这些数字当作统计，但它们说明了当时的人怎样理解征服。
+
+今天还要记住这些人，是因为关于他们的记载，几乎都出自征服他们、占有他们的人之手；也因为罗马留下的道路和城市，有一部分是用他们的劳动筑成的。
+
+</More>
+
+<More title={{ en: "Europe's languages today", zh: "欧洲今天的语言" }}>
+
+欧洲的多数语言属于同一个大语系：印欧语系。罗曼语族（意大利语、法语、西班牙语、葡萄牙语、罗马尼亚语等）由罗马各行省说的拉丁语演变而来。日耳曼语族（德语、荷兰语、英语和北欧各语言）和斯拉夫语族（波兰语、捷克语、俄语、乌克兰语、塞尔维亚—克罗地亚语等），随着罗马之后几百年里迁徙、建国的人群传开，第 01 到 03 章会跟着他们走。希腊语、阿尔巴尼亚语、凯尔特语族、波罗的语族是另外几个分支。也有一些语言完全属于别的语系：在西班牙一隅、比它们都古老的巴斯克语；匈牙利语、芬兰语和爱沙尼亚语；土耳其语；还有和阿拉伯语同源的马耳他语。
+
+</More>
 
 </Lang>

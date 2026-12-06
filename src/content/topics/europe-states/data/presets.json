@@ -1,3 +1,29 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": "europe",
+      "label": { "en": "Europe", "zh": "欧洲" },
+      "camera": { "center": [15, 50], "zoom": 3.2 }
+    },
+    {
+      "id": "mediterranean",
+      "label": { "en": "Mediterranean", "zh": "地中海" },
+      "camera": { "center": [18, 38], "zoom": 4.0 }
+    },
+    {
+      "id": "central-europe",
+      "label": { "en": "Central Europe", "zh": "中欧" },
+      "camera": { "center": [12, 50.5], "zoom": 5.0 }
+    },
+    {
+      "id": "balkans",
+      "label": { "en": "Balkans", "zh": "巴尔干" },
+      "camera": { "center": [19.5, 43.5], "zoom": 5.6 }
+    },
+    {
+      "id": "black-sea",
+      "label": { "en": "Black Sea", "zh": "黑海" },
+      "camera": { "center": [33, 46.5], "zoom": 4.8 }
+    }
+  ]
 }

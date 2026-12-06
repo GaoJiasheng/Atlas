@@ -1,3 +1,94 @@
 {
-  "terms": []
+  "terms": [
+    {
+      "id": "colony",
+      "term": { "en": "Colony", "zh": "殖民地" },
+      "definition": {
+        "en": "A settlement or territory founded or ruled by people from somewhere else. Greek colonies of the 700s–500s BCE were new, self-governing cities linked to a mother city by religion and trade; the colonies of later European empires were ruled from the capital of the empire, usually without the consent of the people who already lived there.",
+        "zh": "由外来者建立或统治的定居点或领土。公元前 8 到前 6 世纪的希腊殖民地是新建的城市，自己管理自己，只在宗教和贸易上与母邦相连；后来欧洲各帝国的殖民地则由帝国首都统治，当地原有居民通常没有同意的余地。"
+      },
+      "see": ["sovereignty"]
+    },
+    {
+      "id": "indulgence",
+      "term": { "en": "Indulgence", "zh": "赎罪券" },
+      "definition": {
+        "en": "In the medieval Catholic Church, a grant that reduced the punishment a person would suffer after death for sins already forgiven. By 1500 indulgences were sold to raise money, which Martin Luther attacked in 1517.",
+        "zh": "中世纪天主教会的一种赦免：减轻人死后为已得宽恕的罪所受的惩罚。到 1500 年前后，赎罪券被拿来出售筹款；1517 年马丁·路德抨击的正是这一点。"
+      },
+      "see": ["reformation"]
+    },
+    {
+      "id": "reformation",
+      "term": { "en": "Reformation", "zh": "宗教改革" },
+      "definition": {
+        "en": "The movement, begun by Martin Luther in 1517, that split western Christianity: Lutheran, Calvinist (Reformed) and Anglican churches broke away from the pope's authority, and the Catholic Church reformed itself in response. Rulers often decided which church their lands followed.",
+        "zh": "1517 年由马丁·路德开始的运动，使西方基督教分裂：路德宗、加尔文宗（归正宗）、英国国教会脱离教宗的权威，天主教会也随之自我改革。各地信哪一派，往往由统治者决定。"
+      },
+      "see": ["indulgence", "holy-roman-empire"]
+    },
+    {
+      "id": "holy-roman-empire",
+      "term": { "en": "Holy Roman Empire", "zh": "神圣罗马帝国" },
+      "definition": {
+        "en": "A large realm in central Europe, from 962 to 1806, made up of hundreds of kingdoms, duchies, church lands and free cities under an elected emperor. Its rulers kept much of their own power, so it never became a single state like France.",
+        "zh": "962 年至 1806 年中欧的一个大国，由数百个王国、公国、教会领地和自由城市组成，皇帝由选举产生。各地统治者保有很大的权力，所以它从未像法国那样成为一个统一的国家。"
+      },
+      "see": ["sovereignty", "reformation"]
+    },
+    {
+      "id": "sovereignty",
+      "term": { "en": "Sovereignty", "zh": "主权" },
+      "definition": {
+        "en": "The idea that a state has the final say over its own territory and people, and that no outside power stands above it. It is often said to date from the Peace of Westphalia in 1648, a claim many historians now doubt.",
+        "zh": "一个国家对自己的领土和人民拥有最终决定权、没有外部权力凌驾其上的观念。常有人说它始于 1648 年的《威斯特伐利亚和约》，如今许多历史学家对这个说法有保留。"
+      },
+      "see": ["holy-roman-empire", "international-recognition"]
+    },
+    {
+      "id": "cold-war",
+      "term": { "en": "Cold War", "zh": "冷战" },
+      "definition": {
+        "en": "The rivalry from the late 1940s to 1991 between the United States and its allies and the Soviet Union and its allies. They armed against each other and backed opposite sides in wars elsewhere, but did not fight each other directly; in Europe it ran along the line that divided Germany.",
+        "zh": "1940 年代末至 1991 年，以美国为首的一方与以苏联为首的一方之间的对抗。双方互相扩军，在别处的战争中支持对立的一边，但彼此没有直接交战；在欧洲，分界线就是把德国一分为二的那条线。"
+      },
+      "see": ["nato"]
+    },
+    {
+      "id": "nato",
+      "term": { "en": "NATO", "zh": "北约" },
+      "definition": {
+        "en": "The North Atlantic Treaty Organization, a military alliance founded in 1949 by the United States, Canada and ten western European states; its members promise to treat an armed attack on one as an attack on all. Many former Soviet-bloc states joined after 1999, and Finland and Sweden in 2023 and 2024.",
+        "zh": "北大西洋公约组织，1949 年由美国、加拿大和西欧十国建立的军事同盟；成员国承诺把对其中一国的武装攻击视为对全体的攻击。1999 年以后许多原苏联阵营国家加入，芬兰、瑞典分别在 2023、2024 年加入。"
+      },
+      "see": ["cold-war", "european-union"]
+    },
+    {
+      "id": "european-union",
+      "term": { "en": "European Union", "zh": "欧洲联盟" },
+      "definition": {
+        "en": "A union of European states, created under that name by the Maastricht Treaty in 1993 from the European communities founded in the 1950s. Members share a single market and common laws in many areas and most use the euro, but each remains a separate state with its own government, army and seat at the UN.",
+        "zh": "欧洲国家的联盟，1993 年依《马斯特里赫特条约》在 1950 年代建立的欧洲共同体基础上以此名成立。成员国共享统一市场，在许多领域实行共同的法律，多数使用欧元；但每一国仍是独立的国家，有自己的政府、军队和联合国席位。"
+      },
+      "see": ["nato", "sovereignty"]
+    },
+    {
+      "id": "genocide",
+      "term": { "en": "Genocide", "zh": "种族灭绝" },
+      "definition": {
+        "en": "As defined by the UN Genocide Convention of 1948: acts such as killing committed with the intent to destroy, in whole or in part, a national, ethnic, racial or religious group as such. Courts have to prove that intent, which is why the word is applied to some mass killings and not to others.",
+        "zh": "按 1948 年联合国《防止及惩治灭绝种族罪公约》的定义：蓄意全部或局部消灭某一民族、族裔、种族或宗教群体而实施的杀害等行为。法庭必须证明这种“蓄意”，所以有些大规模杀戮被认定为种族灭绝，有些没有。"
+      },
+      "see": ["international-recognition"]
+    },
+    {
+      "id": "international-recognition",
+      "term": { "en": "International recognition", "zh": "国际承认" },
+      "definition": {
+        "en": "When other states formally accept that a state exists, or that a territory belongs to it. There is no single authority that decides this: each government decides for itself, so a place such as Kosovo can be recognised by some states and not others, and a state can control land that most others say belongs to someone else.",
+        "zh": "其他国家正式接受某个国家存在、或某块领土属于它。没有一个统一的机构来决定：每国政府各自决定，所以像科索沃这样的地方，有的国家承认、有的不承认；一个国家也可能实际控制着大多数国家认为属于别国的土地。"
+      },
+      "see": ["sovereignty", "genocide"]
+    }
+  ]
 }

@@ -8,6 +8,9 @@ engine: time-scene
 stage: geo
 theme: paper
 sensitivity: open
+tags: [beyond-syllabus, europe, map]
+moe: []
+illustration: europe-states
 status: draft
 datePrecision: year                 # dates are years (readout, bar labels, URL t=)
 # World basemap like ww1 / ww2 (decision 5); maps from scripts/geo/europe-states/ (SOURCES-GEO.md).
