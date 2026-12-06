@@ -953,5 +953,2790 @@
       "S27"
     ],
     "sensitive": true
+  },
+  {
+    "id": "zhang-xun-restoration",
+    "t": "1917-07-01",
+    "at": [
+      116.39,
+      39.92
+    ],
+    "displayOffset": [
+      -16,
+      -12
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Zhang Xun restores the emperor",
+      "zh": "张勋复辟"
+    },
+    "summary": {
+      "en": "In the small hours of 1 July 1917 General Zhang Xun's troops put the boy emperor Puyi back on the throne in Beijing; within a week Duan Qirui's forces are driving them back and the restoration collapses.",
+      "zh": "1917 年 7 月 1 日凌晨，张勋率部在北京拥立溥仪复位；不到一周，段祺瑞的军队就把张勋部打退，复辟随即失败。"
+    },
+    "sources": [
+      "S101"
+    ]
+  },
+  {
+    "id": "canton-military-gov-1917",
+    "t": "1917-08",
+    "at": [
+      113.27,
+      23.13
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Military government at Canton",
+      "zh": "广州军政府成立"
+    },
+    "summary": {
+      "en": "Members of parliament meeting in extraordinary session in Guangzhou set up a rival Military Government and elect Sun Yat-sen its Generalissimo. China now has two governments, in Beijing and in Guangzhou.",
+      "zh": "国会议员在广州召开非常会议，组织军政府，推孙中山为大元帅。从此中国有了北京、广州两个政府。"
+    },
+    "sources": [
+      "S102"
+    ]
+  },
+  {
+    "id": "may-fourth-cn",
+    "t": "1919-05-04",
+    "at": [
+      116.39,
+      39.905
+    ],
+    "displayOffset": [
+      14,
+      10
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "May Fourth demonstration",
+      "zh": "五四运动"
+    },
+    "summary": {
+      "en": "More than 3,000 Beijing students rally at Tiananmen against the Paris peace conference's decision to give Germany's rights in Shandong to Japan; protests, strikes and boycotts spread to other cities.",
+      "zh": "北京 3,000 多名学生在天安门集会，抗议巴黎和会把德国在山东的权益交给日本；罢课、罢工、罢市随后扩展到各大城市。"
+    },
+    "sources": [
+      "S103"
+    ]
+  },
+  {
+    "id": "zhili-anhui-war",
+    "t": "1920-07-14",
+    "until": "1920-07-19",
+    "at": [
+      115.87,
+      39.33
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "anhui-clique",
+      "defender": "zhili-clique"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Zhili–Anhui War",
+      "zh": "直皖战争"
+    },
+    "summary": {
+      "en": "Wu Peifu's Zhili army, backed by Zhang Zuolin of Fengtian, defeats Duan Qirui's Anhui clique near Beijing in about five days; Duan asks to be relieved of all his posts.",
+      "zh": "吴佩孚率领的直军在奉系张作霖支持下，在北京附近约五天就打败段祺瑞的皖系；段祺瑞请求辞去全部职务。"
+    },
+    "detail": {
+      "en": "On 18 July Duan's 15th Division and part of the 1st were beaten west of Beijing and fell back on the city; on 19 July the President ordered both sides to stop. Historians note that Duan would not let his aircraft drop bombs and used heavy guns only as a last resort.",
+      "zh": "7 月 18 日，段祺瑞的第十五师和第一师一部在北京以西战败，退向城里；19 日大总统下令双方停战。研究者指出，段祺瑞不许飞机投弹，重炮非万不得已不准施放。"
+    },
+    "sources": [
+      "S105",
+      "S100",
+      "S104"
+    ]
+  },
+  {
+    "id": "ccp-founded-1921",
+    "t": "1921-07-23",
+    "at": [
+      121.47,
+      31.22
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Chinese Communist Party founded",
+      "zh": "中国共产党成立"
+    },
+    "summary": {
+      "en": "Twelve delegates, speaking for some 50 members, open the First Congress of the Chinese Communist Party in the French Concession of Shanghai; the last session moves to a boat at Jiaxing.",
+      "zh": "12 名代表代表全国 50 多名党员，在上海法租界召开中国共产党第一次全国代表大会；最后一次会议转到嘉兴南湖的游船上举行。"
+    },
+    "sources": [
+      "S106"
+    ]
+  },
+  {
+    "id": "zhili-fengtian-1922",
+    "t": "1922-04",
+    "until": "1922-05-04",
+    "at": [
+      116.2,
+      39.83
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "fengtian-clique",
+      "defender": "zhili-clique"
+    },
+    "result": "defender",
+    "importance": 2,
+    "title": {
+      "en": "First Zhili–Fengtian War",
+      "zh": "第一次直奉战争"
+    },
+    "summary": {
+      "en": "The former allies fall out. Zhang Zuolin's Fengtian army attacks south of Beijing but is beaten at Changxindian and elsewhere and retreats towards Manchuria; the Zhili clique now dominates the Beijing government.",
+      "zh": "昔日盟友反目。张作霖的奉军在北京以南进攻，在长辛店等地战败，向东北撤退；北京政府从此由直系主导。"
+    },
+    "sources": [
+      "S107",
+      "S100",
+      "S104"
+    ]
+  },
+  {
+    "id": "zhili-fengtian-1924",
+    "t": "1924-09",
+    "until": "1924-11-03",
+    "at": [
+      119.75,
+      40.01
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "fengtian-clique",
+      "defender": "zhili-clique"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Second Zhili–Fengtian War",
+      "zh": "第二次直奉战争"
+    },
+    "summary": {
+      "en": "The biggest of the warlord wars: about 420,000 troops are mobilised and the fronts run from Shanhaiguan into Rehe. It ends when Feng Yuxiang turns on his own side in Beijing; Wu Peifu flees by sea on 3 November.",
+      "zh": "军阀混战中规模最大的一场：双方动员约 42 万人，战线从山海关延伸到热河。冯玉祥在北京倒戈，战争随之结束；11 月 3 日吴佩孚从海路出走。"
+    },
+    "detail": {
+      "en": "By one scholarly reconstruction the main fronts cost both sides about 47,000 killed and wounded, of them about 15,600 dead, in some 50 days of on-and-off fighting. The Zhili clique was credited with 370,000 troops before the war but could move only about 130,000.",
+      "zh": "据学者的推算，断断续续约 50 天的战斗中，主战场双方伤亡约 4.7 万人，其中死亡约 1.56 万人。战前直系号称 37 万军队，实际能调动的只有约 13 万。"
+    },
+    "sources": [
+      "S100",
+      "S109"
+    ]
+  },
+  {
+    "id": "beijing-coup-1924",
+    "t": "1924-10-23",
+    "at": [
+      116.41,
+      39.92
+    ],
+    "displayOffset": [
+      16,
+      -14
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Beijing coup",
+      "zh": "北京政变"
+    },
+    "summary": {
+      "en": "Feng Yuxiang, a Zhili general sent to the front, marches back into Beijing with about 30,000 men and allied units, seizes the city and forces the government to stop the war and dismiss Wu Peifu.",
+      "zh": "被派往前线的直系将领冯玉祥率约 3 万人和友军回师北京，控制全城，迫使政府停战、免去吴佩孚的职务。"
+    },
+    "detail": {
+      "en": "The coup was planned by Feng Yuxiang (about 30,000 men), Hu Jingyi (about 20,000 Shaanxi troops) and Sun Yue (about 5,000). President Cao Kun resigned on 2 November. Feng renamed his troops the Guominjun, the 'National People's Army'. A Japanese paper of the joint history project finds that Japanese army officers in the field helped bring the coup about.",
+      "zh": "政变由冯玉祥（约 3 万人）、胡景翼（约 2 万陕军）、孙岳（约 5,000 人）策划。11 月 2 日大总统曹锟辞职。冯玉祥把部队改称“国民军”。中日历史共同研究的日方论文认为，日本陆军驻外人员在幕后促成了这次政变。"
+    },
+    "sources": [
+      "S108",
+      "S109",
+      "S104"
+    ]
+  },
+  {
+    "id": "nanchang-uprising",
+    "t": "1927-08-01",
+    "at": [
+      115.89,
+      28.68
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Nanchang uprising",
+      "zh": "南昌起义"
+    },
+    "summary": {
+      "en": "More than 20,000 troops under Communist influence rise in Nanchang and take the city, then march south.",
+      "zh": "受中共影响的两万余名国民革命军官兵在南昌起义，占领全城，随后南下。"
+    },
+    "sources": [
+      "S111"
+    ]
+  },
+  {
+    "id": "autumn-harvest-uprising",
+    "t": "1927-09",
+    "at": [
+      113.95,
+      28.0
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Autumn Harvest Uprising (approximate location)",
+      "zh": "秋收起义（大致位置）"
+    },
+    "summary": {
+      "en": "Mao Zedong and the Hunan party committee lead a rising of peasants and soldiers on the Hunan–Jiangxi border; in October the survivors reach the Jinggang mountains.",
+      "zh": "毛泽东和中共湖南省委在湘赣边界领导工农武装起义；10 月，起义军到达井冈山。"
+    },
+    "sources": [
+      "S111"
+    ]
+  },
+  {
+    "id": "jinggangshan-base",
+    "t": "1927-10",
+    "at": [
+      114.17,
+      26.57
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Jinggang mountains base (approximate location)",
+      "zh": "井冈山根据地（大致位置）"
+    },
+    "summary": {
+      "en": "Mao's men set up a base in the Jinggang mountains on the Hunan–Jiangxi border; in April 1928 Zhu De arrives with survivors of the Nanchang rising and the two forces become the Fourth Red Army.",
+      "zh": "毛泽东率部在湘赣边界的井冈山建立根据地；1928 年 4 月朱德率南昌起义余部到达，两部合编为红四军。"
+    },
+    "sources": [
+      "S111",
+      "S112"
+    ]
+  },
+  {
+    "id": "jinan-1928",
+    "t": "1928-05-03",
+    "until": "1928-05-11",
+    "at": [
+      117.0,
+      36.67
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Jinan Incident",
+      "zh": "济南惨案"
+    },
+    "summary": {
+      "en": "Japanese troops sent to Jinan 'to protect residents' clash with the Northern Expedition army, kill the Chinese negotiator Cai Gongshi and his staff, and on 8–11 May storm the walled city; thousands of Chinese soldiers and civilians are killed.",
+      "zh": "以“保护侨民”为名进驻济南的日军与北伐军冲突，杀害中国交涉员蔡公时及其属员，5 月 8 日至 11 日又攻占济南城；数千名中国军民遇害。"
+    },
+    "detail": {
+      "en": "About 3,500 Japanese troops were in Jinan when the National Revolutionary Army arrived on 1 May. Japanese and Chinese records disagree on how the shooting began on 3 May. A count by the Chinese victims' families association gives 6,123 Chinese soldiers and civilians killed and more than 1,700 wounded; Japanese reference works count 13 to 16 Japanese civilians and 26 Japanese soldiers killed. Chiang Kai-shek ordered his main forces out of the city on 5 May, and the expedition went on north.",
+      "zh": "5 月 1 日北伐军进入济南时，城里已有约 3,500 名日军。3 日的冲突怎样开始，日中史料说法不一。据济南惨案被难家属联合会调查，中国军民死亡 6,123 人，伤 1,700 多人；日方工具书记日本平民死亡 13 至 16 人、日军死亡 26 人。5 月 5 日蒋介石下令主力撤离济南城，北伐军继续北上。"
+    },
+    "sources": [
+      "S103",
+      "S104",
+      "S117"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "huanggutun",
+    "t": "1928-06-04",
+    "at": [
+      123.36,
+      41.83
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Huanggutun: Zhang Zuolin killed",
+      "zh": "皇姑屯事件"
+    },
+    "summary": {
+      "en": "Retreating from Beijing, Zhang Zuolin is killed when his train is blown up near Shenyang. The bomb was laid by officers of Japan's Kwantung Army under Colonel Kōmoto Daisaku.",
+      "zh": "张作霖撤出北京，专车行至沈阳附近被炸，重伤身亡。炸药是日本关东军河本大作大佐等人埋设的。"
+    },
+    "sources": [
+      "S103",
+      "S104",
+      "S116"
+    ]
+  },
+  {
+    "id": "beiping-1928",
+    "t": "1928-06-08",
+    "at": [
+      116.4,
+      39.9
+    ],
+    "displayOffset": [
+      -16,
+      12
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Nationalist forces enter Beijing",
+      "zh": "国民革命军进入北京"
+    },
+    "summary": {
+      "en": "Shanxi troops of the National Revolutionary Army march into Beijing without a fight, five days after Zhang Zuolin has left. The Beijing government is gone; the capital is now Nanjing.",
+      "zh": "张作霖离京五天后，国民革命军中的晋军和平开进北京。北京政府就此结束，首都已在南京。"
+    },
+    "sources": [
+      "S116"
+    ]
+  },
+  {
+    "id": "flag-change-1928",
+    "t": "1928-12-29",
+    "at": [
+      123.43,
+      41.8
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Manchuria changes flags",
+      "zh": "东北易帜"
+    },
+    "summary": {
+      "en": "Defying Japanese pressure, Zhang Xueliang, Zhang Zuolin's son, raises the Nationalist flag over the three north-eastern provinces. The Nanjing government is now recognised across China, at least in name.",
+      "zh": "张作霖之子张学良顶住日本压力，通电宣布东北三省改挂国民政府旗帜。至此，南京国民政府至少在名义上统一了全国。"
+    },
+    "sources": [
+      "S103"
+    ]
+  },
+  {
+    "id": "central-plains-war",
+    "t": "1930-04",
+    "until": "1930-11-04",
+    "at": [
+      114.3,
+      34.8
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "shanxi-clique"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Central Plains War",
+      "zh": "中原大战"
+    },
+    "summary": {
+      "en": "Yan Xishan, Feng Yuxiang and the Guangxi generals turn against Chiang Kai-shek; for six months huge armies fight across the plains of north China. Zhang Xueliang's intervention in September decides it for Nanjing.",
+      "zh": "阎锡山、冯玉祥和桂系联合反蒋，大军在中原厮杀半年。9 月张学良出兵关内，战局倒向南京一方。"
+    },
+    "detail": {
+      "en": "The fighting ran from April to October 1930. The Nationalist government claimed 30,000 killed and 60,000 wounded; a modern estimate is about 150,000 casualties. The American legation estimated that the war cost the Nanjing side about $200 million and the northern side about $80 million. On 4 November Yan Xishan announced his retirement, saying he had lost nearly all his army.",
+      "zh": "战事从 1930 年 4 月打到 10 月。国民政府公布阵亡 3 万、受伤 6 万；现代估计伤亡约 15 万。美国使馆估计，南京方面耗费约 2 亿银元，北方约 8,000 万银元。11 月 4 日阎锡山通电下野，说自己几乎丧失了全部兵力。"
+    },
+    "sources": [
+      "S118",
+      "S119"
+    ]
+  },
+  {
+    "id": "zhang-xueliang-1930",
+    "t": "1930-09-18",
+    "at": [
+      123.43,
+      41.8
+    ],
+    "displayOffset": [
+      16,
+      12
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Zhang Xueliang sides with Nanjing",
+      "zh": "张学良通电入关"
+    },
+    "summary": {
+      "en": "From Shenyang Zhang Xueliang calls for an end to the fighting and sends the North-eastern Army south of the Great Wall, behind the northern coalition.",
+      "zh": "张学良在沈阳通电呼吁停战，随即派东北军入关，抄了北方联军的后路。"
+    },
+    "sources": [
+      "S118"
+    ]
+  },
+  {
+    "id": "jiangxi-soviet",
+    "t": "1930-10",
+    "at": [
+      115.95,
+      26.2
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Central soviet area (approximate location)",
+      "zh": "中央苏区（大致位置）"
+    },
+    "summary": {
+      "en": "By 1930 the Red Army of Zhu De and Mao Zedong controls much of the countryside of southern Jiangxi and western Fujian, where it redistributes land. Its extent changed from month to month; the point marks it only roughly.",
+      "zh": "到 1930 年，朱德、毛泽东的红军已控制赣南、闽西的大片农村，在那里分配土地。苏区范围逐月变化，这个点只表示大致位置。"
+    },
+    "sources": [
+      "S112",
+      "S113",
+      "S114"
+    ]
+  },
+  {
+    "id": "futian-incident",
+    "t": "1930-12-12",
+    "at": [
+      115.18,
+      27.03
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Futian Incident and the AB League purge",
+      "zh": "富田事变与肃 AB 团"
+    },
+    "summary": {
+      "en": "At Futian in Jiangxi a purge commission of the Red Army arrests and tortures local Communist leaders as members of the 'AB League', an anti-Communist group that had broken up years before; their troops mutiny. In the purge that follows thousands are killed.",
+      "zh": "在江西富田，红一方面军的肃反委员会以“AB 团”（一个早已解体的反共组织）的罪名逮捕、刑讯当地中共领导人，引发红二十军兵变。随后的肃反中，数千人被杀。"
+    },
+    "detail": {
+      "en": "Between 7 and 12 December 1930 more than 120 people were arrested at Futian and more than 40 executed. By a preliminary count 4,500 officers and men of the First Front Army were killed between October 1930 and January 1931, before the purge's second phase. The party's official history calls it a purge that was 'widened', in which many cadres and ordinary people were killed.",
+      "zh": "1930 年 12 月 7 日至 12 日，富田一地抓了 120 多人，处决 40 余人。据初步统计，1930 年 10 月至 1931 年 1 月，仅红一方面军被杀官兵就达 4,500 人，此后肃反还有第二阶段。中共官方党史称之为“肃反扩大化”，许多干部和群众遭到杀害。"
+    },
+    "sources": [
+      "S115",
+      "S114"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "mukden-incident",
+    "t": "1931-09-18",
+    "at": [
+      123.45,
+      41.84
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Mukden Incident",
+      "zh": "九一八事变"
+    },
+    "summary": {
+      "en": "Kwantung Army officers set off a small explosion on the Japanese-run railway at Liutiaohu outside Shenyang, blame Chinese troops, and seize the city overnight. Within days Japanese troops hold the main towns along the railway.",
+      "zh": "关东军军官在沈阳城外柳条湖炸毁一小段日本经营的铁路，嫁祸中国军队，当夜攻占沈阳。几天之内，铁路沿线的主要城镇都落入日军手中。"
+    },
+    "detail": {
+      "en": "The plot was organised by the staff officers Ishiwara Kanji and Itagaki Seishirō. The Kwantung Army had fewer than 20,000 men; the North-eastern Army had more than 200,000 in Manchuria, but neither Zhang Xueliang nor Chiang Kai-shek ordered armed resistance. On 21 September Japan's Korea Army crossed the Yalu without the emperor's sanction, and the government in Tokyo accepted it after the fact.",
+      "zh": "阴谋由关东军参谋石原莞尔、板垣征四郎策划。关东军不足 2 万人，东北军在东北有 20 多万，但张学良和蒋介石都没有下令武装抵抗。9 月 21 日，日本朝鲜军未经天皇批准擅自越过鸭绿江，东京政府事后予以追认。"
+    },
+    "sources": [
+      "S120",
+      "S121"
+    ]
+  },
+  {
+    "id": "qiqihar-1931",
+    "t": "1931-11-04",
+    "until": "1931-11-19",
+    "at": [
+      123.95,
+      47.34
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Nenjiang bridge and Qiqihar",
+      "zh": "江桥抗战与齐齐哈尔失守"
+    },
+    "summary": {
+      "en": "At the Nenjiang bridge south of Qiqihar, troops under Ma Zhanshan, acting governor of Heilongjiang, make the first organised stand against the Japanese advance; Qiqihar falls on 19 November.",
+      "zh": "在齐齐哈尔以南的嫩江桥，黑龙江代主席马占山率部进行了第一次有组织的抵抗；11 月 19 日齐齐哈尔失守。"
+    },
+    "sources": [
+      "S120",
+      "S121"
+    ]
+  },
+  {
+    "id": "jinzhou-1932",
+    "t": "1932-01-03",
+    "at": [
+      121.13,
+      41.1
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Fall of Jinzhou",
+      "zh": "锦州失守"
+    },
+    "summary": {
+      "en": "Japanese troops take Jinzhou, Zhang Xueliang's last foothold in Manchuria. The United States replies that it will not recognise any situation brought about against the treaties.",
+      "zh": "日军占领张学良在东北的最后据点锦州。美国随即宣布不承认任何违反条约造成的局面。"
+    },
+    "sources": [
+      "S120",
+      "S121"
+    ]
+  },
+  {
+    "id": "shanghai-1932",
+    "t": "1932-01-28",
+    "until": "1932-03-03",
+    "at": [
+      121.46,
+      31.26
+    ],
+    "displayOffset": [
+      16,
+      10
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "inconclusive",
+    "importance": 2,
+    "title": {
+      "en": "Shanghai, 1932",
+      "zh": "一·二八事变"
+    },
+    "summary": {
+      "en": "Japanese marines attack Chinese troops in the Zhabei district of Shanghai; the 19th Route Army holds out for five weeks against reinforced Japanese divisions before withdrawing. A ceasefire is signed on 5 May.",
+      "zh": "日本海军陆战队在上海闸北进攻中国军队；第十九路军抵抗五周，面对不断增援的日本陆军被迫后撤。5 月 5 日双方签订停战协定。"
+    },
+    "sources": [
+      "S120",
+      "S121"
+    ]
+  },
+  {
+    "id": "harbin-1932",
+    "t": "1932-02-05",
+    "at": [
+      126.63,
+      45.75
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Fall of Harbin",
+      "zh": "哈尔滨失守"
+    },
+    "summary": {
+      "en": "Japanese troops take Harbin in the north. In four months and 18 days Japan has occupied all three north-eastern provinces, more than 1.1 million square kilometres.",
+      "zh": "日军攻占北满的哈尔滨。4 个月零 18 天里，日本占领了东北三省，面积 110 万余平方公里。"
+    },
+    "sources": [
+      "S120",
+      "S121"
+    ]
+  },
+  {
+    "id": "manchukuo-founded",
+    "t": "1932-03-01",
+    "at": [
+      125.32,
+      43.88
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Manchukuo proclaimed",
+      "zh": "满洲国成立"
+    },
+    "summary": {
+      "en": "The Kwantung Army sets up a new state, Manchukuo, with its capital at Changchun and Puyi, the last Qing emperor, as its head. Japan recognises it in September; the League of Nations does not.",
+      "zh": "关东军扶植成立“满洲国”，定都长春，由清朝末代皇帝溥仪出任元首。日本 9 月予以承认；国际联盟不承认。"
+    },
+    "detail": {
+      "en": "In a secret exchange of letters on 10 March 1932 Manchukuo handed its defence, railways and ports to Japan and let Japanese hold its offices. The League's Lytton Commission found that Manchukuo had not grown out of a genuine independence movement; on 24 February 1933 the League Assembly adopted its report by 42 votes to 1, and Japan gave notice of leaving the League on 27 March.",
+      "zh": "1932 年 3 月 10 日，“满洲国”与关东军秘密换文，把国防、铁路、港口交给日本，日本人可出任各级官员。国联李顿调查团认定“满洲国”不是当地居民自发独立运动的产物；1933 年 2 月 24 日国联大会以 42 票对 1 票通过报告书，3 月 27 日日本通告退出国联。"
+    },
+    "sources": [
+      "S120",
+      "S121"
+    ]
+  },
+  {
+    "id": "pingdingshan-massacre",
+    "t": "1932-09-16",
+    "at": [
+      123.93,
+      41.86
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Pingdingshan massacre",
+      "zh": "平顶山惨案"
+    },
+    "summary": {
+      "en": "Japanese troops surround the village of Pingdingshan near the Fushun coal mines, gather its people and open fire with machine guns, then burn the bodies and the houses. Counts run from 350 to more than 3,000 dead.",
+      "zh": "日军包围抚顺煤矿附近的平顶山村，把村民集中起来用机枪扫射，随后焚尸烧屋。死难人数的说法从 350 人到 3,000 余人不等。"
+    },
+    "detail": {
+      "en": "China's foreign ministry reported in November 1932 that about 3,000 villagers were gathered and fired on, that more than 700 men, women and children died on the spot, that the wounded were bayoneted and that only about 130 people got away. The Japanese army's statement gave 350 dead. The American consul general at Mukden judged the true figure to be well above 350 but well below 3,000, and wrote that it would probably never be known. Chinese records today count more than 3,000.",
+      "zh": "1932 年 11 月中国外交部通报：约 3,000 名村民被集中起来扫射，当场死亡的男女老幼 700 多人，伤者遭刺刀刺杀，逃出的只有约 130 人。日军的声明说死 350 人。美国驻沈阳总领事判断实际人数远高于 350、远低于 3,000，并说真实数字恐怕永远无法知道。今天中国的记录为 3,000 余人。"
+    },
+    "sources": [
+      "S129",
+      "S130",
+      "S120"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "rehe-1933",
+    "t": "1933-02-23",
+    "until": "1933-05-31",
+    "at": [
+      117.94,
+      40.97
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Rehe and the Great Wall",
+      "zh": "热河与长城抗战"
+    },
+    "summary": {
+      "en": "The Kwantung Army invades Rehe province and takes its capital, Chengde, on 4 March; the defenders collapse within two weeks. Chinese troops then fight along the Great Wall passes until the Japanese break through in May.",
+      "zh": "关东军侵入热河，3 月 4 日占领省会承德；守军不到两周即溃败。此后中国军队在长城各口抵抗，直到 5 月日军突破。"
+    },
+    "sources": [
+      "S120",
+      "S121"
+    ]
+  },
+  {
+    "id": "tanggu-truce",
+    "t": "1933-05-31",
+    "at": [
+      117.65,
+      39.02
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Tanggu Truce",
+      "zh": "塘沽协定"
+    },
+    "summary": {
+      "en": "Chinese and Japanese officers sign a truce at Tanggu: Japanese troops pull back to the Great Wall, and a demilitarised zone is drawn south of it in eastern Hebei. In practice the Wall becomes Manchukuo's southern border.",
+      "zh": "中日军方代表在塘沽签订停战协定：日军退回长城一线，长城以南的冀东划为非武装区。长城实际上成了“满洲国”的南界。"
+    },
+    "sources": [
+      "S120",
+      "S121"
+    ]
+  },
+  {
+    "id": "long-march-departs",
+    "t": "1934-10-16",
+    "at": [
+      115.41,
+      25.95
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Long March begins",
+      "zh": "长征出发"
+    },
+    "summary": {
+      "en": "After a year of a fifth, larger Nationalist campaign against the Central Soviet, about 86,000 Red Army troops and party staff cross the Yudu River and break out westwards.",
+      "zh": "在国民党军队对中央苏区更大规模的第五次军事围攻下坚持一年后，约 8.6 万名红军官兵和机关人员渡过于都河，向西突围。"
+    },
+    "sources": [
+      "S122",
+      "S121"
+    ]
+  },
+  {
+    "id": "xiang-river-1934",
+    "t": "1934-11",
+    "until": "1934-12",
+    "at": [
+      110.85,
+      25.9
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "ccp"
+    },
+    "result": "inconclusive",
+    "importance": 2,
+    "title": {
+      "en": "Crossing the Xiang River",
+      "zh": "湘江战役"
+    },
+    "summary": {
+      "en": "In north-eastern Guangxi the marching column fights its way across the Xiang River through the Nationalist forces blocking it. It comes out with just over 30,000 of the 86,000 who set out.",
+      "zh": "在桂东北，长征队伍强渡湘江，冲破国民党军队的阻截。出发时的 8.6 万人，过江后只剩 3 万余人。"
+    },
+    "sources": [
+      "S122",
+      "S124"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "zunyi-conference",
+    "t": "1935-01-15",
+    "until": "1935-01-17",
+    "at": [
+      106.93,
+      27.7
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Zunyi Conference",
+      "zh": "遵义会议"
+    },
+    "summary": {
+      "en": "In Zunyi, Guizhou, the party leaders on the march blame the military leadership's errors for the losses. Mao Zedong joins the Politburo standing committee and becomes the Red Army's commander in practice.",
+      "zh": "在贵州遵义，长征途中的中共领导人检讨军事领导的错误。毛泽东进入政治局常委，成为红军事实上的指挥者。"
+    },
+    "sources": [
+      "S124"
+    ]
+  },
+  {
+    "id": "luding-1935",
+    "t": "1935-05",
+    "at": [
+      102.23,
+      29.91
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Luding bridge",
+      "zh": "飞夺泸定桥"
+    },
+    "summary": {
+      "en": "Late in May 1935 Red Army troops seize the iron-chain bridge over the Dadu River at Luding; that evening the leaders decide to go north over the snow mountains and grasslands.",
+      "zh": "1935 年 5 月下旬，红军夺取大渡河上的泸定铁索桥；当晚中共中央决定经雪山草地北上。"
+    },
+    "sources": [
+      "S125",
+      "S127"
+    ]
+  },
+  {
+    "id": "wuqi-1935",
+    "t": "1935-10-19",
+    "at": [
+      108.18,
+      36.93
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Red Army reaches northern Shaanxi",
+      "zh": "中央红军到达吴起镇"
+    },
+    "summary": {
+      "en": "A year after leaving Jiangxi, fewer than 8,000 marchers reach Wuqi, in a small Communist base area in northern Shaanxi.",
+      "zh": "离开江西一年后，不满 8,000 人的长征队伍到达陕北一个中共小根据地里的吴起镇。"
+    },
+    "sources": [
+      "S123"
+    ]
+  },
+  {
+    "id": "huining-1936",
+    "t": "1936-10-09",
+    "until": "1936-10-22",
+    "at": [
+      105.05,
+      35.69
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Red armies meet at Huining",
+      "zh": "红军三大主力会师"
+    },
+    "summary": {
+      "en": "The Fourth Front Army joins the First at Huining in Gansu on 9 October; the Second Front Army arrives at Jiangtaibao nearby on 22 October, and the Long March is over.",
+      "zh": "10 月 9 日红四方面军在甘肃会宁与红一方面军会合；22 日红二方面军到达附近的将台堡，长征结束。"
+    },
+    "sources": [
+      "S126",
+      "S122"
+    ]
+  },
+  {
+    "id": "xian-incident",
+    "t": "1936-12-12",
+    "until": "1936-12-26",
+    "at": [
+      109.21,
+      34.36
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Xi'an Incident",
+      "zh": "西安事变"
+    },
+    "summary": {
+      "en": "Chiang Kai-shek, in Xi'an to push on the campaign against the Communists, is seized at dawn by his own generals Zhang Xueliang and Yang Hucheng, who demand an end to the civil war and a united stand against Japan.",
+      "zh": "蒋介石到西安督促对中共的军事行动，拂晓被自己的部下张学良、杨虎城扣押。两人要求停止内战、一致抗日。"
+    },
+    "detail": {
+      "en": "Zhou Enlai flew in to negotiate for the Communists. Chiang was released and returned to Nanjing on 26 December. How the crisis was settled, and what Chiang promised, has never been fully established; both Japanese and Chinese historians agree that it opened the way to a second alliance between the two parties.",
+      "zh": "周恩来代表中共飞赴西安谈判。蒋介石获释，12 月 26 日回到南京。事变怎样收场、蒋介石作了哪些承诺，至今没有完全弄清；中日两国学者都认为，它为国共再次合作打开了门。"
+    },
+    "sources": [
+      "S120",
+      "S121"
+    ]
+  },
+  {
+    "id": "jin-cha-ji-1938",
+    "t": "1938-01-10",
+    "at": [
+      114.2,
+      38.85
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Jin-Cha-Ji border region government (approximate location)",
+      "zh": "晋察冀边区政府成立（示意位置）"
+    },
+    "summary": {
+      "en": "At Fuping in western Hebei, a congress of delegates sets up the first Communist-led government behind Japanese lines.",
+      "zh": "在冀西阜平，边区军政民代表大会成立晋察冀边区临时行政委员会，这是日军后方第一个中共领导的抗日政权。"
+    },
+    "detail": {
+      "en": "149 delegates elected a provisional administrative committee chaired by Song Shaowen. The region's centre lay between the Beiping–Suiyuan, Beiping–Hankou, Datong–Puzhou and Zhengding–Taiyuan railways. The point marks Fuping; the base area had no fixed border and is not drawn as a shape.",
+      "zh": "到会代表 149 人，选举宋劭文为临时行政委员会主任。边区中心在平绥、平汉、同蒲、正太四条铁路之间。图上的点标在阜平；根据地没有固定边界，不画成区域。"
+    },
+    "sources": [
+      "S215"
+    ]
+  },
+  {
+    "id": "jin-ji-yu-1938",
+    "t": "1938-04",
+    "at": [
+      113.37,
+      37.07
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Taihang base area (approximate location)",
+      "zh": "晋冀豫（太行）根据地（示意位置）"
+    },
+    "summary": {
+      "en": "In April 1938 Eighth Route Army units in south-east Shanxi beat off a Japanese drive and take back Liaoxian, Licheng and other county towns, the start of the Taihang base area.",
+      "zh": "1938 年 4 月，八路军在晋东南打退日军九路围攻，收复辽县、黎城等县城，晋冀豫根据地由此巩固扩大。"
+    },
+    "detail": {
+      "en": "According to the Communist Party's chronology, more than 30,000 Japanese troops attacked in nine columns; the Eighth Route Army retook 18 county towns. The point marks Liaoxian (today Zuoquan); the base area is not drawn as a shape because no traceable map of its extent exists.",
+      "zh": "据中共党史大事记，日军三万余人分九路进攻，八路军收复县城 18 座。图上的点标在辽县（今左权）；根据地范围没有可描摹的地图，不画成区域。"
+    },
+    "sources": [
+      "S215"
+    ]
+  },
+  {
+    "id": "taierzhuang",
+    "t": "1938-03",
+    "until": "1938-04-06",
+    "at": [
+      117.73,
+      34.56
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Taierzhuang",
+      "zh": "台儿庄战役"
+    },
+    "summary": {
+      "en": "A Japanese column that pushed ahead towards Xuzhou is held at Taierzhuang for about two weeks and withdraws on 6 April 1938.",
+      "zh": "孤军深入、进逼徐州的日军在台儿庄被阻约两周，1938 年 4 月 6 日撤退。"
+    },
+    "detail": {
+      "en": "The Seya detachment of the Japanese 10th Division took Tengxian and Linyi and then attacked Taierzhuang on its own. Chinese accounts count more than 10,000 Japanese casualties and call it a major victory; the Communist Party's chronology repeats the figure. A Japanese chronology lists Taierzhuang as occupied on 3 April, before the withdrawal.",
+      "zh": "日军第 10 师团濑谷支队攻占滕县、临沂后，孤军进攻台儿庄。中方统计日军伤亡逾万，称之为重大胜利，中共党史大事记也采用这一数字。日方的年表把台儿庄记为 4 月 3 日“占领”，其后撤退。"
+    },
+    "sources": [
+      "S200",
+      "S204",
+      "S215"
+    ]
+  },
+  {
+    "id": "xuzhou-1938",
+    "t": "1938-04-18",
+    "until": "1938-05-19",
+    "at": [
+      117.18,
+      34.26
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "forces": {
+      "japan": 250000,
+      "kmt-gov": 600000
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Xuzhou",
+      "zh": "徐州会战"
+    },
+    "summary": {
+      "en": "Japanese armies close on Xuzhou from north and south; the Chinese armies break out before the ring closes and the city falls on 19 May 1938.",
+      "zh": "日军南北两路合围徐州，中国军队在合围完成前突围，1938 年 5 月 19 日徐州失守。"
+    },
+    "detail": {
+      "en": "Japan committed 8 divisions and 3 mixed brigades, about 250,000 men; China had about 600,000 around Xuzhou. The northern Japanese attack began on 18 April. On 15 May the Military Commission decided not to fight for the city, and from 16 May the Chinese armies broke out towards the mountains of Henan and Anhui, so Japan's aim of destroying them failed.",
+      "zh": "日军共调动 8 个师团又 3 个混成旅团，约 25 万人；中国在徐州附近约有 60 万人。北线日军 4 月 18 日发起进攻。5 月 15 日军事委员会决定放弃徐州决战，16 日起中国军队向豫皖山区突围，日军歼灭中国军队主力的计划落空。"
+    },
+    "sources": [
+      "S200",
+      "S204"
+    ]
+  },
+  {
+    "id": "huayuankou",
+    "t": "1938-06-09",
+    "until": "1947",
+    "at": [
+      113.66,
+      34.91
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Yellow River dike breach at Huayuankou",
+      "zh": "花园口决堤"
+    },
+    "summary": {
+      "en": "On Chiang Kai-shek's orders, Chinese troops break the Yellow River dike to halt the Japanese; floods in Henan, Anhui and Jiangsu kill about 890,000 people by 1947.",
+      "zh": "国民政府军队奉蒋介石之命掘开黄河大堤阻敌，此后河南、安徽、江苏的洪水到 1947 年共造成约 89 万人死亡。"
+    },
+    "detail": {
+      "en": "The breach was made by Chinese troops, not by nature; it is marked as a disaster because the deaths came from the flood that followed over nine years. A 1948 survey by Han Qitong and Nan Zhongwan counted 893,303 dead (Henan 325,589, Anhui 407,514, Jiangsu 160,200) and 3,911,354 people who fled. The government blamed Japanese bombing during the war. Japanese records date the breach to 11 June. The river was turned back into its old bed in 1946–47.",
+      "zh": "决口是中国军队挖开的，不是天灾；这里用“灾难”标记，是因为死亡来自此后九年的洪泛。韩启桐、南钟万 1948 年的调查统计死亡 893,303 人（河南 325,589 人、安徽 407,514 人、江苏 160,200 人），外逃 3,911,354 人。战时政府把决口归咎于日军轰炸。日方记录把决堤日期记为 6 月 11 日。黄河在 1946–1947 年堵口复归故道。"
+    },
+    "sources": [
+      "S206",
+      "S204"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "wuhan-1938-cn",
+    "t": "1938-06-09",
+    "until": "1938-10-25",
+    "at": [
+      114.3,
+      30.59
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "forces": {
+      "japan": 300000,
+      "kmt-gov": 1000000
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Wuhan",
+      "zh": "武汉会战"
+    },
+    "summary": {
+      "en": "Four and a half months of fighting around Wuhan; Chiang orders the city given up on 24 October and Japanese troops enter Hankou on 25 October 1938.",
+      "zh": "武汉外围激战四个半月；10 月 24 日蒋介石下令放弃武汉，25 日日军进入汉口。"
+    },
+    "detail": {
+      "en": "Japan committed about 250,000 men, about 300,000 with reinforcements, with more than 100 warships and 400 aircraft; China nearly 1 million men, with Soviet volunteer airmen. Japanese statistics: 35,500 Japanese and 197,439 Chinese killed and wounded. Chinese statistics: 256,000 Japanese and 254,628 Chinese. Wuchang was occupied on 26 October and Hanyang on 27 October.",
+      "zh": "日军直接参战约 25 万人，补充后共约 30 万人，另有舰艇 100 余艘、飞机 400 余架；中国投入近 100 万人，苏联援华志愿航空队参战。日方统计：日军伤亡 3.55 万人，中国军队伤亡 197,439 人。中方统计：日军伤亡 25.6 万人，中国军队伤亡 254,628 人。武昌 10 月 26 日、汉阳 10 月 27 日被占领。"
+    },
+    "sources": [
+      "S200",
+      "S202",
+      "S204",
+      "S205",
+      "S215"
+    ]
+  },
+  {
+    "id": "hankou-wharf-1938",
+    "t": "1938-10-26",
+    "at": [
+      114.29,
+      30.58
+    ],
+    "displayOffset": [
+      18,
+      -14
+    ],
+    "kind": "massacre",
+    "importance": 1,
+    "title": {
+      "en": "Killing of prisoners at the Hankou customs wharf",
+      "zh": "汉口海关码头屠杀战俘"
+    },
+    "summary": {
+      "en": "The morning after occupying Hankou, Japanese soldiers kill several hundred Chinese prisoners at the customs wharf.",
+      "zh": "占领汉口次日早晨，日军在海关码头杀害数百名中国战俘。"
+    },
+    "detail": {
+      "en": "The Tokyo tribunal found that prisoners were pushed off the gangplanks into the Yangtze and shot in small groups; when the soldiers saw they were being watched from American gunboats, they took the prisoners out on launches instead.",
+      "zh": "东京审判认定，日军把战俘三四人一组推下跳板落入长江后开枪射杀；发现江上的美国炮艇有人在看，便改用汽艇把战俘拉到江心再推下水射杀。"
+    },
+    "sources": [
+      "S205"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "bias-bay-1938",
+    "t": "1938-10-12",
+    "at": [
+      114.6,
+      22.7
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Japanese landing at Bias Bay",
+      "zh": "日军大亚湾登陆"
+    },
+    "summary": {
+      "en": "Three Japanese divisions land at dawn at Bias Bay, east of Hong Kong, meeting little resistance.",
+      "zh": "日军三个师团拂晓在香港以东的大亚湾登陆，几乎未遇抵抗。"
+    },
+    "detail": {
+      "en": "The 21st Army under Lt-Gen. Furusho landed with naval and air support; only one Chinese division held the area. The aim was to cut the supply route into China through Hong Kong and Macau.",
+      "zh": "古庄干郎中将指挥的第 21 军在海军和航空兵支援下登陆，当地中国守军只有一个师。目的是切断经香港、澳门向中国输送物资的通道。"
+    },
+    "sources": [
+      "S204",
+      "S200"
+    ]
+  },
+  {
+    "id": "guangzhou-1938",
+    "t": "1938-10-21",
+    "at": [
+      113.26,
+      23.13
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Fall of Guangzhou",
+      "zh": "广州失守"
+    },
+    "summary": {
+      "en": "Nine days after landing at Bias Bay, Japanese troops occupy Guangzhou, cutting China's supply route through Hong Kong.",
+      "zh": "大亚湾登陆九天后，日军占领广州，切断了中国经香港的物资通道。"
+    },
+    "detail": {
+      "en": "The Japanese advanced through Danshui, Huiyang, Boluo and Zengcheng. They took the Humen forts on 23 October and Sanshui on 25 October. The supply routes to China then shifted to French Indochina and Burma.",
+      "zh": "日军经淡水、惠阳、博罗、增城推进，10 月 23 日攻占虎门要塞，25 日占领三水。此后援华物资通道转向法属印度支那和缅甸。"
+    },
+    "sources": [
+      "S200",
+      "S204",
+      "S215"
+    ]
+  },
+  {
+    "id": "changsha-fire",
+    "t": "1938-11-13",
+    "at": [
+      112.94,
+      28.2
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Changsha fire",
+      "zh": "长沙文夕大火"
+    },
+    "summary": {
+      "en": "Fires set by Chinese soldiers and police under a plan to burn the city if it fell destroy most of Changsha; about 3,000 people die.",
+      "zh": "中国军警按“城陷即焚”的预案放火，长沙大部焚毁，约 3,000 人遇难。"
+    },
+    "detail": {
+      "en": "The fires were set by the city's own garrison before any Japanese troops arrived; it is marked as a disaster because it was not a Japanese attack. A telegram from Chiang Kai-shek's headquarters on 12 November ordered the city burned if it fell. 80–90 per cent of houses burned. Garrison commander Feng Ti, regiment commander Xu Kun and police chief Wen Chongfu were executed on 20 November; Governor Zhang Zhizhong was dismissed but kept in post.",
+      "zh": "火是长沙自己的守军在日军到来之前放的；这里用“灾难”标记，是因为它不是敌方的攻击。11 月 12 日蒋介石侍从室来电，命令长沙如失陷务将全城焚毁。全城八九成房屋被焚。长沙警备司令酆悌、警备第二团团长徐昆、省会警察局长文重孚 11 月 20 日被枪决；省主席张治中革职留任。"
+    },
+    "sources": [
+      "S207",
+      "S208"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "burma-road-opens",
+    "t": "1938-08-31",
+    "at": [
+      98.07,
+      24.08
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Burma Road opens",
+      "zh": "滇缅公路通车"
+    },
+    "summary": {
+      "en": "The Chinese section of the road from Kunming to the Burmese border at Wanding, 959 km, opens to traffic after about nine months' work.",
+      "zh": "从昆明到中缅边境畹町的滇缅公路国内段 959 公里，施工约九个月后通车。"
+    },
+    "detail": {
+      "en": "The whole road from Kunming to Lashio in Burma was 1,146 km; Lashio was the end of the railway from Rangoon. At the peak 200,000 people worked on it, and at least 2,000–3,000 died. Britain closed the road for three months in 1940 under Japanese pressure, and Japan cut it by taking Lashio on 29 April 1942.",
+      "zh": "从昆明到缅甸腊戍全长 1,146 公里，腊戍是从仰光北上的铁路终点。施工高峰时有 20 万人在工地，死亡不下两三千人。1940 年英国在日本压力下封闭公路三个月；1942 年 4 月 29 日日军攻占腊戍，公路被切断。"
+    },
+    "sources": [
+      "S221",
+      "S220",
+      "S223"
+    ]
+  },
+  {
+    "id": "nanyang-volunteers",
+    "t": "1939-02-07",
+    "at": [
+      102.71,
+      25.04
+    ],
+    "displayOffset": [
+      -18,
+      12
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Nanyang volunteer drivers and mechanics",
+      "zh": "南侨机工回国"
+    },
+    "summary": {
+      "en": "The China Relief Fund in Singapore issues its first call for drivers and mechanics; about 3,200 volunteers from Southeast Asia go to drive the Burma Road.",
+      "zh": "新加坡的南洋华侨筹赈总会发出第一号招募通告；约 3,200 名南洋华侨机工回国，在滇缅公路上运输物资。"
+    },
+    "detail": {
+      "en": "China lacked experienced drivers and asked Tan Kah Kee, chairman of the China Relief Fund, to recruit them in Nanyang. About 3,200 volunteers left in nine groups between February and August 1939 and drove supplies between Lashio and Kunming; about 1,000 died in service. The point marks Kunming, the road's Chinese terminus.",
+      "zh": "国内缺少熟练司机，政府请南侨总会主席陈嘉庚在南洋招募。1939 年 2 月至 8 月，约 3,200 人分九批回国，在腊戍到昆明之间运输物资，约 1,000 人殉职。图上的点标在滇缅公路的终点昆明。"
+    },
+    "sources": [
+      "S220"
+    ]
+  },
+  {
+    "id": "wang-regime-founded",
+    "t": "1940-03-30",
+    "at": [
+      118.78,
+      32.06
+    ],
+    "displayOffset": [
+      16,
+      12
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Wang Jingwei regime founded in Nanjing",
+      "zh": "汪精卫政权在南京成立"
+    },
+    "summary": {
+      "en": "Wang Jingwei, who left Chongqing in December 1938 to seek peace with Japan, heads a Japanese-backed 'National Government' in occupied Nanjing.",
+      "zh": "1938 年 12 月离开重庆、主张对日议和的汪精卫，在日占南京组成日本扶植的“国民政府”。"
+    },
+    "detail": {
+      "en": "Wang, the Nationalist Party's deputy leader, reached Hanoi on 19 December 1938 and on 29 December publicly called for peace talks. Japan recognised his government as the National Government of China at the end of November 1940. It had its own army and administration but depended on Japan; most of China rejected it.",
+      "zh": "汪精卫时任国民党副总裁，1938 年 12 月 19 日到河内，29 日公开发表“和平建议”。1940 年 11 月底日本正式承认其为“南京国民政府”。它有自己的军队和行政机构，但依附于日本，在国内遭到普遍反对。"
+    },
+    "sources": [
+      "S200",
+      "S202"
+    ]
+  },
+  {
+    "id": "chongqing-bombing",
+    "t": "1938-02",
+    "until": "1943-08",
+    "at": [
+      106.55,
+      29.56
+    ],
+    "kind": "bombing",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "importance": 3,
+    "title": {
+      "en": "Bombing of Chongqing",
+      "zh": "重庆大轰炸"
+    },
+    "summary": {
+      "en": "For five and a half years Japanese aircraft bomb China's wartime capital; estimates of the dead run from about 11,000 to about 15,000.",
+      "zh": "日机对战时首都重庆的轰炸持续五年半，对死亡人数的估计从约 1.1 万到约 1.5 万不等。"
+    },
+    "detail": {
+      "en": "Between February 1938 and August 1943 more than 9,500 aircraft dropped about 21,600 bombs on the city. One recent study counts about 15,000 dead and more than 20,000 injured; the Japanese paper of the 2010 joint history study cites about 11,000 dead. The heaviest phases were Operation 101 (18 May – 4 September 1940) and Operation 111 (May–September 1941).",
+      "zh": "从 1938 年 2 月到 1943 年 8 月，日机出动 9,500 多架次，投弹约 21,600 枚。一项新近研究统计死亡约 1.5 万人、受伤 2 万多人；2010 年中日历史共同研究日方论文引用的数字是死亡约 1.1 万人。最猛烈的是“101 号作战”（1940 年 5 月 18 日至 9 月 4 日）和“111 号作战”（1941 年 5 月至 9 月）。"
+    },
+    "sources": [
+      "S209",
+      "S202",
+      "S200"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "chongqing-tunnel-1941",
+    "t": "1941-06-05",
+    "at": [
+      106.57,
+      29.56
+    ],
+    "displayOffset": [
+      18,
+      12
+    ],
+    "kind": "bombing",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "importance": 2,
+    "title": {
+      "en": "Great Tunnel disaster, Chongqing",
+      "zh": "重庆大隧道惨案"
+    },
+    "summary": {
+      "en": "During a night raid of more than five hours, people crowded into a public air-raid tunnel suffocate or are crushed; the garrison command counted 1,115 dead.",
+      "zh": "一次长达五个多小时的夜袭中，挤进公共防空大隧道的市民窒息或被踩踏致死；重庆卫戍总司令部统计死亡 1,115 人。"
+    },
+    "detail": {
+      "en": "More than 10,000 people were in a tunnel built for 4,000–5,000, and its gates could be opened only from outside. Chinese estimates of the dead run from 992 to 12,000. About 60 per cent of the dead were women and 12 per cent children. Chiang Kai-shek dismissed the officials responsible for air defence on 8 June.",
+      "zh": "容量四五千人的隧道里挤进了 1 万多人，洞门只能从外面打开。中国方面对死亡人数的估计从 992 人到 1.2 万人不等。死者中妇女约占六成，儿童约占一成二。6 月 8 日蒋介石撤了防空主管官员的职。"
+    },
+    "sources": [
+      "S209",
+      "S210"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "burma-road-closure-1940",
+    "t": "1940-07",
+    "until": "1940-10-10",
+    "at": [
+      97.75,
+      22.93
+    ],
+    "displayOffset": [
+      -18,
+      -12
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Britain closes the Burma Road",
+      "zh": "英国封闭滇缅公路"
+    },
+    "summary": {
+      "en": "Under Japanese pressure after France's defeat, Britain agrees to close the Burma Road for three months; it reopens on 10 October 1940.",
+      "zh": "法国战败后，英国在日本压力下同意封闭滇缅公路三个月，1940 年 10 月 10 日重新开放。"
+    },
+    "detail": {
+      "en": "Britain agreed in mid-June 1940; at the same time French Indochina stopped the transit of supplies to China, and in September Japanese troops moved into northern Indochina.",
+      "zh": "英国 1940 年 6 月中旬同意封闭；同时法属印度支那也停止向中国转运物资，9 月日军进驻印度支那北部。"
+    },
+    "sources": [
+      "S202",
+      "S223",
+      "S200"
+    ]
+  },
+  {
+    "id": "hundred-regiments",
+    "t": "1940-08-20",
+    "until": "1940-12-05",
+    "at": [
+      113.58,
+      37.86
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "ccp",
+      "defender": "japan"
+    },
+    "result": "inconclusive",
+    "importance": 3,
+    "title": {
+      "en": "Hundred Regiments Offensive",
+      "zh": "百团大战"
+    },
+    "summary": {
+      "en": "More than 100 regiments of the Eighth Route Army attack railways, bridges and blockhouses across north China, above all the Zhengtai railway.",
+      "zh": "八路军 100 余个团在华北全面破袭铁路、桥梁和据点，重点是正太铁路。"
+    },
+    "detail": {
+      "en": "Chinese accounts give 104 or 105 regiments and more than 1,820 engagements. The Communist Party's chronology counts more than 25,800 Japanese and collaborationist troops killed or wounded, 474 km of railway destroyed, and more than 17,000 Eighth Route Army casualties. The Japanese paper of the joint history study likens the surprise to the Tet Offensive; Japan's North China Area Army answered with reprisal operations.",
+      "zh": "中方记载参战 104 个或 105 个团，大小战斗 1,820 余次。中共党史大事记统计毙伤日军及附日中国部队 25,800 余人，破坏铁路 474 公里，八路军伤亡 17,000 余人。中日历史共同研究的日方论文把它比作越战中的“春节攻势”；日本华北方面军随后展开报复性“肃正”作战。"
+    },
+    "sources": [
+      "S200",
+      "S202",
+      "S228"
+    ]
+  },
+  {
+    "id": "huangqiao-1940",
+    "t": "1940-10",
+    "at": [
+      120.24,
+      32.25
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Clash at Huangqiao",
+      "zh": "黄桥战役"
+    },
+    "summary": {
+      "en": "In central Jiangsu, the New Fourth Army and the troops of the Nationalist provincial governor Han Deqin fight a major battle; each side says the other attacked.",
+      "zh": "苏中黄桥，新四军与江苏省主席韩德勤的部队大战，双方各说是对方进攻。"
+    },
+    "detail": {
+      "en": "The Communist Party's chronology says Han Deqin's troops attacked in early October 1940 and more than 11,000 of them were killed, wounded or captured. A Taiwanese Defence University study says the New Fourth Army attacked and that Li Shouwei, commander of the 89th Army, was killed. The New Fourth Army then built a base area in northern Jiangsu.",
+      "zh": "中共党史大事记说，1940 年 10 月初韩德勤部进攻黄桥新四军，被歼一万一千余人。台湾国防大学的研究说是新四军袭击国军，第 89 军军长李守维阵亡。此后新四军在苏北开辟了根据地。"
+    },
+    "sources": [
+      "S228",
+      "S213"
+    ]
+  },
+  {
+    "id": "new-fourth-army-incident",
+    "t": "1941-01-06",
+    "until": "1941-01-14",
+    "at": [
+      118.18,
+      30.47
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "ccp"
+    },
+    "forces": {
+      "kmt-gov": 80000,
+      "ccp": 9000
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "New Fourth Army Incident (Wannan Incident)",
+      "zh": "皖南事变（新四军事件）"
+    },
+    "summary": {
+      "en": "Nationalist troops surround and destroy the headquarters column of the Communist-led New Fourth Army near Jingxian, south of the Yangtze.",
+      "zh": "国民党军队在长江以南的泾县一带围歼新四军军部及所属部队。"
+    },
+    "detail": {
+      "en": "The Communist account: about 9,000 men set out north on 4 January as ordered and were attacked by seven divisions, more than 80,000 men; 2,000–3,000 broke out; Ye Ting was held when he went to negotiate, and Xiang Ying was killed. The Nationalist account: the army had refused orders to move north of the Yellow River and had attacked government troops, so it was in mutiny. On 17 January the Military Commission abolished the New Fourth Army; the Communists rebuilt its headquarters on 20–25 January.",
+      "zh": "中共的说法：约 9,000 人 1 月 4 日奉命北移，遭国民党军七个师八万余人围攻，突围的有两三千人；叶挺前往谈判被扣押，项英遇害。国民政府的说法：新四军抗命不移防黄河以北，又袭击国军，属于叛变。1 月 17 日军事委员会撤销新四军番号；中共于 1 月 20 日至 25 日重建军部。"
+    },
+    "sources": [
+      "S211",
+      "S212",
+      "S213",
+      "S200"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "panjiayu-1941",
+    "t": "1941-01",
+    "at": [
+      118.2,
+      40.0
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Panjiayu massacre",
+      "zh": "潘家峪惨案"
+    },
+    "summary": {
+      "en": "Japanese troops drive the villagers of Panjiayu in eastern Hebei into one courtyard and kill more than 1,200 of them.",
+      "zh": "日军把冀东潘家峪的村民驱赶进一个大院，屠杀 1,200 余人。"
+    },
+    "detail": {
+      "en": "According to the Communist Party's chronology, more than 1,500 Japanese troops 'swept' the village in Fengrun county in late January 1941 and machine-gunned men, women and children in a compound. The point is approximate.",
+      "zh": "据中共党史大事记，1941 年 1 月下旬，日军一千五百余人“扫荡”丰润县潘家峪，把全村男女老幼赶进一个大院，用机枪扫射。图上位置为示意。"
+    },
+    "sources": [
+      "S211"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "china-declares-war-1941",
+    "t": "1941-12-09",
+    "at": [
+      106.55,
+      29.56
+    ],
+    "displayOffset": [
+      -18,
+      12
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "China declares war on Japan",
+      "zh": "中国对日宣战"
+    },
+    "summary": {
+      "en": "The day after Japan attacks the United States and Britain, the Chinese government formally declares war on Japan, and on Germany and Italy.",
+      "zh": "日本袭击美英的次日，中国政府正式对日宣战，同时对德、意宣战。"
+    },
+    "detail": {
+      "en": "Neither China nor Japan had declared war since the fighting began in July 1937. On 1 January 1942 China, with the United States, Britain and the Soviet Union, headed the 26 signatories of the Declaration by United Nations.",
+      "zh": "1937 年 7 月开战以来，中日双方都没有宣战。1942 年 1 月 1 日，中国与美、英、苏领衔，26 国签署《联合国家宣言》。"
+    },
+    "sources": [
+      "S211",
+      "S201"
+    ]
+  },
+  {
+    "id": "toungoo-1942",
+    "t": "1942-03-20",
+    "until": "1942-03-29",
+    "at": [
+      96.43,
+      18.94
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Toungoo",
+      "zh": "同古战役"
+    },
+    "summary": {
+      "en": "The Chinese 200th Division holds Toungoo against the Japanese advance from Rangoon, then withdraws on 29 March 1942.",
+      "zh": "中国远征军第 200 师在同古阻击北上的日军，1942 年 3 月 29 日奉命撤出。"
+    },
+    "detail": {
+      "en": "Part of the Fifth Army of the Chinese Expeditionary Force, which entered Burma with the Sixth and Sixty-sixth Armies, about 100,000 men in all, under Stilwell's command.",
+      "zh": "第 200 师隶属远征军第 5 军。远征军第 5、第 6、第 66 军共约 10 万人入缅，由史迪威指挥。"
+    },
+    "sources": [
+      "S201",
+      "S203"
+    ]
+  },
+  {
+    "id": "yenangyaung-1942",
+    "t": "1942-04-17",
+    "until": "1942-04-19",
+    "at": [
+      94.88,
+      20.46
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "japan"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Relief of Yenangyaung",
+      "zh": "仁安羌解围"
+    },
+    "summary": {
+      "en": "The Chinese New 38th Division breaks a Japanese encirclement at the oilfields of Yenangyaung and frees about 7,000 British troops.",
+      "zh": "中国新编第 38 师击退日军，在仁安羌油田解救被围的约 7,000 名英军。"
+    },
+    "detail": {
+      "en": "The British force had been trapped since 16 April. After two days of fighting the division freed about 7,000 British soldiers, including their commander, and some 500 American missionaries, journalists and others.",
+      "zh": "英军自 4 月 16 日被围。新 38 师激战两日，救出英军约 7,000 人和美国传教士、记者等 500 余人。"
+    },
+    "sources": [
+      "S201"
+    ]
+  },
+  {
+    "id": "lashio-1942",
+    "t": "1942-04-29",
+    "at": [
+      97.75,
+      22.93
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Japanese take Lashio; Burma Road cut",
+      "zh": "腊戍失守，滇缅公路被切断"
+    },
+    "summary": {
+      "en": "Japanese troops take Lashio, the Burma end of the road to China, and go on into Yunnan; by the end of May they hold northern Burma.",
+      "zh": "日军攻占滇缅公路在缅甸的起点腊戍，随即侵入云南；到 5 月底，缅北全部被日军占领。"
+    },
+    "detail": {
+      "en": "Myitkyina fell on 8 May. The Chinese armies retreated through jungle and mountains to Yunnan, and some followed Stilwell to India; they lost more than half their men to battle, hunger and disease.",
+      "zh": "5 月 8 日密支那失守。远征军穿越深山密林撤回云南，一部随史迪威到印度，伤、亡、病减员超过一半。"
+    },
+    "sources": [
+      "S201",
+      "S203"
+    ]
+  },
+  {
+    "id": "jinzhong-1940",
+    "t": "1940-08-30",
+    "until": "1940-09-08",
+    "at": [
+      112.75,
+      37.69
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Japanese 'annihilation' operation in central Shanxi",
+      "zh": "日军晋中“烬灭”作战"
+    },
+    "summary": {
+      "en": "In reprisal for the Hundred Regiments Offensive, a Japanese brigade orders men aged 15 to 60 in 'hostile' villages killed and the villages burned.",
+      "zh": "作为对百团大战的报复，日军一个旅团下令杀戮“敌性”村庄中 15 至 60 岁的男子，烧毁村庄。"
+    },
+    "detail": {
+      "en": "The battle report of the Independent Mixed 4th Brigade for the first Jinzhong operation states the aim: to destroy the base area 'so thoroughly that the enemy cannot survive there in future'. The Chinese call such methods the 'Three Alls'.",
+      "zh": "独立混成第 4 旅团的《第一期晋中作战战斗详报》写明，方针是“彻底烬灭扫荡敌根据地，使敌将来无法生存”。中国把这类手段称为“三光”。"
+    },
+    "sources": [
+      "S203"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "jizhong-1942",
+    "t": "1942-05-01",
+    "until": "1942-06",
+    "at": [
+      115.6,
+      38.4
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Japanese 'May First' sweep of central Hebei",
+      "zh": "冀中“五一大扫荡”"
+    },
+    "summary": {
+      "en": "More than 50,000 Japanese and collaborationist troops sweep the Communist base on the central Hebei plain for two months.",
+      "zh": "五万余日军及附日中国部队对冀中根据地进行长达两个月的“大扫荡”。"
+    },
+    "detail": {
+      "en": "Commanded by General Okamura Yasuji of the North China Area Army after a year of preparation with blockhouses and roads. The Communist Party's chronology describes it as carried out with the 'Three Alls'. Afterwards most of the base became a guerrilla zone.",
+      "zh": "由华北方面军司令官冈村宁次部署指挥，此前已修筑碉堡、公路准备了一年。中共党史大事记称日军在扫荡中实行“三光”政策。此后冀中大块根据地多数变成游击区。"
+    },
+    "sources": [
+      "S214",
+      "S201"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "henan-famine",
+    "t": "1942",
+    "until": "1944",
+    "at": [
+      113.3,
+      34.0
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Henan famine",
+      "zh": "河南大饥荒"
+    },
+    "summary": {
+      "en": "Drought, locusts, war and continued grain levies cause a famine in Nationalist-held Henan; estimates of the dead run from about 700,000 to 3 million.",
+      "zh": "旱灾、蝗灾、战争和照旧征粮，使国民政府控制下的河南发生大饥荒；对死亡人数的估计从约 70 万到 300 万不等。"
+    },
+    "detail": {
+      "en": "An official count of 1943 gave 1,484,983 deaths but included births not made and people who left. Anthony Garnaut estimates about 700,000; Lloyd Eastman gives 2–3 million dead and 3 million refugees. Theodore White's report in Time on 22 March 1943 led to more relief. The point marks central Henan, not a single place.",
+      "zh": "1943 年的官方统计为 1,484,983 人，但算进了出生减少和外逃人口。加诺特估计约 70 万；易劳逸估计死亡 200 万到 300 万，另有 300 万人逃荒。白修德 1943 年 3 月 22 日在《时代》周刊的报道促成了更多救济。图上的点代表豫中，不指某一处。"
+    },
+    "sources": [
+      "S217",
+      "S218",
+      "S219"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "rectification-1942",
+    "t": "1942-02-01",
+    "at": [
+      109.49,
+      36.6
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Rectification Movement begins in Yan'an",
+      "zh": "延安整风开始"
+    },
+    "summary": {
+      "en": "Mao Zedong's report at the Central Party School opens a campaign to reshape how party members study, work and write.",
+      "zh": "毛泽东在中央党校作《整顿学风党风文风》的报告，整风运动开始。"
+    },
+    "detail": {
+      "en": "Party members studied set documents and criticised themselves and each other; the movement made Mao's line the party's line. In December 1942 it moved into the checking of cadres.",
+      "zh": "党员学习指定文件，开展批评与自我批评；整风确立了毛泽东的路线在全党的地位。1942 年 12 月转入审查干部。"
+    },
+    "sources": [
+      "S214",
+      "S227"
+    ]
+  },
+  {
+    "id": "rescue-campaign-1943",
+    "t": "1943-07-15",
+    "until": "1943-12",
+    "at": [
+      109.49,
+      36.6
+    ],
+    "displayOffset": [
+      18,
+      12
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "'Rescue' campaign against suspected spies",
+      "zh": "“抢救失足者”运动"
+    },
+    "summary": {
+      "en": "In Yan'an a hunt for Nationalist and Japanese agents forces false confessions from large numbers of party members; the party later reviews the cases and apologises.",
+      "zh": "延安清查国民党和日本“特务”，大批党员被逼供；中共后来甄别平反、赔礼道歉。"
+    },
+    "detail": {
+      "en": "Kang Sheng's report of 15 July 1943 launched it, and he announced more than 200 arrests in Yan'an. The party's chronology says that within about ten days large numbers of 'spies' were produced by coerced confessions. Mao ordered it stopped at the end of July, and from December 1943 cases were reviewed; Mao accepted the main responsibility.",
+      "zh": "1943 年 7 月 15 日康生作《抢救失足者》的报告，宣布延安已逮捕 200 多人。党史大事记写道，十多天内靠“逼、供、信”搞出大批所谓“特务”。7 月底毛泽东指示停止，12 月起甄别平反，毛泽东承担了主要责任。"
+    },
+    "sources": [
+      "S227",
+      "S216"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "cairo-1943",
+    "t": "1943-11",
+    "until": "1943-12-01",
+    "mapVisibility": "timeline-only",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Cairo Conference",
+      "zh": "开罗会议"
+    },
+    "summary": {
+      "en": "Chiang Kai-shek meets Roosevelt and Churchill; their statement says Manchuria, Taiwan and the Penghu islands will be restored to the Republic of China.",
+      "zh": "蒋介石与罗斯福、丘吉尔会晤；会后声明宣布满洲、台湾和澎湖列岛归还中华民国。"
+    },
+    "detail": {
+      "en": "The communiqué was released on 1 December 1943. The conference also gave the Burma campaign priority, and Chiang promised to send his troops from India and Yunnan into northern Burma.",
+      "zh": "公报于 1943 年 12 月 1 日发表。会议还把缅甸作战列为优先，蒋介石承诺派驻印军和云南的远征军进攻缅北。"
+    },
+    "sources": [
+      "S226",
+      "S203"
+    ]
+  },
+  {
+    "id": "changsha-1944",
+    "t": "1944-06-18",
+    "at": [
+      112.98,
+      28.2
+    ],
+    "displayOffset": [
+      16,
+      -12
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Fall of Changsha, 1944",
+      "zh": "长沙失守（1944）"
+    },
+    "summary": {
+      "en": "In the second phase of Ichi-Go, Japanese armies moving south from Wuhan take Changsha.",
+      "zh": "一号作战第二阶段，从武汉南下的日军攻占长沙。"
+    },
+    "detail": {
+      "en": "Changsha had held against three earlier Japanese attacks, in 1939, 1941 and 1941–42. The American official history dates its fall to 18 June; the Chinese paper of the joint history study gives 19 June.",
+      "zh": "长沙此前在 1939 年、1941 年和 1941–1942 年三次击退日军。美国官方战史记为 6 月 18 日失守，中日历史共同研究中方论文记为 19 日。"
+    },
+    "sources": [
+      "S224",
+      "S201",
+      "S200"
+    ]
+  },
+  {
+    "id": "hengyang-1944",
+    "t": "1944-06",
+    "until": "1944-08-08",
+    "at": [
+      112.57,
+      26.89
+    ],
+    "kind": "siege",
+    "importance": 2,
+    "title": {
+      "en": "Siege of Hengyang",
+      "zh": "衡阳保卫战"
+    },
+    "summary": {
+      "en": "The Nationalist 10th Army holds Hengyang, cut off, for more than 40 days before the city falls on 8 August 1944.",
+      "zh": "国民政府第 10 军孤立无援，坚守衡阳 40 多天，1944 年 8 月 8 日失守。"
+    },
+    "detail": {
+      "en": "Supplies ran out and losses were heavy; Japanese supply lines meanwhile came under American air attack. The Japanese paper of the joint history study calls the capture of Hengyang a turning point of Ichi-Go.",
+      "zh": "守军伤亡惨重，补给断绝；日军的补给线也遭到美军飞机攻击。中日历史共同研究的日方论文认为，攻占衡阳是一号作战的转折点。"
+    },
+    "sources": [
+      "S201",
+      "S203"
+    ]
+  },
+  {
+    "id": "guilin-liuzhou-1944",
+    "t": "1944-11-09",
+    "until": "1944-11-10",
+    "at": [
+      110.29,
+      25.27
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Fall of Guilin and Liuzhou",
+      "zh": "桂林、柳州失守"
+    },
+    "summary": {
+      "en": "Japanese armies take Guilin and Liuzhou and the American airbases around them.",
+      "zh": "日军攻占桂林、柳州及周围的美军机场。"
+    },
+    "detail": {
+      "en": "The Chinese paper of the joint history study says Japanese troops used poison gas in the attack on Guilin. The Tokyo tribunal found that during the occupation women in Guilin were forced into prostitution, and that before leaving in July 1945 Japanese troops burned the business district.",
+      "zh": "中日历史共同研究中方论文指出，日军进攻桂林时施放了毒气。东京审判认定，日军占领桂林期间强迫当地妇女充当慰安妇，1945 年 7 月撤退前又纵火焚烧了整个商业区。"
+    },
+    "sources": [
+      "S201",
+      "S205"
+    ]
+  },
+  {
+    "id": "dushan-1944",
+    "t": "1944-12-02",
+    "at": [
+      107.54,
+      25.83
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "inconclusive",
+    "importance": 2,
+    "title": {
+      "en": "Japanese reach Dushan",
+      "zh": "日军进至独山"
+    },
+    "summary": {
+      "en": "A Japanese column reaches Dushan in Guizhou, the deepest point of Ichi-Go, then pulls back for lack of strength.",
+      "zh": "一支日军进至贵州独山，这是一号作战推进最深的地方，随后因兵力不足撤回。"
+    },
+    "detail": {
+      "en": "In eight months Japan opened a corridor of more than 2,000 km from north to south and took more than 200,000 square kilometres with over 60 million people, but could not use the railway as a through route, and American B-29s were already bombing Japan from Chengdu and the Marianas.",
+      "zh": "八个月里，日军长驱 2,000 多公里，占领 20 多万平方公里、6,000 多万人口的地区，但始终没能把铁路变成畅通的走廊；而美军 B-29 此时已从成都和马里亚纳群岛起飞轰炸日本本土。"
+    },
+    "sources": [
+      "S201",
+      "S203"
+    ]
+  },
+  {
+    "id": "myitkyina-1944",
+    "t": "1944-05-17",
+    "until": "1944-08-03",
+    "at": [
+      97.39,
+      25.38
+    ],
+    "kind": "siege",
+    "importance": 2,
+    "title": {
+      "en": "Siege of Myitkyina",
+      "zh": "密支那战役"
+    },
+    "summary": {
+      "en": "Chinese and American troops seize Myitkyina airfield on 17 May 1944 and, after two and a half months of fighting, take the town on 3 August.",
+      "zh": "中美突击队 1944 年 5 月 17 日奇袭占领密支那机场，经两个半月激战，8 月 3 日攻克密支那。"
+    },
+    "detail": {
+      "en": "Myitkyina was where the land and air routes between India, Burma and China met. The Chinese troops had been retrained and re-equipped by the Americans at Ramgarh in India and advanced from Ledo through the Hukawng Valley from late 1943.",
+      "zh": "密支那是中缅、中印陆路和空运的交汇点。中国驻印军在印度兰姆伽由美军整训装备，1943 年底起从雷多经胡康河谷反攻。"
+    },
+    "sources": [
+      "S201",
+      "S203"
+    ]
+  },
+  {
+    "id": "tengchong-1944",
+    "t": "1944-05",
+    "until": "1944-09-14",
+    "at": [
+      98.49,
+      25.02
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "japan"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Tengchong",
+      "zh": "腾冲战役"
+    },
+    "summary": {
+      "en": "After crossing the Salween in May 1944, Chinese troops fight their way to Tengchong and take it on 14 September, destroying its garrison.",
+      "zh": "1944 年 5 月强渡怒江后，中国远征军进攻腾冲，9 月 14 日全歼守军，收复该城。"
+    },
+    "sources": [
+      "S201"
+    ]
+  },
+  {
+    "id": "longling-1944",
+    "t": "1944-06",
+    "until": "1944-11-03",
+    "at": [
+      98.69,
+      24.59
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "japan"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Longling",
+      "zh": "龙陵战役"
+    },
+    "summary": {
+      "en": "Chinese troops fight for Longling on the Burma Road three times, in June, August and November, and take it on 3 November 1944.",
+      "zh": "中国远征军三次争夺滇缅公路上的龙陵，1944 年 11 月 3 日攻克。"
+    },
+    "detail": {
+      "en": "Both sides lost heavily. Mangshi was retaken on 20 November and Wanding on 19 January 1945; on 27 January the forces from Yunnan and India met and the road to India was open.",
+      "zh": "双方伤亡都很大。11 月 20 日收复芒市，1945 年 1 月 19 日收复畹町；1 月 27 日，滇西远征军与驻印军会师，中印公路全线打通。"
+    },
+    "sources": [
+      "S201"
+    ]
+  },
+  {
+    "id": "soviet-manchuria-cn",
+    "t": "1945-08-09",
+    "until": "1945-08-20",
+    "at": [
+      126.63,
+      45.75
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "soviet-union",
+      "defender": "japan"
+    },
+    "forces": {
+      "soviet-union": 1577725
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Soviet invasion of Manchuria",
+      "zh": "苏军进入东北"
+    },
+    "summary": {
+      "en": "The Soviet Union declares war on Japan and attacks Manchuria from three sides with about 1.58 million men; the Japanese Kwantung Army and Manchukuo's forces collapse within days.",
+      "zh": "苏联对日宣战，约 158 万苏军从三个方向进攻东北；日本关东军和满洲国军队几天之内就崩溃了。"
+    },
+    "detail": {
+      "en": "The Soviet Union had promised at Yalta to enter the war against Japan three months after Germany's defeat. Its armies crossed the border shortly after midnight on 9 August 1945. Japanese and Manchukuo forces numbered about 1.2 million. The main operation was over within seven days, but fighting went on after Japan's announcement of 15 August, until about 20 August. Soviet troops then occupied Manchuria's cities and railways.",
+      "zh": "苏联在雅尔塔会议上承诺，德国投降三个月后对日作战。1945 年 8 月 9 日午夜刚过，苏军越过边界。日本和满洲国军队约 120 万人。主要作战七天内结束，但日本 8 月 15 日宣布投降后战斗仍在继续，直到 8 月 20 日前后。此后苏军占领了东北的城市和铁路。"
+    },
+    "sources": [
+      "S300"
+    ]
+  },
+  {
+    "id": "surrender-1945-cn",
+    "t": "1945-09-09",
+    "at": [
+      118.8,
+      32.04
+    ],
+    "displayOffset": [
+      -14,
+      10
+    ],
+    "kind": "surrender",
+    "importance": 3,
+    "title": {
+      "en": "Japanese surrender in Nanjing",
+      "zh": "南京受降"
+    },
+    "summary": {
+      "en": "General Okamura Yasuji signs the surrender of all Japanese forces in China outside the north-east, in Taiwan and in northern Indochina; General He Yingqin receives it for Chiang Kai-shek.",
+      "zh": "日本中国派遣军总司令官冈村宁次签署降书，东北以外的中国、台湾和北纬 16 度以北越南境内的日军全部投降；何应钦代表蒋介石接受。"
+    },
+    "detail": {
+      "en": "The ceremony was held in Nanjing on the morning of 9 September 1945. Under General Order No. 1, Japanese forces in China were to surrender only to the Nationalist government; Japanese forces in the north-east surrendered to the Soviet army. In north China, about 326,000 Japanese troops and 313,000 Japanese civilians were waiting to be sent home.",
+      "zh": "仪式于 1945 年 9 月 9 日上午在南京举行。按照盟军第一号命令，在华日军只能向国民政府投降；东北的日军向苏军投降。华北约有 32.6 万名日军和 31.3 万名日本平民等待遣返。"
+    },
+    "sources": [
+      "S309",
+      "S308"
+    ]
+  },
+  {
+    "id": "chongqing-talks",
+    "t": "1945-08-28",
+    "until": "1945-10-10",
+    "at": [
+      106.55,
+      29.56
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Chongqing talks",
+      "zh": "重庆谈判"
+    },
+    "summary": {
+      "en": "Mao Zedong flies to Chongqing to negotiate with Chiang Kai-shek; after 43 days the two sides sign the Double Tenth Agreement, but the questions of the Communist areas and armies stay open.",
+      "zh": "毛泽东飞抵重庆与蒋介石谈判；43 天后双方签署《双十协定》，但中共控制区的政权和军队问题没有解决。"
+    },
+    "detail": {
+      "en": "Mao, Zhou Enlai and Wang Ruofei arrived on 28 August 1945, escorted by the Nationalist general Zhang Zhizhong and the American ambassador Patrick Hurley. Both Chiang Kai-shek and Stalin had pressed for talks. The Summary of Conversations signed on 10 October agreed on peaceful national reconstruction and a Political Consultative Conference of all parties. While the talks went on, the two sides' armies were already fighting in Shanxi and along the railways.",
+      "zh": "1945 年 8 月 28 日，毛泽东、周恩来、王若飞在国民党将领张治中和美国大使赫尔利陪同下抵达重庆。蒋介石和斯大林都曾敦促谈判。10 月 10 日签署的《会谈纪要》同意和平建国，召开各党派参加的政治协商会议。谈判期间，双方军队已经在山西和各条铁路沿线交火。"
+    },
+    "sources": [
+      "S302"
+    ]
+  },
+  {
+    "id": "shangdang-1945",
+    "t": "1945-09-10",
+    "until": "1945-10-12",
+    "at": [
+      113.12,
+      36.2
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "ccp"
+    },
+    "forces": {
+      "ccp": 31000
+    },
+    "result": "defender",
+    "importance": 2,
+    "title": {
+      "en": "Shangdang campaign",
+      "zh": "上党战役"
+    },
+    "summary": {
+      "en": "While the Chongqing talks go on, Communist forces in south-east Shanxi defeat troops of the Nationalist general Yan Xishan who had moved into the Changzhi area to take it over.",
+      "zh": "重庆谈判还在进行，晋东南的中共军队击败了进入长治地区接收的阎锡山部。"
+    },
+    "detail": {
+      "en": "By the Communist Party's own count, 31,000 of its troops, helped by 50,000 militia, put more than 35,000 of Yan Xishan's men out of action and took Changzhi and the towns around it. Liu Bocheng and Deng Xiaoping, who commanded the Communist side, had been flown from Yan'an to the area on 25 August in an aircraft of the American observer group in Yan'an.",
+      "zh": "据中共的统计，其 3.1 万名部队在 5 万民兵配合下，使阎锡山部 3.5 万余人失去战斗力，占领长治及周围县城。指挥中共一方的刘伯承、邓小平，8 月 25 日刚由美军驻延安观察组的飞机从延安送到前线。"
+    },
+    "sources": [
+      "S302",
+      "S307"
+    ]
+  },
+  {
+    "id": "taiwan-handover",
+    "t": "1945-10-25",
+    "at": [
+      121.51,
+      25.04
+    ],
+    "displayOffset": [
+      -14,
+      0
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Taiwan handed over to the Republic of China",
+      "zh": "台湾由中华民国接收"
+    },
+    "summary": {
+      "en": "In Taipei the last Japanese Governor-General, Andō Rikichi, signs the surrender of Taiwan; fifty years of Japanese rule end and the island becomes a province of the Republic of China.",
+      "zh": "在台北，最后一任台湾总督安藤利吉签署投降书；日本对台湾五十年的统治结束，台湾成为中华民国的一个省。"
+    },
+    "detail": {
+      "en": "The ceremony took five minutes, in the hall of the Taipei Public Hall, today's Zhongshan Hall. The government called the handover guangfu, 'restoration', and used the word in new place names. Taiwan then had about 6 million people. The new provincial administration was headed by Chen Yi; in February 1947 anger at it would break out in the February 28 Incident.",
+      "zh": "仪式在台北公会堂（今中山堂）举行，历时 5 分钟。当时政府称之为“光复”，并用这个词给新地名命名。当时台湾约有 600 万人。新设的台湾省行政长官公署由陈仪主持；1947 年 2 月，民众对它的不满在二二八事件中爆发。"
+    },
+    "sources": [
+      "S313",
+      "S336",
+      "S317"
+    ]
+  },
+  {
+    "id": "soviet-conduct-manchuria",
+    "t": "1945-08-20",
+    "until": "1946-04-30",
+    "at": [
+      123.43,
+      41.8
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Soviet occupation of Manchuria: looting and violence",
+      "zh": "苏军占领东北：拆运与暴行"
+    },
+    "summary": {
+      "en": "Soviet troops occupying Manchuria loot homes, assault civilians and take away the machinery of its factories; Japanese settlers die in large numbers while fleeing.",
+      "zh": "占领东北的苏军抢劫民宅、侵害平民，拆走工厂的机器；逃难中的日本移民大批死亡。"
+    },
+    "detail": {
+      "en": "The American consul general in Mukden (Shenyang) reported in October 1945 that looting by Soviet officers and men was the outstanding feature of the occupation: soldiers entered homes in search of women, residents were held up and beaten in the streets, and people judged uncooperative were imprisoned or sent to Siberia. The Soviet state dismantled the machinery of modern plants and shipped it north; after visiting in June 1946 the American reparations envoy Edwin Pauley put the industry put out of action at about US$2 billion. Japanese settlers, cut off by the invasion, died in the fighting or of hunger and disease on the way south, and some children were left behind with Chinese families. Soviet troops planned to leave Manchuria by 30 April 1946; Communist forces took over many of the places they left.",
+      "zh": "美国驻沈阳总领事 1945 年 10 月报告：苏军官兵的抢掠是占领期间最突出的现象；士兵闯入民宅搜寻妇女，居民在街上被拦截、殴打，被认为不合作的人被关押或押往西伯利亚。苏联国家把现代工厂的机器拆下运走；美国赔偿事务代表鲍莱 1946 年 6 月考察后估计，被弄得无法生产的工业约值 20 亿美元。被战事隔断的日本移民，有的死于战斗，有的在南逃途中死于饥饿和疾病，一些孩子留在了中国人家里。苏军计划在 1946 年 4 月 30 日前撤出东北；它撤出的许多地方由中共军队接管。"
+    },
+    "sources": [
+      "S310",
+      "S311",
+      "S312",
+      "S315"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "ceasefire-1946",
+    "t": "1946-01-10",
+    "at": [
+      106.55,
+      29.56
+    ],
+    "displayOffset": [
+      14,
+      8
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ceasefire of January 1946",
+      "zh": "1946 年 1 月停战令"
+    },
+    "summary": {
+      "en": "With the American envoy George Marshall mediating, the two parties sign a ceasefire that takes effect at midnight on 13 January 1946; the north-east is left out of it in practice.",
+      "zh": "在美国特使马歇尔调处下，国共双方签署停战协定，停战令于 1946 年 1 月 13 日午夜生效；东北实际上不在其内。"
+    },
+    "detail": {
+      "en": "Marshall had arrived in December 1945. Under the agreement an Executive Headquarters sent field teams of Nationalist, Communist and American officers to the places where fighting broke out. A Political Consultative Conference of all parties met in Chongqing from 10 to 31 January. Fighting in Manchuria, which the ceasefire did not settle, grew through the spring.",
+      "zh": "马歇尔 1945 年 12 月来华。按照协定，军事调处执行部派出由国民党、中共和美国三方人员组成的执行小组，到发生冲突的地方调处。1 月 10 日至 31 日，各党派参加的政治协商会议在重庆召开。停战没有解决东北问题，那里的战斗在春天越打越大。"
+    },
+    "sources": [
+      "S303",
+      "S314"
+    ]
+  },
+  {
+    "id": "marshall-mission",
+    "t": "1945-12",
+    "until": "1947-01-06",
+    "at": [
+      118.78,
+      32.06
+    ],
+    "displayOffset": [
+      -14,
+      -10
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Marshall mission",
+      "zh": "马歇尔调处"
+    },
+    "summary": {
+      "en": "The American general George Marshall spends thirteen months trying to bring the Nationalists and Communists into one government and one army; the mission ends without agreement.",
+      "zh": "美国将军马歇尔花了十三个月，试图让国共两党组成联合政府、整编为一支军队；调处最终没有结果。"
+    },
+    "detail": {
+      "en": "President Truman appointed Marshall on 19 November 1945, and Marshall left for China on 14 December. He arranged the January 1946 ceasefire within weeks. But his instructions were to keep backing the Nationalist government even if talks failed, and he later wrote that each side had blocked a settlement: the Communists aimed at control of all China, and the Nationalists believed they could destroy the Communists by force. Truman announced his recall on 6 January 1947.",
+      "zh": "杜鲁门总统 1945 年 11 月 19 日任命马歇尔，马歇尔 12 月 14 日启程来华，几周内就促成了 1946 年 1 月的停战。但他接到的指示是：即使谈判失败，美国仍要支持国民政府。马歇尔后来写道，双方都阻挠了和解：中共要控制全中国，国民党以为能用武力消灭中共。1947 年 1 月 6 日，杜鲁门宣布召回马歇尔。"
+    },
+    "sources": [
+      "S314",
+      "S303"
+    ]
+  },
+  {
+    "id": "siping-1946",
+    "t": "1946-04-18",
+    "until": "1946-05-19",
+    "at": [
+      124.37,
+      43.17
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "ccp"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Siping",
+      "zh": "四平之战"
+    },
+    "summary": {
+      "en": "As Soviet troops leave Manchuria, Communist forces take Changchun and hold Siping for a month against Nationalist armies moving north; the Nationalists take Siping on 19 May and Changchun four days later.",
+      "zh": "苏军撤出东北之际，中共军队占领长春，在四平阻击北上的国民党军一个月；国民党军 5 月 19 日占领四平，四天后占领长春。"
+    },
+    "sources": [
+      "S303",
+      "S315"
+    ]
+  },
+  {
+    "id": "central-plains-1946",
+    "t": "1946-06-26",
+    "at": [
+      114.4,
+      31.6
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "ccp"
+    },
+    "result": "inconclusive",
+    "importance": 3,
+    "title": {
+      "en": "Attack on the Central Plains area",
+      "zh": "中原突围"
+    },
+    "summary": {
+      "en": "Nationalist armies attack the Communist Central Plains base on the Hubei–Henan border, and its troops break out of the encirclement. The Communist Party dates the full-scale civil war from this day.",
+      "zh": "国民党军围攻鄂豫边界的中共中原根据地，根据地部队突出包围。中共把这一天定为全面内战的开始。"
+    },
+    "sources": [
+      "S303"
+    ]
+  },
+  {
+    "id": "feb-28-incident",
+    "t": "1947-02-27",
+    "until": "1947-05-16",
+    "at": [
+      121.51,
+      25.05
+    ],
+    "displayOffset": [
+      0,
+      14
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "February 28 Incident",
+      "zh": "二二八事件"
+    },
+    "summary": {
+      "en": "A clash over contraband cigarettes in Taipei becomes an island-wide uprising against the provincial government; troops sent from the mainland crush it, and many thousands of people are killed.",
+      "zh": "台北一起查缉私烟的冲突演变成全岛反抗省政府的风潮；从大陆派来的军队镇压，数以千计、甚至上万人被杀。"
+    },
+    "detail": {
+      "en": "On 27 February 1947 agents seizing contraband tobacco struck the widow Lin Chiang-mai, a cigarette seller, near the Tianma tea house in Taipei. The next day guards at the Chief Executive's office fired on protesters, and martial law was declared that afternoon. Troops sent from the mainland landed at Keelung on 8 March and began killing without discrimination; armed raids and 'village cleansing' followed until 16 May. A 1992 Executive Yuan study estimated 18,000 to 28,000 killed; the Communist Party chronicle says more than 30,000; the 228 Memorial Foundation says the exact number cannot be known.",
+      "zh": "1947 年 2 月 27 日，查缉私烟人员在台北天马茶房附近打伤贩烟的寡妇林江迈。次日，长官公署卫兵向请愿民众开枪，当天下午宣布戒严。从大陆调来的军队 3 月 8 日在基隆登陆后开始滥杀，随后的武装搜捕和“清乡”一直持续到 5 月 16 日。行政院 1992 年的研究报告估计死亡 1.8 万至 2.8 万人；中共大事记说三万多人；二二八基金会认为确切人数无法查明。"
+    },
+    "sources": [
+      "S317",
+      "S318",
+      "S304",
+      "S319"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "yanan-1947",
+    "t": "1947-03-19",
+    "at": [
+      109.49,
+      36.59
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "ccp"
+    },
+    "forces": {
+      "kmt-gov": 250000
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Nationalists take Yan'an",
+      "zh": "国民党军占领延安"
+    },
+    "summary": {
+      "en": "Hu Zongnan's armies take Yan'an, the Communist capital since 1937; the party's leaders have left the day before and stay on the move in northern Shaanxi.",
+      "zh": "胡宗南部占领 1937 年以来中共中央所在的延安；中共领导人前一天已经撤出，此后在陕北辗转。"
+    },
+    "detail": {
+      "en": "By the Communist Party's count, Hu Zongnan attacked northern Shaanxi with 250,000 men from 13 March 1947. Mao Zedong, Zhou Enlai and Ren Bishi stayed in northern Shaanxi, while other leaders went east to Hebei. Communist forces retook Yan'an in April 1948.",
+      "zh": "据中共统计，胡宗南 1947 年 3 月 13 日起以 25 万人进攻陕北。毛泽东、周恩来、任弼时留在陕北，其他领导人东渡黄河去了河北。1948 年 4 月中共军队重新占领延安。"
+    },
+    "sources": [
+      "S304",
+      "S305",
+      "S323"
+    ]
+  },
+  {
+    "id": "menglianggu",
+    "t": "1947-05-13",
+    "until": "1947-05-16",
+    "at": [
+      118.12,
+      35.57
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "ccp",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Menglianggu",
+      "zh": "孟良崮战役"
+    },
+    "summary": {
+      "en": "In the hills of central Shandong, Communist forces surround and destroy the Nationalist Reorganised 74th Division, one of the government's best-equipped units, more than 32,000 men by the Communist count.",
+      "zh": "在鲁中山区，中共军队包围并全歼国民政府装备最好的部队之一——整编第七十四师，据中共统计三万二千余人。"
+    },
+    "sources": [
+      "S304"
+    ]
+  },
+  {
+    "id": "yellow-river-crossing-1947",
+    "t": "1947-06-30",
+    "at": [
+      115.75,
+      35.85
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "ccp",
+      "defender": "kmt-gov"
+    },
+    "forces": {
+      "ccp": 120000
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Liu–Deng army crosses the Yellow River",
+      "zh": "刘邓大军强渡黄河"
+    },
+    "summary": {
+      "en": "About 120,000 men under Liu Bocheng and Deng Xiaoping cross the Yellow River into south-west Shandong, carrying the war into Nationalist-held country.",
+      "zh": "刘伯承、邓小平率约 12 万人渡过黄河进入鲁西南，把战争打进国民政府控制区。"
+    },
+    "detail": {
+      "en": "They crossed on the night of 30 June 1947 between Zhangqiu town and Linpuji. After a month of fighting in south-west Shandong they marched south in August, without a supply base, through the flooded plain left by the breach of the Yellow River dikes in 1938, across the Huai on 27 August and into the Dabie Mountains between Hubei, Henan and Anhui. Their losses over the following months were heavy.",
+      "zh": "部队 1947 年 6 月 30 日夜在张秋镇至临濮集之间渡河，在鲁西南打了一个月，8 月起不要后方、向南跃进，穿过 1938 年黄河决堤留下的黄泛区，8 月 27 日渡过淮河，进入鄂豫皖交界的大别山。此后几个月部队伤亡很大。"
+    },
+    "sources": [
+      "S304",
+      "S335"
+    ]
+  },
+  {
+    "id": "changchun-siege",
+    "t": "1948-06",
+    "until": "1948-10-19",
+    "at": [
+      125.32,
+      43.88
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "title": {
+      "en": "Siege of Changchun",
+      "zh": "长春围城"
+    },
+    "summary": {
+      "en": "Communist forces blockade Nationalist-held Changchun for about five months to starve the garrison out; tens of thousands of civilians, perhaps well over 100,000, die of hunger.",
+      "zh": "中共军队围困国民党军据守的长春约五个月，要把守军饿垮；数万、可能超过十万平民饿死。"
+    },
+    "detail": {
+      "en": "About 400,000 residents and 100,000 soldiers and officials were inside when the blockade closed in June 1948. The garrison kept the food for the army; the besiegers would not let civilians through their lines, and in August up to 80,000 people were stranded between the two sides. From 11 September those who wished to leave were let out. The garrison surrendered between 17 and 21 October. Estimates of the dead range from 58,063, the figure of a Jilin writer who defends the besiegers, to about 150,000, the figure of a PLA officer whose book was banned in 1990; the New York Times put it at at least 160,000.",
+      "zh": "1948 年 6 月封锁合围时，城里约有 40 万居民和 10 万军政人员。守军把粮食留给军队；围城一方不放平民通过封锁线，8 月间最多有 8 万人困在两军之间。9 月 11 日起，愿意出城的人才被放行。守军在 10 月 17 日至 21 日间起义、投降。死亡人数的估计，从为围城一方辩护的吉林作家给出的 58,063 人，到 1990 年被禁的解放军军官著作给出的约 15 万人；《纽约时报》称至少 16 万人。"
+    },
+    "sources": [
+      "S324",
+      "S325",
+      "S326",
+      "S305"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "liaoshen",
+    "t": "1948-09-12",
+    "until": "1948-11-02",
+    "at": [
+      121.13,
+      41.1
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "ccp",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Liaoshen campaign",
+      "zh": "辽沈战役"
+    },
+    "summary": {
+      "en": "Communist armies cut the railway corridor between Manchuria and north China, take Jinzhou on 15 October and destroy the Nationalist armies in the north-east; Shenyang falls on 2 November.",
+      "zh": "中共军队切断东北与华北之间的铁路走廊，10 月 15 日攻克锦州，歼灭东北的国民党军；11 月 2 日占领沈阳。"
+    },
+    "detail": {
+      "en": "By the Communist Party's count the campaign lasted 52 days, cost the Communist side more than 69,000 casualties, and put more than 470,000 Nationalist troops out of action, counting killed, wounded, captured and those who changed sides. Nationalist reinforcements sent by sea to Huludao could not break through to Jinzhou.",
+      "zh": "据中共统计，战役历时 52 天，中共军队伤亡 6.9 万余人，国民党军被歼（含毙伤、俘虏、起义、投诚）47 万余人。国民党从海路调到葫芦岛的援军没能打到锦州。"
+    },
+    "sources": [
+      "S305",
+      "S323"
+    ]
+  },
+  {
+    "id": "huaihai",
+    "t": "1948-11-06",
+    "until": "1949-01-10",
+    "at": [
+      117.18,
+      34.26
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "ccp",
+      "defender": "kmt-gov"
+    },
+    "forces": {
+      "kmt-gov": 800000,
+      "ccp": 600000
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Huaihai campaign (Xubeng)",
+      "zh": "淮海战役（徐蚌会战）"
+    },
+    "summary": {
+      "en": "In 66 days on the plains around Xuzhou, Communist armies encircle and destroy the main Nationalist field armies north of the Yangtze.",
+      "zh": "在徐州周围的平原上，中共军队用 66 天包围并歼灭了长江以北的国民党军主力。"
+    },
+    "detail": {
+      "en": "The Communist side calls it the Huaihai campaign, the Nationalist side the Battle of Xuzhou–Bengbu. By the Communist count about 800,000 Nationalist and 600,000 Communist troops took part; the Communists suffered 130,000 casualties and put 555,000 Nationalist troops out of action, and 5.43 million civilians were mobilised to carry supplies for the Communist armies. A Taiwanese army journal puts Nationalist losses in this and the Pingjin campaign together at about 1.5 million.",
+      "zh": "中共称淮海战役，国民党称徐蚌会战。据中共统计，国民党军投入约 80 万人、中共军队 60 万人；中共军队伤亡 13 万人，国民党军被歼 55.5 万人；为中共军队运送物资的民工达 543 万人。台湾陆军刊物估计国军在这一战和平津会战中共损失约 150 万人。"
+    },
+    "sources": [
+      "S306",
+      "S327"
+    ]
+  },
+  {
+    "id": "pingjin",
+    "t": "1948-11-29",
+    "until": "1949-01-31",
+    "at": [
+      117.2,
+      39.13
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "ccp",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Pingjin campaign",
+      "zh": "平津战役"
+    },
+    "summary": {
+      "en": "Communist armies from Manchuria and north China cut off Fu Zuoyi's forces around Beiping and Tianjin, storm Tianjin on 15 January 1949 and accept the surrender of Beiping without a battle.",
+      "zh": "东北和华北的中共军队把傅作义部分割包围在北平、天津一带，1949 年 1 月 15 日攻下天津，北平未经战斗即易手。"
+    },
+    "detail": {
+      "en": "By the Communist Party's count the campaign lasted 64 days and cost the Communist side 39,000 casualties; more than 520,000 Nationalist troops were put out of action or taken into the Communist army.",
+      "zh": "据中共统计，战役历时 64 天，中共军队伤亡 3.9 万人；国民党军 52 万余人被歼或被改编。"
+    },
+    "sources": [
+      "S305",
+      "S306"
+    ]
+  },
+  {
+    "id": "beiping-1949",
+    "t": "1949-01-31",
+    "at": [
+      116.39,
+      39.91
+    ],
+    "displayOffset": [
+      -14,
+      6
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Beiping changes hands",
+      "zh": "北平易手"
+    },
+    "summary": {
+      "en": "Fu Zuoyi agrees to have his troops leave Beiping and be reorganised; Communist troops enter the city on 31 January 1949, and the old capital is spared a battle.",
+      "zh": "傅作义同意部队出城接受改编；1949 年 1 月 31 日中共军队进入北平，古都免于战火。"
+    },
+    "sources": [
+      "S306"
+    ]
+  },
+  {
+    "id": "yangtze-crossing",
+    "t": "1949-04-20",
+    "until": "1949-04-23",
+    "at": [
+      118.2,
+      31.1
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "ccp",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Yangtze crossing",
+      "zh": "渡江战役"
+    },
+    "summary": {
+      "en": "After peace talks in Beiping fail, Communist armies cross the Yangtze on a wide front upstream and downstream of Nanjing.",
+      "zh": "北平和谈破裂后，中共军队在南京上下游的宽大江面上渡过长江。"
+    },
+    "detail": {
+      "en": "The Nanjing government, now led by acting president Li Zongren after Chiang Kai-shek stepped down in January, refused the final peace terms on 20 April. The crossings began that night. Communist forces took Nanjing on 23 April, Hangzhou on 3 May, Wuhan in mid-May and Shanghai on 27 May.",
+      "zh": "1 月蒋介石“引退”后由李宗仁代理总统的南京政府，4 月 20 日拒绝了最后的和平协定，当夜渡江开始。中共军队 4 月 23 日占领南京，5 月 3 日占领杭州，5 月中旬占领武汉，5 月 27 日占领上海。"
+    },
+    "sources": [
+      "S306",
+      "S327",
+      "S323"
+    ]
+  },
+  {
+    "id": "nanjing-1949",
+    "t": "1949-04-23",
+    "at": [
+      118.78,
+      32.05
+    ],
+    "displayOffset": [
+      0,
+      14
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Communist forces take Nanjing",
+      "zh": "中共军队占领南京"
+    },
+    "summary": {
+      "en": "Communist troops enter Nanjing, the Nationalist capital; the government has already moved to Guangzhou.",
+      "zh": "中共军队进入国民政府首都南京；政府此前已迁往广州。"
+    },
+    "sources": [
+      "S306",
+      "S327"
+    ]
+  },
+  {
+    "id": "martial-law-taiwan-1949",
+    "t": "1949-05-20",
+    "at": [
+      121.51,
+      25.04
+    ],
+    "displayOffset": [
+      14,
+      0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Martial law in Taiwan",
+      "zh": "台湾戒严"
+    },
+    "summary": {
+      "en": "Chen Cheng, governor of Taiwan, declares martial law across the island; it lasts until 15 July 1987, 38 years.",
+      "zh": "台湾省主席陈诚宣布全省戒严，一直到 1987 年 7 月 15 日才解除，历时 38 年。"
+    },
+    "sources": [
+      "S331",
+      "S332"
+    ]
+  },
+  {
+    "id": "prc-founded",
+    "t": "1949-10-01",
+    "at": [
+      116.39,
+      39.91
+    ],
+    "displayOffset": [
+      -14,
+      -8
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "People's Republic of China proclaimed",
+      "zh": "中华人民共和国成立"
+    },
+    "summary": {
+      "en": "In Beijing, as Beiping is renamed, Mao Zedong proclaims the People's Republic of China and its Central People's Government.",
+      "zh": "在由北平改名的北京，毛泽东宣布中华人民共和国中央人民政府成立。"
+    },
+    "detail": {
+      "en": "The proclamation called the new government the only legal government representing the people of China. The Soviet Union recognised it the next day. The Republic of China's government, by then in Guangzhou and soon in Chongqing and Chengdu, continued to claim the same.",
+      "zh": "公告称中央人民政府是代表全国人民的唯一合法政府。苏联次日予以承认。当时在广州、随后迁往重庆、成都的中华民国政府，同样宣称自己代表中国。"
+    },
+    "sources": [
+      "S306",
+      "S329"
+    ]
+  },
+  {
+    "id": "guningtou",
+    "t": "1949-10-25",
+    "until": "1949-10-27",
+    "at": [
+      118.33,
+      24.49
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "ccp",
+      "defender": "kmt-gov"
+    },
+    "forces": {
+      "ccp": 9086
+    },
+    "casualties": {
+      "ccp": 3511,
+      "kmt-gov": 1267
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Guningtou (Kinmen)",
+      "zh": "古宁头战役（金门战役）"
+    },
+    "summary": {
+      "en": "Communist troops landing on Kinmen, off Xiamen, are defeated in three days of fighting; the island stays under the Republic of China.",
+      "zh": "在厦门外海金门登陆的中共军队，经三天战斗失败；金门仍由中华民国控制。"
+    },
+    "detail": {
+      "en": "By the figures in a Taiwanese army journal, 9,086 people landed on 25–26 October 1949, 8,736 of them soldiers and 350 boatmen and porters; there were not enough boats to bring reinforcements. 3,511 of the attackers were killed and 5,175 captured; the defenders lost 1,267 killed and 1,982 wounded.",
+      "zh": "据台湾陆军刊物的统计，1949 年 10 月 25 日至 26 日实际登陆 9,086 人，其中军人 8,736 人、船工民伕 350 人；船只不够，援兵上不去。登陆部队阵亡 3,511 人、被俘 5,175 人；守军阵亡 1,267 人、负伤 1,982 人。"
+    },
+    "sources": [
+      "S327"
+    ]
+  },
+  {
+    "id": "roc-to-taipei",
+    "t": "1949-12-07",
+    "at": [
+      121.51,
+      25.04
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Republic of China government moves to Taipei",
+      "zh": "中华民国政府迁往台北"
+    },
+    "summary": {
+      "en": "The Nationalist government announces that it is moving its seat to Taipei; the Executive Yuan meets there from 9 December, and Chiang Kai-shek flies from Chengdu to Taiwan on 10 December.",
+      "zh": "国民政府宣布迁往台北；行政院 12 月 9 日起在台北办公，蒋介石 12 月 10 日从成都飞往台湾。"
+    },
+    "detail": {
+      "en": "Between 1948 and 1950 about 1 million soldiers and civilians, by one count, moved from the mainland to Taiwan, an island of about 6 million; other estimates go as high as 2.5 million.",
+      "zh": "据一种统计，1948 至 1950 年间约有 100 万军民从大陆迁到当时约 600 万人口的台湾；其他估计最高达 250 万。"
+    },
+    "sources": [
+      "S330",
+      "S329",
+      "S328",
+      "S313"
+    ]
   }
 ]

@@ -357,5 +357,2112 @@
     },
     "kind": "land",
     "certainty": "approximate"
+  },
+  {
+    "id": "nra-1928-jinpu",
+    "from": "1928-04",
+    "to": "1928-05-01",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          117.18,
+          34.26
+        ],
+        [
+          117.26,
+          34.79
+        ],
+        [
+          117.16,
+          35.08
+        ],
+        [
+          116.83,
+          35.55
+        ],
+        [
+          117.09,
+          36.19
+        ],
+        [
+          117.0,
+          36.67
+        ]
+      ]
+    },
+    "holder": "kmt-gov",
+    "linger": "1928-12-31",
+    "label": {
+      "en": "Northern Expedition, 1928: up the Tianjin–Pukou railway to Jinan",
+      "zh": "1928 年北伐：沿津浦铁路到济南"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "nra-1928-beijing",
+    "from": "1928-05",
+    "to": "1928-06-08",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          112.55,
+          37.87
+        ],
+        [
+          113.58,
+          37.86
+        ],
+        [
+          114.51,
+          38.04
+        ],
+        [
+          114.99,
+          38.52
+        ],
+        [
+          115.46,
+          38.87
+        ],
+        [
+          115.97,
+          39.49
+        ],
+        [
+          116.4,
+          39.9
+        ]
+      ]
+    },
+    "holder": "kmt-gov",
+    "linger": "1928-12-31",
+    "label": {
+      "en": "Northern Expedition, 1928: Shanxi troops to Beijing",
+      "zh": "1928 年北伐：晋军进入北京"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "japan-mukden-jilin-cn",
+    "from": "1931-09-18",
+    "to": "1931-09-21",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          123.43,
+          41.8
+        ],
+        [
+          123.84,
+          42.29
+        ],
+        [
+          124.04,
+          42.55
+        ],
+        [
+          124.37,
+          43.17
+        ],
+        [
+          124.82,
+          43.5
+        ],
+        [
+          125.32,
+          43.88
+        ],
+        [
+          126.55,
+          43.84
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1932-06-30",
+    "label": {
+      "en": "Kwantung Army: Shenyang to Changchun and Jilin",
+      "zh": "关东军：沈阳—长春—吉林"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "japan-qiqihar-cn",
+    "from": "1931-11-04",
+    "to": "1931-11-19",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          122.79,
+          45.34
+        ],
+        [
+          123.3,
+          46.1
+        ],
+        [
+          123.62,
+          46.8
+        ],
+        [
+          123.83,
+          47.17
+        ],
+        [
+          123.95,
+          47.34
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1932-06-30",
+    "label": {
+      "en": "Kwantung Army: Taonan to Qiqihar",
+      "zh": "关东军：洮南—齐齐哈尔"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "japan-jinzhou-cn",
+    "from": "1931-12",
+    "to": "1932-01-03",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          123.43,
+          41.8
+        ],
+        [
+          122.83,
+          41.99
+        ],
+        [
+          122.12,
+          41.69
+        ],
+        [
+          121.13,
+          41.1
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1932-06-30",
+    "label": {
+      "en": "Kwantung Army: Shenyang to Jinzhou",
+      "zh": "关东军：沈阳—锦州"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "japan-harbin-cn",
+    "from": "1932-01",
+    "to": "1932-02-05",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          125.32,
+          43.88
+        ],
+        [
+          125.7,
+          44.53
+        ],
+        [
+          126.3,
+          45.38
+        ],
+        [
+          126.63,
+          45.75
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1932-06-30",
+    "label": {
+      "en": "Kwantung Army: Changchun to Harbin",
+      "zh": "关东军：长春—哈尔滨"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "long-march-central",
+    "from": "1934-10-16",
+    "to": "1935-01-07",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          116.03,
+          25.89
+        ],
+        [
+          115.41,
+          25.95
+        ],
+        [
+          114.92,
+          25.39
+        ],
+        [
+          113.68,
+          25.55
+        ],
+        [
+          111.6,
+          25.53
+        ],
+        [
+          111.07,
+          25.93
+        ],
+        [
+          110.0,
+          25.8
+        ],
+        [
+          109.14,
+          26.23
+        ],
+        [
+          108.44,
+          26.73
+        ],
+        [
+          107.6,
+          27.25
+        ],
+        [
+          106.93,
+          27.7
+        ]
+      ]
+    },
+    "holder": "ccp",
+    "strength": 86000,
+    "linger": "1936-12-31",
+    "label": {
+      "en": "Long March: the Central Red Army, Ruijin to Zunyi",
+      "zh": "长征：中央红军，瑞金—遵义"
+    },
+    "kind": "land"
+  },
+  {
+    "id": "long-march-4th-front",
+    "from": "1935-03",
+    "to": "1936-10-09",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          106.75,
+          31.86
+        ],
+        [
+          105.93,
+          31.73
+        ],
+        [
+          104.74,
+          31.78
+        ],
+        [
+          104.45,
+          31.83
+        ],
+        [
+          103.85,
+          31.68
+        ],
+        [
+          103.17,
+          31.43
+        ],
+        [
+          102.36,
+          31.0
+        ],
+        [
+          100.68,
+          31.39
+        ],
+        [
+          99.99,
+          31.62
+        ],
+        [
+          101.7,
+          32.9
+        ],
+        [
+          103.25,
+          33.64
+        ],
+        [
+          104.04,
+          34.43
+        ],
+        [
+          105.05,
+          35.69
+        ]
+      ]
+    },
+    "holder": "ccp",
+    "linger": "1936-12-31",
+    "label": {
+      "en": "Long March: Fourth Front Army (simplified)",
+      "zh": "长征：红四方面军（简化）"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "long-march-2nd-front",
+    "from": "1935-11",
+    "to": "1936-10-22",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          110.16,
+          29.4
+        ],
+        [
+          110.59,
+          27.91
+        ],
+        [
+          108.23,
+          27.51
+        ],
+        [
+          106.03,
+          27.03
+        ],
+        [
+          105.29,
+          27.3
+        ],
+        [
+          104.28,
+          26.86
+        ],
+        [
+          104.1,
+          26.22
+        ],
+        [
+          102.85,
+          25.5
+        ],
+        [
+          100.17,
+          26.56
+        ],
+        [
+          99.96,
+          26.86
+        ],
+        [
+          99.7,
+          27.83
+        ],
+        [
+          99.8,
+          28.93
+        ],
+        [
+          100.27,
+          29.99
+        ],
+        [
+          99.99,
+          31.62
+        ],
+        [
+          101.7,
+          32.9
+        ],
+        [
+          103.25,
+          33.64
+        ],
+        [
+          104.04,
+          34.43
+        ],
+        [
+          105.72,
+          35.82
+        ]
+      ]
+    },
+    "holder": "ccp",
+    "linger": "1936-12-31",
+    "label": {
+      "en": "Long March: 2nd and 6th Army Groups, later the Second Front Army (simplified)",
+      "zh": "长征：红二、六军团（后为红二方面军，简化）"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "long-march-central-north",
+    "from": "1935-01-07",
+    "to": "1935-10-19",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          106.93,
+          27.7
+        ],
+        [
+          105.95,
+          28.1
+        ],
+        [
+          105.07,
+          27.84
+        ],
+        [
+          106.4,
+          27.75
+        ],
+        [
+          106.63,
+          26.65
+        ],
+        [
+          103.8,
+          25.5
+        ],
+        [
+          102.36,
+          26.27
+        ],
+        [
+          102.25,
+          26.65
+        ],
+        [
+          102.26,
+          27.9
+        ],
+        [
+          102.17,
+          28.55
+        ],
+        [
+          102.3,
+          29.25
+        ],
+        [
+          102.23,
+          29.91
+        ],
+        [
+          102.75,
+          30.07
+        ],
+        [
+          102.81,
+          30.37
+        ],
+        [
+          102.68,
+          30.88
+        ],
+        [
+          102.36,
+          31.0
+        ],
+        [
+          102.2,
+          31.9
+        ],
+        [
+          103.2,
+          32.4
+        ],
+        [
+          103.25,
+          33.64
+        ],
+        [
+          103.85,
+          34.12
+        ],
+        [
+          104.25,
+          34.23
+        ],
+        [
+          105.24,
+          35.21
+        ],
+        [
+          106.25,
+          35.85
+        ],
+        [
+          108.18,
+          36.93
+        ]
+      ]
+    },
+    "holder": "ccp",
+    "strength": 30000,
+    "linger": "1936-12-31",
+    "label": {
+      "en": "Long March: the Central Red Army, Zunyi to Wuqi",
+      "zh": "长征：中央红军，遵义—吴起"
+    },
+    "kind": "land"
+  },
+  {
+    "id": "japan-xuzhou-north-cn",
+    "from": "1938-03",
+    "to": "1938-05-19",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          117.0,
+          36.65
+        ],
+        [
+          117.09,
+          36.19
+        ],
+        [
+          116.83,
+          35.55
+        ],
+        [
+          116.97,
+          35.4
+        ],
+        [
+          117.16,
+          35.08
+        ],
+        [
+          117.27,
+          34.8
+        ],
+        [
+          117.36,
+          34.6
+        ],
+        [
+          117.18,
+          34.26
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1938-07-31",
+    "label": {
+      "en": "Japanese advance on Xuzhou from the north",
+      "zh": "日军北路进攻徐州"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "japan-xuzhou-south-cn",
+    "from": "1938-04-13",
+    "to": "1938-05-19",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          117.39,
+          32.92
+        ],
+        [
+          117.19,
+          32.96
+        ],
+        [
+          116.56,
+          33.27
+        ],
+        [
+          116.45,
+          33.93
+        ],
+        [
+          116.94,
+          34.19
+        ],
+        [
+          117.18,
+          34.26
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1938-07-31",
+    "label": {
+      "en": "Japanese advance on Xuzhou from the south",
+      "zh": "日军南路进攻徐州"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "japan-wuhan-north-cn",
+    "from": "1938-06-09",
+    "to": "1938-10-25",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          116.95,
+          31.46
+        ],
+        [
+          116.95,
+          31.04
+        ],
+        [
+          116.58,
+          30.63
+        ],
+        [
+          116.3,
+          30.45
+        ],
+        [
+          116.13,
+          30.15
+        ],
+        [
+          115.94,
+          30.07
+        ],
+        [
+          115.58,
+          30.14
+        ],
+        [
+          115.4,
+          29.88
+        ],
+        [
+          115.43,
+          30.23
+        ],
+        [
+          115.26,
+          30.45
+        ],
+        [
+          114.87,
+          30.45
+        ],
+        [
+          114.28,
+          30.6
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1939-01-31",
+    "label": {
+      "en": "Japanese advance on Wuhan north of the Yangtze",
+      "zh": "日军沿长江北岸进攻武汉"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "japan-wuhan-yangtze-cn",
+    "from": "1938-06-09",
+    "to": "1938-10-26",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          117.05,
+          30.53
+        ],
+        [
+          116.55,
+          29.9
+        ],
+        [
+          116.22,
+          29.73
+        ],
+        [
+          115.99,
+          29.71
+        ],
+        [
+          115.67,
+          29.68
+        ],
+        [
+          115.21,
+          29.83
+        ],
+        [
+          114.98,
+          30.1
+        ],
+        [
+          114.89,
+          30.39
+        ],
+        [
+          114.31,
+          30.55
+        ]
+      ]
+    },
+    "holder": "japan",
+    "strength": 300000,
+    "linger": "1939-01-31",
+    "label": {
+      "en": "Japanese advance on Wuhan up the Yangtze",
+      "zh": "日军溯长江进攻武汉"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "japan-bias-bay-cn",
+    "from": "1938-10-12",
+    "to": "1938-10-21",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          114.6,
+          22.7
+        ],
+        [
+          114.47,
+          22.8
+        ],
+        [
+          114.41,
+          23.11
+        ],
+        [
+          114.29,
+          23.17
+        ],
+        [
+          113.81,
+          23.29
+        ],
+        [
+          113.26,
+          23.13
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1939-01-31",
+    "label": {
+      "en": "Japanese landing at Bias Bay and advance on Guangzhou",
+      "zh": "日军大亚湾登陆，进攻广州"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "burma-road",
+    "from": "1938-01",
+    "to": "1938-08-31",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          97.75,
+          22.93
+        ],
+        [
+          98.07,
+          24.08
+        ],
+        [
+          98.29,
+          24.26
+        ],
+        [
+          98.58,
+          24.43
+        ],
+        [
+          98.69,
+          24.59
+        ],
+        [
+          99.16,
+          25.11
+        ],
+        [
+          100.23,
+          25.6
+        ],
+        [
+          101.55,
+          25.03
+        ],
+        [
+          102.71,
+          25.04
+        ]
+      ]
+    },
+    "holder": "kmt-gov",
+    "linger": "1942-04-29",
+    "label": {
+      "en": "Burma Road: Lashio to Kunming",
+      "zh": "滇缅公路：腊戍至昆明"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "expedition-1942-cn",
+    "from": "1942-02",
+    "to": "1942-03-20",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          99.16,
+          25.11
+        ],
+        [
+          98.69,
+          24.59
+        ],
+        [
+          98.58,
+          24.43
+        ],
+        [
+          98.07,
+          24.08
+        ],
+        [
+          97.75,
+          22.93
+        ],
+        [
+          96.08,
+          21.97
+        ],
+        [
+          95.86,
+          20.88
+        ],
+        [
+          96.21,
+          19.74
+        ],
+        [
+          96.43,
+          18.94
+        ]
+      ]
+    },
+    "holder": "kmt-gov",
+    "strength": 100000,
+    "linger": "1942-05-31",
+    "label": {
+      "en": "Chinese Expeditionary Force into Burma, 1942",
+      "zh": "中国远征军入缅（1942）"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "hump-airlift",
+    "from": "1942-07",
+    "to": "1942-08",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          95.33,
+          27.53
+        ],
+        [
+          102.71,
+          25.04
+        ]
+      ]
+    },
+    "holder": "kmt-gov",
+    "linger": "1945-08-15",
+    "label": {
+      "en": "The Hump: airlift from Assam to Kunming",
+      "zh": "驼峰航线：阿萨姆至昆明"
+    },
+    "kind": "air",
+    "certainty": "approximate"
+  },
+  {
+    "id": "expedition-india-1944-cn",
+    "from": "1943-10",
+    "to": "1944-08-03",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          95.73,
+          27.29
+        ],
+        [
+          96.2,
+          26.68
+        ],
+        [
+          96.5,
+          26.35
+        ],
+        [
+          96.7,
+          25.52
+        ],
+        [
+          96.94,
+          25.3
+        ],
+        [
+          97.39,
+          25.38
+        ]
+      ]
+    },
+    "holder": "kmt-gov",
+    "linger": "1945-01-31",
+    "label": {
+      "en": "Chinese Army in India: Ledo to Myitkyina",
+      "zh": "中国驻印军：雷多至密支那"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "expedition-yunnan-1944-cn",
+    "from": "1944-05",
+    "to": "1945-01-19",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          99.16,
+          25.11
+        ],
+        [
+          98.69,
+          24.59
+        ],
+        [
+          98.58,
+          24.43
+        ],
+        [
+          98.29,
+          24.26
+        ],
+        [
+          98.07,
+          24.08
+        ]
+      ]
+    },
+    "holder": "kmt-gov",
+    "linger": "1945-03-31",
+    "label": {
+      "en": "Chinese Expeditionary Force across the Salween, 1944",
+      "zh": "中国远征军强渡怒江反攻（1944）"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "ichigo-henan-cn",
+    "from": "1944-04",
+    "to": "1944-06",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          114.02,
+          34.9
+        ],
+        [
+          113.65,
+          34.76
+        ],
+        [
+          113.74,
+          34.4
+        ],
+        [
+          113.85,
+          34.04
+        ],
+        [
+          112.84,
+          34.17
+        ],
+        [
+          112.45,
+          34.62
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1944-12-31",
+    "label": {
+      "en": "Operation Ichi-Go, first phase: Henan",
+      "zh": "一号作战第一阶段：河南"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "ichigo-hunan-guangxi-cn",
+    "from": "1944-05",
+    "to": "1944-12-02",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          113.13,
+          29.36
+        ],
+        [
+          112.94,
+          28.23
+        ],
+        [
+          112.94,
+          27.83
+        ],
+        [
+          112.57,
+          26.89
+        ],
+        [
+          111.85,
+          26.58
+        ],
+        [
+          111.61,
+          26.22
+        ],
+        [
+          111.07,
+          25.93
+        ],
+        [
+          110.29,
+          25.27
+        ],
+        [
+          109.41,
+          24.33
+        ],
+        [
+          108.06,
+          24.69
+        ],
+        [
+          107.54,
+          24.98
+        ],
+        [
+          107.54,
+          25.83
+        ]
+      ]
+    },
+    "holder": "japan",
+    "strength": 500000,
+    "linger": "1945-02-28",
+    "label": {
+      "en": "Operation Ichi-Go, second phase: Hunan and Guangxi",
+      "zh": "一号作战第二阶段：湖南、广西"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "soviet-transbaikal-cn",
+    "from": "1945-08-09",
+    "to": "1945-08-19",
+    "holder": "soviet-union",
+    "kind": "land",
+    "strength": 654040,
+    "linger": "1945-10-31",
+    "label": {
+      "en": "Soviet Trans-Baikal Front over the Greater Khingan to Changchun and Shenyang",
+      "zh": "苏军外贝加尔方面军翻越大兴安岭指向长春和沈阳"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          117.3,
+          47.2
+        ],
+        [
+          118.8,
+          46.8
+        ],
+        [
+          120.1,
+          46.4
+        ],
+        [
+          121.3,
+          45.9
+        ],
+        [
+          122.83,
+          45.34
+        ],
+        [
+          124,
+          44.6
+        ],
+        [
+          125.32,
+          43.88
+        ],
+        [
+          124.35,
+          42.85
+        ],
+        [
+          123.43,
+          41.8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "soviet-1st-far-east-cn",
+    "from": "1945-08-09",
+    "to": "1945-08-20",
+    "holder": "soviet-union",
+    "kind": "land",
+    "strength": 586589,
+    "linger": "1945-10-31",
+    "label": {
+      "en": "Soviet 1st Far Eastern Front through Mudanjiang to Harbin",
+      "zh": "苏军远东第一方面军经牡丹江指向哈尔滨"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          131.67,
+          44.4
+        ],
+        [
+          131.15,
+          44.4
+        ],
+        [
+          130.52,
+          44.92
+        ],
+        [
+          129.6,
+          44.58
+        ],
+        [
+          129.38,
+          44.57
+        ],
+        [
+          127.95,
+          45.2
+        ],
+        [
+          126.95,
+          45.55
+        ],
+        [
+          126.63,
+          45.75
+        ]
+      ]
+    }
+  },
+  {
+    "id": "soviet-2nd-far-east-cn",
+    "from": "1945-08-09",
+    "to": "1945-08-18",
+    "holder": "soviet-union",
+    "kind": "land",
+    "strength": 337096,
+    "linger": "1945-10-31",
+    "label": {
+      "en": "Soviet 2nd Far Eastern Front up the Sungari to Harbin",
+      "zh": "苏军远东第二方面军沿松花江指向哈尔滨"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          132.95,
+          47.95
+        ],
+        [
+          132.5,
+          47.65
+        ],
+        [
+          132,
+          47.25
+        ],
+        [
+          130.36,
+          46.8
+        ],
+        [
+          129.56,
+          46.32
+        ],
+        [
+          128.8,
+          45.85
+        ],
+        [
+          127.6,
+          45.8
+        ],
+        [
+          126.63,
+          45.75
+        ]
+      ]
+    }
+  },
+  {
+    "id": "us-airlift-nanjing-cn",
+    "from": "1945-09-05",
+    "to": "1945-09-12",
+    "holder": "kmt-gov",
+    "kind": "air",
+    "linger": "1945-11-30",
+    "label": {
+      "en": "US aircraft fly the New 6th Army from Zhijiang to Nanjing",
+      "zh": "美军飞机把新六军从芷江运到南京"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          109.68,
+          27.44
+        ],
+        [
+          112.0,
+          28.9
+        ],
+        [
+          114.6,
+          30.3
+        ],
+        [
+          116.9,
+          31.3
+        ],
+        [
+          118.8,
+          32.04
+        ]
+      ]
+    }
+  },
+  {
+    "id": "us-airlift-beiping-cn",
+    "from": "1945-10-06",
+    "to": "1945-10-29",
+    "holder": "kmt-gov",
+    "kind": "air",
+    "strength": 30000,
+    "linger": "1946-01-31",
+    "label": {
+      "en": "US aircraft fly the 92nd Army from Hankou to Beiping",
+      "zh": "美军飞机把第九十二军从汉口运到北平"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          114.3,
+          30.6
+        ],
+        [
+          114.8,
+          32.9
+        ],
+        [
+          115.4,
+          35.4
+        ],
+        [
+          115.9,
+          37.7
+        ],
+        [
+          116.4,
+          39.9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "us-sealift-north-cn",
+    "from": "1945-10-15",
+    "to": "1945-11-15",
+    "holder": "kmt-gov",
+    "kind": "sea",
+    "linger": "1946-01-31",
+    "label": {
+      "en": "US ships carry Nationalist armies from Kowloon to Qinhuangdao",
+      "zh": "美舰把国民党军从九龙运到秦皇岛"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          114.17,
+          22.29
+        ],
+        [
+          114.1,
+          22.29
+        ],
+        [
+          114.08,
+          22.17
+        ],
+        [
+          114.3,
+          22.08
+        ],
+        [
+          114.6,
+          22.0
+        ],
+        [
+          116.5,
+          22.5
+        ],
+        [
+          118.6,
+          23.9
+        ],
+        [
+          120.0,
+          25.3
+        ],
+        [
+          121.8,
+          27.5
+        ],
+        [
+          123.0,
+          30.5
+        ],
+        [
+          123.3,
+          33.5
+        ],
+        [
+          123.1,
+          36.5
+        ],
+        [
+          123.0,
+          37.6
+        ],
+        [
+          122.3,
+          38.0
+        ],
+        [
+          121.0,
+          38.35
+        ],
+        [
+          120.3,
+          39.0
+        ],
+        [
+          119.62,
+          39.9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ccp-manchuria-land-cn",
+    "from": "1945-08-30",
+    "to": "1945-11-30",
+    "holder": "ccp",
+    "kind": "land",
+    "linger": "1946-01-31",
+    "label": {
+      "en": "Communist troops move into Manchuria through Shanhaiguan",
+      "zh": "中共部队经山海关进入东北"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          117.96,
+          40.19
+        ],
+        [
+          118.7,
+          40.0
+        ],
+        [
+          119.75,
+          40.01
+        ],
+        [
+          120.34,
+          40.33
+        ],
+        [
+          120.72,
+          40.61
+        ],
+        [
+          121.13,
+          41.1
+        ],
+        [
+          122.11,
+          41.69
+        ],
+        [
+          122.83,
+          41.99
+        ],
+        [
+          123.43,
+          41.8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ccp-manchuria-sea-cn",
+    "from": "1945-09-20",
+    "to": "1945-11-30",
+    "holder": "ccp",
+    "kind": "sea",
+    "linger": "1946-01-31",
+    "label": {
+      "en": "Communist troops cross the Bohai from Shandong to Liaodong",
+      "zh": "中共部队从山东渡渤海到辽东"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          120.4,
+          37.75
+        ],
+        [
+          120.75,
+          38.05
+        ],
+        [
+          120.85,
+          38.7
+        ],
+        [
+          121.15,
+          39.5
+        ],
+        [
+          121.6,
+          40.25
+        ],
+        [
+          122.05,
+          40.55
+        ],
+        [
+          122.2,
+          40.68
+        ]
+      ]
+    }
+  },
+  {
+    "id": "kmt-yanan-1947",
+    "from": "1947-03-13",
+    "to": "1947-03-19",
+    "holder": "kmt-gov",
+    "kind": "land",
+    "strength": 250000,
+    "linger": "1947-07-31",
+    "label": {
+      "en": "Nationalist offensive on Yan'an",
+      "zh": "国民党军进攻延安"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          109.12,
+          35.4
+        ],
+        [
+          109.43,
+          35.76
+        ],
+        [
+          109.37,
+          35.99
+        ],
+        [
+          109.35,
+          36.28
+        ],
+        [
+          109.49,
+          36.59
+        ]
+      ]
+    }
+  },
+  {
+    "id": "liu-deng-dabie-shan",
+    "from": "1947-06-30",
+    "to": "1947-08-27",
+    "holder": "ccp",
+    "kind": "land",
+    "strength": 120000,
+    "linger": "1948-03-31",
+    "label": {
+      "en": "Liu–Deng army from the Yellow River to the Dabie Mountains",
+      "zh": "刘邓大军从黄河挺进大别山"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          115.75,
+          35.85
+        ],
+        [
+          115.94,
+          35.59
+        ],
+        [
+          116.09,
+          35.39
+        ],
+        [
+          115.8,
+          35.05
+        ],
+        [
+          115.54,
+          34.83
+        ],
+        [
+          115.2,
+          34.45
+        ],
+        [
+          114.85,
+          34.07
+        ],
+        [
+          114.6,
+          33.54
+        ],
+        [
+          114.45,
+          33.0
+        ],
+        [
+          114.74,
+          32.34
+        ],
+        [
+          114.92,
+          32.01
+        ],
+        [
+          115.41,
+          31.8
+        ],
+        [
+          115.93,
+          31.5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "liaoshen-jinzhou-cn",
+    "from": "1948-09-12",
+    "to": "1948-10-15",
+    "holder": "ccp",
+    "kind": "land",
+    "linger": "1949-01-31",
+    "label": {
+      "en": "Communist armies strike south-west to Jinzhou",
+      "zh": "中共军队南下锦州"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          124.37,
+          43.17
+        ],
+        [
+          124.11,
+          42.79
+        ],
+        [
+          123.41,
+          42.5
+        ],
+        [
+          122.53,
+          42.38
+        ],
+        [
+          121.67,
+          42.02
+        ],
+        [
+          121.24,
+          41.54
+        ],
+        [
+          121.13,
+          41.1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "liaoshen-shenyang-cn",
+    "from": "1948-10-20",
+    "to": "1948-11-02",
+    "holder": "ccp",
+    "kind": "land",
+    "linger": "1949-01-31",
+    "label": {
+      "en": "Communist armies turn back east to Shenyang",
+      "zh": "中共军队回师东进沈阳"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          121.13,
+          41.1
+        ],
+        [
+          121.6,
+          41.45
+        ],
+        [
+          122.11,
+          41.69
+        ],
+        [
+          122.83,
+          41.99
+        ],
+        [
+          123.43,
+          41.8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "huaihai-east-cn",
+    "from": "1948-11-06",
+    "to": "1949-01-10",
+    "holder": "ccp",
+    "kind": "land",
+    "linger": "1949-04-23",
+    "label": {
+      "en": "East China Field Army from southern Shandong towards Xuzhou",
+      "zh": "华东野战军从鲁南压向徐州"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          118.35,
+          35.1
+        ],
+        [
+          118.37,
+          34.61
+        ],
+        [
+          118.35,
+          34.37
+        ],
+        [
+          117.97,
+          34.36
+        ],
+        [
+          117.5,
+          34.15
+        ],
+        [
+          117.1,
+          34.08
+        ],
+        [
+          116.7,
+          34.06
+        ]
+      ]
+    }
+  },
+  {
+    "id": "huaihai-central-cn",
+    "from": "1948-11-06",
+    "to": "1948-12-15",
+    "holder": "ccp",
+    "kind": "land",
+    "linger": "1949-04-23",
+    "label": {
+      "en": "Central Plains Field Army from Henan to Suxian",
+      "zh": "中原野战军从河南东进宿县"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          113.65,
+          34.75
+        ],
+        [
+          114.31,
+          34.8
+        ],
+        [
+          115.65,
+          34.41
+        ],
+        [
+          116.45,
+          33.93
+        ],
+        [
+          116.98,
+          33.64
+        ],
+        [
+          116.57,
+          33.3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "pingjin-northeast-cn",
+    "from": "1948-11-23",
+    "to": "1949-01-31",
+    "holder": "ccp",
+    "kind": "land",
+    "linger": "1949-04-23",
+    "label": {
+      "en": "North-east Field Army through Shanhaiguan to Tianjin and Beiping",
+      "zh": "东北野战军入关指向天津、北平"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          121.13,
+          41.1
+        ],
+        [
+          120.72,
+          40.61
+        ],
+        [
+          120.34,
+          40.33
+        ],
+        [
+          119.75,
+          40.01
+        ],
+        [
+          118.7,
+          39.74
+        ],
+        [
+          118.18,
+          39.63
+        ],
+        [
+          117.2,
+          39.13
+        ],
+        [
+          116.7,
+          39.52
+        ],
+        [
+          116.4,
+          39.9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "pingjin-north-china-cn",
+    "from": "1948-11-29",
+    "to": "1948-12-24",
+    "holder": "ccp",
+    "kind": "land",
+    "linger": "1949-04-23",
+    "label": {
+      "en": "North China armies along the railway to Zhangjiakou and Xinbao'an",
+      "zh": "华北部队沿铁路指向张家口、新保安"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          113.1,
+          41.03
+        ],
+        [
+          113.15,
+          40.44
+        ],
+        [
+          114.09,
+          40.42
+        ],
+        [
+          114.42,
+          40.67
+        ],
+        [
+          114.89,
+          40.82
+        ],
+        [
+          115.05,
+          40.61
+        ],
+        [
+          115.37,
+          40.4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "yangtze-east-cn",
+    "from": "1949-04-21",
+    "to": "1949-04-28",
+    "holder": "ccp",
+    "kind": "land",
+    "linger": "1949-10-01",
+    "label": {
+      "en": "Eastern crossing near Jiangyin and the drive to Guangde",
+      "zh": "东路江阴附近渡江，直指广德"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          120.05,
+          32.17
+        ],
+        [
+          120.28,
+          31.91
+        ],
+        [
+          119.97,
+          31.81
+        ],
+        [
+          119.48,
+          31.42
+        ],
+        [
+          119.42,
+          30.89
+        ]
+      ]
+    }
+  },
+  {
+    "id": "yangtze-west-cn",
+    "from": "1949-04-20",
+    "to": "1949-04-28",
+    "holder": "ccp",
+    "kind": "land",
+    "linger": "1949-10-01",
+    "label": {
+      "en": "Central crossing near Wuhu and the drive to Langxi and Guangde",
+      "zh": "中路芜湖附近渡江，经宣城指向郎溪、广德"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          117.9,
+          31.3
+        ],
+        [
+          118.2,
+          31.08
+        ],
+        [
+          118.33,
+          30.92
+        ],
+        [
+          118.76,
+          30.95
+        ],
+        [
+          119.18,
+          31.13
+        ],
+        [
+          119.42,
+          30.89
+        ]
+      ]
+    }
+  },
+  {
+    "id": "evacuation-fuzhou-keelung-cn",
+    "from": "1949-08-01",
+    "to": "1949-08-31",
+    "holder": "kmt-gov",
+    "kind": "sea",
+    "linger": "1949-12-14",
+    "label": {
+      "en": "Nationalist troops and civilians by sea from Fuzhou to Keelung",
+      "zh": "国民党军民从福州海运基隆"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          119.75,
+          26.12
+        ],
+        [
+          119.95,
+          26.0
+        ],
+        [
+          120.6,
+          25.8
+        ],
+        [
+          121.3,
+          25.45
+        ],
+        [
+          121.74,
+          25.2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "evacuation-xiamen-kaohsiung-cn",
+    "from": "1949-10-10",
+    "to": "1949-10-17",
+    "holder": "kmt-gov",
+    "kind": "sea",
+    "linger": "1949-12-14",
+    "label": {
+      "en": "Nationalist troops and civilians by sea from Xiamen to Kaohsiung",
+      "zh": "国民党军民从厦门海运高雄"
+    },
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          118.08,
+          24.42
+        ],
+        [
+          118.6,
+          24.1
+        ],
+        [
+          119.3,
+          23.3
+        ],
+        [
+          119.9,
+          22.85
+        ],
+        [
+          120.27,
+          22.61
+        ]
+      ]
+    }
   }
 ]

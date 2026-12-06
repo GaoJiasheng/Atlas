@@ -97,6 +97,34 @@
         ],
         "zoom": 6
       }
+    },
+    {
+      "id": "burma-yunnan",
+      "label": {
+        "en": "Burma–Yunnan",
+        "zh": "滇缅"
+      },
+      "camera": {
+        "center": [
+          98.0,
+          23.5
+        ],
+        "zoom": 5.4
+      }
+    },
+    {
+      "id": "chongqing-cn",
+      "label": {
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "camera": {
+        "center": [
+          106.55,
+          29.56
+        ],
+        "zoom": 8.0
+      }
     }
   ]
 }

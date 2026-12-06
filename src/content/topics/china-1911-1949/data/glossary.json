@@ -186,6 +186,220 @@
       "see": [
         "massacre"
       ]
+    },
+    {
+      "id": "soviet-area",
+      "term": {
+        "en": "Soviet area (base area)",
+        "zh": "苏区（根据地）"
+      },
+      "definition": {
+        "en": "A stretch of countryside run by the Communist Party and its Red Army, with its own government, taxes and land redistribution. Before 1937 these were called soviet areas, after the Russian word for 'council'; later the party called them base areas. They rarely held cities, and their edges changed from month to month, so this topic shows them as approximate locations.",
+        "zh": "由中国共产党及其红军管理的一片农村地区，有自己的政府、税收，并重新分配土地。1937 年以前称“苏区”（“苏维埃”是俄语“会议”的音译），后来称“根据地”。苏区很少包括城市，边界逐月变化，所以本主题只标出大致位置。"
+      },
+      "see": [
+        "long-march",
+        "united-front"
+      ]
+    },
+    {
+      "id": "long-march",
+      "term": {
+        "en": "Long March",
+        "zh": "长征"
+      },
+      "definition": {
+        "en": "The march of the Communist Red Armies in 1934–1936 from their soviet areas in southern and central China, which they could no longer hold, to northern Shaanxi and Gansu. The Central Red Army walked for a year; most of those who set out did not arrive. The Communist Party has made it a founding story.",
+        "zh": "1934–1936 年，中共各路红军放弃守不住的华南、华中苏区，转移到陕北和甘肃的行军。中央红军走了一年，出发的人大多没能到达。中共把它当作自己的立党故事之一。"
+      },
+      "see": [
+        "soviet-area"
+      ]
+    },
+    {
+      "id": "manchukuo",
+      "term": {
+        "en": "Manchukuo (Japanese-backed)",
+        "zh": "满洲国（日本扶植）"
+      },
+      "definition": {
+        "en": "The state set up in Manchuria by Japan's Kwantung Army in March 1932, with Puyi, the last Qing emperor, at its head. Japan controlled its defence, railways and senior posts. The League of Nations and most governments did not recognise it, because the League's own inquiry found it had not come from a genuine local movement for independence. In China it is usually called 'puppet Manchukuo' (伪满洲国).",
+        "zh": "日本关东军 1932 年 3 月在东北扶植成立的国家，由清朝末代皇帝溥仪任元首。国防、铁路和高级官职都由日本掌握。国际联盟和大多数国家不承认它，因为国联自己的调查认定它不是当地居民自发独立运动的产物。中国通常称之为“伪满洲国”。"
+      },
+      "see": [
+        "leased-territory"
+      ]
+    },
+    {
+      "id": "central-plains-war",
+      "term": {
+        "en": "Central Plains War",
+        "zh": "中原大战"
+      },
+      "definition": {
+        "en": "The war of April to November 1930 between Chiang Kai-shek's Nanjing government and a coalition of Yan Xishan, Feng Yuxiang and the Guangxi generals, fought across the north China plain. It was one of the largest civil wars of the Republic; Zhang Xueliang's intervention for Nanjing in September decided it.",
+        "zh": "1930 年 4 月至 11 月，蒋介石的南京国民政府与阎锡山、冯玉祥、桂系联军之间的战争，战场在华北平原。它是民国规模最大的内战之一；9 月张学良出兵支持南京，决定了胜负。"
+      },
+      "see": [
+        "warlord"
+      ]
+    },
+    {
+      "id": "control-zones",
+      "term": {
+        "en": "Occupied, Nationalist and Communist areas",
+        "zh": "日占区、国民政府控制区、中共控制区"
+      },
+      "definition": {
+        "en": "The neutral names used here for the three kinds of territory in China during the war with Japan. At the time each side used its own words: the Nationalists called Japanese-held land 'fallen areas'; the Communists called Nationalist land 'areas under Kuomintang rule' and their own bases 'liberated areas'. Those older names appear here only as quotations.",
+        "zh": "本书对抗日战争时期中国三种地区的中性叫法。当年各方各有说法：国民政府把日军占领的地方叫“沦陷区”；中共把国民政府控制的地方叫“国统区”，把自己的根据地叫“解放区”。这些旧称在本书中只作为引语出现。"
+      },
+      "see": [
+        "wang-jingwei-regime",
+        "new-fourth-army"
+      ]
+    },
+    {
+      "id": "wang-jingwei-regime",
+      "term": {
+        "en": "Wang Jingwei regime",
+        "zh": "汪精卫政权"
+      },
+      "definition": {
+        "en": "The 'National Government' set up in Japanese-occupied Nanjing on 30 March 1940 under Wang Jingwei, a former Nationalist leader. It was backed and recognised by Japan and depended on Japanese troops; Chongqing and most countries did not recognise it. It ended with Japan's surrender in 1945.",
+        "zh": "1940 年 3 月 30 日在日占南京成立、由前国民党领袖汪精卫领导的“国民政府”。它由日本扶植和承认，依靠日军存在；重庆国民政府和大多数国家不承认它。1945 年随日本投降而结束。"
+      },
+      "see": [
+        "control-zones"
+      ]
+    },
+    {
+      "id": "new-fourth-army",
+      "term": {
+        "en": "New Fourth Army",
+        "zh": "新四军"
+      },
+      "definition": {
+        "en": "The Communist army formed at the end of 1937 from Red Army units left in southern China, under the Nationalist designation New Fourth Army. It fought behind Japanese lines along the Yangtze. After the clash of January 1941 the Nationalist government abolished it, but the Communists kept and enlarged it.",
+        "zh": "1937 年底由留在南方各地的红军改编而成的中共军队，用国民革命军新编第四军的番号，在长江南北的日军后方作战。1941 年 1 月皖南事变后被国民政府撤销番号，中共则重建军部并扩编。"
+      },
+      "see": [
+        "eighth-route-army",
+        "united-front"
+      ]
+    },
+    {
+      "id": "scorched-earth",
+      "term": {
+        "en": "Scorched earth",
+        "zh": "焦土抗战"
+      },
+      "definition": {
+        "en": "Destroying roads, crops, buildings or whole towns so that an advancing enemy cannot use them. In 1938 China's government broke the Yellow River dikes and prepared to burn Changsha; ordinary people bore most of the cost.",
+        "zh": "撤退时毁掉道路、庄稼、房屋乃至整座城市，不让进攻的一方利用。1938 年国民政府掘开黄河大堤、准备焚毁长沙，代价主要由百姓承担。"
+      },
+      "see": [
+        "three-alls"
+      ]
+    },
+    {
+      "id": "three-alls",
+      "term": {
+        "en": "Three Alls",
+        "zh": "三光"
+      },
+      "definition": {
+        "en": "'Kill all, burn all, loot all': the Chinese name for the methods used by Japanese troops in sweeps against Communist base areas in north China from 1940, when villages judged hostile were burned and their men killed. Japanese army papers called these 'mopping-up' or 'annihilation' operations.",
+        "zh": "“杀光、烧光、抢光”。中国对日军 1940 年起在华北“扫荡”中共根据地时所用手段的称呼：被认定为“敌性”的村庄被烧毁，男子被杀。日军文件称之为“肃正讨伐”或“烬灭作战”。"
+      },
+      "see": [
+        "scorched-earth",
+        "massacre"
+      ]
+    },
+    {
+      "id": "the-hump",
+      "term": {
+        "en": "The Hump",
+        "zh": "驼峰航线"
+      },
+      "definition": {
+        "en": "The air route from Assam in India over the mountains of northern Burma and western Yunnan to Kunming, flown from 1942 to 1945 after Japan cut the Burma Road. It was China's main supply line for three years and one of the most dangerous air routes of the war.",
+        "zh": "日军切断滇缅公路后，1942 至 1945 年从印度阿萨姆飞越缅北、滇西高山到昆明的空运航线。三年间它是中国最主要的补给线，也是二战中最危险的航线之一。"
+      },
+      "see": [
+        "control-zones"
+      ]
+    },
+    {
+      "id": "rectification-movement",
+      "term": {
+        "en": "Rectification Movement",
+        "zh": "整风运动"
+      },
+      "definition": {
+        "en": "The Communist Party's campaign of study, criticism and self-criticism in Yan'an from 1942 to 1945, which made Mao Zedong's ideas the party's line. In 1943 its checking of cadres turned into a hunt for spies, the 'rescue' campaign, with many forced confessions; the party later reviewed the cases and apologised.",
+        "zh": "1942 至 1945 年中共在延安开展的学习、批评与自我批评运动，确立了毛泽东思想在全党的地位。1943 年审查干部转为清查“特务”的“抢救运动”，大量逼供；中共后来甄别平反、赔礼道歉。"
+      },
+      "see": [
+        "party-purge"
+      ]
+    },
+    {
+      "id": "receiving-surrender",
+      "term": {
+        "en": "Receiving the surrender (shouxiang, jieshou)",
+        "zh": "受降与接收"
+      },
+      "definition": {
+        "en": "Shouxiang means accepting an enemy army's surrender; jieshou means taking over the towns, factories, weapons and offices it gave up. In 1945 the Allies' General Order No. 1 told Japanese forces in China to surrender only to the Nationalist government, so the Communists were shut out of the formal ceremonies, and both sides raced to reach Japanese-held places first.",
+        "zh": "“受降”是接受敌军投降；“接收”是接管对方交出的城镇、工厂、武器和机关。1945 年盟军第一号命令规定在华日军只向国民政府投降，中共被排除在正式受降之外，双方于是争先抢占日军控制的地方。"
+      },
+      "see": [
+        "chinese-civil-war"
+      ]
+    },
+    {
+      "id": "chinese-civil-war",
+      "term": {
+        "en": "Chinese Civil War, and what each side calls it",
+        "zh": "国共内战与各方的叫法"
+      },
+      "definition": {
+        "en": "The war between the Nationalist government and the Communist Party, fought in rounds from 1927 and on a full scale from 1946 to 1949. The Communists call the 1945–49 round the War of Liberation and its victories 'liberation'; the Nationalist government called its campaigns the suppression of rebellion or of 'bandits'. This topic uses neither name except in quotation.",
+        "zh": "国民政府与中国共产党之间的战争，1927 年起断续交战，1946 至 1949 年全面开战。中共把 1945–1949 年这一段称为“解放战争”，把占领称为“解放”；国民政府把对中共的作战称为“戡乱”或“剿匪”。本主题只在引语中使用这些叫法。"
+      },
+      "see": [
+        "receiving-surrender"
+      ]
+    },
+    {
+      "id": "fabi-and-inflation",
+      "term": {
+        "en": "Fabi, gold yuan and inflation",
+        "zh": "法币、金圆券与通货膨胀"
+      },
+      "definition": {
+        "en": "The fabi ('legal tender') was the Nationalist government's paper currency through the war years. To pay for war it printed more and more: about 1.4 billion fabi were in circulation in 1937 and over 660 trillion in August 1948. Prices rose even faster. A new gold yuan, worth 3 million fabi, replaced it on 19 August 1948, and collapsed within months.",
+        "zh": "法币是国民政府在战争年代发行的纸币。为了支付战争开支，政府越印越多：1937 年流通约 14 亿元，1948 年 8 月超过 660 万亿元，物价涨得更快。1948 年 8 月 19 日改发金圆券，1 元折合法币 300 万元，几个月内也崩溃了。"
+      },
+      "see": [
+        "chinese-civil-war"
+      ]
+    },
+    {
+      "id": "february-28-incident",
+      "term": {
+        "en": "February 28 Incident (228)",
+        "zh": "二二八事件"
+      },
+      "definition": {
+        "en": "An uprising in Taiwan against the provincial government in 1947, set off on 27–28 February in Taipei and put down by troops from the mainland from 8 March. Thousands, perhaps tens of thousands, of people were killed. Since the 1990s the government has published reports, paid compensation and apologised, and 28 February is a memorial day.",
+        "zh": "1947 年台湾民众反抗省政府的事件，2 月 27 日、28 日在台北引发，3 月 8 日起被大陆调来的军队镇压，数以千计、甚至上万人被杀。1990 年代起政府公布调查报告、发放补偿、公开道歉，2 月 28 日成为纪念日。"
+      },
+      "see": [
+        "chinese-civil-war"
+      ]
     }
   ]
 }
