@@ -1,3 +1,52 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "id": "S900",
+      "text": {
+        "en": "Cliopatria v0.2.2: a geospatial database of world-wide political entities from 3400 BCE to 2024 CE · Seshat Global History Databank (GitHub release 2026-11-25; Zenodo record 13363121; data paper doi:10.1038/s41597-025-04516-9) · CC BY 4.0",
+        "zh": "Cliopatria v0.2.2：公元前 3400 年至公元 2024 年世界政治实体的地理数据库 · Seshat 全球历史数据库（GitHub 发布 2026-11-25；Zenodo 记录 13363121；数据论文 doi:10.1038/s41597-025-04516-9）· CC BY 4.0"
+      },
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "note": {
+        "en": "The coloured areas of the maps for 117 and 1648. Records used per frame and the overlaps decided: scripts/geo/europe-states/INVENTORY.md. The README says the maps show only one version of the territory of past polities; every border drawn from it is marked approximate. Licence read 7 December 2026.",
+        "zh": "117 年和 1648 年两幅地图上的色块。每帧用了哪些记录、重叠如何处理，见 scripts/geo/europe-states/INVENTORY.md。说明文件写明这些地图只是历代政体疆域的一种版本；由它画出的边界一律标为近似。许可于 2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S901",
+      "text": {
+        "en": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch, CShapes 2.0: borders of independent states and dependent territories 1886–2019 · ETH Zürich, International Conflict Research · CC BY-NC-SA 4.0",
+        "zh": "Schvitz、Rüegger、Girardin、Cederman、Weidmann、Gleditsch，CShapes 2.0：1886—2019 年独立国家与附属领地的边界 · 苏黎世联邦理工学院国际冲突研究组 · CC BY-NC-SA 4.0"
+      },
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "note": {
+        "en": "The state borders of the map for 31 December 2025, taken as on 30 December 2019, the last day of the dataset; it moves Crimea from Ukraine to Russia on 17 March 2014. Page and licence read 7 December 2026.",
+        "zh": "2025 年 12 月 31 日地图上的国界，取数据集最后一天（2019 年 12 月 30 日）的版本；该数据集从 2014 年 3 月 17 日起把克里米亚从乌克兰划到俄罗斯。页面与许可于 2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S902",
+      "text": {
+        "en": "Natural Earth 1:10m Admin 0 – Countries and Admin 0 – Breakaway, Disputed Areas, version 5.1.2 · naturalearthdata.com · public domain",
+        "zh": "Natural Earth 1:10m 一级行政区（国家）与“脱离、争议地区”图层，5.1.2 版 · naturalearthdata.com · 公有领域"
+      },
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+      "note": {
+        "en": "On the map for 31 December 2025: the lines of Northern Cyprus, Transnistria, Abkhazia and South Ossetia inside their states, and Andorra, Liechtenstein, San Marino, the Faroe Islands and Svalbard. Natural Earth draws de facto boundaries by default. Terms read 7 December 2026.",
+        "zh": "2025 年 12 月 31 日地图上：北塞浦路斯、德涅斯特河沿岸、阿布哈兹、南奥塞梯在各自国家内的界线，以及安道尔、列支敦士登、圣马力诺、法罗群岛和斯瓦尔巴群岛。Natural Earth 默认按实际控制画界。使用条款于 2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S903",
+      "text": {
+        "en": "OpenHistoricalMap, relation 2831515 “Holy Roman Empire” (24 October 1648 – 7 November 1659) · OpenHistoricalMap contributors · CC0",
+        "zh": "OpenHistoricalMap 关系 2831515“神圣罗马帝国”（1648 年 10 月 24 日—1659 年 11 月 7 日）· OpenHistoricalMap 贡献者 · CC0"
+      },
+      "url": "https://www.openhistoricalmap.org/relation/2831515",
+      "note": {
+        "en": "The dashed outer border of the Holy Roman Empire on the 1648 map (land border only). The relation has no source tag, so it is drawn as approximate. Read 7 December 2026.",
+        "zh": "1648 年地图上神圣罗马帝国的虚线外界（只画陆上边界）。该关系没有注明来源，所以画作近似。2026 年 12 月 7 日读取。"
+      }
+    }
+  ]
 }

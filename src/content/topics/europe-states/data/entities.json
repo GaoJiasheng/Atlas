@@ -1,1 +1,928 @@
-[]
+[
+  {
+    "id": "parthian-empire",
+    "name": {
+      "en": "Parthian Empire",
+      "zh": "帕提亚帝国（安息）"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "left": "0476",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "roman-empire",
+    "name": {
+      "en": "Roman Empire",
+      "zh": "罗马帝国"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "left": "0476",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "kingdom-of-kush",
+    "name": {
+      "en": "Kingdom of Kush",
+      "zh": "库施王国"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "left": "0476",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "bosporan-kingdom",
+    "name": {
+      "en": "Bosporan Kingdom",
+      "zh": "博斯普鲁斯王国"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "left": "0476",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "lazica",
+    "name": {
+      "en": "Lazica",
+      "zh": "拉齐卡"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "left": "0476",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "caucasian-iberia",
+    "name": {
+      "en": "Iberia (Caucasus)",
+      "zh": "高加索伊比利亚"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "left": "0476",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "caucasian-albania",
+    "name": {
+      "en": "Albania (Caucasus)",
+      "zh": "高加索阿尔巴尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "left": "0476",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "huns",
+    "name": {
+      "en": "Huns",
+      "zh": "匈人"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "left": "0476",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "goths",
+    "name": {
+      "en": "Goths",
+      "zh": "哥特人"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "left": "0476",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "russia",
+    "name": {
+      "en": "Russia",
+      "zh": "俄罗斯"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "safavid",
+    "name": {
+      "en": "Safavid Iran",
+      "zh": "萨法维王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "zh": "奥斯曼帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "poland-lithuania",
+    "name": {
+      "en": "Polish–Lithuanian Commonwealth",
+      "zh": "波兰—立陶宛联邦"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "sweden",
+    "name": {
+      "en": "Sweden",
+      "zh": "瑞典"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "denmark-norway",
+    "name": {
+      "en": "Denmark–Norway",
+      "zh": "丹麦—挪威"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "spain",
+    "name": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "portugal",
+    "name": {
+      "en": "Portugal",
+      "zh": "葡萄牙"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "france",
+    "name": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "scotland",
+    "name": {
+      "en": "Scotland",
+      "zh": "苏格兰"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "england",
+    "name": {
+      "en": "England",
+      "zh": "英格兰"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "irish-confederation",
+    "name": {
+      "en": "Confederate Ireland",
+      "zh": "爱尔兰天主教同盟"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "dutch-republic",
+    "name": {
+      "en": "Dutch Republic",
+      "zh": "荷兰共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "other-hre-states",
+    "name": {
+      "en": "Other states of the Holy Roman Empire",
+      "zh": "神圣罗马帝国其他诸侯国"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "habsburg-austria",
+    "name": {
+      "en": "Habsburg Monarchy",
+      "zh": "哈布斯堡君主国"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "brandenburg-prussia",
+    "name": {
+      "en": "Brandenburg–Prussia",
+      "zh": "勃兰登堡—普鲁士"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "bavaria",
+    "name": {
+      "en": "Bavaria",
+      "zh": "巴伐利亚"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "saxony",
+    "name": {
+      "en": "Saxony",
+      "zh": "萨克森"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "swiss-confederation",
+    "name": {
+      "en": "Switzerland",
+      "zh": "瑞士"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "venice",
+    "name": {
+      "en": "Venice",
+      "zh": "威尼斯"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "papal-states",
+    "name": {
+      "en": "Papal States",
+      "zh": "教皇国"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "savoy",
+    "name": {
+      "en": "Savoy",
+      "zh": "萨伏依"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "tuscany",
+    "name": {
+      "en": "Tuscany",
+      "zh": "托斯卡纳"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "genoa",
+    "name": {
+      "en": "Genoa",
+      "zh": "热那亚"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "ragusa",
+    "name": {
+      "en": "Ragusa",
+      "zh": "拉古萨"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "transylvania",
+    "name": {
+      "en": "Transylvania",
+      "zh": "特兰西瓦尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "moldavia",
+    "name": {
+      "en": "Moldavia",
+      "zh": "摩尔达维亚"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "wallachia",
+    "name": {
+      "en": "Wallachia",
+      "zh": "瓦拉几亚"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "crimean-khanate",
+    "name": {
+      "en": "Crimean Khanate",
+      "zh": "克里米亚汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "nogai-horde",
+    "name": {
+      "en": "Nogai Horde",
+      "zh": "诺盖汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "kalmyk-khanate",
+    "name": {
+      "en": "Kalmyk Khanate",
+      "zh": "卡尔梅克汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "georgian-states",
+    "name": {
+      "en": "Georgian kingdoms and principalities",
+      "zh": "格鲁吉亚诸王国与公国"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "morocco",
+    "name": {
+      "en": "Morocco",
+      "zh": "摩洛哥"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "left": "1763-02-10",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "andorra",
+    "name": {
+      "en": "Andorra",
+      "zh": "安道尔"
+    },
+    "bloc": "neutral",
+    "joined": "1648-10-24",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "uk",
+    "name": {
+      "en": "United Kingdom",
+      "zh": "英国"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "ireland",
+    "name": {
+      "en": "Ireland",
+      "zh": "爱尔兰"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "netherlands",
+    "name": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "belgium",
+    "name": {
+      "en": "Belgium",
+      "zh": "比利时"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "luxembourg",
+    "name": {
+      "en": "Luxembourg",
+      "zh": "卢森堡"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "germany",
+    "name": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "poland",
+    "name": {
+      "en": "Poland",
+      "zh": "波兰"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "austria",
+    "name": {
+      "en": "Austria",
+      "zh": "奥地利"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "hungary",
+    "name": {
+      "en": "Hungary",
+      "zh": "匈牙利"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "czechia",
+    "name": {
+      "en": "Czechia",
+      "zh": "捷克"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "slovakia",
+    "name": {
+      "en": "Slovakia",
+      "zh": "斯洛伐克"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "italy",
+    "name": {
+      "en": "Italy",
+      "zh": "意大利"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "malta",
+    "name": {
+      "en": "Malta",
+      "zh": "马耳他"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "albania",
+    "name": {
+      "en": "Albania",
+      "zh": "阿尔巴尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "serbia",
+    "name": {
+      "en": "Serbia",
+      "zh": "塞尔维亚"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "montenegro",
+    "name": {
+      "en": "Montenegro",
+      "zh": "黑山"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "north-macedonia",
+    "name": {
+      "en": "North Macedonia",
+      "zh": "北马其顿"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "croatia",
+    "name": {
+      "en": "Croatia",
+      "zh": "克罗地亚"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "bosnia-herzegovina",
+    "name": {
+      "en": "Bosnia and Herzegovina",
+      "zh": "波斯尼亚和黑塞哥维那"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "kosovo",
+    "name": {
+      "en": "Kosovo",
+      "zh": "科索沃"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "slovenia",
+    "name": {
+      "en": "Slovenia",
+      "zh": "斯洛文尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "greece",
+    "name": {
+      "en": "Greece",
+      "zh": "希腊"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "cyprus",
+    "name": {
+      "en": "Cyprus",
+      "zh": "塞浦路斯"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "bulgaria",
+    "name": {
+      "en": "Bulgaria",
+      "zh": "保加利亚"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "moldova",
+    "name": {
+      "en": "Moldova",
+      "zh": "摩尔多瓦"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "romania",
+    "name": {
+      "en": "Romania",
+      "zh": "罗马尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "estonia",
+    "name": {
+      "en": "Estonia",
+      "zh": "爱沙尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "latvia",
+    "name": {
+      "en": "Latvia",
+      "zh": "拉脱维亚"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "lithuania",
+    "name": {
+      "en": "Lithuania",
+      "zh": "立陶宛"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "ukraine",
+    "name": {
+      "en": "Ukraine",
+      "zh": "乌克兰"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "belarus",
+    "name": {
+      "en": "Belarus",
+      "zh": "白俄罗斯"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "armenia",
+    "name": {
+      "en": "Armenia",
+      "zh": "亚美尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "georgia",
+    "name": {
+      "en": "Georgia",
+      "zh": "格鲁吉亚"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "azerbaijan",
+    "name": {
+      "en": "Azerbaijan",
+      "zh": "阿塞拜疆"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "finland",
+    "name": {
+      "en": "Finland",
+      "zh": "芬兰"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "norway",
+    "name": {
+      "en": "Norway",
+      "zh": "挪威"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "denmark",
+    "name": {
+      "en": "Denmark",
+      "zh": "丹麦"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "iceland",
+    "name": {
+      "en": "Iceland",
+      "zh": "冰岛"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "turkey",
+    "name": {
+      "en": "Türkiye",
+      "zh": "土耳其"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "kazakhstan",
+    "name": {
+      "en": "Kazakhstan",
+      "zh": "哈萨克斯坦"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "northern-cyprus",
+    "name": {
+      "en": "Northern Cyprus",
+      "zh": "北塞浦路斯"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "transnistria",
+    "name": {
+      "en": "Transnistria",
+      "zh": "德涅斯特河沿岸"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "abkhazia",
+    "name": {
+      "en": "Abkhazia",
+      "zh": "阿布哈兹"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "south-ossetia",
+    "name": {
+      "en": "South Ossetia",
+      "zh": "南奥塞梯"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "liechtenstein",
+    "name": {
+      "en": "Liechtenstein",
+      "zh": "列支敦士登"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "san-marino",
+    "name": {
+      "en": "San Marino",
+      "zh": "圣马力诺"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-7"
+  }
+]

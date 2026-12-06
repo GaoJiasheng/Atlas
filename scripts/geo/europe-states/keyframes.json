@@ -1,0 +1,1330 @@
+{
+  "_comment": "Machine version of docs/85 §4.2 and docs/85-europe-map-sources.md §4 (build-keyframes.ts turns it into sources.json `keyframes` and data/entities.json). Cliopatria frames: each holder takes the Cliopatria v0.2.2 records named in `names` whose FromYear <= year <= ToYear (README: inclusive); a year no record covers borrows the nearest record within 50 years (inventory.ts says which). Order = paint order in compose.ts (later wins where two overlap). `minus` removes overseas parts (decision 6: overseas holdings only on the four world frames) with a box that covers them whole, so no box edge is left on the map. `approximate` frames get `certainty: approximate` on every feature (finalize-control.ts). Frames with `steps` are written to sources.json as they are, after `cshapes` (GW code -> holder, CShapes polygons valid on `cshapes.date`) is expanded into one step per holder.",
+  "release": "v0.2.2",
+  "planned": [
+    {
+      "id": "K0",
+      "t": "0117",
+      "built": true,
+      "plan": "Cliopatria 117–126 records (Roman Empire at its largest, Trajan's eastern provinces) and neighbours",
+      "check": "Roman Empire 125 (Andrein, PD); Shepherd Territorial Expansion of Rome (P2)"
+    },
+    {
+      "id": "K1",
+      "t": "0476",
+      "plan": "Cliopatria 476 records (Western Roman Empire ends; successor kingdoms)",
+      "check": "Poole C. 476 Europe (P3); Shepherd Germanic Kingdoms 486 (P2); OHM 476 (19 relations)"
+    },
+    {
+      "id": "K2",
+      "t": "0814",
+      "plan": "Cliopatria 814 records (Carolingian Empire, Eastern Roman Empire, Córdoba, Bulgaria)",
+      "check": "Shepherd about 814 (P2); Poole C. 814 (P3); Colbeck Europe 814 (P5)"
+    },
+    {
+      "id": "K3",
+      "t": "1000",
+      "plan": "Cliopatria 1000 records; Kyivan Rus and the steppe as datedLayers areas if the record is only a fading sphere",
+      "check": "Shepherd Europe about 1000 (P2); Knopf/Brockhaus 1000 (P10); OHM 1000 (42 relations)"
+    },
+    {
+      "id": "K4",
+      "t": "1360",
+      "plan": "Cliopatria 1352 / 1363 records (nearest frame year, written on the labels)",
+      "check": "Shepherd Europe in 1360 (P2); Poole C. 1360 Europe (P3)"
+    },
+    {
+      "id": "K5",
+      "t": "1500",
+      "world": true,
+      "plan": "Cliopatria 1497 / 1502 records, world frame: Iberian outposts, Ottoman Empire, Muscovy; overseas outposts as event points, not areas",
+      "check": "Shepherd Age of Discovery (P2); Poole C. 1519 Europe (P3)"
+    },
+    {
+      "id": "K6",
+      "t": "1600",
+      "world": true,
+      "plan": "Cliopatria 1600 records, world frame; colour only where control was real (decision 6), claimed interiors left uncoloured",
+      "check": "Shepherd Europe about 1560 and European colonial empires in the 16th century (P2)"
+    },
+    {
+      "id": "K7",
+      "t": "1648-10-24",
+      "built": true,
+      "plan": "Cliopatria 1648 records; Holy Roman Empire as an OHM outline (datedLayers hre-outline) over its largest states and one 'other states' holder",
+      "check": "Cambridge Modern History Atlas, Europe in 1648 (P4); Shepherd Central Europe about 1648 (P2); OHM 1648 relations"
+    },
+    {
+      "id": "K8",
+      "t": "1763-02-10",
+      "world": true,
+      "plan": "Cliopatria 1763 records, world frame (Peace of Paris): actual control in North America and India, not claims",
+      "check": "Poole C. 1763 European colonies and dependencies (P3); Shepherd Struggle for Colonial Dominion (P2)"
+    },
+    {
+      "id": "K9",
+      "t": "1789-07-14",
+      "plan": "Cliopatria 1788 records (nearest frame year)",
+      "check": "Shepherd Central Europe about 1786 (P2); Innes Europe in 1789 (P9); OHM 1789 (53 relations)"
+    },
+    {
+      "id": "K10",
+      "t": "1812-06-24",
+      "plan": "Cliopatria 1812 records (French Empire, satellites, Confederation of the Rhine, Duchy of Warsaw)",
+      "check": "Cambridge French Empire and Central Europe 1811 (P4); Shepherd Central Europe in 1812 (P2)"
+    },
+    {
+      "id": "K11",
+      "t": "1815-06-09",
+      "plan": "CShapes-Europe (from 1816: label the date) with OHM for the German and Italian states and the microstates (CC0)",
+      "check": "Shepherd Treaty Adjustments 1814–15 (P2); Poole C. 1863 (P3); HistoGIS 1815 (check only)"
+    },
+    {
+      "id": "K12",
+      "t": "1871-05-10",
+      "plan": "CShapes-Europe; OHM German Reich r2691465 (from 1871-05-04)",
+      "check": "Shepherd Unification of Germany / Italy (P2); HistoGIS German Empire 1871 (check only)"
+    },
+    {
+      "id": "K13",
+      "t": "1914-07-28",
+      "world": true,
+      "plan": "CShapes 2.0 with colonies + OHM, the ww1 K1 recipe",
+      "check": "Shepherd Europe 1871–1914 and Partition of Africa (P2); ww1 geo-K1.png"
+    },
+    {
+      "id": "K14",
+      "t": "1923-07-24",
+      "plan": "CShapes 2.0 + OHM (Danzig, Fiume)",
+      "check": "Bacon's Standard Map of Europe 1923 (P8); ww1 K9"
+    },
+    {
+      "id": "K15",
+      "t": "1946-01-01",
+      "plan": "CShapes 2.0 after the war (Poland and Germany from 1945-05-08); CShapes keeps Hungary's 1938–41 gains until the Paris treaties of 1947-02-10, so either move the frame there or take Hungary and Czechoslovakia `at` 1947-02-10 and say so on the labels",
+      "check": "ww2 last keyframe; Shepherd 1926 'Europe at the Present Time' is pre-war, so only OHM 1945–46"
+    },
+    {
+      "id": "K16",
+      "t": "1955-05-15",
+      "plan": "CShapes 2.0 (FRG / GDR, Austrian State Treaty); NATO / Warsaw Pact as datedLayers areas",
+      "check": "Commons Iron Curtain maps (check only)"
+    },
+    {
+      "id": "K17",
+      "t": "1993-11-01",
+      "plan": "CShapes 2.0 after the break-ups of the USSR, Yugoslavia and Czechoslovakia (Maastricht in force)",
+      "check": "Cold War border changes (PD); K18 for today's lines"
+    },
+    {
+      "id": "K18",
+      "t": "2025-12-31",
+      "built": true,
+      "plan": "CShapes 2.0 on 2019-12-30 (its last day) + Natural Earth 5.1.2 for de facto entities and microstates; Crimea Russian-controlled since 2014; areas occupied since 2022 not drawn",
+      "check": "Natural Earth 5.1.2 admin-0 countries and disputed areas"
+    }
+  ],
+  "entities": {
+    "roman-empire": {
+      "en": "Roman Empire",
+      "zh": "罗马帝国"
+    },
+    "parthian-empire": {
+      "en": "Parthian Empire",
+      "zh": "帕提亚帝国（安息）"
+    },
+    "kingdom-of-kush": {
+      "en": "Kingdom of Kush",
+      "zh": "库施王国"
+    },
+    "bosporan-kingdom": {
+      "en": "Bosporan Kingdom",
+      "zh": "博斯普鲁斯王国"
+    },
+    "lazica": {
+      "en": "Lazica",
+      "zh": "拉齐卡"
+    },
+    "caucasian-iberia": {
+      "en": "Iberia (Caucasus)",
+      "zh": "高加索伊比利亚"
+    },
+    "caucasian-albania": {
+      "en": "Albania (Caucasus)",
+      "zh": "高加索阿尔巴尼亚"
+    },
+    "huns": {
+      "en": "Huns",
+      "zh": "匈人"
+    },
+    "goths": {
+      "en": "Goths",
+      "zh": "哥特人"
+    },
+    "russia": {
+      "en": "Russia",
+      "zh": "俄罗斯"
+    },
+    "ottoman-empire": {
+      "en": "Ottoman Empire",
+      "zh": "奥斯曼帝国"
+    },
+    "safavid": {
+      "en": "Safavid Iran",
+      "zh": "萨法维王朝"
+    },
+    "sweden": {
+      "en": "Sweden",
+      "zh": "瑞典"
+    },
+    "poland-lithuania": {
+      "en": "Polish–Lithuanian Commonwealth",
+      "zh": "波兰—立陶宛联邦"
+    },
+    "spain": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "denmark-norway": {
+      "en": "Denmark–Norway",
+      "zh": "丹麦—挪威"
+    },
+    "france": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "habsburg-austria": {
+      "en": "Habsburg Monarchy",
+      "zh": "哈布斯堡君主国"
+    },
+    "other-hre-states": {
+      "en": "Other states of the Holy Roman Empire",
+      "zh": "神圣罗马帝国其他诸侯国"
+    },
+    "brandenburg-prussia": {
+      "en": "Brandenburg–Prussia",
+      "zh": "勃兰登堡—普鲁士"
+    },
+    "bavaria": {
+      "en": "Bavaria",
+      "zh": "巴伐利亚"
+    },
+    "saxony": {
+      "en": "Saxony",
+      "zh": "萨克森"
+    },
+    "england": {
+      "en": "England",
+      "zh": "英格兰"
+    },
+    "scotland": {
+      "en": "Scotland",
+      "zh": "苏格兰"
+    },
+    "irish-confederation": {
+      "en": "Confederate Ireland",
+      "zh": "爱尔兰天主教同盟"
+    },
+    "portugal": {
+      "en": "Portugal",
+      "zh": "葡萄牙"
+    },
+    "dutch-republic": {
+      "en": "Dutch Republic",
+      "zh": "荷兰共和国"
+    },
+    "swiss-confederation": {
+      "en": "Switzerland",
+      "zh": "瑞士"
+    },
+    "venice": {
+      "en": "Venice",
+      "zh": "威尼斯"
+    },
+    "papal-states": {
+      "en": "Papal States",
+      "zh": "教皇国"
+    },
+    "savoy": {
+      "en": "Savoy",
+      "zh": "萨伏依"
+    },
+    "tuscany": {
+      "en": "Tuscany",
+      "zh": "托斯卡纳"
+    },
+    "genoa": {
+      "en": "Genoa",
+      "zh": "热那亚"
+    },
+    "transylvania": {
+      "en": "Transylvania",
+      "zh": "特兰西瓦尼亚"
+    },
+    "moldavia": {
+      "en": "Moldavia",
+      "zh": "摩尔达维亚"
+    },
+    "wallachia": {
+      "en": "Wallachia",
+      "zh": "瓦拉几亚"
+    },
+    "crimean-khanate": {
+      "en": "Crimean Khanate",
+      "zh": "克里米亚汗国"
+    },
+    "nogai-horde": {
+      "en": "Nogai Horde",
+      "zh": "诺盖汗国"
+    },
+    "kalmyk-khanate": {
+      "en": "Kalmyk Khanate",
+      "zh": "卡尔梅克汗国"
+    },
+    "morocco": {
+      "en": "Morocco",
+      "zh": "摩洛哥"
+    },
+    "georgian-states": {
+      "en": "Georgian kingdoms and principalities",
+      "zh": "格鲁吉亚诸王国与公国"
+    },
+    "ragusa": {
+      "en": "Ragusa",
+      "zh": "拉古萨"
+    },
+    "andorra": {
+      "en": "Andorra",
+      "zh": "安道尔"
+    },
+    "uk": {
+      "en": "United Kingdom",
+      "zh": "英国"
+    },
+    "ireland": {
+      "en": "Ireland",
+      "zh": "爱尔兰"
+    },
+    "netherlands": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "belgium": {
+      "en": "Belgium",
+      "zh": "比利时"
+    },
+    "luxembourg": {
+      "en": "Luxembourg",
+      "zh": "卢森堡"
+    },
+    "germany": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "poland": {
+      "en": "Poland",
+      "zh": "波兰"
+    },
+    "austria": {
+      "en": "Austria",
+      "zh": "奥地利"
+    },
+    "hungary": {
+      "en": "Hungary",
+      "zh": "匈牙利"
+    },
+    "czechia": {
+      "en": "Czechia",
+      "zh": "捷克"
+    },
+    "slovakia": {
+      "en": "Slovakia",
+      "zh": "斯洛伐克"
+    },
+    "italy": {
+      "en": "Italy",
+      "zh": "意大利"
+    },
+    "malta": {
+      "en": "Malta",
+      "zh": "马耳他"
+    },
+    "albania": {
+      "en": "Albania",
+      "zh": "阿尔巴尼亚"
+    },
+    "serbia": {
+      "en": "Serbia",
+      "zh": "塞尔维亚"
+    },
+    "montenegro": {
+      "en": "Montenegro",
+      "zh": "黑山"
+    },
+    "north-macedonia": {
+      "en": "North Macedonia",
+      "zh": "北马其顿"
+    },
+    "croatia": {
+      "en": "Croatia",
+      "zh": "克罗地亚"
+    },
+    "bosnia-herzegovina": {
+      "en": "Bosnia and Herzegovina",
+      "zh": "波斯尼亚和黑塞哥维那"
+    },
+    "kosovo": {
+      "en": "Kosovo",
+      "zh": "科索沃"
+    },
+    "slovenia": {
+      "en": "Slovenia",
+      "zh": "斯洛文尼亚"
+    },
+    "greece": {
+      "en": "Greece",
+      "zh": "希腊"
+    },
+    "cyprus": {
+      "en": "Cyprus",
+      "zh": "塞浦路斯"
+    },
+    "northern-cyprus": {
+      "en": "Northern Cyprus",
+      "zh": "北塞浦路斯"
+    },
+    "bulgaria": {
+      "en": "Bulgaria",
+      "zh": "保加利亚"
+    },
+    "moldova": {
+      "en": "Moldova",
+      "zh": "摩尔多瓦"
+    },
+    "transnistria": {
+      "en": "Transnistria",
+      "zh": "德涅斯特河沿岸"
+    },
+    "romania": {
+      "en": "Romania",
+      "zh": "罗马尼亚"
+    },
+    "estonia": {
+      "en": "Estonia",
+      "zh": "爱沙尼亚"
+    },
+    "latvia": {
+      "en": "Latvia",
+      "zh": "拉脱维亚"
+    },
+    "lithuania": {
+      "en": "Lithuania",
+      "zh": "立陶宛"
+    },
+    "ukraine": {
+      "en": "Ukraine",
+      "zh": "乌克兰"
+    },
+    "belarus": {
+      "en": "Belarus",
+      "zh": "白俄罗斯"
+    },
+    "armenia": {
+      "en": "Armenia",
+      "zh": "亚美尼亚"
+    },
+    "georgia": {
+      "en": "Georgia",
+      "zh": "格鲁吉亚"
+    },
+    "abkhazia": {
+      "en": "Abkhazia",
+      "zh": "阿布哈兹"
+    },
+    "south-ossetia": {
+      "en": "South Ossetia",
+      "zh": "南奥塞梯"
+    },
+    "azerbaijan": {
+      "en": "Azerbaijan",
+      "zh": "阿塞拜疆"
+    },
+    "finland": {
+      "en": "Finland",
+      "zh": "芬兰"
+    },
+    "norway": {
+      "en": "Norway",
+      "zh": "挪威"
+    },
+    "denmark": {
+      "en": "Denmark",
+      "zh": "丹麦"
+    },
+    "iceland": {
+      "en": "Iceland",
+      "zh": "冰岛"
+    },
+    "turkey": {
+      "en": "Türkiye",
+      "zh": "土耳其"
+    },
+    "kazakhstan": {
+      "en": "Kazakhstan",
+      "zh": "哈萨克斯坦"
+    },
+    "liechtenstein": {
+      "en": "Liechtenstein",
+      "zh": "列支敦士登"
+    },
+    "san-marino": {
+      "en": "San Marino",
+      "zh": "圣马力诺"
+    }
+  },
+  "frames": [
+    {
+      "id": "K0",
+      "t": "0117",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "parthian-empire",
+          "names": [
+            "Parthian Empire"
+          ]
+        },
+        {
+          "holder": "roman-empire",
+          "names": [
+            "Roman Empire"
+          ],
+          "label": {
+            "en": "Roman Empire (with Trajan's new provinces of Armenia and Mesopotamia, 114–117)",
+            "zh": "罗马帝国（含图拉真 114—117 年新设的亚美尼亚、美索不达米亚行省）"
+          }
+        },
+        {
+          "holder": "kingdom-of-kush",
+          "names": [
+            "Kingdom of Kush"
+          ],
+          "label": {
+            "en": "Kingdom of Kush (Meroë)",
+            "zh": "库施王国（麦罗埃）"
+          }
+        },
+        {
+          "holder": "bosporan-kingdom",
+          "names": [
+            "Cimmerian Bosporus"
+          ],
+          "label": {
+            "en": "Bosporan Kingdom (Roman client)",
+            "zh": "博斯普鲁斯王国（罗马的附庸）"
+          }
+        },
+        {
+          "holder": "lazica",
+          "names": [
+            "Lazica"
+          ],
+          "label": {
+            "en": "Lazica (Roman client)",
+            "zh": "拉齐卡（罗马的附庸）"
+          }
+        },
+        {
+          "holder": "caucasian-iberia",
+          "names": [
+            "Caucasian Iberia"
+          ],
+          "label": {
+            "en": "Kingdom of Iberia (Roman client)",
+            "zh": "伊比利亚王国（罗马的附庸）"
+          }
+        },
+        {
+          "holder": "caucasian-albania",
+          "names": [
+            "Caucasian Albania"
+          ],
+          "label": {
+            "en": "Kingdom of Albania (Roman client)",
+            "zh": "阿尔巴尼亚王国（罗马的附庸）"
+          }
+        },
+        {
+          "holder": "huns",
+          "names": [
+            "Huns"
+          ]
+        },
+        {
+          "holder": "goths",
+          "names": [
+            "Goths"
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "name": "Rome and its neighbours",
+          "center": [
+            24,
+            40
+          ],
+          "zoom": 2.9,
+          "source": "roman-empire-125"
+        },
+        {
+          "name": "Rome and its neighbours: the Cliopatria records as published",
+          "center": [
+            24,
+            40
+          ],
+          "zoom": 2.9,
+          "source": "C-K0"
+        },
+        {
+          "name": "Black Sea, Caucasus and Mesopotamia",
+          "center": [
+            40,
+            40
+          ],
+          "zoom": 4.2,
+          "source": "C-K0"
+        }
+      ]
+    },
+    {
+      "id": "K7",
+      "t": "1648-10-24",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "russia",
+          "names": [
+            "Tsardom of Russia"
+          ],
+          "label": {
+            "en": "Tsardom of Russia",
+            "zh": "俄罗斯沙皇国"
+          }
+        },
+        {
+          "holder": "safavid",
+          "names": [
+            "Safavid Dynasty"
+          ]
+        },
+        {
+          "holder": "ottoman-empire",
+          "names": [
+            "Ottoman Empire"
+          ]
+        },
+        {
+          "holder": "poland-lithuania",
+          "names": [
+            "Polish-Lithuanian Commonwealth"
+          ]
+        },
+        {
+          "holder": "sweden",
+          "names": [
+            "Swedish Empire"
+          ],
+          "label": {
+            "en": "Swedish Empire (with Finland and its Baltic and German provinces)",
+            "zh": "瑞典帝国（含芬兰及波罗的海、德意志属地）"
+          }
+        },
+        {
+          "holder": "denmark-norway",
+          "names": [
+            "Denmark-Norway"
+          ]
+        },
+        {
+          "holder": "spain",
+          "names": [
+            "Kingdom of Spain"
+          ],
+          "label": {
+            "en": "Spanish Monarchy (Habsburg; with the Southern Netherlands, Milan, Naples, Sicily and Sardinia)",
+            "zh": "西班牙君主国（哈布斯堡；含南尼德兰、米兰、那不勒斯、西西里与撒丁）"
+          }
+        },
+        {
+          "holder": "portugal",
+          "names": [
+            "Kingdom of Portugal"
+          ],
+          "label": {
+            "en": "Kingdom of Portugal",
+            "zh": "葡萄牙王国"
+          },
+          "minus": [
+            50,
+            10,
+            70,
+            32
+          ],
+          "minusNote": "Muscat (Portuguese until 1650) dropped: overseas holdings are drawn only on the world frames"
+        },
+        {
+          "holder": "france",
+          "names": [
+            "Kingdom of France"
+          ],
+          "label": {
+            "en": "Kingdom of France",
+            "zh": "法兰西王国"
+          }
+        },
+        {
+          "holder": "france",
+          "names": [
+            "Duchy of Lorraine"
+          ],
+          "label": {
+            "en": "Duchy of Lorraine (occupied by France, 1634–1661)",
+            "zh": "洛林公国（1634—1661 年被法国占领）"
+          }
+        },
+        {
+          "holder": "scotland",
+          "names": [
+            "Kingdom of Scotland"
+          ],
+          "label": {
+            "en": "Kingdom of Scotland",
+            "zh": "苏格兰王国"
+          }
+        },
+        {
+          "holder": "england",
+          "names": [
+            "Commonwealth of England",
+            "Kingdom of England"
+          ],
+          "label": {
+            "en": "Kingdom of England (with the parts of Ireland held by English forces)",
+            "zh": "英格兰王国（含英格兰军队控制的爱尔兰部分地区）"
+          }
+        },
+        {
+          "holder": "irish-confederation",
+          "names": [
+            "Irish Catholic Confederation"
+          ],
+          "label": {
+            "en": "Confederate Ireland (1642–1652)",
+            "zh": "爱尔兰天主教同盟（1642—1652）"
+          }
+        },
+        {
+          "holder": "dutch-republic",
+          "names": [
+            "Dutch Republic"
+          ],
+          "label": {
+            "en": "Dutch Republic (United Provinces; independence recognised 1648)",
+            "zh": "荷兰共和国（联省；1648 年独立获承认）"
+          },
+          "minus": [
+            -30,
+            -10,
+            2,
+            30
+          ],
+          "minusNote": "West African forts (Gorée, Gold Coast) dropped: overseas holdings are drawn only on the world frames"
+        },
+        {
+          "holder": "other-hre-states",
+          "names": [
+            "Holy Roman Empire Minor States"
+          ],
+          "label": {
+            "en": "Holy Roman Empire: hundreds of smaller principalities, bishoprics and free cities",
+            "zh": "神圣罗马帝国：数百个较小的诸侯国、主教领和自由城市"
+          }
+        },
+        {
+          "holder": "habsburg-austria",
+          "names": [
+            "Habsburg Monarchy"
+          ],
+          "label": {
+            "en": "Habsburg Monarchy (Austria, Bohemia, Royal Hungary)",
+            "zh": "哈布斯堡君主国（奥地利、波希米亚、王室匈牙利）"
+          }
+        },
+        {
+          "holder": "brandenburg-prussia",
+          "names": [
+            "Brandenburg-Prussia"
+          ],
+          "label": {
+            "en": "Brandenburg–Prussia (Ducal Prussia a fief of the Polish crown)",
+            "zh": "勃兰登堡—普鲁士（普鲁士公国为波兰王室的采邑）"
+          }
+        },
+        {
+          "holder": "bavaria",
+          "names": [
+            "Duchy of Bavaria"
+          ],
+          "label": {
+            "en": "Electorate of Bavaria",
+            "zh": "巴伐利亚选侯国"
+          }
+        },
+        {
+          "holder": "saxony",
+          "names": [
+            "Electorate of Saxony"
+          ],
+          "label": {
+            "en": "Electorate of Saxony",
+            "zh": "萨克森选侯国"
+          }
+        },
+        {
+          "holder": "swiss-confederation",
+          "names": [
+            "Swiss Confederation"
+          ],
+          "label": {
+            "en": "Swiss Confederation (independence from the Empire recognised 1648)",
+            "zh": "瑞士联邦（1648 年脱离帝国获承认）"
+          }
+        },
+        {
+          "holder": "venice",
+          "names": [
+            "Republic of Venice"
+          ],
+          "label": {
+            "en": "Republic of Venice",
+            "zh": "威尼斯共和国"
+          }
+        },
+        {
+          "holder": "papal-states",
+          "names": [
+            "Papal States",
+            "Comtat Venaissin"
+          ]
+        },
+        {
+          "holder": "savoy",
+          "names": [
+            "House of Savoy"
+          ],
+          "label": {
+            "en": "Duchy of Savoy (Savoy–Piedmont)",
+            "zh": "萨伏依公国（萨伏依—皮埃蒙特）"
+          }
+        },
+        {
+          "holder": "tuscany",
+          "names": [
+            "Grand Duchy of Tuscany"
+          ],
+          "label": {
+            "en": "Grand Duchy of Tuscany",
+            "zh": "托斯卡纳大公国"
+          }
+        },
+        {
+          "holder": "genoa",
+          "names": [
+            "Republic of Genoa"
+          ],
+          "label": {
+            "en": "Republic of Genoa (with Corsica)",
+            "zh": "热那亚共和国（含科西嘉）"
+          }
+        },
+        {
+          "holder": "ragusa",
+          "names": [
+            "Republic of Ragusa"
+          ],
+          "label": {
+            "en": "Republic of Ragusa (Dubrovnik)",
+            "zh": "拉古萨共和国（杜布罗夫尼克）"
+          }
+        },
+        {
+          "holder": "transylvania",
+          "names": [
+            "Principality of Transylvania"
+          ],
+          "label": {
+            "en": "Principality of Transylvania (Ottoman vassal)",
+            "zh": "特兰西瓦尼亚公国（奥斯曼附庸）"
+          }
+        },
+        {
+          "holder": "moldavia",
+          "names": [
+            "Principality of Moldavia"
+          ],
+          "label": {
+            "en": "Principality of Moldavia (Ottoman vassal)",
+            "zh": "摩尔达维亚公国（奥斯曼附庸）"
+          }
+        },
+        {
+          "holder": "wallachia",
+          "names": [
+            "Principality of Wallachia"
+          ],
+          "label": {
+            "en": "Principality of Wallachia (Ottoman vassal)",
+            "zh": "瓦拉几亚公国（奥斯曼附庸）"
+          }
+        },
+        {
+          "holder": "crimean-khanate",
+          "names": [
+            "Crimean Khanate"
+          ],
+          "label": {
+            "en": "Crimean Khanate (Ottoman vassal)",
+            "zh": "克里米亚汗国（奥斯曼附庸）"
+          }
+        },
+        {
+          "holder": "nogai-horde",
+          "names": [
+            "Nogai Horde"
+          ]
+        },
+        {
+          "holder": "kalmyk-khanate",
+          "names": [
+            "Kalmyk Khanate"
+          ]
+        },
+        {
+          "holder": "georgian-states",
+          "names": [
+            "Kingdom of Kartli",
+            "Kingdom of Imereti",
+            "Principality of Mingrelia",
+            "Principality of Guria",
+            "Principality of Abkhazia"
+          ]
+        },
+        {
+          "holder": "morocco",
+          "names": [
+            "Saadi Sultanate"
+          ],
+          "label": {
+            "en": "Saadi Sultanate (Morocco)",
+            "zh": "萨阿德王朝（摩洛哥）"
+          }
+        },
+        {
+          "holder": "andorra",
+          "names": [
+            "Principality of Andorra"
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "name": "Europe in 1648",
+          "center": [
+            16,
+            49
+          ],
+          "zoom": 2.9,
+          "source": "cambridge-1648"
+        },
+        {
+          "name": "Europe in 1648: OpenHistoricalMap relations valid on 1648-10-24",
+          "center": [
+            16,
+            49
+          ],
+          "zoom": 2.9,
+          "source": "C-K7-ohm"
+        },
+        {
+          "name": "Holy Roman Empire and its neighbours",
+          "center": [
+            11,
+            50
+          ],
+          "zoom": 4.4,
+          "source": "shepherd-1648"
+        },
+        {
+          "name": "Holy Roman Empire: the Cliopatria records as published",
+          "center": [
+            11,
+            50
+          ],
+          "zoom": 4.4,
+          "source": "C-K7"
+        }
+      ]
+    },
+    {
+      "id": "K18",
+      "t": "2025-12-31",
+      "method": "Dataset query: CShapes 2.0 polygons valid on 2019-12-30 (its last day; no European border changed by treaty between then and 2025-12-31), each mapped to a holder by GW code, then Natural Earth 5.1.2 (public domain) for what CShapes leaves out: the de facto entities (Northern Cyprus, Transnistria, Abkhazia, South Ossetia; each cut out of its CShapes state along the Natural Earth line), the microstates Andorra, Liechtenstein and San Marino, the Faroe Islands and Svalbard. Crimea is the CShapes Russia part containing it (CShapes moved it to Russia on 2014-03-17). Colour = actual control on 2025-12-31; the labels state the recognition (decision 7). Areas of Ukraine occupied by Russia since 2022 are not drawn: no republishable dated dataset exists. No georeferencing.",
+      "cshapes": {
+        "date": "2019-12-30",
+        "holders": {
+          "200": "uk",
+          "205": "ireland",
+          "210": "netherlands",
+          "211": "belgium",
+          "212": "luxembourg",
+          "220": "france",
+          "225": "swiss-confederation",
+          "230": "spain",
+          "235": "portugal",
+          "260": "germany",
+          "290": "poland",
+          "305": "austria",
+          "310": "hungary",
+          "316": "czechia",
+          "317": "slovakia",
+          "325": "italy",
+          "338": "malta",
+          "339": "albania",
+          "340": "serbia",
+          "341": "montenegro",
+          "343": "north-macedonia",
+          "344": "croatia",
+          "346": "bosnia-herzegovina",
+          "347": {
+            "holder": "kosovo",
+            "label": {
+              "en": "Kosovo (independence not recognised by Serbia and some other states)",
+              "zh": "科索沃（塞尔维亚等国不承认其独立）"
+            }
+          },
+          "349": "slovenia",
+          "350": "greece",
+          "352": "cyprus",
+          "355": "bulgaria",
+          "359": "moldova",
+          "360": "romania",
+          "365": "russia",
+          "366": "estonia",
+          "367": "latvia",
+          "368": "lithuania",
+          "369": "ukraine",
+          "370": "belarus",
+          "371": "armenia",
+          "372": "georgia",
+          "373": "azerbaijan",
+          "375": "finland",
+          "380": "sweden",
+          "385": "norway",
+          "390": "denmark",
+          "395": "iceland",
+          "640": "turkey",
+          "705": "kazakhstan"
+        }
+      },
+      "steps": [
+        {
+          "note": "Crimea: the CShapes Russia part containing it (CShapes moves it from Ukraine to Russia on 2014-03-17)",
+          "holder": "russia",
+          "label": {
+            "en": "Crimea (Russian-controlled since 2014; internationally recognised as Ukraine)",
+            "zh": "克里米亚（2014 年起由俄罗斯控制；国际上普遍承认属乌克兰）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "2019-12-30",
+            "partsAt": [
+              [
+                34.1,
+                45.0
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Northern Cyprus: CShapes Cyprus cut along the Natural Earth line (disputed areas, N. Cyprus)",
+          "holder": "northern-cyprus",
+          "label": {
+            "en": "Northern Cyprus (recognised only by Türkiye)",
+            "zh": "北塞浦路斯（仅土耳其承认）"
+          },
+          "src": [
+            "G2",
+            "G4"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  352
+                ],
+                "at": "2019-12-30"
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "N. Cyprus"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "note": "Transnistria: CShapes Moldova cut along the Natural Earth line (disputed areas, breakaway)",
+          "holder": "transnistria",
+          "label": {
+            "en": "Transnistria (breakaway from Moldova; recognised by no UN member)",
+            "zh": "德涅斯特河沿岸（脱离摩尔多瓦；没有联合国会员国承认）"
+          },
+          "src": [
+            "G2",
+            "G4"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  359
+                ],
+                "at": "2019-12-30"
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Transnistria"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "note": "Abkhazia: CShapes Georgia cut along the Natural Earth line (disputed areas, breakaway)",
+          "holder": "abkhazia",
+          "label": {
+            "en": "Abkhazia (breakaway from Georgia; recognised by Russia and a few other states)",
+            "zh": "阿布哈兹（脱离格鲁吉亚；仅俄罗斯等少数国家承认）"
+          },
+          "src": [
+            "G2",
+            "G4"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  372
+                ],
+                "at": "2019-12-30"
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Abkhazia"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "note": "South Ossetia: CShapes Georgia cut along the Natural Earth line (disputed areas, breakaway)",
+          "holder": "south-ossetia",
+          "label": {
+            "en": "South Ossetia (breakaway from Georgia; recognised by Russia and a few other states)",
+            "zh": "南奥塞梯（脱离格鲁吉亚；仅俄罗斯等少数国家承认）"
+          },
+          "src": [
+            "G2",
+            "G4"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  372
+                ],
+                "at": "2019-12-30"
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "South Ossetia"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "note": "Andorra (not in CShapes): Natural Earth admin-0",
+          "holder": "andorra",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Andorra"
+            }
+          }
+        },
+        {
+          "note": "Liechtenstein (not in CShapes): Natural Earth admin-0",
+          "holder": "liechtenstein",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Liechtenstein"
+            }
+          }
+        },
+        {
+          "note": "San Marino (not in CShapes): Natural Earth admin-0",
+          "holder": "san-marino",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "San Marino"
+            }
+          }
+        },
+        {
+          "note": "Faroe Islands (not in CShapes): Natural Earth admin-0",
+          "holder": "denmark",
+          "label": {
+            "en": "Faroe Islands (self-governing, Kingdom of Denmark)",
+            "zh": "法罗群岛（自治，属丹麦王国）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Faroe Islands"
+            }
+          }
+        },
+        {
+          "note": "Svalbard (not in CShapes): the Natural Earth Norway polygons north of 74° N",
+          "holder": "norway",
+          "label": {
+            "en": "Svalbard (Norway)",
+            "zh": "斯瓦尔巴群岛（挪威）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "geojson": "ne-countries",
+                "where": {
+                  "ADMIN": "Norway"
+                }
+              },
+              {
+                "bbox": [
+                  0,
+                  74,
+                  40,
+                  82
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Europe on 2025-12-31",
+          "center": [
+            20,
+            52
+          ],
+          "zoom": 2.9,
+          "source": "C-K18-ne"
+        },
+        {
+          "name": "Black Sea and Caucasus: Crimea, Transnistria, Abkhazia, South Ossetia",
+          "center": [
+            38,
+            45
+          ],
+          "zoom": 4.6,
+          "source": "C-K18-disputed"
+        },
+        {
+          "name": "Cyprus",
+          "center": [
+            33.3,
+            35.15
+          ],
+          "zoom": 7.4,
+          "source": "C-K18-disputed"
+        },
+        {
+          "name": "Western Balkans and Kosovo",
+          "center": [
+            19.5,
+            43
+          ],
+          "zoom": 5.6,
+          "source": "C-K18-ne"
+        },
+        {
+          "name": "Alps and Pyrenees: microstates",
+          "center": [
+            6,
+            45
+          ],
+          "zoom": 5.2,
+          "source": "C-K18-ne"
+        }
+      ]
+    }
+  ],
+  "overlapDecisions": {
+    "K0 roman-empire lazica": "Cliopatria draws the client kingdoms both inside the Roman outline and as records of their own; the client is painted after Rome and wins, labelled as a Roman client (a kingdom under Roman overlordship, not a province).",
+    "K0 roman-empire caucasian-iberia": "As K0 roman-empire lazica.",
+    "K0 roman-empire caucasian-albania": "As K0 roman-empire lazica.",
+    "K7 russia nogai-horde": "Cliopatria's Tsardom of Russia 1648–1652 outline takes in the whole Nogai Horde record of 1648–1661; the Nogai record is painted later and wins: the steppe was Nogai-held, Muscovite overlordship was nominal.",
+    "K7 ottoman-empire venice": "Venetian Dalmatia and the Venetian-held parts of Crete (Candia under siege from 1648) lie inside the Ottoman 1648–1661 outline; the Venetian 1648–1669 record is painted later and wins.",
+    "K7 ottoman-empire ragusa": "Ragusa paid tribute to the Ottomans but governed itself; its record is painted later and wins.",
+    "K7 ottoman-empire wallachia": "Ottoman vassal drawn inside the Ottoman outline and as its own record; the vassal is painted later and wins, labelled 'Ottoman vassal'.",
+    "K7 ottoman-empire georgian-states": "Cliopatria's Ottoman outline covers western Georgia; the Georgian kingdoms and principalities (Imereti, Mingrelia, Guria, Abkhazia under Ottoman, Kartli under Safavid overlordship) are painted later and win.",
+    "K7 poland-lithuania brandenburg-prussia": "Ducal Prussia was a fief of the Polish crown ruled by the Elector of Brandenburg; Brandenburg-Prussia is painted later and wins, and its label says 'a fief of the Polish crown'.",
+    "K7 spain andorra": "Andorra (co-principality) is painted after Spain and France and wins.",
+    "K7 france andorra": "As K7 spain andorra.",
+    "K7 france papal-states": "Avignon and the Comtat Venaissin were papal enclaves inside France; the papal records are painted later and win.",
+    "K7 scotland england": "The Scotland record (nearest, 1595–1608) has a piece in Antrim that the England 1648–1652 record also covers; England is painted after Scotland and wins there (Ulster in 1648 was held by English and Scottish Covenanter forces, not by the Scottish crown).",
+    "K7 dutch-republic brandenburg-prussia": "The Cleves lands overlap the Dutch outline along the Rhine (Dutch garrison towns); Brandenburg-Prussia is painted later and wins.",
+    "K7 habsburg-austria saxony": "Cliopatria's Habsburg Monarchy 1648–1652 outline takes in the Electorate of Saxony record; Saxony is painted later and wins (an Imperial elector, not a Habsburg land).",
+    "K7 habsburg-austria venice": "Border strip between Habsburg Inner Austria and Venetian Friuli and Istria; Venice is painted later and wins.",
+    "K7 savoy genoa": "Border strip on the Ligurian coast; Genoa is painted later and wins."
+  }
+}

@@ -10,7 +10,16 @@ theme: paper
 sensitivity: open
 status: draft
 datePrecision: year                 # dates are years (readout, bar labels, URL t=)
-# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
-# blocLabels:
-#   axis: { en: "Central Powers", zh: "同盟国" }
-#   allied: { en: "Allies (Entente)", zh: "协约国" }
+# World basemap like ww1 / ww2 (decision 5); maps from scripts/geo/europe-states/ (SOURCES-GEO.md).
+basemap: { maxZoom: 8 }
+# One colour per state (decision 8): colour-holders.ts assigns token:holder-N to entities.json.
+colorBy: entity
+blocLabels:
+  neutral: { en: "States and empires", zh: "国家与帝国" }
+  out: { en: "No longer on the map", zh: "已不在图上" }
+strings:
+  joined: { en: "On the map from", zh: "地图上始见" }
+  left: { en: "On the map until", zh: "地图上止于" }
+  notYet: { en: "Not yet on the map", zh: "尚未见于地图" }
+datedLayers:
+  - { id: hre-outline, file: europe-states-hre-outline, kind: line, certainty: approximate, color: token:ink-2, label: { en: "Holy Roman Empire, outer border (approximate)", zh: "神圣罗马帝国外界（示意）" } }

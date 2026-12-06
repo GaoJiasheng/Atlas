@@ -1,31 +1,2025 @@
 {
   "_comment": "Placeholders to edit: pipeline.plannedKeyframes (how many control keyframes the spec lists) and pipeline.focus (boxes [w,s,e,n] the chapters zoom into; the default is Europe). Datasets, ohm sets, svg/raster maps and keyframes are filled in step by step (skill atlas-history-topic, references/geo-runbook.md).",
   "datasets": {
-    "cshapes": {
+    "G1": {
       "ref": "G1",
+      "title": "Cliopatria v0.2.2 (Seshat Global History Databank), extract of the records used by this topic",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "file": "cliopatria-subset.geojson",
+      "page": "https://zenodo.org/records/13363121",
+      "author": "Seshat Global History Databank (data paper doi:10.1038/s41597-025-04516-9)",
+      "license": "CC BY 4.0",
+      "role": "dated polity polygons for the keyframes before 1815 (written by inventory.ts from the release file; geometry unchanged)"
+    },
+    "cshapes": {
+      "ref": "G2",
       "title": "CShapes 2.0 (GW version), borders of independent states and dependent territories 1886-2019",
       "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
       "file": "cshapes-2.0.geojson",
       "page": "https://icr.ethz.ch/data/cshapes/",
       "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
       "license": "CC BY-NC-SA 4.0",
-      "role": "sovereign and colonial base borders on each keyframe date"
+      "role": "sovereign borders of today’s frame (valid on 2019-12-30, the last day of the dataset)"
+    },
+    "ne-countries": {
+      "ref": "G3",
+      "title": "Natural Earth 1:10m Admin 0 – Countries (de facto boundaries)",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+      "file": "ne_10m_admin_0_countries.geojson",
+      "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "author": "Natural Earth (naturalearthdata.com), version 5.1.2, GeoJSON from github.com/nvkelso/natural-earth-vector",
+      "license": "public domain",
+      "role": "microstates, Faroe Islands and Svalbard on today’s frame (not in CShapes); check view of today"
+    },
+    "ne-disputed": {
+      "ref": "G4",
+      "title": "Natural Earth 1:10m Admin 0 – Breakaway, Disputed Areas",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_disputed_areas.geojson",
+      "file": "ne_10m_admin_0_disputed_areas.geojson",
+      "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-breakaway-disputed-areas/",
+      "author": "Natural Earth (naturalearthdata.com), version 5.1.2, GeoJSON from github.com/nvkelso/natural-earth-vector",
+      "license": "public domain",
+      "role": "the lines of Northern Cyprus, Transnistria, Abkhazia and South Ossetia inside their CShapes states on today’s frame; check view"
+    },
+    "cambridge-1648": {
+      "ref": "G6",
+      "title": "Europe in 1648, Cambridge Modern History Atlas (Ward, Prothero, Leathes eds., Cambridge University Press, 1912), map 41; Wikimedia Commons scan, 3840 px rendition",
+      "url": "https://commons.wikimedia.org/wiki/File:C1910s_Continent_of_Europe_in_1648_Coloured_Map_Print_Cambridge_Modern_History.jpg",
+      "file": "cambridge-europe-1648.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:C1910s_Continent_of_Europe_in_1648_Coloured_Map_Print_Cambridge_Modern_History.jpg",
+      "author": "Cambridge University Press (scan: archives of Rafe Roughton)",
+      "license": "public domain",
+      "role": "check view of the 1648 frame (not traced)"
+    },
+    "shepherd-1648": {
+      "ref": "G7",
+      "title": "Central Europe about 1648, William R. Shepherd, Historical Atlas (Henry Holt, 1911); Wikimedia Commons scan",
+      "url": "https://commons.wikimedia.org/wiki/File:C._1648_Central_Europe.jpg",
+      "file": "shepherd-central-europe-1648.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:C._1648_Central_Europe.jpg",
+      "author": "William R. Shepherd",
+      "license": "public domain",
+      "role": "check view of the Holy Roman Empire in the 1648 frame (not traced)"
+    },
+    "roman-empire-125": {
+      "ref": "G8",
+      "title": "The Roman Empire in 125 (Roman Empire 125.svg), Wikimedia Commons, 3840 px rendition",
+      "url": "https://commons.wikimedia.org/wiki/File:Roman_Empire_125.svg",
+      "file": "roman-empire-125.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_Empire_125.svg",
+      "author": "Andrein (English Wikipedia), 2009",
+      "license": "public domain",
+      "role": "check view of the 117 frame (not traced; drawn for 125, after Hadrian gave up Trajan’s eastern provinces)"
+    },
+    "C-K0": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the raw records of K0 (check view only)",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "file": "check-K0.geojson",
+      "page": "https://zenodo.org/records/13363121",
+      "author": "Seshat Global History Databank (data paper doi:10.1038/s41597-025-04516-9)",
+      "license": "CC BY 4.0",
+      "role": "check.ts comparison: the records of this frame as published, before coast clipping and simplification"
+    },
+    "C-K7": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the raw records of K7 (check view only)",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "file": "check-K7.geojson",
+      "page": "https://zenodo.org/records/13363121",
+      "author": "Seshat Global History Databank (data paper doi:10.1038/s41597-025-04516-9)",
+      "license": "CC BY 4.0",
+      "role": "check.ts comparison: the records of this frame as published, before coast clipping and simplification"
+    },
+    "C-K7-ohm": {
+      "ref": "G5",
+      "title": "OpenHistoricalMap: country relations valid on 1648-10-24 (set k7; check view only)",
+      "url": "https://www.openhistoricalmap.org/",
+      "file": "check-ohm-k7.geojson",
+      "page": "https://www.openhistoricalmap.org/copyright",
+      "author": "OpenHistoricalMap contributors",
+      "license": "CC0 1.0",
+      "role": "check.ts comparison: an independent dataset for 1648, drawn as is"
+    },
+    "C-K18-ne": {
+      "ref": "G3",
+      "title": "Natural Earth 5.1.2 Admin 0 – Countries, Europe and neighbours (check view only)",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+      "file": "check-ne-europe.geojson",
+      "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "author": "Natural Earth (naturalearthdata.com), version 5.1.2, GeoJSON from github.com/nvkelso/natural-earth-vector",
+      "license": "public domain",
+      "role": "check.ts comparison: an independent dataset for today, drawn as is"
+    },
+    "C-K18-disputed": {
+      "ref": "G4",
+      "title": "Natural Earth 5.1.2 Admin 0 – Breakaway, Disputed Areas in Europe (check view only)",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_disputed_areas.geojson",
+      "file": "check-ne-disputed.geojson",
+      "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-breakaway-disputed-areas/",
+      "author": "Natural Earth (naturalearthdata.com), version 5.1.2, GeoJSON from github.com/nvkelso/natural-earth-vector",
+      "license": "public domain",
+      "role": "check.ts comparison: the de facto lines of Natural Earth, drawn as is"
     }
   },
-  "ohm": {},
+  "ohm": {
+    "k7": {
+      "date": "1648-10-24",
+      "relations": {
+        "2693974": "Poland-Lithuania",
+        "2697544": "Kingdom of Scotland",
+        "2697738": "Kingdom of England",
+        "2750054": "Kingdom of Hungary",
+        "2802030": "Irish Catholic Confederation",
+        "2809353": "Papal States",
+        "2810169": "Kingdom of France",
+        "2831181": "Swiss Confederacy",
+        "2831515": "Holy Roman Empire",
+        "2832268": "Grand Duchy of Tuscany",
+        "2835825": "Republic of Venice",
+        "2851862": "Denmark–Norway",
+        "2851938": "Swedish Empire",
+        "2852275": "Republic of Genoa",
+        "2860342": "Spain",
+        "2860343": "Ottoman Empire",
+        "2878364": "Kingdom of Portugal",
+        "2942107": "Republic of the Seven United Netherlands",
+        "2961395": "Tsardom of Russia",
+        "2963543": "Saadi Sultanate"
+      }
+    }
+  },
   "svg": {},
   "raster": {},
-  "keyframes": [],
+  "keyframes": [
+    {
+      "id": "K0",
+      "t": "0117",
+      "method": "Cliopatria v0.2.2 records valid in 117 CE, unchanged (a name no record covers borrows its nearest record within 50 years; INVENTORY.md); overseas parts removed where noted; coast of the basemap (Natural Earth 1:50m). Approximate borders.",
+      "steps": [
+        {
+          "holder": "parthian-empire",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Parthian Empire 117–126",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K0",
+              "holder": "parthian-empire",
+              "name": [
+                "Parthian Empire"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "roman-empire",
+          "label": {
+            "en": "Roman Empire (with Trajan's new provinces of Armenia and Mesopotamia, 114–117)",
+            "zh": "罗马帝国（含图拉真 114—117 年新设的亚美尼亚、美索不达米亚行省）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Roman Empire 117–126",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K0",
+              "holder": "roman-empire",
+              "name": [
+                "Roman Empire"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "kingdom-of-kush",
+          "label": {
+            "en": "Kingdom of Kush (Meroë)",
+            "zh": "库施王国（麦罗埃）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Kingdom of Kush -630–346",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K0",
+              "holder": "kingdom-of-kush",
+              "name": [
+                "Kingdom of Kush"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "bosporan-kingdom",
+          "label": {
+            "en": "Bosporan Kingdom (Roman client)",
+            "zh": "博斯普鲁斯王国（罗马的附庸）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Cimmerian Bosporus 78–370",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K0",
+              "holder": "bosporan-kingdom",
+              "name": [
+                "Cimmerian Bosporus"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "lazica",
+          "label": {
+            "en": "Lazica (Roman client)",
+            "zh": "拉齐卡（罗马的附庸）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Lazica 114–126",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K0",
+              "holder": "lazica",
+              "name": [
+                "Lazica"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "caucasian-iberia",
+          "label": {
+            "en": "Kingdom of Iberia (Roman client)",
+            "zh": "伊比利亚王国（罗马的附庸）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Caucasian Iberia -63–259",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K0",
+              "holder": "caucasian-iberia",
+              "name": [
+                "Caucasian Iberia"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "caucasian-albania",
+          "label": {
+            "en": "Kingdom of Albania (Roman client)",
+            "zh": "阿尔巴尼亚王国（罗马的附庸）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Caucasian Albania -63–259",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K0",
+              "holder": "caucasian-albania",
+              "name": [
+                "Caucasian Albania"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "huns",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Huns 106–370",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K0",
+              "holder": "huns",
+              "name": [
+                "Huns"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "goths",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Goths 60–153",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K0",
+              "holder": "goths",
+              "name": [
+                "Goths"
+              ]
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Rome and its neighbours",
+          "center": [
+            24,
+            40
+          ],
+          "zoom": 2.9,
+          "source": "roman-empire-125"
+        },
+        {
+          "name": "Rome and its neighbours: the Cliopatria records as published",
+          "center": [
+            24,
+            40
+          ],
+          "zoom": 2.9,
+          "source": "C-K0"
+        },
+        {
+          "name": "Black Sea, Caucasus and Mesopotamia",
+          "center": [
+            40,
+            40
+          ],
+          "zoom": 4.2,
+          "source": "C-K0"
+        }
+      ]
+    },
+    {
+      "id": "K7",
+      "t": "1648-10-24",
+      "method": "Cliopatria v0.2.2 records valid in 1648 CE, unchanged (a name no record covers borrows its nearest record within 50 years; INVENTORY.md); overseas parts removed where noted; coast of the basemap (Natural Earth 1:50m). Approximate borders.",
+      "steps": [
+        {
+          "holder": "russia",
+          "label": {
+            "en": "Tsardom of Russia",
+            "zh": "俄罗斯沙皇国"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Tsardom of Russia 1648–1652",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "russia",
+              "name": [
+                "Tsardom of Russia"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "safavid",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Safavid Dynasty 1648–1705",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "safavid",
+              "name": [
+                "Safavid Dynasty"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "ottoman-empire",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Ottoman Empire 1648–1661",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "ottoman-empire",
+              "name": [
+                "Ottoman Empire"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "poland-lithuania",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Polish-Lithuanian Commonwealth 1648–1652",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "poland-lithuania",
+              "name": [
+                "Polish-Lithuanian Commonwealth"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "sweden",
+          "label": {
+            "en": "Swedish Empire (with Finland and its Baltic and German provinces)",
+            "zh": "瑞典帝国（含芬兰及波罗的海、德意志属地）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Swedish Empire 1648–1652",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "sweden",
+              "name": [
+                "Swedish Empire"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "denmark-norway",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Denmark-Norway 1645–1658",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "denmark-norway",
+              "name": [
+                "Denmark-Norway"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Monarchy (Habsburg; with the Southern Netherlands, Milan, Naples, Sicily and Sardinia)",
+            "zh": "西班牙君主国（哈布斯堡；含南尼德兰、米兰、那不勒斯、西西里与撒丁）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Kingdom of Spain 1648–1652",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "spain",
+              "name": [
+                "Kingdom of Spain"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "portugal",
+          "label": {
+            "en": "Kingdom of Portugal",
+            "zh": "葡萄牙王国"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Kingdom of Portugal 1640–1652 · Muscat (Portuguese until 1650) dropped: overseas holdings are drawn only on the world frames",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "portugal",
+              "name": [
+                "Kingdom of Portugal"
+              ]
+            }
+          },
+          "minus": {
+            "bbox": [
+              50,
+              10,
+              70,
+              32
+            ]
+          }
+        },
+        {
+          "holder": "france",
+          "label": {
+            "en": "Kingdom of France",
+            "zh": "法兰西王国"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Kingdom of France 1648–1652",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "france",
+              "name": [
+                "Kingdom of France"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "france",
+          "label": {
+            "en": "Duchy of Lorraine (occupied by France, 1634–1661)",
+            "zh": "洛林公国（1634—1661 年被法国占领）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Duchy of Lorraine 1648–1658",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "france",
+              "name": [
+                "Duchy of Lorraine"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "scotland",
+          "label": {
+            "en": "Kingdom of Scotland",
+            "zh": "苏格兰王国"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Kingdom of Scotland 1595–1608",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "scotland",
+              "name": [
+                "Kingdom of Scotland"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "england",
+          "label": {
+            "en": "Kingdom of England (with the parts of Ireland held by English forces)",
+            "zh": "英格兰王国（含英格兰军队控制的爱尔兰部分地区）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Commonwealth of England 1648–1652; Cliopatria v0.2.2: Kingdom of England 1648–1652",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "england",
+              "name": [
+                "Commonwealth of England",
+                "Kingdom of England"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "irish-confederation",
+          "label": {
+            "en": "Confederate Ireland (1642–1652)",
+            "zh": "爱尔兰天主教同盟（1642—1652）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Irish Catholic Confederation 1648–1652",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "irish-confederation",
+              "name": [
+                "Irish Catholic Confederation"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "dutch-republic",
+          "label": {
+            "en": "Dutch Republic (United Provinces; independence recognised 1648)",
+            "zh": "荷兰共和国（联省；1648 年独立获承认）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Dutch Republic 1648–1652 · West African forts (Gorée, Gold Coast) dropped: overseas holdings are drawn only on the world frames",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "dutch-republic",
+              "name": [
+                "Dutch Republic"
+              ]
+            }
+          },
+          "minus": {
+            "bbox": [
+              -30,
+              -10,
+              2,
+              30
+            ]
+          }
+        },
+        {
+          "holder": "other-hre-states",
+          "label": {
+            "en": "Holy Roman Empire: hundreds of smaller principalities, bishoprics and free cities",
+            "zh": "神圣罗马帝国：数百个较小的诸侯国、主教领和自由城市"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Holy Roman Empire Minor States 1648–1652",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "other-hre-states",
+              "name": [
+                "Holy Roman Empire Minor States"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "habsburg-austria",
+          "label": {
+            "en": "Habsburg Monarchy (Austria, Bohemia, Royal Hungary)",
+            "zh": "哈布斯堡君主国（奥地利、波希米亚、王室匈牙利）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Habsburg Monarchy 1648–1652",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "habsburg-austria",
+              "name": [
+                "Habsburg Monarchy"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "brandenburg-prussia",
+          "label": {
+            "en": "Brandenburg–Prussia (Ducal Prussia a fief of the Polish crown)",
+            "zh": "勃兰登堡—普鲁士（普鲁士公国为波兰王室的采邑）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Brandenburg-Prussia 1648–1658",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "brandenburg-prussia",
+              "name": [
+                "Brandenburg-Prussia"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "bavaria",
+          "label": {
+            "en": "Electorate of Bavaria",
+            "zh": "巴伐利亚选侯国"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Duchy of Bavaria 1636–1701",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "bavaria",
+              "name": [
+                "Duchy of Bavaria"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "saxony",
+          "label": {
+            "en": "Electorate of Saxony",
+            "zh": "萨克森选侯国"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Electorate of Saxony 1648–1682",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "saxony",
+              "name": [
+                "Electorate of Saxony"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "swiss-confederation",
+          "label": {
+            "en": "Swiss Confederation (independence from the Empire recognised 1648)",
+            "zh": "瑞士联邦（1648 年脱离帝国获承认）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Swiss Confederation 1602–1672",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "swiss-confederation",
+              "name": [
+                "Swiss Confederation"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "venice",
+          "label": {
+            "en": "Republic of Venice",
+            "zh": "威尼斯共和国"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Republic of Venice 1648–1669",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "venice",
+              "name": [
+                "Republic of Venice"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "papal-states",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Papal States 1600–1652; Cliopatria v0.2.2: Comtat Venaissin 1579–1672",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "papal-states",
+              "name": [
+                "Papal States",
+                "Comtat Venaissin"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "savoy",
+          "label": {
+            "en": "Duchy of Savoy (Savoy–Piedmont)",
+            "zh": "萨伏依公国（萨伏依—皮埃蒙特）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: House of Savoy 1645–1690",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "savoy",
+              "name": [
+                "House of Savoy"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "tuscany",
+          "label": {
+            "en": "Grand Duchy of Tuscany",
+            "zh": "托斯卡纳大公国"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Grand Duchy of Tuscany 1600–1737",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "tuscany",
+              "name": [
+                "Grand Duchy of Tuscany"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "genoa",
+          "label": {
+            "en": "Republic of Genoa (with Corsica)",
+            "zh": "热那亚共和国（含科西嘉）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Republic of Genoa 1645–1708",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "genoa",
+              "name": [
+                "Republic of Genoa"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "ragusa",
+          "label": {
+            "en": "Republic of Ragusa (Dubrovnik)",
+            "zh": "拉古萨共和国（杜布罗夫尼克）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Republic of Ragusa 1429–1808",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "ragusa",
+              "name": [
+                "Republic of Ragusa"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "transylvania",
+          "label": {
+            "en": "Principality of Transylvania (Ottoman vassal)",
+            "zh": "特兰西瓦尼亚公国（奥斯曼附庸）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Principality of Transylvania 1622–1661",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "transylvania",
+              "name": [
+                "Principality of Transylvania"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "moldavia",
+          "label": {
+            "en": "Principality of Moldavia (Ottoman vassal)",
+            "zh": "摩尔达维亚公国（奥斯曼附庸）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Principality of Moldavia 1602–1658",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "moldavia",
+              "name": [
+                "Principality of Moldavia"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "wallachia",
+          "label": {
+            "en": "Principality of Wallachia (Ottoman vassal)",
+            "zh": "瓦拉几亚公国（奥斯曼附庸）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Principality of Wallachia 1602–1690",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "wallachia",
+              "name": [
+                "Principality of Wallachia"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "crimean-khanate",
+          "label": {
+            "en": "Crimean Khanate (Ottoman vassal)",
+            "zh": "克里米亚汗国（奥斯曼附庸）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Crimean Khanate 1648–1661",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "crimean-khanate",
+              "name": [
+                "Crimean Khanate"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "nogai-horde",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Nogai Horde 1648–1661",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "nogai-horde",
+              "name": [
+                "Nogai Horde"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "kalmyk-khanate",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Kalmyk Khanate 1636–1737",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "kalmyk-khanate",
+              "name": [
+                "Kalmyk Khanate"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "georgian-states",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Kingdom of Kartli 1612–1705; Cliopatria v0.2.2: Kingdom of Imereti 1612–1720; Cliopatria v0.2.2: Principality of Mingrelia 1612–1699; Cliopatria v0.2.2: Principality of Guria 1612–1726; Cliopatria v0.2.2: Principality of Abkhazia 1612–1699",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "georgian-states",
+              "name": [
+                "Kingdom of Kartli",
+                "Kingdom of Imereti",
+                "Principality of Mingrelia",
+                "Principality of Guria",
+                "Principality of Abkhazia"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "morocco",
+          "label": {
+            "en": "Saadi Sultanate (Morocco)",
+            "zh": "萨阿德王朝（摩洛哥）"
+          },
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Saadi Sultanate 1640–1669",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "morocco",
+              "name": [
+                "Saadi Sultanate"
+              ]
+            }
+          }
+        },
+        {
+          "holder": "andorra",
+          "src": [
+            "G1"
+          ],
+          "note": "Cliopatria v0.2.2: Principality of Andorra 1556–1808",
+          "from": {
+            "geojson": "G1",
+            "where": {
+              "frame": "K7",
+              "holder": "andorra",
+              "name": [
+                "Principality of Andorra"
+              ]
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Europe in 1648",
+          "center": [
+            16,
+            49
+          ],
+          "zoom": 2.9,
+          "source": "cambridge-1648"
+        },
+        {
+          "name": "Europe in 1648: OpenHistoricalMap relations valid on 1648-10-24",
+          "center": [
+            16,
+            49
+          ],
+          "zoom": 2.9,
+          "source": "C-K7-ohm"
+        },
+        {
+          "name": "Holy Roman Empire and its neighbours",
+          "center": [
+            11,
+            50
+          ],
+          "zoom": 4.4,
+          "source": "shepherd-1648"
+        },
+        {
+          "name": "Holy Roman Empire: the Cliopatria records as published",
+          "center": [
+            11,
+            50
+          ],
+          "zoom": 4.4,
+          "source": "C-K7"
+        }
+      ]
+    },
+    {
+      "id": "K18",
+      "t": "2025-12-31",
+      "method": "Dataset query: CShapes 2.0 polygons valid on 2019-12-30 (its last day; no European border changed by treaty between then and 2025-12-31), each mapped to a holder by GW code, then Natural Earth 5.1.2 (public domain) for what CShapes leaves out: the de facto entities (Northern Cyprus, Transnistria, Abkhazia, South Ossetia; each cut out of its CShapes state along the Natural Earth line), the microstates Andorra, Liechtenstein and San Marino, the Faroe Islands and Svalbard. Crimea is the CShapes Russia part containing it (CShapes moved it to Russia on 2014-03-17). Colour = actual control on 2025-12-31; the labels state the recognition (decision 7). Areas of Ukraine occupied by Russia since 2022 are not drawn: no republishable dated dataset exists. No georeferencing.",
+      "steps": [
+        {
+          "note": "CShapes GW 200 on 2019-12-30",
+          "holder": "uk",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              200
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 205 on 2019-12-30",
+          "holder": "ireland",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              205
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 210 on 2019-12-30",
+          "holder": "netherlands",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              210
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 211 on 2019-12-30",
+          "holder": "belgium",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              211
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 212 on 2019-12-30",
+          "holder": "luxembourg",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              212
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 220 on 2019-12-30",
+          "holder": "france",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              220
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 225 on 2019-12-30",
+          "holder": "swiss-confederation",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              225
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 230 on 2019-12-30",
+          "holder": "spain",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              230
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 235 on 2019-12-30",
+          "holder": "portugal",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              235
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 260 on 2019-12-30",
+          "holder": "germany",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              260
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 290 on 2019-12-30",
+          "holder": "poland",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              290
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 305 on 2019-12-30",
+          "holder": "austria",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              305
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 310 on 2019-12-30",
+          "holder": "hungary",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              310
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 316 on 2019-12-30",
+          "holder": "czechia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              316
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 317 on 2019-12-30",
+          "holder": "slovakia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              317
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 325 on 2019-12-30",
+          "holder": "italy",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              325
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 338 on 2019-12-30",
+          "holder": "malta",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              338
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 339 on 2019-12-30",
+          "holder": "albania",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              339
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 340 on 2019-12-30",
+          "holder": "serbia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              340
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 341 on 2019-12-30",
+          "holder": "montenegro",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              341
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 343 on 2019-12-30",
+          "holder": "north-macedonia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              343
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 344 on 2019-12-30",
+          "holder": "croatia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              344
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 346 on 2019-12-30",
+          "holder": "bosnia-herzegovina",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              346
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 347 on 2019-12-30",
+          "holder": "kosovo",
+          "label": {
+            "en": "Kosovo (independence not recognised by Serbia and some other states)",
+            "zh": "科索沃（塞尔维亚等国不承认其独立）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              347
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 349 on 2019-12-30",
+          "holder": "slovenia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              349
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 350 on 2019-12-30",
+          "holder": "greece",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              350
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 352 on 2019-12-30",
+          "holder": "cyprus",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              352
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 355 on 2019-12-30",
+          "holder": "bulgaria",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              355
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 359 on 2019-12-30",
+          "holder": "moldova",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              359
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 360 on 2019-12-30",
+          "holder": "romania",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              360
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 365 on 2019-12-30",
+          "holder": "russia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 366 on 2019-12-30",
+          "holder": "estonia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              366
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 367 on 2019-12-30",
+          "holder": "latvia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              367
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 368 on 2019-12-30",
+          "holder": "lithuania",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              368
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 369 on 2019-12-30",
+          "holder": "ukraine",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              369
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 370 on 2019-12-30",
+          "holder": "belarus",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              370
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 371 on 2019-12-30",
+          "holder": "armenia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              371
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 372 on 2019-12-30",
+          "holder": "georgia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              372
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 373 on 2019-12-30",
+          "holder": "azerbaijan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              373
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 375 on 2019-12-30",
+          "holder": "finland",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              375
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 380 on 2019-12-30",
+          "holder": "sweden",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              380
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 385 on 2019-12-30",
+          "holder": "norway",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              385
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 390 on 2019-12-30",
+          "holder": "denmark",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              390
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 395 on 2019-12-30",
+          "holder": "iceland",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              395
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 640 on 2019-12-30",
+          "holder": "turkey",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              640
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "CShapes GW 705 on 2019-12-30",
+          "holder": "kazakhstan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              705
+            ],
+            "at": "2019-12-30"
+          }
+        },
+        {
+          "note": "Crimea: the CShapes Russia part containing it (CShapes moves it from Ukraine to Russia on 2014-03-17)",
+          "holder": "russia",
+          "label": {
+            "en": "Crimea (Russian-controlled since 2014; internationally recognised as Ukraine)",
+            "zh": "克里米亚（2014 年起由俄罗斯控制；国际上普遍承认属乌克兰）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "2019-12-30",
+            "partsAt": [
+              [
+                34.1,
+                45
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Northern Cyprus: CShapes Cyprus cut along the Natural Earth line (disputed areas, N. Cyprus)",
+          "holder": "northern-cyprus",
+          "label": {
+            "en": "Northern Cyprus (recognised only by Türkiye)",
+            "zh": "北塞浦路斯（仅土耳其承认）"
+          },
+          "src": [
+            "G2",
+            "G4"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  352
+                ],
+                "at": "2019-12-30"
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "N. Cyprus"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "note": "Transnistria: CShapes Moldova cut along the Natural Earth line (disputed areas, breakaway)",
+          "holder": "transnistria",
+          "label": {
+            "en": "Transnistria (breakaway from Moldova; recognised by no UN member)",
+            "zh": "德涅斯特河沿岸（脱离摩尔多瓦；没有联合国会员国承认）"
+          },
+          "src": [
+            "G2",
+            "G4"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  359
+                ],
+                "at": "2019-12-30"
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Transnistria"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "note": "Abkhazia: CShapes Georgia cut along the Natural Earth line (disputed areas, breakaway)",
+          "holder": "abkhazia",
+          "label": {
+            "en": "Abkhazia (breakaway from Georgia; recognised by Russia and a few other states)",
+            "zh": "阿布哈兹（脱离格鲁吉亚；仅俄罗斯等少数国家承认）"
+          },
+          "src": [
+            "G2",
+            "G4"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  372
+                ],
+                "at": "2019-12-30"
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Abkhazia"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "note": "South Ossetia: CShapes Georgia cut along the Natural Earth line (disputed areas, breakaway)",
+          "holder": "south-ossetia",
+          "label": {
+            "en": "South Ossetia (breakaway from Georgia; recognised by Russia and a few other states)",
+            "zh": "南奥塞梯（脱离格鲁吉亚；仅俄罗斯等少数国家承认）"
+          },
+          "src": [
+            "G2",
+            "G4"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  372
+                ],
+                "at": "2019-12-30"
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "South Ossetia"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "note": "Andorra (not in CShapes): Natural Earth admin-0",
+          "holder": "andorra",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Andorra"
+            }
+          }
+        },
+        {
+          "note": "Liechtenstein (not in CShapes): Natural Earth admin-0",
+          "holder": "liechtenstein",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Liechtenstein"
+            }
+          }
+        },
+        {
+          "note": "San Marino (not in CShapes): Natural Earth admin-0",
+          "holder": "san-marino",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "San Marino"
+            }
+          }
+        },
+        {
+          "note": "Faroe Islands (not in CShapes): Natural Earth admin-0",
+          "holder": "denmark",
+          "label": {
+            "en": "Faroe Islands (self-governing, Kingdom of Denmark)",
+            "zh": "法罗群岛（自治，属丹麦王国）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Faroe Islands"
+            }
+          }
+        },
+        {
+          "note": "Svalbard (not in CShapes): the Natural Earth Norway polygons north of 74° N",
+          "holder": "norway",
+          "label": {
+            "en": "Svalbard (Norway)",
+            "zh": "斯瓦尔巴群岛（挪威）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "geojson": "ne-countries",
+                "where": {
+                  "ADMIN": "Norway"
+                }
+              },
+              {
+                "bbox": [
+                  0,
+                  74,
+                  40,
+                  82
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Europe on 2025-12-31",
+          "center": [
+            20,
+            52
+          ],
+          "zoom": 2.9,
+          "source": "C-K18-ne"
+        },
+        {
+          "name": "Black Sea and Caucasus: Crimea, Transnistria, Abkhazia, South Ossetia",
+          "center": [
+            38,
+            45
+          ],
+          "zoom": 4.6,
+          "source": "C-K18-disputed"
+        },
+        {
+          "name": "Cyprus",
+          "center": [
+            33.3,
+            35.15
+          ],
+          "zoom": 7.4,
+          "source": "C-K18-disputed"
+        },
+        {
+          "name": "Western Balkans and Kosovo",
+          "center": [
+            19.5,
+            43
+          ],
+          "zoom": 5.6,
+          "source": "C-K18-ne"
+        },
+        {
+          "name": "Alps and Pyrenees: microstates",
+          "center": [
+            6,
+            45
+          ],
+          "zoom": 5.2,
+          "source": "C-K18-ne"
+        }
+      ]
+    }
+  ],
   "pipeline": {
-    "plannedKeyframes": 8,
+    "plannedKeyframes": 19,
+    "budgetMB": 2.5,
     "focus": [
       [
-        -12,
-        28,
-        62,
+        -25,
+        27,
+        60,
         72
       ]
     ],
+    "coarseKm": 15,
     "coast": {
       "detailBox": null,
       "detailLand": null
