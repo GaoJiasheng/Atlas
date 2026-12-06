@@ -1,0 +1,16 @@
+# Europe: How the Map Changed. Content spec: write it first (skill atlas-history-topic, references/spec-template.md).
+id: europe-states
+title: { en: "Europe: How the Map Changed", zh: "欧洲版图的变迁" }
+subtitle: { en: "From Rome to today, c. 117–2025", zh: "从罗马到今天（约 117—2025 年）" }
+subject: history
+mode: time
+engine: time-scene
+stage: geo
+theme: paper
+sensitivity: open
+status: draft
+datePrecision: year                 # dates are years (readout, bar labels, URL t=)
+# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
+# blocLabels:
+#   axis: { en: "Central Powers", zh: "同盟国" }
+#   allied: { en: "Allies (Entente)", zh: "协约国" }
