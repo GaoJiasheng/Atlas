@@ -73,6 +73,17 @@
         "2694460": "British Hong Kong",
         "2694462": "Portuguese Macau"
       }
+    },
+    "k00": {
+      "date": "1911-10-09",
+      "relations": {
+        "2889837": "Kwantung Leased Territory",
+        "2694575": "British Hong Kong",
+        "2694462": "Portuguese Macau",
+        "2889933": "Kwangchowan",
+        "2848211": "British Weihaiwei",
+        "2889899": "Kiautschou Bay Leased Territory"
+      }
     }
   },
   "svg": {},
@@ -1416,6 +1427,766 @@
   },
   "keyframes": [
     {
+      "id": "K00",
+      "t": "1911-10-09",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
+          }
+        }
+      },
+      "ohm": "k00",
+      "method": "The day before the Wuchang Uprising: the same 1947 province units [G5] inside the CShapes 2.0 outline of China on 1911-10-09, all held by the Qing (Outer Mongolia and Uriankhai drawn with their OHM outlines, still Qing); leased territories, Hong Kong and Macau from OpenHistoricalMap; Japan, Korea, Taiwan, Karafuto from CShapes.",
+      "steps": [
+        {
+          "note": "Zhili under the Qing on 9 Oct 1911 (1947 unit(s) hopeh)",
+          "holder": "qing",
+          "label": {
+            "en": "Zhili",
+            "zh": "直隶"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hopeh"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Henan under the Qing on 9 Oct 1911 (1947 unit(s) honan)",
+          "holder": "qing",
+          "label": {
+            "en": "Henan",
+            "zh": "河南"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "honan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shandong under the Qing on 9 Oct 1911 (1947 unit(s) shantung)",
+          "holder": "qing",
+          "label": {
+            "en": "Shandong",
+            "zh": "山东"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shantung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shanxi under the Qing on 9 Oct 1911 (1947 unit(s) shansi)",
+          "holder": "qing",
+          "label": {
+            "en": "Shanxi",
+            "zh": "山西"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Gansu (incl. Ningxia) under the Qing on 9 Oct 1911 (1947 unit(s) kansu, ningsia)",
+          "holder": "qing",
+          "label": {
+            "en": "Gansu (incl. Ningxia)",
+            "zh": "甘肃（含宁夏）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kansu",
+              "ningsia"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kokonor (Qinghai), under the Xining amban under the Qing on 9 Oct 1911 (1947 unit(s) tsinghai)",
+          "holder": "qing",
+          "label": {
+            "en": "Kokonor (Qinghai), under the Xining amban",
+            "zh": "青海（西宁办事大臣辖地）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Xinjiang (province since 1884) under the Qing on 9 Oct 1911 (1947 unit(s) sinkiang)",
+          "holder": "qing",
+          "label": {
+            "en": "Xinjiang (province since 1884)",
+            "zh": "新疆（1884 年建省）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Inner Mongolian leagues and frontier zones under the Qing on 9 Oct 1911 (1947 unit(s) suiyuan, chahar, jehol)",
+          "holder": "qing",
+          "label": {
+            "en": "Inner Mongolian leagues and frontier zones",
+            "zh": "内蒙古各盟与口外各区"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "suiyuan",
+              "chahar",
+              "jehol"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Manchuria (Fengtian, Jilin, Heilongjiang) under the Qing on 9 Oct 1911 (1947 unit(s) liaoning, antung, liaopeh, kirin, sungkiang, hokiang, heilungkiang, nunkiang)",
+          "holder": "qing",
+          "label": {
+            "en": "Manchuria (Fengtian, Jilin, Heilongjiang)",
+            "zh": "东北（奉天、吉林、黑龙江）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Hulunbuir under the Qing on 9 Oct 1911 (1947 unit(s) hsingan)",
+          "holder": "qing",
+          "label": {
+            "en": "Hulunbuir",
+            "zh": "呼伦贝尔"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hsingan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Tibet (Qing amban; Qing troops in Lhasa since 1910) under the Qing on 9 Oct 1911 (1947 unit(s) tibet)",
+          "holder": "qing",
+          "label": {
+            "en": "Tibet (Qing amban; Qing troops in Lhasa since 1910)",
+            "zh": "西藏（驻藏大臣；1910 年起清军驻拉萨）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "tibet"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kham frontier (Chuanbian) under the Qing on 9 Oct 1911 (1947 unit(s) sikang)",
+          "holder": "qing",
+          "label": {
+            "en": "Kham frontier (Chuanbian)",
+            "zh": "川边"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Hubei under the Qing on 9 Oct 1911 (1947 unit(s) hupeh)",
+          "holder": "qing",
+          "label": {
+            "en": "Hubei",
+            "zh": "湖北"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hupeh"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Hunan under the Qing on 9 Oct 1911 (1947 unit(s) hunan)",
+          "holder": "qing",
+          "label": {
+            "en": "Hunan",
+            "zh": "湖南"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hunan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Shaanxi under the Qing on 9 Oct 1911 (1947 unit(s) shensi)",
+          "holder": "qing",
+          "label": {
+            "en": "Shaanxi",
+            "zh": "陕西"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shensi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Jiangxi under the Qing on 9 Oct 1911 (1947 unit(s) kiangsi)",
+          "holder": "qing",
+          "label": {
+            "en": "Jiangxi",
+            "zh": "江西"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Yunnan under the Qing on 9 Oct 1911 (1947 unit(s) yunnan)",
+          "holder": "qing",
+          "label": {
+            "en": "Yunnan",
+            "zh": "云南"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guizhou under the Qing on 9 Oct 1911 (1947 unit(s) kweichow)",
+          "holder": "qing",
+          "label": {
+            "en": "Guizhou",
+            "zh": "贵州"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Zhejiang under the Qing on 9 Oct 1911 (1947 unit(s) chekiang)",
+          "holder": "qing",
+          "label": {
+            "en": "Zhejiang",
+            "zh": "浙江"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "chekiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Jiangsu under the Qing on 9 Oct 1911 (1947 unit(s) kiangsu)",
+          "holder": "qing",
+          "label": {
+            "en": "Jiangsu",
+            "zh": "江苏"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsu"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guangxi under the Qing on 9 Oct 1911 (1947 unit(s) kwangsi)",
+          "holder": "qing",
+          "label": {
+            "en": "Guangxi",
+            "zh": "广西"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Anhui under the Qing on 9 Oct 1911 (1947 unit(s) anhwei)",
+          "holder": "qing",
+          "label": {
+            "en": "Anhui",
+            "zh": "安徽"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "anhwei"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Guangdong under the Qing on 9 Oct 1911 (1947 unit(s) kwangtung)",
+          "holder": "qing",
+          "label": {
+            "en": "Guangdong",
+            "zh": "广东"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangtung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Fujian under the Qing on 9 Oct 1911 (1947 unit(s) fukien)",
+          "holder": "qing",
+          "label": {
+            "en": "Fujian",
+            "zh": "福建"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "fukien"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Sichuan under the Qing on 9 Oct 1911 (1947 unit(s) szechwan)",
+          "holder": "qing",
+          "label": {
+            "en": "Sichuan",
+            "zh": "四川"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Outer Mongolia under the Qing (outline: OHM r2957591, borrowed from set k0)",
+          "holder": "qing",
+          "label": {
+            "en": "Outer Mongolia (Qing; independence declared Dec 1911)",
+            "zh": "外蒙古（属清；1911 年 12 月宣布独立）"
+          },
+          "src": [
+            "G1",
+            "G2"
+          ],
+          "from": {
+            "ohm": 2957591,
+            "set": "k0"
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Uriankhai (Tuva) under the Qing (outline: OHM r2851292, borrowed from set k0)",
+          "holder": "qing",
+          "label": {
+            "en": "Uriankhai (Tuva; Qing)",
+            "zh": "唐努乌梁海（属清）"
+          },
+          "src": [
+            "G1",
+            "G2"
+          ],
+          "from": {
+            "ohm": 2851292,
+            "set": "k0"
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (Japan)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan, since 1905)",
+            "zh": "关东州（日本租借，1905 年起）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Kiautschou (Germany)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Kiautschou Bay (German lease, Qingdao)",
+            "zh": "胶州湾（德国租借，青岛）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889899
+          }
+        },
+        {
+          "note": "Weihaiwei (Britain)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Weihaiwei (British lease)",
+            "zh": "威海卫（英国租借）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2848211
+          }
+        },
+        {
+          "note": "Kwangchowan (France)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            108,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
       "id": "K0",
       "t": "1912-02-12",
       "base": {
@@ -1438,6 +2209,13 @@
           "label": {
             "en": "Japan",
             "zh": "日本"
+          }
+        },
+        "7351": {
+          "holder": "japan",
+          "label": {
+            "en": "Karafuto (southern Sakhalin, Japanese since 1905)",
+            "zh": "桦太（库页岛南部，1905 年起属日本）"
           }
         }
       },
@@ -1546,7 +2324,8 @@
           },
           "minus": {
             "ohm": 2851292
-          }
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Gansu (1947 Kansu + Ningsia): Qing",
@@ -1712,7 +2491,8 @@
           },
           "minus": {
             "ohm": 2851292
-          }
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Tibet: Qing amban and garrison still in Lhasa",
@@ -1764,7 +2544,8 @@
           },
           "minus": {
             "ohm": 2851292
-          }
+          },
+          "certainty": "approximate"
         },
         {
           "note": "Hubei: Wuchang rising 10 Oct 1911",
@@ -2474,7 +3255,7 @@
       [
         73,
         15,
-        135,
+        146,
         54
       ]
     ],
@@ -2486,7 +3267,7 @@
       "worldBox": [
         73,
         15,
-        135,
+        146,
         54
       ],
       "gapKm": 6

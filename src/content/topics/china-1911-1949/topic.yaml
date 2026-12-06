@@ -12,8 +12,8 @@ sensitivity: open
 status: draft
 basemap:
   region:
-    bounds: [73, 15, 135, 54]
-    maxBounds: [70, 12.5, 138, 56]
+    bounds: [73, 15, 146, 54]
+    maxBounds: [70, 12.5, 149, 56]
     land: china-1911-1949-region
     rivers: china-1911-1949-rivers
   maxZoom: 9

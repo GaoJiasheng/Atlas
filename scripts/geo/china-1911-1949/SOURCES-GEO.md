@@ -2,7 +2,7 @@
 
 Every edge in `src/content/topics/china-1911-1949/data/control.json`, the plate land (`public/geo/china-1911-1949-region.json`) and the rivers (`public/geo/china-1911-1949-rivers.json`) comes from a dataset or a registered published map below; nothing is drawn by hand, no `bbox` is used as a territory. Reference ids `[G#]` are those of the topic's `data/SOURCES.md`; `P#` / `C#` are the ids of the source survey `docs/84-china-1916-1949-map-sources.md`. Skill: atlas-history-topic, `references/geo-runbook.md`.
 
-Status (2026-12-06): **K0 and K18 only** (build-order step 2, first and last keyframe). The other 17 keyframes of spec §4.2 are not built yet.
+Status (2026-12-06): **K00, K0 and K18** (build-order step 2: the pre-revolution frame for the background chapter, first and last keyframe). The other 17 keyframes of spec §4.2 are not built yet. K00 is named so that the spec's ledger K0–K18 keeps its numbers.
 
 ## Rebuild
 
@@ -15,6 +15,7 @@ pnpm tsx scripts/geo/lib/georef-raster.ts --topic china-1911-1949       # [G4] p
 pnpm tsx scripts/geo/lib/compose.ts --topic china-1911-1949             # work/K0.geojson, work/K18.geojson
 pnpm tsx scripts/geo/lib/check.ts --topic china-1911-1949 --work        # look before simplifying
 pnpm tsx scripts/geo/lib/simplify.ts --topic china-1911-1949 --fine 1.5 # control.json (fixed interval while the frames are incomplete)
+pnpm tsx scripts/geo/china-1911-1949/finalize-control.ts                # certainty: approximate on the steps flagged in sources.json
 pnpm tsx scripts/geo/lib/check.ts --topic china-1911-1949               # docs/screenshots/china-1911-1949/geo-K0.png, geo-K18.png
 ```
 
@@ -45,11 +46,19 @@ The SHA-1 of each Commons file matched the `sha1` the Commons API reports. `raw/
 
 ## 2. Keyframes
 
+### K00 · 1911-10-09 (the day before the Wuchang Uprising)
+
+For the background chapter (its `state.time` 1911-10-09 is before K0). **Recipe:** base as K0 (CShapes 1911-10-09: 713 Taiwan, 730 Korea, 740 Japan, 7351 Karafuto → `japan`); the same 1947 province units [G5] ∩ CShapes GW 710, every one `qing`, labelled with its 1912 name; Outer Mongolia and Uriankhai (Tuva) drawn with their OHM outlines (relations borrowed from set k0; both relations only start on 1911-12-01) as `qing`; OHM set `k00` (1911-10-09: Kwantung, Kiautschou, Weihaiwei, Kwangchowan, Hong Kong, Macau) as in K0. Same registration as K0.
+
+**Sources for "all Qing":** the uprising began at Wuchang on 10 Oct 1911 and the provinces declared independence after it ([S2], Kawashima 2010; Wikipedia "1911 Revolution"); Outer Mongolia's declaration is of 1 Dec 1911 (OHM r2957591 start date; [S2] "Outer Mongolia declared independence"); Xinjiang a province since 1884 and Tibet with Qing troops in Lhasa since 1910 (Wikipedia "1911 Revolution", §Reactions outside China proper: Zhao Erfeng, Qing resident). Check image `docs/screenshots/china-1911-1949/geo-K00.png`.
+
 ### K0 · 1912-02-12 (Qing abdication)
 
 **Rule:** each province takes the holder that held its **provincial capital** on 12 February 1912. Holders: `revolutionaries` (provinces that had declared independence; the Provisional Government in Nanjing from 1 Jan 1912) and `qing` (Qing court and Yuan Shikai's Beiyang Army). Partial control is said in the label (Yantai in Shandong, northern Shanxi, Ili in Xinjiang, Hulunbuir), not drawn.
 
-**Recipe:** base CShapes on 1912-02-12: 713 Taiwan, 730 Korea, 740 Japan → `japan`. Steps: each province group = `raster provinces` class ∩ CShapes GW 710 (1912-02-12) − OHM Uryankhay; then OHM Outer Mongolia (∩ GW 710) → `mongolia`; OHM Kwantung → `japan`; Kiautschou, Weihaiwei, Kwangchowan → `foreign-leases`; Hong Kong → `british-hk`; Macau → `portuguese-macau`. Tuva (OHM Uryankhay Republic) is left uncoloured: no entity in this topic, and its status in Feb 1912 is unsettled (OHM dates the republic from 1 Dec 1911; the banners' declaration is usually dated to early 1912).
+**Hatching and certainty:** every control area in the TimeScene engine is drawn as a pale tint plus a 45° hatch in its holder's colour (docs/06 「`control`」 row; ww2 and warring-states look the same); the hatch does not mean "contested". What does mark doubt is `certainty: "approximate"` (docs/06 「不确定的边界」: tint ×0.7, hatch ×0.55, dashed frontier, key row "Approximate border"). It is set (`"certainty": "approximate"` on the step, copied by `finalize-control.ts`) only on the three K0 units whose holder was genuinely unsettled on 12 Feb 1912: **Shanxi** (Taiyuan lost and retaken), **Hulunbuir** (Mongol rising), **Kham frontier**. Shandong is not flagged: its declaration was retracted on 24 Nov 1911 and the Qing governor held Jinan; Yantai is in the label. A solid (unhatched) fill for well-sourced areas would need an engine change.
+
+**Recipe:** base CShapes on 1912-02-12: 713 Taiwan, 730 Korea, 740 Japan, 7351 Karafuto → `japan`. Steps: each province group = `raster provinces` class ∩ CShapes GW 710 (1912-02-12) − OHM Uryankhay; then OHM Outer Mongolia (∩ GW 710) → `mongolia`; OHM Kwantung → `japan`; Kiautschou, Weihaiwei, Kwangchowan → `foreign-leases`; Hong Kong → `british-hk`; Macau → `portuguese-macau`. Tuva (OHM Uryankhay Republic) is left uncoloured: no entity in this topic, and its status in Feb 1912 is unsettled (OHM dates the republic from 1 Dec 1911; the banners' declaration is usually dated to early 1912).
 
 **Province units [G5]** (`trace-provinces.py`): red dash-dot provincial lines, dark lines and the sea are masked on the scan at half resolution (≈1.8 km per pixel); a seeded watershed on the distance-to-line surface floods each 1947 province from one or two interior seed points (moved to the bottom of their basin, away from lettering) and the floods meet on the centre line of the map's dash-dot line; the gaps of the dash-dot pattern are saddles and cannot leak. Neighbouring countries are seeded too; their pixels within 40 px (≈70 km) of a province, and sea pixels within 20 px, are then handed to the nearest province, so that the outer edge always comes from CShapes and the coast from the plate land, never from this map. Registration: 36 city control points read off the scan (symbol centres; modern coordinates), **lcc + poly2, RMS 9.8 km, max 24.6 km (Guilin), leave-one-out RMS 11.4 km, max 27.3 km** (budget 60 km). `work/raster-provinces-fit.json` lists every point.
 
@@ -100,14 +109,15 @@ Because China (GW 710) is first coloured `ccp` and only P12's white areas are ta
 
 **Check image:** `docs/screenshots/china-1911-1949/geo-K18.png` (plate, south China, Taiwan Strait beside P12).
 
-### Simplification (both frames)
+### Simplification (all three frames)
 
-`simplify.ts --fine 1.5` (only 2 of 19 frames; the proportional budget would be 269 KB): focus box = the plate [73, 15, 135, 54], 1.5 km DP inside, 50 km outside (Japan east of 135° E is coarse), quantisation 400000, coast clipped to the plate land (`coast.land` = `public/geo/china-1911-1949-region.json`, gap 6 km). Output **219 KB** (budget 269 KB = 2.5 MB × 2/19), 1332 arcs, **rings: 189, zero-area 0, self-crossing 0**. Deviation of the original focus-box vertices from the written boundary: p50 0.54, p95 6.33, p99 8.51, max 37.32 km (the large values are where the coast step hands water / land along the plate coast, as in ww2). `tests/geo-rings.test.ts` includes this topic.
+`simplify.ts --fine 1.5` (only 3 of 19 frames; `plannedKeyframes` 19): focus box = the plate [73, 15, 146, 54], 1.5 km DP inside, 50 km outside, quantisation 400000, coast clipped to the plate land (`coast.land` = `public/geo/china-1911-1949-region.json`, gap 6 km). Output **251 KB** (budget 404 KB = 2.5 MB × 3/19), 1365 arcs, **rings: 331, zero-area 0, self-crossing 0** (re-checked by `finalize-control.ts`). Deviation of the original focus-box vertices from the written boundary: p50 0.51, p95 6.21, p99 7.80, max 43.59 km (the large values are where the coast step hands water / land along the plate coast, as in ww2). `tests/geo-rings.test.ts` includes this topic.
 
 ## 3. Plate land and rivers
 
-- **Land [G3]:** `region-land.ts` with `pipeline.regionLand { mapshaper: true, simplifyKm 1.5, quantization 1000000, budgetKB 250 }`: Natural Earth 1:10m land clipped to [72.75, 14.75, 135.25, 54.25], **78 KB**, 245 polygons, 6467 vertices, 251 coast arcs, DP 1.5 km, islands ≥ 4 km², **rings: 245, zero-area 0, self-crossing 0**. NE `land` counts lakes as land.
-- **Rivers [G3]:** `build-rivers.ts`: 26 features from NE `name_en` (Yangtze + Tongtian, Yellow River (Huang + Yellow), Huai, Han, Xiang, Gan, Jialing, Wei, Fen, Hai, Xi (+ Xun, Hongshui), Min (Fujian), Liao (+ Xiliao), Songhua, Nen, Amur (+ Ergun), Ussuri, Yalu, Red, Mekong, Salween (+ Nu), Irrawaddy, Yarlung Tsangpo (Damqogkanbab + Brahmaputra + Dihang), Tarim), clipped to the plate, DP 500 m, **142 KB**. Today's courses. The Yellow River east of the Huayuankou breach (113.68° E) is split into `river-huang-lower-to-1938` (`to: 1938-06-09`) and `river-huang-lower-from-1947` (`from: 1947-03-15`), so between the breach and the closing of the dyke the lower course is not drawn. **The 1938–1947 course through the Huai basin is not drawn yet**: OSS 3448 [G6] shows it ("Since 1938") and is the candidate source for a registered trace (spec §8 G3).
+- **Plate:** `bounds` [73, 15, 146, 54] (east edge at 146° E so that Japan, Karafuto and Hokkaido are whole), `maxBounds` [70, 12.5, 149, 56].
+- **Land [G3]:** `region-land.ts` with `pipeline.regionLand { mapshaper: true, simplifyKm 1.5, quantization 1000000, budgetKB 250 }`: Natural Earth 1:10m land clipped to [72.75, 14.75, 146.25, 54.25], **92 KB**, 273 polygons, 7730 vertices, 283 coast arcs, DP 1.5 km, islands ≥ 4 km², **rings: 273, zero-area 0, self-crossing 0**. NE `land` counts lakes as land.
+- **Rivers [G3]:** `build-rivers.ts`: 26 features from NE `name_en` (Yangtze + Tongtian, Yellow River (Huang + Yellow), Huai, Han, Xiang, Gan, Jialing, Wei, Fen, Hai, Xi (+ Xun, Hongshui), Min (Fujian), Liao (+ Xiliao), Songhua, Nen, Amur (+ Ergun), Ussuri, Yalu, Red, Mekong, Salween (+ Nu), Irrawaddy, Yarlung Tsangpo (Damqogkanbab + Brahmaputra + Dihang), Tarim), clipped to the plate, DP 500 m, **145 KB**. Today's courses. The Yellow River east of the Huayuankou breach (113.68° E) is split into `river-huang-lower-to-1938` (`to: 1938-06-09`) and `river-huang-lower-from-1947` (`from: 1947-03-15`), so between the breach and the closing of the dyke the lower course is not drawn. **The 1938–1947 course through the Huai basin is not drawn yet**: OSS 3448 [G6] shows it ("Since 1938") and is the candidate source for a registered trace (spec §8 G3).
 
 ## 4. Licences
 
@@ -119,4 +129,5 @@ Because China (GW 710) is first coloured `ccp` and only P12's white areas are ta
 
 - Henriot / Virtual Shanghai province layer: site unreachable (see §1); licence and basis not read.
 - K0 allegiance: the per-province citations are those of Wikipedia's "1911 Revolution"; the books and articles themselves were not opened. Shanxi's Dec 1911 loss of Taiyuan comes from a search summary of the Wikipedia article "Shanxi Provincial Military Government". Hulunbuir and the Kham frontier are not sourced. These should be checked against a standard work (e.g. the Cambridge History of China vol. 11–12, or 《辛亥革命史地圖集》 1991 as a check only, it is copyrighted) before the chapter is final.
+- Colours (`entities.json`, explicit, no two neighbours alike; `colour-holders.ts` reports no conflict): `japan` holder-1 indigo, `qing` holder-2 sand, `ccp` holder-3 rose, `revolutionaries` holder-4 teal, `mongolia` holder-5 olive, `kmt-gov` holder-6 sky, `foreign-leases` / `british-hk` / `portuguese-macau` holder-7 wine (never adjacent to each other), `tibet` holder-8 green.
 - City control points of 10743 were read by eye from 260-px crops (±3 px ≈ ±3 km); Guilin's 24.6 km is the largest residual.

@@ -117,7 +117,7 @@
     },
     "bloc": "neutral",
     "joined": "1917-09",
-    "color": "token:holder-8"
+    "color": "token:holder-6"
   },
   {
     "id": "ccp",
@@ -127,7 +127,7 @@
     },
     "bloc": "neutral",
     "joined": "1927-08-01",
-    "color": "token:holder-1"
+    "color": "token:holder-3"
   },
   {
     "id": "japan",
@@ -169,7 +169,7 @@
     },
     "bloc": "neutral",
     "joined": "1911-12",
-    "color": "token:holder-7"
+    "color": "token:holder-5"
   },
   {
     "id": "soviet-union",
@@ -190,7 +190,7 @@
     },
     "bloc": "neutral",
     "joined": "1842-08-29",
-    "color": "token:holder-2"
+    "color": "token:holder-7"
   },
   {
     "id": "portuguese-macau",
@@ -200,7 +200,7 @@
     },
     "bloc": "neutral",
     "joined": "1887-12-01",
-    "color": "token:holder-4"
+    "color": "token:holder-7"
   },
   {
     "id": "foreign-leases",
@@ -210,7 +210,7 @@
     },
     "bloc": "neutral",
     "joined": "1898-03-06",
-    "color": "token:holder-6"
+    "color": "token:holder-7"
   },
   {
     "id": "qing",
@@ -221,7 +221,7 @@
     "bloc": "neutral",
     "joined": "1644",
     "left": "1912-03-10",
-    "color": "token:holder-5"
+    "color": "token:holder-2"
   },
   {
     "id": "revolutionaries",
@@ -232,7 +232,7 @@
     "bloc": "neutral",
     "joined": "1911-10-10",
     "left": "1912-03-10",
-    "color": "token:holder-3"
+    "color": "token:holder-4"
   },
   {
     "id": "tibet",
@@ -242,6 +242,6 @@
     },
     "bloc": "neutral",
     "joined": "1912",
-    "color": "token:holder-2"
+    "color": "token:holder-8"
   }
 ]
