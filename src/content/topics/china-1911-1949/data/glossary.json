@@ -1,3 +1,191 @@
 {
-  "terms": []
+  "terms": [
+    {
+      "id": "unequal-treaties",
+      "term": {
+        "en": "Unequal treaties",
+        "zh": "不平等条约"
+      },
+      "definition": {
+        "en": "The name later given in China to treaties signed under military pressure from the 1840s onwards, which gave foreign powers ports, territory, indemnities and the right to try their own citizens in their own courts in China.",
+        "zh": "中国后来对 1840 年代以后在军事压力下签订的一系列条约的称呼。这些条约让外国得到通商口岸、领土、赔款，以及外国人在华只受本国法庭审判的特权。"
+      },
+      "see": [
+        "leased-territory"
+      ]
+    },
+    {
+      "id": "leased-territory",
+      "term": {
+        "en": "Leased territory",
+        "zh": "租借地"
+      },
+      "definition": {
+        "en": "A piece of Chinese coast handed to a foreign power for a fixed number of years, usually as a naval base. Unlike a concession inside a city, the foreign power governed it completely while the lease lasted.",
+        "zh": "在一定年限内交给外国管理的中国沿海土地，多用作军港。和城市里的租界不同，租借期内整块地方都由外国全权治理。"
+      },
+      "see": [
+        "unequal-treaties"
+      ]
+    },
+    {
+      "id": "tongmenghui",
+      "term": {
+        "en": "Revolutionary Alliance (Tongmenghui)",
+        "zh": "中国同盟会"
+      },
+      "definition": {
+        "en": "An alliance of anti-Qing groups founded in Tokyo in 1905 with Sun Yat-sen as leader. Its aims were to overthrow the Qing, found a republic and share land more fairly. The Nationalist Party (Guomindang) grew out of it in 1912.",
+        "zh": "1905 年在东京成立的反清革命团体联盟，以孙中山为首，主张推翻清朝、建立共和、平均地权。1912 年在它的基础上组成国民党。"
+      },
+      "see": [
+        "united-front"
+      ]
+    },
+    {
+      "id": "beiyang",
+      "term": {
+        "en": "Beiyang",
+        "zh": "北洋"
+      },
+      "definition": {
+        "en": "'Northern Ocean': the modern army built in north China under the Qing, commanded by Yuan Shikai. Its officers ran the Beijing government from 1912 to 1928, which is why that government is often called the Beiyang government.",
+        "zh": "原意“北方海疆”。清末在华北编练的新式军队称北洋军，由袁世凯统领。1912 至 1928 年北京政府由北洋将领掌控，所以常被称为北洋政府。"
+      },
+      "see": [
+        "warlord",
+        "dujun"
+      ]
+    },
+    {
+      "id": "dujun",
+      "term": {
+        "en": "Military governor (dujun)",
+        "zh": "督军"
+      },
+      "definition": {
+        "en": "The general in charge of a province's troops in the early Republic. In practice many also controlled the province's money and officials, and passed their posts to their own men.",
+        "zh": "民国初年统领一省军队的将领。许多督军实际上也掌握一省的财政和官员任免，并把职位传给自己的部下。"
+      },
+      "see": [
+        "warlord"
+      ]
+    },
+    {
+      "id": "warlord",
+      "term": {
+        "en": "Warlord",
+        "zh": "军阀"
+      },
+      "definition": {
+        "en": "A general whose army is loyal to him personally and who lives off the taxes of the territory he holds. In China the word describes the commanders of 1916–1928 and later; here it is used as a historical term, not an insult.",
+        "zh": "军队只效忠于他本人、靠所占地盘的税收养兵的将领。在中国指 1916–1928 年前后的各派军事首领。本书把它当作中性的历史名词，不带贬义。"
+      },
+      "see": [
+        "dujun",
+        "beiyang"
+      ]
+    },
+    {
+      "id": "united-front",
+      "term": {
+        "en": "United front",
+        "zh": "统一战线（国共合作）"
+      },
+      "definition": {
+        "en": "An alliance between the Nationalist Party and the Communist Party. The first (1924–1927) united them against the northern warlords; the second (1937 onwards) against Japan.",
+        "zh": "国民党与共产党的合作。第一次（1924–1927）联合反对北洋军阀；第二次（1937 年起）联合抗日。"
+      },
+      "see": [
+        "national-revolutionary-army"
+      ]
+    },
+    {
+      "id": "national-revolutionary-army",
+      "term": {
+        "en": "National Revolutionary Army",
+        "zh": "国民革命军"
+      },
+      "definition": {
+        "en": "The army of the Nationalist government, formed in Guangzhou in 1925 and led by Chiang Kai-shek from 1926. In 1937 the Communist forces were given its designations too, as the Eighth Route Army and the New Fourth Army.",
+        "zh": "国民政府的军队，1925 年在广州组建，1926 年起由蒋介石统率。1937 年中共军队也改用它的番号，即第八路军和新编第四军。"
+      },
+      "see": [
+        "whampoa",
+        "eighth-route-army"
+      ]
+    },
+    {
+      "id": "whampoa",
+      "term": {
+        "en": "Whampoa Military Academy",
+        "zh": "黄埔军校"
+      },
+      "definition": {
+        "en": "The officers' school founded near Guangzhou in 1924 with Soviet help. Many later commanders on both sides of the civil war studied or taught there.",
+        "zh": "1924 年在苏联帮助下于广州附近创办的军官学校。后来内战双方的许多将领都曾在这里学习或任教。"
+      },
+      "see": [
+        "national-revolutionary-army"
+      ]
+    },
+    {
+      "id": "party-purge",
+      "term": {
+        "en": "Party purge",
+        "zh": "清党"
+      },
+      "definition": {
+        "en": "The Nationalists' name for their campaign from April 1927 to expel and arrest Communists; thousands were killed. The Communist Party calls its start in Shanghai the April 12 counter-revolutionary coup.",
+        "zh": "国民党对 1927 年 4 月起清除、逮捕共产党人的行动的称呼，数以千计的人被杀。中共把它在上海的开端称为“四一二反革命政变”。"
+      },
+      "see": [
+        "united-front",
+        "massacre"
+      ]
+    },
+    {
+      "id": "eighth-route-army",
+      "term": {
+        "en": "Eighth Route Army",
+        "zh": "八路军"
+      },
+      "definition": {
+        "en": "The name given to the main Communist army in 1937 when it joined the Second United Front. It used the National Revolutionary Army's numbering but stayed under Communist command.",
+        "zh": "1937 年第二次国共合作时中共主力红军的番号。名义上属于国民革命军序列，实际仍由中共指挥。"
+      },
+      "see": [
+        "united-front",
+        "national-revolutionary-army"
+      ]
+    },
+    {
+      "id": "massacre",
+      "term": {
+        "en": "Massacre",
+        "zh": "屠杀"
+      },
+      "definition": {
+        "en": "The deliberate killing of many people who cannot defend themselves, such as prisoners or civilians.",
+        "zh": "有意地成批杀害没有抵抗能力的人，例如俘虏和平民。"
+      },
+      "see": [
+        "war-crimes-tribunal"
+      ]
+    },
+    {
+      "id": "war-crimes-tribunal",
+      "term": {
+        "en": "War crimes tribunal",
+        "zh": "战犯审判"
+      },
+      "definition": {
+        "en": "A court that tries people accused of crimes in war. After 1945 the International Military Tribunal for the Far East (Tokyo, 1946–48) and national courts, including one in Nanjing, tried Japanese commanders.",
+        "zh": "审理战争罪行嫌疑人的法庭。1945 年后，远东国际军事法庭（东京，1946–1948）和各国法庭（包括南京的审判战犯军事法庭）审判了日本将领。"
+      },
+      "see": [
+        "massacre"
+      ]
+    }
+  ]
 }

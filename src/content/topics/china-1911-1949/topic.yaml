@@ -7,9 +7,17 @@ mode: time
 engine: time-scene
 stage: geo
 theme: paper
+illustration: china-1911-1949
 sensitivity: open
 status: draft
-# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
-# blocLabels:
-#   axis: { en: "Central Powers", zh: "同盟国" }
-#   allied: { en: "Allies (Entente)", zh: "协约国" }
+basemap:
+  region:
+    bounds: [73, 15, 135, 54]
+    maxBounds: [70, 12.5, 138, 56]
+    land: china-1911-1949-region
+    rivers: china-1911-1949-rivers
+  maxZoom: 9
+colorBy: entity
+datePrecision: day
+blocLabels:
+  neutral: { en: "Factions and governments", zh: "各方势力" }

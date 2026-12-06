@@ -1,32 +1,115 @@
 ---
-# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
-# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
-# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
 id: background
 order: 0
 kind: background
-title: { en: "Background", zh: "背景" }
-sensitive: false
+title: { en: "Background: the last years of the Qing", zh: "背景：清朝的最后十几年" }
+sensitive: true
 state:
-  camera: { center: [20, 25], zoom: 1.6 }
-  layers: [base, control]
+  time: "1911-10-09"
+  camera: { center: [108, 34], zoom: 3.4 }
+  layers: [base, control, movements, battles, sites]
+  highlight: [shimonoseki-1895, boxer-war-1900, railway-protection-1911]
   summary:
-    en: "One sentence: what a reader needs to know before chapter 01."
-    zh: "一句话：读第 01 章之前需要知道什么。"
-  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
+    en: "Between 1895 and 1911 the Qing lost Taiwan, paid huge indemnities and handed coastal bases to foreign powers, while reformers and revolutionaries looked for a way out."
+    zh: "1895 到 1911 年，清朝割让台湾、背上巨额赔款、把沿海港口租给列强；改革派和革命派各自寻找出路。"
   note:
-    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
-    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+    en: "This topic follows every government and army that fought over China between 1911 and 1949, and writes the killings of civilians the same way whoever carried them out. Colours on the map show who actually controlled an area, not who claimed it or who had the right to it; a province that obeyed Beijing only in name is drawn in its general's colour. Borders come from published maps and datasets listed in the sources; areas marked approximate are drawn with dashed edges. Numbers are rounded, each has a source, and disputed numbers are given as ranges with a source for each end. Names that one side used for events, such as 'liberation' or 'bandit suppression', appear only in quotation, and the glossary explains them."
+    zh: "本主题讲 1911 到 1949 年在中国土地上交战的所有政府和军队，平民遭杀害，不论是谁做的，都用同一种写法。地图上的颜色表示一个地方实际由谁控制，不表示谁宣称拥有、谁有权拥有；只在名义上服从北京的省份，画成当地将领的颜色。边界来自来源表所列的已出版地图和数据集，只能画出大致范围的地方用虚线。数字取整，每个数字都有来源；有争议的列出区间，两端各注来源。某一方对事件的叫法，例如“解放”“剿匪”，只在引语中出现，名词表另作解释。"
+  beats:
+    - t: "1895-04-17"
+      camera: { center: [124, 30], zoom: 4.2 }
+      highlight: [shimonoseki-1895]
+      caption:
+        en: "17 April 1895: at Shimonoseki in Japan, the defeated Qing signs away Taiwan and the Penghu islands and agrees to pay Japan 200 million taels of silver."
+        zh: "1895 年 4 月 17 日：在日本下关，战败的清廷签约割让台湾和澎湖，并赔款白银 2 亿两。"
+    - t: "1895-10-21"
+      camera: { center: [120.8, 23.7], zoom: 6.6 }
+      highlight: [formosa-resistance-1895]
+      caption:
+        en: "21 October 1895: Japanese troops, who landed in the north of Taiwan in the spring, take Tainan in the south. The Republic of Formosa, set up to resist the handover, collapses."
+        zh: "1895 年 10 月 21 日：春天从台湾北部登陆的日军攻下南部的台南，为抵制割让而成立的台湾民主国随之瓦解。"
+    - t: "1900-08-14"
+      camera: { center: [118, 38.5], zoom: 5.4 }
+      highlight: [boxer-war-1900, site-jiaozhou, site-lushun-dalian, site-weihaiwei]
+      caption:
+        en: "14 August 1900: an eight-power army takes Beijing after the court backed the Boxers against the foreigners. The diamonds on the coast are naval bases leased to Germany, Russia and Britain two years earlier."
+        zh: "1900 年 8 月 14 日：清廷支持义和团对抗洋人后，八国联军攻入北京。海岸上的菱形，是两年前租给德国、俄国、英国的军港。"
+    - t: "1911-10-09"
+      camera: { center: [108, 34], zoom: 3.4 }
+      highlight: [railway-protection-1911]
+      caption:
+        en: "October 1911: the Qing still rules from Beijing, but protests over railway loans have shaken Sichuan and other provinces, and revolutionaries are waiting for their chance."
+        zh: "1911 年 10 月：清廷仍在北京执政，但铁路借款引发的风潮已震动四川等省，革命党人在等待时机。"
 ---
 
 <Lang en>
 
-The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+In 1911 the Qing dynasty, Manchu emperors who had ruled China since 1644, still governed from Beijing, but its authority was draining away.
+
+Defeat by Japan in 1894–95 began the slide. Under the Treaty of Shimonoseki, signed on 17 April 1895, China gave up Taiwan and the Penghu islands and agreed to pay <Num s="S1,S2">200 million</Num> taels of silver. Officials and gentry in Taiwan proclaimed a Republic of Formosa to resist the handover; Japanese troops took Tainan in October and declared the island pacified in November. Taiwan stayed under Japanese rule until 1945.
+
+From 1898 foreign powers took harbours on the coast as <Term id="leased-territory">leased territories</Term>: Germany at Jiaozhou Bay, Russia at Lüshun and Dalian, Britain at Weihaiwei and north of Kowloon. In 1900 the Boxers, a rural movement against foreigners and Christianity, reached Beijing, and the court declared war on the powers. An eight-power force of about <Num s="S2">20,000</Num>, roughly half of them Japanese, took the capital on 14 August and looted it. The settlement made China pay <Num s="S4">450 million</Num> taels, with interest, until 1940.
+
+The court then tried reform: modern schools, a modern army, elected provincial assemblies. Many students went to Japan, and in Tokyo in 1905 Sun Yat-sen and others founded the <Term id="tongmenghui">Revolutionary Alliance</Term> to overthrow the dynasty. In May 1911 a plan to nationalise the railways with foreign loans set off protests in several provinces, worst in Sichuan, and the government sent troops. By October the dynasty faced angry provincial leaders, a restless army and revolutionaries waiting for their moment.
+
+<More title={{ en: "Leased territories, colonies and the 'unequal treaties'", zh: "租借地、殖民地与“不平等条约”" }}>
+
+Since the 1840s China had signed a series of treaties under military pressure, later called the <Term id="unequal-treaties">unequal treaties</Term>. They opened ports to foreign trade, created foreign-run districts inside cities such as Shanghai, and let foreigners be tried only by their own courts. Leased territories went further: for the length of the lease the foreign power governed the whole area. The scramble began with Germany's lease of Jiaozhou Bay in March 1898; Russia took Lüshun and Dalian, which passed to Japan after the Russo-Japanese War of 1904–05, and Britain took Weihaiwei. Hong Kong had been a British colony since the 1840s, with the New Territories leased in 1898; Macau was under Portuguese administration. On the map these places keep their own colours until they change hands.
+
+</More>
+
+<More title={{ en: "The Boxer War: soldiers, looting and the bill", zh: "义和团战争：兵力、劫掠与赔款" }}>
+
+The Boxers began in Shandong, where they clashed with churches and Chinese Christians; in June 1900 they besieged the foreign legations in Beijing, and the German minister was shot dead. The two governments' historians count the relief force differently: the Japanese paper in a joint Japan–China history study (2010) gives about <Num s="S2">20,000</Num> troops entering Beijing, the Chinese paper about <Num s="S3">36,000</Num> sent over the whole campaign, more than <Num s="S3">25,000</Num> of them Japanese. Foreign troops looted the palaces and the treasury. The Boxer Protocol of 7 September 1901 set an indemnity of <Num s="S4">450 million</Num> taels at <Num s="S4">4%</Num> interest; Russia's share was the largest and Japan's <Num s="S3">7.7%</Num>. It also let the powers keep troops at <Num s="S3">12</Num> points between Beijing and the sea. Japanese troops stationed there under this clause were the ones at the Marco Polo Bridge in 1937.
+
+</More>
+
+<More title={{ en: "Taiwan from 1895", zh: "1895 年以后的台湾" }}>
+
+The cession was decided in Japan, without the people of Taiwan. In May 1895 officials and local leaders proclaimed a Republic of Formosa. Japanese forces landed in the north and fought their way south; the Republic collapsed after Tainan fell on 21 October, and on 18 November Governor-General Kabayama Sukenori reported the island pacified. Across the whole war of 1894–95, including Taiwan, Japanese records count about <Num s="S5">1,400</Num> soldiers killed in action and <Num s="S5">11,900</Num> dead of disease. Many Taiwanese fighters and villagers were killed too; Atlas has not found a reliable count. Taiwan's next fifty years under Japanese rule belong to a later chapter of this topic only where they meet the mainland's story, in 1945 and 1947.
+
+</More>
+
+<More title={{ en: "Revolutionaries and reformers", zh: "革命派与立宪派" }}>
+
+Two groups wanted change. Reformers, many of them gentry elected to the new provincial assemblies, wanted a constitutional monarchy and more power for the provinces. Revolutionaries wanted the Qing gone. The Revolutionary Alliance was founded in Tokyo on 20 August 1905 by more than <Num s="S3">100</Num> delegates from <Num s="S3">17</Num> provinces; its leader Sun Yat-sen summed up its programme as the Three Principles of the People: nationalism, democracy and the people's livelihood. Its risings in the south failed again and again. What brought the dynasty down in 1911 was the meeting of the two: provincial leaders angry with Beijing over the railways, and revolutionaries inside the army.
+
+</More>
 
 </Lang>
 
 <Lang zh>
 
-背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+1911 年，1644 年起由满族皇帝统治中国的清朝仍在北京执政，但它的权威正在一点点流失。
+
+转折从甲午战争开始。1895 年 4 月 17 日签订的《马关条约》规定，中国割让台湾和澎湖，赔款白银 <Num s="S1,S2">2 亿</Num>两。台湾官绅成立“台湾民主国”，抵制割让；日军当年 10 月攻下台南，11 月宣布全岛“平定”。此后台湾由日本统治，直到 1945 年。
+
+从 1898 年起，列强在中国沿海强占港口作为<Term id="leased-territory">租借地</Term>：德国占胶州湾，俄国占旅顺、大连，英国占威海卫和九龙以北的土地。1900 年，反对洋人和洋教的义和团进入北京，清廷向列强宣战。约 <Num s="S2">2 万</Num>人的八国联军（约一半是日军）8 月 14 日攻进北京，大肆劫掠。战后的条约要中国赔款 <Num s="S4">4.5 亿</Num>两，连本带息一直还到 1940 年。
+
+此后清廷推行新政：办新式学堂，练新军，设各省咨议局。大批学生东渡日本留学。1905 年，孙中山等人在东京成立<Term id="tongmenghui">中国同盟会</Term>，以推翻清朝为目标。1911 年 5 月，朝廷要借外债把铁路收归国有，多省群起反对，四川最为激烈，朝廷只好调兵弹压。到这一年 10 月，清廷面对的是心怀不满的地方士绅、躁动的新军，和伺机而动的革命党。
+
+<More title={{ en: "Leased territories, colonies and the 'unequal treaties'", zh: "租借地、殖民地与“不平等条约”" }}>
+
+1840 年代以来，中国在武力压迫下签了一连串条约，后来统称“<Term id="unequal-treaties">不平等条约</Term>”：开放通商口岸，在上海等城市划出由外国人管理的租界，外国人在华只受本国法庭审判。租借地更进一步：租期之内，整块地方由外国全权治理。1898 年 3 月德国租借胶州湾，掀起了争夺租借地的风潮；俄国租借旅顺、大连，日俄战争（1904–1905）后转入日本之手；英国租借威海卫。香港自 1840 年代起是英国殖民地，1898 年又租借了“新界”；澳门由葡萄牙管治。地图上这些地方各有颜色，直到易手为止。
+
+</More>
+
+<More title={{ en: "The Boxer War: soldiers, looting and the bill", zh: "义和团战争：兵力、劫掠与赔款" }}>
+
+义和团起于山东，与当地教会、教民屡起冲突；1900 年 6 月，他们围攻北京的外国使馆区，德国公使被枪杀。联军有多少人，两国学者的算法不同：2010 年中日历史共同研究里，日方论文说攻入北京的约 <Num s="S2">2 万</Num>人，中方论文说整场战役先后出动约 <Num s="S3">3.6 万</Num>人，其中日军 <Num s="S3">2.5 万</Num>人以上。联军洗劫了宫苑和户部银库。1901 年 9 月 7 日的《辛丑条约》规定赔款 <Num s="S4">4.5 亿</Num>两，年息 <Num s="S4">4 厘</Num>；俄国分得最多，日本占 <Num s="S3">7.7%</Num>。条约还允许列强在北京到海口之间的 <Num s="S3">12</Num> 处驻军。1937 年卢沟桥边的日军，就是依据这一条驻扎在华北的。
+
+</More>
+
+<More title={{ en: "Taiwan from 1895", zh: "1895 年以后的台湾" }}>
+
+割让台湾是在日本谈定的，台湾人没有发言的机会。1895 年 5 月，台湾官绅成立“台湾民主国”。日军从北部登陆，一路南下；10 月 21 日台南陷落，民主国瓦解，11 月 18 日台湾总督桦山资纪报告全岛“平定”。整场甲午战争（包括台湾之战），日方记录阵亡约 <Num s="S5">1,400</Num> 人、病死 <Num s="S5">1.19 万</Num>人。台湾的抗日武装和村民也死了很多人，本书没有找到可靠的统计。日本统治台湾的五十年，本主题只在和大陆的历史交汇时再讲，即 1945 年和 1947 年。
+
+</More>
+
+<More title={{ en: "Revolutionaries and reformers", zh: "革命派与立宪派" }}>
+
+想要改变的人分成两派。立宪派多是被选进各省咨议局的士绅，主张君主立宪，扩大地方权力；革命派则要推翻清朝。1905 年 8 月 20 日，来自 <Num s="S3">17</Num> 个省的 <Num s="S3">100 多</Num>名代表在东京成立中国同盟会，孙中山把它的纲领概括为“三民主义”：民族、民权、民生。同盟会在南方多次起事，都失败了。1911 年真正把清朝推倒的，是两股力量的汇合：因铁路问题与朝廷闹翻的地方士绅，和新军里的革命党人。
+
+</More>
 
 </Lang>

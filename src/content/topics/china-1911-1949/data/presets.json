@@ -1,3 +1,102 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": "all-china",
+      "label": {
+        "en": "China",
+        "zh": "全国"
+      },
+      "camera": {
+        "center": [
+          108,
+          34
+        ],
+        "zoom": 3.4
+      }
+    },
+    {
+      "id": "north-china",
+      "label": {
+        "en": "North China",
+        "zh": "华北"
+      },
+      "camera": {
+        "center": [
+          115.5,
+          38.5
+        ],
+        "zoom": 5.2
+      }
+    },
+    {
+      "id": "manchuria",
+      "label": {
+        "en": "North-east",
+        "zh": "东北"
+      },
+      "camera": {
+        "center": [
+          125,
+          44
+        ],
+        "zoom": 4.6
+      }
+    },
+    {
+      "id": "lower-yangtze",
+      "label": {
+        "en": "Lower Yangtze",
+        "zh": "长江中下游"
+      },
+      "camera": {
+        "center": [
+          117.5,
+          30.8
+        ],
+        "zoom": 5.4
+      }
+    },
+    {
+      "id": "south-west",
+      "label": {
+        "en": "South-west",
+        "zh": "西南"
+      },
+      "camera": {
+        "center": [
+          102,
+          25.5
+        ],
+        "zoom": 4.8
+      }
+    },
+    {
+      "id": "shaanbei",
+      "label": {
+        "en": "Northern Shaanxi",
+        "zh": "陕北"
+      },
+      "camera": {
+        "center": [
+          109.3,
+          36.6
+        ],
+        "zoom": 5.8
+      }
+    },
+    {
+      "id": "taiwan-strait",
+      "label": {
+        "en": "Taiwan Strait",
+        "zh": "台湾海峡"
+      },
+      "camera": {
+        "center": [
+          120,
+          24.5
+        ],
+        "zoom": 6
+      }
+    }
+  ]
 }

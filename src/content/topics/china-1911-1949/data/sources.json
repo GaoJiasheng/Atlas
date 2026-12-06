@@ -1,3 +1,292 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "id": "S1",
+      "text": {
+        "en": "Treaty of Shimonoseki, signed 17 April 1895, English text on Wikisource: Article 2, China cedes to Japan the southern part of Fengtian province, the island of Formosa (Taiwan) and the Pescadores (Penghu); Article 4, China pays a war indemnity of 200,000,000 Kuping taels.",
+        "zh": "《马关条约》（1895 年 4 月 17 日签订），维基文库英文本：第二款，中国将奉天省南部、台湾全岛及所有附属岛屿、澎湖列岛割让给日本；第四款，中国赔偿日本军费库平银 2 亿两。"
+      },
+      "url": "https://en.wikisource.org/wiki/Treaty_of_Shimonoseki",
+      "note": {
+        "en": "Wikisource does not name the source of its transcription; the cession and the 200 million taels are confirmed by [S2].",
+        "zh": "维基文库未注明录文出处；割地与 2 亿两赔款另见 [S2]。"
+      }
+    },
+    {
+      "id": "S2",
+      "text": {
+        "en": "Kawashima Shin, 'Confrontation and cooperation: Japan and China on different paths', Japan–China Joint History Research, first-phase report (2010), modern history, Japanese paper, part 1 ch. 2: Shimonoseki indemnity 200 million taels (230 million with the payment for returning Liaodong); about 20,000 troops of eight powers, about half of them Japanese, entered Beijing on 14 August 1900; the Boxer indemnity was 450 million taels over 40 years; leased territories began with Germany's Jiaozhou Bay in March 1898; the railway nationalisation of May 1911 met resistance in several provinces; after the Wuchang rising of October 1911 provinces declared independence from the Qing; the Republic's provisional government formed in Nanjing on 1 January 1912; the emperor abdicated on 12 February 1912; Yuan Shikai took office in Beijing on 10 March 1912; in April 1913 five powers lent Yuan's government £25 million; Outer Mongolia declared independence.",
+        "zh": "川岛真《对立与协调：走上不同道路的日中两国》，《日中历史共同研究第一期报告书》（2010）近现代史日方论文第一部第二章：《马关条约》赔款 2 亿两（加上赎还辽东半岛的补偿共 2.3 亿两）；1900 年 8 月 14 日八国联军约 2 万人攻入北京，其中约一半是日军；《辛丑条约》赔款 4.5 亿两，分 40 年偿还；租借地始于 1898 年 3 月德国租借胶州湾；1911 年 5 月铁路国有化在多省引起反对；1911 年 10 月武昌起事后各省相继宣布脱离清廷；1912 年 1 月 1 日临时政府在南京成立；1912 年 2 月 12 日清帝退位；3 月 10 日袁世凯在北京就任临时大总统；1913 年 4 月五国向袁世凯政府提供 2,500 万英镑善后借款；外蒙古宣布独立。"
+      },
+      "url": "https://web.archive.org/web/2015/http://www.mofa.go.jp/mofaj/area/china/pdfs/rekishi_kk_j-2.pdf",
+      "note": {
+        "en": "Read in the Japanese original (archived copy of the Ministry of Foreign Affairs of Japan PDF; the live site refuses automated requests).",
+        "zh": "读的是日文原文（日本外务省 PDF 的网页存档；外务省网站拒绝自动访问）。"
+      }
+    },
+    {
+      "id": "S3",
+      "text": {
+        "en": "Xu Yong, Zhou Songlun, Dai Dongyang and He Xincheng, 'Confrontation and cooperation: China and Japan on different paths', Japan–China Joint History Research, first-phase report (2010), modern history, Chinese paper, part 1 ch. 2: the eight-power force totalled about 36,000, Japan sending more than 25,000 over the campaign; the force that marched on Beijing from Tianjin on 4 August 1900 numbered about 16,000; troops looted the palaces and the treasury; the indemnity was 450 million taels, Japan's share 7.7%; Articles 8 and 9 let the powers station troops at 12 points between Beijing and the sea, and the Japanese troops stationed there under this clause were those of the Marco Polo Bridge Incident 37 years later; the Tongmenghui was founded in Tokyo on 20 August 1905 by more than 100 delegates from 17 provinces; the Boxers clashed with churches and Chinese Christians in Shandong.",
+        "zh": "徐勇、周颂伦、戴东阳、贺新城《对立与合作：走上不同道路的中日两国》，《中日历史共同研究第一期报告书》（2010）近现代史中方论文第一部第二章：八国联军总计约 3.6 万人，日本先后出动 2.5 万人以上；1900 年 8 月 4 日由天津进攻北京的联军约 1.6 万人；联军洗劫宫苑、户部银库；赔款 4.5 亿两，日本得 7.7%；第八、九款允许列强在北京至海口的 12 处驻军，37 年后发动卢沟桥事变的正是依此驻扎的日军；1905 年 8 月 20 日，来自 17 个省的 100 多名代表在东京成立中国同盟会；义和团在山东与教会、教民冲突。"
+      },
+      "url": "https://web.archive.org/web/2015/http://www.mofa.go.jp/mofaj/area/china/pdfs/rekishi_kk_c.pdf",
+      "note": {
+        "en": "The Japanese paper [S2] gives about 20,000 for the force that entered Beijing; this paper's 36,000 counts all troops sent during the campaign. Both are listed.",
+        "zh": "日方论文 [S2] 说攻入北京的约 2 万人；本文 3.6 万是整场战役先后派出的总数。两者并列。"
+      }
+    },
+    {
+      "id": "S4",
+      "text": {
+        "en": "Final Protocol between China and the Powers, Peking, 7 September 1901 (Foreign Relations of the United States 1901, Appendix: Affairs in China, doc. 179), Article 6: an indemnity of 450 million Haikwan taels, at 4% interest a year, to be paid off by the end of 1940.",
+        "zh": "《辛丑条约》（1901 年 9 月 7 日，北京；《美国对外关系文件》1901 年附卷“中国事务”第 179 号）第六款：赔款海关银 4.5 亿两，年息 4 厘，至 1940 年底还清。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1901China/d179"
+    },
+    {
+      "id": "S5",
+      "text": {
+        "en": "Japan Center for Asian Historical Records (National Archives of Japan), 'The Sino-Japanese War of 1894–1895 as seen in prints and archives', section 5 'Fighting in Taiwan': the Republic of Formosa was proclaimed to resist the cession; it collapsed after Tainan fell on 21 October 1895; on 18 November Governor-General Kabayama reported the island pacified.",
+        "zh": "日本国立公文书馆亚洲历史资料中心《从版画与档案看日清战争》第 5 节“台湾的战斗”：为抵制割让，台湾成立“台湾民主国”；1895 年 10 月 21 日台南陷落后民主国瓦解；11 月 18 日总督桦山资纪报告全岛“平定”。"
+      },
+      "url": "https://www.jacar.go.jp/english/jacarbl-fsjwar-e/about/p005.html"
+    },
+    {
+      "id": "S6",
+      "text": {
+        "en": "Foreign Relations of the United States 1912, doc. 28 (Chargé Williams, Peking, 11 October 1911): 'Mutineers in possession of Wuchang.'",
+        "zh": "《美国对外关系文件》1912 年第 28 号（代办卫理，北京，1911 年 10 月 11 日）：“兵变者已控制武昌。”"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1912/d28"
+    },
+    {
+      "id": "S7",
+      "text": {
+        "en": "Foreign Relations of the United States 1913, doc. 106 (Chargé Williams, Peking, 16 May 1913): the murder of Song Jiaoren and the signing of the five-power loan gave opponents of Yuan Shikai's government grounds for agitation; Sun Yat-sen and Huang Xing were plotting against it.",
+        "zh": "《美国对外关系文件》1913 年第 106 号（代办卫理，北京，1913 年 5 月 16 日）：宋教仁遇刺和五国借款的签订，使反对袁世凯政府的人有了更多鼓动的理由；孙中山、黄兴等正在谋划反袁。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1913/d106"
+    },
+    {
+      "id": "S8",
+      "text": {
+        "en": "Foreign Relations of the United States 1913, doc. 119 (Chargé Williams, Peking, 12 September 1913): on 1 September northern troops captured Nanjing, the last rebel stronghold in the Yangtze valley.",
+        "zh": "《美国对外关系文件》1913 年第 119 号（代办卫理，北京，1913 年 9 月 12 日）：9 月 1 日北军攻占南京，这是长江流域反袁军的最后据点。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1913/d119"
+    },
+    {
+      "id": "S9",
+      "text": {
+        "en": "Hattori Ryuji, 'Japan's continental expansion and the Chinese national revolution', Japan–China Joint History Research, first-phase report (2010), modern history, Japanese paper, part 1 ch. 3: Japan presented the Twenty-One Demands in January 1915 directly to Yuan Shikai, in five groups of 4, 7, 2, 1 and 7 articles; an ultimatum followed on 7 May, China accepted on 9 May (later marked in China as a day of national humiliation), and two treaties and 13 exchanges of notes were signed on 25 May; the First United Front was formed at the Guomindang's first congress in January 1924; Chiang Kai-shek became commander of the National Revolutionary Army in June 1926; the government moved to Wuhan in January 1927; the army took Shanghai and Nanjing in March 1927, and on 24 March soldiers attacked the Japanese and British consulates and foreigners in Nanjing, after which British and US warships shelled the city; Chiang's anti-communist coup in Shanghai came on 12 April; he set up a government in Nanjing, which the Wuhan government joined in September.",
+        "zh": "服部龙二《日本的大陆扩张政策与中国国民革命运动》，《日中历史共同研究第一期报告书》（2010）近现代史日方论文第一部第三章：1915 年 1 月日本绕过外交部直接向袁世凯提出“二十一条”，分五号，各 4、7、2、1、7 条；5 月 7 日发出最后通牒，中国 5 月 9 日接受（后被定为国耻纪念日），5 月 25 日签订两个条约和 13 件换文；1924 年 1 月国民党一大确立第一次国共合作；1926 年 6 月蒋介石任国民革命军总司令；1927 年 1 月国民政府迁武汉；同年 3 月国民革命军占领上海、南京，3 月 24 日在南京有士兵袭击日、英领事馆和外国人，英美军舰随后炮击南京城内；4 月 12 日蒋介石在上海发动反共政变，在南京成立国民政府，武汉政府 9 月与之合流。"
+      },
+      "url": "https://web.archive.org/web/2015/http://www.mofa.go.jp/mofaj/area/china/pdfs/rekishi_kk_j-2.pdf",
+      "note": {
+        "en": "Read in the Japanese original. The paper notes that historians today do not accept the claim, made by Nationalist officers at the time, that communists alone caused the Nanjing incident of 24 March 1927.",
+        "zh": "读的是日文原文。文中指出，当时国民革命军将领把 3 月 24 日南京事件归咎于共产党人，今天学界并不认定如此。"
+      }
+    },
+    {
+      "id": "S10",
+      "text": {
+        "en": "Wang Jianlang, 'Japan's continental expansion and the Chinese national revolution', Japan–China Joint History Research, first-phase report (2010), modern history, Chinese paper, part 1 ch. 3: the Twenty-One Demands of 18 January 1915, group by group; Group 2 extended the leases of Lüshun and Dalian and the South Manchuria railway to 99 years; 19 provincial military governors jointly telegraphed Beijing opposing the demands; the ultimatum of 7 May; in May 1927 Japan sent troops to Shandong to slow the Northern Expedition.",
+        "zh": "王建朗《日本的大陆扩张政策与中国国民革命运动》，《中日历史共同研究第一期报告书》（2010）近现代史中方论文第一部第三章：1915 年 1 月 18 日提出的“二十一条”逐号内容；第二号要求把旅顺、大连租期和南满铁路管理期延长为 99 年；19 省将军联名致电北京政府反对；5 月 7 日最后通牒；1927 年 5 月日本出兵山东，阻缓北伐。"
+      },
+      "url": "https://web.archive.org/web/2015/http://www.mofa.go.jp/mofaj/area/china/pdfs/rekishi_kk_c.pdf"
+    },
+    {
+      "id": "S11",
+      "text": {
+        "en": "B. L. Putnam Weale, The Fight for the Republic in China (Dodd, Mead, 1917; Project Gutenberg), ch. 'The Revolt of Yunnan': Yuan Shikai's monarchy had been in place barely a fortnight at the end of 1915 when Yunnan telegraphed Beijing demanding its cancellation; the telegrams were published in the Peking Gazette on 31 December 1915.",
+        "zh": "B. L. Putnam Weale（辛博森），《The Fight for the Republic in China》（Dodd, Mead，1917；古登堡计划）“云南起事”一章：1915 年底袁世凯称帝才约两周，云南就致电北京，要求取消帝制；电文于 1915 年 12 月 31 日刊登在《北京日报》（Peking Gazette）上。"
+      },
+      "url": "https://www.gutenberg.org/ebooks/14345",
+      "note": {
+        "en": "A contemporary account by a British journalist who supported the republican side; used for dates only.",
+        "zh": "作者是同情共和派的英国记者，当时人写当时事；这里只用其日期。"
+      }
+    },
+    {
+      "id": "S12",
+      "text": {
+        "en": "Foreign Relations of the United States 1916, doc. 73 (Minister Reinsch, Peking, 4 April 1916): on 22 March 1916 Yuan Shikai announced that the preparations for the monarchy were cancelled; the mandate was printed in the Peking Gazette on 23 March.",
+        "zh": "《美国对外关系文件》1916 年第 73 号（公使芮恩施，北京，1916 年 4 月 4 日）：1916 年 3 月 22 日袁世凯宣布撤销帝制筹备；申令 3 月 23 日刊于《北京日报》。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1916/d73"
+    },
+    {
+      "id": "S13",
+      "text": {
+        "en": "Foreign Relations of the United States 1916, doc. 108 (Chinese Legation, Washington, 6 June 1916): President Yuan Shikai died in Beijing at 10 a.m. on 6 June 1916; Vice-President Li Yuanhong took over as president.",
+        "zh": "《美国对外关系文件》1916 年第 108 号（中国驻美使馆，1916 年 6 月 6 日）：大总统袁世凯 1916 年 6 月 6 日上午 10 时在北京去世，副总统黎元洪依约法代行大总统职权。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1916/d108"
+    },
+    {
+      "id": "S14",
+      "text": {
+        "en": "Guangzhou Municipal People's Government (Bureau of Culture, Radio, Television and Tourism), 'Whampoa Military Academy former site memorial', 31 March 2021: Sun Yat-sen founded the academy on 16 June 1924 with help from Soviet advisers and the Chinese Communist Party; Chiang Kai-shek was its commandant, and Zhou Enlai was among the heads of its political department; of the more than 500 students of the first class, more than 80 were Communist Party members; the first four classes produced more than 4,600 graduates, who became officers of the National Revolutionary Army; of the ten men made marshals of the People's Liberation Army, five had studied or taught at the academy.",
+        "zh": "广州市人民政府网（广州市文化广电旅游局）《黄埔军校旧址纪念馆》，2021 年 3 月 31 日：1924 年 6 月 16 日，孙中山在苏联顾问和中国共产党帮助下创办黄埔军校；蒋介石任校长，周恩来等先后任政治部主任、副主任；第一期 500 多名学生中有 80 多名共产党员；第一至第四期毕业生共 4,600 多人，成为国民革命军各级指挥官；十大元帅中有五位出自黄埔军校（学习或任教）。"
+      },
+      "url": "https://www.gz.gov.cn/zt/qzzggcdcl100zn/fdbnl/ygzxds/content/post_7193601.html"
+    },
+    {
+      "id": "S15",
+      "text": {
+        "en": "Foreign Relations of the United States 1925, vol. I, doc. 491 (Consul General Cunningham, Shanghai, 31 May 1925): police fired on a crowd on Nanjing Road on 30 May; 3 were killed, 6 more died during the night and about 20 others were wounded.",
+        "zh": "《美国对外关系文件》1925 年第一卷第 491 号（驻上海总领事克银汉，1925 年 5 月 31 日）：5 月 30 日巡捕在南京路向人群开枪，当场死 3 人，当夜又有 6 人死亡，另约 20 人受伤。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1925v01/d491",
+      "note": {
+        "en": "A count made the next day; later tallies are higher.",
+        "zh": "这是次日的统计，后来的数字更高。"
+      }
+    },
+    {
+      "id": "S16",
+      "text": {
+        "en": "Xinhua News Agency, 'A hundred moments in a hundred years: 1926, the Northern Expedition sets out', on 12371.cn (Communist Party of China members' website), 7 April 2021: the expedition's targets, Wu Peifu, Sun Chuanfang and Zhang Zuolin, directly commanded about 700,000 troops, against about 100,000 in the National Revolutionary Army; the army took Wuchang on 10 October 1926, Jiujiang and Nanchang in early November, and Shanghai and Nanjing in March 1927.",
+        "zh": "新华社《【百个瞬间说百年】1926，誓师北伐》，共产党员网，2021 年 4 月 7 日：北伐的打击目标吴佩孚、孙传芳、张作霖三支势力直接掌握的军队有 70 万人，国民革命军只有 10 万人左右；1926 年 10 月 10 日攻克武昌，11 月初攻占九江、南昌，1927 年 3 月占领上海、南京。"
+      },
+      "url": "https://www.12371.cn/2021/04/07/ARTI1617757753893844.shtml",
+      "note": {
+        "en": "A Communist Party history account; the strength figures are rounded and not independently checked here.",
+        "zh": "这是中共党史的叙述；兵力是约数，本书未能另行核对。"
+      }
+    },
+    {
+      "id": "S17",
+      "text": {
+        "en": "12371.cn (Communist Party of China members' website), 'A hundred questions on Party history: how did the April 12 counter-revolutionary coup happen?', 25 March 2022: in early April Chiang Kai-shek decided at a secret meeting in Shanghai to 'purify the party' by force; before dawn on 12 April armed Green Gang men attacked the workers' pickets, and the 26th Army disarmed the pickets in the name of mediation; by 15 April more than 300 workers had been killed in Shanghai, more than 500 arrested and more than 5,000 were missing; on 13 April troops fired on a procession on Baoshan Road, killing more than 100; Jiangsu, Zhejiang, Anhui, Fujian, Guangdong and Guangxi followed with arrests and killings 'to purify the party', and in Guangdong alone more than 2,000 were killed, among them Xiao Chunü and Xiong Xiong.",
+        "zh": "共产党员网《党史百问｜四一二反革命政变是如何发生的？》，2022 年 3 月 25 日：4 月初蒋介石在上海召开秘密会议，决定用暴力手段“清党”；4 月 12 日凌晨，大批青帮武装人员从租界冲出，袭击工人纠察队，国民革命军第二十六军借调解之名收缴纠察队武装；到 4 月 15 日，上海工人 300 多人被杀，500 多人被捕，5,000 多人失踪；4 月 13 日军队在宝山路向游行队伍开枪，当场打死 100 多人；江苏、浙江、安徽、福建、广东、广西等省相继以“清党”为名大规模捕杀，仅广东一地被杀害的就有 2,000 多人，其中有萧楚女、熊雄。"
+      },
+      "url": "https://www.12371.cn/2022/03/25/ARTI1648200220409965.shtml",
+      "note": {
+        "en": "The Communist Party's own account; listed side by side with the police and union figures in [S18].",
+        "zh": "这是中共方面的叙述；与 [S18] 引用的租界巡捕房和工会数字并列。"
+      }
+    },
+    {
+      "id": "S18",
+      "text": {
+        "en": "Harold R. Isaacs, The Tragedy of the Chinese Revolution (Secker & Warburg, 1938), ch. 10 'The Coup of April 12, 1927': the Shanghai Municipal Police report for April (Municipal Gazette, 21 May 1927) said nearly 400 workers were killed on 12 April; Shanghai union delegates later counted 140 union leaders and 500 workers dead; more than 300 were killed in the Baoshan Road shooting on 13 April; official reports gave about 1,000 arrests.",
+        "zh": "伊罗生（Harold R. Isaacs），《中国革命的悲剧》（Secker & Warburg，1938）第 10 章“1927 年 4 月 12 日的政变”：公共租界工部局巡捕房 4 月报告（《工部局公报》1927 年 5 月 21 日）称，4 月 12 日当天近 400 名工人被杀；上海工会代表后来统计死难工会领袖 140 人、工人 500 人；4 月 13 日宝山路枪击打死 300 多人；官方报告被捕者约 1,000 人。"
+      },
+      "url": "https://www.marxists.org/history/etol/writers/isaacs/1938/tcr/ch10.htm",
+      "note": {
+        "en": "Isaacs was a left-wing American journalist in Shanghai; he quotes the police and union figures with their sources, but gives none for his own 'more than 300' on Baoshan Road.",
+        "zh": "伊罗生是当时在上海的美国左翼记者；他引用巡捕房和工会数字时注明了出处，但宝山路“300 多人”一句没有注出处。"
+      }
+    },
+    {
+      "id": "S19",
+      "text": {
+        "en": "IMTFE judgment (1948), ch. V: the second phase of Japan's war in China began on 7 July 1937, when Japanese troops attacked the walled town of Wanping near Peiping after the 'Marco Polo Bridge Incident'.",
+        "zh": "远东国际军事法庭判决书（1948）第五章：日本对华战争的第二阶段始于 1937 年 7 月 7 日，“卢沟桥事变”后日军进攻北平附近的宛平城。"
+      },
+      "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-5.html"
+    },
+    {
+      "id": "S20",
+      "text": {
+        "en": "Rong Weimu, 'Japan's all-out war of aggression against China and China's all-out War of Resistance', Japan–China Joint History Research, first-phase report (2010), modern history, Chinese paper, part 2 ch. 2: Japanese forces attacked Beiping on 28 July 1937 and then took Tianjin; the Red Army became the Eighth Route Army on 22 August, the southern Red Army units the New Fourth Army at the end of the year; the Communist manifesto on cooperation was published on 22 September and Chiang answered on 23 September; the Battle of Shanghai lasted 3 months, with 700,000 Chinese and 300,000 Japanese troops committed, and ended on 12 November; Nanjing was defended by 13 divisions and 15 regiments, more than 150,000 men, against more than 100,000 Japanese; the diary of Lt-Gen. Nakajima Kesago (16th Division) for 13 December records about 15,000 prisoners 'disposed of' by one unit; the Yamada detachment of the 13th Division killed about 20,000 prisoners at the foot of Mufushan beside the Yangtze; men in the Safety Zone were taken for soldiers on their looks and killed; Lewis Smythe's 1938 sample survey of rural counties around Nanjing counted 30,950 people killed by Japanese troops; Miner Searle Bates recorded a German colleague's estimate of 20,000 rapes, and his own of at least 8,000.",
+        "zh": "荣维木《日本的全面侵华战争与中国的全面抗日战争》，《中日历史共同研究第一期报告书》（2010）近现代史中方论文第二部第二章：1937 年 7 月 28 日日军进攻北平，随后占领天津；8 月 22 日红军改编为国民革命军第八路军，年底南方红军改编为新编第四军；9 月 22 日公布中共合作宣言，23 日蒋介石发表谈话；淞沪会战历时 3 个月，中国投入 70 万人、日本 30 万人，11 月 12 日结束；南京守军 13 个师又 15 个团共 15 万余人，攻城日军 10 万余人；日军第 16 师团长中岛今朝吾 12 月 13 日日记记仅一支部队就“处理”约 1.5 万名俘虏；第 13 师团山田支队在长江边幕府山下分批屠杀约 2 万人；日军仅凭相貌就把难民区里的男子当作“败残兵”处置；金陵大学史迈士（Lewis Smythe）1938 年在南京周边农村的抽样调查统计被日军杀害者 30,950 人；贝德士（M. S. Bates）记下德国同事估计强奸案 2 万起，他本人估计不少于 8,000 起。"
+      },
+      "url": "https://web.archive.org/web/2015/http://www.mofa.go.jp/mofaj/area/china/pdfs/rekishi_kk_c.pdf"
+    },
+    {
+      "id": "S21",
+      "text": {
+        "en": "Hatano Sumio and Shoji Junichiro, 'The Japan–China War: Japanese aggression and Chinese resistance', Japan–China Joint History Research, first-phase report (2010), modern history, Japanese paper, part 2 ch. 2: the first shots at the Marco Polo Bridge were accidental, but the Japanese garrison and Kwantung Army saw the clash as an opportunity; more than 700,000 Chinese troops fought at Shanghai; the 10th Army landed at Hangzhou Bay on 5 November; the assault on Nanjing began on 10 December and the city was occupied on 13 December; Japanese troops carried out mass and individual killings of prisoners, stragglers, soldiers in civilian clothes and some residents, with frequent rape, looting and arson; the IMTFE judgment found over 200,000 victims (over 100,000 in the verdict on General Matsui), the 1947 Nanjing tribunal over 300,000; Japanese research gives estimates up to 200,000, including 40,000 and 20,000; the figures differ because of how 'massacre' is defined, the area and period counted, and how burial records and population data are judged.",
+        "zh": "波多野澄雄、庄司润一郎《日中战争：日军的侵略与中国的抗战》，《日中历史共同研究第一期报告书》（2010）近现代史日方论文第二部第二章：卢沟桥的最初枪声是“偶发”的，但日本华北驻屯军和关东军把冲突视为扩大的良机；淞沪战场中国军队超过 70 万人；11 月 5 日日军第 10 军在杭州湾登陆；12 月 10 日日军总攻南京，13 日占领；日军对俘虏、溃兵、便衣兵和部分市民进行了集体和个别的屠杀，强奸、掠夺、纵火频发；遇难人数，东京审判判决为 20 万人以上（对松井石根的判决为 10 万人以上），1947 年南京审判为 30 万人以上，日本学者的研究以 20 万为上限，另有 4 万、2 万等推计；数字分歧来自对“屠杀”的定义、统计的地域和时段、对埋葬记录和人口资料的不同判断。"
+      },
+      "url": "https://web.archive.org/web/2015/http://www.mofa.go.jp/mofaj/area/china/pdfs/rekishi_kk_j-2.pdf",
+      "note": {
+        "en": "Read in the Japanese original. For the Japanese estimates the paper cites Hata Ikuhiko, Nankin jiken (Chūōkōron, enlarged edition 2007), pp. 317–319.",
+        "zh": "读的是日文原文。关于日本学者的推计，文中引秦郁彦《南京事件》（中央公论社 2007 年增补版）第 317–319 页。"
+      }
+    },
+    {
+      "id": "S22",
+      "text": {
+        "en": "Benjamin Lai, Shanghai and Nanjing 1937: Massacre on the Yangtze (Osprey Campaign 309, 2017), p. 88: Japanese official war records give 42,202 Japanese killed and wounded at Shanghai up to 8 November 1937, 11,072 of them killed.",
+        "zh": "Benjamin Lai，《Shanghai and Nanjing 1937: Massacre on the Yangtze》（Osprey Campaign 309，2017），第 88 页：据日本官方战史记录，截至 1937 年 11 月 8 日，日军在淞沪死伤 42,202 人，其中阵亡 11,072 人。"
+      },
+      "url": "https://ospreypublishing.com/uk/shanghai-and-nanjing-1937-9781472817501",
+      "note": {
+        "en": "Taken over from the Second World War topic's source list (its S6), not re-read for this topic. Official figures exclude sickness.",
+        "zh": "沿用二战主题来源表（其 S6），本主题未重新查阅原书。官方数字不含病员。"
+      }
+    },
+    {
+      "id": "S23",
+      "text": {
+        "en": "Peter Harmsen, Shanghai 1937: Stalingrad on the Yangtze (Casemate, 2013), p. 247: a Chinese report to the War Council dated 5 November 1937 counted 187,200 Chinese killed and wounded.",
+        "zh": "Peter Harmsen，《Shanghai 1937: Stalingrad on the Yangtze》（Casemate，2013），第 247 页：中方 1937 年 11 月 5 日呈报军事委员会的数字为死伤 187,200 人。"
+      },
+      "url": "https://www.casematepublishers.com/9781612001678/shanghai-1937/",
+      "note": {
+        "en": "Taken over from the Second World War topic's source list (its S5), not re-read for this topic. The report covers only part of the battle; later estimates are higher.",
+        "zh": "沿用二战主题来源表（其 S5），本主题未重新查阅原书。该报告只统计到会战中段，后来的估计更高。"
+      }
+    },
+    {
+      "id": "S24",
+      "text": {
+        "en": "IMTFE judgment (1948), ch. VIII: at least 12,000 non-combatant men, women and children were killed in the first two or three days of the occupation of Nanking; about 20,000 cases of rape occurred in the city in the first month; over 200,000 civilians and prisoners of war were murdered in Nanking and its vicinity in the first six weeks; burial societies counted more than 155,000 bodies.",
+        "zh": "远东国际军事法庭判决书（1948）第八章：日军占领南京最初两三天内，至少 1.2 万名非战斗人员（男人、妇女、儿童）被杀；第一个月城内发生约 2 万起强奸案；最初六周内在南京及附近被杀害的平民和战俘超过 20 万人；慈善团体掩埋的尸体超过 15.5 万具。"
+      },
+      "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html",
+      "note": {
+        "en": "Listed side by side with the Nanjing tribunal's figure [S25]; Atlas does not choose between them.",
+        "zh": "与南京审判的数字 [S25] 并列，本书不作取舍。"
+      }
+    },
+    {
+      "id": "S25",
+      "text": {
+        "en": "Judgment of the Nanjing War Crimes Tribunal of the Ministry of National Defence, case 1947 no. 1, against Tani Hisao (Nanjing, 10 March 1947): more than 190,000 prisoners and civilians killed in mass shootings, more than 150,000 bodies of scattered killings buried by charitable bodies; total victims more than 300,000.",
+        "zh": "国防部审判战犯军事法庭判决（三十六年度审字第一号，谷寿夫案，南京，1947 年 3 月 10 日）：被俘军民遭集体射杀并焚尸灭迹者 19 万余人，零星屠杀经慈善机关收埋者 15 万余具，被害总数达 30 万人以上。"
+      },
+      "url": "https://zh.wikisource.org/wiki/%E5%9C%8B%E9%98%B2%E9%83%A8%E5%AF%A9%E5%88%A4%E6%88%B0%E7%8A%AF%E8%BB%8D%E4%BA%8B%E6%B3%95%E5%BA%AD%E5%88%A4%E6%B1%BA%E4%B8%89%E5%8D%81%E5%85%AD%E5%B9%B4%E5%BA%A6%E5%AF%A9%E5%AD%97%E7%AC%AC%E5%A3%B9%E8%99%9F",
+      "note": {
+        "en": "Listed side by side with the IMTFE figure [S24]. China's official position follows this judgment [S21].",
+        "zh": "与东京审判的数字 [S24] 并列。中国官方的立场以这一判决为依据 [S21]。"
+      }
+    },
+    {
+      "id": "S26",
+      "text": {
+        "en": "Ministry of Foreign Affairs of Japan, 'Q&A: History issues', Q6: the Government of Japan believes it cannot be denied that the killing of non-combatants, looting and other acts occurred after the Japanese army entered Nanjing in 1937, but that there are numerous theories about the number of victims and it is difficult to determine which is correct.",
+        "zh": "日本外务省《历史问题问答》问 6：日本政府认为，1937 年日军进入南京后发生了杀害非战斗人员、掠夺等行为，这一点无法否认；但关于遇难人数有多种说法，政府认为难以判断哪个数字正确。"
+      },
+      "url": "https://www.mofa.go.jp/policy/q_a/faq16.html",
+      "note": {
+        "en": "Read through an archived copy; the live page refuses automated requests.",
+        "zh": "通过网页存档读到；原网页拒绝自动访问。"
+      }
+    },
+    {
+      "id": "S27",
+      "text": {
+        "en": "Kate Merkel-Hess and Jeffrey N. Wasserstrom, 'Nanjing by the numbers', Foreign Policy, 9 February 2010: historians in Japan have typically estimated between 20,000 and 200,000 killed; historians in China often give more than 300,000; the Japan–China joint history report of 2010 reached no consensus on the number.",
+        "zh": "Kate Merkel-Hess、华志坚（Jeffrey N. Wasserstrom），《Nanjing by the numbers》，《外交政策》2010 年 2 月 9 日：日本历史学者的估计一般在 2 万到 20 万之间；中国历史学者多主张 30 万以上；2010 年中日历史共同研究报告未能就人数达成一致。"
+      },
+      "url": "https://foreignpolicy.com/2010/02/09/nanjing-by-the-numbers/"
+    },
+    {
+      "id": "S28",
+      "text": {
+        "en": "US Military Academy, Department of History, 'China, 1941: Chinese territory seized prior to July 1937 and major Japanese drives in 1937' (public domain; via Wikimedia Commons). Route source for the 1937 Japanese advances.",
+        "zh": "美国西点军校历史系地图《1941 年的中国：1937 年 7 月前被占的中国领土与 1937 年日军主要攻势》（公有领域，维基共享资源）。1937 年日军进攻路线的依据。"
+      },
+      "url": "https://commons.wikimedia.org/wiki/File:Major_Japanese_drives_in_1937.jpg",
+      "note": {
+        "en": "Routes copied from the Second World War topic, which traced them from this map.",
+        "zh": "路线沿用二战主题按此图描摹的结果。"
+      }
+    }
+  ]
 }

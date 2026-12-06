@@ -1,1 +1,247 @@
-[]
+[
+  {
+    "id": "beiyang-gov",
+    "name": {
+      "en": "Beijing government (Beiyang)",
+      "zh": "北京政府（北洋）"
+    },
+    "bloc": "neutral",
+    "joined": "1912-02-12",
+    "left": "1928-06-08",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "anhui-clique",
+    "name": {
+      "en": "Anhui clique",
+      "zh": "皖系"
+    },
+    "bloc": "neutral",
+    "joined": "1916-06-06",
+    "left": "1924-10-13",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "zhili-clique",
+    "name": {
+      "en": "Zhili clique",
+      "zh": "直系"
+    },
+    "bloc": "neutral",
+    "joined": "1916-06-06",
+    "left": "1928-06-08",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "fengtian-clique",
+    "name": {
+      "en": "Fengtian clique",
+      "zh": "奉系"
+    },
+    "bloc": "neutral",
+    "joined": "1916-06-06",
+    "left": "1928-12-29",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "guominjun",
+    "name": {
+      "en": "Guominjun (Feng Yuxiang)",
+      "zh": "国民军（冯玉祥）"
+    },
+    "bloc": "neutral",
+    "joined": "1924-10-23",
+    "left": "1930-11-04",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "shanxi-clique",
+    "name": {
+      "en": "Shanxi (Yan Xishan)",
+      "zh": "晋系（阎锡山）"
+    },
+    "bloc": "neutral",
+    "joined": "1916-06-06",
+    "left": "1937-11-08",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "guangxi-clique",
+    "name": {
+      "en": "Guangxi clique",
+      "zh": "桂系"
+    },
+    "bloc": "neutral",
+    "joined": "1916-03",
+    "left": "1937-07-07",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "yunnan-clique",
+    "name": {
+      "en": "Yunnan clique",
+      "zh": "滇系"
+    },
+    "bloc": "neutral",
+    "joined": "1915-12",
+    "left": "1937-07-07",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "sichuan-armies",
+    "name": {
+      "en": "Sichuan armies",
+      "zh": "川军各部"
+    },
+    "bloc": "neutral",
+    "joined": "1916-06-06",
+    "left": "1935-02",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "northwest-ma",
+    "name": {
+      "en": "Ma clique (north-west)",
+      "zh": "西北马家军"
+    },
+    "bloc": "neutral",
+    "joined": "1916-06-06",
+    "left": "1949-09",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "kmt-gov",
+    "name": {
+      "en": "Nationalist government (Republic of China)",
+      "zh": "国民政府（中华民国）"
+    },
+    "bloc": "neutral",
+    "joined": "1917-09",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "ccp",
+    "name": {
+      "en": "Chinese Communists",
+      "zh": "中共（苏区、根据地）"
+    },
+    "bloc": "neutral",
+    "joined": "1927-08-01",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "japan",
+    "name": {
+      "en": "Japan (with Taiwan, Korea and the Kwantung lease)",
+      "zh": "日本（含台湾、朝鲜、关东州）"
+    },
+    "bloc": "neutral",
+    "joined": "1895-04-17",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "manchukuo",
+    "name": {
+      "en": "Manchukuo (Japanese-backed)",
+      "zh": "满洲国（日本扶植）"
+    },
+    "bloc": "neutral",
+    "joined": "1932-03-01",
+    "left": "1945-08-18",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "wang-regime",
+    "name": {
+      "en": "Wang Jingwei regime (Japanese-backed)",
+      "zh": "汪精卫政权（日本扶植）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-03-30",
+    "left": "1945-08-16",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "mongolia",
+    "name": {
+      "en": "Mongolia",
+      "zh": "外蒙古"
+    },
+    "bloc": "neutral",
+    "joined": "1911-12",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "soviet-union",
+    "name": {
+      "en": "Soviet Union",
+      "zh": "苏联"
+    },
+    "bloc": "neutral",
+    "joined": "1945-08-09",
+    "left": "1946-05",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "british-hk",
+    "name": {
+      "en": "Hong Kong (British)",
+      "zh": "香港（英国）"
+    },
+    "bloc": "neutral",
+    "joined": "1842-08-29",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "portuguese-macau",
+    "name": {
+      "en": "Macau (Portuguese)",
+      "zh": "澳门（葡萄牙）"
+    },
+    "bloc": "neutral",
+    "joined": "1887-12-01",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "foreign-leases",
+    "name": {
+      "en": "Foreign leased territories",
+      "zh": "外国租借地"
+    },
+    "bloc": "neutral",
+    "joined": "1898-03-06",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "qing",
+    "name": {
+      "en": "Qing dynasty",
+      "zh": "清朝"
+    },
+    "bloc": "neutral",
+    "joined": "1644",
+    "left": "1912-03-10",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "revolutionaries",
+    "name": {
+      "en": "Revolutionary provinces",
+      "zh": "革命军与独立各省"
+    },
+    "bloc": "neutral",
+    "joined": "1911-10-10",
+    "left": "1912-03-10",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "tibet",
+    "name": {
+      "en": "Tibet",
+      "zh": "西藏"
+    },
+    "bloc": "neutral",
+    "joined": "1912",
+    "color": "token:holder-2"
+  }
+]

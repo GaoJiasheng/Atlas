@@ -1,1 +1,957 @@
-[]
+[
+  {
+    "id": "shimonoseki-1895",
+    "t": "1895-04-17",
+    "at": [
+      130.94,
+      33.96
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaty of Shimonoseki",
+      "zh": "《马关条约》"
+    },
+    "summary": {
+      "en": "After losing the war of 1894–95, the Qing cedes Taiwan and the Penghu islands to Japan and agrees to pay 200 million taels of silver.",
+      "zh": "甲午战争战败后，清廷把台湾、澎湖割让给日本，并赔款白银 2 亿两。"
+    },
+    "detail": {
+      "en": "Signed at Shimonoseki in Japan on 17 April 1895 by Li Hongzhang for the Qing and Itō Hirobumi and Mutsu Munemitsu for Japan. The treaty also ceded the southern part of Fengtian (the Liaodong peninsula), but Russia, Germany and France pressed Japan to give it back, for a further payment that raised the total to 230 million taels. China also recognised Korea's independence and opened four more ports.",
+      "zh": "1895 年 4 月 17 日在日本下关签订，清方全权代表李鸿章，日方伊藤博文、陆奥宗光。条约原本还割让奉天南部（辽东半岛），但俄、德、法三国干涉，日本归还辽东，另收补偿，总额增至 2.3 亿两。中国还承认朝鲜“独立自主”，增开四处通商口岸。"
+    },
+    "sources": [
+      "S1",
+      "S2"
+    ]
+  },
+  {
+    "id": "formosa-resistance-1895",
+    "t": "1895-05",
+    "until": "1895-11-18",
+    "at": [
+      120.2,
+      22.99
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Japanese takeover of Taiwan",
+      "zh": "日军接收台湾与台湾民主国"
+    },
+    "summary": {
+      "en": "Officials and gentry in Taiwan proclaim a Republic of Formosa to resist the handover; Japanese troops take Tainan on 21 October 1895.",
+      "zh": "台湾官绅成立“台湾民主国”抵制割让；1895 年 10 月 21 日日军攻占台南。"
+    },
+    "detail": {
+      "en": "Japanese forces landed in the north of the island and fought their way south. The Republic of Formosa collapsed after Tainan fell on 21 October 1895, and on 18 November Governor-General Kabayama Sukenori reported the island pacified. Taiwan stayed under Japanese rule until 1945.",
+      "zh": "日军从台湾北部登陆，一路南下。10 月 21 日台南陷落后，台湾民主国瓦解；11 月 18 日，台湾总督桦山资纪报告全岛“平定”。此后台湾由日本统治，直到 1945 年。"
+    },
+    "sources": [
+      "S5"
+    ]
+  },
+  {
+    "id": "boxer-war-1900",
+    "t": "1900-06-21",
+    "until": "1900-08-14",
+    "at": [
+      116.39,
+      39.91
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Boxer War and the eight-power expedition",
+      "zh": "义和团运动与八国联军"
+    },
+    "summary": {
+      "en": "The Qing court declares war on the foreign powers; on 14 August 1900 an eight-power force takes Beijing and loots it.",
+      "zh": "清廷向列强宣战；1900 年 8 月 14 日，八国联军攻入北京，大肆洗劫。"
+    },
+    "detail": {
+      "en": "The Boxers, a rural movement hostile to foreigners and Christianity, spread from Shandong, where they clashed with churches and Chinese Christians, to the Beijing area. The court declared war on 21 June 1900 and the legation quarter was besieged. About 20,000 troops of eight powers, roughly half of them Japanese, entered Beijing on 14 August; counting every unit sent during the campaign, the total was about 36,000. Foreign troops looted palaces and the treasury. Several governors in the south-east refused the declaration of war and kept their provinces out of the fighting.",
+      "zh": "义和团是反对洋人和洋教的民间运动，在山东与教会、教民冲突，后进入京津一带。1900 年 6 月 21 日清廷宣战，使馆区被围。8 月 14 日，约 2 万名八国军队攻入北京，其中约一半是日军；把战役期间先后派出的部队都算上，联军约 3.6 万人。联军洗劫宫苑和户部银库。东南各省督抚拒不奉诏，与列强约定“东南互保”。"
+    },
+    "sources": [
+      "S2",
+      "S3"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "boxer-protocol",
+    "t": "1901-09-07",
+    "at": [
+      116.4,
+      39.9
+    ],
+    "displayOffset": [
+      14,
+      10
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Boxer Protocol",
+      "zh": "《辛丑条约》"
+    },
+    "summary": {
+      "en": "China agrees to pay the powers 450 million taels with interest until 1940 and to let them station troops in the legation quarter.",
+      "zh": "中国同意向列强赔款 4.5 亿两，连本带息到 1940 年还清，并允许列强在使馆区驻兵。"
+    },
+    "detail": {
+      "en": "The indemnity bore 4% interest a year. Russia received the largest share; Japan's was 7.7%. Articles 8 and 9 had the forts between Beijing and the sea razed and let the powers station troops at 12 points from Beijing to Tianjin to guard the route to the sea. Japanese troops stationed in north China under this protocol were the force involved at the Marco Polo Bridge in 1937.",
+      "zh": "赔款年息 4 厘。俄国所得份额最大，日本占 7.7%。第八、九款规定拆毁北京至海口的炮台，列强可在黄村、廊坊、杨村、天津等 12 处驻军，以保北京至海口交通。日本依此条约驻在华北的军队，就是 1937 年卢沟桥事变中的日军。"
+    },
+    "sources": [
+      "S4",
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "tongmenghui-1905",
+    "t": "1905-08-20",
+    "mapVisibility": "timeline-only",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Revolutionary Alliance founded",
+      "zh": "中国同盟会成立"
+    },
+    "summary": {
+      "en": "In Tokyo, more than 100 delegates from 17 provinces found the Revolutionary Alliance, with Sun Yat-sen as leader, to overthrow the Qing.",
+      "zh": "来自 17 个省的 100 多名代表在东京成立中国同盟会，以孙中山为首，目标是推翻清朝。"
+    },
+    "sources": [
+      "S3"
+    ]
+  },
+  {
+    "id": "railway-protection-1911",
+    "t": "1911-05",
+    "until": "1911-10",
+    "at": [
+      104.07,
+      30.67
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Railway Protection Movement",
+      "zh": "保路运动"
+    },
+    "summary": {
+      "en": "The court's plan to nationalise railways with foreign loans sets off protests in several provinces, worst in Sichuan, where troops are sent in.",
+      "zh": "清廷以外债推行铁路国有，引起多省反对，四川最为激烈，朝廷调兵入川。"
+    },
+    "sources": [
+      "S2"
+    ]
+  },
+  {
+    "id": "site-jiaozhou",
+    "t": "1898-03",
+    "at": [
+      120.38,
+      36.07
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Jiaozhou Bay (Qingdao)",
+      "zh": "胶州湾（青岛）"
+    },
+    "summary": {
+      "en": "Leased by Germany from March 1898; taken by Japan in November 1914; returned to China in 1922.",
+      "zh": "1898 年 3 月起由德国租借；1914 年 11 月被日本攻占；1922 年交还中国。"
+    },
+    "sources": [
+      "S2",
+      "S10"
+    ]
+  },
+  {
+    "id": "site-lushun-dalian",
+    "t": "1898",
+    "at": [
+      121.26,
+      38.81
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Lüshun and Dalian (Kwantung)",
+      "zh": "旅顺、大连（关东州）"
+    },
+    "summary": {
+      "en": "Leased by Russia in 1898; passed to Japan after the Russo-Japanese War of 1904–05, which called it the Kwantung Leased Territory.",
+      "zh": "1898 年被俄国租借；日俄战争（1904–1905）后转入日本之手，日本称“关东州”。"
+    },
+    "sources": [
+      "S2",
+      "S10"
+    ]
+  },
+  {
+    "id": "site-weihaiwei",
+    "t": "1898",
+    "at": [
+      122.12,
+      37.5
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Weihaiwei",
+      "zh": "威海卫"
+    },
+    "summary": {
+      "en": "Leased by Britain in 1898.",
+      "zh": "1898 年被英国租借。"
+    },
+    "sources": [
+      "S2"
+    ]
+  },
+  {
+    "id": "site-hong-kong",
+    "t": "1898",
+    "at": [
+      114.17,
+      22.3
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Hong Kong",
+      "zh": "香港"
+    },
+    "summary": {
+      "en": "A British colony; the New Territories north of Kowloon were added on a lease in 1898.",
+      "zh": "英国殖民地；九龙以北的“新界”于 1898 年以租借方式划入。"
+    }
+  },
+  {
+    "id": "site-macau",
+    "t": "1887",
+    "at": [
+      113.54,
+      22.19
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Macau",
+      "zh": "澳门"
+    },
+    "summary": {
+      "en": "Under Portuguese administration.",
+      "zh": "由葡萄牙管治。"
+    }
+  },
+  {
+    "id": "wuchang-uprising",
+    "t": "1911-10-10",
+    "at": [
+      114.31,
+      30.55
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Wuchang Uprising",
+      "zh": "武昌起义"
+    },
+    "summary": {
+      "en": "New Army soldiers in Wuchang mutiny and take the city; within weeks province after province declares itself independent of the Qing.",
+      "zh": "武昌新军起义，占领武昌；几周之内，各省相继宣布脱离清廷。"
+    },
+    "detail": {
+      "en": "On 11 October the American legation in Beijing reported 'mutineers in possession of Wuchang'. The provinces that broke away did not mean to become separate countries: they declared independence from the Qing court. Most were in central and southern China.",
+      "zh": "10 月 11 日，美国驻北京使馆报告“兵变者已控制武昌”。宣布独立的各省并不是要成为别的国家，而是脱离清廷；它们大多在华中和华南。"
+    },
+    "sources": [
+      "S6",
+      "S2"
+    ]
+  },
+  {
+    "id": "roc-proclaimed-1912",
+    "t": "1912-01-01",
+    "at": [
+      118.78,
+      32.06
+    ],
+    "displayOffset": [
+      0,
+      -14
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Republic of China founded",
+      "zh": "中华民国成立"
+    },
+    "summary": {
+      "en": "A provisional government of the Republic of China is set up in Nanjing, with Sun Yat-sen as provisional president.",
+      "zh": "中华民国临时政府在南京成立，孙中山任临时大总统。"
+    },
+    "sources": [
+      "S2"
+    ]
+  },
+  {
+    "id": "qing-abdication",
+    "t": "1912-02-12",
+    "at": [
+      116.39,
+      39.92
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The last Qing emperor abdicates",
+      "zh": "清帝退位"
+    },
+    "summary": {
+      "en": "The child emperor Puyi abdicates; Sun Yat-sen steps down and the Nanjing assembly elects Yuan Shikai provisional president.",
+      "zh": "宣统帝溥仪退位；孙中山辞职，南京参议院选举袁世凯为临时大总统。"
+    },
+    "detail": {
+      "en": "The abdication edict was issued on 12 February 1912. Sun resigned on 14 February, the Senate in Nanjing elected Yuan unanimously the next day, and Yuan took office in Beijing on 10 March. The Republic claimed all the territory of the Qing, including Mongolia and Tibet, and kept the Qing's treaties with the powers.",
+      "zh": "1912 年 2 月 12 日颁布退位诏书。孙中山 2 月 14 日辞职，次日南京参议院一致选举袁世凯为临时大总统，3 月 10 日袁世凯在北京就职。民国继承清朝版图（包括蒙古、西藏），也继承了清朝与列强的条约。"
+    },
+    "sources": [
+      "S2"
+    ]
+  },
+  {
+    "id": "mongolia-independence-1911",
+    "t": "1911-12",
+    "at": [
+      106.92,
+      47.92
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Outer Mongolia declares independence",
+      "zh": "外蒙古宣布独立"
+    },
+    "summary": {
+      "en": "With Russian backing, Outer Mongolia declares independence from China.",
+      "zh": "外蒙古在俄国支持下宣布脱离中国独立。"
+    },
+    "detail": {
+      "en": "Russia's policy towards Mongolia became more active after the revolution. Japan and Russia then agreed to split Inner Mongolia into a Japanese east and a Russian west, turning Japan's 'Manchuria question' into a 'Manchuria–Mongolia question'. The map shows who controlled Outer Mongolia, not who recognised it.",
+      "zh": "辛亥革命后，俄国对蒙古的政策更加积极。日俄随后约定把内蒙古划为东日、西俄的势力范围，日本的“满洲问题”由此变成“满蒙问题”。地图画的是外蒙古的实际控制者，不代表谁承认它。"
+    },
+    "sources": [
+      "S2"
+    ]
+  },
+  {
+    "id": "song-jiaoren-assassination",
+    "t": "1913-03",
+    "at": [
+      121.47,
+      31.23
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Song Jiaoren assassinated",
+      "zh": "宋教仁遇刺"
+    },
+    "summary": {
+      "en": "The Nationalist Party leader Song Jiaoren is shot in Shanghai; Sun Yat-sen's followers blame Yuan Shikai's government.",
+      "zh": "国民党领袖宋教仁在上海遇刺；孙中山一派指责袁世凯政府。"
+    },
+    "sources": [
+      "S7"
+    ]
+  },
+  {
+    "id": "second-revolution",
+    "t": "1913-07",
+    "until": "1913-09-01",
+    "at": [
+      118.78,
+      32.06
+    ],
+    "displayOffset": [
+      14,
+      0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The 'Second Revolution'",
+      "zh": "二次革命"
+    },
+    "summary": {
+      "en": "Southern provinces rise against Yuan Shikai; northern troops defeat them and take Nanjing on 1 September 1913.",
+      "zh": "南方数省起兵反袁；北军击败反袁军，1913 年 9 月 1 日攻占南京。"
+    },
+    "detail": {
+      "en": "The murder of Song Jiaoren and a large foreign loan signed by Yuan's government gave his opponents their cause. Sun Yat-sen and Huang Xing were among the leaders; after defeat they fled to Japan.",
+      "zh": "宋教仁案和袁世凯政府签订的巨额外债，成为反袁的理由。孙中山、黄兴是领导人之一，失败后流亡日本。"
+    },
+    "sources": [
+      "S7",
+      "S8"
+    ]
+  },
+  {
+    "id": "twenty-one-demands-cn",
+    "t": "1915-01-18",
+    "until": "1915-05-25",
+    "at": [
+      116.38,
+      39.9
+    ],
+    "displayOffset": [
+      -14,
+      8
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Twenty-One Demands",
+      "zh": "“二十一条”"
+    },
+    "summary": {
+      "en": "Japan presents Yuan Shikai with demands for rights in Shandong, Manchuria and beyond; after an ultimatum China accepts most of them in May 1915.",
+      "zh": "日本向袁世凯提出在山东、东北等地攫取权益的要求；经最后通牒，中国于 1915 年 5 月接受其中大部分。"
+    },
+    "detail": {
+      "en": "The demands came in five groups. Japan dropped most of Group 5, which would have placed Japanese advisers in China's government, but issued an ultimatum on 7 May; China accepted on 9 May, later remembered in China as a day of national humiliation. Two treaties and 13 exchanges of notes were signed on 25 May.",
+      "zh": "要求分五号。第五号要中国聘用日本人任政治、财政、军事顾问等，大部分被搁置；但日本 5 月 7 日发出最后通牒，中国 5 月 9 日接受，此后这一天在中国被定为国耻纪念日。5 月 25 日签订两个条约和 13 件换文。"
+    },
+    "sources": [
+      "S9",
+      "S10"
+    ]
+  },
+  {
+    "id": "yuan-monarchy",
+    "t": "1915-12",
+    "until": "1916-03-22",
+    "at": [
+      116.4,
+      39.93
+    ],
+    "displayOffset": [
+      0,
+      14
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Yuan Shikai's monarchy",
+      "zh": "袁世凯称帝"
+    },
+    "summary": {
+      "en": "Yuan Shikai accepts the throne in December 1915 and cancels the monarchy on 22 March 1916, after provinces rise against him.",
+      "zh": "袁世凯 1915 年 12 月接受帝位，各省起兵反对后，1916 年 3 月 22 日宣布撤销帝制。"
+    },
+    "sources": [
+      "S11",
+      "S12"
+    ]
+  },
+  {
+    "id": "national-protection-war",
+    "t": "1915-12",
+    "until": "1916-06-06",
+    "at": [
+      102.71,
+      25.04
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "National Protection War",
+      "zh": "护国战争"
+    },
+    "summary": {
+      "en": "Yunnan's generals, led by Cai E, demand that Yuan give up the throne; other southern provinces join them.",
+      "zh": "以蔡锷为首的云南将领要求袁世凯取消帝制；南方其他省份相继响应。"
+    },
+    "detail": {
+      "en": "Yunnan's telegrams to Beijing were published in the Peking Gazette on 31 December 1915. As provinces in the south and south-west turned against him, Yuan cancelled the monarchy on 22 March 1916. He died in Beijing on 6 June 1916.",
+      "zh": "云南致北京的电文于 1915 年 12 月 31 日见报。西南、华南各省纷纷反袁，袁世凯 1916 年 3 月 22 日宣布撤销帝制，6 月 6 日在北京病逝。"
+    },
+    "sources": [
+      "S11",
+      "S12",
+      "S13"
+    ]
+  },
+  {
+    "id": "yuan-death",
+    "t": "1916-06-06",
+    "at": [
+      116.42,
+      39.91
+    ],
+    "displayOffset": [
+      14,
+      -10
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Death of Yuan Shikai",
+      "zh": "袁世凯去世"
+    },
+    "summary": {
+      "en": "Yuan Shikai dies in Beijing; Vice-President Li Yuanhong becomes president, but the provincial generals now hold the real power.",
+      "zh": "袁世凯在北京去世，副总统黎元洪继任大总统，但实权已落到各省督军手中。"
+    },
+    "sources": [
+      "S13"
+    ]
+  },
+  {
+    "id": "first-united-front",
+    "t": "1924-01",
+    "at": [
+      113.26,
+      23.13
+    ],
+    "displayOffset": [
+      -14,
+      0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "First United Front",
+      "zh": "第一次国共合作"
+    },
+    "summary": {
+      "en": "The Nationalist Party's first congress in Guangzhou admits Communists as individual members and adopts alliance with the Soviet Union.",
+      "zh": "国民党在广州召开第一次全国代表大会，接纳共产党员以个人身份入党，确立联俄、联共政策。"
+    },
+    "sources": [
+      "S9"
+    ]
+  },
+  {
+    "id": "whampoa",
+    "t": "1924-06-16",
+    "at": [
+      113.42,
+      23.1
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Whampoa Military Academy",
+      "zh": "黄埔军校"
+    },
+    "summary": {
+      "en": "Sun Yat-sen opens a military academy on Changzhou island near Guangzhou, with Soviet advisers and Chiang Kai-shek as commandant.",
+      "zh": "孙中山在广州长洲岛创办陆军军官学校，有苏联顾问协助，蒋介石任校长。"
+    },
+    "detail": {
+      "en": "Of the first class of more than 500 students, more than 80 were Communists; Zhou Enlai was among the heads of the political department. The first four classes produced more than 4,600 graduates, who became officers of the National Revolutionary Army.",
+      "zh": "第一期 500 多名学生中有 80 多名共产党员；周恩来等先后任政治部主任、副主任。第一至第四期毕业生共 4,600 多人，成为国民革命军各级指挥官。"
+    },
+    "sources": [
+      "S14"
+    ]
+  },
+  {
+    "id": "may-30-1925",
+    "t": "1925-05-30",
+    "at": [
+      121.475,
+      31.236
+    ],
+    "displayOffset": [
+      0,
+      -14
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "May Thirtieth shooting",
+      "zh": "五卅惨案"
+    },
+    "summary": {
+      "en": "Police of Shanghai's foreign-run International Settlement fire on demonstrators on Nanjing Road, killing at least 9.",
+      "zh": "上海公共租界巡捕在南京路向示威人群开枪，至少打死 9 人。"
+    },
+    "detail": {
+      "en": "The American consul general reported the next day that 3 were killed on the spot, 6 more died that night and about 20 others were wounded; later counts are higher.",
+      "zh": "美国总领事次日报告：当场死 3 人，当夜又有 6 人死亡，另约 20 人受伤；后来的统计数字更高。"
+    },
+    "sources": [
+      "S15"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "northern-expedition",
+    "t": "1926-07-09",
+    "at": [
+      113.26,
+      23.13
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Northern Expedition begins",
+      "zh": "北伐出师"
+    },
+    "summary": {
+      "en": "Chiang Kai-shek's National Revolutionary Army sets out from Guangzhou to unify China by force.",
+      "zh": "蒋介石率国民革命军从广州出师北伐，以武力统一中国。"
+    },
+    "detail": {
+      "en": "Its targets were Wu Peifu in central China, Sun Chuanfang in the lower Yangtze and Zhang Zuolin in the north. A Communist Party history counts about 100,000 men in the expedition against about 700,000 under the three northern commanders.",
+      "zh": "北伐的目标是盘踞华中的吴佩孚、东南的孙传芳和北方的张作霖。据中共党史的叙述，国民革命军约 10 万人，三方军队约 70 万人。"
+    },
+    "sources": [
+      "S16",
+      "S9"
+    ]
+  },
+  {
+    "id": "wuchang-1926",
+    "t": "1926-10-10",
+    "at": [
+      114.3,
+      30.53
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "zhili-clique"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Capture of Wuchang",
+      "zh": "攻克武昌"
+    },
+    "summary": {
+      "en": "After a siege, the National Revolutionary Army takes Wuchang from Wu Peifu's forces.",
+      "zh": "经过围城，国民革命军从吴佩孚部手中攻克武昌。"
+    },
+    "sources": [
+      "S16"
+    ]
+  },
+  {
+    "id": "nanchang-1926",
+    "t": "1926-11",
+    "at": [
+      115.86,
+      28.68
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kmt-gov",
+      "defender": "zhili-clique"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Capture of Nanchang",
+      "zh": "攻占南昌"
+    },
+    "summary": {
+      "en": "The National Revolutionary Army defeats Sun Chuanfang's main force in Jiangxi and takes Jiujiang and Nanchang.",
+      "zh": "国民革命军在江西击败孙传芳主力，攻占九江、南昌。"
+    },
+    "sources": [
+      "S16"
+    ]
+  },
+  {
+    "id": "nanjing-incident-1927",
+    "t": "1927-03-24",
+    "at": [
+      118.77,
+      32.04
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Nanjing Incident",
+      "zh": "南京事件"
+    },
+    "summary": {
+      "en": "As the National Revolutionary Army enters Nanjing, soldiers attack foreign consulates and residents; British and US warships shell the city.",
+      "zh": "国民革命军进入南京时，有士兵袭击外国领事馆和外侨；英美军舰随后炮击南京城内。"
+    },
+    "detail": {
+      "en": "The Japanese and British consulates and the American-run University of Nanking were among the places attacked. Nationalist officers blamed Communists for the attacks; historians today do not accept that explanation as settled.",
+      "zh": "日本、英国领事馆和美国人办的金陵大学都受到冲击。国民革命军将领事后归咎于共产党人，今天学界并不认为已有定论。"
+    },
+    "sources": [
+      "S9"
+    ]
+  },
+  {
+    "id": "april-12-purge",
+    "t": "1927-04-12",
+    "until": "1927-04-15",
+    "at": [
+      121.48,
+      31.25
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "April 12 purge in Shanghai",
+      "zh": "四一二事件（上海清党）"
+    },
+    "summary": {
+      "en": "Armed gang members and troops loyal to Chiang Kai-shek attack and disarm the Communist-led workers' pickets in Shanghai; hundreds are killed and thousands go missing.",
+      "zh": "效忠蒋介石的帮会武装和军队袭击并收缴上海工人纠察队的武器；数百人被杀，数千人失踪。"
+    },
+    "detail": {
+      "en": "Before dawn on 12 April armed men of the Green Gang attacked the workers' pickets, and the 26th Army disarmed them. On 13 April troops fired on a procession on Baoshan Road. The Communist Party's own history counts more than 300 killed, more than 500 arrested and more than 5,000 missing by 15 April; the Settlement police reported nearly 400 workers killed on 12 April alone. The Nationalists called the campaign a 'party purification'; the Communists call it the April 12 counter-revolutionary coup. Arrests and killings followed in other provinces: in Guangdong alone more than 2,000 people were killed.",
+      "zh": "4 月 12 日凌晨，青帮武装袭击工人纠察队，国民革命军第二十六军随即收缴纠察队武器。4 月 13 日，军队在宝山路向游行队伍开枪。据中共党史，到 4 月 15 日被杀 300 多人、被捕 500 多人、失踪 5,000 多人；公共租界巡捕房报告仅 4 月 12 日当天就有近 400 名工人被杀。国民党称之为“清党”，中共称之为“四一二反革命政变”。其他省份随后也大规模捕杀，仅广东一地被杀害的就有 2,000 多人。"
+    },
+    "sources": [
+      "S17",
+      "S18",
+      "S9"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "marco-polo-bridge-cn",
+    "t": "1937-07-07",
+    "at": [
+      116.21,
+      39.85
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Marco Polo Bridge Incident",
+      "zh": "卢沟桥事变（七七事变）"
+    },
+    "summary": {
+      "en": "Japanese and Chinese troops exchange fire near the Marco Polo Bridge outside Beiping; Japanese forces attack the walled town of Wanping, and neither government steps back.",
+      "zh": "日军与中国守军在北平城外卢沟桥附近交火，日军进攻宛平城，两国政府都没有退让。"
+    },
+    "detail": {
+      "en": "The Wanping garrison belonged to the Chinese 29th Army. In the Japan–China joint history study, the Japanese historians judged the first shots accidental but found that the Japanese garrison and the Kwantung Army saw the clash as a chance to expand; the Chinese historians stressed that Tokyo chose to send more troops within days. The Tokyo tribunal dated the second phase of Japan's war in China from this night.",
+      "zh": "驻守宛平的是中国第二十九军。中日历史共同研究中，日方学者认为最初的枪声是“偶发”的，但日本驻屯军和关东军把冲突当作扩大的良机；中方学者强调日本政府几天之内就决定增兵。东京审判把这一夜定为日本对华战争第二阶段的开始。"
+    },
+    "sources": [
+      "S19",
+      "S21",
+      "S20"
+    ]
+  },
+  {
+    "id": "beiping-1937-cn",
+    "t": "1937-07-28",
+    "at": [
+      116.39,
+      39.91
+    ],
+    "displayOffset": [
+      0,
+      -14
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Fall of Beiping and Tianjin",
+      "zh": "平津失守"
+    },
+    "summary": {
+      "en": "Japanese forces attack Beiping on 28 July and then take Tianjin, and begin to push south and west along the railways.",
+      "zh": "7 月 28 日日军进攻北平，随后占领天津，开始沿铁路向华北各地推进。"
+    },
+    "sources": [
+      "S20"
+    ]
+  },
+  {
+    "id": "shanghai-1937-cn",
+    "t": "1937-08-13",
+    "until": "1937-11-12",
+    "at": [
+      121.46,
+      31.27
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "forces": {
+      "japan": 300000,
+      "kmt-gov": 700000
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Shanghai",
+      "zh": "淞沪会战"
+    },
+    "summary": {
+      "en": "Three months of fighting in and around Shanghai, with about 700,000 Chinese and 300,000 Japanese troops committed.",
+      "zh": "上海及周边三个月的战斗，中国先后投入约 70 万人，日本约 30 万人。"
+    },
+    "detail": {
+      "en": "13 August – 12 November 1937. Both the Chinese and the Japanese papers of the 2010 joint history study put the Chinese troops committed at 700,000 or more. A Chinese report of 5 November counted 187,200 Chinese killed and wounded; Japanese official records count 42,202 Japanese killed and wounded up to 8 November, 11,072 of them killed. Both counts stop before the end of the battle.",
+      "zh": "1937 年 8 月 13 日至 11 月 12 日。2010 年中日历史共同研究的中方、日方论文都说中国投入兵力 70 万人以上。中方 11 月 5 日的报告统计中国死伤 187,200 人；日本官方记录截至 11 月 8 日日军死伤 42,202 人，其中阵亡 11,072 人。两个数字都没有统计到会战结束。"
+    },
+    "sources": [
+      "S20",
+      "S21",
+      "S22",
+      "S23"
+    ]
+  },
+  {
+    "id": "second-united-front",
+    "t": "1937-09-22",
+    "at": [
+      118.8,
+      32.07
+    ],
+    "displayOffset": [
+      -16,
+      -6
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Second United Front",
+      "zh": "第二次国共合作"
+    },
+    "summary": {
+      "en": "The Communist Party's manifesto on cooperation is published, and Chiang Kai-shek answers the next day: the two parties agree to fight Japan together.",
+      "zh": "中共合作宣言公开发表，蒋介石次日发表谈话，国共两党合作抗日。"
+    },
+    "detail": {
+      "en": "On 22 August the Red Army in the north-west had been renamed the Eighth Route Army of the National Revolutionary Army; at the end of the year the Communist units left in the south became the New Fourth Army.",
+      "zh": "此前 8 月 22 日，西北的红军已改编为国民革命军第八路军；年底，南方各地的红军改编为新编第四军。"
+    },
+    "sources": [
+      "S20"
+    ]
+  },
+  {
+    "id": "hangzhou-bay-1937",
+    "t": "1937-11-05",
+    "at": [
+      121.34,
+      30.72
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Hangzhou Bay landing",
+      "zh": "日军杭州湾登陆"
+    },
+    "summary": {
+      "en": "The Japanese 10th Army lands behind the Chinese lines south of Shanghai; the Chinese armies at Shanghai begin to retreat.",
+      "zh": "日军第 10 军在上海以南的杭州湾登陆，抄中国军队后路；淞沪中国军队开始撤退。"
+    },
+    "sources": [
+      "S21"
+    ]
+  },
+  {
+    "id": "nanjing-battle-1937",
+    "t": "1937-12-10",
+    "until": "1937-12-13",
+    "at": [
+      118.8,
+      32.02
+    ],
+    "displayOffset": [
+      14,
+      10
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "kmt-gov"
+    },
+    "forces": {
+      "japan": 100000,
+      "kmt-gov": 150000
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Fall of Nanjing",
+      "zh": "南京保卫战"
+    },
+    "summary": {
+      "en": "More than 100,000 Japanese troops attack the capital, defended by about 150,000 Chinese troops; the city falls on 13 December.",
+      "zh": "10 万多日军进攻首都南京，守军约 15 万人；12 月 13 日南京陷落。"
+    },
+    "detail": {
+      "en": "On 12 December the defence commander Tang Shengzhi ordered a breakout, but few units got away as planned; with the Yangtze behind them, many soldiers were trapped, and some changed into civilian clothes and hid in the Safety Zone.",
+      "zh": "12 月 12 日，南京卫戍司令长官唐生智下令突围，但按计划撤出的部队很少；背靠长江，大批官兵被困，一些人换上便衣躲进安全区。"
+    },
+    "sources": [
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "nanjing-massacre-cn",
+    "t": "1937-12-13",
+    "until": "1938-01",
+    "at": [
+      118.78,
+      32.05
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Nanjing Massacre",
+      "zh": "南京大屠杀"
+    },
+    "summary": {
+      "en": "After taking Nanjing, Japanese troops kill prisoners of war and civilians over several weeks, and rape, loot and burn.",
+      "zh": "日军攻占南京后，在数周内屠杀战俘和平民，强奸、抢劫、纵火。"
+    },
+    "detail": {
+      "en": "The Tokyo tribunal (1948) found that over 200,000 civilians and prisoners of war were killed in Nanjing and its vicinity in the first six weeks and that about 20,000 rapes occurred in the city in the first month. The Nanjing tribunal (1947) found over 300,000 victims; China's official position follows it. Japanese historians' estimates run from about 20,000 to 200,000. The Government of Japan says the killing of non-combatants and looting cannot be denied, but the number of victims is difficult to determine. Atlas lists these figures side by side and does not choose between them.",
+      "zh": "东京审判（1948）认定，占领后最初六周内在南京及附近被杀害的平民和战俘超过 20 万人，第一个月城内发生约 2 万起强奸案。南京审判（1947）认定被害者在 30 万人以上，中国官方的立场以此为依据。日本学者的估计在约 2 万到 20 万之间。日本政府的立场是：杀害非战斗人员、掠夺等行为无法否认，但遇难人数难以确定。本书并列这些数字，不作取舍。"
+    },
+    "sources": [
+      "S24",
+      "S25",
+      "S21",
+      "S20",
+      "S26",
+      "S27"
+    ],
+    "sensitive": true
+  }
+]

@@ -1,5 +1,4 @@
 {
-  "_comment": "Placeholders to edit: pipeline.plannedKeyframes (how many control keyframes the spec lists) and pipeline.focus (boxes [w,s,e,n] the chapters zoom into; the default is Europe). Datasets, ohm sets, svg/raster maps and keyframes are filled in step by step (skill atlas-history-topic, references/geo-runbook.md).",
   "datasets": {
     "cshapes": {
       "ref": "G1",
@@ -10,25 +9,2505 @@
       "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
       "license": "CC BY-NC-SA 4.0",
       "role": "sovereign and colonial base borders on each keyframe date"
+    },
+    "p12-cia-11460": {
+      "ref": "G4",
+      "title": "Communist China 14 December 1949 (Map Division, CIA, map 11460, 12-49); NARA scan via DPLA",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Communist_China_14_December_1949_-_DPLA_-_96c46fc755f7c2c9d8637659fe17a37f.jpg",
+      "file": "P12.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Communist_China_14_December_1949_-_DPLA_-_96c46fc755f7c2c9d8637659fe17a37f.jpg",
+      "author": "Map Division, Central Intelligence Agency (US Government)",
+      "license": "Public domain (US Government work; NARA)",
+      "role": "K18: the Communist-controlled area (pink) on 14 December 1949"
+    },
+    "p-10743": {
+      "ref": "G5",
+      "title": "China Administrative Divisions (Department of State, Map Division, map 10743, August 1947); NARA scan via DPLA",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/China_Administrative_Divisions_-_DPLA_-_423936b7600ef26654ccf4aa810a08ab.jpg",
+      "file": "P-10743.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:China_Administrative_Divisions_-_DPLA_-_423936b7600ef26654ccf4aa810a08ab.jpg",
+      "author": "Department of State, Map Division (US Government)",
+      "license": "Public domain (US Government work; NARA)",
+      "role": "province boundaries (red dash-dot lines), traced by trace-provinces.py; K0 province units"
+    },
+    "p-oss3448": {
+      "ref": "G6",
+      "title": "Greater China (OSS Research and Analysis Branch, map 3448, 3 August 1944); NARA 140696114",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Map_of_Greater_China_-_NARA_-_140696114.jpg",
+      "file": "P-oss3448.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Map_of_Greater_China_-_NARA_-_140696114.jpg",
+      "author": "Office of Strategic Services, Research and Analysis Branch (US Government)",
+      "license": "Public domain (US Government work; NARA)",
+      "role": "independent check of the province layout (no geometry taken from it)"
+    },
+    "p-10743-provinces": {
+      "ref": "G5",
+      "title": "Province units of map 10743, flat-coloured by trace-provinces.py from the scan (derived file, not downloaded)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/China_Administrative_Divisions_-_DPLA_-_423936b7600ef26654ccf4aa810a08ab.jpg",
+      "file": "P-10743-provinces.png",
+      "page": "https://commons.wikimedia.org/wiki/File:China_Administrative_Divisions_-_DPLA_-_423936b7600ef26654ccf4aa810a08ab.jpg",
+      "author": "Department of State, Map Division (US Government)",
+      "license": "Public domain (US Government work; NARA)",
+      "role": "one flat colour per 1947 province, from the map's red provincial boundary lines (seeded watershed); registered with the control points of raster.p10743"
     }
   },
-  "ohm": {},
+  "ohm": {
+    "k0": {
+      "date": "1912-02-12",
+      "relations": {
+        "2957591": "Outer Mongolia",
+        "2851292": "Uryankhay Republic",
+        "2889837": "Kwantung Leased Territory",
+        "2694575": "British Hong Kong",
+        "2694462": "Portuguese Macau",
+        "2889933": "Kwangchowan",
+        "2848211": "British Weihaiwei",
+        "2889899": "Kiautschou Bay Leased Territory"
+      }
+    },
+    "k18": {
+      "date": "1949-12-14",
+      "relations": {
+        "2694468": "Republic of China",
+        "2694466": "People's Republic of China",
+        "2694460": "British Hong Kong",
+        "2694462": "Portuguese Macau"
+      }
+    }
+  },
   "svg": {},
-  "raster": {},
-  "keyframes": [],
+  "raster": {
+    "p12": {
+      "dataset": "p12-cia-11460",
+      "projection": "auto",
+      "palette": {
+        "#ddbdb3": "ccp",
+        "#dabdb7": "ccp",
+        "#e2c4ba": "ccp",
+        "#f9faf2": "other",
+        "#fcfdf5": "other",
+        "#f4f6e9": "other",
+        "#cec7bd": "_foreign",
+        "#cbc9bd": "_foreign",
+        "#c9c3b9": "_foreign",
+        "#b7ccd1": "_sea",
+        "#b9ced3": "_sea",
+        "#b5cacf": "_sea"
+      },
+      "tolerance": 12,
+      "land": [
+        "ccp",
+        "other",
+        "_foreign"
+      ],
+      "sea": [
+        "_sea"
+      ],
+      "maxResidualKm": 60,
+      "exclude": [
+        [
+          0,
+          0,
+          3720,
+          232
+        ],
+        [
+          0,
+          3050,
+          3720,
+          3334
+        ],
+        [
+          0,
+          0,
+          176,
+          3334
+        ],
+        [
+          3545,
+          0,
+          3720,
+          3334
+        ],
+        [
+          176,
+          2387,
+          912,
+          3050
+        ]
+      ],
+      "minRegionPx": {
+        "_sea": 200,
+        "_foreign": 1500,
+        "default": 300
+      },
+      "controlPoints": [
+        {
+          "name": "115E 20N",
+          "lnglat": [
+            115.0,
+            20.0
+          ],
+          "svg": [
+            2653.2,
+            2773.4
+          ]
+        },
+        {
+          "name": "120E 20N",
+          "lnglat": [
+            120.0,
+            20.0
+          ],
+          "svg": [
+            2994.1,
+            2724.5
+          ]
+        },
+        {
+          "name": "125E 20N",
+          "lnglat": [
+            125.0,
+            20.0
+          ],
+          "svg": [
+            3332.7,
+            2651.2
+          ]
+        },
+        {
+          "name": "80E 25N",
+          "lnglat": [
+            80.0,
+            25.0
+          ],
+          "svg": [
+            341.3,
+            2303.0
+          ]
+        },
+        {
+          "name": "105E 25N",
+          "lnglat": [
+            105.0,
+            25.0
+          ],
+          "svg": [
+            1958.8,
+            2458.0
+          ]
+        },
+        {
+          "name": "110E 25N",
+          "lnglat": [
+            110.0,
+            25.0
+          ],
+          "svg": [
+            2284.8,
+            2444.0
+          ]
+        },
+        {
+          "name": "115E 25N",
+          "lnglat": [
+            115.0,
+            25.0
+          ],
+          "svg": [
+            2610.0,
+            2416.7
+          ]
+        },
+        {
+          "name": "120E 25N",
+          "lnglat": [
+            120.0,
+            25.0
+          ],
+          "svg": [
+            2933.1,
+            2369.5
+          ]
+        },
+        {
+          "name": "125E 25N",
+          "lnglat": [
+            125.0,
+            25.0
+          ],
+          "svg": [
+            3254.6,
+            2300.8
+          ]
+        },
+        {
+          "name": "80E 30N",
+          "lnglat": [
+            80.0,
+            30.0
+          ],
+          "svg": [
+            422.9,
+            1947.1
+          ]
+        },
+        {
+          "name": "85E 30N",
+          "lnglat": [
+            85.0,
+            30.0
+          ],
+          "svg": [
+            721.4,
+            2008.2
+          ]
+        },
+        {
+          "name": "90E 30N",
+          "lnglat": [
+            90.0,
+            30.0
+          ],
+          "svg": [
+            1028.0,
+            2052.9
+          ]
+        },
+        {
+          "name": "95E 30N",
+          "lnglat": [
+            95.0,
+            30.0
+          ],
+          "svg": [
+            1333.5,
+            2081.8
+          ]
+        },
+        {
+          "name": "100E 30N",
+          "lnglat": [
+            100.0,
+            30.0
+          ],
+          "svg": [
+            1642.3,
+            2100.0
+          ]
+        },
+        {
+          "name": "105E 30N",
+          "lnglat": [
+            105.0,
+            30.0
+          ],
+          "svg": [
+            1950.0,
+            2099.3
+          ]
+        },
+        {
+          "name": "110E 30N",
+          "lnglat": [
+            110.0,
+            30.0
+          ],
+          "svg": [
+            2260.0,
+            2083.8
+          ]
+        },
+        {
+          "name": "115E 30N",
+          "lnglat": [
+            115.0,
+            30.0
+          ],
+          "svg": [
+            2566.1,
+            2053.9
+          ]
+        },
+        {
+          "name": "120E 30N",
+          "lnglat": [
+            120.0,
+            30.0
+          ],
+          "svg": [
+            2872.1,
+            2011.3
+          ]
+        },
+        {
+          "name": "125E 30N",
+          "lnglat": [
+            125.0,
+            30.0
+          ],
+          "svg": [
+            3176.5,
+            1949.9
+          ]
+        },
+        {
+          "name": "130E 30N",
+          "lnglat": [
+            130.0,
+            30.0
+          ],
+          "svg": [
+            3474.9,
+            1862.6
+          ]
+        },
+        {
+          "name": "75E 35N",
+          "lnglat": [
+            75.0,
+            35.0
+          ],
+          "svg": [
+            229.5,
+            1520.1
+          ]
+        },
+        {
+          "name": "80E 35N",
+          "lnglat": [
+            80.0,
+            35.0
+          ],
+          "svg": [
+            505.3,
+            1589.0
+          ]
+        },
+        {
+          "name": "85E 35N",
+          "lnglat": [
+            85.0,
+            35.0
+          ],
+          "svg": [
+            786.0,
+            1645.8
+          ]
+        },
+        {
+          "name": "90E 35N",
+          "lnglat": [
+            90.0,
+            35.0
+          ],
+          "svg": [
+            1074.5,
+            1689.2
+          ]
+        },
+        {
+          "name": "95E 35N",
+          "lnglat": [
+            95.0,
+            35.0
+          ],
+          "svg": [
+            1362.0,
+            1719.4
+          ]
+        },
+        {
+          "name": "100E 35N",
+          "lnglat": [
+            100.0,
+            35.0
+          ],
+          "svg": [
+            1652.3,
+            1736.4
+          ]
+        },
+        {
+          "name": "105E 35N",
+          "lnglat": [
+            105.0,
+            35.0
+          ],
+          "svg": [
+            1941.4,
+            1736.7
+          ]
+        },
+        {
+          "name": "110E 35N",
+          "lnglat": [
+            110.0,
+            35.0
+          ],
+          "svg": [
+            2234.5,
+            1721.5
+          ]
+        },
+        {
+          "name": "115E 35N",
+          "lnglat": [
+            115.0,
+            35.0
+          ],
+          "svg": [
+            2522.1,
+            1692.9
+          ]
+        },
+        {
+          "name": "120E 35N",
+          "lnglat": [
+            120.0,
+            35.0
+          ],
+          "svg": [
+            2809.4,
+            1651.7
+          ]
+        },
+        {
+          "name": "125E 35N",
+          "lnglat": [
+            125.0,
+            35.0
+          ],
+          "svg": [
+            3096.8,
+            1591.7
+          ]
+        },
+        {
+          "name": "130E 35N",
+          "lnglat": [
+            130.0,
+            35.0
+          ],
+          "svg": [
+            3379.0,
+            1516.4
+          ]
+        },
+        {
+          "name": "75E 40N",
+          "lnglat": [
+            75.0,
+            40.0
+          ],
+          "svg": [
+            328.5,
+            1159.5
+          ]
+        },
+        {
+          "name": "80E 40N",
+          "lnglat": [
+            80.0,
+            40.0
+          ],
+          "svg": [
+            587.8,
+            1227.9
+          ]
+        },
+        {
+          "name": "85E 40N",
+          "lnglat": [
+            85.0,
+            40.0
+          ],
+          "svg": [
+            850.2,
+            1283.6
+          ]
+        },
+        {
+          "name": "90E 40N",
+          "lnglat": [
+            90.0,
+            40.0
+          ],
+          "svg": [
+            1120.3,
+            1324.4
+          ]
+        },
+        {
+          "name": "95E 40N",
+          "lnglat": [
+            95.0,
+            40.0
+          ],
+          "svg": [
+            1390.5,
+            1352.6
+          ]
+        },
+        {
+          "name": "100E 40N",
+          "lnglat": [
+            100.0,
+            40.0
+          ],
+          "svg": [
+            1662.8,
+            1367.4
+          ]
+        },
+        {
+          "name": "105E 40N",
+          "lnglat": [
+            105.0,
+            40.0
+          ],
+          "svg": [
+            1932.7,
+            1367.7
+          ]
+        },
+        {
+          "name": "110E 40N",
+          "lnglat": [
+            110.0,
+            40.0
+          ],
+          "svg": [
+            2208.8,
+            1353.0
+          ]
+        },
+        {
+          "name": "115E 40N",
+          "lnglat": [
+            115.0,
+            40.0
+          ],
+          "svg": [
+            2477.7,
+            1326.9
+          ]
+        },
+        {
+          "name": "120E 40N",
+          "lnglat": [
+            120.0,
+            40.0
+          ],
+          "svg": [
+            2748.0,
+            1288.4
+          ]
+        },
+        {
+          "name": "125E 40N",
+          "lnglat": [
+            125.0,
+            40.0
+          ],
+          "svg": [
+            3017.1,
+            1233.6
+          ]
+        },
+        {
+          "name": "130E 40N",
+          "lnglat": [
+            130.0,
+            40.0
+          ],
+          "svg": [
+            3281.2,
+            1162.9
+          ]
+        },
+        {
+          "name": "135E 40N",
+          "lnglat": [
+            135.0,
+            40.0
+          ],
+          "svg": [
+            3534.0,
+            1084.3
+          ]
+        },
+        {
+          "name": "75E 45N",
+          "lnglat": [
+            75.0,
+            45.0
+          ],
+          "svg": [
+            427.2,
+            804.5
+          ]
+        },
+        {
+          "name": "80E 45N",
+          "lnglat": [
+            80.0,
+            45.0
+          ],
+          "svg": [
+            671.1,
+            866.4
+          ]
+        },
+        {
+          "name": "85E 45N",
+          "lnglat": [
+            85.0,
+            45.0
+          ],
+          "svg": [
+            915.5,
+            919.0
+          ]
+        },
+        {
+          "name": "90E 45N",
+          "lnglat": [
+            90.0,
+            45.0
+          ],
+          "svg": [
+            1167.2,
+            957.8
+          ]
+        },
+        {
+          "name": "95E 45N",
+          "lnglat": [
+            95.0,
+            45.0
+          ],
+          "svg": [
+            1419.3,
+            983.6
+          ]
+        },
+        {
+          "name": "100E 45N",
+          "lnglat": [
+            100.0,
+            45.0
+          ],
+          "svg": [
+            1672.0,
+            997.4
+          ]
+        },
+        {
+          "name": "105E 45N",
+          "lnglat": [
+            105.0,
+            45.0
+          ],
+          "svg": [
+            1923.9,
+            998.0
+          ]
+        },
+        {
+          "name": "110E 45N",
+          "lnglat": [
+            110.0,
+            45.0
+          ],
+          "svg": [
+            2183.0,
+            986.0
+          ]
+        },
+        {
+          "name": "115E 45N",
+          "lnglat": [
+            115.0,
+            45.0
+          ],
+          "svg": [
+            2433.6,
+            962.1
+          ]
+        },
+        {
+          "name": "120E 45N",
+          "lnglat": [
+            120.0,
+            45.0
+          ],
+          "svg": [
+            2685.0,
+            924.3
+          ]
+        },
+        {
+          "name": "125E 45N",
+          "lnglat": [
+            125.0,
+            45.0
+          ],
+          "svg": [
+            2936.7,
+            872.4
+          ]
+        },
+        {
+          "name": "130E 45N",
+          "lnglat": [
+            130.0,
+            45.0
+          ],
+          "svg": [
+            3182.0,
+            807.1
+          ]
+        },
+        {
+          "name": "135E 45N",
+          "lnglat": [
+            135.0,
+            45.0
+          ],
+          "svg": [
+            3420.9,
+            734.5
+          ]
+        },
+        {
+          "name": "75E 50N",
+          "lnglat": [
+            75.0,
+            50.0
+          ],
+          "svg": [
+            523.3,
+            459.1
+          ]
+        },
+        {
+          "name": "85E 50N",
+          "lnglat": [
+            85.0,
+            50.0
+          ],
+          "svg": [
+            979.1,
+            562.7
+          ]
+        },
+        {
+          "name": "90E 50N",
+          "lnglat": [
+            90.0,
+            50.0
+          ],
+          "svg": [
+            1212.4,
+            600.6
+          ]
+        },
+        {
+          "name": "95E 50N",
+          "lnglat": [
+            95.0,
+            50.0
+          ],
+          "svg": [
+            1447.4,
+            627.2
+          ]
+        },
+        {
+          "name": "100E 50N",
+          "lnglat": [
+            100.0,
+            50.0
+          ],
+          "svg": [
+            1682.0,
+            641.3
+          ]
+        },
+        {
+          "name": "105E 50N",
+          "lnglat": [
+            105.0,
+            50.0
+          ],
+          "svg": [
+            1915.3,
+            641.3
+          ]
+        },
+        {
+          "name": "110E 50N",
+          "lnglat": [
+            110.0,
+            50.0
+          ],
+          "svg": [
+            2158.1,
+            628.9
+          ]
+        },
+        {
+          "name": "115E 50N",
+          "lnglat": [
+            115.0,
+            50.0
+          ],
+          "svg": [
+            2390.7,
+            606.5
+          ]
+        },
+        {
+          "name": "120E 50N",
+          "lnglat": [
+            120.0,
+            50.0
+          ],
+          "svg": [
+            2624.5,
+            572.3
+          ]
+        },
+        {
+          "name": "125E 50N",
+          "lnglat": [
+            125.0,
+            50.0
+          ],
+          "svg": [
+            2858.2,
+            524.0
+          ]
+        },
+        {
+          "name": "130E 50N",
+          "lnglat": [
+            130.0,
+            50.0
+          ],
+          "svg": [
+            3086.4,
+            464.5
+          ]
+        },
+        {
+          "name": "135E 50N",
+          "lnglat": [
+            135.0,
+            50.0
+          ],
+          "svg": [
+            3307.7,
+            397.4
+          ]
+        }
+      ]
+    },
+    "provinces": {
+      "dataset": "p-10743-provinces",
+      "projection": "auto",
+      "palette": {
+        "#5a8cc8": "_sea",
+        "#537fb5": "hopeh",
+        "#88e084": "shantung",
+        "#bd7953": "honan",
+        "#2ada22": "shansi",
+        "#5f73b9": "shensi",
+        "#94d488": "kansu",
+        "#c96d57": "ningsia",
+        "#36ce26": "tsinghai",
+        "#6b67bd": "sinkiang",
+        "#a0c88c": "suiyuan",
+        "#d5615b": "chahar",
+        "#42c22a": "jehol",
+        "#775bc1": "kiangsu",
+        "#acbc90": "anhwei",
+        "#e1555f": "chekiang",
+        "#4eb62e": "fukien",
+        "#834fc5": "kiangsi",
+        "#b8b094": "hupeh",
+        "#254963": "hunan",
+        "#5aaa32": "kwangtung",
+        "#8f43c9": "kwangsi",
+        "#c4a498": "yunnan",
+        "#313d67": "kweichow",
+        "#669e36": "szechwan",
+        "#9b37cd": "sikang",
+        "#d0989c": "tibet",
+        "#3d316b": "taiwan",
+        "#72923a": "liaoning",
+        "#a72bd1": "antung",
+        "#dc8ca0": "liaopeh",
+        "#49256f": "kirin",
+        "#7e863e": "sungkiang",
+        "#b31fd5": "hokiang",
+        "#2080a4": "heilungkiang",
+        "#55e173": "nunkiang",
+        "#8a7a42": "hsingan",
+        "#bfdbd9": "_mongolia",
+        "#2c74a8": "_tuva",
+        "#61d577": "_korea",
+        "#966e46": "_ussr",
+        "#cbcfdd": "_india",
+        "#3868ac": "_burma",
+        "#6dc97b": "_indochina"
+      },
+      "tolerance": 2,
+      "land": [
+        "hopeh",
+        "shantung",
+        "honan",
+        "shansi",
+        "shensi",
+        "kansu",
+        "ningsia",
+        "tsinghai",
+        "sinkiang",
+        "suiyuan",
+        "chahar",
+        "jehol",
+        "kiangsu",
+        "anhwei",
+        "chekiang",
+        "fukien",
+        "kiangsi",
+        "hupeh",
+        "hunan",
+        "kwangtung",
+        "kwangsi",
+        "yunnan",
+        "kweichow",
+        "szechwan",
+        "sikang",
+        "tibet",
+        "taiwan",
+        "liaoning",
+        "antung",
+        "liaopeh",
+        "kirin",
+        "sungkiang",
+        "hokiang",
+        "heilungkiang",
+        "nunkiang",
+        "hsingan",
+        "_mongolia",
+        "_tuva",
+        "_korea",
+        "_ussr",
+        "_india",
+        "_burma",
+        "_indochina"
+      ],
+      "sea": [
+        "_sea"
+      ],
+      "maxResidualKm": 60,
+      "minRegionPx": 40,
+      "controlPoints": [
+        {
+          "name": "Urumqi",
+          "lnglat": [
+            87.62,
+            43.83
+          ],
+          "svg": [
+            2607,
+            2366
+          ]
+        },
+        {
+          "name": "Kashgar",
+          "lnglat": [
+            75.99,
+            39.47
+          ],
+          "svg": [
+            967,
+            2763
+          ]
+        },
+        {
+          "name": "Khotan",
+          "lnglat": [
+            79.92,
+            37.11
+          ],
+          "svg": [
+            1385,
+            3285
+          ]
+        },
+        {
+          "name": "Lhasa",
+          "lnglat": [
+            91.13,
+            29.65
+          ],
+          "svg": [
+            2769,
+            4862
+          ]
+        },
+        {
+          "name": "Kathmandu",
+          "lnglat": [
+            85.32,
+            27.7
+          ],
+          "svg": [
+            1806,
+            5067
+          ]
+        },
+        {
+          "name": "Lanzhou",
+          "lnglat": [
+            103.83,
+            36.06
+          ],
+          "svg": [
+            4651,
+            3847
+          ]
+        },
+        {
+          "name": "Xining",
+          "lnglat": [
+            101.78,
+            36.62
+          ],
+          "svg": [
+            4366,
+            3757
+          ]
+        },
+        {
+          "name": "Yinchuan",
+          "lnglat": [
+            106.23,
+            38.49
+          ],
+          "svg": [
+            4998,
+            3410
+          ]
+        },
+        {
+          "name": "Peiping",
+          "lnglat": [
+            116.4,
+            39.9
+          ],
+          "svg": [
+            6316,
+            3021
+          ]
+        },
+        {
+          "name": "Taiyuan",
+          "lnglat": [
+            112.55,
+            37.87
+          ],
+          "svg": [
+            5861,
+            3475
+          ]
+        },
+        {
+          "name": "Xian",
+          "lnglat": [
+            108.94,
+            34.26
+          ],
+          "svg": [
+            5414,
+            4106
+          ]
+        },
+        {
+          "name": "Kaifeng",
+          "lnglat": [
+            114.31,
+            34.8
+          ],
+          "svg": [
+            6165,
+            3954
+          ]
+        },
+        {
+          "name": "Nanjing",
+          "lnglat": [
+            118.78,
+            32.06
+          ],
+          "svg": [
+            6884,
+            4325
+          ]
+        },
+        {
+          "name": "Hangzhou",
+          "lnglat": [
+            120.16,
+            30.27
+          ],
+          "svg": [
+            7136,
+            4564
+          ]
+        },
+        {
+          "name": "Hankou",
+          "lnglat": [
+            114.27,
+            30.59
+          ],
+          "svg": [
+            6268,
+            4671
+          ]
+        },
+        {
+          "name": "Nanchang",
+          "lnglat": [
+            115.89,
+            28.68
+          ],
+          "svg": [
+            6531,
+            4968
+          ]
+        },
+        {
+          "name": "Chengdu",
+          "lnglat": [
+            104.07,
+            30.66
+          ],
+          "svg": [
+            4727,
+            4781
+          ]
+        },
+        {
+          "name": "Chongqing",
+          "lnglat": [
+            106.55,
+            29.56
+          ],
+          "svg": [
+            5101,
+            4936
+          ]
+        },
+        {
+          "name": "Kunming",
+          "lnglat": [
+            102.71,
+            25.04
+          ],
+          "svg": [
+            4524,
+            5761
+          ]
+        },
+        {
+          "name": "Guangzhou",
+          "lnglat": [
+            113.26,
+            23.13
+          ],
+          "svg": [
+            6271,
+            6002
+          ]
+        },
+        {
+          "name": "Fuzhou",
+          "lnglat": [
+            119.3,
+            26.08
+          ],
+          "svg": [
+            7170,
+            5316
+          ]
+        },
+        {
+          "name": "Xiamen",
+          "lnglat": [
+            118.09,
+            24.48
+          ],
+          "svg": [
+            7006,
+            5644
+          ]
+        },
+        {
+          "name": "Taipei",
+          "lnglat": [
+            121.51,
+            25.04
+          ],
+          "svg": [
+            7543,
+            5438
+          ]
+        },
+        {
+          "name": "Hanoi",
+          "lnglat": [
+            105.85,
+            21.03
+          ],
+          "svg": [
+            5060,
+            6471
+          ]
+        },
+        {
+          "name": "Harbin",
+          "lnglat": [
+            126.63,
+            45.75
+          ],
+          "svg": [
+            7374,
+            1760
+          ]
+        },
+        {
+          "name": "Shenyang",
+          "lnglat": [
+            123.43,
+            41.8
+          ],
+          "svg": [
+            7147,
+            2530
+          ]
+        },
+        {
+          "name": "Changchun",
+          "lnglat": [
+            125.32,
+            43.88
+          ],
+          "svg": [
+            7290,
+            2106
+          ]
+        },
+        {
+          "name": "Ulaanbaatar",
+          "lnglat": [
+            106.92,
+            47.92
+          ],
+          "svg": [
+            5002,
+            1753
+          ]
+        },
+        {
+          "name": "Seoul",
+          "lnglat": [
+            126.98,
+            37.57
+          ],
+          "svg": [
+            7802,
+            3101
+          ]
+        },
+        {
+          "name": "Vladivostok",
+          "lnglat": [
+            131.89,
+            43.12
+          ],
+          "svg": [
+            8139,
+            1979
+          ]
+        },
+        {
+          "name": "New Delhi",
+          "lnglat": [
+            77.21,
+            28.61
+          ],
+          "svg": [
+            621,
+            4622
+          ]
+        },
+        {
+          "name": "Kangding",
+          "lnglat": [
+            101.96,
+            30.05
+          ],
+          "svg": [
+            4420,
+            4891
+          ]
+        },
+        {
+          "name": "Yanan",
+          "lnglat": [
+            109.49,
+            36.6
+          ],
+          "svg": [
+            5441,
+            3712
+          ]
+        },
+        {
+          "name": "Jinan",
+          "lnglat": [
+            117.0,
+            36.65
+          ],
+          "svg": [
+            6464,
+            3579
+          ]
+        },
+        {
+          "name": "Qiqihar",
+          "lnglat": [
+            123.92,
+            47.35
+          ],
+          "svg": [
+            6998,
+            1563
+          ]
+        },
+        {
+          "name": "Guilin",
+          "lnglat": [
+            110.29,
+            25.27
+          ],
+          "svg": [
+            5703,
+            5668
+          ]
+        }
+      ]
+    }
+  },
+  "keyframes": [
+    {
+      "id": "K0",
+      "t": "1912-02-12",
+      "base": {
+        "713": {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony since 1895)",
+            "zh": "台湾（1895 年起为日本殖民地）"
+          }
+        },
+        "730": {
+          "holder": "japan",
+          "label": {
+            "en": "Korea (Japanese colony since 1910)",
+            "zh": "朝鲜（1910 年起为日本殖民地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          }
+        }
+      },
+      "ohm": "k0",
+      "method": "Province units traced from the red provincial boundaries of the State Department map 10743 (1947; seeded watershed, LCC + poly2 registration), clipped to the CShapes 2.0 outline of China on 1912-02-12; each province coloured by who held its capital on 12 Feb 1912 (one source per province, SOURCES-GEO.md §2); Outer Mongolia, leased territories, Hong Kong and Macau from OpenHistoricalMap; Japan, Korea, Taiwan from CShapes.",
+      "steps": [
+        {
+          "note": "Zhili (1947 Hopeh) held by the Qing / Yuan Shikai's Beiyang army",
+          "holder": "qing",
+          "label": {
+            "en": "Zhili: held by the Qing court and Yuan Shikai's Beiyang Army",
+            "zh": "直隶：清廷与袁世凯的北洋军控制"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hopeh"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Henan held by the Qing",
+          "holder": "qing",
+          "label": {
+            "en": "Henan: held by the Qing (Beiyang Army)",
+            "zh": "河南：清军（北洋军）控制"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "honan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Shandong: declared 13 Nov 1911, retracted 24 Nov",
+          "holder": "qing",
+          "label": {
+            "en": "Shandong: declared independence 13 Nov 1911, retracted 24 Nov; revolutionaries held Yantai",
+            "zh": "山东：1911 年 11 月 13 日宣布独立，24 日取消；革命军据烟台"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shantung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Shanxi: rose 29 Oct 1911; Qing troops retook Taiyuan in Dec 1911",
+          "holder": "qing",
+          "label": {
+            "en": "Shanxi: rose 29 Oct 1911; Qing troops retook Taiyuan in Dec 1911, revolutionaries held out in the north",
+            "zh": "山西：1911 年 10 月 29 日起义；12 月清军夺回太原，革命军退据晋北"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shansi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Gansu (1947 Kansu + Ningsia): Qing",
+          "holder": "qing",
+          "label": {
+            "en": "Gansu (incl. Ningxia): held by the Qing; joined the Republic after the abdication",
+            "zh": "甘肃（含宁夏）：清军控制，退位后才承认共和"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kansu",
+              "ningsia"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Kokonor (1947 Tsinghai): Xining amban",
+          "holder": "qing",
+          "label": {
+            "en": "Kokonor (Qinghai): under the Qing amban at Xining",
+            "zh": "青海：西宁办事大臣辖地，属清"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "tsinghai"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Xinjiang: Qing governor at Dihua; Ili rising 7 Jan 1912",
+          "holder": "qing",
+          "label": {
+            "en": "Xinjiang: Qing governor at Dihua (Ürümqi); revolutionaries took Ili on 7 Jan 1912",
+            "zh": "新疆：迪化的清朝巡抚；1912 年 1 月 7 日伊犁起义"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sinkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Inner Mongolia and the frontier zones (1947 Suiyuan, Chahar, Jehol): Qing",
+          "holder": "qing",
+          "label": {
+            "en": "Inner Mongolian leagues and frontier zones: Qing",
+            "zh": "内蒙古各盟与口外各区：属清"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "suiyuan",
+              "chahar",
+              "jehol"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Manchuria (1947: nine north-eastern provinces): Fengtian, Jilin, Heilongjiang under Qing officials",
+          "holder": "qing",
+          "label": {
+            "en": "Manchuria (Fengtian, Jilin, Heilongjiang): Qing officials kept control",
+            "zh": "东北（奉天、吉林、黑龙江）：清朝官员维持控制"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "liaoning",
+              "antung",
+              "liaopeh",
+              "kirin",
+              "sungkiang",
+              "hokiang",
+              "heilungkiang",
+              "nunkiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Hulunbuir (1947 Hsingan)",
+          "holder": "qing",
+          "label": {
+            "en": "Hulunbuir: Qing territory; a Mongol rising took Hailar in Jan 1912",
+            "zh": "呼伦贝尔：属清；1912 年 1 月蒙古起事占海拉尔"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hsingan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Tibet: Qing amban and garrison still in Lhasa",
+          "holder": "qing",
+          "label": {
+            "en": "Tibet: Qing amban and garrison still in Lhasa (expelled later in 1912)",
+            "zh": "西藏：清驻藏大臣与驻军仍在拉萨（1912 年内被逐）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "tibet"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Kham frontier (1947 Sikang)",
+          "holder": "qing",
+          "label": {
+            "en": "Kham frontier (Chuanbian, later Xikang): Qing frontier garrisons; control unsettled",
+            "zh": "川边（后为西康）：清边军驻守，局势未定"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "sikang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Hubei: Wuchang rising 10 Oct 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Hubei: Wuchang Uprising, 10 Oct 1911",
+            "zh": "湖北：1911 年 10 月 10 日武昌起义"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hupeh"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Hunan: 22 Oct 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Hunan: declared independence 22 Oct 1911",
+            "zh": "湖南：1911 年 10 月 22 日独立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "hunan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Shaanxi: Xi'an taken 22-24 Oct 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Shaanxi: revolutionaries took Xi'an, 22–24 Oct 1911",
+            "zh": "陕西：1911 年 10 月 22–24 日革命军占西安"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "shensi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Jiangxi: 31 Oct / 1 Nov 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Jiangxi: declared independence 1 Nov 1911",
+            "zh": "江西：1911 年 11 月 1 日独立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Yunnan: Kunming 30-31 Oct 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Yunnan: Double Ninth Uprising, Kunming taken 31 Oct 1911",
+            "zh": "云南：重九起义，1911 年 10 月 31 日占昆明"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "yunnan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Guizhou: 4 Nov 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Guizhou: Guiyang taken 4 Nov 1911",
+            "zh": "贵州：1911 年 11 月 4 日占贵阳"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kweichow"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Zhejiang: 4-5 Nov 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Zhejiang: Hangzhou rising, 4–5 Nov 1911",
+            "zh": "浙江：1911 年 11 月 4–5 日杭州起义"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "chekiang"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Jiangsu: 5 Nov 1911; Nanjing taken 2 Dec",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Jiangsu: declared independence 5 Nov 1911; Nanjing taken 2 Dec, seat of the Provisional Government from 1 Jan 1912",
+            "zh": "江苏：1911 年 11 月 5 日独立；12 月 2 日攻占南京，1912 年 1 月 1 日临时政府在此成立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kiangsu"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Guangxi: 7 Nov 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Guangxi: declared independence 7 Nov 1911",
+            "zh": "广西：1911 年 11 月 7 日独立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangsi"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Anhui: Nov 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Anhui: declared independence in Nov 1911",
+            "zh": "安徽：1911 年 11 月独立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "anhwei"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Guangdong: 9 Nov 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Guangdong: declared independence 9 Nov 1911",
+            "zh": "广东：1911 年 11 月 9 日独立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "kwangtung"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Fujian: 11 Nov 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Fujian: declared independence 11 Nov 1911",
+            "zh": "福建：1911 年 11 月 11 日独立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "fukien"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Sichuan: 22-27 Nov 1911",
+          "holder": "revolutionaries",
+          "label": {
+            "en": "Sichuan: Chengdu declared independence 22 Nov 1911",
+            "zh": "四川：1911 年 11 月 22 日成都宣布独立"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "raster": "provinces",
+            "class": [
+              "szechwan"
+            ]
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          },
+          "minus": {
+            "ohm": 2851292
+          }
+        },
+        {
+          "note": "Outer Mongolia: Bogd Khanate (OHM)",
+          "holder": "mongolia",
+          "label": {
+            "en": "Outer Mongolia: independence declared Dec 1911 (Bogd Khan enthroned 29 Dec)",
+            "zh": "外蒙古：1911 年 12 月宣布独立（12 月 29 日哲布尊丹巴即位）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2957591
+          },
+          "clip": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "Kwantung Leased Territory (Japan)",
+          "holder": "japan",
+          "label": {
+            "en": "Kwantung Leased Territory (Japan, since 1905)",
+            "zh": "关东州（日本租借，1905 年起）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889837
+          }
+        },
+        {
+          "note": "Kiautschou (Germany)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Kiautschou Bay (German lease, Qingdao)",
+            "zh": "胶州湾（德国租借，青岛）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889899
+          }
+        },
+        {
+          "note": "Weihaiwei (Britain)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Weihaiwei (British lease)",
+            "zh": "威海卫（英国租借）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2848211
+          }
+        },
+        {
+          "note": "Kwangchowan (France)",
+          "holder": "foreign-leases",
+          "label": {
+            "en": "Guangzhouwan (French lease)",
+            "zh": "广州湾（法国租借）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2889933
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694575
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "p-10743"
+        },
+        {
+          "name": "north-china",
+          "center": [
+            111,
+            35.5
+          ],
+          "zoom": 4.8,
+          "source": "p-oss3448"
+        },
+        {
+          "name": "south-east",
+          "center": [
+            114,
+            27
+          ],
+          "zoom": 4.6,
+          "source": "p-oss3448"
+        },
+        {
+          "name": "north-east",
+          "center": [
+            122,
+            43
+          ],
+          "zoom": 4.2,
+          "source": "p-10743"
+        }
+      ]
+    },
+    {
+      "id": "K18",
+      "t": "1949-12-14",
+      "base": {
+        "711": {
+          "holder": "tibet",
+          "label": {
+            "en": "Tibet (Lhasa government, self-governing since 1913)",
+            "zh": "西藏（拉萨噶厦政府，1913 年起自治）"
+          }
+        },
+        "712": {
+          "holder": "mongolia",
+          "label": {
+            "en": "Mongolian People's Republic",
+            "zh": "蒙古人民共和国"
+          }
+        },
+        "713": {
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Taiwan and Penghu (seat of the ROC government from 7 Dec 1949)",
+            "zh": "台湾与澎湖（1949 年 12 月 7 日起为中华民国政府所在地）"
+          }
+        },
+        "740": {
+          "holder": "japan",
+          "label": {
+            "en": "Japan (under Allied occupation)",
+            "zh": "日本（盟军占领下）"
+          }
+        }
+      },
+      "ohm": "k18",
+      "method": "CShapes 2.0 on 1949-12-14 for the outer borders (China, Tibet, Mongolia, Taiwan, Japan); the Communist-controlled area traced from the CIA map 11460 of 14 Dec 1949 (raster class, graticule-registered) inside China; the rest of China held by the ROC or not yet taken; Kinmen and Matsu from the OHM Republic of China relation; Hong Kong and Macau from OHM.",
+      "steps": [
+        {
+          "note": "China on 1949-12-14 (CShapes GW 710), Communist-controlled except where P12 leaves it white",
+          "holder": "ccp",
+          "label": {
+            "en": "People's Republic of China (proclaimed 1 Oct 1949): Communist-controlled area",
+            "zh": "中华人民共和国（1949 年 10 月 1 日成立）：中共控制区"
+          },
+          "src": [
+            "G1",
+            "G4"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ]
+          }
+        },
+        {
+          "note": "P12 pink inside the CShapes Tibet polygon (northern edge, Qinghai side)",
+          "holder": "ccp",
+          "label": {
+            "en": "People's Republic of China (proclaimed 1 Oct 1949): Communist-controlled area",
+            "zh": "中华人民共和国（1949 年 10 月 1 日成立）：中共控制区"
+          },
+          "src": [
+            "G1",
+            "G4"
+          ],
+          "from": {
+            "raster": "p12",
+            "class": "ccp"
+          },
+          "clip": {
+            "cshapes": [
+              711
+            ]
+          }
+        },
+        {
+          "note": "Areas left white (not Communist-controlled) on P12 inside China: the south-west pocket and the Leizhou peninsula",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Not under Communist control on 14 Dec 1949 (Nationalist armies in western Sichuan, Xikang, western Yunnan; Hainan held until April 1950)",
+            "zh": "1949 年 12 月 14 日尚未被中共控制（川西、西康、滇西的国民党军；海南岛守至 1950 年 4 月）"
+          },
+          "src": [
+            "G1",
+            "G4"
+          ],
+          "from": {
+            "parts": {
+              "intersect": [
+                {
+                  "raster": "p12",
+                  "class": "other"
+                },
+                {
+                  "cshapes": [
+                    710
+                  ]
+                }
+              ]
+            },
+            "at": [
+              [
+                101.5,
+                30.5
+              ],
+              [
+                110.0,
+                20.9
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Hainan island, white on P12 (the dotted guerrilla area inside it is not control): the CShapes island polygon",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Not under Communist control on 14 Dec 1949 (Nationalist armies in western Sichuan, Xikang, western Yunnan; Hainan held until April 1950)",
+            "zh": "1949 年 12 月 14 日尚未被中共控制（川西、西康、滇西的国民党军；海南岛守至 1950 年 4 月）"
+          },
+          "src": [
+            "G1",
+            "G4"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "partsAt": [
+              [
+                109.7,
+                19.2
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Kinmen and Matsu, held by the ROC (OHM Republic of China relation, parts)",
+          "holder": "kmt-gov",
+          "label": {
+            "en": "Kinmen and Matsu (held by the ROC)",
+            "zh": "金门、马祖（中华民国控制）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "parts": {
+              "ohm": 2694468
+            },
+            "at": [
+              [
+                118.35,
+                24.44
+              ],
+              [
+                119.95,
+                26.16
+              ]
+            ]
+          }
+        },
+        {
+          "note": "British Hong Kong (OHM)",
+          "holder": "british-hk",
+          "label": {
+            "en": "Hong Kong (British)",
+            "zh": "香港（英国）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694460
+          }
+        },
+        {
+          "note": "Portuguese Macau (OHM)",
+          "holder": "portuguese-macau",
+          "label": {
+            "en": "Macau (Portuguese)",
+            "zh": "澳门（葡萄牙）"
+          },
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "ohm": 2694462
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "plate",
+          "center": [
+            104,
+            35
+          ],
+          "zoom": 2.6,
+          "source": "p12-cia-11460"
+        },
+        {
+          "name": "south",
+          "center": [
+            112,
+            25
+          ],
+          "zoom": 4.2,
+          "source": "p12-cia-11460"
+        },
+        {
+          "name": "strait",
+          "center": [
+            119.5,
+            25
+          ],
+          "zoom": 5.5,
+          "source": "p12-cia-11460"
+        }
+      ]
+    }
+  ],
   "pipeline": {
-    "plannedKeyframes": 8,
+    "plannedKeyframes": 19,
+    "budgetMB": 2.5,
     "focus": [
       [
-        -12,
-        28,
-        62,
-        72
+        73,
+        15,
+        135,
+        54
       ]
     ],
     "coast": {
+      "land": "public/geo/china-1911-1949-region.json",
       "detailBox": null,
-      "detailLand": null
+      "detailLand": null,
+      "enabled": true,
+      "worldBox": [
+        73,
+        15,
+        135,
+        54
+      ],
+      "gapKm": 6
+    },
+    "regionLand": {
+      "mapshaper": true,
+      "simplifyKm": 1.5,
+      "quantization": 1000000,
+      "budgetKB": 250
+    },
+    "checkColors": {
+      "ccp": "#d9534f",
+      "kmt-gov": "#3f6fb5",
+      "tibet": "#c9a227",
+      "mongolia": "#7aa95c",
+      "japan": "#8e6bb0",
+      "british-hk": "#2a9d8f",
+      "portuguese-macau": "#2a9d8f",
+      "foreign-leases": "#2a9d8f",
+      "qing": "#c47f2c",
+      "revolutionaries": "#3aa6a0"
     }
   }
 }
