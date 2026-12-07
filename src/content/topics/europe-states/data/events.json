@@ -755,7 +755,7 @@
     },
     "sources": [
       "S12",
-      "S13"
+      "S539"
     ]
   },
   {
@@ -2913,7 +2913,9 @@
       "zh": "对奥斯曼远征军的估计从约 9 万到 12 万不等；解围军有 7 万到 8 万人。这次失败引出一场长期战争，哈布斯堡、波兰、威尼斯和后来的俄国一步步把奥斯曼人往回推。"
     },
     "sources": [
-      "S219"
+      "S219",
+      "S500",
+      "S501"
     ]
   },
   {
@@ -2934,7 +2936,8 @@
       "zh": "奥斯曼帝国与哈布斯堡、波兰和威尼斯议和，把匈牙利和特兰西瓦尼亚的大部分让给哈布斯堡，这是它在欧洲第一次大片失地。"
     },
     "sources": [
-      "S219"
+      "S219",
+      "S501"
     ]
   },
   {
@@ -3072,11 +3075,11 @@
       "zh": "第一次瓜分波兰—立陶宛"
     },
     "summary": {
-      "en": "Russia, Prussia and Austria take almost 30% of the Polish–Lithuanian Commonwealth and four to five million of its people. A parliament in Warsaw is pressed into approving it in 1773.",
-      "zh": "俄国、普鲁士和奥地利夺走波兰—立陶宛联邦近 30% 的领土和 400 万到 500 万人口。1773 年，华沙的议会在压力下被迫批准。"
+      "en": "Russia, Prussia and Austria take almost a third of the land of the Polish–Lithuanian Commonwealth and about a third of its people. A parliament in Warsaw is pressed into approving it in 1773.",
+      "zh": "俄国、普鲁士和奥地利夺走波兰—立陶宛联邦近三分之一的领土和约三分之一的人口。1773 年，华沙的议会在压力下被迫批准。"
     },
     "sources": [
-      "S220"
+      "S503"
     ]
   },
   {
@@ -3119,7 +3122,8 @@
       "zh": "击败 1791 年宪法的捍卫者之后，俄国和普鲁士又瓜分了波兰—立陶宛剩余领土的一半以上；在俄军看守下于格罗德诺召开的议会被迫同意。"
     },
     "sources": [
-      "S220"
+      "S220",
+      "S502"
     ]
   },
   {
@@ -3163,11 +3167,12 @@
       "zh": "苏沃洛夫率领的俄军攻入维斯瓦河对岸的华沙郊区布拉加，不分士兵和居民大肆杀戮。次日华沙投降，起义结束。"
     },
     "detail": {
-      "en": "The historian Gaston Bodart counted 12,000 residents massacred; up to 20,000 people, soldiers and civilians together, are often said to have died, a figure one historian traces to a Russian estimate.",
-      "zh": "历史学家加斯东·博达尔统计居民被屠杀 1.2 万人；常见的说法是士兵和平民共死亡多达 2 万人，有历史学家指出这个数字来自俄方的估计。"
+      "en": "Estimates of the dead, soldiers and civilians together, run from 13,000 to 20,000; the historian Gaston Bodart counted 12,000 residents massacred.",
+      "zh": "对死者（士兵和平民合计）的估计在 1.3 万到 2 万人之间；历史学家加斯东·博达尔统计被屠杀的居民有 1.2 万人。"
     },
     "sources": [
-      "S221"
+      "S221",
+      "S504"
     ]
   },
   {
@@ -3188,7 +3193,9 @@
       "zh": "俄国、普鲁士和奥地利在圣彼得堡瓜分了联邦剩下的全部领土。一个月后国王斯坦尼斯瓦夫·奥古斯特退位；直到 1918 年，波兰才重新成为一个国家。"
     },
     "sources": [
-      "S220"
+      "S220",
+      "S502",
+      "S503"
     ]
   },
   {
@@ -3245,11 +3252,12 @@
       "zh": "法属圣多明各是世界上最富的蔗糖殖民地，它北部被奴役的人起来反抗种植园主。这场革命持续了十三年。"
     },
     "detail": {
-      "en": "In 1789 the colony held about 452,000 enslaved people, about 40,000 whites and more than 28,000 free people of colour.",
-      "zh": "1789 年，这个殖民地约有 45.2 万名被奴役者、约 4 万名白人和 2.8 万多名自由有色人。"
+      "en": "The census of 1789 counted about 434,000 enslaved people, about 31,000 whites and about 25,000 free people of colour.",
+      "zh": "据 1789 年的人口普查，这个殖民地有被奴役者约 43.4 万人、白人约 3.1 万人、自由有色人约 2.5 万人。"
     },
     "sources": [
-      "S225"
+      "S506",
+      "S507"
     ]
   },
   {
@@ -3297,15 +3305,16 @@
       "zh": "恐怖统治"
     },
     "summary": {
-      "en": "With France at war abroad and in revolt at home, the revolutionary government passes the Law of Suspects. By July 1794 some 16,600 people have been sentenced to death and executed.",
-      "zh": "法国对外作战、国内又有叛乱，革命政府通过《嫌疑犯法》。到 1794 年 7 月，约 1.66 万人被判处死刑并处决。"
+      "en": "With France at war abroad and in revolt at home, the revolutionary government passes the Law of Suspects. By July 1794 some 17,000 people have been sentenced to death and executed.",
+      "zh": "法国对外作战、国内又有叛乱，革命政府通过《嫌疑犯法》。到 1794 年 7 月，约 1.7 万人被判处死刑并处决。"
     },
     "detail": {
       "en": "Of the official death sentences, 2,639 were carried out in Paris. Perhaps 10,000 more people died in prison or without trial. The Terror ended when Robespierre and his allies were themselves overthrown and guillotined in July 1794.",
       "zh": "正式死刑中有 2,639 例在巴黎执行。另有大约 1 万人死在狱中或未经审判就被处死。1794 年 7 月，罗伯斯庇尔和他的同伴本身被推翻、送上断头台，恐怖统治随之结束。"
     },
     "sources": [
-      "S223"
+      "S223",
+      "S505"
     ]
   },
   {
@@ -3410,7 +3419,8 @@
       "zh": "此后几个月里，德萨林下令杀害了留在海地的约 3,000 到 5,000 名法国人。1825 年，法国以海地支付 1.5 亿法郎“赔偿”为条件才承认其独立，这笔债务压了海地好几代人。"
     },
     "sources": [
-      "S225"
+      "S225",
+      "S507"
     ]
   },
   {
@@ -3514,7 +3524,8 @@
       "zh": "血腥的博罗季诺战役一周后，拿破仑的军队进入居民大多已撤离的莫斯科。大火烧毁了城市的大部分；沙皇拒绝谈判，10 月 19 日法军开始撤退。"
     },
     "sources": [
-      "S227"
+      "S227",
+      "S508"
     ]
   },
   {
@@ -3618,15 +3629,17 @@
       "zh": "爱尔兰大饥荒"
     },
     "summary": {
-      "en": "Potato blight destroys the main food of Ireland's rural poor; by 1852 between 775,000 and 1.5 million people have died of hunger and disease, and over a million have emigrated.",
-      "zh": "马铃薯晚疫病毁掉了爱尔兰农村穷人的主要口粮；到 1852 年，已有 77.5 万到 150 万人死于饥饿和疾病，另有 100 多万人移居海外。"
+      "en": "Potato blight destroys the main food of Ireland's rural poor; by 1852 more than a million people have died of hunger and disease, and over a million have emigrated.",
+      "zh": "马铃薯晚疫病毁掉了爱尔兰农村穷人的主要口粮；到 1852 年，已有 100 多万人死于饥饿和疾病，另有 100 多万人移居海外。"
     },
     "detail": {
-      "en": "Ireland was then part of the United Kingdom and governed from London. Through death and emigration its population fell by a fifth to a quarter between 1841 and 1871.",
-      "zh": "爱尔兰当时属于联合王国，由伦敦统治。因死亡和移民，1841 到 1871 年间爱尔兰人口减少了五分之一到四分之一。"
+      "en": "Ireland was then part of the United Kingdom and governed from London. Through death and emigration its population fell by about a fifth between 1841 and 1851.",
+      "zh": "爱尔兰当时属于联合王国，由伦敦统治。因死亡和移民，1841 到 1851 年间爱尔兰人口减少了约五分之一。"
     },
     "sources": [
-      "S302"
+      "S509",
+      "S510",
+      "S511"
     ]
   },
   {
@@ -3712,11 +3725,12 @@
       "zh": "俄国对西北高加索的征服结束；大多数切尔克斯人被赶往奥斯曼帝国，许多人死在路上或黑海岸边。"
     },
     "detail": {
-      "en": "Estimates of those forced out run as high as 1.5 million, of whom perhaps half survived. Russia officially calls the events a mass migration and denies they were genocide; Georgia's parliament recognised them as genocide in 2011. Circassians mark 21 May as a day of mourning.",
-      "zh": "被迫离开的人数，有估计高达 150 万，其中也许只有一半活了下来。俄罗斯官方称之为大规模迁徙，否认是种族灭绝；格鲁吉亚议会于 2011 年承认其为种族灭绝。切尔克斯人把 5 月 21 日定为哀悼日。"
+      "en": "About half a million were expelled or pushed to emigrate in 1864 alone; older estimates of all those forced out run as high as 1.5 million. Russia officially calls the events a mass migration and denies they were genocide; Georgia's parliament recognised them as genocide in 2011. Circassians mark 21 May as a day of mourning.",
+      "zh": "仅 1864 年就有约 50 万人被驱逐或被迫迁走；较早的估计认为被迫离开的总数高达 150 万。俄罗斯官方称之为大规模迁徙，否认是种族灭绝；格鲁吉亚议会于 2011 年承认其为种族灭绝。切尔克斯人把 5 月 21 日定为哀悼日。"
     },
     "sources": [
-      "S303"
+      "S303",
+      "S512"
     ]
   },
   {
@@ -3778,7 +3792,8 @@
       "zh": "估计数在 1,200 到 8,000 之间。美国外交官尤金·斯凯勒和记者麦加汉的报道使西欧舆论转而反对奥斯曼政府；俄国于 1877 年对奥斯曼开战。"
     },
     "sources": [
-      "S304"
+      "S304",
+      "S513"
     ]
   },
   {
@@ -3819,11 +3834,13 @@
       "zh": "沙皇亚历山大二世遇刺后，伊丽莎白格勒的人群冲击犹太人的住宅和商店，暴力浪潮随即蔓延到帝国西南部。"
     },
     "detail": {
-      "en": "Werner Bergmann counts 259 pogroms in 1881–1883; a further wave in 1903–1906 killed about 2,000 Jews. About two million Jews left the Russian Empire between 1880 and 1920.",
-      "zh": "维尔纳·贝格曼统计，1881 到 1883 年共发生 259 起暴乱；1903 到 1906 年的又一波暴乱中约有 2,000 名犹太人被杀。1880 到 1920 年间，约 200 万犹太人离开了俄罗斯帝国。"
+      "en": "More than 250 pogroms broke out in 1881–1884; a further wave in 1903–1906 killed thousands of Jews, at least 3,100 in October 1905 alone. About two million Jews left the Russian Empire between 1880 and 1920.",
+      "zh": "1881 到 1884 年间发生了 250 多起暴乱；1903 到 1906 年的又一波暴乱中有数千名犹太人被杀，仅 1905 年 10 月就至少有 3,100 人。1880 到 1920 年间，约 200 万犹太人离开了俄罗斯帝国。"
     },
     "sources": [
-      "S305"
+      "S305",
+      "S514",
+      "S515"
     ]
   },
   {
@@ -3849,7 +3866,8 @@
       "zh": "14 个国家在柏林开会，商定瓜分非洲土地的规则，没有邀请任何非洲国家。到 1914 年，非洲十分之九的土地处于欧洲控制之下。"
     },
     "sources": [
-      "S306"
+      "S306",
+      "S516"
     ]
   },
   {
@@ -4211,11 +4229,12 @@
       "zh": "希腊军队占领安纳托利亚西部期间，武装团伙在希腊军队不时协助下焚烧亚洛瓦半岛的穆斯林村庄；协约国调查委员会报告说，存在消灭当地穆斯林人口的计划。"
     },
     "detail": {
-      "en": "Arnold Toynbee put the dead at about 300 from April to July 1921; Ottoman and Turkish documents give far higher figures. During its retreat in 1922 the Greek army burned Turkish towns and villages.",
-      "zh": "阿诺德·汤因比估计 1921 年 4 至 7 月约有 300 人被杀；奥斯曼和土耳其文献给出的数字高得多。1922 年撤退时，希腊军队焚烧了沿途的土耳其城镇和村庄。"
+      "en": "The commission gave no total of the dead; Ottoman and Turkish documents give far higher figures than other sources. During its retreat in 1922 the Greek army burned Turkish towns and villages.",
+      "zh": "调查委员会没有给出死亡总数；奥斯曼和土耳其文献给出的数字远高于其他来源。1922 年撤退时，希腊军队焚烧了沿途的土耳其城镇和村庄。"
     },
     "sources": [
-      "S319"
+      "S520",
+      "S521"
     ]
   },
   {
@@ -4242,7 +4261,8 @@
       "zh": "死亡估计从 1 万到 1.5 万到多达 18 万不等。多数历史学家认为责任在土耳其军队；多数土耳其文献则归咎于希腊人或亚美尼亚人。"
     },
     "sources": [
-      "S318"
+      "S318",
+      "S519"
     ]
   },
   {
@@ -4300,11 +4320,13 @@
       "zh": "希腊—土耳其人口交换"
     },
     "summary": {
-      "en": "Greece and Turkey agree to exchange their minorities by religion: about 1.2 million Orthodox Christians from Turkey and 355,000 to 400,000 Muslims from Greece lose homes they may never return to.",
-      "zh": "希腊和土耳其商定按宗教交换少数民族：约 120 万东正教徒离开土耳其，35.5 万到 40 万穆斯林离开希腊，他们再也不能回到自己的家。"
+      "en": "Greece and Turkey agree to exchange their minorities by religion: about 1.2 million Orthodox Christians from Turkey and 356,000 to 400,000 Muslims from Greece lose homes they may never return to.",
+      "zh": "希腊和土耳其商定按宗教交换少数民族：约 120 万东正教徒离开土耳其，35.6 万到 40 万穆斯林离开希腊，他们再也不能回到自己的家。"
     },
     "sources": [
-      "S317"
+      "S317",
+      "S517",
+      "S518"
     ]
   },
   {
@@ -4341,17 +4363,17 @@
       "zh": "乌克兰大饥荒（霍洛多莫尔）"
     },
     "summary": {
-      "en": "Forced collectivisation of farms and the seizure of grain bring famine to the Soviet Union; between 3.5 and 5 million people die in Ukraine.",
-      "zh": "强制农业集体化和征粮在苏联造成饥荒；乌克兰有 350 万到 500 万人死亡。"
+      "en": "Forced collectivisation of farms and the seizure of grain bring famine to the Soviet Union; between 2.6 and 3.9 million people die in Ukraine.",
+      "zh": "强制农业集体化和征粮在苏联造成饥荒；乌克兰有 260 万到 390 万人死亡。"
     },
     "detail": {
-      "en": "Across the Soviet Union 5.7 to 8.7 million people starved, Kazakhs and Russians among them. Thirty-four countries recognise the famine in Ukraine as a genocide; Russia says it was not, and treats it as part of a famine that struck many Soviet peoples.",
-      "zh": "全苏联有 570 万到 870 万人饿死，其中也有哈萨克人和俄罗斯人。34 个国家承认乌克兰大饥荒是种族灭绝；俄罗斯则认为不是，把它看作降临在苏联许多民族身上的一场饥荒的一部分。"
+      "en": "Across the Soviet Union 5 to 10.8 million people starved, Kazakhs and Russians among them. Thirty-four countries recognise the famine in Ukraine as a genocide; Russia says it was not, and treats it as part of a famine that struck many Soviet peoples.",
+      "zh": "全苏联有 500 万到 1,080 万人饿死，其中也有哈萨克人和俄罗斯人。34 个国家承认乌克兰大饥荒是种族灭绝；俄罗斯则认为不是，把它看作降临在苏联许多民族身上的一场饥荒的一部分。"
     },
     "sources": [
-      "S320",
       "S321",
-      "S322"
+      "S522",
+      "S523"
     ]
   },
   {
@@ -4423,7 +4445,9 @@
       "zh": "学者估计，连同死在劳改营的人，死亡人数在 70 万到 120 万之间。莫斯科郊外的布托沃是刑场之一。"
     },
     "sources": [
-      "S323"
+      "S323",
+      "S524",
+      "S525"
     ]
   },
   {
@@ -4548,11 +4572,11 @@
       "zh": "鹿特丹轰炸"
     },
     "summary": {
-      "en": "German bombers destroy the centre of Rotterdam during the invasion of the Netherlands; around 900 people are killed and 85,000 left homeless. The Dutch army surrenders the next day.",
-      "zh": "德国入侵荷兰期间，德军轰炸机炸毁鹿特丹市中心；约 900 人遇难，8.5 万人无家可归。荷兰军队次日投降。"
+      "en": "German bombers destroy the centre of Rotterdam during the invasion of the Netherlands; around 850 people are killed and close to 80,000 left homeless. The Dutch army surrenders the next day.",
+      "zh": "德国入侵荷兰期间，德军轰炸机炸毁鹿特丹市中心；约 850 人遇难，近 8 万人无家可归。荷兰军队次日投降。"
     },
     "sources": [
-      "S332"
+      "S529"
     ]
   },
   {
@@ -4597,7 +4621,7 @@
       "zh": "德军轰炸机整夜轰炸考文垂，市中心和大教堂被毁；估计 568 人遇难。"
     },
     "sources": [
-      "S331"
+      "S528"
     ]
   },
   {
@@ -4649,11 +4673,11 @@
       "zh": "汉堡轰炸"
     },
     "summary": {
-      "en": "British and American bombers attack Hamburg for eight days and seven nights; on 27–28 July a firestorm sweeps the city. About 37,000 people are killed.",
-      "zh": "英美轰炸机连续八天七夜轰炸汉堡；7 月 27 日夜到 28 日，火风暴席卷全城。约 3.7 万人遇难。"
+      "en": "British and American bombers attack Hamburg for eight days and seven nights; on 27–28 July a firestorm sweeps the city. Between 35,000 and 40,000 people are killed.",
+      "zh": "英美轰炸机连续八天七夜轰炸汉堡；7 月 27 日夜到 28 日，火风暴席卷全城。3.5 万到 4 万人遇难。"
     },
     "sources": [
-      "S333"
+      "S531"
     ]
   },
   {
@@ -4672,15 +4696,16 @@
       "zh": "克里米亚鞑靼人被驱逐"
     },
     "summary": {
-      "en": "Accusing the whole people of collaboration with Germany, the NKVD deports at least 191,044 Crimean Tatars from Crimea in three days.",
-      "zh": "内务人民委员部指控整个民族与德国合作，在三天之内把至少 191,044 名克里米亚鞑靼人驱逐出克里米亚。"
+      "en": "Accusing the whole people of collaboration with Germany, the NKVD deports about 191,000 Crimean Tatars from Crimea in three days.",
+      "zh": "内务人民委员部指控整个民族与德国合作，在三天之内把约 19.1 万 名克里米亚鞑靼人驱逐出克里米亚。"
     },
     "detail": {
-      "en": "Estimates of those who died range from 18% to 46% of the deportees. The Soviet government punished ten peoples in this way, among them Chechens, Ingush, Kalmyks and Volga Germans.",
-      "zh": "死亡人数的估计在被驱逐者的 18% 到 46% 之间。苏联政府以这种方式惩罚了十个民族，包括车臣人、印古什人、卡尔梅克人和德意志人。"
+      "en": "About a fifth of the deportees died by Soviet records, nearly half by Crimean Tatar estimates. The Soviet government deported whole peoples in this way, among them Chechens, Ingush, Kalmyks and Volga Germans.",
+      "zh": "按苏联的记录，被驱逐者约五分之一死去，按克里米亚鞑靼人的估计接近一半。苏联政府以这种方式驱逐了多个整个民族，包括车臣人、印古什人、卡尔梅克人和德意志人。"
     },
     "sources": [
-      "S330"
+      "S526",
+      "S527"
     ]
   },
   {
@@ -4720,12 +4745,13 @@
       "zh": "美国、英国和苏联把奥得河与西尼斯河以东的德国土地交由波兰管理，把柯尼斯堡交给苏联，并要求把德意志人从波兰、捷克斯洛伐克和匈牙利“以有序和人道的方式”迁出。"
     },
     "detail": {
-      "en": "From 1944 to 1950 about 12 million Germans fled or were expelled from eastern and central Europe. Estimates of the dead run from about 500,000 to the West German government's figure of 2 million.",
-      "zh": "1944 到 1950 年，约 1,200 万德意志人逃离或被逐出中欧和东欧。死亡估计从约 50 万到西德政府给出的 200 万不等。"
+      "en": "From 1944 to 1950 between 12 and 14 million Germans fled or were expelled from eastern and central Europe. Estimates of the dead run from about 500,000 to the West German government's figure of 2 million.",
+      "zh": "1944 到 1950 年，1,200 万到 1,400 万德意志人逃离或被逐出中欧和东欧。死亡估计从约 50 万到西德政府给出的 200 万不等。"
     },
     "sources": [
       "S335",
-      "S336"
+      "S336",
+      "S532"
     ]
   },
   {
@@ -4750,7 +4776,8 @@
       "zh": "一周后，斯大林在《真理报》上回应，把丘吉尔和他的朋友比作希特勒。"
     },
     "sources": [
-      "S340"
+      "S340",
+      "S535"
     ]
   },
   {
@@ -5122,7 +5149,8 @@
       "zh": "土耳其称之为保护土耳其族塞浦路斯人的“和平行动”；塞浦路斯共和国称之为入侵和占领。联合国安理会在登陆当天要求停火。约 15 万到 20 万希腊族塞浦路斯人和 5 万到 6 万土耳其族塞浦路斯人失去家园。"
     },
     "sources": [
-      "S357"
+      "S357",
+      "S538"
     ]
   },
   {
@@ -5168,7 +5196,7 @@
       "zh": "《最后文件》不是有约束力的条约，但苏联集团内的一些团体，例如捷克斯洛伐克的“七七宪章”，后来用其中的人权承诺来质问本国政府。"
     },
     "sources": [
-      "S349"
+      "S536"
     ]
   },
   {

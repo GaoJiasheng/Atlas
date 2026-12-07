@@ -80,8 +80,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre",
       "note": {
-        "en": "Wikipedia is the only source read; the scholarly works it cites (Benedict, Fernández-Armesto and Wilson) were not read.",
-        "zh": "只读到维基百科；它引用的学术著作（贝内迪克特、费尔南德斯—阿梅斯托与威尔逊）未读到。"
+        "en": "Figures as summarised by Wikipedia; Benedict, Fernández-Armesto and Wilson were not read. An EBSCO Research Starter (Hitchcock and Campion) declines to give a toll, citing contemporary claims of 2,000 to 100,000 and a modern minimum of 7,000 for France.",
+        "zh": "数字据维基百科转述；未读到贝内迪克特、费尔南德斯—阿梅斯托和威尔逊的原著。EBSCO Research Starter（希区柯克、坎皮恩）不给确数，只引当时 2,000 到 10 万的说法和全法至少 7,000 人的现代下限。"
       }
     },
     {
@@ -115,18 +115,6 @@
         "zh": "联合国大会第 68/262 号决议《乌克兰的领土完整》，2014 年 3 月 27 日第 80 次全体会议通过，维基文库文本：执行部分第 5 段强调，2014 年 3 月 16 日在克里米亚自治共和国和塞瓦斯托波尔市举行的公投无效，不能作为改变其地位的依据。"
       },
       "url": "https://en.wikisource.org/wiki/United_Nations_General_Assembly_Resolution_68/262"
-    },
-    {
-      "id": "S13",
-      "text": {
-        "en": "Wikipedia, 'United Nations General Assembly Resolution 68/262' (read December 2026), vote table citing the UN Digital Library record: 100 in favour, 11 against, 58 abstentions, 24 absent.",
-        "zh": "维基百科《联合国大会第 68/262 号决议》（2026 年 12 月阅读），表决表引用联合国数字图书馆记录：100 票赞成、11 票反对、58 票弃权、24 国缺席。"
-      },
-      "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_68/262",
-      "note": {
-        "en": "The UN Digital Library and press pages refused automated reading; the vote is taken from Wikipedia's table, which cites the UN record.",
-        "zh": "联合国数字图书馆和新闻页面拒绝自动读取；表决数字取自维基百科的表格，该表引用联合国记录。"
-      }
     },
     {
       "id": "S14",
@@ -288,8 +276,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/International_recognition_of_Kosovo",
       "note": {
-        "en": "No neutral official register of recognitions exists; the Kosovo and Serbian government lists were not read directly.",
-        "zh": "没有中立的官方承认名录；科索沃、塞尔维亚两国政府的名单未直接读到。"
+        "en": "As summarised by Wikipedia; no neutral official register of recognitions exists, and the Kosovo and Serbian government lists were not readable.",
+        "zh": "据维基百科转述；没有中立的官方承认名单，科索沃和塞尔维亚政府的名单无法读取。"
       }
     },
     {
@@ -340,8 +328,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum",
       "note": {
-        "en": "The Electoral Commission and House of Commons Library pages refused automated reading; the 51.9% / 48.1% split also appears in a Commons Library listing seen in search results.",
-        "zh": "选举委员会和下议院图书馆的页面拒绝自动读取；51.9% 对 48.1% 也见于搜索结果中的下议院图书馆条目。"
+        "en": "As summarised by Wikipedia; the Electoral Commission and House of Commons Library pages refused automated reading.",
+        "zh": "据维基百科转述；选举委员会和下议院图书馆的页面拒绝自动读取。"
       }
     },
     {
@@ -1008,8 +996,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna",
       "note": {
-        "en": "Wikipedia only; Şakul, Podhorodecki and Ágoston were not read.",
-        "zh": "只读到维基百科；沙库尔、波多霍罗德茨基和阿戈斯顿的著作未读到。"
+        "en": "Troop numbers as summarised by Wikipedia (Şakul, Podhorodecki and Ágoston not read); the dates are confirmed by [S500] and [S501], whose own troop figures differ.",
+        "zh": "兵力数字据维基百科转述（未读沙库尔、波德霍罗德茨基和阿戈斯顿）；日期由 [S500]、[S501] 证实，二者的兵力数字各不相同。"
       }
     },
     {
@@ -1020,8 +1008,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Partitions_of_Poland",
       "note": {
-        "en": "Wikipedia only; Davies's God's Playground and Lukowski and Zawadzki were not read.",
-        "zh": "只读到维基百科；戴维斯《上帝的游乐场》、卢科夫斯基与扎瓦茨基的著作未读到。"
+        "en": "Area and population figures as summarised by Wikipedia (Davies and Lukowski and Zawadzki not read). The shares of the first partition in the book follow [S503].",
+        "zh": "面积和人口数字据维基百科转述（未读戴维斯、卢科夫斯基与扎瓦兹基）。正文第一次瓜分的比例依 [S503]。"
       }
     },
     {
@@ -1032,8 +1020,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Massacre_of_Praga",
       "note": {
-        "en": "Wikipedia only; Bodart, Duffy and Zamoyski were not read. Zamoyski attributes the 20,000 to a Russian estimate.",
-        "zh": "只读到维基百科；博达尔、达菲和扎莫伊斯基的著作未读到。扎莫伊斯基说 2 万是俄方的估计。"
+        "en": "Bodart's 12,000 as summarised by Wikipedia; the range in the book follows [S504].",
+        "zh": "博达尔的 1.2 万据维基百科转述；正文的区间依 [S504]。"
       }
     },
     {
@@ -1052,8 +1040,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Reign_of_Terror",
       "note": {
-        "en": "Wikipedia only; Greer's statistical study was not read. The article's own introduction gives a higher range (10,000–20,000) for deaths without trial.",
-        "zh": "只读到维基百科；格里尔的统计研究未读到。条目导言对未经审判的死亡给出更高的区间（1 万到 2 万）。"
+        "en": "Greer's 16,594 and 2,639 as summarised by Wikipedia; Greer's study was not read. [S505] gives the rounded totals used in the book.",
+        "zh": "格里尔的 16,594 和 2,639 据维基百科转述，未读格里尔原著。正文用 [S505] 的取整数。"
       }
     },
     {
@@ -1064,8 +1052,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/War_in_the_Vend%C3%A9e",
       "note": {
-        "en": "Wikipedia only; Hussenet and Tilly were not read.",
-        "zh": "只读到维基百科；于斯内和蒂利的著作未读到。"
+        "en": "As summarised by Wikipedia; Hussenet and Tilly were not read, and no readable scholarly page giving these figures was found.",
+        "zh": "据维基百科转述；未读于塞内和蒂利的原著，也没有找到可读的、给出这些数字的学术页面。"
       }
     },
     {
@@ -1076,8 +1064,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Haitian_Revolution",
       "note": {
-        "en": "Wikipedia only; Girard and the other works it cites were not read.",
-        "zh": "只读到维基百科；吉拉尔等人的著作未读到。"
+        "en": "As summarised by Wikipedia (Girard not read): the 1802 yellow-fever deaths, the killings of 1804 and the 1825 indemnity. The 1789 population figures in the book follow the census as given in [S506].",
+        "zh": "据维基百科转述（未读吉拉尔）：1802 年黄热病死亡、1804 年的杀戮和 1825 年的赔款。正文 1789 年的人口数依 [S506] 所引普查。"
       }
     },
     {
@@ -1088,8 +1076,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Siege_of_Jaffa",
       "note": {
-        "en": "Wikipedia only; it does not name the sources for the two figures, so both are given.",
-        "zh": "只读到维基百科；条目没有写明两个数字各出自哪里，所以两个都列出。"
+        "en": "As summarised by Wikipedia; it does not name the sources for the two figures, so both are given. No readable scholarly page was found.",
+        "zh": "据维基百科转述；条目没有注明两个数字的出处，故两者并列。没有找到可读的学术页面。"
       }
     },
     {
@@ -1100,8 +1088,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia",
       "note": {
-        "en": "Wikipedia only; Clodfelter, Bodart and Bogdanovich were not read.",
-        "zh": "只读到维基百科；克洛德费尔特、博达尔和波格丹诺维奇的著作未读到。"
+        "en": "The dead as summarised by Wikipedia (Clodfelter, Bodart and Bogdanovich not read); the size of the first wave and the dates follow [S508].",
+        "zh": "死亡人数据维基百科转述（未读克洛德费尔特、博达尔和博格达诺维奇）；第一波兵力和日期依 [S508]。"
       }
     },
     {
@@ -1201,18 +1189,6 @@
       }
     },
     {
-      "id": "S302",
-      "text": {
-        "en": "Wikipedia, 'Great Famine (Ireland)' (read December 2026): the famine lasted from 1845 to 1852; between 775,000 and 1.5 million people died, roughly one million excess deaths in the most cited estimate, and over one million more emigrated; Ireland's population fell by 20–25% between 1841 and 1871.",
-        "zh": "维基百科《爱尔兰大饥荒》（2026 年 12 月阅读）：饥荒从 1845 年持续到 1852 年；死亡人数在 77.5 万到 150 万之间，最常被引用的估计是约 100 万超额死亡，另有 100 多万人移居海外；1841 到 1871 年间，爱尔兰人口减少了 20% 到 25%。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. The article cites Kinealy, Ross and Ó Gráda for these figures.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。条目为这些数字引用了金尼利、罗斯和奥格拉达。"
-      }
-    },
-    {
       "id": "S303",
       "text": {
         "en": "Wikipedia, 'Circassian genocide' (read December 2026): Russia's conquest of the north-west Caucasus ended in 1864; Karpat (1985) estimates that as many as 1.5 million Circassians fled or were driven to the Ottoman Empire and only about half survived the journey; Ottoman records count more than a million arrivals from the Caucasus by 1879, nearly half of whom died of disease on the Black Sea shores; Russia officially describes the events as a mass migration and denies that genocide took place; Georgia's parliament recognised them as genocide on 20 May 2011; 21 May is the Circassian day of mourning.",
@@ -1220,8 +1196,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Circassian_genocide",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. Figures are contested; the article also reports much lower counts from Russian records.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。数字有争议；条目也列出了俄国记录中低得多的数字。"
+        "en": "The 1.5 million (Karpat) as summarised by Wikipedia; Karpat was not read. A recent scholarly estimate for 1864 is much lower, see [S512].",
+        "zh": "150 万（卡尔帕特）据维基百科转述，未读卡尔帕特原著。较新的学术估计（1864 年）低得多，见 [S512]。"
       }
     },
     {
@@ -1232,8 +1208,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Batak_massacre",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
+        "en": "The range of estimates (1,200 to 8,000) as summarised by Wikipedia; the main figures follow Schuyler's report [S513].",
+        "zh": "估计区间（1,200 到 8,000）据维基百科转述；主要数字依斯凯勒的报告 [S513]。"
       }
     },
     {
@@ -1244,8 +1220,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Pogroms_in_the_Russian_Empire",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
+        "en": "The 2 million emigrants as summarised by Wikipedia; the works it cites were not read.",
+        "zh": "200 万移民据维基百科转述；未读其引用的原著。"
       }
     },
     {
@@ -1256,8 +1232,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Berlin_Conference",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. The 90% figure is cited there to Britannica, 'Scramble for Africa'.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。90% 这个数字条目引自《不列颠百科全书》“瓜分非洲”条。"
+        "en": "As summarised by Wikipedia; the count of fourteen is confirmed by [S516].",
+        "zh": "据维基百科转述；14 国由 [S516] 证实。"
       }
     },
     {
@@ -1268,8 +1244,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. The size of the decline and whether it was a genocide are both debated.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。人口减少的规模、是否构成种族灭绝，史学界都有争论。"
+        "en": "As summarised by Wikipedia; Hochschild, Vansina and the other works it cites were not read, and no readable scholarly page was found. The size of the decline and whether it was a genocide are both debated.",
+        "zh": "据维基百科转述；未读霍克希尔德、范西纳等原著，也没有找到可读的学术页面。人口下降的幅度、是否构成种族灭绝都有争论。"
       }
     },
     {
@@ -1296,8 +1272,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/World_War_I_casualties",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. The scholarly tables (Prost, 1914-1918-online, 'War Losses') could not be read: the site blocked automated access.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。学术统计表（普罗斯特，《一战国际百科全书》“战争损失”条）网站拦截了自动访问，没有读到。"
+        "en": "As summarised by Wikipedia; the scholarly tables (Prost, 1914-1918-online) blocked automated reading.",
+        "zh": "据维基百科转述；学术统计表（普罗斯特、1914-1918-online）拒绝自动读取。"
       }
     },
     {
@@ -1356,8 +1332,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Trianon",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. The 28% and 36% are marked 'citation needed' there; [S315] gives the rounded 'about two-thirds' lost.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。28% 和 36% 两个数在条目里标着“需要来源”；[S315] 给出“约三分之二”的取整说法。"
+        "en": "As summarised by Wikipedia; Tóth and the census studies it cites were not read, and no readable page gives 3.3 million.",
+        "zh": "据维基百科转述；未读托特和它引用的普查研究，没有可读页面给出 330 万。"
       }
     },
     {
@@ -1368,8 +1344,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Population_exchange_between_Greece_and_Turkey",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. Many of the Orthodox Christians had already fled in 1922; the convention made their departure permanent.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。许多东正教徒在 1922 年已经逃离；公约使这次离开成为永久。"
+        "en": "The 1.2 million Orthodox Christians as summarised by Wikipedia; Greece's 1926 census counted 1.1 million refugees [S517].",
+        "zh": "120 万东正教徒据维基百科转述；希腊 1926 年人口普查统计难民 110 万 [S517]。"
       }
     },
     {
@@ -1380,32 +1356,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Burning_of_Smyrna",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
-      }
-    },
-    {
-      "id": "S319",
-      "text": {
-        "en": "Wikipedia, 'Yalova Peninsula massacres' (read December 2026): in 1920–1921, mostly from March to May 1921, Greek, Armenian and Circassian bands, assisted at times by Greek troops, attacked the Muslim villages of the Yalova–Gemlik peninsula; an Inter-Allied commission of inquiry reported on 23 May 1921 'a systematic plan of destruction of Turkish villages and extinction of the Muslim population'; Arnold Toynbee put the dead at about 300 from April to July 1921; during its retreat in August–September 1922 the Greek army carried out a scorched-earth policy and massacres against Turkish inhabitants.",
-        "zh": "维基百科《亚洛瓦半岛屠杀》（2026 年 12 月阅读）：1920 到 1921 年，主要在 1921 年 3 至 5 月，希腊人、亚美尼亚人和切尔克斯人的武装团伙在希腊军队不时协助下袭击亚洛瓦—盖姆利克半岛的穆斯林村庄；1921 年 5 月 23 日，协约国联合调查委员会报告说存在“摧毁土耳其村庄、消灭穆斯林人口的系统计划”；阿诺德·汤因比估计 1921 年 4 至 7 月约有 300 人被杀；1922 年 8 至 9 月撤退时，希腊军队对土耳其居民实行焦土政策并进行屠杀。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Yalova_Peninsula_massacres",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. Estimates of the dead differ widely; Ottoman and Turkish documents give far higher figures.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。死亡估计差别很大；奥斯曼和土耳其文献给出的数字高得多。"
-      }
-    },
-    {
-      "id": "S320",
-      "text": {
-        "en": "Wikipedia, 'Holodomor' (read December 2026): more recent scholarship estimates between 3.5 and 5 million victims in Ukraine; a joint statement to the United Nations signed by 25 countries in November 2003 gave 7 to 10 million.",
-        "zh": "维基百科《乌克兰大饥荒（霍洛多莫尔）》（2026 年 12 月阅读）：较新的研究估计乌克兰的遇难者在 350 万到 500 万之间；2003 年 11 月由 25 国签署、提交联合国的联合声明给出的数字是 700 万到 1,000 万。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Holodomor",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. The Harvard Ukrainian Research Institute's demographic pages (3.9 million excess deaths, 1932–1934) refused automated access and were read only as a search summary, so they are not cited.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。哈佛乌克兰研究所的人口学页面（1932—1934 年超额死亡 390 万）拦截了自动访问，只看到搜索摘要，所以不引用。"
+        "en": "The range as summarised by Wikipedia (Naimark and Mansel not read); the dates are confirmed by [S519], which gives a single estimate of 100,000.",
+        "zh": "区间据维基百科转述（未读奈马克和曼塞尔）；日期由 [S519] 证实，它只给出 10 万一个估计。"
       }
     },
     {
@@ -1416,20 +1368,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Holodomor_in_modern_politics",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. The same article also gives 35 countries as of January 2025; the later count is used.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。同一条目还写着截至 2025 年 1 月为 35 国；这里用较新的数字。"
-      }
-    },
-    {
-      "id": "S322",
-      "text": {
-        "en": "Wikipedia, 'Soviet famine of 1930–1933' (read December 2026): an estimated 5.7 to 8.7 million people died of starvation across the Soviet Union, among them Kazakhs, Russians and others as well as Ukrainians.",
-        "zh": "维基百科《1930—1933 年苏联饥荒》（2026 年 12 月阅读）：全苏联估计有 570 万到 870 万人饿死，除乌克兰人外，还有哈萨克人、俄罗斯人和其他民族。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
+        "en": "As summarised by Wikipedia; no parliamentary or government register of recognitions was readable.",
+        "zh": "据维基百科转述；没有读到议会或政府的承认名单。"
       }
     },
     {
@@ -1440,8 +1380,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Great_Purge",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. 681,692 is the NKVD's own count of death sentences carried out, from its archives.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。681,692 是内务人民委员部档案里自己统计的执行死刑人数。"
+        "en": "681,692 (the NKVD's own count) and 1.2 million as summarised by Wikipedia; [S524] gives 681,000 shot and ties it to Order 00447, [S525] gives more than 700,000 executed.",
+        "zh": "681,692（内务人民委员部自己的统计）和 120 万据维基百科转述；[S524] 给出 68.1 万人被枪决并把它归于第 00447 号命令，[S525] 给出 70 多万人被处决。"
       }
     },
     {
@@ -1501,54 +1441,6 @@
       "url": "https://www.hmd.org.uk/learn-about-the-holocaust-and-genocides/nazi-persecution/disabled-people/"
     },
     {
-      "id": "S330",
-      "text": {
-        "en": "Wikipedia, 'Deportation of the Crimean Tatars' (read December 2026): on 18–20 May 1944 the Soviet authorities deported at least 191,044 Crimean Tatars from Crimea; death estimates range from about 18% of the deportees (Ediev) through 27% (an official NKVD report) to 46% (Crimean Tatar estimates cited by Human Rights Watch); the Soviet government punished ten peoples collectively, among them Chechens and Ingush, Balkars, Karachays, Kalmyks, Meskhetian Turks, Germans and Greeks; Ukraine and several other states have recognised the deportation as genocide.",
-        "zh": "维基百科《克里米亚鞑靼人被驱逐》（2026 年 12 月阅读）：1944 年 5 月 18 至 20 日，苏联当局把至少 191,044 名克里米亚鞑靼人驱逐出克里米亚；死亡估计从被驱逐者的约 18%（叶季耶夫）、27%（内务人民委员部的一份官方报告）到 46%（人权观察引述的克里米亚鞑靼人估计）不等；苏联政府对十个民族实行了集体惩罚，包括车臣人和印古什人、巴尔卡尔人、卡拉恰伊人、卡尔梅克人、梅斯赫特突厥人、德意志人和希腊人；乌克兰和其他一些国家已承认这次驱逐是种族灭绝。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Deportation_of_the_Crimean_Tatars",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
-      }
-    },
-    {
-      "id": "S331",
-      "text": {
-        "en": "Wikipedia, 'Coventry Blitz' (read December 2026): in the raid of the night of 14–15 November 1940 an estimated 568 people were killed; the exact figure was never confirmed.",
-        "zh": "维基百科《考文垂大轰炸》（2026 年 12 月阅读）：1940 年 11 月 14 日夜到 15 日晨的空袭中，估计有 568 人遇难；确切人数始终没有核实。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Coventry_Blitz",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
-      }
-    },
-    {
-      "id": "S332",
-      "text": {
-        "en": "Wikipedia, 'Rotterdam Blitz' (read December 2026): the bombing of 14 May 1940 destroyed the historic centre of Rotterdam; around 900 people were killed (an official list of 2022 counts at least 1,150 deaths over the days of fighting, soldiers included) and about 85,000 were left homeless.",
-        "zh": "维基百科《鹿特丹轰炸》（2026 年 12 月阅读）：1940 年 5 月 14 日的轰炸摧毁了鹿特丹的老城区；约 900 人遇难（2022 年公布的官方名单统计，连同军人在内，这几天的战斗中至少 1,150 人死亡），约 8.5 万人无家可归。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Rotterdam_Blitz",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
-      }
-    },
-    {
-      "id": "S333",
-      "text": {
-        "en": "Wikipedia, 'Bombing of Hamburg in World War II' (read December 2026): Operation Gomorrah, 24 July to 3 August 1943, with the firestorm on the night of 27–28 July; estimates of the dead run from 34,000 to 40,000, and the most accepted single figure is now 37,000 (Overy, 2013); 214,350 of 414,500 dwellings were destroyed.",
-        "zh": "维基百科《二战中的汉堡轰炸》（2026 年 12 月阅读）：“蛾摩拉行动”，1943 年 7 月 24 日至 8 月 3 日，7 月 27 日夜到 28 日形成火风暴；死亡估计在 3.4 万到 4 万之间，目前最被接受的数字是 3.7 万（奥弗里，2013）；41.45 万处住宅中有 21.435 万处被毁。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Bombing_of_Hamburg_in_World_War_II",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
-      }
-    },
-    {
       "id": "S334",
       "text": {
         "en": "Dresden Historians' Commission, final report (17 March 2010), as reported by DPA in The Local (Germany), 'Official report: Dresden bombing killed 25,000': up to 25,000 people were killed in the Allied bombing of Dresden on 13–15 February 1945; far-right groups have claimed up to 500,000.",
@@ -1572,8 +1464,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Flight_and_expulsion_of_Germans_(1944%E2%80%931950)",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. The article also attributes a figure of up to 2.5 million to the German government.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。条目也提到德国政府给出过最高 250 万的数字。"
+        "en": "The death range (500,000 to 2 million) as summarised by Wikipedia; Haar and the West German government's study were not read. [S532] says the dead were never reliably counted.",
+        "zh": "死亡区间（50 万到 200 万）据维基百科转述；未读哈尔和西德政府的研究。[S532] 说死者从未得到可靠统计。"
       }
     },
     {
@@ -1584,32 +1476,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Evacuation_of_East_Prussia",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
-      }
-    },
-    {
-      "id": "S338",
-      "text": {
-        "en": "Wikipedia, 'Operation Hannibal' (read December 2026): from 23 January to 8 May 1945 German ships carried civilians and soldiers from Pillau, Gotenhafen, Hela and Danzig to Kiel, Swinemünde, Eckernförde and German-occupied Denmark; the Wilhelm Gustloff, sunk by the Soviet submarine S-13 on 30 January 1945, took possibly as many as 9,500 people with her, and the Goya, sunk on 16 April, over 6,000.",
-        "zh": "维基百科《汉尼拔行动》（2026 年 12 月阅读）：1945 年 1 月 23 日至 5 月 8 日，德国船只把平民和军人从皮劳、格丁根港、海尔和但泽运往基尔、斯维讷明德、埃克恩弗德和德占丹麦；1 月 30 日被苏联潜艇 S-13 击沉的“威廉·古斯特洛夫号”上可能有多达 9,500 人遇难，4 月 16 日被击沉的“戈雅号”上有 6,000 多人遇难。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Operation_Hannibal",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
-      }
-    },
-    {
-      "id": "S339",
-      "text": {
-        "en": "Wikipedia, 'Brno death march' (read December 2026): from the night of 30 May 1945 Czechoslovak guards drove the German inhabitants of Brno south on foot through Rajhrad to the camp at Pohořelice and towards the Austrian border near Mikulov; police reports give 18,072 people deported; deaths from the march and imprisonment are generally put at 1,700 to 2,000, while official records of 1945 list 649 deaths on Czech territory and Sudeten German sources give up to 8,000.",
-        "zh": "维基百科《布尔诺死亡行军》（2026 年 12 月阅读）：1945 年 5 月 30 日夜起，捷克斯洛伐克看守押着布尔诺的德意志居民步行南下，经拉伊赫拉德到波霍热利采的营地，再往米库洛夫附近的奥地利边境；警方报告记录被驱逐者 18,072 人；行军和关押造成的死亡一般估计为 1,700 到 2,000 人，1945 年的官方记录在捷克境内登记了 649 人死亡，苏台德德意志人方面的说法则高达 8,000 人。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Brno_death_march",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. The figures are contested on both sides.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。双方对这些数字都有争议。"
+        "en": "As summarised by Wikipedia; no readable source gives 800,000–900,000 (popular accounts give more than a million for the whole evacuation).",
+        "zh": "据维基百科转述；没有可读来源给出 80 万到 90 万（通俗读物说整个撤离超过 100 万人）。"
       }
     },
     {
@@ -1620,8 +1488,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Iron_Curtain_speech",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
+        "en": "Stalin's reply as summarised by Wikipedia; the speech itself is [S535].",
+        "zh": "斯大林的回应据维基百科转述；演讲原文见 [S535]。"
       }
     },
     {
@@ -1672,8 +1540,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
+        "en": "As summarised by Wikipedia; Britannica, the UK National Archives and the Hungarian statistical office refused automated reading.",
+        "zh": "据维基百科转述；大英百科、英国国家档案馆和匈牙利统计局拒绝自动读取。"
       }
     },
     {
@@ -1697,18 +1565,6 @@
       }
     },
     {
-      "id": "S349",
-      "text": {
-        "en": "Wikipedia, 'Helsinki Accords' (read December 2026): the Final Act of the Conference on Security and Co-operation in Europe was signed in Helsinki on 1 August 1975 by 35 states, including the United States and Canada; its ten principles include the inviolability of frontiers, territorial integrity and respect for human rights; it was not a binding treaty.",
-        "zh": "维基百科《赫尔辛基协议》（2026 年 12 月阅读）：欧洲安全与合作会议的《最后文件》于 1975 年 8 月 1 日在赫尔辛基由 35 个国家签署，美国和加拿大也在其中；它的十项原则包括边界不可侵犯、领土完整和尊重人权；它不是有约束力的条约。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Helsinki_Accords",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. The OSCE's own page confirms the date of signature, 1 August 1975.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。欧安组织自己的页面证实签署日期为 1975 年 8 月 1 日。"
-      }
-    },
-    {
       "id": "S350",
       "text": {
         "en": "Malcolm Sutton, 'An Index of Deaths from the Conflict in Ireland', CAIN Archive, Ulster University, summary tables: 3,532 deaths in all; by status, 1,840 civilians, 1,114 British security forces, 11 Irish security forces, 397 republican and 170 loyalist paramilitaries; by organisation responsible, republican paramilitaries 2,058, loyalist paramilitaries 1,027 and British security forces 366.",
@@ -1728,8 +1584,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Algerian_War",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
+        "en": "As summarised by Wikipedia; Horne and the other works it cites were not read. An EBSCO Research Starter gives estimates of war deaths up to two million and a consensus of 'less than a million'.",
+        "zh": "据维基百科转述；未读霍恩等原著。EBSCO Research Starter 给出的战争死亡估计最高 200 万，共识是“不到 100 万”。"
       }
     },
     {
@@ -1752,8 +1608,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Partition_of_India",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
+        "en": "As summarised by Wikipedia; Talbot and Singh were not read. Other scholarly estimates of the dead are higher (a 2018 Harvard study gives 2.3 to 3.2 million), not read in full.",
+        "zh": "据维基百科转述；未读塔尔博特和辛格原著。其他学术估计更高（2018 年哈佛的研究给出 230 万到 320 万），未读全文。"
       }
     },
     {
@@ -1764,8 +1620,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Year_of_Africa",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
+        "en": "As summarised by Wikipedia; UN Africa Renewal and other pages could not be fetched.",
+        "zh": "据维基百科转述；联合国《非洲复兴》等页面无法读取。"
       }
     },
     {
@@ -1777,18 +1633,6 @@
       "url": "https://www.gov.uk/government/news/statement-to-parliament-on-settlement-of-mau-mau-claims"
     },
     {
-      "id": "S356",
-      "text": {
-        "en": "Wikipedia, 'Mau Mau rebellion' (read December 2026): the main conflict ran from October 1952 to October 1956; it caused at least 11,000 deaths, with some estimates considerably higher (12,000–20,000+, David Anderson, 2005); 1,090 Kenyans were executed by hanging.",
-        "zh": "维基百科《茅茅起义》（2026 年 12 月阅读）：主要冲突从 1952 年 10 月持续到 1956 年 10 月；造成至少 1.1 万人死亡，有些估计高得多（1.2 万到 2 万以上，大卫·安德森，2005）；1,090 名肯尼亚人被处以绞刑。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion",
-      "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。"
-      }
-    },
-    {
       "id": "S357",
       "text": {
         "en": "Wikipedia, 'Turkish invasion of Cyprus' (read December 2026): on 15 July 1974 sections of the Cypriot National Guard led by Greek officers, on the orders of the military government in Athens and with EOKA B, overthrew the government of Cyprus; on 20 July Turkish forces landed at Kyrenia, the day the UN Security Council unanimously adopted resolution 353 demanding a ceasefire; after a second offensive in August, which Turkey called its 'Second Peace Operation', Turkey held about 36–37% of the island; about 150,000–200,000 Greek Cypriots were displaced, and 50,000–60,000 Turkish Cypriots moved to the north.",
@@ -1796,8 +1640,440 @@
       },
       "url": "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus",
       "note": {
-        "en": "Read on Wikipedia only, used as an index; the underlying works were not read. Figures differ between sections of the article.",
-        "zh": "只在维基百科读到，作索引用；没有读到它引用的原著。条目各部分的数字不尽一致。"
+        "en": "The Greek Cypriot range and the Turkish Cypriot figures as summarised by Wikipedia; the 36% and the date are confirmed by [S538].",
+        "zh": "希族塞人的区间和土族塞人的数字据维基百科转述；36% 和日期由 [S538] 证实。"
+      }
+    },
+    {
+      "id": "S500",
+      "text": {
+        "en": "German History in Documents and Images (German Historical Institute, Washington), 'The Battle of Kahlenberg: Imperial Troops Defeat the Turks on September 12, 1683', editorial introduction: the relief battle was fought on 12 September 1683; the combined relief army numbered about 80,000; roughly 150,000 Ottoman troops laid siege to Vienna.",
+        "zh": "《德国历史文献与图像》（华盛顿德国历史研究所），《卡伦山之战：帝国军队于 1683 年 9 月 12 日击败土耳其人》编者导言：解围之战发生在 1683 年 9 月 12 日；联合解围军约 8 万人；约 15 万奥斯曼军队围攻维也纳。"
+      },
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-battle-of-kahlenberg-imperial-troops-defeat-the-turks-on-september-12-1683-late-17th-century",
+      "note": {
+        "en": "Its Ottoman figure (150,000) is higher than the campaign force given in [S219]; the book gives the range.",
+        "zh": "它给出的奥斯曼兵力（15 万）高于 [S219] 的出征兵力；正文列区间。"
+      }
+    },
+    {
+      "id": "S501",
+      "text": {
+        "en": "Douglas Clark Baxter, 'Defeat of the Ottomans at Vienna', EBSCO Research Starters (2022): the siege lasted from 14 July to 12 September 1683; the allied relief army numbered perhaps 65,000, a third of them Polish under Jan Sobieski; the Treaty of Karlowitz (1699) recognised Austria's possession of Hungary and Transylvania, while the Ottomans kept Belgrade.",
+        "zh": "道格拉斯·克拉克·巴克斯特，《奥斯曼人在维也纳的失败》，EBSCO Research Starters（2022）：围城从 1683 年 7 月 14 日持续到 9 月 12 日；联军解围部队约 6.5 万人，其中三分之一是扬·索别斯基率领的波兰军；1699 年《卡尔洛维茨条约》承认奥地利拥有匈牙利和特兰西瓦尼亚，奥斯曼保留贝尔格莱德。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/defeat-ottomans-vienna",
+      "note": {
+        "en": "Gives a lower relief-army total than [S500].",
+        "zh": "解围军人数低于 [S500]。"
+      }
+    },
+    {
+      "id": "S502",
+      "text": {
+        "en": "Edward P. Keleher, revised by Carl Rollyson, 'Partitioning of Poland', EBSCO Research Starters: the second partition treaty is dated 23 January 1793; Poland was partitioned a third time on 24 October 1795.",
+        "zh": "爱德华·P. 凯莱赫著、卡尔·罗林森修订，《瓜分波兰》，EBSCO Research Starters：第二次瓜分条约订于 1793 年 1 月 23 日；1795 年 10 月 24 日波兰被第三次瓜分。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/partitioning-poland",
+      "note": {
+        "en": "It says the first partition took about a third of the territory and half of the inhabitants; [S503] says about a third of each, which the book follows.",
+        "zh": "它说第一次瓜分拿走约三分之一领土和一半居民；[S503] 说两者都约三分之一，正文采用后者。"
+      }
+    },
+    {
+      "id": "S503",
+      "text": {
+        "en": "German History in Documents and Images (German Historical Institute, Washington), 'The Partitions of Poland, 1772–1795', editorial introduction: the first partition deprived the Commonwealth of approximately one third of its population and almost one third of its land area; the remnants were divided by agreement on 24 October 1795.",
+        "zh": "《德国历史文献与图像》（华盛顿德国历史研究所），《瓜分波兰，1772—1795》编者导言：第一次瓜分使联邦失去约三分之一的人口和近三分之一的领土；1795 年 10 月 24 日，三国以协议瓜分了余下的部分。"
+      },
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-partitions-of-poland-1772-1795"
+    },
+    {
+      "id": "S504",
+      "text": {
+        "en": "Piotr Bejrowski, 'The Massacre of Warsaw's Praga District (4 November 1794)', Polish History (Polish History Museum): Russian troops under Alexander Suvorov stormed Praga on 4 November 1794; the number of victims is estimated at between 13,000 and 20,000.",
+        "zh": "彼得·贝伊罗夫斯基，《华沙布拉加区大屠杀（1794 年 11 月 4 日）》，波兰历史博物馆“波兰历史”网站：1794 年 11 月 4 日，苏沃洛夫率领的俄军攻入布拉加；遇难者估计在 1.3 万到 2 万人之间。"
+      },
+      "url": "https://polishhistory.pl/the-massacre-of-warsaws-praga-district-4-november-1794/",
+      "note": {
+        "en": "Both ends of the range come from this one page, which gives them as the span of estimates. [S221] (Wikipedia) adds Bodart's 12,000 residents.",
+        "zh": "区间两端都出自这一页，它把两者作为估计的范围给出。[S221]（维基百科）另记博达尔统计的居民 1.2 万人。"
+      }
+    },
+    {
+      "id": "S505",
+      "text": {
+        "en": "Yisroel Silverstein, 'Reign of Terror', EBSCO Research Starters (2020): approximately 17,000 people were officially executed during the Terror, and another 10,000 died following imprisonment.",
+        "zh": "伊斯罗尔·西尔弗斯坦，《恐怖统治》，EBSCO Research Starters（2020）：恐怖统治期间约 1.7 万人被正式处决，另有约 1 万人死于关押之后。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/reign-terror",
+      "note": {
+        "en": "Rounds Greer's count of official death sentences carried out (16,594, as summarised by Wikipedia in [S223]) to about 17,000.",
+        "zh": "把格里尔统计的已执行正式死刑数（16,594，据 [S223] 维基百科转述）取整为约 1.7 万。"
+      }
+    },
+    {
+      "id": "S506",
+      "text": {
+        "en": "David Geggus, 'Kongomania and the Haitian Revolution', The Americas 81, no. 2 (April 2024), Cambridge University Press: the last true colonial census of Saint-Domingue, for 1789, counted 434,429 slaves, 30,831 whites and 24,848 free people of colour.",
+        "zh": "戴维·杰格斯，《“刚果热”与海地革命》，《美洲》第 81 卷第 2 期（2024 年 4 月），剑桥大学出版社：圣多明各最后一次真正的殖民地人口普查（1789 年）统计奴隶 434,429 人、白人 30,831 人、自由有色人 24,848 人。"
+      },
+      "url": "https://www.cambridge.org/core/product/F7527BEF0462BEC2D7FD720B094B36FC",
+      "note": {
+        "en": "Census counts; Wikipedia's rounder figures ([S225]) are higher.",
+        "zh": "这是普查数字；维基百科（[S225]）的取整数更高。"
+      }
+    },
+    {
+      "id": "S507",
+      "text": {
+        "en": "Tyler Biscontini, 'Hispaniola', EBSCO Research Starters: on 22 August 1791 enslaved people across Saint-Domingue revolted; on 1 January 1804 the formerly enslaved founded the Republic of Haiti.",
+        "zh": "泰勒·比斯孔蒂尼，《伊斯帕尼奥拉岛》，EBSCO Research Starters：1791 年 8 月 22 日，圣多明各各地的被奴役者起义；1804 年 1 月 1 日，昔日的被奴役者建立海地共和国。"
+      },
+      "url": "https://www.ebsco.com/research-starters/geography-and-cartography/hispaniola"
+    },
+    {
+      "id": "S508",
+      "text": {
+        "en": "John G. Gallaher and Michael Witkoski, 'Napoleon Invades Russia', EBSCO Research Starters: about 440,000 troops crossed into Russia in June 1812; Napoleon entered Moscow on 14 September and left it on 19 October; of an army of about half a million, a mere 30,000 men returned.",
+        "zh": "约翰·G. 加拉赫、迈克尔·维特科斯基，《拿破仑入侵俄国》，EBSCO Research Starters：1812 年 6 月约 44 万军队进入俄国；拿破仑 9 月 14 日进入莫斯科，10 月 19 日撤出；约 50 万大军中只有 3 万人回来。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/napoleon-invades-russia",
+      "note": {
+        "en": "Gives no count of the dead; the 300,000–350,000 dead stay on [S227] (Wikipedia).",
+        "zh": "没有给出死亡人数；30 万到 35 万死者仍据 [S227]（维基百科）。"
+      }
+    },
+    {
+      "id": "S509",
+      "text": {
+        "en": "John Crowley (University College Cork), 'The Great Irish Famine', RTÉ History, 29 June 2020: the Great Famine of 1845–1852; over a million people perished and a further million and a quarter fled the country.",
+        "zh": "约翰·克劳利（科克大学），《爱尔兰大饥荒》，RTÉ History，2020 年 6 月 29 日：1845—1852 年的大饥荒；超过 100 万人死亡，另有 125 万人离开这个国家。"
+      },
+      "url": "https://www.rte.ie/history/the-great-irish-famine/2020/0629/1150367-the-great-irish-famine"
+    },
+    {
+      "id": "S510",
+      "text": {
+        "en": "Ciarán Ó Murchadha, 'The panicked flood: emigration and the Great Famine', RTÉ History, 11 December 2020: over one million people left Ireland during the famine years proper.",
+        "zh": "基兰·Ó·穆尔哈达，《惊慌的洪流：移民与大饥荒》，RTÉ History，2020 年 12 月 11 日：仅在饥荒年份里，就有 100 多万人离开爱尔兰。"
+      },
+      "url": "https://www.rte.ie/history/post-famine/2020/0903/1163045-the-panicked-flood-emigration-and-the-great-famine"
+    },
+    {
+      "id": "S511",
+      "text": {
+        "en": "Helene O'Keeffe (University College Cork), 'Greatest ravages: the 1851 census and famine mortality', RTÉ History, 15 September 2020: the 1841 census counted 8,175,124 people and the 1851 census 6.55 million, a fall of 1.62 million; excess deaths were at least one million.",
+        "zh": "海伦·奥基夫（科克大学），《最惨重的破坏：1851 年人口普查与饥荒死亡》，RTÉ History，2020 年 9 月 15 日：1841 年普查人口 8,175,124 人，1851 年 655 万人，减少 162 万；超额死亡至少 100 万。"
+      },
+      "url": "https://www.rte.ie/history/post-famine/2020/0915/1165372-greatest-ravages-the-1851-census-and-famine-mortality",
+      "note": {
+        "en": "1.62 million of 8.18 million is about a fifth.",
+        "zh": "818 万中减少 162 万，约为五分之一。"
+      }
+    },
+    {
+      "id": "S512",
+      "text": {
+        "en": "Vladimir Hamed-Troyansky (University of California, Santa Barbara), 'Welcome, Not Welcome: The North Caucasian Diaspora's Attempted Return to Russia since the 1960s' (2023, author's PDF): in 1864 about half a million western Circassians were either expelled or prompted to emigrate to the Ottoman Empire; about 90 percent of the indigenous Circassian population left; about a million Muslims left the North Caucasus for the Ottoman Empire from the late 1850s to the First World War.",
+        "zh": "弗拉基米尔·哈米德—特罗扬斯基（加州大学圣巴巴拉分校），《欢迎与不欢迎：北高加索侨民 1960 年代以来回归俄罗斯的尝试》（2023，作者 PDF）：1864 年约 50 万西切尔克斯人被驱逐或被迫移居奥斯曼帝国；约 90% 的切尔克斯原住民离开；从 1850 年代末到一战，约 100 万穆斯林离开北高加索前往奥斯曼帝国。"
+      },
+      "url": "https://www.global.ucsb.edu/sites/default/files/sitefiles/people/Hamed-Troyansky%202023a.pdf",
+      "note": {
+        "en": "Much lower than the 1.5 million (Karpat) summarised by Wikipedia in [S303]; the book gives both.",
+        "zh": "远低于 [S303] 维基百科转述的 150 万（卡尔帕特）；正文两者并列。"
+      }
+    },
+    {
+      "id": "S513",
+      "text": {
+        "en": "Eugene Schuyler, preliminary report and 'Report on the Massacres and Atrocities in Bulgaria', in US Senate Executive Document 24, 44th Congress, 2nd session, 'Revolt in the Turkish Provinces' (24 January 1877), GovInfo: Batak was attacked on St George's Day (5 May) by bashi-bazouks under Ahmed Aga of Barutin; of the 8,000 inhabitants (between seven and eight thousand in the full report), fully 5,000 perished; 780 houses were burned; about 15,000 were killed in the whole region.",
+        "zh": "尤金·斯凯勒的初步报告与《保加利亚屠杀与暴行报告》，载美国参议院行政文件第 24 号（第 44 届国会第 2 会期）《土耳其诸省的叛乱》（1877 年 1 月 24 日），GovInfo：巴塔克在圣乔治节（5 月 5 日）遭巴鲁廷的艾哈迈德·阿加率领的非正规军袭击；8,000 名居民（正式报告作七八千人）中足有 5,000 人遇难；780 座房屋被烧；整个地区约 1.5 万人被杀。"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-01719_00_00-005-0024-0000/pdf/SERIALSET-01719_00_00-005-0024-0000.pdf",
+      "note": {
+        "en": "A primary report by an eyewitness investigator who visited Batak in 1876.",
+        "zh": "1876 年亲到巴塔克调查者的原始报告。"
+      }
+    },
+    {
+      "id": "S514",
+      "text": {
+        "en": "Eugene M. Avrutin, 'Pogroms in Russia's Borderlands, 1881–1884', in Avrutin and Bemporad (eds), Pogroms: A Documentary History (Oxford University Press, 2021), abstract (University of Illinois): more than 250 anti-Jewish riots erupted in the Russian Empire between 1881 and 1884.",
+        "zh": "尤金·M. 阿夫鲁京，《俄国边疆的屠杀，1881—1884》，载阿夫鲁京、本波拉德编《集体迫害：文献史》（牛津大学出版社，2021），摘要（伊利诺伊大学）：1881 到 1884 年间，俄罗斯帝国发生了 250 多起反犹暴乱。"
+      },
+      "url": "https://experts.illinois.edu/en/publications/pogroms-in-russias-borderlands-1881-1884/",
+      "note": {
+        "en": "Abstract only; the chapter was not read.",
+        "zh": "只读了摘要，未读章节正文。"
+      }
+    },
+    {
+      "id": "S515",
+      "text": {
+        "en": "EBSCO Research Starters, 'Pogroms in Imperial Russia': at least 3,100 Jews were killed in the pogroms of October 1905 alone.",
+        "zh": "EBSCO Research Starters，《俄罗斯帝国的集体迫害》：仅 1905 年 10 月的暴乱中，就至少有 3,100 名犹太人被杀。"
+      },
+      "url": "https://ebsco.com/research-starters/law/pogroms-imperial-russia",
+      "note": {
+        "en": "Higher than the 2,000 for 1903–1906 summarised by Wikipedia in [S305]; the book follows this figure.",
+        "zh": "高于 [S305] 维基百科转述的 1903—1906 年 2,000 人；正文采用此数。"
+      }
+    },
+    {
+      "id": "S516",
+      "text": {
+        "en": "EBSCO Research Starters, 'Berlin Conference and the Partition of Africa': fourteen powers were represented at the conference of 15 November 1884 to 26 February 1885, which divided Africa without consulting its peoples.",
+        "zh": "EBSCO Research Starters，《柏林会议与瓜分非洲》：1884 年 11 月 15 日至 1885 年 2 月 26 日的会议有 14 个国家参加，瓜分非洲时没有征询非洲人民的意见。"
+      },
+      "url": "https://ebsco.com/research-starters/history/berlin-conference-and-partition-africa"
+    },
+    {
+      "id": "S517",
+      "text": {
+        "en": "Michael Schwartz, 'Der griechisch-türkische Bevölkerungsaustausch 1923/24', Bundeszentrale für politische Bildung (German Federal Agency for Civic Education): the convention was signed at Lausanne on 30 January 1923; the Muslims moved from Greece numbered 388,146, about 400,000, or about 356,000 according to Macartney; Greece's 1926 census counted 1.1 million refugees.",
+        "zh": "米夏埃尔·施瓦茨，《1923/24 年希腊—土耳其人口交换》，德国联邦政治教育中心：公约于 1923 年 1 月 30 日在洛桑签订；从希腊迁出的穆斯林为 388,146 人，约 40 万，麦卡特尼的数字约 35.6 万；希腊 1926 年人口普查统计难民 110 万。"
+      },
+      "url": "https://www.bpb.de/themen/migration-integration/regionalprofile/541532/der-griechisch-tuerkische-bevoelkerungsaustausch-1923-24/",
+      "note": {
+        "en": "Both ends of the range for Muslims come from this one page, which reports both estimates.",
+        "zh": "穆斯林人数区间的两端都出自这一页，它同时列出两种估计。"
+      }
+    },
+    {
+      "id": "S518",
+      "text": {
+        "en": "Convention concerning the Exchange of Greek and Turkish Populations, signed at Lausanne on 30 January 1923 (text published by the Ministry of Foreign Affairs of Türkiye): a compulsory exchange from 1 May 1923 of Turkish nationals of the Greek Orthodox religion and Greek nationals of the Muslim religion; the Greek inhabitants of Constantinople and the Muslims of Western Thrace were excluded.",
+        "zh": "《关于希腊和土耳其人口交换的公约》，1923 年 1 月 30 日于洛桑签订（土耳其外交部公布的文本）：自 1923 年 5 月 1 日起，信仰希腊正教的土耳其国民与信仰伊斯兰教的希腊国民强制交换；君士坦丁堡的希腊居民和西色雷斯的穆斯林除外。"
+      },
+      "url": "https://www.mfa.gov.tr/lausanne-peace-treaty-vi_-convention-concerning-the-exchange-of-greek-and-turkish-populations-signed-at-lausanne_.en.mfa"
+    },
+    {
+      "id": "S519",
+      "text": {
+        "en": "JSTOR Daily, 'September 1922: The Great Fire of Smyrna': the fire was reported on 13 September 1922 and had burned out by 22 September; the official Turkish history blames Greeks and Armenians, Greek accounts blame Turkish forces.",
+        "zh": "JSTOR Daily，《1922 年 9 月：士麦那大火》：大火于 1922 年 9 月 13 日见报，到 9 月 22 日烧尽；土耳其官方史书归咎于希腊人和亚美尼亚人，希腊方面的记述归咎于土耳其军队。"
+      },
+      "url": "https://daily.jstor.org/september-1922-the-great-fire-of-smyrna",
+      "note": {
+        "en": "Gives a single estimate of 100,000 dead; the range in the book stays on [S318] (Wikipedia).",
+        "zh": "只给出 10 万死者一个估计；正文的区间仍据 [S318]（维基百科）。"
+      }
+    },
+    {
+      "id": "S520",
+      "text": {
+        "en": "Reports on Atrocities in the Districts of Yalova and Guemlek and in the Ismid Peninsula (British parliamentary paper, 1921), Project Gutenberg: the Inter-Allied Commission's report of 23 May 1921 found that there was a systematic plan of destruction of Turkish villages and extinction of the Muslim population.",
+        "zh": "《关于亚洛瓦、盖姆利克地区和伊兹密特半岛暴行的报告》（英国议会文件，1921），古腾堡计划：协约国联合调查委员会 1921 年 5 月 23 日的报告认定，存在一个摧毁土耳其村庄、消灭穆斯林居民的系统计划。"
+      },
+      "url": "https://gutenberg.org/files/73839/73839-0.txt",
+      "note": {
+        "en": "The commission counted 28 bodies and reported that many villagers had fled to the mountains; no total of the dead is given. The 'about 300' attributed to Toynbee by Wikipedia's article 'Yalova Peninsula massacres' was not found in Toynbee's text and is no longer used.",
+        "zh": "委员会清点到 28 具尸体，并说许多村民逃进了山里，没有给出死亡总数。维基百科“亚洛瓦半岛屠杀”条目归于汤因比的“约 300 人”在汤因比原书中没有找到，正文不再使用。"
+      }
+    },
+    {
+      "id": "S521",
+      "text": {
+        "en": "Arnold J. Toynbee, The Western Question in Greece and Turkey (London, 1922), chapter VII, 'The War of Extermination', Internet Archive full text: Toynbee visited the Yalova district on 24–25 May 1921, quotes the Inter-Allied Commission's report and lists the villages destroyed in April–May 1921.",
+        "zh": "阿诺德·J. 汤因比，《希腊和土耳其的西方问题》（伦敦，1922）第七章《灭绝之战》，互联网档案馆全文：汤因比于 1921 年 5 月 24—25 日到过亚洛瓦地区，引用了协约国调查委员会的报告，并列出 1921 年 4—5 月被毁的村庄。"
+      },
+      "url": "https://archive.org/stream/westernquestioni00toynrich/westernquestioni00toynrich_djvu.txt"
+    },
+    {
+      "id": "S522",
+      "text": {
+        "en": "Omelian Rudnytskyi, Nataliia Levchuk, Oleh Wolowyna, Pavlo Shevchuk and Alla Kovbasiuk, demographic study of the famine losses of 1932–1934 in Ukraine, Demography and Social Economy 2015, no. 1, English abstract: total losses of 4.5 million, of which 3.9 million excess deaths and 0.6 million lost births.",
+        "zh": "奥梅利扬·鲁德尼茨基、娜塔莉娅·列夫丘克、奥列格·沃洛维纳、帕夫洛·舍甫丘克、阿拉·科夫巴修克，1932—1934 年乌克兰饥荒人口损失研究，《人口与社会经济》2015 年第 1 期英文摘要：总损失 450 万，其中超额死亡 390 万，少出生 60 万。"
+      },
+      "url": "https://dse.org.ua/arhcive/24/24_1en.html",
+      "note": {
+        "en": "From the Ptoukha Institute of Demography in Kyiv; the upper end of the range in the book.",
+        "zh": "出自基辅普图哈人口研究所；正文区间的上限。"
+      }
+    },
+    {
+      "id": "S523",
+      "text": {
+        "en": "Andrei Markevich, Natalya Naumenko and Nancy Qian, 'The Causes of Ukrainian Famine Mortality, 1932–33', NBER Working Paper 29089 (2021): excess deaths in Ukraine are estimated from 2.6 million (Meslé et al., 2013) to 3.9 million (Rudnytskyi et al., 2015); total famine mortality estimates for the Soviet Union range from 5 to 10.8 million; about 1 to 1.5 million died in Kazakhstan, mostly Kazakhs.",
+        "zh": "安德烈·马尔克维奇、娜塔莉娅·瑙缅科、钱楠筠，《1932—33 年乌克兰饥荒死亡的原因》，美国国家经济研究局工作论文 29089（2021）：乌克兰超额死亡的估计从 260 万（梅斯莱等，2013）到 390 万（鲁德尼茨基等，2015）；全苏联饥荒死亡的估计从 500 万到 1,080 万；哈萨克斯坦约 100 万到 150 万人死亡，多为哈萨克人。"
+      },
+      "url": "https://www.nber.org/system/files/working_papers/w29089/w29089.pdf",
+      "note": {
+        "en": "The Soviet-wide range (5 to 10.8 million) comes from this one paper's survey of published estimates, both ends.",
+        "zh": "全苏联的区间（500 万到 1,080 万）两端都出自这篇论文对已发表估计的综述。"
+      }
+    },
+    {
+      "id": "S524",
+      "text": {
+        "en": "Paul R. Gregory, Lenin's Brain and Other Tales from the Secret Soviet Archives (Hoover Institution Press, 2008), chapter 5, 'The Great Terror': NKVD Order No. 00447 was announced on 30 July 1937; eighteen months later 681,000 people had been shot.",
+        "zh": "保罗·R. 格雷戈里，《列宁的大脑及其他苏联秘密档案故事》（胡佛研究所出版社，2008）第 5 章《大恐怖》：内务人民委员部第 00447 号命令于 1937 年 7 月 30 日下达；18 个月后，已有 68.1 万人被枪决。"
+      },
+      "url": "https://www.hoover.org/sites/default/files/uploads/documents/Lenins_Brain_Paul_Gregory_43.pdf",
+      "note": {
+        "en": "Gregory ties the 681,000 to the order; the NKVD's statistics summarised in [S323] give 681,692 for all executions of 1937–1938.",
+        "zh": "格雷戈里把 68.1 万归于该命令；[S323] 转述的内务人民委员部统计把 681,692 作为 1937—1938 年全部处决数。"
+      }
+    },
+    {
+      "id": "S525",
+      "text": {
+        "en": "Meduza, '9 questions you're too embarrassed to ask about Stalin's Great Terror', 1 August 2017 (drawing on the Memorial society's research): no fewer than 1.7 million people were arrested, more than 700,000 of whom were executed; Order No. 00447 was signed on 30 July 1937.",
+        "zh": "Meduza，《关于斯大林大恐怖，你不好意思问的 9 个问题》，2017 年 8 月 1 日（依据“纪念”协会的研究）：被捕者不少于 170 万，其中 70 多万人被处决；第 00447 号命令签署于 1937 年 7 月 30 日。"
+      },
+      "url": "https://meduza.io/en/feature/2017/08/01/questions-you-re-too-embarrassed-to-ask-about-stalin-s-great-terror",
+      "note": {
+        "en": "A news outlet, not a scholarly work; used for the lower end of the range only.",
+        "zh": "新闻媒体，不是学术著作；只用作区间下限。"
+      }
+    },
+    {
+      "id": "S526",
+      "text": {
+        "en": "J. Otto Pohl, 'Stalin's genocide against the \"Repressed Peoples\"', Journal of Genocide Research 2, no. 2 (2000), pp. 267–293: the NKVD and NKGB deported the Crimean Tatars between 18 and 20 May 1944; 183,155 were deported, or 194,155 counting 11,000 mobilised men; 19.6 percent of the Crimeans died in exile.",
+        "zh": "J. 奥托·波尔，《斯大林对“被镇压民族”的种族灭绝》，《种族灭绝研究》第 2 卷第 2 期（2000），第 267—293 页：内务人民委员部和国家安全人民委员部于 1944 年 5 月 18 日至 20 日驱逐克里米亚鞑靼人；被驱逐 183,155 人，连同被征召的 1.1 万名男子共 194,155 人；19.6% 的克里米亚被逐者死于流放地。"
+      },
+      "url": "https://www.Gwern.net/doc/history/2000-pohl.pdf"
+    },
+    {
+      "id": "S527",
+      "text": {
+        "en": "Novaya Gazeta Europe, 'Exile and the empire', 18 May 2024: 191,000 Crimean Tatars were deported from 18 May 1944; by official figures about one fifth died in the following year and a half, while Crimean Tatar activists say nearly half.",
+        "zh": "《新报·欧洲》，《流放与帝国》，2024 年 5 月 18 日：自 1944 年 5 月 18 日起，19.1 万克里米亚鞑靼人被驱逐；按官方数字，此后一年半里约五分之一死亡，克里米亚鞑靼活动人士则说接近一半。"
+      },
+      "url": "https://novayagazeta.eu/en/articles/2024/05/18/exile-and-the-empire-en",
+      "note": {
+        "en": "A news report; both ends of the death range appear here, the lower one also in [S526].",
+        "zh": "新闻报道；死亡区间两端都见于此，下限另见 [S526]。"
+      }
+    },
+    {
+      "id": "S528",
+      "text": {
+        "en": "GCHQ, 'The bombing of Coventry in WWII': in the raid of 14–15 November 1940 almost a third of the city was flattened, with 568 people killed and hundreds more injured.",
+        "zh": "英国政府通讯总部（GCHQ），《二战中的考文垂轰炸》：1940 年 11 月 14—15 日的空袭使全城近三分之一被夷平，568 人死亡，数百人受伤。"
+      },
+      "url": "https://www.gchq.gov.uk/information/the-bombing-of-coventry-in-wwii",
+      "note": {
+        "en": "The local history site Historic Coventry gives the same 568 and notes that the exact total was never fixed.",
+        "zh": "地方史网站 Historic Coventry 也给出 568，并说确切总数始终没有定论。"
+      }
+    },
+    {
+      "id": "S529",
+      "text": {
+        "en": "Anne Frank House, 'Germany bombs Rotterdam, the Netherlands surrenders': after the bombing of 14 May 1940, close to 80,000 people were homeless and around 850 people had died.",
+        "zh": "安妮之家，《德国轰炸鹿特丹，荷兰投降》：1940 年 5 月 14 日的轰炸之后，近 8 万人无家可归，约 850 人死亡。"
+      },
+      "url": "https://www.annefrank.org/en/timeline/25/germany-bombs-rotterdam-the-netherlands-surrenders/",
+      "note": {
+        "en": "The Deutsches Historisches Museum (LeMO) gives over 800 civilians dead and 78,000 homeless; an official list of 2022 counts 711 dead on 14 May and 1,150 over 10–14 May (DutchNews, April 2022).",
+        "zh": "德国历史博物馆（LeMO）给出 800 多名平民死亡、7.8 万人无家可归；2022 年的官方名单统计 5 月 14 日死亡 711 人、5 月 10—14 日共 1,150 人（DutchNews，2022 年 4 月）。"
+      }
+    },
+    {
+      "id": "S531",
+      "text": {
+        "en": "Universität Hamburg newsroom, 'Research on Operation Gomorrha 1943', 24 July 2023: Hamburg was bombed between 24 July and 3 August 1943, most destructively on the night of 27 July; the firestorm killed roughly 30,000 people and the raids in all somewhere between 35,000 and 40,000.",
+        "zh": "汉堡大学新闻中心，《1943 年蛾摩拉行动研究》，2023 年 7 月 24 日：1943 年 7 月 24 日至 8 月 3 日汉堡遭轰炸，7 月 27 日夜最惨烈；火焰风暴约造成 3 万人死亡，历次空袭共 3.5 万到 4 万人。"
+      },
+      "url": "https://www.uni-hamburg.de/en/newsroom/im-fokus/2023/0724-80-jahre-feuersturm-althoff.html",
+      "note": {
+        "en": "Both ends of the range come from this one page.",
+        "zh": "区间两端都出自这一页。"
+      }
+    },
+    {
+      "id": "S532",
+      "text": {
+        "en": "Bayerische Landeszentrale für politische Bildungsarbeit, Einsichten und Perspektiven, Themenheft 1/2021, 'Flucht und Vertreibung': the flight and expulsion of Germans, with twelve to fourteen million victims, was one of the largest organised forced migrations in the world; the Brno march of 1945 drove its column about 55 km towards the Austrian border.",
+        "zh": "巴伐利亚州政治教育中心，《洞见与视角》2021 年专题第 1 期《逃亡与驱逐》：德国人的逃亡与被驱逐涉及 1,200 万到 1,400 万人，是世界上规模最大的有组织强制迁移之一；1945 年的布尔诺徒步驱逐把队伍赶向约 55 公里外的奥地利边境。"
+      },
+      "url": "https://www.blz.bayern.de/data/pdf/themenheft-flucht-und-vertreibung-1021-1605-44.pdf",
+      "note": {
+        "en": "Both ends of the 12–14 million range come from this one publication. It says the dead were never reliably counted.",
+        "zh": "1,200 万到 1,400 万区间两端都出自这份出版物。它说死者从未得到可靠统计。"
+      }
+    },
+    {
+      "id": "S533",
+      "text": {
+        "en": "Anne Frank House, 'The Wilhelm Gustloff disaster': the ship was sunk by a Soviet submarine on 30 January 1945; more than 9,000 people died.",
+        "zh": "安妮之家，《威廉·古斯特洛夫号惨剧》：1945 年 1 月 30 日该船被苏联潜艇击沉，9,000 多人死亡。"
+      },
+      "url": "https://www.annefrank.org/en/timeline/224/the-wilhelm-gustloff-disaster/",
+      "note": {
+        "en": "The National WWII Museum gives 6,000–9,000 dead; the popular-history magazine The Past gives as many as 9,500.",
+        "zh": "美国国家二战博物馆给出 6,000 到 9,000 人；通俗史杂志 The Past 给出最多 9,500 人。"
+      }
+    },
+    {
+      "id": "S534",
+      "text": {
+        "en": "Česká televize ČT24, 'Od velkého vyhnání Němců z Brna uplynulo 80 let' (2025): on the night of 30–31 May 1945 almost twenty thousand Germans were driven out of Brno; Czech researchers count 1,691 dead in the whole operation, while Sudeten German historians give 5,000 to 10,000.",
+        "zh": "捷克电视台 ČT24，《布尔诺大驱逐德国人 80 周年》（2025）：1945 年 5 月 30 日至 31 日夜，近 2 万德国人被赶出布尔诺；捷克研究者统计整个行动中死亡 1,691 人，苏台德德意志人的历史学家则说 5,000 到 1 万人。"
+      },
+      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/od-velkeho-vyhnani-nemcu-z-brna-uplynulo-80-let-stale-vzbuzuje-otazky-361512",
+      "note": {
+        "en": "Czech public broadcaster; it reports both sides' figures.",
+        "zh": "捷克公共广播机构；同时报道双方的数字。"
+      }
+    },
+    {
+      "id": "S535",
+      "text": {
+        "en": "Winston Churchill, 'The Sinews of Peace', speech at Westminster College, Fulton, Missouri, 5 March 1946, full text (NATO): 'From Stettin in the Baltic to Trieste in the Adriatic, an iron curtain has descended across the Continent.'",
+        "zh": "温斯顿·丘吉尔，《和平的支柱》，1946 年 3 月 5 日在密苏里州富尔顿威斯敏斯特学院的演讲全文（北约网站）：“从波罗的海的斯德丁到亚得里亚海的的里雅斯特，一道铁幕已经降落在大陆上。”"
+      },
+      "url": "https://www.nato.int/en/news-and-events/events/transcripts/1946/03/05/the-sinews-of-peace",
+      "note": {
+        "en": "Primary text. Stalin's reply in Pravda stays on [S340] (Wikipedia).",
+        "zh": "原始文本。斯大林在《真理报》上的回应仍据 [S340]（维基百科）。"
+      }
+    },
+    {
+      "id": "S536",
+      "text": {
+        "en": "OSCE, 'Helsinki Summit 1975': the Final Act was signed on the last day of the summit, 1 August 1975, by 35 participating States; it set out politically binding commitments and ten fundamental principles, the 'Decalogue'.",
+        "zh": "欧安组织，《1975 年赫尔辛基峰会》：最后文件于峰会最后一天、1975 年 8 月 1 日由 35 个与会国签署；文件列出政治上有约束力的承诺和十项基本原则（“十诫”）。"
+      },
+      "url": "https://www.osce.org/mc/58376"
+    },
+    {
+      "id": "S537",
+      "text": {
+        "en": "Bernard Porter, 'How did they get away with it?', review of David Anderson, Histories of the Hanged (2005), London Review of Books 27, no. 5 (2005): 1,090 Kenyans were hanged, a record for any British colony of the time; official figures put the dead at around 12,000, while Anderson thinks the real figure likely more than 20,000; Mau Mau killed at least 2,000 African civilians.",
+        "zh": "伯纳德·波特，《他们是怎么逃脱的？》，评戴维·安德森《绞刑者的历史》（2005），《伦敦书评》第 27 卷第 5 期（2005）：1,090 名肯尼亚人被处绞刑，是当时英国各殖民地之最；官方数字约 1.2 万人死亡，安德森认为实际很可能超过 2 万；茅茅至少杀害了 2,000 名非洲平民。"
+      },
+      "url": "https://www.lrb.co.uk/v27/n05/bernard-porter/how-did-they-get-away-with-it",
+      "note": {
+        "en": "A review summarising Anderson's book; both ends of the range are from this one review.",
+        "zh": "这是概述安德森著作的书评；区间两端都出自这篇书评。"
+      }
+    },
+    {
+      "id": "S538",
+      "text": {
+        "en": "Republic of Cyprus Press and Information Office, 'Cyprus: Still Occupied, Still Divided, 1974–2025' (2025): on 20 July 1974 the Turkish armed forces launched a full-scale invasion; over 36% of the territory of the Republic is under Turkish military control; 165,000 Greek Cypriots fled their homes.",
+        "zh": "塞浦路斯共和国新闻和信息办公室，《塞浦路斯：仍被占领，仍被分裂，1974—2025》（2025）：1974 年 7 月 20 日土耳其武装部队发动全面入侵；共和国 36% 以上的领土处于土耳其军队控制下；16.5 万希族塞人逃离家园。"
+      },
+      "url": "https://publications.gov.cy/assets/user/publications/2025/2025_120/HTML/",
+      "note": {
+        "en": "A government publication of one party to the dispute: its figures are used, its wording ('invasion', 'occupation') is reported in the book as the Republic of Cyprus's own description.",
+        "zh": "争议一方政府的出版物：正文用它的数字，它的说法（“入侵”“占领”）在正文里注明是塞浦路斯共和国的说法。"
+      }
+    },
+    {
+      "id": "S539",
+      "text": {
+        "en": "UN News, 'Backing Ukraine's territorial integrity, UN Assembly declares Crimea referendum invalid', 27 March 2014: the General Assembly adopted the resolution by 100 votes in favour to 11 against, with 58 abstentions.",
+        "zh": "联合国新闻，《联大支持乌克兰领土完整，宣布克里米亚公投无效》，2014 年 3 月 27 日：大会以 100 票赞成、11 票反对、58 票弃权通过决议。"
+      },
+      "url": "https://news.un.org/en/story/2014/03/464812",
+      "note": {
+        "en": "The UN's own news service; the UN Digital Library voting record refused automated reading.",
+        "zh": "联合国自己的新闻服务；联合国数字图书馆的表决记录拒绝自动读取。"
       }
     }
   ]
