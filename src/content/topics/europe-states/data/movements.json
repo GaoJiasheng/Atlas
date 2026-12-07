@@ -1,1 +1,1019 @@
-[]
+[
+  {
+    "id": "goths-danube-rome",
+    "from": "0376-09",
+    "to": "0410-08-24",
+    "holder": "goths",
+    "kind": "land",
+    "linger": "0418",
+    "label": {
+      "en": "Goths: from the Danube to Rome (approximate)",
+      "zh": "哥特人：从多瑙河到罗马（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          27.26,
+          44.12
+        ],
+        [
+          27.58,
+          43.22
+        ],
+        [
+          26.56,
+          41.68
+        ],
+        [
+          23.32,
+          42.7
+        ],
+        [
+          21.9,
+          43.32
+        ],
+        [
+          19.61,
+          44.97
+        ],
+        [
+          14.51,
+          46.05
+        ],
+        [
+          13.37,
+          45.77
+        ],
+        [
+          12.2,
+          44.42
+        ],
+        [
+          12.57,
+          44.06
+        ],
+        [
+          12.52,
+          42.52
+        ],
+        [
+          12.49,
+          41.89
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "huns-gaul-451",
+    "from": "0451-03",
+    "to": "0451-06-20",
+    "holder": "huns",
+    "kind": "land",
+    "linger": "0452-06",
+    "label": {
+      "en": "Attila's march into Gaul (approximate)",
+      "zh": "阿提拉进军高卢（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          19.5,
+          47.0
+        ],
+        [
+          16.37,
+          48.21
+        ],
+        [
+          12.1,
+          49.02
+        ],
+        [
+          8.27,
+          50.0
+        ],
+        [
+          6.18,
+          49.12
+        ],
+        [
+          4.03,
+          49.25
+        ],
+        [
+          1.91,
+          47.9
+        ],
+        [
+          4.2,
+          48.75
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "huns-italy-452",
+    "from": "0452-04",
+    "to": "0452-08",
+    "holder": "huns",
+    "kind": "land",
+    "linger": "0453",
+    "label": {
+      "en": "Attila's invasion of Italy (approximate)",
+      "zh": "阿提拉入侵意大利（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          19.5,
+          47.0
+        ],
+        [
+          17.63,
+          47.69
+        ],
+        [
+          16.74,
+          46.24
+        ],
+        [
+          14.51,
+          46.05
+        ],
+        [
+          13.37,
+          45.77
+        ],
+        [
+          11.88,
+          45.41
+        ],
+        [
+          9.19,
+          45.46
+        ],
+        [
+          9.16,
+          45.19
+        ],
+        [
+          10.7,
+          45.15
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "ottoman-vienna-1529",
+    "from": "1529-05-10",
+    "to": "1529-09-27",
+    "linger": "1529-12-16",
+    "holder": "ottoman-empire",
+    "kind": "land",
+    "strength": 120000,
+    "certainty": "approximate",
+    "label": {
+      "en": "Suleiman's march on Vienna, 1529 (approximate)",
+      "zh": "苏莱曼进军维也纳，1529（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          28.97,
+          41.01
+        ],
+        [
+          26.56,
+          41.68
+        ],
+        [
+          24.75,
+          42.15
+        ],
+        [
+          23.32,
+          42.7
+        ],
+        [
+          21.9,
+          43.32
+        ],
+        [
+          20.46,
+          44.82
+        ],
+        [
+          18.69,
+          45.55
+        ],
+        [
+          18.68,
+          45.99
+        ],
+        [
+          19.04,
+          47.5
+        ],
+        [
+          18.74,
+          47.79
+        ],
+        [
+          17.63,
+          47.69
+        ],
+        [
+          16.37,
+          48.21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "columbus-first-voyage",
+    "from": "1492-08-03",
+    "to": "1492-10-12",
+    "linger": "1493-03-15",
+    "holder": "spain",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Columbus's first voyage, 1492 (approximate)",
+      "zh": "哥伦布第一次航行，1492（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -6.95,
+          37.2
+        ],
+        [
+          -9.5,
+          35.0
+        ],
+        [
+          -13.5,
+          30.5
+        ],
+        [
+          -17.25,
+          28.1
+        ],
+        [
+          -25.0,
+          28.0
+        ],
+        [
+          -35.0,
+          28.0
+        ],
+        [
+          -45.0,
+          27.8
+        ],
+        [
+          -55.0,
+          27.0
+        ],
+        [
+          -65.0,
+          25.5
+        ],
+        [
+          -74.48,
+          24.05
+        ]
+      ]
+    }
+  },
+  {
+    "id": "da-gama-1497",
+    "from": "1497-07-08",
+    "to": "1498-05-20",
+    "linger": "1499-09-09",
+    "holder": "portugal",
+    "kind": "sea",
+    "strength": 170,
+    "certainty": "approximate",
+    "label": {
+      "en": "Vasco da Gama to India, 1497–98 (approximate)",
+      "zh": "达伽马前往印度，1497—1498（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -9.21,
+          38.7
+        ],
+        [
+          -15.5,
+          28.0
+        ],
+        [
+          -23.5,
+          14.9
+        ],
+        [
+          -28.0,
+          2.0
+        ],
+        [
+          -30.0,
+          -15.0
+        ],
+        [
+          -22.0,
+          -28.0
+        ],
+        [
+          5.0,
+          -33.5
+        ],
+        [
+          17.9,
+          -32.6
+        ],
+        [
+          18.47,
+          -34.6
+        ],
+        [
+          22.14,
+          -34.3
+        ],
+        [
+          32.0,
+          -29.5
+        ],
+        [
+          40.8,
+          -15.0
+        ],
+        [
+          39.7,
+          -4.1
+        ],
+        [
+          40.12,
+          -3.22
+        ],
+        [
+          55.0,
+          4.0
+        ],
+        [
+          68.0,
+          9.5
+        ],
+        [
+          75.78,
+          11.25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "portugal-melaka-1511",
+    "from": "1511-05",
+    "to": "1511-07-01",
+    "linger": "1511-12-31",
+    "holder": "portugal",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Albuquerque's fleet to Melaka, 1511 (approximate)",
+      "zh": "阿尔布克尔克舰队驶向马六甲，1511（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          76.24,
+          9.97
+        ],
+        [
+          77.5,
+          7.5
+        ],
+        [
+          80.5,
+          5.5
+        ],
+        [
+          88.0,
+          5.8
+        ],
+        [
+          95.3,
+          5.6
+        ],
+        [
+          98.0,
+          4.2
+        ],
+        [
+          100.5,
+          2.9
+        ],
+        [
+          102.25,
+          2.19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "magellan-elcano",
+    "from": "1519-09-20",
+    "to": "1522-09-06",
+    "linger": "1523-06-30",
+    "holder": "spain",
+    "kind": "sea",
+    "strength": 230,
+    "certainty": "approximate",
+    "label": {
+      "en": "Magellan and Elcano round the world, 1519–22 (approximate)",
+      "zh": "麦哲伦与埃尔卡诺环球航行，1519—1522（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -6.35,
+          36.78
+        ],
+        [
+          -16.25,
+          28.46
+        ],
+        [
+          -24.0,
+          8.0
+        ],
+        [
+          -33.0,
+          -8.0
+        ],
+        [
+          -43.17,
+          -22.9
+        ],
+        [
+          -56.0,
+          -35.5
+        ],
+        [
+          -65.0,
+          -45.0
+        ],
+        [
+          -67.7,
+          -49.3
+        ],
+        [
+          -68.3,
+          -52.4
+        ],
+        [
+          -71.0,
+          -53.6
+        ],
+        [
+          -75.0,
+          -52.6
+        ],
+        [
+          -82.0,
+          -40.0
+        ],
+        [
+          -100.0,
+          -22.0
+        ],
+        [
+          -135.0,
+          -10.0
+        ],
+        [
+          -165.0,
+          8.0
+        ],
+        [
+          175.0,
+          12.5
+        ],
+        [
+          144.8,
+          13.4
+        ],
+        [
+          125.7,
+          10.7
+        ],
+        [
+          123.9,
+          10.3
+        ],
+        [
+          125.0,
+          5.0
+        ],
+        [
+          127.4,
+          0.68
+        ],
+        [
+          124.5,
+          -9.5
+        ],
+        [
+          105.0,
+          -25.0
+        ],
+        [
+          77.5,
+          -37.8
+        ],
+        [
+          40.0,
+          -38.0
+        ],
+        [
+          18.5,
+          -35.0
+        ],
+        [
+          5.0,
+          -10.0
+        ],
+        [
+          -23.5,
+          15.0
+        ],
+        [
+          -20.0,
+          32.0
+        ],
+        [
+          -6.35,
+          36.78
+        ]
+      ]
+    }
+  },
+  {
+    "id": "slave-route-angola-brazil",
+    "from": "1576",
+    "to": "1619-05-30",
+    "linger": "1648-10-24",
+    "holder": "portugal",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Atlantic slave trade: West Central Africa to Brazil (main route, approximate)",
+      "zh": "大西洋奴隶贸易：中西非至巴西（主要航路，示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          13.23,
+          -8.84
+        ],
+        [
+          6.0,
+          -12.0
+        ],
+        [
+          -6.0,
+          -16.0
+        ],
+        [
+          -18.0,
+          -20.0
+        ],
+        [
+          -30.0,
+          -22.5
+        ],
+        [
+          -38.0,
+          -23.5
+        ],
+        [
+          -43.17,
+          -22.91
+        ]
+      ]
+    }
+  },
+  {
+    "id": "slave-route-benin-bahia",
+    "from": "1680",
+    "to": "1763-02-10",
+    "linger": "1795-10-24",
+    "holder": "portugal",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Atlantic slave trade: Bight of Benin to Bahia (main route, approximate)",
+      "zh": "大西洋奴隶贸易：贝宁湾至巴伊亚（主要航路，示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          2.08,
+          6.35
+        ],
+        [
+          -3.0,
+          3.0
+        ],
+        [
+          -12.0,
+          -2.0
+        ],
+        [
+          -22.0,
+          -7.0
+        ],
+        [
+          -32.0,
+          -11.0
+        ],
+        [
+          -38.5,
+          -12.97
+        ]
+      ]
+    }
+  },
+  {
+    "id": "slave-route-biafra-jamaica",
+    "from": "1700",
+    "to": "1763-02-10",
+    "linger": "1795-10-24",
+    "holder": "england",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Atlantic slave trade: Bight of Biafra to the Caribbean, mostly on British ships (main route, approximate)",
+      "zh": "大西洋奴隶贸易：比夫拉湾至加勒比，多由英国船运送（主要航路，示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          7.17,
+          4.43
+        ],
+        [
+          3.0,
+          2.0
+        ],
+        [
+          -10.0,
+          2.5
+        ],
+        [
+          -25.0,
+          5.5
+        ],
+        [
+          -40.0,
+          9.0
+        ],
+        [
+          -55.0,
+          12.5
+        ],
+        [
+          -59.6,
+          13.1
+        ],
+        [
+          -68.0,
+          16.0
+        ],
+        [
+          -76.8,
+          17.97
+        ]
+      ]
+    }
+  },
+  {
+    "id": "armada-1588",
+    "from": "1588-07-21",
+    "to": "1588-09-30",
+    "linger": "1589-03-31",
+    "holder": "spain",
+    "kind": "sea",
+    "strength": 29000,
+    "certainty": "approximate",
+    "label": {
+      "en": "Spanish Armada, 1588 (approximate)",
+      "zh": "西班牙无敌舰队，1588（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -8.4,
+          43.37
+        ],
+        [
+          -6.5,
+          46.5
+        ],
+        [
+          -5.2,
+          49.9
+        ],
+        [
+          -4.2,
+          50.2
+        ],
+        [
+          -2.45,
+          50.45
+        ],
+        [
+          -1.3,
+          50.5
+        ],
+        [
+          1.85,
+          50.97
+        ],
+        [
+          2.12,
+          51.05
+        ],
+        [
+          2.8,
+          54.0
+        ],
+        [
+          0.5,
+          58.0
+        ],
+        [
+          -1.6,
+          59.6
+        ],
+        [
+          -8.0,
+          58.6
+        ],
+        [
+          -11.0,
+          54.5
+        ],
+        [
+          -11.0,
+          51.0
+        ],
+        [
+          -8.0,
+          46.0
+        ],
+        [
+          -3.8,
+          43.46
+        ]
+      ]
+    }
+  },
+  {
+    "id": "napoleon-russia-1812",
+    "from": "1812-06-24",
+    "to": "1812-12-14",
+    "linger": "1813-03-31",
+    "holder": "france",
+    "kind": "land",
+    "strength": 450000,
+    "certainty": "approximate",
+    "label": {
+      "en": "Napoleon's army to Moscow and back, 1812 (approximate)",
+      "zh": "拿破仑大军往返莫斯科，1812（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          23.9,
+          54.9
+        ],
+        [
+          25.28,
+          54.69
+        ],
+        [
+          27.55,
+          55.2
+        ],
+        [
+          30.2,
+          55.19
+        ],
+        [
+          32.05,
+          54.78
+        ],
+        [
+          34.3,
+          55.21
+        ],
+        [
+          35.82,
+          55.52
+        ],
+        [
+          37.62,
+          55.75
+        ],
+        [
+          36.47,
+          55.01
+        ],
+        [
+          34.3,
+          55.21
+        ],
+        [
+          32.05,
+          54.78
+        ],
+        [
+          30.42,
+          54.51
+        ],
+        [
+          28.5,
+          54.25
+        ],
+        [
+          26.9,
+          54.4
+        ],
+        [
+          25.28,
+          54.69
+        ],
+        [
+          23.9,
+          54.9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "east-prussia-flight-1945",
+    "from": "1945-01-23",
+    "to": "1945-03-31",
+    "holder": "germany",
+    "kind": "land",
+    "linger": "1945-09-30",
+    "certainty": "approximate",
+    "label": {
+      "en": "Flight from East Prussia over the frozen lagoon (approximate)",
+      "zh": "从东普鲁士越过冰封潟湖的逃亡（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          20.51,
+          54.71
+        ],
+        [
+          19.95,
+          54.47
+        ],
+        [
+          19.72,
+          54.44
+        ],
+        [
+          19.44,
+          54.38
+        ],
+        [
+          18.95,
+          54.35
+        ],
+        [
+          18.65,
+          54.35
+        ],
+        [
+          18.53,
+          54.52
+        ]
+      ]
+    }
+  },
+  {
+    "id": "operation-hannibal",
+    "from": "1945-01-23",
+    "to": "1945-05-08",
+    "holder": "germany",
+    "kind": "sea",
+    "linger": "1945-09-30",
+    "certainty": "approximate",
+    "label": {
+      "en": "Evacuation across the Baltic, Operation Hannibal (approximate)",
+      "zh": "经波罗的海的撤离，“汉尼拔行动”（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          19.9,
+          54.64
+        ],
+        [
+          18.9,
+          54.75
+        ],
+        [
+          18.33,
+          54.95
+        ],
+        [
+          17.2,
+          55.15
+        ],
+        [
+          14.9,
+          54.9
+        ],
+        [
+          13.6,
+          54.75
+        ],
+        [
+          11.2,
+          54.6
+        ],
+        [
+          10.15,
+          54.35
+        ]
+      ]
+    }
+  },
+  {
+    "id": "brno-death-march-1945",
+    "from": "1945-05-30",
+    "to": "1945-06-02",
+    "holder": "germany",
+    "kind": "land",
+    "linger": "1945-09-30",
+    "certainty": "approximate",
+    "label": {
+      "en": "Germans of Brno driven to the Austrian border (approximate)",
+      "zh": "布尔诺的德意志人被驱赶到奥地利边境（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          16.61,
+          49.195
+        ],
+        [
+          16.61,
+          49.13
+        ],
+        [
+          16.6,
+          49.09
+        ],
+        [
+          16.52,
+          48.98
+        ],
+        [
+          16.64,
+          48.81
+        ],
+        [
+          16.64,
+          48.76
+        ]
+      ]
+    }
+  }
+]

@@ -2,10 +2,16 @@
   {
     "id": "massalia-founded",
     "t": "-0600",
-    "at": [5.37, 43.3],
+    "at": [
+      5.37,
+      43.3
+    ],
     "kind": "milestone",
     "importance": 2,
-    "title": { "en": "Greek settlers found Massalia", "zh": "希腊移民建立马萨利亚" },
+    "title": {
+      "en": "Greek settlers found Massalia",
+      "zh": "希腊移民建立马萨利亚"
+    },
     "summary": {
       "en": "Around 600 BCE Greeks from Phocaea in Asia Minor found Massalia, today Marseille, one of many Greek cities on the coasts of the Mediterranean and the Black Sea.",
       "zh": "约公元前 600 年，小亚细亚福西亚城的希腊人建立马萨利亚（今法国马赛），它是地中海和黑海沿岸众多希腊城市之一。"
@@ -18,11 +24,17 @@
   {
     "id": "alesia-52bce",
     "t": "-0052",
-    "at": [4.5, 47.54],
+    "at": [
+      4.5,
+      47.54
+    ],
     "kind": "siege",
     "importance": 2,
     "sensitive": true,
-    "title": { "en": "Siege of Alesia", "zh": "阿莱西亚之围" },
+    "title": {
+      "en": "Siege of Alesia",
+      "zh": "阿莱西亚之围"
+    },
     "summary": {
       "en": "Julius Caesar's army besieges the Gallic leader Vercingetorix at Alesia and forces him to surrender, ending the last great revolt against Rome's conquest of Gaul.",
       "zh": "尤利乌斯·恺撒的军队在阿莱西亚围困高卢首领维钦托利，迫其投降，高卢反抗罗马征服的最后一次大起义就此失败。"
@@ -31,17 +43,26 @@
       "en": "Caesar's wars in Gaul ran from 58 to 50 BCE. Plutarch, writing more than a century later, claimed Caesar fought three million men there, killed one million and enslaved as many again. Such literary totals show how contemporaries imagined the cost of conquest; historians do not treat them as counts.",
       "zh": "恺撒在高卢的战争从公元前 58 年打到前 50 年。一百多年后，普鲁塔克写道，恺撒在那里先后与 300 万人交战，杀死 100 万人，又俘虏了同样多的人。这类文献数字反映的是当时人对征服代价的想象，历史学家不把它当作统计。"
     },
-    "sources": ["S2", "S3"]
+    "sources": [
+      "S2",
+      "S3"
+    ]
   },
   {
     "id": "jerusalem-70",
     "t": "0070-04",
     "until": "0070-09",
-    "at": [35.23, 31.78],
+    "at": [
+      35.23,
+      31.78
+    ],
     "kind": "siege",
     "importance": 2,
     "sensitive": true,
-    "title": { "en": "Siege and destruction of Jerusalem", "zh": "耶路撒冷围城与毁灭" },
+    "title": {
+      "en": "Siege and destruction of Jerusalem",
+      "zh": "耶路撒冷围城与毁灭"
+    },
     "summary": {
       "en": "Roman legions under Titus take Jerusalem after a siege of several months and destroy the Temple, crushing a Jewish revolt that began in 66.",
       "zh": "提图斯率领的罗马军团围城数月后攻下耶路撒冷，焚毁圣殿，镇压了始于公元 66 年的犹太起义。"
@@ -50,15 +71,24 @@
       "en": "Josephus, a Jewish commander who had gone over to the Romans and watched the siege from their camp, wrote that 1.1 million people died during the siege and 97,000 were taken captive in the whole war. Modern historians regard ancient totals like these as impressions of scale rather than counts. Many captives were sold into slavery.",
       "zh": "约瑟夫斯原是犹太军队的将领，后来投向罗马，在罗马营中目睹了围城。他写道，围城期间死亡 110 万人，整场战争被俘 9.7 万人。现代历史学家把这类古代总数看作规模的印象，而不是统计。许多俘虏被卖为奴隶。"
     },
-    "sources": ["S1", "S3"]
+    "sources": [
+      "S1",
+      "S3"
+    ]
   },
   {
     "id": "roman-empire-117",
     "t": "0117-08-08",
-    "at": [12.48, 41.89],
+    "at": [
+      12.48,
+      41.89
+    ],
     "kind": "milestone",
     "importance": 3,
-    "title": { "en": "The Roman Empire at its largest", "zh": "罗马帝国版图最大" },
+    "title": {
+      "en": "The Roman Empire at its largest",
+      "zh": "罗马帝国版图最大"
+    },
     "summary": {
       "en": "When the emperor Trajan dies in August 117, Rome rules from northern Britain to the Persian Gulf; his successor Hadrian soon gives up the newest conquests in Mesopotamia.",
       "zh": "117 年 8 月图拉真皇帝去世时，罗马的统治从不列颠北部延伸到波斯湾；继位的哈德良不久就放弃了美索不达米亚的新征服地。"
@@ -67,15 +97,23 @@
       "en": "Trajan died at Selinus on the south coast of Asia Minor on his way back from the war against Parthia. Estimates of the empire's population at its peak in the 160s run from about 59 million to 72 million.",
       "zh": "图拉真在对帕提亚的战争中回师途中，死于小亚细亚南岸的塞利努斯。对帝国在 160 年代人口高峰的估计，约在 5900 万到 7200 万之间。"
     },
-    "sources": ["S4"]
+    "sources": [
+      "S4"
+    ]
   },
   {
     "id": "edict-of-milan-313",
     "t": "0313",
-    "at": [9.19, 45.46],
+    "at": [
+      9.19,
+      45.46
+    ],
     "kind": "political",
     "importance": 2,
-    "title": { "en": "Christianity allowed: the agreement at Milan", "zh": "米兰敕令：基督教获准自由信仰" },
+    "title": {
+      "en": "Christianity allowed: the agreement at Milan",
+      "zh": "米兰敕令：基督教获准自由信仰"
+    },
     "summary": {
       "en": "Meeting at Milan, the emperors Constantine and Licinius agree that Christians, and everyone else, may worship freely, and that confiscated church property be returned.",
       "zh": "君士坦丁和李锡尼两位皇帝在米兰会面，同意基督徒和其他所有人都可以自由信仰，被没收的教会财产予以归还。"
@@ -84,10 +122,16 @@
   {
     "id": "christianity-state-380",
     "t": "0380-02-27",
-    "at": [22.94, 40.64],
+    "at": [
+      22.94,
+      40.64
+    ],
     "kind": "political",
     "importance": 2,
-    "title": { "en": "Christianity becomes the official religion", "zh": "基督教成为国教" },
+    "title": {
+      "en": "Christianity becomes the official religion",
+      "zh": "基督教成为国教"
+    },
     "summary": {
       "en": "At Thessalonica the emperor Theodosius I declares the Christianity of the Nicene Creed the faith all his subjects must follow; in the following years pagan sacrifices are banned.",
       "zh": "狄奥多西一世皇帝在帖撒罗尼迦颁布敕令，规定所有臣民都要信奉《尼西亚信经》的基督教；此后几年，异教献祭被禁止。"
@@ -96,10 +140,16 @@
   {
     "id": "division-395",
     "t": "0395-01-17",
-    "at": [28.98, 41.01],
+    "at": [
+      28.98,
+      41.01
+    ],
     "kind": "political",
     "importance": 2,
-    "title": { "en": "The empire divided between east and west", "zh": "帝国分为东西两部" },
+    "title": {
+      "en": "The empire divided between east and west",
+      "zh": "帝国分为东西两部"
+    },
     "summary": {
       "en": "When Theodosius I dies, his sons divide the empire: Arcadius rules the east from Constantinople, Honorius the west. The two halves are never united under one emperor again.",
       "zh": "狄奥多西一世去世后，他的两个儿子分治帝国：阿卡狄乌斯在君士坦丁堡统治东部，霍诺留统治西部。此后东西两部再也没有统一在一位皇帝之下。"
@@ -108,10 +158,16 @@
   {
     "id": "wittenberg-1517",
     "t": "1517-10-31",
-    "at": [12.65, 51.87],
+    "at": [
+      12.65,
+      51.87
+    ],
     "kind": "milestone",
     "importance": 3,
-    "title": { "en": "Luther's ninety-five theses", "zh": "路德的《九十五条论纲》" },
+    "title": {
+      "en": "Luther's ninety-five theses",
+      "zh": "路德的《九十五条论纲》"
+    },
     "summary": {
       "en": "In Wittenberg in Saxony, the monk and professor Martin Luther sends out ninety-five theses against the sale of indulgences; printed copies spread across the German lands within weeks.",
       "zh": "萨克森的维滕堡，修士兼大学教授马丁·路德发出《九十五条论纲》，反对出售赎罪券；几周之内，印本传遍德意志各地。"
@@ -124,10 +180,16 @@
   {
     "id": "act-of-supremacy-1534",
     "t": "1534-11",
-    "at": [-0.13, 51.5],
+    "at": [
+      -0.13,
+      51.5
+    ],
     "kind": "political",
     "importance": 1,
-    "title": { "en": "England breaks with Rome", "zh": "英格兰脱离罗马教廷" },
+    "title": {
+      "en": "England breaks with Rome",
+      "zh": "英格兰脱离罗马教廷"
+    },
     "summary": {
       "en": "The Act of Supremacy makes King Henry VIII head of the Church of England, after the pope refused to annul his first marriage.",
       "zh": "教宗拒绝宣告亨利八世的第一次婚姻无效之后，《至尊法案》规定国王为英格兰教会的最高首脑。"
@@ -137,10 +199,16 @@
     "id": "trent-1545",
     "t": "1545-12-13",
     "until": "1563-12-04",
-    "at": [11.12, 46.07],
+    "at": [
+      11.12,
+      46.07
+    ],
     "kind": "political",
     "importance": 1,
-    "title": { "en": "Council of Trent", "zh": "特伦托会议" },
+    "title": {
+      "en": "Council of Trent",
+      "zh": "特伦托会议"
+    },
     "summary": {
       "en": "Bishops of the Catholic Church meet at Trent, on and off for eighteen years, to restate Catholic teaching against the Protestants and reform the training and conduct of the clergy.",
       "zh": "天主教会的主教们在特伦托断断续续开会十八年，针对新教重申天主教教义，并整顿神职人员的培养和操守。"
@@ -149,10 +217,16 @@
   {
     "id": "augsburg-1555",
     "t": "1555-09-25",
-    "at": [10.9, 48.37],
+    "at": [
+      10.9,
+      48.37
+    ],
     "kind": "political",
     "importance": 3,
-    "title": { "en": "Peace of Augsburg", "zh": "《奥格斯堡和约》" },
+    "title": {
+      "en": "Peace of Augsburg",
+      "zh": "《奥格斯堡和约》"
+    },
     "summary": {
       "en": "The princes of the Holy Roman Empire and the emperor's brother Ferdinand agree that each ruler may choose the Catholic or the Lutheran faith for his lands; subjects who disagree may emigrate.",
       "zh": "神圣罗马帝国的诸侯与皇帝的弟弟斐迪南议定：各地统治者可以为自己的领地选择天主教或路德宗，不同意的臣民可以迁走。"
@@ -166,10 +240,16 @@
     "id": "dutch-revolt",
     "t": "1568-05-23",
     "until": "1648-01-30",
-    "at": [4.3, 52.08],
+    "at": [
+      4.3,
+      52.08
+    ],
     "kind": "political",
     "importance": 2,
-    "title": { "en": "The Dutch Revolt", "zh": "尼德兰起义" },
+    "title": {
+      "en": "The Dutch Revolt",
+      "zh": "尼德兰起义"
+    },
     "summary": {
       "en": "Provinces of the Netherlands rise against the rule of Philip II of Spain over taxes, local rights and the persecution of Protestants; the northern provinces become the Dutch Republic, which Spain recognises in 1648.",
       "zh": "尼德兰各省因赋税、地方特权和对新教徒的迫害，起兵反抗西班牙国王腓力二世的统治；北部诸省成为尼德兰联省共和国，1648 年获西班牙承认。"
@@ -183,11 +263,17 @@
     "id": "st-bartholomew",
     "t": "1572-08-24",
     "until": "1572-10",
-    "at": [2.35, 48.86],
+    "at": [
+      2.35,
+      48.86
+    ],
     "kind": "massacre",
     "importance": 3,
     "sensitive": true,
-    "title": { "en": "St Bartholomew's Day massacre", "zh": "圣巴托洛缪大屠杀" },
+    "title": {
+      "en": "St Bartholomew's Day massacre",
+      "zh": "圣巴托洛缪大屠杀"
+    },
     "summary": {
       "en": "Days after a royal wedding meant to reconcile Catholics and Protestants, Catholic soldiers and crowds kill Protestant leaders and then thousands of Protestants in Paris; the killing spreads to other French towns until October.",
       "zh": "一场意在调和天主教徒与新教徒的王室婚礼刚过几天，天主教士兵和民众先杀害新教领袖，继而在巴黎杀害数千名新教徒；屠杀蔓延到法国其他城镇，一直持续到 10 月。"
@@ -196,15 +282,23 @@
       "en": "Estimates for Paris are about 2,000 to 3,000 dead; the city paid workmen to bury 1,100 bodies taken from the Seine in a single week. Modern estimates for all of France range from 5,000 to 30,000.",
       "zh": "对巴黎死亡人数的估计约为 2,000 到 3,000 人；巴黎市政府曾付钱让工人在一周内从塞纳河捞起并掩埋 1,100 具尸体。现代对全法国死亡人数的估计从 5,000 到 3 万不等。"
     },
-    "sources": ["S8"]
+    "sources": [
+      "S8"
+    ]
   },
   {
     "id": "armada",
     "t": "1588-08-08",
-    "at": [2.13, 51.0],
+    "at": [
+      2.13,
+      51.0
+    ],
     "kind": "milestone",
     "importance": 2,
-    "title": { "en": "The Spanish Armada fails", "zh": "西班牙无敌舰队失败" },
+    "title": {
+      "en": "The Spanish Armada fails",
+      "zh": "西班牙无敌舰队失败"
+    },
     "summary": {
       "en": "A Spanish fleet sent to carry an army from the Netherlands to invade England is driven off Gravelines by English ships and fireships; sailing home around Scotland and Ireland, it loses many ships in storms.",
       "zh": "西班牙派出舰队，要把驻尼德兰的军队运去进攻英格兰；舰队在格拉沃利讷外海被英格兰战舰和火船击退，绕道苏格兰、爱尔兰返航时又在风暴中损失了许多船只。"
@@ -213,10 +307,16 @@
   {
     "id": "edict-of-nantes",
     "t": "1598-04-13",
-    "at": [-1.55, 47.22],
+    "at": [
+      -1.55,
+      47.22
+    ],
     "kind": "political",
     "importance": 2,
-    "title": { "en": "Edict of Nantes", "zh": "《南特敕令》" },
+    "title": {
+      "en": "Edict of Nantes",
+      "zh": "《南特敕令》"
+    },
     "summary": {
       "en": "King Henry IV, a Protestant who had become Catholic, ends the French wars of religion by giving Protestants freedom of conscience, worship in many places and fortified towns of their own.",
       "zh": "由新教改宗天主教的国王亨利四世颁布敕令，结束法国宗教战争：新教徒获得信仰自由，可在许多地方礼拜，并拥有自己设防的城镇。"
@@ -225,24 +325,38 @@
   {
     "id": "prague-1618",
     "t": "1618-05-23",
-    "at": [14.4, 50.09],
+    "at": [
+      14.4,
+      50.09
+    ],
     "kind": "political",
     "importance": 3,
-    "title": { "en": "Defenestration of Prague", "zh": "布拉格掷窗事件" },
+    "title": {
+      "en": "Defenestration of Prague",
+      "zh": "布拉格掷窗事件"
+    },
     "summary": {
       "en": "Protestant nobles of Bohemia, fearing for their rights under the Habsburgs, throw three Habsburg officials out of a window of Prague Castle. All three survive; the revolt begins the Thirty Years' War.",
       "zh": "波希米亚的新教贵族担心哈布斯堡统治下的权利不保，把三名哈布斯堡官员从布拉格城堡的窗口扔了出去。三人都活了下来；这场反叛揭开了三十年战争的序幕。"
     },
-    "sources": ["S5"]
+    "sources": [
+      "S5"
+    ]
   },
   {
     "id": "magdeburg",
     "t": "1631-05-20",
-    "at": [11.63, 52.13],
+    "at": [
+      11.63,
+      52.13
+    ],
     "kind": "massacre",
     "importance": 3,
     "sensitive": true,
-    "title": { "en": "Sack of Magdeburg", "zh": "马格德堡之劫" },
+    "title": {
+      "en": "Sack of Magdeburg",
+      "zh": "马格德堡之劫"
+    },
     "summary": {
       "en": "Imperial and Catholic League troops storm the Protestant city of Magdeburg; most of the city burns and most of its people are killed or die afterwards.",
       "zh": "帝国军和天主教联盟军队攻破新教城市马格德堡；全城大部被焚，多数居民被杀或在之后死去。"
@@ -251,15 +365,24 @@
       "en": "Of about 30,000 inhabitants, perhaps two-thirds were killed or died later of hunger and exposure; one historian puts the dead of the two days at between 20,000 and 40,000. The best-known eyewitness account is by the city councillor Otto Guericke.",
       "zh": "全城约 3 万居民，大约三分之二被杀，或在之后死于饥饿和露宿；有历史学家估计这两天里的死者在 2 万到 4 万之间。最著名的目击记录出自市议员奥托·格里克。"
     },
-    "sources": ["S6", "S7"]
+    "sources": [
+      "S6",
+      "S7"
+    ]
   },
   {
     "id": "westphalia",
     "t": "1648-10-24",
-    "at": [7.63, 51.96],
+    "at": [
+      7.63,
+      51.96
+    ],
     "kind": "political",
     "importance": 3,
-    "title": { "en": "Peace of Westphalia", "zh": "《威斯特伐利亚和约》" },
+    "title": {
+      "en": "Peace of Westphalia",
+      "zh": "《威斯特伐利亚和约》"
+    },
     "summary": {
       "en": "Treaties signed at Münster and Osnabrück end the Thirty Years' War in the Empire: Sweden gains lands on the Baltic and North Sea coasts, France part of Alsace, and Calvinism is recognised alongside Lutheranism and Catholicism.",
       "zh": "在明斯特和奥斯纳布吕克签订的和约结束了帝国境内的三十年战争：瑞典得到波罗的海和北海沿岸的土地，法国得到阿尔萨斯的一部分，加尔文宗与路德宗、天主教一起获得承认。"
@@ -268,15 +391,23 @@
       "en": "In January 1648, also at Münster, Spain had recognised the Dutch Republic. The war between France and Spain went on until 1659.",
       "zh": "1648 年 1 月，西班牙同样在明斯特承认了尼德兰联省共和国。法国与西班牙之间的战争则一直打到 1659 年。"
     },
-    "sources": ["S5"]
+    "sources": [
+      "S5"
+    ]
   },
   {
     "id": "wall-falls",
     "t": "1989-11-09",
-    "at": [13.38, 52.52],
+    "at": [
+      13.38,
+      52.52
+    ],
     "kind": "political",
     "importance": 3,
-    "title": { "en": "The Berlin Wall opens", "zh": "柏林墙开放" },
+    "title": {
+      "en": "The Berlin Wall opens",
+      "zh": "柏林墙开放"
+    },
     "summary": {
       "en": "After weeks of mass protest and emigration, East German border guards open the crossings in the Berlin Wall; crowds pass freely between East and West Berlin.",
       "zh": "经过数周的大规模抗议和出走潮，东德边防人员打开柏林墙的关卡，人群在东西柏林之间自由往来。"
@@ -286,11 +417,17 @@
     "id": "romania-1989",
     "t": "1989-12-16",
     "until": "1989-12-25",
-    "at": [26.1, 44.43],
+    "at": [
+      26.1,
+      44.43
+    ],
     "kind": "political",
     "importance": 2,
     "sensitive": true,
-    "title": { "en": "Revolution in Romania", "zh": "罗马尼亚革命" },
+    "title": {
+      "en": "Revolution in Romania",
+      "zh": "罗马尼亚革命"
+    },
     "summary": {
       "en": "Protests that begin in Timișoara spread to Bucharest; security forces fire on crowds, the army changes sides, and Nicolae Ceaușescu is executed on 25 December after a summary trial.",
       "zh": "蒂米什瓦拉开始的抗议蔓延到布加勒斯特；安全部队向人群开枪，军队倒戈，尼古拉·齐奥塞斯库在 12 月 25 日经过草率审判后被处决。"
@@ -299,16 +436,27 @@
       "en": "Romania's institute for the revolution counts 1,165 people killed in all. It was the only country of the Soviet bloc where the change of 1989 was this violent.",
       "zh": "罗马尼亚革命研究所统计共有 1,165 人被杀。在苏联阵营各国中，只有这里的 1989 年变局流了这么多血。"
     },
-    "sources": ["S32"]
+    "sources": [
+      "S32"
+    ]
   },
   {
     "id": "german-reunification",
     "t": "1990-10-03",
-    "at": [13.4, 52.51],
-    "displayOffset": [0, 22],
+    "at": [
+      13.4,
+      52.51
+    ],
+    "displayOffset": [
+      0,
+      22
+    ],
     "kind": "political",
     "importance": 2,
-    "title": { "en": "Germany reunited", "zh": "德国统一" },
+    "title": {
+      "en": "Germany reunited",
+      "zh": "德国统一"
+    },
     "summary": {
       "en": "The German Democratic Republic joins the Federal Republic of Germany, forty-one years after the country was divided.",
       "zh": "德意志民主共和国并入德意志联邦共和国，距德国分裂已 41 年。"
@@ -317,23 +465,37 @@
   {
     "id": "ussr-ends",
     "t": "1991-12-25",
-    "at": [37.62, 55.75],
+    "at": [
+      37.62,
+      55.75
+    ],
     "kind": "political",
     "importance": 3,
-    "title": { "en": "The Soviet Union ends", "zh": "苏联解体" },
+    "title": {
+      "en": "The Soviet Union ends",
+      "zh": "苏联解体"
+    },
     "summary": {
       "en": "Mikhail Gorbachev resigns and the Soviet flag over the Kremlin is lowered for the last time; the Baltic states, already independent, and twelve other republics are now separate countries.",
       "zh": "米哈伊尔·戈尔巴乔夫辞职，克里姆林宫上空的苏联国旗最后一次降下；此前已独立的波罗的海三国和另外 12 个共和国，如今都是独立的国家。"
     },
-    "sources": ["S33"]
+    "sources": [
+      "S33"
+    ]
   },
   {
     "id": "maastricht",
     "t": "1992-02-07",
-    "at": [5.69, 50.85],
+    "at": [
+      5.69,
+      50.85
+    ],
     "kind": "political",
     "importance": 2,
-    "title": { "en": "Maastricht Treaty", "zh": "《马斯特里赫特条约》" },
+    "title": {
+      "en": "Maastricht Treaty",
+      "zh": "《马斯特里赫特条约》"
+    },
     "summary": {
       "en": "Twelve members of the European Community sign the treaty that creates the European Union, in force from 1 November 1993, and plans a common currency.",
       "zh": "欧洲共同体 12 个成员国签订条约，建立欧洲联盟（1993 年 11 月 1 日生效），并规划统一货币。"
@@ -343,11 +505,17 @@
     "id": "vukovar-1991",
     "t": "1991-08-25",
     "until": "1991-11-21",
-    "at": [19.0, 45.35],
+    "at": [
+      19.0,
+      45.35
+    ],
     "kind": "siege",
     "importance": 2,
     "sensitive": true,
-    "title": { "en": "Siege of Vukovar and the Ovčara killings", "zh": "武科瓦尔之围与奥夫恰拉屠杀" },
+    "title": {
+      "en": "Siege of Vukovar and the Ovčara killings",
+      "zh": "武科瓦尔之围与奥夫恰拉屠杀"
+    },
     "summary": {
       "en": "The Yugoslav People's Army and Serb forces besiege and destroy the Croatian town of Vukovar; after it falls, prisoners taken from the town hospital are murdered at a farm at Ovčara.",
       "zh": "南斯拉夫人民军和塞族武装围攻并摧毁克罗地亚城镇武科瓦尔；城破之后，从城中医院带走的俘虏在奥夫恰拉的一座农场被杀害。"
@@ -356,31 +524,48 @@
       "en": "The ICTY established that 194 identified victims were murdered at Ovčara on 20–21 November 1991 and convicted two Yugoslav army officers.",
       "zh": "前南刑庭认定，1991 年 11 月 20 日至 21 日有 194 名身份确认的受害者在奥夫恰拉被杀害，两名南斯拉夫人民军军官被定罪。"
     },
-    "sources": ["S20", "S23"]
+    "sources": [
+      "S20",
+      "S23"
+    ]
   },
   {
     "id": "sarajevo-siege",
     "t": "1992-04-05",
     "until": "1996-02-29",
-    "at": [18.41, 43.86],
+    "at": [
+      18.41,
+      43.86
+    ],
     "kind": "siege",
     "importance": 2,
     "sensitive": true,
-    "title": { "en": "Siege of Sarajevo", "zh": "萨拉热窝之围" },
+    "title": {
+      "en": "Siege of Sarajevo",
+      "zh": "萨拉热窝之围"
+    },
     "summary": {
       "en": "Bosnian Serb forces surround Sarajevo and shell and snipe at the city for nearly four years; the ICTY convicted their commanders of spreading terror among its civilians.",
       "zh": "波斯尼亚塞族武装包围萨拉热窝，近四年间不断炮击和狙击城市；前南刑庭判定其指挥官犯有对平民实施恐怖的罪行。"
     },
-    "sources": ["S21"]
+    "sources": [
+      "S21"
+    ]
   },
   {
     "id": "srebrenica",
     "t": "1995-07-11",
-    "at": [19.3, 44.1],
+    "at": [
+      19.3,
+      44.1
+    ],
     "kind": "massacre",
     "importance": 3,
     "sensitive": true,
-    "title": { "en": "Srebrenica genocide", "zh": "斯雷布雷尼察种族灭绝" },
+    "title": {
+      "en": "Srebrenica genocide",
+      "zh": "斯雷布雷尼察种族灭绝"
+    },
     "summary": {
       "en": "Bosnian Serb forces take Srebrenica, a town the UN had declared a safe area, and in the following days kill more than 8,000 Bosniak men and boys.",
       "zh": "波斯尼亚塞族武装攻占联合国宣布的“安全区”斯雷布雷尼察，此后数日杀害 8,000 多名波什尼亚克族男子和少年。"
@@ -389,17 +574,27 @@
       "en": "The ICTY and the International Court of Justice both found that genocide was committed. Ratko Mladić, the Bosnian Serb army commander, was sentenced to life imprisonment; the ICJ found that Serbia had failed to prevent the genocide but had not committed it.",
       "zh": "前南刑庭和国际法院都认定这是种族灭绝。波斯尼亚塞族军队司令姆拉迪奇被判终身监禁；国际法院认定塞尔维亚未能防止这场种族灭绝，但没有实施它。"
     },
-    "sources": ["S20", "S21", "S22"]
+    "sources": [
+      "S20",
+      "S21",
+      "S22"
+    ]
   },
   {
     "id": "operation-storm",
     "t": "1995-08-04",
     "until": "1995-08-07",
-    "at": [16.2, 44.04],
+    "at": [
+      16.2,
+      44.04
+    ],
     "kind": "milestone",
     "importance": 2,
     "sensitive": true,
-    "title": { "en": "Operation Storm", "zh": "“风暴行动”" },
+    "title": {
+      "en": "Operation Storm",
+      "zh": "“风暴行动”"
+    },
     "summary": {
       "en": "The Croatian army retakes the Krajina, held by Croatian Serb forces since 1991; tens of thousands of Serbs flee or are driven out.",
       "zh": "克罗地亚军队收复 1991 年以来由克罗地亚塞族武装控制的克拉伊纳；数以万计的塞族人出逃或被赶走。"
@@ -408,15 +603,24 @@
       "en": "In 2011 the ICTY convicted two Croatian generals, Ante Gotovina and Mladen Markač, of crimes against Serb civilians; in 2012 the Appeals Chamber acquitted both, finding that the shelling of four towns had not been shown to be unlawful.",
       "zh": "2011 年前南刑庭判克罗地亚将军戈托维纳、马尔卡奇对塞族平民犯罪；2012 年上诉分庭认定对四座城镇的炮击非法未获证明，改判两人无罪。"
     },
-    "sources": ["S20", "S24"]
+    "sources": [
+      "S20",
+      "S24"
+    ]
   },
   {
     "id": "velvet-divorce",
     "t": "1993-01-01",
-    "at": [17.11, 48.15],
+    "at": [
+      17.11,
+      48.15
+    ],
     "kind": "political",
     "importance": 1,
-    "title": { "en": "Czechoslovakia divides peacefully", "zh": "捷克斯洛伐克和平分家" },
+    "title": {
+      "en": "Czechoslovakia divides peacefully",
+      "zh": "捷克斯洛伐克和平分家"
+    },
     "summary": {
       "en": "By agreement between their governments, Czechoslovakia becomes two states, the Czech Republic and Slovakia, without a vote of the people and without violence.",
       "zh": "经两国政府商定，捷克斯洛伐克分为捷克共和国和斯洛伐克两个国家，没有举行全民投票，也没有发生暴力。"
@@ -426,11 +630,17 @@
     "id": "kosovo-1999",
     "t": "1999-03-24",
     "until": "1999-06-10",
-    "at": [21.17, 42.66],
+    "at": [
+      21.17,
+      42.66
+    ],
     "kind": "milestone",
     "importance": 3,
     "sensitive": true,
-    "title": { "en": "War in Kosovo and NATO bombing", "zh": "科索沃战争与北约空袭" },
+    "title": {
+      "en": "War in Kosovo and NATO bombing",
+      "zh": "科索沃战争与北约空袭"
+    },
     "summary": {
       "en": "After a year of fighting between Serbian forces and the Kosovo Liberation Army, NATO bombs Yugoslavia for 78 days; Serbian forces drive hundreds of thousands of Albanians out; in June Serbia accepts UN administration of Kosovo.",
       "zh": "塞尔维亚军警与科索沃解放军交战一年后，北约对南斯拉夫轰炸 78 天；塞尔维亚军警把数十万阿尔巴尼亚族人赶出家园；6 月，塞尔维亚接受联合国对科索沃的管理。"
@@ -439,28 +649,46 @@
       "en": "From 1998 to 2000, 13,535 people were killed or disappeared in and around the war: 10,812 Albanians, 2,197 Serbs and 526 Roma and others. NATO bombing killed between 488 and 527 civilians, by Human Rights Watch's count. After the war about 100,000 Serbs left Kosovo.",
       "zh": "1998 至 2000 年，战争中和战争前后有 13,535 人被杀或失踪：阿尔巴尼亚族 10,812 人，塞尔维亚族 2,197 人，罗姆人等 526 人。据人权观察统计，北约轰炸造成 488 到 527 名平民死亡。战后约 10 万塞族人离开科索沃。"
     },
-    "sources": ["S20", "S28", "S29"]
+    "sources": [
+      "S20",
+      "S28",
+      "S29"
+    ]
   },
   {
     "id": "euro-2002",
     "t": "2002-01-01",
-    "at": [8.68, 50.11],
+    "at": [
+      8.68,
+      50.11
+    ],
     "kind": "milestone",
     "importance": 1,
-    "title": { "en": "Euro notes and coins", "zh": "欧元现钞流通" },
+    "title": {
+      "en": "Euro notes and coins",
+      "zh": "欧元现钞流通"
+    },
     "summary": {
       "en": "Euro notes and coins become legal tender in twelve EU countries, replacing francs, marks, lire and other currencies.",
       "zh": "欧元纸币和硬币在 12 个欧盟国家成为法定货币，取代法郎、马克、里拉等货币。"
     },
-    "sources": ["S34"]
+    "sources": [
+      "S34"
+    ]
   },
   {
     "id": "eu-2004",
     "t": "2004-05-01",
-    "at": [21.01, 52.23],
+    "at": [
+      21.01,
+      52.23
+    ],
     "kind": "political",
     "importance": 3,
-    "title": { "en": "Ten countries join the EU", "zh": "十国加入欧盟" },
+    "title": {
+      "en": "Ten countries join the EU",
+      "zh": "十国加入欧盟"
+    },
     "summary": {
       "en": "Cyprus, Malta and eight former communist states of central and eastern Europe, from Estonia to Slovenia, join the European Union.",
       "zh": "塞浦路斯、马耳他和从爱沙尼亚到斯洛文尼亚的八个中东欧前社会主义国家加入欧洲联盟。"
@@ -469,16 +697,28 @@
       "en": "The eight were Czechia, Estonia, Hungary, Latvia, Lithuania, Poland, Slovakia and Slovenia. Bulgaria and Romania followed in 2007 and Croatia in 2013. The marker stands at Warsaw, capital of the largest new member.",
       "zh": "这八国是捷克、爱沙尼亚、匈牙利、拉脱维亚、立陶宛、波兰、斯洛伐克和斯洛文尼亚。2007 年保加利亚、罗马尼亚加入，2013 年克罗地亚加入。地图上的标记放在最大的新成员国的首都华沙。"
     },
-    "sources": ["S34", "S35"]
+    "sources": [
+      "S34",
+      "S35"
+    ]
   },
   {
     "id": "kosovo-independence-2008",
     "t": "2008-02-17",
-    "at": [21.17, 42.66],
-    "displayOffset": [0, 22],
+    "at": [
+      21.17,
+      42.66
+    ],
+    "displayOffset": [
+      0,
+      22
+    ],
     "kind": "political",
     "importance": 2,
-    "title": { "en": "Kosovo declares independence", "zh": "科索沃宣布独立" },
+    "title": {
+      "en": "Kosovo declares independence",
+      "zh": "科索沃宣布独立"
+    },
     "summary": {
       "en": "Kosovo's assembly declares independence from Serbia. Serbia rejects it; some states recognise Kosovo and others do not.",
       "zh": "科索沃议会宣布脱离塞尔维亚独立。塞尔维亚拒不接受；有的国家承认科索沃，有的不承认。"
@@ -487,15 +727,24 @@
       "en": "In 2010 the International Court of Justice found, by 10 votes to 4, that the declaration did not violate international law; the opinion did not say whether Kosovo is a state. Counts of recognising states differ: about 110 of 193 UN members by third-party counts at the end of 2025, 120 by Kosovo's, 84 by Serbia's.",
       "zh": "2010 年国际法院以 10 票对 4 票认定独立宣言不违反国际法；咨询意见没有就科索沃是不是国家作出判断。承认国数目说法不一：2025 年底第三方统计为 193 个联合国会员国中约 110 个，科索沃方面说 120 个，塞尔维亚方面说 84 个。"
     },
-    "sources": ["S30", "S31"]
+    "sources": [
+      "S30",
+      "S31"
+    ]
   },
   {
     "id": "crimea-2014",
     "t": "2014-03-18",
-    "at": [34.1, 44.95],
+    "at": [
+      34.1,
+      44.95
+    ],
     "kind": "political",
     "importance": 3,
-    "title": { "en": "Russia annexes Crimea", "zh": "俄罗斯吞并克里米亚" },
+    "title": {
+      "en": "Russia annexes Crimea",
+      "zh": "俄罗斯吞并克里米亚"
+    },
     "summary": {
       "en": "After Russian forces take control of Crimea and a vote is held there under their control on 16 March, Russia annexes the peninsula; the UN General Assembly declares the vote invalid.",
       "zh": "俄军控制克里米亚，3 月 16 日在其控制下举行投票，随后俄罗斯吞并半岛；联合国大会宣布这次投票无效。"
@@ -504,17 +753,26 @@
       "en": "Resolution 68/262 of 27 March 2014 passed by 100 votes to 11, with 58 abstentions. Russia calls the vote a referendum and the annexation the 'reunification' of Crimea with Russia; Ukraine and most UN members regard Crimea as part of Ukraine.",
       "zh": "2014 年 3 月 27 日的第 68/262 号决议以 100 票赞成、11 票反对、58 票弃权通过。俄罗斯称这次投票为“公投”，称吞并为克里米亚与俄罗斯“重新统一”；乌克兰和大多数联合国会员国认为克里米亚属于乌克兰。"
     },
-    "sources": ["S12", "S13"]
+    "sources": [
+      "S12",
+      "S13"
+    ]
   },
   {
     "id": "donbas-2014",
     "t": "2014-04-14",
     "until": "2022-02-24",
-    "at": [37.8, 48.0],
+    "at": [
+      37.8,
+      48.0
+    ],
     "kind": "milestone",
     "importance": 2,
     "sensitive": true,
-    "title": { "en": "War in Donetsk and Luhansk", "zh": "顿涅茨克、卢甘斯克战事" },
+    "title": {
+      "en": "War in Donetsk and Luhansk",
+      "zh": "顿涅茨克、卢甘斯克战事"
+    },
     "summary": {
       "en": "Fighting breaks out between Ukrainian forces and Russian-backed armed groups that seize parts of the Donetsk and Luhansk regions; it continues at a lower level under ceasefires until 2022.",
       "zh": "乌克兰军队与俄罗斯支持的武装团体交战，后者占据顿涅茨克州、卢甘斯克州的部分地区；停火之下战事时断时续，一直持续到 2022 年。"
@@ -523,15 +781,23 @@
       "en": "The UN counted at least 3,404 civilians killed from April 2014 to the end of 2021, including the 298 people on Malaysia Airlines flight MH17, shot down over the area on 17 July 2014.",
       "zh": "联合国统计，2014 年 4 月至 2021 年底至少 3,404 名平民死亡，其中包括 2014 年 7 月 17 日在该地区上空被击落的马航 MH17 航班上的 298 人。"
     },
-    "sources": ["S16"]
+    "sources": [
+      "S16"
+    ]
   },
   {
     "id": "brexit",
     "t": "2020-01-31",
-    "at": [-0.13, 51.51],
+    "at": [
+      -0.13,
+      51.51
+    ],
     "kind": "political",
     "importance": 2,
-    "title": { "en": "The United Kingdom leaves the EU", "zh": "英国退出欧盟" },
+    "title": {
+      "en": "The United Kingdom leaves the EU",
+      "zh": "英国退出欧盟"
+    },
     "summary": {
       "en": "Three and a half years after a referendum in which 51.9% of voters chose to leave, the United Kingdom leaves the European Union.",
       "zh": "在 51.9% 的投票者选择“脱欧”的公投过去三年半之后，英国退出欧洲联盟。"
@@ -540,16 +806,24 @@
       "en": "In the referendum of 23 June 2016, 51.9% voted to leave and 48.1% to remain, on a turnout of 72.2%; majorities in Scotland and Northern Ireland voted to remain.",
       "zh": "在 2016 年 6 月 23 日的公投中，51.9% 投“脱欧”，48.1% 投“留欧”，投票率 72.2%；苏格兰和北爱尔兰多数投“留欧”。"
     },
-    "sources": ["S36"]
+    "sources": [
+      "S36"
+    ]
   },
   {
     "id": "invasion-2022",
     "t": "2022-02-24",
-    "at": [30.52, 50.45],
+    "at": [
+      30.52,
+      50.45
+    ],
     "kind": "milestone",
     "importance": 3,
     "sensitive": true,
-    "title": { "en": "Russia's full-scale invasion of Ukraine", "zh": "俄罗斯全面入侵乌克兰" },
+    "title": {
+      "en": "Russia's full-scale invasion of Ukraine",
+      "zh": "俄罗斯全面入侵乌克兰"
+    },
     "summary": {
       "en": "Russian forces attack Ukraine from the north, east and south. Russia's government calls it a 'special military operation'; the UN General Assembly deplores it as aggression and demands Russia's withdrawal.",
       "zh": "俄军从北、东、南三面进攻乌克兰。俄罗斯政府称之为“特别军事行动”；联合国大会谴责这是侵略，要求俄罗斯撤军。"
@@ -558,17 +832,29 @@
       "en": "On 2 March 2022 the General Assembly voted 141 to 5, with 35 abstentions. Russian forces withdrew from around Kyiv at the end of March. By the end of October 2025 the UN had verified 14,534 civilians killed since the invasion began.",
       "zh": "2022 年 3 月 2 日，联合国大会以 141 票赞成、5 票反对、35 票弃权通过决议。3 月底俄军从基辅周边撤出。到 2025 年 10 月底，联合国核实入侵以来平民死亡 14,534 人。"
     },
-    "sources": ["S10", "S14"]
+    "sources": [
+      "S10",
+      "S14"
+    ]
   },
   {
     "id": "bucha-2022",
     "t": "2022-03",
-    "at": [30.21, 50.54],
-    "displayOffset": [-18, -14],
+    "at": [
+      30.21,
+      50.54
+    ],
+    "displayOffset": [
+      -18,
+      -14
+    ],
     "kind": "massacre",
     "importance": 2,
     "sensitive": true,
-    "title": { "en": "Killings in Bucha and around Kyiv", "zh": "布恰及基辅周边的杀戮" },
+    "title": {
+      "en": "Killings in Bucha and around Kyiv",
+      "zh": "布恰及基辅周边的杀戮"
+    },
     "summary": {
       "en": "During the Russian occupation of Bucha and other places around Kyiv in March 2022, civilians are executed, detained and tortured; a UN commission of inquiry found Russian forces responsible for the vast majority of the violations it identified.",
       "zh": "2022 年 3 月俄军占领布恰等基辅周边地区期间，平民遭处决、关押和酷刑；联合国调查委员会认定，已查明的违法行为绝大多数由俄军所为。"
@@ -577,17 +863,25 @@
       "en": "The same commission found that Ukrainian forces had also committed violations, including two incidents that qualify as war crimes.",
       "zh": "同一调查委员会也认定乌克兰军队有违法行为，其中两起构成战争罪。"
     },
-    "sources": ["S18"]
+    "sources": [
+      "S18"
+    ]
   },
   {
     "id": "mariupol-2022",
     "t": "2022-02-24",
     "until": "2022-05-20",
-    "at": [37.55, 47.1],
+    "at": [
+      37.55,
+      47.1
+    ],
     "kind": "siege",
     "importance": 2,
     "sensitive": true,
-    "title": { "en": "Siege of Mariupol", "zh": "马里乌波尔之围" },
+    "title": {
+      "en": "Siege of Mariupol",
+      "zh": "马里乌波尔之围"
+    },
     "summary": {
       "en": "Russian forces besiege and take the port city of Mariupol after nearly three months of shelling and street fighting.",
       "zh": "俄军经过近三个月的炮击和巷战，围攻并占领港口城市马里乌波尔。"
@@ -596,19 +890,4302 @@
       "en": "By June 2022 the UN had verified 1,348 civilians killed directly in the fighting in Mariupol, 70 of them children, and said the real toll was likely thousands higher.",
       "zh": "到 2022 年 6 月，联合国核实马里乌波尔有 1,348 名平民直接死于战斗，其中儿童 70 名，并表示实际死亡人数可能高出数千。"
     },
-    "sources": ["S17"]
+    "sources": [
+      "S17"
+    ]
   },
   {
     "id": "finland-sweden-nato",
     "t": "2023-04-04",
     "until": "2024-03-07",
-    "at": [24.94, 60.17],
+    "at": [
+      24.94,
+      60.17
+    ],
     "kind": "political",
     "importance": 2,
-    "title": { "en": "Finland and Sweden join NATO", "zh": "芬兰、瑞典加入北约" },
+    "title": {
+      "en": "Finland and Sweden join NATO",
+      "zh": "芬兰、瑞典加入北约"
+    },
     "summary": {
       "en": "After Russia's invasion of Ukraine, Finland and Sweden, long outside military alliances, apply to join NATO; Finland joins in April 2023 and Sweden in March 2024.",
       "zh": "俄罗斯入侵乌克兰后，长期不加入军事同盟的芬兰和瑞典申请加入北约；芬兰于 2023 年 4 月、瑞典于 2024 年 3 月成为成员国。"
     }
+  },
+  {
+    "id": "goths-cross-danube",
+    "t": "0376",
+    "at": [
+      27.26,
+      44.12
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Goths cross the Danube",
+      "zh": "哥特人渡过多瑙河"
+    },
+    "summary": {
+      "en": "Large numbers of Goths, fleeing the Huns, are allowed to cross the Danube into the Roman Empire; Roman officers who tried to count them gave up.",
+      "zh": "为躲避匈人，大批哥特人获准渡过多瑙河，进入罗马帝国；奉命清点人数的罗马官员数不过来，只好作罢。"
+    },
+    "detail": {
+      "en": "Ammianus Marcellinus, a Roman officer and historian of the time, writes that the crossing went on for days and nights in boats, rafts and hollowed tree trunks, that many drowned, and that the officials 'often tried to reckon their number, but gave up'. Roman commanders then sold the hungry Goths food at extortionate prices; parents sold their children into slavery to survive. Within months the Goths were in revolt.",
+      "zh": "当时的罗马军官兼史家阿米阿努斯·马塞利努斯记载，渡河日夜不停，靠的是船、木筏和挖空的树干，淹死的人很多；负责的官员“多次想清点他们的人数，最后放弃了”。随后罗马将领向饥饿的哥特人高价卖粮，一些父母为了活命把子女卖为奴隶。几个月后，哥特人起兵反抗。"
+    },
+    "sources": [
+      "S100",
+      "S101"
+    ]
+  },
+  {
+    "id": "adrianople-378",
+    "t": "0378-08-09",
+    "at": [
+      26.56,
+      41.68
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "goths",
+      "defender": "roman-empire"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Adrianople",
+      "zh": "阿德里安堡之战"
+    },
+    "summary": {
+      "en": "Gothic forces destroy the eastern Roman field army near Adrianople, today Edirne in Türkiye; the emperor Valens is killed and his body is never found.",
+      "zh": "哥特军队在阿德里安堡（今土耳其埃迪尔内）附近击溃东部罗马的野战军；瓦伦斯皇帝阵亡，遗体始终没有找到。"
+    },
+    "detail": {
+      "en": "Ammianus writes that 'barely a third' of the Roman army escaped and that thirty-five tribunes, senior officers, were among the dead. In 382 the emperor Theodosius I settled the Goths south of the Danube as allies who kept their own leaders: a group of armed outsiders living inside the empire on their own terms.",
+      "zh": "阿米阿努斯写道，罗马军队“只有勉强三分之一”逃了出来，阵亡者中有 35 名军团指挥官。382 年，狄奥多西一世让哥特人作为盟友定居在多瑙河以南，保留自己的首领：一群武装的外来者，按自己的条件住进了帝国境内。"
+    },
+    "sources": [
+      "S100"
+    ]
+  },
+  {
+    "id": "sack-of-rome-410",
+    "t": "0410-08-24",
+    "at": [
+      12.49,
+      41.89
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Visigoths sack Rome",
+      "zh": "西哥特人洗劫罗马"
+    },
+    "summary": {
+      "en": "Alaric's Visigoths enter Rome and plunder it, the first time in about 800 years that a foreign army has taken the city.",
+      "zh": "阿拉里克率领的西哥特人攻入罗马，大肆劫掠；这是约 800 年来第一次有外来军队攻下这座城市。"
+    },
+    "detail": {
+      "en": "Alaric had asked in vain for land and a high Roman command for his people. The Gothic historian Jordanes, writing in the 550s, stresses that the Goths plundered but did not burn the city and spared the churches. Refugees reached North Africa and the Holy Land; in Bethlehem the scholar Jerome wrote that the city which had taken the whole world was itself taken. Augustine's City of God was written partly in answer to the shock.",
+      "zh": "阿拉里克此前一再为族人请求土地和罗马军中的高位，都没有得到。550 年代写作的哥特史家约达尼斯强调，哥特人只劫掠、不放火，没有破坏教堂。难民逃到北非和圣地；身在伯利恒的学者哲罗姆写道，征服了整个世界的城市，自己也被征服了。奥古斯丁写《上帝之城》，一部分就是在回应这次震动。"
+    },
+    "sources": [
+      "S101"
+    ]
+  },
+  {
+    "id": "vandals-carthage-439",
+    "t": "0439-10-19",
+    "at": [
+      10.32,
+      36.85
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Vandals take Carthage",
+      "zh": "汪达尔人占领迦太基"
+    },
+    "summary": {
+      "en": "Gaiseric's Vandals and Alans, who crossed from Spain to Africa ten years earlier, take Carthage, the richest city of the Roman west after Rome.",
+      "zh": "十年前从西班牙渡海到非洲的汪达尔人和阿兰人，在盖萨里克率领下占领迦太基，那是罗马西部仅次于罗马的富庶城市。"
+    },
+    "detail": {
+      "en": "Africa's grain and taxes had fed Rome and paid its army. Losing them weakened the western government more than any single battle. The Vandal kingdom lasted until the Eastern Roman general Belisarius conquered it in 533.",
+      "zh": "非洲的粮食和税收养活着罗马城、支付着军饷。失去这里，对西部政府的打击超过任何一场战役。汪达尔王国一直存在到 533 年，才被东罗马将领贝利撒留征服。"
+    },
+    "sources": [
+      "S102"
+    ]
+  },
+  {
+    "id": "catalaunian-plains",
+    "t": "0451-06-20",
+    "at": [
+      4.2,
+      48.75
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "huns",
+      "defender": "roman-empire"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Battle of the Catalaunian Plains",
+      "zh": "卡塔隆平原之战"
+    },
+    "summary": {
+      "en": "In north-eastern Gaul a Roman army under Aetius, with Visigoths, Franks and others, fights the army of Attila the Hun; Attila withdraws.",
+      "zh": "在高卢东北部，埃提乌斯率领的罗马军队联合西哥特人、法兰克人等，与匈人阿提拉的大军交战；阿提拉退兵。"
+    },
+    "detail": {
+      "en": "Both armies were mixtures of many peoples, and Goths fought on both sides. Jordanes says 165,000 were killed; historians read such numbers as a sign of how the battle was remembered, not as a count. The site is not known exactly.",
+      "zh": "两边的军队都由许多民族组成，双方阵中都有哥特人。约达尼斯说阵亡者有 16.5 万人；历史学家把这种数字看作人们如何记忆这场战斗，而不是统计。战场的确切位置至今不明。"
+    },
+    "sources": [
+      "S101"
+    ]
+  },
+  {
+    "id": "aquileia-452",
+    "t": "0452",
+    "at": [
+      13.37,
+      45.77
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Huns destroy Aquileia",
+      "zh": "匈人摧毁阿奎莱亚"
+    },
+    "summary": {
+      "en": "Attila's army invades northern Italy, storms Aquileia after a long siege and plunders Milan and Pavia.",
+      "zh": "阿提拉的军队侵入意大利北部，长期围攻后攻破阿奎莱亚，又洗劫了米兰和帕维亚。"
+    },
+    "detail": {
+      "en": "Jordanes writes that the Huns so devastated Aquileia 'as scarcely to leave a trace'. People from the region fled to the islands of the lagoons, one of the stories later told about the beginnings of Venice. Attila turned back before reaching Rome and died in 453.",
+      "zh": "约达尼斯写道，匈人把阿奎莱亚毁得“几乎不留痕迹”。当地居民逃到潟湖中的小岛上，这是后人讲述威尼斯起源时常说的故事之一。阿提拉没有进军罗马就退兵了，453 年去世。"
+    },
+    "sources": [
+      "S101"
+    ]
+  },
+  {
+    "id": "sack-of-rome-455",
+    "t": "0455-06-02",
+    "at": [
+      12.49,
+      41.89
+    ],
+    "displayOffset": [
+      16,
+      14
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Vandals sack Rome",
+      "zh": "汪达尔人洗劫罗马"
+    },
+    "summary": {
+      "en": "Gaiseric's Vandals sail from Carthage, take Rome without a fight and plunder it at leisure, carrying off the empress and her daughters.",
+      "zh": "盖萨里克率汪达尔人从迦太基渡海而来，不战而入罗马，从容劫掠，掳走了皇后和她的两个女儿。"
+    },
+    "detail": {
+      "en": "Procopius, writing about eighty years later, says Gaiseric loaded his ships with the palace treasure and stripped half the gilded bronze roof from the temple of Jupiter on the Capitol. The word 'vandalism' was coined in revolutionary France in 1794; historians note that this sack was a planned plunder, not mindless destruction.",
+      "zh": "约八十年后写作的普罗科匹厄斯说，盖萨里克把宫中的财宝装上船，还揭走了卡皮托利山朱庇特神庙一半的镀金铜顶。“汪达尔主义”（破坏文物）一词是 1794 年革命时期的法国人造出来的；历史学家指出，这次洗劫是有计划的掠夺，并不是无端的破坏。"
+    },
+    "sources": [
+      "S102"
+    ]
+  },
+  {
+    "id": "odoacer-476",
+    "t": "0476-09-04",
+    "at": [
+      12.2,
+      44.42
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Odoacer deposes Romulus Augustulus",
+      "zh": "奥多亚克废黜罗慕路斯·奥古斯都路斯"
+    },
+    "summary": {
+      "en": "At Ravenna the general Odoacer deposes the boy emperor Romulus Augustulus and sends the imperial regalia to Constantinople; no new emperor is named in the west.",
+      "zh": "将领奥多亚克在拉文纳废黜少年皇帝罗慕路斯·奥古斯都路斯，把皇帝的标志送往君士坦丁堡；西部从此不再另立皇帝。"
+    },
+    "detail": {
+      "en": "Odoacer ruled Italy as king, kept the Senate and the Roman administration, and acknowledged the emperor in Constantinople. 476 became the textbook date for the 'fall of the Western Roman Empire' long afterwards; the Gothic historian Jordanes already treated it as an ending in the 550s, but few people in Italy at the time noticed a great change.",
+      "zh": "奥多亚克以国王身份统治意大利，保留元老院和罗马的行政机构，名义上尊奉君士坦丁堡的皇帝。476 年成为教科书上“西罗马帝国灭亡”的年份，是很久以后的事；550 年代的哥特史家约达尼斯已经把它当作终结，可当时的意大利人很少觉得天翻地覆。"
+    },
+    "sources": [
+      "S101"
+    ]
+  },
+  {
+    "id": "theodoric-ravenna-493",
+    "t": "0493-03-05",
+    "at": [
+      12.2,
+      44.42
+    ],
+    "displayOffset": [
+      0,
+      22
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Theodoric takes Ravenna",
+      "zh": "狄奥多里克占领拉文纳"
+    },
+    "summary": {
+      "en": "The Ostrogothic king Theodoric, sent by the emperor in Constantinople, takes Ravenna after a three-year war; days later he kills Odoacer with his own hands.",
+      "zh": "东哥特国王狄奥多里克受君士坦丁堡皇帝派遣，打了三年仗后占领拉文纳；几天后，他亲手杀死了奥多亚克。"
+    },
+    "detail": {
+      "en": "Theodoric ruled Italy until his death in 526 with Roman officials such as Cassiodorus and Boethius. Goths were the army and Romans ran the civil government; Goths were Arian Christians, most Italians Catholic.",
+      "zh": "狄奥多里克统治意大利直到 526 年去世，任用卡西奥多鲁斯、波爱修斯等罗马官员。哥特人当兵，罗马人管民政；哥特人信阿里乌派基督教，多数意大利人信大公教会。"
+    }
+  },
+  {
+    "id": "clovis-baptism",
+    "t": "0496-12-25",
+    "at": [
+      4.03,
+      49.25
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Baptism of Clovis",
+      "zh": "克洛维受洗"
+    },
+    "summary": {
+      "en": "Clovis, king of the Franks, is baptised a Catholic Christian at Reims; the traditional date is Christmas 496, though some historians place it as late as 508.",
+      "zh": "法兰克国王克洛维在兰斯受洗，皈依大公教会；传统的日期是 496 年圣诞节，也有历史学家认为晚至 508 年。"
+    },
+    "detail": {
+      "en": "Most other Germanic kings were Arian Christians, which set them apart from the Catholic Romans they ruled. Clovis's choice won him the support of Gaul's bishops. In 507 he defeated the Visigoths at Vouillé and pushed them south of the Pyrenees, and his dynasty, the Merovingians, ruled most of Gaul.",
+      "zh": "其他日耳曼国王多信阿里乌派，与他们统治下信大公教会的罗马人隔着一层。克洛维的选择为他赢得了高卢各地主教的支持。507 年，他在武耶击败西哥特人，把他们赶到比利牛斯山以南；他的墨洛温王朝统治了高卢的大部分。"
+    }
+  },
+  {
+    "id": "justinian-wars",
+    "t": "0533-09-13",
+    "until": "0554-08-13",
+    "at": [
+      12.2,
+      44.42
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Justinian's wars in the west",
+      "zh": "查士丁尼的西征"
+    },
+    "summary": {
+      "en": "The Eastern Roman emperor Justinian sends his armies west: Belisarius conquers the Vandal kingdom in Africa in 533–534, and twenty years of war take Italy from the Ostrogoths.",
+      "zh": "东罗马皇帝查士丁尼派兵西征：贝利撒留在 533—534 年征服北非的汪达尔王国，又用二十年战争从东哥特人手里夺下意大利。"
+    },
+    "detail": {
+      "en": "The Gothic war devastated Italy: Rome changed hands several times and its people fell to a few tens of thousands. In 552 Eastern Roman forces also took a strip of southern Spain. In 568, three years after Justinian's death, the Lombards entered Italy and most of the peninsula was lost again.",
+      "zh": "哥特战争让意大利满目疮痍：罗马城几度易手，人口跌到只剩几万。552 年，东罗马还占领了西班牙南部的一条沿海地带。568 年，也就是查士丁尼死后三年，伦巴第人进入意大利，半岛大部又得而复失。"
+    },
+    "sources": [
+      "S103"
+    ]
+  },
+  {
+    "id": "plague-541",
+    "t": "0541-07",
+    "until": "0544",
+    "at": [
+      32.55,
+      31.04
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Plague of Justinian",
+      "zh": "查士丁尼瘟疫"
+    },
+    "summary": {
+      "en": "Bubonic plague appears at Pelusium in Egypt and reaches Constantinople in spring 542; it returns in waves for two centuries.",
+      "zh": "腺鼠疫在埃及的培琉喜阿姆出现，542 年春传到君士坦丁堡；此后两个世纪里一波又一波地复发。"
+    },
+    "detail": {
+      "en": "Procopius, who was in Constantinople, writes that at the peak 5,000 and then 10,000 or more people died there each day, and that bodies were piled into the towers of the city walls. How many died across the Mediterranean is disputed: older estimates speak of tens of millions; a 2019 study found that coins, laws, papyri, pollen and burials show more continuity than collapse.",
+      "zh": "身在君士坦丁堡的普罗科匹厄斯写道，疫情最烈时城中每天死 5,000 人，后来到 1 万人以上，尸体被堆进城墙的塔楼里。整个地中海世界死了多少人，至今有争论：过去的估计动辄几千万；2019 年的一项研究认为，钱币、法律、纸草、花粉和墓葬显示的更多是延续，而不是崩溃。"
+    },
+    "sources": [
+      "S102",
+      "S104"
+    ]
+  },
+  {
+    "id": "pliska-681",
+    "t": "0681",
+    "at": [
+      27.12,
+      43.37
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "First Bulgarian state recognised",
+      "zh": "第一保加利亚国得到承认"
+    },
+    "summary": {
+      "en": "After defeating an Eastern Roman army, the Bulgars under Asparukh settle south of the Danube; Constantinople agrees to pay them tribute, and their capital becomes Pliska.",
+      "zh": "保加尔人在阿斯帕鲁赫率领下击败东罗马军队，定居多瑙河以南；君士坦丁堡同意向他们纳贡，他们以普利斯卡为都城。"
+    },
+    "detail": {
+      "en": "The Bulgar state joined Turkic-speaking Bulgars with the Slavs already living in the region. Its rulers, called khans and later tsars, adopted Christianity in 864 and Slavonic as the language of the Church.",
+      "zh": "这个国家把说突厥语的保加尔人和早已住在当地的斯拉夫人结合在一起。它的统治者先称可汗、后称沙皇，864 年皈依基督教，后来以斯拉夫语作教会语言。"
+    }
+  },
+  {
+    "id": "umayyad-iberia-711",
+    "t": "0711-07",
+    "at": [
+      -5.82,
+      36.42
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Umayyad forces enter Iberia",
+      "zh": "倭马亚军队进入伊比利亚"
+    },
+    "summary": {
+      "en": "An army of Berbers and Arabs under Tariq ibn Ziyad crosses the Strait of Gibraltar and defeats the Visigothic king Roderic, who is killed; within a few years most of the peninsula is under Umayyad rule.",
+      "zh": "塔里克·伊本·齐亚德率领柏柏尔人和阿拉伯人组成的军队渡过直布罗陀海峡，击败西哥特国王罗德里克，罗德里克战死；几年之内，半岛大部归倭马亚王朝统治。"
+    },
+    "detail": {
+      "en": "Gibraltar takes its name from him: Jabal Tariq, 'Tariq's mountain'. The Arabic accounts were written generations later and disagree on details; Ibn Abd al-Hakam, writing in Egypt in the 800s, reports and rejects a claim that 12,000 Berbers crossed with Tariq. Many towns surrendered on terms that let Christians and Jews keep their faith in return for tribute.",
+      "zh": "直布罗陀的名字就来自他：Jabal Tariq，意为“塔里克之山”。阿拉伯文的记载都写于几代人之后，细节互有出入；9 世纪在埃及写作的伊本·阿卜杜·哈卡姆记下有人说塔里克带了 1.2 万名柏柏尔人过海，又说这种说法不对。许多城镇按条件投降：基督徒和犹太人缴纳贡赋，可以保留自己的信仰。"
+    },
+    "sources": [
+      "S105"
+    ]
+  },
+  {
+    "id": "tours-732",
+    "t": "0732-10",
+    "at": [
+      0.4,
+      46.7
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Tours–Poitiers",
+      "zh": "图尔—普瓦捷之战"
+    },
+    "summary": {
+      "en": "Between Tours and Poitiers the Frankish leader Charles Martel defeats a raiding army from al-Andalus led by its governor Abd al-Rahman al-Ghafiqi, who is killed.",
+      "zh": "在图尔与普瓦捷之间，法兰克首领查理·马特击败安达卢斯总督阿卜杜·拉赫曼·加菲基率领的远征军，加菲基阵亡。"
+    },
+    "detail": {
+      "en": "Later writers made this battle the moment Christian Europe was saved; Edward Gibbon imagined that otherwise the Qur'an would be taught at Oxford. Many historians now see it as the defeat of a large raid, at a time when the Umayyad caliphate was overstretched, and note that raids into Gaul went on for years afterwards.",
+      "zh": "后世的作者把这一仗写成基督教欧洲得救的时刻；爱德华·吉本甚至设想，否则牛津大学讲授的就会是《古兰经》。许多历史学家今天认为，这是击退了一次大规模的劫掠远征，当时倭马亚哈里发国已经铺得太开；他们也指出，此后多年仍有对高卢的远征。"
+    }
+  },
+  {
+    "id": "cordoba-756",
+    "t": "0756-05-15",
+    "at": [
+      -4.78,
+      37.88
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Umayyad emirate of Córdoba",
+      "zh": "科尔多瓦的倭马亚埃米尔国"
+    },
+    "summary": {
+      "en": "Abd al-Rahman I, a survivor of the Umayyad family overthrown by the Abbasids in Damascus, takes Córdoba and rules al-Andalus independently.",
+      "zh": "阿卜杜·拉赫曼一世是在大马士革被阿拔斯王朝推翻的倭马亚家族的幸存者，他占领科尔多瓦，独立统治安达卢斯。"
+    },
+    "detail": {
+      "en": "Córdoba became one of the largest cities in Europe, with the Great Mosque begun in 785. In 929 Abd al-Rahman III proclaimed himself caliph. In the north, small Christian kingdoms such as Asturias survived in the mountains.",
+      "zh": "科尔多瓦成为欧洲最大的城市之一，大清真寺于 785 年动工。929 年，阿卜杜·拉赫曼三世自称哈里发。北方山区里，阿斯图里亚斯等基督教小王国存续了下来。"
+    }
+  },
+  {
+    "id": "verden-782",
+    "t": "0782",
+    "at": [
+      9.23,
+      52.92
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Executions at Verden",
+      "zh": "费尔登处决"
+    },
+    "summary": {
+      "en": "After a Saxon revolt, Charlemagne has Saxons who had been handed over to him executed at Verden on the Aller; the Frankish royal annals give the number as 4,500.",
+      "zh": "萨克森人起事之后，查理曼在阿勒河畔的费尔登处决了被交出来的萨克森人；法兰克王室编年史记载的人数是 4,500。"
+    },
+    "detail": {
+      "en": "The war against the Saxons lasted from 772 to 804 and was also a forced conversion: a law of about 782 made refusing baptism punishable by death. Some historians think the annals' figure is exaggerated or that many were deported rather than killed; others accept it. In 1935 the Nazi regime built a memorial grove of 4,500 stones at Verden.",
+      "zh": "对萨克森人的战争从 772 年打到 804 年，也是一场强迫改宗：约 782 年的一条法律规定，拒绝受洗者处死。有的历史学家认为编年史的数字夸大了，或者很多人是被迁走而不是被杀；也有人接受这个数字。1935 年，纳粹政权在费尔登用 4,500 块石头修了一座纪念林。"
+    },
+    "sources": [
+      "S106",
+      "S107"
+    ]
+  },
+  {
+    "id": "charlemagne-800",
+    "t": "0800-12-25",
+    "at": [
+      12.45,
+      41.9
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Charlemagne crowned emperor",
+      "zh": "查理曼加冕为皇帝"
+    },
+    "summary": {
+      "en": "On Christmas Day in St Peter's, Rome, Pope Leo III crowns Charlemagne, king of the Franks and the Lombards, as emperor.",
+      "zh": "圣诞节那天，在罗马圣彼得大教堂，教宗利奥三世为法兰克人和伦巴第人的国王查理曼加冕，称他为皇帝。"
+    },
+    "detail": {
+      "en": "There had been no emperor in the west since 476. In Constantinople the empire still had a ruler, the empress Irene, and the Eastern Romans did not recognise the new title until 812. Charlemagne's empire stretched from the Pyrenees to the Elbe and from the North Sea to central Italy.",
+      "zh": "自 476 年以来，西部再没有皇帝。君士坦丁堡的帝国当时由女皇伊琳娜统治，东罗马直到 812 年才承认这个新称号。查理曼的帝国西起比利牛斯山、东到易北河，北起北海、南到意大利中部。"
+    }
+  },
+  {
+    "id": "treaty-of-verdun",
+    "t": "0843-08-10",
+    "at": [
+      5.38,
+      49.16
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaty of Verdun",
+      "zh": "《凡尔登条约》"
+    },
+    "summary": {
+      "en": "Charlemagne's three grandsons divide his empire: Charles the Bald takes the west, Louis the German the east, and Lothar a middle strip from the North Sea to Italy with the imperial title.",
+      "zh": "查理曼的三个孙子瓜分帝国：秃头查理得西部，日耳曼人路易得东部，洛泰尔得到从北海到意大利的中间一条，以及皇帝的称号。"
+    },
+    "detail": {
+      "en": "The division followed three years of civil war. West Francia grew into France and East Francia into the German kingdom; the middle kingdom soon broke up, and lands such as Lorraine, Burgundy and Alsace were fought over for a thousand years.",
+      "zh": "这次瓜分是三年内战的结果。西法兰克后来发展成法国，东法兰克发展成德意志王国；中间的王国很快就解体了，洛林、勃艮第、阿尔萨斯这些地方此后被争夺了一千年。"
+    }
+  },
+  {
+    "id": "lindisfarne",
+    "t": "0793-06-08",
+    "at": [
+      -1.8,
+      55.67
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Viking raid on Lindisfarne",
+      "zh": "维京人袭击林迪斯法恩"
+    },
+    "summary": {
+      "en": "Seaborne raiders from Scandinavia attack the monastery on Lindisfarne off the coast of Northumbria, killing monks and carrying off treasure and captives.",
+      "zh": "来自斯堪的纳维亚的海上劫掠者袭击诺森布里亚海岸外林迪斯法恩岛上的修道院，杀害修士，掠走财宝和人口。"
+    },
+    "detail": {
+      "en": "The Anglo-Saxon Chronicle records the 'rapine and slaughter' of heathen men in the church of God on Holy Island; the scholar Alcuin, at Charlemagne's court, wrote that such an attack from the sea had never been thought possible. It is the first well-dated Viking raid on western Europe.",
+      "zh": "《盎格鲁—撒克逊编年史》记下了“异教的人”在圣岛教堂里的“劫掠和杀戮”；在查理曼宫廷的学者阿尔昆写道，从来没有人想到会有人从海上发动这样的袭击。这是西欧第一次有确切日期的维京袭击。"
+    },
+    "sources": [
+      "S122"
+    ]
+  },
+  {
+    "id": "kyiv-882",
+    "t": "0882",
+    "at": [
+      30.52,
+      50.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Oleg takes Kyiv",
+      "zh": "奥列格夺取基辅"
+    },
+    "summary": {
+      "en": "According to the Rus' Primary Chronicle, Oleg, a ruler of Scandinavian origin from Novgorod, takes Kyiv on the Dnieper and makes it the chief city of the Rus'.",
+      "zh": "据罗斯的《往年纪事》，来自诺夫哥罗德、出身斯堪的纳维亚的统治者奥列格夺取第聂伯河上的基辅，把它定为罗斯人的首城。"
+    },
+    "detail": {
+      "en": "The chronicle was written in Kyiv about 230 years later and its early dates are traditional. The river route 'from the Varangians to the Greeks' linked the Baltic with Constantinople; along it, Scandinavian traders and warriors mixed with Slavic, Finnic and Baltic peoples, and the rulers' families soon took Slavic names.",
+      "zh": "这部编年史约 230 年后才在基辅写成，早期的年份是传统说法。“从瓦良格到希腊之路”沿河流把波罗的海与君士坦丁堡连起来；沿途的斯堪的纳维亚商人和武士与斯拉夫、芬兰、波罗的各族人混居，统治家族很快也起了斯拉夫名字。"
+    },
+    "sources": [
+      "S125"
+    ]
+  },
+  {
+    "id": "normandy-911",
+    "t": "0911",
+    "at": [
+      1.68,
+      49.2
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Rollo receives Normandy",
+      "zh": "罗洛获封诺曼底"
+    },
+    "summary": {
+      "en": "The West Frankish king Charles the Simple grants the Viking leader Rollo land around Rouen at the mouth of the Seine; it becomes Normandy, 'land of the Northmen'.",
+      "zh": "西法兰克国王“糊涂”查理把塞纳河口鲁昂一带的土地封给维京首领罗洛；这里成了诺曼底，意为“北方人之地”。"
+    },
+    "detail": {
+      "en": "Rollo agreed to defend the Seine against other raiders and to be baptised. Within a few generations his descendants spoke French; in 1066 one of them, Duke William, conquered England, and other Normans founded a kingdom in southern Italy and Sicily.",
+      "zh": "罗洛答应守住塞纳河、抵御别的劫掠者，并接受洗礼。几代之后，他的后人说起了法语；1066 年，其中的威廉公爵征服了英格兰，另一些诺曼人在意大利南部和西西里建立了王国。"
+    }
+  },
+  {
+    "id": "lechfeld",
+    "t": "0955-08-10",
+    "at": [
+      10.9,
+      48.3
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Battle of the Lechfeld",
+      "zh": "莱希菲尔德之战"
+    },
+    "summary": {
+      "en": "Near Augsburg the East Frankish king Otto I defeats a large Hungarian army, ending decades of Hungarian raids deep into western Europe.",
+      "zh": "东法兰克国王奥托一世在奥格斯堡附近击败匈牙利大军，结束了匈牙利人几十年来深入西欧的袭掠。"
+    },
+    "detail": {
+      "en": "The Hungarians (Magyars) had settled in the Carpathian Basin around 895. After 955 they turned to building a state of their own, and in 1000 their ruler Stephen was crowned a Christian king.",
+      "zh": "匈牙利人（马扎尔人）约在 895 年定居喀尔巴阡盆地。955 年以后，他们转而建立自己的国家；1000 年，他们的首领斯蒂芬（伊什特万）加冕为基督教国王。"
+    }
+  },
+  {
+    "id": "otto-962",
+    "t": "0962-02-02",
+    "at": [
+      12.45,
+      41.9
+    ],
+    "displayOffset": [
+      0,
+      22
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Otto I crowned emperor",
+      "zh": "奥托一世加冕为皇帝"
+    },
+    "summary": {
+      "en": "Pope John XII crowns the German king Otto I emperor in Rome. Later generations count this as the beginning of the Holy Roman Empire.",
+      "zh": "教宗约翰十二世在罗马为德意志国王奥托一世加冕为皇帝。后人把这一天算作神圣罗马帝国的开端。"
+    },
+    "detail": {
+      "en": "The name 'Holy Roman Empire' came into use only in the 1200s. The empire joined the German kingdom with northern Italy and, from 1033, Burgundy; its emperors were elected by the leading princes and quarrelled with the popes for centuries over who held supreme authority.",
+      "zh": "“神圣罗马帝国”这个名称到 13 世纪才开始使用。帝国把德意志王国与意大利北部、1033 年后还有勃艮第连在一起；皇帝由主要诸侯选出，几百年里一直与教宗争夺最高权威。"
+    }
+  },
+  {
+    "id": "poland-966",
+    "t": "0966",
+    "at": [
+      17.6,
+      52.54
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Baptism of Mieszko I",
+      "zh": "梅什科一世受洗"
+    },
+    "summary": {
+      "en": "Mieszko I, ruler of the Polans around Gniezno and Poznań, is baptised; Poland counts 966 as the start of its state.",
+      "zh": "统治格涅兹诺和波兹南一带波兰人的梅什科一世受洗；波兰把 966 年算作国家的开端。"
+    },
+    "detail": {
+      "en": "Baptism tied Mieszko to the Church of Rome and gave him allies against his neighbours. His son Bolesław was crowned king in 1025. Bohemia, Denmark, Norway, Sweden and Hungary became Christian kingdoms in the same century or the next.",
+      "zh": "受洗把梅什科与罗马教会连在一起，也让他有了对付邻国的盟友。他的儿子博莱斯瓦夫于 1025 年加冕为国王。波希米亚、丹麦、挪威、瑞典和匈牙利也在同一个世纪或下一个世纪成为基督教王国。"
+    }
+  },
+  {
+    "id": "baptism-of-rus-988",
+    "t": "0988",
+    "at": [
+      30.52,
+      50.45
+    ],
+    "displayOffset": [
+      0,
+      22
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Baptism of the Rus'",
+      "zh": "罗斯受洗"
+    },
+    "summary": {
+      "en": "Volodymyr (Vladimir), prince of Kyiv, accepts Christianity from Constantinople and marries the emperor's sister; the people of Kyiv are baptised in the Dnieper.",
+      "zh": "基辅大公弗拉基米尔（乌克兰语沃洛季米尔）从君士坦丁堡接受基督教，娶了东罗马皇帝的妹妹；基辅的百姓在第聂伯河里受洗。"
+    },
+    "detail": {
+      "en": "The Rus' took their church, its Slavonic liturgy and its art from Constantinople, not Rome. Russia, Ukraine and Belarus all trace their Christianity to this event.",
+      "zh": "罗斯人的教会、斯拉夫语礼仪和宗教艺术都来自君士坦丁堡，而不是罗马。俄罗斯、乌克兰和白俄罗斯都把自己的基督教追溯到这一事件。"
+    }
+  },
+  {
+    "id": "hungary-1000",
+    "t": "1000-12-25",
+    "at": [
+      18.74,
+      47.79
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Stephen crowned king of Hungary",
+      "zh": "斯蒂芬加冕为匈牙利国王"
+    },
+    "summary": {
+      "en": "Stephen (István), grandson of the Hungarian leader Taksony, is crowned king at Esztergom with a crown sent with the pope's blessing.",
+      "zh": "匈牙利首领塔克绍尼之孙斯蒂芬（伊什特万）在埃斯泰尔戈姆加冕为国王，王冠由教宗祝福后送来。"
+    },
+    "detail": {
+      "en": "Stephen built a kingdom on the model of his Christian neighbours, with counties, bishoprics and laws, and put down rivals who held to the old religion. Hungary kept roughly the borders of the Carpathian Basin for over five hundred years.",
+      "zh": "斯蒂芬仿照信基督教的邻国建立王国，设立州、主教区，颁布法律，镇压坚持旧信仰的对手。此后五百多年，匈牙利大体保持着喀尔巴阡盆地的边界。"
+    }
+  },
+  {
+    "id": "st-brice-1002",
+    "t": "1002-11-13",
+    "at": [
+      -1.26,
+      51.76
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "St Brice's Day massacre",
+      "zh": "圣布赖斯节屠杀"
+    },
+    "summary": {
+      "en": "King Æthelred II of England orders all the Danes in England killed on St Brice's Day; in Oxford, Danes who took refuge in a church are burned in it.",
+      "zh": "英格兰国王埃塞尔雷德二世下令在圣布赖斯节杀死英格兰境内所有的丹麦人；在牛津，躲进教堂的丹麦人连同教堂一起被烧死。"
+    },
+    "detail": {
+      "en": "Nobody knows how many died; the order could only be carried out where Danes were few. In 2008 the remains of at least 35 young men with many wounds were found at St John's College, Oxford. They were first linked to the massacre; a later isotope study suggested they may have been Viking raiders captured and executed. In 1013 the Danish king Svein invaded England.",
+      "zh": "没有人知道有多少人死去；这道命令只能在丹麦人不多的地方执行。2008 年，在牛津大学圣约翰学院发现了至少 35 名伤痕累累的年轻男子的遗骸。起初人们把他们和这次屠杀联系起来；后来的同位素研究认为，他们也可能是被俘后处决的维京劫掠者。1013 年，丹麦国王斯韦恩入侵英格兰。"
+    },
+    "sources": [
+      "S122",
+      "S108",
+      "S123"
+    ]
+  },
+  {
+    "id": "vinland-1021",
+    "t": "1021",
+    "at": [
+      -55.53,
+      51.6
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Norse at L'Anse aux Meadows",
+      "zh": "北欧人在兰塞奥兹牧草地"
+    },
+    "summary": {
+      "en": "Norse voyagers from Greenland are cutting wood at L'Anse aux Meadows in Newfoundland; tree rings in their worked timber date the activity to the year 1021.",
+      "zh": "从格陵兰来的北欧航海者在纽芬兰的兰塞奥兹牧草地砍伐木材；他们加工过的木头的年轮显示，这是 1021 年的事。"
+    },
+    "detail": {
+      "en": "The Icelandic sagas call the land Vinland and tell of trade and fighting with the people already living there. The site was used only briefly. It is the earliest known European presence in the Americas.",
+      "zh": "冰岛萨迦把这片土地叫作“文兰”，讲到与当地原有居民的交易和冲突。这处营地只用了很短时间。它是已知最早的欧洲人在美洲活动的遗址。"
+    },
+    "sources": [
+      "S109"
+    ]
+  },
+  {
+    "id": "great-schism",
+    "t": "1054-07-16",
+    "at": [
+      28.98,
+      41.01
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Schism of 1054",
+      "zh": "1054 年东西教会分裂"
+    },
+    "summary": {
+      "en": "In Hagia Sophia, envoys of the pope lay a bull excommunicating the Patriarch of Constantinople, who excommunicates them in turn.",
+      "zh": "教宗的使节在圣索菲亚大教堂放下开除君士坦丁堡牧首教籍的诏书，牧首随即也开除了他们的教籍。"
+    },
+    "detail": {
+      "en": "The quarrel was about the authority of the pope, the wording of the Creed and the bread used at Mass. Contemporaries did not see 1054 as a final break; the split between Catholic and Orthodox hardened over the next 150 years, above all after the crusaders sacked Constantinople in 1204. The excommunications were lifted in 1965.",
+      "zh": "争的是教宗的权威、信经的措辞和弥撒用的饼。当时的人并不认为 1054 年就是最终决裂；天主教与东正教的分裂是在此后 150 年里逐渐固定下来的，最关键的是 1204 年十字军洗劫君士坦丁堡。双方的绝罚到 1965 年才撤销。"
+    }
+  },
+  {
+    "id": "hastings",
+    "t": "1066-10-14",
+    "at": [
+      0.49,
+      50.91
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Hastings",
+      "zh": "黑斯廷斯之战"
+    },
+    "summary": {
+      "en": "Duke William of Normandy defeats and kills King Harold II of England near Hastings, three weeks after Harold had defeated a Norwegian invasion at Stamford Bridge.",
+      "zh": "诺曼底公爵威廉在黑斯廷斯附近击败英格兰国王哈罗德二世，哈罗德阵亡；三个星期前，哈罗德刚在斯坦福桥打退挪威人的入侵。"
+    },
+    "detail": {
+      "en": "William was crowned in Westminster Abbey on Christmas Day 1066. Revolts followed, and in the winter of 1069–70 his army laid waste the north of England; famine followed. A French-speaking Norman nobility replaced almost all the English landholders.",
+      "zh": "1066 年圣诞节，威廉在威斯敏斯特教堂加冕。此后叛乱不断；1069—1070 年冬，他的军队把英格兰北部夷为焦土，随后发生了饥荒。说法语的诺曼贵族几乎取代了所有的英格兰土地领主。"
+    }
+  },
+  {
+    "id": "manzikert",
+    "t": "1071-08-26",
+    "at": [
+      42.52,
+      39.14
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Manzikert",
+      "zh": "曼齐刻尔特之战"
+    },
+    "summary": {
+      "en": "The Seljuk sultan Alp Arslan defeats and captures the Eastern Roman emperor Romanos IV near Lake Van; Turkish groups move into Anatolia in the following years.",
+      "zh": "塞尔柱苏丹阿尔普·阿尔斯兰在凡湖附近击败并俘虏东罗马皇帝罗曼努斯四世；此后几年，突厥各部进入安纳托利亚。"
+    },
+    "detail": {
+      "en": "Alp Arslan released Romanos on terms, but civil war in Constantinople left Anatolia undefended. Within a decade a Seljuk state, later called the Sultanate of Rum, held most of the interior. The emperor's appeal for western soldiers in 1095 led to the First Crusade.",
+      "zh": "阿尔普·阿尔斯兰按条件释放了罗曼努斯，但君士坦丁堡随即陷入内战，安纳托利亚无人防守。十年之内，一个塞尔柱国家（后称罗姆苏丹国）占据了内陆大部。1095 年东罗马皇帝向西方求援，引出了第一次十字军。"
+    }
+  },
+  {
+    "id": "clermont-1095",
+    "t": "1095-11-27",
+    "at": [
+      3.08,
+      45.78
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Urban II preaches at Clermont",
+      "zh": "乌尔班二世在克莱蒙布道"
+    },
+    "summary": {
+      "en": "At the end of a church council at Clermont, Pope Urban II calls on knights to go east, help the Christians there and free Jerusalem, promising forgiveness of sins.",
+      "zh": "在克莱蒙宗教会议结束时，教宗乌尔班二世号召骑士东征，援助那里的基督徒、夺回耶路撒冷，并许诺赦免罪罚。"
+    },
+    "detail": {
+      "en": "No exact text of the speech survives; the accounts we have were written years later. Knights and poor people alike answered, and the expedition was later called the First Crusade.",
+      "zh": "这篇讲话没有确切的原文留下来，现存的记载都写于几年之后。骑士和穷人都纷纷响应；这次远征后来被称为第一次十字军。"
+    }
+  },
+  {
+    "id": "rhineland-1096",
+    "t": "1096-05-27",
+    "until": "1096-06",
+    "at": [
+      8.27,
+      50.0
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Massacres of Jews in the Rhineland",
+      "zh": "莱茵兰的犹太人遭屠杀"
+    },
+    "summary": {
+      "en": "Crusader bands led by Count Emicho attack the Jewish communities of Speyer, Worms and Mainz; in Mainz, a Hebrew chronicle counts 1,100 dead in one day.",
+      "zh": "埃米科伯爵率领的十字军队伍袭击施派尔、沃尔姆斯和美因茨的犹太社区；据一部希伯来文编年史，美因茨一天之内就有 1,100 人死去。"
+    },
+    "detail": {
+      "en": "The bishop of Mainz had taken the Jews into his palace, but his men could not or did not hold it. Many victims were killed by the crusaders; others killed their own families and themselves rather than be forced to convert. The Hebrew chronicles written afterwards remember them by name as martyrs. Other bands attacked Jews in Cologne, Trier, Regensburg and Prague.",
+      "zh": "美因茨主教把犹太人接进自己的宅邸，但他的人没能、或者没有守住。许多遇难者死在十字军手里；也有人为了不被强迫改宗，杀死家人后自尽。事后写成的希伯来文编年史逐一记下他们的名字，称他们为殉道者。别的队伍还在科隆、特里尔、雷根斯堡和布拉格袭击犹太人。"
+    },
+    "sources": [
+      "S110"
+    ]
+  },
+  {
+    "id": "jerusalem-1099",
+    "t": "1099-07-15",
+    "at": [
+      35.23,
+      31.78
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Crusaders take Jerusalem",
+      "zh": "十字军攻占耶路撒冷"
+    },
+    "summary": {
+      "en": "After a five-week siege the crusaders storm Jerusalem, held by the Fatimids of Egypt, and kill much of its Muslim and Jewish population.",
+      "zh": "十字军围城五周后攻入埃及法蒂玛王朝控制的耶路撒冷，城中穆斯林和犹太居民大批被杀。"
+    },
+    "detail": {
+      "en": "Fulcher of Chartres, who came to Jerusalem later that year, wrote that almost 10,000 were killed in the Temple area alone. Arab historians a century later gave 70,000; modern estimates run from about 3,000 to 10,000. The Fatimid governor and his guard were allowed to leave for Ascalon. The crusaders founded the Kingdom of Jerusalem and three other crusader states.",
+      "zh": "同年稍后到达耶路撒冷的沙特尔的富歇写道，仅在圣殿山一带就有近 1 万人被杀。一个世纪后的阿拉伯史家说是 7 万人；现代的估计在约 3,000 到 1 万人之间。法蒂玛王朝的总督和他的卫队获准撤往亚实基伦。十字军建立了耶路撒冷王国和另外三个十字军国家。"
+    },
+    "sources": [
+      "S111",
+      "S112"
+    ]
+  },
+  {
+    "id": "jerusalem-1187",
+    "t": "1187-10-02",
+    "at": [
+      35.23,
+      31.78
+    ],
+    "displayOffset": [
+      0,
+      22
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Saladin takes Jerusalem",
+      "zh": "萨拉丁攻取耶路撒冷"
+    },
+    "summary": {
+      "en": "Three months after defeating the army of the Kingdom of Jerusalem at Hattin, Saladin, sultan of Egypt and Syria, takes Jerusalem on terms.",
+      "zh": "在哈丁击败耶路撒冷王国的军队三个月后，埃及和叙利亚的苏丹萨拉丁按条件接管了耶路撒冷。"
+    },
+    "detail": {
+      "en": "The Christian inhabitants were allowed to ransom themselves and leave; many who could not pay were enslaved. The news led to the Third Crusade, in which Richard I of England and Philip II of France retook Acre but not Jerusalem.",
+      "zh": "城中基督徒获准交赎金离开；许多付不起的人沦为奴隶。消息传到西方，引出了第三次十字军：英格兰的理查一世和法国的腓力二世夺回了阿卡，却没能夺回耶路撒冷。"
+    }
+  },
+  {
+    "id": "acre-1191",
+    "t": "1191-08-20",
+    "at": [
+      35.07,
+      32.92
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Execution of prisoners at Acre",
+      "zh": "阿卡处决战俘"
+    },
+    "summary": {
+      "en": "When the exchange of prisoners agreed with Saladin stalls, Richard I of England has about 2,700 Muslim prisoners from the garrison of Acre killed outside the city.",
+      "zh": "与萨拉丁商定的换俘拖延未决，英格兰的理查一世下令在阿卡城外杀死约 2,700 名穆斯林守军战俘。"
+    },
+    "detail": {
+      "en": "The figure comes from the Itinerarium, a crusader chronicle; other accounts give up to 3,000. Saladin had Christian prisoners killed in reprisal.",
+      "zh": "这个数字出自十字军方面的编年史《行程记》，其他记载说多达 3,000 人。萨拉丁随后处死基督徒战俘作为报复。"
+    },
+    "sources": [
+      "S115"
+    ]
+  },
+  {
+    "id": "constantinople-1204",
+    "t": "1204-04-13",
+    "at": [
+      28.98,
+      41.01
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Crusaders sack Constantinople",
+      "zh": "十字军洗劫君士坦丁堡"
+    },
+    "summary": {
+      "en": "The army of the Fourth Crusade, diverted by debts to Venice and a quarrel over the Eastern Roman throne, storms Constantinople and plunders it.",
+      "zh": "第四次十字军因欠威尼斯的债和卷入东罗马皇位之争而改道，攻破君士坦丁堡，大肆劫掠。"
+    },
+    "detail": {
+      "en": "The Greek historian Niketas Choniates described killing, rape and the stripping of Hagia Sophia. The crusader Villehardouin wrote that the booty, after what was stolen and the Venetians' share, came to 400,000 marks of silver and 10,000 horses. The crusaders set up a Latin Empire; Eastern Roman rulers retook the city in 1261.",
+      "zh": "希腊史家尼基塔斯·霍尼亚提斯记下了杀戮、强暴和圣索菲亚大教堂被洗劫一空。十字军中的维尔阿杜安写道，扣掉被私吞的和分给威尼斯人的，战利品还有 40 万马克白银、1 万匹马。十字军建立了拉丁帝国；1261 年，东罗马的统治者夺回了这座城市。"
+    },
+    "sources": [
+      "S113",
+      "S124"
+    ]
+  },
+  {
+    "id": "beziers-1209",
+    "t": "1209-07-22",
+    "at": [
+      3.22,
+      43.34
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Massacre at Béziers",
+      "zh": "贝济耶屠杀"
+    },
+    "summary": {
+      "en": "At the start of the crusade Pope Innocent III called against the Cathars of southern France, crusaders storm Béziers and kill its inhabitants, Catholics and Cathars alike.",
+      "zh": "教宗英诺森三世号召讨伐法国南部的清洁派，这场十字军一开始就攻破了贝济耶，杀害城中居民，天主教徒和清洁派一个不分。"
+    },
+    "detail": {
+      "en": "The papal legates reported to the pope that 'almost 20,000' were put to the sword, sparing no one of any rank, sex or age; this is their own claim, not a count. A monk writing a decade later attributed to the legate Arnaud Amaury the words 'Kill them all; God will know his own', as something he was said to have said.",
+      "zh": "教宗使节向教宗报告说，“近 2 万人”被杀，不论身份、男女、老幼一个不留；这是他们自己的说法，并非统计。十年后一位修士写道，据说使节阿尔诺·阿莫里说过“全都杀掉，上帝自会认出他自己的人”，他记下的是传闻。"
+    },
+    "sources": [
+      "S114"
+    ]
+  },
+  {
+    "id": "las-navas",
+    "t": "1212-07-16",
+    "at": [
+      -3.58,
+      38.28
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Las Navas de Tolosa",
+      "zh": "纳瓦斯—德托洛萨之战"
+    },
+    "summary": {
+      "en": "The kings of Castile, Aragon and Navarre defeat the army of the Almohad caliph in the Sierra Morena; within forty years Córdoba and Seville fall to Castile.",
+      "zh": "卡斯蒂利亚、阿拉贡和纳瓦拉三国国王在莫雷纳山区击败穆瓦希德王朝哈里发的军队；四十年内，科尔多瓦和塞维利亚相继落入卡斯蒂利亚之手。"
+    },
+    "detail": {
+      "en": "By 1250 only the Nasrid emirate of Granada was left of al-Andalus. Many Muslims stayed under Christian rule as Mudéjars, keeping their faith for the time being.",
+      "zh": "到 1250 年，安达卢斯只剩下奈斯尔王朝的格拉纳达埃米尔国。许多穆斯林作为“穆德哈尔”留在基督教统治下，暂时保留了自己的信仰。"
+    }
+  },
+  {
+    "id": "mohi-1241",
+    "t": "1241-04-11",
+    "at": [
+      20.95,
+      47.98
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Mongols defeat Hungary at Mohi",
+      "zh": "蒙古人在莫希击败匈牙利"
+    },
+    "summary": {
+      "en": "A Mongol army under Batu and Subutai destroys the army of King Béla IV of Hungary at the River Sajó, two days after another Mongol force defeats the Poles and Germans at Legnica.",
+      "zh": "拔都和速不台率领的蒙古军在绍约河畔歼灭匈牙利国王贝拉四世的军队；两天前，另一支蒙古军在莱格尼察击败了波兰人和德意志人。"
+    },
+    "detail": {
+      "en": "For a year Mongol forces ravaged Hungary; then, in 1242, they withdrew. How many people died is unknown: historians' estimates of Hungary's population loss run from about 15 to 50 per cent, and recent work argues the evidence cannot settle it.",
+      "zh": "蒙古军在匈牙利蹂躏了一年，1242 年撤走。死了多少人无从确知：历史学家对匈牙利人口损失的估计从约 15% 到 50% 不等，近来的研究认为现有证据无法定论。"
+    },
+    "sources": [
+      "S120"
+    ]
+  },
+  {
+    "id": "antioch-1268",
+    "t": "1268-05-18",
+    "at": [
+      36.16,
+      36.2
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Mamluks take Antioch",
+      "zh": "马穆鲁克攻占安条克"
+    },
+    "summary": {
+      "en": "The Mamluk sultan Baybars storms Antioch, capital of a crusader state for 170 years; its inhabitants are killed or enslaved and the city is burned.",
+      "zh": "马穆鲁克苏丹拜巴尔斯攻破十字军国家安条克公国的首府，这座城由十字军统治了 170 年；城中居民被杀或被掳为奴隶，城市被焚。"
+    },
+    "detail": {
+      "en": "Baybars's secretary wrote a letter in his name to the absent prince of Antioch describing the destruction in detail. Chroniclers' figures for the dead and enslaved run into tens of thousands but disagree widely. Antioch never regained its former size.",
+      "zh": "拜巴尔斯的秘书以他的名义给不在城中的安条克亲王写了一封信，详细描述了这场毁灭。编年史里死者和被掳者的数字以万计，彼此出入很大。安条克从此再没恢复昔日的规模。"
+    },
+    "sources": [
+      "S121"
+    ]
+  },
+  {
+    "id": "acre-1291",
+    "t": "1291-05-18",
+    "at": [
+      35.07,
+      32.92
+    ],
+    "displayOffset": [
+      0,
+      22
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Fall of Acre",
+      "zh": "阿卡陷落"
+    },
+    "summary": {
+      "en": "The Mamluk sultan al-Ashraf Khalil takes Acre, the last large city of the crusader states; the remaining coastal towns are given up within weeks.",
+      "zh": "马穆鲁克苏丹阿什拉夫·哈利勒攻占十字军国家最后一座大城阿卡；几周之内，其余沿海城镇也都放弃了。"
+    },
+    "detail": {
+      "en": "Crusades to the eastern Mediterranean were preached for two more centuries, but no crusader state was refounded there. Cyprus, ruled by a crusader dynasty, and the military orders on Rhodes carried on.",
+      "zh": "此后两百年里仍有人号召向地中海东部发动十字军，但那里再没有建立十字军国家。由十字军王朝统治的塞浦路斯和占据罗得岛的骑士团继续存在。"
+    }
+  },
+  {
+    "id": "crecy",
+    "t": "1346-08-26",
+    "at": [
+      1.93,
+      50.25
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Crécy",
+      "zh": "克雷西之战"
+    },
+    "summary": {
+      "en": "Edward III of England, claiming the French throne through his mother, defeats the army of Philip VI of France in Picardy; English and Welsh longbowmen are decisive.",
+      "zh": "以母亲一系血统要求法国王位的英格兰国王爱德华三世，在皮卡第击败法国国王腓力六世的军队；英格兰和威尔士的长弓手起了决定作用。"
+    },
+    "detail": {
+      "en": "The war that began in 1337 is called the Hundred Years' War by later historians. In 1347 Edward took Calais, which England held until 1558.",
+      "zh": "1337 年开始的这场战争，后来的史家称为百年战争。1347 年爱德华攻下加来，英格兰一直占有它到 1558 年。"
+    }
+  },
+  {
+    "id": "black-death",
+    "t": "1347-10",
+    "until": "1351",
+    "at": [
+      15.55,
+      38.19
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "The Black Death reaches Europe",
+      "zh": "黑死病传入欧洲"
+    },
+    "summary": {
+      "en": "Ships from Caffa on the Black Sea bring plague to Messina in Sicily; within about five years it spreads across Europe, killing perhaps 40 to 60 per cent of the population.",
+      "zh": "从黑海卡法港来的船把鼠疫带到西西里的墨西拿；大约五年之内传遍欧洲，人口可能死去 40% 到 60%。"
+    },
+    "detail": {
+      "en": "A study of 274 towns and villages found an average death rate of about 39 per cent; Ole Benedictow argues for 60 per cent in several countries. Because so many died, the survivors could ask higher wages, and in western Europe serfdom declined over the following century.",
+      "zh": "一项对 274 个城镇和村庄的研究，得出平均死亡率约 39%；奥勒·贝内迪克托认为几个国家都在 60% 左右。死的人太多，幸存者能要求更高的工钱；此后一个世纪，西欧的农奴制逐渐衰落。"
+    },
+    "sources": [
+      "S116"
+    ]
+  },
+  {
+    "id": "strasbourg-1349",
+    "t": "1349-02-14",
+    "at": [
+      7.75,
+      48.58
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Jews of Strasbourg burned",
+      "zh": "斯特拉斯堡的犹太人被烧死"
+    },
+    "summary": {
+      "en": "Falsely accused of poisoning wells, the Jews of Strasbourg are burned on a platform in their cemetery; the chronicler Jacob Twinger of Königshofen counts about 2,000.",
+      "zh": "斯特拉斯堡的犹太人被诬陷在井中投毒，在他们自己的墓地里被架上木台烧死；编年史家柯尼希斯霍芬的雅各布·特温格记为约 2,000 人。"
+    },
+    "detail": {
+      "en": "Those who accepted baptism were spared, and children were taken from the fire and baptised against their parents' will. The chronicler wrote that debts owed to the Jews were cancelled and that their money was the reason they were killed. Similar killings took place in many towns of the Empire in 1348–1351.",
+      "zh": "接受洗礼的人得以活命，孩子们被从火里拖出来，违背父母的意愿受洗。编年史家写道，欠犹太人的债一笔勾销，他们被杀正是因为他们的钱。1348—1351 年间，帝国境内许多城镇都发生了类似的杀戮。"
+    },
+    "sources": [
+      "S117"
+    ]
+  },
+  {
+    "id": "limoges-1370",
+    "t": "1370-09-19",
+    "at": [
+      1.26,
+      45.83
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Sack of Limoges",
+      "zh": "利摩日之劫"
+    },
+    "summary": {
+      "en": "Edward, Prince of Wales, the 'Black Prince', storms Limoges after the city opened its gates to the French; the city is plundered and burned.",
+      "zh": "威尔士亲王爱德华（“黑太子”）因利摩日向法国人开城，攻破该城，城市遭劫掠和焚烧。"
+    },
+    "detail": {
+      "en": "The chronicler Jean Froissart wrote that 3,000 men, women and children were killed. Historians who have studied other evidence, including a local source, estimate about 300 civilians, and one counts 200 to 400 killed or captured. Plunder and burning of the countryside, the chevauchée, was the usual way both sides made war.",
+      "zh": "编年史家让·傅华萨写道，有 3,000 名男女老幼被杀。研究过其他证据（包括一份当地记载）的历史学家估计平民死者约 300 人，也有人估计死者和被俘者合计 200 到 400 人。劫掠和焚烧乡村的“骑行劫掠”是双方惯用的作战方式。"
+    },
+    "sources": [
+      "S118",
+      "S119"
+    ]
+  },
+  {
+    "id": "kalmar-union-1397",
+    "t": "1397-06-17",
+    "at": [
+      16.36,
+      56.66
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Union of Kalmar",
+      "zh": "卡尔马联合"
+    },
+    "summary": {
+      "en": "At Kalmar, Erik of Pomerania is crowned king of Denmark, Norway and Sweden under the regency of Queen Margaret: three kingdoms with one king.",
+      "zh": "在卡尔马，波美拉尼亚的埃里克在玛格丽特女王摄政下加冕为丹麦、挪威和瑞典三国国王：三个王国共一位君主。"
+    },
+    "detail": {
+      "en": "Each kingdom kept its own laws and council. Sweden left the union for good in 1523; Denmark and Norway stayed together until 1814.",
+      "zh": "三国各有自己的法律和议事会。瑞典在 1523 年最终脱离；丹麦和挪威则在一起直到 1814 年。"
+    }
+  },
+  {
+    "id": "grunwald-1410",
+    "t": "1410-07-15",
+    "at": [
+      20.1,
+      53.49
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Grunwald (Tannenberg)",
+      "zh": "格伦瓦尔德（坦能堡）之战"
+    },
+    "summary": {
+      "en": "The armies of Poland and Lithuania, ruled by cousins Władysław II Jagiełło and Vytautas, defeat the Teutonic Order in Prussia; its grand master is killed.",
+      "zh": "由堂兄弟瓦迪斯瓦夫二世·雅盖沃和维陶塔斯统治的波兰与立陶宛联军，在普鲁士击败条顿骑士团，骑士团大团长阵亡。"
+    },
+    "detail": {
+      "en": "The Teutonic Knights had conquered the pagan Prussians and Livonians in crusades from the 1200s; Lithuania's rulers became Christian only in 1387. Poland, Lithuania and Belarus all remember Grunwald as a national victory.",
+      "zh": "条顿骑士团从 13 世纪起借十字军之名征服了信奉多神的普鲁士人和利沃尼亚人；立陶宛的统治者直到 1387 年才皈依基督教。波兰、立陶宛和白俄罗斯都把格伦瓦尔德当作本民族的胜利来纪念。"
+    }
+  },
+  {
+    "id": "agincourt",
+    "t": "1415-10-25",
+    "at": [
+      2.14,
+      50.46
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Agincourt",
+      "zh": "阿金库尔之战"
+    },
+    "summary": {
+      "en": "Henry V of England, marching back to Calais with a tired army, defeats a larger French army in muddy fields at Agincourt.",
+      "zh": "英格兰国王亨利五世带着疲惫的军队撤往加来，在阿金库尔泥泞的田野上击败了人数更多的法国军队。"
+    },
+    "detail": {
+      "en": "Henry had many prisoners killed during the battle, fearing a new attack. France was split by civil war between the Armagnac and Burgundian parties; in 1420 the Treaty of Troyes made Henry heir to the French throne.",
+      "zh": "亨利担心敌军再次进攻，在战斗中下令杀死了许多俘虏。当时法国正因阿马尼亚克派和勃艮第派的内战而分裂；1420 年的《特鲁瓦条约》把亨利定为法国王位继承人。"
+    }
+  },
+  {
+    "id": "orleans-1429",
+    "t": "1429-05-08",
+    "at": [
+      1.91,
+      47.9
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Joan of Arc at Orléans",
+      "zh": "贞德解奥尔良之围"
+    },
+    "summary": {
+      "en": "French forces, joined by the peasant girl Joan of Arc, force the English to lift the siege of Orléans; two months later Charles VII is crowned at Reims.",
+      "zh": "有农家少女贞德加入的法国军队迫使英格兰人解除对奥尔良的围困；两个月后，查理七世在兰斯加冕。"
+    },
+    "detail": {
+      "en": "Joan was captured by Burgundian troops in 1430, sold to the English and burned as a heretic at Rouen in 1431, aged about nineteen. A church court annulled the verdict in 1456.",
+      "zh": "1430 年贞德被勃艮第军队俘获，卖给英格兰人，1431 年在鲁昂被当作异端烧死，年约十九岁。1456 年，教会法庭撤销了原判。"
+    }
+  },
+  {
+    "id": "castillon",
+    "t": "1453-07-17",
+    "at": [
+      -0.04,
+      44.85
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Castillon",
+      "zh": "卡斯蒂永之战"
+    },
+    "summary": {
+      "en": "French artillery destroys an English army near Bordeaux, and Gascony, ruled by English kings for 300 years, becomes French; it is the last battle of the Hundred Years' War.",
+      "zh": "法国炮兵在波尔多附近击溃一支英格兰军队，英格兰国王统治了 300 年的加斯科涅归属法国；这是百年战争的最后一战。"
+    },
+    "detail": {
+      "en": "No peace treaty ended the war, and English kings went on calling themselves kings of France until 1801. Of their lands in France only Calais was left. Seven weeks earlier, on 29 May 1453, the Ottomans had taken Constantinople.",
+      "zh": "这场战争没有以和约结束，英格兰国王自称法国国王一直到 1801 年。他们在法国的领地只剩下加来。七周之前，1453 年 5 月 29 日，奥斯曼人攻占了君士坦丁堡。"
+    }
+  },
+  {
+    "id": "gallipoli-1354",
+    "t": "1354-03",
+    "at": [
+      26.67,
+      40.41
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Ottomans take Gallipoli",
+      "zh": "奥斯曼人占据加里波利"
+    },
+    "summary": {
+      "en": "After an earthquake damages the walls of Gallipoli on the European shore of the Dardanelles, Ottoman troops under Süleyman Pasha occupy the town: their first lasting foothold in Europe.",
+      "zh": "地震震塌了达达尼尔海峡欧洲一岸加里波利的城墙，苏莱曼帕夏率奥斯曼军队占据此城，这是奥斯曼人在欧洲第一个长久的立足点。"
+    },
+    "detail": {
+      "en": "The Ottomans had already crossed as hired allies in the civil wars of the Eastern Roman Empire. From Gallipoli they spread through Thrace; Adrianople (Edirne) became their capital in Europe in the 1360s.",
+      "zh": "此前奥斯曼人已经作为雇佣盟军渡海，参与东罗马帝国的内战。他们从加里波利向色雷斯扩展，14 世纪 60 年代以阿德里安堡（埃迪尔内）为欧洲一侧的都城。"
+    }
+  },
+  {
+    "id": "kosovo-1389",
+    "t": "1389-06-15",
+    "at": [
+      21.09,
+      42.7
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "ottoman-empire",
+      "defender": "serbia"
+    },
+    "result": "inconclusive",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Kosovo",
+      "zh": "科索沃之战"
+    },
+    "summary": {
+      "en": "On the Field of Blackbirds an Ottoman army meets a Serbian-led coalition. Both the sultan, Murad I, and the Serbian prince Lazar are killed; within a few years Serbia's rulers become Ottoman vassals.",
+      "zh": "在“黑鸟原野”上，奥斯曼军与塞尔维亚人为首的联军交战。苏丹穆拉德一世和塞尔维亚大公拉扎尔双双战死；几年之内，塞尔维亚的统治者成为奥斯曼的附庸。"
+    },
+    "detail": {
+      "en": "Neither side won outright on the day. Later Serbian songs and church tradition made the battle a story of sacrifice, and in the 1800s and 1900s it became a symbol of Serbian national identity, which is one reason Kosovo is so disputed today (chapter 14).",
+      "zh": "当天双方都没有取得决定性胜利。后来的塞尔维亚歌谣和教会传统把这一战讲成牺牲的故事；19、20 世纪，它成为塞尔维亚民族认同的象征，这也是今天科索沃争议如此激烈的原因之一（见第 14 章）。"
+    }
+  },
+  {
+    "id": "nicopolis-1396",
+    "t": "1396-09-25",
+    "at": [
+      24.89,
+      43.7
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "hungary",
+      "defender": "ottoman-empire"
+    },
+    "result": "defender",
+    "importance": 1,
+    "title": {
+      "en": "Battle of Nicopolis",
+      "zh": "尼科波利斯之战"
+    },
+    "summary": {
+      "en": "A crusading army led by King Sigismund of Hungary, with French and Burgundian knights, is defeated by Sultan Bayezid I on the Danube.",
+      "zh": "匈牙利国王西吉斯蒙德率领、有法国和勃艮第骑士参加的十字军，在多瑙河畔被苏丹巴耶济德一世击败。"
+    }
+  },
+  {
+    "id": "varna-1444",
+    "t": "1444-11-10",
+    "at": [
+      27.91,
+      43.21
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "hungary",
+      "defender": "ottoman-empire"
+    },
+    "result": "defender",
+    "importance": 1,
+    "title": {
+      "en": "Battle of Varna",
+      "zh": "瓦尔纳之战"
+    },
+    "summary": {
+      "en": "Sultan Murad II defeats a crusade of Hungarian, Polish and Wallachian troops near the Black Sea; the young king Władysław, who ruled both Poland and Hungary, is killed.",
+      "zh": "苏丹穆拉德二世在黑海边击败匈牙利、波兰和瓦拉几亚的十字军；同时统治波兰和匈牙利的年轻国王瓦迪斯瓦夫战死。"
+    }
+  },
+  {
+    "id": "constantinople-1453",
+    "t": "1453-04-06",
+    "until": "1453-05-29",
+    "at": [
+      28.95,
+      41.01
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Fall of Constantinople",
+      "zh": "君士坦丁堡陷落"
+    },
+    "summary": {
+      "en": "After a siege of almost eight weeks, the army of Sultan Mehmed II storms Constantinople on 29 May 1453. The last emperor, Constantine XI, dies in the fighting, and the Eastern Roman Empire ends.",
+      "zh": "围城将近八周后，苏丹穆罕默德二世的军队于 1453 年 5 月 29 日攻入君士坦丁堡。末代皇帝君士坦丁十一世战死，东罗马帝国就此终结。"
+    },
+    "detail": {
+      "en": "Modern estimates put the Ottoman army at 50,000–80,000; the defenders, counted for the emperor by George Sphrantzes, were 4,773 Greeks and about 200 foreigners, among them Venetian and Genoese volunteers, with others who joined. The city was plundered for three days and about 30,000 inhabitants were enslaved or sold. Mehmed made the city his capital, turned Hagia Sophia into a mosque and resettled the city with people from across his empire.",
+      "zh": "现代估计奥斯曼军有 5 万到 8 万人；守城者由乔治·斯弗朗齐斯为皇帝清点，共 4,773 名希腊人和约 200 名外国人（其中有威尼斯和热那亚的志愿者），另有一些人临时加入。城市被劫掠三天，约 3 万居民被掳为奴或被卖。穆罕默德把这座城定为都城，把圣索菲亚大教堂改为清真寺，并从帝国各地迁人入城。"
+    },
+    "sources": [
+      "S200",
+      "S201"
+    ]
+  },
+  {
+    "id": "otranto-1480",
+    "t": "1480-08-11",
+    "at": [
+      18.49,
+      40.15
+    ],
+    "kind": "massacre",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Ottoman capture of Otranto",
+      "zh": "奥斯曼攻占奥特朗托"
+    },
+    "summary": {
+      "en": "An Ottoman force lands in southern Italy and takes the port of Otranto. Three days later, 800 townsmen who refuse to convert to Islam are executed.",
+      "zh": "奥斯曼军队在意大利南部登陆，攻下港口奥特朗托。三天后，800 名拒绝改信伊斯兰教的男子被处决。"
+    },
+    "detail": {
+      "en": "The garrison held Otranto until September 1481, when the troops of Naples took it back after Mehmed II's death. The Catholic Church canonised the 800 in 2013.",
+      "zh": "奥斯曼守军一直占据奥特朗托到 1481 年 9 月；穆罕默德二世死后，那不勒斯军队收复了这座城。天主教会在 2013 年把这 800 人封为圣人。"
+    },
+    "sources": [
+      "S202"
+    ]
+  },
+  {
+    "id": "ugra-1480",
+    "t": "1480-11-11",
+    "at": [
+      35.9,
+      54.55
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Stand on the Ugra River",
+      "zh": "乌格拉河对峙"
+    },
+    "summary": {
+      "en": "The armies of Ivan III of Moscow and Khan Akhmat of the Great Horde face each other across the Ugra river for weeks; the khan withdraws without a battle, and Moscow stops paying tribute to the Horde.",
+      "zh": "莫斯科大公伊凡三世的军队与大帐汗国阿合马汗的军队隔着乌格拉河对峙数周；大汗不战而退，莫斯科从此不再向汗国纳贡。"
+    },
+    "detail": {
+      "en": "Russian historians later treated the stand as the end of the 'Tatar yoke'. Ivan III had married Sophia Palaiologina, niece of the last Eastern Roman emperor, and his court began to use Roman and Byzantine symbols such as the double-headed eagle.",
+      "zh": "后来的俄国史学把这次对峙当作“鞑靼桎梏”的终结。伊凡三世娶了末代东罗马皇帝的侄女索菲娅·帕列奥罗格，他的宫廷开始使用双头鹰等罗马和拜占庭的象征。"
+    }
+  },
+  {
+    "id": "granada-1492",
+    "t": "1492-01-02",
+    "at": [
+      -3.59,
+      37.18
+    ],
+    "kind": "surrender",
+    "importance": 3,
+    "title": {
+      "en": "Granada surrenders",
+      "zh": "格拉纳达投降"
+    },
+    "summary": {
+      "en": "Muhammad XII, the last Nasrid sultan, hands Granada to Isabella of Castile and Ferdinand of Aragon after a ten-year war. The last Muslim-ruled state in Iberia ends.",
+      "zh": "经过十年战争，奈斯尔王朝最后一位苏丹穆罕默德十二世把格拉纳达交给卡斯蒂利亚的伊莎贝拉和阿拉贡的斐迪南。伊比利亚最后一个穆斯林统治的国家就此结束。"
+    },
+    "detail": {
+      "en": "The surrender treaty promised Granada's Muslims that they could keep their religion, law and property. From 1499 these promises were broken: Muslims in Castile were made to choose between baptism and exile in 1502, and those of Aragon in 1526.",
+      "zh": "投降条约承诺格拉纳达的穆斯林可以保留宗教、法律和财产。从 1499 年起这些承诺被打破：1502 年卡斯蒂利亚的穆斯林被迫在受洗和流亡之间选择，1526 年轮到阿拉贡的穆斯林。"
+    }
+  },
+  {
+    "id": "expulsion-1492",
+    "t": "1492-03-31",
+    "until": "1492-08-02",
+    "at": [
+      -3.59,
+      37.18
+    ],
+    "displayOffset": [
+      16,
+      12
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Jews expelled from Spain",
+      "zh": "西班牙驱逐犹太人"
+    },
+    "summary": {
+      "en": "By a decree signed in Granada on 31 March 1492, Isabella and Ferdinand order all Jews in their kingdoms to be baptised or leave by the end of July.",
+      "zh": "1492 年 3 月 31 日，伊莎贝拉和斐迪南在格拉纳达签署法令，命令境内所有犹太人在 7 月底前受洗，否则离境。"
+    },
+    "detail": {
+      "en": "Modern estimates of those who left run from about 40,000 to 200,000; a Jewish writer of 1495 thought 50,000 families. Many went first to Portugal, which forced its Jews to convert in 1497; others went to North Africa, Italy and the Ottoman Empire, where cities such as Istanbul and Salonika gained large Sephardic communities.",
+      "zh": "现代对出走人数的估计在约 4 万到 20 万之间；1495 年一位犹太作者认为有 5 万户。许多人先去葡萄牙，而葡萄牙在 1497 年强迫犹太人改宗；另一些人去了北非、意大利和奥斯曼帝国，伊斯坦布尔、萨洛尼卡等城市因此有了大的塞法迪犹太社区。"
+    },
+    "sources": [
+      "S203",
+      "S204"
+    ]
+  },
+  {
+    "id": "mohacs",
+    "t": "1526-08-29",
+    "at": [
+      18.68,
+      45.99
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "ottoman-empire",
+      "defender": "hungary"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Mohács",
+      "zh": "莫哈奇战役"
+    },
+    "summary": {
+      "en": "Suleiman I's army destroys the Hungarian army in two hours; King Louis II drowns as he flees. Hungary is soon split between the Ottomans, the Habsburgs and a prince in Transylvania.",
+      "zh": "苏莱曼一世的军队在两小时内击溃匈牙利军队，国王路易二世在逃跑中溺死。匈牙利不久便被奥斯曼、哈布斯堡和特兰西瓦尼亚的公爵三分。"
+    },
+    "detail": {
+      "en": "More than 14,000 Hungarian soldiers died, among them more than 1,000 nobles and seven bishops. Two kings were then elected by rival groups of nobles, John Zápolya and the Habsburg archduke Ferdinand, Louis's brother-in-law, and the Ottomans backed Zápolya.",
+      "zh": "1.4 万多名匈牙利士兵阵亡，其中有 1,000 多名贵族和 7 位主教。此后不同的贵族集团各选一位国王：约翰·扎波尧伊，以及路易的妻兄、哈布斯堡大公斐迪南；奥斯曼支持扎波尧伊。"
+    },
+    "sources": [
+      "S206"
+    ]
+  },
+  {
+    "id": "vienna-1529",
+    "t": "1529-09-27",
+    "until": "1529-10-15",
+    "at": [
+      16.37,
+      48.21
+    ],
+    "kind": "siege",
+    "sides": {
+      "attacker": "ottoman-empire",
+      "defender": "habsburg-austria"
+    },
+    "importance": 3,
+    "title": {
+      "en": "First siege of Vienna",
+      "zh": "第一次维也纳之围"
+    },
+    "summary": {
+      "en": "Suleiman I besieges Vienna, the seat of the Habsburg archduke Ferdinand, for almost three weeks; rain, shortage of supplies and the coming winter force the Ottoman army to turn back.",
+      "zh": "苏莱曼一世围攻哈布斯堡大公斐迪南的驻地维也纳将近三周；大雨、补给短缺和即将到来的冬天迫使奥斯曼大军撤回。"
+    },
+    "detail": {
+      "en": "Modern estimates put Suleiman's campaign army at 120,000–125,000 and the garrison at about 17,000–21,000. The siege marked the furthest point of Ottoman expansion in central Europe for the next 150 years; the next siege came in 1683 (chapter 08).",
+      "zh": "现代估计苏莱曼的远征军有 12 万到 12.5 万人，守军约 1.7 万到 2.1 万人。此后一百五十年里，这是奥斯曼在中欧推进的最远点；下一次围城在 1683 年（见第 08 章）。"
+    },
+    "sources": [
+      "S207"
+    ]
+  },
+  {
+    "id": "moriscos-1609",
+    "t": "1609-04-09",
+    "until": "1614",
+    "at": [
+      -0.38,
+      39.47
+    ],
+    "kind": "atrocity",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Expulsion of the Moriscos",
+      "zh": "驱逐摩里斯科人"
+    },
+    "summary": {
+      "en": "Philip III orders the expulsion of the Moriscos, descendants of Muslims forcibly baptised a century earlier. Valencia goes first; by 1614 about 300,000 people have been shipped out, mostly to North Africa.",
+      "zh": "腓力三世下令驱逐摩里斯科人，即一个世纪前被强迫受洗的穆斯林的后代。巴伦西亚首当其冲；到 1614 年，约 30 万人被船运出境，多数去了北非。"
+    },
+    "sources": [
+      "S205"
+    ]
+  },
+  {
+    "id": "ceuta-1415",
+    "t": "1415-08-21",
+    "at": [
+      -5.31,
+      35.89
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Portugal takes Ceuta",
+      "zh": "葡萄牙攻占休达"
+    },
+    "summary": {
+      "en": "A Portuguese fleet captures Ceuta, a Muslim port on the African side of the Strait of Gibraltar. It is the first European conquest in Africa of the age of overseas empires.",
+      "zh": "葡萄牙舰队攻占直布罗陀海峡非洲一侧的穆斯林港口休达。这是海外帝国时代欧洲人在非洲的第一次征服。"
+    }
+  },
+  {
+    "id": "lagos-1444",
+    "t": "1444-08-08",
+    "at": [
+      -8.67,
+      37.1
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Captives from Africa sold at Lagos",
+      "zh": "拉古什分卖非洲俘虏"
+    },
+    "summary": {
+      "en": "At Lagos in southern Portugal, 235 people seized on the West African coast are set out in a field and divided into shares, in front of Prince Henry; families are separated.",
+      "zh": "在葡萄牙南部的拉古什，从西非海岸掳来的 235 人被带到田野里，当着亨利王子的面分成几份，一家人被拆散。"
+    },
+    "detail": {
+      "en": "The royal chronicler Gomes Eannes de Zurara, writing for Prince Henry, described the scene and wrote that he wept at their suffering, while still calling the raid a service to God. By 1455, according to the historian David Eltis, about one person in ten in Lisbon was Black.",
+      "zh": "为亨利王子写史的宫廷编年史家祖拉拉记下了这一幕，说自己为他们的苦难落泪，却仍把这次掳掠说成侍奉上帝。据历史学家戴维·埃尔蒂斯，到 1455 年，里斯本大约每十个人中就有一个黑人。"
+    },
+    "sources": [
+      "S208",
+      "S216"
+    ]
+  },
+  {
+    "id": "dias-1488",
+    "t": "1488-02",
+    "at": [
+      18.47,
+      -34.36
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Dias rounds the Cape of Good Hope",
+      "zh": "迪亚士绕过好望角"
+    },
+    "summary": {
+      "en": "The Portuguese captain Bartolomeu Dias sails round the southern tip of Africa into the Indian Ocean, then turns back when his crew refuse to go on.",
+      "zh": "葡萄牙船长巴尔托洛梅乌·迪亚士绕过非洲南端，驶入印度洋；船员不肯再往前，他只好返航。"
+    }
+  },
+  {
+    "id": "columbus-1492",
+    "t": "1492-10-12",
+    "at": [
+      -74.48,
+      24.05
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Columbus reaches the Caribbean",
+      "zh": "哥伦布到达加勒比海"
+    },
+    "summary": {
+      "en": "Sailing for the Crown of Castile, Christopher Columbus lands on an island in the Bahamas that its Lucayan Taíno people call Guanahani. He believes he has reached Asia.",
+      "zh": "为卡斯蒂利亚王室航行的克里斯托弗·哥伦布，在巴哈马群岛的一座岛上登陆，当地卢卡约泰诺人称这座岛为瓜纳哈尼。他以为自己到了亚洲。"
+    },
+    "detail": {
+      "en": "Two days later he wrote in his log that 'with fifty men they can all be subjugated', and he had seven of the islanders seized to take back to Spain. He went on to Cuba and Hispaniola. Which island Guanahani was is still debated; the map marks San Salvador, the usual identification.",
+      "zh": "两天后，他在航海日志里写道：“用 50 个人就能把他们全部征服。”他让人抓了 7 名岛民带回西班牙，随后继续航行到古巴和伊斯帕尼奥拉岛。瓜纳哈尼究竟是哪座岛至今仍有争论，地图标在通常认定的圣萨尔瓦多岛。"
+    },
+    "sources": [
+      "S209"
+    ]
+  },
+  {
+    "id": "tordesillas",
+    "t": "1494-06-07",
+    "at": [
+      -5.0,
+      41.52
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Tordesillas",
+      "zh": "《托尔德西利亚斯条约》"
+    },
+    "summary": {
+      "en": "Castile and Portugal divide the lands they might reach beyond Europe along a line 370 leagues west of the Cape Verde Islands: west for Castile, east for Portugal. No one else, in Europe or beyond, is asked.",
+      "zh": "卡斯蒂利亚和葡萄牙以佛得角群岛以西 370 里格的一条线，瓜分它们在欧洲以外可能到达的土地：线西归卡斯蒂利亚，线东归葡萄牙。欧洲内外的其他人都没有被问过。"
+    },
+    "sources": [
+      "S210"
+    ]
+  },
+  {
+    "id": "calicut-1498",
+    "t": "1498-05-20",
+    "at": [
+      75.78,
+      11.25
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Vasco da Gama at Calicut",
+      "zh": "达伽马到达卡利卡特"
+    },
+    "summary": {
+      "en": "After sailing round Africa with a pilot hired at Malindi, Vasco da Gama's ships anchor off Calicut, a rich port on India's Malabar coast ruled by the Zamorin.",
+      "zh": "达伽马的船队绕过非洲，在马林迪请到领航员，驶抵印度马拉巴尔海岸的富庶港口卡利卡特，这里由扎莫林统治。"
+    },
+    "detail": {
+      "en": "Calicut was already part of a busy trade linking East Africa, Arabia, India, Southeast Asia and China; Ming fleets under Zheng He had called there between 1405 and 1433. The goods da Gama offered impressed no one, and his relations with the Zamorin soon turned hostile.",
+      "zh": "卡利卡特早已是连接东非、阿拉伯、印度、东南亚和中国的繁忙贸易网的一环；1405 到 1433 年间，郑和率领的明朝船队曾到过这里。达伽马带来的货物没人看得上，他与扎莫林的关系很快变得敌对。"
+    },
+    "sources": [
+      "S211"
+    ]
+  },
+  {
+    "id": "calicut-1502",
+    "t": "1502-10",
+    "at": [
+      75.78,
+      11.25
+    ],
+    "displayOffset": [
+      -16,
+      12
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Da Gama's attacks on Calicut",
+      "zh": "达伽马袭击卡利卡特"
+    },
+    "summary": {
+      "en": "On his second voyage, Vasco da Gama's men burn a ship carrying more than 400 pilgrims home from Calicut to Mecca, then bombard Calicut from the sea.",
+      "zh": "第二次航行时，达伽马的人烧毁了一艘从卡利卡特开往麦加、载有 400 多名朝圣者的船，随后从海上炮轰卡利卡特。"
+    },
+    "detail": {
+      "en": "About 50 of those on the pilgrim ship Mirim were women; 20 children were spared on condition that they became Christians. The bombardment lasted nearly two days, and the crews of captured boats were mutilated and sent to the Zamorin. The aim was to force Calicut and its Muslim merchants out of the spice trade.",
+      "zh": "朝圣船“米林号”上约有 50 名妇女；20 个孩子以改信基督教为条件被留下性命。炮击持续将近两天，被俘船只上的船员遭到残害后被送回扎莫林那里。目的是逼迫卡利卡特及其穆斯林商人退出香料贸易。"
+    },
+    "sources": [
+      "S212"
+    ]
+  },
+  {
+    "id": "melaka-1511",
+    "t": "1511-08-24",
+    "at": [
+      102.25,
+      2.19
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Portugal takes Melaka",
+      "zh": "葡萄牙攻占马六甲"
+    },
+    "summary": {
+      "en": "A Portuguese fleet under Afonso de Albuquerque takes Melaka, the great trading port of the strait, after attacks in July and August. Sultan Mahmud Shah withdraws, and his family later rules from Johor.",
+      "zh": "阿方索·德·阿尔布克尔克率领的葡萄牙舰队经过 7、8 月的几次进攻，攻下海峡上的大商港马六甲。苏丹马哈茂德·沙撤离，他的家族后来以柔佛为中心继续统治。"
+    },
+    "detail": {
+      "en": "Albuquerque's own letters speak of 700 Portuguese and 300 soldiers from Malabar. The city was plundered for three days; houses of Chinese, Hindu and Pegu merchants who had sided with the Portuguese were marked and spared. The Portuguese built the fortress later called A Famosa and held Melaka until the Dutch took it in 1641.",
+      "zh": "据阿尔布克尔克本人的书信，参战的有葡萄牙兵 700 人、马拉巴尔兵 300 人。城市被劫掠三天；站在葡萄牙人一边的华人、印度教徒和勃固商人的住宅被标记出来，得以幸免。葡萄牙人在这里修筑了后来被称为“法摩沙”的要塞，一直占据马六甲到 1641 年被荷兰人夺走。"
+    },
+    "sources": [
+      "S213"
+    ]
+  },
+  {
+    "id": "tenochtitlan",
+    "t": "1521-08-13",
+    "at": [
+      -99.13,
+      19.43
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Fall of Tenochtitlan",
+      "zh": "特诺奇蒂特兰陷落"
+    },
+    "summary": {
+      "en": "After a long siege, Hernán Cortés's Spaniards and their far more numerous Indigenous allies, above all from Tlaxcala, take Tenochtitlan, capital of the Mexica (Aztecs), and capture its ruler Cuauhtémoc.",
+      "zh": "经过长时间的围城，埃尔南·科尔特斯的西班牙人和人数多得多的原住民盟军（以特拉斯卡拉人为主）攻下墨西加人（阿兹特克人）的都城特诺奇蒂特兰，俘虏了统治者夸乌特莫克。"
+    },
+    "detail": {
+      "en": "Many peoples of central Mexico had paid tribute to the Mexica and saw the war as a chance to end it. A smallpox epidemic in 1520 had already killed an estimated 30–50% of the Indigenous population of Mexico. Mexico City was built on the ruins.",
+      "zh": "墨西哥中部许多民族原本向墨西加人纳贡，把这场战争看作摆脱纳贡的机会。1520 年的一场天花估计已夺去墨西哥 30% 到 50% 原住民的生命。墨西哥城就建在这座城的废墟上。"
+    },
+    "sources": [
+      "S215"
+    ]
+  },
+  {
+    "id": "mactan-1521",
+    "t": "1521-04-27",
+    "at": [
+      123.98,
+      10.31
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Magellan killed at Mactan",
+      "zh": "麦哲伦死于麦克坦"
+    },
+    "summary": {
+      "en": "Ferdinand Magellan, sailing for Spain, attacks the island of Mactan in the Philippines to force its chief Lapulapu to submit, and is killed by Lapulapu's fighters.",
+      "zh": "为西班牙航行的斐迪南·麦哲伦进攻菲律宾的麦克坦岛，要迫使当地首领拉普拉普臣服，结果被拉普拉普的战士杀死。"
+    },
+    "sources": [
+      "S214"
+    ]
+  },
+  {
+    "id": "cajamarca",
+    "t": "1532-11-16",
+    "at": [
+      -78.51,
+      -7.16
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Pizarro seizes Atahualpa at Cajamarca",
+      "zh": "皮萨罗在卡哈马卡劫持阿塔瓦尔帕"
+    },
+    "summary": {
+      "en": "At Cajamarca, Francisco Pizarro's small Spanish force ambushes the Inca ruler Atahualpa's unarmed escort, kills many of them and takes him prisoner. He is executed in July 1533 after paying a huge ransom in gold and silver.",
+      "zh": "在卡哈马卡，弗朗西斯科·皮萨罗的一小队西班牙人伏击印加统治者阿塔瓦尔帕没有携带武器的随从，杀死许多人并俘虏了他。阿塔瓦尔帕交出大量金银作赎金后，仍在 1533 年 7 月被处死。"
+    },
+    "detail": {
+      "en": "The Inca state was already divided by a civil war between Atahualpa and his brother Huáscar, and by epidemics that had arrived before the Spaniards did. Inca resistance continued from Vilcabamba until 1572.",
+      "zh": "此前，印加国家已经因阿塔瓦尔帕与兄弟瓦斯卡尔的内战而分裂，又遭受了比西班牙人先到一步的瘟疫。印加人在比尔卡班巴的抵抗一直持续到 1572 年。"
+    }
+  },
+  {
+    "id": "atlantic-slave-trade",
+    "t": "1519",
+    "until": "1866",
+    "at": [
+      5.5,
+      1.5
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "The Atlantic slave trade",
+      "zh": "大西洋奴隶贸易"
+    },
+    "summary": {
+      "en": "The first ship carrying captives directly from Africa to the Americas probably sails in 1519. By 1866 about 12.5 million people have been shipped from Africa; about 10.7 million survive the crossing.",
+      "zh": "第一艘把俘虏从非洲直接运往美洲的船，大概在 1519 年启航。到 1866 年，约 1,250 万人被从非洲运出，约 1,070 万人在横渡大西洋后活了下来。"
+    },
+    "detail": {
+      "en": "The marker stands for the African coast from Senegambia to Angola, where most captives were embarked. Ships under the Portuguese and Brazilian flags carried the most people, about 5.8 million, then British, French, Spanish, Dutch, North American and Danish ships.",
+      "zh": "这个标记代表从塞内冈比亚到安哥拉的非洲海岸，多数俘虏从这里上船。挂葡萄牙和巴西旗的船运走的人最多，约 580 万；其后是英国、法国、西班牙、尼德兰、北美和丹麦的船。"
+    },
+    "sources": [
+      "S216",
+      "S217"
+    ]
+  },
+  {
+    "id": "voc-1602",
+    "t": "1602-03-20",
+    "at": [
+      4.9,
+      52.37
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Dutch East India Company founded",
+      "zh": "荷兰东印度公司成立"
+    },
+    "summary": {
+      "en": "The Dutch Republic charters the United East India Company (VOC), with the right to make war, build forts and sign treaties in Asia. The English East India Company had been chartered in London on the last day of 1600.",
+      "zh": "尼德兰联省共和国特许成立联合东印度公司（VOC），授予它在亚洲作战、筑堡和签约的权力。英国东印度公司则在 1600 年的最后一天于伦敦获得特许。"
+    }
+  },
+  {
+    "id": "batavia",
+    "t": "1619-05-30",
+    "at": [
+      106.81,
+      -6.13
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "The VOC takes Jayakarta",
+      "zh": "荷兰东印度公司夺取雅加达"
+    },
+    "summary": {
+      "en": "Jan Pieterszoon Coen's VOC troops capture and burn the Javanese port of Jayakarta and build Batavia on its site, the company's headquarters in Asia; today it is Jakarta.",
+      "zh": "扬·彼得松·科恩率荷兰东印度公司军队攻下并焚毁爪哇港口雅加达（查雅加尔达），在原址修建巴达维亚，作为公司在亚洲的总部，即今天的雅加达。"
+    }
+  },
+  {
+    "id": "banda-1621",
+    "t": "1621-03",
+    "at": [
+      129.9,
+      -4.52
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "VOC conquest of the Banda Islands",
+      "zh": "荷兰东印度公司征服班达群岛"
+    },
+    "summary": {
+      "en": "To control the world's only source of nutmeg, Coen's forces conquer the Banda Islands. Of 13,000–15,000 Bandanese, only about 1,000 remain on the islands, and they are enslaved.",
+      "zh": "为了控制世界上唯一的肉豆蔻产地，科恩的军队征服了班达群岛。1.3 万到 1.5 万班达人中，留在岛上的只剩约 1,000 人，而且沦为奴隶。"
+    },
+    "detail": {
+      "en": "The others were killed, died of hunger, fled to other islands or were deported to Batavia. The company divided the nutmeg groves among Dutch planters worked by enslaved people brought from elsewhere in Asia.",
+      "zh": "其余的人被杀、饿死、逃往别的岛屿，或被押送到巴达维亚。公司把肉豆蔻园分给荷兰种植园主，由从亚洲其他地方运来的被奴役者耕作。"
+    },
+    "sources": [
+      "S218"
+    ]
+  },
+  {
+    "id": "nantes-revoked-1685",
+    "t": "1685-10-22",
+    "at": [
+      2.7,
+      48.4
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Louis XIV revokes the Edict of Nantes",
+      "zh": "路易十四废除《南特敕令》"
+    },
+    "summary": {
+      "en": "By the Edict of Fontainebleau Louis XIV outlaws Protestant worship in France. Churches are pulled down, pastors must convert or leave, and soldiers billeted in Protestant homes force families to convert.",
+      "zh": "路易十四颁布《枫丹白露敕令》，在法国禁止新教礼拜。教堂被拆毁，牧师必须改宗或离境，驻进新教徒家中的士兵逼迫全家改宗。"
+    },
+    "detail": {
+      "en": "Although leaving was forbidden, about 200,000 Huguenots escaped, to the Dutch Republic, England, Brandenburg-Prussia, Switzerland and further, as far as the Cape and North America; about 50,000 came to England.",
+      "zh": "虽然出境被禁止，仍有约 20 万胡格诺派逃离法国，去了尼德兰、英格兰、勃兰登堡—普鲁士、瑞士，远至好望角和北美；约 5 万人来到英格兰。"
+    },
+    "sources": [
+      "S222"
+    ]
+  },
+  {
+    "id": "vienna-1683",
+    "t": "1683-07-14",
+    "until": "1683-09-12",
+    "at": [
+      16.33,
+      48.27
+    ],
+    "kind": "siege",
+    "sides": {
+      "attacker": "ottoman-empire",
+      "defender": "habsburg-austria"
+    },
+    "importance": 3,
+    "title": {
+      "en": "Second siege of Vienna",
+      "zh": "第二次维也纳之围"
+    },
+    "summary": {
+      "en": "The Ottoman grand vizier Kara Mustafa Pasha besieges Vienna for two months. On 12 September a relief army of Polish, imperial and German troops under the Polish king Jan III Sobieski breaks the siege.",
+      "zh": "奥斯曼大维齐尔卡拉·穆斯塔法帕夏围攻维也纳两个月。9 月 12 日，波兰国王扬三世·索别斯基率领的波兰、帝国和德意志各邦解围军击破围城。"
+    },
+    "detail": {
+      "en": "Estimates of the Ottoman campaign army run from about 90,000 to 120,000; the relief army numbered 70,000–80,000. The defeat began a long war in which the Habsburgs, Poland, Venice and later Russia pushed the Ottomans back.",
+      "zh": "对奥斯曼远征军的估计从约 9 万到 12 万不等；解围军有 7 万到 8 万人。这次失败引出一场长期战争，哈布斯堡、波兰、威尼斯和后来的俄国一步步把奥斯曼人往回推。"
+    },
+    "sources": [
+      "S219"
+    ]
+  },
+  {
+    "id": "karlowitz-1699",
+    "t": "1699-01-26",
+    "at": [
+      19.93,
+      45.2
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Karlowitz",
+      "zh": "《卡尔洛维茨条约》"
+    },
+    "summary": {
+      "en": "The Ottoman Empire makes peace with the Habsburgs, Poland and Venice and gives up most of Hungary and Transylvania to the Habsburgs: its first large loss of land in Europe.",
+      "zh": "奥斯曼帝国与哈布斯堡、波兰和威尼斯议和，把匈牙利和特兰西瓦尼亚的大部分让给哈布斯堡，这是它在欧洲第一次大片失地。"
+    },
+    "sources": [
+      "S219"
+    ]
+  },
+  {
+    "id": "poltava",
+    "t": "1709-07-08",
+    "at": [
+      34.55,
+      49.59
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "sweden",
+      "defender": "russia"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Poltava",
+      "zh": "波尔塔瓦战役"
+    },
+    "summary": {
+      "en": "In the Great Northern War, Peter I's Russian army destroys the army of Charles XII of Sweden near Poltava, in today's Ukraine. Charles flees to Ottoman territory.",
+      "zh": "大北方战争中，彼得一世的俄军在今乌克兰的波尔塔瓦附近击溃瑞典国王卡尔十二世的军队。卡尔逃往奥斯曼境内。"
+    },
+    "detail": {
+      "en": "The Cossack hetman Ivan Mazepa had joined Charles against Peter, and Ukrainian and Russian memories of him still differ sharply. At the peace of Nystad in 1721 Sweden gave up Livonia, Estonia and Ingria, where Peter had founded St Petersburg in 1703, and Russia became the leading power on the Baltic.",
+      "zh": "哥萨克盖特曼伊凡·马泽帕曾倒向卡尔、反对彼得，乌克兰和俄罗斯对他的记忆至今截然不同。1721 年《尼斯塔德和约》中，瑞典让出利沃尼亚、爱沙尼亚和英格里亚（彼得 1703 年在这里建了圣彼得堡），俄国成为波罗的海的头号强国。"
+    }
+  },
+  {
+    "id": "union-1707",
+    "t": "1707-05-01",
+    "at": [
+      -0.13,
+      51.5
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "England and Scotland unite",
+      "zh": "英格兰与苏格兰合并"
+    },
+    "summary": {
+      "en": "The Acts of Union join the kingdoms of England and Scotland, which had shared a monarch since 1603, into the Kingdom of Great Britain with one parliament in London.",
+      "zh": "根据《联合法令》，自 1603 年起共有一位君主的英格兰王国和苏格兰王国合并为大不列颠王国，在伦敦设一个议会。"
+    }
+  },
+  {
+    "id": "utrecht",
+    "t": "1713-04-11",
+    "at": [
+      5.12,
+      52.09
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Peace of Utrecht",
+      "zh": "《乌得勒支和约》"
+    },
+    "summary": {
+      "en": "Treaties end the War of the Spanish Succession. Louis XIV's grandson keeps the Spanish throne, but the crowns of France and Spain must never be joined; Britain gains Gibraltar, Menorca and land in North America, and the right to supply enslaved Africans to Spanish America.",
+      "zh": "一系列条约结束西班牙王位继承战争。路易十四的孙子保住西班牙王位，但法国和西班牙的王位永不得合一；英国得到直布罗陀、梅诺卡岛和北美的土地，以及向西属美洲供应非洲奴隶的特权。"
+    }
+  },
+  {
+    "id": "plassey",
+    "t": "1757-06-23",
+    "at": [
+      88.25,
+      23.8
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Plassey",
+      "zh": "普拉西战役"
+    },
+    "summary": {
+      "en": "The East India Company's army under Robert Clive defeats Siraj ud-Daulah, the nawab of Bengal, after the nawab's commander Mir Jafar agrees to stand aside. The company begins to rule Bengal through rulers it installs.",
+      "zh": "罗伯特·克莱武率领的东印度公司军队击败孟加拉纳瓦卜西拉杰·乌德-达乌拉，纳瓦卜的将领米尔·贾法尔事先答应按兵不动。公司从此通过自己扶植的统治者控制孟加拉。"
+    }
+  },
+  {
+    "id": "quebec-1759",
+    "t": "1759-09-13",
+    "at": [
+      -71.22,
+      46.8
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Battle of the Plains of Abraham",
+      "zh": "亚伯拉罕平原之战"
+    },
+    "summary": {
+      "en": "British troops defeat the French outside Quebec, the capital of New France; both commanders, Wolfe and Montcalm, are killed. Montreal surrenders the next year.",
+      "zh": "英军在新法兰西首府魁北克城外击败法军，双方主将沃尔夫和蒙卡尔姆都战死。次年蒙特利尔投降。"
+    }
+  },
+  {
+    "id": "seven-years-war",
+    "t": "1763-02-10",
+    "at": [
+      2.35,
+      48.86
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Peace of Paris ends the Seven Years' War",
+      "zh": "《巴黎和约》结束七年战争"
+    },
+    "summary": {
+      "en": "France gives Canada and the land east of the Mississippi to Britain and Louisiana to Spain, which hands Florida to Britain; in India, France keeps only a few trading posts. Five days later Prussia and Austria make peace at Hubertusburg.",
+      "zh": "法国把加拿大和密西西比河以东的土地割给英国，把路易斯安那给了西班牙，西班牙则把佛罗里达交给英国；在印度，法国只保住几个商站。五天后，普鲁士和奥地利在胡贝图斯堡议和。"
+    },
+    "detail": {
+      "en": "The war, fought from 1756 in Europe, North America, the Caribbean, West Africa and India, is sometimes called the first world war. None of the Indigenous nations of North America who had fought in it were parties to the treaty.",
+      "zh": "这场战争从 1756 年起在欧洲、北美、加勒比、西非和印度同时进行，有时被称为最早的世界大战。在北美参战的原住民各族，没有一个是和约的缔约方。"
+    }
+  },
+  {
+    "id": "first-partition",
+    "t": "1772-08-05",
+    "at": [
+      21.01,
+      52.23
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "First partition of Poland–Lithuania",
+      "zh": "第一次瓜分波兰—立陶宛"
+    },
+    "summary": {
+      "en": "Russia, Prussia and Austria take almost 30% of the Polish–Lithuanian Commonwealth and four to five million of its people. A parliament in Warsaw is pressed into approving it in 1773.",
+      "zh": "俄国、普鲁士和奥地利夺走波兰—立陶宛联邦近 30% 的领土和 400 万到 500 万人口。1773 年，华沙的议会在压力下被迫批准。"
+    },
+    "sources": [
+      "S220"
+    ]
+  },
+  {
+    "id": "may-constitution-1791",
+    "t": "1791-05-03",
+    "at": [
+      21.01,
+      52.25
+    ],
+    "displayOffset": [
+      -16,
+      -12
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Constitution of 3 May 1791",
+      "zh": "1791 年《五三宪法》"
+    },
+    "summary": {
+      "en": "The Polish–Lithuanian parliament adopts a written constitution that strengthens the government and ends the free election of kings. Russia invades the next year to overturn it.",
+      "zh": "波兰—立陶宛议会通过一部成文宪法，加强政府权力，废除自由选王制。次年俄国出兵推翻了它。"
+    }
+  },
+  {
+    "id": "second-partition-1793",
+    "t": "1793-01-23",
+    "at": [
+      23.83,
+      53.68
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Second partition",
+      "zh": "第二次瓜分"
+    },
+    "summary": {
+      "en": "After crushing the defenders of the 1791 constitution, Russia and Prussia take more than half of what is left of Poland–Lithuania; a parliament meeting at Grodno under Russian guard is made to agree.",
+      "zh": "击败 1791 年宪法的捍卫者之后，俄国和普鲁士又瓜分了波兰—立陶宛剩余领土的一半以上；在俄军看守下于格罗德诺召开的议会被迫同意。"
+    },
+    "sources": [
+      "S220"
+    ]
+  },
+  {
+    "id": "kosciuszko-1794",
+    "t": "1794-03-24",
+    "at": [
+      19.94,
+      50.06
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Kościuszko Uprising",
+      "zh": "科希丘什科起义"
+    },
+    "summary": {
+      "en": "In Kraków, Tadeusz Kościuszko, who had fought in the American War of Independence, proclaims an uprising against Russia and Prussia, promising personal freedom to peasants who join.",
+      "zh": "曾参加美国独立战争的塔德乌什·科希丘什科在克拉科夫宣布起义，反抗俄国和普鲁士，并许诺参加起义的农民获得人身自由。"
+    }
+  },
+  {
+    "id": "praga-1794",
+    "t": "1794-11-04",
+    "at": [
+      21.05,
+      52.25
+    ],
+    "displayOffset": [
+      14,
+      10
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Massacre of Praga",
+      "zh": "布拉加屠杀"
+    },
+    "summary": {
+      "en": "Russian troops under Alexander Suvorov storm Praga, the suburb of Warsaw across the Vistula, and kill soldiers and townspeople alike. Warsaw surrenders the next day and the uprising ends.",
+      "zh": "苏沃洛夫率领的俄军攻入维斯瓦河对岸的华沙郊区布拉加，不分士兵和居民大肆杀戮。次日华沙投降，起义结束。"
+    },
+    "detail": {
+      "en": "The historian Gaston Bodart counted 12,000 residents massacred; up to 20,000 people, soldiers and civilians together, are often said to have died, a figure one historian traces to a Russian estimate.",
+      "zh": "历史学家加斯东·博达尔统计居民被屠杀 1.2 万人；常见的说法是士兵和平民共死亡多达 2 万人，有历史学家指出这个数字来自俄方的估计。"
+    },
+    "sources": [
+      "S221"
+    ]
+  },
+  {
+    "id": "third-partition",
+    "t": "1795-10-24",
+    "at": [
+      30.32,
+      59.94
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Third partition: Poland–Lithuania disappears",
+      "zh": "第三次瓜分：波兰—立陶宛消失"
+    },
+    "summary": {
+      "en": "In St Petersburg, Russia, Prussia and Austria divide the rest of the Commonwealth among themselves. King Stanisław August abdicates a month later, and there is no Polish state again until 1918.",
+      "zh": "俄国、普鲁士和奥地利在圣彼得堡瓜分了联邦剩下的全部领土。一个月后国王斯坦尼斯瓦夫·奥古斯特退位；直到 1918 年，波兰才重新成为一个国家。"
+    },
+    "sources": [
+      "S220"
+    ]
+  },
+  {
+    "id": "bastille",
+    "t": "1789-07-14",
+    "at": [
+      2.37,
+      48.85
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Storming of the Bastille",
+      "zh": "攻占巴士底狱"
+    },
+    "summary": {
+      "en": "Crowds in Paris, looking for gunpowder and fearing that the king's troops will crush the new National Assembly, storm the royal fortress-prison of the Bastille.",
+      "zh": "巴黎民众为了找火药，也担心国王的军队会镇压新成立的国民议会，攻占了王家要塞兼监狱巴士底狱。"
+    }
+  },
+  {
+    "id": "rights-of-man-1789",
+    "t": "1789-08-26",
+    "at": [
+      2.13,
+      48.8
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Declaration of the Rights of Man",
+      "zh": "《人权和公民权宣言》"
+    },
+    "summary": {
+      "en": "The National Assembly at Versailles declares that 'men are born and remain free and equal in rights' and that sovereignty lies with the nation. It does not, at first, apply to women or to the enslaved people of the colonies.",
+      "zh": "凡尔赛的国民议会宣告“人生来并始终是自由的，在权利上是平等的”，主权属于国民。起初这些权利并不适用于妇女，也不适用于殖民地被奴役的人。"
+    }
+  },
+  {
+    "id": "haiti-revolution",
+    "t": "1791-08-22",
+    "at": [
+      -72.2,
+      19.76
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Uprising of the enslaved in Saint-Domingue",
+      "zh": "圣多明各被奴役者起义"
+    },
+    "summary": {
+      "en": "Enslaved people in the north of the French colony of Saint-Domingue, the richest sugar colony in the world, rise against the planters. The revolution lasts thirteen years.",
+      "zh": "法属圣多明各是世界上最富的蔗糖殖民地，它北部被奴役的人起来反抗种植园主。这场革命持续了十三年。"
+    },
+    "detail": {
+      "en": "In 1789 the colony held about 452,000 enslaved people, about 40,000 whites and more than 28,000 free people of colour.",
+      "zh": "1789 年，这个殖民地约有 45.2 万名被奴役者、约 4 万名白人和 2.8 万多名自由有色人。"
+    },
+    "sources": [
+      "S225"
+    ]
+  },
+  {
+    "id": "abolition-1794",
+    "t": "1794-02-04",
+    "at": [
+      2.33,
+      48.86
+    ],
+    "displayOffset": [
+      -14,
+      12
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "France abolishes slavery",
+      "zh": "法国废除奴隶制"
+    },
+    "summary": {
+      "en": "The National Convention in Paris abolishes slavery in all French colonies, after the uprising in Saint-Domingue and the arrival of deputies elected there.",
+      "zh": "在圣多明各的起义之后，那里选出的代表来到巴黎，国民公会随即宣布废除法国所有殖民地的奴隶制。"
+    },
+    "sources": [
+      "S225"
+    ]
+  },
+  {
+    "id": "terror-1793",
+    "t": "1793-09-17",
+    "until": "1794-07-27",
+    "at": [
+      2.35,
+      48.86
+    ],
+    "displayOffset": [
+      14,
+      -12
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "The Terror",
+      "zh": "恐怖统治"
+    },
+    "summary": {
+      "en": "With France at war abroad and in revolt at home, the revolutionary government passes the Law of Suspects. By July 1794 some 16,600 people have been sentenced to death and executed.",
+      "zh": "法国对外作战、国内又有叛乱，革命政府通过《嫌疑犯法》。到 1794 年 7 月，约 1.66 万人被判处死刑并处决。"
+    },
+    "detail": {
+      "en": "Of the official death sentences, 2,639 were carried out in Paris. Perhaps 10,000 more people died in prison or without trial. The Terror ended when Robespierre and his allies were themselves overthrown and guillotined in July 1794.",
+      "zh": "正式死刑中有 2,639 例在巴黎执行。另有大约 1 万人死在狱中或未经审判就被处死。1794 年 7 月，罗伯斯庇尔和他的同伴本身被推翻、送上断头台，恐怖统治随之结束。"
+    },
+    "sources": [
+      "S223"
+    ]
+  },
+  {
+    "id": "vendee",
+    "t": "1793-03-11",
+    "until": "1796-03",
+    "at": [
+      -1.17,
+      46.67
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "War in the Vendée",
+      "zh": "旺代战争"
+    },
+    "summary": {
+      "en": "Peasants in the Vendée in western France rise against conscription and the revolution's treatment of the Church. Both sides kill prisoners and civilians; the republic's 'infernal columns' burn villages in 1794.",
+      "zh": "法国西部旺代的农民起来反抗征兵和革命对教会的做法。双方都杀害俘虏和平民；1794 年，共和国的“地狱纵队”焚烧村庄。"
+    },
+    "detail": {
+      "en": "The rising began with the killing of Republicans at Machecoul. In 1794 the infernal columns killed 20,000 to 50,000 civilians, and in Nantes prisoners were drowned in the Loire. One historian counts about 170,000 inhabitants of the Vendée killed; estimates of the dead on both sides run from 117,000 to 450,000.",
+      "zh": "起义以在马什库勒杀害共和派开始。1794 年，地狱纵队杀害了 2 万到 5 万名平民；在南特，囚犯被沉入卢瓦尔河溺死。有历史学家统计旺代居民约 17 万人被杀；对双方死亡人数的估计从 11.7 万到 45 万不等。"
+    },
+    "sources": [
+      "S224"
+    ]
+  },
+  {
+    "id": "jaffa-1799",
+    "t": "1799-03-07",
+    "at": [
+      34.75,
+      32.05
+    ],
+    "kind": "massacre",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Napoleon's army at Jaffa",
+      "zh": "拿破仑的军队在雅法"
+    },
+    "summary": {
+      "en": "During Bonaparte's invasion of Egypt and Syria, French troops storm Jaffa, loot and kill in the town for two days, and then shoot or bayonet thousands of Ottoman prisoners on the beach.",
+      "zh": "波拿巴入侵埃及和叙利亚期间，法军攻入雅法，在城中劫掠杀戮两天，随后在海滩上枪杀或刺死数千名奥斯曼战俘。"
+    },
+    "detail": {
+      "en": "Accounts of the prisoners killed range from about 2,440 to 4,100. Bonaparte's reasons, as reported, were that he could neither feed nor guard them and feared they would fight again.",
+      "zh": "对被杀战俘人数的说法从约 2,440 到 4,100 不等。据记载，波拿巴的理由是既养不起、也看不住他们，又担心他们会再上战场。"
+    },
+    "sources": [
+      "S226"
+    ]
+  },
+  {
+    "id": "slavery-restored-1802",
+    "t": "1802-05-20",
+    "at": [
+      -61.55,
+      16.25
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Napoleon restores slavery",
+      "zh": "拿破仑恢复奴隶制"
+    },
+    "summary": {
+      "en": "Napoleon's government brings back slavery in the French colonies. French troops re-enslave people in Guadeloupe, and in Saint-Domingue General Leclerc's army tries to retake the colony; Toussaint Louverture is deported and dies in a French prison.",
+      "zh": "拿破仑政府在法属殖民地恢复奴隶制。法军在瓜德罗普重新奴役当地人；在圣多明各，勒克莱尔将军的军队企图重新夺回殖民地，杜桑·卢维杜尔被押往法国，死在狱中。"
+    },
+    "detail": {
+      "en": "Slavery in the French colonies then lasted until 1848. By mid-July 1802 about 10,000 French soldiers in Saint-Domingue had died of yellow fever.",
+      "zh": "此后，法属殖民地的奴隶制一直延续到 1848 年。到 1802 年 7 月中旬，圣多明各的法军约有 1 万人死于黄热病。"
+    },
+    "sources": [
+      "S225"
+    ]
+  },
+  {
+    "id": "haiti-independence",
+    "t": "1804-01-01",
+    "at": [
+      -72.69,
+      19.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Haiti declares independence",
+      "zh": "海地宣布独立"
+    },
+    "summary": {
+      "en": "At Gonaïves, Jean-Jacques Dessalines declares the independence of Haiti, the first state founded by formerly enslaved people and the second independent state in the Americas.",
+      "zh": "让-雅克·德萨林在戈纳伊夫宣布海地独立。这是第一个由曾被奴役的人建立的国家，也是美洲第二个独立国家。"
+    },
+    "detail": {
+      "en": "In the following months, on Dessalines' orders, some 3,000 to 5,000 French people remaining in Haiti were killed. In 1825 France recognised Haiti only in return for an indemnity of 150 million francs, a debt that weighed on Haiti for generations.",
+      "zh": "此后几个月里，德萨林下令杀害了留在海地的约 3,000 到 5,000 名法国人。1825 年，法国以海地支付 1.5 亿法郎“赔偿”为条件才承认其独立，这笔债务压了海地好几代人。"
+    },
+    "sources": [
+      "S225"
+    ]
+  },
+  {
+    "id": "napoleon-crowned",
+    "t": "1804-12-02",
+    "at": [
+      2.35,
+      48.85
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Napoleon crowns himself emperor",
+      "zh": "拿破仑加冕称帝"
+    },
+    "summary": {
+      "en": "In Notre-Dame in Paris, with the pope present, Napoleon Bonaparte crowns himself Emperor of the French.",
+      "zh": "在巴黎圣母院，教宗在场，拿破仑·波拿巴自己给自己戴上“法兰西人的皇帝”的皇冠。"
+    }
+  },
+  {
+    "id": "austerlitz",
+    "t": "1805-12-02",
+    "at": [
+      16.76,
+      49.13
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "habsburg-austria",
+      "defender": "france"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Austerlitz",
+      "zh": "奥斯特里茨战役"
+    },
+    "summary": {
+      "en": "In Moravia, Napoleon defeats the armies of the Austrian and Russian emperors. Austria makes peace and gives up its lands in Italy and southern Germany.",
+      "zh": "在摩拉维亚，拿破仑击败奥地利和俄国两位皇帝的军队。奥地利求和，交出它在意大利和德意志南部的领地。"
+    }
+  },
+  {
+    "id": "hre-ends-1806",
+    "t": "1806-08-06",
+    "at": [
+      16.37,
+      48.21
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "End of the Holy Roman Empire",
+      "zh": "神圣罗马帝国终结"
+    },
+    "summary": {
+      "en": "After most of the south and west German states leave the Empire to form the Confederation of the Rhine under Napoleon's protection, Francis II lays down the imperial crown, and the Holy Roman Empire, crowned first in 962, comes to an end.",
+      "zh": "德意志南部和西部的大多数邦国退出帝国，在拿破仑的保护下组成莱茵邦联；随后弗朗茨二世放弃皇冠，自 962 年起延续下来的神圣罗马帝国就此结束。"
+    }
+  },
+  {
+    "id": "dos-de-mayo-1808",
+    "t": "1808-05-03",
+    "at": [
+      -3.7,
+      40.42
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Madrid rising and executions",
+      "zh": "马德里起义与处决"
+    },
+    "summary": {
+      "en": "On 2 May Madrid rises against the French troops occupying Spain; the next day French firing squads shoot hundreds of people suspected of taking part. The Peninsular War that follows lasts until 1814.",
+      "zh": "5 月 2 日，马德里民众起来反抗占领西班牙的法军；次日，法军行刑队枪决了数百名被怀疑参与起义的人。随后的半岛战争一直打到 1814 年。"
+    },
+    "detail": {
+      "en": "In the war that followed, French troops, Spanish and Portuguese guerrillas and regular armies all killed prisoners and civilians; British troops sacked the Spanish towns of Badajoz and San Sebastián after storming them in 1812 and 1813. Goya painted the executions of 3 May in 1814.",
+      "zh": "在随后的战争中，法军、西班牙和葡萄牙的游击队以及各国正规军都杀害过俘虏和平民；英军在 1812 年和 1813 年攻下西班牙城镇巴达霍斯和圣塞瓦斯蒂安后，都纵兵劫掠。戈雅在 1814 年画下了 5 月 3 日的处决。"
+    }
+  },
+  {
+    "id": "moscow-1812",
+    "t": "1812-09-14",
+    "until": "1812-10-19",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Napoleon in Moscow",
+      "zh": "拿破仑在莫斯科"
+    },
+    "summary": {
+      "en": "A week after the bloody battle of Borodino, Napoleon's army enters a Moscow its people have largely left. Fires destroy much of the city; the tsar refuses to negotiate, and on 19 October the army begins its retreat.",
+      "zh": "血腥的博罗季诺战役一周后，拿破仑的军队进入居民大多已撤离的莫斯科。大火烧毁了城市的大部分；沙皇拒绝谈判，10 月 19 日法军开始撤退。"
+    },
+    "sources": [
+      "S227"
+    ]
+  },
+  {
+    "id": "waterloo",
+    "t": "1815-06-18",
+    "at": [
+      4.41,
+      50.68
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "france",
+      "defender": "uk"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Waterloo",
+      "zh": "滑铁卢战役"
+    },
+    "summary": {
+      "en": "Napoleon, back from exile on Elba, is defeated near Brussels by a British-led allied army under Wellington and the Prussian army under Blücher. He abdicates again and is sent to the island of St Helena.",
+      "zh": "从厄尔巴岛流放地返回的拿破仑，在布鲁塞尔附近被威灵顿率领的英国主导的联军和布吕歇尔率领的普鲁士军击败。他再次退位，被送往圣赫勒拿岛。"
+    }
+  },
+  {
+    "id": "congress-of-vienna",
+    "t": "1815-06-09",
+    "at": [
+      16.37,
+      48.21
+    ],
+    "displayOffset": [
+      14,
+      12
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Final Act of the Congress of Vienna",
+      "zh": "维也纳会议最后议定书"
+    },
+    "summary": {
+      "en": "The great powers redraw the map of Europe: a German Confederation of the German states, a United Kingdom of the Netherlands, a Kingdom of Poland ruled by the Russian tsar, and a Prussia enlarged on the Rhine.",
+      "zh": "列强重画欧洲地图：德意志各邦组成德意志邦联，成立尼德兰联合王国和由俄国沙皇兼任国王的波兰王国，普鲁士在莱茵河地区得到扩大。"
+    }
+  },
+  {
+    "id": "greek-independence-1830",
+    "t": "1830-02-03",
+    "at": [
+      22.81,
+      37.57
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Greece recognised as independent",
+      "zh": "希腊独立获承认"
+    },
+    "summary": {
+      "en": "In the London Protocol, Britain, France and Russia recognise Greece as an independent kingdom, after a war of independence against the Ottoman Empire that began in 1821.",
+      "zh": "英国、法国和俄国在《伦敦议定书》中承认希腊为独立王国。此前，希腊人从 1821 年起对奥斯曼帝国打了一场独立战争。"
+    }
+  },
+  {
+    "id": "belgium-1830",
+    "t": "1830-10-04",
+    "at": [
+      4.35,
+      50.85
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Belgium declares independence",
+      "zh": "比利时宣布独立"
+    },
+    "summary": {
+      "en": "After a revolt in Brussels that August, a provisional government declares the southern provinces of the United Kingdom of the Netherlands independent as Belgium.",
+      "zh": "同年 8 月布鲁塞尔发生起义，随后临时政府宣布尼德兰联合王国的南部各省独立，成立比利时。"
+    },
+    "detail": {
+      "en": "The great powers recognised Belgium in 1831 and guaranteed its neutrality; the Netherlands accepted it only in 1839.",
+      "zh": "列强于 1831 年承认比利时并保证其中立；尼德兰直到 1839 年才接受。"
+    }
+  },
+  {
+    "id": "irish-famine",
+    "t": "1845-09",
+    "until": "1852",
+    "at": [
+      -8.0,
+      53.2
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Great Famine in Ireland",
+      "zh": "爱尔兰大饥荒"
+    },
+    "summary": {
+      "en": "Potato blight destroys the main food of Ireland's rural poor; by 1852 between 775,000 and 1.5 million people have died of hunger and disease, and over a million have emigrated.",
+      "zh": "马铃薯晚疫病毁掉了爱尔兰农村穷人的主要口粮；到 1852 年，已有 77.5 万到 150 万人死于饥饿和疾病，另有 100 多万人移居海外。"
+    },
+    "detail": {
+      "en": "Ireland was then part of the United Kingdom and governed from London. Through death and emigration its population fell by a fifth to a quarter between 1841 and 1871.",
+      "zh": "爱尔兰当时属于联合王国，由伦敦统治。因死亡和移民，1841 到 1871 年间爱尔兰人口减少了五分之一到四分之一。"
+    },
+    "sources": [
+      "S302"
+    ]
+  },
+  {
+    "id": "revolutions-1848",
+    "t": "1848-02-24",
+    "until": "1849-08-13",
+    "at": [
+      2.35,
+      48.86
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Revolutions of 1848",
+      "zh": "1848 年革命"
+    },
+    "summary": {
+      "en": "A revolution in Paris overthrows King Louis-Philippe; within weeks risings follow in Vienna, Berlin, Milan, Budapest and Prague, demanding constitutions and national unity.",
+      "zh": "巴黎爆发革命，推翻国王路易—菲利普；几周之内，维也纳、柏林、米兰、布达佩斯和布拉格相继起事，要求宪法和民族统一。"
+    },
+    "detail": {
+      "en": "Most of the risings were put down within a year. The last to fall was Hungary, whose army surrendered to Russian and Austrian forces in August 1849.",
+      "zh": "多数起义在一年之内被镇压。最后失败的是匈牙利，其军队于 1849 年 8 月向俄奥联军投降。"
+    }
+  },
+  {
+    "id": "sevastopol-1854",
+    "t": "1854-10-17",
+    "until": "1855-09-11",
+    "at": [
+      33.52,
+      44.6
+    ],
+    "kind": "siege",
+    "importance": 2,
+    "title": {
+      "en": "Siege of Sevastopol",
+      "zh": "塞瓦斯托波尔之围"
+    },
+    "summary": {
+      "en": "In the Crimean War, British, French, Ottoman and Sardinian forces besiege Russia's Black Sea naval base for almost a year, until the Russian army abandons it.",
+      "zh": "克里米亚战争中，英国、法国、奥斯曼和撒丁军队围攻俄国的黑海海军基地将近一年，直到俄军弃城撤走。"
+    }
+  },
+  {
+    "id": "italy-1861",
+    "t": "1861-03-17",
+    "at": [
+      7.69,
+      45.07
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Kingdom of Italy proclaimed",
+      "zh": "意大利王国成立"
+    },
+    "summary": {
+      "en": "A parliament in Turin proclaims Victor Emmanuel II of Piedmont-Sardinia king of Italy, after the wars and votes of 1859–1860 that joined most of the peninsula.",
+      "zh": "1859 到 1860 年的战争和公民投票把半岛大部分地区合在一起之后，都灵的议会宣布撒丁王国的维克托·伊曼纽尔二世为意大利国王。"
+    },
+    "detail": {
+      "en": "Venetia was added in 1866 and Rome, the last of the Papal States, in 1870.",
+      "zh": "威尼托于 1866 年并入，教皇国最后剩下的罗马于 1870 年并入。"
+    }
+  },
+  {
+    "id": "circassian-expulsion-1864",
+    "t": "1864-05-21",
+    "at": [
+      40.2,
+      43.68
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Circassians driven from the Caucasus",
+      "zh": "切尔克斯人被逐出高加索"
+    },
+    "summary": {
+      "en": "Russia's conquest of the north-west Caucasus ends; most Circassians are driven out to the Ottoman Empire, and many die on the way or on the Black Sea shore.",
+      "zh": "俄国对西北高加索的征服结束；大多数切尔克斯人被赶往奥斯曼帝国，许多人死在路上或黑海岸边。"
+    },
+    "detail": {
+      "en": "Estimates of those forced out run as high as 1.5 million, of whom perhaps half survived. Russia officially calls the events a mass migration and denies they were genocide; Georgia's parliament recognised them as genocide in 2011. Circassians mark 21 May as a day of mourning.",
+      "zh": "被迫离开的人数，有估计高达 150 万，其中也许只有一半活了下来。俄罗斯官方称之为大规模迁徙，否认是种族灭绝；格鲁吉亚议会于 2011 年承认其为种族灭绝。切尔克斯人把 5 月 21 日定为哀悼日。"
+    },
+    "sources": [
+      "S303"
+    ]
+  },
+  {
+    "id": "austria-hungary-1867",
+    "t": "1867-06-08",
+    "at": [
+      19.04,
+      47.5
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Austria-Hungary",
+      "zh": "奥匈帝国"
+    },
+    "summary": {
+      "en": "After its defeat by Prussia, the Austrian Empire becomes the dual monarchy of Austria-Hungary: Franz Joseph is crowned king of Hungary in Buda, and Hungary governs its own half.",
+      "zh": "被普鲁士击败后，奥地利帝国改组为奥地利和匈牙利二元君主国：弗朗茨·约瑟夫在布达加冕为匈牙利国王，匈牙利自己管理帝国的一半。"
+    }
+  },
+  {
+    "id": "germany-1871",
+    "t": "1871-01-18",
+    "at": [
+      2.12,
+      48.805
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "German Empire proclaimed",
+      "zh": "德意志帝国宣告成立"
+    },
+    "summary": {
+      "en": "After Prussia and its German allies defeat France, King Wilhelm I of Prussia is proclaimed German Emperor in the Hall of Mirrors at Versailles. France has to give up Alsace and part of Lorraine.",
+      "zh": "普鲁士及其德意志盟邦打败法国后，普鲁士国王威廉一世在凡尔赛宫镜厅被宣布为德意志皇帝。法国被迫割让阿尔萨斯和洛林的一部分。"
+    }
+  },
+  {
+    "id": "batak-1876",
+    "t": "1876-05",
+    "at": [
+      24.22,
+      41.94
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Batak massacre",
+      "zh": "巴塔克大屠杀"
+    },
+    "summary": {
+      "en": "During the April Uprising in Bulgaria, Ottoman irregular troops kill about 5,000 of the 8,000 people of the village of Batak.",
+      "zh": "保加利亚四月起义期间，奥斯曼非正规军杀害了巴塔克村 8,000 名居民中的约 5,000 人。"
+    },
+    "detail": {
+      "en": "Estimates range from 1,200 to 8,000. Reports by the American diplomat Eugene Schuyler and the journalist Januarius MacGahan turned opinion in western Europe against the Ottoman government; Russia went to war with it in 1877.",
+      "zh": "估计数在 1,200 到 8,000 之间。美国外交官尤金·斯凯勒和记者麦加汉的报道使西欧舆论转而反对奥斯曼政府；俄国于 1877 年对奥斯曼开战。"
+    },
+    "sources": [
+      "S304"
+    ]
+  },
+  {
+    "id": "berlin-1878",
+    "t": "1878-07-13",
+    "at": [
+      13.38,
+      52.51
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Congress of Berlin",
+      "zh": "柏林会议（1878）"
+    },
+    "summary": {
+      "en": "The great powers revise the peace Russia had imposed on the Ottoman Empire: Serbia, Montenegro and Romania become fully independent, Bulgaria a self-governing principality, and Austria-Hungary occupies Bosnia and Herzegovina.",
+      "zh": "列强修改了俄国强加给奥斯曼帝国的和约：塞尔维亚、黑山和罗马尼亚完全独立，保加利亚成为自治公国，奥匈帝国占领波斯尼亚和黑塞哥维那。"
+    }
+  },
+  {
+    "id": "pogroms-1881",
+    "t": "1881-04",
+    "until": "1884",
+    "at": [
+      32.26,
+      48.51
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Pogroms in the Russian Empire",
+      "zh": "俄罗斯帝国的反犹暴乱"
+    },
+    "summary": {
+      "en": "After the assassination of Tsar Alexander II, crowds attack Jewish homes and shops in Elisavetgrad, and a wave of violence spreads through the south-west of the empire.",
+      "zh": "沙皇亚历山大二世遇刺后，伊丽莎白格勒的人群冲击犹太人的住宅和商店，暴力浪潮随即蔓延到帝国西南部。"
+    },
+    "detail": {
+      "en": "Werner Bergmann counts 259 pogroms in 1881–1883; a further wave in 1903–1906 killed about 2,000 Jews. About two million Jews left the Russian Empire between 1880 and 1920.",
+      "zh": "维尔纳·贝格曼统计，1881 到 1883 年共发生 259 起暴乱；1903 到 1906 年的又一波暴乱中约有 2,000 名犹太人被杀。1880 到 1920 年间，约 200 万犹太人离开了俄罗斯帝国。"
+    },
+    "sources": [
+      "S305"
+    ]
+  },
+  {
+    "id": "berlin-conference",
+    "t": "1884-11-15",
+    "until": "1885-02-26",
+    "at": [
+      13.38,
+      52.51
+    ],
+    "displayOffset": [
+      0,
+      18
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Berlin Conference on Africa",
+      "zh": "柏林会议（1884—1885）"
+    },
+    "summary": {
+      "en": "Fourteen states meet in Berlin to agree rules for claiming African land; no African state is invited. By 1914 nine-tenths of Africa is under European control.",
+      "zh": "14 个国家在柏林开会，商定瓜分非洲土地的规则，没有邀请任何非洲国家。到 1914 年，非洲十分之九的土地处于欧洲控制之下。"
+    },
+    "sources": [
+      "S306"
+    ]
+  },
+  {
+    "id": "congo-free-state",
+    "t": "1885",
+    "until": "1908-11-15",
+    "at": [
+      13.05,
+      -5.85
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Congo Free State",
+      "zh": "刚果自由邦"
+    },
+    "summary": {
+      "en": "King Leopold II of Belgium rules the Congo basin as his own possession; forced labour for rubber and ivory is enforced with hostage-taking, mutilation and killing.",
+      "zh": "比利时国王利奥波德二世把刚果盆地当作私产统治；当局用扣押人质、断肢和杀戮强迫当地人采集橡胶和象牙。"
+    },
+    "detail": {
+      "en": "Modern estimates of the fall in population range from 1.2 million to 10 million; disease was the main direct cause, made worse by the violence, famine and flight. Under international pressure, Belgium took over the territory in 1908.",
+      "zh": "现代学者对人口减少的估计在 120 万到 1,000 万之间；直接的主要死因是疾病，而暴力、饥荒和逃亡使之更加严重。在国际压力下，比利时政府于 1908 年接管了这片领土。"
+    },
+    "sources": [
+      "S307"
+    ]
+  },
+  {
+    "id": "herero-nama-genocide",
+    "t": "1904-10",
+    "until": "1908",
+    "at": [
+      17.08,
+      -22.57
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Herero and Nama genocide",
+      "zh": "赫雷罗人和纳马人种族灭绝"
+    },
+    "summary": {
+      "en": "In German South West Africa, today Namibia, General Lothar von Trotha orders the annihilation of the Herero after their uprising; in 1905 he gives the same order against the Nama.",
+      "zh": "在德属西南非洲（今纳米比亚），赫雷罗人起义后，洛塔尔·冯·特罗塔将军下令消灭赫雷罗人；1905 年他又对纳马人下了同样的命令。"
+    },
+    "detail": {
+      "en": "Estimates of the dead run from at least 60,000 Herero and about 10,000 Nama to about 100,000 people of these groups, killed in fighting, driven into the desert to die of thirst, or dead in camps. In 2021 the German government recognised the killings as genocide.",
+      "zh": "死亡估计从至少 6 万赫雷罗人和约 1 万纳马人，到这些族群共约 10 万人不等，他们死于战斗、被赶进沙漠渴死，或死在集中营里。2021 年德国政府承认这是种族灭绝。"
+    },
+    "sources": [
+      "S308",
+      "S309"
+    ]
+  },
+  {
+    "id": "norway-1905",
+    "t": "1905-06-07",
+    "at": [
+      10.75,
+      59.91
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Norway leaves the union with Sweden",
+      "zh": "挪威脱离与瑞典的联合"
+    },
+    "summary": {
+      "en": "Norway's parliament declares the union with Sweden dissolved; after a vote in Norway, Sweden accepts its independence that autumn.",
+      "zh": "挪威议会宣布解除与瑞典的联合；挪威举行公投之后，瑞典于当年秋天接受了挪威独立。"
+    }
+  },
+  {
+    "id": "balkan-wars",
+    "t": "1912-10-08",
+    "until": "1913-08-10",
+    "at": [
+      21.43,
+      41.99
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Balkan Wars",
+      "zh": "巴尔干战争"
+    },
+    "summary": {
+      "en": "Montenegro, Serbia, Bulgaria and Greece attack the Ottoman Empire and take almost all its land in Europe; in 1913 the victors fight one another over the spoils.",
+      "zh": "黑山、塞尔维亚、保加利亚和希腊进攻奥斯曼帝国，夺走它在欧洲的几乎全部土地；1913 年，胜利者之间又为瓜分战果打了起来。"
+    }
+  },
+  {
+    "id": "bucharest-1913",
+    "t": "1913-08-10",
+    "at": [
+      26.1,
+      44.43
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Bucharest",
+      "zh": "《布加勒斯特条约》"
+    },
+    "summary": {
+      "en": "The Second Balkan War ends: Bulgaria gives up most of Macedonia to Serbia and Greece, and southern Dobruja to Romania.",
+      "zh": "第二次巴尔干战争结束：保加利亚把马其顿的大部分让给塞尔维亚和希腊，把南多布罗加让给罗马尼亚。"
+    }
+  },
+  {
+    "id": "sarajevo-eu",
+    "t": "1914-06-28",
+    "at": [
+      18.43,
+      43.86
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Assassination in Sarajevo",
+      "zh": "萨拉热窝刺杀"
+    },
+    "summary": {
+      "en": "Gavrilo Princip, a Bosnian Serb student, shoots the Austro-Hungarian heir Franz Ferdinand and his wife Sophie in Sarajevo; a month later Austria-Hungary declares war on Serbia.",
+      "zh": "波斯尼亚塞族学生加夫里洛·普林西普在萨拉热窝枪杀奥匈帝国皇储弗朗茨·斐迪南及其妻子索菲；一个月后，奥匈帝国向塞尔维亚宣战。"
+    }
+  },
+  {
+    "id": "armenian-genocide-eu",
+    "t": "1915-04-24",
+    "until": "1916-12",
+    "at": [
+      28.97,
+      41.01
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Armenian genocide",
+      "zh": "亚美尼亚种族灭绝"
+    },
+    "summary": {
+      "en": "The Ottoman government arrests Armenian community leaders in Constantinople, then deports Armenians across Anatolia; most are killed or die on the marches to the Syrian desert.",
+      "zh": "奥斯曼政府在君士坦丁堡逮捕亚美尼亚社群领袖，随后把安纳托利亚各地的亚美尼亚人押送出境；多数人被杀，或死在走向叙利亚沙漠的路上。"
+    },
+    "detail": {
+      "en": "Scholars estimate between 664,000 and about 1.5 million deaths. The Turkish state calls the events a wartime relocation in which people died of revenge attacks, banditry, famine and disease, and rejects the word genocide.",
+      "zh": "学者估计死亡人数在 66.4 万到约 150 万之间。土耳其国家称这是一次战时迁移，人们死于报复袭击、盗匪、饥荒和疾病，并拒绝使用“种族灭绝”一词。"
+    },
+    "sources": [
+      "S311",
+      "S312",
+      "S313"
+    ]
+  },
+  {
+    "id": "russian-revolution-eu",
+    "t": "1917-11-07",
+    "at": [
+      30.31,
+      59.94
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Bolsheviks take power",
+      "zh": "布尔什维克夺取政权"
+    },
+    "summary": {
+      "en": "In Petrograd the Bolsheviks, led by Lenin, overthrow the Provisional Government that replaced the tsar in March; a civil war follows until 1921.",
+      "zh": "布尔什维克在列宁领导下推翻彼得格勒的临时政府（这个政府是 3 月沙皇倒台后成立的）；随后的内战一直打到 1921 年。"
+    }
+  },
+  {
+    "id": "finland-1917",
+    "t": "1917-12-06",
+    "at": [
+      24.94,
+      60.17
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Finland declares independence",
+      "zh": "芬兰宣布独立"
+    },
+    "summary": {
+      "en": "Finland's parliament declares independence from Russia; a short, bitter civil war between Reds and Whites follows in 1918.",
+      "zh": "芬兰议会宣布脱离俄国独立；1918 年，红白两方之间打了一场短暂而惨烈的内战。"
+    }
+  },
+  {
+    "id": "brest-litovsk-eu",
+    "t": "1918-03-03",
+    "at": [
+      23.69,
+      52.09
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Brest-Litovsk",
+      "zh": "《布列斯特—立托夫斯克和约》"
+    },
+    "summary": {
+      "en": "Soviet Russia makes peace with Germany and its allies, giving up Poland and the Baltic lands and recognising Ukraine and Finland; by a Russian newspaper's count the lost lands held 56 million people.",
+      "zh": "苏维埃俄国与德国及其盟国媾和，放弃波兰和波罗的海地区，承认乌克兰和芬兰独立；据当时一家俄国报纸统计，失去的土地上有 5,600 万人口。"
+    },
+    "detail": {
+      "en": "Germany's defeat in November 1918 voided the treaty, but most of the lands it cut off did not return to Russian rule.",
+      "zh": "1918 年 11 月德国战败，和约随之作废，但它割出去的大部分土地没有再回到俄国治下。"
+    },
+    "sources": [
+      "S314"
+    ]
+  },
+  {
+    "id": "czechoslovakia-1918",
+    "t": "1918-10-28",
+    "at": [
+      14.42,
+      50.09
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Czechoslovakia declared",
+      "zh": "捷克斯洛伐克宣布成立"
+    },
+    "summary": {
+      "en": "As Austria-Hungary falls apart, a national committee in Prague declares an independent Czechoslovak state.",
+      "zh": "奥匈帝国分崩离析之际，布拉格的民族委员会宣布成立独立的捷克斯洛伐克国家。"
+    }
+  },
+  {
+    "id": "armistice-eu",
+    "t": "1918-11-11",
+    "at": [
+      2.91,
+      49.43
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Armistice",
+      "zh": "停战"
+    },
+    "summary": {
+      "en": "Germany signs an armistice in a railway carriage near Compiègne, and fighting on the Western Front stops at 11 in the morning. Its allies have already stopped fighting, and the German emperor has abdicated.",
+      "zh": "德国在贡比涅附近的一节火车车厢里签订停战协定，西线的战斗在上午 11 时停止。德国的盟国此前已经停战，德国皇帝也已退位。"
+    }
+  },
+  {
+    "id": "poland-1918",
+    "t": "1918-11-11",
+    "at": [
+      21.01,
+      52.23
+    ],
+    "displayOffset": [
+      0,
+      18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Poland independent again",
+      "zh": "波兰重新独立"
+    },
+    "summary": {
+      "en": "Józef Piłsudski takes command in Warsaw, and Poland returns to the map 123 years after the last partition. Its borders are fought over until 1921.",
+      "zh": "约瑟夫·毕苏斯基在华沙接掌权力，波兰在最后一次被瓜分 123 年后重新出现在地图上。它的边界一直争夺到 1921 年。"
+    }
+  },
+  {
+    "id": "kingdom-scs-1918",
+    "t": "1918-12-01",
+    "at": [
+      20.46,
+      44.82
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kingdom of Serbs, Croats and Slovenes",
+      "zh": "塞尔维亚人—克罗地亚人—斯洛文尼亚人王国"
+    },
+    "summary": {
+      "en": "In Belgrade the regent Alexander proclaims the union of Serbia and Montenegro with the South Slav lands of Austria-Hungary; from 1929 the kingdom is called Yugoslavia.",
+      "zh": "摄政王亚历山大在贝尔格莱德宣布塞尔维亚、黑山与奥匈帝国的南斯拉夫人地区合并；1929 年起这个王国改称南斯拉夫。"
+    }
+  },
+  {
+    "id": "versailles-eu",
+    "t": "1919-06-28",
+    "at": [
+      2.12,
+      48.805
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaty of Versailles",
+      "zh": "《凡尔赛和约》"
+    },
+    "summary": {
+      "en": "Germany signs its peace treaty in the Hall of Mirrors: it gives Alsace-Lorraine back to France and most of Posen and West Prussia to Poland, loses all its colonies, and must pay for the war's damage.",
+      "zh": "德国在镜厅签订和约：把阿尔萨斯—洛林还给法国，把波森和西普鲁士的大部分划给波兰，失去全部殖民地，并须赔偿战争损失。"
+    }
+  },
+  {
+    "id": "trianon",
+    "t": "1920-06-04",
+    "at": [
+      2.105,
+      48.815
+    ],
+    "displayOffset": [
+      16,
+      -14
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Trianon",
+      "zh": "《特里亚农条约》"
+    },
+    "summary": {
+      "en": "Hungary signs its peace treaty at the Grand Trianon at Versailles. It loses about two-thirds of the pre-war kingdom's land, and about 3.3 million Hungarians are left in the neighbouring states.",
+      "zh": "匈牙利在凡尔赛的大特里亚农宫签订和约，失去战前王国约三分之二的土地，约 330 万匈牙利人被留在邻国境内。"
+    },
+    "sources": [
+      "S315",
+      "S316"
+    ]
+  },
+  {
+    "id": "yalova-1921",
+    "t": "1921-04",
+    "until": "1921-07",
+    "at": [
+      29.27,
+      40.65
+    ],
+    "kind": "massacre",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Yalova peninsula massacres",
+      "zh": "亚洛瓦半岛屠杀"
+    },
+    "summary": {
+      "en": "While the Greek army occupies western Anatolia, armed bands, at times helped by Greek troops, burn Muslim villages on the Yalova peninsula; an Allied commission reports a plan to wipe out the Muslim population.",
+      "zh": "希腊军队占领安纳托利亚西部期间，武装团伙在希腊军队不时协助下焚烧亚洛瓦半岛的穆斯林村庄；协约国调查委员会报告说，存在消灭当地穆斯林人口的计划。"
+    },
+    "detail": {
+      "en": "Arnold Toynbee put the dead at about 300 from April to July 1921; Ottoman and Turkish documents give far higher figures. During its retreat in 1922 the Greek army burned Turkish towns and villages.",
+      "zh": "阿诺德·汤因比估计 1921 年 4 至 7 月约有 300 人被杀；奥斯曼和土耳其文献给出的数字高得多。1922 年撤退时，希腊军队焚烧了沿途的土耳其城镇和村庄。"
+    },
+    "sources": [
+      "S319"
+    ]
+  },
+  {
+    "id": "smyrna-1922",
+    "t": "1922-09-13",
+    "until": "1922-09-22",
+    "at": [
+      27.14,
+      38.42
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Burning of Smyrna",
+      "zh": "士麦那大火"
+    },
+    "summary": {
+      "en": "Four days after Turkish forces enter Smyrna, today İzmir, fire destroys its Greek and Armenian quarters; many inhabitants are killed, and refugees crowd the waterfront.",
+      "zh": "土耳其军队进入士麦那（今伊兹密尔）四天后，大火烧毁了城中的希腊人区和亚美尼亚人区；许多居民被杀，难民挤满了海滨。"
+    },
+    "detail": {
+      "en": "Estimates of the dead range from 10,000–15,000 to as many as 180,000. Most historians hold Turkish forces responsible; most Turkish sources blame Greeks or Armenians.",
+      "zh": "死亡估计从 1 万到 1.5 万到多达 18 万不等。多数历史学家认为责任在土耳其军队；多数土耳其文献则归咎于希腊人或亚美尼亚人。"
+    },
+    "sources": [
+      "S318"
+    ]
+  },
+  {
+    "id": "irish-free-state",
+    "t": "1922-12-06",
+    "at": [
+      -6.26,
+      53.35
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Irish Free State",
+      "zh": "爱尔兰自由邦"
+    },
+    "summary": {
+      "en": "Under the treaty that ended the war of independence, twenty-six Irish counties become the Irish Free State, a self-governing dominion; six northern counties stay in the United Kingdom as Northern Ireland.",
+      "zh": "根据结束独立战争的条约，爱尔兰 26 个郡成为自治领爱尔兰自由邦；北部 6 个郡作为北爱尔兰留在联合王国。"
+    }
+  },
+  {
+    "id": "ussr-1922",
+    "t": "1922-12-30",
+    "at": [
+      37.62,
+      55.76
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Soviet Union founded",
+      "zh": "苏联成立"
+    },
+    "summary": {
+      "en": "Russia, Ukraine, Belarus and the Transcaucasian republic, all under Bolshevik rule after the civil war, form the Union of Soviet Socialist Republics.",
+      "zh": "内战之后都处于布尔什维克统治下的俄罗斯、乌克兰、白俄罗斯和外高加索共和国，组成苏维埃社会主义共和国联盟。"
+    }
+  },
+  {
+    "id": "population-exchange-1923",
+    "t": "1923-01-30",
+    "at": [
+      6.63,
+      46.52
+    ],
+    "displayOffset": [
+      0,
+      18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Greek–Turkish population exchange",
+      "zh": "希腊—土耳其人口交换"
+    },
+    "summary": {
+      "en": "Greece and Turkey agree to exchange their minorities by religion: about 1.2 million Orthodox Christians from Turkey and 355,000 to 400,000 Muslims from Greece lose homes they may never return to.",
+      "zh": "希腊和土耳其商定按宗教交换少数民族：约 120 万东正教徒离开土耳其，35.5 万到 40 万穆斯林离开希腊，他们再也不能回到自己的家。"
+    },
+    "sources": [
+      "S317"
+    ]
+  },
+  {
+    "id": "lausanne",
+    "t": "1923-07-24",
+    "at": [
+      6.63,
+      46.52
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaty of Lausanne",
+      "zh": "《洛桑条约》"
+    },
+    "summary": {
+      "en": "The Allies and the Ankara government sign a peace that replaces the Treaty of Sèvres and fixes the borders of the new Turkey, proclaimed a republic that October.",
+      "zh": "协约国与安卡拉政府签订和约，取代《色佛尔条约》，确定了新土耳其的边界；同年 10 月土耳其宣布成立共和国。"
+    }
+  },
+  {
+    "id": "holodomor",
+    "t": "1932",
+    "until": "1933",
+    "at": [
+      36.23,
+      49.99
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Famine in Ukraine (Holodomor)",
+      "zh": "乌克兰大饥荒（霍洛多莫尔）"
+    },
+    "summary": {
+      "en": "Forced collectivisation of farms and the seizure of grain bring famine to the Soviet Union; between 3.5 and 5 million people die in Ukraine.",
+      "zh": "强制农业集体化和征粮在苏联造成饥荒；乌克兰有 350 万到 500 万人死亡。"
+    },
+    "detail": {
+      "en": "Across the Soviet Union 5.7 to 8.7 million people starved, Kazakhs and Russians among them. Thirty-four countries recognise the famine in Ukraine as a genocide; Russia says it was not, and treats it as part of a famine that struck many Soviet peoples.",
+      "zh": "全苏联有 570 万到 870 万人饿死，其中也有哈萨克人和俄罗斯人。34 个国家承认乌克兰大饥荒是种族灭绝；俄罗斯则认为不是，把它看作降临在苏联许多民族身上的一场饥荒的一部分。"
+    },
+    "sources": [
+      "S320",
+      "S321",
+      "S322"
+    ]
+  },
+  {
+    "id": "nazi-1933",
+    "t": "1933-01-30",
+    "at": [
+      13.38,
+      52.51
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Hitler becomes chancellor",
+      "zh": "希特勒出任总理"
+    },
+    "summary": {
+      "en": "President Hindenburg appoints Adolf Hitler chancellor of Germany; within months the Nazis ban other parties, open the first concentration camps and begin persecuting Jews.",
+      "zh": "兴登堡总统任命阿道夫·希特勒为德国总理；几个月之内，纳粹取缔其他政党，设立第一批集中营，开始迫害犹太人。"
+    }
+  },
+  {
+    "id": "spanish-civil-war",
+    "t": "1936-07-17",
+    "until": "1939-04-01",
+    "at": [
+      -3.7,
+      40.42
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Spanish Civil War",
+      "zh": "西班牙内战"
+    },
+    "summary": {
+      "en": "Army officers led by Francisco Franco rise against the elected Republic; nearly three years of war end in Franco's victory and a dictatorship that lasts until 1975.",
+      "zh": "以弗朗西斯科·佛朗哥为首的军官起兵反对民选的共和国；近三年的战争以佛朗哥获胜告终，他的独裁统治一直延续到 1975 年。"
+    },
+    "detail": {
+      "en": "Both sides killed civilians behind the lines: by Paul Preston's figures at least 130,000 people in the Nationalist zone and about 49,000 in the Republican zone. About 20,000 Republicans were executed after the war.",
+      "zh": "双方都在后方杀害平民：据保罗·普雷斯顿的统计，国民军控制区至少 13 万人，共和派控制区约 4.9 万人。战后约有 2 万共和派人士被处决。"
+    },
+    "sources": [
+      "S324"
+    ]
+  },
+  {
+    "id": "great-terror",
+    "t": "1937-07-30",
+    "until": "1938-11",
+    "at": [
+      37.57,
+      55.53
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "The Great Terror",
+      "zh": "大清洗"
+    },
+    "summary": {
+      "en": "Stalin's secret police, the NKVD, begin mass operations against supposed enemies of the state; by their own count they shoot 681,692 people in 1937 and 1938.",
+      "zh": "斯大林的秘密警察内务人民委员部开始针对所谓“国家敌人”的大规模行动；据他们自己统计，1937 和 1938 两年共枪决 681,692 人。"
+    },
+    "detail": {
+      "en": "Scholars put the dead at 700,000 to 1.2 million, counting those who died in the labour camps. Butovo, outside Moscow, was one of the shooting grounds.",
+      "zh": "学者估计，连同死在劳改营的人，死亡人数在 70 万到 120 万之间。莫斯科郊外的布托沃是刑场之一。"
+    },
+    "sources": [
+      "S323"
+    ]
+  },
+  {
+    "id": "anschluss-eu",
+    "t": "1938-03-12",
+    "at": [
+      16.37,
+      48.21
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Germany annexes Austria",
+      "zh": "德国吞并奥地利"
+    },
+    "summary": {
+      "en": "German troops cross into Austria, which is made part of Germany the next day.",
+      "zh": "德军开进奥地利，次日奥地利被并入德国。"
+    }
+  },
+  {
+    "id": "munich",
+    "t": "1938-09-30",
+    "at": [
+      11.58,
+      48.14
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Munich Agreement",
+      "zh": "《慕尼黑协定》"
+    },
+    "summary": {
+      "en": "Germany, Italy, Britain and France agree, without Czechoslovakia, that Germany may take the Sudetenland; in March 1939 Germany occupies the rest of the Czech lands.",
+      "zh": "德国、意大利、英国和法国在捷克斯洛伐克缺席的情况下议定，德国可以占取苏台德地区；1939 年 3 月德国又占领了捷克其余地区。"
+    }
+  },
+  {
+    "id": "molotov-ribbentrop-eu",
+    "t": "1939-08-23",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Nazi–Soviet pact",
+      "zh": "《苏德互不侵犯条约》"
+    },
+    "summary": {
+      "en": "Germany and the Soviet Union sign a non-aggression treaty; a secret protocol divides Poland, the Baltic states and Bessarabia between them into spheres of influence.",
+      "zh": "德国和苏联签订互不侵犯条约；一份秘密议定书把波兰、波罗的海国家和比萨拉比亚划分为双方的势力范围。"
+    },
+    "sources": [
+      "S325"
+    ]
+  },
+  {
+    "id": "poland-divided-1939",
+    "t": "1939-09-28",
+    "at": [
+      23.69,
+      52.09
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Poland divided",
+      "zh": "波兰被瓜分"
+    },
+    "summary": {
+      "en": "After Germany invades Poland on 1 September and the Soviet Union on 17 September, the two powers sign a treaty fixing their border across Polish land.",
+      "zh": "德国于 9 月 1 日、苏联于 9 月 17 日先后入侵波兰之后，两国签订条约，在波兰土地上划定双方的边界。"
+    }
+  },
+  {
+    "id": "katyn-eu",
+    "t": "1940-04",
+    "until": "1940-05",
+    "at": [
+      31.79,
+      54.77
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Katyn massacre",
+      "zh": "卡廷屠杀"
+    },
+    "summary": {
+      "en": "On Stalin's orders the NKVD shoots 21,857 Polish prisoners, most of them officers, police and members of the educated classes, in the Katyn forest and other places.",
+      "zh": "内务人民委员部奉斯大林之命，在卡廷森林等地枪决 21,857 名波兰俘虏，其中多数是军官、警察和知识阶层成员。"
+    },
+    "detail": {
+      "en": "The Soviet Union blamed Germany for the killings for decades and admitted responsibility only on 13 April 1990.",
+      "zh": "此后几十年苏联一直把这场屠杀归咎于德国，直到 1990 年 4 月 13 日才承认责任。"
+    },
+    "sources": [
+      "S326"
+    ]
+  },
+  {
+    "id": "rotterdam-1940",
+    "t": "1940-05-14",
+    "at": [
+      4.48,
+      51.92
+    ],
+    "kind": "bombing",
+    "sides": {
+      "attacker": "germany",
+      "defender": "netherlands"
+    },
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Bombing of Rotterdam",
+      "zh": "鹿特丹轰炸"
+    },
+    "summary": {
+      "en": "German bombers destroy the centre of Rotterdam during the invasion of the Netherlands; around 900 people are killed and 85,000 left homeless. The Dutch army surrenders the next day.",
+      "zh": "德国入侵荷兰期间，德军轰炸机炸毁鹿特丹市中心；约 900 人遇难，8.5 万人无家可归。荷兰军队次日投降。"
+    },
+    "sources": [
+      "S332"
+    ]
+  },
+  {
+    "id": "baltic-annexation-1940",
+    "t": "1940-08-03",
+    "until": "1940-08-06",
+    "at": [
+      24.11,
+      56.95
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Soviet Union annexes the Baltic states",
+      "zh": "苏联吞并波罗的海三国"
+    },
+    "summary": {
+      "en": "After occupying Lithuania, Latvia and Estonia in June 1940 and holding elections with a single list of candidates, the Soviet Union makes them Soviet republics.",
+      "zh": "1940 年 6 月苏联占领立陶宛、拉脱维亚和爱沙尼亚，举行只有一份候选人名单的选举，随后把三国变成苏联的加盟共和国。"
+    }
+  },
+  {
+    "id": "coventry-1940",
+    "t": "1940-11-14",
+    "at": [
+      -1.51,
+      52.41
+    ],
+    "kind": "bombing",
+    "sides": {
+      "attacker": "germany",
+      "defender": "uk"
+    },
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Bombing of Coventry",
+      "zh": "考文垂轰炸"
+    },
+    "summary": {
+      "en": "German bombers attack Coventry through the night, destroying its centre and cathedral; an estimated 568 people are killed.",
+      "zh": "德军轰炸机整夜轰炸考文垂，市中心和大教堂被毁；估计 568 人遇难。"
+    },
+    "sources": [
+      "S331"
+    ]
+  },
+  {
+    "id": "holocaust-eu",
+    "t": "1941",
+    "until": "1945-05-08",
+    "at": [
+      19.18,
+      50.03
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "The Holocaust",
+      "zh": "大屠杀"
+    },
+    "summary": {
+      "en": "Nazi Germany and its collaborators set out to murder all the Jews of Europe; by 1945 six million have been killed in mass shootings, ghettos and death camps such as Auschwitz-Birkenau.",
+      "zh": "纳粹德国及其合作者企图杀害欧洲全部犹太人；到 1945 年，已有 600 万人在集体枪杀、隔都和奥斯威辛—比克瑙等灭绝营中被杀害。"
+    },
+    "detail": {
+      "en": "The Nazis also murdered up to 500,000 Roma and Sinti and close to 250,000 disabled people.",
+      "zh": "纳粹还杀害了多达 50 万罗姆人和辛提人，以及近 25 万残疾人。"
+    },
+    "sources": [
+      "S327",
+      "S328",
+      "S329"
+    ]
+  },
+  {
+    "id": "hamburg-1943",
+    "t": "1943-07-24",
+    "until": "1943-08-03",
+    "at": [
+      9.99,
+      53.55
+    ],
+    "kind": "bombing",
+    "sides": {
+      "attacker": "uk",
+      "defender": "germany"
+    },
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Bombing of Hamburg",
+      "zh": "汉堡轰炸"
+    },
+    "summary": {
+      "en": "British and American bombers attack Hamburg for eight days and seven nights; on 27–28 July a firestorm sweeps the city. About 37,000 people are killed.",
+      "zh": "英美轰炸机连续八天七夜轰炸汉堡；7 月 27 日夜到 28 日，火风暴席卷全城。约 3.7 万人遇难。"
+    },
+    "sources": [
+      "S333"
+    ]
+  },
+  {
+    "id": "crimean-tatars-1944",
+    "t": "1944-05-18",
+    "until": "1944-05-20",
+    "at": [
+      34.1,
+      44.95
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Deportation of the Crimean Tatars",
+      "zh": "克里米亚鞑靼人被驱逐"
+    },
+    "summary": {
+      "en": "Accusing the whole people of collaboration with Germany, the NKVD deports at least 191,044 Crimean Tatars from Crimea in three days.",
+      "zh": "内务人民委员部指控整个民族与德国合作，在三天之内把至少 191,044 名克里米亚鞑靼人驱逐出克里米亚。"
+    },
+    "detail": {
+      "en": "Estimates of those who died range from 18% to 46% of the deportees. The Soviet government punished ten peoples in this way, among them Chechens, Ingush, Kalmyks and Volga Germans.",
+      "zh": "死亡人数的估计在被驱逐者的 18% 到 46% 之间。苏联政府以这种方式惩罚了十个民族，包括车臣人、印古什人、卡尔梅克人和德意志人。"
+    },
+    "sources": [
+      "S330"
+    ]
+  },
+  {
+    "id": "yalta",
+    "t": "1945-02-11",
+    "at": [
+      34.14,
+      44.47
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Yalta Conference",
+      "zh": "雅尔塔会议"
+    },
+    "summary": {
+      "en": "Roosevelt, Churchill and Stalin agree to divide Germany into zones of occupation, and that Poland's eastern border will move west while Poland gains German land in the west.",
+      "zh": "罗斯福、丘吉尔和斯大林商定把德国分区占领；波兰的东部边界向西移，同时在西面得到德国的土地。"
+    }
+  },
+  {
+    "id": "potsdam",
+    "t": "1945-08-02",
+    "at": [
+      13.06,
+      52.4
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Potsdam Conference",
+      "zh": "波茨坦会议"
+    },
+    "summary": {
+      "en": "The United States, Britain and the Soviet Union place German lands east of the Oder and the western Neisse under Polish administration, give Königsberg to the Soviet Union, and call for Germans to be moved out of Poland, Czechoslovakia and Hungary 'in an orderly and humane manner'.",
+      "zh": "美国、英国和苏联把奥得河与西尼斯河以东的德国土地交由波兰管理，把柯尼斯堡交给苏联，并要求把德意志人从波兰、捷克斯洛伐克和匈牙利“以有序和人道的方式”迁出。"
+    },
+    "detail": {
+      "en": "From 1944 to 1950 about 12 million Germans fled or were expelled from eastern and central Europe. Estimates of the dead run from about 500,000 to the West German government's figure of 2 million.",
+      "zh": "1944 到 1950 年，约 1,200 万德意志人逃离或被逐出中欧和东欧。死亡估计从约 50 万到西德政府给出的 200 万不等。"
+    },
+    "sources": [
+      "S335",
+      "S336"
+    ]
+  },
+  {
+    "id": "iron-curtain-speech",
+    "t": "1946-03-05",
+    "at": [
+      -91.95,
+      38.85
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "'Iron curtain' speech",
+      "zh": "“铁幕”演说"
+    },
+    "summary": {
+      "en": "At Fulton, Missouri, Winston Churchill says that an 'iron curtain' has come down across Europe from Stettin on the Baltic to Trieste on the Adriatic.",
+      "zh": "温斯顿·丘吉尔在美国密苏里州富尔顿说，从波罗的海的斯德丁到亚得里亚海的的里雅斯特，一道“铁幕”已经降落在欧洲大陆上。"
+    },
+    "detail": {
+      "en": "A week later Stalin replied in Pravda, comparing Churchill and his friends to Hitler.",
+      "zh": "一周后，斯大林在《真理报》上回应，把丘吉尔和他的朋友比作希特勒。"
+    },
+    "sources": [
+      "S340"
+    ]
+  },
+  {
+    "id": "india-partition-1947",
+    "t": "1947-08-15",
+    "at": [
+      77.21,
+      28.61
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "India and Pakistan independent",
+      "zh": "印度和巴基斯坦独立"
+    },
+    "summary": {
+      "en": "British India becomes independent as two states, India and Pakistan; partition along religious lines drives 12 to 20 million people from their homes, and between 200,000 and 2 million are killed.",
+      "zh": "英属印度分成印度和巴基斯坦两个国家独立；按宗教划界的分治使 1,200 万到 2,000 万人背井离乡，20 万到 200 万人被杀。"
+    },
+    "sources": [
+      "S353"
+    ]
+  },
+  {
+    "id": "berlin-blockade",
+    "t": "1948-06-24",
+    "until": "1949-05-12",
+    "at": [
+      13.4,
+      52.52
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "title": {
+      "en": "Berlin blockade and airlift",
+      "zh": "柏林封锁与空运"
+    },
+    "summary": {
+      "en": "The Soviet Union blocks road, rail and water routes to the western sectors of Berlin; the United States and Britain supply the city by air until the blockade is lifted in May 1949.",
+      "zh": "苏联切断了通往柏林西区的公路、铁路和水路；美国和英国靠空运供应这座城市，直到 1949 年 5 月封锁解除。"
+    },
+    "sources": [
+      "S341"
+    ]
+  },
+  {
+    "id": "nato-1949",
+    "t": "1949-04-04",
+    "at": [
+      -77.04,
+      38.9
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "NATO founded",
+      "zh": "北约成立"
+    },
+    "summary": {
+      "en": "Twelve states of western Europe and North America sign the North Atlantic Treaty in Washington, promising to treat an attack on one as an attack on all.",
+      "zh": "西欧和北美 12 个国家在华盛顿签订《北大西洋公约》，承诺对一国的攻击即视为对全体的攻击。"
+    },
+    "sources": [
+      "S342"
+    ]
+  },
+  {
+    "id": "two-germanies-1949",
+    "t": "1949-10-07",
+    "at": [
+      13.4,
+      52.52
+    ],
+    "displayOffset": [
+      0,
+      18
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Two German states",
+      "zh": "两个德国"
+    },
+    "summary": {
+      "en": "The German Democratic Republic is founded in the Soviet zone, five months after the Federal Republic of Germany in the three western zones; Germany stays divided until 1990.",
+      "zh": "德意志民主共和国在苏占区成立，比三个西方占领区组成的德意志联邦共和国晚五个月；德国从此分裂到 1990 年。"
+    }
+  },
+  {
+    "id": "ecsc-1951",
+    "t": "1951-04-18",
+    "at": [
+      2.35,
+      48.86
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "European Coal and Steel Community",
+      "zh": "欧洲煤钢共同体"
+    },
+    "summary": {
+      "en": "France, West Germany, Italy, Belgium, the Netherlands and Luxembourg sign a treaty in Paris to pool their coal and steel industries.",
+      "zh": "法国、西德、意大利、比利时、荷兰和卢森堡在巴黎签约，把各自的煤炭和钢铁工业合在一起管理。"
+    },
+    "sources": [
+      "S344"
+    ]
+  },
+  {
+    "id": "algerian-war",
+    "t": "1954-11-01",
+    "until": "1962-07",
+    "at": [
+      3.06,
+      36.75
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Algerian War of Independence",
+      "zh": "阿尔及利亚独立战争"
+    },
+    "summary": {
+      "en": "The National Liberation Front, the FLN, begins an armed rising against French rule; after nearly eight years of war Algeria becomes independent in July 1962.",
+      "zh": "民族解放阵线发动反抗法国统治的武装起义；经过近八年战争，阿尔及利亚于 1962 年 7 月独立。"
+    },
+    "detail": {
+      "en": "French historians put Algerian deaths at about 400,000 to 700,000, Algerian historians at about 1.5 million; 25,600 French soldiers died. The French army used torture as a system, as a French president acknowledged in 2018, and the FLN also killed civilians, French and Algerian.",
+      "zh": "法国历史学家估计阿尔及利亚人死亡约 40 万到 70 万，阿尔及利亚历史学家估计约 150 万；法军士兵死亡 25,600 人。法军成体系地使用酷刑，2018 年法国总统承认了这一点；民族解放阵线也杀害平民，既有法国人，也有阿尔及利亚人。"
+    },
+    "sources": [
+      "S351",
+      "S352"
+    ]
+  },
+  {
+    "id": "warsaw-pact-1955",
+    "t": "1955-05-14",
+    "at": [
+      21.01,
+      52.23
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Warsaw Pact",
+      "zh": "华沙条约组织"
+    },
+    "summary": {
+      "en": "Days after West Germany joins NATO, the Soviet Union and seven states of central and eastern Europe form a military alliance in Warsaw.",
+      "zh": "西德加入北约几天之后，苏联与中东欧七国在华沙组成军事同盟。"
+    },
+    "sources": [
+      "S343"
+    ]
+  },
+  {
+    "id": "hungary-1956",
+    "t": "1956-10-23",
+    "until": "1956-11-11",
+    "at": [
+      19.04,
+      47.5
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Hungarian revolution crushed",
+      "zh": "匈牙利革命被镇压"
+    },
+    "summary": {
+      "en": "Students and workers in Budapest rise against communist rule, and Imre Nagy's government declares Hungary neutral; Soviet forces crush the revolution in November.",
+      "zh": "布达佩斯的学生和工人起来反抗共产党统治，纳吉·伊姆雷政府宣布匈牙利中立；11 月苏军镇压了这场革命。"
+    },
+    "detail": {
+      "en": "Between 2,000 and 3,000 Hungarians and 722 Soviet soldiers were killed, and about 200,000 Hungarians fled abroad, most of them to Austria. Nagy was later executed.",
+      "zh": "2,000 到 3,000 名匈牙利人和 722 名苏军士兵死亡，约 20 万匈牙利人逃往国外，大多去了奥地利。纳吉后来被处决。"
+    },
+    "sources": [
+      "S346"
+    ]
+  },
+  {
+    "id": "treaty-of-rome",
+    "t": "1957-03-25",
+    "at": [
+      12.48,
+      41.89
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaties of Rome",
+      "zh": "《罗马条约》"
+    },
+    "summary": {
+      "en": "The six states of the Coal and Steel Community sign the treaties that create the European Economic Community, a common market, from 1958.",
+      "zh": "煤钢共同体六国签订条约，自 1958 年起建立欧洲经济共同体，即共同市场。"
+    },
+    "sources": [
+      "S344"
+    ]
+  },
+  {
+    "id": "malaya-1957",
+    "t": "1957-08-31",
+    "at": [
+      101.69,
+      3.14
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Malaya independent",
+      "zh": "马来亚独立"
+    },
+    "summary": {
+      "en": "The Federation of Malaya becomes independent from Britain; the emergency against a communist insurgency, declared in 1948, goes on until 1960.",
+      "zh": "马来亚联合邦脱离英国独立；1948 年为对付共产党武装起事而宣布的紧急状态，一直持续到 1960 年。"
+    }
+  },
+  {
+    "id": "berlin-wall",
+    "t": "1961-08-13",
+    "at": [
+      13.38,
+      52.51
+    ],
+    "displayOffset": [
+      0,
+      -18
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Berlin Wall",
+      "zh": "柏林墙"
+    },
+    "summary": {
+      "en": "East German forces close the border between East and West Berlin overnight and begin building a wall; at least 140 people die at it before it opens in 1989.",
+      "zh": "东德武装力量一夜之间封闭东西柏林之间的边界，开始修筑围墙；到 1989 年开放之前，至少有 140 人死在墙边。"
+    },
+    "sources": [
+      "S347"
+    ]
+  },
+  {
+    "id": "prague-1968",
+    "t": "1968-08-21",
+    "at": [
+      14.42,
+      50.09
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Invasion of Czechoslovakia",
+      "zh": "华约入侵捷克斯洛伐克"
+    },
+    "summary": {
+      "en": "Armies of five Warsaw Pact states invade Czechoslovakia to end the reforms of the 'Prague Spring'; 108 people are killed by the end of the year.",
+      "zh": "华沙条约五国军队入侵捷克斯洛伐克，终止“布拉格之春”的改革；到年底共有 108 人遇难。"
+    },
+    "sources": [
+      "S348",
+      "S343"
+    ]
+  },
+  {
+    "id": "troubles-1969",
+    "t": "1969-08-12",
+    "until": "1998-04-10",
+    "at": [
+      -7.32,
+      55.0
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "The Troubles in Northern Ireland",
+      "zh": "北爱尔兰冲突"
+    },
+    "summary": {
+      "en": "Rioting in Derry and Belfast leads the British government to send troops to Northern Ireland; the conflict between republican and loyalist armed groups and the state goes on until the Good Friday Agreement of 1998.",
+      "zh": "德里（伦敦德里）和贝尔法斯特发生骚乱，英国政府向北爱尔兰派兵；共和派、效忠派武装团体与国家之间的冲突一直持续到 1998 年的《耶稣受难日协议》。"
+    },
+    "detail": {
+      "en": "Malcolm Sutton's index counts 3,532 people killed, 1,840 of them civilians. Republican paramilitaries were responsible for 2,058 deaths, loyalist paramilitaries for 1,027 and the British security forces for 366.",
+      "zh": "马尔科姆·萨顿的索引统计共有 3,532 人死亡，其中平民 1,840 人。共和派准军事组织造成 2,058 人死亡，效忠派准军事组织 1,027 人，英国安全部队 366 人。"
+    },
+    "sources": [
+      "S350"
+    ]
+  },
+  {
+    "id": "eec-1973",
+    "t": "1973-01-01",
+    "at": [
+      4.35,
+      50.85
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Britain, Ireland and Denmark join",
+      "zh": "英国、爱尔兰和丹麦加入"
+    },
+    "summary": {
+      "en": "Denmark, Ireland and the United Kingdom join the European Communities, which grow from six members to nine.",
+      "zh": "丹麦、爱尔兰和英国加入欧洲共同体，成员国从 6 个增至 9 个。"
+    },
+    "sources": [
+      "S345"
+    ]
+  },
+  {
+    "id": "carnation-revolution",
+    "t": "1974-04-25",
+    "at": [
+      -9.14,
+      38.72
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Carnation Revolution",
+      "zh": "康乃馨革命"
+    },
+    "summary": {
+      "en": "Army officers overthrow Portugal's dictatorship almost without bloodshed; Portugal's African colonies, at war with it since the early 1960s, become independent in 1974–1975.",
+      "zh": "葡萄牙军官几乎兵不血刃地推翻独裁政权；自 1960 年代初就在与葡萄牙作战的非洲殖民地，于 1974 至 1975 年相继独立。"
+    },
+    "sources": [
+      "S345"
+    ]
+  },
+  {
+    "id": "cyprus-1974",
+    "t": "1974-07-20",
+    "at": [
+      33.32,
+      35.34
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "turkey",
+      "defender": "cyprus"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Turkish forces land in Cyprus",
+      "zh": "土耳其出兵塞浦路斯"
+    },
+    "summary": {
+      "en": "Five days after a coup in Cyprus ordered by the military government in Athens, Turkish forces land near Kyrenia; by August they hold the north of the island, about 36% of it.",
+      "zh": "雅典军政府下令在塞浦路斯发动政变五天后，土耳其军队在凯里尼亚附近登陆；到 8 月，他们控制了岛的北部，约占全岛 36%。"
+    },
+    "detail": {
+      "en": "Turkey calls its action a peace operation to protect Turkish Cypriots; the Republic of Cyprus calls it an invasion and occupation. The UN Security Council called for a ceasefire on the day of the landing. About 150,000 to 200,000 Greek Cypriots and 50,000 to 60,000 Turkish Cypriots lost their homes.",
+      "zh": "土耳其称之为保护土耳其族塞浦路斯人的“和平行动”；塞浦路斯共和国称之为入侵和占领。联合国安理会在登陆当天要求停火。约 15 万到 20 万希腊族塞浦路斯人和 5 万到 6 万土耳其族塞浦路斯人失去家园。"
+    },
+    "sources": [
+      "S357"
+    ]
+  },
+  {
+    "id": "greece-1974",
+    "t": "1974-07-24",
+    "at": [
+      23.73,
+      37.98
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Greek military government falls",
+      "zh": "希腊军政府倒台"
+    },
+    "summary": {
+      "en": "After the failed coup in Cyprus, Greece's military government hands power to civilians, and Konstantinos Karamanlis returns to lead the country to elections.",
+      "zh": "塞浦路斯政变失败后，希腊军政府把权力交还文官，康斯坦丁诺斯·卡拉曼利斯回国，领导国家举行选举。"
+    },
+    "sources": [
+      "S345"
+    ]
+  },
+  {
+    "id": "helsinki-1975",
+    "t": "1975-08-01",
+    "at": [
+      24.94,
+      60.17
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Helsinki Final Act",
+      "zh": "《赫尔辛基最后文件》"
+    },
+    "summary": {
+      "en": "Thirty-five states, including the United States, Canada and the Soviet Union, agree that Europe's frontiers must not be changed by force and promise to respect human rights.",
+      "zh": "包括美国、加拿大和苏联在内的 35 个国家议定，欧洲的边界不得以武力改变，并承诺尊重人权。"
+    },
+    "detail": {
+      "en": "The Final Act was not a binding treaty, but groups in the Soviet bloc, such as Charter 77 in Czechoslovakia, later used its human rights promises against their own governments.",
+      "zh": "《最后文件》不是有约束力的条约，但苏联集团内的一些团体，例如捷克斯洛伐克的“七七宪章”，后来用其中的人权承诺来质问本国政府。"
+    },
+    "sources": [
+      "S349"
+    ]
+  },
+  {
+    "id": "franco-1975",
+    "t": "1975-11-20",
+    "at": [
+      -3.7,
+      40.42
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Franco dies",
+      "zh": "佛朗哥去世"
+    },
+    "summary": {
+      "en": "General Franco dies after nearly forty years in power; Juan Carlos becomes king, and Spain moves to democracy, with free elections in 1977.",
+      "zh": "佛朗哥将军在掌权近四十年后去世；胡安·卡洛斯成为国王，西班牙走向民主，1977 年举行自由选举。"
+    },
+    "sources": [
+      "S345"
+    ]
   }
 ]

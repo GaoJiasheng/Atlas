@@ -2,28 +2,143 @@
   "presets": [
     {
       "id": "europe",
-      "label": { "en": "Europe", "zh": "欧洲" },
-      "camera": { "center": [15, 50], "zoom": 3.2 }
+      "label": {
+        "en": "Europe",
+        "zh": "欧洲"
+      },
+      "camera": {
+        "center": [
+          15,
+          50
+        ],
+        "zoom": 3.2
+      }
     },
     {
       "id": "mediterranean",
-      "label": { "en": "Mediterranean", "zh": "地中海" },
-      "camera": { "center": [18, 38], "zoom": 4.0 }
+      "label": {
+        "en": "Mediterranean",
+        "zh": "地中海"
+      },
+      "camera": {
+        "center": [
+          18,
+          38
+        ],
+        "zoom": 4.0
+      }
     },
     {
       "id": "central-europe",
-      "label": { "en": "Central Europe", "zh": "中欧" },
-      "camera": { "center": [12, 50.5], "zoom": 5.0 }
+      "label": {
+        "en": "Central Europe",
+        "zh": "中欧"
+      },
+      "camera": {
+        "center": [
+          12,
+          50.5
+        ],
+        "zoom": 5.0
+      }
     },
     {
       "id": "balkans",
-      "label": { "en": "Balkans", "zh": "巴尔干" },
-      "camera": { "center": [19.5, 43.5], "zoom": 5.6 }
+      "label": {
+        "en": "Balkans",
+        "zh": "巴尔干"
+      },
+      "camera": {
+        "center": [
+          19.5,
+          43.5
+        ],
+        "zoom": 5.6
+      }
     },
     {
       "id": "black-sea",
-      "label": { "en": "Black Sea", "zh": "黑海" },
-      "camera": { "center": [33, 46.5], "zoom": 4.8 }
+      "label": {
+        "en": "Black Sea",
+        "zh": "黑海"
+      },
+      "camera": {
+        "center": [
+          33,
+          46.5
+        ],
+        "zoom": 4.8
+      }
+    },
+    {
+      "id": "iberia",
+      "label": {
+        "en": "Iberia",
+        "zh": "伊比利亚"
+      },
+      "camera": {
+        "center": [
+          -4,
+          40
+        ],
+        "zoom": 5.2
+      }
+    },
+    {
+      "id": "british-isles",
+      "label": {
+        "en": "British Isles",
+        "zh": "不列颠群岛"
+      },
+      "camera": {
+        "center": [
+          -4,
+          54.5
+        ],
+        "zoom": 5.0
+      }
+    },
+    {
+      "id": "baltic",
+      "label": {
+        "en": "Baltic",
+        "zh": "波罗的海"
+      },
+      "camera": {
+        "center": [
+          21,
+          58
+        ],
+        "zoom": 4.6
+      }
+    },
+    {
+      "id": "atlantic",
+      "label": {
+        "en": "Atlantic",
+        "zh": "大西洋"
+      },
+      "camera": {
+        "center": [
+          -30,
+          15
+        ],
+        "zoom": 2.2
+      }
+    },
+    {
+      "id": "africa",
+      "label": {
+        "en": "Africa",
+        "zh": "非洲"
+      },
+      "camera": {
+        "center": [
+          15,
+          2
+        ],
+        "zoom": 2.4
+      }
     }
   ]
 }
