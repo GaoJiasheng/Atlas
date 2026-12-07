@@ -8,7 +8,7 @@
     "bloc": "neutral",
     "joined": "0117",
     "left": "0476",
-    "color": "token:holder-5"
+    "color": "token:holder-3"
   },
   {
     "id": "roman-empire",
@@ -18,8 +18,8 @@
     },
     "bloc": "neutral",
     "joined": "0117",
-    "left": "0476",
-    "color": "token:holder-8"
+    "left": "0814",
+    "color": "token:holder-2"
   },
   {
     "id": "kingdom-of-kush",
@@ -30,7 +30,7 @@
     "bloc": "neutral",
     "joined": "0117",
     "left": "0476",
-    "color": "token:holder-4"
+    "color": "token:holder-7"
   },
   {
     "id": "bosporan-kingdom",
@@ -41,7 +41,7 @@
     "bloc": "neutral",
     "joined": "0117",
     "left": "0476",
-    "color": "token:holder-5"
+    "color": "token:holder-4"
   },
   {
     "id": "lazica",
@@ -51,8 +51,8 @@
     },
     "bloc": "neutral",
     "joined": "0117",
-    "left": "0476",
-    "color": "token:holder-3"
+    "left": "0814",
+    "color": "token:holder-5"
   },
   {
     "id": "caucasian-iberia",
@@ -62,8 +62,8 @@
     },
     "bloc": "neutral",
     "joined": "0117",
-    "left": "0476",
-    "color": "token:holder-1"
+    "left": "0814",
+    "color": "token:holder-4"
   },
   {
     "id": "caucasian-albania",
@@ -73,8 +73,8 @@
     },
     "bloc": "neutral",
     "joined": "0117",
-    "left": "0476",
-    "color": "token:holder-2"
+    "left": "0814",
+    "color": "token:holder-6"
   },
   {
     "id": "huns",
@@ -85,7 +85,7 @@
     "bloc": "neutral",
     "joined": "0117",
     "left": "0476",
-    "color": "token:holder-7"
+    "color": "token:holder-2"
   },
   {
     "id": "goths",
@@ -96,90 +96,520 @@
     "bloc": "neutral",
     "joined": "0117",
     "left": "0476",
-    "color": "token:holder-6"
-  },
-  {
-    "id": "russia",
-    "name": {
-      "en": "Russia",
-      "zh": "俄罗斯"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
     "color": "token:holder-1"
   },
   {
-    "id": "safavid",
+    "id": "sasanian-empire",
     "name": {
-      "en": "Safavid Iran",
-      "zh": "萨法维王朝"
+      "en": "Sasanian Empire",
+      "zh": "萨珊帝国"
     },
     "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-2"
-  },
-  {
-    "id": "ottoman-empire",
-    "name": {
-      "en": "Ottoman Empire",
-      "zh": "奥斯曼帝国"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-6"
-  },
-  {
-    "id": "poland-lithuania",
-    "name": {
-      "en": "Polish–Lithuanian Commonwealth",
-      "zh": "波兰—立陶宛联邦"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
+    "joined": "0476",
+    "left": "0814",
     "color": "token:holder-8"
   },
   {
-    "id": "sweden",
+    "id": "lakhmids",
     "name": {
-      "en": "Sweden",
-      "zh": "瑞典"
+      "en": "Lakhmids",
+      "zh": "莱赫米王国"
     },
     "bloc": "neutral",
-    "joined": "1648-10-24",
-    "color": "token:holder-2"
-  },
-  {
-    "id": "denmark-norway",
-    "name": {
-      "en": "Denmark–Norway",
-      "zh": "丹麦—挪威"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-3"
-  },
-  {
-    "id": "spain",
-    "name": {
-      "en": "Spain",
-      "zh": "西班牙"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
+    "joined": "0476",
+    "left": "0814",
     "color": "token:holder-1"
   },
   {
-    "id": "portugal",
+    "id": "armenia",
     "name": {
-      "en": "Portugal",
-      "zh": "葡萄牙"
+      "en": "Armenia",
+      "zh": "亚美尼亚"
     },
     "bloc": "neutral",
-    "joined": "1648-10-24",
+    "joined": "0476",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "eastern-roman-empire",
+    "name": {
+      "en": "Eastern Roman Empire",
+      "zh": "东罗马帝国"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "1500",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "visigoths",
+    "name": {
+      "en": "Visigoths",
+      "zh": "西哥特人"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "0814",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "suebi",
+    "name": {
+      "en": "Suebi",
+      "zh": "苏维汇人"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "0814",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "vandals",
+    "name": {
+      "en": "Vandals",
+      "zh": "汪达尔人"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "0814",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "kingdom-of-soissons",
+    "name": {
+      "en": "Kingdom of Soissons",
+      "zh": "苏瓦松王国"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "0814",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "burgundians",
+    "name": {
+      "en": "Burgundians",
+      "zh": "勃艮第人"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "0814",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "alamanni",
+    "name": {
+      "en": "Alamanni",
+      "zh": "阿勒曼尼人"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "0814",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "franks",
+    "name": {
+      "en": "Franks",
+      "zh": "法兰克"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "1000",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "thuringians",
+    "name": {
+      "en": "Thuringians",
+      "zh": "图林根人"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "0814",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "ostrogoths",
+    "name": {
+      "en": "Ostrogoths",
+      "zh": "东哥特人"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "0814",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "rugians",
+    "name": {
+      "en": "Rugians",
+      "zh": "卢基人"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "0814",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "british-kingdoms",
+    "name": {
+      "en": "British (Brythonic) kingdoms",
+      "zh": "不列颠人诸王国"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "1360",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "anglo-saxon-kingdoms",
+    "name": {
+      "en": "Anglo-Saxon kingdoms",
+      "zh": "盎格鲁-撒克逊诸王国"
+    },
+    "bloc": "neutral",
+    "joined": "0476",
+    "left": "1000",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "zh": "阿拔斯王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "khazars",
+    "name": {
+      "en": "Khazars",
+      "zh": "可萨"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "gascony",
+    "name": {
+      "en": "Gascony",
+      "zh": "加斯科涅"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "brittany",
+    "name": {
+      "en": "Brittany",
+      "zh": "布列塔尼"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "papal-states",
+    "name": {
+      "en": "Papal States",
+      "zh": "教皇国"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1871-05-10",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "venice",
+    "name": {
+      "en": "Venice",
+      "zh": "威尼斯"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1812-06-24",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "benevento",
+    "name": {
+      "en": "Benevento",
+      "zh": "贝内文托"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "al-andalus",
+    "name": {
+      "en": "Al-Andalus",
+      "zh": "安达卢斯"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1360",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "asturias",
+    "name": {
+      "en": "Asturias",
+      "zh": "阿斯图里亚斯"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "dal-riata",
+    "name": {
+      "en": "Dál Riata",
+      "zh": "达尔里阿达"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "scandinavian-kingdoms",
+    "name": {
+      "en": "Scandinavian kingdoms",
+      "zh": "斯堪的纳维亚诸王国"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1360",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "obotrites",
+    "name": {
+      "en": "Obotrites",
+      "zh": "奥博德里特人"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "great-moravia",
+    "name": {
+      "en": "Moravia",
+      "zh": "摩拉维亚"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "serbia",
+    "name": {
+      "en": "Serbia",
+      "zh": "塞尔维亚"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "bulgaria",
+    "name": {
+      "en": "Bulgaria",
+      "zh": "保加利亚"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "volga-bulgaria",
+    "name": {
+      "en": "Volga Bulgaria",
+      "zh": "伏尔加保加尔"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1360",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "georgian-states",
+    "name": {
+      "en": "Georgian kingdoms and principalities",
+      "zh": "格鲁吉亚诸王国与公国"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1812-06-24",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "cyprus-condominium",
+    "name": {
+      "en": "Cyprus (condominium)",
+      "zh": "塞浦路斯（共管）"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "aghlabids",
+    "name": {
+      "en": "Aghlabids",
+      "zh": "阿格拉布王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "rustamids",
+    "name": {
+      "en": "Rustamids",
+      "zh": "鲁斯塔姆王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "idrisids",
+    "name": {
+      "en": "Idrisids",
+      "zh": "伊德里斯王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0814",
+    "left": "1000",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "fatimids",
+    "name": {
+      "en": "Fatimid Caliphate",
+      "zh": "法蒂玛王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1360",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "hamdanids",
+    "name": {
+      "en": "Hamdanids",
+      "zh": "哈姆丹王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1360",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "buyids",
+    "name": {
+      "en": "Buyids",
+      "zh": "白益王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1360",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "kyivan-rus",
+    "name": {
+      "en": "Kyivan Rus'",
+      "zh": "基辅罗斯"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1360",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "holy-roman-empire",
+    "name": {
+      "en": "Holy Roman Empire",
+      "zh": "神圣罗马帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1648-10-24",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "bohemia",
+    "name": {
+      "en": "Bohemia",
+      "zh": "波希米亚"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1360",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "arles",
+    "name": {
+      "en": "Kingdom of Burgundy (Arles)",
+      "zh": "勃艮第（阿尔勒）王国"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1360",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "lombard-principalities",
+    "name": {
+      "en": "Lombard principalities",
+      "zh": "伦巴第诸公国"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1360",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "emirate-of-sicily",
+    "name": {
+      "en": "Emirate of Sicily",
+      "zh": "西西里埃米尔国"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1360",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "sardinian-judicates",
+    "name": {
+      "en": "Sardinian judicates",
+      "zh": "撒丁诸法官区"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1360",
     "color": "token:holder-6"
   },
   {
@@ -189,19 +619,41 @@
       "zh": "法国"
     },
     "bloc": "neutral",
-    "joined": "1648-10-24",
-    "color": "token:holder-5"
+    "joined": "1000",
+    "color": "token:holder-6"
   },
   {
-    "id": "scotland",
+    "id": "leon",
     "name": {
-      "en": "Scotland",
-      "zh": "苏格兰"
+      "en": "León",
+      "zh": "莱昂"
     },
     "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-8"
+    "joined": "1000",
+    "left": "1360",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "castile",
+    "name": {
+      "en": "Castile",
+      "zh": "卡斯蒂利亚"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1600",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "catalan-counties",
+    "name": {
+      "en": "Catalan counties",
+      "zh": "加泰罗尼亚诸伯国"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1360",
+    "color": "token:holder-7"
   },
   {
     "id": "england",
@@ -210,9 +662,744 @@
       "zh": "英格兰"
     },
     "bloc": "neutral",
-    "joined": "1648-10-24",
+    "joined": "1000",
     "left": "1763-02-10",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "scotland",
+    "name": {
+      "en": "Scotland",
+      "zh": "苏格兰"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1763-02-10",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "iceland",
+    "name": {
+      "en": "Iceland",
+      "zh": "冰岛"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "norway",
+    "name": {
+      "en": "Norway",
+      "zh": "挪威"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "denmark",
+    "name": {
+      "en": "Denmark",
+      "zh": "丹麦"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "sweden",
+    "name": {
+      "en": "Sweden",
+      "zh": "瑞典"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "poland",
+    "name": {
+      "en": "Poland",
+      "zh": "波兰"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
     "color": "token:holder-6"
+  },
+  {
+    "id": "hungary",
+    "name": {
+      "en": "Hungary",
+      "zh": "匈牙利"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "croatia",
+    "name": {
+      "en": "Croatia",
+      "zh": "克罗地亚"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "golden-horde",
+    "name": {
+      "en": "Golden Horde",
+      "zh": "金帐汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1600",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "mamluks",
+    "name": {
+      "en": "Mamluk Sultanate",
+      "zh": "马穆鲁克苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1600",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "morocco",
+    "name": {
+      "en": "Morocco",
+      "zh": "摩洛哥"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1815-06-09",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "novgorod",
+    "name": {
+      "en": "Novgorod",
+      "zh": "诺夫哥罗德"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1500",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "russia",
+    "name": {
+      "en": "Russia",
+      "zh": "俄罗斯"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "rus-principalities",
+    "name": {
+      "en": "Other Rus' principalities",
+      "zh": "其他罗斯公国"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1600",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "lithuania",
+    "name": {
+      "en": "Lithuania",
+      "zh": "立陶宛"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "teutonic-order",
+    "name": {
+      "en": "Teutonic Order",
+      "zh": "条顿骑士团"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1600",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "aragon",
+    "name": {
+      "en": "Crown of Aragon",
+      "zh": "阿拉贡"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1600",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "portugal",
+    "name": {
+      "en": "Portugal",
+      "zh": "葡萄牙"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "navarre",
+    "name": {
+      "en": "Navarre",
+      "zh": "纳瓦拉"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1500",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "granada",
+    "name": {
+      "en": "Granada",
+      "zh": "格拉纳达"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1500",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "bosnia",
+    "name": {
+      "en": "Bosnia",
+      "zh": "波斯尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1500",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "wallachia",
+    "name": {
+      "en": "Wallachia",
+      "zh": "瓦拉几亚"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1815-06-09",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "trebizond",
+    "name": {
+      "en": "Empire of Trebizond",
+      "zh": "特拉布宗帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1500",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "zh": "奥斯曼帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1923-07-24",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "anatolian-beyliks",
+    "name": {
+      "en": "Anatolian beyliks",
+      "zh": "安纳托利亚诸贝伊国"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1500",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "cilician-armenia",
+    "name": {
+      "en": "Armenian Kingdom of Cilicia",
+      "zh": "奇里乞亚亚美尼亚王国"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1500",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "cyprus",
+    "name": {
+      "en": "Cyprus",
+      "zh": "塞浦路斯"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "genoa",
+    "name": {
+      "en": "Genoa",
+      "zh": "热那亚"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1812-06-24",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "naples",
+    "name": {
+      "en": "Naples",
+      "zh": "那不勒斯"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1871-05-10",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "sicily",
+    "name": {
+      "en": "Sicily",
+      "zh": "西西里"
+    },
+    "bloc": "neutral",
+    "joined": "1360",
+    "left": "1815-06-09",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "ming",
+    "name": {
+      "en": "Ming China",
+      "zh": "明朝"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1648-10-24",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "joseon",
+    "name": {
+      "en": "Joseon (Korea)",
+      "zh": "朝鲜王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1789-07-14",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "japan",
+    "name": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1923-07-24",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "dai-viet",
+    "name": {
+      "en": "Đại Việt",
+      "zh": "大越"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "siam",
+    "name": {
+      "en": "Siam",
+      "zh": "暹罗"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1923-07-24",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "malacca",
+    "name": {
+      "en": "Malacca",
+      "zh": "马六甲"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "vijayanagara",
+    "name": {
+      "en": "Vijayanagara",
+      "zh": "毗奢耶那伽罗"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "delhi-sultanate",
+    "name": {
+      "en": "Delhi Sultanate",
+      "zh": "德里苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "timurids",
+    "name": {
+      "en": "Timurids",
+      "zh": "帖木儿王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "ethiopia",
+    "name": {
+      "en": "Ethiopia",
+      "zh": "埃塞俄比亚"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1923-07-24",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "songhai",
+    "name": {
+      "en": "Songhai",
+      "zh": "桑海"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "mali",
+    "name": {
+      "en": "Mali",
+      "zh": "马里"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "inca",
+    "name": {
+      "en": "Inca Empire",
+      "zh": "印加帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "aztec",
+    "name": {
+      "en": "Aztec Triple Alliance",
+      "zh": "阿兹特克"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "aq-qoyunlu",
+    "name": {
+      "en": "Aq Qoyunlu",
+      "zh": "白羊王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "hafsids",
+    "name": {
+      "en": "Hafsids",
+      "zh": "哈夫斯王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "kazan",
+    "name": {
+      "en": "Khanate of Kazan",
+      "zh": "喀山汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "astrakhan",
+    "name": {
+      "en": "Khanate of Astrakhan",
+      "zh": "阿斯特拉罕汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "nogai-horde",
+    "name": {
+      "en": "Nogai Horde",
+      "zh": "诺盖汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1763-02-10",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "crimean-khanate",
+    "name": {
+      "en": "Crimean Khanate",
+      "zh": "克里米亚汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1789-07-14",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "moldavia",
+    "name": {
+      "en": "Moldavia",
+      "zh": "摩尔达维亚"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1812-06-24",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "poland-lithuania",
+    "name": {
+      "en": "Polish–Lithuanian Commonwealth",
+      "zh": "波兰—立陶宛联邦"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1812-06-24",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "livonia",
+    "name": {
+      "en": "Livonian Confederation",
+      "zh": "立窝尼亚联盟"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "swiss-confederation",
+    "name": {
+      "en": "Switzerland",
+      "zh": "瑞士"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "kalmar-union",
+    "name": {
+      "en": "Kalmar Union",
+      "zh": "卡尔马联合"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "milan",
+    "name": {
+      "en": "Milan",
+      "zh": "米兰"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1600",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "tuscany",
+    "name": {
+      "en": "Tuscany",
+      "zh": "托斯卡纳"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "left": "1871-05-10",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "toungoo",
+    "name": {
+      "en": "Toungoo Burma",
+      "zh": "东吁王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1648-10-24",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "mughal",
+    "name": {
+      "en": "Mughal Empire",
+      "zh": "莫卧儿帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1789-07-14",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "safavid",
+    "name": {
+      "en": "Safavid Iran",
+      "zh": "萨法维王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1763-02-10",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "bornu",
+    "name": {
+      "en": "Bornu",
+      "zh": "博尔努"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1648-10-24",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "don-cossacks",
+    "name": {
+      "en": "Don Cossacks",
+      "zh": "顿河哥萨克"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1648-10-24",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "ducal-prussia",
+    "name": {
+      "en": "Duchy of Prussia",
+      "zh": "普鲁士公国"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1648-10-24",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "habsburg-austria",
+    "name": {
+      "en": "Habsburg Monarchy",
+      "zh": "哈布斯堡君主国"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1923-07-24",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "dutch-republic",
+    "name": {
+      "en": "Dutch Republic",
+      "zh": "荷兰共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1812-06-24",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "spain",
+    "name": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "savoy",
+    "name": {
+      "en": "Savoy",
+      "zh": "萨伏依"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1871-05-10",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "ragusa",
+    "name": {
+      "en": "Ragusa",
+      "zh": "拉古萨"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1812-06-24",
+    "color": "token:holder-7"
   },
   {
     "id": "irish-confederation",
@@ -223,18 +1410,7 @@
     "bloc": "neutral",
     "joined": "1648-10-24",
     "left": "1763-02-10",
-    "color": "token:holder-7"
-  },
-  {
-    "id": "dutch-republic",
-    "name": {
-      "en": "Dutch Republic",
-      "zh": "荷兰共和国"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-6"
+    "color": "token:holder-5"
   },
   {
     "id": "other-hre-states",
@@ -244,30 +1420,19 @@
     },
     "bloc": "neutral",
     "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-8"
-  },
-  {
-    "id": "habsburg-austria",
-    "name": {
-      "en": "Habsburg Monarchy",
-      "zh": "哈布斯堡君主国"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-4"
+    "left": "1812-06-24",
+    "color": "token:holder-7"
   },
   {
     "id": "brandenburg-prussia",
     "name": {
-      "en": "Brandenburg–Prussia",
-      "zh": "勃兰登堡—普鲁士"
+      "en": "Prussia (Brandenburg–Prussia)",
+      "zh": "普鲁士（勃兰登堡—普鲁士）"
     },
     "bloc": "neutral",
     "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-7"
+    "left": "1871-05-10",
+    "color": "token:holder-5"
   },
   {
     "id": "bavaria",
@@ -277,8 +1442,8 @@
     },
     "bloc": "neutral",
     "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-1"
+    "left": "1871-05-10",
+    "color": "token:holder-2"
   },
   {
     "id": "saxony",
@@ -288,84 +1453,8 @@
     },
     "bloc": "neutral",
     "joined": "1648-10-24",
-    "left": "1763-02-10",
+    "left": "1871-05-10",
     "color": "token:holder-1"
-  },
-  {
-    "id": "swiss-confederation",
-    "name": {
-      "en": "Switzerland",
-      "zh": "瑞士"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "color": "token:holder-3"
-  },
-  {
-    "id": "venice",
-    "name": {
-      "en": "Venice",
-      "zh": "威尼斯"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-5"
-  },
-  {
-    "id": "papal-states",
-    "name": {
-      "en": "Papal States",
-      "zh": "教皇国"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-3"
-  },
-  {
-    "id": "savoy",
-    "name": {
-      "en": "Savoy",
-      "zh": "萨伏依"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-2"
-  },
-  {
-    "id": "tuscany",
-    "name": {
-      "en": "Tuscany",
-      "zh": "托斯卡纳"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-5"
-  },
-  {
-    "id": "genoa",
-    "name": {
-      "en": "Genoa",
-      "zh": "热那亚"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-4"
-  },
-  {
-    "id": "ragusa",
-    "name": {
-      "en": "Ragusa",
-      "zh": "拉古萨"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-7"
   },
   {
     "id": "transylvania",
@@ -379,50 +1468,6 @@
     "color": "token:holder-7"
   },
   {
-    "id": "moldavia",
-    "name": {
-      "en": "Moldavia",
-      "zh": "摩尔达维亚"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-1"
-  },
-  {
-    "id": "wallachia",
-    "name": {
-      "en": "Wallachia",
-      "zh": "瓦拉几亚"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-8"
-  },
-  {
-    "id": "crimean-khanate",
-    "name": {
-      "en": "Crimean Khanate",
-      "zh": "克里米亚汗国"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-8"
-  },
-  {
-    "id": "nogai-horde",
-    "name": {
-      "en": "Nogai Horde",
-      "zh": "诺盖汗国"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-2"
-  },
-  {
     "id": "kalmyk-khanate",
     "name": {
       "en": "Kalmyk Khanate",
@@ -430,30 +1475,8 @@
     },
     "bloc": "neutral",
     "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-3"
-  },
-  {
-    "id": "georgian-states",
-    "name": {
-      "en": "Georgian kingdoms and principalities",
-      "zh": "格鲁吉亚诸王国与公国"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-1"
-  },
-  {
-    "id": "morocco",
-    "name": {
-      "en": "Morocco",
-      "zh": "摩洛哥"
-    },
-    "bloc": "neutral",
-    "joined": "1648-10-24",
-    "left": "1763-02-10",
-    "color": "token:holder-5"
+    "left": "1789-07-14",
+    "color": "token:holder-7"
   },
   {
     "id": "andorra",
@@ -466,24 +1489,146 @@
     "color": "token:holder-7"
   },
   {
+    "id": "qing",
+    "name": {
+      "en": "Qing China",
+      "zh": "清朝"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1789-07-14",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "konbaung",
+    "name": {
+      "en": "Konbaung Burma",
+      "zh": "贡榜王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1789-07-14",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "maratha",
+    "name": {
+      "en": "Maratha Confederacy",
+      "zh": "马拉塔"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1789-07-14",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "durrani",
+    "name": {
+      "en": "Durrani Empire",
+      "zh": "杜兰尼王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1789-07-14",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "persia",
+    "name": {
+      "en": "Iran (Persia)",
+      "zh": "伊朗（波斯）"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1923-07-24",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "ashanti",
+    "name": {
+      "en": "Asante",
+      "zh": "阿散蒂"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1789-07-14",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "caucasus-khanates",
+    "name": {
+      "en": "Caucasus khanates",
+      "zh": "高加索诸汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1812-06-24",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "hanover",
+    "name": {
+      "en": "Hanover",
+      "zh": "汉诺威"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1871-05-10",
+    "color": "token:holder-4"
+  },
+  {
     "id": "uk",
     "name": {
       "en": "United Kingdom",
       "zh": "英国"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1763-02-10",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "corsica",
+    "name": {
+      "en": "Corsica",
+      "zh": "科西嘉"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1789-07-14",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "duchy-of-warsaw",
+    "name": {
+      "en": "Duchy of Warsaw",
+      "zh": "华沙公国"
+    },
+    "bloc": "neutral",
+    "joined": "1812-06-24",
+    "left": "1815-06-09",
     "color": "token:holder-4"
   },
   {
-    "id": "ireland",
+    "id": "confederation-of-the-rhine",
     "name": {
-      "en": "Ireland",
-      "zh": "爱尔兰"
+      "en": "Confederation of the Rhine",
+      "zh": "莱茵邦联"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-3"
+    "joined": "1812-06-24",
+    "left": "1815-06-09",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "napoleonic-italy",
+    "name": {
+      "en": "Kingdom of Italy (1805–1814)",
+      "zh": "意大利王国（1805—1814）"
+    },
+    "bloc": "neutral",
+    "joined": "1812-06-24",
+    "left": "1815-06-09",
+    "color": "token:holder-7"
   },
   {
     "id": "netherlands",
@@ -492,18 +1637,72 @@
       "zh": "荷兰"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-5"
+    "joined": "1815-06-09",
+    "color": "token:holder-3"
   },
   {
-    "id": "belgium",
+    "id": "liechtenstein",
     "name": {
-      "en": "Belgium",
-      "zh": "比利时"
+      "en": "Liechtenstein",
+      "zh": "列支敦士登"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1815-06-09",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "other-german-states",
+    "name": {
+      "en": "Other German states",
+      "zh": "其他德意志邦国"
+    },
+    "bloc": "neutral",
+    "joined": "1815-06-09",
+    "left": "1871-05-10",
     "color": "token:holder-8"
+  },
+  {
+    "id": "san-marino",
+    "name": {
+      "en": "San Marino",
+      "zh": "圣马力诺"
+    },
+    "bloc": "neutral",
+    "joined": "1815-06-09",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "italian-duchies",
+    "name": {
+      "en": "Italian duchies (Parma, Modena, Lucca, Massa)",
+      "zh": "意大利诸公国（帕尔马、摩德纳、卢卡、马萨）"
+    },
+    "bloc": "neutral",
+    "joined": "1815-06-09",
+    "left": "1871-05-10",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "north-caucasus",
+    "name": {
+      "en": "North Caucasus peoples",
+      "zh": "北高加索诸民族"
+    },
+    "bloc": "neutral",
+    "joined": "1815-06-09",
+    "left": "1871-05-10",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "krakow",
+    "name": {
+      "en": "Kraków",
+      "zh": "克拉科夫"
+    },
+    "bloc": "neutral",
+    "joined": "1815-06-09",
+    "left": "1871-05-10",
+    "color": "token:holder-4"
   },
   {
     "id": "luxembourg",
@@ -512,108 +1711,8 @@
       "zh": "卢森堡"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-1"
-  },
-  {
-    "id": "germany",
-    "name": {
-      "en": "Germany",
-      "zh": "德国"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-4"
-  },
-  {
-    "id": "poland",
-    "name": {
-      "en": "Poland",
-      "zh": "波兰"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-3"
-  },
-  {
-    "id": "austria",
-    "name": {
-      "en": "Austria",
-      "zh": "奥地利"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-1"
-  },
-  {
-    "id": "hungary",
-    "name": {
-      "en": "Hungary",
-      "zh": "匈牙利"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-8"
-  },
-  {
-    "id": "czechia",
-    "name": {
-      "en": "Czechia",
-      "zh": "捷克"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-2"
-  },
-  {
-    "id": "slovakia",
-    "name": {
-      "en": "Slovakia",
-      "zh": "斯洛伐克"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1815-06-09",
     "color": "token:holder-7"
-  },
-  {
-    "id": "italy",
-    "name": {
-      "en": "Italy",
-      "zh": "意大利"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-6"
-  },
-  {
-    "id": "malta",
-    "name": {
-      "en": "Malta",
-      "zh": "马耳他"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-1"
-  },
-  {
-    "id": "albania",
-    "name": {
-      "en": "Albania",
-      "zh": "阿尔巴尼亚"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-2"
-  },
-  {
-    "id": "serbia",
-    "name": {
-      "en": "Serbia",
-      "zh": "塞尔维亚"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-3"
   },
   {
     "id": "montenegro",
@@ -622,58 +1721,38 @@
       "zh": "黑山"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1815-06-09",
     "color": "token:holder-6"
   },
   {
-    "id": "north-macedonia",
+    "id": "belgium",
     "name": {
-      "en": "North Macedonia",
-      "zh": "北马其顿"
+      "en": "Belgium",
+      "zh": "比利时"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-8"
+    "joined": "1871-05-10",
+    "color": "token:holder-4"
   },
   {
-    "id": "croatia",
+    "id": "germany",
     "name": {
-      "en": "Croatia",
-      "zh": "克罗地亚"
+      "en": "Germany",
+      "zh": "德国"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1871-05-10",
     "color": "token:holder-2"
   },
   {
-    "id": "bosnia-herzegovina",
+    "id": "italy",
     "name": {
-      "en": "Bosnia and Herzegovina",
-      "zh": "波斯尼亚和黑塞哥维那"
+      "en": "Italy",
+      "zh": "意大利"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-7"
-  },
-  {
-    "id": "kosovo",
-    "name": {
-      "en": "Kosovo",
-      "zh": "科索沃"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-1"
-  },
-  {
-    "id": "slovenia",
-    "name": {
-      "en": "Slovenia",
-      "zh": "斯洛文尼亚"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-7"
+    "joined": "1871-05-10",
+    "color": "token:holder-5"
   },
   {
     "id": "greece",
@@ -682,37 +1761,7 @@
       "zh": "希腊"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-3"
-  },
-  {
-    "id": "cyprus",
-    "name": {
-      "en": "Cyprus",
-      "zh": "塞浦路斯"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-1"
-  },
-  {
-    "id": "bulgaria",
-    "name": {
-      "en": "Bulgaria",
-      "zh": "保加利亚"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-5"
-  },
-  {
-    "id": "moldova",
-    "name": {
-      "en": "Moldova",
-      "zh": "摩尔多瓦"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1871-05-10",
     "color": "token:holder-5"
   },
   {
@@ -722,8 +1771,126 @@
       "zh": "罗马尼亚"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1871-05-10",
     "color": "token:holder-4"
+  },
+  {
+    "id": "usa",
+    "name": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "bloc": "neutral",
+    "joined": "1914-07-28",
+    "left": "1923-07-24",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "latin-american-republics",
+    "name": {
+      "en": "Latin American republics",
+      "zh": "拉丁美洲各共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1914-07-28",
+    "left": "1923-07-24",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "albania",
+    "name": {
+      "en": "Albania",
+      "zh": "阿尔巴尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1914-07-28",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "other-independent-states",
+    "name": {
+      "en": "Other independent states",
+      "zh": "其他独立国家"
+    },
+    "bloc": "neutral",
+    "joined": "1914-07-28",
+    "left": "1923-07-24",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "china",
+    "name": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "bloc": "neutral",
+    "joined": "1914-07-28",
+    "left": "1923-07-24",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "ireland",
+    "name": {
+      "en": "Ireland",
+      "zh": "爱尔兰"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "danzig",
+    "name": {
+      "en": "Danzig",
+      "zh": "但泽"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "left": "1947-02-10",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "austria",
+    "name": {
+      "en": "Austria",
+      "zh": "奥地利"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "czechoslovakia",
+    "name": {
+      "en": "Czechoslovakia",
+      "zh": "捷克斯洛伐克"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "left": "1993-11-01",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "yugoslavia",
+    "name": {
+      "en": "Yugoslavia",
+      "zh": "南斯拉夫"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "left": "2025-12-31",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "soviet-union",
+    "name": {
+      "en": "Soviet Union",
+      "zh": "苏联"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "left": "1993-11-01",
+    "color": "token:holder-8"
   },
   {
     "id": "estonia",
@@ -732,8 +1899,8 @@
       "zh": "爱沙尼亚"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-2"
+    "joined": "1923-07-24",
+    "color": "token:holder-6"
   },
   {
     "id": "latvia",
@@ -742,18 +1909,153 @@
       "zh": "拉脱维亚"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1923-07-24",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "finland",
+    "name": {
+      "en": "Finland",
+      "zh": "芬兰"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "turkey",
+    "name": {
+      "en": "Türkiye",
+      "zh": "土耳其"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "fiume",
+    "name": {
+      "en": "Fiume",
+      "zh": "阜姆"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "left": "1947-02-10",
     "color": "token:holder-6"
   },
   {
-    "id": "lithuania",
+    "id": "west-germany",
     "name": {
-      "en": "Lithuania",
-      "zh": "立陶宛"
+      "en": "West Germany",
+      "zh": "西德"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1947-02-10",
+    "left": "1993-11-01",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "east-germany",
+    "name": {
+      "en": "East Germany",
+      "zh": "东德"
+    },
+    "bloc": "neutral",
+    "joined": "1947-02-10",
+    "left": "1993-11-01",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "saar",
+    "name": {
+      "en": "Saar",
+      "zh": "萨尔"
+    },
+    "bloc": "neutral",
+    "joined": "1947-02-10",
+    "left": "1993-11-01",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "trieste",
+    "name": {
+      "en": "Trieste",
+      "zh": "的里雅斯特"
+    },
+    "bloc": "neutral",
+    "joined": "1947-02-10",
+    "left": "1955-05-15",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "czechia",
+    "name": {
+      "en": "Czechia",
+      "zh": "捷克"
+    },
+    "bloc": "neutral",
+    "joined": "1993-11-01",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "slovakia",
+    "name": {
+      "en": "Slovakia",
+      "zh": "斯洛伐克"
+    },
+    "bloc": "neutral",
+    "joined": "1993-11-01",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "malta",
+    "name": {
+      "en": "Malta",
+      "zh": "马耳他"
+    },
+    "bloc": "neutral",
+    "joined": "1993-11-01",
     "color": "token:holder-5"
+  },
+  {
+    "id": "north-macedonia",
+    "name": {
+      "en": "North Macedonia",
+      "zh": "北马其顿"
+    },
+    "bloc": "neutral",
+    "joined": "1993-11-01",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "bosnia-herzegovina",
+    "name": {
+      "en": "Bosnia and Herzegovina",
+      "zh": "波斯尼亚和黑塞哥维那"
+    },
+    "bloc": "neutral",
+    "joined": "1993-11-01",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "slovenia",
+    "name": {
+      "en": "Slovenia",
+      "zh": "斯洛文尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1993-11-01",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "moldova",
+    "name": {
+      "en": "Moldova",
+      "zh": "摩尔多瓦"
+    },
+    "bloc": "neutral",
+    "joined": "1993-11-01",
+    "color": "token:holder-7"
   },
   {
     "id": "ukraine",
@@ -762,7 +2064,7 @@
       "zh": "乌克兰"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1993-11-01",
     "color": "token:holder-2"
   },
   {
@@ -772,18 +2074,8 @@
       "zh": "白俄罗斯"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-4"
-  },
-  {
-    "id": "armenia",
-    "name": {
-      "en": "Armenia",
-      "zh": "亚美尼亚"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-7"
+    "joined": "1993-11-01",
+    "color": "token:holder-8"
   },
   {
     "id": "georgia",
@@ -792,8 +2084,8 @@
       "zh": "格鲁吉亚"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-5"
+    "joined": "1993-11-01",
+    "color": "token:holder-3"
   },
   {
     "id": "azerbaijan",
@@ -802,57 +2094,7 @@
       "zh": "阿塞拜疆"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-6"
-  },
-  {
-    "id": "finland",
-    "name": {
-      "en": "Finland",
-      "zh": "芬兰"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-3"
-  },
-  {
-    "id": "norway",
-    "name": {
-      "en": "Norway",
-      "zh": "挪威"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-4"
-  },
-  {
-    "id": "denmark",
-    "name": {
-      "en": "Denmark",
-      "zh": "丹麦"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-3"
-  },
-  {
-    "id": "iceland",
-    "name": {
-      "en": "Iceland",
-      "zh": "冰岛"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-8"
-  },
-  {
-    "id": "turkey",
-    "name": {
-      "en": "Türkiye",
-      "zh": "土耳其"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1993-11-01",
     "color": "token:holder-4"
   },
   {
@@ -862,8 +2104,8 @@
       "zh": "哈萨克斯坦"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-4"
+    "joined": "1993-11-01",
+    "color": "token:holder-6"
   },
   {
     "id": "northern-cyprus",
@@ -872,8 +2114,8 @@
       "zh": "北塞浦路斯"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-2"
+    "joined": "1993-11-01",
+    "color": "token:holder-7"
   },
   {
     "id": "transnistria",
@@ -882,8 +2124,8 @@
       "zh": "德涅斯特河沿岸"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-8"
+    "joined": "1993-11-01",
+    "color": "token:holder-1"
   },
   {
     "id": "abkhazia",
@@ -892,7 +2134,7 @@
       "zh": "阿布哈兹"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
+    "joined": "1993-11-01",
     "color": "token:holder-6"
   },
   {
@@ -902,27 +2144,17 @@
       "zh": "南奥塞梯"
     },
     "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-6"
+    "joined": "1993-11-01",
+    "color": "token:holder-8"
   },
   {
-    "id": "liechtenstein",
+    "id": "kosovo",
     "name": {
-      "en": "Liechtenstein",
-      "zh": "列支敦士登"
+      "en": "Kosovo",
+      "zh": "科索沃"
     },
     "bloc": "neutral",
     "joined": "2025-12-31",
-    "color": "token:holder-4"
-  },
-  {
-    "id": "san-marino",
-    "name": {
-      "en": "San Marino",
-      "zh": "圣马力诺"
-    },
-    "bloc": "neutral",
-    "joined": "2025-12-31",
-    "color": "token:holder-7"
+    "color": "token:holder-3"
   }
 ]

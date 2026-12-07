@@ -360,8 +360,8 @@
       },
       "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
       "note": {
-        "en": "The coloured areas of the maps for 117 and 1648. Records used per frame and the overlaps decided: scripts/geo/europe-states/INVENTORY.md. The README says the maps show only one version of the territory of past polities; every border drawn from it is marked approximate. Licence read 7 December 2026.",
-        "zh": "117 年和 1648 年两幅地图上的色块。每帧用了哪些记录、重叠如何处理，见 scripts/geo/europe-states/INVENTORY.md。说明文件写明这些地图只是历代政体疆域的一种版本；由它画出的边界一律标为近似。许可于 2026 年 12 月 7 日阅读。"
+        "en": "The coloured areas of the maps from 117 to 1812. Records used per frame and the overlaps decided: scripts/geo/europe-states/INVENTORY.md. The README says the maps show only one version of the territory of past polities; every border drawn from it is marked approximate. Licence read 7 December 2026.",
+        "zh": "117 年至 1812 年各幅地图上的色块。每帧用了哪些记录、重叠如何处理，见 scripts/geo/europe-states/INVENTORY.md。说明文件写明这些地图只是历代政体疆域的一种版本；由它画出的边界一律标为近似。许可于 2026 年 12 月 7 日阅读。"
       }
     },
     {
@@ -372,8 +372,8 @@
       },
       "url": "https://icr.ethz.ch/data/cshapes/",
       "note": {
-        "en": "The state borders of the map for 31 December 2025, taken as on 30 December 2019, the last day of the dataset; it moves Crimea from Ukraine to Russia on 17 March 2014. Page and licence read 7 December 2026.",
-        "zh": "2025 年 12 月 31 日地图上的国界，取数据集最后一天（2019 年 12 月 30 日）的版本；该数据集从 2014 年 3 月 17 日起把克里米亚从乌克兰划到俄罗斯。页面与许可于 2026 年 12 月 7 日阅读。"
+        "en": "The state borders of the maps for 1914, 1923, 1947, 1955, 1993 and 31 December 2025 (the last taken as on 30 December 2019, the last day of the dataset; it moves Crimea from Ukraine to Russia on 17 March 2014). Page and licence read 7 December 2026.",
+        "zh": "1914、1923、1947、1955、1993 年和 2025 年 12 月 31 日各幅地图上的国界（最后一幅取数据集最后一天 2019 年 12 月 30 日的版本；该数据集从 2014 年 3 月 17 日起把克里米亚从乌克兰划到俄罗斯）。页面与许可于 2026 年 12 月 7 日阅读。"
       }
     },
     {
@@ -391,13 +391,109 @@
     {
       "id": "S903",
       "text": {
-        "en": "OpenHistoricalMap, relation 2831515 “Holy Roman Empire” (24 October 1648 – 7 November 1659) · OpenHistoricalMap contributors · CC0",
-        "zh": "OpenHistoricalMap 关系 2831515“神圣罗马帝国”（1648 年 10 月 24 日—1659 年 11 月 7 日）· OpenHistoricalMap 贡献者 · CC0"
+        "en": "OpenHistoricalMap country relations (r2831515 “Holy Roman Empire” 1648–1659 and its later versions r2815362, r2815272; relation sets for 1812, 1815, 1871, 1914, 1923, 1947, 1955 and 1993) · OpenHistoricalMap contributors · CC0",
+        "zh": "OpenHistoricalMap 国家关系（r2831515“神圣罗马帝国”1648—1659 年及其后续版本 r2815362、r2815272；1812、1815、1871、1914、1923、1947、1955、1993 年的关系集）· OpenHistoricalMap 贡献者 · CC0"
       },
       "url": "https://www.openhistoricalmap.org/relation/2831515",
       "note": {
-        "en": "The dashed outer border of the Holy Roman Empire on the 1648 map (land border only). The relation has no source tag, so it is drawn as approximate. Read 7 December 2026.",
-        "zh": "1648 年地图上神圣罗马帝国的虚线外界（只画陆上边界）。该关系没有注明来源，所以画作近似。2026 年 12 月 7 日读取。"
+        "en": "The dashed outer border of the Holy Roman Empire from 1648 to 1806, and the areas CShapes leaves out on the maps for 1812–1955 (Finland 1812; Norway, Hanover, Tuscany, Luxembourg, Congress Poland, Montenegro 1815; Norway, Romania, Serbia, Montenegro 1871; leased territories and protectorates 1914; Fiume, Istria and Zara 1923; Saar and Trieste 1947, Saar 1955). Most relations have no source tag; all borders from them are dataset lines, checked against public-domain atlas plates. Copyright page read 7 December 2026.",
+        "zh": "1648 年至 1806 年神圣罗马帝国的虚线外界，以及 1812—1955 年各图中 CShapes 没有的部分（1812 年的芬兰；1815 年的挪威、汉诺威、托斯卡纳、卢森堡、会议波兰、黑山；1871 年的挪威、罗马尼亚、塞尔维亚、黑山；1914 年的租借地与保护国；1923 年的阜姆、伊斯特拉与扎拉；1947 年的萨尔与的里雅斯特，1955 年的萨尔）。多数关系没有来源标签；由它画出的都是数据集的线，并与公有领域地图集图版对照核对。版权页于 2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S904",
+      "text": {
+        "en": "Eutropius, Breviarium ab urbe condita, book 8, sections 3 and 6 (Latin text, The Latin Library)",
+        "zh": "欧特罗皮乌斯《罗马国史大纲》第 8 卷第 3、6 节（拉丁文原文，The Latin Library）"
+      },
+      "url": "https://www.thelatinlibrary.com/eutropius/eutropius8.shtml",
+      "note": {
+        "en": "Section 3: Trajan made three provinces, Armenia, Assyria and Mesopotamia; section 6: Hadrian at once gave up the three provinces Trajan had added and made the Euphrates the empire's boundary. Used for the label of the map for 117. Read 7 December 2026.",
+        "zh": "第 3 节：图拉真设立亚美尼亚、亚述、美索不达米亚三个行省；第 6 节：哈德良随即放弃图拉真新增的三个行省，以幼发拉底河为帝国边界。用于 117 年地图的标注。2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S905",
+      "text": {
+        "en": "Treaty of Westphalia (Treaty of Münster between the Holy Roman Emperor and France, 24 October 1648), English translation, Avalon Project, Yale Law School, article LXIII",
+        "zh": "《威斯特伐利亚和约》（神圣罗马皇帝与法国的《明斯特条约》，1648 年 10 月 24 日）英译本，耶鲁法学院 Avalon 项目，第 63 条"
+      },
+      "url": "https://avalon.law.yale.edu/17th_century/westphal.asp",
+      "note": {
+        "en": "Article LXIII: the City of Basel and the other Swiss cantons are to be in possession of their full liberty and exemption from the Empire. Used for the label of Switzerland on the map for 1648. Read 7 December 2026.",
+        "zh": "第 63 条：巴塞尔城及瑞士其他各州享有完全的自由，不再受帝国管辖。用于 1648 年地图上瑞士的标注。2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S906",
+      "text": {
+        "en": "Peace of Münster (30 January 1648), Wikipedia (English), used as an index",
+        "zh": "《明斯特和约》（1648 年 1 月 30 日），英文维基百科（仅作索引）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Peace_of_M%C3%BCnster",
+      "note": {
+        "en": "Signed on 30 January 1648 between Philip IV of Spain and the States General; Spain formally recognised the independent Dutch Republic, ending the Eighty Years' War. Only Wikipedia was read for this point (the treaty text was not reachable). Used for the label of the Dutch Republic on the map for 1648. Read 7 December 2026.",
+        "zh": "1648 年 1 月 30 日西班牙国王腓力四世与联省议会签订；西班牙正式承认荷兰共和国独立，八十年战争结束。此点只读了维基百科（条约原文未能打开）。用于 1648 年地图上荷兰共和国的标注。2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S907",
+      "text": {
+        "en": "Duchy of Lorraine, Wikipedia (English), used as an index",
+        "zh": "洛林公国，英文维基百科（仅作索引）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Lorraine",
+      "note": {
+        "en": "History section: France occupied the duchy in 1634 and kept it until 1661, when Duke Charles IV was restored. The sentence has no inline citation; only Wikipedia was read for this point. Used for the label of Lorraine on the map for 1648. Read 7 December 2026.",
+        "zh": "“历史”一节：法国于 1634 年占领该公国，直到 1661 年查理四世复位。该句没有行内出处；此点只读了维基百科。用于 1648 年地图上洛林的标注。2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S908",
+      "text": {
+        "en": "Duchy of Prussia, Wikipedia (English), used as an index; it cites Karin Friedrich, Brandenburg-Prussia, 1466–1806 (2011), pp. 19–20, and Henryk Rutkowski (1983), pp. 82–83",
+        "zh": "普鲁士公国，英文维基百科（仅作索引）；其出处为 Karin Friedrich《勃兰登堡—普鲁士，1466—1806》（2011）第 19—20 页，以及 Henryk Rutkowski（1983）第 82—83 页"
+      },
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Prussia",
+      "note": {
+        "en": "The territory was granted as a fief to Duke Albert by the Treaty of Kraków (1525); the Brandenburg electors inherited it in 1618 and gained full sovereignty by the Treaty of Wehlau (1657), confirmed at Oliva (1660). The cited books were not read. Used for the labels of Prussia on the maps for 1600, 1648 and 1763. Read 7 December 2026.",
+        "zh": "1525 年《克拉科夫条约》把该地作为采邑授予阿尔布雷希特公爵；1618 年由勃兰登堡选帝侯继承，1657 年《韦劳条约》取得完全主权，1660 年《奥利瓦和约》确认。所引的书未读。用于 1600、1648、1763 年地图上普鲁士的标注。2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S909",
+      "text": {
+        "en": "International recognition of Abkhazia and South Ossetia, Wikipedia (English), used as an index",
+        "zh": "阿布哈兹和南奥塞梯的国际承认，英文维基百科（仅作索引）"
+      },
+      "url": "https://en.wikipedia.org/wiki/International_recognition_of_Abkhazia_and_South_Ossetia",
+      "note": {
+        "en": "Recognised by Russia (August 2008), Nicaragua (2008), Venezuela (2009) and Syria (2018, position unclear after December 2024); Vanuatu, Tuvalu and Nauru recognised and later withdrew. Only Wikipedia was read. Used for the labels 'recognised by Russia and a few other states' (2025) and 'recognised by no state' (1993). Read 7 December 2026.",
+        "zh": "承认国：俄罗斯（2008 年 8 月）、尼加拉瓜（2008）、委内瑞拉（2009）、叙利亚（2018，2024 年 12 月后立场不明）；瓦努阿图、图瓦卢、瑙鲁曾承认后撤回。只读了维基百科。用于“仅俄罗斯等少数国家承认”（2025）和“无任何国家承认”（1993）两处标注。2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S910",
+      "text": {
+        "en": "Transnistria, Wikipedia (English), used as an index",
+        "zh": "德涅斯特河沿岸，英文维基百科（仅作索引）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Transnistria",
+      "note": {
+        "en": "Lead: internationally recognised as part of Moldova; an unrecognised but de facto independent republic. Only Wikipedia was read. Used for the label of Transnistria on the maps for 1993 and 2025 (the earlier label 'recognised by no UN member' is replaced by this wording). Read 7 December 2026.",
+        "zh": "导言：国际上承认其属摩尔多瓦；是一个未获承认、事实上独立的共和国。只读了维基百科。用于 1993 年和 2025 年地图上德涅斯特河沿岸的标注（原先“没有联合国会员国承认”的说法改为此措辞）。2026 年 12 月 7 日阅读。"
+      }
+    },
+    {
+      "id": "S911",
+      "text": {
+        "en": "CShapes-Europe: borders of the independent states of Europe from 1816 · ETH Zürich, International Conflict Research; Cederman, Girardin, Müller-Crepon, Pengl (2025), Nationalism and the Transformation of the State, Cambridge University Press · CC BY-NC-SA 4.0",
+        "zh": "CShapes-Europe：1816 年以来欧洲独立国家的边界 · 苏黎世联邦理工学院国际冲突研究组；Cederman、Girardin、Müller-Crepon、Pengl（2025）《民族主义与国家的转变》，剑桥大学出版社 · CC BY-NC-SA 4.0"
+      },
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "note": {
+        "en": "The state borders of the maps for 1815 (records valid in 1816, the dataset's first year) and 1871. The dataset is yearly and lists independent states only; Norway, Hanover, Congress Poland, Romania, Serbia and Montenegro come from OpenHistoricalMap (S903). Page and licence read 7 December 2026.",
+        "zh": "1815 年（取数据集第一年 1816 年有效的记录）和 1871 年地图上的国界。该数据集按年记录，只含独立国家；挪威、汉诺威、会议波兰、罗马尼亚、塞尔维亚、黑山取自 OpenHistoricalMap（S903）。页面与许可于 2026 年 12 月 7 日阅读。"
       }
     }
   ]

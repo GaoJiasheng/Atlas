@@ -25,4 +25,4 @@ strings:
   left: { en: "On the map until", zh: "地图上止于" }
   notYet: { en: "Not yet on the map", zh: "尚未见于地图" }
 datedLayers:
-  - { id: hre-outline, file: europe-states-hre-outline, kind: line, certainty: approximate, color: token:ink-2, label: { en: "Holy Roman Empire, outer border (approximate)", zh: "神圣罗马帝国外界（示意）" } }
+  - { id: hre-outline, file: europe-states-hre-outline, kind: line, certainty: approximate, color: token:ink-2, label: { en: "Holy Roman Empire, outer border 1648–1806 (approximate)", zh: "神圣罗马帝国外界，1648—1806 年（示意）" } }
