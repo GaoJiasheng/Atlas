@@ -58,7 +58,11 @@ test('search and keyboard access the fifty-first catalogue record without mounti
  await page.route('**/geo/sample-reference-catalogue.json',route=>route.fulfill({json:{entries:records}}));
  await page.route('**/geo/sample-reference.json',route=>route.fulfill({json:{type:'Topology',objects:{'sample-reference':{type:'GeometryCollection',geometries:records.map(entry=>({type:'Point',coordinates:entry.at,properties:{id:entry.id}}))}},arcs:[]}}));
  await open(page,'/en/topics/sample-science-layers/?ch=catalogue');
+ // The search applies after a 150 ms debounce; the unfiltered list also shows 50 rows, so wait for the other records to leave before paging.
+ const others=page.locator('[data-catalogue-row]:not([data-catalogue-row^="sample-pagination"])');
+ await expect(others.first()).toBeVisible();
  await page.getByRole('searchbox',{name:'Search catalogue'}).fill('Synthetic pagination');
+ await expect(others).toHaveCount(0);
  await expect(page.locator('[data-catalogue-row]')).toHaveCount(50);
  expect((await state(page)).renderedRows).toBeLessThanOrEqual(50);
  await expect(page.locator('[data-catalogue-row="sample-pagination-50"]')).toHaveCount(0);

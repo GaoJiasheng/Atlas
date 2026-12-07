@@ -150,7 +150,7 @@ for (const locale of LOCALES) {
     await expect(page.locator('[data-topic] [data-figure="drawing"] img')).toHaveCount(71);
     const ww2 = page.locator('[data-topic]', { has: page.locator(`a[href$="/${locale}/topics/ww2/"]`) });
     await expect(ww2.locator('[data-stats]')).toHaveText(WW2_STATS[locale]);
-    await expect(ww2.locator('.plate__no')).toHaveText(locale === 'en' ? 'Plate 69' : '图版 69');
+    await expect(ww2.locator('.plate__no')).toHaveText(locale === 'en' ? 'Plate 70' : '图版 70');
     await expect(page.locator('[data-topic] [data-stats]:empty')).toHaveCount(0);
     // Reserved image boxes: no layout shift while drawings load.
     const box = await page.locator('[data-topic] [data-figure] img').first().boundingBox();
