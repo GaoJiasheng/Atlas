@@ -1348,7 +1348,8 @@
     },
     "sources": [
       "S106",
-      "S107"
+      "S107",
+      "S404"
     ]
   },
   {
@@ -1773,12 +1774,13 @@
       "zh": "十字军围城五周后攻入埃及法蒂玛王朝控制的耶路撒冷，城中穆斯林和犹太居民大批被杀。"
     },
     "detail": {
-      "en": "Fulcher of Chartres, who came to Jerusalem later that year, wrote that almost 10,000 were killed in the Temple area alone. Arab historians a century later gave 70,000; modern estimates run from about 3,000 to 10,000. The Fatimid governor and his guard were allowed to leave for Ascalon. The crusaders founded the Kingdom of Jerusalem and three other crusader states.",
-      "zh": "同年稍后到达耶路撒冷的沙特尔的富歇写道，仅在圣殿山一带就有近 1 万人被杀。一个世纪后的阿拉伯史家说是 7 万人；现代的估计在约 3,000 到 1 万人之间。法蒂玛王朝的总督和他的卫队获准撤往亚实基伦。十字军建立了耶路撒冷王国和另外三个十字军国家。"
+      "en": "Fulcher of Chartres, who came to Jerusalem later that year, wrote that almost 10,000 were killed in the Temple area alone. Ibn al-Athir, writing about 1230, gave more than 70,000; modern estimates run from about 3,000 to 10,000. The Fatimid governor and his guard were allowed to leave for Ascalon. The crusaders founded the Kingdom of Jerusalem and three other crusader states.",
+      "zh": "同年稍后到达耶路撒冷的沙特尔的富歇写道，仅在圣殿山一带就有近 1 万人被杀。约 1230 年写作的伊本·阿西尔说是 7 万多人；现代的估计在约 3,000 到 1 万人之间。法蒂玛王朝的总督和他的卫队获准撤往亚实基伦。十字军建立了耶路撒冷王国和另外三个十字军国家。"
     },
     "sources": [
       "S111",
-      "S112"
+      "S112",
+      "S403"
     ]
   },
   {
@@ -1830,6 +1832,7 @@
       "zh": "这个数字出自十字军方面的编年史《行程记》，其他记载说多达 3,000 人。萨拉丁随后处死基督徒战俘作为报复。"
     },
     "sources": [
+      "S400",
       "S115"
     ]
   },
@@ -2080,11 +2083,11 @@
       "zh": "威尔士亲王爱德华（“黑太子”）因利摩日向法国人开城，攻破该城，城市遭劫掠和焚烧。"
     },
     "detail": {
-      "en": "The chronicler Jean Froissart wrote that 3,000 men, women and children were killed. Historians who have studied other evidence, including a local source, estimate about 300 civilians, and one counts 200 to 400 killed or captured. Plunder and burning of the countryside, the chevauchée, was the usual way both sides made war.",
-      "zh": "编年史家让·傅华萨写道，有 3,000 名男女老幼被杀。研究过其他证据（包括一份当地记载）的历史学家估计平民死者约 300 人，也有人估计死者和被俘者合计 200 到 400 人。劫掠和焚烧乡村的“骑行劫掠”是双方惯用的作战方式。"
+      "en": "The chronicler Jean Froissart wrote that more than 3,000 men, women and children were killed. Historians who have studied other evidence, including a local source, estimate about 300 civilians, and one counts 200 to 400 killed or captured. Plunder and burning of the countryside, the chevauchée, was the usual way both sides made war.",
+      "zh": "编年史家让·傅华萨写道，有 3,000 多名男女老幼被杀。研究过其他证据（包括一份当地记载）的历史学家估计平民死者约 300 人，也有人估计死者和被俘者合计 200 到 400 人。劫掠和焚烧乡村的“骑行劫掠”是双方惯用的作战方式。"
     },
     "sources": [
-      "S118",
+      "S401",
       "S119"
     ]
   },
@@ -2336,15 +2339,16 @@
       "zh": "奥斯曼攻占奥特朗托"
     },
     "summary": {
-      "en": "An Ottoman force lands in southern Italy and takes the port of Otranto. Three days later, 800 townsmen who refuse to convert to Islam are executed.",
-      "zh": "奥斯曼军队在意大利南部登陆，攻下港口奥特朗托。三天后，800 名拒绝改信伊斯兰教的男子被处决。"
+      "en": "An Ottoman force lands in southern Italy and takes the port of Otranto. Three days later, about 800 townsmen who refuse to convert to Islam are executed.",
+      "zh": "奥斯曼军队在意大利南部登陆，攻下港口奥特朗托。三天后，约 800 名拒绝改信伊斯兰教的男子被处决。"
     },
     "detail": {
-      "en": "The garrison held Otranto until September 1481, when the troops of Naples took it back after Mehmed II's death. The Catholic Church canonised the 800 in 2013.",
-      "zh": "奥斯曼守军一直占据奥特朗托到 1481 年 9 月；穆罕默德二世死后，那不勒斯军队收复了这座城。天主教会在 2013 年把这 800 人封为圣人。"
+      "en": "The garrison held Otranto until September 1481, when the troops of Naples took it back after Mehmed II's death. The Catholic Church canonised them in 2013, counting 813 names.",
+      "zh": "奥斯曼守军一直占据奥特朗托到 1481 年 9 月；穆罕默德二世死后，那不勒斯军队收复了这座城。天主教会在 2013 年把他们封为圣人，名册上共 813 人。"
     },
     "sources": [
-      "S202"
+      "S202",
+      "S402"
     ]
   },
   {

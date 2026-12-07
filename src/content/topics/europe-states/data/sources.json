@@ -32,8 +32,8 @@
       },
       "url": "https://www.gwern.net/doc/history/2005-scheidel.pdf",
       "note": {
-        "en": "Read in a copy of the published article.",
-        "zh": "据已发表文章的副本阅读。"
+        "en": "Read in a copy of the published article. Both ends of the ranges (2–4 million; 1–1.5 million) are Scheidel's own.",
+        "zh": "据已发表文章的副本阅读。两个区间（200 万到 400 万；100 万到 150 万）的两端都是沙伊德尔自己的估计。"
       }
     },
     {
@@ -44,8 +44,8 @@
       },
       "url": "https://arts.st-andrews.ac.uk/uncertain-past/2018/11/06/how-should-historians-represent-mathematically-what-we-know-about-the-population-of-the-roman-empire/",
       "note": {
-        "en": "A research blog summarising the published estimates; the Cambridge chapters themselves were not read.",
-        "zh": "这是一篇概述已发表估计的研究博客；剑桥两书的原章节未读到。"
+        "en": "A research blog summarising the published estimates; the Cambridge chapters themselves were not read. Both ends of the 59–72 million range are Scheidel's own estimate, as reported here.",
+        "zh": "这是一篇概述已发表估计的研究博客；剑桥两书的原章节未读到。5900 万到 7200 万这个区间的两端都是沙伊德尔的估计，据这篇博文转述。"
       }
     },
     {
@@ -588,8 +588,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Massacre_of_Verden",
       "note": {
-        "en": "Used as an index to the historians' debate; their works were not read.",
-        "zh": "仅作为史学争论的索引；所提各位学者的原著未读。"
+        "en": "Used as an index to the historians' debate; their works were not read. Cited as summarised by Wikipedia for the historians' debate; the stones and their date are now from [S404].",
+        "zh": "仅作为史学争论的索引；所提各位学者的原著未读。按维基百科的概括引用史学界的争论；纪念林的石头数目和年份改据 [S404]。"
       }
     },
     {
@@ -644,8 +644,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)",
       "note": {
-        "en": "Used as an index; Boas and Madden were not read. The 70,000 figure is usually attributed to Ibn al-Athir, writing about 1230.",
-        "zh": "仅作索引；博厄斯和马登的原著未读。7 万这个数字通常认为出自约 1230 年写作的伊本·艾西尔。"
+        "en": "Used as an index; Boas and Madden were not read. The 70,000 figure is usually attributed to Ibn al-Athir, writing about 1230. Cited as summarised by Wikipedia. Both ends of the modern range (3,000 and 10,000) come from this article; the 70,000 is now cited from Ibn al-Athir himself [S403].",
+        "zh": "仅作索引；博厄斯和马登的原著未读。7 万这个数字通常认为出自约 1230 年写作的伊本·艾西尔。按维基百科的概括引用。现代估计区间的两端（3,000 和 1 万）都出自这一条目；7 万一说现改引伊本·阿西尔原文 [S403]。"
       }
     },
     {
@@ -680,8 +680,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Massacre_at_Ayyadieh",
       "note": {
-        "en": "Used as an index; the chronicles it cites were not read.",
-        "zh": "仅作索引；所引编年史原文未读。"
+        "en": "Used as an index; the chronicles it cites were not read. Cited as summarised by Wikipedia for the higher figure of 3,000; the 2,700 is now cited from the Itinerarium itself [S400].",
+        "zh": "仅作索引；所引编年史原文未读。较高的 3,000 一说按维基百科的概括引用；2,700 一说现改引《行程记》原文 [S400]。"
       }
     },
     {
@@ -690,7 +690,11 @@
         "en": "Remi Jedwab, Noel D. Johnson and Mark Koyama, 'The Economic Impact of the Black Death', GWU Institute for International Economic Policy working paper 2020-14 (published in Journal of Economic Literature 60, 2022): ships from Caffa reached Messina in October 1347; mortality was 'between 40-60%' (Benedictow 2005); a population-weighted average over 274 localities gives 38.9%; England's population fell from around 5 million in 1300 to 3 million in 1500; real wages rose after the plague.",
         "zh": "雷米·杰德瓦布、诺埃尔·约翰逊、小山马克《黑死病的经济影响》，乔治·华盛顿大学国际经济政策研究所工作论文 2020-14（刊于《经济文献杂志》第 60 卷，2022）：1347 年 10 月，从卡法来的船到达墨西拿；死亡率“在 40% 到 60% 之间”（贝内迪克托 2005）；274 个地方按人口加权平均为 38.9%；英格兰人口从 1300 年的约 500 万降到 1500 年的 300 万；瘟疫之后实际工资上升。"
       },
-      "url": "http://www2.gwu.edu/~iiep/assets/docs/papers/2020WP/JedwabIIEP2020-14.pdf"
+      "url": "http://www2.gwu.edu/~iiep/assets/docs/papers/2020WP/JedwabIIEP2020-14.pdf",
+      "note": {
+        "en": "The 40–60 per cent range is Benedictow's, as given in this paper; the 274-locality average is the authors' own.",
+        "zh": "40% 到 60% 这个区间是贝内迪克托的估计，据这篇论文转述；274 个地点的平均数是作者自己算的。"
+      }
     },
     {
       "id": "S117",
@@ -705,18 +709,6 @@
       }
     },
     {
-      "id": "S118",
-      "text": {
-        "en": "'Siege of Limoges', Wikipedia (English), read 7 December 2026: the city was stormed on 19 September 1370; the chronicler Jean Froissart reports 'the massacre of three thousand inhabitants—men, women and children'.",
-        "zh": "维基百科（英文）“利摩日围城战”条，2026 年 12 月 7 日读取：1370 年 9 月 19 日城破；编年史家让·傅华萨记载“3,000 名居民——男人、女人和孩子——遭屠杀”。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Siege_of_Limoges",
-      "note": {
-        "en": "Froissart's chronicle itself was not read; the article notes that he wrote it later under a different patron.",
-        "zh": "傅华萨编年史原文未读；该条目指出，他是后来在另一位资助人门下写的。"
-      }
-    },
-    {
       "id": "S119",
       "text": {
         "en": "Modern estimates of the dead at Limoges in 1370, as summarised in 'Siege of Limoges', Wikipedia (English), read 7 December 2026: Richard Barber cites a contemporary source from Limoges recording 300 civilian casualties; Jonathan Sumption estimates about 300 civilians, 'perhaps a sixth of the normal population', and 60 of the garrison; Michael Jones finds between 200 and 400 killed and captured.",
@@ -724,8 +716,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Siege_of_Limoges",
       "note": {
-        "en": "Used as an index; the books by Barber, Sumption and Jones were not read.",
-        "zh": "仅作索引；巴伯、萨姆欣、琼斯的原著未读。"
+        "en": "Used as an index; the books by Barber, Sumption and Jones were not read. Cited as summarised by Wikipedia; Froissart's own figure is [S401]. A 2023 study of a newly found letter of the Black Prince (Guilhem Pépin, Journal of Medieval Military History 21) reassesses the casualties but was not readable.",
+        "zh": "仅作索引；巴伯、萨姆欣、琼斯的原著未读。按维基百科的概括引用；傅华萨本人的数字见 [S401]。2023 年一项研究（纪尧姆·佩潘，《中世纪军事史杂志》第 21 卷）根据新发现的黑太子书信重新估计了伤亡，但无法读到全文。"
       }
     },
     {
@@ -734,7 +726,11 @@
         "en": "József Laszlovszky, Stephen Pow, Beatrix F. Romhányi, László Ferenczi and Zsolt Pinke, 'Contextualizing the Mongol Invasion of Hungary in 1241–42: Short- and Long-Term Perspectives', The Hungarian Historical Review 7, no. 3 (2018): György Györffy suggested that 50 per cent of the population died in the invasion and its aftermath, Pál Engel 'around 15–20 percent'; the authors conclude that 'there is not enough data from which to determine population losses in 1241–42'.",
         "zh": "拉斯洛夫斯基、鲍斯蒂芬、罗姆哈尼、费伦齐、平凯《为 1241—1242 年蒙古入侵匈牙利定位：短期与长期视角》，《匈牙利历史评论》第 7 卷第 3 期（2018）：哲尔菲认为人口有 50% 死于入侵及其后果，恩格尔认为“约 15% 到 20%”；作者的结论是“没有足够的资料来确定 1241—1242 年的人口损失”。"
       },
-      "url": "https://hunghist.org/83-articles/515-2018-2-laszlovszky"
+      "url": "https://hunghist.org/83-articles/515-2018-2-laszlovszky",
+      "note": {
+        "en": "The two ends of the 15–50 per cent range are different historians' estimates (Engel 15–20, Györffy 50), both reported in this article.",
+        "zh": "15% 到 50% 这个区间的两端是不同历史学家的估计（恩格尔 15%—20%，捷尔菲 50%），都据这篇文章转述。"
+      }
     },
     {
       "id": "S121",
@@ -744,8 +740,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Siege_of_Antioch_(1268)",
       "note": {
-        "en": "Used as an index; the article itself is flagged for weak citations, so no figure from it is used in the text.",
-        "zh": "仅作索引；该条目本身被标为引证不足，因此正文没有采用其中的数字。"
+        "en": "Used as an index; the article itself is flagged for weak citations, so no figure from it is used in the text. Cited as summarised by Wikipedia.",
+        "zh": "仅作索引；该条目本身被标为引证不足，因此正文没有采用其中的数字。按维基百科的概括引用。"
       }
     },
     {
@@ -792,8 +788,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Trade_route_from_the_Varangians_to_the_Greeks",
       "note": {
-        "en": "Used as an index to the route and the chronicle; the chronicle itself was not read.",
-        "zh": "仅作路线和编年史的索引；编年史原文未读。"
+        "en": "Used as an index to the route and the chronicle; the chronicle itself was not read. Cited as summarised by Wikipedia.",
+        "zh": "仅作路线和编年史的索引；编年史原文未读。按维基百科的概括引用。"
       }
     },
     {
@@ -816,8 +812,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
       "note": {
-        "en": "Wikipedia only; the works it cites (Nicolle 2000, Akbar 2002, Runciman 1965) were not read.",
-        "zh": "只读到维基百科；它引用的著作（尼科尔 2000、阿克巴尔 2002、朗西曼 1965）未读到。"
+        "en": "Wikipedia only; the works it cites (Nicolle 2000, Akbar 2002, Runciman 1965) were not read. Cited as summarised by Wikipedia. Both ends of the 50,000–80,000 range come from this article.",
+        "zh": "只读到维基百科；它引用的著作（尼科尔 2000、阿克巴尔 2002、朗西曼 1965）未读到。按维基百科的概括引用。5 万到 8 万这个区间的两端都出自这一条目。"
       }
     },
     {
@@ -828,8 +824,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Ottoman_invasion_of_Otranto",
       "note": {
-        "en": "Wikipedia only; the article also gives 12,000 killed in the capture, a figure this topic does not use.",
-        "zh": "只读到维基百科；条目还写攻城时死 1.2 万人，本主题不采用这个数字。"
+        "en": "Wikipedia only; the article also gives 12,000 killed in the capture, a figure this topic does not use. The 800 is also given by the Church's canonisation [S402].",
+        "zh": "只读到维基百科；条目还写攻城时死 1.2 万人，本主题不采用这个数字。800 人一说也见于教会的封圣 [S402]。"
       }
     },
     {
@@ -852,8 +848,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Expulsion_of_Jews_from_Spain",
       "note": {
-        "en": "Wikipedia only; Kamen's and Pérez's works were not read. Both ends of the range come from this article.",
-        "zh": "只读到维基百科；卡门和佩雷斯的著作未读到。区间两端都出自这一条目。"
+        "en": "Wikipedia only; Kamen's and Pérez's works were not read. Both ends of the range come from this article. Cited as summarised by Wikipedia.",
+        "zh": "只读到维基百科；卡门和佩雷斯的著作未读到。区间两端都出自这一条目。按维基百科的概括引用。"
       }
     },
     {
@@ -864,8 +860,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Moriscos",
       "note": {
-        "en": "Wikipedia only; Lapeyre and Lynch were not read.",
-        "zh": "只读到维基百科；拉佩尔和林奇的著作未读到。"
+        "en": "Wikipedia only; Lapeyre and Lynch were not read. Cited as summarised by Wikipedia. Both ends of the 275,000–300,000 range are Lapeyre's, as given in this article.",
+        "zh": "只读到维基百科；拉佩尔和林奇的著作未读到。按维基百科的概括引用。27.5 万到 30 万这个区间的两端都是拉佩尔的估计，据这一条目。"
       }
     },
     {
@@ -876,8 +872,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs",
       "note": {
-        "en": "Wikipedia only; the works it cites (Overy, Turner) were not read.",
-        "zh": "只读到维基百科；它引用的著作（奥弗里、特纳）未读到。"
+        "en": "Wikipedia only; the works it cites (Overy, Turner) were not read. Cited as summarised by Wikipedia.",
+        "zh": "只读到维基百科；它引用的著作（奥弗里、特纳）未读到。按维基百科的概括引用。"
       }
     },
     {
@@ -888,8 +884,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529)",
       "note": {
-        "en": "Wikipedia only; Turnbull and Duffy were not read. The towns between Constantinople and Osijek on the map route are the main stops of the old military road, not given by this source.",
-        "zh": "只读到维基百科；特恩布尔和达菲的著作未读到。地图路线上君士坦丁堡到奥西耶克之间的城镇是古代军道上的主要站点，不是这一来源给出的。"
+        "en": "Wikipedia only; Turnbull and Duffy were not read. The towns between Constantinople and Osijek on the map route are the main stops of the old military road, not given by this source. Cited as summarised by Wikipedia.",
+        "zh": "只读到维基百科；特恩布尔和达菲的著作未读到。地图路线上君士坦丁堡到奥西耶克之间的城镇是古代军道上的主要站点，不是这一来源给出的。按维基百科的概括引用。"
       }
     },
     {
@@ -936,8 +932,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
       "note": {
-        "en": "Wikipedia only; the eyewitness Tomé Lopes and the chronicler Gaspar Correia, on whom it relies for 1502, were not read.",
-        "zh": "只读到维基百科；它所依据的 1502 年目击者托梅·洛佩斯和编年史家加斯帕尔·科雷亚的原文未读到。"
+        "en": "Wikipedia only; the eyewitness Tomé Lopes and the chronicler Gaspar Correia, on whom it relies for 1502, were not read. Cited as summarised by Wikipedia.",
+        "zh": "只读到维基百科；它所依据的 1502 年目击者托梅·洛佩斯和编年史家加斯帕尔·科雷亚的原文未读到。按维基百科的概括引用。"
       }
     },
     {
@@ -948,8 +944,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)",
       "note": {
-        "en": "Wikipedia only; Albuquerque's letters (Cartas) and the Malay Annals were not read. Other accounts give larger Portuguese forces (1,500 Portuguese and 800 allies, Giovanni da Empoli).",
-        "zh": "只读到维基百科；阿尔布克尔克书信集和《马来纪年》未读到。另有记载给出更大的葡萄牙兵力（乔瓦尼·达恩波利：葡萄牙人 1,500、盟军 800）。"
+        "en": "Wikipedia only; Albuquerque's letters (Cartas) and the Malay Annals were not read. Other accounts give larger Portuguese forces (1,500 Portuguese and 800 allies, Giovanni da Empoli). Cited as summarised by Wikipedia.",
+        "zh": "只读到维基百科；阿尔布克尔克书信集和《马来纪年》未读到。另有记载给出更大的葡萄牙兵力（乔瓦尼·达恩波利：葡萄牙人 1,500、盟军 800）。按维基百科的概括引用。"
       }
     },
     {
@@ -966,7 +962,11 @@
         "en": "Alexander Koch, Chris Brierley, Mark M. Maslin and Simon L. Lewis, 'Earth system impacts of the European arrival and Great Dying in the Americas after 1492', Quaternary Science Reviews 207 (2019), 13–36 (open access): from 119 regional estimates, a population of 60.5 million in the Americas before 1492 (interquartile range 44.8–78.2 million); epidemics removed 90% (87–92%) of the Indigenous population over the next century; earlier estimates range from about 40 million (Clark 1967) to 112 million (Dobyns); diseases together with warfare and slavery; in 1520 a single smallpox epidemic killed an estimated 30–50% of the Indigenous population of Mexico.",
         "zh": "亚历山大·科赫、克里斯·布赖尔利、马克·马斯林、西蒙·刘易斯《欧洲人到来与 1492 年后美洲“大死亡”对地球系统的影响》，《第四纪科学评论》第 207 卷（2019），第 13—36 页（开放获取）：根据 119 个地区估计，1492 年前美洲人口约 6,050 万（四分位区间 4,480 万至 7,820 万）；此后一个世纪，疫病使原住民人口减少 90%（87%—92%）；以往估计从约 4,000 万（克拉克，1967）到 1.12 亿（多宾斯）不等；原因是疫病，加上战争和奴役；1520 年的一场天花估计夺去墨西哥 30%—50% 原住民的生命。"
       },
-      "url": "https://eprints.whiterose.ac.uk/id/eprint/154711/1/1-s2.0-S0277379118307261-main.pdf"
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/154711/1/1-s2.0-S0277379118307261-main.pdf",
+      "note": {
+        "en": "All the ranges (45–78 million, 40–112 million, 30–50 per cent) are as reported in this review; the 40 and 112 million ends are Clark's and Dobyns's earlier estimates.",
+        "zh": "各个区间（4,500 万到 7,800 万、4,000 万到 1.12 亿、30% 到 50%）都据这篇综述；4,000 万和 1.12 亿两端分别是克拉克和多宾斯较早的估计。"
+      }
     },
     {
       "id": "S216",
@@ -996,8 +996,8 @@
       },
       "url": "https://daily.jstor.org/the-violent-history-behind-nutmeg/",
       "note": {
-        "en": "Winn's article was not read; the figures are as given by JSTOR Daily.",
-        "zh": "温的论文未读到；数字按 JSTOR Daily 的说法。"
+        "en": "Winn's article was not read; the figures are as given by JSTOR Daily. Both ends of the 13,000–15,000 range come from this article.",
+        "zh": "温的论文未读到；数字按 JSTOR Daily 的说法。1.3 万到 1.5 万这个区间的两端都出自这篇文章。"
       }
     },
     {
@@ -1114,6 +1114,66 @@
       "note": {
         "en": "Wikipedia only; used for the dashed route of the Armada and its strength. Dates are New Style.",
         "zh": "只读到维基百科；用于无敌舰队的虚线航线和兵力。日期为新历。"
+      }
+    },
+    {
+      "id": "S400",
+      "text": {
+        "en": "Itinerarium Peregrinorum et Gesta Regis Ricardi, book 4, chapter 4, translated by James A. Brundage, The Crusades: A Documentary History (Marquette University Press, 1962), pp. 183–184, Internet Medieval Sourcebook (Fordham University), 'Richard I massacres prisoners after taking Acre': Richard 'ordered that two thousand seven hundred of the vanquished Turkish hostages be led out of the city and decapitated'; the editor dates the killing to 20 August 1191, the decision to 16 August.",
+        "zh": "《朝圣者行程与理查国王事迹》第 4 卷第 4 章，詹姆斯·布伦戴奇英译，《十字军：文献史》（马凯特大学出版社，1962），第 183—184 页，福特汉姆大学“中世纪资料库”：理查“下令把 2,700 名被征服的突厥人质带出城外斩首”；编者把处决定在 1191 年 8 月 20 日，决定是 8 月 16 日作出的。"
+      },
+      "url": "https://sourcebooks.web.fordham.edu/source/1191hostages.asp",
+      "note": {
+        "en": "A crusader chronicle, written on the side of the man who gave the order; Muslim accounts give about 3,000 (see [S115]).",
+        "zh": "十字军一方的编年史，站在下令者一边；穆斯林方面的记载约为 3,000 人（见 [S115]）。"
+      }
+    },
+    {
+      "id": "S401",
+      "text": {
+        "en": "The Chronicles of Froissart, translated by John Bourchier, Lord Berners, edited and reduced into one volume by G. C. Macaulay (Globe edition, Macmillan), chapter 283, 'Sack of Limoges, 1370 (Sept. 19)', on the Internet Archive: the prince 'took no heed' of those who knelt for mercy, 'for more than three thousand men, women and children were slain and beheaded that day'.",
+        "zh": "《傅华萨编年史》，伯纳斯勋爵约翰·布希耶英译，G. C. 麦考利编为一卷本（麦克米伦“环球版”），第 283 章《利摩日之劫，1370 年 9 月 19 日》，互联网档案馆：亲王对跪地求饶的人“毫不理会”，“那一天有三千多名男女老幼被杀、被斩首”。"
+      },
+      "url": "https://archive.org/stream/chroniclesoffroi00froiuoft/chroniclesoffroi00froiuoft_djvu.txt",
+      "note": {
+        "en": "Froissart wrote years later and was not there; modern estimates are much lower (see [S119]).",
+        "zh": "傅华萨是多年后写的，本人不在场；现代估计要低得多（见 [S119]）。"
+      }
+    },
+    {
+      "id": "S402",
+      "text": {
+        "en": "Vatican Radio, 'Pope canonizes hundreds of Italian martyrs, Colombian and Mexican nuns', 13 May 2013: on 12 May 2013 Pope Francis canonised Antonio Primaldo and 812 of his companions, killed by Ottoman forces at Otranto in 1480 after they refused to give up their faith.",
+        "zh": "梵蒂冈电台《教宗封数百名意大利殉道者及哥伦比亚、墨西哥修女为圣》，2013 年 5 月 13 日：2013 年 5 月 12 日，教宗方济各把安东尼奥·普里马尔多和他的 812 名同伴封为圣人，他们 1480 年在奥特朗托因拒绝放弃信仰被奥斯曼军队杀害。"
+      },
+      "url": "https://www.archivioradiovaticana.va/storico/2013/05/13/pope_canonizes_hundreds_of_italian_martyrs,_columbian_and_mexican_nuns/in2-691716",
+      "note": {
+        "en": "The Church's count is 813 (Primaldo and 812 companions), usually rounded to 800; the date of the executions is from [S202].",
+        "zh": "教会的统计是 813 人（普里马尔多和 812 名同伴），通常取整为 800 人；处决的日期见 [S202]。"
+      }
+    },
+    {
+      "id": "S403",
+      "text": {
+        "en": "Ibn al-Athir, The Complete History (al-Kamil fi'l-ta'rikh, written about 1230), on the Frankish capture of Jerusalem, translated in F. Gabrieli, Arab Historians of the Crusades, trans. E. J. Costello (Routledge and Kegan Paul, 1984), as excerpted in 'Muslim Accounts of the Conquest of Jerusalem' (Martha Carlin, University of Wisconsin–Milwaukee course site): 'In the Masjid al-Aqsa the Franks slaughtered more than 70,000 people'; Ibn al-Qalanisi, the Damascus chronicler, gives no number.",
+        "zh": "伊本·阿西尔《全史》（约 1230 年写成）记法兰克人攻占耶路撒冷，据加布里埃利编《十字军时代的阿拉伯史家》（科斯特洛英译，劳特利奇出版社，1984）的译文，见威斯康星大学密尔沃基分校玛莎·卡林的课程网页《穆斯林对攻占耶路撒冷的记载》：“法兰克人在阿克萨清真寺杀死了七万多人”；大马士革编年史家伊本·盖拉尼西没有给出数字。"
+      },
+      "url": "https://sites.uwm.edu/carlin/?p=1017",
+      "note": {
+        "en": "Written about 130 years after 1099, far from Jerusalem; historians think the figure far too high for a city of that size (see [S112]).",
+        "zh": "写于 1099 年约 130 年后、远离耶路撒冷；历史学家认为，对那样规模的城市来说这个数字太高（见 [S112]）。"
+      }
+    },
+    {
+      "id": "S404",
+      "text": {
+        "en": "Nils Franke, Rechtsextremismus: Exkursionsbegleiter Sachsenhain (Förderverein Ökologische Freiwilligendienste, Berlin, 2022): the National Socialists built at Verden a cult site whose 4,500 large stones were to commemorate 4,500 executed Saxons; Himmler, Rosenberg and Darré chose the site in 1934, although it is certain the executions did not happen there; it was inaugurated on 21 June 1935; whether 4,500 people were in fact executed 'is historically not proven'; since 1950 the site has belonged to the Protestant Church and has been used by far-right groups.",
+        "zh": "尼尔斯·弗兰克《右翼极端主义：萨克森林参观指南》（生态志愿服务促进会，柏林，2022）：纳粹在费尔登修了一处祭祀场所，用 4,500 块大石头纪念 4,500 名被处决的萨克森人；希姆莱、罗森贝格和达雷 1934 年选定地点，尽管可以肯定处决并不发生在那里；1935 年 6 月 21 日落成；究竟是否真有 4,500 人被处决，“在历史上并未得到证明”；1950 年起这里归新教会所有，也一再被极右翼团体利用。"
+      },
+      "url": "https://vielfalt-mediathek.de/wp-content/uploads/2024/12/Rechtsextremismus_Exkursionsbegleiter-Sachsenhain_Naturschutz-gegen-Rechtsextremismus.pdf",
+      "note": {
+        "en": "An educational guide by a historian, read in German; it counts the stones as a target number ('4,500 were meant to be there').",
+        "zh": "一位历史学者写的教育读物，读的是德文原文；它说 4,500 是预定的石头数目（“应当有 4,500 块”）。"
       }
     },
     {

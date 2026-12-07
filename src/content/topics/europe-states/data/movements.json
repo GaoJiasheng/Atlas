@@ -170,6 +170,256 @@
     "certainty": "approximate"
   },
   {
+    "id": "umayyad-iberia-711-route",
+    "from": "0711-04",
+    "to": "0712",
+    "holder": "al-andalus",
+    "kind": "land",
+    "linger": "0732",
+    "label": {
+      "en": "Tariq ibn Ziyad: Ceuta to Toledo (approximate)",
+      "zh": "塔里克·伊本·齐亚德：从休达到托莱多（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -5.32,
+          35.89
+        ],
+        [
+          -5.35,
+          36.14
+        ],
+        [
+          -5.45,
+          36.13
+        ],
+        [
+          -5.92,
+          36.3
+        ],
+        [
+          -5.93,
+          36.46
+        ],
+        [
+          -4.78,
+          37.88
+        ],
+        [
+          -4.02,
+          39.86
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "vikings-seine-911",
+    "from": "0841",
+    "to": "0911",
+    "holder": "scandinavian-kingdoms",
+    "kind": "sea",
+    "linger": "0960",
+    "label": {
+      "en": "Viking route to the Seine and Normandy (approximate)",
+      "zh": "维京人前往塞纳河与诺曼底的航路（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          10.0,
+          57.0
+        ],
+        [
+          8.0,
+          55.5
+        ],
+        [
+          4.5,
+          53.5
+        ],
+        [
+          2.0,
+          51.2
+        ],
+        [
+          0.2,
+          49.6
+        ],
+        [
+          0.11,
+          49.48
+        ],
+        [
+          1.1,
+          49.44
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "varangians-kyiv-882",
+    "from": "0862",
+    "to": "0882",
+    "holder": "kyivan-rus",
+    "kind": "land",
+    "linger": "0988",
+    "label": {
+      "en": "From the Varangians to the Greeks: Baltic to Kyiv (approximate)",
+      "zh": "从瓦良格到希腊之路：波罗的海到基辅（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          18.0,
+          59.3
+        ],
+        [
+          24.0,
+          59.8
+        ],
+        [
+          30.3,
+          59.9
+        ],
+        [
+          32.3,
+          60.0
+        ],
+        [
+          31.27,
+          58.52
+        ],
+        [
+          31.4,
+          57.5
+        ],
+        [
+          31.9,
+          54.78
+        ],
+        [
+          30.95,
+          51.55
+        ],
+        [
+          30.52,
+          50.45
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "norse-atlantic-1021",
+    "from": "0870",
+    "to": "1021",
+    "holder": "norway",
+    "kind": "sea",
+    "linger": "1066",
+    "label": {
+      "en": "Norse voyages: Norway, Iceland, Greenland, Newfoundland (approximate)",
+      "zh": "北欧人的航行：挪威、冰岛、格陵兰、纽芬兰（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          5.3,
+          60.4
+        ],
+        [
+          -6.8,
+          62.0
+        ],
+        [
+          -21.9,
+          64.1
+        ],
+        [
+          -45.5,
+          61.15
+        ],
+        [
+          -52.0,
+          58.0
+        ],
+        [
+          -55.53,
+          51.6
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "first-crusade-route",
+    "from": "1097-05",
+    "to": "1099-07-15",
+    "holder": "france",
+    "kind": "land",
+    "linger": "1110",
+    "label": {
+      "en": "First Crusade: Constantinople to Jerusalem (approximate)",
+      "zh": "第一次十字军：从君士坦丁堡到耶路撒冷（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          28.98,
+          41.01
+        ],
+        [
+          29.72,
+          40.43
+        ],
+        [
+          30.53,
+          39.78
+        ],
+        [
+          32.5,
+          37.87
+        ],
+        [
+          34.05,
+          37.5
+        ],
+        [
+          36.93,
+          37.58
+        ],
+        [
+          36.16,
+          36.2
+        ],
+        [
+          36.68,
+          35.65
+        ],
+        [
+          35.84,
+          34.44
+        ],
+        [
+          35.5,
+          33.9
+        ],
+        [
+          35.23,
+          31.78
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
     "id": "ottoman-vienna-1529",
     "from": "1529-05-10",
     "to": "1529-09-27",
