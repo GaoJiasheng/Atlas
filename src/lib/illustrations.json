@@ -1518,5 +1518,105 @@
       "02769aaaa9752000",
       "0000000000000000"
     ]
+  },
+  "west-asia-states": {
+    "mask": [
+      "0000000000000000",
+      "0000058510000000",
+      "00006fffea520000",
+      "0001dffffffea200",
+      "0005fffffffff800",
+      "0006fffffffff900",
+      "02adfffffffff910",
+      "0bffffffffffffb0",
+      "1efffffeceffff60",
+      "0bfffffb9cdffa00",
+      "02cfffeefddff600",
+      "00148fffeefea300",
+      "00007eefffff4000",
+      "000012bf9fc41000",
+      "0000004406500000",
+      "0000000000000000"
+    ]
+  },
+  "africa-states": {
+    "mask": [
+      "0000000000000000",
+      "0002663000000000",
+      "000affc000000000",
+      "004dffe613554100",
+      "02dffffecffffc10",
+      "07fffffffffffe30",
+      "08fffffffefef900",
+      "05ffffffd3d69a00",
+      "00bfffffa1c44d20",
+      "002aeead61d41d50",
+      "04c9211721e41730",
+      "1cfb9a2001b4bf70",
+      "023afe8ca5dcadb1",
+      "000575dfc5ef9110",
+      "0000016620242000",
+      "0000000000000000"
+    ]
+  },
+  "americas-states": {
+    "mask": [
+      "0000000000000000",
+      "0000005ba0000000",
+      "000139ffa1880000",
+      "000bffffddfb0000",
+      "004ffffffff50000",
+      "03dfffffffa00000",
+      "08fffffffea73000",
+      "07ffffffecffe600",
+      "05eeffffffffff40",
+      "047deb8effffffb0",
+      "02cfffcdffffffd2",
+      "09fb69fdefffffd1",
+      "1efedefd8efffc50",
+      "0aeeedb6739bb600",
+      "0179320030000000",
+      "0000000000000000"
+    ]
+  },
+  "russia-north-asia-states": {
+    "mask": [
+      "0000000000000000",
+      "00148aa930476200",
+      "05dfffffc7523810",
+      "1dffffffe3010550",
+      "1effffff93ae6640",
+      "1dffffffdeffff40",
+      "1dffffffffffff90",
+      "1dffffffffffffd1",
+      "1dffffffffffffe2",
+      "05bcdc7cffffffd1",
+      "01655628ffffff90",
+      "018e77945beca510",
+      "00bd3755877ac300",
+      "003202116506f900",
+      "0000000011004300",
+      "0000000000000000"
+    ]
+  },
+  "oceania-states": {
+    "mask": [
+      "0000011000000000",
+      "0003adeb40000000",
+      "004effffe4000210",
+      "02dffffffd204c20",
+      "07ffffffff75ee20",
+      "09ffffffffddfe30",
+      "03efffffffffff60",
+      "008fffffffffff50",
+      "009dfffcbfffff90",
+      "04adfffeafffff90",
+      "098ffffffffffe30",
+      "015ffffffffdde30",
+      "001bfffffffa1520",
+      "000279dffff50000",
+      "0000004adc700000",
+      "0000000010000000"
+    ]
   }
 }
