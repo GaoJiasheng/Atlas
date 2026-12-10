@@ -1,32 +1,104 @@
 ---
-# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
-# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
-# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
 id: background
 order: 0
 kind: background
-title: { en: "Background", zh: "背景" }
+title: { en: "Background: an ocean of islands", zh: "背景：岛屿之海" }
 sensitive: false
 state:
-  camera: { center: [20, 25], zoom: 1.6 }
-  layers: [base, control]
+  time: "-1500"
+  camera: { center: [170, -12], zoom: 2.3 }
+  layers: [base, control, movements, battles, sites]
+  highlight: [site-sahul-madjedbebe, site-bismarck-lapita]
+  index: [site-sahul-madjedbebe, site-kuk-swamp, site-meriam, site-gadigal, site-anangu, site-bismarck-lapita]
   summary:
-    en: "One sentence: what a reader needs to know before chapter 01."
-    zh: "一句话：读第 01 章之前需要知道什么。"
-  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
+    en: "Oceania is one continent and many thousands of islands in the largest ocean on Earth. People reached Australia and New Guinea tens of thousands of years ago; much later, voyagers from Island Southeast Asia sailed out to the farthest islands."
+    zh: "大洋洲是地球上最大的海洋里的一块大陆和成千上万座岛屿。几万年前就有人到达澳大利亚和新几内亚；很久以后，来自东南亚岛屿的航海者又驶向最遥远的岛屿。"
   note:
-    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
-    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+    en: "This topic follows the peoples, kingdoms, colonies and states of Oceania from about 1500 BCE to the end of 2025, telling first what the people of the islands did and thought, and then what outsiders did. Colours on the map show who actually controlled a place at that date, not who claimed it or who had the right to it; colonies are coloured by the power that ruled them, and their names and status are written in the labels. Before 1700 the map has no coloured areas at all, because there are no reliable data for the extent of Islander societies: blank does not mean empty. Aboriginal and Torres Strait Islander peoples are shown by points at named places, never by boundaries. Borders of settler colonies before about 1890, and of inland areas no colonial government reached, are approximate and drawn dashed. Dates are shown as years. Numbers are rounded and each has a source; where sources disagree, a range is given with a source for each end. Events are written up to 31 December 2025."
+    zh: "本主题讲大洋洲各民族、王国、殖民地和国家从约公元前 1500 年到 2025 年底的变迁，每一章先讲岛上的人做了什么、怎么看，再讲外来者。地图上的颜色表示某一时刻一个地方实际由谁控制，不表示谁宣称拥有、谁有权拥有；殖民地按统治它的国家上色，名称和地位写在标注里。1700 年以前地图上没有任何着色的区域，因为没有可靠的资料能画出岛民社会的范围：空白不等于无人。澳大利亚原住民和托雷斯海峡岛民的民族只用有名字的地点表示，不画边界。1890 年前后以前的定居殖民地边界，以及殖民政府管不到的内陆，都只是大致范围，画成虚线。日期只显示年份。数字取整，每个数字都有来源；来源不一致时列出区间，两端各注来源。本主题写到 2025 年 12 月 31 日为止。"
+  beats:
+    - t: "-1500"
+      camera: { center: [170, -12], zoom: 2.3 }
+      highlight: [site-bismarck-lapita, site-sahul-madjedbebe]
+      caption:
+        en: "The Pacific: Australia and New Guinea in the west, thousands of islands to the east. The map has no coloured areas yet; the names Melanesia, Micronesia and Polynesia were given by a French navigator in 1832."
+        zh: "太平洋：西边是澳大利亚和新几内亚，东边是成千上万座岛屿。地图上还没有着色的区域；美拉尼西亚、密克罗尼西亚、波利尼西亚这些名字，是一位法国航海家在 1832 年起的。"
+    - t: "-1500"
+      camera: { center: [139, -10], zoom: 3.6 }
+      highlight: [site-sahul-madjedbebe, site-kuk-swamp]
+      caption:
+        en: "Sahul: in the ice ages Australia and New Guinea were one land. People lived at Madjedbebe in Arnhem Land tens of thousands of years ago, and began farming at Kuk in the New Guinea highlands about 10,000 years ago."
+        zh: "萨胡尔：冰期时澳大利亚和新几内亚连成一片。几万年前已有人住在阿纳姆地的马杰贝贝；约 1 万年前，新几内亚高地的库克开始有了农业。"
+    - t: "-1500"
+      camera: { center: [138, -22], zoom: 3.3 }
+      highlight: [site-meriam, site-anangu, site-gadigal]
+      caption:
+        en: "Three of the many peoples of Aboriginal Australia and the Torres Strait: the Meriam of Mer, Anangu at Uluru and the Gadigal at Sydney Harbour. Each point marks a place in their Country, not a border."
+        zh: "澳大利亚原住民和托雷斯海峡众多民族中的三个：梅尔岛的梅里亚姆人、乌鲁鲁的阿南古人、悉尼港的加迪加尔人。每个点标的是他们 Country 里的一个地方，不是边界。"
+    - t: "-1500"
+      camera: { center: [162, -8], zoom: 3.4 }
+      highlight: [site-bismarck-lapita]
+      caption:
+        en: "From New Guinea to the end of the Solomon Islands, each island can be seen from the next: Near Oceania. Beyond lies Remote Oceania, where voyagers had to sail out of sight of land. The first did so about 3,000 years ago."
+        zh: "从新几内亚到所罗门群岛的尽头，岛与岛彼此望得见，这是近大洋洲。再往外是远大洋洲，航海者必须驶出看不见陆地的海域。约 3000 年前，第一批人做到了。"
 ---
 
 <Lang en>
 
-The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+Oceania is the Pacific's world of land: the continent of Australia, the great island of New Guinea, Aotearoa New Zealand and thousands of smaller islands. The Pacific itself covers more than <Num s="S1">30%</Num> of the Earth's surface. In 1832 the French navigator Dumont d'Urville divided its islands into Melanesia, Micronesia and Polynesia. The names are still used, though he drew them up as a ranking of peoples by their looks. The Tongan writer Epeli Hau'ofa argued in 1993 that Oceania should be seen not as tiny islands in a distant sea but as a sea of islands, joined rather than divided by the ocean.
+
+In the ice ages the sea was lower, and Australia, New Guinea and Tasmania formed one land, <Term id="sahul">Sahul</Term> (the older story of the continent is in <TopicLink slug="continental-drift" ch="breaking-apart">Continental drift</TopicLink>). People crossed the sea to it from Southeast Asia. Tools at Madjedbebe in Arnhem Land have been dated to about <Num s="S2">65,000</Num> years ago; other archaeologists think the evidence points to less than about <Num s="S3">50,000</Num> years. Their descendants are the Aboriginal and Torres Strait Islander peoples: many peoples with their own languages, each with its own <Term id="country-aboriginal">Country</Term>. In the New Guinea highlands, people at Kuk were tending plants about <Num s="S4">10,000</Num> years ago, one of the places in the world where farming began on its own.
+
+Much later, about <Num s="S7">5,000</Num> years ago, speakers of <Term id="austronesian">Austronesian languages</Term> began to spread by sea from Taiwan. One branch went west, as far as Madagascar (see <TopicLink slug="africa-states">Africa</TopicLink>); the islands they passed through are the subject of <TopicLink slug="southeast-asia-states" ch="background">Southeast Asia</TopicLink>. Another branch went east into the Pacific, which is where chapter 01 begins.
+
+<More title={{ en: "65,000 years or 50,000?", zh: "6.5 万年还是 5 万年？" }}>
+
+At Madjedbebe, a rock shelter on Mirarr Country in western Arnhem Land, a team led by Chris Clarkson dated layers of sand holding stone tools, grinding stones and ground ochre. They measured when the sand grains were last exposed to sunlight, a method called optical dating, and concluded that people began living there about <Num s="S2">65,000</Num> years ago. Other archaeologists, among them James O'Connell, argue that tools can sink through sand over time, so the deepest tools may be younger than the sand around them; they think an age of more than <Num s="S3">50,000</Num> years for the site is unlikely. Both sides agree that Aboriginal people have lived in Australia for tens of thousands of years.
+
+</More>
+
+<More title={{ en: "Country, and why the map does not draw it", zh: "Country：为什么地图上不画它" }}>
+
+In Aboriginal English, Country means much more than land. It is a people's place together with its law, its stories, its plants, animals and waters, and the kin who look after it. Each people of Aboriginal Australia and the Torres Strait has its own Country, and where one ends and another begins is set by each people's own law and knowledge.
+
+There is no published map of these Countries that the peoples themselves have agreed to and that may be freely reused, so this topic does not draw their edges. Instead, the peoples named in the chapters, such as the Meriam of Mer, Anangu at Uluru and the Gadigal at Sydney Harbour, are marked by points at named places. A point means only that this place lies in that people's Country.
+
+</More>
+
+<More title={{ en: "Reading the map across the date line", zh: "跨越日界线读地图" }}>
+
+The 180° meridian runs through the middle of the Pacific, between Fiji and Samoa. On this map you can drag straight across it: Australia and New Guinea lie to the west, and Hawaiʻi, Tahiti and Rapa Nui to the east, where longitudes are counted west of Greenwich. The International Date Line mostly follows the 180° meridian but bends around island groups so that each country keeps one date. Kiribati, whose islands lie on both sides, moved the date line far to the east in 1994, so its easternmost islands are now the first places on Earth to start each new day (<FlyTo preset="marshall-kiribati">Marshall Islands and Kiribati</FlyTo>).
+
+</More>
 
 </Lang>
 
 <Lang zh>
 
-背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+大洋洲是太平洋上的陆地世界：澳大利亚大陆、新几内亚大岛、奥特亚罗瓦新西兰，还有成千上万座小岛。太平洋本身覆盖地球表面的 <Num s="S1">30%</Num> 以上。1832 年，法国航海家迪蒙·迪维尔把这些岛屿分为美拉尼西亚、密克罗尼西亚和波利尼西亚。这些名字沿用至今，不过他当初是按外貌给各民族排等级才这样分的。汤加作家埃佩利·哈欧法在 1993 年提出，不该把大洋洲看成“远海里的小岛”，而应看成一片“岛屿之海”：大海把岛屿连在一起，而不是把它们隔开。
+
+冰期海平面较低，澳大利亚、新几内亚和塔斯马尼亚连成一块陆地，叫<Term id="sahul">萨胡尔古陆</Term>（这块大陆更古老的故事，见<TopicLink slug="continental-drift" ch="breaking-apart">大陆漂移</TopicLink>主题）。人们从东南亚渡海来到这里。阿纳姆地马杰贝贝遗址的石器测年约为 <Num s="S2">6.5 万</Num>年前；也有考古学家认为，证据指向的是不到约 <Num s="S3">5 万</Num>年前。这些最早居民的后代，就是澳大利亚原住民和托雷斯海峡岛民：许多个民族，各说各的语言，各有自己的 <Term id="country-aboriginal">Country</Term>。在新几内亚高地的库克，约 <Num s="S4">1 万</Num>年前人们已在照料作物，这里是世界上独立发明农业的地方之一。
+
+很久以后，约 <Num s="S7">5000</Num> 年前，说<Term id="austronesian">南岛语</Term>的人开始从台湾经海路向外扩散。一支向西，一直到达马达加斯加（见<TopicLink slug="africa-states">非洲</TopicLink>主题）；他们经过的岛屿，见<TopicLink slug="southeast-asia-states" ch="background">东南亚</TopicLink>主题。另一支向东驶入太平洋，第 01 章就从这里讲起。
+
+<More title={{ en: "65,000 years or 50,000?", zh: "6.5 万年还是 5 万年？" }}>
+
+马杰贝贝是阿纳姆地西部米拉尔人 Country 里的一处岩棚。克里斯·克拉克森带领的团队测定了埋着石器、磨石和研磨过的赭石的沙层：他们用光释光测年法，测出沙粒最后一次见到阳光的时间，结论是人类约在 <Num s="S2">6.5 万</Num>年前开始在这里生活。詹姆斯·奥康奈尔等考古学家则认为，石器会随着时间在沙里慢慢下沉，最深处的石器可能比周围的沙年轻；他们认为这个遗址超过 <Num s="S3">5 万</Num>年的说法不大可能成立。双方都同意：原住民在澳大利亚已经生活了几万年。
+
+</More>
+
+<More title={{ en: "Country, and why the map does not draw it", zh: "Country：为什么地图上不画它" }}>
+
+在原住民英语里，Country 的意思远不止“土地”。它是一个民族的地方，连同其中的法律、故事、动植物和水域，还有照看它的亲人。澳大利亚原住民和托雷斯海峡岛民的每个民族都有自己的 Country，一片 Country 在哪里结束、另一片从哪里开始，由各民族自己的法律和知识确定。
+
+目前没有一张得到各民族认可、又能自由使用的 Country 地图，所以本主题不画它们的边界，只把章节里提到的民族，比如梅尔岛的梅里亚姆人、乌鲁鲁的阿南古人、悉尼港的加迪加尔人，标成有名字的地点。一个点只表示：这个地方在这个民族的 Country 里。
+
+</More>
+
+<More title={{ en: "Reading the map across the date line", zh: "跨越日界线读地图" }}>
+
+180° 经线从太平洋中间穿过，在斐济和萨摩亚之间。这张地图可以一直横着拖过去：西边是澳大利亚和新几内亚，东边是夏威夷、塔希提和拉帕努伊，那里的经度从格林尼治往西数。国际日期变更线大体沿着 180° 经线，但会绕开群岛，让每个国家只用一个日期。基里巴斯的岛屿分布在经线两侧，1994 年它把日期变更线大幅东移，最东边的岛屿从此成为地球上最早迎来新一天的地方（<FlyTo preset="marshall-kiribati">马绍尔群岛与基里巴斯</FlyTo>）。
+
+</More>
 
 </Lang>

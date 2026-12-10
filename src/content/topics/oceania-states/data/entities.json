@@ -1,1 +1,325 @@
-[]
+[
+  {
+    "id": "hawaii-kingdom",
+    "name": {
+      "en": "Kingdom of Hawaiʻi",
+      "zh": "夏威夷王国"
+    },
+    "bloc": "neutral",
+    "joined": "1811",
+    "left": "1900",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "tonga",
+    "name": {
+      "en": "Tonga",
+      "zh": "汤加"
+    },
+    "bloc": "neutral",
+    "joined": "1872",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "fiji-kingdom",
+    "name": {
+      "en": "Fiji (Bau confederacy and Kingdom)",
+      "zh": "斐济诸王国联盟—斐济王国"
+    },
+    "bloc": "neutral",
+    "joined": "1872",
+    "left": "1886",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "samoa-kingdom",
+    "name": {
+      "en": "Kingdom of Samoa",
+      "zh": "萨摩亚王国"
+    },
+    "bloc": "neutral",
+    "joined": "1889"
+  },
+  {
+    "id": "kingitanga",
+    "name": {
+      "en": "The King Country under the Kīngitanga",
+      "zh": "国王运动控制的国王领地"
+    },
+    "bloc": "neutral",
+    "joined": "1864"
+  },
+  {
+    "id": "spain",
+    "name": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "left": "1900",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "britain",
+    "name": {
+      "en": "Britain",
+      "zh": "英国"
+    },
+    "bloc": "neutral",
+    "joined": "1811",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "france",
+    "name": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "bloc": "neutral",
+    "joined": "1872",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "germany",
+    "name": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "bloc": "neutral",
+    "joined": "1886",
+    "left": "1922",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "usa",
+    "name": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "bloc": "neutral",
+    "joined": "1900",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "japan",
+    "name": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "bloc": "neutral",
+    "joined": "1922",
+    "left": "1962",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "netherlands",
+    "name": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "bloc": "neutral",
+    "joined": "1840",
+    "left": "1975",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "chile",
+    "name": {
+      "en": "Chile",
+      "zh": "智利"
+    },
+    "bloc": "neutral",
+    "joined": "1900",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "new-hebrides-condominium",
+    "name": {
+      "en": "Anglo-French New Hebrides",
+      "zh": "英法共管新赫布里底"
+    },
+    "bloc": "neutral",
+    "joined": "1914",
+    "left": "1980",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "australia",
+    "name": {
+      "en": "Australia",
+      "zh": "澳大利亚"
+    },
+    "bloc": "neutral",
+    "joined": "1914",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "new-zealand",
+    "name": {
+      "en": "New Zealand",
+      "zh": "新西兰"
+    },
+    "bloc": "neutral",
+    "joined": "1914",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "samoa",
+    "name": {
+      "en": "Samoa",
+      "zh": "萨摩亚"
+    },
+    "bloc": "neutral",
+    "joined": "1962",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "nauru",
+    "name": {
+      "en": "Nauru",
+      "zh": "瑙鲁"
+    },
+    "bloc": "neutral",
+    "joined": "1975",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "fiji",
+    "name": {
+      "en": "Fiji",
+      "zh": "斐济"
+    },
+    "bloc": "neutral",
+    "joined": "1975",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "papua-new-guinea",
+    "name": {
+      "en": "Papua New Guinea",
+      "zh": "巴布亚新几内亚"
+    },
+    "bloc": "neutral",
+    "joined": "1975",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "solomon-islands",
+    "name": {
+      "en": "Solomon Islands",
+      "zh": "所罗门群岛"
+    },
+    "bloc": "neutral",
+    "joined": "1980",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "tuvalu",
+    "name": {
+      "en": "Tuvalu",
+      "zh": "图瓦卢"
+    },
+    "bloc": "neutral",
+    "joined": "1980",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "kiribati",
+    "name": {
+      "en": "Kiribati",
+      "zh": "基里巴斯"
+    },
+    "bloc": "neutral",
+    "joined": "1980",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "vanuatu",
+    "name": {
+      "en": "Vanuatu",
+      "zh": "瓦努阿图"
+    },
+    "bloc": "neutral",
+    "joined": "1980",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "marshall-islands",
+    "name": {
+      "en": "Marshall Islands",
+      "zh": "马绍尔群岛"
+    },
+    "bloc": "neutral",
+    "joined": "1994",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "micronesia-fsm",
+    "name": {
+      "en": "Federated States of Micronesia",
+      "zh": "密克罗尼西亚联邦"
+    },
+    "bloc": "neutral",
+    "joined": "1994",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "palau",
+    "name": {
+      "en": "Palau",
+      "zh": "帕劳"
+    },
+    "bloc": "neutral",
+    "joined": "1994",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "cook-islands",
+    "name": {
+      "en": "Cook Islands",
+      "zh": "库克群岛"
+    },
+    "bloc": "neutral",
+    "joined": "1975",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "niue",
+    "name": {
+      "en": "Niue",
+      "zh": "纽埃"
+    },
+    "bloc": "neutral",
+    "joined": "1975",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "indonesia",
+    "name": {
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+    },
+    "bloc": "neutral",
+    "joined": "1975",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "voyagers",
+    "name": {
+      "en": "Pacific voyagers",
+      "zh": "太平洋航海者"
+    },
+    "bloc": "neutral",
+    "joined": "-1500"
+  },
+  {
+    "id": "peru",
+    "name": {
+      "en": "Peru",
+      "zh": "秘鲁"
+    },
+    "bloc": "neutral",
+    "joined": "1862"
+  }
+]

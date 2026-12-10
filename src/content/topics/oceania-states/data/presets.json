@@ -1,3 +1,200 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": "oceania",
+      "label": {
+        "en": "Oceania",
+        "zh": "大洋洲"
+      },
+      "camera": {
+        "center": [
+          170,
+          -12
+        ],
+        "zoom": 2.3
+      }
+    },
+    {
+      "id": "australia-continent",
+      "label": {
+        "en": "Australia",
+        "zh": "澳大利亚"
+      },
+      "camera": {
+        "center": [
+          134,
+          -26.5
+        ],
+        "zoom": 3.6
+      }
+    },
+    {
+      "id": "tasmania",
+      "label": {
+        "en": "Tasmania",
+        "zh": "塔斯马尼亚"
+      },
+      "camera": {
+        "center": [
+          146.6,
+          -42
+        ],
+        "zoom": 6.2
+      }
+    },
+    {
+      "id": "aotearoa",
+      "label": {
+        "en": "Aotearoa NZ",
+        "zh": "新西兰"
+      },
+      "camera": {
+        "center": [
+          172.5,
+          -41
+        ],
+        "zoom": 4.8
+      }
+    },
+    {
+      "id": "hawaii",
+      "label": {
+        "en": "Hawaiʻi",
+        "zh": "夏威夷"
+      },
+      "camera": {
+        "center": [
+          -157.4,
+          20.5
+        ],
+        "zoom": 6.2
+      }
+    },
+    {
+      "id": "melanesia",
+      "label": {
+        "en": "Melanesia",
+        "zh": "美拉尼西亚"
+      },
+      "camera": {
+        "center": [
+          160,
+          -11
+        ],
+        "zoom": 3.6
+      }
+    },
+    {
+      "id": "new-guinea-solomons",
+      "label": {
+        "en": "New Guinea & Solomons",
+        "zh": "新几内亚与所罗门"
+      },
+      "camera": {
+        "center": [
+          150,
+          -6.5
+        ],
+        "zoom": 4.4
+      }
+    },
+    {
+      "id": "new-caledonia-vanuatu",
+      "label": {
+        "en": "New Caledonia & Vanuatu",
+        "zh": "新喀里多尼亚与瓦努阿图"
+      },
+      "camera": {
+        "center": [
+          167,
+          -18.5
+        ],
+        "zoom": 5.2
+      }
+    },
+    {
+      "id": "fiji-tonga-samoa",
+      "label": {
+        "en": "Fiji, Tonga, Samoa",
+        "zh": "斐济、汤加、萨摩亚"
+      },
+      "camera": {
+        "center": [
+          -178,
+          -17
+        ],
+        "zoom": 5.0
+      }
+    },
+    {
+      "id": "micronesia",
+      "label": {
+        "en": "Micronesia",
+        "zh": "密克罗尼西亚"
+      },
+      "camera": {
+        "center": [
+          152,
+          9
+        ],
+        "zoom": 4.0
+      }
+    },
+    {
+      "id": "marshall-kiribati",
+      "label": {
+        "en": "Marshalls & Kiribati",
+        "zh": "马绍尔与基里巴斯"
+      },
+      "camera": {
+        "center": [
+          170,
+          4.5
+        ],
+        "zoom": 4.8
+      }
+    },
+    {
+      "id": "tuvalu-tokelau",
+      "label": {
+        "en": "Tuvalu & Tokelau",
+        "zh": "图瓦卢与托克劳"
+      },
+      "camera": {
+        "center": [
+          -178.5,
+          -8.5
+        ],
+        "zoom": 5.6
+      }
+    },
+    {
+      "id": "french-polynesia",
+      "label": {
+        "en": "French Polynesia",
+        "zh": "法属波利尼西亚"
+      },
+      "camera": {
+        "center": [
+          -145,
+          -17
+        ],
+        "zoom": 4.6
+      }
+    },
+    {
+      "id": "rapa-nui",
+      "label": {
+        "en": "Rapa Nui",
+        "zh": "拉帕努伊"
+      },
+      "camera": {
+        "center": [
+          -109.35,
+          -27.12
+        ],
+        "zoom": 7.0
+      }
+    }
+  ]
 }

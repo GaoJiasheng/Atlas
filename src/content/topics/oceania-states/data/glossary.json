@@ -1,3 +1,245 @@
 {
-  "terms": []
+  "terms": [
+    {
+      "id": "sahul",
+      "term": {
+        "en": "Sahul",
+        "zh": "萨胡尔古陆"
+      },
+      "definition": {
+        "en": "The continent formed in the ice ages, when the sea was lower, by Australia, New Guinea and Tasmania joined together. The first people to reach Australia arrived on Sahul by sea from Southeast Asia.",
+        "zh": "冰期海平面较低时，澳大利亚、新几内亚和塔斯马尼亚连成的一块大陆。最早到达澳大利亚的人，是从东南亚渡海登上萨胡尔古陆的。"
+      },
+      "see": [
+        "austronesian"
+      ]
+    },
+    {
+      "id": "austronesian",
+      "term": {
+        "en": "Austronesian languages",
+        "zh": "南岛语族"
+      },
+      "definition": {
+        "en": "A family of more than a thousand languages spoken from Taiwan and Madagascar to Hawaiʻi and Rapa Nui, including Malay, Tagalog, Fijian, Tongan, Samoan, Hawaiian and Māori. Its speakers spread from Taiwan by sea from about 5,000 years ago.",
+        "zh": "从台湾、马达加斯加一直分布到夏威夷和拉帕努伊的一个大语系，包括马来语、他加禄语、斐济语、汤加语、萨摩亚语、夏威夷语和毛利语等。说这些语言的人约 5000 年前起从台湾出发，经海路扩散。"
+      },
+      "see": [
+        "lapita",
+        "sahul"
+      ]
+    },
+    {
+      "id": "lapita",
+      "term": {
+        "en": "Lapita culture",
+        "zh": "拉皮塔文化"
+      },
+      "definition": {
+        "en": "The culture of the first people to settle Remote Oceania, about 3,300 to 2,500 years ago, named after a site in New Caledonia. It is known for pottery stamped with fine toothed patterns, found from the Bismarck Archipelago to Tonga and Samoa.",
+        "zh": "约 3300 到 2500 年前最早定居远大洋洲的人的文化，以新喀里多尼亚的一处遗址命名，以压印细密齿纹的陶器著称，从俾斯麦群岛到汤加、萨摩亚都有发现。"
+      },
+      "see": [
+        "austronesian",
+        "wayfinding"
+      ]
+    },
+    {
+      "id": "wayfinding",
+      "term": {
+        "en": "Wayfinding",
+        "zh": "星路导航"
+      },
+      "definition": {
+        "en": "Navigating the open ocean without instruments, by the rising and setting points of stars, the sun, the swells, winds, clouds and birds, usually in double-hulled sailing canoes. Navigators keep track of the canoe's position in their heads.",
+        "zh": "不用仪器在大洋上导航：看星辰升落的方位、太阳、涌浪、风、云和海鸟，通常驾驶双体帆船；领航员在脑中随时推算船的位置。"
+      },
+      "see": [
+        "lapita"
+      ]
+    },
+    {
+      "id": "ariki",
+      "term": {
+        "en": "Ariki, aliʻi (chiefs)",
+        "zh": "酋长（ariki / aliʻi）"
+      },
+      "definition": {
+        "en": "In Polynesian societies, the high-ranking chiefs who inherit their rank through descent from senior ancestors and gods: ariki in Māori and many other languages, aliʻi in Hawaiian, aliʻi or matai titles in Samoa. Not every Pacific society had chiefs: many in New Guinea were led by 'big men' who earned influence.",
+        "zh": "波利尼西亚社会里凭血统继承地位、被认为是高贵祖先和神的后代的大酋长：毛利语等许多语言叫 ariki，夏威夷语叫 aliʻi，萨摩亚有 aliʻi 和 matai 等头衔。并不是所有太平洋社会都有酋长：新几内亚的许多社会由靠本事赢得影响力的“大人物”领导。"
+      },
+      "see": [
+        "wayfinding"
+      ]
+    },
+    {
+      "id": "country-aboriginal",
+      "term": {
+        "en": "Country",
+        "zh": "Country（原住民的“国土”）"
+      },
+      "definition": {
+        "en": "In Aboriginal English, a people's land together with its law, kin, stories, plants, animals and waters. Each Aboriginal and Torres Strait Islander people has its own Country, and its edges are set by that people's own law.",
+        "zh": "原住民英语里的 Country，指一个民族的土地，连同其中的法律、亲属、故事、动植物和水域。澳大利亚原住民和托雷斯海峡岛民的每个民族都有自己的 Country，边界由各民族自己的法律确定。"
+      },
+      "see": [
+        "terra-nullius"
+      ]
+    },
+    {
+      "id": "terra-nullius",
+      "term": {
+        "en": "Terra nullius",
+        "zh": "无主地（terra nullius）"
+      },
+      "definition": {
+        "en": "Latin for 'land belonging to no one'. Britain treated Australia in law as if no one owned it, so it signed no treaties with Aboriginal and Torres Strait Islander peoples. The High Court of Australia rejected the idea in the Mabo case of 1992.",
+        "zh": "拉丁文“不属于任何人的土地”。英国在法律上把澳大利亚当作无人拥有的土地，因此没有与原住民和托雷斯海峡岛民签订任何条约。1992 年澳大利亚高等法院在马博案中否定了这一说法。"
+      },
+      "see": [
+        "country-aboriginal",
+        "te-tiriti"
+      ]
+    },
+    {
+      "id": "te-tiriti",
+      "term": {
+        "en": "Te Tiriti o Waitangi (Treaty of Waitangi)",
+        "zh": "《怀唐伊条约》（Te Tiriti o Waitangi）"
+      },
+      "definition": {
+        "en": "The treaty of 6 February 1840 between the British Crown and Māori rangatira (chiefs). The English text has the chiefs cede sovereignty; the Māori text, which almost all signed, grants the Queen kāwanatanga (governorship) and guarantees the chiefs tino rangatiratanga (full authority) over their lands and treasures.",
+        "zh": "1840 年 2 月 6 日英王与毛利酋长签订的条约。英文本说酋长们把主权让给英王；几乎所有人签的毛利文本，给英王的是 kāwanatanga（治理权），并保证酋长们对土地和珍宝的 tino rangatiratanga（完全的权威）。"
+      },
+      "see": [
+        "terra-nullius"
+      ]
+    },
+    {
+      "id": "raupatu",
+      "term": {
+        "en": "Raupatu (land confiscation)",
+        "zh": "没收土地（raupatu）"
+      },
+      "definition": {
+        "en": "The Māori word for the confiscation of land by the New Zealand government after the wars of the 1860s, under the New Zealand Settlements Act 1863. Since the 1990s the Crown has apologised and paid compensation to several iwi under Treaty of Waitangi settlements.",
+        "zh": "毛利语，指新西兰政府在 1860 年代战争之后依据《1863 年新西兰定居法》没收毛利人土地。1990 年代起，英王通过《怀唐伊条约》和解向多个部族道歉并作出赔偿。"
+      }
+    },
+    {
+      "id": "blackbirding",
+      "term": {
+        "en": "Blackbirding",
+        "zh": "黑鸟贸易"
+      },
+      "definition": {
+        "en": "Taking Pacific Islanders to work on plantations in Queensland, Fiji, New Caledonia, Samoa and Peru by trickery or force, from the 1860s to the early 1900s. Some labourers signed contracts willingly; many others were lured or kidnapped, and historians disagree about the proportions.",
+        "zh": "1860 年代至 20 世纪初，用诱骗或强迫手段把太平洋岛民运到昆士兰、斐济、新喀里多尼亚、萨摩亚和秘鲁的种植园做工。有的劳工是自愿签约的，更多人是被诱骗或绑架的，历史学家对比例有争论。"
+      },
+      "see": [
+        "protectorate"
+      ]
+    },
+    {
+      "id": "protectorate",
+      "term": {
+        "en": "Protectorate",
+        "zh": "保护国"
+      },
+      "definition": {
+        "en": "A territory whose own ruler stays in place while a stronger state controls its foreign affairs and often much more. Tahiti (1842), Tonga (1900–1970) and the British Solomon Islands were protectorates, with very different amounts of local self-rule.",
+        "zh": "保留本地统治者、但由强国掌管外交（往往还不止外交）的地方。塔希提（1842）、汤加（1900—1970）和英属所罗门群岛都是保护国，本地自治的程度差别很大。"
+      },
+      "see": [
+        "condominium",
+        "mandate"
+      ]
+    },
+    {
+      "id": "condominium",
+      "term": {
+        "en": "Condominium",
+        "zh": "共管地"
+      },
+      "definition": {
+        "en": "A territory ruled jointly by two states. The New Hebrides (now Vanuatu) was an Anglo-French condominium from 1906 to 1980, with British and French officials, police, courts and schools side by side.",
+        "zh": "由两个国家共同统治的领土。新赫布里底（今瓦努阿图）1906 至 1980 年是英法共管地，英法两套官员、警察、法院和学校并存。"
+      },
+      "see": [
+        "protectorate"
+      ]
+    },
+    {
+      "id": "mandate",
+      "term": {
+        "en": "League of Nations mandate",
+        "zh": "国际联盟委任统治"
+      },
+      "definition": {
+        "en": "After the First World War the League of Nations gave the former German colonies to the victors to govern on its behalf (1920–1945). In the Pacific these were 'C' mandates, ruled almost as part of the governing country: Japan's South Seas Mandate, Australia's New Guinea, New Zealand's Western Samoa and Nauru.",
+        "zh": "第一次世界大战后，国际联盟把原德国殖民地交给战胜国代为治理（1920—1945）。太平洋的都是“丙类”委任统治地，几乎当作受任国的一部分来统治：日本的南洋群岛、澳大利亚的新几内亚、新西兰的西萨摩亚和瑙鲁。"
+      },
+      "see": [
+        "trust-territory"
+      ]
+    },
+    {
+      "id": "trust-territory",
+      "term": {
+        "en": "UN trust territory",
+        "zh": "联合国托管地"
+      },
+      "definition": {
+        "en": "After 1945 most mandates became United Nations trust territories, to be prepared for self-government or independence. The islands of Micronesia were a 'strategic' trust run by the United States from 1947 until Palau's independence in 1994.",
+        "zh": "1945 年后，多数委任统治地改为联合国托管地，目标是让它们走向自治或独立。密克罗尼西亚诸岛是由美国管理的“战略”托管地，从 1947 年持续到 1994 年帕劳独立。"
+      },
+      "see": [
+        "mandate",
+        "free-association"
+      ]
+    },
+    {
+      "id": "free-association",
+      "term": {
+        "en": "Free association",
+        "zh": "自由联系"
+      },
+      "definition": {
+        "en": "A status in which a self-governing country chooses to share some powers, often defence and citizenship, with a larger state. The Cook Islands and Niue are in free association with New Zealand; the Marshall Islands, the Federated States of Micronesia and Palau have Compacts of Free Association with the United States.",
+        "zh": "一种地位：自治的国家选择与一个较大的国家分享部分权力，通常是国防和国籍。库克群岛和纽埃与新西兰自由联系；马绍尔群岛、密克罗尼西亚联邦和帕劳与美国订有《自由联系协定》。"
+      },
+      "see": [
+        "trust-territory",
+        "self-determination-referendum"
+      ]
+    },
+    {
+      "id": "exclusive-economic-zone",
+      "term": {
+        "en": "Exclusive economic zone (EEZ)",
+        "zh": "专属经济区"
+      },
+      "definition": {
+        "en": "The sea out to 200 nautical miles from a country's coast, where under the 1982 UN Convention on the Law of the Sea it alone may fish and mine. Because they are spread over so much ocean, small island states have some of the largest zones in the world.",
+        "zh": "依照 1982 年《联合国海洋法公约》，一国海岸向外 200 海里以内的海域，只有该国可以在其中捕鱼和开采资源。小岛国的岛屿散布在广阔的海面上，所以拥有世界上最大的专属经济区之一。"
+      },
+      "see": [
+        "free-association"
+      ]
+    },
+    {
+      "id": "self-determination-referendum",
+      "term": {
+        "en": "Self-determination referendum",
+        "zh": "自决公投"
+      },
+      "definition": {
+        "en": "A vote in which the people of a territory choose its future status, such as independence, free association or staying with the governing state. Examples in this topic: New Caledonia (2018, 2020, 2021), Bougainville (2019) and Tokelau (2006, 2007).",
+        "zh": "由一块领土上的人民投票决定其未来地位的公投，选项如独立、自由联系或继续留在原统治国。本主题的例子：新喀里多尼亚（2018、2020、2021）、布干维尔（2019）、托克劳（2006、2007）。"
+      },
+      "see": [
+        "free-association"
+      ]
+    }
+  ]
 }

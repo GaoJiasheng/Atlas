@@ -1,1 +1,799 @@
-[]
+[
+  {
+    "id": "lapita-voyages",
+    "from": "-1350",
+    "to": "-0850",
+    "holder": "voyagers",
+    "kind": "sea",
+    "linger": "-0500",
+    "label": {
+      "en": "Lapita voyages, Bismarck Archipelago to Tonga and Samoa (approximate)",
+      "zh": "拉皮塔人的远航：从俾斯麦群岛到汤加、萨摩亚（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          153.67,
+          -4.29
+        ],
+        [
+          155.6,
+          -6.6
+        ],
+        [
+          160.0,
+          -9.4
+        ],
+        [
+          165.9,
+          -10.7
+        ],
+        [
+          167.2,
+          -15.5
+        ],
+        [
+          168.32,
+          -17.73
+        ],
+        [
+          177.4,
+          -17.9
+        ],
+        [
+          -178.8,
+          -18.6
+        ],
+        [
+          -175.12,
+          -21.13
+        ],
+        [
+          -173.8,
+          -18.0
+        ],
+        [
+          -171.8,
+          -13.85
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "east-polynesia-voyages-hawaii",
+    "from": "1150",
+    "to": "1200",
+    "holder": "voyagers",
+    "kind": "sea",
+    "linger": "1300",
+    "label": {
+      "en": "Voyages from the Society Islands to Hawaiʻi (approximate)",
+      "zh": "从社会群岛到夏威夷的远航（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -151.44,
+          -16.83
+        ],
+        [
+          -147.0,
+          -12.0
+        ],
+        [
+          -140.1,
+          -8.9
+        ],
+        [
+          -144.0,
+          -2.0
+        ],
+        [
+          -149.0,
+          7.0
+        ],
+        [
+          -153.5,
+          15.0
+        ],
+        [
+          -155.5,
+          19.6
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "east-polynesia-voyages-rapa-nui",
+    "from": "1150",
+    "to": "1200",
+    "holder": "voyagers",
+    "kind": "sea",
+    "linger": "1300",
+    "label": {
+      "en": "Voyages from the Society Islands to Rapa Nui (approximate)",
+      "zh": "从社会群岛到拉帕努伊的远航（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -151.44,
+          -16.83
+        ],
+        [
+          -145.0,
+          -18.5
+        ],
+        [
+          -134.95,
+          -23.12
+        ],
+        [
+          -130.1,
+          -25.07
+        ],
+        [
+          -120.0,
+          -26.5
+        ],
+        [
+          -109.35,
+          -27.1
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "east-polynesia-voyages-aotearoa",
+    "from": "1230",
+    "to": "1280",
+    "holder": "voyagers",
+    "kind": "sea",
+    "linger": "1350",
+    "label": {
+      "en": "Voyages from the Society Islands to Aotearoa (approximate)",
+      "zh": "从社会群岛到奥特亚罗瓦的远航（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -151.44,
+          -16.83
+        ],
+        [
+          -159.78,
+          -21.23
+        ],
+        [
+          -168.0,
+          -25.5
+        ],
+        [
+          -177.9,
+          -29.25
+        ],
+        [
+          178.0,
+          -33.0
+        ],
+        [
+          175.5,
+          -35.6
+        ],
+        [
+          176.9,
+          -37.7
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "magellan-1521",
+    "from": "1520-11-28",
+    "to": "1521-03-16",
+    "holder": "spain",
+    "kind": "sea",
+    "linger": "1522",
+    "label": {
+      "en": "Magellan's ships cross the Pacific (approximate)",
+      "zh": "麦哲伦船队横渡太平洋（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -74.5,
+          -52.6
+        ],
+        [
+          -77.0,
+          -40.0
+        ],
+        [
+          -85.0,
+          -28.0
+        ],
+        [
+          -110.0,
+          -16.0
+        ],
+        [
+          -140.0,
+          -12.0
+        ],
+        [
+          -170.0,
+          -2.0
+        ],
+        [
+          170.0,
+          8.0
+        ],
+        [
+          144.66,
+          13.3
+        ],
+        [
+          125.6,
+          11.0
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "tasman-1642",
+    "from": "1642-11-24",
+    "to": "1643-02",
+    "holder": "netherlands",
+    "kind": "sea",
+    "linger": "1650",
+    "label": {
+      "en": "Tasman's voyage: Tasmania, Aotearoa, Tonga, Fiji (approximate)",
+      "zh": "塔斯曼的航行：塔斯马尼亚、奥特亚罗瓦、汤加、斐济（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          145.0,
+          -41.9
+        ],
+        [
+          145.9,
+          -43.6
+        ],
+        [
+          147.9,
+          -43.1
+        ],
+        [
+          160.0,
+          -42.0
+        ],
+        [
+          170.5,
+          -42.5
+        ],
+        [
+          172.85,
+          -40.75
+        ],
+        [
+          174.8,
+          -39.5
+        ],
+        [
+          172.1,
+          -34.15
+        ],
+        [
+          -178.0,
+          -28.0
+        ],
+        [
+          -175.2,
+          -21.1
+        ],
+        [
+          -179.5,
+          -17.0
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "cook-1768-1771",
+    "from": "1769-01-20",
+    "to": "1770-08-22",
+    "holder": "britain",
+    "kind": "sea",
+    "linger": "1779",
+    "label": {
+      "en": "Cook's first Pacific voyage, Endeavour (approximate)",
+      "zh": "库克第一次太平洋航行，“奋进号”（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -67.3,
+          -56.0
+        ],
+        [
+          -100.0,
+          -40.0
+        ],
+        [
+          -138.0,
+          -19.0
+        ],
+        [
+          -149.49,
+          -17.5
+        ],
+        [
+          -151.44,
+          -16.83
+        ],
+        [
+          -160.0,
+          -28.0
+        ],
+        [
+          178.02,
+          -38.67
+        ],
+        [
+          174.2,
+          -41.1
+        ],
+        [
+          172.7,
+          -40.5
+        ],
+        [
+          160.0,
+          -39.0
+        ],
+        [
+          149.3,
+          -37.8
+        ],
+        [
+          151.226,
+          -34.004
+        ],
+        [
+          153.5,
+          -28.0
+        ],
+        [
+          145.25,
+          -15.46
+        ],
+        [
+          142.4,
+          -10.73
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "first-fleet-1787",
+    "from": "1787-11-13",
+    "to": "1788-01-26",
+    "holder": "britain",
+    "kind": "sea",
+    "strength": 1400,
+    "linger": "1800",
+    "label": {
+      "en": "The First Fleet, Cape Town to Sydney Cove (approximate)",
+      "zh": "第一舰队：从开普敦到悉尼湾（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          18.42,
+          -33.92
+        ],
+        [
+          40.0,
+          -40.0
+        ],
+        [
+          80.0,
+          -42.0
+        ],
+        [
+          115.0,
+          -43.0
+        ],
+        [
+          140.0,
+          -44.5
+        ],
+        [
+          147.5,
+          -44.0
+        ],
+        [
+          151.226,
+          -34.004
+        ],
+        [
+          151.211,
+          -33.858
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "british-waikato-1863",
+    "from": "1863-07-12",
+    "to": "1864-04-02",
+    "holder": "britain",
+    "kind": "land",
+    "strength": 14000,
+    "linger": "1865-06",
+    "label": {
+      "en": "British and colonial troops: Auckland to Ōrākau (approximate)",
+      "zh": "英军与殖民地部队：奥克兰至奥拉考（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          174.76,
+          -36.85
+        ],
+        [
+          174.84,
+          -36.95
+        ],
+        [
+          174.95,
+          -37.1
+        ],
+        [
+          175.02,
+          -37.25
+        ],
+        [
+          175.07,
+          -37.32
+        ],
+        [
+          175.13,
+          -37.43
+        ],
+        [
+          175.15,
+          -37.67
+        ],
+        [
+          175.33,
+          -38.01
+        ],
+        [
+          175.4,
+          -38.06
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "blackbirding-routes",
+    "from": "1863-06",
+    "to": "1863-08-17",
+    "holder": "britain",
+    "kind": "sea",
+    "linger": "1904",
+    "label": {
+      "en": "Labour ships: New Hebrides and Loyalty Islands to Brisbane (approximate)",
+      "zh": "劳工船：新赫布里底和洛亚蒂群岛至布里斯班（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          169.3,
+          -19.5
+        ],
+        [
+          168.0,
+          -21.5
+        ],
+        [
+          167.25,
+          -20.9
+        ],
+        [
+          163.0,
+          -24.0
+        ],
+        [
+          158.0,
+          -26.0
+        ],
+        [
+          153.6,
+          -27.1
+        ],
+        [
+          153.03,
+          -27.47
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "blackbirding-fiji",
+    "from": "1865-07-05",
+    "to": "1865-09",
+    "holder": "britain",
+    "kind": "sea",
+    "linger": "1911",
+    "label": {
+      "en": "Labour ships: New Hebrides to Fiji (approximate)",
+      "zh": "劳工船：新赫布里底至斐济（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          167.2,
+          -15.5
+        ],
+        [
+          168.3,
+          -17.7
+        ],
+        [
+          171.5,
+          -17.9
+        ],
+        [
+          175.5,
+          -17.8
+        ],
+        [
+          178.0,
+          -17.6
+        ],
+        [
+          178.83,
+          -17.68
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "peru-raids-1862",
+    "from": "1862-09",
+    "to": "1863-06",
+    "holder": "peru",
+    "kind": "sea",
+    "linger": "1866",
+    "label": {
+      "en": "Peruvian slave ships: Callao to Polynesia and back (approximate)",
+      "zh": "秘鲁奴隶船：卡亚俄至波利尼西亚再返回（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -77.15,
+          -12.05
+        ],
+        [
+          -95.0,
+          -20.0
+        ],
+        [
+          -109.43,
+          -27.15
+        ],
+        [
+          -140.0,
+          -23.0
+        ],
+        [
+          -169.92,
+          -19.06
+        ],
+        [
+          -171.76,
+          -13.83
+        ],
+        [
+          -171.8,
+          -9.2
+        ],
+        [
+          -179.19,
+          -8.52
+        ],
+        [
+          -160.0,
+          -12.0
+        ],
+        [
+          -120.0,
+          -15.0
+        ],
+        [
+          -77.15,
+          -12.05
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "us-central-pacific-1943",
+    "from": "1943-11-20",
+    "to": "1944-07-21",
+    "holder": "usa",
+    "kind": "sea",
+    "linger": "1945-09-02",
+    "label": {
+      "en": "US central Pacific advance: Tarawa to Guam (approximate)",
+      "zh": "美军中太平洋推进：塔拉瓦至关岛（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          172.98,
+          1.35
+        ],
+        [
+          171.2,
+          4.5
+        ],
+        [
+          167.73,
+          8.72
+        ],
+        [
+          162.3,
+          11.45
+        ],
+        [
+          152.0,
+          13.5
+        ],
+        [
+          145.75,
+          15.18
+        ],
+        [
+          144.79,
+          13.44
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "nauruans-chuuk-1943",
+    "from": "1943-06-30",
+    "to": "1943-08-16",
+    "holder": "japan",
+    "kind": "sea",
+    "strength": 1200,
+    "linger": "1946-01",
+    "label": {
+      "en": "Nauruans shipped to Truk (Chuuk) (approximate)",
+      "zh": "瑙鲁人被运往特鲁克（楚克）（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          166.93,
+          -0.53
+        ],
+        [
+          163.0,
+          2.5
+        ],
+        [
+          158.0,
+          5.5
+        ],
+        [
+          151.85,
+          7.42
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "banabans-rabi-1945",
+    "from": "1945-12",
+    "to": "1945-12-15",
+    "holder": "britain",
+    "kind": "sea",
+    "strength": 703,
+    "linger": "1947",
+    "label": {
+      "en": "Banabans moved to Rabi Island, Fiji (approximate)",
+      "zh": "巴纳巴人被迁往斐济拉比岛（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          169.53,
+          -0.86
+        ],
+        [
+          172.5,
+          -6.0
+        ],
+        [
+          176.0,
+          -11.0
+        ],
+        [
+          179.5,
+          -15.5
+        ],
+        [
+          -179.98,
+          -16.45
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "bikini-exodus-1946",
+    "from": "1946-03",
+    "to": "1946-04",
+    "holder": "usa",
+    "kind": "sea",
+    "strength": 167,
+    "linger": "1948-03",
+    "label": {
+      "en": "Bikini people moved to Rongerik (approximate)",
+      "zh": "比基尼人被迁往朗格里克（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          165.38,
+          11.6
+        ],
+        [
+          166.4,
+          11.5
+        ],
+        [
+          167.45,
+          11.35
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  }
+]

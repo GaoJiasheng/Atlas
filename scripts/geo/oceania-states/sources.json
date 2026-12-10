@@ -1,5 +1,4 @@
 {
-  "_comment": "Placeholders to edit: pipeline.plannedKeyframes (how many control keyframes the spec lists) and pipeline.focus (boxes [w,s,e,n] the chapters zoom into; the default is Europe). Datasets, ohm sets, svg/raster maps and keyframes are filled in step by step (skill atlas-history-topic, references/geo-runbook.md).",
   "datasets": {
     "cshapes": {
       "ref": "G1",
@@ -9,26 +8,5668 @@
       "page": "https://icr.ethz.ch/data/cshapes/",
       "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
       "license": "CC BY-NC-SA 4.0",
-      "role": "sovereign and colonial base borders on each keyframe date"
+      "role": "colonial units, New Guinea partition lines, Australia, New Zealand, Fiji, New Caledonia, French Polynesia, Solomons, Hawaii and Rapa Nui on K5–K14"
+    },
+    "cliopatria": {
+      "ref": "G2",
+      "title": "Cliopatria v0.2.2 (Seshat Global History Databank), records with a polygon in Oceania",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "file": "cliopatria-oceania.geojson",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "author": "Seshat Global History Databank (data paper doi:10.1038/s41597-025-04516-9)",
+      "license": "CC BY 4.0",
+      "role": "K1–K4: Spanish Guam, British settled area in Australia and New Zealand, Kingdom of Hawaiʻi, Dutch claim in western New Guinea"
+    },
+    "ohm": {
+      "ref": "G3",
+      "title": "OpenHistoricalMap administrative relations in Oceania (Overpass tag and bounding-box exports, 2026-12-11)",
+      "url": "https://overpass-api.openhistoricalmap.org/api/interpreter",
+      "file": "ohm-bb.json",
+      "page": "https://www.openhistoricalmap.org/copyright",
+      "author": "OpenHistoricalMap contributors",
+      "license": "CC0",
+      "role": "holder and date of every island unit (relation ids in step notes); geometry not used"
+    },
+    "ne-countries": {
+      "ref": "G4",
+      "title": "Natural Earth 1:10m Admin 0 – Countries (de facto), v5.1",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "file": "ne_10m_admin_0_countries.geojson",
+      "page": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "author": "Natural Earth",
+      "license": "public domain",
+      "role": "island outlines of every island unit; all of K15"
+    },
+    "ne-admin1": {
+      "ref": "G5",
+      "title": "Natural Earth 1:10m Admin 1 – States, Provinces",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "file": "ne_10m_admin_1_states_provinces.geojson",
+      "page": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "author": "Natural Earth",
+      "license": "public domain",
+      "role": "western New Guinea (Papua, Papua Barat), Bougainville, war-time provinces of K9–K10"
+    },
+    "ne-disputed": {
+      "ref": "G6",
+      "title": "Natural Earth 1:10m Admin 0 – Breakaway, Disputed Areas",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-breakaway-disputed-areas/",
+      "file": "ne_10m_admin_0_disputed_areas.geojson",
+      "page": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "author": "Natural Earth",
+      "license": "public domain",
+      "role": "Matthew and Hunter, Swains, Wake on K15 (labels)"
+    },
+    "coast-land": {
+      "ref": "G7",
+      "title": "Natural Earth 1:50m land (public/geo/land-50m.json) plus the 1:10m islands it lacks (world-atlas land-10m.json)",
+      "url": "https://github.com/topojson/world-atlas",
+      "file": "coast-land.geojson",
+      "page": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "author": "Natural Earth; world-atlas (Mike Bostock)",
+      "license": "public domain (world-atlas ISC)",
+      "role": "coast the control areas are clipped to (pipeline.coast.land)"
+    },
+    "pd-pacific-1942": {
+      "ref": "G8",
+      "title": "Pacific War – Micronesia, Melanesia and New Guinea 1941–42 (Japanese centrifugal offensive, map 12)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Pacific_War_-_Micronesia%2C_Melanesia_and_New_Guinea_1941-42_-_Map.jpg",
+      "file": "pacific-1941-42-usma.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pacific_War_-_Micronesia,_Melanesia_and_New_Guinea_1941-42_-_Map.jpg",
+      "author": "US Military Academy, Department of History",
+      "license": "public domain (US Government work)",
+      "role": "dates only: Japanese landings Dec 1941 – Apr 1942 (K9, K10)"
+    },
+    "pd-new-guinea": {
+      "ref": "G9",
+      "title": "The New Guinea Area – Allied Advance (American Military History, map AMH-43)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_New_Guinea_Area_-_Allied_Advance_%28AMH-43%29.jpg",
+      "file": "new-guinea-amh43.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_New_Guinea_Area_-_Allied_Advance_(AMH-43).jpg",
+      "author": "US Army Center of Military History",
+      "license": "public domain (US Government work)",
+      "role": "dates only: Allied advance Aug 1942 – Sep 1944 (K9, K10)"
+    },
+    "ww2-k12": {
+      "ref": "G10",
+      "title": "Atlas topic ww2, control keyframe K12 (1945-09-02)",
+      "url": "src/content/topics/ww2/data/control.json",
+      "file": "ww2-k12.geojson",
+      "page": "scripts/geo/ww2/SOURCES-GEO.md",
+      "author": "Atlas (ww2 map ledger)",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "which Micronesian islands were still Japanese-held on K10 (holders only; island outlines from G4)"
+    },
+    "shepherd-1923": {
+      "ref": "G11",
+      "title": "W. R. Shepherd, Historical Atlas (1923), 'Australia and New Zealand 1788–1911'",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Australia_shepherd_1923.jpg",
+      "file": "shepherd-1923-australia.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Australia_shepherd_1923.jpg",
+      "author": "William R. Shepherd",
+      "license": "public domain",
+      "role": "check view of K2–K5"
+    },
+    "loc-oceania-1982": {
+      "ref": "G12",
+      "title": "Oceania (US Central Intelligence Agency, 1982; Library of Congress 2011586137)",
+      "url": "https://commons.wikimedia.org/wiki/File:Oceania._LOC_2011586137.jpg",
+      "file": "loc-oceania-1982.jpg",
+      "page": "https://www.loc.gov/item/2011586137/",
+      "author": "United States Central Intelligence Agency",
+      "license": "public domain",
+      "role": "check view of K12–K14"
+    },
+    "parts": {
+      "ref": "G4",
+      "title": "Geometry of every step, resolved by build-keyframes.ts from G1, G2, G4, G5, G6",
+      "url": "scripts/geo/oceania-states/build-keyframes.ts",
+      "file": "parts.geojson",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "compose input (sources per step in `src`)"
     }
   },
   "ohm": {},
   "svg": {},
   "raster": {},
-  "keyframes": [],
+  "keyframes": [
+    {
+      "id": "K1",
+      "t": "1700",
+      "method": "Cliopatria v0.2.2 record valid in 1700 (Spanish Empire, its Mariana part), unchanged; approximate.",
+      "steps": [
+        {
+          "note": "Cliopatria: Spanish Empire 1700–1701, Mariana part",
+          "holder": "spain",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K1/0"
+            }
+          },
+          "label": {
+            "en": "Guam (Spanish)",
+            "zh": "关岛（西班牙）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "marianas",
+          "center": [
+            145,
+            15
+          ],
+          "zoom": 5.5
+        }
+      ]
+    },
+    {
+      "id": "K2",
+      "t": "1811",
+      "method": "Cliopatria v0.2.2 records valid in 1811 (Kingdom of Hawaiʻi, British Colonial Empire in Australia, Spanish Empire in the Marianas), unchanged; approximate.",
+      "steps": [
+        {
+          "note": "Cliopatria: Spanish Empire 1811, Mariana part",
+          "holder": "spain",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K2/0"
+            }
+          },
+          "label": {
+            "en": "Guam (Spanish)",
+            "zh": "关岛（西班牙）"
+          }
+        },
+        {
+          "note": "Cliopatria: British Colonial Empire 1811, Australian parts",
+          "holder": "britain",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K2/1"
+            }
+          },
+          "label": {
+            "en": "New South Wales and Van Diemen's Land (British penal colonies; settled area)",
+            "zh": "新南威尔士与范迪门地（英国流放犯殖民地；已定居的范围）"
+          }
+        },
+        {
+          "note": "Cliopatria: Kingdom of Hawaiʻi 1811–1819",
+          "holder": "hawaii-kingdom",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K2/2"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "australia",
+          "center": [
+            146,
+            -37
+          ],
+          "zoom": 4.2,
+          "source": "shepherd-1923"
+        },
+        {
+          "name": "hawaii",
+          "center": [
+            -157.5,
+            20.5
+          ],
+          "zoom": 6
+        }
+      ]
+    },
+    {
+      "id": "K3",
+      "t": "1840-01-01",
+      "method": "Cliopatria v0.2.2 records valid in 1840 (British Colonial Empire in Australia and Aotearoa New Zealand, Kingdom of Hawaiʻi, Spanish Empire, Dutch East Indies in western New Guinea), unchanged; approximate.",
+      "steps": [
+        {
+          "note": "Cliopatria: Spanish Empire 1834–1852, Mariana part",
+          "holder": "spain",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K3/0"
+            }
+          },
+          "label": {
+            "en": "Guam (Spanish)",
+            "zh": "关岛（西班牙）"
+          }
+        },
+        {
+          "note": "Cliopatria: Dutch East Indies 1834–1845, New Guinea parts",
+          "holder": "netherlands",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K3/1"
+            }
+          },
+          "label": {
+            "en": "Western New Guinea (claimed by the Netherlands)",
+            "zh": "新几内亚西部（荷兰宣称）"
+          }
+        },
+        {
+          "note": "Cliopatria: British Colonial Empire 1840–1841, Australian parts",
+          "holder": "britain",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K3/2"
+            }
+          },
+          "label": {
+            "en": "British colonies in Australia (settled area)",
+            "zh": "英国在澳大利亚的殖民地（已定居的范围）"
+          }
+        },
+        {
+          "note": "Cliopatria: British Colonial Empire 1840–1841, New Zealand parts",
+          "holder": "britain",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K3/3"
+            }
+          },
+          "label": {
+            "en": "British settlements in Aotearoa New Zealand, before the Treaty of Waitangi",
+            "zh": "《怀唐伊条约》以前英国人在奥特亚罗瓦新西兰的定居点"
+          }
+        },
+        {
+          "note": "Cliopatria: Kingdom of Hawaiʻi 1820–1894",
+          "holder": "hawaii-kingdom",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K3/4"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "australia",
+          "center": [
+            146,
+            -34
+          ],
+          "zoom": 4.2,
+          "source": "shepherd-1923"
+        },
+        {
+          "name": "aotearoa",
+          "center": [
+            173,
+            -40
+          ],
+          "zoom": 4.8,
+          "source": "shepherd-1923"
+        }
+      ]
+    },
+    {
+      "id": "K4",
+      "t": "1872-01-01",
+      "method": "Australia, New Zealand, the Marianas and western New Guinea: Cliopatria v0.2.2 records valid in 1872 (approximate). Island kingdoms and colonies: Natural Earth 1:10m island outlines, holder and date from the OpenHistoricalMap relation valid on the frame date (Tonga from the 1875 relation, the earliest in OHM).",
+      "steps": [
+        {
+          "note": "Cliopatria: Spanish Empire 1865–1872, Mariana part",
+          "holder": "spain",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K4/0"
+            }
+          },
+          "label": {
+            "en": "Guam (Spanish)",
+            "zh": "关岛（西班牙）"
+          }
+        },
+        {
+          "note": "Cliopatria: Dutch East Indies 1866–1872, New Guinea parts",
+          "holder": "netherlands",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K4/1"
+            }
+          },
+          "label": {
+            "en": "Western New Guinea (claimed by the Netherlands)",
+            "zh": "新几内亚西部（荷兰宣称）"
+          }
+        },
+        {
+          "note": "Cliopatria: British Colonial Empire 1871–1872, Australian parts",
+          "holder": "britain",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K4/2"
+            }
+          },
+          "label": {
+            "en": "British colonies in Australia (area of colonial settlement)",
+            "zh": "英国在澳大利亚的殖民地（殖民定居的范围）"
+          }
+        },
+        {
+          "note": "Cliopatria: British Colonial Empire 1871–1872, New Zealand",
+          "holder": "britain",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K4/3"
+            }
+          },
+          "label": {
+            "en": "Colony of New Zealand (the Kīngitanga held the King Country, Te Rohe Pōtae, from 1864 to 1883)",
+            "zh": "新西兰殖民地（1864—1883 年国王领地 Te Rohe Pōtae 由国王运动控制）"
+          }
+        },
+        {
+          "note": "NE Pitcairn Islands; OHM r2846172 from 1838-11-30",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K4/4"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "NE Hawaiian Islands; OHM r2874796 1862–1893",
+          "holder": "hawaii-kingdom",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K4/5"
+            }
+          }
+        },
+        {
+          "note": "NE Fiji without Rotuma; OHM r2846214 Matanitu o Viti 1871-06 – 1874-10-10",
+          "holder": "fiji-kingdom",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K4/6"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Fiji (1871)",
+            "zh": "斐济王国（1871 年）"
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2846201 Kingdom of Tonga (earliest OHM relation, 1875)",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K4/7"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga",
+            "zh": "汤加王国"
+          }
+        },
+        {
+          "note": "NE New Caledonia; OHM r2874842 1864–1888",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K4/8"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French colony)",
+            "zh": "新喀里多尼亚（法国殖民地）"
+          }
+        },
+        {
+          "note": "NE Society Islands (Windward); OHM r2876350 Tahiti Protectorate 1842–1880",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K4/9"
+            }
+          },
+          "label": {
+            "en": "Tahiti (French protectorate)",
+            "zh": "塔希提（法国保护国）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "oceania",
+          "center": [
+            170,
+            -20
+          ],
+          "zoom": 3
+        },
+        {
+          "name": "australia",
+          "center": [
+            140,
+            -28
+          ],
+          "zoom": 3.4,
+          "source": "shepherd-1923"
+        }
+      ]
+    },
+    {
+      "id": "K5",
+      "t": "1886-01-01",
+      "method": "CShapes 2.0 units valid on 1 January 1886 (Australian colonies, New Zealand, Fiji, New Caledonia, German and British New Guinea, German Solomons, Dutch western New Guinea); island units from Natural Earth 1:10m, holder and date from OpenHistoricalMap relations; Spanish Micronesia from Cliopatria 1885–1889.",
+      "steps": [
+        {
+          "note": "CShapes 901–906 Australian colonies",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/0"
+            }
+          },
+          "label": {
+            "en": "British colonies in Australia: New South Wales, Victoria, Queensland, South Australia, Tasmania and Western Australia",
+            "zh": "英国在澳大利亚的殖民地：新南威尔士、维多利亚、昆士兰、南澳大利亚、塔斯马尼亚、西澳大利亚"
+          }
+        },
+        {
+          "note": "CShapes 920 New Zealand",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/1"
+            }
+          },
+          "label": {
+            "en": "Colony of New Zealand",
+            "zh": "新西兰殖民地"
+          }
+        },
+        {
+          "note": "CShapes 950 Fiji",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/2"
+            }
+          },
+          "label": {
+            "en": "Colony of Fiji (ceded 1874)",
+            "zh": "斐济殖民地（1874 年割让）"
+          }
+        },
+        {
+          "note": "CShapes 911 Papua",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/3"
+            }
+          },
+          "label": {
+            "en": "British New Guinea",
+            "zh": "英属新几内亚"
+          }
+        },
+        {
+          "note": "NE Pitcairn; OHM r2846172",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/4"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "CShapes 850 (Dutch East Indies), New Guinea part",
+          "holder": "netherlands",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/5"
+            }
+          },
+          "label": {
+            "en": "Western New Guinea (Dutch East Indies)",
+            "zh": "新几内亚西部（荷属东印度）"
+          }
+        },
+        {
+          "note": "CShapes 912 German New Guinea",
+          "holder": "germany",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/6"
+            }
+          },
+          "label": {
+            "en": "German New Guinea (Kaiser-Wilhelmsland and the Bismarck Archipelago)",
+            "zh": "德属新几内亚（威廉皇帝领与俾斯麦群岛）"
+          }
+        },
+        {
+          "note": "CShapes 9401 German Solomon Islands",
+          "holder": "germany",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/7"
+            }
+          },
+          "label": {
+            "en": "German Solomon Islands",
+            "zh": "德属所罗门群岛"
+          }
+        },
+        {
+          "note": "NE Marshall Islands; OHM r2889771 German protectorate 1885-08-29",
+          "holder": "germany",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/8"
+            }
+          },
+          "label": {
+            "en": "Marshall Islands (German protectorate, 1885)",
+            "zh": "马绍尔群岛（德国保护地，1885 年）"
+          }
+        },
+        {
+          "note": "CShapes 930 New Caledonia",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/9"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French colony)",
+            "zh": "新喀里多尼亚（法国殖民地）"
+          }
+        },
+        {
+          "note": "NE Society Islands (Windward); OHM r2876349 Tahiti Colony 1880–1889",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/10"
+            }
+          },
+          "label": {
+            "en": "Tahiti (French colony, 1880)",
+            "zh": "塔希提（法国殖民地，1880 年）"
+          }
+        },
+        {
+          "note": "NE Guam and Pohnpei: the islands of Cliopatria's Kingdom of Spain 1885–1889",
+          "holder": "spain",
+          "src": [
+            "G4",
+            "G2"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/11"
+            }
+          },
+          "label": {
+            "en": "Guam and Pohnpei (Spanish)",
+            "zh": "关岛与波纳佩（西班牙）"
+          }
+        },
+        {
+          "note": "NE Hawaiian Islands; OHM r2874796",
+          "holder": "hawaii-kingdom",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/12"
+            }
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2846201",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K5/13"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga",
+            "zh": "汤加王国"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "oceania",
+          "center": [
+            165,
+            -12
+          ],
+          "zoom": 2.6,
+          "source": "shepherd-1923"
+        },
+        {
+          "name": "new-guinea",
+          "center": [
+            148,
+            -6
+          ],
+          "zoom": 4.6
+        }
+      ]
+    },
+    {
+      "id": "K6",
+      "t": "1900-03-01",
+      "method": "CShapes 2.0 units valid on 1 March 1900; island units from Natural Earth 1:10m with holder and date from OpenHistoricalMap relations valid on the frame date.",
+      "steps": [
+        {
+          "note": "CShapes 901–906",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/0"
+            }
+          },
+          "label": {
+            "en": "British colonies in Australia (to federate on 1 January 1901)",
+            "zh": "英国在澳大利亚的殖民地（1901 年 1 月 1 日联合为联邦）"
+          }
+        },
+        {
+          "note": "CShapes 920",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/1"
+            }
+          },
+          "label": {
+            "en": "Colony of New Zealand",
+            "zh": "新西兰殖民地"
+          }
+        },
+        {
+          "note": "CShapes 950",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/2"
+            }
+          },
+          "label": {
+            "en": "Colony of Fiji",
+            "zh": "斐济殖民地"
+          }
+        },
+        {
+          "note": "CShapes 911",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/3"
+            }
+          },
+          "label": {
+            "en": "British New Guinea",
+            "zh": "英属新几内亚"
+          }
+        },
+        {
+          "note": "CShapes 940",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/4"
+            }
+          },
+          "label": {
+            "en": "British Solomon Islands Protectorate",
+            "zh": "英属所罗门群岛保护地"
+          }
+        },
+        {
+          "note": "NE Gilbert group and Tuvalu; OHM r2831168 1892–1900",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/5"
+            }
+          },
+          "label": {
+            "en": "Gilbert and Ellice Islands Protectorate",
+            "zh": "吉尔伯特和埃利斯群岛保护地"
+          }
+        },
+        {
+          "note": "NE Tokelau; OHM r2831185 1889–1916",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/6"
+            }
+          },
+          "label": {
+            "en": "Tokelau (British protectorate)",
+            "zh": "托克劳（英国保护地）"
+          }
+        },
+        {
+          "note": "NE Pitcairn; OHM r2846172",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/7"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "CShapes 850, New Guinea part",
+          "holder": "netherlands",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/8"
+            }
+          },
+          "label": {
+            "en": "Western New Guinea (Dutch East Indies)",
+            "zh": "新几内亚西部（荷属东印度）"
+          }
+        },
+        {
+          "note": "CShapes 912",
+          "holder": "germany",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/9"
+            }
+          },
+          "label": {
+            "en": "German New Guinea",
+            "zh": "德属新几内亚"
+          }
+        },
+        {
+          "note": "NE Palau, FSM, Northern Marianas; OHM r2961779 Deutsch-Neuguinea 1900-02-16",
+          "holder": "germany",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/10"
+            }
+          },
+          "label": {
+            "en": "Caroline, Palau and Mariana Islands (bought from Spain, 1899)",
+            "zh": "加罗林、帕劳与马里亚纳群岛（1899 年从西班牙购得）"
+          }
+        },
+        {
+          "note": "NE Marshall Islands and Nauru; OHM r2889770 1888–1906",
+          "holder": "germany",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/11"
+            }
+          },
+          "label": {
+            "en": "Marshall Islands and Nauru (German protectorate)",
+            "zh": "马绍尔群岛与瑙鲁（德国保护地）"
+          }
+        },
+        {
+          "note": "NE Samoa; OHM r2961788 German Samoa 1900-02-16",
+          "holder": "germany",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/12"
+            }
+          },
+          "label": {
+            "en": "German Samoa",
+            "zh": "德属萨摩亚"
+          }
+        },
+        {
+          "note": "CShapes 4 Hawaii (from 1898-07-06)",
+          "holder": "usa",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/13"
+            }
+          },
+          "label": {
+            "en": "Hawaiʻi (annexed by the United States, 1898)",
+            "zh": "夏威夷（1898 年被美国兼并）"
+          }
+        },
+        {
+          "note": "NE Guam; OHM r2854023 1898-12-10",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/14"
+            }
+          },
+          "label": {
+            "en": "Guam (ceded by Spain, 1898)",
+            "zh": "关岛（1898 年西班牙割让）"
+          }
+        },
+        {
+          "note": "NE Tutuila; Samoa partition, OHM r2961788 (same date)",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/15"
+            }
+          },
+          "label": {
+            "en": "Tutuila (US share of Samoa, 1900)",
+            "zh": "图图伊拉（1900 年美国分得的萨摩亚部分）"
+          }
+        },
+        {
+          "note": "CShapes 930",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/16"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French colony)",
+            "zh": "新喀里多尼亚（法国殖民地）"
+          }
+        },
+        {
+          "note": "NE French Polynesia; OHM r2876347 Établissements de l'Océanie 1889–1903",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/17"
+            }
+          },
+          "label": {
+            "en": "French Establishments in Oceania",
+            "zh": "法属大洋洲领地"
+          }
+        },
+        {
+          "note": "CShapes 155 Chile, Rapa Nui part",
+          "holder": "chile",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/18"
+            }
+          },
+          "label": {
+            "en": "Rapa Nui (Chile, 1888)",
+            "zh": "拉帕努伊（智利，1888 年）"
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2846201 Kingdom of Tonga 1875–1900-05-18",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K6/19"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga",
+            "zh": "汤加王国"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "oceania",
+          "center": [
+            175,
+            -5
+          ],
+          "zoom": 2.4
+        },
+        {
+          "name": "samoa",
+          "center": [
+            -172,
+            -14
+          ],
+          "zoom": 6
+        }
+      ]
+    },
+    {
+      "id": "K7",
+      "t": "1914-06-28",
+      "method": "CShapes 2.0 units valid on 28 June 1914 (the date of ww1 K1); island units from Natural Earth 1:10m with holder and date from OpenHistoricalMap relations valid on the frame date.",
+      "steps": [
+        {
+          "note": "CShapes 900 Australia",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/0"
+            }
+          }
+        },
+        {
+          "note": "CShapes 911 Papua",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/1"
+            }
+          },
+          "label": {
+            "en": "Territory of Papua (Australian)",
+            "zh": "巴布亚领地（澳大利亚）"
+          }
+        },
+        {
+          "note": "NE Norfolk Island; to Australia on 1914-07-01 (OHM r2846174)",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/2"
+            }
+          },
+          "label": {
+            "en": "Norfolk Island (British; to Australia on 1 July 1914)",
+            "zh": "诺福克岛（英国；1914 年 7 月 1 日划归澳大利亚）"
+          }
+        },
+        {
+          "note": "CShapes 920 New Zealand",
+          "holder": "new-zealand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/3"
+            }
+          },
+          "label": {
+            "en": "Dominion of New Zealand",
+            "zh": "新西兰自治领"
+          }
+        },
+        {
+          "note": "NE Cook Islands; OHM r2846264 1901-06-11",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/4"
+            }
+          },
+          "label": {
+            "en": "Cook Islands (part of New Zealand)",
+            "zh": "库克群岛（属新西兰）"
+          }
+        },
+        {
+          "note": "NE Niue; OHM r2846167 1901-06-11",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/5"
+            }
+          },
+          "label": {
+            "en": "Niue (part of New Zealand)",
+            "zh": "纽埃（属新西兰）"
+          }
+        },
+        {
+          "note": "CShapes 950",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/6"
+            }
+          },
+          "label": {
+            "en": "Colony of Fiji",
+            "zh": "斐济殖民地"
+          }
+        },
+        {
+          "note": "CShapes 940",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/7"
+            }
+          },
+          "label": {
+            "en": "British Solomon Islands Protectorate",
+            "zh": "英属所罗门群岛保护地"
+          }
+        },
+        {
+          "note": "NE Gilbert group, Banaba, Tuvalu; OHM r2831184 1900–1916",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/8"
+            }
+          },
+          "label": {
+            "en": "Gilbert and Ellice Islands Protectorate",
+            "zh": "吉尔伯特和埃利斯群岛保护地"
+          }
+        },
+        {
+          "note": "NE Tokelau; OHM r2831185",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/9"
+            }
+          },
+          "label": {
+            "en": "Tokelau (British protectorate)",
+            "zh": "托克劳（英国保护地）"
+          }
+        },
+        {
+          "note": "NE Pitcairn; OHM r2846172",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/10"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "CShapes 850, New Guinea part",
+          "holder": "netherlands",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/11"
+            }
+          },
+          "label": {
+            "en": "Western New Guinea (Dutch East Indies)",
+            "zh": "新几内亚西部（荷属东印度）"
+          }
+        },
+        {
+          "note": "CShapes 912",
+          "holder": "germany",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/12"
+            }
+          },
+          "label": {
+            "en": "German New Guinea",
+            "zh": "德属新几内亚"
+          }
+        },
+        {
+          "note": "NE Palau, FSM, N. Marianas, Marshalls, Nauru; OHM r2889769 1906–1914",
+          "holder": "germany",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/13"
+            }
+          },
+          "label": {
+            "en": "German Micronesia: Caroline, Palau, Mariana and Marshall Islands, and Nauru",
+            "zh": "德属密克罗尼西亚：加罗林、帕劳、马里亚纳、马绍尔群岛与瑙鲁"
+          }
+        },
+        {
+          "note": "NE Samoa; OHM r2961788",
+          "holder": "germany",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/14"
+            }
+          },
+          "label": {
+            "en": "German Samoa",
+            "zh": "德属萨摩亚"
+          }
+        },
+        {
+          "note": "CShapes 4",
+          "holder": "usa",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/15"
+            }
+          },
+          "label": {
+            "en": "Territory of Hawaii",
+            "zh": "夏威夷领地"
+          }
+        },
+        {
+          "note": "NE Guam; OHM r2854023",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/16"
+            }
+          },
+          "label": {
+            "en": "Guam (US)",
+            "zh": "关岛（美国）"
+          }
+        },
+        {
+          "note": "NE American Samoa (Tutuila, Manuʻa); OHM r2943773 1911",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/17"
+            }
+          },
+          "label": {
+            "en": "American Samoa",
+            "zh": "美属萨摩亚"
+          }
+        },
+        {
+          "note": "CShapes 930",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/18"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French colony)",
+            "zh": "新喀里多尼亚（法国殖民地）"
+          }
+        },
+        {
+          "note": "CShapes 960",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/19"
+            }
+          },
+          "label": {
+            "en": "French Establishments in Oceania",
+            "zh": "法属大洋洲领地"
+          }
+        },
+        {
+          "note": "NE Vanuatu; OHM r2846175 Condominium 1907-12-02",
+          "holder": "new-hebrides-condominium",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/20"
+            }
+          }
+        },
+        {
+          "note": "CShapes 155, Rapa Nui part",
+          "holder": "chile",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/21"
+            }
+          },
+          "label": {
+            "en": "Rapa Nui (Chile)",
+            "zh": "拉帕努伊（智利）"
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2846200 Protectorate of Tonga 1900-05-18",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K7/22"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga (British protected state, 1900)",
+            "zh": "汤加王国（1900 年起受英国保护）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "oceania",
+          "center": [
+            170,
+            -5
+          ],
+          "zoom": 2.4
+        },
+        {
+          "name": "micronesia",
+          "center": [
+            152,
+            8
+          ],
+          "zoom": 4
+        }
+      ]
+    },
+    {
+      "id": "K8",
+      "t": "1922-06-01",
+      "method": "CShapes 2.0 units valid on 1 June 1922; mandates and island units from Natural Earth 1:10m with holder and date from OpenHistoricalMap relations valid on the frame date.",
+      "steps": [
+        {
+          "note": "CShapes 900 Australia",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/0"
+            }
+          }
+        },
+        {
+          "note": "NE Norfolk; OHM r2846174",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/1"
+            }
+          },
+          "label": {
+            "en": "Norfolk Island (Australian territory)",
+            "zh": "诺福克岛（澳大利亚领地）"
+          }
+        },
+        {
+          "note": "CShapes 911 Papua",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/2"
+            }
+          },
+          "label": {
+            "en": "Territory of Papua (Australian)",
+            "zh": "巴布亚领地（澳大利亚）"
+          }
+        },
+        {
+          "note": "CShapes 912; OHM r2801212 Territory of New Guinea 1920-12-17",
+          "holder": "australia",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/3"
+            }
+          },
+          "label": {
+            "en": "Territory of New Guinea (League of Nations mandate held by Australia)",
+            "zh": "新几内亚领地（澳大利亚受托的国际联盟委任统治地）"
+          }
+        },
+        {
+          "note": "NE Nauru; OHM r2846179 1920",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/4"
+            }
+          },
+          "label": {
+            "en": "Nauru (League of Nations mandate of Britain, Australia and New Zealand; run by Australia)",
+            "zh": "瑙鲁（英、澳、新三国共同受托的国际联盟委任统治地，由澳大利亚管理）"
+          }
+        },
+        {
+          "note": "CShapes 920",
+          "holder": "new-zealand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/5"
+            }
+          },
+          "label": {
+            "en": "Dominion of New Zealand",
+            "zh": "新西兰自治领"
+          }
+        },
+        {
+          "note": "NE Cook Islands; OHM r2846264",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/6"
+            }
+          },
+          "label": {
+            "en": "Cook Islands (part of New Zealand)",
+            "zh": "库克群岛（属新西兰）"
+          }
+        },
+        {
+          "note": "NE Niue; OHM r2846167",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/7"
+            }
+          },
+          "label": {
+            "en": "Niue (part of New Zealand)",
+            "zh": "纽埃（属新西兰）"
+          }
+        },
+        {
+          "note": "NE Samoa; OHM r2846170 Territory of Western Samoa 1922-04-01",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/8"
+            }
+          },
+          "label": {
+            "en": "Western Samoa (League of Nations mandate held by New Zealand)",
+            "zh": "西萨摩亚（新西兰受托的国际联盟委任统治地）"
+          }
+        },
+        {
+          "note": "CShapes 950",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/9"
+            }
+          },
+          "label": {
+            "en": "Colony of Fiji",
+            "zh": "斐济殖民地"
+          }
+        },
+        {
+          "note": "CShapes 940",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/10"
+            }
+          },
+          "label": {
+            "en": "British Solomon Islands Protectorate",
+            "zh": "英属所罗门群岛保护地"
+          }
+        },
+        {
+          "note": "NE Pitcairn; OHM r2846172",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/11"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "NE Palau, FSM, N. Marianas, Marshalls; OHM r2889780 South Seas Mandate 1919-06-28",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/12"
+            }
+          },
+          "label": {
+            "en": "South Seas Mandate (League of Nations mandate held by Japan)",
+            "zh": "南洋群岛（日本受托的国际联盟委任统治地）"
+          }
+        },
+        {
+          "note": "CShapes 4",
+          "holder": "usa",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/13"
+            }
+          },
+          "label": {
+            "en": "Territory of Hawaii",
+            "zh": "夏威夷领地"
+          }
+        },
+        {
+          "note": "NE Guam; OHM r2854023",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/14"
+            }
+          },
+          "label": {
+            "en": "Guam (US)",
+            "zh": "关岛（美国）"
+          }
+        },
+        {
+          "note": "CShapes 930",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/15"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French colony)",
+            "zh": "新喀里多尼亚（法国殖民地）"
+          }
+        },
+        {
+          "note": "CShapes 960",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/16"
+            }
+          },
+          "label": {
+            "en": "French Establishments in Oceania",
+            "zh": "法属大洋洲领地"
+          }
+        },
+        {
+          "note": "NE Wallis and Futuna; OHM r2876371 1917",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/17"
+            }
+          },
+          "label": {
+            "en": "Wallis and Futuna (French colony)",
+            "zh": "瓦利斯和富图纳（法国殖民地）"
+          }
+        },
+        {
+          "note": "NE Vanuatu; OHM r2846175",
+          "holder": "new-hebrides-condominium",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/18"
+            }
+          }
+        },
+        {
+          "note": "CShapes 850, New Guinea part",
+          "holder": "netherlands",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/19"
+            }
+          },
+          "label": {
+            "en": "Western New Guinea (Dutch East Indies)",
+            "zh": "新几内亚西部（荷属东印度）"
+          }
+        },
+        {
+          "note": "CShapes 155, Rapa Nui part",
+          "holder": "chile",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/20"
+            }
+          },
+          "label": {
+            "en": "Rapa Nui (Chile)",
+            "zh": "拉帕努伊（智利）"
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2846200",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/21"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga (British protected state)",
+            "zh": "汤加王国（受英国保护）"
+          }
+        },
+        {
+          "note": "NE Gilbert group, Banaba, Tuvalu, Line Islands, Tokelau; OHM r2846231 Gilbert and Ellice Islands Colony 1919–1926",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/22"
+            }
+          },
+          "label": {
+            "en": "Gilbert and Ellice Islands Colony (with Tokelau and the Line Islands)",
+            "zh": "吉尔伯特和埃利斯群岛殖民地（含托克劳与莱恩群岛）"
+          }
+        },
+        {
+          "note": "NE American Samoa; OHM r2943773",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K8/23"
+            }
+          },
+          "label": {
+            "en": "American Samoa",
+            "zh": "美属萨摩亚"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "oceania",
+          "center": [
+            170,
+            -5
+          ],
+          "zoom": 2.4
+        },
+        {
+          "name": "micronesia",
+          "center": [
+            152,
+            8
+          ],
+          "zoom": 4
+        }
+      ]
+    },
+    {
+      "id": "K9",
+      "t": "1942-11-08",
+      "method": "Base as K8 with 1939–1942 changes (OpenHistoricalMap relations); Japanese-held islands and provinces from Natural Earth 1:10m units, dated by the US Military Academy map of the Japanese advance Dec 1941–Apr 1942 (G8) and the US Army CMH New Guinea map (G9); the fronts on New Guinea and Guadalcanal are not drawn as lines (approximate).",
+      "steps": [
+        {
+          "note": "CShapes 900 Australia",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/0"
+            }
+          }
+        },
+        {
+          "note": "NE Norfolk; OHM r2846174",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/1"
+            }
+          },
+          "label": {
+            "en": "Norfolk Island (Australian territory)",
+            "zh": "诺福克岛（澳大利亚领地）"
+          }
+        },
+        {
+          "note": "CShapes 911 Papua",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/2"
+            }
+          },
+          "label": {
+            "en": "Territory of Papua (Australian)",
+            "zh": "巴布亚领地（澳大利亚）"
+          }
+        },
+        {
+          "note": "CShapes 912; OHM r2801212 Territory of New Guinea 1920-12-17",
+          "holder": "australia",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/3"
+            }
+          },
+          "label": {
+            "en": "Territory of New Guinea (League of Nations mandate held by Australia)",
+            "zh": "新几内亚领地（澳大利亚受托的国际联盟委任统治地）"
+          }
+        },
+        {
+          "note": "NE Nauru; OHM r2846179 1920",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/4"
+            }
+          },
+          "label": {
+            "en": "Nauru (League of Nations mandate of Britain, Australia and New Zealand; run by Australia)",
+            "zh": "瑙鲁（英、澳、新三国共同受托的国际联盟委任统治地，由澳大利亚管理）"
+          }
+        },
+        {
+          "note": "CShapes 920",
+          "holder": "new-zealand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/5"
+            }
+          },
+          "label": {
+            "en": "Dominion of New Zealand",
+            "zh": "新西兰自治领"
+          }
+        },
+        {
+          "note": "NE Cook Islands; OHM r2846264",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/6"
+            }
+          },
+          "label": {
+            "en": "Cook Islands (part of New Zealand)",
+            "zh": "库克群岛（属新西兰）"
+          }
+        },
+        {
+          "note": "NE Niue; OHM r2846167",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/7"
+            }
+          },
+          "label": {
+            "en": "Niue (part of New Zealand)",
+            "zh": "纽埃（属新西兰）"
+          }
+        },
+        {
+          "note": "NE Samoa; OHM r2846170 Territory of Western Samoa 1922-04-01",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/8"
+            }
+          },
+          "label": {
+            "en": "Western Samoa (League of Nations mandate held by New Zealand)",
+            "zh": "西萨摩亚（新西兰受托的国际联盟委任统治地）"
+          }
+        },
+        {
+          "note": "CShapes 950",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/9"
+            }
+          },
+          "label": {
+            "en": "Colony of Fiji",
+            "zh": "斐济殖民地"
+          }
+        },
+        {
+          "note": "CShapes 940",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/10"
+            }
+          },
+          "label": {
+            "en": "British Solomon Islands Protectorate",
+            "zh": "英属所罗门群岛保护地"
+          }
+        },
+        {
+          "note": "NE Pitcairn; OHM r2846172",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/11"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "CShapes 4",
+          "holder": "usa",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/12"
+            }
+          },
+          "label": {
+            "en": "Territory of Hawaii",
+            "zh": "夏威夷领地"
+          }
+        },
+        {
+          "note": "NE Guam; OHM r2854023",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/13"
+            }
+          },
+          "label": {
+            "en": "Guam (US)",
+            "zh": "关岛（美国）"
+          }
+        },
+        {
+          "note": "CShapes 930",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/14"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French colony; Free French)",
+            "zh": "新喀里多尼亚（法国殖民地；自由法国）"
+          }
+        },
+        {
+          "note": "CShapes 960",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/15"
+            }
+          },
+          "label": {
+            "en": "French Establishments in Oceania (Free French)",
+            "zh": "法属大洋洲领地（自由法国）"
+          }
+        },
+        {
+          "note": "NE Wallis and Futuna; OHM r2876371 1917",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/16"
+            }
+          },
+          "label": {
+            "en": "Wallis and Futuna (French colony; Free French)",
+            "zh": "瓦利斯和富图纳（法国殖民地；自由法国）"
+          }
+        },
+        {
+          "note": "NE Vanuatu; OHM r2846175",
+          "holder": "new-hebrides-condominium",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/17"
+            }
+          }
+        },
+        {
+          "note": "NE Papua province; Japanese landing at Hollandia 20 Apr 1942 (G8)",
+          "holder": "netherlands",
+          "src": [
+            "G5",
+            "G8"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/18"
+            }
+          },
+          "label": {
+            "en": "Netherlands New Guinea (Japanese forces held Hollandia and other coastal points)",
+            "zh": "荷属新几内亚（日军据守荷兰迪亚等沿海据点）"
+          }
+        },
+        {
+          "note": "CShapes 155, Rapa Nui part",
+          "holder": "chile",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/19"
+            }
+          },
+          "label": {
+            "en": "Rapa Nui (Chile)",
+            "zh": "拉帕努伊（智利）"
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2846200",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/20"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga (British protected state)",
+            "zh": "汤加王国（受英国保护）"
+          }
+        },
+        {
+          "note": "NE Gilbert, Tuvalu, Line, Phoenix (Banaba occupied by Japan in August 1942, left uncoloured); OHM r2846232 Gilbert and Ellice Islands Colony 1939–1976",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/21"
+            }
+          },
+          "label": {
+            "en": "Gilbert and Ellice Islands Colony",
+            "zh": "吉尔伯特和埃利斯群岛殖民地"
+          }
+        },
+        {
+          "note": "NE American Samoa; OHM r2943772",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/22"
+            }
+          },
+          "label": {
+            "en": "American Samoa",
+            "zh": "美属萨摩亚"
+          }
+        },
+        {
+          "note": "NE Swains Island; OHM r2943772 1925",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/23"
+            }
+          },
+          "label": {
+            "en": "Swains Island (American Samoa)",
+            "zh": "斯温斯岛（美属萨摩亚）"
+          }
+        },
+        {
+          "note": "NE Palau, FSM, N. Marianas, Marshalls; OHM r2889780",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/24"
+            }
+          },
+          "label": {
+            "en": "South Seas Mandate (Japan)",
+            "zh": "南洋群岛（日本）"
+          }
+        },
+        {
+          "note": "NE Guam; Japanese landing 10 Dec 1941 (G8)",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G8"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/25"
+            }
+          },
+          "label": {
+            "en": "Guam (occupied by Japan, December 1941)",
+            "zh": "关岛（1941 年 12 月被日本占领）"
+          }
+        },
+        {
+          "note": "NE Wake; Japanese landing 23 Dec 1941 (G8)",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G8"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/26"
+            }
+          },
+          "label": {
+            "en": "Wake Island (occupied by Japan, December 1941)",
+            "zh": "威克岛（1941 年 12 月被日本占领）"
+          }
+        },
+        {
+          "note": "NE Gilbert group; Japanese landings at Makin and Tarawa 10 Dec 1941 (G8)",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G8"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/27"
+            }
+          },
+          "label": {
+            "en": "Gilbert Islands (Japanese garrisons on Makin and Tarawa)",
+            "zh": "吉尔伯特群岛（日军驻守马金与塔拉瓦）"
+          }
+        },
+        {
+          "note": "NE Nauru; OHM r2846180 Japanese occupation 1942-08-25",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/28"
+            }
+          },
+          "label": {
+            "en": "Nauru (occupied by Japan, August 1942)",
+            "zh": "瑙鲁（1942 年 8 月被日本占领）"
+          }
+        },
+        {
+          "note": "NE provinces New Britain, New Ireland, Manus, Bougainville; Japanese landings Jan–Apr 1942 (G8)",
+          "holder": "japan",
+          "src": [
+            "G5",
+            "G8"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/29"
+            }
+          },
+          "label": {
+            "en": "New Britain, New Ireland, Manus and Bougainville (held by Japan from early 1942)",
+            "zh": "新不列颠、新爱尔兰、马努斯与布干维尔（1942 年初起被日本占领）"
+          }
+        },
+        {
+          "note": "NE north-coast provinces; labelled only",
+          "holder": "australia",
+          "src": [
+            "G5",
+            "G8",
+            "G9"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/30"
+            }
+          },
+          "label": {
+            "en": "North coast of New Guinea (Japanese bases at Lae, Salamaua, Finschhafen and Buna–Gona; Allied counter-attack from September 1942)",
+            "zh": "新几内亚北岸（日军据守莱城、萨拉马瓦、芬什哈芬和布纳—戈纳；盟军 1942 年 9 月起反攻）"
+          }
+        },
+        {
+          "note": "NE Western Province (Shortland Islands); Japanese landing 30 Mar 1942 (G8)",
+          "holder": "japan",
+          "src": [
+            "G5",
+            "G8"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/31"
+            }
+          },
+          "label": {
+            "en": "Shortland and New Georgia islands (held by Japan)",
+            "zh": "肖特兰与新乔治亚群岛（日本占领）"
+          }
+        },
+        {
+          "note": "NE Guadalcanal and Central provinces; US landing Aug 1942 (G9)",
+          "holder": "britain",
+          "src": [
+            "G5",
+            "G9"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/32"
+            }
+          },
+          "label": {
+            "en": "Guadalcanal and Tulagi (fought over since US landings in August 1942)",
+            "zh": "瓜达尔卡纳尔与图拉吉（1942 年 8 月美军登陆后反复争夺）"
+          }
+        },
+        {
+          "note": "NE Papua Barat province (Bird's Head); Japanese occupation April 1942, administrative proxy as in southeast-asia-states",
+          "holder": "japan",
+          "src": [
+            "G5",
+            "G8"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K9/33"
+            }
+          },
+          "label": {
+            "en": "Western New Guinea, Bird's Head (occupied by Japan, April 1942)",
+            "zh": "新几内亚西部鸟头半岛（1942 年 4 月被日本占领）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "melanesia",
+          "center": [
+            155,
+            -3
+          ],
+          "zoom": 4,
+          "source": "pd-pacific-1942"
+        },
+        {
+          "name": "new-guinea",
+          "center": [
+            145,
+            -5
+          ],
+          "zoom": 4.2,
+          "source": "pd-new-guinea"
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "t": "1945-09-02",
+      "method": "Base as K8 with 1939–1945 changes (OpenHistoricalMap relations); in Micronesia the holders of ww2 K12 (G10) put onto Natural Earth 1:10m island outlines; Japanese positions bypassed by the Allied advance on New Guinea and in the Solomons dated by the US Army CMH map (G9); approximate.",
+      "steps": [
+        {
+          "note": "CShapes 900 Australia",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/0"
+            }
+          }
+        },
+        {
+          "note": "NE Norfolk; OHM r2846174",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/1"
+            }
+          },
+          "label": {
+            "en": "Norfolk Island (Australian territory)",
+            "zh": "诺福克岛（澳大利亚领地）"
+          }
+        },
+        {
+          "note": "CShapes 911 Papua",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/2"
+            }
+          },
+          "label": {
+            "en": "Territory of Papua (Australian)",
+            "zh": "巴布亚领地（澳大利亚）"
+          }
+        },
+        {
+          "note": "CShapes 912; OHM r2801212 Territory of New Guinea 1920-12-17",
+          "holder": "australia",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/3"
+            }
+          },
+          "label": {
+            "en": "Territory of New Guinea (League of Nations mandate held by Australia)",
+            "zh": "新几内亚领地（澳大利亚受托的国际联盟委任统治地）"
+          }
+        },
+        {
+          "note": "NE Nauru; OHM r2846179 1920",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/4"
+            }
+          },
+          "label": {
+            "en": "Nauru (League of Nations mandate of Britain, Australia and New Zealand; run by Australia)",
+            "zh": "瑙鲁（英、澳、新三国共同受托的国际联盟委任统治地，由澳大利亚管理）"
+          }
+        },
+        {
+          "note": "CShapes 920",
+          "holder": "new-zealand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/5"
+            }
+          },
+          "label": {
+            "en": "Dominion of New Zealand",
+            "zh": "新西兰自治领"
+          }
+        },
+        {
+          "note": "NE Cook Islands; OHM r2846264",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/6"
+            }
+          },
+          "label": {
+            "en": "Cook Islands (part of New Zealand)",
+            "zh": "库克群岛（属新西兰）"
+          }
+        },
+        {
+          "note": "NE Niue; OHM r2846167",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/7"
+            }
+          },
+          "label": {
+            "en": "Niue (part of New Zealand)",
+            "zh": "纽埃（属新西兰）"
+          }
+        },
+        {
+          "note": "NE Samoa; OHM r2846170 Territory of Western Samoa 1922-04-01",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/8"
+            }
+          },
+          "label": {
+            "en": "Western Samoa (League of Nations mandate held by New Zealand)",
+            "zh": "西萨摩亚（新西兰受托的国际联盟委任统治地）"
+          }
+        },
+        {
+          "note": "CShapes 950",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/9"
+            }
+          },
+          "label": {
+            "en": "Colony of Fiji",
+            "zh": "斐济殖民地"
+          }
+        },
+        {
+          "note": "CShapes 940",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/10"
+            }
+          },
+          "label": {
+            "en": "British Solomon Islands Protectorate",
+            "zh": "英属所罗门群岛保护地"
+          }
+        },
+        {
+          "note": "NE Pitcairn; OHM r2846172",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/11"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "CShapes 4",
+          "holder": "usa",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/12"
+            }
+          },
+          "label": {
+            "en": "Territory of Hawaii",
+            "zh": "夏威夷领地"
+          }
+        },
+        {
+          "note": "NE Guam; OHM r2854023",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/13"
+            }
+          },
+          "label": {
+            "en": "Guam (US)",
+            "zh": "关岛（美国）"
+          }
+        },
+        {
+          "note": "CShapes 930",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/14"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French colony)",
+            "zh": "新喀里多尼亚（法国殖民地）"
+          }
+        },
+        {
+          "note": "CShapes 960",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/15"
+            }
+          },
+          "label": {
+            "en": "French Establishments in Oceania",
+            "zh": "法属大洋洲领地"
+          }
+        },
+        {
+          "note": "NE Wallis and Futuna; OHM r2876371 1917",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/16"
+            }
+          },
+          "label": {
+            "en": "Wallis and Futuna (French colony)",
+            "zh": "瓦利斯和富图纳（法国殖民地）"
+          }
+        },
+        {
+          "note": "NE Vanuatu; OHM r2846175",
+          "holder": "new-hebrides-condominium",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/17"
+            }
+          }
+        },
+        {
+          "note": "CShapes 850, New Guinea part",
+          "holder": "netherlands",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/18"
+            }
+          },
+          "label": {
+            "en": "Western New Guinea (Dutch East Indies)",
+            "zh": "新几内亚西部（荷属东印度）"
+          }
+        },
+        {
+          "note": "CShapes 155, Rapa Nui part",
+          "holder": "chile",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/19"
+            }
+          },
+          "label": {
+            "en": "Rapa Nui (Chile)",
+            "zh": "拉帕努伊（智利）"
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2846200",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/20"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga (British protected state)",
+            "zh": "汤加王国（受英国保护）"
+          }
+        },
+        {
+          "note": "NE Gilbert, Tuvalu, Line, Phoenix; OHM r2846232",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/21"
+            }
+          },
+          "label": {
+            "en": "Gilbert and Ellice Islands Colony",
+            "zh": "吉尔伯特和埃利斯群岛殖民地"
+          }
+        },
+        {
+          "note": "NE American Samoa; OHM r2943772",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/22"
+            }
+          },
+          "label": {
+            "en": "American Samoa",
+            "zh": "美属萨摩亚"
+          }
+        },
+        {
+          "note": "NE Swains Island; OHM r2943772",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/23"
+            }
+          },
+          "label": {
+            "en": "Swains Island (American Samoa)",
+            "zh": "斯温斯岛（美属萨摩亚）"
+          }
+        },
+        {
+          "note": "NE Micronesia; US-held unless listed below (ww2 K12)",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G10"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/24"
+            }
+          },
+          "label": {
+            "en": "Micronesia (taken by US forces, 1944–45)",
+            "zh": "密克罗尼西亚（1944—1945 年被美军攻占）"
+          }
+        },
+        {
+          "note": "NE FSM; Japanese garrisons on Truk, Pohnpei, Yap and other atolls until the surrender (ww2 K12)",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G10"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/25"
+            }
+          },
+          "label": {
+            "en": "Caroline Islands (Japanese garrisons until the surrender)",
+            "zh": "加罗林群岛（日军驻守至投降）"
+          }
+        },
+        {
+          "note": "NE Babeldaob and Koror (ww2 K12)",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G10"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/26"
+            }
+          },
+          "label": {
+            "en": "Babeldaob and Koror (Japanese garrison until the surrender)",
+            "zh": "巴伯尔道布与科罗尔（日军驻守至投降）"
+          }
+        },
+        {
+          "note": "NE Rota and the northern Marianas (ww2 K12)",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G10"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/27"
+            }
+          },
+          "label": {
+            "en": "Rota and the northern Mariana Islands (Japanese garrisons until the surrender)",
+            "zh": "罗塔与北马里亚纳群岛北部（日军驻守至投降）"
+          }
+        },
+        {
+          "note": "NE Nauru; OHM r2846180 to 1945-09-13",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/28"
+            }
+          },
+          "label": {
+            "en": "Nauru (Japanese garrison until 13 September 1945)",
+            "zh": "瑙鲁（日军驻守至 1945 年 9 月 13 日）"
+          }
+        },
+        {
+          "note": "NE Wake; Japanese-held from Dec 1941",
+          "holder": "japan",
+          "src": [
+            "G4",
+            "G8"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/29"
+            }
+          },
+          "label": {
+            "en": "Wake Island (Japanese garrison until the surrender)",
+            "zh": "威克岛（日军驻守至投降）"
+          }
+        },
+        {
+          "note": "NE provinces: Rabaul, New Ireland, Bougainville — bypassed by the Allied advance (G9)",
+          "holder": "japan",
+          "src": [
+            "G5",
+            "G9"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K10/30"
+            }
+          },
+          "label": {
+            "en": "Rabaul, New Ireland and Bougainville (Japanese forces until the surrender; Australian campaigns 1944–45)",
+            "zh": "拉包尔、新爱尔兰与布干维尔（日军坚守至投降；澳军 1944—1945 年进攻）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "micronesia",
+          "center": [
+            150,
+            9
+          ],
+          "zoom": 4,
+          "source": "ww2-k12"
+        },
+        {
+          "name": "melanesia",
+          "center": [
+            150,
+            -5
+          ],
+          "zoom": 4.2,
+          "source": "pd-new-guinea"
+        }
+      ]
+    },
+    {
+      "id": "K11",
+      "t": "1962-01-01",
+      "method": "CShapes 2.0 units valid on 1 January 1962; island units from Natural Earth 1:10m with holder and date from OpenHistoricalMap relations valid on the frame date.",
+      "steps": [
+        {
+          "note": "CShapes 900",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/0"
+            }
+          }
+        },
+        {
+          "note": "NE Norfolk",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/1"
+            }
+          },
+          "label": {
+            "en": "Norfolk Island (Australian territory)",
+            "zh": "诺福克岛（澳大利亚领地）"
+          }
+        },
+        {
+          "note": "CShapes 910; OHM r2801148 1949",
+          "holder": "australia",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/2"
+            }
+          },
+          "label": {
+            "en": "Territory of Papua and New Guinea (Australian; New Guinea a UN trust territory)",
+            "zh": "巴布亚和新几内亚领地（澳大利亚管理；新几内亚为联合国托管地）"
+          }
+        },
+        {
+          "note": "NE Nauru; OHM r2846181 1945–1968",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/3"
+            }
+          },
+          "label": {
+            "en": "Nauru (UN trust territory run by Australia)",
+            "zh": "瑙鲁（澳大利亚管理的联合国托管地）"
+          }
+        },
+        {
+          "note": "CShapes 920",
+          "holder": "new-zealand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/4"
+            }
+          }
+        },
+        {
+          "note": "NE Cook Islands; OHM r2846264",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/5"
+            }
+          },
+          "label": {
+            "en": "Cook Islands (part of New Zealand)",
+            "zh": "库克群岛（属新西兰）"
+          }
+        },
+        {
+          "note": "NE Niue; OHM r2846167",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/6"
+            }
+          },
+          "label": {
+            "en": "Niue (part of New Zealand)",
+            "zh": "纽埃（属新西兰）"
+          }
+        },
+        {
+          "note": "NE Tokelau; OHM r2945169",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/7"
+            }
+          },
+          "label": {
+            "en": "Tokelau (New Zealand)",
+            "zh": "托克劳（新西兰）"
+          }
+        },
+        {
+          "note": "NE Samoa; OHM r2798360 Western Samoa 1962-01-01",
+          "holder": "samoa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/8"
+            }
+          },
+          "label": {
+            "en": "Western Samoa (independent, 1 January 1962)",
+            "zh": "西萨摩亚（1962 年 1 月 1 日独立）"
+          }
+        },
+        {
+          "note": "CShapes 950",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/9"
+            }
+          },
+          "label": {
+            "en": "Colony of Fiji",
+            "zh": "斐济殖民地"
+          }
+        },
+        {
+          "note": "CShapes 940",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/10"
+            }
+          },
+          "label": {
+            "en": "British Solomon Islands Protectorate",
+            "zh": "英属所罗门群岛保护地"
+          }
+        },
+        {
+          "note": "NE; OHM r2846232",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/11"
+            }
+          },
+          "label": {
+            "en": "Gilbert and Ellice Islands Colony",
+            "zh": "吉尔伯特和埃利斯群岛殖民地"
+          }
+        },
+        {
+          "note": "NE Pitcairn",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/12"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "NE Hawaiian Islands; OHM r2693750 State of Hawaii 1959-08-21",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/13"
+            }
+          }
+        },
+        {
+          "note": "NE Guam",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/14"
+            }
+          },
+          "label": {
+            "en": "Guam (US territory)",
+            "zh": "关岛（美国属地）"
+          }
+        },
+        {
+          "note": "NE American Samoa; OHM r2943772",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/15"
+            }
+          },
+          "label": {
+            "en": "American Samoa (US territory)",
+            "zh": "美属萨摩亚（美国属地）"
+          }
+        },
+        {
+          "note": "NE Micronesia; OHM r2889783 1947; OHM r2889777 Marshall Islands 1979-05-01",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/16"
+            }
+          },
+          "label": {
+            "en": "Trust Territory of the Pacific Islands (UN trust territory run by the United States; the Marshall Islands had their own constitution from 1979)",
+            "zh": "太平洋岛屿托管地（美国管理的联合国托管地；马绍尔群岛 1979 年起实行自己的宪法）"
+          }
+        },
+        {
+          "note": "CShapes 930",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/17"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French overseas territory)",
+            "zh": "新喀里多尼亚（法国海外领地）"
+          }
+        },
+        {
+          "note": "CShapes 960",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/18"
+            }
+          },
+          "label": {
+            "en": "French Polynesia (French overseas territory)",
+            "zh": "法属波利尼西亚（法国海外领地）"
+          }
+        },
+        {
+          "note": "NE Wallis and Futuna; OHM r2876370 1961",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/19"
+            }
+          },
+          "label": {
+            "en": "Wallis and Futuna (French overseas territory)",
+            "zh": "瓦利斯和富图纳（法国海外领地）"
+          }
+        },
+        {
+          "note": "NE Vanuatu; OHM r2846175",
+          "holder": "new-hebrides-condominium",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/20"
+            }
+          }
+        },
+        {
+          "note": "CShapes 851",
+          "holder": "netherlands",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/21"
+            }
+          },
+          "label": {
+            "en": "Netherlands New Guinea",
+            "zh": "荷属新几内亚"
+          }
+        },
+        {
+          "note": "NE Chile, Rapa Nui part",
+          "holder": "chile",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/22"
+            }
+          },
+          "label": {
+            "en": "Rapa Nui (Chile)",
+            "zh": "拉帕努伊（智利）"
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2846200",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K11/23"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga (British protected state)",
+            "zh": "汤加王国（受英国保护）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "oceania",
+          "center": [
+            170,
+            -8
+          ],
+          "zoom": 2.4,
+          "source": "loc-oceania-1982"
+        },
+        {
+          "name": "fiji-tonga-samoa",
+          "center": [
+            -178,
+            -17
+          ],
+          "zoom": 5
+        }
+      ]
+    },
+    {
+      "id": "K12",
+      "t": "1975-09-16",
+      "method": "CShapes 2.0 units valid on 16 September 1975; island units from Natural Earth 1:10m with holder and date from OpenHistoricalMap relations valid on the frame date.",
+      "steps": [
+        {
+          "note": "CShapes 900",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/0"
+            }
+          }
+        },
+        {
+          "note": "NE Norfolk",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/1"
+            }
+          },
+          "label": {
+            "en": "Norfolk Island (Australian territory)",
+            "zh": "诺福克岛（澳大利亚领地）"
+          }
+        },
+        {
+          "note": "CShapes 920",
+          "holder": "new-zealand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/2"
+            }
+          }
+        },
+        {
+          "note": "NE Tokelau; OHM r2945169",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/3"
+            }
+          },
+          "label": {
+            "en": "Tokelau (New Zealand)",
+            "zh": "托克劳（新西兰）"
+          }
+        },
+        {
+          "note": "CShapes 940",
+          "holder": "britain",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/4"
+            }
+          },
+          "label": {
+            "en": "British Solomon Islands Protectorate",
+            "zh": "英属所罗门群岛保护地"
+          }
+        },
+        {
+          "note": "NE; OHM r2846232",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/5"
+            }
+          },
+          "label": {
+            "en": "Gilbert and Ellice Islands Colony",
+            "zh": "吉尔伯特和埃利斯群岛殖民地"
+          }
+        },
+        {
+          "note": "NE Pitcairn",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/6"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "NE Hawaiian Islands; OHM r2693750 State of Hawaii 1959-08-21",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/7"
+            }
+          }
+        },
+        {
+          "note": "NE Guam",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/8"
+            }
+          },
+          "label": {
+            "en": "Guam (US territory)",
+            "zh": "关岛（美国属地）"
+          }
+        },
+        {
+          "note": "NE American Samoa; OHM r2943772",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/9"
+            }
+          },
+          "label": {
+            "en": "American Samoa (US territory)",
+            "zh": "美属萨摩亚（美国属地）"
+          }
+        },
+        {
+          "note": "NE Micronesia; OHM r2889783 1947; OHM r2889777 Marshall Islands 1979-05-01",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/10"
+            }
+          },
+          "label": {
+            "en": "Trust Territory of the Pacific Islands (UN trust territory run by the United States; the Marshall Islands had their own constitution from 1979)",
+            "zh": "太平洋岛屿托管地（美国管理的联合国托管地；马绍尔群岛 1979 年起实行自己的宪法）"
+          }
+        },
+        {
+          "note": "CShapes 930",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/11"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French overseas territory)",
+            "zh": "新喀里多尼亚（法国海外领地）"
+          }
+        },
+        {
+          "note": "CShapes 960",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/12"
+            }
+          },
+          "label": {
+            "en": "French Polynesia (French overseas territory)",
+            "zh": "法属波利尼西亚（法国海外领地）"
+          }
+        },
+        {
+          "note": "NE Wallis and Futuna; OHM r2876370 1961",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/13"
+            }
+          },
+          "label": {
+            "en": "Wallis and Futuna (French overseas territory)",
+            "zh": "瓦利斯和富图纳（法国海外领地）"
+          }
+        },
+        {
+          "note": "NE Vanuatu; OHM r2846175",
+          "holder": "new-hebrides-condominium",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/14"
+            }
+          }
+        },
+        {
+          "note": "NE Chile, Rapa Nui part",
+          "holder": "chile",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/15"
+            }
+          },
+          "label": {
+            "en": "Rapa Nui (Chile)",
+            "zh": "拉帕努伊（智利）"
+          }
+        },
+        {
+          "note": "CShapes 910 valid 1975-09-16; OHM r2801150",
+          "holder": "papua-new-guinea",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/16"
+            }
+          },
+          "label": {
+            "en": "Papua New Guinea (independent, 16 September 1975)",
+            "zh": "巴布亚新几内亚（1975 年 9 月 16 日独立）"
+          }
+        },
+        {
+          "note": "NE North Solomons province",
+          "holder": "papua-new-guinea",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/17"
+            }
+          },
+          "label": {
+            "en": "Bougainville (part of Papua New Guinea; declared itself the Republic of the North Solomons on 1 September 1975, unrecognised)",
+            "zh": "布干维尔（属巴布亚新几内亚；1975 年 9 月 1 日宣布成立“北所罗门共和国”，未获承认）"
+          }
+        },
+        {
+          "note": "NE Samoa; OHM r2959852",
+          "holder": "samoa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/18"
+            }
+          },
+          "label": {
+            "en": "Western Samoa",
+            "zh": "西萨摩亚"
+          }
+        },
+        {
+          "note": "NE Nauru; OHM r2810386 1968-01-31",
+          "holder": "nauru",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/19"
+            }
+          }
+        },
+        {
+          "note": "CShapes 950; OHM r2846212 1970-10-10",
+          "holder": "fiji",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/20"
+            }
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2808483 1970-06-04",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/21"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga",
+            "zh": "汤加王国"
+          }
+        },
+        {
+          "note": "NE Cook Islands; OHM r2846263 1965-08-04",
+          "holder": "cook-islands",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/22"
+            }
+          },
+          "label": {
+            "en": "Cook Islands (self-governing in free association with New Zealand, 1965)",
+            "zh": "库克群岛（1965 年起自治，与新西兰自由联系）"
+          }
+        },
+        {
+          "note": "NE Niue; OHM r2945130 1974-10-19",
+          "holder": "niue",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/23"
+            }
+          },
+          "label": {
+            "en": "Niue (self-governing in free association with New Zealand, 1974)",
+            "zh": "纽埃（1974 年起自治，与新西兰自由联系）"
+          }
+        },
+        {
+          "note": "CShapes 850 valid 1975-09-16, New Guinea part",
+          "holder": "indonesia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K12/24"
+            }
+          },
+          "label": {
+            "en": "Irian Jaya (Indonesia)",
+            "zh": "伊里安查亚（印度尼西亚）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "oceania",
+          "center": [
+            170,
+            -8
+          ],
+          "zoom": 2.4,
+          "source": "loc-oceania-1982"
+        },
+        {
+          "name": "new-guinea",
+          "center": [
+            148,
+            -6
+          ],
+          "zoom": 4.6
+        }
+      ]
+    },
+    {
+      "id": "K13",
+      "t": "1980-07-30",
+      "method": "CShapes 2.0 units valid on 30 July 1980; island units from Natural Earth 1:10m with holder and date from OpenHistoricalMap relations valid on the frame date.",
+      "steps": [
+        {
+          "note": "CShapes 900",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/0"
+            }
+          }
+        },
+        {
+          "note": "NE Norfolk",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/1"
+            }
+          },
+          "label": {
+            "en": "Norfolk Island (Australian territory)",
+            "zh": "诺福克岛（澳大利亚领地）"
+          }
+        },
+        {
+          "note": "CShapes 920",
+          "holder": "new-zealand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/2"
+            }
+          }
+        },
+        {
+          "note": "NE Tokelau; OHM r2945169",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/3"
+            }
+          },
+          "label": {
+            "en": "Tokelau (New Zealand)",
+            "zh": "托克劳（新西兰）"
+          }
+        },
+        {
+          "note": "NE Pitcairn",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/4"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "NE Hawaiian Islands; OHM r2693750 State of Hawaii 1959-08-21",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/5"
+            }
+          }
+        },
+        {
+          "note": "NE Guam",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/6"
+            }
+          },
+          "label": {
+            "en": "Guam (US territory)",
+            "zh": "关岛（美国属地）"
+          }
+        },
+        {
+          "note": "NE American Samoa; OHM r2943772",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/7"
+            }
+          },
+          "label": {
+            "en": "American Samoa (US territory)",
+            "zh": "美属萨摩亚（美国属地）"
+          }
+        },
+        {
+          "note": "NE Micronesia; OHM r2889783 1947; OHM r2889777 Marshall Islands 1979-05-01",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/8"
+            }
+          },
+          "label": {
+            "en": "Trust Territory of the Pacific Islands (UN trust territory run by the United States; the Marshall Islands had their own constitution from 1979)",
+            "zh": "太平洋岛屿托管地（美国管理的联合国托管地；马绍尔群岛 1979 年起实行自己的宪法）"
+          }
+        },
+        {
+          "note": "CShapes 930",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/9"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French overseas territory)",
+            "zh": "新喀里多尼亚（法国海外领地）"
+          }
+        },
+        {
+          "note": "CShapes 960",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/10"
+            }
+          },
+          "label": {
+            "en": "French Polynesia (French overseas territory)",
+            "zh": "法属波利尼西亚（法国海外领地）"
+          }
+        },
+        {
+          "note": "NE Wallis and Futuna; OHM r2876370 1961",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/11"
+            }
+          },
+          "label": {
+            "en": "Wallis and Futuna (French overseas territory)",
+            "zh": "瓦利斯和富图纳（法国海外领地）"
+          }
+        },
+        {
+          "note": "NE Chile, Rapa Nui part",
+          "holder": "chile",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/12"
+            }
+          },
+          "label": {
+            "en": "Rapa Nui (Chile)",
+            "zh": "拉帕努伊（智利）"
+          }
+        },
+        {
+          "note": "CShapes 910 valid 1975-09-16; OHM r2801150",
+          "holder": "papua-new-guinea",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/13"
+            }
+          },
+          "label": {
+            "en": "Papua New Guinea (independent, 16 September 1975)",
+            "zh": "巴布亚新几内亚（1975 年 9 月 16 日独立）"
+          }
+        },
+        {
+          "note": "NE North Solomons province",
+          "holder": "papua-new-guinea",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/14"
+            }
+          },
+          "label": {
+            "en": "Bougainville (part of Papua New Guinea; declared itself the Republic of the North Solomons on 1 September 1975, unrecognised)",
+            "zh": "布干维尔（属巴布亚新几内亚；1975 年 9 月 1 日宣布成立“北所罗门共和国”，未获承认）"
+          }
+        },
+        {
+          "note": "NE Samoa; OHM r2959852",
+          "holder": "samoa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/15"
+            }
+          },
+          "label": {
+            "en": "Western Samoa",
+            "zh": "西萨摩亚"
+          }
+        },
+        {
+          "note": "NE Nauru; OHM r2810386 1968-01-31",
+          "holder": "nauru",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/16"
+            }
+          }
+        },
+        {
+          "note": "CShapes 950; OHM r2846212 1970-10-10",
+          "holder": "fiji",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/17"
+            }
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2808483 1970-06-04",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/18"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga",
+            "zh": "汤加王国"
+          }
+        },
+        {
+          "note": "NE Cook Islands; OHM r2846263 1965-08-04",
+          "holder": "cook-islands",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/19"
+            }
+          },
+          "label": {
+            "en": "Cook Islands (self-governing in free association with New Zealand, 1965)",
+            "zh": "库克群岛（1965 年起自治，与新西兰自由联系）"
+          }
+        },
+        {
+          "note": "NE Niue; OHM r2945130 1974-10-19",
+          "holder": "niue",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/20"
+            }
+          },
+          "label": {
+            "en": "Niue (self-governing in free association with New Zealand, 1974)",
+            "zh": "纽埃（1974 年起自治，与新西兰自由联系）"
+          }
+        },
+        {
+          "note": "CShapes 850 valid 1975-09-16, New Guinea part",
+          "holder": "indonesia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/21"
+            }
+          },
+          "label": {
+            "en": "Irian Jaya (Indonesia)",
+            "zh": "伊里安查亚（印度尼西亚）"
+          }
+        },
+        {
+          "note": "CShapes 940; OHM r2945164 (independent 1978-07-07)",
+          "holder": "solomon-islands",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/22"
+            }
+          },
+          "label": {
+            "en": "Solomon Islands (independent, 7 July 1978)",
+            "zh": "所罗门群岛（1978 年 7 月 7 日独立）"
+          }
+        },
+        {
+          "note": "NE Tuvalu; OHM r2831169 1978-10-01",
+          "holder": "tuvalu",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/23"
+            }
+          },
+          "label": {
+            "en": "Tuvalu (independent, 1 October 1978)",
+            "zh": "图瓦卢（1978 年 10 月 1 日独立）"
+          }
+        },
+        {
+          "note": "NE Kiribati; OHM r2831164 1979-07-12",
+          "holder": "kiribati",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/24"
+            }
+          },
+          "label": {
+            "en": "Kiribati (independent, 12 July 1979)",
+            "zh": "基里巴斯（1979 年 7 月 12 日独立）"
+          }
+        },
+        {
+          "note": "NE Vanuatu; OHM r2808481 1980-07-30",
+          "holder": "vanuatu",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K13/25"
+            }
+          },
+          "label": {
+            "en": "Vanuatu (independent, 30 July 1980)",
+            "zh": "瓦努阿图（1980 年 7 月 30 日独立）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "oceania",
+          "center": [
+            170,
+            -8
+          ],
+          "zoom": 2.4,
+          "source": "loc-oceania-1982"
+        },
+        {
+          "name": "marshall-kiribati",
+          "center": [
+            172,
+            3
+          ],
+          "zoom": 4.6
+        }
+      ]
+    },
+    {
+      "id": "K14",
+      "t": "1994-10-01",
+      "method": "CShapes 2.0 units valid on 1 October 1994; island units from Natural Earth 1:10m with holder and date from OpenHistoricalMap relations valid on the frame date.",
+      "steps": [
+        {
+          "note": "CShapes 900",
+          "holder": "australia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/0"
+            }
+          }
+        },
+        {
+          "note": "NE Norfolk",
+          "holder": "australia",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/1"
+            }
+          },
+          "label": {
+            "en": "Norfolk Island (Australian territory)",
+            "zh": "诺福克岛（澳大利亚领地）"
+          }
+        },
+        {
+          "note": "CShapes 920",
+          "holder": "new-zealand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/2"
+            }
+          }
+        },
+        {
+          "note": "NE Tokelau; OHM r2945169",
+          "holder": "new-zealand",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/3"
+            }
+          },
+          "label": {
+            "en": "Tokelau (New Zealand)",
+            "zh": "托克劳（新西兰）"
+          }
+        },
+        {
+          "note": "NE Pitcairn",
+          "holder": "britain",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/4"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British)",
+            "zh": "皮特凯恩群岛（英国）"
+          }
+        },
+        {
+          "note": "NE Hawaiian Islands; OHM r2693750 State of Hawaii 1959-08-21",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/5"
+            }
+          }
+        },
+        {
+          "note": "NE Guam",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/6"
+            }
+          },
+          "label": {
+            "en": "Guam (US territory)",
+            "zh": "关岛（美国属地）"
+          }
+        },
+        {
+          "note": "NE American Samoa; OHM r2943772",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/7"
+            }
+          },
+          "label": {
+            "en": "American Samoa (US territory)",
+            "zh": "美属萨摩亚（美国属地）"
+          }
+        },
+        {
+          "note": "CShapes 930",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/8"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (French overseas territory)",
+            "zh": "新喀里多尼亚（法国海外领地）"
+          }
+        },
+        {
+          "note": "CShapes 960",
+          "holder": "france",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/9"
+            }
+          },
+          "label": {
+            "en": "French Polynesia (French overseas territory)",
+            "zh": "法属波利尼西亚（法国海外领地）"
+          }
+        },
+        {
+          "note": "NE Wallis and Futuna; OHM r2876370 1961",
+          "holder": "france",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/10"
+            }
+          },
+          "label": {
+            "en": "Wallis and Futuna (French overseas territory)",
+            "zh": "瓦利斯和富图纳（法国海外领地）"
+          }
+        },
+        {
+          "note": "NE Chile, Rapa Nui part",
+          "holder": "chile",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/11"
+            }
+          },
+          "label": {
+            "en": "Rapa Nui (Chile)",
+            "zh": "拉帕努伊（智利）"
+          }
+        },
+        {
+          "note": "CShapes 910 valid 1975-09-16; OHM r2801150",
+          "holder": "papua-new-guinea",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/12"
+            }
+          },
+          "label": {
+            "en": "Papua New Guinea (independent, 16 September 1975)",
+            "zh": "巴布亚新几内亚（1975 年 9 月 16 日独立）"
+          }
+        },
+        {
+          "note": "NE North Solomons province",
+          "holder": "papua-new-guinea",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/13"
+            }
+          },
+          "label": {
+            "en": "Bougainville (part of Papua New Guinea; declared itself the Republic of the North Solomons on 1 September 1975, unrecognised)",
+            "zh": "布干维尔（属巴布亚新几内亚；1975 年 9 月 1 日宣布成立“北所罗门共和国”，未获承认）"
+          }
+        },
+        {
+          "note": "NE Samoa; OHM r2959852",
+          "holder": "samoa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/14"
+            }
+          },
+          "label": {
+            "en": "Western Samoa",
+            "zh": "西萨摩亚"
+          }
+        },
+        {
+          "note": "NE Nauru; OHM r2810386 1968-01-31",
+          "holder": "nauru",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/15"
+            }
+          }
+        },
+        {
+          "note": "CShapes 950; OHM r2846212 1970-10-10",
+          "holder": "fiji",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/16"
+            }
+          }
+        },
+        {
+          "note": "NE Tonga; OHM r2808483 1970-06-04",
+          "holder": "tonga",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/17"
+            }
+          },
+          "label": {
+            "en": "Kingdom of Tonga",
+            "zh": "汤加王国"
+          }
+        },
+        {
+          "note": "NE Cook Islands; OHM r2846263 1965-08-04",
+          "holder": "cook-islands",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/18"
+            }
+          },
+          "label": {
+            "en": "Cook Islands (self-governing in free association with New Zealand, 1965)",
+            "zh": "库克群岛（1965 年起自治，与新西兰自由联系）"
+          }
+        },
+        {
+          "note": "NE Niue; OHM r2945130 1974-10-19",
+          "holder": "niue",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/19"
+            }
+          },
+          "label": {
+            "en": "Niue (self-governing in free association with New Zealand, 1974)",
+            "zh": "纽埃（1974 年起自治，与新西兰自由联系）"
+          }
+        },
+        {
+          "note": "CShapes 850 valid 1975-09-16, New Guinea part",
+          "holder": "indonesia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/20"
+            }
+          },
+          "label": {
+            "en": "Irian Jaya (Indonesia)",
+            "zh": "伊里安查亚（印度尼西亚）"
+          }
+        },
+        {
+          "note": "CShapes 940; OHM r2945164 (independent 1978-07-07)",
+          "holder": "solomon-islands",
+          "src": [
+            "G1",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/21"
+            }
+          },
+          "label": {
+            "en": "Solomon Islands (independent, 7 July 1978)",
+            "zh": "所罗门群岛（1978 年 7 月 7 日独立）"
+          }
+        },
+        {
+          "note": "NE Tuvalu; OHM r2831169 1978-10-01",
+          "holder": "tuvalu",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/22"
+            }
+          },
+          "label": {
+            "en": "Tuvalu (independent, 1 October 1978)",
+            "zh": "图瓦卢（1978 年 10 月 1 日独立）"
+          }
+        },
+        {
+          "note": "NE Kiribati; OHM r2831164 1979-07-12",
+          "holder": "kiribati",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/23"
+            }
+          },
+          "label": {
+            "en": "Kiribati (independent, 12 July 1979)",
+            "zh": "基里巴斯（1979 年 7 月 12 日独立）"
+          }
+        },
+        {
+          "note": "NE Vanuatu; OHM r2808481 1980-07-30",
+          "holder": "vanuatu",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/24"
+            }
+          },
+          "label": {
+            "en": "Vanuatu (independent, 30 July 1980)",
+            "zh": "瓦努阿图（1980 年 7 月 30 日独立）"
+          }
+        },
+        {
+          "note": "NE Northern Mariana Islands; OHM r2970659 (Trust Territory reduced to Palau 1986)",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/25"
+            }
+          },
+          "label": {
+            "en": "Northern Mariana Islands (US commonwealth)",
+            "zh": "北马里亚纳群岛（美国自由邦）"
+          }
+        },
+        {
+          "note": "NE FSM; OHM r2918543 1986-11-03",
+          "holder": "micronesia-fsm",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/26"
+            }
+          },
+          "label": {
+            "en": "Federated States of Micronesia (Compact of Free Association with the United States, 1986)",
+            "zh": "密克罗尼西亚联邦（1986 年与美国签订《自由联系协定》）"
+          }
+        },
+        {
+          "note": "NE Marshall Islands; OHM r2889776 (Trust Territory ended for the Marshalls 1986-10-21)",
+          "holder": "marshall-islands",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/27"
+            }
+          },
+          "label": {
+            "en": "Marshall Islands (Compact of Free Association with the United States, 1986)",
+            "zh": "马绍尔群岛（1986 年与美国签订《自由联系协定》）"
+          }
+        },
+        {
+          "note": "NE Palau; OHM r2889775; Trust Territory to 1994-10-01 (OHM r2970659)",
+          "holder": "palau",
+          "src": [
+            "G4",
+            "G3"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K14/28"
+            }
+          },
+          "label": {
+            "en": "Palau (independent, 1 October 1994; Compact of Free Association with the United States)",
+            "zh": "帕劳（1994 年 10 月 1 日独立；与美国订有《自由联系协定》）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "micronesia",
+          "center": [
+            150,
+            9
+          ],
+          "zoom": 4
+        },
+        {
+          "name": "oceania",
+          "center": [
+            170,
+            -8
+          ],
+          "zoom": 2.4,
+          "source": "loc-oceania-1982"
+        }
+      ]
+    },
+    {
+      "id": "K15",
+      "t": "2025-12-31",
+      "method": "Natural Earth 1:10m Admin 0 (v5.1.x, de facto) for every unit; Natural Earth Admin 1 for Bougainville and the Indonesian Papua provinces; Swains and Wake as separate parts with their disputed-area notes from the Natural Earth disputed-areas layer (coloured by the administering state).",
+      "steps": [
+        {
+          "note": "Natural Earth: australia",
+          "holder": "australia",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/0"
+            }
+          }
+        },
+        {
+          "note": "NE Norfolk Island",
+          "holder": "australia",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/1"
+            }
+          },
+          "label": {
+            "en": "Norfolk Island (Australia)",
+            "zh": "诺福克岛（澳大利亚）"
+          }
+        },
+        {
+          "note": "NE New Zealand",
+          "holder": "new-zealand",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/2"
+            }
+          }
+        },
+        {
+          "note": "NE Tokelau",
+          "holder": "new-zealand",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/3"
+            }
+          },
+          "label": {
+            "en": "Tokelau (New Zealand; self-determination referendums in 2006 and 2007 fell short of the two-thirds needed)",
+            "zh": "托克劳（新西兰；2006、2007 年两次自决公投均未达到所需的三分之二）"
+          }
+        },
+        {
+          "note": "NE Cook Islands",
+          "holder": "cook-islands",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/4"
+            }
+          },
+          "label": {
+            "en": "Cook Islands (free association with New Zealand)",
+            "zh": "库克群岛（与新西兰自由联系）"
+          }
+        },
+        {
+          "note": "NE Niue",
+          "holder": "niue",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/5"
+            }
+          },
+          "label": {
+            "en": "Niue (free association with New Zealand)",
+            "zh": "纽埃（与新西兰自由联系）"
+          }
+        },
+        {
+          "note": "Natural Earth: png",
+          "holder": "papua-new-guinea",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/6"
+            }
+          }
+        },
+        {
+          "note": "NE North Solomons",
+          "holder": "papua-new-guinea",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/7"
+            }
+          },
+          "label": {
+            "en": "Autonomous Region of Bougainville (Papua New Guinea; voted for independence in a non-binding 2019 referendum; ratification by PNG's parliament pending at the end of 2025)",
+            "zh": "布干维尔自治区（巴布亚新几内亚；2019 年非约束性公投选择独立；截至 2025 年底巴新国会尚未表决批准）"
+          }
+        },
+        {
+          "note": "NE Papua and Papua Barat provinces",
+          "holder": "indonesia",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/8"
+            }
+          },
+          "label": {
+            "en": "Papua and West Papua provinces (Indonesia)",
+            "zh": "巴布亚省与西巴布亚省（印度尼西亚）"
+          }
+        },
+        {
+          "note": "Natural Earth: solomons",
+          "holder": "solomon-islands",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/9"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth: vanuatu",
+          "holder": "vanuatu",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/10"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth: fiji",
+          "holder": "fiji",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/11"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth: tonga",
+          "holder": "tonga",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/12"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth: samoa-w",
+          "holder": "samoa",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/13"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth: tuvalu",
+          "holder": "tuvalu",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/14"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth: kiribati",
+          "holder": "kiribati",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/15"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth: nauru",
+          "holder": "nauru",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/16"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth: marshall",
+          "holder": "marshall-islands",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/17"
+            }
+          },
+          "label": {
+            "en": "Marshall Islands (Compact of Free Association with the United States)",
+            "zh": "马绍尔群岛（与美国订有《自由联系协定》）"
+          }
+        },
+        {
+          "note": "Natural Earth: fsm",
+          "holder": "micronesia-fsm",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/18"
+            }
+          },
+          "label": {
+            "en": "Federated States of Micronesia (Compact of Free Association with the United States)",
+            "zh": "密克罗尼西亚联邦（与美国订有《自由联系协定》）"
+          }
+        },
+        {
+          "note": "Natural Earth: palau",
+          "holder": "palau",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/19"
+            }
+          },
+          "label": {
+            "en": "Palau (Compact of Free Association with the United States)",
+            "zh": "帕劳（与美国订有《自由联系协定》）"
+          }
+        },
+        {
+          "note": "NE Hawaii",
+          "holder": "usa",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/20"
+            }
+          }
+        },
+        {
+          "note": "NE Guam",
+          "holder": "usa",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/21"
+            }
+          },
+          "label": {
+            "en": "Guam (US territory; on the UN list of non-self-governing territories)",
+            "zh": "关岛（美国属地；列入联合国非自治领土名单）"
+          }
+        },
+        {
+          "note": "Natural Earth: nmi",
+          "holder": "usa",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/22"
+            }
+          },
+          "label": {
+            "en": "Northern Mariana Islands (US commonwealth)",
+            "zh": "北马里亚纳群岛（美国自由邦）"
+          }
+        },
+        {
+          "note": "Natural Earth: am-samoa-1911",
+          "holder": "usa",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/23"
+            }
+          },
+          "label": {
+            "en": "American Samoa (US territory; on the UN list of non-self-governing territories)",
+            "zh": "美属萨摩亚（美国属地；列入联合国非自治领土名单）"
+          }
+        },
+        {
+          "note": "NE Swains; NE disputed areas",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G6"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/24"
+            }
+          },
+          "label": {
+            "en": "Swains Island (administered by American Samoa; claimed by Tokelau)",
+            "zh": "斯温斯岛（美属萨摩亚管辖；托克劳主张）"
+          }
+        },
+        {
+          "note": "NE US Minor Outlying Islands",
+          "holder": "usa",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/25"
+            }
+          },
+          "label": {
+            "en": "US Minor Outlying Islands",
+            "zh": "美国本土外小岛屿"
+          }
+        },
+        {
+          "note": "NE Wake; NE disputed areas",
+          "holder": "usa",
+          "src": [
+            "G4",
+            "G6"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/26"
+            }
+          },
+          "label": {
+            "en": "Wake Island (administered by the United States; claimed by the Marshall Islands)",
+            "zh": "威克岛（美国管辖；马绍尔群岛主张）"
+          }
+        },
+        {
+          "note": "NE New Caledonia",
+          "holder": "france",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/27"
+            }
+          },
+          "label": {
+            "en": "New Caledonia (France; independence rejected in referendums of 2018, 2020 and 2021 — the third boycotted by the Kanak independence movement; future status under negotiation in 2025)",
+            "zh": "新喀里多尼亚（法国；2018、2020、2021 年三次公投否决独立，第三次遭卡纳克独立运动抵制；2025 年未来地位仍在谈判）"
+          }
+        },
+        {
+          "note": "Natural Earth: fr-polynesia",
+          "holder": "france",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/28"
+            }
+          },
+          "label": {
+            "en": "French Polynesia (France; returned to the UN list of non-self-governing territories in 2013)",
+            "zh": "法属波利尼西亚（法国；2013 年重新列入联合国非自治领土名单）"
+          }
+        },
+        {
+          "note": "Natural Earth: wallis",
+          "holder": "france",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/29"
+            }
+          },
+          "label": {
+            "en": "Wallis and Futuna (France)",
+            "zh": "瓦利斯和富图纳（法国）"
+          }
+        },
+        {
+          "note": "Natural Earth: pitcairn",
+          "holder": "britain",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/30"
+            }
+          },
+          "label": {
+            "en": "Pitcairn Islands (British overseas territory)",
+            "zh": "皮特凯恩群岛（英国海外领地）"
+          }
+        },
+        {
+          "note": "NE Chile, Rapa Nui",
+          "holder": "chile",
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "parts",
+            "where": {
+              "step": "K15/31"
+            }
+          },
+          "label": {
+            "en": "Rapa Nui (Chile)",
+            "zh": "拉帕努伊（智利）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "oceania",
+          "center": [
+            170,
+            -12
+          ],
+          "zoom": 2.3
+        },
+        {
+          "name": "new-caledonia-vanuatu",
+          "center": [
+            167,
+            -19
+          ],
+          "zoom": 5
+        }
+      ]
+    }
+  ],
   "pipeline": {
-    "plannedKeyframes": 8,
+    "plannedKeyframes": 15,
+    "budgetMB": 2.5,
     "focus": [
       [
-        -12,
-        28,
-        62,
-        72
+        110,
+        -56,
+        180,
+        31
+      ],
+      [
+        -180,
+        -56,
+        -105,
+        31
       ]
     ],
+    "islandsKm2": {
+      "focus": 0.3,
+      "coarse": 300
+    },
+    "compose": {
+      "lightM": 100,
+      "sliverKm2": 0.05
+    },
+    "clean": {
+      "snapDeg": 0.002,
+      "sliverKm2": 0.15
+    },
     "coast": {
+      "land": "scripts/geo/oceania-states/raw/coast-land.geojson",
       "detailBox": null,
-      "detailLand": null
-    }
-  }
+      "detailLand": null,
+      "worldBox": [
+        -180,
+        -56,
+        180,
+        31
+      ],
+      "islandKm2": 0.2,
+      "gapKm": 6
+    },
+    "fineStartKm": 0.5,
+    "fineStepKm": 0.25
+  },
+  "_comment": "Map manifest of oceania-states (docs/93, docs/93-oceania-map-sources.md). `keyframes` is written by build-keyframes.ts from keyframes.json; edit the plan there, not here."
 }

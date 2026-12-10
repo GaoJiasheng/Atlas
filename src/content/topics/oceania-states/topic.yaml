@@ -12,7 +12,13 @@ tags: [beyond-syllabus, oceania, map]
 moe: []
 illustration: oceania-states
 status: draft
-# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
-# blocLabels:
-#   axis: { en: "Central Powers", zh: "同盟国" }
-#   allied: { en: "Allies (Entente)", zh: "协约国" }
+datePrecision: year                 # dates are years (readout, bar labels, URL t=)
+basemap: { maxZoom: 8 }             # world basemap: a regional plate cannot cross 180° (docs/93 decision 4)
+colorBy: entity
+blocLabels:
+  neutral: { en: "Peoples, kingdoms, colonial powers and states", zh: "王国、殖民势力与国家" }
+  out: { en: "No longer on the map", zh: "已不在图上" }
+strings:
+  joined: { en: "On the map from", zh: "地图上始见" }
+  left: { en: "On the map until", zh: "地图上止于" }
+  notYet: { en: "Not yet on the map", zh: "尚未见于地图" }

@@ -1,1 +1,3821 @@
-[]
+[
+  {
+    "id": "site-sahul-madjedbebe",
+    "t": "-1500",
+    "at": [
+      132.883,
+      -12.5
+    ],
+    "kind": "site",
+    "importance": 3,
+    "title": {
+      "en": "Madjedbebe rock shelter",
+      "zh": "马杰贝贝岩棚"
+    },
+    "summary": {
+      "en": "A rock shelter in western Arnhem Land, on Mirarr Country, where stone tools, grinding stones and ochre are dated to about 65,000 years ago.",
+      "zh": "阿纳姆地西部、米拉尔人 Country 里的一处岩棚，出土的石器、磨石和赭石测年约为 6.5 万年前。"
+    },
+    "detail": {
+      "en": "The date is debated: other archaeologists argue that the evidence points to people arriving less than about 50,000 years ago.",
+      "zh": "这个年代有争议：另一些考古学家认为，证据指向的是不到约 5 万年前。"
+    },
+    "sources": [
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "site-kuk-swamp",
+    "t": "-1500",
+    "at": [
+      144.33,
+      -5.7825
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Kuk Swamp",
+      "zh": "库克沼泽"
+    },
+    "summary": {
+      "en": "A wetland in the highlands of Papua New Guinea where people began cultivating plants about 10,000 years ago, one of the places in the world where farming began on its own.",
+      "zh": "巴布亚新几内亚高地的一片湿地，约 1 万年前人们已在这里栽培植物，是世界上独立发明农业的地方之一。"
+    },
+    "sources": [
+      "S4"
+    ]
+  },
+  {
+    "id": "site-gadigal",
+    "t": "-1500",
+    "at": [
+      151.2,
+      -33.885
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Gadigal Country (Sydney)",
+      "zh": "加迪加尔人的 Country（悉尼）"
+    },
+    "summary": {
+      "en": "The Gadigal are one of the peoples whose Country lies around the harbour the British called Port Jackson, where Sydney grew after 1788.",
+      "zh": "加迪加尔人的 Country 位于英国人所称杰克逊港的港湾一带，1788 年以后悉尼就在这里发展起来。"
+    },
+    "detail": {
+      "en": "The point marks one named place in this people's Country. It is not a boundary: the edges of Country are set by each people's own law and knowledge, and this map does not draw them.",
+      "zh": "这个点只标出这个民族 Country 里一个有名字的地方，不是边界：Country 的范围由各民族自己的法律和知识确定，本地图不画。"
+    },
+    "sources": [
+      "S56"
+    ]
+  },
+  {
+    "id": "site-anangu",
+    "t": "-1500",
+    "at": [
+      131.036,
+      -25.345
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Anangu Country (Uluru)",
+      "zh": "阿南古人的 Country（乌鲁鲁）"
+    },
+    "summary": {
+      "en": "Anangu, speakers of Pitjantjatjara and Yankunytjatjara, are the traditional owners of Uluru in central Australia.",
+      "zh": "说皮詹加加拉语和扬昆加加拉语的阿南古人，是澳大利亚中部乌鲁鲁的传统所有者。"
+    },
+    "detail": {
+      "en": "The point marks one named place in this people's Country. It is not a boundary: the edges of Country are set by each people's own law and knowledge, and this map does not draw them.",
+      "zh": "这个点只标出这个民族 Country 里一个有名字的地方，不是边界：Country 的范围由各民族自己的法律和知识确定，本地图不画。"
+    },
+    "sources": [
+      "S56"
+    ]
+  },
+  {
+    "id": "site-meriam",
+    "t": "-1500",
+    "at": [
+      144.05,
+      -9.92
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Meriam (Mer, Torres Strait)",
+      "zh": "梅里亚姆人（梅尔岛，托雷斯海峡）"
+    },
+    "summary": {
+      "en": "The Meriam people of Mer, or Murray Island, in the eastern Torres Strait are Torres Strait Islanders, with their own language, Meriam Mir.",
+      "zh": "托雷斯海峡东部梅尔岛（默里岛）的梅里亚姆人是托雷斯海峡岛民，有自己的语言梅里亚姆语。"
+    },
+    "detail": {
+      "en": "The point marks one named place in this people's Country. It is not a boundary: the edges of Country are set by each people's own law and knowledge, and this map does not draw them.",
+      "zh": "这个点只标出这个民族 Country 里一个有名字的地方，不是边界：Country 的范围由各民族自己的法律和知识确定，本地图不画。"
+    },
+    "sources": [
+      "S56"
+    ]
+  },
+  {
+    "id": "site-bismarck-lapita",
+    "t": "-1500",
+    "at": [
+      153.67,
+      -4.29
+    ],
+    "kind": "site",
+    "importance": 3,
+    "title": {
+      "en": "Kamgot, Anir Islands (Lapita site)",
+      "zh": "坎戈特，阿尼尔群岛（拉皮塔遗址）"
+    },
+    "summary": {
+      "en": "An early Lapita village in the Bismarck Archipelago of today's Papua New Guinea, lived in about 3,300 to 3,000 years ago.",
+      "zh": "今巴布亚新几内亚俾斯麦群岛上一处早期拉皮塔村落，约 3300 到 3000 年前有人居住。"
+    },
+    "detail": {
+      "en": "The point is approximate, placed on the Anir (Feni) Islands off New Ireland.",
+      "zh": "点位是大致位置，标在新爱尔兰岛外的阿尼尔（菲尼）群岛。"
+    },
+    "sources": [
+      "S9"
+    ]
+  },
+  {
+    "id": "marianas-settled",
+    "t": "-1500",
+    "at": [
+      144.86,
+      13.65
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "First people reach the Mariana Islands",
+      "zh": "最早的居民到达马里亚纳群岛"
+    },
+    "summary": {
+      "en": "By about 3,500 years ago people reached the Marianas, probably from the Philippines, after crossing more than 2,000 km of open sea.",
+      "zh": "最迟约 3500 年前，人们越过 2000 多公里的开阔海面到达马里亚纳群岛，很可能来自菲律宾。"
+    },
+    "sources": [
+      "S8"
+    ]
+  },
+  {
+    "id": "lapita-spread",
+    "t": "-1100",
+    "at": [
+      168.32,
+      -17.73
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Lapita voyagers reach Vanuatu",
+      "zh": "拉皮塔航海者到达瓦努阿图"
+    },
+    "summary": {
+      "en": "Makers of Lapita pottery sail beyond the Solomon Islands into Remote Oceania; burials on Efate date to about 3,100–2,700 years ago.",
+      "zh": "拉皮塔陶器的制作者越过所罗门群岛，航入远大洋洲；埃法特岛的墓葬距今约 3100 至 2700 年。"
+    },
+    "sources": [
+      "S16",
+      "S7"
+    ]
+  },
+  {
+    "id": "west-polynesia-settled",
+    "t": "-0888",
+    "at": [
+      -175.12,
+      -21.13
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Nukuleka: the first village in Tonga",
+      "zh": "努库莱卡：汤加的第一个村落"
+    },
+    "summary": {
+      "en": "Lapita settlers found Nukuleka on Tongatapu about 2,840 years ago, the start of human life in Polynesia; Samoa is settled soon after.",
+      "zh": "约 2840 年前，拉皮塔移民在汤加塔布岛建立努库莱卡村，人类从此在波利尼西亚生活；不久萨摩亚也有了人。"
+    },
+    "sources": [
+      "S10"
+    ]
+  },
+  {
+    "id": "east-polynesia-settled",
+    "t": "1025",
+    "at": [
+      -149.43,
+      -17.65
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Voyagers settle the Society Islands",
+      "zh": "航海者定居社会群岛"
+    },
+    "summary": {
+      "en": "After a pause of more than a thousand years in Tonga and Samoa, people settle the Society Islands around 1025–1120.",
+      "zh": "在汤加、萨摩亚停留一千多年之后，人们约在 1025—1120 年定居社会群岛。"
+    },
+    "detail": {
+      "en": "Lake cores from Atiu in the Cook Islands suggest some visits from around 900.",
+      "zh": "库克群岛阿蒂乌岛的湖泊岩芯显示，约 900 年起可能已有人来过。"
+    },
+    "sources": [
+      "S11",
+      "S12"
+    ]
+  },
+  {
+    "id": "hawaii-settled",
+    "t": "1200",
+    "at": [
+      -155.5,
+      19.6
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Voyagers reach Hawaiʻi",
+      "zh": "航海者到达夏威夷"
+    },
+    "summary": {
+      "en": "In one great pulse of voyages around 1190–1290, East Polynesians reach Hawaiʻi, far to the north across the equator.",
+      "zh": "在约 1190—1290 年的一波远航中，东波利尼西亚人越过赤道，到达遥远北方的夏威夷。"
+    },
+    "sources": [
+      "S11"
+    ]
+  },
+  {
+    "id": "rapa-nui-settled",
+    "t": "1200",
+    "at": [
+      -109.32,
+      -27.07
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Voyagers reach Rapa Nui",
+      "zh": "航海者到达拉帕努伊"
+    },
+    "summary": {
+      "en": "Rapa Nui (Easter Island), the most remote inhabited island in Polynesia, is settled in the same pulse, around 1190–1290.",
+      "zh": "波利尼西亚最偏远的有人岛拉帕努伊（复活节岛），也在约 1190—1290 年的同一波远航中有人定居。"
+    },
+    "sources": [
+      "S11",
+      "S13",
+      "S23"
+    ]
+  },
+  {
+    "id": "aotearoa-settled",
+    "t": "1280",
+    "at": [
+      174.05,
+      -41.5
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Voyagers reach Aotearoa",
+      "zh": "航海者到达奥特亚罗瓦"
+    },
+    "summary": {
+      "en": "The ancestors of Māori reach Aotearoa New Zealand, the last large land in the world to be settled; Wairau Bar is one of the earliest village sites.",
+      "zh": "毛利人的祖先到达奥特亚罗瓦新西兰，这是世界上最后有人定居的大片陆地；怀劳沙洲是最早的村落遗址之一。"
+    },
+    "sources": [
+      "S11"
+    ]
+  },
+  {
+    "id": "site-taputapuatea",
+    "t": "-1500",
+    "at": [
+      -151.36,
+      -16.83
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Taputapuātea, Raʻiātea",
+      "zh": "塔普塔普阿泰阿，赖阿特阿岛"
+    },
+    "summary": {
+      "en": "A marae (sacred meeting place) on Raʻiātea in the Society Islands, remembered across East Polynesia as a centre of voyaging and ceremony.",
+      "zh": "社会群岛赖阿特阿岛上的一处会堂圣地（marae），整个东波利尼西亚都记得它是远航和祭祀的中心。"
+    }
+  },
+  {
+    "id": "nan-madol-saudeleur",
+    "t": "1180",
+    "at": [
+      158.33,
+      6.84
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Nan Madol: the Saudeleur capital",
+      "zh": "南马都尔：绍德雷尔王朝的都城"
+    },
+    "summary": {
+      "en": "On a reef off Pohnpei, rulers who united the island build a city of basalt islets; the tomb of the first island-wide chief dates to about 1180–1200.",
+      "zh": "在波恩佩岛外的珊瑚礁上，统一全岛的统治者用玄武岩筑起一座由人工小岛组成的城；第一位全岛大酋长的墓约建于 1180—1200 年。"
+    },
+    "sources": [
+      "S17",
+      "S18",
+      "S59"
+    ]
+  },
+  {
+    "id": "site-nan-madol",
+    "t": "-1500",
+    "at": [
+      158.335,
+      6.845
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Nan Madol",
+      "zh": "南马都尔"
+    },
+    "summary": {
+      "en": "Ruins of artificial islets of columnar basalt and coral in a lagoon off Pohnpei, a UNESCO World Heritage site.",
+      "zh": "波恩佩岛外潟湖中由柱状玄武岩和珊瑚筑成的人工小岛遗址，联合国教科文组织世界遗产。"
+    },
+    "sources": [
+      "S17"
+    ]
+  },
+  {
+    "id": "tui-tonga-maritime",
+    "t": "1200",
+    "at": [
+      -175.11,
+      -21.18
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Tuʻi Tonga and the sea",
+      "zh": "图伊汤加与大海"
+    },
+    "summary": {
+      "en": "From Lapaha on Tongatapu the Tuʻi Tonga line ruled all Tonga and exchanged goods, marriages and warfare with Samoa, ʻUvea, Futuna and eastern Fiji.",
+      "zh": "图伊汤加世系以汤加塔布岛的拉帕哈为中心统治全汤加，并与萨摩亚、乌韦阿、富图纳和斐济东部往来、联姻、征战。"
+    },
+    "sources": [
+      "S19"
+    ]
+  },
+  {
+    "id": "rapa-nui-moai",
+    "t": "1300",
+    "at": [
+      -109.277,
+      -27.126
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "The moai of Rapa Nui",
+      "zh": "拉帕努伊的摩艾石像"
+    },
+    "summary": {
+      "en": "Rapanui families carve more than 900 statues of their ancestors from the volcanic rock of Rano Raraku and set many on stone platforms along the coast.",
+      "zh": "拉帕努伊人用拉诺拉拉库火山的岩石雕出 900 多尊祖先石像，许多立在海边的石台上。"
+    },
+    "sources": [
+      "S25"
+    ]
+  },
+  {
+    "id": "site-rapa-nui-moai",
+    "t": "-1500",
+    "at": [
+      -109.29,
+      -27.12
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Rano Raraku quarry",
+      "zh": "拉诺拉拉库采石场"
+    },
+    "summary": {
+      "en": "The volcanic crater on Rapa Nui where most moai were carved; hundreds still stand on its slopes.",
+      "zh": "拉帕努伊岛上的火山口，大多数摩艾在这里雕成，山坡上至今还立着几百尊。"
+    },
+    "sources": [
+      "S25"
+    ]
+  },
+  {
+    "id": "pa-aotearoa",
+    "t": "1500",
+    "at": [
+      174.764,
+      -36.876
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Pā on Maungawhau, Tāmaki Makaurau",
+      "zh": "芒阿瓦乌的帕，塔玛基马考劳"
+    },
+    "summary": {
+      "en": "Hapū in Aotearoa build fortified villages, pā, on hills and headlands; the terraces of the volcano Maungawhau in today's Auckland are one of many.",
+      "zh": "奥特亚罗瓦的亚部族在山丘和岬角上修筑设防村寨“帕”；今天奥克兰的芒阿瓦乌火山上的梯台就是其中之一。"
+    },
+    "sources": [
+      "S26"
+    ]
+  },
+  {
+    "id": "magellan-guam-1521",
+    "t": "1521-03-06",
+    "at": [
+      144.66,
+      13.3
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Magellan's ships at Guam",
+      "zh": "麦哲伦船队到关岛"
+    },
+    "summary": {
+      "en": "The first European ships known to reach the Pacific islands anchor at Guam; after islanders take a boat, the crew burn forty or fifty houses and kill seven men.",
+      "zh": "已知最早到达太平洋岛屿的欧洲船只在关岛下锚；岛民拿走一条小艇后，船员烧掉四五十间房屋，杀死 7 名男子。"
+    },
+    "sources": [
+      "S28"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "mendana-marquesas-1595",
+    "t": "1595-07",
+    "at": [
+      -139.1,
+      -9.95
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Mendaña's expedition in the Marquesas",
+      "zh": "门达尼亚船队在马克萨斯"
+    },
+    "summary": {
+      "en": "A Spanish expedition from Peru names the Marquesas; by the time it leaves two weeks later, about 200 islanders have been killed.",
+      "zh": "从秘鲁出发的西班牙船队为马克萨斯群岛命名；两周后离开时，约有 200 名岛民被杀。"
+    },
+    "sources": [
+      "S29"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "duyfken-1606",
+    "t": "1606-03",
+    "at": [
+      141.73,
+      -12.22
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Duyfken at Cape York",
+      "zh": "杜伊夫肯号到约克角"
+    },
+    "summary": {
+      "en": "The Dutch ship Duyfken charts the west coast of Cape York and lands at the Pennefather River, the first recorded European landing in Australia.",
+      "zh": "荷兰船“杜伊夫肯号”测绘约克角西岸，在彭尼法瑟河登岸，这是欧洲人在澳大利亚第一次有记录的登陆。"
+    },
+    "sources": [
+      "S30"
+    ]
+  },
+  {
+    "id": "tasman-mohua-1642",
+    "t": "1642-12-19",
+    "at": [
+      172.85,
+      -40.75
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Tasman's ships at Mohua (Golden Bay)",
+      "zh": "塔斯曼船队在莫华（金湾）"
+    },
+    "summary": {
+      "en": "Māori in a waka attack a boat rowing between the Dutch ships and kill four sailors; Tasman sails away without landing in Aotearoa.",
+      "zh": "毛利人驾独木舟袭击在两艘荷兰船之间划行的小艇，杀死 4 名水手；塔斯曼没有在奥特亚罗瓦登岸就离开了。"
+    },
+    "sources": [
+      "S31"
+    ]
+  },
+  {
+    "id": "spanish-chamorro-wars",
+    "t": "1672-04-02",
+    "until": "1695",
+    "at": [
+      144.75,
+      13.475
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Spanish–CHamoru wars",
+      "zh": "西班牙—查莫罗战争"
+    },
+    "summary": {
+      "en": "After the killing of the missionary San Vitores in 1672, Spanish troops burn villages and fight CHamoru resistance until the last rebels on Aguijan are defeated in 1695.",
+      "zh": "1672 年传教士圣维托雷斯被杀后，西班牙军队焚烧村落，与查莫罗人的抵抗作战，直到 1695 年阿吉甘岛上最后的起义者被击败。"
+    },
+    "sources": [
+      "S33",
+      "S32"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "chamorro-depopulation",
+    "t": "1668",
+    "until": "1710",
+    "at": [
+      144.79,
+      13.44
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "CHamoru population collapse",
+      "zh": "查莫罗人口锐减"
+    },
+    "summary": {
+      "en": "War, epidemics and forced resettlement cut the CHamoru population from tens of thousands in 1668 to 3,539 counted in 1710.",
+      "zh": "战争、疫病和强制迁居，使查莫罗人从 1668 年的数万人减少到 1710 年普查时的 3539 人。"
+    },
+    "sources": [
+      "S32"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "roggeveen-1722",
+    "t": "1722-04-05",
+    "at": [
+      -109.4,
+      -27.15
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Roggeveen at Rapa Nui",
+      "zh": "罗赫芬到拉帕努伊"
+    },
+    "summary": {
+      "en": "On Easter Sunday 1722 the Dutch captain Jacob Roggeveen reaches Rapa Nui, which he names Easter Island, and reports 2,000 to 3,000 inhabitants.",
+      "zh": "1722 年复活节，荷兰船长雅各布·罗赫芬到达拉帕努伊，把它命名为复活节岛，报告岛上有 2000 至 3000 名居民。"
+    },
+    "sources": [
+      "S34"
+    ]
+  },
+  {
+    "id": "macassan-trepang",
+    "t": "1750",
+    "at": [
+      132.15,
+      -11.25
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Macassan trepang fishers in Arnhem Land",
+      "zh": "望加锡海参渔民到阿纳姆地"
+    },
+    "summary": {
+      "en": "Fleets from Makassar in Sulawesi come each year to the north coast to gather and cure trepang for China, trading with Yolŋu and other peoples.",
+      "zh": "来自苏拉威西望加锡的船队每年来到北部海岸，采集、熏制海参卖到中国，并与约尔古人等民族交换往来。"
+    },
+    "sources": [
+      "S35"
+    ]
+  },
+  {
+    "id": "site-yolngu",
+    "t": "-1500",
+    "at": [
+      136.89,
+      -12.25
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Yolŋu Country (Yirrkala, Arnhem Land)",
+      "zh": "约尔古人的 Country（伊尔卡拉，阿纳姆地）"
+    },
+    "summary": {
+      "en": "The Yolŋu of north-east Arnhem Land traded with Macassan visitors for generations before British colonisation; their songs and paintings record the contact.",
+      "zh": "阿纳姆地东北部的约尔古人，在英国殖民以前与望加锡来客往来了好几代人，他们的歌和画都记下了这段交往。"
+    },
+    "detail": {
+      "en": "The point marks one named place in this people's Country. It is not a boundary: the edges of Country are set by each people's own law and knowledge, and this map does not draw them.",
+      "zh": "这个点只标出这个民族 Country 里一个有名字的地方，不是边界：Country 的范围由各民族自己的法律和知识确定，本地图不画。"
+    },
+    "sources": [
+      "S35"
+    ]
+  },
+  {
+    "id": "cook-tahiti-1769",
+    "t": "1769-04-13",
+    "at": [
+      -149.49,
+      -17.5
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Cook's Endeavour at Tahiti",
+      "zh": "库克的“奋进号”到塔希提"
+    },
+    "summary": {
+      "en": "Sent to observe the transit of Venus, the Endeavour anchors in Matavai Bay; the Raʻiātean navigator Tupaia joins the ship as guide and interpreter.",
+      "zh": "为观测金星凌日而来的“奋进号”停泊在马塔瓦伊湾；赖阿特阿岛的航海家图帕伊亚上船担任向导和翻译。"
+    },
+    "sources": [
+      "S38"
+    ]
+  },
+  {
+    "id": "turanganui-1769",
+    "t": "1769-10-08",
+    "at": [
+      178.02,
+      -38.67
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Killings at Tūranganui-a-Kiwa",
+      "zh": "图兰加努伊—阿—基瓦的杀戮"
+    },
+    "summary": {
+      "en": "In Cook's first three days in Aotearoa his men shoot dead at least four Māori and wound others at the bay he names Poverty Bay.",
+      "zh": "库克到奥特亚罗瓦的头三天里，他的手下在被他称为贫困湾的地方打死至少 4 名毛利人，打伤数人。"
+    },
+    "sources": [
+      "S36"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "cook-botany-bay-1770",
+    "t": "1770-04-29",
+    "at": [
+      151.226,
+      -34.004
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Cook at Kamay (Botany Bay)",
+      "zh": "库克到卡迈（植物学湾）"
+    },
+    "summary": {
+      "en": "Two Gweagal men oppose the landing; Cook fires three muskets, wounding one, and his party takes their spears from the huts.",
+      "zh": "两名格维加尔男子阻止登岸；库克开了三枪，打伤一人，船员还从棚屋里拿走了他们的长矛。"
+    },
+    "sources": [
+      "S36"
+    ]
+  },
+  {
+    "id": "site-gweagal",
+    "t": "-1500",
+    "at": [
+      151.2,
+      -34.03
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Gweagal Country (Kamay, Botany Bay)",
+      "zh": "格维加尔人的 Country（卡迈，植物学湾）"
+    },
+    "summary": {
+      "en": "The Gweagal, a clan of the Dharawal people, live on the southern shore of Kamay, where Cook landed in 1770.",
+      "zh": "格维加尔人是达拉瓦尔人的一个氏族，住在卡迈南岸，1770 年库克就在那里登岸。"
+    },
+    "detail": {
+      "en": "The point marks one named place in this people's Country. It is not a boundary: the edges of Country are set by each people's own law and knowledge, and this map does not draw them.",
+      "zh": "这个点只标出这个民族 Country 里一个有名字的地方，不是边界：Country 的范围由各民族自己的法律和知识确定，本地图不画。"
+    },
+    "sources": [
+      "S56",
+      "S36"
+    ]
+  },
+  {
+    "id": "possession-island-1770",
+    "t": "1770-08-22",
+    "at": [
+      142.4,
+      -10.73
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Cook claims the east coast for Britain",
+      "zh": "库克宣布东海岸归英国"
+    },
+    "summary": {
+      "en": "On an island in Torres Strait Cook raises the British flag and takes possession of the whole east coast of Australia, which he calls New South Wales.",
+      "zh": "在托雷斯海峡的一座小岛上，库克升起英国国旗，宣布占有澳大利亚整个东海岸，称之为新南威尔士。"
+    },
+    "sources": [
+      "S36"
+    ]
+  },
+  {
+    "id": "cook-killed-1779",
+    "t": "1779-02-14",
+    "at": [
+      -155.93,
+      19.48
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Cook killed at Kealakekua Bay",
+      "zh": "库克在凯阿拉凯夸湾被杀"
+    },
+    "summary": {
+      "en": "When Cook tries to take the high chief Kalaniʻōpuʻu hostage over a stolen boat, fighting breaks out: Cook, four marines and 17 Hawaiians are killed.",
+      "zh": "库克为一条被偷的小船企图扣押大酋长卡拉尼奥普乌作人质，引发冲突：库克、4 名海军陆战队员和 17 名夏威夷人被杀。"
+    },
+    "sources": [
+      "S37"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "first-fleet-1788",
+    "t": "1788-01-26",
+    "at": [
+      151.211,
+      -33.858
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The First Fleet at Warrane (Sydney Cove)",
+      "zh": "第一舰队到达瓦拉内（悉尼湾）"
+    },
+    "summary": {
+      "en": "Eleven British ships carrying more than 1,400 convicts, marines, sailors and officials land at Warrane, on Gadigal Country, and found a penal colony.",
+      "zh": "11 艘英国船载着 1400 多名流放犯、海军陆战队员、水手和官员，在加迪加尔人土地上的瓦拉内登岸，建立流放殖民地。"
+    },
+    "sources": [
+      "S39"
+    ]
+  },
+  {
+    "id": "smallpox-1789",
+    "t": "1789-04",
+    "at": [
+      151.27,
+      -33.83
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "title": {
+      "en": "Smallpox around Sydney",
+      "zh": "天花在悉尼一带暴发"
+    },
+    "summary": {
+      "en": "A smallpox epidemic kills perhaps half of the Aboriginal people around Port Jackson while sparing the colonists; how it began is still debated.",
+      "zh": "一场天花在杰克逊港周围的原住民中暴发，死者可能占一半，殖民者却几乎无恙；疫病从何而来至今仍有争论。"
+    },
+    "sources": [
+      "S40"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "pemulwuy-resistance",
+    "t": "1790-12",
+    "until": "1802-06",
+    "at": [
+      151.0,
+      -33.815
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Pemulwuy's resistance",
+      "zh": "佩缪尔韦的抵抗"
+    },
+    "summary": {
+      "en": "The Bidjigal warrior Pemulwuy leads raids on the colonists' farms around Parramatta for twelve years, until he is shot dead in 1802.",
+      "zh": "比吉加尔人战士佩缪尔韦在帕拉马塔一带袭击殖民者的农场，坚持了十二年，1802 年被枪杀。"
+    },
+    "sources": [
+      "S41"
+    ]
+  },
+  {
+    "id": "nuuanu-1795",
+    "t": "1795-05",
+    "at": [
+      -157.79,
+      21.367
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Nuʻuanu",
+      "zh": "努乌阿努之战"
+    },
+    "summary": {
+      "en": "Kamehameha's army, armed with muskets and cannon and helped by foreign advisers, conquers Oʻahu; many of the defeated are driven over the Nuʻuanu cliffs.",
+      "zh": "卡美哈梅哈的军队配有火枪和大炮，又有外国顾问相助，征服了瓦胡岛；许多战败者被逼下努乌阿努悬崖。"
+    },
+    "sources": [
+      "S47"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "hawaii-unified-1810",
+    "t": "1810-04",
+    "at": [
+      -157.86,
+      21.31
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Hawaiian Islands united",
+      "zh": "夏威夷群岛统一"
+    },
+    "summary": {
+      "en": "Kaumualiʻi of Kauaʻi accepts Kamehameha I as overlord without a war; all the main islands are now one kingdom.",
+      "zh": "考爱岛的考穆阿利伊不经战争接受卡美哈梅哈一世为宗主，主要岛屿从此成为一个王国。"
+    },
+    "sources": [
+      "S47"
+    ]
+  },
+  {
+    "id": "pomare-1815",
+    "t": "1815-11-11",
+    "at": [
+      -149.6,
+      -17.63
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Pōmare II wins at Te Feipī",
+      "zh": "波马雷二世在特费皮获胜"
+    },
+    "summary": {
+      "en": "Back from exile on Moʻorea and allied with Christian converts, Pōmare II defeats his rivals and becomes king of Tahiti and Moʻorea.",
+      "zh": "从莫雷阿岛的流亡中返回、与皈依基督教者结盟的波马雷二世击败对手，成为塔希提和莫雷阿的国王。"
+    },
+    "sources": [
+      "S54"
+    ]
+  },
+  {
+    "id": "ai-noa-1819",
+    "t": "1819-10",
+    "at": [
+      -155.99,
+      19.64
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The kapu system abolished in Hawaiʻi",
+      "zh": "夏威夷废除禁忌制度"
+    },
+    "summary": {
+      "en": "After Kamehameha I dies, Liholiho and Kaʻahumanu eat together in public, breaking the old religious laws; American missionaries arrive the next year.",
+      "zh": "卡美哈梅哈一世去世后，利霍利霍和卡阿胡马努当众同食，打破旧的宗教律法；第二年美国传教士到来。"
+    },
+    "sources": [
+      "S53"
+    ]
+  },
+  {
+    "id": "musket-wars",
+    "t": "1823",
+    "at": [
+      176.28,
+      -38.08
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "The Musket Wars: Hongi Hika at Rotorua",
+      "zh": "火枪战争：洪吉·希卡进攻罗托鲁瓦"
+    },
+    "summary": {
+      "en": "Ngāpuhi under Hongi Hika, armed with muskets, attack Te Arawa on Mokoia Island; across Aotearoa wars between iwi kill tens of thousands from 1806 to the 1840s.",
+      "zh": "洪吉·希卡率领的恩加普希人带着火枪进攻莫科亚岛上的特阿拉瓦；1806 年到 1840 年代，奥特亚罗瓦各部族之间的战争造成数万人死亡。"
+    },
+    "sources": [
+      "S48"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "black-war-tasmania",
+    "t": "1824",
+    "until": "1831",
+    "at": [
+      147.37,
+      -42.3
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "The Black War in Van Diemen's Land",
+      "zh": "范迪门地的“黑色战争”"
+    },
+    "summary": {
+      "en": "Colonists and palawa fight across eastern Tasmania; hundreds of Aboriginal people and about 200 colonists are killed.",
+      "zh": "殖民者与帕拉瓦人在塔斯马尼亚东部交战；数百名原住民和约 200 名殖民者被杀。"
+    },
+    "sources": [
+      "S42"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "black-line-1830",
+    "t": "1830-10-07",
+    "at": [
+      147.49,
+      -41.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The 'Black Line'",
+      "zh": "“黑线”行动"
+    },
+    "summary": {
+      "en": "Under martial law, Governor Arthur sends soldiers, police and settlers in a line across the settled districts to drive Aboriginal people south-east; the 2,200 men capture two people and kill two.",
+      "zh": "戒严之下，亚瑟总督派士兵、警察和移民排成一线横扫定居区，想把原住民赶到东南角；2200 人的队伍最后只抓到两人、打死两人。"
+    },
+    "sources": [
+      "S42"
+    ]
+  },
+  {
+    "id": "wybalenna-1833",
+    "t": "1833",
+    "until": "1847",
+    "at": [
+      147.883,
+      -40.017
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Exile to Wybalenna, Flinders Island",
+      "zh": "流放弗林德斯岛的怀巴勒纳"
+    },
+    "summary": {
+      "en": "Surviving palawa are moved to a settlement on Flinders Island; of about 180 sent there, about 130 die before it closes in 1847.",
+      "zh": "幸存的帕拉瓦人被迁到弗林德斯岛上的安置所；送到那里的约 180 人中，到 1847 年关闭时约有 130 人死去。"
+    },
+    "sources": [
+      "S43"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "site-palawa",
+    "t": "-1500",
+    "at": [
+      146.6,
+      -41.95
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "palawa Country (lutruwita, Tasmania)",
+      "zh": "帕拉瓦人的 Country（卢特鲁维塔，塔斯马尼亚）"
+    },
+    "summary": {
+      "en": "The palawa are the Aboriginal people of lutruwita, the island the British called Van Diemen's Land and later Tasmania.",
+      "zh": "帕拉瓦人是卢特鲁维塔岛的原住民，英国人先称这座岛为范迪门地，后来改名塔斯马尼亚。"
+    },
+    "detail": {
+      "en": "The point marks one named place in this people's Country. It is not a boundary: the edges of Country are set by each people's own law and knowledge, and this map does not draw them.",
+      "zh": "这个点只标出这个民族 Country 里一个有名字的地方，不是边界：Country 的范围由各民族自己的法律和知识确定，本地图不画。"
+    }
+  },
+  {
+    "id": "pinjarra-1834",
+    "t": "1834-10-28",
+    "at": [
+      115.871,
+      -32.63
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Pinjarra massacre",
+      "zh": "平贾拉屠杀"
+    },
+    "summary": {
+      "en": "Governor Stirling's party attacks a camp of Binjareb (Pinjarup) Noongar people on the Murray River; estimates of the dead run from 15 to 80.",
+      "zh": "斯特林总督一行袭击默里河边平贾拉普努恩加人的营地；死者估计从 15 人到 80 人不等。"
+    },
+    "sources": [
+      "S44"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "site-binjareb-noongar",
+    "t": "-1500",
+    "at": [
+      115.9,
+      -32.66
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Binjareb Noongar Country (Pinjarra)",
+      "zh": "平贾拉普努恩加人的 Country（平贾拉）"
+    },
+    "summary": {
+      "en": "The Binjareb or Pinjarup are a Noongar people of the Murray River district south of Perth.",
+      "zh": "平贾拉普人是珀斯以南默里河一带的努恩加人。"
+    },
+    "detail": {
+      "en": "The point marks one named place in this people's Country. It is not a boundary: the edges of Country are set by each people's own law and knowledge, and this map does not draw them.",
+      "zh": "这个点只标出这个民族 Country 里一个有名字的地方，不是边界：Country 的范围由各民族自己的法律和知识确定，本地图不画。"
+    },
+    "sources": [
+      "S44",
+      "S56"
+    ]
+  },
+  {
+    "id": "moriori-1835",
+    "t": "1835-11-19",
+    "at": [
+      -176.56,
+      -43.95
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Moriori killed and enslaved on Rēkohu",
+      "zh": "雷科胡的莫里奥里人遭杀害与奴役"
+    },
+    "summary": {
+      "en": "Ngāti Mutunga and Ngāti Tama arrive on the Chatham Islands, kill about 300 Moriori and enslave the rest.",
+      "zh": "恩加蒂穆通加和恩加蒂塔马两个部族来到查塔姆群岛，杀害约 300 名莫里奥里人，奴役其余的人。"
+    },
+    "sources": [
+      "S58",
+      "S49"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "he-whakaputanga-1835",
+    "t": "1835-10-28",
+    "at": [
+      174.07,
+      -35.26
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "He Whakaputanga: the Declaration of Independence",
+      "zh": "《独立宣言》（He Whakaputanga）"
+    },
+    "summary": {
+      "en": "Thirty-four northern chiefs, the United Tribes of New Zealand, declare that all sovereign power and authority lies with them; 52 have signed by 1839.",
+      "zh": "34 位北部酋长以“新西兰联合部落”之名宣告，一切主权与权威属于他们；到 1839 年共有 52 位签署。"
+    },
+    "sources": [
+      "S50"
+    ]
+  },
+  {
+    "id": "waterloo-creek-1838",
+    "t": "1838-01-26",
+    "at": [
+      149.451,
+      -29.792
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Waterloo Creek massacre",
+      "zh": "沃特卢溪屠杀"
+    },
+    "summary": {
+      "en": "Mounted police kill at least 40 Gamilaraay people at a lagoon near the Gwydir River; some at the time said hundreds died.",
+      "zh": "骑警在格怀迪尔河附近的一个潟湖边杀死至少 40 名加米拉拉伊人；当时也有人说死者达数百人。"
+    },
+    "sources": [
+      "S46"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "myall-creek-1838",
+    "t": "1838-06-10",
+    "at": [
+      150.717,
+      -29.778
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Myall Creek massacre",
+      "zh": "迈奥溪屠杀"
+    },
+    "summary": {
+      "en": "Twelve stockmen tie up and kill 28 Wirrayaraay old men, women and children; seven are hanged for it in December 1838.",
+      "zh": "12 名牧工把 28 名维拉亚拉伊人老人、妇女和儿童绑起来杀害；其中 7 人在 1838 年 12 月被处以绞刑。"
+    },
+    "sources": [
+      "S45"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "site-wirrayaraay",
+    "t": "-1500",
+    "at": [
+      150.74,
+      -29.76
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Wirrayaraay Country (Myall Creek)",
+      "zh": "维拉亚拉伊人的 Country（迈奥溪）"
+    },
+    "summary": {
+      "en": "The Wirrayaraay are a people of the Gamilaraay nation in northern New South Wales; a memorial at Myall Creek has stood since 2000.",
+      "zh": "维拉亚拉伊人属于新南威尔士北部的加米拉拉伊民族；迈奥溪纪念地自 2000 年起设立。"
+    },
+    "detail": {
+      "en": "The point marks one named place in this people's Country. It is not a boundary: the edges of Country are set by each people's own law and knowledge, and this map does not draw them.",
+      "zh": "这个点只标出这个民族 Country 里一个有名字的地方，不是边界：Country 的范围由各民族自己的法律和知识确定，本地图不画。"
+    },
+    "sources": [
+      "S45"
+    ]
+  },
+  {
+    "id": "te-tiriti-1840",
+    "t": "1840-02-06",
+    "at": [
+      174.08,
+      -35.27
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Te Tiriti o Waitangi (the Treaty of Waitangi)",
+      "zh": "《怀唐伊条约》（Te Tiriti o Waitangi）"
+    },
+    "summary": {
+      "en": "At Waitangi rangatira sign a treaty with the British Crown; over the next months about 540 sign, almost all the Māori text, which does not say the same as the English.",
+      "zh": "各位酋长在怀唐伊与英王签订条约；此后几个月里约有 540 人签署，几乎都签的是毛利文本，而毛利文本和英文本说的不是同一回事。"
+    },
+    "sources": [
+      "S51",
+      "S52"
+    ]
+  },
+  {
+    "id": "flagstaff-war-1845",
+    "t": "1845-03-11",
+    "until": "1846-01-11",
+    "at": [
+      174.12,
+      -35.26
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Flagstaff War in the north",
+      "zh": "北部的旗杆战争"
+    },
+    "summary": {
+      "en": "Ngāpuhi led by Hōne Heke and Kawiti attack Kororāreka and cut down the British flagstaff for the fourth time; fighting in the Bay of Islands lasts until January 1846.",
+      "zh": "霍内·赫克和卡维蒂率领的 Ngāpuhi 人进攻科罗拉雷卡，第四次砍倒英国旗杆；岛屿湾一带的战事一直持续到 1846 年 1 月。"
+    },
+    "detail": {
+      "en": "The flagstaff on Maiki Hill stood for the British Crown; it was first cut down on 8 July 1844. Many Ngāpuhi under Tāmati Wāka Nene fought on the government side. The war ended after British troops took Kawiti's pā at Ruapekapeka in January 1846.",
+      "zh": "迈基山上的旗杆代表英国王权，1844 年 7 月 8 日第一次被砍倒。不少 Ngāpuhi 人在塔玛提·瓦卡·内内带领下站在政府一边。1846 年 1 月英军攻下卡维蒂在鲁阿佩卡佩卡的筑垒村寨，战争结束。"
+    },
+    "sources": [
+      "S201"
+    ]
+  },
+  {
+    "id": "kingitanga-1858",
+    "t": "1858",
+    "at": [
+      175.15,
+      -37.67
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Kīngitanga chooses a Māori king",
+      "zh": "国王运动推举毛利国王"
+    },
+    "summary": {
+      "en": "Waikato and other iwi make Pōtatau Te Wherowhero the first Māori King, to hold their land together and stop sales to settlers.",
+      "zh": "怀卡托等毛利部族推举波塔陶·特·维罗维罗为第一位毛利国王，以团结起来守住土地、停止向定居者卖地。"
+    },
+    "sources": [
+      "S207"
+    ]
+  },
+  {
+    "id": "taranaki-war-1860",
+    "t": "1860-03-17",
+    "until": "1861-03-18",
+    "at": [
+      174.24,
+      -39.0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "War in Taranaki",
+      "zh": "塔拉纳基战争"
+    },
+    "summary": {
+      "en": "British troops move to enforce a disputed land purchase at Waitara; the war that follows ends in a ceasefire a year later.",
+      "zh": "英军为强行执行一宗有争议的怀塔拉土地买卖而出动；随后的战争一年后以停火告终。"
+    },
+    "sources": [
+      "S208"
+    ]
+  },
+  {
+    "id": "waikato-invasion-1863",
+    "t": "1863-07-12",
+    "until": "1864-04-02",
+    "at": [
+      175.02,
+      -37.25
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "British troops invade the Waikato",
+      "zh": "英军入侵怀卡托"
+    },
+    "summary": {
+      "en": "General Cameron's troops cross the Mangatāwhiri stream into the lands of the Kīngitanga; the campaign ends at Ōrākau in April 1864.",
+      "zh": "卡梅伦将军的部队越过曼加塔维里溪，进入国王运动的领地；战事于 1864 年 4 月在奥拉考结束。"
+    },
+    "detail": {
+      "en": "Governor George Grey ordered Māori living between Auckland and the Waikato River to swear allegiance to Queen Victoria or move south. At its height the force had about 14,000 British and colonial soldiers, among them volunteers from Australia, against about 4,000 Māori fighters. At Rangiriri in November 1863 about 35 Māori fighters and six women and children were killed.",
+      "zh": "格雷总督命令住在奥克兰与怀卡托河之间的毛利人向维多利亚女王宣誓效忠，否则迁到河南。英方兵力最多时约有 1.4 万名英军和殖民地士兵，其中包括来自澳大利亚的志愿兵，对阵约 4,000 名毛利战士。1863 年 11 月的朗伊里里一战，约 35 名毛利战士和 6 名妇女儿童被杀。"
+    },
+    "sources": [
+      "S202"
+    ]
+  },
+  {
+    "id": "raupatu-1863",
+    "t": "1863-12-03",
+    "at": [
+      175.28,
+      -37.79
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "The New Zealand Settlements Act: land confiscation",
+      "zh": "《新西兰定居法》：没收土地"
+    },
+    "summary": {
+      "en": "A law lets the government confiscate the land of Māori it calls 'rebels'; more than 1.2 million hectares are taken in the following years.",
+      "zh": "一项法律允许政府没收被它称为“叛乱者”的毛利人的土地；此后数年被没收的土地超过 120 万公顷。"
+    },
+    "detail": {
+      "en": "The land was used for military settlers recruited on the goldfields of Australia and Otago. Confiscation made little distinction between Māori who had fought and those who had not. In 1995 the Crown apologised to Waikato–Tainui for the invasion and the confiscation.",
+      "zh": "被没收的土地用来安置在澳大利亚和奥塔哥金矿招募的军人移民。没收时几乎不区分打过仗的和没打仗的毛利人。1995 年，英王就入侵和没收土地向怀卡托—泰努伊人道歉。"
+    },
+    "sources": [
+      "S204",
+      "S205"
+    ]
+  },
+  {
+    "id": "rangiaowhia-1864",
+    "t": "1864-02-21",
+    "at": [
+      175.37,
+      -38.02
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Attack on Rangiaowhia",
+      "zh": "袭击朗伊奥维亚"
+    },
+    "summary": {
+      "en": "British cavalry and infantry attack the undefended village of Rangiaowhia at dawn; at least seven people die when their houses are burned.",
+      "zh": "英军骑兵和步兵在黎明袭击没有设防的朗伊奥维亚村；至少 7 人在被烧的屋里丧生。"
+    },
+    "detail": {
+      "en": "About 200 Ngāti Apakura and Ngāti Hinetu people were in the village, which supplied food to the Kīngitanga pā; their leaders had understood that it would not be attacked. British records give 12 Māori killed and more than 30 taken prisoner; five of the attackers died. The first memorial to the victims was unveiled in 2014.",
+      "zh": "村里约有 200 名 Ngāti Apakura 和 Ngāti Hinetu 人，他们为国王运动的筑垒村寨供应粮食；首领们原以为村子不会受到攻击。英方记录 12 名毛利人被杀、30 多人被俘；进攻一方死亡 5 人。2014 年，第一座纪念遇难者的纪念牌才揭幕。"
+    },
+    "sources": [
+      "S203"
+    ]
+  },
+  {
+    "id": "matawhero-1868",
+    "t": "1868-11-10",
+    "at": [
+      177.97,
+      -38.66
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Killings at Matawhero",
+      "zh": "玛塔维罗杀戮"
+    },
+    "summary": {
+      "en": "Te Kooti's fighters attack settlers and Māori at Matawhero in Poverty Bay at night; about 30 settlers and 37 Māori are killed.",
+      "zh": "特·库提的武装夜袭贫穷湾玛塔维罗的定居者和毛利人；约 30 名定居者和 37 名毛利人被杀。"
+    },
+    "detail": {
+      "en": "Te Kooti had been held without trial on the Chatham Islands and escaped in 1868 with almost 200 prisoners and their families. Many of the people killed at Matawhero were militiamen who had fought against him, and their families. He was pursued for four years and pardoned in 1883.",
+      "zh": "特·库提曾未经审判被关押在查塔姆群岛，1868 年带着近 200 名囚徒及其家人逃回。在玛塔维罗被杀的人，许多是与他交过战的民兵和他们的家人。他被追捕了四年，1883 年获赦。"
+    },
+    "sources": [
+      "S206"
+    ]
+  },
+  {
+    "id": "hornet-bank-1857",
+    "t": "1857-10-27",
+    "at": [
+      149.407,
+      -25.757
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Hornet Bank: 11 settlers killed",
+      "zh": "霍恩特银行：11 名定居者被杀"
+    },
+    "summary": {
+      "en": "A mostly Yiman group attacks Hornet Bank station on the Dawson River at night and kills 11 settlers, eight of them of the Fraser family.",
+      "zh": "一群以 Yiman 人为主的原住民夜袭道森河畔的霍恩特银行牧场，杀害 11 名定居者，其中 8 人是弗雷泽一家。"
+    },
+    "detail": {
+      "en": "Settlers had occupied Yiman land since 1847, and the Native Police had been killing Yiman people in the district.",
+      "zh": "定居者从 1847 年起占据 Yiman 人的土地，土著警察也一直在当地杀害 Yiman 人。"
+    },
+    "sources": [
+      "S209",
+      "S210"
+    ]
+  },
+  {
+    "id": "hornet-bank-reprisals",
+    "t": "1857-11",
+    "until": "1858-04",
+    "at": [
+      149.993,
+      -25.761
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Killings of Yiman people after Hornet Bank",
+      "zh": "霍恩特银行之后对 Yiman 人的杀戮"
+    },
+    "summary": {
+      "en": "Native Police and settlers, among them surviving Fraser brothers, hunt down and kill Yiman people across the upper Dawson for months.",
+      "zh": "土著警察和定居者（包括幸存的弗雷泽兄弟）在道森河上游连续数月追杀 Yiman 人。"
+    },
+    "detail": {
+      "en": "The Colonial Frontier Massacres project records three massacres of Yiman people between November 1857 and April 1858 with at least 80, 70 and 20 dead. Other estimates put the dead at about 150, or in the hundreds.",
+      "zh": "“殖民边疆屠杀”项目记录了 1857 年 11 月至 1858 年 4 月间对 Yiman 人的三次屠杀，死亡人数分别至少为 80、70、20 人。其他估计约为 150 人，或数以百计。"
+    },
+    "sources": [
+      "S209",
+      "S210"
+    ]
+  },
+  {
+    "id": "cullin-la-ringo-1861",
+    "t": "1861-10-17",
+    "at": [
+      147.832,
+      -23.841
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Cullin-la-ringo: 19 settlers killed",
+      "zh": "库林—拉—林戈：19 名定居者被杀"
+    },
+    "summary": {
+      "en": "Gayiri people attack the newly arrived party of Horatio Wills and kill 19 men, women and children, the largest killing of colonists by Aboriginal people.",
+      "zh": "Gayiri 人袭击刚到的霍雷肖·威尔斯一行，杀害 19 名男女老少，是原住民杀害殖民者人数最多的一次。"
+    },
+    "detail": {
+      "en": "The attack was reported to be revenge for Native Police killings of Gayiri people led by a neighbouring squatter.",
+      "zh": "据报道，这次袭击是为了报复此前一名邻近牧场主带领土著警察杀害 Gayiri 人。"
+    },
+    "sources": [
+      "S209",
+      "S211"
+    ]
+  },
+  {
+    "id": "cullin-la-ringo-reprisals",
+    "t": "1861-10-25",
+    "until": "1861-10-28",
+    "at": [
+      147.936,
+      -23.96
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Killings of Gayiri people after Cullin-la-ringo",
+      "zh": "库林—拉—林戈之后对 Gayiri 人的杀戮"
+    },
+    "summary": {
+      "en": "Police, Native Police and settler parties kill Gayiri people along the Nogoa River in the weeks after the attack.",
+      "zh": "袭击之后的几周里，警察、土著警察和定居者在诺戈河一带杀害 Gayiri 人。"
+    },
+    "detail": {
+      "en": "The Colonial Frontier Massacres project records two massacres, of at least 30 and 60 people, between 25 and 28 October 1861; older accounts claim up to 370 dead. Many of those killed were not involved in the attack.",
+      "zh": "“殖民边疆屠杀”项目记录了 1861 年 10 月 25 日至 28 日的两次屠杀，死亡分别至少 30 人和 60 人；旧的说法称死者多达 370 人。许多遇难者与那次袭击无关。"
+    },
+    "sources": [
+      "S209",
+      "S211"
+    ]
+  },
+  {
+    "id": "lambing-flat-1861",
+    "t": "1861-06-30",
+    "at": [
+      148.29,
+      -34.32
+    ],
+    "kind": "atrocity",
+    "importance": 1,
+    "title": {
+      "en": "Anti-Chinese riots at Lambing Flat",
+      "zh": "兰姆宾平原排华暴乱"
+    },
+    "summary": {
+      "en": "A mob of thousands of European miners attacks Chinese miners on the goldfields at Lambing Flat, now Young, burning their tents and driving them off.",
+      "zh": "数千名欧洲矿工在兰姆宾平原（今扬镇）金矿袭击华人矿工，烧毁他们的帐篷，把他们赶走。"
+    },
+    "sources": [
+      "S212"
+    ]
+  },
+  {
+    "id": "gold-rush-1851",
+    "t": "1851",
+    "at": [
+      143.85,
+      -37.56
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Gold rushes in Australia",
+      "zh": "澳大利亚淘金热"
+    },
+    "summary": {
+      "en": "Gold is found in New South Wales and Victoria; within ten years Australia's colonial population more than doubles.",
+      "zh": "新南威尔士和维多利亚发现金矿；十年内，澳大利亚各殖民地的人口增加一倍多。"
+    },
+    "sources": [
+      "S213"
+    ]
+  },
+  {
+    "id": "franco-tahitian-war",
+    "t": "1844-03-13",
+    "until": "1847",
+    "at": [
+      -149.57,
+      -17.54
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Franco-Tahitian War",
+      "zh": "法国—塔希提战争"
+    },
+    "summary": {
+      "en": "Tahitians take up arms against the French protectorate declared over Queen Pōmare IV's kingdom; they fight from the mountains until 1847.",
+      "zh": "法国宣布对波马雷四世女王的王国实行保护，塔希提人拿起武器抵抗；他们在山区坚持到 1847 年。"
+    },
+    "sources": [
+      "S214"
+    ]
+  },
+  {
+    "id": "new-caledonia-1853",
+    "t": "1853-09-24",
+    "at": [
+      164.43,
+      -20.33
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "France takes New Caledonia",
+      "zh": "法国占领新喀里多尼亚"
+    },
+    "summary": {
+      "en": "A French admiral takes formal possession of New Caledonia at Balade; from 1864 it is also a penal colony.",
+      "zh": "一名法国海军将领在巴拉德正式宣布占有新喀里多尼亚；1864 年起这里也成为流放犯殖民地。"
+    },
+    "sources": [
+      "S215"
+    ]
+  },
+  {
+    "id": "peru-slave-raids-1862",
+    "t": "1862-12",
+    "until": "1863-10",
+    "at": [
+      -109.43,
+      -27.15
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Peruvian slave ships in Polynesia",
+      "zh": "秘鲁奴隶船洗劫波利尼西亚"
+    },
+    "summary": {
+      "en": "Ships recruiting for Peru seize or trick about 3,600 Polynesians, a third of the people of Rapa Nui among them; most die within a year.",
+      "zh": "为秘鲁招工的船只绑架或诱骗约 3,600 名波利尼西亚人，其中包括拉帕努伊三分之一的人口；多数人一年内死去。"
+    },
+    "detail": {
+      "en": "At Rapa Nui in December 1862 crews of eight ships surrounded villages and captured 1,407 people. Others were taken from Niue, Samoa, Tokelau, Tuvalu and other islands. Peru stopped the trade in 1863; returning survivors carried smallpox home, and by 1877 only 111 people lived on Rapa Nui.",
+      "zh": "1862 年 12 月，八艘船的船员在拉帕努伊包围村庄，抓走 1,407 人。纽埃、萨摩亚、托克劳、图瓦卢等地也有人被掳。秘鲁于 1863 年叫停这项贸易；返乡的幸存者把天花带回岛上，到 1877 年拉帕努伊只剩 111 人。"
+    },
+    "sources": [
+      "S216",
+      "S218"
+    ]
+  },
+  {
+    "id": "blackbirding-begins-1863",
+    "t": "1863-08-17",
+    "until": "1904",
+    "at": [
+      153.03,
+      -27.47
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Labour ships to Queensland",
+      "zh": "运劳工到昆士兰的船"
+    },
+    "summary": {
+      "en": "The Don Juan lands 67 islanders at Brisbane for a cotton plantation; by 1904 tens of thousands of islanders have been brought, many lured or taken by force.",
+      "zh": "“唐璜号”把 67 名岛民运到布里斯班的棉花种植园；到 1904 年，已有数万名岛民被运来，许多人是被诱骗或强行带走的。"
+    },
+    "detail": {
+      "en": "Most came from the New Hebrides (Vanuatu), the Solomon Islands and islands near New Guinea; ships also carried islanders to plantations in Fiji from 1865 and New Caledonia. About 30 per cent of those taken to Queensland died there.",
+      "zh": "被运来的人多来自新赫布里底（瓦努阿图）、所罗门群岛和新几内亚附近岛屿；1865 年起也有船把岛民运到斐济和新喀里多尼亚的种植园。被运到昆士兰的人约 30% 死在那里。"
+    },
+    "sources": [
+      "S216",
+      "S217"
+    ]
+  },
+  {
+    "id": "fiji-kingdom-1871",
+    "t": "1871-06-05",
+    "at": [
+      178.83,
+      -17.68
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Cakobau's Kingdom of Fiji",
+      "zh": "卡科鲍的斐济王国"
+    },
+    "summary": {
+      "en": "Seru Epenisa Cakobau, chief of Bau, is proclaimed king of a united Fiji, with a government run largely by European settlers at Levuka.",
+      "zh": "包岛酋长塞鲁·埃佩尼萨·卡科鲍被宣布为统一的斐济国王，莱武卡的政府主要由欧洲定居者操办。"
+    },
+    "sources": [
+      "S219"
+    ]
+  },
+  {
+    "id": "fiji-cession-1874",
+    "t": "1874-10-10",
+    "at": [
+      178.83,
+      -17.68
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Fiji ceded to Britain",
+      "zh": "斐济割让给英国"
+    },
+    "summary": {
+      "en": "Cakobau and other Fijian chiefs cede Fiji to Queen Victoria at Levuka; Fiji becomes a British colony.",
+      "zh": "卡科鲍和其他斐济酋长在莱武卡把斐济割让给维多利亚女王；斐济成为英国殖民地。"
+    },
+    "sources": [
+      "S221"
+    ]
+  },
+  {
+    "id": "fiji-measles-1875",
+    "t": "1875",
+    "until": "1876",
+    "at": [
+      178.56,
+      -18.0
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Measles in Fiji",
+      "zh": "斐济麻疹"
+    },
+    "summary": {
+      "en": "Measles brought back from Sydney on an unquarantined ship kills more than 40,000 Fijians, about a third of the population.",
+      "zh": "由一艘未经隔离的船从悉尼带回的麻疹，夺去 4 万多名斐济人的生命，约占人口的三分之一。"
+    },
+    "sources": [
+      "S220"
+    ]
+  },
+  {
+    "id": "indenture-fiji-1879",
+    "t": "1879-05-14",
+    "at": [
+      178.85,
+      -17.7
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Indian indentured workers reach Fiji",
+      "zh": "印度契约劳工抵达斐济"
+    },
+    "summary": {
+      "en": "The Leonidas lands 498 workers from Calcutta at Levuka, the first of more than 61,000 brought to Fiji's plantations by 1916.",
+      "zh": "“列奥尼达斯号”在莱武卡让 498 名来自加尔各答的劳工上岸；到 1916 年，共有 6.1 万多人被运到斐济的种植园。"
+    },
+    "sources": [
+      "S222"
+    ]
+  },
+  {
+    "id": "kanak-revolt-1878",
+    "t": "1878",
+    "at": [
+      165.83,
+      -21.71
+    ],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Kanak rising of 1878",
+      "zh": "1878 年卡纳克起义"
+    },
+    "summary": {
+      "en": "Kanak clans of central New Caledonia led by the high chief Ataï rise against land seizures; about 200 French and 1,000 Kanak people die.",
+      "zh": "新喀里多尼亚中部的卡纳克各氏族在大酋长阿塔伊带领下起来反抗夺地；约 200 名法国人和 1,000 名卡纳克人死亡。"
+    },
+    "detail": {
+      "en": "Kanak people had been shut out of the colonial economy and confined to reserves. Disease as well as war cut their numbers: the Kanak population fell from about 60,000 in 1878 to 27,100 in 1921.",
+      "zh": "卡纳克人被排斥在殖民地经济之外，被限制在保留地里。战争和疾病使人口锐减：卡纳克人口从 1878 年的约 6 万降到 1921 年的 27,100。"
+    },
+    "sources": [
+      "S215"
+    ]
+  },
+  {
+    "id": "torres-strait-1879",
+    "t": "1879",
+    "at": [
+      142.22,
+      -10.58
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Queensland annexes the Torres Strait Islands",
+      "zh": "昆士兰兼并托雷斯海峡群岛"
+    },
+    "summary": {
+      "en": "Queensland extends its border to take in the remaining islands of the Torres Strait, some of them just off the coast of New Guinea.",
+      "zh": "昆士兰扩展边界，把托雷斯海峡其余各岛并入，其中一些紧挨新几内亚海岸。"
+    },
+    "sources": [
+      "S232"
+    ]
+  },
+  {
+    "id": "parihaka-1881",
+    "t": "1881-11-05",
+    "at": [
+      173.84,
+      -39.29
+    ],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Troops occupy Parihaka",
+      "zh": "军警占领帕里哈卡"
+    },
+    "summary": {
+      "en": "About 1,600 troops and armed constabulary enter Parihaka, a village that resisted land confiscation without violence; its leaders are arrested.",
+      "zh": "约 1,600 名军警进入以非暴力方式抵制没收土地的帕里哈卡村；村子的领袖被捕。"
+    },
+    "detail": {
+      "en": "When surveyors cut lines through Māori cultivations from 1879, people pulled up survey pegs and sent ploughmen onto the disputed land. Te Whiti o Rongomai and Tohu Kākahi were arrested in 1881. The Waitangi Tribunal later wrote that a vibrant Māori community was destroyed.",
+      "zh": "1879 年起测量员把测线划过毛利人的耕地，村民便拔掉测量桩，派人到有争议的土地上犁地。1881 年，特·维蒂·奥·龙戈迈和托胡·卡卡希被捕。怀唐伊法庭后来写道，一个充满活力的毛利社区被摧毁了。"
+    },
+    "sources": [
+      "S223"
+    ]
+  },
+  {
+    "id": "battle-mountain-1884",
+    "t": "1884-09",
+    "until": "1884-09-30",
+    "at": [
+      139.877,
+      -20.288
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Battle Mountain",
+      "zh": "战斗山"
+    },
+    "summary": {
+      "en": "Native Police and settlers attack Kalkadoon (Kalkatungu) people who had been fighting the spread of cattle stations near Cloncurry.",
+      "zh": "土著警察和定居者袭击克朗克里附近一直抵抗牧场扩张的卡尔卡顿人。"
+    },
+    "detail": {
+      "en": "The Colonial Frontier Massacres project records at least 30 Kalkadoon people killed at Battle Creek in July–August 1884 and at least 30 at Battle Mountain in September. A memorial calls it a battle of resistance.",
+      "zh": "“殖民边疆屠杀”项目记录：1884 年 7—8 月战斗溪至少 30 名卡尔卡顿人被杀，9 月战斗山又至少 30 人。当地纪念碑称之为一场抵抗之战。"
+    },
+    "sources": [
+      "S209",
+      "S231"
+    ]
+  },
+  {
+    "id": "new-guinea-partition-1884",
+    "t": "1884-11",
+    "at": [
+      147.18,
+      -9.44
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Germany and Britain divide eastern New Guinea",
+      "zh": "德英瓜分新几内亚东部"
+    },
+    "summary": {
+      "en": "Germany claims the north-east of New Guinea and nearby islands; Britain declares a protectorate over the south-east, which Queensland and the other colonies pay to run.",
+      "zh": "德国宣布占有新几内亚东北部及附近岛屿；英国宣布对东南部实行保护，由昆士兰等殖民地出钱管理。"
+    },
+    "detail": {
+      "en": "The western half of the island was already claimed by the Netherlands. British New Guinea was passed to the Commonwealth of Australia in 1902 and became the Territory of Papua in 1906.",
+      "zh": "新几内亚岛的西半部早已被荷兰宣称占有。英属新几内亚于 1902 年交给澳大利亚联邦，1906 年成为巴布亚领地。"
+    },
+    "sources": [
+      "S233"
+    ]
+  },
+  {
+    "id": "hawaii-overthrow-1893",
+    "t": "1893-01-17",
+    "at": [
+      -157.86,
+      21.31
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Overthrow of the Hawaiian Kingdom",
+      "zh": "推翻夏威夷王国"
+    },
+    "summary": {
+      "en": "A Committee of Safety of thirteen Honolulu residents, seven of them born abroad, removes Queen Liliʻuokalani with the backing of 162 sailors and marines landed from USS Boston.",
+      "zh": "由 13 名火奴鲁鲁居民（其中 7 人生于外国）组成的“治安委员会”，在美舰“波士顿号”派上岸的 162 名水兵和陆战队员支持下，废黜利留卡拉尼女王。"
+    },
+    "detail": {
+      "en": "The queen yielded 'to the superior force of the United States' to avoid bloodshed. The committee set up a Provisional Government and in 1894 the Republic of Hawaii; its goal was annexation by the United States. In 1993 the US Congress acknowledged that the overthrow happened with the participation of US agents and citizens, and apologised.",
+      "zh": "女王为避免流血，向“美国的优势武力”让步。委员会成立“临时政府”，1894 年又成立夏威夷共和国，最终目标是让美国兼并夏威夷。1993 年，美国国会承认推翻王国有美国代理人和公民参与，并正式道歉。"
+    },
+    "sources": [
+      "S224",
+      "S225"
+    ]
+  },
+  {
+    "id": "kue-petitions-1897",
+    "t": "1897-09",
+    "at": [
+      -157.85,
+      21.3
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Petitions against annexation",
+      "zh": "反兼并请愿"
+    },
+    "summary": {
+      "en": "Hawaiian groups collect 21,269 signatures against annexation by the United States, more than half of the Native Hawaiian adults.",
+      "zh": "夏威夷人的团体征集到 21,269 个反对美国兼并的签名，超过夏威夷原住民成年人的一半。"
+    },
+    "sources": [
+      "S226"
+    ]
+  },
+  {
+    "id": "hawaii-annexed-1898",
+    "t": "1898-08-12",
+    "at": [
+      -157.86,
+      21.31
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The United States annexes Hawaiʻi",
+      "zh": "美国兼并夏威夷"
+    },
+    "summary": {
+      "en": "After a joint resolution of Congress in July, the Hawaiian flag is lowered at ʻIolani Palace and the islands pass to the United States.",
+      "zh": "7 月美国国会通过联合决议后，伊奥拉尼宫降下夏威夷国旗，群岛归属美国。"
+    },
+    "sources": [
+      "S227"
+    ]
+  },
+  {
+    "id": "spain-sells-1899",
+    "t": "1899-02-12",
+    "at": [
+      145.75,
+      15.18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Spain sells its Pacific islands to Germany",
+      "zh": "西班牙把太平洋岛屿卖给德国"
+    },
+    "summary": {
+      "en": "After losing Guam and the Philippines to the United States in 1898, Spain sells the Caroline, Palau and Northern Mariana islands to Germany.",
+      "zh": "1898 年把关岛和菲律宾输给美国之后，西班牙把加罗林群岛、帕劳和北马里亚纳群岛卖给德国。"
+    },
+    "sources": [
+      "S228"
+    ]
+  },
+  {
+    "id": "rapa-nui-1888",
+    "t": "1888-09-09",
+    "at": [
+      -109.43,
+      -27.15
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Chile and Rapa Nui",
+      "zh": "智利与拉帕努伊"
+    },
+    "summary": {
+      "en": "The Rapa Nui leader Atamu Tekena and the Chilean captain Policarpo Toro sign the Agreement of Wills; Chile takes over the island.",
+      "zh": "拉帕努伊首领阿塔穆·特克纳与智利船长波利卡波·托罗签署《意愿协议》；智利接管该岛。"
+    },
+    "detail": {
+      "en": "The Rapa Nui elders ceded sovereignty without giving up their titles as chiefs or the ownership of their land. Yet from 1895 a company was granted almost the whole island, and the Rapa Nui were confined to the village of Hanga Roa.",
+      "zh": "拉帕努伊长老们交出了主权，但没有放弃酋长的称号和土地的所有权。然而 1895 年起，几乎全岛被特许给一家公司，拉帕努伊人被限制在汉加罗阿村里。"
+    },
+    "sources": [
+      "S218"
+    ]
+  },
+  {
+    "id": "samoa-partition-1899",
+    "t": "1899-12-02",
+    "at": [
+      -171.76,
+      -13.83
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Samoa divided",
+      "zh": "瓜分萨摩亚"
+    },
+    "summary": {
+      "en": "After years of civil war among rival Samoan chiefs backed by the powers, Germany, Britain and the United States divide Samoa: the west to Germany, Tutuila and the east to the United States.",
+      "zh": "列强各自支持的萨摩亚酋长之间打了多年内战之后，德、英、美三国瓜分萨摩亚：西部归德国，图图伊拉和东部诸岛归美国。"
+    },
+    "sources": [
+      "S229"
+    ]
+  },
+  {
+    "id": "tonga-protectorate-1900",
+    "t": "1900",
+    "at": [
+      -175.2,
+      -21.14
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Tonga becomes a British protected state",
+      "zh": "汤加成为英国的受保护国"
+    },
+    "summary": {
+      "en": "Tonga, a kingdom united under George Tupou I since 1845, signs a treaty with Britain but keeps its king and its own government at home.",
+      "zh": "自 1845 年由乔治·图普一世统一的汤加王国与英国签约，但保留国王和本国的内政。"
+    },
+    "sources": [
+      "S239"
+    ]
+  },
+  {
+    "id": "cook-niue-1901",
+    "t": "1901",
+    "at": [
+      -159.78,
+      -21.23
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "New Zealand takes in the Cook Islands and Niue",
+      "zh": "新西兰并入库克群岛和纽埃"
+    },
+    "summary": {
+      "en": "The Cook Islands, ceded to Britain in 1900, and Niue are placed within the boundaries of New Zealand.",
+      "zh": "1900 年割让给英国的库克群岛和纽埃被划入新西兰的疆界。"
+    },
+    "sources": [
+      "S238"
+    ]
+  },
+  {
+    "id": "federation-1901",
+    "t": "1901-01-01",
+    "at": [
+      144.96,
+      -37.81
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Commonwealth of Australia",
+      "zh": "澳大利亚联邦成立"
+    },
+    "summary": {
+      "en": "Six British colonies unite as the Commonwealth of Australia; its parliament first meets in Melbourne.",
+      "zh": "六个英国殖民地联合成澳大利亚联邦；联邦国会首先在墨尔本开会。"
+    },
+    "sources": [
+      "S234"
+    ]
+  },
+  {
+    "id": "white-australia-1901",
+    "t": "1901-12-23",
+    "at": [
+      145.0,
+      -37.6
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The 'White Australia' laws",
+      "zh": "“白澳”法律"
+    },
+    "summary": {
+      "en": "The new parliament passes the Immigration Restriction Act, with a dictation test used to keep out Asians and others, and the Pacific Island Labourers Act.",
+      "zh": "新国会通过《移民限制法》，用听写测验把亚洲人等拒之门外，同时通过《太平洋岛民劳工法》。"
+    },
+    "sources": [
+      "S234",
+      "S241"
+    ]
+  },
+  {
+    "id": "islander-deportations-1906",
+    "t": "1906",
+    "until": "1908-06",
+    "at": [
+      149.19,
+      -21.14
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Pacific Islanders deported from Queensland",
+      "zh": "南海岛民被逐出昆士兰"
+    },
+    "summary": {
+      "en": "Australia begins deporting most of the roughly 10,000 Pacific Islanders still working in Queensland; only about 2,500 are allowed to stay.",
+      "zh": "澳大利亚开始遣返仍在昆士兰干活的约 1 万名太平洋岛民中的大多数；只有约 2,500 人获准留下。"
+    },
+    "detail": {
+      "en": "Many had lived in Queensland for decades, married there or had no safe home to return to. Their descendants are today's Australian South Sea Islander community.",
+      "zh": "许多人在昆士兰已经住了几十年，在那里成了家，或者回去已无安身之处。他们的后代就是今天澳大利亚的南海岛民社区。"
+    },
+    "sources": [
+      "S217"
+    ]
+  },
+  {
+    "id": "papua-1906",
+    "t": "1906-09-01",
+    "at": [
+      147.18,
+      -9.44
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Australia takes over Papua",
+      "zh": "澳大利亚接管巴布亚"
+    },
+    "summary": {
+      "en": "British New Guinea becomes the Territory of Papua, ruled by Australia.",
+      "zh": "英属新几内亚改为巴布亚领地，由澳大利亚统治。"
+    },
+    "sources": [
+      "S240"
+    ]
+  },
+  {
+    "id": "condominium-1906",
+    "t": "1906",
+    "at": [
+      168.32,
+      -17.73
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The New Hebrides condominium",
+      "zh": "新赫布里底共管"
+    },
+    "summary": {
+      "en": "Britain and France agree to rule the New Hebrides together, with two sets of officials, police and laws.",
+      "zh": "英法两国议定共同统治新赫布里底，两套官员、两套警察、两套法律并行。"
+    },
+    "sources": [
+      "S235"
+    ]
+  },
+  {
+    "id": "phosphate-1900",
+    "t": "1900",
+    "at": [
+      169.53,
+      -0.86
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Phosphate mining on Banaba and Nauru",
+      "zh": "巴纳巴与瑙鲁的磷矿开采"
+    },
+    "summary": {
+      "en": "A British company begins digging phosphate on Banaba, and from 1906 on Nauru, shipping the islands' soil to fertilise farms in Australia and New Zealand.",
+      "zh": "一家英国公司开始在巴纳巴开采磷矿，1906 年起又在瑙鲁开采，把岛上的土运去给澳大利亚和新西兰的农田施肥。"
+    },
+    "detail": {
+      "en": "On Banaba the company claimed the right to mine for 999 years for £50 a year. By the end of mining much of both islands' interior was stripped bare.",
+      "zh": "在巴纳巴，公司声称以每年 50 英镑取得 999 年的开采权。开采结束时，两座岛的内陆大半已被挖空。"
+    },
+    "sources": [
+      "S236"
+    ]
+  },
+  {
+    "id": "nz-dominion-1907",
+    "t": "1907-09-26",
+    "at": [
+      174.78,
+      -41.29
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "New Zealand becomes a dominion",
+      "zh": "新西兰成为自治领"
+    },
+    "summary": {
+      "en": "New Zealand, which chose not to join the Australian federation, becomes a self-governing dominion of the British Empire.",
+      "zh": "没有加入澳大利亚联邦的新西兰，成为大英帝国的自治领。"
+    },
+    "sources": [
+      "S237"
+    ]
+  },
+  {
+    "id": "sokehs-1910",
+    "t": "1910-10-18",
+    "until": "1911-02-22",
+    "at": [
+      158.16,
+      6.98
+    ],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Sokehs rising on Pohnpei",
+      "zh": "波纳佩的索克斯起义"
+    },
+    "summary": {
+      "en": "After a worker is flogged on a forced-labour road gang, Sokehs men kill the German district commissioner, three other officials and five islanders.",
+      "zh": "一名修路的强迫劳工遭到鞭打后，索克斯人杀死德国地区专员、另外三名官员和五名岛民。"
+    },
+    "sources": [
+      "S230"
+    ]
+  },
+  {
+    "id": "sokehs-executions-1911",
+    "t": "1911-02-24",
+    "at": [
+      158.21,
+      6.96
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Executions and exile after the Sokehs rising",
+      "zh": "索克斯起义后的处决与流放"
+    },
+    "summary": {
+      "en": "German forces put down the rising; 15 men are executed and all 426 Sokehs people are exiled to Palau.",
+      "zh": "德军镇压起义；15 人被处决，全部 426 名索克斯人被流放到帕劳。"
+    },
+    "sources": [
+      "S230"
+    ]
+  },
+  {
+    "id": "german-colonies-1914",
+    "t": "1914-09-11",
+    "until": "1914-11-06",
+    "at": [
+      152.2,
+      -4.35
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Germany's Pacific colonies change hands",
+      "zh": "德国的太平洋殖民地易手"
+    },
+    "summary": {
+      "en": "Within weeks of the war's start New Zealand occupies German Samoa, Australia takes German New Guinea and Nauru, and Japan the islands north of the equator.",
+      "zh": "大战爆发几周之内，新西兰占领德属萨摩亚，澳大利亚夺取德属新几内亚和瑙鲁，日本占领赤道以北诸岛。"
+    },
+    "detail": {
+      "en": "New Zealand troops landed at Apia on 29 August 1914. Australian troops landed near Rabaul on 11 September and lost six dead at Bita Paka. Japanese ships occupied the Marshall, Caroline and Mariana islands in October.",
+      "zh": "新西兰部队 1914 年 8 月 29 日在阿皮亚登陆。澳大利亚部队 9 月 11 日在拉包尔附近登陆，在比塔帕卡阵亡 6 人。日本舰船于 10 月占领马绍尔、加罗林和马里亚纳群岛。"
+    },
+    "sources": [
+      "S250",
+      "S251",
+      "S252"
+    ]
+  },
+  {
+    "id": "mandates-1920",
+    "t": "1920-12-17",
+    "at": [
+      134.48,
+      7.34
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "League of Nations mandates",
+      "zh": "国际联盟委任统治"
+    },
+    "summary": {
+      "en": "The former German colonies become mandates: Japan's South Seas Mandate, Australia's New Guinea, New Zealand's Western Samoa, and Nauru for the British Empire, run by Australia.",
+      "zh": "原德国殖民地成为委任统治地：日本的南洋群岛、澳大利亚的新几内亚、新西兰的西萨摩亚，以及由英帝国受托、澳大利亚管理的瑙鲁。"
+    },
+    "sources": [
+      "S253"
+    ]
+  },
+  {
+    "id": "samoa-influenza-1918",
+    "t": "1918-11-07",
+    "until": "1918-12",
+    "at": [
+      -171.76,
+      -13.83
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Influenza in Western Samoa",
+      "zh": "西萨摩亚流感"
+    },
+    "summary": {
+      "en": "The ship Talune brings influenza to Apia; New Zealand's administration does not quarantine it, and about 8,500 people, a fifth of the population, die. American Samoa closes its ports and has no deaths.",
+      "zh": "“塔卢内号”把流感带到阿皮亚；新西兰当局没有对船隔离，约 8,500 人死亡，占人口的五分之一。美属萨摩亚封港，无人死亡。"
+    },
+    "sources": [
+      "S254",
+      "S255"
+    ]
+  },
+  {
+    "id": "coniston-1928",
+    "t": "1928-08-15",
+    "until": "1928-10",
+    "at": [
+      132.271,
+      -21.981
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Coniston massacre",
+      "zh": "科尼斯顿屠杀"
+    },
+    "summary": {
+      "en": "After a dingo trapper is killed, police and settler parties kill Warlpiri, Anmatyerre and Kaytetye people; an inquiry counts 31 dead and calls the killings justified.",
+      "zh": "一名捕野犬的人被杀后，警察和定居者杀害瓦尔皮里、安马提耶尔和凯特蒂耶人；官方调查认定 31 人死亡，并称杀戮“正当”。"
+    },
+    "detail": {
+      "en": "Historians and the Central Land Council say the real number was at least double; Warlpiri oral history speaks of 60 to 70, and some estimates go up to 300. It was the last known large massacre of Aboriginal people.",
+      "zh": "历史学家和中部土地委员会认为实际人数至少是两倍；瓦尔皮里人的口述说是 60 到 70 人，也有估计高达 300 人。这是已知的最后一次大规模屠杀原住民。"
+    },
+    "sources": [
+      "S257",
+      "S258"
+    ]
+  },
+  {
+    "id": "black-saturday-1929",
+    "t": "1929-12-28",
+    "at": [
+      -171.77,
+      -13.835
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "'Black Saturday' in Apia",
+      "zh": "阿皮亚的“黑色星期六”"
+    },
+    "summary": {
+      "en": "New Zealand police fire on a peaceful Mau procession in Apia; at least nine Samoans are killed, among them the Mau leader Tupua Tamasese Lealofi III.",
+      "zh": "新西兰警察向阿皮亚和平的毛运动游行队伍开枪；至少 9 名萨摩亚人遇难，其中包括毛运动领袖图普阿·塔马塞塞·莱阿洛菲三世。"
+    },
+    "detail": {
+      "en": "The Mau was a movement for Samoan self-government. In 2002 Prime Minister Helen Clark apologised to Samoa for the influenza deaths and for Black Saturday.",
+      "zh": "毛运动是追求萨摩亚自治的运动。2002 年，海伦·克拉克总理就流感死亡和“黑色星期六”向萨摩亚道歉。"
+    },
+    "sources": [
+      "S255",
+      "S256"
+    ]
+  },
+  {
+    "id": "pearl-harbor-oc",
+    "t": "1941-12-07",
+    "at": [
+      -157.95,
+      21.36
+    ],
+    "kind": "bombing",
+    "sides": {
+      "attacker": "japan",
+      "defender": "usa"
+    },
+    "importance": 2,
+    "title": {
+      "en": "Pearl Harbor",
+      "zh": "珍珠港"
+    },
+    "summary": {
+      "en": "Japanese carrier aircraft attack the US fleet at Pearl Harbor; Japan also attacks Guam, which it occupies from 10 December.",
+      "zh": "日本航母舰载机袭击珍珠港的美国舰队；日本同时进攻关岛，12 月 10 日占领该岛。"
+    },
+    "sources": [
+      "S270"
+    ]
+  },
+  {
+    "id": "rabaul-1942",
+    "t": "1942-01-23",
+    "at": [
+      152.18,
+      -4.2
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "japan",
+      "defender": "australia"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Japan takes Rabaul",
+      "zh": "日军攻占拉包尔"
+    },
+    "summary": {
+      "en": "Japanese troops land at Rabaul and overwhelm its small Australian garrison; Rabaul becomes Japan's main base in the South Pacific.",
+      "zh": "日军在拉包尔登陆，击溃人数不多的澳大利亚守军；拉包尔成为日本在南太平洋的主要基地。"
+    },
+    "sources": [
+      "S259"
+    ]
+  },
+  {
+    "id": "darwin-bombing-1942",
+    "t": "1942-02-19",
+    "at": [
+      130.84,
+      -12.46
+    ],
+    "kind": "bombing",
+    "sides": {
+      "attacker": "japan",
+      "defender": "australia"
+    },
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Bombing of Darwin",
+      "zh": "达尔文空袭"
+    },
+    "summary": {
+      "en": "Two Japanese air raids on Darwin, four days after Singapore's surrender, kill about 250 people; an official inquiry counted about 243.",
+      "zh": "新加坡投降四天后，日军两次空袭达尔文，约 250 人遇难；官方调查统计约 243 人。"
+    },
+    "sources": [
+      "S260"
+    ]
+  },
+  {
+    "id": "coral-sea-oc",
+    "t": "1942-05-04",
+    "until": "1942-05-08",
+    "at": [
+      155.0,
+      -14.5
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "usa"
+    },
+    "result": "defender",
+    "importance": 2,
+    "title": {
+      "en": "Battle of the Coral Sea",
+      "zh": "珊瑚海海战"
+    },
+    "summary": {
+      "en": "US and Australian naval forces meet a Japanese fleet heading for Port Moresby; the Japanese turn back.",
+      "zh": "美澳海军与驶向莫尔兹比港的日本舰队交战；日本舰队折返。"
+    },
+    "sources": [
+      "S261"
+    ]
+  },
+  {
+    "id": "kokoda-1942",
+    "t": "1942-07-21",
+    "until": "1943-01-22",
+    "at": [
+      147.73,
+      -8.88
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "australia"
+    },
+    "result": "defender",
+    "importance": 2,
+    "title": {
+      "en": "The Kokoda Track",
+      "zh": "科科达小道"
+    },
+    "summary": {
+      "en": "Japanese troops push over the Owen Stanley Range towards Port Moresby and are driven back by Australian troops, supported by Papuan carriers.",
+      "zh": "日军翻越欧文斯坦利山脉进逼莫尔兹比港，被澳大利亚部队击退；巴布亚搬运工为澳军运送物资和伤员。"
+    },
+    "detail": {
+      "en": "Many carriers were forcibly recruited and often treated poorly; Australian wartime publicity called them 'Fuzzy Wuzzy Angels', a picture that leaves out how they were recruited.",
+      "zh": "许多搬运工是被强征来的，常常受到恶劣对待；澳大利亚战时宣传把他们称为“毛发蓬松的天使”，这种形象略去了他们是怎样被征来的。"
+    },
+    "sources": [
+      "S261",
+      "S262"
+    ]
+  },
+  {
+    "id": "guadalcanal-oc",
+    "t": "1942-08-07",
+    "until": "1943-02-09",
+    "at": [
+      160.0,
+      -9.43
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "usa",
+      "defender": "japan"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Guadalcanal",
+      "zh": "瓜达尔卡纳尔"
+    },
+    "summary": {
+      "en": "US Marines land on Guadalcanal; six months of fighting on land, at sea and in the air end with Japan's withdrawal in February 1943.",
+      "zh": "美国海军陆战队登陆瓜达尔卡纳尔；海陆空六个月的激战以日军 1943 年 2 月撤离告终。"
+    },
+    "detail": {
+      "en": "About 7,100 Allied and about 19,200 Japanese servicemen died. Solomon Islanders worked as scouts, guides and labourers; the scout Jacob Vouza was tortured by Japanese soldiers and survived.",
+      "zh": "盟军约 7,100 人、日军约 1.92 万人死亡。所罗门群岛岛民充当侦察兵、向导和劳工；侦察兵雅各布·武扎遭日军酷刑后幸存。"
+    },
+    "sources": [
+      "S263",
+      "S275"
+    ]
+  },
+  {
+    "id": "montevideo-maru-1942",
+    "t": "1942-07-01",
+    "at": [
+      120.2,
+      18.6
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Sinking of the Montevideo Maru",
+      "zh": "“蒙得维的亚丸号”沉没"
+    },
+    "summary": {
+      "en": "A US submarine sinks a Japanese ship carrying prisoners from Rabaul; about 845 Australian soldiers and up to 208 civilians die.",
+      "zh": "美国潜艇击沉一艘载有拉包尔俘虏的日本船；约 845 名澳大利亚军人和至多 208 名平民遇难。"
+    },
+    "sources": [
+      "S265"
+    ]
+  },
+  {
+    "id": "bismarck-sea-1943",
+    "t": "1943-03-03",
+    "until": "1943-03-05",
+    "at": [
+      148.5,
+      -7.2
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "usa",
+      "defender": "japan"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Battle of the Bismarck Sea",
+      "zh": "俾斯麦海海战"
+    },
+    "summary": {
+      "en": "US and Australian aircraft destroy a Japanese convoy carrying troops to New Guinea; aircraft and patrol boats then fire on survivors in the water.",
+      "zh": "美澳飞机摧毁一支向新几内亚运兵的日本船队；随后飞机和巡逻艇向落水的幸存者开火。"
+    },
+    "sources": [
+      "S266"
+    ]
+  },
+  {
+    "id": "featherston-1943",
+    "t": "1943-02-25",
+    "at": [
+      175.33,
+      -41.12
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Shooting at Featherston prisoner-of-war camp",
+      "zh": "费瑟斯顿战俘营枪击"
+    },
+    "summary": {
+      "en": "New Zealand guards open fire on Japanese prisoners staging a sit-down protest against a work order; 48 prisoners and one guard die.",
+      "zh": "新西兰看守向静坐抗议劳动命令的日本战俘开枪；48 名战俘和 1 名看守死亡。"
+    },
+    "sources": [
+      "S267"
+    ]
+  },
+  {
+    "id": "tarawa-1943",
+    "t": "1943-11-20",
+    "until": "1943-11-23",
+    "at": [
+      172.98,
+      1.35
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "usa",
+      "defender": "japan"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Tarawa",
+      "zh": "塔拉瓦"
+    },
+    "summary": {
+      "en": "US Marines storm Betio in the Gilbert Islands; in three days about 1,000 Marines and almost all of the 4,700 Japanese defenders and Korean labourers die.",
+      "zh": "美国海军陆战队强攻吉尔伯特群岛的贝蒂奥；三天里约 1,000 名陆战队员战死，约 4,700 名日本守军和朝鲜劳工几乎全部死亡。"
+    },
+    "sources": [
+      "S264",
+      "S274"
+    ]
+  },
+  {
+    "id": "nauru-deportation-1943",
+    "t": "1943-06-30",
+    "until": "1943-08-16",
+    "at": [
+      166.93,
+      -0.53
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Nauruans deported to Chuuk",
+      "zh": "瑙鲁人被押往楚克"
+    },
+    "summary": {
+      "en": "Japanese forces ship 1,200 Nauruans to Truk (Chuuk) in two groups; hundreds die there of hunger and bombing before the survivors return in 1946.",
+      "zh": "日军分两批把 1,200 名瑙鲁人运往特鲁克（楚克）；数百人在那里死于饥饿和轰炸，幸存者于 1946 年回到瑙鲁。"
+    },
+    "detail": {
+      "en": "The first group of 598 left on 30 June 1943 and the second, of 602, on 16 August. In 1943 Japanese troops also killed 39 Nauruans who had leprosy.",
+      "zh": "第一批 598 人于 1943 年 6 月 30 日、第二批 602 人于 8 月 16 日被运走。同在 1943 年，日军还杀害了 39 名患麻风病的瑙鲁人。"
+    },
+    "sources": [
+      "S271"
+    ]
+  },
+  {
+    "id": "cowra-1944",
+    "t": "1944-08-05",
+    "at": [
+      148.69,
+      -33.83
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Cowra breakout",
+      "zh": "考拉越狱"
+    },
+    "summary": {
+      "en": "About 545 Japanese prisoners try to break out of the Cowra camp in New South Wales; 234 are shot dead or take their own lives, and four Australian soldiers are killed.",
+      "zh": "约 545 名日本战俘试图冲出新南威尔士的考拉战俘营；234 人被打死或自杀，4 名澳大利亚士兵被杀。"
+    },
+    "sources": [
+      "S268"
+    ]
+  },
+  {
+    "id": "saipan-1944",
+    "t": "1944-06-15",
+    "until": "1944-07-09",
+    "at": [
+      145.75,
+      15.18
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "usa",
+      "defender": "japan"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Saipan",
+      "zh": "塞班岛"
+    },
+    "summary": {
+      "en": "US forces take Saipan; at least 8,000 civilians die, about a thousand of them by their own hand, many at the cliffs at the north of the island.",
+      "zh": "美军夺取塞班岛；至少 8,000 名平民死亡，其中约一千人自杀，许多人死在岛北端的悬崖。"
+    },
+    "sources": [
+      "S269"
+    ]
+  },
+  {
+    "id": "guam-1944",
+    "t": "1944-07-21",
+    "until": "1944-08-10",
+    "at": [
+      144.79,
+      13.44
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "usa",
+      "defender": "japan"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "The US retakes Guam",
+      "zh": "美军夺回关岛"
+    },
+    "summary": {
+      "en": "US forces land on Guam, held by Japan since December 1941. Before the landing Japanese soldiers killed Chamorro civilians and forced most of the island's people into camps such as Manenggon.",
+      "zh": "美军在 1941 年 12 月起被日本占领的关岛登陆。登陆前，日军杀害查莫罗平民，并把岛上大多数人强行赶进马嫩贡等营地。"
+    },
+    "detail": {
+      "en": "About 600 civilians died during the battle. Chamorro people mark 21 July as Liberation Day; Japanese families remember the soldiers who died on the island.",
+      "zh": "战役期间约 600 名平民死亡。查莫罗人把 7 月 21 日定为“解放日”；日本的家属则纪念死在岛上的士兵。"
+    },
+    "sources": [
+      "S270"
+    ]
+  },
+  {
+    "id": "banaba-1945",
+    "t": "1945-08-20",
+    "at": [
+      169.53,
+      -0.86
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Massacre on Banaba",
+      "zh": "巴纳巴屠杀"
+    },
+    "summary": {
+      "en": "Days after Japan's surrender announcement, Japanese troops on Banaba (Ocean Island) kill between 150 and 200 Gilbertese labourers; one man survives.",
+      "zh": "日本宣布投降几天后，巴纳巴（大洋岛）的日军杀害 150 至 200 名吉尔伯特劳工；只有一人幸存。"
+    },
+    "detail": {
+      "en": "The survivor, Kabunare Koura, hid until December 1945 and then told what had happened. The Banabans who had been taken away were resettled on Rabi Island in Fiji.",
+      "zh": "幸存者卡布纳雷·科乌拉一直躲到 1945 年 12 月，才说出发生了什么。被运走的巴纳巴人后来被安置在斐济的拉比岛。"
+    },
+    "sources": [
+      "S272"
+    ]
+  },
+  {
+    "id": "bikini-1946",
+    "t": "1946-07-01",
+    "at": [
+      165.38,
+      11.6
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Nuclear tests at Bikini",
+      "zh": "比基尼核试验"
+    },
+    "summary": {
+      "en": "The United States sets off its first post-war atomic bombs at Bikini Atoll; the 167 people of Bikini have already been moved off their atoll.",
+      "zh": "美国在比基尼环礁引爆战后第一批原子弹；比基尼的 167 名居民此前已被迁离。"
+    },
+    "detail": {
+      "en": "From 1946 to 1958 the United States carried out 67 nuclear tests at Bikini and Enewetak. The Bikini people were moved several times, brought back in the 1970s and removed again in 1978.",
+      "zh": "1946 至 1958 年，美国在比基尼和埃尼威托克共进行 67 次核试验。比基尼人几经迁徙，1970 年代被送回，1978 年又被迁走。"
+    },
+    "sources": [
+      "S301",
+      "S303",
+      "S314"
+    ]
+  },
+  {
+    "id": "trust-territory-1947",
+    "t": "1947-04-02",
+    "at": [
+      145.72,
+      15.21
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "UN Trust Territory of the Pacific Islands",
+      "zh": "联合国太平洋岛屿托管地"
+    },
+    "summary": {
+      "en": "The UN Security Council places Japan's former mandated islands under US trusteeship as a 'strategic area'.",
+      "zh": "联合国安理会把日本原委任统治的岛屿交由美国托管，定为“战略区”。"
+    },
+    "sources": [
+      "S300"
+    ]
+  },
+  {
+    "id": "castle-bravo-1954",
+    "t": "1954-03-01",
+    "at": [
+      166.89,
+      11.16
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Castle Bravo fallout",
+      "zh": "“喝彩城堡”落尘"
+    },
+    "summary": {
+      "en": "A US hydrogen bomb of 15 megatons at Bikini spreads fallout over Rongelap and Utirik, whose people are evacuated days later.",
+      "zh": "美国在比基尼引爆一枚 1,500 万吨当量的氢弹，落尘落到朗格拉普和乌蒂里克，几天后居民才被撤离。"
+    },
+    "sources": [
+      "S302",
+      "S303"
+    ]
+  },
+  {
+    "id": "monte-bello-1952",
+    "t": "1952-10-03",
+    "at": [
+      115.55,
+      -20.4
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Britain's first atomic test",
+      "zh": "英国第一次原子弹试验"
+    },
+    "summary": {
+      "en": "Britain tests its first atomic bomb in the Montebello Islands off Western Australia.",
+      "zh": "英国在西澳大利亚外海的蒙特贝洛群岛试爆第一颗原子弹。"
+    },
+    "sources": [
+      "S305"
+    ]
+  },
+  {
+    "id": "emu-field-1953",
+    "t": "1953-10-15",
+    "at": [
+      132.33,
+      -28.7
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "'Black mist' from Emu Field",
+      "zh": "埃穆菲尔德的“黑雾”"
+    },
+    "summary": {
+      "en": "Fallout from a British test at Emu Field drifts over Aboriginal people at Wallatinna, who describe a black mist.",
+      "zh": "英国在埃穆菲尔德的核试验产生的落尘飘到瓦拉廷纳的原住民上空，他们形容那是一团黑雾。"
+    },
+    "sources": [
+      "S305"
+    ]
+  },
+  {
+    "id": "maralinga-1956",
+    "t": "1956-09-27",
+    "until": "1957-10",
+    "at": [
+      131.6,
+      -30.16
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "British tests at Maralinga",
+      "zh": "英国在马拉林加的核试验"
+    },
+    "summary": {
+      "en": "Britain sets off seven atomic bombs at Maralinga in South Australia in 1956–57, on land of the Maralinga Tjarutja and Pitjantjatjara people.",
+      "zh": "1956—57 年，英国在南澳大利亚的马拉林加引爆 7 颗原子弹，地点在马拉林加·乔鲁加人和皮詹加加拉人的土地上。"
+    },
+    "detail": {
+      "en": "People had been moved from the Ooldea mission to Yalata. A Royal Commission reported in 1985. The land was cleaned up and handed back, and in 1994 the Maralinga Tjarutja received $13.5 million in compensation.",
+      "zh": "原住民此前已从乌尔迪亚传教站被迁到亚拉塔。皇家委员会于 1985 年提交报告。土地经过清理后归还，1994 年马拉林加·乔鲁加人获得 1,350 万澳元赔偿。"
+    },
+    "sources": [
+      "S305"
+    ]
+  },
+  {
+    "id": "christmas-island-1957",
+    "t": "1957",
+    "until": "1962",
+    "at": [
+      -157.4,
+      1.87
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Tests at Kiritimati and Malden",
+      "zh": "基里蒂马蒂与莫尔登的核试验"
+    },
+    "summary": {
+      "en": "Britain tests hydrogen bombs at Malden Island and Kiritimati (Christmas Island), and in 1962 the United States tests there too.",
+      "zh": "英国在莫尔登岛和基里蒂马蒂（圣诞岛）试验氢弹，1962 年美国也在那里试验。"
+    },
+    "sources": [
+      "S306"
+    ]
+  },
+  {
+    "id": "moruroa-1966",
+    "t": "1966-07-02",
+    "at": [
+      -138.9,
+      -21.83
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "France's tests at Moruroa",
+      "zh": "法国在穆鲁罗瓦的核试验"
+    },
+    "summary": {
+      "en": "France sets off its first test in Polynesia at Moruroa; 193 tests follow at Moruroa and Fangataufa until 1996.",
+      "zh": "法国在穆鲁罗瓦进行在波利尼西亚的第一次核试验；此后到 1996 年，在穆鲁罗瓦和方加陶法共进行 193 次试验。"
+    },
+    "detail": {
+      "en": "46 tests were in the atmosphere, up to 1974, and 147 underground, from 1975.",
+      "zh": "其中 46 次在大气层中进行（至 1974 年），147 次在地下进行（1975 年起）。"
+    },
+    "sources": [
+      "S307"
+    ]
+  },
+  {
+    "id": "samoa-independence-1962",
+    "t": "1962-01-01",
+    "at": [
+      -171.76,
+      -13.83
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Western Samoa independent",
+      "zh": "西萨摩亚独立"
+    },
+    "summary": {
+      "en": "Western Samoa, a New Zealand trust territory, becomes the first Pacific island country to regain independence.",
+      "zh": "新西兰托管的西萨摩亚成为太平洋岛国中第一个重获独立的国家。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "cook-islands-1965",
+    "t": "1965-08-04",
+    "at": [
+      -159.78,
+      -21.23
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Cook Islands self-government",
+      "zh": "库克群岛自治"
+    },
+    "summary": {
+      "en": "The Cook Islands become self-governing in free association with New Zealand.",
+      "zh": "库克群岛实行自治，与新西兰自由联系。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "nauru-independence-1968",
+    "t": "1968-01-31",
+    "at": [
+      166.92,
+      -0.55
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Nauru independent",
+      "zh": "瑙鲁独立"
+    },
+    "summary": {
+      "en": "Nauru becomes independent and later takes over its phosphate industry.",
+      "zh": "瑙鲁独立，此后接管本国的磷矿业。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "tonga-sovereignty-1970",
+    "t": "1970-06-04",
+    "at": [
+      -175.2,
+      -21.14
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Tonga ends British protection",
+      "zh": "汤加结束英国保护"
+    },
+    "summary": {
+      "en": "Tonga's treaty with Britain ends and the kingdom regains full control of its foreign affairs.",
+      "zh": "汤加与英国的条约结束，王国收回全部外交权。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "fiji-independence-1970",
+    "t": "1970-10-10",
+    "at": [
+      178.44,
+      -18.14
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Fiji independent",
+      "zh": "斐济独立"
+    },
+    "summary": {
+      "en": "Fiji becomes independent, 96 years to the day after its cession to Britain.",
+      "zh": "斐济独立，恰好是割让给英国 96 年后的同一天。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "niue-1974",
+    "t": "1974",
+    "at": [
+      -169.92,
+      -19.06
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Niue self-government",
+      "zh": "纽埃自治"
+    },
+    "summary": {
+      "en": "Niue becomes self-governing in free association with New Zealand.",
+      "zh": "纽埃实行自治，与新西兰自由联系。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "png-independence-1975",
+    "t": "1975-09-16",
+    "at": [
+      147.18,
+      -9.44
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Papua New Guinea independent",
+      "zh": "巴布亚新几内亚独立"
+    },
+    "summary": {
+      "en": "Papua and New Guinea, ruled by Australia, become independent as one country; two weeks earlier Bougainville's leaders had declared a separate republic that no state recognised.",
+      "zh": "澳大利亚统治的巴布亚和新几内亚合为一国独立；两周前，布干维尔领导人宣布另立共和国，没有得到任何国家承认。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "solomons-independence-1978",
+    "t": "1978-07-07",
+    "at": [
+      159.95,
+      -9.43
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Solomon Islands independent",
+      "zh": "所罗门群岛独立"
+    },
+    "summary": {
+      "en": "The British Solomon Islands become independent.",
+      "zh": "英属所罗门群岛独立。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "tuvalu-independence-1978",
+    "t": "1978-10-01",
+    "at": [
+      179.19,
+      -8.52
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Tuvalu independent",
+      "zh": "图瓦卢独立"
+    },
+    "summary": {
+      "en": "The Ellice Islands, separated from the Gilberts in 1975, become independent as Tuvalu.",
+      "zh": "1975 年与吉尔伯特群岛分开的埃利斯群岛独立，国名图瓦卢。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "kiribati-independence-1979",
+    "t": "1979-07-12",
+    "at": [
+      173.03,
+      1.33
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Kiribati independent",
+      "zh": "基里巴斯独立"
+    },
+    "summary": {
+      "en": "The Gilbert Islands, with Banaba and the Line and Phoenix Islands, become independent as Kiribati.",
+      "zh": "吉尔伯特群岛连同巴纳巴、莱恩群岛和菲尼克斯群岛独立，国名基里巴斯。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "vanuatu-independence-1980",
+    "t": "1980-07-30",
+    "at": [
+      168.32,
+      -17.73
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Vanuatu independent",
+      "zh": "瓦努阿图独立"
+    },
+    "summary": {
+      "en": "The Anglo-French New Hebrides become independent as Vanuatu; troops from Papua New Guinea help end a separatist rising on Espiritu Santo.",
+      "zh": "英法共管的新赫布里底独立，国名瓦努阿图；巴布亚新几内亚派兵协助平息圣埃斯皮里图岛的分离起义。"
+    },
+    "sources": [
+      "S308",
+      "S309"
+    ]
+  },
+  {
+    "id": "wave-hill-1966",
+    "t": "1966-08-23",
+    "at": [
+      130.83,
+      -17.45
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Wave Hill walk-off",
+      "zh": "波浪山罢工"
+    },
+    "summary": {
+      "en": "About 200 Gurindji workers led by Vincent Lingiari walk off a British-owned cattle station, first for fair pay and then for the return of their land.",
+      "zh": "文森特·林吉亚里带领约 200 名古林吉工人离开一家英国公司的牧场，先是要求公平工资，后来要求归还土地。"
+    },
+    "sources": [
+      "S311"
+    ]
+  },
+  {
+    "id": "referendum-1967",
+    "t": "1967-05-27",
+    "at": [
+      149.13,
+      -35.28
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The 1967 referendum",
+      "zh": "1967 年公投"
+    },
+    "summary": {
+      "en": "Australians vote by 90.77% to remove words in the constitution that treated Aboriginal people differently, so that they are counted in the population and federal laws can cover them.",
+      "zh": "澳大利亚人以 90.77% 的赞成票，同意删去宪法中区别对待原住民的字句，使原住民计入人口，联邦法律也能适用于他们。"
+    },
+    "detail": {
+      "en": "In 1962 the federal vote had been extended to all Indigenous Australians. In January 1972 Aboriginal activists set up the Tent Embassy outside Parliament House to demand land rights.",
+      "zh": "1962 年，联邦选举权已扩大到全体原住民。1972 年 1 月，原住民活动人士在国会大厦外搭起“帐篷大使馆”，要求土地权。"
+    },
+    "sources": [
+      "S310",
+      "S311"
+    ]
+  },
+  {
+    "id": "land-march-1975",
+    "t": "1975-10-13",
+    "at": [
+      174.78,
+      -41.28
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Māori land march",
+      "zh": "毛利土地大游行"
+    },
+    "summary": {
+      "en": "Marchers led by Whina Cooper reach Parliament in Wellington after walking the length of the North Island; the Waitangi Tribunal is set up the same month.",
+      "zh": "维娜·库珀带领的游行队伍走完北岛全程，抵达惠灵顿的国会；同月设立怀唐伊法庭。"
+    },
+    "detail": {
+      "en": "In 1977–78 protesters occupied Bastion Point in Auckland for 506 days; the occupation ended with 222 arrests.",
+      "zh": "1977—78 年，抗议者占领奥克兰的巴斯蒂安角 506 天，最后 222 人被捕。"
+    },
+    "sources": [
+      "S313"
+    ]
+  },
+  {
+    "id": "dawn-raids-1974",
+    "t": "1974",
+    "until": "1979",
+    "at": [
+      174.76,
+      -36.85
+    ],
+    "kind": "atrocity",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "The dawn raids",
+      "zh": "黎明突袭"
+    },
+    "summary": {
+      "en": "New Zealand police raid homes at dawn to find Pacific Islanders who have overstayed their visas; the raids are stepped up from 1976.",
+      "zh": "新西兰警察在黎明时分突击搜查民宅，搜寻签证逾期的太平洋岛民；1976 年起突袭加剧。"
+    },
+    "detail": {
+      "en": "Prime Minister Jacinda Ardern apologised for the raids on 1 August 2021.",
+      "zh": "2021 年 8 月 1 日，杰辛达·阿德恩总理就黎明突袭正式道歉。"
+    },
+    "sources": [
+      "S313"
+    ]
+  },
+  {
+    "id": "rainbow-warrior-1985",
+    "t": "1985-07-10",
+    "at": [
+      174.77,
+      -36.84
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Rainbow Warrior bombed",
+      "zh": "“彩虹勇士号”被炸"
+    },
+    "summary": {
+      "en": "French secret agents sink the Greenpeace ship Rainbow Warrior in Auckland harbour before a protest voyage to Moruroa; the photographer Fernando Pereira drowns.",
+      "zh": "法国特工在奥克兰港炸沉准备驶往穆鲁罗瓦抗议的绿色和平组织船只“彩虹勇士号”；摄影师费尔南多·佩雷拉溺亡。"
+    },
+    "sources": [
+      "S350"
+    ]
+  },
+  {
+    "id": "rarotonga-treaty-1985",
+    "t": "1985-08-06",
+    "at": [
+      -159.78,
+      -21.2
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Treaty of Rarotonga",
+      "zh": "《拉罗汤加条约》"
+    },
+    "summary": {
+      "en": "Members of the South Pacific Forum sign a treaty making the South Pacific a nuclear-free zone.",
+      "zh": "南太平洋论坛成员签署条约，宣布南太平洋为无核区。"
+    },
+    "sources": [
+      "S350"
+    ]
+  },
+  {
+    "id": "compacts-1986",
+    "t": "1986-10-21",
+    "at": [
+      171.38,
+      7.09
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Compacts of Free Association",
+      "zh": "《自由联系协定》"
+    },
+    "summary": {
+      "en": "The Marshall Islands and the Federated States of Micronesia become self-governing states in free association with the United States.",
+      "zh": "马绍尔群岛和密克罗尼西亚联邦成为与美国自由联系的自治国家。"
+    },
+    "sources": [
+      "S349"
+    ]
+  },
+  {
+    "id": "fiji-coups-1987",
+    "t": "1987-05-14",
+    "until": "2006-12-05",
+    "at": [
+      178.44,
+      -18.14
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Coups in Fiji",
+      "zh": "斐济政变"
+    },
+    "summary": {
+      "en": "Lieutenant-Colonel Sitiveni Rabuka overthrows the newly elected government of Timoci Bavadra, amid tension between indigenous Fijians and Indo-Fijians; Fiji has further coups in 2000 and 2006.",
+      "zh": "在斐济族与印度裔关系紧张之际，西蒂维尼·兰布卡中校推翻蒂莫西·巴瓦德拉刚当选的政府；斐济在 2000 年和 2006 年又发生政变。"
+    },
+    "detail": {
+      "en": "In 1987 indigenous Fijians and Indo-Fijians were about 46% and 49% of the population. Rabuka staged a second coup in September 1987 and Fiji became a republic. In May 2000 George Speight's armed group held Prime Minister Mahendra Chaudhry and his ministers hostage for eight weeks. In December 2006 the army commander Frank Bainimarama took power; elections were held again in 2014.",
+      "zh": "1987 年，斐济族和印度裔分别约占人口的 46% 和 49%。兰布卡于 1987 年 9 月再次政变，斐济改为共和国。2000 年 5 月，乔治·斯佩特的武装团伙把马亨德拉·乔杜里总理和部长们扣押了八个星期。2006 年 12 月，军队司令弗兰克·姆拜尼马拉马夺权；2014 年才重新举行选举。"
+    },
+    "sources": [
+      "S360"
+    ]
+  },
+  {
+    "id": "ouvea-1988",
+    "t": "1988-04-22",
+    "until": "1988-05-05",
+    "at": [
+      166.56,
+      -20.65
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "The Ouvéa cave",
+      "zh": "乌韦阿岩洞"
+    },
+    "summary": {
+      "en": "Kanak independence militants kill four gendarmes and take hostages on Ouvéa; on 5 May French forces storm the cave, and 19 Kanak men and two soldiers die.",
+      "zh": "卡纳克独立派武装人员在乌韦阿岛杀死 4 名宪兵并扣押人质；5 月 5 日法军强攻岩洞，19 名卡纳克人和 2 名军人死亡。"
+    },
+    "detail": {
+      "en": "There were allegations that several of the Kanak dead were killed after they had been captured. Weeks later the Matignon Agreements brought peace; in May 1989 the independence leader Jean-Marie Tjibaou was shot dead on Ouvéa by a Kanak opponent of the agreements.",
+      "zh": "有指控说，几名卡纳克死者是被俘后才被杀的。几周后《马提尼翁协议》带来和平；1989 年 5 月，独立派领袖让-马里·吉巴乌在乌韦阿被一名反对协议的卡纳克人枪杀。"
+    },
+    "sources": [
+      "S343"
+    ]
+  },
+  {
+    "id": "bougainville-conflict",
+    "t": "1988-12-01",
+    "until": "1998-04-30",
+    "at": [
+      155.49,
+      -6.31
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "The Bougainville conflict",
+      "zh": "布干维尔冲突"
+    },
+    "summary": {
+      "en": "Landowners led by Francis Ona take up arms against the Panguna copper mine, which closes; war between Papua New Guinea's forces and the Bougainville Revolutionary Army follows, with a blockade of the island.",
+      "zh": "弗朗西斯·奥纳带领土地主拿起武器反对潘古纳铜矿，铜矿关闭；巴新军队与布干维尔革命军随即开战，全岛被封锁。"
+    },
+    "detail": {
+      "en": "Estimates of Bougainvillean deaths, from fighting, killings between local groups and illness during the blockade, range from 15,000 to 20,000; more than 300 Papua New Guinea soldiers died. A truce was agreed in 1997–98 in talks held in New Zealand.",
+      "zh": "对布干维尔人死亡的估计（包括战斗、当地各派之间的杀戮和封锁期间的疾病）在 1.5 万到 2 万人之间；巴新士兵 300 多人死亡。1997—98 年在新西兰举行的谈判达成停火。"
+    },
+    "sources": [
+      "S344"
+    ]
+  },
+  {
+    "id": "mabo-1992",
+    "t": "1992-06-03",
+    "at": [
+      144.05,
+      -9.92
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Mabo decision",
+      "zh": "马博案判决"
+    },
+    "summary": {
+      "en": "Australia's High Court rules that the Meriam people of Mer hold native title to their land, rejecting the idea that Australia was terra nullius when the British arrived.",
+      "zh": "澳大利亚高等法院裁定，梅尔岛的梅里亚姆人对自己的土地拥有原住民土地权，否定了英国人到来时澳大利亚是“无主地”的说法。"
+    },
+    "detail": {
+      "en": "Eddie Mabo, who began the case in 1982, died months before the judgment. Parliament passed the Native Title Act in 1993.",
+      "zh": "1982 年发起诉讼的埃迪·马博在判决前几个月去世。国会于 1993 年通过《原住民土地权法》。"
+    },
+    "sources": [
+      "S351"
+    ]
+  },
+  {
+    "id": "palau-independence-1994",
+    "t": "1994-10-01",
+    "at": [
+      134.48,
+      7.34
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Palau independent",
+      "zh": "帕劳独立"
+    },
+    "summary": {
+      "en": "Palau's Compact of Free Association with the United States takes effect; the last part of the UN Trust Territory becomes independent.",
+      "zh": "帕劳与美国的《自由联系协定》生效；联合国托管地的最后一部分独立。"
+    },
+    "sources": [
+      "S349"
+    ]
+  },
+  {
+    "id": "moruroa-last-1996",
+    "t": "1996-01-27",
+    "at": [
+      -138.75,
+      -22.25
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "The last French test",
+      "zh": "法国最后一次核试验"
+    },
+    "summary": {
+      "en": "France ends a final series of six tests, begun in 1995 despite protests across the Pacific; two days later President Chirac announces the end of French nuclear testing.",
+      "zh": "法国结束 1995 年不顾太平洋各地抗议重启的最后一轮 6 次试验；两天后，希拉克总统宣布法国停止核试验。"
+    },
+    "sources": [
+      "S307"
+    ]
+  },
+  {
+    "id": "noumea-accord-1998",
+    "t": "1998-05-05",
+    "at": [
+      166.44,
+      -22.29
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Nouméa Accord",
+      "zh": "《努美阿协议》"
+    },
+    "summary": {
+      "en": "France, the independence movement and the loyalists agree to transfer powers step by step and to hold up to three referendums on independence.",
+      "zh": "法国政府、独立派和效忠派议定逐步移交权力，并最多举行三次独立公投。"
+    },
+    "sources": [
+      "S343"
+    ]
+  },
+  {
+    "id": "solomons-tensions",
+    "t": "1998",
+    "until": "2003-07-24",
+    "at": [
+      159.95,
+      -9.44
+    ],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "The 'Tensions' in Solomon Islands",
+      "zh": "所罗门群岛的“紧张局势”"
+    },
+    "summary": {
+      "en": "Armed groups from Guadalcanal and Malaita fight over land and jobs around Honiara; about 200 people are killed and thousands driven from their homes until an Australian-led regional mission arrives in 2003.",
+      "zh": "瓜达尔卡纳尔和马莱塔的武装团体在霍尼亚拉周围为土地和工作而争斗；约 200 人被杀，数千人流离失所，直到 2003 年澳大利亚牵头的区域援助团到来。"
+    },
+    "sources": [
+      "S348"
+    ]
+  },
+  {
+    "id": "bougainville-peace-2001",
+    "t": "2001",
+    "at": [
+      155.57,
+      -6.22
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bougainville Peace Agreement",
+      "zh": "《布干维尔和平协定》"
+    },
+    "summary": {
+      "en": "Papua New Guinea and Bougainville's leaders agree on autonomy, the handing in of weapons and a future referendum on independence.",
+      "zh": "巴新与布干维尔领导人就自治、上缴武器和将来举行独立公投达成协议。"
+    },
+    "sources": [
+      "S344"
+    ]
+  },
+  {
+    "id": "nukualofa-riots-2006",
+    "t": "2006-11-16",
+    "at": [
+      -175.2,
+      -21.13
+    ],
+    "kind": "political",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Riots in Nukuʻalofa",
+      "zh": "努库阿洛法骚乱"
+    },
+    "summary": {
+      "en": "Protests for faster democratic reform turn into riots that burn much of central Nukuʻalofa; six people die.",
+      "zh": "要求加快民主改革的抗议演变成骚乱，努库阿洛法市中心大片被烧；6 人死亡。"
+    },
+    "sources": [
+      "S353"
+    ]
+  },
+  {
+    "id": "apology-2008",
+    "t": "2008-02-13",
+    "at": [
+      149.13,
+      -35.3
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The National Apology",
+      "zh": "全国道歉"
+    },
+    "summary": {
+      "en": "Prime Minister Kevin Rudd apologises in Parliament to the Stolen Generations, the Aboriginal and Torres Strait Islander children taken from their families.",
+      "zh": "陆克文总理在国会向“被偷走的一代”，即被强行带离家庭的原住民和托雷斯海峡岛民儿童，正式道歉。"
+    },
+    "sources": [
+      "S312"
+    ]
+  },
+  {
+    "id": "new-caledonia-referendums",
+    "t": "2018-11-04",
+    "until": "2021-12-12",
+    "at": [
+      166.45,
+      -22.27
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Three referendums in New Caledonia",
+      "zh": "新喀里多尼亚三次公投"
+    },
+    "summary": {
+      "en": "Voters reject independence in 2018 and 2020 by narrowing margins; the third vote, in 2021, is boycotted by the independence movement.",
+      "zh": "2018 和 2020 年选民否决独立，差距逐次缩小；2021 年的第三次公投遭独立运动抵制。"
+    },
+    "sources": [
+      "S340",
+      "S361"
+    ]
+  },
+  {
+    "id": "bougainville-referendum-2019",
+    "t": "2019-11-23",
+    "until": "2019-12-07",
+    "at": [
+      154.67,
+      -5.43
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Bougainville votes for independence",
+      "zh": "布干维尔公投选择独立"
+    },
+    "summary": {
+      "en": "In a non-binding referendum agreed in the peace process, 97.7% of Bougainville voters choose independence over greater autonomy.",
+      "zh": "在和平进程中商定的一次非约束性公投里，97.7% 的布干维尔选民选择独立，而不是扩大自治。"
+    },
+    "detail": {
+      "en": "The result had to be ratified by Papua New Guinea's national parliament. In June 2025 the two governments signed the Melanesian Agreement on how parliament would decide; at the end of 2025 it had not yet voted.",
+      "zh": "结果须经巴新国会批准。2025 年 6 月，两国政府签署《美拉尼西亚协定》，约定国会如何决定；截至 2025 年底国会尚未表决。"
+    },
+    "sources": [
+      "S345",
+      "S346",
+      "S347"
+    ]
+  },
+  {
+    "id": "hunga-tonga-2022",
+    "t": "2022-01-15",
+    "at": [
+      -175.39,
+      -20.55
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Hunga Tonga–Hunga Haʻapai eruption",
+      "zh": "洪阿汤加—洪阿哈阿帕伊火山爆发"
+    },
+    "summary": {
+      "en": "An undersea volcano erupts with enormous force; tsunami waves and ash strike Tonga and four people die.",
+      "zh": "一座海底火山猛烈喷发；海啸和火山灰袭击汤加，4 人死亡。"
+    },
+    "sources": [
+      "S353"
+    ]
+  },
+  {
+    "id": "voice-referendum-2023",
+    "t": "2023-10-14",
+    "at": [
+      149.13,
+      -35.27
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Voice referendum",
+      "zh": "“原住民之声”公投"
+    },
+    "summary": {
+      "en": "Australians reject, by 60% to 40%, a proposal to create an Aboriginal and Torres Strait Islander Voice to Parliament in the constitution; no state votes yes.",
+      "zh": "澳大利亚人以 60% 对 40% 否决在宪法中设立原住民和托雷斯海峡岛民“国会之声”的提案；没有一个州投赞成票。"
+    },
+    "sources": [
+      "S352"
+    ]
+  },
+  {
+    "id": "falepili-union-2023",
+    "t": "2023-11-09",
+    "at": [
+      179.19,
+      -8.52
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Falepili Union",
+      "zh": "法莱皮利联盟"
+    },
+    "summary": {
+      "en": "Australia and Tuvalu sign a treaty that offers up to 280 Tuvaluans a year the right to live in Australia, as rising seas threaten the low atolls.",
+      "zh": "澳大利亚与图瓦卢签署条约，每年让至多 280 名图瓦卢人获得在澳大利亚居住的权利，因为海平面上升威胁着这些低矮的环礁。"
+    },
+    "sources": [
+      "S354",
+      "S356"
+    ]
+  },
+  {
+    "id": "noumea-unrest-2024",
+    "t": "2024-05-13",
+    "until": "2024-07",
+    "at": [
+      166.46,
+      -22.25
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Unrest in New Caledonia",
+      "zh": "新喀里多尼亚骚乱"
+    },
+    "summary": {
+      "en": "A French plan to open New Caledonia's electoral roll to more recent residents sets off riots, roadblocks and arson; 14 people die, among them Kanak youths and gendarmes.",
+      "zh": "法国准备向较晚迁入的居民开放新喀里多尼亚的选民名册，引发骚乱、路障和纵火；14 人死亡，其中有卡纳克青年和宪兵。"
+    },
+    "detail": {
+      "en": "The damage was estimated at €2.2 billion. In July 2025 the Bougival agreement proposed a 'State of New Caledonia' within France; the FLNKS rejected it in August.",
+      "zh": "损失估计达 22 亿欧元。2025 年 7 月的《布日瓦尔协议》提出在法国框架内设立“新喀里多尼亚国”；8 月，卡纳克社会主义民族解放阵线予以拒绝。"
+    },
+    "sources": [
+      "S341",
+      "S342",
+      "S362"
+    ]
+  },
+  {
+    "id": "bougival-2025",
+    "t": "2025-07-12",
+    "at": [
+      166.47,
+      -22.3
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Bougival agreement",
+      "zh": "《布日瓦尔协议》"
+    },
+    "summary": {
+      "en": "New Caledonian leaders sign a text near Paris proposing a 'State of New Caledonia' that would stay within France; the FLNKS rejects it in August.",
+      "zh": "新喀里多尼亚各方领导人在巴黎附近签署一份文本，提议设立仍属法国的“新喀里多尼亚国”；8 月卡纳克社会主义民族解放阵线予以拒绝。"
+    },
+    "sources": [
+      "S342"
+    ]
+  },
+  {
+    "id": "icj-climate-2025",
+    "t": "2025-07-23",
+    "at": [
+      168.32,
+      -17.73
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The world court on climate change",
+      "zh": "国际法院就气候变化发表意见"
+    },
+    "summary": {
+      "en": "At the request of the UN General Assembly, on Vanuatu's initiative, the International Court of Justice gives its opinion on what states owe under international law in respect of climate change.",
+      "zh": "应联合国大会在瓦努阿图倡议下提出的请求，国际法院就各国在气候变化方面依国际法负有的义务发表咨询意见。"
+    },
+    "sources": [
+      "S355"
+    ]
+  },
+  {
+    "id": "west-papua-oc",
+    "t": "1969",
+    "at": [
+      140.7,
+      -2.53
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "West Papua",
+      "zh": "西巴布亚"
+    },
+    "summary": {
+      "en": "Western New Guinea, under Indonesian administration since 1963, is confirmed as part of Indonesia after a disputed 1969 consultation; conflict there continues. The Southeast Asia topic tells this story.",
+      "zh": "1963 年起由印度尼西亚管理的新几内亚西部，经 1969 年一次有争议的协商后被确认为印尼的一部分；当地冲突至今未止。东南亚主题讲述这段历史。"
+    }
+  }
+]
