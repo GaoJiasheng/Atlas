@@ -153,7 +153,7 @@
         "zh": "原住民民族的其余土地被割让或夺走后，为他们留下的土地：美国叫 reservation，加拿大叫 reserve，智利马普切人的叫 reducción。政府往往管控保留地上的生活，许多保留地后来又被进一步缩小。今天，许多保留地是自治的家园。"
       },
       "see": [
-        "caudillo"
+        "indigenous-peoples"
       ]
     },
     {
@@ -222,10 +222,7 @@
       "definition": {
         "en": "When other states accept that a government rules a country, or that a territory belongs to a particular state. Recognition is decided by each state separately, so a place can be governed by one country and claimed by another at the same time.",
         "zh": "其他国家接受某个政府统治某国，或某块领土属于某个国家。承认由各国分别决定，所以一个地方可能同时由一国管辖、又被另一国主张。"
-      },
-      "see": [
-        "monroe-doctrine"
-      ]
+      }
     }
   ]
 }

@@ -407,12 +407,12 @@
     "id": "cherokee-removal-1838",
     "from": "1838-08-23",
     "to": "1839-03-25",
-    "holder": "united-states",
+    "holder": "cherokee-nation",
     "kind": "land",
     "linger": "1841-12-31",
     "label": {
-      "en": "Cherokee forced removal, Northern Route (approximate)",
-      "zh": "切罗基人被强迫迁移，北线（示意）"
+      "en": "Cherokee people forced west by the US Army, Northern Route (approximate)",
+      "zh": "切罗基人被美国军队强迫西迁，北线（示意）"
     },
     "path": {
       "type": "LineString",

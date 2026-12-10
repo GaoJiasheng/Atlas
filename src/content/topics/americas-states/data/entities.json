@@ -274,6 +274,17 @@
     "color": "token:holder-7"
   },
   {
+    "id": "cherokee-nation",
+    "name": {
+      "en": "Cherokee Nation",
+      "zh": "切罗基族"
+    },
+    "bloc": "neutral",
+    "joined": "1838",
+    "left": "1839",
+    "color": "token:holder-7"
+  },
+  {
     "id": "mosquito-kingdom",
     "name": {
       "en": "Miskito Kingdom",

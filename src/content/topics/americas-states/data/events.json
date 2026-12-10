@@ -295,15 +295,15 @@
       "zh": "墨西加人建立特诺奇蒂特兰"
     },
     "summary": {
-      "en": "By tradition in 1325, the Mexica settle on a marshy island in Lake Texcoco and found Tenochtitlan; by 1519 it is one of the largest cities in the world.",
-      "zh": "按传统说法，1325 年墨西加人在特斯科科湖中一座沼泽小岛上定居，建起特诺奇蒂特兰；到 1519 年，它已是世界上最大的城市之一。"
+      "en": "By tradition in 1325, the Mexica settle on a marshy island in Lake Texcoco and found Tenochtitlan; by 1519 it is one of the largest cities in the Americas.",
+      "zh": "按传统说法，1325 年墨西加人在特斯科科湖中一座沼泽小岛上定居，建起特诺奇蒂特兰；到 1519 年，它已是美洲最大的城市之一。"
     },
     "detail": {
-      "en": "Estimates of its population in 1519 run from about 200,000 to 400,000. Causeways joined it to the shore, and canals and raised fields (chinampas) filled the lake around it.",
-      "zh": "1519 年它的人口估计在 20 万到 40 万之间。几条堤道把它和湖岸连起来，四周湖面布满运河和浮田（奇南帕）。"
+      "en": "By one careful estimate it had about 200,000 people in 1519. Causeways joined it to the shore, and canals and raised fields (chinampas) filled the lake around it.",
+      "zh": "据一项细致的估算，1519 年它约有 20 万人。几条堤道把它和湖岸连起来，四周湖面布满运河和浮田（奇南帕）。"
     },
     "sources": [
-      "S13"
+      "S39"
     ]
   },
   {
@@ -419,7 +419,7 @@
       "zh": "普雷佩查人挡住墨西加人"
     },
     "summary": {
-      "en": "In the late 1470s a Mexica army under Axayacatl invades the Purépecha kingdom, ruled from Tzintzuntzan, and is defeated. The border between the two stays fortified until the Spaniards come.",
+      "en": "In the late 1470s a Mexica army under Axayacatl attacks the Purépecha kingdom, ruled from Tzintzuntzan, and is defeated. The border between the two stays fortified until the Spaniards come.",
       "zh": "1470 年代末，阿哈雅卡特尔率领的墨西加军队进攻以钦聪灿为都的普雷佩查王国，被击败。此后两国边境一直设防，直到西班牙人到来。"
     },
     "sources": [
@@ -757,10 +757,11 @@
       "zh": "在安第斯高原波托西的里科山（“富山”）发现银矿。几十年里，这座矿城成为美洲最大的城市之一，矿工是按“米塔”征来的安第斯男子。"
     },
     "detail": {
-      "en": "Under the mita as reorganised from 1573, about 13,000 men a year, roughly one in seven adult men of the region, were sent to the mines. In the late 1500s Potosí produced an estimated 60 percent of the world's silver; much of it crossed the Pacific to Manila and China.",
-      "zh": "1573 年重新整顿后的“米塔”每年征调约 13,000 人到矿上，约为当地成年男子的七分之一。16 世纪下半叶，波托西估计出产全世界 60% 的白银，其中许多经太平洋运到马尼拉和中国。"
+      "en": "From the 1570s the viceroy Toledo made the mita a draft for the mines: sixteen provinces sent men aged 18 to 50, about 13,000 a year. Potosí gave about 90 percent of the silver of the viceroyalty of Peru; much of it crossed the Pacific to Manila and China.",
+      "zh": "1570 年代起，总督托莱多把“米塔”改为矿井征工：16 个省派出 18 到 50 岁的男子，每年约 13,000 人。秘鲁总督区的白银约 90% 出自波托西，其中许多经太平洋运到马尼拉和中国。"
     },
     "sources": [
+      "S37",
       "S25"
     ]
   },
@@ -804,7 +805,8 @@
       "zh": "曾被西班牙人俘虏、学会了他们打仗方法的劳塔罗，率领马普切军队摧毁图卡佩尔堡，杀死西班牙的智利总督佩德罗·德·瓦尔迪维亚。"
     },
     "sources": [
-      "S27"
+      "S27",
+      "S38"
     ]
   },
   {
@@ -909,8 +911,8 @@
       "zh": "佩科特战争中，英格兰军队与莫希干、纳拉甘西特盟友包围米斯蒂克的佩科特人寨子，放火焚烧，并杀死试图逃出的人。"
     },
     "detail": {
-      "en": "Estimates of the Pequot dead run from 400 to 700, most of them women, children and old people; the English lost two men killed. After the war surviving Pequots were divided between the Mohegan and Narragansett or sold into slavery.",
-      "zh": "佩科特人的死亡估计为 400 到 700 人，多数是妇女、儿童和老人；英格兰一方死亡 2 人。战后，幸存的佩科特人被分给莫希干人和纳拉甘西特人，或被卖为奴隶。"
+      "en": "About 400 Pequot were killed, many of them women, children and old people; only a dozen or so escaped. After the war surviving Pequots were divided between the Mohegan and Narragansett or sold into slavery.",
+      "zh": "约 400 名佩科特人被杀，其中许多是妇女、儿童和老人，逃出来的只有十几个。战后，幸存的佩科特人被分给莫希干人和纳拉甘西特人，或被卖为奴隶。"
     },
     "sources": [
       "S203"
@@ -982,8 +984,8 @@
       "zh": "巴巴多斯的蔗糖"
     },
     "summary": {
-      "en": "Within a generation English Barbados turns to sugar grown by enslaved Africans; by 1660 they are about half of the island's people, and by 1684 more than twice as many as the settlers.",
-      "zh": "一代人之内，英属巴巴多斯转向由被奴役的非洲人种植的甘蔗；到 1660 年，他们约占全岛人口的一半，到 1684 年已是殖民者人数的两倍多。"
+      "en": "Within a generation English Barbados turns to sugar grown by enslaved Africans; an official count of 1684 finds more than twice as many enslaved people as settlers.",
+      "zh": "一代人之内，英属巴巴多斯转向由被奴役的非洲人种植的甘蔗；1684 年的官方统计显示，被奴役的人是殖民者的两倍多。"
     },
     "sources": [
       "S212"
@@ -1031,15 +1033,16 @@
       "zh": "普韦布洛起义"
     },
     "summary": {
-      "en": "Pueblo towns across New Mexico rise together against Spanish rule, forced labour and the banning of their religion. Spanish settlers retreat to El Paso; Spain returns only in 1692.",
-      "zh": "新墨西哥各地的普韦布洛城镇一同起来，反抗西班牙的统治、强迫劳役和对本族宗教的禁止。西班牙移民退到埃尔帕索；西班牙到 1692 年才重返。"
+      "en": "Pueblo towns across New Mexico rise together against Spanish rule, forced labour and the banning of their religion. Spanish settlers retreat to El Paso and stay there for twelve years.",
+      "zh": "新墨西哥各地的普韦布洛城镇一同起来，反抗西班牙的统治、强迫劳役和对本族宗教的禁止。西班牙移民退到埃尔帕索，在那里待了十二年。"
     },
     "detail": {
-      "en": "About 400 people were killed in the rising, including 21 of the 33 Franciscan missionaries. The revolt, planned by Popé of Ohkay Owingeh, followed decades of repression: at Acoma in 1599 the soldiers of Juan de Oñate had seized and enslaved almost 600 people.",
-      "zh": "起义中约 400 人被杀，包括 33 名方济各会传教士中的 21 人。起义由奥凯奥文格的波佩策划，此前是几十年的压迫：1599 年在阿科马，胡安·德·奥尼亚特的士兵掳走并奴役了近 600 人。"
+      "en": "More than 400 Spanish settlers and soldiers and 21 Franciscan friars were killed in the rising. It followed decades of repression: after the fall of Acoma in 1599, about 600 people who had surrendered were sentenced to twenty years of forced servitude.",
+      "zh": "起义中，400 多名西班牙移民和士兵以及 21 名方济各会修士被杀。此前是几十年的压迫：1599 年阿科马陷落后，约 600 名投降者被判服二十年强迫劳役。"
     },
     "sources": [
-      "S205"
+      "S205",
+      "S41"
     ]
   },
   {
@@ -1079,12 +1082,12 @@
       "zh": "帕尔马雷斯陷落"
     },
     "summary": {
-      "en": "After almost a century, Palmares, the largest community of people who had escaped slavery in Brazil, falls to an army hired by the colonial government; its leader Zumbi is killed in November 1695.",
-      "zh": "存在了将近一个世纪的帕尔马雷斯，是巴西最大的逃奴社区；这一年它被殖民政府雇来的军队攻破。首领尊比于 1695 年 11 月被杀。"
+      "en": "Palmares, the largest community of people who had escaped slavery in Brazil, falls to an army hired by the colonial government; its leader Zumbi is killed in November 1695.",
+      "zh": "巴西最大的逃奴社区帕尔马雷斯被殖民政府雇来的军队攻破。首领尊比于 1695 年 11 月被杀。"
     },
     "detail": {
-      "en": "Estimates of its people in the 1690s run from about 11,000 to 20,000, living in several fortified villages in the hills of today's Alagoas. Brazil now marks 20 November, the day Zumbi died, as the Day of Black Consciousness.",
-      "zh": "对 1690 年代人口的估计在约 1.1 万到 2 万之间，分住在今阿拉戈斯州山区的几座设防村落里。如今巴西把尊比遇害的 11 月 20 日定为“黑人觉醒日”。"
+      "en": "Its fortified villages in the hills of today's Alagoas were already known to the Portuguese in 1603. Brazil now marks 20 November, the day Zumbi died, as the Day of Black Consciousness.",
+      "zh": "它在今阿拉戈斯州山区的几座设防村落，1603 年就已为葡萄牙人所知。如今巴西把尊比遇害的 11 月 20 日定为“黑人觉醒日”。"
     },
     "sources": [
       "S209"
@@ -1850,7 +1853,8 @@
       "zh": "美军占领新墨西哥和加利福尼亚；1847 年温菲尔德·斯科特的军队在韦拉克鲁斯登陆，攻下墨西哥城。美军约 1.33 万人死亡，多数死于疾病；墨西哥一方的死亡可能达 2.5 万人。双方平民都受害，包括韦拉克鲁斯遭到的炮击。"
     },
     "sources": [
-      "S259"
+      "S259",
+      "S43"
     ]
   },
   {
@@ -1898,8 +1902,8 @@
       "zh": "尤卡坦东部的玛雅村民起来反抗夺走他们土地、向他们课以重税的克里奥尔地主和政府。双方都杀害平民。"
     },
     "detail": {
-      "en": "An estimated 40,000 to 50,000 people died in the fighting, and Yucatán's population fell by half through war, disease and flight. Rebel Maya founded their own state around the shrine of the Speaking Cross at Chan Santa Cruz, which Mexico's army occupied only in 1901.",
-      "zh": "战斗中估计有 4 万到 5 万人死亡，尤卡坦的人口因战争、疾病和逃亡减少一半。起义的玛雅人以昌圣克鲁斯“会说话的十字架”圣所为中心建立了自己的国家，墨西哥军队直到 1901 年才占领那里。"
+      "en": "Tens of thousands died, and between 1846 and 1862 Yucatán's population fell by more than 40 percent through war, disease and flight. Rebel Maya founded their own state around the shrine of the Speaking Cross at Chan Santa Cruz, which Mexico's army occupied only in 1901.",
+      "zh": "死者数以万计；1846 到 1862 年，尤卡坦人口因战争、疾病和逃亡减少了 40% 以上。起义的玛雅人以昌圣克鲁斯“会说话的十字架”圣所为中心建立了自己的国家，墨西哥军队直到 1901 年才占领那里。"
     },
     "sources": [
       "S260"
@@ -2164,8 +2168,8 @@
       "zh": "巴拉圭统治者弗朗西斯科·索拉诺·洛佩斯先后对巴西和阿根廷开战，巴西、阿根廷和乌拉圭结成三国同盟。1870 年 3 月 1 日洛佩斯在塞罗科拉被杀，战争结束。"
     },
     "detail": {
-      "en": "Paraguay calls it the Great War. Allied armies occupied Asunción in January 1869. Paraguay lost land to Brazil and Argentina and a very large share of its people; historians' estimates of the loss run from under a fifth to about two-thirds.",
-      "zh": "巴拉圭称之为“大战争”。1869 年 1 月盟军占领亚松森。巴拉圭把土地割给巴西和阿根廷，人口损失极其惨重；历史学家的估计从不到五分之一到约三分之二不等。"
+      "en": "Paraguay calls it the Great War. Allied armies occupied Asunción in January 1869. Paraguay lost land to Brazil and Argentina and a very large share of its people; historians' estimates of the loss run from about a tenth to about two-thirds.",
+      "zh": "巴拉圭称之为“大战争”。1869 年 1 月盟军占领亚松森。巴拉圭把土地割给巴西和阿根廷，人口损失极其惨重；历史学家的估计从约十分之一到约三分之二不等。"
     },
     "sources": [
       "S280",
@@ -2349,8 +2353,8 @@
       "zh": "智利军队重建比亚里卡城，完成了对比奥比奥河以南马普切人土地的占领，这片土地西班牙从未征服过。智利政府称之为阿劳卡尼亚的“平定”。"
     },
     "detail": {
-      "en": "Thousands of Mapuche died in the fighting and of smallpox. The survivors were confined to nearly 3,000 small reductions covering about 6 percent of their former land; the rest was sold or granted to Chilean and European settlers.",
-      "zh": "数以千计的马普切人死于战斗和天花。幸存者被限制在近 3,000 块小“保留地”上，面积只有原有土地的约 6%，其余的被卖给或分给智利和欧洲移民。"
+      "en": "Chile's land commission then gave the surviving Mapuche about 3,000 land titles covering about 475,000 hectares, a small part of their former lands; the rest was sold or granted to Chilean and European settlers.",
+      "zh": "随后，智利的土地委员会只给幸存的马普切人约 3,000 份地契，共约 47.5 万公顷，只是他们原有土地的一小部分；其余的被卖给或分给智利和欧洲移民。"
     },
     "sources": [
       "S296"
@@ -2397,11 +2401,11 @@
       "zh": "阿根廷军队征服潘帕斯和巴塔哥尼亚的原住民土地；所谓“荒漠”其实是马普切人、特韦尔切人、兰克尔人等民族的家园。1879 年胡利奥·罗卡将军的各路纵队到达内格罗河。"
     },
     "detail": {
-      "en": "Official reports counted 1,313 Indigenous people killed and about 10,500 captured in 1879 alone; a later report puts those killed or captured at about 14,000. Prisoners were held in camps and on Martín García island, men were sent to labour and women and children handed out as servants. Some historians call these policies genocide.",
-      "zh": "仅 1879 年，官方报告记录原住民被杀 1,313 人、被俘约 10,500 人；后来的一份报告记为被杀或被俘约 1.4 万人。俘虏被关在营地和马丁加西亚岛，男人被送去做苦工，妇女儿童被分送各家当仆役。一些历史学家称这些政策为种族灭绝。"
+      "en": "The army's report for 1878 alone counted more than 10,000 Indigenous people killed, wounded or taken prisoner. Prisoners were held in camps, among them Martín García island; men were sent to labour, and old people, women and children were deported and handed out as servants. Some historians call these policies genocide.",
+      "zh": "仅 1878 年，军方的报告就记录原住民被杀、受伤和被俘的超过 1 万人。俘虏被关进营地，其中包括马丁加西亚岛；男人被送去做苦工，老人、妇女和儿童被押走，分送各家当仆役。一些历史学家称这些政策为种族灭绝。"
     },
     "sources": [
-      "S297",
+      "S44",
       "S298"
     ]
   },
@@ -2507,7 +2511,8 @@
     },
     "sources": [
       "S299",
-      "S300"
+      "S300",
+      "S45"
     ]
   },
   {
@@ -2547,8 +2552,8 @@
       "zh": "伤膝屠杀"
     },
     "summary": {
-      "en": "At Wounded Knee Creek, while disarming a band of Miniconjou and Hunkpapa Lakota led by Spotted Elk, the 7th Cavalry opens fire and kills between about 250 and at least 300 men, women and children.",
-      "zh": "在伤膝溪，第七骑兵团在解除“斑麋”率领的米尼孔朱和洪克帕帕拉科塔人的武装时开火，杀害了约 250 到至少 300 名男人、妇女和儿童。"
+      "en": "At Wounded Knee Creek, while disarming a band of Miniconjou and Hunkpapa Lakota led by Spotted Elk, the 7th Cavalry opens fire and kills more than 250, perhaps 300 or more, men, women and children.",
+      "zh": "在伤膝溪，第七骑兵团在解除“斑麋”率领的米尼孔朱和洪克帕帕拉科塔人的武装时开火，杀害了 250 多名、可能 300 名以上的男人、妇女和儿童。"
     },
     "detail": {
       "en": "25 soldiers were killed, many by their own side's fire. The army awarded about twenty Medals of Honor for the day. Wounded Knee is often called the end of the Plains wars; for the Lakota it is a place of mourning.",
@@ -2876,10 +2881,11 @@
       "zh": "萨尔瓦多“大屠杀”"
     },
     "summary": {
-      "en": "After a rising of mostly Indigenous peasants in western El Salvador, the army and civilian militias kill thousands of people, many of them Nahua-Pipil.",
-      "zh": "萨尔瓦多西部以原住民为主的农民起义之后，军队和民兵杀害了数以千计的人，其中许多是纳瓦—皮皮尔人。"
+      "en": "After a rising of mostly Indigenous peasants in western El Salvador, the army and civilian militias kill at least 10,000 people, many of them Nahua-Pipil.",
+      "zh": "萨尔瓦多西部以原住民为主的农民起义之后，军队和民兵杀害了至少 1 万人，其中许多是纳瓦—皮皮尔人。"
     },
     "sources": [
+      "S47",
       "S415"
     ]
   },
@@ -3311,12 +3317,15 @@
       "zh": "智利军事政变"
     },
     "summary": {
-      "en": "Chile's armed forces bomb the presidential palace; President Salvador Allende dies there, and General Augusto Pinochet rules until 1990.",
-      "zh": "智利武装部队轰炸总统府，萨尔瓦多·阿连德总统死在府中；奥古斯托·皮诺切特将军统治智利到 1990 年。"
+      "en": "Chile's armed forces bomb the presidential palace; President Salvador Allende dies that day, and General Augusto Pinochet rules until 1990.",
+      "zh": "智利武装部队轰炸总统府，萨尔瓦多·阿连德总统当天死去；奥古斯托·皮诺切特将军统治智利到 1990 年。"
     },
     "sources": [
       "S440",
-      "S441"
+      "S441",
+      "S50",
+      "S54",
+      "S456"
     ]
   },
   {
@@ -3457,7 +3466,9 @@
     },
     "sources": [
       "S450",
-      "S451"
+      "S451",
+      "S49",
+      "S53"
     ]
   },
   {
@@ -3506,7 +3517,8 @@
       "zh": "格林纳达总理莫里斯·毕晓普在政变中被杀后，约 7,300 名美军和一支小规模加勒比部队登陆，推翻新的军政府。"
     },
     "sources": [
-      "S453"
+      "S453",
+      "S52"
     ]
   },
   {
@@ -3523,11 +3535,11 @@
       "zh": "阿科马卡屠杀"
     },
     "summary": {
-      "en": "A Peruvian army patrol kills 69 villagers of Accomarca in Ayacucho.",
-      "zh": "秘鲁陆军一支巡逻队在阿亚库乔的阿科马卡杀害 69 名村民。"
+      "en": "A Peruvian army patrol kills 62 villagers of Accomarca in Ayacucho.",
+      "zh": "秘鲁陆军一支巡逻队在阿亚库乔的阿科马卡杀害 62 名村民。"
     },
     "sources": [
-      "S449",
+      "S48",
       "S448"
     ]
   },
@@ -3572,11 +3584,12 @@
       "zh": "美国出兵巴拿马"
     },
     "summary": {
-      "en": "About 27,000 US troops attack Panama's armed forces to remove Manuel Noriega, a former CIA contact indicted in the United States for drug trafficking.",
-      "zh": "约 2.7 万名美军进攻巴拿马国防军，以推翻曾与美国中央情报局有联系、在美国被控贩毒的曼努埃尔·诺列加。"
+      "en": "About 27,000 US troops attack Panama's armed forces to remove their commander, Manuel Noriega, whom the US government accused of drug trafficking.",
+      "zh": "约 2.7 万名美军进攻巴拿马国防军，以推翻其司令曼努埃尔·诺列加；美国政府指控他贩毒。"
     },
     "sources": [
-      "S454"
+      "S454",
+      "S51"
     ]
   },
   {
@@ -3841,7 +3854,8 @@
     },
     "sources": [
       "S483",
-      "S487"
+      "S487",
+      "S62"
     ]
   },
   {
@@ -3884,6 +3898,7 @@
     },
     "sources": [
       "S484",
+      "S56",
       "S485",
       "S486"
     ]
@@ -3908,7 +3923,8 @@
     "sources": [
       "S489",
       "S490",
-      "S491"
+      "S491",
+      "S61"
     ]
   },
   {
@@ -3952,7 +3968,9 @@
       "zh": "美军开始在加勒比海和东太平洋打击美国政府称载有毒品的船只，船上人员被打死；委内瑞拉政府称美军集结是对本国的威胁。"
     },
     "sources": [
-      "S498"
+      "S498",
+      "S57",
+      "S58"
     ]
   }
 ]
