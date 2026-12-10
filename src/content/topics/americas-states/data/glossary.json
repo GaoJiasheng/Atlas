@@ -1,3 +1,231 @@
 {
-  "terms": []
+  "terms": [
+    {
+      "id": "indigenous-peoples",
+      "term": {
+        "en": "Indigenous peoples",
+        "zh": "原住民"
+      },
+      "definition": {
+        "en": "The peoples who lived in the Americas before Europeans arrived, and their descendants. There were, and are, many hundreds of them, each with its own name; where possible this topic uses those names. Canada speaks of First Nations, Inuit and Métis; some people in the United States call themselves American Indians or Native Americans. 'Indian' began with Columbus's mistaken belief that he had reached the Indies.",
+        "zh": "欧洲人到来以前就住在美洲的各民族及其后代。过去和现在都有好几百个民族，各有自己的名字，本主题能写具体名字就写具体名字。加拿大称“第一民族、因纽特人和梅蒂斯人”；美国也有人自称“美洲印第安人”或“美国原住民”。“印第安人”这个叫法，源于哥伦布误以为自己到了印度一带。"
+      },
+      "see": [
+        "mesoamerica"
+      ]
+    },
+    {
+      "id": "mesoamerica",
+      "term": {
+        "en": "Mesoamerica",
+        "zh": "中美洲文明区"
+      },
+      "definition": {
+        "en": "The region from central Mexico to western Honduras and El Salvador where, over three thousand years, peoples such as the Olmec, Zapotec, Maya, the people of Teotihuacan and the Mexica shared maize farming, ball courts, a 260-day ritual calendar, and writing in pictures and signs. Scholars coined the name in 1943.",
+        "zh": "从墨西哥中部到洪都拉斯西部和萨尔瓦多的一片地区。三千年里，奥尔梅克人、萨波特克人、玛雅人、特奥蒂瓦坎人和墨西加人等在这里共有玉米农业、球场、260 天的祭祀历法和图画式文字。这个名称是学者在 1943 年提出的。"
+      },
+      "see": [
+        "indigenous-peoples"
+      ]
+    },
+    {
+      "id": "tawantinsuyu",
+      "term": {
+        "en": "Tawantinsuyu",
+        "zh": "塔万廷苏尤"
+      },
+      "definition": {
+        "en": "The Inca name for their state, in Quechua 'the four parts together': four regions meeting at Cusco. 'Inca' was the title of its ruler; Spaniards used it for the whole people and empire.",
+        "zh": "印加人对自己国家的称呼，克丘亚语意为“四方合一”：四个大区在库斯科交会。“印加”原是统治者的称号，西班牙人用它称呼整个民族和帝国。"
+      },
+      "see": [
+        "mita"
+      ]
+    },
+    {
+      "id": "columbian-exchange",
+      "term": {
+        "en": "Columbian Exchange",
+        "zh": "哥伦布大交换"
+      },
+      "definition": {
+        "en": "The movement of plants, animals, people and diseases between the Americas and the rest of the world after 1492. Maize, potatoes, cassava, tomatoes, chillies and cacao spread from the Americas; wheat, sugar cane, horses, cattle, and diseases such as smallpox and measles arrived there. The historian Alfred Crosby named it in 1972.",
+        "zh": "1492 年以后，植物、动物、人和疾病在美洲与世界其他地方之间的大流动。玉米、马铃薯、木薯、番茄、辣椒和可可从美洲传出去；小麦、甘蔗、马、牛，以及天花、麻疹等疾病传进美洲。这个说法是历史学家艾尔弗雷德·克罗斯比在 1972 年提出的。"
+      },
+      "see": [
+        "encomienda"
+      ]
+    },
+    {
+      "id": "encomienda",
+      "term": {
+        "en": "Encomienda",
+        "zh": "委托监护制"
+      },
+      "definition": {
+        "en": "A Spanish grant that 'entrusted' a group of Indigenous people to a settler, the encomendero, who could demand their labour and tribute and was supposed in return to protect them and teach them Christianity. In practice it often meant forced labour. The New Laws of 1542 tried to limit it.",
+        "zh": "西班牙王室的一种授权：把一批原住民“托付”给一名殖民者（监护主），监护主可以向他们索取劳役和贡赋，名义上要保护他们、教他们信基督教。实际上常常就是强迫劳动。1542 年的《新法》试图加以限制。"
+      },
+      "see": [
+        "mita",
+        "viceroyalty"
+      ]
+    },
+    {
+      "id": "mita",
+      "term": {
+        "en": "Mita",
+        "zh": "米塔"
+      },
+      "definition": {
+        "en": "From the Quechua mit'a, 'turn': under the Incas, a rotating labour duty that households owed the state. The Spanish kept the name and from 1573 used it to draft Andean men, in turns, to the silver mines of Potosí and the mercury mines of Huancavelica.",
+        "zh": "源自克丘亚语 mit'a，意为“轮班”：印加时代各家各户轮流为国家服的劳役。西班牙人沿用这个名称，从 1573 年起用它轮流征调安第斯男子去波托西的银矿和万卡韦利卡的汞矿。"
+      },
+      "see": [
+        "tawantinsuyu",
+        "encomienda"
+      ]
+    },
+    {
+      "id": "viceroyalty",
+      "term": {
+        "en": "Viceroyalty",
+        "zh": "总督区"
+      },
+      "definition": {
+        "en": "A large territory governed for the Spanish king by a viceroy. New Spain, with its capital at Mexico City, was set up in 1535 and Peru, with its capital at Lima, in 1542; New Granada and Río de la Plata followed in the 1700s.",
+        "zh": "由总督代表西班牙国王治理的大片领地。以墨西哥城为首府的新西班牙总督区设于 1535 年，以利马为首府的秘鲁总督区设于 1542 年；18 世纪又设了新格拉纳达和拉普拉塔两个总督区。"
+      },
+      "see": [
+        "encomienda"
+      ]
+    },
+    {
+      "id": "atlantic-slave-trade-am",
+      "term": {
+        "en": "Atlantic slave trade",
+        "zh": "大西洋奴隶贸易"
+      },
+      "definition": {
+        "en": "The forced shipping of Africans across the Atlantic to be sold as enslaved workers in the Americas, from the early 1500s to the 1860s. About 12.5 million people were embarked, and about 10.7 million survived the crossing.",
+        "zh": "16 世纪初到 19 世纪 60 年代，把非洲人强行运过大西洋、在美洲卖作被奴役劳工的贸易。约 1,250 万人被运上船，约 1,070 万人活着抵达。"
+      },
+      "see": [
+        "encomienda"
+      ]
+    },
+    {
+      "id": "criollo",
+      "term": {
+        "en": "Creole (criollo)",
+        "zh": "克里奥尔人（criollo）"
+      },
+      "definition": {
+        "en": "In Spanish America, a person of Spanish descent born in the Americas. Creoles owned much of the land and trade but were often passed over for top posts in favour of officials born in Spain; many led the independence movements after 1808. In the French and English Caribbean 'creole' means something different: anyone, of any origin, born in the colony.",
+        "zh": "在西属美洲，指在美洲出生的西班牙人后裔。他们拥有大量土地和生意，却常常得不到最高职位，那些位子多给了在西班牙出生的官员；1808 年以后的独立运动多由他们领导。在法属和英属加勒比，“克里奥尔”另有含义，指在殖民地出生的人，不论祖籍。"
+      },
+      "see": [
+        "caudillo"
+      ]
+    },
+    {
+      "id": "caudillo",
+      "term": {
+        "en": "Caudillo",
+        "zh": "考迪罗"
+      },
+      "definition": {
+        "en": "A strongman leader whose power rests on a personal following, often armed, rather than on elections or law. After independence many Latin American countries were ruled for long periods by caudillos; the word is still used for leaders who govern this way.",
+        "zh": "靠个人追随者（常常是武装的追随者）而不是选举或法律掌权的强人领袖。独立以后，许多拉美国家长期由考迪罗统治；今天这个词仍用来指以这种方式执政的人。"
+      },
+      "see": [
+        "criollo"
+      ]
+    },
+    {
+      "id": "reservation-am",
+      "term": {
+        "en": "Reservation / reserve",
+        "zh": "保留地"
+      },
+      "definition": {
+        "en": "Land kept for a Native nation when the rest of its territory was ceded or taken: 'reservations' in the United States, 'reserves' in Canada, 'reducciones' for the Mapuche in Chile. Governments often controlled life on them, and many were later cut down further. Today many are self-governing homelands.",
+        "zh": "原住民民族的其余土地被割让或夺走后，为他们留下的土地：美国叫 reservation，加拿大叫 reserve，智利马普切人的叫 reducción。政府往往管控保留地上的生活，许多保留地后来又被进一步缩小。今天，许多保留地是自治的家园。"
+      },
+      "see": [
+        "caudillo"
+      ]
+    },
+    {
+      "id": "monroe-doctrine",
+      "term": {
+        "en": "Monroe Doctrine",
+        "zh": "门罗主义"
+      },
+      "definition": {
+        "en": "A statement by US President James Monroe in 1823 that European powers should not set up new colonies or interfere in the independent states of the Americas. In 1904 Theodore Roosevelt added that the United States itself might intervene in Latin American countries; many Latin Americans saw this as a claim to control their region.",
+        "zh": "美国总统詹姆斯·门罗 1823 年提出的主张：欧洲列强不应在美洲建立新的殖民地，也不应干涉美洲独立国家的事务。1904 年西奥多·罗斯福补充说，美国自己可以干预拉丁美洲国家；许多拉丁美洲人认为这是要控制他们所在的地区。"
+      },
+      "see": [
+        "cold-war-am"
+      ]
+    },
+    {
+      "id": "cold-war-am",
+      "term": {
+        "en": "Cold War",
+        "zh": "冷战"
+      },
+      "definition": {
+        "en": "The rivalry from the late 1940s to 1991 between the United States and its allies and the Soviet Union and its allies. In the Americas it was fought less by the two powers directly than through coups, guerrilla wars, military aid and covert operations in other countries.",
+        "zh": "1940 年代末到 1991 年，美国及其盟友与苏联及其盟友之间的对抗。在美洲，两个大国很少直接交手，更多是通过别国的政变、游击战、军事援助和秘密行动进行。"
+      },
+      "see": [
+        "monroe-doctrine",
+        "forced-disappearance"
+      ]
+    },
+    {
+      "id": "forced-disappearance",
+      "term": {
+        "en": "Forced disappearance",
+        "zh": "强迫失踪"
+      },
+      "definition": {
+        "en": "When agents of a state, or people acting with its support, secretly seize someone and then deny holding them or hide what happened to them. Under international law it is a crime; in Spanish the victims are called los desaparecidos, 'the disappeared'.",
+        "zh": "国家人员或得到国家支持的人秘密抓走某人，然后否认关押或隐瞒其下落。按国际法这是犯罪；西班牙语把受害者称为“失踪者”（los desaparecidos）。"
+      },
+      "see": [
+        "truth-commission"
+      ]
+    },
+    {
+      "id": "truth-commission",
+      "term": {
+        "en": "Truth commission",
+        "zh": "真相委员会"
+      },
+      "definition": {
+        "en": "An official body set up after a war or a dictatorship to find out and record what crimes were committed, by whom and against whom. It hears victims and witnesses and publishes a report; most cannot try or punish anyone themselves.",
+        "zh": "战争或独裁结束后设立的官方机构，负责查明并记录发生过哪些罪行、由谁犯下、受害者是谁。它听取受害者和证人的陈述并发表报告；大多数真相委员会本身不能审判或惩罚任何人。"
+      },
+      "see": [
+        "forced-disappearance"
+      ]
+    },
+    {
+      "id": "international-recognition-am",
+      "term": {
+        "en": "International recognition",
+        "zh": "国际承认"
+      },
+      "definition": {
+        "en": "When other states accept that a government rules a country, or that a territory belongs to a particular state. Recognition is decided by each state separately, so a place can be governed by one country and claimed by another at the same time.",
+        "zh": "其他国家接受某个政府统治某国，或某块领土属于某个国家。承认由各国分别决定，所以一个地方可能同时由一国管辖、又被另一国主张。"
+      },
+      "see": [
+        "monroe-doctrine"
+      ]
+    }
+  ]
 }

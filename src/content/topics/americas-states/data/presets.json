@@ -1,3 +1,200 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": "americas",
+      "label": {
+        "en": "The Americas",
+        "zh": "美洲"
+      },
+      "camera": {
+        "center": [
+          -80,
+          12
+        ],
+        "zoom": 1.7
+      }
+    },
+    {
+      "id": "mesoamerica",
+      "label": {
+        "en": "Mesoamerica",
+        "zh": "中美洲文明区"
+      },
+      "camera": {
+        "center": [
+          -93,
+          18
+        ],
+        "zoom": 4.6
+      }
+    },
+    {
+      "id": "andes",
+      "label": {
+        "en": "Andes",
+        "zh": "安第斯"
+      },
+      "camera": {
+        "center": [
+          -72,
+          -13
+        ],
+        "zoom": 3.6
+      }
+    },
+    {
+      "id": "caribbean",
+      "label": {
+        "en": "Caribbean",
+        "zh": "加勒比海"
+      },
+      "camera": {
+        "center": [
+          -72,
+          18
+        ],
+        "zoom": 4.3
+      }
+    },
+    {
+      "id": "eastern-north-america",
+      "label": {
+        "en": "Eastern North America",
+        "zh": "北美东部"
+      },
+      "camera": {
+        "center": [
+          -80,
+          40
+        ],
+        "zoom": 3.8
+      }
+    },
+    {
+      "id": "great-plains",
+      "label": {
+        "en": "Great Plains",
+        "zh": "大平原"
+      },
+      "camera": {
+        "center": [
+          -100,
+          40
+        ],
+        "zoom": 3.8
+      }
+    },
+    {
+      "id": "mexico-us-border",
+      "label": {
+        "en": "Mexico–US border",
+        "zh": "美墨边界"
+      },
+      "camera": {
+        "center": [
+          -104,
+          30
+        ],
+        "zoom": 4.0
+      }
+    },
+    {
+      "id": "central-america",
+      "label": {
+        "en": "Central America",
+        "zh": "中美洲"
+      },
+      "camera": {
+        "center": [
+          -85,
+          13
+        ],
+        "zoom": 5.0
+      }
+    },
+    {
+      "id": "panama-isthmus",
+      "label": {
+        "en": "Isthmus of Panama",
+        "zh": "巴拿马地峡"
+      },
+      "camera": {
+        "center": [
+          -79.6,
+          9.1
+        ],
+        "zoom": 7.5
+      }
+    },
+    {
+      "id": "amazon",
+      "label": {
+        "en": "Amazon",
+        "zh": "亚马孙"
+      },
+      "camera": {
+        "center": [
+          -60,
+          -5
+        ],
+        "zoom": 3.6
+      }
+    },
+    {
+      "id": "river-plate",
+      "label": {
+        "en": "Río de la Plata",
+        "zh": "拉普拉塔"
+      },
+      "camera": {
+        "center": [
+          -58,
+          -30
+        ],
+        "zoom": 4.4
+      }
+    },
+    {
+      "id": "southern-cone",
+      "label": {
+        "en": "Southern Cone",
+        "zh": "南锥体"
+      },
+      "camera": {
+        "center": [
+          -66,
+          -42
+        ],
+        "zoom": 3.4
+      }
+    },
+    {
+      "id": "arctic-north",
+      "label": {
+        "en": "Arctic North",
+        "zh": "北极地区"
+      },
+      "camera": {
+        "center": [
+          -70,
+          72
+        ],
+        "zoom": 2.7
+      }
+    },
+    {
+      "id": "falklands-malvinas",
+      "label": {
+        "en": "Falkland Islands (Malvinas)",
+        "zh": "福克兰群岛（马尔维纳斯群岛）"
+      },
+      "camera": {
+        "center": [
+          -59.5,
+          -51.7
+        ],
+        "zoom": 6.6
+      }
+    }
+  ]
 }

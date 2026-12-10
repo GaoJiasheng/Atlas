@@ -12,7 +12,22 @@ tags: [beyond-syllabus, americas, map]
 moe: []
 illustration: americas-states
 status: draft
-# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
-# blocLabels:
-#   axis: { en: "Central Powers", zh: "同盟国" }
-#   allied: { en: "Allies (Entente)", zh: "协约国" }
+datePrecision: year
+# World basemap like europe-states (decision 4, §0.1-3); maps from scripts/geo/americas-states/ (SOURCES-GEO.md).
+basemap: { maxZoom: 8 }
+# One colour per people, colony or state (decision 9): colour-holders.ts assigns token:holder-N to entities.json.
+colorBy: entity
+blocLabels:
+  neutral: { en: "Peoples, colonies and states", zh: "民族、殖民地与国家" }
+  out: { en: "No longer on the map", zh: "已不在图上" }
+strings:
+  joined: { en: "On the map from", zh: "地图上始见" }
+  left: { en: "On the map until", zh: "地图上止于" }
+  notYet: { en: "Not yet on the map", zh: "尚未见于地图" }
+datedLayers:
+  - {"id":"us-land-cessions","file":"americas-states-us-land-cessions","kind":"area","color":"token:ink-2","label":{"en":"Land ceded to the United States by Native nations, by year of treaty or act (Royce 1899)","zh":"原住民割让给美国的土地，按条约或法令年份（据 Royce 1899）"}}
+  - {"id":"claim-falklands-am","file":"americas-states-claim-falklands-am","kind":"area","color":"token:ink-2","label":{"en":"Falkland Islands (Malvinas): UK-administered since 1833; claimed by Argentina","zh":"福克兰群岛（马尔维纳斯群岛）：1833 年起英国管辖；阿根廷主张主权"}}
+  - {"id":"claim-south-georgia-am","file":"americas-states-claim-south-georgia-am","kind":"area","color":"token:ink-2","label":{"en":"South Georgia and the South Sandwich Islands: UK-administered; claimed by Argentina (from 1927 and 1938)","zh":"南乔治亚和南桑威奇群岛：英国管辖；阿根廷主张主权（分别始于 1927 年和 1938 年）"}}
+  - {"id":"claim-essequibo-am","file":"americas-states-claim-essequibo-am","kind":"area","color":"token:ink-2","label":{"en":"Essequibo (Guyana-administered; claimed by Venezuela)","zh":"埃塞奎博（圭亚那管辖；委内瑞拉主张）"}}
+  - {"id":"claim-belize-am","file":"americas-states-claim-belize-am","kind":"area","color":"token:ink-2","label":{"en":"Belize: claimed in part or whole by Guatemala","zh":"伯利兹：危地马拉主张其部分或全部领土"}}
+  - {"id":"nunavut-1999","file":"americas-states-nunavut-1999","kind":"area","color":"token:ink-2","label":{"en":"Nunavut (Canadian territory since 1 April 1999)","zh":"努纳武特（1999 年 4 月 1 日起为加拿大的地区）"}}

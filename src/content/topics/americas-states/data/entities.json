@@ -1,1 +1,799 @@
-[]
+[
+  {
+    "id": "olmec",
+    "name": {
+      "en": "Olmec",
+      "zh": "奥尔梅克"
+    },
+    "bloc": "neutral",
+    "joined": "-0500",
+    "left": "0600",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "zapotec",
+    "name": {
+      "en": "Zapotec (Monte Albán)",
+      "zh": "萨波特克（阿尔班山）"
+    },
+    "bloc": "neutral",
+    "joined": "-0500",
+    "left": "1000",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "teotihuacan",
+    "name": {
+      "en": "Teotihuacan",
+      "zh": "特奥蒂瓦坎"
+    },
+    "bloc": "neutral",
+    "joined": "0600",
+    "left": "1000",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "maya-city-states",
+    "name": {
+      "en": "Maya city-states",
+      "zh": "玛雅城邦"
+    },
+    "bloc": "neutral",
+    "joined": "0600",
+    "left": "1550",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "classic-veracruz",
+    "name": {
+      "en": "Classic Veracruz (El Tajín)",
+      "zh": "古典韦拉克鲁斯（埃尔塔欣）"
+    },
+    "bloc": "neutral",
+    "joined": "0600",
+    "left": "1519-01-01",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "toltec",
+    "name": {
+      "en": "Toltec (Tula)",
+      "zh": "托尔特克（图拉）"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1519-01-01",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "chaco-pueblo",
+    "name": {
+      "en": "Ancestral Pueblo (Chaco)",
+      "zh": "古普韦布洛人（查科）"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1519-01-01",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "chimor",
+    "name": {
+      "en": "Chimor (Chimú)",
+      "zh": "奇穆王国"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1519-01-01",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "norse-greenland",
+    "name": {
+      "en": "Norse Greenland",
+      "zh": "北欧人的格陵兰定居点"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1519-01-01",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "norse-vinland",
+    "name": {
+      "en": "Norse camp at L'Anse aux Meadows (Vinland)",
+      "zh": "北欧人在兰塞奥兹牧草地的营地（文兰）"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1519-01-01",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "triple-alliance",
+    "name": {
+      "en": "Triple Alliance (Aztec Empire)",
+      "zh": "三方同盟（阿兹特克）"
+    },
+    "bloc": "neutral",
+    "joined": "1519-01-01",
+    "left": "1550",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "inca",
+    "name": {
+      "en": "Inca Empire (Tawantinsuyu)",
+      "zh": "印加帝国（塔万廷苏尤）"
+    },
+    "bloc": "neutral",
+    "joined": "1519-01-01",
+    "left": "1600",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "purepecha",
+    "name": {
+      "en": "Purépecha (Tarascan) state",
+      "zh": "普雷佩查（塔拉斯科）国"
+    },
+    "bloc": "neutral",
+    "joined": "1519-01-01",
+    "left": "1550",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "itza",
+    "name": {
+      "en": "Itza (Petén Itzá)",
+      "zh": "伊察（佩滕伊察）"
+    },
+    "bloc": "neutral",
+    "joined": "1550",
+    "left": "1700",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "haudenosaunee",
+    "name": {
+      "en": "Haudenosaunee (Iroquois) Confederacy",
+      "zh": "豪德诺索尼（易洛魁）联盟"
+    },
+    "bloc": "neutral",
+    "joined": "1519-01-01",
+    "left": "1828-08-28",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "spanish-empire",
+    "name": {
+      "en": "Spanish Empire",
+      "zh": "西班牙帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1519-01-01",
+    "left": "1914-07-28",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "portuguese-empire",
+    "name": {
+      "en": "Portuguese Empire",
+      "zh": "葡萄牙帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1519-01-01",
+    "left": "1828-08-28",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "jesuit-reductions",
+    "name": {
+      "en": "Guaraní Jesuit missions",
+      "zh": "瓜拉尼耶稣会传教区"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "left": "1783-09-03",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "british-empire",
+    "name": {
+      "en": "British Empire",
+      "zh": "大英帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "left": "1983-09-19",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "french-empire",
+    "name": {
+      "en": "France (colonial empire)",
+      "zh": "法国（殖民帝国）"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "left": "1966-11-30",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "dutch-empire",
+    "name": {
+      "en": "Dutch colonies",
+      "zh": "荷兰殖民地"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "left": "1966-11-30",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "danish-empire",
+    "name": {
+      "en": "Danish colonies",
+      "zh": "丹麦殖民地"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1966-11-30",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "swedish-colony",
+    "name": {
+      "en": "New Sweden",
+      "zh": "新瑞典"
+    },
+    "bloc": "neutral",
+    "joined": "1638",
+    "left": "1655"
+  },
+  {
+    "id": "russian-america",
+    "name": {
+      "en": "Russian America",
+      "zh": "俄属美洲"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "left": "1867-10-18",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "comancheria",
+    "name": {
+      "en": "Comanchería",
+      "zh": "科曼奇里亚"
+    },
+    "bloc": "neutral",
+    "joined": "1763-02-10",
+    "left": "1867-10-18",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "mosquito-kingdom",
+    "name": {
+      "en": "Miskito Kingdom",
+      "zh": "米斯基托王国"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "left": "1914-07-28",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "united-states",
+    "name": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "bloc": "neutral",
+    "joined": "1783-09-03",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "mexico",
+    "name": {
+      "en": "Mexico",
+      "zh": "墨西哥"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "brazil",
+    "name": {
+      "en": "Brazil",
+      "zh": "巴西"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "haiti",
+    "name": {
+      "en": "Haiti",
+      "zh": "海地"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "dominican-republic",
+    "name": {
+      "en": "Dominican Republic",
+      "zh": "多米尼加共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "gran-colombia",
+    "name": {
+      "en": "Gran Colombia",
+      "zh": "大哥伦比亚"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "left": "1848-05-30",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "colombia",
+    "name": {
+      "en": "Colombia",
+      "zh": "哥伦比亚"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "venezuela",
+    "name": {
+      "en": "Venezuela",
+      "zh": "委内瑞拉"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "ecuador",
+    "name": {
+      "en": "Ecuador",
+      "zh": "厄瓜多尔"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "peru",
+    "name": {
+      "en": "Peru",
+      "zh": "秘鲁"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "bolivia",
+    "name": {
+      "en": "Bolivia",
+      "zh": "玻利维亚"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "chile",
+    "name": {
+      "en": "Chile",
+      "zh": "智利"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "argentina",
+    "name": {
+      "en": "Argentina",
+      "zh": "阿根廷"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "paraguay",
+    "name": {
+      "en": "Paraguay",
+      "zh": "巴拉圭"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "uruguay",
+    "name": {
+      "en": "Uruguay",
+      "zh": "乌拉圭"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "central-american-federation",
+    "name": {
+      "en": "Federal Republic of Central America",
+      "zh": "中美洲联邦共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1828-08-28",
+    "left": "1848-05-30",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "guatemala",
+    "name": {
+      "en": "Guatemala",
+      "zh": "危地马拉"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "honduras",
+    "name": {
+      "en": "Honduras",
+      "zh": "洪都拉斯"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "el-salvador",
+    "name": {
+      "en": "El Salvador",
+      "zh": "萨尔瓦多"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "nicaragua",
+    "name": {
+      "en": "Nicaragua",
+      "zh": "尼加拉瓜"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "costa-rica",
+    "name": {
+      "en": "Costa Rica",
+      "zh": "哥斯达黎加"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "texas",
+    "name": {
+      "en": "Republic of Texas",
+      "zh": "得克萨斯共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1836-03-02",
+    "left": "1845-12-29"
+  },
+  {
+    "id": "confederate-states",
+    "name": {
+      "en": "Confederate States",
+      "zh": "美利坚联盟国（南方邦联）"
+    },
+    "bloc": "neutral",
+    "joined": "1861-02-08",
+    "left": "1865-05-10"
+  },
+  {
+    "id": "canada",
+    "name": {
+      "en": "Canada",
+      "zh": "加拿大"
+    },
+    "bloc": "neutral",
+    "joined": "1867-10-18",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "chan-santa-cruz",
+    "name": {
+      "en": "Chan Santa Cruz",
+      "zh": "昌圣克鲁斯"
+    },
+    "bloc": "neutral",
+    "joined": "1890-01-01",
+    "left": "1914-07-28"
+  },
+  {
+    "id": "peru-bolivian-confederation",
+    "name": {
+      "en": "Peru–Bolivian Confederation",
+      "zh": "秘鲁—玻利维亚邦联"
+    },
+    "bloc": "neutral",
+    "joined": "1836-10-28",
+    "left": "1839-08-25"
+  },
+  {
+    "id": "cuba",
+    "name": {
+      "en": "Cuba",
+      "zh": "古巴"
+    },
+    "bloc": "neutral",
+    "joined": "1914-07-28",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "panama",
+    "name": {
+      "en": "Panama",
+      "zh": "巴拿马"
+    },
+    "bloc": "neutral",
+    "joined": "1914-07-28",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "puerto-rico",
+    "name": {
+      "en": "Puerto Rico",
+      "zh": "波多黎各"
+    },
+    "bloc": "neutral",
+    "joined": "1898-12-10"
+  },
+  {
+    "id": "newfoundland",
+    "name": {
+      "en": "Newfoundland",
+      "zh": "纽芬兰"
+    },
+    "bloc": "neutral",
+    "joined": "1890-01-01",
+    "left": "1966-11-30",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "guyana",
+    "name": {
+      "en": "Guyana",
+      "zh": "圭亚那"
+    },
+    "bloc": "neutral",
+    "joined": "1966-11-30",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "suriname",
+    "name": {
+      "en": "Suriname",
+      "zh": "苏里南"
+    },
+    "bloc": "neutral",
+    "joined": "1983-09-19",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "belize",
+    "name": {
+      "en": "Belize",
+      "zh": "伯利兹"
+    },
+    "bloc": "neutral",
+    "joined": "1983-09-19",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "jamaica",
+    "name": {
+      "en": "Jamaica",
+      "zh": "牙买加"
+    },
+    "bloc": "neutral",
+    "joined": "1966-11-30",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "trinidad-and-tobago",
+    "name": {
+      "en": "Trinidad and Tobago",
+      "zh": "特立尼达和多巴哥"
+    },
+    "bloc": "neutral",
+    "joined": "1966-11-30",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "bahamas",
+    "name": {
+      "en": "Bahamas",
+      "zh": "巴哈马"
+    },
+    "bloc": "neutral",
+    "joined": "1983-09-19",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "barbados",
+    "name": {
+      "en": "Barbados",
+      "zh": "巴巴多斯"
+    },
+    "bloc": "neutral",
+    "joined": "1966-11-30",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "french-guiana",
+    "name": {
+      "en": "French Guiana",
+      "zh": "法属圭亚那"
+    },
+    "bloc": "neutral",
+    "joined": "1946-03-19"
+  },
+  {
+    "id": "greenland",
+    "name": {
+      "en": "Greenland",
+      "zh": "格陵兰"
+    },
+    "bloc": "neutral",
+    "joined": "1979-05-01"
+  },
+  {
+    "id": "denmark",
+    "name": {
+      "en": "Denmark",
+      "zh": "丹麦"
+    },
+    "bloc": "neutral",
+    "joined": "1966-11-30",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "antigua-and-barbuda",
+    "name": {
+      "en": "Antigua and Barbuda",
+      "zh": "安提瓜和巴布达"
+    },
+    "bloc": "neutral",
+    "joined": "1983-09-19",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "dominica",
+    "name": {
+      "en": "Dominica",
+      "zh": "多米尼克"
+    },
+    "bloc": "neutral",
+    "joined": "1983-09-19",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "grenada",
+    "name": {
+      "en": "Grenada",
+      "zh": "格林纳达"
+    },
+    "bloc": "neutral",
+    "joined": "1983-09-19",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "saint-kitts-and-nevis",
+    "name": {
+      "en": "Saint Kitts and Nevis",
+      "zh": "圣基茨和尼维斯"
+    },
+    "bloc": "neutral",
+    "joined": "1983-09-19",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "saint-lucia",
+    "name": {
+      "en": "Saint Lucia",
+      "zh": "圣卢西亚"
+    },
+    "bloc": "neutral",
+    "joined": "1983-09-19",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "saint-vincent-and-the-grenadines",
+    "name": {
+      "en": "Saint Vincent and the Grenadines",
+      "zh": "圣文森特和格林纳丁斯"
+    },
+    "bloc": "neutral",
+    "joined": "1983-09-19",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "france",
+    "name": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "bloc": "neutral",
+    "joined": "1966-11-30",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "netherlands",
+    "name": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "bloc": "neutral",
+    "joined": "1966-11-30",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "united-kingdom",
+    "name": {
+      "en": "United Kingdom",
+      "zh": "英国"
+    },
+    "bloc": "neutral",
+    "joined": "1983-09-19",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "yucatan",
+    "name": {
+      "en": "Republic of Yucatán",
+      "zh": "尤卡坦共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1848-05-30",
+    "left": "1867-10-18",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "vermont-republic",
+    "name": {
+      "en": "Vermont Republic",
+      "zh": "佛蒙特共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1783-09-03",
+    "left": "1828-08-28",
+    "color": "token:holder-2"
+  }
+]

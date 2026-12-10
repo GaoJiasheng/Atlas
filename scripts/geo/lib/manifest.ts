@@ -198,6 +198,13 @@ export interface Pipeline {
     outsideKm?: number;
     /** Deviation is not measured for vertices this close (km) to the basemap coast. */
     skipKm?: number;
+    /**
+     * Keep uncoloured holes inside a holder (americas-states: land not yet ceded
+     * inside the United States). mapshaper's polygon buffer drops holes, so the
+     * gap fill would colour them; with this set only a band of `gapKm` along
+     * each hole's rim is filled. Default false (other topics unchanged).
+     */
+    keepHoles?: boolean;
   };
   /** compose.ts: light pre-simplification of each step (m) and the sliver filter of the final dissolve (km²). */
   compose?: { lightM?: number; sliverKm2?: number };
@@ -326,6 +333,7 @@ export interface PipelineConfig {
     islandKm2: number;
     outsideKm: number;
     skipKm: number;
+    keepHoles: boolean;
   };
   compose: { lightM: number; sliverKm2: number };
   clean: { snapDeg: number; sliverKm2: number };
@@ -361,6 +369,7 @@ export const PIPELINE_DEFAULTS: Omit<PipelineConfig, 'shots'> = {
     islandKm2: 2,
     outsideKm: 2,
     skipKm: 15,
+    keepHoles: false,
   },
   compose: { lightM: 300, sliverKm2: 5 },
   clean: { snapDeg: 0.005, sliverKm2: 1 },
@@ -394,6 +403,7 @@ export function pipelineConfig(manifest: Sources, slug: string): PipelineConfig 
       islandKm2: c.islandKm2 ?? d.coast.islandKm2,
       outsideKm: c.outsideKm ?? d.coast.outsideKm,
       skipKm: c.skipKm ?? d.coast.skipKm,
+      keepHoles: c.keepHoles ?? d.coast.keepHoles,
     },
     compose: { lightM: p.compose?.lightM ?? d.compose.lightM, sliverKm2: p.compose?.sliverKm2 ?? d.compose.sliverKm2 },
     clean: { snapDeg: p.clean?.snapDeg ?? d.clean.snapDeg, sliverKm2: p.clean?.sliverKm2 ?? d.clean.sliverKm2 },

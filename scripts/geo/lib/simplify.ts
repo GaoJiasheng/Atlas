@@ -302,14 +302,32 @@ async function loadCoast(): Promise<Coast> {
  * of the same holder merge in the final dissolve; where two buffers meet,
  * `-dissolve2` resolves the overlap.
  */
+/** The inner rings (holes) of a FeatureCollection's polygons, as outer rings. */
+function holesOf(fc: FeatureCollection): Position[][] {
+  const out: Position[][] = [];
+  for (const f of areaFeatures(fc)) for (const poly of f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) out.push(...poly.slice(1));
+  return out;
+}
+
 async function followCoast(fc: FeatureCollection, land: FeatureCollection, water: FeatureCollection, reachKm: number, reachFrom: FeatureCollection = fc): Promise<FeatureCollection> {
   const dry = await mapshaper('-i a.json w.json combine-files -erase target=a w', { a: fc, w: water });
   const held = toFc(dry.features.filter((f) => f.geometry));
   if (!held.features.length) return held;
   const gap = await mapshaper('-i land.json a.json combine-files -erase target=land a', { land, a: held });
   if (!areaFeatures(gap).length) return held;
-  const near = await mapshaper(`-i a.json -buffer radius=${reachKm}km`, { a: reachFrom === fc ? held : reachFrom });
-  const fill = await mapshaper('-i b.json g.json combine-files -clip target=b g', { b: near, g: gap });
+  const source = reachFrom === fc ? held : reachFrom;
+  const near = await mapshaper(`-i a.json -buffer radius=${reachKm}km`, { a: source });
+  let fill = await mapshaper('-i b.json g.json combine-files -clip target=b g', { b: near, g: gap });
+  // mapshaper's polygon buffer drops holes, so the fill would colour every uncoloured hole inside a holder.
+  // `coast.keepHoles`: inside the holes only a band of `reachKm` along their rims may be filled.
+  const holes = config.coast.keepHoles ? holesOf(source) : [];
+  if (holes.length && areaFeatures(fill).length) {
+    const hole = toFc(holes.map((ring) => ({ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [ring] } }) as Feature));
+    const rim = await mapshaper(`-i a.json -lines -buffer radius=${reachKm}km`, { a: hole });
+    const outside = await mapshaper('-i f.json h.json combine-files -erase target=f h', { f: fill, h: hole });
+    const inRim = await mapshaper('-i f.json h.json combine-files -clip target=f h', { f: fill, h: await mapshaper('-i r.json h.json combine-files -clip target=r h', { r: rim, h: hole }) });
+    fill = toFc([...areaFeatures(outside), ...areaFeatures(inRim)]);
+  }
   return toFc([...held.features, ...areaFeatures(fill)]);
 }
 

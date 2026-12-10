@@ -1,0 +1,5662 @@
+{
+ "_comment": "Machine version of docs/91 §4.2 and docs/91-americas-map-sources.md §4 (build-keyframes.ts turns it into sources.json keyframes and data/entities.json). Cliopatria holders (`names`) take the Cliopatria v0.2.2 records valid in the frame year (inventory.ts), clipped to the Americas (AMERICAS boxes in build-keyframes.ts: ocean edges only); a holder item `{ step }` is a raw compose step (OpenHistoricalMap, Natural Earth, Royce subtraction) painted in list order. `cshapes` (GW code -> holder) is expanded after the holders, then `steps`. `approximate` frames get certainty: approximate on every feature (finalize-control.ts); steps may set `certainty` themselves. `entities`: names of every entity of the spec (§4.1); joined/left are recomputed from the frames for the drawn ones and kept as written for geometry-less ones.",
+ "release": "v0.2.2",
+ "planned": [
+  {
+   "id": "K0",
+   "t": "-0500",
+   "built": true,
+   "plan": "Cliopatria −650/−500 records: Olmec, Zapotec",
+   "check": "none (survey §4)"
+  },
+  {
+   "id": "K1",
+   "t": "0600",
+   "built": true,
+   "plan": "Cliopatria 600: Maya city-states, Teotihuacan, Zapotec, Classic Veracruz",
+   "check": "OHM Mayan polities (second source, no source tag)"
+  },
+  {
+   "id": "K2",
+   "t": "1000",
+   "built": true,
+   "plan": "Cliopatria 1000: Postclassic Maya, Toltec, Chaco, Chimor, Classic Veracruz, Norse (Viking settlements 1000–1002)",
+   "check": "OHM Norse settlements"
+  },
+  {
+   "id": "K3",
+   "t": "1519-01-01",
+   "built": true,
+   "plan": "Cliopatria 1519: Triple Alliance, Inca, Maya, Michoacán, Haudenosaunee, Kingdom of Spain (Caribbean), Portuguese Empire (Brazil coast)",
+   "check": "Shepherd 1926 p.105; OHM Aztec/Inca; C1, C2"
+  },
+  {
+   "id": "K4",
+   "t": "1550",
+   "built": true,
+   "plan": "Cliopatria 1547–1551: Spanish Empire, Portuguese Brazil coast, Vilcabamba, Itza, Haudenosaunee",
+   "check": "Shepherd 1926 Conquest of Peru"
+  },
+  {
+   "id": "K5",
+   "t": "1600",
+   "built": true,
+   "plan": "Cliopatria 1600–1608: Spanish Empire (Brazil split off as Portuguese, as europe-states K6), Jesuit missions, Haudenosaunee, Itza",
+   "check": "Shepherd 1926 Age of Discovery"
+  },
+  {
+   "id": "K6",
+   "t": "1700",
+   "built": true,
+   "plan": "Cliopatria 1700–1701: Spanish, Portuguese, English, New France, Dutch, Haudenosaunee, Jesuit missions; OHM French Guiana",
+   "check": "OHM 1700 colonies; Shepherd 1926 Spread of Colonization"
+  },
+  {
+   "id": "K7",
+   "t": "1763-02-10",
+   "built": true,
+   "plan": "Cliopatria 1763–1768 + NE Danish West Indies, French Guiana; Comanchería by label only",
+   "check": "Shepherd 1926 Treaty Adjustments 1713–1763; OHM 1763"
+  },
+  {
+   "id": "K8",
+   "t": "1783-09-03",
+   "built": true,
+   "plan": "OHM United States 1783 (Newberry) minus land not yet ceded (USFS Royce); Cliopatria 1783–1787 others; NE Danish West Indies, French Guiana; Comanchería by label only",
+   "check": "Shepherd 1926 The United States 1783–1803; census Territorial Acquisitions"
+  },
+  {
+   "id": "K9",
+   "t": "1828-08-28",
+   "built": true,
+   "plan": "Cliopatria 1825–1835 Latin American states; OHM US (Newberry) minus Royce; Russian America (Cliopatria); Comanchería by label only",
+   "check": "Shepherd 1926 South America; Codazzi 1890 (1824)"
+  },
+  {
+   "id": "K10",
+   "t": "1848-05-30",
+   "built": true,
+   "plan": "OHM US after Guadalupe Hidalgo (Newberry) minus Royce; Cliopatria 1848 Mexico and others; Yucatán (NE admin-1), Miskito (Cliopatria), Russian America; Comanchería by label only",
+   "check": "Shepherd 1926 Territorial Expansion since 1803; Campaigns of the Mexican War"
+  },
+  {
+   "id": "K11",
+   "t": "1867-10-18",
+   "built": true,
+   "plan": "OHM Dominion of Canada 1867, US 1867 (Newberry) minus Royce, Mexico 1867, Mosquito Reserve, Chan Santa Cruz; Cliopatria 1866–1867 others",
+   "check": "Atlas of Canada 1867 (OGL-Canada); Shepherd 1926 Canada"
+  },
+  {
+   "id": "K12",
+   "t": "1890-01-01",
+   "built": true,
+   "plan": "CShapes 1890 + OHM Mosquito Reserve, Chan Santa Cruz + Cliopatria Greenland + NE Falklands and small islands + Tacna–Arica to Chile",
+   "check": "Shepherd 1926 South America, Canada"
+  },
+  {
+   "id": "K13",
+   "t": "1914-07-28",
+   "built": true,
+   "plan": "CShapes 1914-07-28 (ww1 K1 recipe) + OHM Canal Zone + Tacna–Arica to Chile + NE Greenland, Falklands, small islands",
+   "check": "Shepherd 1926 Panama Canal; US government canal-zone map (P3)"
+  },
+  {
+   "id": "K14",
+   "t": "1942-01-29",
+   "built": true,
+   "plan": "CShapes 1942-01-29 (Rio Protocol, Chaco peace) + Canal Zone + NE Greenland, Falklands, small islands",
+   "check": "—"
+  },
+  {
+   "id": "K15",
+   "t": "1966-11-30",
+   "built": true,
+   "plan": "CShapes 1966-11-30: Jamaica, Trinidad and Tobago, Guyana, Barbados independent",
+   "check": "—"
+  },
+  {
+   "id": "K16",
+   "t": "1983-09-19",
+   "built": true,
+   "plan": "CShapes 1983-09-19 + NE small states (Saint Kitts and Nevis independent that day)",
+   "check": "—"
+  },
+  {
+   "id": "K17",
+   "t": "2025-12-31",
+   "built": true,
+   "plan": "Natural Earth admin-0 (de facto) for every unit in the Americas; disputed areas as hatched layers",
+   "check": "LSIB (US Department of State)"
+  }
+ ],
+ "entities": {
+  "olmec": {
+   "en": "Olmec",
+   "zh": "奥尔梅克",
+   "joined": "-0500",
+   "left": "0600"
+  },
+  "zapotec": {
+   "en": "Zapotec (Monte Albán)",
+   "zh": "萨波特克（阿尔班山）",
+   "joined": "-0500",
+   "left": "1000"
+  },
+  "teotihuacan": {
+   "en": "Teotihuacan",
+   "zh": "特奥蒂瓦坎",
+   "joined": "0600",
+   "left": "1000"
+  },
+  "maya-city-states": {
+   "en": "Maya city-states",
+   "zh": "玛雅城邦",
+   "joined": "0600",
+   "left": "1700"
+  },
+  "classic-veracruz": {
+   "en": "Classic Veracruz (El Tajín)",
+   "zh": "古典韦拉克鲁斯（埃尔塔欣）",
+   "joined": "0600",
+   "left": "1519-01-01"
+  },
+  "toltec": {
+   "en": "Toltec (Tula)",
+   "zh": "托尔特克（图拉）",
+   "joined": "1000",
+   "left": "1519-01-01"
+  },
+  "chaco-pueblo": {
+   "en": "Ancestral Pueblo (Chaco)",
+   "zh": "古普韦布洛人（查科）",
+   "joined": "1000",
+   "left": "1519-01-01"
+  },
+  "chimor": {
+   "en": "Chimor (Chimú)",
+   "zh": "奇穆王国",
+   "joined": "1000",
+   "left": "1519-01-01"
+  },
+  "norse-greenland": {
+   "en": "Norse Greenland",
+   "zh": "北欧人的格陵兰定居点",
+   "joined": "1000",
+   "left": "1519-01-01"
+  },
+  "norse-vinland": {
+   "en": "Norse camp at L'Anse aux Meadows (Vinland)",
+   "zh": "北欧人在兰塞奥兹牧草地的营地（文兰）",
+   "joined": "1000",
+   "left": "1519-01-01"
+  },
+  "triple-alliance": {
+   "en": "Triple Alliance (Aztec Empire)",
+   "zh": "三方同盟（阿兹特克）",
+   "joined": "1519-01-01",
+   "left": "1550"
+  },
+  "inca": {
+   "en": "Inca Empire (Tawantinsuyu)",
+   "zh": "印加帝国（塔万廷苏尤）",
+   "joined": "1519-01-01",
+   "left": "1600"
+  },
+  "purepecha": {
+   "en": "Purépecha (Tarascan) state",
+   "zh": "普雷佩查（塔拉斯科）国",
+   "joined": "1519-01-01",
+   "left": "1550"
+  },
+  "itza": {
+   "en": "Itza (Petén Itzá)",
+   "zh": "伊察（佩滕伊察）",
+   "joined": "1550",
+   "left": "1700"
+  },
+  "haudenosaunee": {
+   "en": "Haudenosaunee (Iroquois) Confederacy",
+   "zh": "豪德诺索尼（易洛魁）联盟",
+   "joined": "1519-01-01",
+   "left": "1828-08-28"
+  },
+  "spanish-empire": {
+   "en": "Spanish Empire",
+   "zh": "西班牙帝国",
+   "joined": "1519-01-01",
+   "left": "1914-07-28"
+  },
+  "portuguese-empire": {
+   "en": "Portuguese Empire",
+   "zh": "葡萄牙帝国",
+   "joined": "1550",
+   "left": "1828-08-28"
+  },
+  "jesuit-reductions": {
+   "en": "Guaraní Jesuit missions",
+   "zh": "瓜拉尼耶稣会传教区",
+   "joined": "1600",
+   "left": "1763-02-10"
+  },
+  "british-empire": {
+   "en": "British Empire",
+   "zh": "大英帝国",
+   "joined": "1700",
+   "left": "1983-09-19"
+  },
+  "french-empire": {
+   "en": "France (colonial empire)",
+   "zh": "法国（殖民帝国）",
+   "joined": "1700",
+   "left": "1966-11-30"
+  },
+  "dutch-empire": {
+   "en": "Dutch colonies",
+   "zh": "荷兰殖民地",
+   "joined": "1700",
+   "left": "1966-11-30"
+  },
+  "danish-empire": {
+   "en": "Danish colonies",
+   "zh": "丹麦殖民地",
+   "joined": "1763-02-10",
+   "left": "1966-11-30"
+  },
+  "swedish-colony": {
+   "en": "New Sweden",
+   "zh": "新瑞典",
+   "joined": "1638",
+   "left": "1655"
+  },
+  "russian-america": {
+   "en": "Russian America",
+   "zh": "俄属美洲",
+   "joined": "1828-08-28",
+   "left": "1890-01-01"
+  },
+  "comancheria": {
+   "en": "Comanchería",
+   "zh": "科曼奇里亚",
+   "joined": "1763-02-10",
+   "left": "1867-10-18"
+  },
+  "mosquito-kingdom": {
+   "en": "Miskito Kingdom",
+   "zh": "米斯基托王国",
+   "joined": "1763-02-10",
+   "left": "1914-07-28"
+  },
+  "united-states": {
+   "en": "United States",
+   "zh": "美国",
+   "joined": "1783-09-03"
+  },
+  "mexico": {
+   "en": "Mexico",
+   "zh": "墨西哥",
+   "joined": "1828-08-28"
+  },
+  "brazil": {
+   "en": "Brazil",
+   "zh": "巴西",
+   "joined": "1828-08-28"
+  },
+  "haiti": {
+   "en": "Haiti",
+   "zh": "海地",
+   "joined": "1828-08-28"
+  },
+  "dominican-republic": {
+   "en": "Dominican Republic",
+   "zh": "多米尼加共和国",
+   "joined": "1848-05-30"
+  },
+  "gran-colombia": {
+   "en": "Gran Colombia",
+   "zh": "大哥伦比亚",
+   "joined": "1828-08-28",
+   "left": "1848-05-30"
+  },
+  "colombia": {
+   "en": "Colombia",
+   "zh": "哥伦比亚",
+   "joined": "1848-05-30"
+  },
+  "venezuela": {
+   "en": "Venezuela",
+   "zh": "委内瑞拉",
+   "joined": "1848-05-30"
+  },
+  "ecuador": {
+   "en": "Ecuador",
+   "zh": "厄瓜多尔",
+   "joined": "1848-05-30"
+  },
+  "peru": {
+   "en": "Peru",
+   "zh": "秘鲁",
+   "joined": "1828-08-28"
+  },
+  "bolivia": {
+   "en": "Bolivia",
+   "zh": "玻利维亚",
+   "joined": "1828-08-28"
+  },
+  "chile": {
+   "en": "Chile",
+   "zh": "智利",
+   "joined": "1828-08-28"
+  },
+  "argentina": {
+   "en": "Argentina",
+   "zh": "阿根廷",
+   "joined": "1828-08-28"
+  },
+  "paraguay": {
+   "en": "Paraguay",
+   "zh": "巴拉圭",
+   "joined": "1828-08-28"
+  },
+  "uruguay": {
+   "en": "Uruguay",
+   "zh": "乌拉圭",
+   "joined": "1828-08-28"
+  },
+  "central-american-federation": {
+   "en": "Federal Republic of Central America",
+   "zh": "中美洲联邦共和国",
+   "joined": "1828-08-28",
+   "left": "1848-05-30"
+  },
+  "guatemala": {
+   "en": "Guatemala",
+   "zh": "危地马拉",
+   "joined": "1848-05-30"
+  },
+  "honduras": {
+   "en": "Honduras",
+   "zh": "洪都拉斯",
+   "joined": "1848-05-30"
+  },
+  "el-salvador": {
+   "en": "El Salvador",
+   "zh": "萨尔瓦多",
+   "joined": "1848-05-30"
+  },
+  "nicaragua": {
+   "en": "Nicaragua",
+   "zh": "尼加拉瓜",
+   "joined": "1848-05-30"
+  },
+  "costa-rica": {
+   "en": "Costa Rica",
+   "zh": "哥斯达黎加",
+   "joined": "1848-05-30"
+  },
+  "texas": {
+   "en": "Republic of Texas",
+   "zh": "得克萨斯共和国",
+   "joined": "1836-03-02",
+   "left": "1845-12-29"
+  },
+  "confederate-states": {
+   "en": "Confederate States",
+   "zh": "美利坚联盟国（南方邦联）",
+   "joined": "1861-02-08",
+   "left": "1865-05-10"
+  },
+  "canada": {
+   "en": "Canada",
+   "zh": "加拿大",
+   "joined": "1867-10-18"
+  },
+  "chan-santa-cruz": {
+   "en": "Chan Santa Cruz",
+   "zh": "昌圣克鲁斯",
+   "joined": "1890-01-01",
+   "left": "1914-07-28"
+  },
+  "peru-bolivian-confederation": {
+   "en": "Peru–Bolivian Confederation",
+   "zh": "秘鲁—玻利维亚邦联",
+   "joined": "1836-10-28",
+   "left": "1839-08-25"
+  },
+  "cuba": {
+   "en": "Cuba",
+   "zh": "古巴",
+   "joined": "1914-07-28"
+  },
+  "panama": {
+   "en": "Panama",
+   "zh": "巴拿马",
+   "joined": "1914-07-28"
+  },
+  "puerto-rico": {
+   "en": "Puerto Rico",
+   "zh": "波多黎各",
+   "joined": "1898-12-10"
+  },
+  "newfoundland": {
+   "en": "Newfoundland",
+   "zh": "纽芬兰",
+   "joined": "1890-01-01",
+   "left": "1966-11-30"
+  },
+  "guyana": {
+   "en": "Guyana",
+   "zh": "圭亚那",
+   "joined": "1966-11-30"
+  },
+  "suriname": {
+   "en": "Suriname",
+   "zh": "苏里南",
+   "joined": "1983-09-19"
+  },
+  "belize": {
+   "en": "Belize",
+   "zh": "伯利兹",
+   "joined": "1983-09-19"
+  },
+  "jamaica": {
+   "en": "Jamaica",
+   "zh": "牙买加",
+   "joined": "1966-11-30"
+  },
+  "trinidad-and-tobago": {
+   "en": "Trinidad and Tobago",
+   "zh": "特立尼达和多巴哥",
+   "joined": "1966-11-30"
+  },
+  "bahamas": {
+   "en": "Bahamas",
+   "zh": "巴哈马",
+   "joined": "1983-09-19"
+  },
+  "barbados": {
+   "en": "Barbados",
+   "zh": "巴巴多斯",
+   "joined": "1966-11-30"
+  },
+  "french-guiana": {
+   "en": "French Guiana",
+   "zh": "法属圭亚那",
+   "joined": "1946-03-19"
+  },
+  "greenland": {
+   "en": "Greenland",
+   "zh": "格陵兰",
+   "joined": "1979-05-01"
+  },
+  "denmark": {
+   "en": "Denmark",
+   "zh": "丹麦",
+   "joined": "1966-11-30"
+  },
+  "antigua-and-barbuda": {
+   "en": "Antigua and Barbuda",
+   "zh": "安提瓜和巴布达",
+   "joined": "1983-09-19"
+  },
+  "dominica": {
+   "en": "Dominica",
+   "zh": "多米尼克",
+   "joined": "1983-09-19"
+  },
+  "grenada": {
+   "en": "Grenada",
+   "zh": "格林纳达",
+   "joined": "1983-09-19"
+  },
+  "saint-kitts-and-nevis": {
+   "en": "Saint Kitts and Nevis",
+   "zh": "圣基茨和尼维斯",
+   "joined": "1983-09-19"
+  },
+  "saint-lucia": {
+   "en": "Saint Lucia",
+   "zh": "圣卢西亚",
+   "joined": "1983-09-19"
+  },
+  "saint-vincent-and-the-grenadines": {
+   "en": "Saint Vincent and the Grenadines",
+   "zh": "圣文森特和格林纳丁斯",
+   "joined": "1983-09-19"
+  },
+  "france": {
+   "en": "France",
+   "zh": "法国",
+   "joined": "1966-11-30"
+  },
+  "netherlands": {
+   "en": "Netherlands",
+   "zh": "荷兰",
+   "joined": "1966-11-30"
+  },
+  "united-kingdom": {
+   "en": "United Kingdom",
+   "zh": "英国",
+   "joined": "1983-09-19"
+  },
+  "yucatan": {
+   "en": "Republic of Yucatán",
+   "zh": "尤卡坦共和国",
+   "joined": "1848-05-30",
+   "left": "1867-10-18"
+  },
+  "vermont-republic": {
+   "en": "Vermont Republic",
+   "zh": "佛蒙特共和国",
+   "joined": "1783-09-03",
+   "left": "1828-08-28"
+  }
+ },
+ "frames": [
+  {
+   "id": "K0",
+   "t": "-0500",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "olmec",
+     "names": [
+      "Olmec Civilization"
+     ],
+     "label": {
+      "en": "Olmec heartland (La Venta)",
+      "zh": "奥尔梅克核心区（拉文塔）"
+     }
+    },
+    {
+     "holder": "zapotec",
+     "names": [
+      "Zapotec Civilization"
+     ],
+     "label": {
+      "en": "Zapotec (Monte Albán, Oaxaca valley)",
+      "zh": "萨波特克（阿尔班山，瓦哈卡谷地）"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "Gulf coast and Oaxaca",
+     "center": [
+      -95,
+      18
+     ],
+     "zoom": 5.2,
+     "source": "C-K0"
+    }
+   ]
+  },
+  {
+   "id": "K1",
+   "t": "0600",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "maya-city-states",
+     "names": [
+      "Mayan City-States"
+     ],
+     "label": {
+      "en": "Classic Maya city-states (Tikal, Calakmul, Copán and others)",
+      "zh": "古典期玛雅城邦（蒂卡尔、卡拉克穆尔、科潘等）"
+     }
+    },
+    {
+     "holder": "zapotec",
+     "names": [
+      "Zapotec Civilization"
+     ]
+    },
+    {
+     "holder": "teotihuacan",
+     "names": [
+      "Teotihuacan"
+     ]
+    },
+    {
+     "holder": "classic-veracruz",
+     "names": [
+      "Classic Veracruz Culture"
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "name": "Mesoamerica 600",
+     "center": [
+      -93,
+      18
+     ],
+     "zoom": 4.8,
+     "source": "C-K1"
+    }
+   ]
+  },
+  {
+   "id": "K2",
+   "t": "1000",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "maya-city-states",
+     "names": [
+      "Later Mayan City-States"
+     ],
+     "label": {
+      "en": "Postclassic Maya city-states (Chichén Itzá and others)",
+      "zh": "后古典期玛雅城邦（奇琴伊察等）"
+     }
+    },
+    {
+     "holder": "classic-veracruz",
+     "names": [
+      "Classic Veracruz Culture"
+     ]
+    },
+    {
+     "holder": "toltec",
+     "names": [
+      "Toltec"
+     ]
+    },
+    {
+     "holder": "chaco-pueblo",
+     "names": [
+      "Puebloans - Chaco Regional System"
+     ],
+     "label": {
+      "en": "Ancestral Pueblo, Chaco regional system",
+      "zh": "古普韦布洛人，查科区域体系"
+     }
+    },
+    {
+     "holder": "chimor",
+     "names": [
+      "Chimor"
+     ],
+     "label": {
+      "en": "Chimor (Chan Chan, north coast of Peru)",
+      "zh": "奇穆（昌昌，秘鲁北部沿海）"
+     }
+    },
+    {
+     "holder": "norse-greenland",
+     "names": [
+      "Viking settlements"
+     ],
+     "label": {
+      "en": "Norse settlements in Greenland (from c. 985)",
+      "zh": "北欧人在格陵兰的定居点（约 985 年起）"
+     },
+     "partsAt": [
+      [
+       -51.7,
+       64.18
+      ]
+     ]
+    },
+    {
+     "holder": "norse-vinland",
+     "names": [
+      "Viking settlements"
+     ],
+     "label": {
+      "en": "Norse camp at L'Anse aux Meadows (c. 1000–1020)",
+      "zh": "北欧人在兰塞奥兹牧草地的营地（约 1000—1020 年）"
+     },
+     "partsAt": [
+      [
+       -55.53,
+       51.59
+      ]
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "name": "Mesoamerica and the Southwest 1000",
+     "center": [
+      -98,
+      24
+     ],
+     "zoom": 3.6,
+     "source": "C-K2"
+    },
+    {
+     "name": "North Atlantic 1000",
+     "center": [
+      -50,
+      58
+     ],
+     "zoom": 3,
+     "source": "C-K2"
+    }
+   ]
+  },
+  {
+   "id": "K3",
+   "t": "1519-01-01",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "spanish-empire",
+     "names": [
+      "Kingdom of Spain"
+     ],
+     "label": {
+      "en": "Spanish colonies in the Caribbean and on the Isthmus",
+      "zh": "西班牙在加勒比海和地峡的殖民地"
+     }
+    },
+    {
+     "holder": "portuguese-empire",
+     "names": [
+      "Portuguese Empire"
+     ],
+     "label": {
+      "en": "Portuguese trading posts on the Brazilian coast",
+      "zh": "葡萄牙在巴西沿海的商站"
+     }
+    },
+    {
+     "holder": "triple-alliance",
+     "names": [
+      "Aztec Triple Alliance"
+     ],
+     "label": {
+      "en": "Triple Alliance (Aztec Empire): Tenochtitlan, Texcoco, Tlacopan and their tributary provinces",
+      "zh": "三方同盟（阿兹特克）：特诺奇蒂特兰、特斯科科、特拉科潘及纳贡省份"
+     }
+    },
+    {
+     "holder": "purepecha",
+     "names": [
+      "Michoacán"
+     ],
+     "label": {
+      "en": "Purépecha (Tarascan) state, capital Tzintzuntzan",
+      "zh": "普雷佩查（塔拉斯科）国，都城钦聪灿"
+     }
+    },
+    {
+     "holder": "maya-city-states",
+     "names": [
+      "Later Mayan City-States"
+     ],
+     "label": {
+      "en": "Maya city-states of Yucatán and Guatemala",
+      "zh": "尤卡坦和危地马拉的玛雅城邦"
+     }
+    },
+    {
+     "holder": "inca",
+     "names": [
+      "Inca Empire"
+     ],
+     "label": {
+      "en": "Inca Empire (Tawantinsuyu), capital Cusco",
+      "zh": "印加帝国（塔万廷苏尤），都城库斯科"
+     }
+    },
+    {
+     "holder": "haudenosaunee",
+     "names": [
+      "Haudenosaunee"
+     ],
+     "label": {
+      "en": "Haudenosaunee (Iroquois) Confederacy",
+      "zh": "豪德诺索尼（易洛魁）联盟"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "Mesoamerica 1519",
+     "center": [
+      -95,
+      18
+     ],
+     "zoom": 4.6,
+     "source": "C-K3"
+    },
+    {
+     "name": "Andes 1519",
+     "center": [
+      -72,
+      -12
+     ],
+     "zoom": 3.4,
+     "source": "C-K3"
+    },
+    {
+     "name": "Shepherd 1911: the Age of Discovery",
+     "center": [
+      -75,
+      5
+     ],
+     "zoom": 2,
+     "source": "shepherd-1600"
+    }
+   ]
+  },
+  {
+   "id": "K4",
+   "t": "1550",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "spanish-empire",
+     "names": [
+      "Spanish Empire"
+     ],
+     "label": {
+      "en": "Spanish possessions (approximate extent; much of the claimed land was still held by Indigenous peoples)",
+      "zh": "西班牙属地（大致范围；所声称的土地很多仍在原住民手中）"
+     }
+    },
+    {
+     "holder": "portuguese-empire",
+     "names": [
+      "Portuguese Empire"
+     ],
+     "label": {
+      "en": "Portuguese captaincies on the Brazilian coast",
+      "zh": "葡萄牙在巴西沿海的领地（都督辖区）"
+     }
+    },
+    {
+     "holder": "inca",
+     "names": [
+      "Inca Empire"
+     ],
+     "label": {
+      "en": "Neo-Inca state of Vilcabamba (to 1572)",
+      "zh": "比尔卡班巴的新印加国（至 1572 年）"
+     }
+    },
+    {
+     "holder": "itza",
+     "names": [
+      "Itza Mayans"
+     ],
+     "label": {
+      "en": "Itza kingdom (Petén), capital Nojpetén",
+      "zh": "伊察王国（佩滕），都城诺赫佩滕"
+     }
+    },
+    {
+     "holder": "haudenosaunee",
+     "names": [
+      "Haudenosaunee"
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "name": "The Americas 1550",
+     "center": [
+      -75,
+      0
+     ],
+     "zoom": 2.2,
+     "source": "C-K4"
+    }
+   ]
+  },
+  {
+   "id": "K5",
+   "t": "1600",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "spanish-empire",
+     "names": [
+      "Spanish Empire"
+     ],
+     "label": {
+      "en": "Spanish possessions (approximate extent; much of the claimed interior was held by Indigenous peoples)",
+      "zh": "西班牙属地（大致范围；所声称的内陆大多仍在原住民手中）"
+     },
+     "dropPartsAt": [
+      [
+       -38.5,
+       -13.0
+      ],
+      [
+       -43.2,
+       -22.9
+      ],
+      [
+       -46.4,
+       -23.96
+      ],
+      [
+       -35.2,
+       -5.8
+      ]
+     ]
+    },
+    {
+     "holder": "portuguese-empire",
+     "names": [
+      "Spanish Empire"
+     ],
+     "label": {
+      "en": "Portuguese Brazil (crown of Portugal, under the Spanish king 1580–1640)",
+      "zh": "葡属巴西（葡萄牙王冠，1580—1640 年由西班牙国王兼领）"
+     },
+     "partsAt": [
+      [
+       -38.5,
+       -13.0
+      ],
+      [
+       -43.2,
+       -22.9
+      ],
+      [
+       -46.4,
+       -23.96
+      ],
+      [
+       -35.2,
+       -5.8
+      ]
+     ]
+    },
+    {
+     "holder": "jesuit-reductions",
+     "names": [
+      "Jesuit Reducciones"
+     ],
+     "label": {
+      "en": "Jesuit missions among the Guaraní (approximate)",
+      "zh": "瓜拉尼人中的耶稣会传教区（近似）"
+     }
+    },
+    {
+     "holder": "itza",
+     "names": [
+      "Itza Mayans"
+     ]
+    },
+    {
+     "holder": "haudenosaunee",
+     "names": [
+      "Haudenosaunee"
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "name": "The Americas 1600",
+     "center": [
+      -70,
+      0
+     ],
+     "zoom": 2.2,
+     "source": "C-K5"
+    },
+    {
+     "name": "Shepherd 1911: the Age of Discovery",
+     "center": [
+      -75,
+      5
+     ],
+     "zoom": 2,
+     "source": "shepherd-1600"
+    }
+   ]
+  },
+  {
+   "id": "K6",
+   "t": "1700",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "spanish-empire",
+     "names": [
+      "Spanish Empire"
+     ],
+     "label": {
+      "en": "Spanish possessions (approximate extent)",
+      "zh": "西班牙属地（大致范围）"
+     }
+    },
+    {
+     "holder": "portuguese-empire",
+     "names": [
+      "Portuguese Empire"
+     ],
+     "label": {
+      "en": "Portuguese Brazil (approximate extent)",
+      "zh": "葡属巴西（大致范围）"
+     }
+    },
+    {
+     "holder": "jesuit-reductions",
+     "names": [
+      "Jesuit Reducciones"
+     ],
+     "label": {
+      "en": "Jesuit missions among the Guaraní (under the Spanish crown)",
+      "zh": "瓜拉尼人中的耶稣会传教区（西班牙王冠下）"
+     }
+    },
+    {
+     "holder": "british-empire",
+     "names": [
+      "English Colonial Empire"
+     ],
+     "label": {
+      "en": "English colonies (Atlantic coast, Hudson Bay posts and Caribbean islands)",
+      "zh": "英格兰殖民地（大西洋沿岸、哈得孙湾据点和加勒比岛屿）"
+     }
+    },
+    {
+     "holder": "french-empire",
+     "names": [
+      "New France"
+     ],
+     "label": {
+      "en": "New France and the French Caribbean islands",
+      "zh": "新法兰西和法属加勒比岛屿"
+     }
+    },
+    {
+     "step": {
+      "note": "French Guiana: Natural Earth admin-0 France, the part containing Cayenne (today's borders: Dutch line 1891, Brazilian line 1900); interior extent approximate",
+      "holder": "french-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "parts": {
+        "geojson": "ne-countries",
+        "where": {
+         "ADMIN": "France"
+        }
+       },
+       "at": [
+        [
+         -53.0,
+         4.0
+        ]
+       ]
+      },
+      "label": {
+       "en": "French Guiana (coastal colony; interior held by Indigenous peoples and Maroon communities, extent approximate)",
+       "zh": "法属圭亚那（沿海殖民地；内陆由原住民和逃奴社区控制，范围为近似）"
+      }
+     }
+    },
+    {
+     "holder": "dutch-empire",
+     "names": [
+      "Dutch Republic"
+     ],
+     "label": {
+      "en": "Dutch colonies (Suriname, Essequibo, Berbice, Curaçao)",
+      "zh": "荷兰殖民地（苏里南、埃塞奎博、伯比斯、库拉索）"
+     }
+    },
+    {
+     "holder": "haudenosaunee",
+     "names": [
+      "Haudenosaunee"
+     ],
+     "label": {
+      "en": "Haudenosaunee (Iroquois) Confederacy at its widest (approximate)",
+      "zh": "豪德诺索尼（易洛魁）联盟的最大范围（近似）"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "Eastern North America 1700",
+     "center": [
+      -75,
+      42
+     ],
+     "zoom": 3.6,
+     "source": "C-K6"
+    },
+    {
+     "name": "Caribbean and South America 1700",
+     "center": [
+      -65,
+      0
+     ],
+     "zoom": 2.4,
+     "source": "C-K6"
+    }
+   ]
+  },
+  {
+   "id": "K7",
+   "t": "1763-02-10",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "spanish-empire",
+     "names": [
+      "Spanish Empire"
+     ],
+     "label": {
+      "en": "Spanish possessions (approximate extent; much of the claimed land was held by Indigenous peoples)",
+      "zh": "西班牙属地（大致范围；所声称的土地很多仍在原住民手中）"
+     }
+    },
+    {
+     "holder": "portuguese-empire",
+     "names": [
+      "Portuguese Empire"
+     ],
+     "label": {
+      "en": "Portuguese Brazil to the 1750 treaty line (claimed; most of the interior was held by Indigenous peoples)",
+      "zh": "葡属巴西，画到 1750 年条约线（宣称范围；内陆大多由原住民控制）"
+     }
+    },
+    {
+     "holder": "jesuit-reductions",
+     "names": [
+      "Jesuit Reducciones"
+     ],
+     "label": {
+      "en": "Jesuit missions among the Guaraní (expelled 1767–1768)",
+      "zh": "瓜拉尼人中的耶稣会传教区（1767—1768 年被驱逐）"
+     }
+    },
+    {
+     "holder": "british-empire",
+     "names": [
+      "British Colonial Empire"
+     ],
+     "label": {
+      "en": "British North America, now including Quebec and Florida, the British Caribbean, and the Mosquito Coast (British protectorate over the Miskito Kingdom)",
+      "zh": "英属北美（新增魁北克和佛罗里达）、英属加勒比与莫斯基托海岸（英国保护下的米斯基托王国）"
+     }
+    },
+    {
+     "holder": "french-empire",
+     "names": [
+      "First French colonial empire"
+     ],
+     "label": {
+      "en": "French Caribbean islands (Saint-Domingue, Martinique, Guadeloupe)",
+      "zh": "法属加勒比岛屿（圣多明各、马提尼克、瓜德罗普）"
+     }
+    },
+    {
+     "step": {
+      "note": "French Guiana: Natural Earth admin-0 France, the part containing Cayenne (today's borders: Dutch line 1891, Brazilian line 1900); interior extent approximate",
+      "holder": "french-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "parts": {
+        "geojson": "ne-countries",
+        "where": {
+         "ADMIN": "France"
+        }
+       },
+       "at": [
+        [
+         -53.0,
+         4.0
+        ]
+       ]
+      },
+      "label": {
+       "en": "French Guiana (coastal colony; interior held by Indigenous peoples and Maroon communities, extent approximate)",
+       "zh": "法属圭亚那（沿海殖民地；内陆由原住民和逃奴社区控制，范围为近似）"
+      }
+     }
+    },
+    {
+     "holder": "dutch-empire",
+     "names": [
+      "Dutch Republic"
+     ],
+     "label": {
+      "en": "Dutch colonies (Suriname, Essequibo, Demerara, Berbice, Curaçao)",
+      "zh": "荷兰殖民地（苏里南、埃塞奎博、德梅拉拉、伯比斯、库拉索）"
+     }
+    },
+    {
+     "holder": "danish-empire",
+     "names": [
+      "Greenland"
+     ],
+     "label": {
+      "en": "Danish–Norwegian trading stations in west Greenland",
+      "zh": "丹麦—挪威在格陵兰西岸的贸易站"
+     }
+    },
+    {
+     "step": {
+      "note": "Danish West Indies (Danish 1733–1917): Natural Earth admin-0 United States Virgin Islands (same islands)",
+      "holder": "danish-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "geojson": "ne-countries",
+       "where": {
+        "ADMIN": "United States Virgin Islands"
+       }
+      },
+      "label": {
+       "en": "Danish West Indies (St Thomas, St John, St Croix)",
+       "zh": "丹属西印度群岛（圣托马斯、圣约翰、圣克罗伊）"
+      }
+     }
+    },
+    {
+     "holder": "haudenosaunee",
+     "names": [
+      "Haudenosaunee"
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "name": "North America 1763",
+     "center": [
+      -90,
+      38
+     ],
+     "zoom": 2.9,
+     "source": "C-K7"
+    },
+    {
+     "name": "South America 1763",
+     "center": [
+      -60,
+      -15
+     ],
+     "zoom": 2.6,
+     "source": "C-K7"
+    },
+    {
+     "name": "Poole 1902: colonies c. 1763",
+     "center": [
+      -75,
+      15
+     ],
+     "zoom": 2,
+     "source": "poole-1763"
+    }
+   ],
+   "frameNote": "Comanchería (Comanche lands; extent not drawn) / 科曼奇里亚（科曼奇人的土地；范围未绘出）: the only dated outlines (OHM r2959811, r2959812, r2692912) are tracings of maps in Hämäläinen, The Comanche Empire (2008), and of a 1933 map of unconfirmed copyright status, so the land is left to the other holders or blank."
+  },
+  {
+   "id": "K8",
+   "t": "1783-09-03",
+   "approximate": true,
+   "ohm": {
+    "date": "1783-09-03",
+    "relations": {
+     "2742953": "United States"
+    }
+   },
+   "holders": [
+    {
+     "holder": "spanish-empire",
+     "names": [
+      "Spanish Empire"
+     ],
+     "label": {
+      "en": "Spanish possessions, now including Florida again (approximate extent)",
+      "zh": "西班牙属地，重新包括佛罗里达（大致范围）"
+     }
+    },
+    {
+     "holder": "portuguese-empire",
+     "names": [
+      "Portuguese Empire"
+     ],
+     "label": {
+      "en": "Portuguese Brazil (approximate extent; much of the interior was held by Indigenous peoples)",
+      "zh": "葡属巴西（大致范围；内陆大多由原住民控制）"
+     }
+    },
+    {
+     "holder": "british-empire",
+     "names": [
+      "British Colonial Empire"
+     ],
+     "label": {
+      "en": "British North America and the British Caribbean",
+      "zh": "英属北美与英属加勒比"
+     }
+    },
+    {
+     "step": {
+      "note": "United States: OHM relation 2742953 (1783-09-03 to 1803-04-29, source Newberry Library Atlas of Historical County Boundaries) minus the land not yet ceded by treaty on this date (USFS Royce cessions grown by 12 km, prepare.ts) and minus the parts in the Great Lakes and Lake of the Woods",
+      "holder": "united-states",
+      "src": [
+       "G5",
+       "G6",
+       "G7"
+      ],
+      "from": {
+       "difference": [
+        {
+         "ohm": 2742953
+        },
+        {
+         "union": [
+          {
+           "geojson": "royce-uncessed",
+           "where": {
+            "frame": "K8"
+           }
+          },
+          {
+           "geojson": "ne-lakes",
+           "where": {
+            "name": [
+             "Lake Superior",
+             "Lake Michigan",
+             "Lake Huron",
+             "Lake Erie",
+             "Lake Ontario",
+             "Lake of the Woods",
+             "Lake Champlain"
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      "label": {
+       "en": "United States (land not yet ceded by Native nations under treaty is left uncoloured; dates of cession approximate actual control)",
+       "zh": "美国（尚未经条约由原住民割让的土地不上色；以条约割让日期近似实际控制）"
+      }
+     }
+    },
+    {
+     "holder": "vermont-republic",
+     "names": [
+      "Vermont Republic"
+     ],
+     "label": {
+      "en": "Vermont Republic (independent 1777–1791)",
+      "zh": "佛蒙特共和国（1777—1791 年独立）"
+     }
+    },
+    {
+     "holder": "haudenosaunee",
+     "names": [
+      "Haudenosaunee"
+     ],
+     "label": {
+      "en": "Haudenosaunee (Iroquois) lands (approximate)",
+      "zh": "豪德诺索尼（易洛魁）的土地（近似）"
+     },
+     "year": 1782
+    },
+    {
+     "holder": "french-empire",
+     "names": [
+      "First French colonial empire"
+     ],
+     "label": {
+      "en": "French Caribbean islands and Demerara (held 1782–1784)",
+      "zh": "法属加勒比岛屿与德梅拉拉（1782—1784 年占领）"
+     }
+    },
+    {
+     "step": {
+      "note": "French Guiana: Natural Earth admin-0 France, the part containing Cayenne (today's borders: Dutch line 1891, Brazilian line 1900); interior extent approximate",
+      "holder": "french-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "parts": {
+        "geojson": "ne-countries",
+        "where": {
+         "ADMIN": "France"
+        }
+       },
+       "at": [
+        [
+         -53.0,
+         4.0
+        ]
+       ]
+      },
+      "label": {
+       "en": "French Guiana (coastal colony; interior held by Indigenous peoples and Maroon communities, extent approximate)",
+       "zh": "法属圭亚那（沿海殖民地；内陆由原住民和逃奴社区控制，范围为近似）"
+      }
+     }
+    },
+    {
+     "holder": "dutch-empire",
+     "names": [
+      "Dutch Republic"
+     ],
+     "label": {
+      "en": "Dutch colonies (Suriname, Curaçao)",
+      "zh": "荷兰殖民地（苏里南、库拉索）"
+     }
+    },
+    {
+     "holder": "danish-empire",
+     "names": [
+      "Greenland"
+     ],
+     "label": {
+      "en": "Danish–Norwegian trading stations in west Greenland",
+      "zh": "丹麦—挪威在格陵兰西岸的贸易站"
+     }
+    },
+    {
+     "step": {
+      "note": "Danish West Indies (Danish 1733–1917): Natural Earth admin-0 United States Virgin Islands (same islands)",
+      "holder": "danish-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "geojson": "ne-countries",
+       "where": {
+        "ADMIN": "United States Virgin Islands"
+       }
+      },
+      "label": {
+       "en": "Danish West Indies (St Thomas, St John, St Croix)",
+       "zh": "丹属西印度群岛（圣托马斯、圣约翰、圣克罗伊）"
+      }
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "United States 1783",
+     "center": [
+      -82,
+      37
+     ],
+     "zoom": 3.8,
+     "source": "C-K8-ohm"
+    },
+    {
+     "name": "The Americas 1783",
+     "center": [
+      -75,
+      5
+     ],
+     "zoom": 2,
+     "source": "C-K8"
+    },
+    {
+     "name": "Shepherd: territorial expansion of the United States",
+     "center": [
+      -98,
+      40
+     ],
+     "zoom": 3,
+     "source": "shepherd-us"
+    }
+   ],
+   "frameNote": "Comanchería (Comanche lands; extent not drawn) / 科曼奇里亚（科曼奇人的土地；范围未绘出）: the only dated outlines (OHM r2959811, r2959812, r2692912) are tracings of maps in Hämäläinen, The Comanche Empire (2008), and of a 1933 map of unconfirmed copyright status, so the land is left to the other holders or blank."
+  },
+  {
+   "id": "K9",
+   "t": "1828-08-28",
+   "ohm": {
+    "date": "1828-08-28",
+    "relations": {
+     "2800462": "United States"
+    }
+   },
+   "holders": [
+    {
+     "holder": "british-empire",
+     "names": [
+      "British Colonial Empire"
+     ],
+     "label": {
+      "en": "British North America and the British Caribbean",
+      "zh": "英属北美与英属加勒比"
+     }
+    },
+    {
+     "step": {
+      "note": "United States: OHM relation 2800462 (1821-02-22 to 1842-08-08, Newberry) minus land not yet ceded by treaty (Royce, grown 12 km) and the parts in the Great Lakes",
+      "holder": "united-states",
+      "src": [
+       "G5",
+       "G6",
+       "G7"
+      ],
+      "from": {
+       "parts": {
+        "difference": [
+         {
+          "ohm": 2800462
+         },
+         {
+          "union": [
+           {
+            "geojson": "royce-uncessed",
+            "where": {
+             "frame": "K9"
+            }
+           },
+           {
+            "geojson": "ne-lakes",
+            "where": {
+             "name": [
+              "Lake Superior",
+              "Lake Michigan",
+              "Lake Huron",
+              "Lake Erie",
+              "Lake Ontario",
+              "Lake of the Woods",
+              "Lake Champlain"
+             ]
+            }
+           },
+           {
+            "bbox": [
+             -140,
+             50.3,
+             -127.3,
+             56
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       "at": [
+        [
+         -123.0,
+         52.0
+        ],
+        [
+         -125.5,
+         49.6
+        ],
+        [
+         -100.4,
+         47.4
+        ]
+       ],
+       "drop": true
+      },
+      "label": {
+       "en": "United States (land not yet ceded by Native nations under treaty is left uncoloured; dates of cession approximate actual control)",
+       "zh": "美国（尚未经条约由原住民割让的土地不上色；以条约割让日期近似实际控制）"
+      }
+     }
+    },
+    {
+     "holder": "mexico",
+     "names": [
+      "Federated Republic of Mexico"
+     ],
+     "label": {
+      "en": "United Mexican States (federal republic)",
+      "zh": "墨西哥合众国（联邦共和国）"
+     }
+    },
+    {
+     "holder": "central-american-federation",
+     "names": [
+      "United Provinces of Central America"
+     ]
+    },
+    {
+     "holder": "gran-colombia",
+     "names": [
+      "Gran Colombia"
+     ],
+     "label": {
+      "en": "Gran Colombia (today's Colombia, Venezuela, Ecuador and Panama)",
+      "zh": "大哥伦比亚（今哥伦比亚、委内瑞拉、厄瓜多尔和巴拿马）"
+     }
+    },
+    {
+     "holder": "peru",
+     "names": [
+      "Republic of Peru"
+     ]
+    },
+    {
+     "holder": "bolivia",
+     "names": [
+      "Bolivia"
+     ]
+    },
+    {
+     "holder": "chile",
+     "names": [
+      "Republic of Chile"
+     ],
+     "label": {
+      "en": "Chile (south of the Biobío River held by the Mapuche)",
+      "zh": "智利（比奥比奥河以南由马普切人控制）"
+     }
+    },
+    {
+     "holder": "argentina",
+     "names": [
+      "Río de la Plata"
+     ],
+     "label": {
+      "en": "United Provinces of the Río de la Plata",
+      "zh": "拉普拉塔联合省"
+     }
+    },
+    {
+     "holder": "paraguay",
+     "names": [
+      "Paraguay"
+     ]
+    },
+    {
+     "holder": "uruguay",
+     "names": [
+      "Oriental Republic of Uruguay"
+     ],
+     "label": {
+      "en": "Uruguay (independent by the Treaty of Montevideo, 1828)",
+      "zh": "乌拉圭（1828 年《蒙得维的亚条约》后独立）"
+     }
+    },
+    {
+     "holder": "brazil",
+     "names": [
+      "Empire of Brazil"
+     ],
+     "label": {
+      "en": "Empire of Brazil (much of the interior held by Indigenous peoples)",
+      "zh": "巴西帝国（内陆大部分由原住民控制）"
+     }
+    },
+    {
+     "holder": "haiti",
+     "names": [
+      "Republic of Haiti"
+     ],
+     "label": {
+      "en": "Haiti (ruled the whole island 1822–1844)",
+      "zh": "海地（1822—1844 年统治全岛）"
+     }
+    },
+    {
+     "holder": "spanish-empire",
+     "names": [
+      "Spanish Empire"
+     ],
+     "label": {
+      "en": "Spanish Cuba and Puerto Rico",
+      "zh": "西属古巴和波多黎各"
+     }
+    },
+    {
+     "holder": "french-empire",
+     "names": [
+      "Bourbon Kingdom of France"
+     ],
+     "label": {
+      "en": "French Caribbean islands",
+      "zh": "法属加勒比岛屿"
+     }
+    },
+    {
+     "step": {
+      "note": "French Guiana: Natural Earth admin-0 France, the part containing Cayenne (today's borders: Dutch line 1891, Brazilian line 1900); interior extent approximate",
+      "holder": "french-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "parts": {
+        "geojson": "ne-countries",
+        "where": {
+         "ADMIN": "France"
+        }
+       },
+       "at": [
+        [
+         -53.0,
+         4.0
+        ]
+       ]
+      },
+      "label": {
+       "en": "French Guiana (coastal colony; interior held by Indigenous peoples and Maroon communities, extent approximate)",
+       "zh": "法属圭亚那（沿海殖民地；内陆由原住民和逃奴社区控制，范围为近似）"
+      }
+     }
+    },
+    {
+     "holder": "dutch-empire",
+     "names": [
+      "Netherlands Antilles"
+     ],
+     "label": {
+      "en": "Dutch colonies (Suriname, Curaçao and other islands)",
+      "zh": "荷兰殖民地（苏里南、库拉索等岛）"
+     }
+    },
+    {
+     "holder": "danish-empire",
+     "names": [
+      "Greenland"
+     ],
+     "label": {
+      "en": "Danish trading stations in west Greenland",
+      "zh": "丹麦在格陵兰西岸的贸易站"
+     }
+    },
+    {
+     "step": {
+      "note": "Danish West Indies (Danish 1733–1917): Natural Earth admin-0 United States Virgin Islands (same islands)",
+      "holder": "danish-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "geojson": "ne-countries",
+       "where": {
+        "ADMIN": "United States Virgin Islands"
+       }
+      },
+      "label": {
+       "en": "Danish West Indies (St Thomas, St John, St Croix)",
+       "zh": "丹属西印度群岛（圣托马斯、圣约翰、圣克罗伊）"
+      }
+     }
+    },
+    {
+     "holder": "russian-america",
+     "names": [
+      "Russian Empire"
+     ],
+     "label": {
+      "en": "Russian America (Russian-American Company posts; interior held by Alaska Native peoples)",
+      "zh": "俄属美洲（俄美公司的据点；内陆由阿拉斯加原住民控制）"
+     },
+     "minusBox": [
+      -180,
+      64.3,
+      -168.98,
+      72
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "name": "Eastern United States 1828: land not yet ceded left blank",
+     "center": [
+      -87,
+      36
+     ],
+     "zoom": 4.3,
+     "source": "C-K9-ohm"
+    },
+    {
+     "name": "North America 1828",
+     "center": [
+      -95,
+      38
+     ],
+     "zoom": 2.8,
+     "source": "C-K9-ohm"
+    },
+    {
+     "name": "South America 1828",
+     "center": [
+      -62,
+      -15
+     ],
+     "zoom": 2.5,
+     "source": "C-K9"
+    }
+   ],
+   "frameNote": "Comanchería (Comanche lands; extent not drawn) / 科曼奇里亚（科曼奇人的土地；范围未绘出）: the only dated outlines (OHM r2959811, r2959812, r2692912) are tracings of maps in Hämäläinen, The Comanche Empire (2008), and of a 1933 map of unconfirmed copyright status, so the land is left to the other holders or blank."
+  },
+  {
+   "id": "K10",
+   "t": "1848-05-30",
+   "ohm": {
+    "date": "1848-05-30",
+    "relations": {
+     "2800549": "United States"
+    }
+   },
+   "holders": [
+    {
+     "holder": "british-empire",
+     "names": [
+      "British Colonial Empire"
+     ],
+     "label": {
+      "en": "British North America and the British Caribbean",
+      "zh": "英属北美与英属加勒比"
+     },
+     "dropPartsAt": [
+      [
+       -59.0,
+       -51.7
+      ],
+      [
+       -60.3,
+       -51.8
+      ]
+     ]
+    },
+    {
+     "step": {
+      "note": "Falkland Islands (Malvinas): Natural Earth admin-0 (British since 1833)",
+      "holder": "british-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "geojson": "ne-countries",
+       "where": {
+        "ADMIN": "Falkland Islands"
+       }
+      },
+      "label": {
+       "en": "Falkland Islands (Malvinas) (UK-administered; claimed by Argentina)",
+       "zh": "福克兰群岛（马尔维纳斯群岛）（英国管辖；阿根廷主张主权）"
+      }
+     }
+    },
+    {
+     "step": {
+      "note": "United States: OHM relation 2800549 (in force from the treaty's proclamation, 1848-07-04; ratifications exchanged 1848-05-30, Newberry) minus land not yet ceded by treaty (Royce, grown 12 km) and the parts in the Great Lakes",
+      "holder": "united-states",
+      "src": [
+       "G5",
+       "G6",
+       "G7"
+      ],
+      "from": {
+       "parts": {
+        "difference": [
+         {
+          "ohm": 2800549
+         },
+         {
+          "union": [
+           {
+            "geojson": "royce-uncessed",
+            "where": {
+             "frame": "K10"
+            }
+           },
+           {
+            "geojson": "ne-lakes",
+            "where": {
+             "name": [
+              "Lake Superior",
+              "Lake Michigan",
+              "Lake Huron",
+              "Lake Erie",
+              "Lake Ontario",
+              "Lake of the Woods",
+              "Lake Champlain"
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       },
+       "at": [
+        [
+         -100.4,
+         47.4
+        ]
+       ],
+       "drop": true
+      },
+      "label": {
+       "en": "United States (land not yet ceded by Native nations under treaty is left uncoloured; dates of cession approximate actual control)",
+       "zh": "美国（尚未经条约由原住民割让的土地不上色；以条约割让日期近似实际控制）"
+      }
+     }
+    },
+    {
+     "holder": "mexico",
+     "names": [
+      "Second Federal Republic of Mexico"
+     ],
+     "label": {
+      "en": "Mexico after the Treaty of Guadalupe Hidalgo",
+      "zh": "《瓜达卢佩—伊达尔戈条约》后的墨西哥"
+     }
+    },
+    {
+     "step": {
+      "note": "Republic of Yucatán (1841–1848): Natural Earth admin-1 Yucatán, Campeche and Quintana Roo (the peninsula state of 1841)",
+      "holder": "yucatan",
+      "src": [
+       "G4"
+      ],
+      "from": {
+       "admin1": "Mexico",
+       "names": [
+        "Yucatán",
+        "Campeche",
+        "Quintana Roo"
+       ]
+      },
+      "label": {
+       "en": "Republic of Yucatán (separated from Mexico 1841–1848; Caste War under way; extent approximate)",
+       "zh": "尤卡坦共和国（1841—1848 年脱离墨西哥；种姓战争进行中；范围为近似）"
+      },
+      "certainty": "approximate"
+     }
+    },
+    {
+     "holder": "guatemala",
+     "names": [
+      "Guatemala"
+     ]
+    },
+    {
+     "holder": "honduras",
+     "names": [
+      "Honduras"
+     ]
+    },
+    {
+     "holder": "el-salvador",
+     "names": [
+      "Republic of El Salvador"
+     ]
+    },
+    {
+     "holder": "nicaragua",
+     "names": [
+      "Republic of Nicaragua"
+     ]
+    },
+    {
+     "holder": "costa-rica",
+     "names": [
+      "Republic of Costa Rica"
+     ]
+    },
+    {
+     "holder": "colombia",
+     "names": [
+      "Republic of New Granada"
+     ],
+     "label": {
+      "en": "Republic of New Granada (today's Colombia and Panama)",
+      "zh": "新格拉纳达共和国（今哥伦比亚和巴拿马）"
+     }
+    },
+    {
+     "holder": "venezuela",
+     "names": [
+      "Venezuela"
+     ]
+    },
+    {
+     "holder": "ecuador",
+     "names": [
+      "Republic of Ecuador"
+     ]
+    },
+    {
+     "holder": "peru",
+     "names": [
+      "Republic of Peru"
+     ]
+    },
+    {
+     "holder": "bolivia",
+     "names": [
+      "Bolivia"
+     ]
+    },
+    {
+     "holder": "chile",
+     "names": [
+      "Republic of Chile"
+     ],
+     "label": {
+      "en": "Chile (south of the Biobío River held by the Mapuche)",
+      "zh": "智利（比奥比奥河以南由马普切人控制）"
+     }
+    },
+    {
+     "holder": "argentina",
+     "names": [
+      "Argentine Confederation"
+     ],
+     "label": {
+      "en": "Argentine Confederation (the Pampas and Patagonia held by Indigenous peoples)",
+      "zh": "阿根廷邦联（潘帕斯南部和巴塔哥尼亚由原住民控制）"
+     }
+    },
+    {
+     "holder": "paraguay",
+     "names": [
+      "Paraguay"
+     ]
+    },
+    {
+     "holder": "uruguay",
+     "names": [
+      "Oriental Republic of Uruguay"
+     ]
+    },
+    {
+     "holder": "brazil",
+     "names": [
+      "Empire of Brazil"
+     ],
+     "label": {
+      "en": "Empire of Brazil (much of the interior held by Indigenous peoples)",
+      "zh": "巴西帝国（内陆大部分由原住民控制）"
+     }
+    },
+    {
+     "holder": "haiti",
+     "names": [
+      "Republic of Haiti"
+     ]
+    },
+    {
+     "holder": "dominican-republic",
+     "names": [
+      "Dominican Republic"
+     ]
+    },
+    {
+     "holder": "spanish-empire",
+     "names": [
+      "Spanish Empire"
+     ],
+     "label": {
+      "en": "Spanish Cuba and Puerto Rico",
+      "zh": "西属古巴和波多黎各"
+     }
+    },
+    {
+     "holder": "french-empire",
+     "names": [
+      "French Second Republic"
+     ],
+     "label": {
+      "en": "French Caribbean islands (slavery abolished 1848)",
+      "zh": "法属加勒比岛屿（1848 年废除奴隶制）"
+     }
+    },
+    {
+     "step": {
+      "note": "French Guiana: Natural Earth admin-0 France, the part containing Cayenne (today's borders: Dutch line 1891, Brazilian line 1900); interior extent approximate",
+      "holder": "french-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "parts": {
+        "geojson": "ne-countries",
+        "where": {
+         "ADMIN": "France"
+        }
+       },
+       "at": [
+        [
+         -53.0,
+         4.0
+        ]
+       ]
+      },
+      "label": {
+       "en": "French Guiana (coastal colony; interior held by Indigenous peoples and Maroon communities, extent approximate)",
+       "zh": "法属圭亚那（沿海殖民地；内陆由原住民和逃奴社区控制，范围为近似）"
+      }
+     }
+    },
+    {
+     "holder": "dutch-empire",
+     "names": [
+      "Netherlands Antilles"
+     ],
+     "label": {
+      "en": "Dutch colonies (Suriname, Curaçao and other islands)",
+      "zh": "荷兰殖民地（苏里南、库拉索等岛）"
+     }
+    },
+    {
+     "holder": "danish-empire",
+     "names": [
+      "Greenland"
+     ],
+     "label": {
+      "en": "Danish trading stations in west Greenland",
+      "zh": "丹麦在格陵兰西岸的贸易站"
+     }
+    },
+    {
+     "step": {
+      "note": "Danish West Indies (Danish 1733–1917): Natural Earth admin-0 United States Virgin Islands (same islands)",
+      "holder": "danish-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "geojson": "ne-countries",
+       "where": {
+        "ADMIN": "United States Virgin Islands"
+       }
+      },
+      "label": {
+       "en": "Danish West Indies (St Thomas, St John, St Croix)",
+       "zh": "丹属西印度群岛（圣托马斯、圣约翰、圣克罗伊）"
+      }
+     }
+    },
+    {
+     "holder": "russian-america",
+     "names": [
+      "Russian Empire"
+     ],
+     "label": {
+      "en": "Russian America (Russian-American Company posts; interior held by Alaska Native peoples)",
+      "zh": "俄属美洲（俄美公司的据点；内陆由阿拉斯加原住民控制）"
+     },
+     "minusBox": [
+      -180,
+      64.3,
+      -168.98,
+      72
+     ]
+    },
+    {
+     "holder": "mosquito-kingdom",
+     "names": [
+      "Mosquito Kingdom"
+     ],
+     "label": {
+      "en": "Miskito Kingdom (British protectorate; extent approximate)",
+      "zh": "米斯基托王国（英国保护；范围为近似）"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "United States 1848: land not yet ceded left blank",
+     "center": [
+      -95,
+      38
+     ],
+     "zoom": 3.6,
+     "source": "C-K10-ohm"
+    },
+    {
+     "name": "North America 1848",
+     "center": [
+      -100,
+      35
+     ],
+     "zoom": 3,
+     "source": "C-K10-ohm"
+    },
+    {
+     "name": "Latin America 1848",
+     "center": [
+      -70,
+      0
+     ],
+     "zoom": 2.2,
+     "source": "C-K10"
+    },
+    {
+     "name": "Shepherd: territorial expansion of the United States",
+     "center": [
+      -98,
+      40
+     ],
+     "zoom": 3,
+     "source": "shepherd-us"
+    }
+   ],
+   "frameNote": "Comanchería (Comanche lands; extent not drawn) / 科曼奇里亚（科曼奇人的土地；范围未绘出）: the only dated outlines (OHM r2959811, r2959812, r2692912) are tracings of maps in Hämäläinen, The Comanche Empire (2008), and of a 1933 map of unconfirmed copyright status, so the land is left to the other holders or blank."
+  },
+  {
+   "id": "K11",
+   "t": "1867-10-18",
+   "ohm": {
+    "date": "1867-10-18",
+    "relations": {
+     "2874795": "United States",
+     "2831017": "Dominion of Canada",
+     "2808118": "Mosquito Reserve"
+    }
+   },
+   "holders": [
+    {
+     "holder": "british-empire",
+     "names": [
+      "British Colonial Empire"
+     ],
+     "label": {
+      "en": "British colonies (British Columbia, Newfoundland, Prince Edward Island, the Caribbean); Rupert's Land left uncoloured: Hudson's Bay Company posts, land held by First Nations",
+      "zh": "英国殖民地（不列颠哥伦比亚、纽芬兰、爱德华王子岛、加勒比）；鲁珀特地不上色：哈得孙湾公司据点，土地由原住民控制"
+     },
+     "dropPartsAt": [
+      [
+       -59.0,
+       -51.7
+      ],
+      [
+       -60.3,
+       -51.8
+      ]
+     ]
+    },
+    {
+     "step": {
+      "note": "Falkland Islands (Malvinas): Natural Earth admin-0",
+      "holder": "british-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "geojson": "ne-countries",
+       "where": {
+        "ADMIN": "Falkland Islands"
+       }
+      },
+      "label": {
+       "en": "Falkland Islands (Malvinas) (UK-administered; claimed by Argentina)",
+       "zh": "福克兰群岛（马尔维纳斯群岛）（英国管辖；阿根廷主张主权）"
+      }
+     }
+    },
+    {
+     "step": {
+      "note": "Dominion of Canada: OHM relation 2831017 (1867-07-01 to 1870-07-15)",
+      "holder": "canada",
+      "src": [
+       "G5"
+      ],
+      "from": {
+       "ohm": 2831017
+      },
+      "label": {
+       "en": "Dominion of Canada (Ontario, Quebec, Nova Scotia, New Brunswick)",
+       "zh": "加拿大自治领（安大略、魁北克、新斯科舍、新不伦瑞克）"
+      }
+     }
+    },
+    {
+     "step": {
+      "note": "United States incl. Alaska (transferred at Sitka 1867-10-18): OHM relation 2874795 (Newberry) minus land not yet ceded by treaty (Royce, lower 48 only, grown 12 km) and the parts in the Great Lakes",
+      "holder": "united-states",
+      "src": [
+       "G5",
+       "G6",
+       "G7"
+      ],
+      "from": {
+       "difference": [
+        {
+         "ohm": 2874795
+        },
+        {
+         "union": [
+          {
+           "geojson": "royce-uncessed",
+           "where": {
+            "frame": "K11"
+           }
+          },
+          {
+           "geojson": "ne-lakes",
+           "where": {
+            "name": [
+             "Lake Superior",
+             "Lake Michigan",
+             "Lake Huron",
+             "Lake Erie",
+             "Lake Ontario",
+             "Lake of the Woods",
+             "Lake Champlain"
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      "label": {
+       "en": "United States, with Alaska from 18 October 1867 (land not yet ceded by Native nations under treaty is left uncoloured)",
+       "zh": "美国，1867 年 10 月 18 日起含阿拉斯加（尚未经条约由原住民割让的土地不上色）"
+      }
+     }
+    },
+    {
+     "holder": "mexico",
+     "names": [
+      "Second Mexican Empire"
+     ],
+     "label": {
+      "en": "Mexico (the republic restored in June 1867)",
+      "zh": "墨西哥（1867 年 6 月恢复共和）"
+     }
+    },
+    {
+     "holder": "guatemala",
+     "names": [
+      "Guatemala"
+     ]
+    },
+    {
+     "holder": "honduras",
+     "names": [
+      "Honduras"
+     ]
+    },
+    {
+     "holder": "el-salvador",
+     "names": [
+      "Republic of El Salvador"
+     ]
+    },
+    {
+     "holder": "nicaragua",
+     "names": [
+      "Republic of Nicaragua"
+     ]
+    },
+    {
+     "holder": "costa-rica",
+     "names": [
+      "Republic of Costa Rica"
+     ]
+    },
+    {
+     "step": {
+      "note": "Mosquito Reserve: OHM relation 2808118 (1860–1905)",
+      "holder": "mosquito-kingdom",
+      "src": [
+       "G5"
+      ],
+      "from": {
+       "ohm": 2808118
+      },
+      "label": {
+       "en": "Mosquito Reserve (Miskito self-government inside Nicaragua under the 1860 treaty)",
+       "zh": "米斯基托保留地（依 1860 年条约在尼加拉瓜境内自治）"
+      },
+      "certainty": "approximate"
+     }
+    },
+    {
+     "holder": "colombia",
+     "names": [
+      "Republic of Colombia"
+     ],
+     "label": {
+      "en": "United States of Colombia (today's Colombia and Panama)",
+      "zh": "哥伦比亚合众国（今哥伦比亚和巴拿马）"
+     }
+    },
+    {
+     "holder": "venezuela",
+     "names": [
+      "Venezuela"
+     ]
+    },
+    {
+     "holder": "ecuador",
+     "names": [
+      "Republic of Ecuador"
+     ]
+    },
+    {
+     "holder": "peru",
+     "names": [
+      "Republic of Peru"
+     ]
+    },
+    {
+     "holder": "bolivia",
+     "names": [
+      "Bolivia"
+     ]
+    },
+    {
+     "holder": "chile",
+     "names": [
+      "Republic of Chile"
+     ],
+     "label": {
+      "en": "Chile (Araucanía held by the Mapuche)",
+      "zh": "智利（阿劳卡尼亚由马普切人控制）"
+     }
+    },
+    {
+     "holder": "argentina",
+     "names": [
+      "Argentine Republic"
+     ],
+     "label": {
+      "en": "Argentina (the southern Pampas and Patagonia held by Indigenous peoples)",
+      "zh": "阿根廷（潘帕斯南部和巴塔哥尼亚由原住民控制）"
+     }
+    },
+    {
+     "holder": "paraguay",
+     "names": [
+      "Paraguay"
+     ],
+     "label": {
+      "en": "Paraguay (at war with Brazil, Argentina and Uruguay since 1864)",
+      "zh": "巴拉圭（1864 年起与巴西、阿根廷、乌拉圭交战）"
+     }
+    },
+    {
+     "holder": "uruguay",
+     "names": [
+      "Oriental Republic of Uruguay"
+     ]
+    },
+    {
+     "holder": "brazil",
+     "names": [
+      "Empire of Brazil"
+     ],
+     "label": {
+      "en": "Empire of Brazil (much of the interior held by Indigenous peoples)",
+      "zh": "巴西帝国（内陆大部分由原住民控制）"
+     }
+    },
+    {
+     "holder": "haiti",
+     "names": [
+      "Republic of Haiti"
+     ]
+    },
+    {
+     "holder": "dominican-republic",
+     "names": [
+      "Dominican Republic"
+     ]
+    },
+    {
+     "holder": "spanish-empire",
+     "names": [
+      "Spanish Empire"
+     ],
+     "label": {
+      "en": "Spanish Cuba and Puerto Rico",
+      "zh": "西属古巴和波多黎各"
+     }
+    },
+    {
+     "holder": "french-empire",
+     "names": [
+      "Second French Empire"
+     ],
+     "label": {
+      "en": "French Caribbean islands",
+      "zh": "法属加勒比岛屿"
+     }
+    },
+    {
+     "step": {
+      "note": "French Guiana: Natural Earth admin-0 France, the part containing Cayenne (today's borders: Dutch line 1891, Brazilian line 1900); interior extent approximate",
+      "holder": "french-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "parts": {
+        "geojson": "ne-countries",
+        "where": {
+         "ADMIN": "France"
+        }
+       },
+       "at": [
+        [
+         -53.0,
+         4.0
+        ]
+       ]
+      },
+      "label": {
+       "en": "French Guiana (coastal colony; interior held by Indigenous peoples and Maroon communities, extent approximate)",
+       "zh": "法属圭亚那（沿海殖民地；内陆由原住民和逃奴社区控制，范围为近似）"
+      }
+     }
+    },
+    {
+     "holder": "dutch-empire",
+     "names": [
+      "Netherlands Antilles"
+     ],
+     "label": {
+      "en": "Dutch colonies (Suriname, Curaçao and other islands)",
+      "zh": "荷兰殖民地（苏里南、库拉索等岛）"
+     }
+    },
+    {
+     "holder": "danish-empire",
+     "names": [
+      "Greenland"
+     ],
+     "label": {
+      "en": "Danish trading stations in west Greenland",
+      "zh": "丹麦在格陵兰西岸的贸易站"
+     }
+    },
+    {
+     "step": {
+      "note": "Danish West Indies (Danish 1733–1917): Natural Earth admin-0 United States Virgin Islands (same islands)",
+      "holder": "danish-empire",
+      "src": [
+       "G3"
+      ],
+      "from": {
+       "geojson": "ne-countries",
+       "where": {
+        "ADMIN": "United States Virgin Islands"
+       }
+      },
+      "label": {
+       "en": "Danish West Indies (St Thomas, St John, St Croix)",
+       "zh": "丹属西印度群岛（圣托马斯、圣约翰、圣克罗伊）"
+      }
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "North America 1867",
+     "center": [
+      -100,
+      48
+     ],
+     "zoom": 2.5,
+     "source": "C-K11-ohm"
+    },
+    {
+     "name": "South America 1867",
+     "center": [
+      -62,
+      -15
+     ],
+     "zoom": 2.5,
+     "source": "C-K11"
+    },
+    {
+     "name": "Shepherd: territorial expansion of the United States",
+     "center": [
+      -98,
+      40
+     ],
+     "zoom": 3,
+     "source": "shepherd-us"
+    }
+   ]
+  },
+  {
+   "id": "K12",
+   "t": "1890-01-01",
+   "method": "CShapes 2.0 polygons valid on 1890-01-01 by GW code; Natural Earth (public domain) for what CShapes leaves out: Falkland Islands, the small Caribbean islands (each given to its colonial power), Tacna–Arica (Chilean-administered 1883–1929; CShapes draws Tacna in Peru), cut with NE admin-1; OpenHistoricalMap (CC0) Mosquito Reserve over Nicaragua (source: Library of Congress map g4852m.ma001018); Cliopatria Greenland (coastal Danish colony).",
+   "cshapes": {
+    "date": "1890-01-01",
+    "holders": {
+     "2": "united-states",
+     "3": {
+      "holder": "united-states",
+      "label": {
+       "en": "Alaska (US district; much of the land held by Alaska Native peoples)",
+       "zh": "阿拉斯加（美国的行政区；大部分土地由阿拉斯加原住民控制）"
+      }
+     },
+     "6": {
+      "holder": "spanish-empire",
+      "label": {
+       "en": "Spanish Puerto Rico",
+       "zh": "西属波多黎各"
+      }
+     },
+     "20": {
+      "holder": "canada",
+      "label": {
+       "en": "Canada (the Arctic islands claimed from 1880)",
+       "zh": "加拿大（北极群岛 1880 年起宣称）"
+      }
+     },
+     "21": {
+      "holder": "newfoundland",
+      "label": {
+       "en": "Newfoundland and Labrador (British dominion)",
+       "zh": "纽芬兰与拉布拉多（英国的自治领）"
+      }
+     },
+     "31": "british-empire",
+     "40": {
+      "holder": "spanish-empire",
+      "label": {
+       "en": "Spanish Cuba",
+       "zh": "西属古巴"
+      }
+     },
+     "41": "haiti",
+     "42": "dominican-republic",
+     "51": "british-empire",
+     "52": "british-empire",
+     "53": "british-empire",
+     "65": "french-empire",
+     "66": "french-empire",
+     "70": "mexico",
+     "80": {
+      "holder": "british-empire",
+      "label": {
+       "en": "British Honduras (Guatemala claims it)",
+       "zh": "英属洪都拉斯（危地马拉主张其领土）"
+      }
+     },
+     "90": "guatemala",
+     "91": "honduras",
+     "92": "el-salvador",
+     "93": "nicaragua",
+     "94": "costa-rica",
+     "100": "colombia",
+     "101": "venezuela",
+     "110": {
+      "holder": "british-empire",
+      "label": {
+       "en": "British Guiana (Venezuela claims the land west of the Essequibo)",
+       "zh": "英属圭亚那（委内瑞拉主张埃塞奎博河以西）"
+      }
+     },
+     "115": "dutch-empire",
+     "120": "french-empire",
+     "130": "ecuador",
+     "135": "peru",
+     "140": "brazil",
+     "145": "bolivia",
+     "150": "paraguay",
+     "155": "chile",
+     "160": "argentina",
+     "165": "uruguay"
+    }
+   },
+   "steps": [
+    {
+     "note": "Natural Earth admin-0 Falkland Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Falkland Islands"
+      }
+     },
+     "label": {
+      "en": "Falkland Islands (Malvinas) (UK-administered; claimed by Argentina)",
+      "zh": "福克兰群岛（马尔维纳斯群岛）（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Tacna and Arica: CShapes 1886 draws Tacna in Peru; Chilean administration 1883–1929 (Treaty of Ancón): NE admin-1 Tacna (Peru) and Arica y Parinacota (Chile)",
+     "holder": "chile",
+     "label": {
+      "en": "Tacna and Arica (Chilean administration under the 1883 Treaty of Ancón; Tacna returned to Peru in 1929)",
+      "zh": "塔克纳和阿里卡（依 1883 年《安孔条约》由智利管辖；塔克纳 1929 年归还秘鲁）"
+     },
+     "src": [
+      "G2",
+      "G4"
+     ],
+     "from": {
+      "intersect": [
+       {
+        "cshapes": [
+         135,
+         155
+        ]
+       },
+       {
+        "union": [
+         {
+          "admin1": "Peru",
+          "names": [
+           "Tacna"
+          ]
+         },
+         {
+          "admin1": "Chile",
+          "names": [
+           "Arica y Parinacota"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "note": "Mosquito Reserve: OHM relation 2808118 (1860–1905)",
+     "holder": "mosquito-kingdom",
+     "label": {
+      "en": "Mosquito Reserve (Miskito self-government inside Nicaragua; annexed 1894)",
+      "zh": "米斯基托保留地（在尼加拉瓜境内自治；1894 年被并入）"
+     },
+     "src": [
+      "G5"
+     ],
+     "from": {
+      "ohm": 2808118
+     },
+     "certainty": "approximate"
+    },
+    {
+     "note": "Natural Earth admin-0 Bermuda (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Bermuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Cayman Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Cayman Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Turks and Caicos Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Turks and Caicos Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 British Virgin Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "British Virgin Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Anguilla (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Anguilla"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Montserrat (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Montserrat"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Antigua and Barbuda (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Antigua and Barbuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Kitts and Nevis (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Kitts and Nevis"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Dominica (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Dominica"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Lucia (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Lucia"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Vincent and the Grenadines (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Vincent and the Grenadines"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Grenada (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Grenada"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Aruba (not in CShapes)",
+     "holder": "dutch-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Aruba"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Curaçao (not in CShapes)",
+     "holder": "dutch-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Curaçao"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Sint Maarten (not in CShapes)",
+     "holder": "dutch-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Sint Maarten"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Martin (not in CShapes)",
+     "holder": "french-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Martin"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Barthelemy (not in CShapes)",
+     "holder": "french-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Barthelemy"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Pierre and Miquelon (not in CShapes)",
+     "holder": "french-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Pierre and Miquelon"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 United States Virgin Islands (not in CShapes)",
+     "holder": "danish-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "United States Virgin Islands"
+      }
+     },
+     "label": {
+      "en": "Danish West Indies",
+      "zh": "丹属西印度群岛"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "Latin America 1890",
+     "center": [
+      -70,
+      -5
+     ],
+     "zoom": 2.2,
+     "source": "C-K12"
+    },
+    {
+     "name": "Caribbean 1890",
+     "center": [
+      -72,
+      18
+     ],
+     "zoom": 4.3,
+     "source": "C-K12-ohm"
+    }
+   ],
+   "ohm": {
+    "date": "1890-01-01",
+    "relations": {
+     "2808118": "Mosquito Reserve"
+    }
+   },
+   "holders": [
+    {
+     "holder": "danish-empire",
+     "names": [
+      "Greenland"
+     ],
+     "label": {
+      "en": "Greenland (Danish colony)",
+      "zh": "格陵兰（丹麦殖民地）"
+     }
+    }
+   ]
+  },
+  {
+   "id": "K13",
+   "t": "1914-07-28",
+   "method": "CShapes 2.0 polygons valid on 1914-07-28 by GW code; Panama Canal Zone from OpenHistoricalMap (CC0; US relation, source Newberry); Natural Earth for Greenland (whole island), the Falklands, South Georgia, Guantánamo Bay and the small Caribbean islands; Tacna–Arica cut with NE admin-1 and given to Chile.",
+   "cshapes": {
+    "date": "1914-07-28",
+    "holders": {
+     "2": "united-states",
+     "3": {
+      "holder": "united-states",
+      "label": {
+       "en": "Alaska (US territory)",
+       "zh": "阿拉斯加（美国领地）"
+      }
+     },
+     "6": {
+      "holder": "united-states",
+      "label": {
+       "en": "Puerto Rico (US territory, not a state)",
+       "zh": "波多黎各（美国属地，非州）"
+      }
+     },
+     "20": "canada",
+     "21": {
+      "holder": "newfoundland",
+      "label": {
+       "en": "Newfoundland and Labrador (British dominion)",
+       "zh": "纽芬兰与拉布拉多（英国的自治领）"
+      }
+     },
+     "31": "british-empire",
+     "40": "cuba",
+     "41": "haiti",
+     "42": "dominican-republic",
+     "51": "british-empire",
+     "52": "british-empire",
+     "53": "british-empire",
+     "65": "french-empire",
+     "66": "french-empire",
+     "70": "mexico",
+     "80": {
+      "holder": "british-empire",
+      "label": {
+       "en": "British Honduras (Guatemala claims it)",
+       "zh": "英属洪都拉斯（危地马拉主张其领土）"
+      }
+     },
+     "90": "guatemala",
+     "91": "honduras",
+     "92": "el-salvador",
+     "93": {
+      "holder": "nicaragua",
+      "label": {
+       "en": "Nicaragua (US Marines stationed 1912–1933)",
+       "zh": "尼加拉瓜（1912—1933 年美国海军陆战队驻扎）"
+      }
+     },
+     "94": "costa-rica",
+     "100": "colombia",
+     "101": "venezuela",
+     "110": "british-empire",
+     "115": "dutch-empire",
+     "120": "french-empire",
+     "130": "ecuador",
+     "135": "peru",
+     "140": "brazil",
+     "145": "bolivia",
+     "150": "paraguay",
+     "155": "chile",
+     "160": "argentina",
+     "165": "uruguay",
+     "95": "panama"
+    }
+   },
+   "steps": [
+    {
+     "note": "Natural Earth admin-0 Greenland (not in CShapes)",
+     "holder": "danish-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Greenland"
+      }
+     },
+     "label": {
+      "en": "Greenland (Danish colony; whole island claimed 1921, upheld by the Permanent Court of International Justice 1933)",
+      "zh": "格陵兰（丹麦殖民地；1921 年宣布全岛主权，1933 年常设国际法院判定）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Falkland Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Falkland Islands"
+      }
+     },
+     "label": {
+      "en": "Falkland Islands (Malvinas) (UK-administered; claimed by Argentina)",
+      "zh": "福克兰群岛（马尔维纳斯群岛）（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 South Georgia and the Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "South Georgia and the Islands"
+      }
+     },
+     "label": {
+      "en": "South Georgia and the South Sandwich Islands (UK-administered; claimed by Argentina)",
+      "zh": "南乔治亚和南桑威奇群岛（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Tacna and Arica (Chilean administration to 1929): NE admin-1",
+     "holder": "chile",
+     "label": {
+      "en": "Tacna and Arica (Chilean administration under the 1883 Treaty of Ancón; Tacna returned to Peru in 1929)",
+      "zh": "塔克纳和阿里卡（依 1883 年《安孔条约》由智利管辖；塔克纳 1929 年归还秘鲁）"
+     },
+     "src": [
+      "G2",
+      "G4"
+     ],
+     "from": {
+      "intersect": [
+       {
+        "cshapes": [
+         135,
+         155
+        ]
+       },
+       {
+        "union": [
+         {
+          "admin1": "Peru",
+          "names": [
+           "Tacna"
+          ]
+         },
+         {
+          "admin1": "Chile",
+          "names": [
+           "Arica y Parinacota"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "note": "Panama Canal Zone: the canal-zone part of OHM United States relation 2873299 (source Newberry; the zone traced in OHM from the public-domain File:CanalZone.png; the 1935–1979 zone stands for 1942)",
+     "holder": "united-states",
+     "label": {
+      "en": "Panama Canal Zone (US-administered under the 1903 treaty)",
+      "zh": "巴拿马运河区（依 1903 年条约由美国管辖）"
+     },
+     "src": [
+      "G5"
+     ],
+     "from": {
+      "intersect": [
+       {
+        "ohm": 2873299
+       },
+       {
+        "bbox": [
+         -80.3,
+         8.6,
+         -79.2,
+         9.6
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 US Naval Base Guantanamo Bay (not in CShapes)",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "US Naval Base Guantanamo Bay"
+      }
+     },
+     "label": {
+      "en": "Guantánamo Bay (US naval base leased since 1903; Cuba demands its return)",
+      "zh": "关塔那摩湾（美国自 1903 年租用的海军基地；古巴要求归还）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Bermuda (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Bermuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Cayman Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Cayman Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Turks and Caicos Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Turks and Caicos Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 British Virgin Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "British Virgin Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Anguilla (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Anguilla"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Montserrat (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Montserrat"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Antigua and Barbuda (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Antigua and Barbuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Kitts and Nevis (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Kitts and Nevis"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Dominica (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Dominica"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Lucia (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Lucia"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Vincent and the Grenadines (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Vincent and the Grenadines"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Grenada (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Grenada"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Aruba (not in CShapes)",
+     "holder": "dutch-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Aruba"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Curaçao (not in CShapes)",
+     "holder": "dutch-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Curaçao"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Sint Maarten (not in CShapes)",
+     "holder": "dutch-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Sint Maarten"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Martin (not in CShapes)",
+     "holder": "french-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Martin"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Barthelemy (not in CShapes)",
+     "holder": "french-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Barthelemy"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Pierre and Miquelon (not in CShapes)",
+     "holder": "french-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Pierre and Miquelon"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 United States Virgin Islands (not in CShapes)",
+     "holder": "danish-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "United States Virgin Islands"
+      }
+     },
+     "label": {
+      "en": "Danish West Indies",
+      "zh": "丹属西印度群岛"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "Caribbean and Central America 1914",
+     "center": [
+      -78,
+      15
+     ],
+     "zoom": 3.8,
+     "source": "C-K13"
+    },
+    {
+     "name": "Panama Canal Zone 1914",
+     "center": [
+      -79.7,
+      9.1
+     ],
+     "zoom": 8,
+     "source": "C-K13-ohm"
+    }
+   ],
+   "ohm": {
+    "date": "1914-07-28",
+    "relations": {
+     "2873299": "United States"
+    }
+   }
+  },
+  {
+   "id": "K14",
+   "t": "1942-01-29",
+   "method": "CShapes 2.0 polygons valid on 1942-01-29 (first day of the Peru–Ecuador border of the Rio Protocol) by GW code; Inini given to France; Canal Zone from OpenHistoricalMap; Natural Earth for Greenland, Falklands, South Georgia, Guantánamo Bay and the small Caribbean islands.",
+   "cshapes": {
+    "date": "1942-01-29",
+    "holders": {
+     "2": "united-states",
+     "3": {
+      "holder": "united-states",
+      "label": {
+       "en": "Alaska (US territory)",
+       "zh": "阿拉斯加（美国领地）"
+      }
+     },
+     "6": {
+      "holder": "united-states",
+      "label": {
+       "en": "Puerto Rico (US territory, not a state)",
+       "zh": "波多黎各（美国属地，非州）"
+      }
+     },
+     "20": "canada",
+     "21": {
+      "holder": "newfoundland",
+      "label": {
+       "en": "Newfoundland and Labrador (British dominion)",
+       "zh": "纽芬兰与拉布拉多（英国的自治领）"
+      }
+     },
+     "31": "british-empire",
+     "40": "cuba",
+     "41": "haiti",
+     "42": "dominican-republic",
+     "51": "british-empire",
+     "52": "british-empire",
+     "53": "british-empire",
+     "65": "french-empire",
+     "66": "french-empire",
+     "70": "mexico",
+     "80": {
+      "holder": "british-empire",
+      "label": {
+       "en": "British Honduras (Guatemala claims it)",
+       "zh": "英属洪都拉斯（危地马拉主张其领土）"
+      }
+     },
+     "90": "guatemala",
+     "91": "honduras",
+     "92": "el-salvador",
+     "93": "nicaragua",
+     "94": "costa-rica",
+     "100": "colombia",
+     "101": "venezuela",
+     "110": "british-empire",
+     "115": "dutch-empire",
+     "120": "french-empire",
+     "130": "ecuador",
+     "135": "peru",
+     "140": "brazil",
+     "145": "bolivia",
+     "150": "paraguay",
+     "155": "chile",
+     "160": "argentina",
+     "165": "uruguay",
+     "95": "panama",
+     "1201": "french-empire"
+    }
+   },
+   "steps": [
+    {
+     "note": "Natural Earth admin-0 Greenland (not in CShapes)",
+     "holder": "danish-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Greenland"
+      }
+     },
+     "label": {
+      "en": "Greenland (Danish colony; under US protection from April 1941)",
+      "zh": "格陵兰（丹麦殖民地；1941 年 4 月起由美国保护）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Falkland Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Falkland Islands"
+      }
+     },
+     "label": {
+      "en": "Falkland Islands (Malvinas) (UK-administered; claimed by Argentina)",
+      "zh": "福克兰群岛（马尔维纳斯群岛）（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 South Georgia and the Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "South Georgia and the Islands"
+      }
+     },
+     "label": {
+      "en": "South Georgia and the South Sandwich Islands (UK-administered; claimed by Argentina)",
+      "zh": "南乔治亚和南桑威奇群岛（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Panama Canal Zone: the canal-zone part of OHM United States relation 2815541 (source Newberry; the zone traced in OHM from the public-domain File:CanalZone.png; the 1935–1979 zone stands for 1942)",
+     "holder": "united-states",
+     "label": {
+      "en": "Panama Canal Zone (US-administered under the 1903 treaty)",
+      "zh": "巴拿马运河区（依 1903 年条约由美国管辖）"
+     },
+     "src": [
+      "G5"
+     ],
+     "from": {
+      "intersect": [
+       {
+        "ohm": 2815541
+       },
+       {
+        "bbox": [
+         -80.3,
+         8.6,
+         -79.2,
+         9.6
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 US Naval Base Guantanamo Bay (not in CShapes)",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "US Naval Base Guantanamo Bay"
+      }
+     },
+     "label": {
+      "en": "Guantánamo Bay (US naval base leased since 1903; Cuba demands its return)",
+      "zh": "关塔那摩湾（美国自 1903 年租用的海军基地；古巴要求归还）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Bermuda (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Bermuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Cayman Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Cayman Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Turks and Caicos Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Turks and Caicos Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 British Virgin Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "British Virgin Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Anguilla (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Anguilla"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Montserrat (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Montserrat"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Antigua and Barbuda (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Antigua and Barbuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Kitts and Nevis (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Kitts and Nevis"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Dominica (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Dominica"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Lucia (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Lucia"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Vincent and the Grenadines (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Vincent and the Grenadines"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Grenada (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Grenada"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Aruba (not in CShapes)",
+     "holder": "dutch-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Aruba"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Curaçao (not in CShapes)",
+     "holder": "dutch-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Curaçao"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Sint Maarten (not in CShapes)",
+     "holder": "dutch-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Sint Maarten"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Martin (not in CShapes)",
+     "holder": "french-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Martin"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Barthelemy (not in CShapes)",
+     "holder": "french-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Barthelemy"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Pierre and Miquelon (not in CShapes)",
+     "holder": "french-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Pierre and Miquelon"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 United States Virgin Islands (not in CShapes)",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "United States Virgin Islands"
+      }
+     },
+     "label": {
+      "en": "US Virgin Islands (bought from Denmark 1917)",
+      "zh": "美属维尔京群岛（1917 年从丹麦购得）"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "South America 1942",
+     "center": [
+      -65,
+      -15
+     ],
+     "zoom": 2.5,
+     "source": "C-K14"
+    }
+   ],
+   "ohm": {
+    "date": "1942-01-29",
+    "relations": {
+     "2815541": "United States"
+    }
+   }
+  },
+  {
+   "id": "K15",
+   "t": "1966-11-30",
+   "method": "CShapes 2.0 polygons valid on 1966-11-30 (Barbados independence) by GW code; Canal Zone from OpenHistoricalMap; Natural Earth for Greenland, Falklands, South Georgia, Guantánamo Bay and the small Caribbean islands.",
+   "cshapes": {
+    "date": "1966-11-30",
+    "holders": {
+     "2": "united-states",
+     "6": {
+      "holder": "united-states",
+      "label": {
+       "en": "Puerto Rico (US territory, not a state)",
+       "zh": "波多黎各（美国属地，非州）"
+      }
+     },
+     "20": "canada",
+     "31": "british-empire",
+     "40": "cuba",
+     "41": "haiti",
+     "42": "dominican-republic",
+     "51": "jamaica",
+     "52": "trinidad-and-tobago",
+     "53": "barbados",
+     "65": "france",
+     "66": "france",
+     "70": "mexico",
+     "80": {
+      "holder": "british-empire",
+      "label": {
+       "en": "British Honduras (Guatemala claims it)",
+       "zh": "英属洪都拉斯（危地马拉主张其领土）"
+      }
+     },
+     "90": "guatemala",
+     "91": "honduras",
+     "92": "el-salvador",
+     "93": "nicaragua",
+     "94": "costa-rica",
+     "100": "colombia",
+     "101": "venezuela",
+     "110": {
+      "holder": "guyana",
+      "label": {
+       "en": "Guyana (Venezuela claims the land west of the Essequibo)",
+       "zh": "圭亚那（委内瑞拉主张埃塞奎博河以西）"
+      }
+     },
+     "115": {
+      "holder": "netherlands",
+      "label": {
+       "en": "Suriname (self-governing country in the Kingdom of the Netherlands from 1954)",
+       "zh": "苏里南（1954 年起为荷兰王国内的自治国）"
+      }
+     },
+     "120": "france",
+     "130": "ecuador",
+     "135": "peru",
+     "140": "brazil",
+     "145": "bolivia",
+     "150": "paraguay",
+     "155": "chile",
+     "160": "argentina",
+     "165": "uruguay",
+     "95": "panama"
+    }
+   },
+   "steps": [
+    {
+     "note": "Natural Earth admin-0 Greenland (not in CShapes)",
+     "holder": "denmark",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Greenland"
+      }
+     },
+     "label": {
+      "en": "Greenland (part of the Danish realm since 1953)",
+      "zh": "格陵兰（1953 年起为丹麦王国的一部分）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Falkland Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Falkland Islands"
+      }
+     },
+     "label": {
+      "en": "Falkland Islands (Malvinas) (UK-administered; claimed by Argentina)",
+      "zh": "福克兰群岛（马尔维纳斯群岛）（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 South Georgia and the Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "South Georgia and the Islands"
+      }
+     },
+     "label": {
+      "en": "South Georgia and the South Sandwich Islands (UK-administered; claimed by Argentina)",
+      "zh": "南乔治亚和南桑威奇群岛（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Panama Canal Zone: the canal-zone part of OHM United States relation 2815541 (source Newberry; the zone traced in OHM from the public-domain File:CanalZone.png; the 1935–1979 zone stands for 1942)",
+     "holder": "united-states",
+     "label": {
+      "en": "Panama Canal Zone (US-administered under the 1903 treaty)",
+      "zh": "巴拿马运河区（依 1903 年条约由美国管辖）"
+     },
+     "src": [
+      "G5"
+     ],
+     "from": {
+      "intersect": [
+       {
+        "ohm": 2815541
+       },
+       {
+        "bbox": [
+         -80.3,
+         8.6,
+         -79.2,
+         9.6
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 US Naval Base Guantanamo Bay (not in CShapes)",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "US Naval Base Guantanamo Bay"
+      }
+     },
+     "label": {
+      "en": "Guantánamo Bay (US naval base leased since 1903; Cuba demands its return)",
+      "zh": "关塔那摩湾（美国自 1903 年租用的海军基地；古巴要求归还）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Bermuda (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Bermuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Cayman Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Cayman Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Turks and Caicos Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Turks and Caicos Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 British Virgin Islands (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "British Virgin Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Anguilla (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Anguilla"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Montserrat (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Montserrat"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Antigua and Barbuda (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Antigua and Barbuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Kitts and Nevis (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Kitts and Nevis"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Dominica (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Dominica"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Lucia (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Lucia"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Vincent and the Grenadines (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Vincent and the Grenadines"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Grenada (not in CShapes)",
+     "holder": "british-empire",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Grenada"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Aruba (not in CShapes)",
+     "holder": "netherlands",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Aruba"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Curaçao (not in CShapes)",
+     "holder": "netherlands",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Curaçao"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Sint Maarten (not in CShapes)",
+     "holder": "netherlands",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Sint Maarten"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Martin (not in CShapes)",
+     "holder": "france",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Martin"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Barthelemy (not in CShapes)",
+     "holder": "france",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Barthelemy"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Pierre and Miquelon (not in CShapes)",
+     "holder": "france",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Pierre and Miquelon"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 United States Virgin Islands (not in CShapes)",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "United States Virgin Islands"
+      }
+     },
+     "label": {
+      "en": "US Virgin Islands (US territory)",
+      "zh": "美属维尔京群岛（美国属地）"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "Caribbean 1966",
+     "center": [
+      -70,
+      15
+     ],
+     "zoom": 4,
+     "source": "C-K15"
+    }
+   ],
+   "ohm": {
+    "date": "1966-11-30",
+    "relations": {
+     "2815541": "United States"
+    }
+   }
+  },
+  {
+   "id": "K16",
+   "t": "1983-09-19",
+   "method": "CShapes 2.0 polygons valid on 1983-09-19 (Saint Kitts and Nevis independence) by GW code; Natural Earth for the six small island states CShapes leaves out, Greenland, Falklands, South Georgia, Guantánamo Bay and the remaining dependencies.",
+   "cshapes": {
+    "date": "1983-09-19",
+    "holders": {
+     "2": "united-states",
+     "6": {
+      "holder": "united-states",
+      "label": {
+       "en": "Puerto Rico (US territory, not a state)",
+       "zh": "波多黎各（美国属地，非州）"
+      }
+     },
+     "20": "canada",
+     "31": "bahamas",
+     "40": "cuba",
+     "41": "haiti",
+     "42": "dominican-republic",
+     "51": "jamaica",
+     "52": "trinidad-and-tobago",
+     "53": "barbados",
+     "65": "france",
+     "66": "france",
+     "70": "mexico",
+     "80": {
+      "holder": "belize",
+      "label": {
+       "en": "Belize (independent 1981; Guatemala claims part or all of it)",
+       "zh": "伯利兹（1981 年独立；危地马拉主张其部分或全部领土）"
+      }
+     },
+     "90": "guatemala",
+     "91": "honduras",
+     "92": "el-salvador",
+     "93": "nicaragua",
+     "94": "costa-rica",
+     "100": "colombia",
+     "101": "venezuela",
+     "110": {
+      "holder": "guyana",
+      "label": {
+       "en": "Guyana (Venezuela claims the land west of the Essequibo)",
+       "zh": "圭亚那（委内瑞拉主张埃塞奎博河以西）"
+      }
+     },
+     "115": "suriname",
+     "120": "france",
+     "130": "ecuador",
+     "135": "peru",
+     "140": "brazil",
+     "145": "bolivia",
+     "150": "paraguay",
+     "155": "chile",
+     "160": "argentina",
+     "165": "uruguay",
+     "95": {
+      "holder": "panama",
+      "label": {
+       "en": "Panama (the former Canal Zone returned 1979; the US ran the canal until 31 December 1999)",
+       "zh": "巴拿马（运河区 1979 年归还；美国管理运河至 1999 年 12 月 31 日）"
+      }
+     }
+    }
+   },
+   "steps": [
+    {
+     "note": "Natural Earth admin-0 Greenland (not in CShapes)",
+     "holder": "denmark",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Greenland"
+      }
+     },
+     "label": {
+      "en": "Greenland (self-governing within the Danish realm since 1979)",
+      "zh": "格陵兰（1979 年起在丹麦王国内自治）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Falkland Islands (not in CShapes)",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Falkland Islands"
+      }
+     },
+     "label": {
+      "en": "Falkland Islands (Malvinas) (UK-administered; claimed by Argentina)",
+      "zh": "福克兰群岛（马尔维纳斯群岛）（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 South Georgia and the Islands (not in CShapes)",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "South Georgia and the Islands"
+      }
+     },
+     "label": {
+      "en": "South Georgia and the South Sandwich Islands (UK-administered; claimed by Argentina)",
+      "zh": "南乔治亚和南桑威奇群岛（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 US Naval Base Guantanamo Bay (not in CShapes)",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "US Naval Base Guantanamo Bay"
+      }
+     },
+     "label": {
+      "en": "Guantánamo Bay (US naval base leased since 1903; Cuba demands its return)",
+      "zh": "关塔那摩湾（美国自 1903 年租用的海军基地；古巴要求归还）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Bermuda (not in CShapes)",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Bermuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Cayman Islands (not in CShapes)",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Cayman Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Turks and Caicos Islands (not in CShapes)",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Turks and Caicos Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 British Virgin Islands (not in CShapes)",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "British Virgin Islands"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Anguilla (not in CShapes)",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Anguilla"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Montserrat (not in CShapes)",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Montserrat"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Antigua and Barbuda (not in CShapes)",
+     "holder": "antigua-and-barbuda",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Antigua and Barbuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Kitts and Nevis (not in CShapes)",
+     "holder": "saint-kitts-and-nevis",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Kitts and Nevis"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Dominica (not in CShapes)",
+     "holder": "dominica",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Dominica"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Lucia (not in CShapes)",
+     "holder": "saint-lucia",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Lucia"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Vincent and the Grenadines (not in CShapes)",
+     "holder": "saint-vincent-and-the-grenadines",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Vincent and the Grenadines"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Grenada (not in CShapes)",
+     "holder": "grenada",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Grenada"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Aruba (not in CShapes)",
+     "holder": "netherlands",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Aruba"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Curaçao (not in CShapes)",
+     "holder": "netherlands",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Curaçao"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Sint Maarten (not in CShapes)",
+     "holder": "netherlands",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Sint Maarten"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Martin (not in CShapes)",
+     "holder": "france",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Martin"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Barthelemy (not in CShapes)",
+     "holder": "france",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Barthelemy"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Pierre and Miquelon (not in CShapes)",
+     "holder": "france",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Pierre and Miquelon"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 United States Virgin Islands (not in CShapes)",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "United States Virgin Islands"
+      }
+     },
+     "label": {
+      "en": "US Virgin Islands (US territory)",
+      "zh": "美属维尔京群岛（美国属地）"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "Caribbean 1983",
+     "center": [
+      -70,
+      15
+     ],
+     "zoom": 4,
+     "source": "C-K16"
+    }
+   ]
+  },
+  {
+   "id": "K17",
+   "t": "2025-12-31",
+   "method": "Natural Earth 5.1.2 admin-0 (de facto boundaries, public domain): every sovereign state and dependency in the Americas, each mapped to a holder; dependencies to their sovereign (France, Netherlands, United Kingdom, United States, Denmark). Colour = actual control on 2025-12-31; the labels state the claims (decision 7); the claim areas are hatched layers. No georeferencing.",
+   "steps": [
+    {
+     "note": "Natural Earth admin-0 Chile",
+     "holder": "chile",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Chile"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Bolivia",
+     "holder": "bolivia",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Bolivia"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Peru",
+     "holder": "peru",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Peru"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Argentina",
+     "holder": "argentina",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Argentina"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Suriname",
+     "holder": "suriname",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Suriname"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Costa Rica",
+     "holder": "costa-rica",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Costa Rica"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Nicaragua",
+     "holder": "nicaragua",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Nicaragua"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Brazil",
+     "holder": "brazil",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Brazil"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Uruguay",
+     "holder": "uruguay",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Uruguay"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Haiti",
+     "holder": "haiti",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Haiti"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Dominican Republic",
+     "holder": "dominican-republic",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Dominican Republic"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 El Salvador",
+     "holder": "el-salvador",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "El Salvador"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Guatemala",
+     "holder": "guatemala",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Guatemala"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Cuba",
+     "holder": "cuba",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Cuba"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Honduras",
+     "holder": "honduras",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Honduras"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Ecuador",
+     "holder": "ecuador",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Ecuador"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Colombia",
+     "holder": "colombia",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Colombia"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Paraguay",
+     "holder": "paraguay",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Paraguay"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 United States of America",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "United States of America"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Canada",
+     "holder": "canada",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Canada"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Mexico",
+     "holder": "mexico",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Mexico"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Panama",
+     "holder": "panama",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Panama"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Venezuela",
+     "holder": "venezuela",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Venezuela"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 The Bahamas",
+     "holder": "bahamas",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "The Bahamas"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Trinidad and Tobago",
+     "holder": "trinidad-and-tobago",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Trinidad and Tobago"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Grenada",
+     "holder": "grenada",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Grenada"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Vincent and the Grenadines",
+     "holder": "saint-vincent-and-the-grenadines",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Vincent and the Grenadines"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Barbados",
+     "holder": "barbados",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Barbados"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Lucia",
+     "holder": "saint-lucia",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Lucia"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Dominica",
+     "holder": "dominica",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Dominica"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Antigua and Barbuda",
+     "holder": "antigua-and-barbuda",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Antigua and Barbuda"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Kitts and Nevis",
+     "holder": "saint-kitts-and-nevis",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Kitts and Nevis"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Jamaica",
+     "holder": "jamaica",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Jamaica"
+      }
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Guyana (incl. the area west of the Essequibo it administers)",
+     "holder": "guyana",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Guyana"
+      }
+     },
+     "label": {
+      "en": "Guyana (Venezuela claims the land west of the Essequibo)",
+      "zh": "圭亚那（委内瑞拉主张埃塞奎博河以西）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Belize",
+     "holder": "belize",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Belize"
+      }
+     },
+     "label": {
+      "en": "Belize (Guatemala claims part or all of it; case before the International Court of Justice)",
+      "zh": "伯利兹（危地马拉主张其部分或全部领土；案件在国际法院审理）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 US Naval Base Guantanamo Bay",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "US Naval Base Guantanamo Bay"
+      }
+     },
+     "label": {
+      "en": "Guantánamo Bay (US naval base leased since 1903; Cuba demands its return)",
+      "zh": "关塔那摩湾（美国自 1903 年租用的海军基地；古巴要求归还）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Puerto Rico",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Puerto Rico"
+      }
+     },
+     "label": {
+      "en": "Puerto Rico (US territory, not a state)",
+      "zh": "波多黎各（美国属地，非州）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 United States Virgin Islands",
+     "holder": "united-states",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "United States Virgin Islands"
+      }
+     },
+     "label": {
+      "en": "US Virgin Islands (US territory)",
+      "zh": "美属维尔京群岛（美国属地）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Greenland",
+     "holder": "denmark",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Greenland"
+      }
+     },
+     "label": {
+      "en": "Greenland (self-governing territory in the Kingdom of Denmark; self-government act 2009)",
+      "zh": "格陵兰（丹麦王国内的自治领土；2009 年自治法）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Falkland Islands",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Falkland Islands"
+      }
+     },
+     "label": {
+      "en": "Falkland Islands (Malvinas) (UK-administered; claimed by Argentina)",
+      "zh": "福克兰群岛（马尔维纳斯群岛）（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 South Georgia and the Islands",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "South Georgia and the Islands"
+      }
+     },
+     "label": {
+      "en": "South Georgia and the South Sandwich Islands (UK-administered; claimed by Argentina)",
+      "zh": "南乔治亚和南桑威奇群岛（英国管辖；阿根廷主张主权）"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Bermuda",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Bermuda"
+      }
+     },
+     "label": {
+      "en": "British overseas territory",
+      "zh": "英国海外领土"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Cayman Islands",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Cayman Islands"
+      }
+     },
+     "label": {
+      "en": "British overseas territory",
+      "zh": "英国海外领土"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Turks and Caicos Islands",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Turks and Caicos Islands"
+      }
+     },
+     "label": {
+      "en": "British overseas territory",
+      "zh": "英国海外领土"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 British Virgin Islands",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "British Virgin Islands"
+      }
+     },
+     "label": {
+      "en": "British overseas territory",
+      "zh": "英国海外领土"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Anguilla",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Anguilla"
+      }
+     },
+     "label": {
+      "en": "British overseas territory",
+      "zh": "英国海外领土"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Montserrat",
+     "holder": "united-kingdom",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Montserrat"
+      }
+     },
+     "label": {
+      "en": "British overseas territory",
+      "zh": "英国海外领土"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Aruba",
+     "holder": "netherlands",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Aruba"
+      }
+     },
+     "label": {
+      "en": "Country within the Kingdom of the Netherlands",
+      "zh": "荷兰王国的组成国"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Curaçao",
+     "holder": "netherlands",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Curaçao"
+      }
+     },
+     "label": {
+      "en": "Country within the Kingdom of the Netherlands",
+      "zh": "荷兰王国的组成国"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Sint Maarten",
+     "holder": "netherlands",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Sint Maarten"
+      }
+     },
+     "label": {
+      "en": "Country within the Kingdom of the Netherlands",
+      "zh": "荷兰王国的组成国"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Martin",
+     "holder": "france",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Martin"
+      }
+     },
+     "label": {
+      "en": "French overseas collectivity",
+      "zh": "法国海外集体"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Barthelemy",
+     "holder": "france",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Barthelemy"
+      }
+     },
+     "label": {
+      "en": "French overseas collectivity",
+      "zh": "法国海外集体"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 Saint Pierre and Miquelon",
+     "holder": "france",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "geojson": "ne-countries",
+      "where": {
+       "ADMIN": "Saint Pierre and Miquelon"
+      }
+     },
+     "label": {
+      "en": "French overseas collectivity",
+      "zh": "法国海外集体"
+     }
+    },
+    {
+     "note": "Natural Earth admin-0 France, parts at [[-53.0, 4.0], [-61.7, 16.15], [-61.45, 16.3], [-61.0, 14.65]]",
+     "holder": "france",
+     "src": [
+      "G3"
+     ],
+     "from": {
+      "parts": {
+       "geojson": "ne-countries",
+       "where": {
+        "ADMIN": "France"
+       }
+      },
+      "at": [
+       [
+        -53.0,
+        4.0
+       ],
+       [
+        -61.7,
+        16.15
+       ],
+       [
+        -61.45,
+        16.3
+       ],
+       [
+        -61.0,
+        14.65
+       ]
+      ]
+     },
+     "label": {
+      "en": "French Guiana, Guadeloupe and Martinique (overseas departments of France)",
+      "zh": "法属圭亚那、瓜德罗普和马提尼克（法国海外省）"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "name": "The Americas today",
+     "center": [
+      -80,
+      12
+     ],
+     "zoom": 1.8,
+     "source": "C-K17-ne"
+    },
+    {
+     "name": "Caribbean today",
+     "center": [
+      -70,
+      15
+     ],
+     "zoom": 4,
+     "source": "C-K17-ne"
+    }
+   ]
+  }
+ ],
+ "overlapDecisions": {
+  "K4 spanish-empire inca": "Vilcabamba drawn over the Spanish record: the Neo-Inca state held it until 1572 (inca painted later)",
+  "K4 spanish-empire itza": "Petén drawn as Itza: independent until the Spanish conquest of Nojpetén in 1697 (itza painted later)",
+  "K5 spanish-empire itza": "as K4: Itza independent until 1697",
+  "K6 spanish-empire british-empire": "Belize coast drawn British: English logwood cutters held it, Spain claimed it (british painted later)",
+  "K7 spanish-empire jesuit-reductions": "the missions drawn over both crowns' records (jesuit-reductions painted later; expelled 1767–1768)",
+  "K7 spanish-empire british-empire": "Belize and the Mosquito Coast drawn British, the actual holder; Spain claimed them",
+  "K7 portuguese-empire jesuit-reductions": "as K7 spanish-empire jesuit-reductions",
+  "K7 british-empire haudenosaunee": "Haudenosaunee land drawn over the British record (haudenosaunee painted later): the Proclamation of 1763 reserved it",
+  "K10 british-empire mosquito-kingdom": "the Miskito Kingdom drawn over the British record (mosquito-kingdom painted later): a British protectorate with its own king",
+  "K8 spanish-empire british-empire": "Belize drawn British (1783 Treaty of Versailles allowed British logwood cutting there); Spain kept sovereignty; the Mosquito Coast (British protectorate) is in the British record"
+ }
+}

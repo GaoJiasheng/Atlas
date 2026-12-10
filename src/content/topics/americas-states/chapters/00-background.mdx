@@ -1,32 +1,115 @@
 ---
-# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
-# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
-# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
 id: background
 order: 0
 kind: background
-title: { en: "Background", zh: "背景" }
+title: { en: "Background: two continents and their first peoples", zh: "背景：两块大陆和最早的居民" }
 sensitive: false
 state:
-  camera: { center: [20, 25], zoom: 1.6 }
-  layers: [base, control]
+  time: "-0500"
+  camera: { center: [-80, 12], zoom: 1.7 }
+  layers: [base, control, movements, battles, sites]
+  highlight: [site-monte-verde, site-guila-naquitz]
+  index: [site-white-sands, site-monte-verde, site-guila-naquitz]
   summary:
-    en: "One sentence: what a reader needs to know before chapter 01."
-    zh: "一句话：读第 01 章之前需要知道什么。"
-  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
+    en: "People lived in the Americas at least 14,500 years ago. Over thousands of years they farmed maize, potatoes and cassava, and built villages, cities and states. By 500 BCE the map shows the first two: the Olmec and the Zapotec."
+    zh: "至少 14,500 年前，美洲已经有人居住。几千年里，人们种出了玉米、马铃薯和木薯，建起村落、城市和国家。到公元前 500 年，地图上出现了最早的两个：奥尔梅克和萨波特克。"
   note:
-    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
-    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+    en: "This topic follows the peoples, colonies and states of North, Central and South America and the Caribbean from about 500 BCE to 31 December 2025, and tries to see each change from all sides, including the Indigenous peoples and the enslaved. Colours on the map show who actually controlled an area at that date, not who claimed it or had the right to it. Borders before about 1800, and those of Indigenous states, are known only roughly and are drawn dashed. Land left blank is not empty: it is home to peoples the datasets do not draw, and the text names them. For the United States from 1783 to 1867, land not yet given up by treaty is left blank. Where places are disputed, the colour follows who runs them and the label says who claims them. Dates are shown as years. Numbers are rounded and each has a source; where sources disagree, a range is given with a source for each end. Words one side used, such as 'discovery' or 'conquest of the desert', are explained in the text and the glossary."
+    zh: "本主题讲北美、中美、南美和加勒比的民族、殖民地与国家，从约公元前 500 年一直讲到 2025 年 12 月 31 日，尽量从各方去看每一次变化，包括原住民和被奴役的人。地图上的颜色表示某一时刻一个地方实际由谁控制，不表示谁宣称拥有、谁有权拥有。约 1800 年以前的边界，以及原住民国家的边界，只知道大致走向，画成虚线。地图上留白的地方并不是空地，那里住着数据集没有画出的民族，正文会写出他们的名字。1783 至 1867 年的美国，还没有通过条约割让的土地留白。有争议的地方，颜色按实际管辖，标注写明谁主张主权。日期只显示年份。数字取整，每个数字都有来源；来源不一致时列出区间，两端各注来源。某一方的说法，例如“发现”“荒漠征服”，正文和名词表会说明是谁的说法。"
+  beats:
+    - t: "-0500"
+      camera: { center: [-80, 12], zoom: 1.7 }
+      caption:
+        en: "Two continents run from the Arctic to Cape Horn, joined by a narrow isthmus, with the islands of the Caribbean between them."
+        zh: "两块大陆从北极一直伸到合恩角，中间由一条狭窄的地峡相连，加勒比海的岛屿散布在两者之间。"
+    - t: "-0500"
+      camera: { center: [-90, -6], zoom: 2.2 }
+      highlight: [site-white-sands, site-monte-verde]
+      caption:
+        en: "Two of the oldest traces of people: footprints at White Sands in New Mexico, perhaps 23,000 years old, and a camp at Monte Verde in southern Chile, about 14,500 years old."
+        zh: "两处最古老的人类痕迹：新墨西哥州白沙的脚印，可能有 23,000 年；智利南部蒙特韦尔德的营地，约有 14,500 年。"
+    - t: "-0500"
+      camera: { center: [-96.4, 17.3], zoom: 6.0 }
+      highlight: [site-guila-naquitz]
+      caption:
+        en: "Guilá Naquitz, a small cave in the valley of Oaxaca, where some of the oldest farmed squash and maize cobs were found."
+        zh: "瓦哈卡谷地的小洞穴圭拉那奎兹，这里出土了一些最古老的栽培南瓜和玉米棒子。"
+    - t: "-0500"
+      camera: { center: [-95, 17.5], zoom: 5.0 }
+      highlight: [olmec, zapotec]
+      caption:
+        en: "500 BCE: the first coloured areas are the Olmec lands on the Gulf coast and the Zapotec valley of Oaxaca. Everywhere else, many other peoples live in villages and camps the data do not draw."
+        zh: "公元前 500 年：地图上最早的两块颜色，是墨西哥湾沿岸的奥尔梅克人和瓦哈卡谷地的萨波特克人。其他地方住着许多别的民族，他们的村落和营地数据里没有画出来。"
 ---
 
 <Lang en>
 
-The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+This topic begins long before any state appears on the map. The Americas are two continents, from the Arctic to Cape Horn, joined by a narrow isthmus. People were living as far south as Monte Verde in Chile at least <Num s="S1">14,500</Num> years ago, and footprints at White Sands in New Mexico may be <Num s="S2">23,000</Num> to <Num s="S2">21,000</Num> years old. Their ancestors came from north-east Asia.
+
+Over thousands of years the <Term id="indigenous-peoples">Indigenous peoples</Term> of the Americas tamed wild plants. Maize was bred from a wild grass in southern Mexico about <Num s="S3">9,000</Num> years ago; potatoes and quinoa came from the Andes, cassava from the lowlands of South America, and cacao, tomatoes and chillies from other regions. After 1492 these crops spread around the world in what is called the <Term id="columbian-exchange">Columbian Exchange</Term>.
+
+By 1492 perhaps <Num s="S4">60 million</Num> people lived in the Americas, speaking hundreds of languages. Some lived in cities and empires, in <Term id="mesoamerica">Mesoamerica</Term> and the Andes; many more lived in farming villages, or hunted, fished and gathered, from the Arctic to Tierra del Fuego.
+
+The map can draw only a few of them. Datasets give dated borders for some states with a centre and a territory, such as the Olmec, the Maya cities, the Mexica and the Incas, and later the Haudenosaunee and the Comanche. Most peoples, the Lakota and Cherokee, the Guaraní and Mapuche, the Inuit and hundreds more, are not drawn as coloured areas; their names appear in the text and on the map as places. Blank land on this map is never empty land. Chapter 01 starts with the first cities, from about 1200 BCE; how European states reached the Atlantic and competed across it is told in <TopicLink slug="europe-states" ch="ocean-empires">Europe: How the Map Changed</TopicLink>.
+
+<More title={{ en: "When and how did people reach the Americas?", zh: "人是什么时候、怎样来到美洲的？" }}>
+
+For a long time archaeologists thought the first people walked from Siberia to Alaska across a land bridge, Beringia, which was dry land while sea levels were low in the last Ice Age, and then moved south through a gap that opened between the ice sheets near the end of the Ice Age. Older sites have changed that picture. The camp at Monte Verde in Chile, about <Num s="S1">14,500</Num> years old, lies far to the south; the footprints at White Sands, if their date holds, were made while the ice sheets still covered Canada.
+
+So many researchers now think some people travelled down the Pacific coast by boat, living on fish, shellfish and seaweed. Others think people came into the Americas several times. Genetic studies agree that the ancestors of nearly all Indigenous Americans came from north-east Asia; the date and the route are still argued over.
+
+</More>
+
+<More title={{ en: "The history of a maize cob", zh: "一根玉米棒子的历史" }}>
+
+Maize comes from teosinte, a wild grass of southern Mexico whose small ears hold only a few hard seeds. A genetic study of <Num s="S3">264</Num> plants found that all maize goes back to a single domestication there about <Num s="S3">9,000</Num> years ago. Farmers chose plants with bigger ears and softer seeds, generation after generation, and maize spread north to the Great Lakes and south to the Andes.
+
+In the Guilá Naquitz cave in Oaxaca, archaeologists found some of the oldest known maize cobs, far smaller than a cob today. Now maize is one of the world's main crops, grown on every inhabited continent, from Mexico to China and Africa.
+
+</More>
+
+<More title={{ en: "Why is so much of the map blank?", zh: "为什么地图上有这么多空白？" }}>
+
+Historical datasets are built from maps, and maps were mostly drawn by states: by the Spanish, Portuguese, British, French and Dutch empires and the countries that came after them. Peoples who did not draw borders, or whose borders shifted with seasons, alliances and wars, appear only as names, if at all. This topic follows the rule used across the series: an area is coloured only where a dataset with dates and sources draws it, and borders that are only roughly known are dashed.
+
+So the blank areas are lands where people lived whom the data do not draw: in 1500, for example, the Taíno in the Caribbean, the Tupí and Guaraní along the coasts and rivers of South America, the Mapuche in Chile, the Pueblo peoples in the south-west, and the many nations of the Great Plains and the eastern woodlands. Long before people arrived, the continents themselves had moved: South America and Africa were once joined, as <TopicLink slug="continental-drift" ch="atlantic-jigsaw">Continental drift</TopicLink> shows.
+
+</More>
 
 </Lang>
 
 <Lang zh>
 
-背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+本主题从地图上出现任何国家之前讲起。美洲是两块大陆，从北极一直延伸到合恩角，中间由一条狭窄的地峡相连。至少 <Num s="S1">14,500</Num> 年前，人类已经生活在南到智利蒙特韦尔德的地方；新墨西哥州白沙的脚印，可能有 <Num s="S2">23,000</Num> 到 <Num s="S2">21,000</Num> 年的历史。他们的祖先来自亚洲东北部。
+
+几千年里，美洲的<Term id="indigenous-peoples">原住民</Term>把许多野生植物培育成了作物。约 <Num s="S3">9,000</Num> 年前，墨西哥南部的人从一种野草中培育出玉米；马铃薯和藜麦来自安第斯山区，木薯来自南美低地，可可、番茄和辣椒来自其他地方。1492 年以后，这些作物传遍世界，这就是所谓的<Term id="columbian-exchange">哥伦布大交换</Term>。
+
+到 1492 年，美洲大约住着 <Num s="S4">6,000 万</Num>人，说着几百种语言。有些人生活在城市和帝国里，主要在<Term id="mesoamerica">中美洲文明区</Term>和安第斯山区；更多的人住在农耕村落里，或者靠打猎、捕鱼和采集为生，从北极一直到火地岛。
+
+地图只能画出其中很少一部分。数据集只给一些有中心、有疆域的国家画出了带年代的边界，例如奥尔梅克、玛雅各城邦、墨西加和印加，后来还有豪德诺索尼和科曼奇。多数民族，比如拉科塔人和切罗基人、瓜拉尼人和马普切人、因纽特人，以及另外几百个民族，都没有画成色块，他们的名字写在正文里，也作为地名标在图上。这张地图上的空白，从来不是无人之地。第 01 章从约公元前 1200 年最早的城市讲起；欧洲国家怎样走向大西洋、在大洋上彼此争夺，见<TopicLink slug="europe-states" ch="ocean-empires">欧洲版图的变迁</TopicLink>主题。
+
+<More title={{ en: "When and how did people reach the Americas?", zh: "人是什么时候、怎样来到美洲的？" }}>
+
+很长时间里，考古学家认为最早的人是从西伯利亚走到阿拉斯加的：末次冰期海平面很低，两地之间露出一片陆地，叫白令陆桥；到冰期快结束时，两大冰盖之间裂开一条通道，人们再由此南下。更古老的遗址改变了这幅图景。智利的蒙特韦尔德营地约有 <Num s="S1">14,500</Num> 年，远在南方；白沙的脚印如果年代成立，留下它们的时候，加拿大还被冰盖覆盖着。
+
+所以现在许多学者认为，有些人是乘船沿太平洋海岸南下的，靠鱼、贝类和海藻为生。也有学者认为，人类曾分几批进入美洲。遗传学研究一致表明，几乎所有美洲原住民的祖先都来自亚洲东北部；至于何时、走哪条路，至今仍有争论。
+
+</More>
+
+<More title={{ en: "The history of a maize cob", zh: "一根玉米棒子的历史" }}>
+
+玉米来自大刍草，那是墨西哥南部的一种野草，穗子很小，只结几粒坚硬的种子。一项对 <Num s="S3">264</Num> 株植物的遗传研究发现，所有玉米都源于约 <Num s="S3">9,000</Num> 年前在那里的一次驯化。农民一代又一代地挑选穗子更大、籽粒更软的植株，玉米也向北传到五大湖，向南传到安第斯山区。
+
+在瓦哈卡的圭拉那奎兹洞穴，考古学家找到了一些已知最古老的玉米棒子，比今天的玉米棒子小得多。如今，玉米是世界主要作物之一，从墨西哥到中国、非洲，凡有人居住的大洲都有种植。
+
+</More>
+
+<More title={{ en: "Why is so much of the map blank?", zh: "为什么地图上有这么多空白？" }}>
+
+历史数据集是根据地图做的，而地图大多出自国家之手：西班牙、葡萄牙、英国、法国、荷兰等帝国，以及后来的各个国家。不划边界的民族，或者边界随季节、联盟和战争变动的民族，在地图上至多只留下一个名字。本主题沿用这个系列的规则：只有带年代、有来源的数据集画出的地方才上色，只知道大致走向的边界画成虚线。
+
+所以，空白的地方住着数据没有画出来的人。以 1500 年为例，加勒比有泰诺人，南美的海岸和河流沿岸有图皮人和瓜拉尼人，智利有马普切人，北美西南部有普韦布洛诸民族，大平原和东部林地还有许多民族。远在人类到来以前，大陆本身也在移动：南美洲和非洲曾经连在一起，见<TopicLink slug="continental-drift" ch="atlantic-jigsaw">大陆漂移</TopicLink>主题。
+
+</More>
 
 </Lang>

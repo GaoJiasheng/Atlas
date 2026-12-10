@@ -1,1 +1,3958 @@
-[]
+[
+  {
+    "id": "site-monte-verde",
+    "t": "-0500",
+    "at": [
+      -73.2,
+      -41.5
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Monte Verde",
+      "zh": "蒙特韦尔德"
+    },
+    "summary": {
+      "en": "A camp by a stream in southern Chile, lived in about 14,500 years ago: one of the oldest accepted sites of people in the Americas. Today in Chile.",
+      "zh": "智利南部一条小溪边的营地，约 14,500 年前有人在这里生活，是公认的美洲最古老的人类遗址之一。今天在智利。"
+    },
+    "detail": {
+      "en": "A peat bog kept wood, bone and plant remains, including the timbers of shelters. Older layers at the site may also hold traces of people, but that is still debated.",
+      "zh": "泥炭沼泽保存下了木头、骨头和植物遗存，包括棚屋的木料。遗址更深的地层里也许还有更早的人类痕迹，但仍有争论。"
+    },
+    "sources": [
+      "S1"
+    ]
+  },
+  {
+    "id": "site-guila-naquitz",
+    "t": "-0500",
+    "at": [
+      -96.36,
+      16.93
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Guilá Naquitz cave",
+      "zh": "圭拉那奎兹洞穴"
+    },
+    "summary": {
+      "en": "A small cave in the Oaxaca valley where archaeologists found some of the oldest remains of farmed squash and maize cobs. Today in Mexico.",
+      "zh": "瓦哈卡谷地的一个小洞穴，考古学家在这里找到了一些最古老的栽培南瓜和玉米棒子。今天在墨西哥。"
+    },
+    "detail": {
+      "en": "Genetic studies point to southern Mexico as the place where maize was domesticated from a wild grass, teosinte, about 9,000 years ago.",
+      "zh": "遗传学研究表明，约 9,000 年前，玉米在墨西哥南部由一种野草“大刍草”驯化而来。"
+    },
+    "sources": [
+      "S3"
+    ]
+  },
+  {
+    "id": "site-white-sands",
+    "t": "-0500",
+    "at": [
+      -106.33,
+      32.85
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "White Sands footprints",
+      "zh": "白沙的脚印"
+    },
+    "summary": {
+      "en": "Human footprints by an ancient lake in New Mexico, dated by seeds in the layers around them to about 23,000 to 21,000 years ago. Today in the United States.",
+      "zh": "新墨西哥州一处古湖边的人类脚印，根据上下地层里的种子，年代约为 23,000 至 21,000 年前。今天在美国。"
+    },
+    "sources": [
+      "S2"
+    ]
+  },
+  {
+    "id": "olmec-san-lorenzo",
+    "t": "-1200",
+    "at": [
+      -94.76,
+      17.75
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "San Lorenzo",
+      "zh": "圣洛伦索"
+    },
+    "summary": {
+      "en": "The first great Olmec centre, on the Gulf coast of Mexico, at its height about 1200 to 900 BCE. Ten of the seventeen known colossal stone heads were found here. Today in Mexico.",
+      "zh": "奥尔梅克人的第一个大中心，在墨西哥湾沿岸，约公元前 1200 至前 900 年最兴盛。已知的 17 个巨石头像中有 10 个出自这里。今天在墨西哥。"
+    },
+    "sources": [
+      "S10"
+    ]
+  },
+  {
+    "id": "monte-alban",
+    "t": "-0500",
+    "at": [
+      -96.77,
+      17.04
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Monte Albán",
+      "zh": "阿尔班山"
+    },
+    "summary": {
+      "en": "A Zapotec city built on a levelled mountain top above the valley of Oaxaca from about 500 BCE; it was the region's capital for more than a thousand years. Today in Mexico.",
+      "zh": "萨波特克人约从公元前 500 年起在瓦哈卡谷地上方一座削平的山顶上建起的城市，此后一千多年都是这一地区的都城。今天在墨西哥。"
+    }
+  },
+  {
+    "id": "teotihuacan-am",
+    "t": "0450",
+    "at": [
+      -98.84,
+      19.69
+    ],
+    "kind": "site",
+    "importance": 3,
+    "title": {
+      "en": "Teotihuacan",
+      "zh": "特奥蒂瓦坎"
+    },
+    "summary": {
+      "en": "A planned city in the valley of Mexico with the great Pyramids of the Sun and the Moon. At its height, in the centuries before about 550 CE, around 100,000 people lived here. Today in Mexico.",
+      "zh": "墨西哥谷地中一座按规划建造的城市，有太阳金字塔和月亮金字塔。约 550 年以前的几百年间极盛，约有 10 万人住在这里。今天在墨西哥。"
+    },
+    "detail": {
+      "en": "Most of its people lived in large stone apartment compounds. Earlier estimates of its population ran from 75,000 to over 200,000.",
+      "zh": "多数居民住在石砌的大型公寓院落里。早先对人口的估计从 7.5 万到 20 万以上不等。"
+    },
+    "sources": [
+      "S5"
+    ]
+  },
+  {
+    "id": "tikal-378",
+    "t": "0378-01-14",
+    "at": [
+      -89.62,
+      17.22
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Teotihuacan reaches Tikal",
+      "zh": "特奥蒂瓦坎的势力到达蒂卡尔"
+    },
+    "summary": {
+      "en": "On the day the Tikal king Chak Tok Ich'aak dies, Siyaj K'ak', a lord linked to Teotihuacan, arrives; a new line of kings takes power in the Maya city.",
+      "zh": "蒂卡尔国王查克·托克·伊查克死去的同一天，与特奥蒂瓦坎有关的贵族西亚赫·卡克到达，这座玛雅城市换上了一个新的王系。"
+    },
+    "detail": {
+      "en": "The inscriptions that record it were read only after the decipherment of Maya writing. Tikal later fought a long war with Calakmul: defeated in 562, it won in 695. Its last dated monument was raised in 869.",
+      "zh": "记下这件事的铭文，是玛雅文字破译之后才读懂的。蒂卡尔后来与卡拉克穆尔长期交战：562 年战败，695 年获胜。最后一块纪年石碑立于 869 年。"
+    },
+    "sources": [
+      "S12",
+      "S11"
+    ]
+  },
+  {
+    "id": "moche-am",
+    "t": "0300",
+    "at": [
+      -78.99,
+      -8.13
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Moche: the Huacas of the Sun and the Moon",
+      "zh": "莫切：太阳神庙与月亮神庙"
+    },
+    "summary": {
+      "en": "Two huge adobe platforms in the Moche valley on the north coast of Peru, centre of the Moche people from about 100 to 800 CE, famous for metalwork and painted pottery. Today in Peru.",
+      "zh": "秘鲁北部海岸莫切河谷里的两座土坯大平台，约公元 100 至 800 年是莫切人的中心，以金属器和彩绘陶器闻名。今天在秘鲁。"
+    }
+  },
+  {
+    "id": "wari-am",
+    "t": "0700",
+    "at": [
+      -74.2,
+      -13.06
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Wari",
+      "zh": "瓦里"
+    },
+    "summary": {
+      "en": "Capital of a highland state near today's Ayacucho that spread its roads, buildings and goods across much of the Peruvian Andes from about 600 to 1000 CE. Today in Peru.",
+      "zh": "今天阿亚库乔附近一个高原国家的都城，约 600 至 1000 年把它的道路、建筑和器物带到秘鲁安第斯山区的大部分地方。今天在秘鲁。"
+    }
+  },
+  {
+    "id": "tiwanaku-am",
+    "t": "0700",
+    "at": [
+      -68.67,
+      -16.55
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Tiwanaku",
+      "zh": "蒂瓦纳库"
+    },
+    "summary": {
+      "en": "A city of stone gateways and platforms near Lake Titicaca, centre of a society that farmed raised fields and herded llamas from about 500 to 1000 CE. Today in Bolivia.",
+      "zh": "的的喀喀湖附近一座有石门和平台的城市，约 500 至 1000 年是一个靠垄田耕作、放牧骆马的社会的中心。今天在玻利维亚。"
+    }
+  },
+  {
+    "id": "chaco-canyon",
+    "t": "0850",
+    "at": [
+      -107.96,
+      36.06
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Chaco Canyon",
+      "zh": "查科峡谷"
+    },
+    "summary": {
+      "en": "From the mid-800s Ancestral Pueblo people built 'great houses' of several storeys and hundreds of rooms here; by 1050 it was the centre of the whole region. Today in the United States.",
+      "zh": "从 9 世纪中叶起，普韦布洛人的祖先在这里建起多层、有数百个房间的“大房子”；到 1050 年，这里已是整个地区的中心。今天在美国。"
+    },
+    "detail": {
+      "en": "Pueblo peoples today describe Chaco as a gathering place of many clans, and several Navajo clans trace their origins to it.",
+      "zh": "今天的普韦布洛人说，查科是许多氏族聚会的地方；纳瓦霍人的几个氏族也把起源追溯到这里。"
+    },
+    "sources": [
+      "S9"
+    ]
+  },
+  {
+    "id": "cahokia",
+    "t": "1050",
+    "at": [
+      -90.06,
+      38.66
+    ],
+    "kind": "site",
+    "importance": 3,
+    "title": {
+      "en": "Cahokia",
+      "zh": "卡霍基亚"
+    },
+    "summary": {
+      "en": "The largest town of the Mississippian peoples, near today's St Louis, with earth mounds and a great plaza. Its population grew five- to tenfold soon after 1050 and fell from about 1150. Today in the United States.",
+      "zh": "密西西比文化人群最大的城镇，在今天圣路易斯附近，有土丘和大广场。约 1050 年后人口增加到原来的 5 到 10 倍，约 1150 年起开始减少。今天在美国。"
+    },
+    "sources": [
+      "S6"
+    ]
+  },
+  {
+    "id": "vinland-1021-am",
+    "t": "1021",
+    "at": [
+      -55.53,
+      51.6
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Norse at L'Anse aux Meadows",
+      "zh": "北欧人在兰塞奥兹牧草地"
+    },
+    "summary": {
+      "en": "Norse voyagers from Greenland cut wood at L'Anse aux Meadows in Newfoundland; the tree rings in their timber date it to 1021. The camp was used only briefly.",
+      "zh": "从格陵兰来的北欧航海者在纽芬兰的兰塞奥兹牧草地砍伐木材，木头年轮显示是 1021 年。这处营地只用了很短时间。"
+    },
+    "sources": [
+      "S8"
+    ]
+  },
+  {
+    "id": "tenochtitlan-founded",
+    "t": "1325",
+    "at": [
+      -99.13,
+      19.43
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "The Mexica found Tenochtitlan",
+      "zh": "墨西加人建立特诺奇蒂特兰"
+    },
+    "summary": {
+      "en": "By tradition in 1325, the Mexica settle on a marshy island in Lake Texcoco and found Tenochtitlan; by 1519 it is one of the largest cities in the world.",
+      "zh": "按传统说法，1325 年墨西加人在特斯科科湖中一座沼泽小岛上定居，建起特诺奇蒂特兰；到 1519 年，它已是世界上最大的城市之一。"
+    },
+    "detail": {
+      "en": "Estimates of its population in 1519 run from about 200,000 to 400,000. Causeways joined it to the shore, and canals and raised fields (chinampas) filled the lake around it.",
+      "zh": "1519 年它的人口估计在 20 万到 40 万之间。几条堤道把它和湖岸连起来，四周湖面布满运河和浮田（奇南帕）。"
+    },
+    "sources": [
+      "S13"
+    ]
+  },
+  {
+    "id": "triple-alliance-1428",
+    "t": "1428",
+    "at": [
+      -98.88,
+      19.51
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Triple Alliance",
+      "zh": "三方同盟"
+    },
+    "summary": {
+      "en": "Tenochtitlan, Texcoco and Tlacopan defeat Azcapotzalco, the Tepanec city that had dominated them, and divide its lands. Their alliance comes to collect tribute from much of central Mexico and is later called the Aztec Empire.",
+      "zh": "特诺奇蒂特兰、特斯科科和特拉科潘打败原先称霸的特帕内克城邦阿斯卡波察尔科，瓜分了它的土地。这个同盟后来向墨西哥中部大片地区征收贡赋，后世称它为阿兹特克帝国。"
+    },
+    "sources": [
+      "S34",
+      "S32"
+    ],
+    "detail": {
+      "en": "Conquered rulers usually kept their thrones as long as they paid tribute twice a year and sent soldiers. At its height the alliance's tribute came from 38 provinces. Some date the treaty itself to 1430.",
+      "zh": "被征服的统治者只要每年两次纳贡、出兵，一般可以保住王位。极盛时，同盟的贡赋来自 38 个省。也有人把盟约本身定在 1430 年。"
+    }
+  },
+  {
+    "id": "pachacuti-1438",
+    "t": "1438",
+    "at": [
+      -71.97,
+      -13.52
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Pachacuti begins the Inca expansion",
+      "zh": "帕查库特克开始印加的扩张"
+    },
+    "summary": {
+      "en": "From Cusco, the Inca ruler Pachacuti begins the conquests that create Tawantinsuyu, the Inca Empire.",
+      "zh": "印加统治者帕查库特克从库斯科出发，开始一连串征服，建立起“塔万廷苏尤”，也就是印加帝国。"
+    },
+    "sources": [
+      "S16"
+    ]
+  },
+  {
+    "id": "huanchaquito-sacrifice",
+    "t": "1450",
+    "at": [
+      -79.1,
+      -8.08
+    ],
+    "kind": "massacre",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Child sacrifice at Huanchaquito",
+      "zh": "万查基托的儿童献祭"
+    },
+    "summary": {
+      "en": "About 1450, near the Chimú capital Chan Chan, more than 140 children and over 200 young llamas are killed in a single ritual, probably after heavy rain and floods.",
+      "zh": "约 1450 年，在奇穆都城昌昌附近，140 多名儿童和 200 多头小骆马在一次仪式中被杀，很可能是在一场大雨和洪水之后。"
+    },
+    "detail": {
+      "en": "Archaeologists excavated the site from 2011. Skull shapes and bone chemistry suggest the children came from different regions and peoples of the Chimú state.",
+      "zh": "考古学家从 2011 年起发掘这处遗址。头骨形状和骨骼化学成分显示，这些孩子来自奇穆国不同的地区和民族。"
+    },
+    "sources": [
+      "S15"
+    ]
+  },
+  {
+    "id": "inca-chimor-1470",
+    "t": "1470",
+    "at": [
+      -79.07,
+      -8.11
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Inca conquer Chimor",
+      "zh": "印加征服奇穆"
+    },
+    "summary": {
+      "en": "Inca armies led by Túpac Inca, Pachacuti's son, conquer Chimor, the kingdom of the north coast of Peru and the Incas' only serious rival on the coast. The date is approximate.",
+      "zh": "帕查库特克之子图帕克·印卡率印加军队征服秘鲁北部海岸的奇穆王国，它是印加人在沿海唯一真正的对手。年代是约数。"
+    },
+    "sources": [
+      "S16"
+    ]
+  },
+  {
+    "id": "purepecha-tzintzuntzan",
+    "t": "1478",
+    "at": [
+      -101.58,
+      19.63
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "triple-alliance",
+      "defender": "purepecha"
+    },
+    "result": "defender",
+    "importance": 2,
+    "title": {
+      "en": "The Purépecha stop the Mexica",
+      "zh": "普雷佩查人挡住墨西加人"
+    },
+    "summary": {
+      "en": "In the late 1470s a Mexica army under Axayacatl invades the Purépecha kingdom, ruled from Tzintzuntzan, and is defeated. The border between the two stays fortified until the Spaniards come.",
+      "zh": "1470 年代末，阿哈雅卡特尔率领的墨西加军队进攻以钦聪灿为都的普雷佩查王国，被击败。此后两国边境一直设防，直到西班牙人到来。"
+    },
+    "sources": [
+      "S19"
+    ]
+  },
+  {
+    "id": "haudenosaunee-league",
+    "t": "1450",
+    "at": [
+      -76.15,
+      42.95
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Haudenosaunee League",
+      "zh": "豪德诺索尼联盟"
+    },
+    "summary": {
+      "en": "The Mohawk, Oneida, Onondaga, Cayuga and Seneca join under the Great Law of Peace, with a council fire at Onondaga. Dates proposed for the founding range from 1142 to the 1600s; many archaeologists favour about 1450.",
+      "zh": "莫霍克、奥奈达、奥农达加、卡尤加和塞内卡五族依《伟大和平法》结盟，议事之火设在奥农达加。成立年代的说法从 1142 年到 17 世纪都有，许多考古学家认为在 1450 年前后。"
+    },
+    "detail": {
+      "en": "The French called them the Iroquois. The Tuscarora joined about 1722, making six nations.",
+      "zh": "法国人称他们为易洛魁人。约 1722 年塔斯卡洛拉人加入，成为六族。"
+    },
+    "sources": [
+      "S18"
+    ]
+  },
+  {
+    "id": "huey-tzompantli",
+    "t": "1486",
+    "at": [
+      -99.132,
+      19.435
+    ],
+    "kind": "site",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "The great skull rack of Tenochtitlan",
+      "zh": "特诺奇蒂特兰的大头骨架"
+    },
+    "summary": {
+      "en": "Beside the Templo Mayor, archaeologists digging since 2015 have found more than 650 skulls from the Huey Tzompantli, where the heads of people sacrificed were displayed. Today in Mexico City.",
+      "zh": "在大神庙旁，考古学家自 2015 年起在“大头骨架”遗址发掘出 650 多个头骨，这里曾陈列被献祭者的头颅。今天在墨西哥城。"
+    },
+    "detail": {
+      "en": "About three in four of the dead were men, many of them probably war captives; women and children were also killed.",
+      "zh": "死者约四分之三是男性，很多可能是战俘；也有妇女和儿童。"
+    },
+    "sources": [
+      "S14"
+    ]
+  },
+  {
+    "id": "columbus-1492-am",
+    "t": "1492-10-12",
+    "at": [
+      -74.48,
+      24.05
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Columbus reaches the Caribbean",
+      "zh": "哥伦布到达加勒比海"
+    },
+    "summary": {
+      "en": "Sailing for Castile, Christopher Columbus lands on an island in the Bahamas that its Lucayan Taíno people call Guanahani. He believes he is near Asia.",
+      "zh": "为卡斯蒂利亚航行的克里斯托弗·哥伦布，在巴哈马群岛的一座岛上登陆，当地卢卡约泰诺人称它为瓜纳哈尼。他以为自己到了亚洲附近。"
+    },
+    "detail": {
+      "en": "Two days later he wrote that 'with fifty men they can all be subjugated', and had seven islanders seized. In December he reached Hispaniola, where the first Spanish colony was founded.",
+      "zh": "两天后，他写下“用 50 个人就能把他们全部征服”，并让人抓走 7 名岛民。12 月他到达伊斯帕尼奥拉岛，第一个西班牙殖民地就建在那里。"
+    },
+    "sources": [
+      "S33"
+    ]
+  },
+  {
+    "id": "hispaniola-encomienda",
+    "t": "1508",
+    "at": [
+      -69.89,
+      18.47
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Forced labour and death on Hispaniola",
+      "zh": "伊斯帕尼奥拉岛的强迫劳动与死亡"
+    },
+    "summary": {
+      "en": "Spanish settlers on Hispaniola force the Taíno to dig for gold and grow food under the encomienda. Hunger, overwork, violence and disease kill so many that the first island-wide count, in 1508, finds only about 60,000.",
+      "zh": "伊斯帕尼奥拉岛的西班牙移民按“委托监护制”强迫泰诺人淘金、种粮。饥饿、劳累、暴力和疫病夺去大批人的生命，1508 年第一次全岛统计时只剩约 6 万人。"
+    },
+    "detail": {
+      "en": "How many lived on the island in 1492 is unknown: modern estimates run from about 100,000 to 8 million. One review puts the Indigenous people left in the whole Caribbean by 1570 at about 22,000. Their descendants remain, and so do Taíno words such as 'hurricane' and 'canoe'.",
+      "zh": "1492 年岛上有多少人已无从知道，现代的估计从约 10 万到 800 万不等。有一项综述估计，到 1570 年整个加勒比只剩约 2.2 万原住民。他们的后代仍在，“飓风”“独木舟”等泰诺词语也流传至今。"
+    },
+    "sources": [
+      "S4"
+    ]
+  },
+  {
+    "id": "tordesillas-am",
+    "t": "1494-06-07",
+    "at": [
+      -5.0,
+      41.5
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Tordesillas",
+      "zh": "《托尔德西利亚斯条约》"
+    },
+    "summary": {
+      "en": "Castile and Portugal divide the lands they might reach along a line 370 leagues west of the Cape Verde Islands: west for Castile, east for Portugal. No one who lived there is asked.",
+      "zh": "卡斯蒂利亚和葡萄牙以佛得角群岛以西 370 里格的一条线，瓜分它们可能到达的土地：线西归卡斯蒂利亚，线东归葡萄牙。住在那里的人没有一个被问过。"
+    },
+    "sources": [
+      "S20"
+    ]
+  },
+  {
+    "id": "cabral-1500",
+    "t": "1500-04-22",
+    "at": [
+      -39.06,
+      -16.45
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Cabral reaches Brazil",
+      "zh": "卡布拉尔到达巴西"
+    },
+    "summary": {
+      "en": "A Portuguese fleet of 13 ships bound for India under Pedro Álvares Cabral reaches the coast of Brazil near Porto Seguro and meets the Tupiniquim. Portugal claims the coast under the Tordesillas line.",
+      "zh": "佩德罗·阿尔瓦雷斯·卡布拉尔率领的 13 艘葡萄牙船驶往印度途中，在塞古罗港附近到达巴西海岸，遇到图皮尼金人。葡萄牙按托尔德西利亚斯线宣称拥有这片海岸。"
+    },
+    "sources": [
+      "S21"
+    ]
+  },
+  {
+    "id": "cholula-1519",
+    "t": "1519-10-18",
+    "at": [
+      -98.3,
+      19.06
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Massacre at Cholula",
+      "zh": "乔卢拉屠杀"
+    },
+    "summary": {
+      "en": "In the holy city of Cholula, Cortés's Spaniards and their Tlaxcalan allies, old enemies of Cholula, kill many nobles and townspeople and set the city on fire. Cortés said he struck first to stop an ambush; other accounts say those killed were unarmed.",
+      "zh": "在圣城乔卢拉，科尔特斯的西班牙人和与乔卢拉世代为敌的特拉斯卡拉盟军，杀死许多贵族和市民，并放火烧城。科尔特斯说他是先下手阻止一场伏击；另一些记载说被杀的人都没有武器。"
+    },
+    "sources": [
+      "S35",
+      "S30"
+    ],
+    "detail": {
+      "en": "Cortés wrote of about 3,000 dead, the chronicler López de Gómara of about 6,000.",
+      "zh": "科尔特斯写的是约 3,000 人死亡，编年史家洛佩斯·德·戈马拉写的是约 6,000 人。"
+    }
+  },
+  {
+    "id": "toxcatl-1520",
+    "t": "1520-05",
+    "at": [
+      -99.128,
+      19.428
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Massacre at the festival of Toxcatl",
+      "zh": "托斯卡特节屠杀"
+    },
+    "summary": {
+      "en": "In Tenochtitlan, Spaniards under Pedro de Alvarado attack Mexica nobles dancing unarmed at the festival of Toxcatl and kill many of them. The city rises against the Spaniards, who flee at the end of June.",
+      "zh": "在特诺奇蒂特兰，佩德罗·德·阿尔瓦拉多率领的西班牙人袭击在托斯卡特节上赤手跳舞的墨西加贵族，杀死许多人。全城起而反抗，西班牙人 6 月底逃出城去。"
+    },
+    "sources": [
+      "S30"
+    ]
+  },
+  {
+    "id": "smallpox-1520",
+    "t": "1520-10",
+    "until": "1520-12",
+    "at": [
+      -98.7,
+      19.6
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Smallpox in Mexico",
+      "zh": "天花在墨西哥流行"
+    },
+    "summary": {
+      "en": "Smallpox, carried from the Caribbean, spreads through central Mexico. It kills an estimated 30 to 50 percent of the Indigenous people of Mexico, among them the new Mexica ruler Cuitláhuac.",
+      "zh": "从加勒比传来的天花在墨西哥中部蔓延，估计夺去墨西哥 30% 到 50% 原住民的生命，新即位的墨西加统治者奎特拉瓦克也死于这场天花。"
+    },
+    "sources": [
+      "S4",
+      "S24",
+      "S34"
+    ]
+  },
+  {
+    "id": "tenochtitlan-am",
+    "t": "1521-05-26",
+    "until": "1521-08-13",
+    "at": [
+      -99.13,
+      19.43
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Siege and fall of Tenochtitlan",
+      "zh": "特诺奇蒂特兰之围与陷落"
+    },
+    "summary": {
+      "en": "Cortés's Spaniards and a far larger Indigenous army, above all from Tlaxcala, besiege Tenochtitlan by land and lake. After eleven weeks of fighting, hunger and disease the city falls on 13 August 1521 and its ruler Cuauhtémoc is captured.",
+      "zh": "科尔特斯的西班牙人和人数多得多的原住民大军（以特拉斯卡拉人为主）从陆上和湖上围困特诺奇蒂特兰。经过 11 周的战斗、饥饿和疫病，城市在 1521 年 8 月 13 日陷落，统治者夸乌特莫克被俘。"
+    },
+    "detail": {
+      "en": "About 900 to 1,300 Spanish soldiers fought alongside between 50,000 and 200,000 Indigenous allies. Many in the city died of hunger and disease as well as in the fighting. Mexico City was built on the ruins.",
+      "zh": "约 900 到 1,300 名西班牙士兵与 5 万到 20 万原住民盟军并肩作战。城中许多人死于战斗，也有许多人死于饥饿和疫病。墨西哥城就建在这座城的废墟上。"
+    },
+    "sources": [
+      "S22"
+    ]
+  },
+  {
+    "id": "inca-civil-war",
+    "t": "1529",
+    "until": "1532",
+    "at": [
+      -79.0,
+      -2.9
+    ],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "The Inca civil war",
+      "zh": "印加内战"
+    },
+    "summary": {
+      "en": "After the ruler Huayna Capac dies of smallpox, two of his sons fight for the throne: Huáscar in Cusco and Atahualpa in the north, around Tomebamba and Quito. In 1532 Atahualpa's generals defeat and capture Huáscar and take Cusco; Huáscar is later killed on Atahualpa's orders.",
+      "zh": "统治者瓦伊纳·卡帕克死于天花后，他的两个儿子争夺王位：瓦斯卡尔在库斯科，阿塔瓦尔帕在北方的托梅班巴和基多一带。1532 年，阿塔瓦尔帕的将领打败并俘虏瓦斯卡尔，占领库斯科；瓦斯卡尔后来被阿塔瓦尔帕下令处死。"
+    },
+    "sources": [
+      "S16",
+      "S31",
+      "S36"
+    ]
+  },
+  {
+    "id": "cajamarca-am",
+    "t": "1532-11-16",
+    "at": [
+      -78.51,
+      -7.16
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Pizarro seizes Atahualpa at Cajamarca",
+      "zh": "皮萨罗在卡哈马卡劫持阿塔瓦尔帕"
+    },
+    "summary": {
+      "en": "In the square of Cajamarca, Francisco Pizarro's 168 Spaniards ambush Atahualpa's unarmed escort, kill thousands of them and take him prisoner. He pays a huge ransom in gold and silver and is executed in 1533.",
+      "zh": "在卡哈马卡广场，弗朗西斯科·皮萨罗的 168 名西班牙人伏击阿塔瓦尔帕没有携带武器的随从，杀死数千人并俘虏了他。他交出大量金银作赎金，仍在 1533 年被处死。"
+    },
+    "sources": [
+      "S23",
+      "S31"
+    ]
+  },
+  {
+    "id": "new-laws-1542",
+    "t": "1542-11-20",
+    "at": [
+      2.17,
+      41.39
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The New Laws",
+      "zh": "《新法》"
+    },
+    "summary": {
+      "en": "At Barcelona, Charles V issues the New Laws: Indigenous people are free and may not be enslaved, and encomiendas are to end when their holders die. Settlers resist; in Peru they rebel, and the rule on inheritance is withdrawn in 1545.",
+      "zh": "查理五世在巴塞罗那颁布《新法》：原住民是自由人，不得奴役；委托监护权在持有人死后终止。殖民者强烈反对，在秘鲁甚至发动叛乱，1545 年不得继承的规定被撤销。"
+    },
+    "sources": [
+      "S26"
+    ]
+  },
+  {
+    "id": "potosi-1545",
+    "t": "1545-04",
+    "at": [
+      -65.75,
+      -19.59
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Silver at Potosí",
+      "zh": "波托西的银矿"
+    },
+    "summary": {
+      "en": "Silver is found in the Cerro Rico, the 'rich hill' of Potosí in the high Andes. Within decades the mining town is one of the largest cities in the Americas, worked by Andean men drafted under the mita.",
+      "zh": "在安第斯高原波托西的里科山（“富山”）发现银矿。几十年里，这座矿城成为美洲最大的城市之一，矿工是按“米塔”征来的安第斯男子。"
+    },
+    "detail": {
+      "en": "Under the mita as reorganised from 1573, about 13,000 men a year, roughly one in seven adult men of the region, were sent to the mines. In the late 1500s Potosí produced an estimated 60 percent of the world's silver; much of it crossed the Pacific to Manila and China.",
+      "zh": "1573 年重新整顿后的“米塔”每年征调约 13,000 人到矿上，约为当地成年男子的七分之一。16 世纪下半叶，波托西估计出产全世界 60% 的白银，其中许多经太平洋运到马尼拉和中国。"
+    },
+    "sources": [
+      "S25"
+    ]
+  },
+  {
+    "id": "cocoliztli-1545",
+    "t": "1545",
+    "until": "1548",
+    "at": [
+      -99.13,
+      19.43
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "title": {
+      "en": "The cocoliztli epidemic",
+      "zh": "“科科利兹特利”大疫"
+    },
+    "summary": {
+      "en": "A deadly fever the Nahua call cocoliztli, 'pestilence', sweeps the highlands of Mexico during a severe drought. It kills an estimated 5 to 15 million people, up to 80 percent of the Indigenous population.",
+      "zh": "一场大旱中，纳瓦人称为“科科利兹特利”（意为瘟疫）的致命热病席卷墨西哥高原，估计造成 500 万到 1,500 万人死亡，多达原住民人口的八成。"
+    },
+    "sources": [
+      "S24"
+    ]
+  },
+  {
+    "id": "tucapel-1553",
+    "t": "1553-12-25",
+    "at": [
+      -73.4,
+      -37.8
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Mapuche victory at Tucapel",
+      "zh": "马普切人在图卡佩尔获胜"
+    },
+    "summary": {
+      "en": "Mapuche forces led by Lautaro, who had learned Spanish ways of war as a captive, destroy the fort of Tucapel and kill Pedro de Valdivia, the Spanish governor of Chile.",
+      "zh": "曾被西班牙人俘虏、学会了他们打仗方法的劳塔罗，率领马普切军队摧毁图卡佩尔堡，杀死西班牙的智利总督佩德罗·德·瓦尔迪维亚。"
+    },
+    "sources": [
+      "S27"
+    ]
+  },
+  {
+    "id": "vilcabamba-1572",
+    "t": "1572-09-24",
+    "at": [
+      -71.98,
+      -13.5
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The last Inca ruler executed",
+      "zh": "最后一位印加统治者被处死"
+    },
+    "summary": {
+      "en": "The viceroy Francisco de Toledo's forces take Vilcabamba, the last Inca stronghold in the forests north-west of Cusco, and capture its ruler Túpac Amaru. He is beheaded in the main square of Cusco on 24 September 1572.",
+      "zh": "总督弗朗西斯科·德·托莱多的军队攻下库斯科西北森林中最后的印加据点比尔卡班巴，俘虏统治者图帕克·阿马鲁。1572 年 9 月 24 日，他在库斯科主广场被斩首。"
+    },
+    "sources": [
+      "S28"
+    ]
+  },
+  {
+    "id": "jamestown-1607",
+    "t": "1607-05-14",
+    "at": [
+      -76.78,
+      37.21
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Jamestown founded",
+      "zh": "詹姆斯敦建立"
+    },
+    "summary": {
+      "en": "English colonists of the Virginia Company land on the James River, in the land of the Powhatan paramount chiefdom, and build a fort.",
+      "zh": "弗吉尼亚公司的英格兰殖民者在詹姆斯河畔登陆，这里是波瓦坦酋邦的土地，他们在此修建堡垒。"
+    },
+    "detail": {
+      "en": "Of 104 men and boys who arrived in 1607, most died in the first years; in the 'Starving Time' of 1609–1610 two of every three colonists at the fort died. The colony survived on Powhatan food, then on tobacco grown on Powhatan land, which led to wars in 1622 and 1644.",
+      "zh": "1607 年到达的 104 名男子和少年，在最初几年里大多死去；1609—1610 年的“饥饿时期”，堡里每三人就有两人死亡。殖民地先靠波瓦坦人的粮食活下来，后来靠在波瓦坦人土地上种烟草，由此引发 1622 年和 1644 年的战争。"
+    },
+    "sources": [
+      "S200",
+      "S201"
+    ]
+  },
+  {
+    "id": "quebec-1608",
+    "t": "1608-07-03",
+    "at": [
+      -71.21,
+      46.81
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Champlain founds Quebec",
+      "zh": "尚普兰建立魁北克"
+    },
+    "summary": {
+      "en": "Samuel de Champlain builds a trading post at Quebec on the St Lawrence, the start of New France; it depends on alliances with the Wendat, Innu and Algonquin peoples.",
+      "zh": "萨米埃尔·德·尚普兰在圣劳伦斯河畔的魁北克建起贸易站，新法兰西由此开始；它靠的是与温达特人、因努人和阿尔冈昆人的结盟。"
+    }
+  },
+  {
+    "id": "new-amsterdam-1626",
+    "t": "1626",
+    "at": [
+      -74.01,
+      40.7
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "New Amsterdam",
+      "zh": "新阿姆斯特丹"
+    },
+    "summary": {
+      "en": "The Dutch West India Company settles the southern tip of Manhattan, in Lenape country, as New Amsterdam; in 1664 an English fleet takes it without a fight and renames it New York.",
+      "zh": "荷兰西印度公司在曼哈顿岛南端建立新阿姆斯特丹，那里是莱纳佩人的土地；1664 年，一支英格兰舰队不战而取，改名纽约。"
+    }
+  },
+  {
+    "id": "mystic-1637",
+    "t": "1637-05-26",
+    "at": [
+      -71.98,
+      41.37
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Mystic massacre",
+      "zh": "神秘河屠杀"
+    },
+    "summary": {
+      "en": "In the Pequot War, English troops with Mohegan and Narragansett allies surround the Pequot fort at Mistick, set it on fire and kill those who try to escape.",
+      "zh": "佩科特战争中，英格兰军队与莫希干、纳拉甘西特盟友包围米斯蒂克的佩科特人寨子，放火焚烧，并杀死试图逃出的人。"
+    },
+    "detail": {
+      "en": "Estimates of the Pequot dead run from 400 to 700, most of them women, children and old people; the English lost two men killed. After the war surviving Pequots were divided between the Mohegan and Narragansett or sold into slavery.",
+      "zh": "佩科特人的死亡估计为 400 到 700 人，多数是妇女、儿童和老人；英格兰一方死亡 2 人。战后，幸存的佩科特人被分给莫希干人和纳拉甘西特人，或被卖为奴隶。"
+    },
+    "sources": [
+      "S203"
+    ]
+  },
+  {
+    "id": "pavonia-1643",
+    "t": "1643-02-25",
+    "at": [
+      -74.05,
+      40.72
+    ],
+    "kind": "massacre",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Pavonia and Corlears Hook",
+      "zh": "帕沃尼亚与科利尔斯胡克"
+    },
+    "summary": {
+      "en": "On the orders of the Dutch director Willem Kieft, company soldiers and armed settlers attack Munsee families who had sheltered near New Amsterdam, killing at least 80 and perhaps 120.",
+      "zh": "荷兰总督威廉·基夫特下令，公司士兵和武装移民袭击在新阿姆斯特丹附近避难的蒙西人家庭，至少杀害 80 人，也许多达 120 人。"
+    },
+    "detail": {
+      "en": "The killings started Kieft's War; by 1645 about 1,600 Munsees had died. The Dutch National Archives record that Kieft's council had ordered women and children to be spared, which was not done.",
+      "zh": "这次杀戮引发了基夫特战争；到 1645 年，约有 1,600 名蒙西人死亡。荷兰国家档案馆的记录显示，基夫特的议事会曾下令放过妇女和儿童，但这没有做到。"
+    },
+    "sources": [
+      "S202"
+    ]
+  },
+  {
+    "id": "wendat-1649",
+    "t": "1649-03-16",
+    "at": [
+      -79.8,
+      44.7
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Wendake destroyed",
+      "zh": "温达特故土被摧毁"
+    },
+    "summary": {
+      "en": "More than 1,000 Haudenosaunee warriors attack the Wendat towns of Saint-Ignace and Saint-Louis. Within months the Wendat confederacy, already halved by epidemics, abandons its homeland.",
+      "zh": "1,000 多名豪德诺索尼战士攻打温达特人的圣伊尼亚斯和圣路易两镇。几个月内，早已被疫病减去大半人口的温达特联盟放弃了故土。"
+    },
+    "detail": {
+      "en": "Epidemics in the 1630s had cut the Wendat from about 30,000 to about 12,000. The Haudenosaunee took many captives and adopted them; other Wendat fled to Quebec, where their descendants live at Wendake today, or west, where they became the Wyandot. The Jesuit Jean de Brébeuf was killed at Saint-Ignace.",
+      "zh": "1630 年代的疫病使温达特人从约 3 万减到约 1.2 万。豪德诺索尼人俘虏了许多人并把他们收养入族；另一些温达特人逃往魁北克，后代今天住在温达克，还有一些西迁，成为怀恩多特人。耶稣会士让·德·布雷伯夫死在圣伊尼亚斯。"
+    },
+    "sources": [
+      "S204"
+    ]
+  },
+  {
+    "id": "sugar-revolution-barbados",
+    "t": "1660",
+    "at": [
+      -59.62,
+      13.1
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Sugar in Barbados",
+      "zh": "巴巴多斯的蔗糖"
+    },
+    "summary": {
+      "en": "Within a generation English Barbados turns to sugar grown by enslaved Africans; by 1660 they are about half of the island's people, and by 1684 more than twice as many as the settlers.",
+      "zh": "一代人之内，英属巴巴多斯转向由被奴役的非洲人种植的甘蔗；到 1660 年，他们约占全岛人口的一半，到 1684 年已是殖民者人数的两倍多。"
+    },
+    "sources": [
+      "S212"
+    ]
+  },
+  {
+    "id": "king-philips-war",
+    "t": "1675-06-20",
+    "until": "1676-08-12",
+    "at": [
+      -71.27,
+      41.67
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Metacom's (King Philip's) War",
+      "zh": "梅塔科姆战争（菲利普王战争）"
+    },
+    "summary": {
+      "en": "The Wampanoag leader Metacom, called King Philip by the English, leads a war against New England's colonists; Narragansett, Nipmuc and others join, while Mohegan and Pequot fight on the English side.",
+      "zh": "万帕诺亚格人首领梅塔科姆（英格兰人称他“菲利普王”）领导了一场反抗新英格兰殖民者的战争；纳拉甘西特人、尼普穆克人等加入，莫希干人和佩科特人站在英格兰人一边。"
+    },
+    "detail": {
+      "en": "Dozens of English towns were burned and Plymouth and Rhode Island lost a tenth of their men of fighting age. In December 1675 colonial troops killed about 600 Narragansett, many of them women and children, at the Great Swamp. After Metacom was killed in August 1676, hundreds of captured Wampanoags and their allies were executed or sold into slavery in the Caribbean.",
+      "zh": "几十座英格兰城镇被焚，普利茅斯和罗得岛失去了十分之一的适龄男子。1675 年 12 月，殖民地军队在大沼泽杀死约 600 名纳拉甘西特人，其中许多是妇女和儿童。1676 年 8 月梅塔科姆被杀后，数百名被俘的万帕诺亚格人及其盟友被处死，或被卖到加勒比为奴。"
+    },
+    "sources": [
+      "S213"
+    ]
+  },
+  {
+    "id": "pueblo-revolt-1680",
+    "t": "1680-08-10",
+    "at": [
+      -105.94,
+      35.69
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Pueblo Revolt",
+      "zh": "普韦布洛起义"
+    },
+    "summary": {
+      "en": "Pueblo towns across New Mexico rise together against Spanish rule, forced labour and the banning of their religion. Spanish settlers retreat to El Paso; Spain returns only in 1692.",
+      "zh": "新墨西哥各地的普韦布洛城镇一同起来，反抗西班牙的统治、强迫劳役和对本族宗教的禁止。西班牙移民退到埃尔帕索；西班牙到 1692 年才重返。"
+    },
+    "detail": {
+      "en": "About 400 people were killed in the rising, including 21 of the 33 Franciscan missionaries. The revolt, planned by Popé of Ohkay Owingeh, followed decades of repression: at Acoma in 1599 the soldiers of Juan de Oñate had seized and enslaved almost 600 people.",
+      "zh": "起义中约 400 人被杀，包括 33 名方济各会传教士中的 21 人。起义由奥凯奥文格的波佩策划，此前是几十年的压迫：1599 年在阿科马，胡安·德·奥尼亚特的士兵掳走并奴役了近 600 人。"
+    },
+    "sources": [
+      "S205"
+    ]
+  },
+  {
+    "id": "minas-gold-1693",
+    "t": "1693",
+    "at": [
+      -43.5,
+      -20.39
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Gold in Minas Gerais",
+      "zh": "米纳斯吉拉斯的金矿"
+    },
+    "summary": {
+      "en": "Paulista expeditions find gold in the hills of Minas Gerais. A rush follows, worked largely by enslaved Africans; in the 1700s Portugal officially receives about 800 tonnes of Brazilian gold.",
+      "zh": "圣保罗的探险队在米纳斯吉拉斯的山里发现黄金。淘金热随之而来，干活的大多是被奴役的非洲人；18 世纪，葡萄牙官方记录收到巴西黄金约 800 吨。"
+    },
+    "sources": [
+      "S208",
+      "S214"
+    ]
+  },
+  {
+    "id": "palmares-1694",
+    "t": "1694",
+    "at": [
+      -36.06,
+      -9.17
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Palmares falls",
+      "zh": "帕尔马雷斯陷落"
+    },
+    "summary": {
+      "en": "After almost a century, Palmares, the largest community of people who had escaped slavery in Brazil, falls to an army hired by the colonial government; its leader Zumbi is killed in November 1695.",
+      "zh": "存在了将近一个世纪的帕尔马雷斯，是巴西最大的逃奴社区；这一年它被殖民政府雇来的军队攻破。首领尊比于 1695 年 11 月被杀。"
+    },
+    "detail": {
+      "en": "Estimates of its people in the 1690s run from about 11,000 to 20,000, living in several fortified villages in the hills of today's Alagoas. Brazil now marks 20 November, the day Zumbi died, as the Day of Black Consciousness.",
+      "zh": "对 1690 年代人口的估计在约 1.1 万到 2 万之间，分住在今阿拉戈斯州山区的几座设防村落里。如今巴西把尊比遇害的 11 月 20 日定为“黑人觉醒日”。"
+    },
+    "sources": [
+      "S209"
+    ]
+  },
+  {
+    "id": "maroon-treaty-1739",
+    "t": "1739",
+    "at": [
+      -77.63,
+      18.32
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Maroon treaties in Jamaica",
+      "zh": "牙买加马龙人条约"
+    },
+    "summary": {
+      "en": "After years of war, the British governor of Jamaica signs treaties with the Leeward Maroons under Cudjoe and then the Windward Maroons under Nanny and Quao, recognising their towns and land.",
+      "zh": "经过多年战争，英国的牙买加总督先与卡乔领导的背风马龙人、后与南妮和夸奥领导的向风马龙人签订条约，承认他们的城镇和土地。"
+    },
+    "detail": {
+      "en": "In return the Maroons agreed to return people who escaped from the plantations, a condition that set free communities against the enslaved who came after them.",
+      "zh": "作为交换，马龙人答应交还从种植园逃出来的人；这一条件使自由的马龙社区与后来逃亡的被奴役者站到了对立面。"
+    },
+    "sources": [
+      "S215"
+    ]
+  },
+  {
+    "id": "middle-passage-am",
+    "t": "1601",
+    "until": "1763-02-10",
+    "at": [
+      -38.51,
+      -12.97
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "The Middle Passage",
+      "zh": "中间航程"
+    },
+    "summary": {
+      "en": "From 1601 to 1763 about 5.3 million Africans are forced onto ships for the Americas and about 4.4 million survive the crossing; most are taken to Brazil and the Caribbean to grow sugar.",
+      "zh": "1601 到 1763 年，约 530 万非洲人被强行押上开往美洲的船，约 440 万人活着渡过大洋；多数被运到巴西和加勒比种甘蔗。"
+    },
+    "detail": {
+      "en": "Across the whole trade, 1501–1866, about 12.5 million people were embarked and 10.7 million landed. Brazil received about 4.9 million, the British Caribbean 2.3 million, Spanish America 1.3 million, the French Caribbean 1.1 million and mainland North America about 390,000. Salvador da Bahia, marked here, traded mainly with the Bight of Benin.",
+      "zh": "整个奴隶贸易（1501—1866）中，约 1,250 万人被押上船，1,070 万人上岸。巴西接收约 490 万人，英属加勒比 230 万，西属美洲 130 万，法属加勒比 110 万，北美大陆约 39 万。图上标出的巴伊亚的萨尔瓦多，主要与贝宁湾交易。"
+    },
+    "sources": [
+      "S206",
+      "S207",
+      "S208"
+    ]
+  },
+  {
+    "id": "quebec-1759-am",
+    "t": "1759-09-13",
+    "at": [
+      -71.22,
+      46.8
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "british-empire",
+      "defender": "french-empire"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Plains of Abraham",
+      "zh": "亚伯拉罕平原之战"
+    },
+    "summary": {
+      "en": "British troops defeat the French army outside Quebec, the capital of New France; both generals, Wolfe and Montcalm, are killed. Montreal surrenders the next year.",
+      "zh": "英军在新法兰西首府魁北克城外击败法军，双方主将沃尔夫和蒙卡尔姆都战死。次年蒙特利尔投降。"
+    },
+    "detail": {
+      "en": "Wolfe's army lost 58 killed and 600 wounded, Montcalm's about 650 killed and wounded. The war in North America had begun in 1754 in the Ohio valley, where both empires and the nations living there competed for land.",
+      "zh": "沃尔夫一方阵亡 58 人、伤 600 人，蒙卡尔姆一方伤亡约 650 人。北美的这场战争 1754 年始于俄亥俄河谷，两个帝国和住在那里的各民族在那里争夺土地。"
+    },
+    "sources": [
+      "S210"
+    ]
+  },
+  {
+    "id": "paris-1763-am",
+    "t": "1763-02-10",
+    "at": [
+      2.35,
+      48.86
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Paris (1763)",
+      "zh": "1763 年《巴黎条约》"
+    },
+    "summary": {
+      "en": "France gives up mainland North America: Canada and the lands east of the Mississippi go to Britain, Louisiana west of it to Spain, and Spain hands Florida to Britain.",
+      "zh": "法国退出北美大陆：加拿大和密西西比河以东的土地归英国，河西的路易斯安那归西班牙，西班牙把佛罗里达交给英国。"
+    },
+    "detail": {
+      "en": "None of the nations living in these lands took part in the treaty. In October 1763 a British royal proclamation forbade settlement west of the Appalachians, which many colonists resented.",
+      "zh": "住在这些土地上的各民族都没有参与条约。1763 年 10 月，英国国王发布公告，禁止殖民者在阿巴拉契亚山以西定居，许多殖民者对此不满。"
+    },
+    "sources": [
+      "S211"
+    ]
+  },
+  {
+    "id": "us-independence-1776",
+    "t": "1776-07-04",
+    "at": [
+      -75.15,
+      39.95
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Declaration of Independence",
+      "zh": "《独立宣言》"
+    },
+    "summary": {
+      "en": "In Philadelphia the Continental Congress adopts the Declaration of Independence of thirteen British colonies, a year into their war with Britain.",
+      "zh": "在费城，大陆会议通过十三个英属殖民地的《独立宣言》；此时它们与英国的战争已打了一年。"
+    },
+    "detail": {
+      "en": "The war began at Lexington and Concord in April 1775 and lasted until 1783. France joined the Americans in 1778, Spain in 1779. The Declaration's words 'all men are created equal' did not then apply to the enslaved people in the colonies, nor to the Native nations it called 'merciless Indian savages'.",
+      "zh": "战争于 1775 年 4 月在列克星敦和康科德打响，持续到 1783 年。法国 1778 年、西班牙 1779 年加入美国一方。《宣言》说“人人生而平等”，但这句话当时并不适用于殖民地里被奴役的人，也不适用于被它称为“无情的印第安野蛮人”的各原住民民族。"
+    },
+    "sources": [
+      "S220"
+    ]
+  },
+  {
+    "id": "sullivan-1779",
+    "t": "1779-08-29",
+    "until": "1779-09-30",
+    "at": [
+      -76.99,
+      42.87
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "The Sullivan expedition",
+      "zh": "沙利文远征"
+    },
+    "summary": {
+      "en": "On George Washington's orders, an American army of about 4,500 men marches through Haudenosaunee country, burning more than forty towns and their harvests.",
+      "zh": "根据乔治·华盛顿的命令，一支约 4,500 人的美国军队穿过豪德诺索尼人的土地，烧毁 40 多个城镇和收成。"
+    },
+    "detail": {
+      "en": "The army destroyed at least 160,000 bushels of corn; one recent study counts at least 53 towns. Thousands of Haudenosaunee spent the winter as refugees near the British fort at Niagara, where many died. Haudenosaunee and loyalist raiders had themselves attacked frontier settlements in 1778.",
+      "zh": "军队毁掉了至少 16 万蒲式耳玉米；一项新研究统计被毁的城镇至少 53 个。数千名豪德诺索尼人在尼亚加拉的英军堡垒附近当难民过冬，许多人死去。1778 年，豪德诺索尼人和效忠派也曾袭击边境的移民村落。"
+    },
+    "sources": [
+      "S223",
+      "S224"
+    ]
+  },
+  {
+    "id": "tupac-amaru-1780",
+    "t": "1780-11-04",
+    "until": "1781-05-18",
+    "at": [
+      -71.41,
+      -14.14
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Túpac Amaru II rising",
+      "zh": "图帕克·阿马鲁二世起义"
+    },
+    "summary": {
+      "en": "José Gabriel Condorcanqui, a Quechua chief who takes the name of the last Inca, Túpac Amaru, seizes and executes a Spanish official at Tinta and launches the largest rising in Spanish America before independence.",
+      "zh": "克丘亚族酋长何塞·加夫列尔·孔多尔坎基取了末代印加王的名字“图帕克·阿马鲁”，在廷塔抓住并处死一名西班牙官员，发动了西属美洲独立前规模最大的起义。"
+    },
+    "detail": {
+      "en": "He and his wife Micaela Bastidas were captured and executed in Cuzco's main square on 18 May 1781, but fighting went on until 1783. Up to 100,000 people died. Rebels killed Spaniards, creoles and others seen as 'white'; Spanish repression killed many more, most of them Indigenous people suspected of supporting the rising.",
+      "zh": "1781 年 5 月 18 日，他和妻子米凯拉·巴斯蒂达斯被俘后在库斯科主广场被处死，但战斗一直持续到 1783 年。多达 10 万人死亡。起义者杀害西班牙人、克里奥尔人和其他被视为“白人”的人；西班牙的镇压杀死的人更多，多数是被怀疑支持起义的原住民。"
+    },
+    "sources": [
+      "S227",
+      "S228"
+    ]
+  },
+  {
+    "id": "paris-1783-am",
+    "t": "1783-09-03",
+    "at": [
+      2.35,
+      48.86
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Paris (1783)",
+      "zh": "1783 年《巴黎条约》"
+    },
+    "summary": {
+      "en": "Britain recognises the independence of the United States, with borders from the Great Lakes to Florida and west to the Mississippi. The Native nations who held most of that land are not mentioned.",
+      "zh": "英国承认美国独立，边界北至五大湖、南到佛罗里达、西抵密西西比河。那片土地上大部分仍由原住民民族持有，条约却只字未提。"
+    },
+    "sources": [
+      "S221",
+      "S222"
+    ]
+  },
+  {
+    "id": "loyalists-1783",
+    "t": "1783",
+    "at": [
+      -65.32,
+      43.76
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Loyalists go north",
+      "zh": "效忠派北迁"
+    },
+    "summary": {
+      "en": "About 60,000 people who had sided with Britain leave the United States, many for Nova Scotia and Quebec, taking with them some 15,000 enslaved people; about 3,500 Black Loyalists are evacuated as free people.",
+      "zh": "约 6 万名站在英国一边的人离开美国，许多人去了新斯科舍和魁北克，还带走了约 1.5 万名被奴役者；约 3,500 名黑人效忠派以自由人身份撤出。"
+    },
+    "detail": {
+      "en": "Many Black Loyalists did not receive the land they were promised in Nova Scotia; in 1792, 1,196 of them sailed to found Freetown in Sierra Leone.",
+      "zh": "许多黑人效忠派在新斯科舍没有得到承诺给他们的土地；1792 年，其中 1,196 人乘船前往塞拉利昂，建立了弗里敦。"
+    },
+    "sources": [
+      "S225",
+      "S226"
+    ]
+  },
+  {
+    "id": "haiti-revolution-am",
+    "t": "1791-08-22",
+    "at": [
+      -72.2,
+      19.76
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Rising of the enslaved in Saint-Domingue",
+      "zh": "圣多明各被奴役者起义"
+    },
+    "summary": {
+      "en": "Enslaved people on the northern plain of Saint-Domingue, France's richest sugar colony, rise against the planters. The revolution lasts until 1804.",
+      "zh": "法国最富的蔗糖殖民地圣多明各北部平原上，被奴役的人起来反抗种植园主。这场革命一直持续到 1804 年。"
+    },
+    "detail": {
+      "en": "The 1789 census counted 434,429 enslaved people, 30,831 whites and 24,848 free people of colour, and undercounted the enslaved. Within weeks the rebels numbered tens of thousands; they killed about 4,000 whites and burned some 180 plantations, and planters and troops killed rebels and suspects in return. France abolished slavery in its colonies in February 1794, and Toussaint Louverture, a formerly enslaved man, became the colony's leading general.",
+      "zh": "1789 年的人口普查统计被奴役者 434,429 人、白人 30,831 人、自由有色人 24,848 人，被奴役者的人数还被低估了。几周之内，起义者达到数万人，杀死约 4,000 名白人，烧毁约 180 座种植园；种植园主和军队也杀害起义者和嫌疑者作为报复。1794 年 2 月，法国在殖民地废除奴隶制；曾被奴役的杜桑·卢维杜尔成为殖民地最主要的将领。"
+    },
+    "sources": [
+      "S229",
+      "S236"
+    ]
+  },
+  {
+    "id": "vertieres-1803",
+    "t": "1803-11-18",
+    "at": [
+      -72.21,
+      19.73
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "haiti",
+      "defender": "french-empire"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Battle of Vertières",
+      "zh": "韦尔蒂耶尔之战"
+    },
+    "summary": {
+      "en": "Jean-Jacques Dessalines' army defeats the last French troops outside Cap-Français. The French commander Rochambeau surrenders the next day.",
+      "zh": "让-雅克·德萨林的军队在法兰西角城外击败最后的法军。法军司令罗尚博次日投降。"
+    },
+    "detail": {
+      "en": "Napoleon had sent about 22,000 soldiers under his brother-in-law Leclerc in 1802 to restore French control and, as in Guadeloupe, slavery. Toussaint was deported and died in a French prison. Yellow fever killed French soldiers by the thousands, and Leclerc and Rochambeau answered resistance with mass drownings and dogs brought from Cuba.",
+      "zh": "1802 年，拿破仑派妹夫勒克莱尔率约 2.2 万名士兵去恢复法国的控制，并像在瓜德罗普那样恢复奴隶制。杜桑被押往法国，死在狱中。黄热病使法军成千地死去；勒克莱尔和罗尚博则以大规模溺杀俘虏、放出从古巴运来的狗来对付抵抗。"
+    },
+    "sources": [
+      "S230",
+      "S231",
+      "S232"
+    ]
+  },
+  {
+    "id": "haiti-independence-am",
+    "t": "1804-01-01",
+    "at": [
+      -72.69,
+      19.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Haiti declares independence",
+      "zh": "海地宣布独立"
+    },
+    "summary": {
+      "en": "At Gonaïves, Dessalines declares Saint-Domingue independent under the Taíno name Haiti: the first state founded by people who had freed themselves from slavery, and the second independent state in the Americas.",
+      "zh": "德萨林在戈纳伊夫宣布圣多明各独立，改用泰诺语名称“海地”。这是第一个由摆脱了奴役的人建立的国家，也是美洲第二个独立国家。"
+    },
+    "detail": {
+      "en": "France recognised Haiti only in 1825, in return for an indemnity of 150 million francs, later cut to 90 million; Haiti borrowed in France to pay it.",
+      "zh": "法国直到 1825 年才承认海地，条件是海地支付 1.5 亿法郎“赔偿”，后来减为 9,000 万法郎；海地只能在法国借债来付。"
+    },
+    "sources": [
+      "S230",
+      "S234"
+    ]
+  },
+  {
+    "id": "haiti-1804-killings",
+    "t": "1804-02",
+    "until": "1804-04",
+    "at": [
+      -72.34,
+      18.54
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Killing of the French in Haiti",
+      "zh": "海地杀害法国人事件"
+    },
+    "summary": {
+      "en": "On Dessalines' orders, soldiers kill most of the French men, women and children who remain in Haiti, town by town, between February and April 1804.",
+      "zh": "根据德萨林的命令，士兵们在 1804 年 2 月到 4 月间逐城杀害了留在海地的大多数法国男人、妇女和儿童。"
+    },
+    "detail": {
+      "en": "Estimates run from at least 2,000 to between 3,000 and 5,000 dead. Dessalines presented the killings as revenge for the French army's atrocities; in Europe and the United States they were used for decades to argue against Haiti and against abolition.",
+      "zh": "死亡人数的估计从至少 2,000 人到 3,000 至 5,000 人不等。德萨林称这是对法军暴行的报复；在欧洲和美国，这件事在此后几十年里一直被拿来反对海地、反对废奴。"
+    },
+    "sources": [
+      "S230",
+      "S233"
+    ]
+  },
+  {
+    "id": "dolores-1810",
+    "t": "1810-09-16",
+    "at": [
+      -100.93,
+      21.16
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The cry of Dolores",
+      "zh": "多洛雷斯呼声"
+    },
+    "summary": {
+      "en": "In the town of Dolores the priest Miguel Hidalgo calls his parishioners to rise against the Spanish officials of New Spain, beginning Mexico's war of independence.",
+      "zh": "多洛雷斯镇的神父米格尔·伊达尔戈号召教民起来反抗新西班牙的西班牙官员，墨西哥独立战争由此开始。"
+    },
+    "detail": {
+      "en": "Hidalgo set out with about 800 people; within four months tens of thousands, mostly Indigenous and mestizo peasants, followed him. At Guanajuato in September 1810 the crowd killed Spaniards and creoles who had shut themselves in the granary. Hidalgo was captured and shot in July 1811; the war went on under José María Morelos and others.",
+      "zh": "伊达尔戈出发时带着约 800 人；四个月内，跟随他的已有数万人，多数是原住民和梅斯蒂索农民。1810 年 9 月在瓜纳华托，人群杀死了躲进粮仓的西班牙人和克里奥尔人。伊达尔戈 1811 年 7 月被俘后遭枪决；何塞·马里亚·莫雷洛斯等人继续作战。"
+    },
+    "sources": [
+      "S237"
+    ]
+  },
+  {
+    "id": "war-to-death-1813",
+    "t": "1813-06-15",
+    "at": [
+      -70.43,
+      9.37
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "'War to the death'",
+      "zh": "“以死相战”"
+    },
+    "summary": {
+      "en": "At Trujillo, Simón Bolívar decrees death for any Spaniard or Canary Islander who does not join the independence cause, while sparing Americans 'even if guilty'.",
+      "zh": "在特鲁希略，西蒙·玻利瓦尔颁布法令：不参加独立事业的西班牙人和加那利群岛人一律处死，美洲人则“即便有罪也饶命”。"
+    },
+    "detail": {
+      "en": "Both sides killed prisoners and civilians. In February 1814 republican officers had several hundred Spanish prisoners shot at Caracas and La Guaira; the royalist commander José Tomás Boves led a largely llanero army that executed republicans and their supporters wherever it went.",
+      "zh": "双方都杀害俘虏和平民。1814 年 2 月，共和派军官在加拉加斯和拉瓜伊拉枪决了数百名西班牙俘虏；保王派指挥官何塞·托马斯·博韦斯率领以平原牧民为主的军队，所到之处处决共和派及其支持者。"
+    },
+    "sources": [
+      "S238"
+    ]
+  },
+  {
+    "id": "chacabuco-1817",
+    "t": "1817-02-12",
+    "at": [
+      -70.7,
+      -33.03
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "argentina",
+      "defender": "spanish-empire"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Chacabuco",
+      "zh": "查卡布科之战"
+    },
+    "summary": {
+      "en": "Three weeks after crossing the Andes from Mendoza, José de San Martín's Army of the Andes defeats the royalists north of Santiago and opens the way to Chilean independence.",
+      "zh": "何塞·德·圣马丁的安第斯军从门多萨翻越安第斯山三周后，在圣地亚哥以北击败保王军，打开了智利独立的道路。"
+    },
+    "detail": {
+      "en": "Estimates of the army run from 3,500 to 6,000 men, including many formerly enslaved Black soldiers from Cuyo who had been promised their freedom. Chile declared independence in 1818.",
+      "zh": "对这支军队人数的估计从 3,500 人到 6,000 人不等，其中有许多来自库约、被许诺获得自由的前奴隶黑人士兵。智利于 1818 年宣布独立。"
+    },
+    "sources": [
+      "S239"
+    ]
+  },
+  {
+    "id": "boyaca-1819",
+    "t": "1819-08-07",
+    "at": [
+      -73.43,
+      5.45
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "gran-colombia",
+      "defender": "spanish-empire"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Boyacá",
+      "zh": "博亚卡之战"
+    },
+    "summary": {
+      "en": "After crossing the Andes from the plains of the Orinoco, Bolívar's army defeats the royalists at the bridge of Boyacá and enters Bogotá three days later.",
+      "zh": "玻利瓦尔的军队从奥里诺科平原翻越安第斯山后，在博亚卡桥击败保王军，三天后进入波哥大。"
+    },
+    "detail": {
+      "en": "About 2,850 independence troops met 2,670 royalists; some 1,600 royalists were captured. In December 1819 Venezuela and New Granada were joined as the Republic of Colombia, later called Gran Colombia.",
+      "zh": "约 2,850 名独立军对阵 2,670 名保王军，约 1,600 名保王军被俘。1819 年 12 月，委内瑞拉和新格拉纳达合并为哥伦比亚共和国，后人称“大哥伦比亚”。"
+    },
+    "sources": [
+      "S240"
+    ]
+  },
+  {
+    "id": "mexico-independence-1821",
+    "t": "1821-09-28",
+    "at": [
+      -99.13,
+      19.43
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Mexico independent",
+      "zh": "墨西哥独立"
+    },
+    "summary": {
+      "en": "After the royalist officer Agustín de Iturbide joins the insurgent Vicente Guerrero, their army enters Mexico City and Mexico declares its independence; in 1822 Iturbide makes himself emperor.",
+      "zh": "保王派军官阿古斯丁·德·伊图尔维德与起义军领袖比森特·格雷罗联手，他们的军队进入墨西哥城，墨西哥宣布独立；1822 年伊图尔维德自立为皇帝。"
+    }
+  },
+  {
+    "id": "brazil-independence-1822",
+    "t": "1822-09-07",
+    "at": [
+      -46.61,
+      -23.59
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Brazil independent",
+      "zh": "巴西独立"
+    },
+    "summary": {
+      "en": "Near São Paulo, Pedro, the son of Portugal's king, declares Brazil independent; he is crowned Emperor Pedro I. Brazil keeps its monarchy, its unity and slavery.",
+      "zh": "在圣保罗附近，葡萄牙国王之子佩德罗宣布巴西独立，随后加冕为佩德罗一世皇帝。巴西保留了君主制、统一，也保留了奴隶制。"
+    }
+  },
+  {
+    "id": "central-america-1823",
+    "t": "1823-07-01",
+    "at": [
+      -90.51,
+      14.64
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Federal Republic of Central America",
+      "zh": "中美洲联邦"
+    },
+    "summary": {
+      "en": "The provinces of the old Captaincy General of Guatemala, briefly part of Iturbide's Mexican empire, declare themselves an independent federation of five states.",
+      "zh": "旧危地马拉都督区的各省曾短暂并入伊图尔维德的墨西哥帝国，此时宣布成立由五个州组成的独立联邦。"
+    },
+    "detail": {
+      "en": "The federation broke apart in civil wars between 1838 and 1840 into Guatemala, Honduras, El Salvador, Nicaragua and Costa Rica.",
+      "zh": "1838 至 1840 年间，联邦在内战中分裂为危地马拉、洪都拉斯、萨尔瓦多、尼加拉瓜和哥斯达黎加。"
+    }
+  },
+  {
+    "id": "ayacucho-1824",
+    "t": "1824-12-09",
+    "at": [
+      -74.1,
+      -13.05
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "gran-colombia",
+      "defender": "spanish-empire"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Ayacucho",
+      "zh": "阿亚库乔之战"
+    },
+    "summary": {
+      "en": "In the Peruvian highlands an army of Colombians, Peruvians and others under Antonio José de Sucre defeats the last large royalist army in South America and captures the viceroy.",
+      "zh": "在秘鲁高原，安东尼奥·何塞·德·苏克雷率领的由哥伦比亚人、秘鲁人等组成的军队，击败了西班牙在南美洲最后一支大军，俘虏了总督。"
+    },
+    "detail": {
+      "en": "About 5,780 independence troops faced 6,906 royalists; many soldiers on both sides were Peruvian and Indigenous. Upper Peru became Bolivia, named after Bolívar, in 1825.",
+      "zh": "约 5,780 名独立军对阵 6,906 名保王军；双方都有许多秘鲁人和原住民士兵。上秘鲁 1825 年成为以玻利瓦尔命名的玻利维亚。"
+    },
+    "sources": [
+      "S241"
+    ]
+  },
+  {
+    "id": "uruguay-1828",
+    "t": "1828-08-27",
+    "at": [
+      -56.19,
+      -34.9
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Uruguay independent",
+      "zh": "乌拉圭独立"
+    },
+    "summary": {
+      "en": "With British mediation, Brazil and the United Provinces of the Río de la Plata end their war over the Banda Oriental and agree that it will be an independent state, Uruguay.",
+      "zh": "在英国调停下，巴西与拉普拉塔联合省结束了争夺东岸地区的战争，同意让它成为独立国家乌拉圭。"
+    }
+  },
+  {
+    "id": "gran-colombia-ends-1830",
+    "t": "1830-12-17",
+    "at": [
+      -74.2,
+      11.24
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bolívar dies; Gran Colombia splits",
+      "zh": "玻利瓦尔去世，大哥伦比亚分裂"
+    },
+    "summary": {
+      "en": "Simón Bolívar dies of tuberculosis near Santa Marta. That year Venezuela and Ecuador have left Gran Colombia, and what remains becomes New Granada, today's Colombia and Panama.",
+      "zh": "西蒙·玻利瓦尔在圣玛尔塔附近死于肺结核。同年，委内瑞拉和厄瓜多尔已脱离大哥伦比亚，剩下的部分成为新格拉纳达，即今天的哥伦比亚和巴拿马。"
+    }
+  },
+  {
+    "id": "louisiana-1803",
+    "t": "1803-04-30",
+    "at": [
+      -90.07,
+      29.95
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Louisiana Purchase",
+      "zh": "路易斯安那购地"
+    },
+    "summary": {
+      "en": "France, having lost Saint-Domingue, sells its claim to Louisiana to the United States for $15 million: some 828,000 square miles west of the Mississippi.",
+      "zh": "失去圣多明各的法国，以 1,500 万美元把它对路易斯安那的主张卖给美国：密西西比河以西约 82.8 万平方英里的土地。"
+    },
+    "detail": {
+      "en": "France had taken Louisiana back from Spain only in 1800 and controlled little beyond New Orleans; most of the land was held by the Osage, Lakota, Pawnee, Comanche and many other nations, who were not party to the sale.",
+      "zh": "法国 1800 年才从西班牙手里收回路易斯安那，实际控制的地方几乎只有新奥尔良；那片土地大多由奥色治人、拉科塔人、波尼人、科曼奇人等许多民族持有，他们都不是这笔买卖的一方。"
+    },
+    "sources": [
+      "S250"
+    ]
+  },
+  {
+    "id": "horseshoe-bend-1814",
+    "t": "1814-03-27",
+    "at": [
+      -85.73,
+      32.97
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Horseshoe Bend",
+      "zh": "马蹄湾之战"
+    },
+    "summary": {
+      "en": "Andrew Jackson's army, with Cherokee and Lower Creek allies, kills at least 800 Red Stick Creek warriors. The war began when Red Sticks killed about 250 people at Fort Mims in August 1813.",
+      "zh": "安德鲁·杰克逊的军队与切罗基人和下克里克人盟友一起，杀死了至少 800 名“红棍”派克里克战士。这场战争始于 1813 年 8 月“红棍”派在米姆斯堡杀死约 250 人。"
+    },
+    "detail": {
+      "en": "In the Treaty of Fort Jackson the whole Creek Nation, including Jackson's allies, had to cede about 23 million acres in Alabama and Georgia.",
+      "zh": "在《杰克逊堡条约》中，整个克里克族，包括曾站在杰克逊一边的人，都被迫割让阿拉巴马和佐治亚约 2,300 万英亩土地。"
+    },
+    "sources": [
+      "S256"
+    ]
+  },
+  {
+    "id": "removal-act-1830",
+    "t": "1830-05-28",
+    "at": [
+      -77.04,
+      38.89
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Indian Removal Act",
+      "zh": "《印第安人迁移法》"
+    },
+    "summary": {
+      "en": "President Andrew Jackson signs a law to exchange the lands of eastern Native nations for land west of the Mississippi. About 70 removal treaties follow, many signed under pressure or by unauthorised leaders.",
+      "zh": "安德鲁·杰克逊总统签署法律，用密西西比河以西的土地换取东部各原住民民族的土地。随后签了约 70 项迁移条约，许多是在压力下签的，或由无权代表本族的人签的。"
+    },
+    "sources": [
+      "S251"
+    ]
+  },
+  {
+    "id": "worcester-1832",
+    "t": "1832-03-03",
+    "at": [
+      -84.91,
+      34.54
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Worcester v. Georgia",
+      "zh": "伍斯特诉佐治亚州案"
+    },
+    "summary": {
+      "en": "The US Supreme Court rules that the Cherokee Nation, with its capital at New Echota, is a distinct nation where Georgia's laws have no force. President Jackson and Georgia ignore the ruling.",
+      "zh": "美国最高法院裁定，以新埃霍塔为首都的切罗基族是一个独立的民族，佐治亚州的法律在那里无效。杰克逊总统和佐治亚州无视这一裁决。"
+    },
+    "sources": [
+      "S252"
+    ]
+  },
+  {
+    "id": "trail-of-tears",
+    "t": "1838-05",
+    "until": "1839-03",
+    "at": [
+      -84.76,
+      35.29
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Trail of Tears",
+      "zh": "泪水之路"
+    },
+    "summary": {
+      "en": "US soldiers round up about 16,000 Cherokee into camps and force them west in detachments of about a thousand, on journeys of some 800 miles in autumn and winter.",
+      "zh": "美国士兵把约 1.6 万名切罗基人围捕进营地，再以每队约一千人分批押往西部，在秋冬时节走约 800 英里（约 1,300 公里）的路。"
+    },
+    "detail": {
+      "en": "Estimates of the Cherokee who died in the camps and on the way run from about 3,000 to 4,000, and to about 8,000 counting the aftermath. The Choctaw, Muscogee Creek, Chickasaw and Seminole had been removed in the same decade; in all, nearly 50,000 people were moved to Indian Territory, today's Oklahoma.",
+      "zh": "对死在营地和路上的切罗基人的估计为约 3,000 到 4,000 人，连同此后的死亡约达 8,000 人。乔克托人、马斯科吉克里克人、奇克索人和塞米诺尔人在同一个十年里也被迁走；前后共有近 5 万人被迁到“印第安领地”，即今天的俄克拉何马州。"
+    },
+    "sources": [
+      "S251",
+      "S252",
+      "S253",
+      "S254"
+    ]
+  },
+  {
+    "id": "texas-1836",
+    "t": "1836-03-02",
+    "at": [
+      -96.16,
+      30.33
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Texas breaks from Mexico",
+      "zh": "得克萨斯脱离墨西哥"
+    },
+    "summary": {
+      "en": "American settlers and some Tejanos in Mexico's province of Texas declare an independent republic. Mexico's army takes the Alamo on 6 March but is defeated at San Jacinto on 21 April.",
+      "zh": "墨西哥得克萨斯省的美国移民和部分得克萨斯墨西哥人宣布成立独立的共和国。墨西哥军队 3 月 6 日攻下阿拉莫，4 月 21 日却在圣哈辛托战败。"
+    },
+    "detail": {
+      "en": "At the Alamo about 150 rebels were killed; at San Jacinto 630 Mexican soldiers were killed and 730 captured, against nine Texans. Many settlers had brought enslaved people, and the new republic's constitution protected slavery, which Mexico had abolished. The United States annexed Texas in 1845.",
+      "zh": "阿拉莫约 150 名起事者被杀；圣哈辛托之战墨西哥士兵 630 人被杀、730 人被俘，得克萨斯一方死 9 人。许多移民带来了被奴役的人，新共和国的宪法保护奴隶制，而墨西哥已经废除了奴隶制。美国于 1845 年吞并得克萨斯。"
+    },
+    "sources": [
+      "S257",
+      "S243"
+    ]
+  },
+  {
+    "id": "mexico-us-war",
+    "t": "1846-05-08",
+    "until": "1848-02-02",
+    "at": [
+      -97.48,
+      26.02
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Mexican–American War",
+      "zh": "美墨战争"
+    },
+    "summary": {
+      "en": "After clashes in land between the Nueces and the Rio Grande claimed by both countries, the United States declares war on Mexico. Mexicans call it the United States intervention in Mexico.",
+      "zh": "两国都宣称拥有的努埃塞斯河与格兰德河之间的地带发生冲突后，美国对墨西哥宣战。墨西哥称之为“美国对墨西哥的干涉”。"
+    },
+    "detail": {
+      "en": "US forces occupied New Mexico and California, and in 1847 Winfield Scott's army landed at Veracruz and took Mexico City. About 13,300 US soldiers died, most of disease; Mexican deaths may have reached 25,000. Civilians suffered on both sides, including in the bombardment of Veracruz.",
+      "zh": "美军占领新墨西哥和加利福尼亚；1847 年温菲尔德·斯科特的军队在韦拉克鲁斯登陆，攻下墨西哥城。美军约 1.33 万人死亡，多数死于疾病；墨西哥一方的死亡可能达 2.5 万人。双方平民都受害，包括韦拉克鲁斯遭到的炮击。"
+    },
+    "sources": [
+      "S259"
+    ]
+  },
+  {
+    "id": "guadalupe-hidalgo",
+    "t": "1848-02-02",
+    "at": [
+      -99.12,
+      19.48
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaty of Guadalupe Hidalgo",
+      "zh": "《瓜达卢佩—伊达尔戈条约》"
+    },
+    "summary": {
+      "en": "Mexico cedes 55 percent of its territory, from Texas to California, to the United States for $15 million.",
+      "zh": "墨西哥以 1,500 万美元的代价，把从得克萨斯到加利福尼亚、占其领土 55% 的土地割让给美国。"
+    },
+    "detail": {
+      "en": "The treaty promised citizenship and property rights to the Mexicans who stayed; many lost their land in the following decades. The Native nations of the ceded lands were not party to it.",
+      "zh": "条约承诺给留下来的墨西哥人公民身份和财产权；此后几十年里，许多人还是失去了土地。割让地区的原住民民族都不是条约的一方。"
+    },
+    "sources": [
+      "S258"
+    ]
+  },
+  {
+    "id": "caste-war-1847",
+    "t": "1847-07-30",
+    "until": "1901",
+    "at": [
+      -88.2,
+      20.69
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Caste War of Yucatán",
+      "zh": "尤卡坦种姓战争"
+    },
+    "summary": {
+      "en": "Maya villagers in eastern Yucatán rise against the region's creole landowners and government, who had taken their land and taxed them heavily. Both sides kill civilians.",
+      "zh": "尤卡坦东部的玛雅村民起来反抗夺走他们土地、向他们课以重税的克里奥尔地主和政府。双方都杀害平民。"
+    },
+    "detail": {
+      "en": "An estimated 40,000 to 50,000 people died in the fighting, and Yucatán's population fell by half through war, disease and flight. Rebel Maya founded their own state around the shrine of the Speaking Cross at Chan Santa Cruz, which Mexico's army occupied only in 1901.",
+      "zh": "战斗中估计有 4 万到 5 万人死亡，尤卡坦的人口因战争、疾病和逃亡减少一半。起义的玛雅人以昌圣克鲁斯“会说话的十字架”圣所为中心建立了自己的国家，墨西哥军队直到 1901 年才占领那里。"
+    },
+    "sources": [
+      "S260"
+    ]
+  },
+  {
+    "id": "california-killings",
+    "t": "1846",
+    "until": "1873",
+    "at": [
+      -121.49,
+      38.58
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Killings of California's Native peoples",
+      "zh": "加州原住民遭屠杀"
+    },
+    "summary": {
+      "en": "After the US conquest and the 1848 gold rush, settlers, militias paid by the state and the army kill thousands of California's Indigenous people.",
+      "zh": "美国占领加州和 1848 年淘金热之后，移民、由州政府出钱的民兵和军队杀害了数以千计的加州原住民。"
+    },
+    "detail": {
+      "en": "Between 1846 and 1873 California's Native population fell from perhaps 150,000 to 30,000, mostly through disease, hunger and forced labour; the historian Benjamin Madley counts between 9,492 and 16,094 people killed. In 1851 Governor Peter Burnett told the legislature that 'a war of extermination' must be expected.",
+      "zh": "1846 到 1873 年，加州原住民人口从约 15 万降到 3 万，大多死于疾病、饥饿和强迫劳动；历史学家本杰明·马德利统计被杀害的有 9,492 到 16,094 人。1851 年州长彼得·伯内特对州议会说，“灭绝之战”是可以预料的。"
+    },
+    "sources": [
+      "S261",
+      "S262",
+      "S263"
+    ]
+  },
+  {
+    "id": "us-civil-war",
+    "t": "1861-04-12",
+    "until": "1865-04-09",
+    "at": [
+      -79.87,
+      32.75
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "US Civil War",
+      "zh": "美国内战"
+    },
+    "summary": {
+      "en": "Eleven slaveholding states secede to form the Confederate States of America; the war begins when Confederate guns fire on Fort Sumter at Charleston. It ends with the surrender at Appomattox in April 1865.",
+      "zh": "十一个蓄奴州脱离联邦，组成美利坚联盟国（邦联）；邦联炮轰查尔斯顿的萨姆特堡，战争开始，1865 年 4 月以阿波马托克斯投降告终。"
+    },
+    "detail": {
+      "en": "In 1860 about 3.5 million enslaved people lived in the Confederate states and 500,000 in the border states that stayed in the Union. Deaths were long put at 620,000; a census-based study estimates about 750,000 (650,000 to 850,000).",
+      "zh": "1860 年，邦联各州约有 350 万被奴役者，留在联邦一方的边境州约有 50 万。死亡人数长期按 62 万计；一项依据人口普查的研究估计约 75 万（65 万到 85 万）。"
+    },
+    "sources": [
+      "S264",
+      "S265"
+    ]
+  },
+  {
+    "id": "emancipation-1863",
+    "t": "1863-01-01",
+    "at": [
+      -77.04,
+      38.89
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Emancipation Proclamation",
+      "zh": "《解放宣言》"
+    },
+    "summary": {
+      "en": "President Abraham Lincoln declares free the enslaved people in the states in rebellion and allows Black men to join the Union army; the Thirteenth Amendment ends slavery in the whole country in December 1865.",
+      "zh": "亚伯拉罕·林肯总统宣布，叛乱各州的被奴役者获得自由，并允许黑人男子加入联邦军；1865 年 12 月，第十三修正案在全国废除奴隶制。"
+    },
+    "detail": {
+      "en": "The proclamation applied only to the states that had seceded, so it freed people only as the Union army advanced or as they escaped to its lines.",
+      "zh": "宣言只适用于已脱离联邦的各州，所以只有在联邦军推进到那里、或被奴役者逃到联邦军阵地时，才真正获得自由。"
+    },
+    "sources": [
+      "S266"
+    ]
+  },
+  {
+    "id": "gettysburg-1863",
+    "t": "1863-07-01",
+    "until": "1863-07-03",
+    "at": [
+      -77.23,
+      39.81
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "confederate-states",
+      "defender": "united-states"
+    },
+    "result": "defender",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Battle of Gettysburg",
+      "zh": "葛底斯堡战役"
+    },
+    "summary": {
+      "en": "Robert E. Lee's Confederate army invades Pennsylvania and is defeated at Gettysburg after three days. More than 51,000 men are killed, wounded, captured or missing.",
+      "zh": "罗伯特·李的邦联军进入宾夕法尼亚，在葛底斯堡激战三天后战败。伤亡、被俘和失踪的超过 5.1 万人。"
+    },
+    "detail": {
+      "en": "Union losses were 23,049, Confederate 28,063. In November Lincoln spoke at the dedication of the soldiers' cemetery there.",
+      "zh": "联邦军损失 23,049 人，邦联军 28,063 人。同年 11 月，林肯在那里的士兵公墓落成典礼上发表演说。"
+    },
+    "sources": [
+      "S267"
+    ]
+  },
+  {
+    "id": "andersonville",
+    "t": "1864-02",
+    "until": "1865-04",
+    "at": [
+      -84.13,
+      32.2
+    ],
+    "kind": "atrocity",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Andersonville prison camp",
+      "zh": "安德森维尔战俘营"
+    },
+    "summary": {
+      "en": "In an open stockade in Georgia the Confederacy holds Union prisoners with little food, water or shelter; nearly 13,000 of the 45,000 held there die.",
+      "zh": "邦联在佐治亚的一座露天木栅营里关押联邦军战俘，食物、饮水和遮蔽都极少；关在这里的 4.5 万人中近 1.3 万人死亡。"
+    },
+    "detail": {
+      "en": "Prisoners in Union camps, such as Elmira in New York, also died in large numbers of disease, cold and hunger.",
+      "zh": "联邦一方的战俘营，如纽约州的埃尔迈拉，也有大批战俘死于疾病、寒冷和饥饿。"
+    },
+    "sources": [
+      "S268"
+    ]
+  },
+  {
+    "id": "sand-creek-1864",
+    "t": "1864-11-29",
+    "at": [
+      -102.52,
+      38.55
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Sand Creek massacre",
+      "zh": "沙溪屠杀"
+    },
+    "summary": {
+      "en": "Colorado volunteer troops under Colonel John Chivington attack a camp of Cheyenne and Arapaho people who had been told they were under army protection, and kill around 230, mostly women, children and old people.",
+      "zh": "约翰·奇文顿上校率领的科罗拉多志愿军袭击了一处夏延人和阿拉帕霍人的营地，杀害约 230 人，多数是妇女、儿童和老人；这些人此前被告知自己受军队保护。"
+    },
+    "detail": {
+      "en": "The chief Black Kettle had raised a US flag and a white flag over his lodge. Two army inquiries condemned the attack. Black Kettle survived, and was killed at the Washita four years later.",
+      "zh": "首领“黑壶”在自己的帐篷上挂起了美国国旗和白旗。两次军方调查都谴责了这次袭击。黑壶本人幸存下来，四年后在瓦希塔被杀。"
+    },
+    "sources": [
+      "S270"
+    ]
+  },
+  {
+    "id": "french-mexico-1867",
+    "t": "1867-06-19",
+    "at": [
+      -100.39,
+      20.59
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "End of the French intervention in Mexico",
+      "zh": "法国干涉墨西哥结束"
+    },
+    "summary": {
+      "en": "At Querétaro, Mexican republican forces execute Maximilian of Habsburg, whom French troops had installed as emperor of Mexico in 1864.",
+      "zh": "在克雷塔罗，墨西哥共和派处决了 1864 年由法军扶上墨西哥皇位的哈布斯堡家族的马克西米利安。"
+    },
+    "detail": {
+      "en": "France had sent troops in 1862 after Mexico stopped paying its foreign debts. Mexican forces defeated them at Puebla on 5 May 1862, but the French took Mexico City the next year. Benito Juárez's republic kept fighting, and the French withdrew in 1866–1867 under US pressure.",
+      "zh": "1862 年，墨西哥停付外债后，法国出兵墨西哥。1862 年 5 月 5 日墨西哥军队在普埃布拉击败法军，但法军次年仍攻下墨西哥城。贝尼托·华雷斯领导的共和国坚持作战；1866—1867 年，法军在美国的压力下撤走。"
+    },
+    "sources": [
+      "S271",
+      "S272"
+    ]
+  },
+  {
+    "id": "canada-1867",
+    "t": "1867-07-01",
+    "at": [
+      -75.7,
+      45.42
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Canada formed",
+      "zh": "加拿大成立"
+    },
+    "summary": {
+      "en": "The British North America Act unites Ontario, Quebec, Nova Scotia and New Brunswick as the Dominion of Canada, a self-governing country within the British Empire.",
+      "zh": "《英属北美法》把安大略、魁北克、新斯科舍和新不伦瑞克合为加拿大自治领，一个在英帝国之内自治的国家。"
+    },
+    "detail": {
+      "en": "The vast lands to the north-west, where First Nations and Métis lived and the Hudson's Bay Company traded, were transferred to Canada in 1870.",
+      "zh": "西北方广阔的土地上住着第一民族和梅蒂斯人，哈德孙湾公司在那里做贸易；这片土地于 1870 年移交给加拿大。"
+    },
+    "sources": [
+      "S273"
+    ]
+  },
+  {
+    "id": "alaska-1867",
+    "t": "1867-10-18",
+    "at": [
+      -135.33,
+      57.05
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Alaska transferred",
+      "zh": "阿拉斯加移交"
+    },
+    "summary": {
+      "en": "At Sitka, Russia's flag is lowered and the United States takes over Alaska, bought for $7.2 million. Russia had held only trading posts on the coast; the Tlingit, Yup'ik, Iñupiat, Aleut and other peoples were not consulted.",
+      "zh": "在锡特卡，俄国国旗降下，美国接管以 720 万美元买下的阿拉斯加。俄国在那里只有沿海的几处贸易站；特林吉特人、尤皮克人、伊努皮亚特人、阿留申人等各族都没有被征求意见。"
+    },
+    "sources": [
+      "S274"
+    ]
+  },
+  {
+    "id": "paraguayan-war",
+    "t": "1864-12",
+    "until": "1870-03-01",
+    "at": [
+      -57.58,
+      -25.29
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Paraguayan War",
+      "zh": "巴拉圭战争"
+    },
+    "summary": {
+      "en": "Paraguay's ruler Francisco Solano López goes to war with Brazil and then Argentina; Brazil, Argentina and Uruguay form the Triple Alliance. The war ends when López is killed at Cerro Corá on 1 March 1870.",
+      "zh": "巴拉圭统治者弗朗西斯科·索拉诺·洛佩斯先后对巴西和阿根廷开战，巴西、阿根廷和乌拉圭结成三国同盟。1870 年 3 月 1 日洛佩斯在塞罗科拉被杀，战争结束。"
+    },
+    "detail": {
+      "en": "Paraguay calls it the Great War. Allied armies occupied Asunción in January 1869. Paraguay lost land to Brazil and Argentina and a very large share of its people; historians' estimates of the loss run from under a fifth to about two-thirds.",
+      "zh": "巴拉圭称之为“大战争”。1869 年 1 月盟军占领亚松森。巴拉圭把土地割给巴西和阿根廷，人口损失极其惨重；历史学家的估计从不到五分之一到约三分之二不等。"
+    },
+    "sources": [
+      "S280",
+      "S281",
+      "S282"
+    ]
+  },
+  {
+    "id": "washita-1868",
+    "t": "1868-11-27",
+    "at": [
+      -99.69,
+      35.62
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Washita",
+      "zh": "瓦希塔"
+    },
+    "summary": {
+      "en": "At dawn George Custer's 7th Cavalry attacks the winter camp of the Cheyenne chief Black Kettle on the Washita River, killing about 30 to 60 Cheyenne and taking 53 women and children captive.",
+      "zh": "黎明时分，乔治·卡斯特的第七骑兵团袭击夏延首领“黑壶”在瓦希塔河畔的冬营，杀死约 30 到 60 名夏延人，掳走 53 名妇女和儿童。"
+    },
+    "detail": {
+      "en": "Black Kettle and his wife Medicine Woman Later were among the dead; about 20 soldiers died. The soldiers also shot hundreds of the camp's ponies.",
+      "zh": "死者中有黑壶和妻子“药女”；约 20 名士兵死亡。士兵们还射杀了营地的数百匹马。"
+    },
+    "sources": [
+      "S289"
+    ]
+  },
+  {
+    "id": "red-river-1870",
+    "t": "1869-12-08",
+    "at": [
+      -97.13,
+      49.89
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Red River Resistance",
+      "zh": "红河抵抗"
+    },
+    "summary": {
+      "en": "When the Hudson's Bay Company's lands are to pass to Canada without consulting the people there, the Métis of Red River under Louis Riel set up a provisional government. It negotiates the Manitoba Act of 1870, which creates the province of Manitoba.",
+      "zh": "哈德孙湾公司的土地要在不征求当地人意见的情况下交给加拿大，红河的梅蒂斯人在路易·里尔领导下成立临时政府。它谈成了 1870 年的《马尼托巴法》，马尼托巴省由此建立。"
+    },
+    "detail": {
+      "en": "The provisional government executed the Ontario settler Thomas Scott, which turned opinion in Ontario against Riel; he fled to the United States when Canadian troops arrived.",
+      "zh": "临时政府处决了安大略移民托马斯·斯科特，这使安大略的舆论转而反对里尔；加拿大军队到来时，他逃往美国。"
+    },
+    "sources": [
+      "S285"
+    ]
+  },
+  {
+    "id": "numbered-treaties-1871",
+    "t": "1871",
+    "at": [
+      -96.93,
+      50.11
+    ],
+    "displayOffset": [
+      16,
+      16
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Numbered Treaties",
+      "zh": "编号条约"
+    },
+    "summary": {
+      "en": "Canada begins signing treaties with the First Nations of the prairies, Treaties 1 to 7 between 1871 and 1877: land for reserves, annual payments, schools and help in hard times.",
+      "zh": "加拿大开始与草原上的第一民族签订条约，1871 至 1877 年签了第 1 到第 7 号条约：换来的是保留地、年金、学校和困难时的援助。"
+    },
+    "detail": {
+      "en": "First Nations understood the treaties as agreements to share the land; the written English texts speak of surrender. That difference is argued in Canadian courts to this day.",
+      "zh": "第一民族把条约理解为共享土地的约定，而英文条文写的是“交出”土地。这一分歧至今仍在加拿大法院里争辩。"
+    },
+    "sources": [
+      "S286"
+    ]
+  },
+  {
+    "id": "little-bighorn",
+    "t": "1876-06-25",
+    "until": "1876-06-26",
+    "at": [
+      -107.43,
+      45.57
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Little Bighorn",
+      "zh": "小大角"
+    },
+    "summary": {
+      "en": "Lakota, Northern Cheyenne and Arapaho warriors defend their great camp on the Little Bighorn River and kill George Custer and 268 men of the 7th Cavalry.",
+      "zh": "拉科塔、北夏延和阿拉帕霍战士保卫他们在小大角河畔的大营地，杀死乔治·卡斯特和第七骑兵团 268 人。"
+    },
+    "detail": {
+      "en": "An estimated 60 to 100 Lakota and Cheyenne died. The army had been sent to force the bands onto reservations after gold was found in the Black Hills, which an 1868 treaty had left to the Lakota.",
+      "zh": "拉科塔人和夏延人估计死亡 60 到 100 人。军队奉命把各部强行赶进保留地，起因是在黑山发现了黄金，而 1868 年的条约把黑山划给了拉科塔人。"
+    },
+    "sources": [
+      "S290"
+    ]
+  },
+  {
+    "id": "black-hills-1877",
+    "t": "1877-02-28",
+    "at": [
+      -103.6,
+      44.0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Black Hills taken",
+      "zh": "黑山被夺"
+    },
+    "summary": {
+      "en": "An act of Congress takes the Black Hills from the Lakota. In 1980 the US Supreme Court rules that this was an unlawful taking and awards $17.1 million plus interest; the Lakota have refused the money and ask for the land.",
+      "zh": "国会通过法令，从拉科塔人手里夺走黑山。1980 年美国最高法院裁定这是违法的征收，判给 1,710 万美元本金加利息；拉科塔人拒绝接受这笔钱，要求归还土地。"
+    },
+    "sources": [
+      "S290",
+      "S291"
+    ]
+  },
+  {
+    "id": "war-of-the-pacific",
+    "t": "1879-02-14",
+    "until": "1884-04-04",
+    "at": [
+      -70.4,
+      -23.65
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "War of the Pacific",
+      "zh": "太平洋战争"
+    },
+    "summary": {
+      "en": "In a dispute over a tax on a Chilean nitrate company, Chile occupies the Bolivian port of Antofagasta; Peru, Bolivia's ally, is drawn in. Chile wins and takes the nitrate coast of both countries.",
+      "zh": "因对一家智利硝石公司课税的争端，智利占领玻利维亚港口安托法加斯塔；玻利维亚的盟友秘鲁被卷入。智利获胜，夺得两国盛产硝石的海岸。"
+    },
+    "detail": {
+      "en": "Chilean troops occupied Lima in January 1881. Bolivia lost its whole coast and has had no sea outlet since; in 2018 the International Court of Justice ruled that Chile has no legal obligation to negotiate one.",
+      "zh": "1881 年 1 月智利军队占领利马。玻利维亚失去了全部海岸，从此没有出海口；2018 年国际法院裁定，智利没有法律义务就出海口进行谈判。"
+    },
+    "sources": [
+      "S294",
+      "S295"
+    ]
+  },
+  {
+    "id": "araucania-1883",
+    "t": "1883-01-01",
+    "at": [
+      -72.23,
+      -39.28
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Chile occupies Araucanía",
+      "zh": "智利占领阿劳卡尼亚"
+    },
+    "summary": {
+      "en": "Chilean troops refound the town of Villarrica, completing the occupation of the Mapuche lands south of the Biobío that Spain had never conquered. Chile's government called it the 'pacification' of Araucanía.",
+      "zh": "智利军队重建比亚里卡城，完成了对比奥比奥河以南马普切人土地的占领，这片土地西班牙从未征服过。智利政府称之为阿劳卡尼亚的“平定”。"
+    },
+    "detail": {
+      "en": "Thousands of Mapuche died in the fighting and of smallpox. The survivors were confined to nearly 3,000 small reductions covering about 6 percent of their former land; the rest was sold or granted to Chilean and European settlers.",
+      "zh": "数以千计的马普切人死于战斗和天花。幸存者被限制在近 3,000 块小“保留地”上，面积只有原有土地的约 6%，其余的被卖给或分给智利和欧洲移民。"
+    },
+    "sources": [
+      "S296"
+    ]
+  },
+  {
+    "id": "ancon-1883",
+    "t": "1883-10-20",
+    "at": [
+      -77.17,
+      -11.77
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Ancón",
+      "zh": "《安孔条约》"
+    },
+    "summary": {
+      "en": "Peru cedes Tarapacá to Chile and leaves Tacna and Arica under Chilean control; in 1929 Tacna returns to Peru and Arica stays Chilean. Bolivia signs a truce with Chile in 1884.",
+      "zh": "秘鲁把塔拉帕卡割给智利，塔克纳和阿里卡交智利控制；1929 年塔克纳归还秘鲁，阿里卡留在智利。玻利维亚于 1884 年与智利停战。"
+    },
+    "sources": [
+      "S294"
+    ]
+  },
+  {
+    "id": "conquest-desert",
+    "t": "1878",
+    "until": "1885-01-01",
+    "at": [
+      -65.66,
+      -39.29
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Argentina's 'Conquest of the Desert'",
+      "zh": "阿根廷的“荒漠征服”"
+    },
+    "summary": {
+      "en": "Argentina's army conquers the Indigenous lands of the Pampas and Patagonia; the 'desert' was home to Mapuche, Tehuelche, Ranquel and other peoples. In 1879 General Julio A. Roca's columns reach the Río Negro.",
+      "zh": "阿根廷军队征服潘帕斯和巴塔哥尼亚的原住民土地；所谓“荒漠”其实是马普切人、特韦尔切人、兰克尔人等民族的家园。1879 年胡利奥·罗卡将军的各路纵队到达内格罗河。"
+    },
+    "detail": {
+      "en": "Official reports counted 1,313 Indigenous people killed and about 10,500 captured in 1879 alone; a later report puts those killed or captured at about 14,000. Prisoners were held in camps and on Martín García island, men were sent to labour and women and children handed out as servants. Some historians call these policies genocide.",
+      "zh": "仅 1879 年，官方报告记录原住民被杀 1,313 人、被俘约 10,500 人；后来的一份报告记为被杀或被俘约 1.4 万人。俘虏被关在营地和马丁加西亚岛，男人被送去做苦工，妇女儿童被分送各家当仆役。一些历史学家称这些政策为种族灭绝。"
+    },
+    "sources": [
+      "S297",
+      "S298"
+    ]
+  },
+  {
+    "id": "residential-schools-am",
+    "t": "1883",
+    "at": [
+      -103.71,
+      50.76
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Residential schools in Canada",
+      "zh": "加拿大的寄宿学校"
+    },
+    "summary": {
+      "en": "Canada's government begins to fund boarding schools, run by churches, to take First Nations, Métis and Inuit children from their families and their languages; the system lasts more than a century.",
+      "zh": "加拿大政府开始资助由教会开办的寄宿学校，把第一民族、梅蒂斯人和因纽特人的孩子从家庭和母语中带走；这一制度持续了一百多年。"
+    },
+    "detail": {
+      "en": "More than 150,000 children went through the schools; thousands died there. The marker is at Lebret, Saskatchewan, site of the Qu'Appelle Industrial School, one of the first of the new schools on the prairies.",
+      "zh": "共有 15 万多名儿童进过这些学校，数以千计的孩子死在那里。图上标在萨斯喀彻温省的勒布雷，那里的屈阿佩勒工业学校是草原上最早的这类新学校之一。"
+    },
+    "sources": [
+      "S288"
+    ]
+  },
+  {
+    "id": "north-west-1885",
+    "t": "1885-03-26",
+    "until": "1885-05-12",
+    "at": [
+      -106.11,
+      52.75
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "North-West Resistance",
+      "zh": "西北抵抗"
+    },
+    "summary": {
+      "en": "Métis led by Louis Riel and Gabriel Dumont take up arms on the Saskatchewan; some Cree and Assiniboine bands, hungry after rations were cut, fight too. Canadian troops arriving by the new railway defeat the Métis at Batoche in May.",
+      "zh": "路易·里尔和加布里埃尔·杜蒙领导的梅蒂斯人在萨斯喀彻温河一带拿起武器；一些因口粮被削减而挨饿的克里人和阿西尼博因人部落也参与战斗。乘新修铁路赶来的加拿大军队 5 月在巴托什击败梅蒂斯人。"
+    },
+    "detail": {
+      "en": "The fighting at Batoche lasted from 9 to 12 May 1885 and left more than 25 dead on both sides.",
+      "zh": "巴托什之战从 1885 年 5 月 9 日打到 12 日，双方共 25 人以上死亡。"
+    },
+    "sources": [
+      "S284"
+    ]
+  },
+  {
+    "id": "battleford-1885",
+    "t": "1885-11-27",
+    "at": [
+      -108.3,
+      52.74
+    ],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Hangings at Battleford",
+      "zh": "巴特尔福德绞刑"
+    },
+    "summary": {
+      "en": "Eleven days after Louis Riel is hanged for treason in Regina, Canada hangs eight Indigenous men, six Cree and two Nakoda, at Fort Battleford: the largest mass execution in Canadian history.",
+      "zh": "路易·里尔在里贾纳以叛国罪被绞死十一天后，加拿大在巴特尔福德堡绞死了八名原住民男子，六名克里人、两名纳科达人，这是加拿大历史上规模最大的集体处决。"
+    },
+    "detail": {
+      "en": "Cree leaders Poundmaker and Big Bear, who had tried to keep the peace, were jailed. A pass system then restricted First Nations people from leaving their reserves without permission.",
+      "zh": "曾努力维持和平的克里族首领“庞德梅克”和“大熊”被投入监狱。此后实行的“通行证制度”规定第一民族成员未经许可不得离开保留地。"
+    },
+    "sources": [
+      "S283"
+    ]
+  },
+  {
+    "id": "brazil-abolition-1888",
+    "t": "1888-05-13",
+    "at": [
+      -43.17,
+      -22.9
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Brazil abolishes slavery",
+      "zh": "巴西废除奴隶制"
+    },
+    "summary": {
+      "en": "Princess Isabel signs the Golden Law, freeing the last 700,000 or so enslaved people in Brazil, the last country in the Americas to end slavery. The monarchy falls the next year.",
+      "zh": "伊莎贝尔公主签署《黄金法》，解放了巴西最后约 70 万名被奴役者。巴西是美洲最后一个废除奴隶制的国家。次年君主制被推翻。"
+    },
+    "detail": {
+      "en": "Enslaved people had pushed abolition by mass escapes, and abolitionist movements had grown since the 1870s. No land or compensation was given to the freed; the former owners were not compensated either.",
+      "zh": "被奴役者以大规模出逃推动了废奴，1870 年代起废奴运动也日益壮大。获得自由的人既没有得到土地，也没有得到补偿；原来的奴隶主同样没有得到补偿。"
+    },
+    "sources": [
+      "S299",
+      "S300"
+    ]
+  },
+  {
+    "id": "brazil-republic-1889",
+    "t": "1889-11-15",
+    "at": [
+      -43.17,
+      -22.9
+    ],
+    "displayOffset": [
+      0,
+      24
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Brazil becomes a republic",
+      "zh": "巴西成为共和国"
+    },
+    "summary": {
+      "en": "Army officers in Rio de Janeiro depose Emperor Pedro II and proclaim the republic; the imperial family goes into exile in Europe.",
+      "zh": "里约热内卢的军官们废黜皇帝佩德罗二世，宣布成立共和国；皇室流亡欧洲。"
+    }
+  },
+  {
+    "id": "wounded-knee",
+    "t": "1890-12-29",
+    "at": [
+      -102.36,
+      43.14
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Wounded Knee massacre",
+      "zh": "伤膝屠杀"
+    },
+    "summary": {
+      "en": "At Wounded Knee Creek, while disarming a band of Miniconjou and Hunkpapa Lakota led by Spotted Elk, the 7th Cavalry opens fire and kills between about 250 and at least 300 men, women and children.",
+      "zh": "在伤膝溪，第七骑兵团在解除“斑麋”率领的米尼孔朱和洪克帕帕拉科塔人的武装时开火，杀害了约 250 到至少 300 名男人、妇女和儿童。"
+    },
+    "detail": {
+      "en": "25 soldiers were killed, many by their own side's fire. The army awarded about twenty Medals of Honor for the day. Wounded Knee is often called the end of the Plains wars; for the Lakota it is a place of mourning.",
+      "zh": "25 名士兵死亡，许多是被自己一方的火力打死的。军方为这一天颁发了约 20 枚荣誉勋章。伤膝常被称为大平原战争的终点；对拉科塔人来说，这是一个哀悼的地方。"
+    },
+    "sources": [
+      "S292",
+      "S293"
+    ]
+  },
+  {
+    "id": "cuba-1895",
+    "t": "1895",
+    "until": "1898-08-12",
+    "at": [
+      -76.25,
+      20.3
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Cuban War of Independence",
+      "zh": "古巴独立战争"
+    },
+    "summary": {
+      "en": "Cubans rise again against Spanish rule in the east of the island; José Martí, a leader of the rising, is killed in May 1895.",
+      "zh": "古巴人在岛的东部再次起兵反抗西班牙统治；起义领导人之一何塞·马蒂在 1895 年 5 月战死。"
+    },
+    "sources": [
+      "S401",
+      "S400"
+    ]
+  },
+  {
+    "id": "cuba-reconcentration",
+    "t": "1896",
+    "until": "1898",
+    "at": [
+      -81.58,
+      23.04
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Spain's 'reconcentration' of rural Cubans",
+      "zh": "西班牙对古巴农村人口的“再集中”"
+    },
+    "summary": {
+      "en": "To cut the rebels off from food and help, Spain's army forces rural families into fortified towns, where many die of hunger and disease.",
+      "zh": "为了切断起义者的粮食和援助，西班牙军队把农村家庭强行赶进设防的城镇，许多人在那里死于饥饿和疾病。"
+    },
+    "detail": {
+      "en": "The policy was ordered across the island under General Valeriano Weyler from 1896; the marker stands for Matanzas province, one of the worst affected. The historian John Lawrence Tone estimates that perhaps a tenth of Cuba's population died.",
+      "zh": "这项政策从 1896 年起由巴莱里亚诺·韦勒将军在全岛推行；标记放在受害最重的马坦萨斯省。史学家约翰·劳伦斯·通恩估计，古巴人口中也许有十分之一死去。"
+    },
+    "sources": [
+      "S400"
+    ]
+  },
+  {
+    "id": "maine-1898",
+    "t": "1898-02-15",
+    "at": [
+      -82.34,
+      23.14
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "title": {
+      "en": "USS Maine explodes in Havana",
+      "zh": "“缅因号”在哈瓦那爆炸"
+    },
+    "summary": {
+      "en": "The US battleship Maine explodes and sinks in Havana harbour; US newspapers blame Spain, and in April the United States goes to war with Spain.",
+      "zh": "美国战舰“缅因号”在哈瓦那港爆炸沉没；美国报纸归咎于西班牙，4 月美国对西班牙开战。"
+    },
+    "sources": [
+      "S401"
+    ]
+  },
+  {
+    "id": "paris-1898-am",
+    "t": "1898-12-10",
+    "at": [
+      2.35,
+      48.86
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaty of Paris (1898)",
+      "zh": "1898 年《巴黎和约》"
+    },
+    "summary": {
+      "en": "Spain gives up Cuba and cedes Puerto Rico, Guam and the Philippines to the United States, which pays twenty million dollars.",
+      "zh": "西班牙放弃古巴，把波多黎各、关岛和菲律宾割让给美国，美国付给西班牙 2,000 万美元。"
+    },
+    "sources": [
+      "S402"
+    ]
+  },
+  {
+    "id": "guantanamo-1903",
+    "t": "1903-02-23",
+    "at": [
+      -75.13,
+      19.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Guantánamo Bay leased to the United States",
+      "zh": "关塔那摩湾租给美国"
+    },
+    "summary": {
+      "en": "Under the Platt Amendment, which the United States made a condition of ending its occupation, Cuba leases Guantánamo Bay to the US Navy.",
+      "zh": "根据美国作为结束占领条件的《普拉特修正案》，古巴把关塔那摩湾租给美国海军。"
+    },
+    "detail": {
+      "en": "Cuba became formally independent in May 1902, but the Platt Amendment, written into its constitution, let the United States intervene in Cuba until it was repealed in 1934. The lease of Guantánamo was not ended; Cuba's government today demands the base back.",
+      "zh": "古巴在 1902 年 5 月正式独立，但写进宪法的《普拉特修正案》让美国可以干预古巴，直到 1934 年废除。关塔那摩的租约没有终止；今天的古巴政府要求归还这个基地。"
+    },
+    "sources": [
+      "S404",
+      "S403"
+    ]
+  },
+  {
+    "id": "panama-1903",
+    "t": "1903-11-03",
+    "at": [
+      -79.52,
+      8.98
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Panama separates from Colombia",
+      "zh": "巴拿马脱离哥伦比亚"
+    },
+    "summary": {
+      "en": "Panama declares independence from Colombia with US naval support; within weeks a treaty gives the United States a zone ten miles wide across the isthmus for a canal.",
+      "zh": "巴拿马在美国海军的支持下宣布脱离哥伦比亚独立；几周内一项条约把横贯地峡、10 英里宽的地带交给美国修运河。"
+    },
+    "sources": [
+      "S405"
+    ]
+  },
+  {
+    "id": "canal-opens-1914",
+    "t": "1914-08-15",
+    "at": [
+      -79.92,
+      9.27
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Panama Canal opens",
+      "zh": "巴拿马运河通航"
+    },
+    "summary": {
+      "en": "The SS Ancon makes the first official passage through the Panama Canal, linking the Atlantic and the Pacific.",
+      "zh": "“安孔号”第一次正式通过巴拿马运河，连通了大西洋和太平洋。"
+    },
+    "detail": {
+      "en": "Official records count 5,609 deaths among workers in the American construction years, 1904–1914, most of them Black workers from the Caribbean; the earlier French attempt had cost about 20,000 lives.",
+      "zh": "官方记录显示，美国修建期间（1904—1914）工人死亡 5,609 人，大多是来自加勒比的黑人工人；此前法国的尝试已造成约 2 万人死亡。"
+    },
+    "sources": [
+      "S408",
+      "S406"
+    ]
+  },
+  {
+    "id": "nicaragua-occupation",
+    "t": "1912",
+    "until": "1933",
+    "at": [
+      -86.27,
+      12.13
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "US Marines in Nicaragua",
+      "zh": "美国海军陆战队驻扎尼加拉瓜"
+    },
+    "summary": {
+      "en": "US Marines land in Nicaragua and stay, with one short break, until 1933; from 1927 Augusto Sandino leads a guerrilla war against them.",
+      "zh": "美国海军陆战队在尼加拉瓜登陆，除一次短暂撤出外一直驻扎到 1933 年；1927 年起奥古斯托·桑地诺领导游击战与之对抗。"
+    },
+    "detail": {
+      "en": "After the Marines left, the US-trained National Guard killed Sandino in February 1934; its commander, Anastasio Somoza García, took power, and his family ruled Nicaragua until 1979.",
+      "zh": "陆战队撤走后，美国训练的国民警卫队在 1934 年 2 月杀害了桑地诺；警卫队司令阿纳斯塔西奥·索莫查·加西亚夺取政权，索莫查家族统治尼加拉瓜到 1979 年。"
+    },
+    "sources": [
+      "S413"
+    ]
+  },
+  {
+    "id": "mexican-revolution",
+    "t": "1910-11-20",
+    "until": "1920",
+    "at": [
+      -99.13,
+      19.43
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Mexican Revolution",
+      "zh": "墨西哥革命"
+    },
+    "summary": {
+      "en": "A revolt against the long rule of Porfirio Díaz becomes ten years of civil war among many armies; a new constitution is written in 1917.",
+      "zh": "反对波菲里奥·迪亚斯长期统治的起义，演变为多支军队之间长达十年的内战；1917 年制定新宪法。"
+    },
+    "detail": {
+      "en": "The constitution of 5 February 1917 put land and underground resources under the nation and promised land reform and workers' rights. The demographer Robert McCaa estimates about 1.4 million excess deaths in 1910–1921, from fighting, hunger and the 1918 influenza.",
+      "zh": "1917 年 2 月 5 日的宪法规定土地和地下资源归国家所有，承诺土地改革和工人权利。人口学家罗伯特·麦卡估计，1910—1921 年因战斗、饥饿和 1918 年流感造成的非正常死亡约 140 万。"
+    },
+    "sources": [
+      "S414",
+      "S426"
+    ]
+  },
+  {
+    "id": "haiti-occupation-1915",
+    "t": "1915-07-28",
+    "until": "1934-08-15",
+    "at": [
+      -72.34,
+      18.54
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "united-states",
+      "defender": "haiti"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "US occupation of Haiti",
+      "zh": "美国占领海地"
+    },
+    "summary": {
+      "en": "US Marines land at Port-au-Prince amid political violence and occupy the country until 1934.",
+      "zh": "在政治动荡中，美国海军陆战队在太子港登陆，占领海地直到 1934 年。"
+    },
+    "detail": {
+      "en": "The occupation authorities used forced road labour (the corvée), which led to the rising of the cacos in 1919–1920; more than 2,000 Haitians were killed in putting it down. The US State Department's own historians call it an invasion and occupation.",
+      "zh": "占领当局强迫农民修路（徭役），引发 1919—1920 年卡科斯人起义；镇压中有 2,000 多名海地人被杀。美国国务院自己的历史学家称之为入侵和占领。"
+    },
+    "sources": [
+      "S411",
+      "S412"
+    ]
+  },
+  {
+    "id": "dominican-occupation-1916",
+    "t": "1916-05-15",
+    "until": "1924-09-18",
+    "at": [
+      -69.93,
+      18.47
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "united-states",
+      "defender": "dominican-republic"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "US occupation of the Dominican Republic",
+      "zh": "美国占领多米尼加"
+    },
+    "summary": {
+      "en": "US forces occupy Santo Domingo during a civil conflict and rule the Dominican Republic through a military government until 1924.",
+      "zh": "美军在一场内乱中占领圣多明各，通过军政府统治多米尼加共和国直到 1924 年。"
+    },
+    "sources": [
+      "S427"
+    ]
+  },
+  {
+    "id": "putumayo",
+    "t": "1907",
+    "until": "1912-07-13",
+    "at": [
+      -72.79,
+      -1.44
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Putumayo: rubber and forced labour",
+      "zh": "普图马约：橡胶与强迫劳动"
+    },
+    "summary": {
+      "en": "On the Putumayo river the Peruvian Amazon Company, registered in London, forces Indigenous people to gather rubber through hostage-taking, flogging and killing.",
+      "zh": "在普图马约河流域，在伦敦注册的秘鲁亚马孙公司用扣押人质、鞭打和杀戮强迫原住民采集橡胶。"
+    },
+    "detail": {
+      "en": "Roger Casement's reports for the British government, published in 1912, made the abuses known. Estimates of the dead run from about 32,000 to more than 40,000; the Huitoto, Bora, Andoke and other peoples of the area were among the victims.",
+      "zh": "罗杰·凯斯门特为英国政府写的报告在 1912 年公布，使这些暴行为世人所知。死亡人数的估计从约 3.2 万到 4 万以上；受害者包括当地的维托托人、博拉人、安多克人等。"
+    },
+    "sources": [
+      "S421"
+    ]
+  },
+  {
+    "id": "matanza-1932",
+    "t": "1932-01-22",
+    "until": "1932-02",
+    "at": [
+      -89.67,
+      13.74
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "La Matanza in El Salvador",
+      "zh": "萨尔瓦多“大屠杀”"
+    },
+    "summary": {
+      "en": "After a rising of mostly Indigenous peasants in western El Salvador, the army and civilian militias kill thousands of people, many of them Nahua-Pipil.",
+      "zh": "萨尔瓦多西部以原住民为主的农民起义之后，军队和民兵杀害了数以千计的人，其中许多是纳瓦—皮皮尔人。"
+    },
+    "sources": [
+      "S415"
+    ]
+  },
+  {
+    "id": "chaco-war",
+    "t": "1932-06-15",
+    "until": "1935-06-12",
+    "at": [
+      -60.6,
+      -22.5
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "bolivia",
+      "defender": "paraguay"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Chaco War",
+      "zh": "查科战争"
+    },
+    "summary": {
+      "en": "Bolivia and Paraguay fight over the dry Chaco plain; Paraguay keeps most of it in the peace of 1938.",
+      "zh": "玻利维亚和巴拉圭为干旱的查科平原开战；1938 年的和约把其中大部分划给巴拉圭。"
+    },
+    "detail": {
+      "en": "Bolivia lost between 56,000 and 65,000 people and Paraguay about 36,000, many from thirst and disease rather than fighting.",
+      "zh": "玻利维亚损失 5.6 万到 6.5 万人，巴拉圭约 3.6 万人，许多人死于干渴和疾病，而不是战斗。"
+    },
+    "sources": [
+      "S416"
+    ]
+  },
+  {
+    "id": "parsley-massacre",
+    "t": "1937-10",
+    "until": "1937-10-31",
+    "at": [
+      -71.71,
+      19.55
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Parsley massacre",
+      "zh": "欧芹大屠杀"
+    },
+    "summary": {
+      "en": "On Rafael Trujillo's orders, Dominican soldiers kill Haitians and Dominicans of Haitian descent along the border; an estimated 15,000 people are murdered.",
+      "zh": "多米尼加士兵奉拉斐尔·特鲁希略之命，在边境一带杀害海地人和海地裔多米尼加人；估计有 1.5 万人遇害。"
+    },
+    "detail": {
+      "en": "The name comes from stories that soldiers made people say perejil, 'parsley', and killed those who pronounced it the Haitian way. In January 1938 the Dominican government agreed to pay Haiti an indemnity of $750,000 without admitting guilt.",
+      "zh": "这个名字来自一种说法：士兵让人说“perejil”（欧芹），按海地口音发音的就被杀。1938 年 1 月，多米尼加政府在不承认罪责的情况下同意向海地赔偿 75 万美元。"
+    },
+    "sources": [
+      "S417",
+      "S418"
+    ]
+  },
+  {
+    "id": "mexico-oil-1938",
+    "t": "1938-03-18",
+    "at": [
+      -97.86,
+      22.25
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Mexico takes over foreign oil",
+      "zh": "墨西哥征收外国石油"
+    },
+    "summary": {
+      "en": "President Lázaro Cárdenas expropriates the foreign oil companies in Mexico, most of them British and American; the oilfields around Tampico pass to the state.",
+      "zh": "拉萨罗·卡德纳斯总统征收在墨西哥的外国石油公司，其中大多是英美公司；坦皮科周围的油田归国家所有。"
+    },
+    "sources": [
+      "S419"
+    ]
+  },
+  {
+    "id": "peru-ecuador-1941",
+    "t": "1941-07",
+    "until": "1942-01-29",
+    "at": [
+      -80.27,
+      -3.5
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "peru",
+      "defender": "ecuador"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Peru–Ecuador war and the Rio Protocol",
+      "zh": "秘鲁—厄瓜多尔战争与《里约议定书》"
+    },
+    "summary": {
+      "en": "Peru's army invades Ecuador's southern province of El Oro; the Rio Protocol of 29 January 1942 gives Peru most of the disputed Amazon lands.",
+      "zh": "秘鲁军队攻入厄瓜多尔南部的埃尔奥罗省；1942 年 1 月 29 日的《里约议定书》把有争议的亚马孙土地大部分划给秘鲁。"
+    },
+    "sources": [
+      "S420"
+    ]
+  },
+  {
+    "id": "brazil-war-1942",
+    "t": "1942-08-22",
+    "at": [
+      -43.2,
+      -22.9
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Brazil enters the Second World War",
+      "zh": "巴西参加第二次世界大战"
+    },
+    "summary": {
+      "en": "After German submarines sink Brazilian ships, Brazil declares war on Germany and Italy; about 25,900 Brazilian soldiers later fight in Italy.",
+      "zh": "德国潜艇击沉巴西船只后，巴西对德国和意大利宣战；后来约 2.59 万名巴西士兵在意大利作战。"
+    },
+    "sources": [
+      "S425"
+    ]
+  },
+  {
+    "id": "japanese-peruvians-1942",
+    "t": "1942",
+    "until": "1945",
+    "at": [
+      -77.15,
+      -12.05
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Japanese Peruvians deported to US camps",
+      "zh": "秘鲁日裔被押往美国营地"
+    },
+    "summary": {
+      "en": "At US request, Peru and other Latin American governments seize people of Japanese descent; about 1,800 Japanese Peruvians are shipped from Callao to camps in the United States.",
+      "zh": "应美国要求，秘鲁和其他拉美国家政府拘捕日裔；约 1,800 名秘鲁日裔从卡亚俄港被押送到美国的营地。"
+    },
+    "detail": {
+      "en": "In all 2,264 Japanese Latin Americans from 12 countries were taken to US camps, some to be exchanged for Americans held by Japan. In Canada about 22,000 people of Japanese descent were removed from the British Columbia coast in 1942.",
+      "zh": "共有 2,264 名来自 12 个国家的拉丁美洲日裔被押往美国营地，有些人被用来交换被日本扣押的美国人。在加拿大，1942 年约有 2.2 万名日裔被迫离开不列颠哥伦比亚沿海。"
+    },
+    "sources": [
+      "S422",
+      "S423"
+    ]
+  },
+  {
+    "id": "un-charter-1945-am",
+    "t": "1945-10-24",
+    "at": [
+      -122.42,
+      37.78
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "United Nations founded",
+      "zh": "联合国成立"
+    },
+    "summary": {
+      "en": "The UN Charter, signed in San Francisco in June, comes into force; 22 of the 51 founding members are states of the Americas.",
+      "zh": "6 月在旧金山签署的《联合国宪章》生效；51 个创始会员国中有 22 个是美洲国家。"
+    },
+    "sources": [
+      "S424"
+    ]
+  },
+  {
+    "id": "oas-1948",
+    "t": "1948-04-30",
+    "at": [
+      -74.07,
+      4.6
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Organization of American States founded",
+      "zh": "美洲国家组织成立"
+    },
+    "summary": {
+      "en": "At Bogotá the American states sign the Charter of the Organization of American States, a year after the Rio Treaty promised mutual defence.",
+      "zh": "美洲各国在波哥大签署《美洲国家组织宪章》；一年前的《里约条约》已约定共同防御。"
+    },
+    "sources": [
+      "S430"
+    ]
+  },
+  {
+    "id": "newfoundland-1949",
+    "t": "1949-03-31",
+    "at": [
+      -52.71,
+      47.56
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Newfoundland joins Canada",
+      "zh": "纽芬兰加入加拿大"
+    },
+    "summary": {
+      "en": "After two referendums, Newfoundland, until then a separate British dominion, becomes Canada's tenth province.",
+      "zh": "经过两次公投，此前单独为英国自治领的纽芬兰成为加拿大的第十个省。"
+    },
+    "sources": [
+      "S458"
+    ]
+  },
+  {
+    "id": "guatemala-1954",
+    "t": "1954-06-27",
+    "at": [
+      -90.51,
+      14.63
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Coup against Árbenz in Guatemala",
+      "zh": "危地马拉推翻阿本斯的政变"
+    },
+    "summary": {
+      "en": "Guatemala's elected president Jacobo Árbenz resigns after a revolt organised and paid for by the CIA; his land reform had taken unused land from the United Fruit Company.",
+      "zh": "由美国中央情报局策划并出资的武装行动之后，危地马拉民选总统哈科沃·阿本斯辞职；他的土地改革曾征收联合果品公司闲置的土地。"
+    },
+    "sources": [
+      "S431"
+    ]
+  },
+  {
+    "id": "guatemala-genocide",
+    "t": "1981",
+    "until": "1983",
+    "at": [
+      -91.15,
+      15.4
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Massacres of Maya communities",
+      "zh": "对玛雅人村社的屠杀"
+    },
+    "summary": {
+      "en": "At the height of Guatemala's civil war the army destroys hundreds of Maya villages; the UN-backed truth commission later finds that agents of the state committed acts of genocide.",
+      "zh": "危地马拉内战最激烈时，军队摧毁了数以百计的玛雅村庄；联合国支持的真相委员会后来认定国家人员犯下了种族灭绝行为。"
+    },
+    "detail": {
+      "en": "The commission counted 626 massacres by state forces. Of all violations it documented in the war of 1960–1996, state forces and allied paramilitaries were responsible for 93% and the guerrillas for 3%. The marker stands at Nebaj, in the Ixil region.",
+      "zh": "委员会统计国家武装力量造成的屠杀 626 起。1960—1996 年内战中有记录的侵犯人权行为，国家武装力量及其准军事盟友占 93%，游击队占 3%。标记位于伊希尔地区的内瓦赫。"
+    },
+    "sources": [
+      "S432"
+    ]
+  },
+  {
+    "id": "cuba-1959",
+    "t": "1959-01-01",
+    "at": [
+      -82.36,
+      23.13
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Cuban Revolution",
+      "zh": "古巴革命"
+    },
+    "summary": {
+      "en": "Fulgencio Batista flees Cuba and Fidel Castro's rebel army enters Havana; Cuba's government calls it the triumph of the revolution.",
+      "zh": "富尔亨西奥·巴蒂斯塔逃离古巴，菲德尔·卡斯特罗的起义军进入哈瓦那；古巴官方称之为“革命胜利”。"
+    },
+    "detail": {
+      "en": "In 1959 several hundred people, mostly officials and soldiers of the old government, were tried by revolutionary courts and executed. The new government nationalised land and businesses, including American ones, and allied with the Soviet Union. About 200,000 Cubans left for the United States in the first years.",
+      "zh": "1959 年，数百人（大多是旧政府的官员和军人）经革命法庭审判后被处决。新政府把土地和企业收归国有，包括美国企业，并与苏联结盟。最初几年约有 20 万古巴人去了美国。"
+    },
+    "sources": [
+      "S435",
+      "S436"
+    ]
+  },
+  {
+    "id": "bay-of-pigs",
+    "t": "1961-04-17",
+    "until": "1961-04-19",
+    "at": [
+      -81.03,
+      22.07
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "united-states",
+      "defender": "cuba"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Bay of Pigs",
+      "zh": "猪湾登陆"
+    },
+    "summary": {
+      "en": "About 1,400 Cuban exiles, trained and armed by the CIA, land at the Bay of Pigs and are defeated within two days by Cuba's armed forces.",
+      "zh": "约 1,400 名由美国中央情报局训练和武装的古巴流亡者在猪湾登陆，两天内被古巴武装力量击败。"
+    },
+    "detail": {
+      "en": "114 of the brigade were killed and 1,202 captured; Cuba's armed forces lost 176 dead. The prisoners were released in 1962 in exchange for food and medicine from the United States.",
+      "zh": "突击旅 114 人被打死，1,202 人被俘；古巴武装力量死亡 176 人。俘虏在 1962 年被释放，美国以食品和药品作交换。"
+    },
+    "sources": [
+      "S433",
+      "S434"
+    ]
+  },
+  {
+    "id": "missile-crisis",
+    "t": "1962-10-22",
+    "until": "1962-10-28",
+    "at": [
+      -83.05,
+      22.72
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Cuban Missile Crisis",
+      "zh": "古巴导弹危机"
+    },
+    "summary": {
+      "en": "US planes photograph Soviet nuclear missile sites in Cuba; the United States blockades the island, and after thirteen days the Soviet Union agrees to remove the missiles.",
+      "zh": "美国飞机拍到苏联在古巴的核导弹发射场；美国对古巴实行海上封锁，十三天后苏联同意撤走导弹。"
+    },
+    "sources": [
+      "S433"
+    ]
+  },
+  {
+    "id": "jamaica-1962",
+    "t": "1962-08-06",
+    "at": [
+      -76.79,
+      17.99
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Jamaica and Trinidad and Tobago independent",
+      "zh": "牙买加、特立尼达和多巴哥独立"
+    },
+    "summary": {
+      "en": "Jamaica becomes independent from Britain, and Trinidad and Tobago follows on 31 August; by 1983 thirteen Caribbean colonies have become independent states.",
+      "zh": "牙买加脱离英国独立，特立尼达和多巴哥在 8 月 31 日随后独立；到 1983 年，加勒比有 13 个殖民地成为独立国家。"
+    },
+    "sources": [
+      "S457"
+    ]
+  },
+  {
+    "id": "brazil-1964",
+    "t": "1964-04-01",
+    "at": [
+      -47.88,
+      -15.79
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Military coup in Brazil",
+      "zh": "巴西军事政变"
+    },
+    "summary": {
+      "en": "Brazil's army overthrows President João Goulart and rules for twenty-one years; the US ambassador had pressed Washington to back the plotters.",
+      "zh": "巴西军队推翻若昂·古拉特总统，此后统治了二十一年；美国大使事先曾力促华盛顿支持政变策划者。"
+    },
+    "sources": [
+      "S437",
+      "S438"
+    ]
+  },
+  {
+    "id": "dominican-1965",
+    "t": "1965-04-28",
+    "until": "1966-09",
+    "at": [
+      -69.9,
+      18.48
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "united-states",
+      "defender": "dominican-republic"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "US troops in the Dominican Republic",
+      "zh": "美国出兵多米尼加"
+    },
+    "summary": {
+      "en": "During a civil war in Santo Domingo the United States sends Marines and then about 23,000 troops; the OAS later adds an Inter-American Peace Force.",
+      "zh": "圣多明各发生内战期间，美国先派海军陆战队，随后增兵到约 2.3 万人；美洲国家组织后来又组建了美洲和平部队。"
+    },
+    "sources": [
+      "S439"
+    ]
+  },
+  {
+    "id": "chile-1973",
+    "t": "1973-09-11",
+    "at": [
+      -70.65,
+      -33.44
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Military coup in Chile",
+      "zh": "智利军事政变"
+    },
+    "summary": {
+      "en": "Chile's armed forces bomb the presidential palace; President Salvador Allende dies there, and General Augusto Pinochet rules until 1990.",
+      "zh": "智利武装部队轰炸总统府，萨尔瓦多·阿连德总统死在府中；奥古斯托·皮诺切特将军统治智利到 1990 年。"
+    },
+    "sources": [
+      "S440",
+      "S441"
+    ]
+  },
+  {
+    "id": "operation-condor",
+    "t": "1975-11-28",
+    "at": [
+      -70.67,
+      -33.46
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Operation Condor",
+      "zh": "秃鹰行动"
+    },
+    "summary": {
+      "en": "The military governments of the Southern Cone agree in Santiago to hunt down each other's opponents across borders.",
+      "zh": "南锥体各国军政府在圣地亚哥议定，跨越国界相互追捕对方的反对者。"
+    },
+    "sources": [
+      "S442"
+    ]
+  },
+  {
+    "id": "argentina-1976",
+    "t": "1976-03-24",
+    "until": "1983-12-10",
+    "at": [
+      -58.38,
+      -34.6
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Military coup in Argentina",
+      "zh": "阿根廷军事政变"
+    },
+    "summary": {
+      "en": "Argentina's armed forces take power; until 1983 their security forces abduct, torture and secretly kill thousands of people, who become 'the disappeared'.",
+      "zh": "阿根廷武装部队夺取政权；到 1983 年，安全部队绑架、酷刑并秘密杀害了数以千计的人，他们被称为“失踪者”。"
+    },
+    "sources": [
+      "S443",
+      "S444"
+    ]
+  },
+  {
+    "id": "nicaragua-1979",
+    "t": "1979-07-19",
+    "at": [
+      -86.27,
+      12.13
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Sandinistas take power in Nicaragua",
+      "zh": "桑地诺阵线在尼加拉瓜掌权"
+    },
+    "summary": {
+      "en": "The Sandinista National Liberation Front enters Managua after Anastasio Somoza Debayle flees; from 1981 the Contras, backed by the United States, fight the new government.",
+      "zh": "阿纳斯塔西奥·索莫查·德瓦伊莱出逃后，桑地诺民族解放阵线进入马那瓜；1981 年起，美国支持的反政府军与新政府作战。"
+    },
+    "sources": [
+      "S445"
+    ]
+  },
+  {
+    "id": "peru-shining-path",
+    "t": "1980",
+    "until": "2000",
+    "at": [
+      -74.35,
+      -13.58
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Shining Path begins its war",
+      "zh": "光辉道路发动武装斗争"
+    },
+    "summary": {
+      "en": "The Maoist Shining Path starts its armed campaign in Ayacucho; twenty years of war between it, the MRTA and the state follow.",
+      "zh": "毛主义组织光辉道路在阿亚库乔发动武装斗争；此后它、图帕克·阿马鲁革命运动与国家之间打了二十年。"
+    },
+    "sources": [
+      "S448"
+    ]
+  },
+  {
+    "id": "el-mozote",
+    "t": "1981-12-11",
+    "until": "1981-12-13",
+    "at": [
+      -88.11,
+      13.9
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "El Mozote massacre",
+      "zh": "埃尔莫索特屠杀"
+    },
+    "summary": {
+      "en": "Soldiers of the Salvadoran army's Atlacatl Battalion kill the people of El Mozote and nearby villages; the UN Truth Commission names more than 500 victims.",
+      "zh": "萨尔瓦多陆军阿特拉卡特尔营的士兵杀害了埃尔莫索特及附近村庄的村民；联合国真相委员会列出名字的受害者超过 500 人。"
+    },
+    "sources": [
+      "S446"
+    ]
+  },
+  {
+    "id": "falklands-war",
+    "t": "1982-04-02",
+    "until": "1982-06-14",
+    "at": [
+      -57.85,
+      -51.69
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "argentina",
+      "defender": "united-kingdom"
+    },
+    "result": "defender",
+    "importance": 3,
+    "casualties": {
+      "argentina": 649,
+      "united-kingdom": 255
+    },
+    "title": {
+      "en": "Falklands (Malvinas) War",
+      "zh": "福克兰（马尔维纳斯）战争"
+    },
+    "summary": {
+      "en": "Argentine forces land on the Falkland Islands, which Argentina calls the Malvinas; Britain sends a task force and retakes the islands on 14 June.",
+      "zh": "阿根廷军队登上福克兰群岛（阿根廷称马尔维纳斯群岛）；英国派出特混舰队，6 月 14 日重新占领群岛。"
+    },
+    "sources": [
+      "S450",
+      "S451"
+    ]
+  },
+  {
+    "id": "lucanamarca-1983",
+    "t": "1983-04-03",
+    "at": [
+      -74.24,
+      -13.73
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Lucanamarca massacre",
+      "zh": "卢卡纳马卡屠杀"
+    },
+    "summary": {
+      "en": "Shining Path fighters kill 69 villagers of Lucanamarca in Ayacucho, including children.",
+      "zh": "光辉道路武装人员在阿亚库乔的卢卡纳马卡杀害 69 名村民，其中有儿童。"
+    },
+    "sources": [
+      "S449",
+      "S448"
+    ]
+  },
+  {
+    "id": "grenada-1983",
+    "t": "1983-10-25",
+    "until": "1983-11-02",
+    "at": [
+      -61.75,
+      12.06
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "united-states",
+      "defender": "grenada"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "US troops in Grenada",
+      "zh": "美国出兵格林纳达"
+    },
+    "summary": {
+      "en": "After Grenada's prime minister Maurice Bishop is killed in a coup, about 7,300 US troops and a small Caribbean force land and remove the new military government.",
+      "zh": "格林纳达总理莫里斯·毕晓普在政变中被杀后，约 7,300 名美军和一支小规模加勒比部队登陆，推翻新的军政府。"
+    },
+    "sources": [
+      "S453"
+    ]
+  },
+  {
+    "id": "accomarca-1985",
+    "t": "1985-08-14",
+    "at": [
+      -73.9,
+      -13.83
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Accomarca massacre",
+      "zh": "阿科马卡屠杀"
+    },
+    "summary": {
+      "en": "A Peruvian army patrol kills 69 villagers of Accomarca in Ayacucho.",
+      "zh": "秘鲁陆军一支巡逻队在阿亚库乔的阿科马卡杀害 69 名村民。"
+    },
+    "sources": [
+      "S449",
+      "S448"
+    ]
+  },
+  {
+    "id": "torrijos-carter-1977",
+    "t": "1977-09-07",
+    "at": [
+      -77.04,
+      38.9
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Panama Canal treaties",
+      "zh": "巴拿马运河条约"
+    },
+    "summary": {
+      "en": "Panama's leader Omar Torrijos and US President Jimmy Carter sign treaties to hand the canal to Panama at the end of 1999.",
+      "zh": "巴拿马领导人奥马尔·托里霍斯和美国总统吉米·卡特签署条约，约定在 1999 年底把运河交还巴拿马。"
+    },
+    "sources": [
+      "S455"
+    ]
+  },
+  {
+    "id": "panama-1989",
+    "t": "1989-12-20",
+    "until": "1990-01-03",
+    "at": [
+      -79.54,
+      8.95
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "united-states",
+      "defender": "panama"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "US troops in Panama",
+      "zh": "美国出兵巴拿马"
+    },
+    "summary": {
+      "en": "About 27,000 US troops attack Panama's armed forces to remove Manuel Noriega, a former CIA contact indicted in the United States for drug trafficking.",
+      "zh": "约 2.7 万名美军进攻巴拿马国防军，以推翻曾与美国中央情报局有联系、在美国被控贩毒的曼努埃尔·诺列加。"
+    },
+    "sources": [
+      "S454"
+    ]
+  },
+  {
+    "id": "chile-1990",
+    "t": "1990-03-11",
+    "at": [
+      -71.62,
+      -33.05
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Chile returns to civilian rule",
+      "zh": "智利恢复文人政府"
+    },
+    "summary": {
+      "en": "Patricio Aylwin, elected in December 1989, takes office as president; Pinochet stays on as army commander until 1998.",
+      "zh": "1989 年 12 月当选的帕特里西奥·艾尔文就任总统；皮诺切特继续担任陆军总司令到 1998 年。"
+    },
+    "sources": [
+      "S456"
+    ]
+  },
+  {
+    "id": "haiti-1990",
+    "t": "1990-12-16",
+    "at": [
+      -72.31,
+      18.56
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Haiti's first free election",
+      "zh": "海地第一次自由选举"
+    },
+    "summary": {
+      "en": "Jean-Bertrand Aristide wins Haiti's first widely recognised free election; the army overthrows him in September 1991.",
+      "zh": "让—贝特朗·阿里斯蒂德赢得海地第一次被普遍认可的自由选举；1991 年 9 月他被军队推翻。"
+    },
+    "sources": [
+      "S459"
+    ]
+  },
+  {
+    "id": "nafta-1994",
+    "t": "1994-01-01",
+    "at": [
+      -99.13,
+      19.43
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "NAFTA comes into force",
+      "zh": "《北美自由贸易协定》生效"
+    },
+    "summary": {
+      "en": "The North American Free Trade Agreement between Canada, the United States and Mexico comes into force.",
+      "zh": "加拿大、美国和墨西哥之间的《北美自由贸易协定》生效。"
+    },
+    "sources": [
+      "S474",
+      "S488"
+    ]
+  },
+  {
+    "id": "zapatista-1994",
+    "t": "1994-01-01",
+    "until": "1994-01-12",
+    "at": [
+      -92.64,
+      16.74
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Zapatista rising in Chiapas",
+      "zh": "恰帕斯萨帕塔起义"
+    },
+    "summary": {
+      "en": "On the day NAFTA comes into force, the Zapatista Army of National Liberation, mostly Maya, seizes towns in Chiapas; the government calls a ceasefire on 12 January.",
+      "zh": "就在《北美自由贸易协定》生效的当天，以玛雅人为主的萨帕塔民族解放军占领恰帕斯的几座城镇；1 月 12 日政府宣布停火。"
+    },
+    "sources": [
+      "S474"
+    ]
+  },
+  {
+    "id": "nunavut-created",
+    "t": "1999-04-01",
+    "at": [
+      -68.52,
+      63.75
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Nunavut created",
+      "zh": "努纳武特成立"
+    },
+    "summary": {
+      "en": "Canada creates Nunavut, a territory of two million square kilometres where about 85% of the people are Inuit, after the 1993 Nunavut land claims agreement.",
+      "zh": "根据 1993 年的努纳武特土地权利协定，加拿大设立努纳武特地区，面积 200 万平方公里，约 85% 的居民是因纽特人。"
+    },
+    "sources": [
+      "S475"
+    ]
+  },
+  {
+    "id": "canal-handover-1999",
+    "t": "1999-12-31",
+    "at": [
+      -79.59,
+      9.02
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Panama takes over the canal",
+      "zh": "巴拿马接管运河"
+    },
+    "summary": {
+      "en": "Under the 1977 treaties the United States hands the Panama Canal to Panama at noon on 31 December 1999.",
+      "zh": "根据 1977 年的条约，美国于 1999 年 12 月 31 日中午把巴拿马运河交给巴拿马。"
+    },
+    "sources": [
+      "S455"
+    ]
+  },
+  {
+    "id": "bolivia-2009",
+    "t": "2009-02-07",
+    "at": [
+      -68.15,
+      -16.5
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bolivia's plurinational constitution",
+      "zh": "玻利维亚“多民族国”宪法"
+    },
+    "summary": {
+      "en": "Bolivia adopts a new constitution, approved by 61% of voters, that renames the country the Plurinational State of Bolivia.",
+      "zh": "玻利维亚颁布新宪法，经 61% 的选民批准；国名改为“玻利维亚多民族国”。"
+    },
+    "sources": [
+      "S482"
+    ]
+  },
+  {
+    "id": "haiti-earthquake-2010",
+    "t": "2010-01-12",
+    "at": [
+      -72.53,
+      18.45
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Haiti earthquake",
+      "zh": "海地地震"
+    },
+    "summary": {
+      "en": "An earthquake near Léogâne destroys much of Port-au-Prince; the Haitian government puts the dead at 316,000, while other studies estimate far fewer.",
+      "zh": "莱奥甘附近发生地震，太子港大半被毁；海地政府公布的死亡人数是 31.6 万，其他研究的估计要少得多。"
+    },
+    "sources": [
+      "S470",
+      "S471"
+    ]
+  },
+  {
+    "id": "haiti-cholera-2010",
+    "t": "2010-10",
+    "until": "2019",
+    "at": [
+      -72.1,
+      18.83
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "title": {
+      "en": "Cholera in Haiti",
+      "zh": "海地霍乱"
+    },
+    "summary": {
+      "en": "Cholera, traced to a UN peacekeepers' base on the Artibonite river, spreads across Haiti; nearly 10,000 people die in the following years.",
+      "zh": "霍乱从阿蒂博尼特河边的联合国维和部队营地传开，蔓延到海地全国；此后几年近 1 万人死亡。"
+    },
+    "detail": {
+      "en": "In December 2016 the UN Secretary-General Ban Ki-moon apologised to the Haitian people for the UN's role.",
+      "zh": "2016 年 12 月，联合国秘书长潘基文就联合国的责任向海地人民道歉。"
+    },
+    "sources": [
+      "S472",
+      "S473"
+    ]
+  },
+  {
+    "id": "trc-canada-2015",
+    "t": "2015-06",
+    "at": [
+      -75.7,
+      45.42
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Canada's Truth and Reconciliation report",
+      "zh": "加拿大真相与和解委员会报告"
+    },
+    "summary": {
+      "en": "The commission reports on residential schools, which at least 150,000 First Nations, Métis and Inuit children were made to attend, and records 3,201 children's deaths.",
+      "zh": "委员会发表关于寄宿学校的报告：至少 15 万第一民族、梅蒂斯和因纽特儿童被迫进入这些学校，委员会记录了 3,201 名儿童的死亡。"
+    },
+    "sources": [
+      "S476",
+      "S477"
+    ]
+  },
+  {
+    "id": "colombia-peace-2016",
+    "t": "2016-11-24",
+    "at": [
+      -74.07,
+      4.6
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Colombia's peace agreement with the FARC",
+      "zh": "哥伦比亚政府与革命武装力量的和平协议"
+    },
+    "summary": {
+      "en": "After four years of talks in Havana and a referendum that rejected the first text, Colombia's government and the FARC guerrillas sign a revised peace agreement in Bogotá.",
+      "zh": "经过在哈瓦那四年的谈判，以及一次否决了第一版协议的公投，哥伦比亚政府与革命武装力量游击队在波哥大签署修订后的和平协议。"
+    },
+    "sources": [
+      "S481",
+      "S478"
+    ]
+  },
+  {
+    "id": "venezuela-crisis",
+    "t": "2014",
+    "until": "2025-12-31",
+    "at": [
+      -66.9,
+      10.49
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Crisis in Venezuela",
+      "zh": "委内瑞拉危机"
+    },
+    "summary": {
+      "en": "Falling oil income, shortages and hyperinflation, and the repression of protests, drive millions of Venezuelans to leave; by 2025 more than 7.9 million have gone abroad.",
+      "zh": "石油收入下降、物资短缺、恶性通货膨胀和对抗议的镇压，使数百万委内瑞拉人离开祖国；到 2025 年，出国的已超过 790 万人。"
+    },
+    "sources": [
+      "S483",
+      "S487"
+    ]
+  },
+  {
+    "id": "usmca-2020",
+    "t": "2020-07-01",
+    "at": [
+      -77.04,
+      38.9
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "USMCA replaces NAFTA",
+      "zh": "《美墨加协定》取代北美自贸协定"
+    },
+    "summary": {
+      "en": "The United States–Mexico–Canada Agreement comes into force in place of NAFTA.",
+      "zh": "《美墨加协定》生效，取代《北美自由贸易协定》。"
+    },
+    "sources": [
+      "S488"
+    ]
+  },
+  {
+    "id": "venezuela-election-2024",
+    "t": "2024-07-28",
+    "at": [
+      -66.92,
+      10.51
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Disputed election in Venezuela",
+      "zh": "委内瑞拉有争议的选举"
+    },
+    "summary": {
+      "en": "The electoral council declares Nicolás Maduro re-elected without publishing detailed results; tally sheets published by the opposition show Edmundo González winning.",
+      "zh": "选举委员会在没有公布详细结果的情况下宣布尼古拉斯·马杜罗连任；反对派公布的计票单显示埃德蒙多·冈萨雷斯获胜。"
+    },
+    "sources": [
+      "S484",
+      "S485",
+      "S486"
+    ]
+  },
+  {
+    "id": "essequibo-2023",
+    "t": "2023-12-03",
+    "at": [
+      -59.5,
+      6.0
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Essequibo dispute escalates",
+      "zh": "埃塞奎博争端升级"
+    },
+    "summary": {
+      "en": "Venezuela holds a referendum on making the Guyana-administered Essequibo region a Venezuelan state; two days earlier the International Court of Justice ordered it not to change the situation.",
+      "zh": "委内瑞拉就把圭亚那管辖的埃塞奎博地区设为委内瑞拉的一个州举行公投；两天前，国际法院已命令它不得改变现状。"
+    },
+    "sources": [
+      "S489",
+      "S490",
+      "S491"
+    ]
+  },
+  {
+    "id": "mexico-disappeared",
+    "t": "2006-12",
+    "until": "2025-12-31",
+    "at": [
+      -99.17,
+      19.38
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Mexico's disappeared",
+      "zh": "墨西哥的失踪者"
+    },
+    "summary": {
+      "en": "From December 2006 Mexico sends its army against drug cartels; in the violence that follows, the national register of disappeared and missing people reaches 133,500 by December 2025.",
+      "zh": "2006 年 12 月起墨西哥出动军队打击贩毒集团；在随后的暴力中，全国失踪和下落不明人员登记到 2025 年 12 月已达 13.35 万人。"
+    },
+    "sources": [
+      "S496"
+    ]
+  },
+  {
+    "id": "us-boat-strikes-2025",
+    "t": "2025-09",
+    "until": "2025-12-31",
+    "at": [
+      -66.0,
+      13.5
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "US strikes on boats in the Caribbean",
+      "zh": "美国在加勒比海打击船只"
+    },
+    "summary": {
+      "en": "The US military begins striking boats in the Caribbean and the eastern Pacific that the US government says are carrying drugs, killing those on board; Venezuela's government calls the build-up a threat to the country.",
+      "zh": "美军开始在加勒比海和东太平洋打击美国政府称载有毒品的船只，船上人员被打死；委内瑞拉政府称美军集结是对本国的威胁。"
+    },
+    "sources": [
+      "S498"
+    ]
+  }
+]
