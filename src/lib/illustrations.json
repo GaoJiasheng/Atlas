@@ -182,21 +182,21 @@
   "central-asia-states": {
     "mask": [
       "0000000000000000",
-      "000000019c200000",
-      "03a71019ff600000",
-      "08ffdadfff800000",
-      "08fffffffb200000",
-      "0bffffffa0000000",
-      "1effffffd1011000",
-      "0cffffefe5accb60",
-      "09fffc2b9affffd1",
-      "02cff72558ffffa0",
-      "0278505573affc20",
-      "061240267439c600",
-      "07997798efeeff60",
-      "013befffffffff60",
-      "000adbc978567400",
-      "0000000000000000"
+      "003bc50001000000",
+      "007ffe309d910000",
+      "006fff86fff60000",
+      "006fffeffffa0000",
+      "009ffffffffe2000",
+      "02dffffffffd2000",
+      "0bffffffffcaa950",
+      "1dffffffeaafffd1",
+      "17abefff787fff90",
+      "0366bff95268da10",
+      "05045a5152525100",
+      "0367857a8a8dfa00",
+      "002dfffffffffc10",
+      "001aca998ba86100",
+      "0000100000000000"
     ]
   },
   "china-1911-1949": {
