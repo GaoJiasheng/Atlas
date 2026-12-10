@@ -1,1 +1,1662 @@
-[]
+[
+  {
+    "id": "yijing-guangzhou-palembang-sea",
+    "from": "0671",
+    "to": "0672",
+    "linger": "0700",
+    "holder": "china",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Yijing: Guangzhou to Srivijaya, 671 (schematic)",
+      "zh": "义净：广州至室利佛逝，671 年（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          113.26,
+          23.13
+        ],
+        [
+          113.65,
+          22.7
+        ],
+        [
+          113.7,
+          22.2
+        ],
+        [
+          112,
+          20.6
+        ],
+        [
+          110.2,
+          17.3
+        ],
+        [
+          109.6,
+          12
+        ],
+        [
+          107,
+          6
+        ],
+        [
+          105.6,
+          2
+        ],
+        [
+          105,
+          -1
+        ],
+        [
+          104.95,
+          -2.2
+        ],
+        [
+          104.76444,
+          -2.98333
+        ]
+      ]
+    }
+  },
+  {
+    "id": "yuan-daiviet-1285-route",
+    "to": "1285-06",
+    "holder": "china",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Yuan advance into Dai Viet (approximate)",
+      "zh": "元军进入大越（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          107.6,
+          22.1
+        ],
+        [
+          106.77,
+          21.85
+        ],
+        [
+          106.57,
+          21.61
+        ],
+        [
+          106.27,
+          21.12
+        ],
+        [
+          106.15,
+          21.07
+        ],
+        [
+          105.99,
+          21.05
+        ],
+        [
+          105.84,
+          21.03
+        ]
+      ]
+    },
+    "linger": "1300",
+    "from": "1285"
+  },
+  {
+    "id": "yuan-daiviet-1288-route",
+    "to": "1288",
+    "holder": "china",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Yuan coastal approach to Dai Viet (approximate)",
+      "zh": "元军沿海进入大越（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          108.3,
+          21.1
+        ],
+        [
+          108.05,
+          20.9
+        ],
+        [
+          107.76,
+          20.91
+        ],
+        [
+          107.43,
+          20.98
+        ],
+        [
+          107.16,
+          20.9
+        ],
+        [
+          106.98,
+          20.83
+        ],
+        [
+          106.76,
+          20.93
+        ]
+      ]
+    },
+    "linger": "1300",
+    "from": "1287"
+  },
+  {
+    "id": "yuan-pagan-route",
+    "to": "1287",
+    "holder": "china",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Yuan campaigns towards Pagan (approximate)",
+      "zh": "元军向蒲甘方向的战役（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          98.5,
+          25.0
+        ],
+        [
+          98.2,
+          24.7
+        ],
+        [
+          97.7,
+          24.45
+        ],
+        [
+          97.24,
+          24.25
+        ],
+        [
+          97.05,
+          24.1
+        ],
+        [
+          96.7,
+          23.88
+        ],
+        [
+          96.33,
+          23.5
+        ]
+      ]
+    },
+    "linger": "1300",
+    "from": "1283"
+  },
+  {
+    "id": "yuan-java-route",
+    "to": "1293",
+    "holder": "china",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Yuan fleet to East Java (approximate)",
+      "zh": "元朝船队驶往东爪哇（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          118.7,
+          24.8
+        ],
+        [
+          116.2,
+          21.0
+        ],
+        [
+          112.5,
+          17.0
+        ],
+        [
+          109.8,
+          14.0
+        ],
+        [
+          107.5,
+          6.5
+        ],
+        [
+          109.0,
+          2.0
+        ],
+        [
+          108.85,
+          -1.55
+        ],
+        [
+          107.7,
+          -2.7
+        ],
+        [
+          110.7,
+          -5.8
+        ],
+        [
+          112.65,
+          -7.2
+        ]
+      ]
+    },
+    "linger": "1300",
+    "from": "1292"
+  },
+  {
+    "id": "majapahit-palembang-route",
+    "to": "1378",
+    "holder": "majapahit",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Javanese strike towards Palembang, date uncertain (approximate)",
+      "zh": "爪哇军驶向巨港，年份未定（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          112.6,
+          -6.8
+        ],
+        [
+          111.1,
+          -6.1
+        ],
+        [
+          109.2,
+          -5.6
+        ],
+        [
+          107.6,
+          -4.0
+        ],
+        [
+          106.15,
+          -2.8
+        ],
+        [
+          104.98,
+          -2.32
+        ],
+        [
+          104.76,
+          -2.99
+        ]
+      ]
+    },
+    "linger": "1400",
+    "from": "1377"
+  },
+  {
+    "id": "portugal-melaka-route-sea",
+    "to": "1511-08",
+    "holder": "portugal",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Portuguese approach to Melaka (approximate)",
+      "zh": "葡萄牙舰队驶往马六甲（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          86.1,
+          6.0
+        ],
+        [
+          90,
+          6.5
+        ],
+        [
+          94,
+          6.6
+        ],
+        [
+          95.3,
+          5.95
+        ],
+        [
+          97.9,
+          4.8
+        ],
+        [
+          100.0,
+          3.4
+        ],
+        [
+          101.3,
+          2.7
+        ],
+        [
+          102.25,
+          2.19
+        ]
+      ]
+    },
+    "linger": "1521",
+    "from": "1511"
+  },
+  {
+    "id": "magellan-philippines-route-sea",
+    "to": "1521-04-27",
+    "holder": "spain",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Magellan’s approach to Cebu and Mactan (approximate)",
+      "zh": "麦哲伦船队到宿务与麦克坦（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          125.95,
+          10.75
+        ],
+        [
+          125.72,
+          10.73
+        ],
+        [
+          125.35,
+          10.2
+        ],
+        [
+          125.08,
+          9.93
+        ],
+        [
+          124.72,
+          9.95
+        ],
+        [
+          124.25,
+          10.25
+        ],
+        [
+          123.9,
+          10.29
+        ],
+        [
+          124.02,
+          10.31
+        ]
+      ]
+    },
+    "linger": "1522",
+    "from": "1521-03-16"
+  },
+  {
+    "id": "elcano-maluku-route-sea",
+    "to": "1521-11-08",
+    "holder": "spain",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Surviving expedition reaches Tidore (approximate)",
+      "zh": "远征幸存船队到蒂多雷（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          123.85,
+          9.6
+        ],
+        [
+          123.6,
+          9.0
+        ],
+        [
+          122.9,
+          8.8
+        ],
+        [
+          121.8,
+          8.3
+        ],
+        [
+          118.75,
+          9.73
+        ],
+        [
+          117,
+          8.0
+        ],
+        [
+          115.05,
+          5.0
+        ],
+        [
+          117,
+          8.0
+        ],
+        [
+          118.75,
+          9.73
+        ],
+        [
+          120,
+          8
+        ],
+        [
+          122,
+          6.1
+        ],
+        [
+          124,
+          5.4
+        ],
+        [
+          125.5,
+          4.5
+        ],
+        [
+          125.5,
+          3.5
+        ],
+        [
+          127.4,
+          0.7
+        ]
+      ]
+    },
+    "linger": "1522",
+    "from": "1521-05"
+  },
+  {
+    "id": "manila-galleon-route-sea",
+    "to": "1572",
+    "holder": "spain",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Galleon lane towards Acapulco (approximate)",
+      "zh": "大帆船驶向阿卡普尔科的航道（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          120.9,
+          14.48
+        ],
+        [
+          120.56,
+          14.35
+        ],
+        [
+          120.5,
+          13.62
+        ],
+        [
+          120.8,
+          13.55
+        ],
+        [
+          121.2,
+          13.5
+        ],
+        [
+          121.65,
+          13.1
+        ],
+        [
+          122.08,
+          12.85
+        ],
+        [
+          123.0,
+          12.58
+        ],
+        [
+          123.36,
+          12.6429
+        ],
+        [
+          123.6,
+          12.68
+        ],
+        [
+          123.73,
+          12.47
+        ],
+        [
+          124.0,
+          12.5
+        ],
+        [
+          124.25,
+          12.68
+        ],
+        [
+          124.7,
+          12.9
+        ],
+        [
+          125.1,
+          13.6
+        ],
+        [
+          126.8,
+          18.0
+        ],
+        [
+          132,
+          23.0
+        ],
+        [
+          141.9,
+          28.0
+        ]
+      ]
+    },
+    "linger": "1701",
+    "from": "1571"
+  },
+  {
+    "id": "dutch-banten-route-sea",
+    "to": "1596-06",
+    "holder": "netherlands",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Dutch ships through Sunda Strait (approximate)",
+      "zh": "荷兰船穿过巽他海峡（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          100.0,
+          -8.5
+        ],
+        [
+          102.0,
+          -7.8
+        ],
+        [
+          103.8,
+          -7.1
+        ],
+        [
+          104.7,
+          -6.6
+        ],
+        [
+          105.2,
+          -6.2
+        ],
+        [
+          105.6,
+          -5.9
+        ],
+        [
+          106.0,
+          -5.94
+        ],
+        [
+          106.15,
+          -6.04
+        ]
+      ]
+    },
+    "linger": "1600",
+    "from": "1596"
+  },
+  {
+    "id": "toungoo-ayutthaya-1564-route",
+    "from": "1563",
+    "to": "1564",
+    "holder": "toungoo",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "1569",
+    "label": {
+      "en": "Bayinnaung’s northern approach (approximate)",
+      "zh": "莽应龙经北路进军（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          97.61,
+          16.53
+        ],
+        [
+          98.2,
+          16.65
+        ],
+        [
+          98.52,
+          16.69
+        ],
+        [
+          98.65,
+          16.72
+        ],
+        [
+          99.13,
+          16.88
+        ],
+        [
+          99.52,
+          16.48
+        ],
+        [
+          100.12,
+          15.7
+        ],
+        [
+          100.45,
+          15.19
+        ],
+        [
+          100.57,
+          14.36
+        ]
+      ]
+    }
+  },
+  {
+    "id": "konbaung-ayutthaya-1767-route",
+    "from": "1765",
+    "to": "1767",
+    "holder": "konbaung",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "1782",
+    "label": {
+      "en": "Konbaung army via the northern towns (approximate)",
+      "zh": "贡榜军经北部城镇南下（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          98.99,
+          18.79
+        ],
+        [
+          99.15,
+          18.57
+        ],
+        [
+          99.49,
+          18.29
+        ],
+        [
+          99.75,
+          17.63
+        ],
+        [
+          100.26,
+          16.82
+        ],
+        [
+          100.12,
+          15.7
+        ],
+        [
+          100.45,
+          15.19
+        ],
+        [
+          100.57,
+          14.36
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nguyen-anh-north-1802-route",
+    "from": "1801",
+    "to": "1802",
+    "holder": "dai-viet",
+    "kind": "sea",
+    "certainty": "approximate",
+    "linger": "1828",
+    "label": {
+      "en": "Nguyen Anh’s coastal advance (approximate)",
+      "zh": "阮福映沿海北进（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          106.72,
+          10.76
+        ],
+        [
+          107.12,
+          10.32
+        ],
+        [
+          108.3,
+          10.8
+        ],
+        [
+          109.25,
+          12.2
+        ],
+        [
+          109.38,
+          13.77
+        ],
+        [
+          108.55,
+          15.5
+        ],
+        [
+          108.23,
+          16.08
+        ],
+        [
+          107.8,
+          16.6
+        ],
+        [
+          107.58,
+          16.47
+        ]
+      ]
+    }
+  },
+  {
+    "id": "british-irrawaddy-1885-route",
+    "from": "1885-11-14",
+    "to": "1885-11-28",
+    "holder": "britain",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "1910",
+    "label": {
+      "en": "British advance up the Irrawaddy (approximate)",
+      "zh": "英军沿伊洛瓦底江上溯（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          95.18,
+          19.32
+        ],
+        [
+          95.12,
+          19.62
+        ],
+        [
+          94.95,
+          19.87
+        ],
+        [
+          95.04,
+          20.14
+        ],
+        [
+          94.88,
+          20.47
+        ],
+        [
+          94.87,
+          20.6
+        ],
+        [
+          94.86,
+          20.88
+        ],
+        [
+          95.08,
+          21.34
+        ],
+        [
+          95.39,
+          21.46
+        ],
+        [
+          95.98,
+          21.87
+        ],
+        [
+          96.05,
+          21.98
+        ]
+      ]
+    }
+  },
+  {
+    "id": "french-tourane-saigon-route",
+    "from": "1858-09",
+    "to": "1862-06-05",
+    "holder": "france",
+    "kind": "sea",
+    "certainty": "approximate",
+    "linger": "1870",
+    "label": {
+      "en": "French and Spanish coastal campaign (approximate)",
+      "zh": "法西联军沿海战役（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          108.23,
+          16.1
+        ],
+        [
+          108.6,
+          15.7
+        ],
+        [
+          109.45,
+          14.4
+        ],
+        [
+          109.5,
+          13.1
+        ],
+        [
+          109.45,
+          12.0
+        ],
+        [
+          109.05,
+          11.3
+        ],
+        [
+          108.1,
+          10.65
+        ],
+        [
+          107.25,
+          10.2
+        ],
+        [
+          107.02,
+          10.4
+        ],
+        [
+          106.74,
+          10.65
+        ],
+        [
+          106.7,
+          10.78
+        ]
+      ]
+    }
+  },
+  {
+    "id": "french-thuan-an-hue-route",
+    "from": "1883-08",
+    "to": "1883-08-25",
+    "holder": "france",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "1888-12-31",
+    "label": {
+      "en": "French pressure from Thuan An to Hue (approximate)",
+      "zh": "法军由顺安向顺化施压（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          107.65,
+          16.56
+        ],
+        [
+          107.64,
+          16.54
+        ],
+        [
+          107.62,
+          16.53
+        ],
+        [
+          107.6,
+          16.52
+        ],
+        [
+          107.59,
+          16.5
+        ],
+        [
+          107.58,
+          16.48
+        ],
+        [
+          107.58,
+          16.47
+        ]
+      ]
+    }
+  },
+  {
+    "id": "japan-malaya-sea",
+    "from": "1941-12-08",
+    "to": "1942-02-15",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          100.58,
+          7.17
+        ],
+        [
+          100.47,
+          7.01
+        ],
+        [
+          100.42,
+          6.64
+        ],
+        [
+          100.42,
+          6.27
+        ],
+        [
+          100.37,
+          6.12
+        ],
+        [
+          100.47,
+          5.82
+        ],
+        [
+          100.49,
+          5.65
+        ],
+        [
+          100.45,
+          5.37
+        ],
+        [
+          100.49,
+          5.13
+        ],
+        [
+          100.74,
+          4.85
+        ],
+        [
+          100.94,
+          4.77
+        ],
+        [
+          101.08,
+          4.6
+        ],
+        [
+          101.15,
+          4.31
+        ],
+        [
+          101.29,
+          4.11
+        ],
+        [
+          101.37,
+          3.9
+        ],
+        [
+          101.4,
+          3.83
+        ],
+        [
+          101.52,
+          3.68
+        ],
+        [
+          101.58,
+          3.32
+        ],
+        [
+          101.69,
+          3.14
+        ],
+        [
+          101.94,
+          2.73
+        ],
+        [
+          102.61,
+          2.58
+        ],
+        [
+          102.82,
+          2.51
+        ],
+        [
+          103.07,
+          2.01
+        ],
+        [
+          103.6,
+          1.66
+        ],
+        [
+          103.66,
+          1.53
+        ],
+        [
+          103.67,
+          1.47
+        ],
+        [
+          103.695,
+          1.43
+        ],
+        [
+          103.71,
+          1.37
+        ],
+        [
+          103.763,
+          1.379
+        ],
+        [
+          103.769,
+          1.353
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1942-03-09",
+    "label": {
+      "en": "Japanese 25th Army down the west coast (approximate)",
+      "zh": "日军第 25 军沿西海岸南下（示意）"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "japan-malaya-east-sea",
+    "from": "1941-12-08",
+    "to": "1942-01-31",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          102.32,
+          6.17
+        ],
+        [
+          102.24,
+          6.13
+        ],
+        [
+          102.4,
+          5.83
+        ],
+        [
+          102.56,
+          5.79
+        ],
+        [
+          103.14,
+          5.33
+        ],
+        [
+          103.42,
+          4.78
+        ],
+        [
+          103.45,
+          4.51
+        ],
+        [
+          103.42,
+          4.23
+        ],
+        [
+          103.33,
+          3.82
+        ],
+        [
+          103.39,
+          3.49
+        ],
+        [
+          103.42,
+          3.14
+        ],
+        [
+          103.42,
+          2.95
+        ],
+        [
+          103.47,
+          2.8
+        ],
+        [
+          103.62,
+          2.65
+        ],
+        [
+          103.84,
+          2.43
+        ],
+        [
+          103.86,
+          2.27
+        ],
+        [
+          103.9,
+          1.73
+        ],
+        [
+          103.76,
+          1.47
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1942-02-28",
+    "label": {
+      "en": "Japanese 56th Regiment down the east coast (approximate)",
+      "zh": "日军第 56 联队沿东海岸南下（示意）"
+    },
+    "kind": "land",
+    "certainty": "approximate"
+  },
+  {
+    "id": "japan-philippines-sea",
+    "from": "1941-12-17",
+    "to": "1942-01-02",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          120.27,
+          22.62
+        ],
+        [
+          120.1,
+          22
+        ],
+        [
+          120,
+          21
+        ],
+        [
+          119.9,
+          19
+        ],
+        [
+          119.9,
+          17.5
+        ],
+        [
+          120.15,
+          16.5
+        ],
+        [
+          120.35,
+          16.32
+        ],
+        [
+          120.48,
+          16.23
+        ],
+        [
+          120.57,
+          15.98
+        ],
+        [
+          120.59,
+          15.49
+        ],
+        [
+          120.69,
+          15.03
+        ],
+        [
+          120.76,
+          14.92
+        ],
+        [
+          120.81,
+          14.84
+        ],
+        [
+          120.98,
+          14.6
+        ]
+      ]
+    },
+    "holder": "japan",
+    "linger": "1942-05-06",
+    "label": {
+      "en": "Japanese 14th Army from Formosa to Lingayen Gulf and Manila (approximate)",
+      "zh": "日军第 14 军自台湾经林加延湾指向马尼拉（示意）"
+    },
+    "kind": "sea",
+    "certainty": "approximate"
+  },
+  {
+    "id": "burma-thailand-railway-sea",
+    "from": "1942-10",
+    "to": "1943-10",
+    "holder": "japan",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "1945-08-15",
+    "label": {
+      "en": "Burma–Thailand Railway (approximate)",
+      "zh": "泰缅铁路（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          99.85,
+          13.82
+        ],
+        [
+          99.65,
+          13.91
+        ],
+        [
+          99.53,
+          14.03
+        ],
+        [
+          99.26,
+          14.12
+        ],
+        [
+          99.0,
+          14.24
+        ],
+        [
+          98.93,
+          14.35
+        ],
+        [
+          98.89,
+          14.44
+        ],
+        [
+          98.82,
+          14.65
+        ],
+        [
+          98.61,
+          14.99
+        ],
+        [
+          98.39,
+          15.29
+        ],
+        [
+          98.18,
+          15.44
+        ],
+        [
+          98.06,
+          15.8
+        ],
+        [
+          97.72,
+          15.97
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ho-chi-minh-trail-north-sea",
+    "from": "1959-05",
+    "to": "1973-01-27",
+    "holder": "north-vietnam",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Ho Chi Minh Trail: Mu Gia entry corridor (approximate)",
+      "zh": "胡志明小道：穆嘉入口走廊（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          105.766,
+          17.678
+        ],
+        [
+          105.733,
+          17.583
+        ],
+        [
+          105.727,
+          17.563
+        ]
+      ]
+    },
+    "linger": "1975-04-30"
+  },
+  {
+    "id": "north-vietnam-coastal-advance-1975",
+    "from": "1975-03-25",
+    "to": "1975-04-30",
+    "holder": "north-vietnam",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "North Vietnamese coastal advance (approximate)",
+      "zh": "北越军队沿海推进（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          107.59,
+          16.46
+        ],
+        [
+          108.1,
+          16.12
+        ],
+        [
+          108.2,
+          16.05
+        ],
+        [
+          108.48,
+          15.57
+        ],
+        [
+          108.8,
+          15.12
+        ],
+        [
+          109.22,
+          13.78
+        ],
+        [
+          109.19,
+          12.24
+        ],
+        [
+          108.99,
+          11.58
+        ],
+        [
+          108.1,
+          10.93
+        ],
+        [
+          107.24,
+          10.93
+        ],
+        [
+          106.82,
+          10.95
+        ],
+        [
+          106.7,
+          10.78
+        ]
+      ]
+    },
+    "linger": "1979-03-31"
+  },
+  {
+    "id": "indonesia-dili-airlift-1975",
+    "from": "1975-12-07",
+    "to": "1975-12-08",
+    "holder": "indonesia",
+    "kind": "air",
+    "certainty": "approximate",
+    "label": {
+      "en": "Indonesian follow-up lift: Kupang–Dili (approximate)",
+      "zh": "印尼后续空降：古邦—帝力（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          123.67,
+          -10.17
+        ],
+        [
+          123.88,
+          -9.92
+        ],
+        [
+          124.1,
+          -9.65
+        ],
+        [
+          124.34,
+          -9.35
+        ],
+        [
+          124.65,
+          -9.07
+        ],
+        [
+          125.02,
+          -8.86
+        ],
+        [
+          125.58,
+          -8.55
+        ]
+      ]
+    },
+    "linger": "1979-03-31"
+  },
+  {
+    "id": "vietnam-cambodia-route-one-1978",
+    "from": "1978-12-25",
+    "to": "1979-01-07",
+    "holder": "vietnam",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Vietnamese advance towards Phnom Penh (approximate)",
+      "zh": "越军向金边推进（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          106.18,
+          11.09
+        ],
+        [
+          106.13,
+          11.07
+        ],
+        [
+          105.98,
+          11.07
+        ],
+        [
+          105.8,
+          11.09
+        ],
+        [
+          105.67,
+          11.14
+        ],
+        [
+          105.45,
+          11.2
+        ],
+        [
+          105.29,
+          11.26
+        ],
+        [
+          105.06,
+          11.4
+        ],
+        [
+          104.92,
+          11.56
+        ]
+      ]
+    },
+    "linger": "1989-09"
+  },
+  {
+    "id": "vietnam-refugees-malaysia-sea",
+    "from": "1975-05",
+    "to": "1979-07",
+    "holder": "vietnam",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Vietnamese refugees towards Malaysia (approximate)",
+      "zh": "越南难民前往马来西亚（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          106.08,
+          9.62
+        ],
+        [
+          106.18,
+          9.2
+        ],
+        [
+          106.0,
+          8.8
+        ],
+        [
+          105.55,
+          8.1
+        ],
+        [
+          105.0,
+          7.2
+        ],
+        [
+          104.1,
+          6.35
+        ],
+        [
+          103.06,
+          5.62
+        ]
+      ]
+    },
+    "linger": "1991-10-23"
+  },
+  {
+    "id": "vietnam-refugees-indonesia-sea",
+    "from": "1975-05",
+    "to": "1979-07",
+    "holder": "vietnam",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Vietnamese refugees towards Indonesia (approximate)",
+      "zh": "越南难民前往印尼（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          106.08,
+          9.62
+        ],
+        [
+          106.3,
+          8.9
+        ],
+        [
+          106.55,
+          7.7
+        ],
+        [
+          106.45,
+          6.25
+        ],
+        [
+          106.2,
+          4.7
+        ],
+        [
+          105.75,
+          3.25
+        ],
+        [
+          105.1,
+          1.85
+        ],
+        [
+          104.23,
+          0.75
+        ]
+      ]
+    },
+    "linger": "1991-10-23"
+  },
+  {
+    "id": "rohingya-coxs-bazar-2017",
+    "from": "2017-08-25",
+    "to": "2017-12-31",
+    "holder": "burma-myanmar",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Rohingya flight to Cox’s Bazar district (approximate)",
+      "zh": "罗兴亚人逃往考克斯巴扎尔县（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          92.367,
+          20.819
+        ],
+        [
+          92.334,
+          20.848
+        ],
+        [
+          92.299,
+          20.865
+        ],
+        [
+          92.262,
+          20.957
+        ],
+        [
+          92.191,
+          21.073
+        ],
+        [
+          92.145,
+          21.234
+        ],
+        [
+          92.163,
+          21.217
+        ]
+      ]
+    },
+    "linger": "2025-12-31"
+  }
+]

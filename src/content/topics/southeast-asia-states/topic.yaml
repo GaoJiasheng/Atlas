@@ -12,7 +12,23 @@ tags: [beyond-syllabus, asia, map]
 moe: []
 illustration: southeast-asia-states
 status: draft
-# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
-# blocLabels:
-#   axis: { en: "Central Powers", zh: "同盟国" }
-#   allied: { en: "Allies (Entente)", zh: "协约国" }
+datePrecision: year
+basemap:
+  region:
+    bounds: [90, -12, 142, 29]
+    maxBounds: [88, -14, 144, 31]
+    land: southeast-asia-states-region
+    rivers: southeast-asia-states-rivers
+  maxZoom: 9
+colorBy: entity
+blocLabels:
+  neutral: { en: "States, kingdoms and colonial powers", zh: "国家、王国与殖民势力" }
+  out: { en: "No longer on the map", zh: "已不在图上" }
+strings:
+  joined: { en: "On the map from", zh: "地图上始见" }
+  left: { en: "On the map until", zh: "地图上止于" }
+  notYet: { en: "Not yet on the map", zh: "尚未见于地图" }
+datedLayers:
+  - { id: asean, file: southeast-asia-states-asean, kind: area, color: token:ink-2, label: { en: "ASEAN membership (modern outlines)", zh: "东盟成员（以今天轮廓示意）" } }
+  - { id: seato, file: southeast-asia-states-seato, kind: area, color: token:ink-2, label: { en: "SEATO / Manila Pact members in this region, 1954–1977", zh: "本区东南亚条约组织／马尼拉条约成员，1954—1977年" } }
+  - { id: lac-approx-sea, file: southeast-asia-states-lac, kind: line, certainty: approximate, color: token:ink-2, label: { en: "India–China LAC (approximate, Natural Earth modern line); India administers / China claims land to south", zh: "中印实控线（近似，据Natural Earth今天的线）；南侧由印度管辖、中国主张" } }

@@ -1,1 +1,1289 @@
-[]
+[
+  {
+    "id": "mahajanapadas",
+    "name": {
+      "en": "Sixteen great states",
+      "zh": "十六雄国"
+    },
+    "bloc": "neutral",
+    "joined": "-0600",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "magadha",
+    "name": {
+      "en": "Magadha",
+      "zh": "摩揭陀"
+    },
+    "bloc": "neutral",
+    "joined": "-0600",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "nanda",
+    "name": {
+      "en": "Nanda dynasty",
+      "zh": "难陀王朝"
+    },
+    "bloc": "neutral",
+    "joined": "-0345",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "maurya",
+    "name": {
+      "en": "Maurya Empire",
+      "zh": "孔雀王朝"
+    },
+    "bloc": "neutral",
+    "joined": "-0250",
+    "color": "token:holder-7",
+    "left": "0150"
+  },
+  {
+    "id": "kalinga",
+    "name": {
+      "en": "Kalinga",
+      "zh": "羯陵伽"
+    },
+    "bloc": "neutral",
+    "joined": "-0500",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "achaemenid",
+    "name": {
+      "en": "Achaemenid Empire",
+      "zh": "阿契美尼德帝国"
+    },
+    "bloc": "neutral",
+    "joined": "-0550",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "seleucid",
+    "name": {
+      "en": "Seleucid Empire",
+      "zh": "塞琉古帝国"
+    },
+    "bloc": "neutral",
+    "joined": "-0250",
+    "color": "token:holder-8",
+    "left": "0150"
+  },
+  {
+    "id": "tamil-kingdoms",
+    "name": {
+      "en": "Chera, Chola and Pandya",
+      "zh": "哲罗、朱罗与潘地亚"
+    },
+    "bloc": "neutral",
+    "joined": "-0250",
+    "color": "token:holder-1",
+    "left": "0400"
+  },
+  {
+    "id": "anuradhapura",
+    "name": {
+      "en": "Anuradhapura kingdom",
+      "zh": "阿努拉德普勒王国"
+    },
+    "bloc": "neutral",
+    "joined": "-0250",
+    "color": "token:holder-4",
+    "left": "1030"
+  },
+  {
+    "id": "shunga",
+    "name": {
+      "en": "Shunga dynasty",
+      "zh": "巽伽王朝"
+    },
+    "bloc": "neutral",
+    "joined": "-0185",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "indo-greeks",
+    "name": {
+      "en": "Indo-Greek kingdoms",
+      "zh": "印度—希腊诸国"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "indo-scythians",
+    "name": {
+      "en": "Indo-Scythian kingdoms",
+      "zh": "印度—塞种诸国"
+    },
+    "bloc": "neutral",
+    "joined": "0150",
+    "left": "0400",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "indo-parthians",
+    "name": {
+      "en": "Indo-Parthian kingdom",
+      "zh": "印度—帕提亚王国"
+    },
+    "bloc": "neutral",
+    "joined": "0026",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "kushan",
+    "name": {
+      "en": "Kushan Empire",
+      "zh": "贵霜帝国"
+    },
+    "bloc": "neutral",
+    "joined": "0150",
+    "left": "0400",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "satavahana",
+    "name": {
+      "en": "Satavahana dynasty",
+      "zh": "百乘王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0150",
+    "left": "0400",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "western-satraps",
+    "name": {
+      "en": "Western Satraps",
+      "zh": "西部总督"
+    },
+    "bloc": "neutral",
+    "joined": "0150",
+    "left": "0640",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "gupta",
+    "name": {
+      "en": "Gupta Empire",
+      "zh": "笈多王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0400",
+    "left": "0640",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "vakataka",
+    "name": {
+      "en": "Vakataka dynasty",
+      "zh": "伐迦陀迦王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0400",
+    "left": "0640",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "kalabhra",
+    "name": {
+      "en": "Kalabhra rulers",
+      "zh": "卡拉布拉诸王"
+    },
+    "bloc": "neutral",
+    "joined": "0400",
+    "left": "0640",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "pallava",
+    "name": {
+      "en": "Pallava dynasty",
+      "zh": "帕拉瓦王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0400",
+    "left": "1030",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "kamarupa",
+    "name": {
+      "en": "Kamarupa",
+      "zh": "迦摩缕波"
+    },
+    "bloc": "neutral",
+    "joined": "0400",
+    "left": "1330",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "alchon-huns",
+    "name": {
+      "en": "Alchon Huns",
+      "zh": "阿尔孔匈人"
+    },
+    "bloc": "neutral",
+    "joined": "0380",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "hephthalites",
+    "name": {
+      "en": "Hephthalites",
+      "zh": "嚈哒"
+    },
+    "bloc": "neutral",
+    "joined": "0440",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "harsha",
+    "name": {
+      "en": "Harsha's kingdom",
+      "zh": "戒日王国"
+    },
+    "bloc": "neutral",
+    "joined": "0640",
+    "left": "1030",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "chalukya",
+    "name": {
+      "en": "Chalukya dynasty",
+      "zh": "遮娄其王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0640",
+    "left": "1030",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "western-chalukya",
+    "name": {
+      "en": "Western Chalukya dynasty",
+      "zh": "西遮娄其王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1030",
+    "left": "1330",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "rashtrakuta",
+    "name": {
+      "en": "Rashtrakuta dynasty",
+      "zh": "罗湿陀罗拘陀王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0753",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "pala",
+    "name": {
+      "en": "Pala dynasty",
+      "zh": "波罗王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1030",
+    "left": "1330",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "gurjara-pratihara",
+    "name": {
+      "en": "Gurjara-Pratihara dynasty",
+      "zh": "瞿折罗—普腊蒂哈腊王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1030",
+    "left": "1330",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "chola",
+    "name": {
+      "en": "Chola dynasty",
+      "zh": "朱罗王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1030",
+    "left": "1330",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "pandya",
+    "name": {
+      "en": "Pandya kingdom",
+      "zh": "潘地亚王国"
+    },
+    "bloc": "neutral",
+    "joined": "0640",
+    "left": "1030",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "kashmir",
+    "name": {
+      "en": "Kashmir kingdoms",
+      "zh": "迦湿弥罗诸王国"
+    },
+    "bloc": "neutral",
+    "joined": "0640",
+    "left": "1949-01-01",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "umayyad-sindh",
+    "name": {
+      "en": "Umayyad Sindh",
+      "zh": "倭马亚王朝治下的信德"
+    },
+    "bloc": "neutral",
+    "joined": "0712",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "habbari-sindh",
+    "name": {
+      "en": "Habbari Sindh",
+      "zh": "哈巴里王朝治下的信德"
+    },
+    "bloc": "neutral",
+    "joined": "1030",
+    "left": "1330",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "ghaznavid",
+    "name": {
+      "en": "Ghaznavid dynasty",
+      "zh": "伽色尼王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1030",
+    "left": "1330",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "tibetan-empire",
+    "name": {
+      "en": "Tibetan Empire",
+      "zh": "吐蕃"
+    },
+    "bloc": "neutral",
+    "joined": "0640",
+    "left": "1030",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "sena",
+    "name": {
+      "en": "Sena dynasty",
+      "zh": "犀那王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1097",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "eastern-ganga",
+    "name": {
+      "en": "Eastern Ganga dynasty",
+      "zh": "东恒伽王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "left": "1525",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "paramara",
+    "name": {
+      "en": "Paramara dynasty",
+      "zh": "帕拉马拉王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1030",
+    "left": "1330",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "chandela",
+    "name": {
+      "en": "Chandela dynasty",
+      "zh": "昌德拉王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1030",
+    "left": "1330",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "chauhan",
+    "name": {
+      "en": "Chauhan dynasty",
+      "zh": "乔汉王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1030",
+    "left": "1330",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "other-rajput-states",
+    "name": {
+      "en": "Other Rajput states",
+      "zh": "其他拉杰普特诸国"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "polonnaruwa",
+    "name": {
+      "en": "Polonnaruwa kingdom",
+      "zh": "波隆纳鲁沃王国"
+    },
+    "bloc": "neutral",
+    "joined": "1056",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "ghurid",
+    "name": {
+      "en": "Ghurid dynasty",
+      "zh": "古尔王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1175",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "delhi-sultanate",
+    "name": {
+      "en": "Delhi Sultanate",
+      "zh": "德里苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "left": "1605",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "kakatiya",
+    "name": {
+      "en": "Kakatiya dynasty",
+      "zh": "卡卡提亚王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1163",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "yadava",
+    "name": {
+      "en": "Yadava dynasty",
+      "zh": "雅达瓦王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1187",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "hoysala",
+    "name": {
+      "en": "Hoysala dynasty",
+      "zh": "曷萨拉王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "left": "1398",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "pandya-empire",
+    "name": {
+      "en": "Pandya Empire",
+      "zh": "潘地亚帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1216",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "vijayanagara",
+    "name": {
+      "en": "Vijayanagara Empire",
+      "zh": "毗奢耶那伽罗帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1398",
+    "left": "1605",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "bahmani",
+    "name": {
+      "en": "Bahmani Sultanate",
+      "zh": "巴赫曼尼苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1398",
+    "left": "1525",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "bijapur",
+    "name": {
+      "en": "Bijapur Sultanate",
+      "zh": "比贾布尔苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1525",
+    "left": "1707",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "golconda",
+    "name": {
+      "en": "Golconda Sultanate",
+      "zh": "戈尔康达苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1525",
+    "left": "1707",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "ahmadnagar",
+    "name": {
+      "en": "Ahmadnagar Sultanate",
+      "zh": "艾哈迈德讷格尔苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1525",
+    "left": "1707",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "bidar",
+    "name": {
+      "en": "Bidar Sultanate",
+      "zh": "比达尔苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1525",
+    "left": "1707",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "berar",
+    "name": {
+      "en": "Berar Sultanate",
+      "zh": "贝拉尔苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1525",
+    "left": "1605",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "bengal-sultanate",
+    "name": {
+      "en": "Bengal Sultanate",
+      "zh": "孟加拉苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1398",
+    "left": "1605",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "jaunpur",
+    "name": {
+      "en": "Jaunpur Sultanate",
+      "zh": "江布尔苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1398",
+    "left": "1525",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "gujarat-sultanate",
+    "name": {
+      "en": "Gujarat Sultanate",
+      "zh": "古吉拉特苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1398",
+    "left": "1605",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "malwa",
+    "name": {
+      "en": "Malwa Sultanate",
+      "zh": "马尔瓦苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1398",
+    "left": "1605",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "mewar",
+    "name": {
+      "en": "Mewar",
+      "zh": "梅瓦尔"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "kashmir-sultanate",
+    "name": {
+      "en": "Kashmir Sultanate",
+      "zh": "克什米尔苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1398",
+    "left": "1605",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "kotte",
+    "name": {
+      "en": "Kotte kingdom",
+      "zh": "科特王国"
+    },
+    "bloc": "neutral",
+    "joined": "1415",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "jaffna",
+    "name": {
+      "en": "Jaffna kingdom",
+      "zh": "贾夫纳王国"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "left": "1605",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "gampola",
+    "name": {
+      "en": "Gampola kingdom",
+      "zh": "甘波罗王国"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "left": "1525",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "kandy",
+    "name": {
+      "en": "Kandy kingdom",
+      "zh": "康提王国"
+    },
+    "bloc": "neutral",
+    "joined": "1605",
+    "left": "1857-05-11",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "maldives-sultanate",
+    "name": {
+      "en": "Maldives Sultanate",
+      "zh": "马尔代夫苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1153",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "timurid",
+    "name": {
+      "en": "Timurid Empire",
+      "zh": "帖木儿帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1398",
+    "left": "1605",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "mughal",
+    "name": {
+      "en": "Mughal Empire",
+      "zh": "莫卧儿帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1605",
+    "left": "1937-04-01",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "sur",
+    "name": {
+      "en": "Sur Empire",
+      "zh": "苏尔王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1540",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "portuguese-india",
+    "name": {
+      "en": "Portuguese India",
+      "zh": "葡属印度"
+    },
+    "bloc": "neutral",
+    "joined": "1525",
+    "left": "1947-08-17",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "portuguese-ceylon",
+    "name": {
+      "en": "Portuguese Ceylon",
+      "zh": "葡属锡兰"
+    },
+    "bloc": "neutral",
+    "joined": "1605",
+    "left": "1707",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "dutch-ceylon",
+    "name": {
+      "en": "Dutch Ceylon",
+      "zh": "荷属锡兰"
+    },
+    "bloc": "neutral",
+    "joined": "1707",
+    "left": "1857-05-11",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "maratha",
+    "name": {
+      "en": "Maratha Confederacy",
+      "zh": "马拉塔联盟"
+    },
+    "bloc": "neutral",
+    "joined": "1707",
+    "left": "1857-05-11",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "hyderabad",
+    "name": {
+      "en": "Hyderabad",
+      "zh": "海德拉巴"
+    },
+    "bloc": "neutral",
+    "joined": "1761",
+    "left": "1949-01-01",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "bengal-nawabs",
+    "name": {
+      "en": "Nawabs of Bengal",
+      "zh": "孟加拉纳瓦卜"
+    },
+    "bloc": "neutral",
+    "joined": "1761",
+    "left": "1857-05-11",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "awadh",
+    "name": {
+      "en": "Awadh",
+      "zh": "奥德"
+    },
+    "bloc": "neutral",
+    "joined": "1761",
+    "left": "1857-05-11",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "carnatic",
+    "name": {
+      "en": "Carnatic",
+      "zh": "卡纳蒂克"
+    },
+    "bloc": "neutral",
+    "joined": "1761",
+    "left": "1857-05-11",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "mysore",
+    "name": {
+      "en": "Mysore",
+      "zh": "迈索尔"
+    },
+    "bloc": "neutral",
+    "joined": "1605",
+    "left": "1947-08-17",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "sikh",
+    "name": {
+      "en": "Sikh states",
+      "zh": "锡克诸邦"
+    },
+    "bloc": "neutral",
+    "joined": "1761",
+    "left": "1857-05-11",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "sikh-misls",
+    "name": {
+      "en": "Sikh misls",
+      "zh": "锡克诸米斯尔"
+    },
+    "bloc": "neutral",
+    "joined": "1707",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "sikh-empire",
+    "name": {
+      "en": "Sikh Empire",
+      "zh": "锡克帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1799",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "durrani",
+    "name": {
+      "en": "Durrani Empire",
+      "zh": "杜兰尼帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1761",
+    "left": "1857-05-11",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "nepal",
+    "name": {
+      "en": "Nepal",
+      "zh": "尼泊尔"
+    },
+    "bloc": "neutral",
+    "joined": "1857-05-11",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "gorkha",
+    "name": {
+      "en": "Gorkha kingdom",
+      "zh": "廓尔喀王国"
+    },
+    "bloc": "neutral",
+    "joined": "1559",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "kingdom-of-nepal",
+    "name": {
+      "en": "Kingdom of Nepal",
+      "zh": "尼泊尔王国"
+    },
+    "bloc": "neutral",
+    "joined": "1768",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "bhutan",
+    "name": {
+      "en": "Bhutan",
+      "zh": "不丹"
+    },
+    "bloc": "neutral",
+    "joined": "1707",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "ahom",
+    "name": {
+      "en": "Ahom kingdom",
+      "zh": "阿洪王国"
+    },
+    "bloc": "neutral",
+    "joined": "1228",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "mrauk-u",
+    "name": {
+      "en": "Mrauk-U kingdom",
+      "zh": "妙乌王国"
+    },
+    "bloc": "neutral",
+    "joined": "1525",
+    "left": "1761",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "french-india",
+    "name": {
+      "en": "French India",
+      "zh": "法属印度"
+    },
+    "bloc": "neutral",
+    "joined": "1707",
+    "left": "1962-11-21",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "danish-india",
+    "name": {
+      "en": "Danish India",
+      "zh": "丹属印度"
+    },
+    "bloc": "neutral",
+    "joined": "1620",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "company-india",
+    "name": {
+      "en": "British East India Company",
+      "zh": "英国东印度公司"
+    },
+    "bloc": "neutral",
+    "joined": "1761",
+    "left": "1947-08-17",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "princely-states",
+    "name": {
+      "en": "Princely states (indirect British rule)",
+      "zh": "土邦（英国间接统治）"
+    },
+    "bloc": "neutral",
+    "joined": "1857-05-11",
+    "left": "1947-08-17",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "travancore",
+    "name": {
+      "en": "Travancore",
+      "zh": "特拉凡哥尔"
+    },
+    "bloc": "neutral",
+    "joined": "1857-05-11",
+    "left": "1947-08-17",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "baroda",
+    "name": {
+      "en": "Baroda",
+      "zh": "巴罗达"
+    },
+    "bloc": "neutral",
+    "joined": "1857-05-11",
+    "left": "1947-08-17",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "gwalior",
+    "name": {
+      "en": "Gwalior",
+      "zh": "瓜廖尔"
+    },
+    "bloc": "neutral",
+    "joined": "1857-05-11",
+    "left": "1947-08-17",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "kalat",
+    "name": {
+      "en": "Kalat",
+      "zh": "卡拉特"
+    },
+    "bloc": "neutral",
+    "joined": "1857-05-11",
+    "left": "1949-01-01",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "bhopal",
+    "name": {
+      "en": "Bhopal",
+      "zh": "博帕尔"
+    },
+    "bloc": "neutral",
+    "joined": "1723",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "jammu-kashmir",
+    "name": {
+      "en": "Jammu and Kashmir princely state",
+      "zh": "查谟和克什米尔土邦"
+    },
+    "bloc": "neutral",
+    "joined": "1846",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "junagadh",
+    "name": {
+      "en": "Junagadh",
+      "zh": "朱纳格特"
+    },
+    "bloc": "neutral",
+    "joined": "1947-08-17",
+    "color": "token:holder-7",
+    "left": "1949-01-01"
+  },
+  {
+    "id": "british-ceylon",
+    "name": {
+      "en": "British Ceylon",
+      "zh": "英属锡兰"
+    },
+    "bloc": "neutral",
+    "joined": "1857-05-11",
+    "left": "1949-01-01",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "maldives-protectorate",
+    "name": {
+      "en": "Maldives (British protectorate)",
+      "zh": "马尔代夫（英国保护国）"
+    },
+    "bloc": "neutral",
+    "joined": "1887-12-16",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "sikkim",
+    "name": {
+      "en": "Sikkim",
+      "zh": "锡金"
+    },
+    "bloc": "neutral",
+    "joined": "1857-05-11",
+    "left": "1975-05-16",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "burma-province",
+    "name": {
+      "en": "Burma under British rule",
+      "zh": "英国统治下的缅甸"
+    },
+    "bloc": "neutral",
+    "joined": "1886-01-01",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "india",
+    "name": {
+      "en": "India",
+      "zh": "印度"
+    },
+    "bloc": "neutral",
+    "joined": "1947-08-17",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "pakistan",
+    "name": {
+      "en": "Pakistan",
+      "zh": "巴基斯坦"
+    },
+    "bloc": "neutral",
+    "joined": "1947-08-17",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "bangladesh",
+    "name": {
+      "en": "Bangladesh",
+      "zh": "孟加拉国"
+    },
+    "bloc": "neutral",
+    "joined": "1971-12-17",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "sri-lanka",
+    "name": {
+      "en": "Sri Lanka",
+      "zh": "斯里兰卡"
+    },
+    "bloc": "neutral",
+    "joined": "1949-01-01",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "maldives",
+    "name": {
+      "en": "Maldives",
+      "zh": "马尔代夫"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "goa-portuguese",
+    "name": {
+      "en": "Goa under Portuguese rule",
+      "zh": "葡萄牙统治下的果阿"
+    },
+    "bloc": "neutral",
+    "joined": "1947-08-17",
+    "left": "1962-11-21",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "china",
+    "name": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "bloc": "neutral",
+    "joined": "1937-04-01",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "afghanistan",
+    "name": {
+      "en": "Afghanistan",
+      "zh": "阿富汗"
+    },
+    "bloc": "neutral",
+    "joined": "1857-05-11",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "myanmar",
+    "name": {
+      "en": "Myanmar",
+      "zh": "缅甸"
+    },
+    "bloc": "neutral",
+    "joined": "1937-04-01",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "tibet-sa",
+    "name": {
+      "en": "Tibet",
+      "zh": "西藏"
+    },
+    "bloc": "neutral",
+    "joined": "1937-04-01",
+    "left": "1962-11-21",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "iran-sa",
+    "name": {
+      "en": "Iran",
+      "zh": "伊朗"
+    },
+    "bloc": "neutral",
+    "joined": "2025-12-31",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "kadamba-sa",
+    "name": {
+      "en": "Kadamba dynasty",
+      "zh": "迦丹巴王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0400",
+    "left": "0640",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "maitraka-sa",
+    "name": {
+      "en": "Maitraka dynasty",
+      "zh": "跋罗婆王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0640",
+    "left": "1030",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "samma-sa",
+    "name": {
+      "en": "Samma dynasty in Sindh",
+      "zh": "信德萨马王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1398",
+    "left": "1605",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "kidarites-sa",
+    "name": {
+      "en": "Kidarites",
+      "zh": "寄多罗王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0400",
+    "left": "0640",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "madurai-nayaks-sa",
+    "name": {
+      "en": "Madurai Nayaks",
+      "zh": "马杜赖纳亚克诸王"
+    },
+    "bloc": "neutral",
+    "joined": "1605",
+    "left": "1761",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "khandesh-sa",
+    "name": {
+      "en": "Khandesh",
+      "zh": "坎德什"
+    },
+    "bloc": "neutral",
+    "joined": "1398",
+    "left": "1525",
+    "color": "token:holder-7"
+  }
+]

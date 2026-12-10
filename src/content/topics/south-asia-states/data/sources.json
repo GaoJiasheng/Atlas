@@ -1,3 +1,2440 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "id": "S900",
+      "text": {
+        "en": "Cliopatria v0.2.2, Seshat Global History Databank. Exact-year POLITY records (FromYear ≤ year ≤ ToYear); CC BY 4.0.",
+        "zh": "Seshat全球历史数据库Cliopatria v0.2.2。按记录起讫年（含首尾）提取政体范围；CC BY 4.0。"
+      },
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "note": {
+        "en": "Original polygons are one reconstruction with unquantified uncertainty. All pre-1800 boundaries are approximate; political alliances are separate overlays, not one sovereign state.",
+        "zh": "原始多边形是历史范围的一种复原，误差未量化。1800年以前的边界均标示意；政治同盟另作叠层，不合并为一个主权国家。"
+      }
+    },
+    {
+      "id": "S901",
+      "text": {
+        "en": "Schvitz, Rüegger, Girardin, Cederman, Weidmann and Gleditsch, CShapes 2.0 (2022), ETH Zürich ICR. CC BY-NC-SA 4.0.",
+        "zh": "Schvitz等，CShapes 2.0（2022），苏黎世联邦理工学院ICR；CC BY-NC-SA 4.0。"
+      },
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "note": {
+        "en": "Modern historical national and colonial outlines, corrected with dated OHM states and Natural Earth actual-control geometry. CShapes does not distinguish princely states, Goa, French settlements or Sikkim; its early Kashmir/Tawang assignments must not be read as actual control.",
+        "zh": "用于近现代国家与殖民地轮廓，另以带日期的OHM土邦和Natural Earth实际控制范围修正。CShapes不单列土邦、果阿、法属据点或锡金；其早期克什米尔和达旺归属不能直接当作实际控制。"
+      }
+    },
+    {
+      "id": "S902",
+      "text": {
+        "en": "Natural Earth 1:10m, version 5.1.2: default countries, disputed areas, boundary lines, rivers; world-atlas 10m land. Public domain.",
+        "zh": "Natural Earth 1:10m，5.1.2版：默认国家、争议区、界线与河流；陆地采用world-atlas的10m数据。公有领域。"
+      },
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "note": {
+        "en": "Default de facto view, not a country-specific claimant view. Modern LAC alignment is approximate and differs locally from 1962. LoC, LAC and ceasefire lines are not international borders. Small atolls and historical river changes are generalised.",
+        "zh": "采用默认实际控制视角，不采用任何一国的主张版。近似采用今日实际控制线，局部与1962年不同。控制线、实际控制线和停火线不是国界。小环礁及历史河道变化有所概括。"
+      }
+    },
+    {
+      "id": "S903",
+      "text": {
+        "en": "OpenHistoricalMap contributors: dated administrative relations exported 10 December 2026; CC0 1.0 where not otherwise noted.",
+        "zh": "OpenHistoricalMap贡献者：2026年12月10日导出的带日期行政关系；未另作注明的要素为CC0 1.0。"
+      },
+      "url": "https://www.openhistoricalmap.org/copyright",
+      "note": {
+        "en": "Recursive member licence audit: no non-CC0 exception in the selected elements. Exact relation intervals, source tags and limitations are in OVERLAYS.md. Long-period historical envelopes are approximate.",
+        "zh": "已递归核查关系及其成员的许可，所选要素无非CC0例外。各关系起讫日期、底本和局限见OVERLAYS.md；跨度较长的历史范围标示意。"
+      }
+    },
+    {
+      "id": "S904",
+      "text": {
+        "en": "Charles Joppen, A Historical Atlas of India, Longmans, Green & Co., 1907; Justus Perthes maps. Public-domain scans on Wikimedia Commons.",
+        "zh": "查尔斯·乔彭《印度历史地图集》，Longmans等，1907年，Justus Perthes制图；维基共享资源所藏公有领域扫描。"
+      },
+      "url": "https://commons.wikimedia.org/wiki/File:India_in_250_BCE_Joppen.jpg",
+      "note": {
+        "en": "The same-year1398 scan also supplies traced Malwa/Khandesh fills (MEDIEVAL-TRACE.md). Independent comparison images for 250 BCE, second century, 350, 1022, 1398, 1525, 1605, 1700 and 1751. Date gaps retained; no modern CC BY-SA redraw traced. See ATLAS-CHECKS.md for each plate URL and limits.",
+        "zh": "1398年同年图还用于描摹马尔瓦和坎德什色块（见MEDIEVAL-TRACE.md）。独立核对图涵盖前250年、2世纪、350、1022、1398、1525、1605、1700和1751年；保留与关键帧的日期差。未描摹现代CC BY-SA重绘图。各图链接与局限见ATLAS-CHECKS.md。"
+      }
+    },
+    {
+      "id": "S905",
+      "text": {
+        "en": "Imperial Gazetteer of India: OUP 1907 comparative 1837/1857 sheet and 1909 Political Divisions plate 20, Bartholomew / Edinburgh Geographical Institute. Public domain.",
+        "zh": "《印度帝国地名辞典》：牛津大学出版社1907年1837／1857对照图，以及1909年政区图第20幅，Bartholomew／爱丁堡地理研究所。公有领域。"
+      },
+      "url": "https://commons.wikimedia.org/wiki/File:British_Indian_Empire_1909_Imperial_Gazetteer_of_India.jpg",
+      "note": {
+        "en": "Native-state colours traced using graticule control points. Maximum fit/leave-one-out error: 1857 12.70/20.12 km; 1909 30.00/33.90 km. 1909 is a disclosed 28-year proxy for 1937; tiny enclaves and later changes are not fully resolved. 1931 scans excluded.",
+        "zh": "按经纬网配准并提取土邦色块。拟合／留一法最大误差：1857年图12.70／20.12公里；1909年图30.00／33.90公里。1937帧近似使用早28年的1909年图，小飞地和后续变化未完全厘清；排除1931年扫描。"
+      }
+    },
+    {
+      "id": "S906",
+      "text": {
+        "en": "US Central Intelligence Agency: Kashmir region (2004) and Chinese claim lines in Ladakh (image dated December 1962; in 1963 report). US government works, public domain.",
+        "zh": "美国中央情报局：《克什米尔地区》（2004）与《拉达克的中国主张线》（图面日期1962年12月，载于1963年报告）；美国政府作品，公有领域。"
+      },
+      "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg",
+      "note": {
+        "en": "Comparison only. The Ladakh image distinguishes Chinese 1956 and 1960 claims; neither is an observed ceasefire line and neither is traced as actual control. The 2004 map is not verification of 2025 local changes.",
+        "zh": "仅供核对。拉达克图标的是中国1956年和1960年的主张线，两者都不是实测停火线，未作为实际控制线描摹。2004年图不能核实2025年的局部变化。"
+      }
+    },
+    {
+      "id": "S907",
+      "text": {
+        "en": "Map of the Junagadh State, Kathiawar, Bombay Gazette Steam Press, 1879; public display scan courtesy of Geographicus Rare Antique Maps. Public-domain original; scan page permits reuse.",
+        "zh": "《朱纳格特邦地图，卡提阿瓦半岛》，Bombay Gazette Steam Press，1879年；公开扫描由Geographicus Rare Antique Maps提供。原图属公有领域，扫描页面允许再利用。"
+      },
+      "url": "https://www.geographicus.com/P/AntiqueMap/junagadh-bombaygazette-1879",
+      "note": {
+        "en": "Approximate mainland proxy for1947, 68years later. Printed-grid numerical fit below0.01km does not establish metre accuracy; practical registration uncertainty roughly5km, not measured historical boundary error. Detached enclaves, Mangrol status and later changes unverified; PortugueseDiu subtracted usingOHM.",
+        "zh": "1947帧近似借用早68年的主体轮廓。印刷网格的数值拟合误差小于0.01公里，不代表米级精度；实际配准不确定性约5公里，并非测得的历史边界误差。离散飞地、芒格罗尔地位与后续变化未核实；以OHM数据扣除葡属第乌。"
+      }
+    },
+    {
+      "id": "S1",
+      "text": {
+        "en": "NCERT, Themes in Indian History I, chapter 2: Kings, Farmers and Towns (2026–27 reprint).",
+        "zh": "印度国家教育研究与培训委员会（NCERT），《印度历史主题》第一册，第 2 章《国王、农民与城镇》（2026—27 年重印）。"
+      },
+      "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Full PDF read: sections 2–4, 5.3 and Timeline 1. Mahajanapada lists vary; sixteen is the traditional list, not a census. Magadha, Mauryan administration and textual limits; southern chiefs, Satavahanas and western Shakas; Gupta/Vakataka chronology, Harsha and Sindh. The old question-marked date of 78 for Kanishka is superseded here by Falk [S10].",
+        "zh": "2026 年 12 月 10 日阅读。已读 PDF 第 2—4 节、第 5.3 节及年表。十六雄国是传统名单，并非清点统计，各文本名单不同。用于摩揭陀、孔雀行政与史料局限、南方首领、百乘与西部塞种诸王、笈多与瓦卡塔卡、戒日王及信德年代。书中迦腻色伽带问号的 78 年旧说，这里改据 Falk［S10］。"
+      }
+    },
+    {
+      "id": "S2",
+      "text": {
+        "en": "V. M. Narasimhan et al., The formation of human populations in South and Central Asia, Science 365 (2019), eaat7487.",
+        "zh": "V. M. Narasimhan 等，《南亚与中亚人群的形成》，《Science》365（2019），eaat7487。"
+      },
+      "url": "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2019_Science_NarasimhanPatterson_CentralSouthAsia_0.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Full paper read, especially discussion of steppe ancestry and language spread in the second millennium BCE. Genetics does not identify the language of an individual or a single invasion; c. 2000–1500 BCE is a broad historical framework. The paper also dates the mature Indus civilisation to c. 2600–1900 BCE.",
+        "zh": "2026 年 12 月 10 日阅读。已读论文，重点核对公元前第二千纪草原相关祖源与语言传播的讨论。基因不能直接证明个人说什么语言，也不能证明一次入侵；约前 2000—前 1500 年是宽泛的历史时段。 论文也把印度河文明成熟阶段定为约前 2600—前 1900 年。"
+      }
+    },
+    {
+      "id": "S3",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Archaeological Ruins at Moenjodaro.",
+        "zh": "联合国教科文组织世界遗产中心，《摩亨佐-达罗考古遗址》。"
+      },
+      "url": "https://whc.unesco.org/en/list/138/",
+      "note": {
+        "en": "Read 10 December 2026. Read the description and Outstanding Universal Value: planned city, bricks and drainage. The chapter uses the mature urban phase c. 2600 BCE, not UNESCO’s varying rounded foundation language.",
+        "zh": "2026 年 12 月 10 日阅读。已读简介及突出普遍价值部分，核对规划、砖建筑与排水。章节以约前 2600 年的成熟城市阶段为准，不把网页中不同的取整建城表述当精确年份。"
+      }
+    },
+    {
+      "id": "S4",
+      "text": {
+        "en": "NCERT, Our Pasts I, chapter 4: What Books and Burials Tell Us (2019–20), readable PDF mirror.",
+        "zh": "NCERT，《我们的过去》第一册，第 4 章《书籍与墓葬告诉我们什么》（2019—20），可读 PDF 镜像。"
+      },
+      "url": "https://ncertbooks.solutions/wp-content/uploads/2020/01/fess104.pdf",
+      "note": {
+        "en": "Read 10 December 2026, original textbook reproduced at this mirror; official current URL returned an HTML error page. Read Vedic Sanskrit and oral transmission, language families and megalithic burials. No burial type is treated as proof of a language.",
+        "zh": "2026 年 12 月 10 日阅读此镜像所载原教材；当前官方网址返回错误 HTML。已读吠陀梵语、口传、语言家族和巨石墓葬段，不把墓葬样式当作语言的证据。"
+      }
+    },
+    {
+      "id": "S5",
+      "text": {
+        "en": "S. Dhammika, The Edicts of King Asoka (Buddhist Publication Society, 1993), Rock Edicts II, XII–XIII, Kalinga Edicts and introduction.",
+        "zh": "S. Dhammika 译，《阿育王法敕》（佛教出版协会，1993），第二、十二、十三摩崖法敕、羯陵伽敕令及导言。"
+      },
+      "url": "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html",
+      "note": {
+        "en": "Read 10 December 2026. Same translation as ancient-civilisations S211. Rock Edict XIII: the king claims 100,000 killed, 150,000 deported, and many more dead. These are royal claims, not independently verified totals. It dates the conquest by a regnal year; Dhammika gives 262 BCE, other chronologies about 261/260. The map uses c. 261 BCE. Southern peoples are explicitly beyond the borders in Edict II.",
+        "zh": "2026 年 12 月 10 日阅读。与古代文明主题 S211 同译本。第十三法敕自称 10 万人被杀、15 万人被掳，更多人死去；这是王室自述，非独立核实总数。原文用在位年纪时，Dhammika 换算前 262 年，其他年表常用约前 261／前 260 年；本图取约前 261 年。第二法敕明说南方诸族在边界之外。"
+      }
+    },
+    {
+      "id": "S6",
+      "text": {
+        "en": "Arrian, Anabasis of Alexander, E. J. Chinnock translation (1884), books IV.22–V.29 and VI.1–26.",
+        "zh": "阿里安，《亚历山大远征记》，E. J. Chinnock 英译（1884），第四卷 22 节至第五卷 29 节、第六卷 1—26 节。"
+      },
+      "url": "https://www.gutenberg.org/ebooks/46976",
+      "note": {
+        "en": "Read 10 December 2026. Full text downloaded and relevant books read. Taxila, Hydaspes/Jhelum, Hyphasis/Beas, descent to Patala and retreat through Gedrosia; modern site identifications and ancient river channels are approximate. Arrian wrote centuries later, using now-lost accounts.",
+        "zh": "2026 年 12 月 10 日阅读。已下载全文并读相关卷。用于塔克西拉、希达斯皮斯／杰赫勒姆、希法西斯／比亚斯、沿河至帕塔拉及经格德罗西亚撤退；古城定位与古河道均为近似。阿里安写作较晚，使用了今已亡佚的记录。"
+      }
+    },
+    {
+      "id": "S7",
+      "text": {
+        "en": "Sushma Jansari, Chandragupta Maurya: The creation of a national hero in India (UCL Press, 2023), p. 32.",
+        "zh": "Sushma Jansari，《旃陀罗笈多：印度民族英雄的塑造》（UCL Press，2023），第 32 页。"
+      },
+      "url": "https://discovery.ucl.ac.uk/10170898/1/Chandragupta-Maurya.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Readable passage on printed p. 32: historians place the encounter c. 305–303 BCE, on inference from the surrounding chronology. No precise meeting location or agreed treaty line survives. Cross-checked with Encyclopaedia Iranica, Seleucus.",
+        "zh": "2026 年 12 月 10 日阅读。已读印刷页第 32 页相关段：学者依据前后事件推算会面约在前 305—前 303 年。没有确知的会面地点或现存条约边线；并对照《伊朗百科全书》“Seleucus”。"
+      }
+    },
+    {
+      "id": "S8",
+      "text": {
+        "en": "NCERT, Themes in Indian History I, chapter 3: Kinship, Caste and Class.",
+        "zh": "NCERT，《印度历史主题》第一册，第 3 章《亲属、种姓与阶级》。"
+      },
+      "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf",
+      "note": {
+        "en": "Read 10 December 2026, full official PDF, sections 3.1–3.5 and 4.2: prescriptive varna and varied jatis, with examples of practice diverging from norms. The first download was truncated; a second complete copy was extracted and read.",
+        "zh": "2026 年 12 月 10 日阅读完整官方 PDF 第 3.1—3.5、4.2 节：规范性的瓦尔纳与多样阇提，以及实践不符规范的实例。首次下载不完整，第二次完整下载后提取并阅读。"
+      }
+    },
+    {
+      "id": "S9",
+      "text": {
+        "en": "Department of Asian Art, Shunga Dynasty (ca. Second–First Century B.C.), Metropolitan Museum of Art (2000).",
+        "zh": "大都会艺术博物馆亚洲艺术部，《巽伽王朝（约前 2—前 1 世纪）》（2000）。"
+      },
+      "url": "https://www.metmuseum.org/essays/shunga-dynasty-ca-2nd-1st-century-b-c",
+      "note": {
+        "en": "Read 10 December 2026. Read the opening account: Pushyamitra killed the last Mauryan ruler and took power around 185 BCE; continued Buddhist building warns against equating a dynasty with all religious life.",
+        "zh": "2026 年 12 月 10 日阅读。已读开头，约前 185 年普沙密多罗杀死末代孔雀国王而掌权；佛教建筑仍在兴建，不能以王朝概括所有宗教生活。"
+      }
+    },
+    {
+      "id": "S10",
+      "text": {
+        "en": "Harry Falk, Kushan Dynasty iii. Chronology of the Kushans, Encyclopaedia Iranica (2014).",
+        "zh": "Harry Falk，《贵霜王朝之三：贵霜年代学》，《伊朗百科全书》（2014）。"
+      },
+      "url": "https://www.iranicaonline.org/articles/kushan-03-chronology/",
+      "note": {
+        "en": "Read 10 December 2026. Kanishka’s era begins in 127 CE on this reconstruction; the author cautions that its first year need not be precisely the first year of the reign. Hence “about 127”.",
+        "zh": "2026 年 12 月 10 日阅读。据此重建，迦腻色伽纪元起于 127 年；作者提醒纪元元年未必恰是登基之年，因此正文写“约 127 年”。"
+      }
+    },
+    {
+      "id": "S11",
+      "text": {
+        "en": "Department of Asian Art, Kushan Empire, Metropolitan Museum of Art (2000).",
+        "zh": "大都会艺术博物馆亚洲艺术部，《贵霜帝国》（2000）。"
+      },
+      "url": "https://www.metmuseum.org/essays/kushan-empire-ca-second-century-b-c-third-century-a-d",
+      "note": {
+        "en": "Read 10 December 2026. Read on Yuezhi background, Peshawar and Mathura, northwestern territory and Gandharan art. Older chronology is not used for Kanishka; use [S10]. The map does not adopt this essay’s widest proposed frontier as a surveyed boundary.",
+        "zh": "2026 年 12 月 10 日阅读。已读月氏背景、白沙瓦与马图拉、西北领土与犍陀罗艺术部分。迦腻色伽年代不用此文旧说，改据［S10］；文中最广疆域不当作测绘边界。"
+      }
+    },
+    {
+      "id": "S12",
+      "text": {
+        "en": "The Periplus of the Erythraean Sea, W. H. Schoff translation (1912), §§49–57, Fordham University Internet History Sourcebooks.",
+        "zh": "《厄立特里亚海航行记》，W. H. Schoff 译（1912），第 49—57 节，福特汉姆大学历史史料库。"
+      },
+      "url": "https://sourcebooks.fordham.edu/ancient/periplus.asp",
+      "note": {
+        "en": "Read 10 December 2026. Read the Barygaza–Muziris–Nelcynda passages: pepper, imports of coin, ships from Arabia and the Greek-speaking world, and open-sea sailing with seasonal winds. Muziris’s exact archaeological identification is debated; event marker is on the Periyar estuary, not an excavated quay.",
+        "zh": "2026 年 12 月 10 日阅读。已读婆卢羯车至穆奇里斯、奈尔金达相关段：胡椒、进口钱币、阿拉伯与希腊语世界船舶、借季节风横渡。穆奇里斯具体遗址仍有争论；点位放在佩里亚尔河口区域，不声称是已发现码头。"
+      }
+    },
+    {
+      "id": "S13",
+      "text": {
+        "en": "Government Museum Chennai, Coins of Tamilnadu.",
+        "zh": "金奈政府博物馆，《泰米尔纳德的钱币》。"
+      },
+      "url": "https://govtmuseumchennai.org/museum-section/coins/coins-of-tamilnadu",
+      "note": {
+        "en": "Read 10 December 2026. Read Sangam-period dynasties, dynastic coin emblems, port towns and foreign coins. Literature is a body of poems collected over time, not a dated census or a continuous map.",
+        "zh": "2026 年 12 月 10 日阅读。已读桑伽姆时代王朝、王室钱币标志、港口与外来钱币。诗集长期形成，不是同一年的人口统计或连续版图记录。"
+      }
+    },
+    {
+      "id": "S14",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Sacred City of Anuradhapura and Ancient City of Polonnaruwa.",
+        "zh": "联合国教科文组织世界遗产中心，《阿努拉德普勒圣城》与《波隆纳鲁沃古城》。"
+      },
+      "url": "https://whc.unesco.org/en/list/200/",
+      "note": {
+        "en": "Read 10 December 2026. Read Anuradhapura description and Sri Lanka monitoring report (https://whc.unesco.org/document/139990): Buddhist royal centre; invasion and destruction in 993; later capital at Polonnaruwa. No casualty total supplied.",
+        "zh": "2026 年 12 月 10 日阅读。已读圣城简介及斯里兰卡监测报告（https://whc.unesco.org/document/139990）：佛教王都、993 年遭进攻破坏及后来都城波隆纳鲁沃；来源没有死亡总数。"
+      }
+    },
+    {
+      "id": "S15",
+      "text": {
+        "en": "Harishena, Allahabad Pillar Inscription of Samudragupta, Fleet (1888), translation transcribed for Siddham / Zenodo IN00001.",
+        "zh": "诃利先那，《萨穆陀罗笈多安拉阿巴德石柱铭文》，Fleet（1888）英译，Siddham／Zenodo IN00001 转录。"
+      },
+      "url": "https://zenodo.org/records/996893/files/IN00001%20Allahabad%20Pillar%20Inscription%20of%20Samudragupta.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Full transcription read, especially lines 19–24: twelve southern kings captured then released; northern kings forcibly “exterminated”; frontier tribute distinguished from annexation. The edited transcription’s northern list and other editions differ in punctuation and reconstruction; no northern ruler count is used. c. 350 is a narrative date, not a dated campaign diary.",
+        "zh": "2026 年 12 月 10 日阅读。已读全译文，重点第 19—24 行：南方 12 王被俘后获释；北方诸王被“根除”；边疆纳贡与兼并分别叙述。此转录的北方名单与其他校本断句、补字有差异，故不统计北方国王数。约 350 年是叙述取时，非逐日行军日期。"
+      }
+    },
+    {
+      "id": "S16",
+      "text": {
+        "en": "Faxian, A Record of Buddhistic Kingdoms, James Legge translation (1886), chapters XVI, XXVII and XXXVIII.",
+        "zh": "法显，《佛国记》，James Legge 英译（1886），第十六、二十七、三十八章。"
+      },
+      "url": "https://www.gutenberg.org/ebooks/2124",
+      "note": {
+        "en": "Read 10 December 2026. Read the traveller’s description of Mathura/Middle Country, Pataliputra and Sri Lanka. Chapter XVI reports exclusion of Chandalas; this is a monk’s observation, not a representative social survey. Travel was 399–414; marker at Pataliputra uses c. 405, not a documented arrival year.",
+        "zh": "2026 年 12 月 10 日阅读。已读马图拉／中国、华氏城与斯里兰卡部分。第十六章记旃陀罗被排斥；这是僧人的见闻，不是社会抽样调查。行程为 399—414 年；华氏城点取约 405 年，不声称是确知到达年份。"
+      }
+    },
+    {
+      "id": "S17",
+      "text": {
+        "en": "Smarthistory, The Gupta Period.",
+        "zh": "Smarthistory，《笈多时代》。"
+      },
+      "url": "https://smarthistory.org/gupta-period/",
+      "note": {
+        "en": "Read 10 December 2026. Readable article passage: cultural achievements and the limits of a dynasty-centred “golden age”; Vakataka and other patrons matter too.",
+        "zh": "2026 年 12 月 10 日阅读。已读文章相关段：文化成就与以单一王朝概括“黄金时代”的局限，也要看到瓦卡塔卡等其他赞助者。"
+      }
+    },
+    {
+      "id": "S18",
+      "text": {
+        "en": "NCERT, Our Pasts II, chapter 2: Kings and Kingdoms (2026–27 reprint).",
+        "zh": "NCERT，《我们的过去》第二册，第 2 章《国王与王国》（2026—27 年重印）。"
+      },
+      "url": "https://ncert.nic.in/textbook/pdf/gess102.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Full PDF read: tripartite struggle; Chola rise, irrigation, temples and assemblies. Its count of Mahmud’s raids is not treated as an exact count; Somnath dates follow [S20,S21].",
+        "zh": "2026 年 12 月 10 日阅读。已读完整 PDF：三方争夺、朱罗兴起、灌溉、寺庙与地方议会。书中马哈茂德袭击次数不当精确统计；索姆纳特年代据［S20、S21］。"
+      }
+    },
+    {
+      "id": "S19",
+      "text": {
+        "en": "Xuanzang, Great Tang Records on the Western Regions, Samuel Beal translation, Si-yu-ki I (1884), book IV, pp. 167–172; book V, Kannauj and Harsha.",
+        "zh": "玄奘，《大唐西域记》，Samuel Beal 英译《Si-yu-ki》第一卷（1884），第四卷第 167—172 页、第五卷曲女城与戒日王。"
+      },
+      "url": "https://archive.org/details/siyukibuddhistre01hsuoft",
+      "note": {
+        "en": "Read 10 December 2026. Downloaded OCR read against printed page headings. Xuanzang’s later account attributes destruction of 1,600 Buddhist foundations to Mihirakula. It is religious historical memory, not an eyewitness count; no reliable total of victims can be established from it.",
+        "zh": "2026 年 12 月 10 日阅读。已下载 OCR 并按原书页眉核对。玄奘的后出记载称米希拉库拉毁掉 1,600 处佛塔与僧院；这是宗教历史记忆，不是目击统计，不能据此确定可靠的受害人数。"
+      }
+    },
+    {
+      "id": "S20",
+      "text": {
+        "en": "Richard M. Eaton, Temple desecration in pre-modern India, Frontline (22 December 2000), part I, pp. 63–66.",
+        "zh": "Richard M. Eaton，《近代以前印度的寺庙破坏》，《Frontline》（2000 年 12 月 22 日），上篇第 63—66 页。"
+      },
+      "url": "https://franpritchett.com/00islamlinks/txt_eaton_temples1.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Full PDF read. Royal images as political targets: local tradition of Pallava seizure at Vatapi (642), Rashtrakuta Indra III’s attack on Kalapriya, and Rajendra’s captured images from Chalukya, Kalinga and Pala territory. Mahmud’s raids financed power in Afghanistan and Iran; religious rhetoric and material aims must both be considered. No claim that one raid was “the largest” is made.",
+        "zh": "2026 年 12 月 10 日阅读。已读完整 PDF。王权神像成为政治目标：642 年帕拉瓦劫走伐多毗神像的地方传统、罗湿陀罗拘陀因陀罗三世攻击卡拉普里亚，以及拉金德拉从遮娄其、羯陵伽、帕拉地区夺像。马哈茂德劫掠用于阿富汗与伊朗的权力竞争，宗教修辞与物质目的应同时考虑；不作某次袭击“最大”的无据排名。"
+      }
+    },
+    {
+      "id": "S21",
+      "text": {
+        "en": "Muhammad Nazim, The Life and Times of Sultan Mahmud of Ghazna (Cambridge, 1931), appendix M, pp. 215–218.",
+        "zh": "Muhammad Nazim，《伽色尼苏丹马哈茂德的生平与时代》（剑桥，1931），附录 M，第 215—218 页。"
+      },
+      "url": "https://pahar.in/pahar/Books%20and%20Articles/Afghanistan/1931%20The%20Life%20and%20Times%20of%20Sultan%20Mahmud%20of%20Ghazna%20by%20Nazim%20s.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Only indexed text passages on pp. 215 and 218 were readable; PDF download blocked. Nazim rejects the late Ajmer itinerary and reconstructs Multan–Ludrava–Chikudar–Nahrwala/Patan–Mundher/Modhera–Dewalwara/Delvada–Somnath from Farrukhi. Unlocated Chikudar is omitted. Route is approximate; endpoints 1025–1026, no daily animation claim. Listed as weak until full scan review.",
+        "zh": "2026 年 12 月 10 日阅读。仅能读检索收录的第 215、218 页文字，PDF 下载受阻。Nazim 否定后出的经阿杰梅尔说，据 Farrukhi 重建木尔坦—卢德拉瓦—Chikudar—帕坦—莫德赫拉—德尔瓦达—索姆纳特。未定位的 Chikudar 不画。全线示意，起讫取 1025—1026 年，不称逐日路线；完整扫描待人工核对，列为弱项。"
+      }
+    },
+    {
+      "id": "S22",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Great Living Chola Temples.",
+        "zh": "联合国教科文组织世界遗产中心，《现存的朱罗王朝神庙》。"
+      },
+      "url": "https://whc.unesco.org/en/list/250",
+      "note": {
+        "en": "Read 10 December 2026. Read the Outstanding Universal Value: Thanjavur temple construction c. 1003–1004 to consecration c. 1009–1010. The chapter uses 1010. The site’s differing regnal dates for Rajaraja are not used.",
+        "zh": "2026 年 12 月 10 日阅读。已读突出普遍价值部分：坦焦尔大庙约 1003—1004 年开工、约 1009—1010 年奉献；章节取 1010 年，不采用网页中与通用年表不同的罗阇罗阇在位终年。"
+      }
+    },
+    {
+      "id": "S23",
+      "text": {
+        "en": "Indira Gandhi National Open University, EHI-03 Unit 8: Nature of Regional Politics.",
+        "zh": "英迪拉·甘地国立开放大学，EHI-03，第 8 单元《区域政治的性质》。"
+      },
+      "url": "https://egyankosh.ac.in/bitstream/123456789/20178/1/Unit-8.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Full PDF read: changing regional centres, Kannauj, Pala/Pratihara/Rashtrakuta, Chola expansion towards the Ganges, Sri Lanka and Southeast Asia; differing scholarly models of kingship.",
+        "zh": "2026 年 12 月 10 日阅读。已读完整 PDF：曲女城、帕拉／普腊蒂哈腊／罗湿陀罗拘陀，朱罗向恒河、斯里兰卡与东南亚扩展，以及不同的王权研究模式。"
+      }
+    },
+    {
+      "id": "S24",
+      "text": {
+        "en": "E. Hultzsch, South-Indian Inscriptions I, Tirumalai inscriptions of Rajendra Chola, ERC DHARMA digital edition.",
+        "zh": "E. Hultzsch，《南印度铭文》第一卷，拉金德拉的蒂鲁马莱铭文，ERC DHARMA 数字版。"
+      },
+      "url": "https://erc-dharma.github.io/tfa-sii-epigraphy/workflow-output/DHARMA_INSSII01.html",
+      "note": {
+        "en": "Read 10 December 2026. Read the editor’s discussion and translated conquest lists around the Tirumalai records. The Ganges campaign is reported by regnal years, with competing modern conversions around 1021–1024; marker 1022 is approximate and keeps the spec’s chola-ganges-1019 id for merging, not its implied exact year. A raid list does not establish permanent rule over Bengal or Srivijaya.",
+        "zh": "2026 年 12 月 10 日阅读。已读蒂鲁马莱铭文的编者讨论与征服名单译文。恒河远征按在位年记载，现代换算约在 1021—1024 年间不一；点位取约 1022 年，保留 spec 的 chola-ganges-1019 标识便于合并，不把标识当确切年份。名单不能证明长期统治孟加拉或室利佛逝。"
+      }
+    },
+    {
+      "id": "S25",
+      "text": {
+        "en": "Derryl N. MacLean, Čač-nāma, Encyclopaedia Iranica (1990).",
+        "zh": "Derryl N. MacLean，《察赤史》，《伊朗百科全书》（1990）。"
+      },
+      "url": "https://www.iranicaonline.org/articles/cac-nama/",
+      "note": {
+        "en": "Read 10 December 2026. Read on the layered and much later text behind accounts of Muhammad bin Qasim; conquest date c. 712 separately checked in [S1] Timeline 1.",
+        "zh": "2026 年 12 月 10 日阅读。已读穆罕默德·本·卡西姆征服记载所依史书的后出年代与层次；约 712 年另对照［S1］年表。"
+      }
+    },
+    {
+      "id": "S26",
+      "text": {
+        "en": "Cynthia Talbot and Catherine B. Asher, India Before Europe, Cambridge University Press, published excerpt.",
+        "zh": "Cynthia Talbot、Catherine B. Asher，《欧洲到来之前的印度》，剑桥大学出版社公开节选。"
+      },
+      "url": "https://assets.cambridge.org/97811084/28163/excerpt/9781108428163_excerpt.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Read the introduction’s rejection of Hindu/Muslim/British periods: religious labels obscure regional variation and shared political culture. Mill’s 1817 work and threefold division checked against Cambridge’s History of British India description and The Driving Force of Progress (Review of Politics).",
+        "zh": "2026 年 12 月 10 日阅读。已读导言对“印度教／穆斯林／英国”分期的批评：宗教标签遮蔽区域差异和共同政治文化。密尔 1817 年著作及分期另对照剑桥该书介绍与《Review of Politics》文章 The Driving Force of Progress。"
+      }
+    },
+    {
+      "id": "S27",
+      "text": {
+        "en": "Government of India, Press Information Bureau, language families in India; Census of India C-16 language report.",
+        "zh": "印度政府新闻局，印度语言家族介绍；印度人口普查 C-16 语言报告。"
+      },
+      "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=155013&lang=2&reg=48",
+      "note": {
+        "en": "Read 10 December 2026. Read classification into Indo-European, Dravidian, Austro-Asiatic and Tibeto-Burman. Used for a broad language guide, no population percentages or claim that language boundaries equal state borders.",
+        "zh": "2026 年 12 月 10 日阅读。已读印欧、达罗毗荼、南亚及藏缅语言分类，用于概览，不引用人口比例，也不把语言分布等同国界。"
+      }
+    },
+    {
+      "id": "S28",
+      "text": {
+        "en": "Indira Gandhi National Open University, BHIC-105 Unit 13, trade and merchant guilds.",
+        "zh": "英迪拉·甘地国立开放大学，BHIC-105，第 13 单元，贸易与商人行会部分。"
+      },
+      "url": "https://egyankosh.ac.in/bitstream/123456789/73904/1/Unit-13.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Read indexed passages on Manigramam at Takua Pa, Ayyavole and Sri Lanka connections. No guild membership count or assumption that merchants imply Chola sovereignty.",
+        "zh": "2026 年 12 月 10 日阅读。已读检索收录的马尼格拉玛姆在达古巴、阿耶沃雷及斯里兰卡联系段。未引用会员人数，也不把商人出现等同朱罗主权；完整 PDF 待核。"
+      }
+    },
+    {
+      "id": "S29",
+      "text": {
+        "en": "Culavamsa, Wilhelm Geiger / C. Mabel Rickmers translation, Part I (1929), chapter 55, verses 19–22.",
+        "zh": "《小史》，Wilhelm Geiger／C. Mabel Rickmers 译，第一部（1929），第 55 章第 19—22 节。"
+      },
+      "url": "https://books.lakdiva.org.lk/culavamsa/vol_2.html",
+      "note": {
+        "en": "Read 10 December 2026. Read the displayed Part I title page and printed p. 188, despite the misleading vol_2 filename. The chronicle describes relic chambers broken open, gold images taken, monasteries destroyed and Chola rule from Polonnaruwa in Rajarattha. Attributed narrative, not an eyewitness survey or reliable casualty count.",
+        "zh": "2026 年 12 月 10 日阅读。虽网址写 vol_2，已核标题页为第一部，并读原书第 188 页。编年史记舍利室被打开、金像被夺、寺院被毁，以及以波隆纳鲁沃为据点统治北部王领；这是需注明归属的叙事，不是目击调查或可靠伤亡统计。"
+      }
+    },
+    {
+      "id": "S30",
+      "text": {
+        "en": "P. Bhaskar Reddy, The Cholas, Outlines of Indian History, INFLIBNET / Government of India higher-education text.",
+        "zh": "P. Bhaskar Reddy，《朱罗王朝》，INFLIBNET 印度高教教材《印度史纲》。"
+      },
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-cholas/",
+      "note": {
+        "en": "Read 10 December 2026. Read sections on Rajaraja, Rajendra, island expansion, Chola administration and trade. Used for the Maldives campaign and royal centres, without treating campaign lists as proof of uninterrupted control.",
+        "zh": "2026 年 12 月 10 日阅读。已读罗阇罗阇、拉金德拉、海岛扩张、行政与贸易部分，用于马尔代夫战争和王权中心；不把征服名单当连续控制的证明。"
+      }
+    },
+    {
+      "id": "S31",
+      "text": {
+        "en": "Encyclopaedia Iranica, India i. Introduction.",
+        "zh": "《伊朗百科全书》，《印度之一：导言》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/india-i-introduction/",
+      "note": {
+        "en": "Read 10 December 2026. Read the discussion of Sindhu, Iranian forms and the geographical name India. Names do not establish modern sovereignty.",
+        "zh": "2026 年 12 月 10 日阅读。已读信度、伊朗语形式及印度地理名称的讨论；名称不能证明现代主权。"
+      }
+    },
+    {
+      "id": "S32",
+      "text": {
+        "en": "INFLIBNET, Outlines of Indian History: Harshavardhana and South Indian kingdoms: Pallavas and Chalukyas.",
+        "zh": "INFLIBNET，《印度史纲》：《戒日王》及《南印度王国：帕拉瓦与遮娄其》。"
+      },
+      "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/harshavardhana/",
+      "note": {
+        "en": "Read 10 December 2026. Read the Harsha and Pulakeshin II discussion, cross-checked with the companion Pallava/Chalukya chapter and [S1,S19].",
+        "zh": "2026 年 12 月 10 日阅读。已读戒日王与补罗稽舍二世段，并与同教材帕拉瓦／遮娄其章及［S1、S19］对照。"
+      }
+    },
+    {
+      "id": "S33",
+      "text": {
+        "en": "Rosalind O’Hanlon, Caste and its Histories in Colonial India: A reappraisal, Modern Asian Studies 51:2 (2017), pp. 432–461.",
+        "zh": "Rosalind O’Hanlon，《殖民印度种姓及其历史：重新评价》，《Modern Asian Studies》51:2（2017），第 432—461 页。"
+      },
+      "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/caste-and-its-histories-in-colonial-india-a-reappraisal/CAA46A384F83A8583F461A5BD069983F",
+      "note": {
+        "en": "Read 10 December 2026, abstract, opening discussion and afterword: colonial census and other institutions shaped caste identities, alongside significant precolonial continuities and contestation. Used for the qualified later-history sentence in the Gupta closer look.",
+        "zh": "2026 年 12 月 10 日阅读摘要、开头讨论和后记。殖民人口普查等制度影响种姓认同，同时也有前殖民延续与争论；用于笈多细看中有限定的后世历史说明。"
+      }
+    },
+    {
+      "id": "S34",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Shahbazgarhi Rock Edicts, Pakistan tentative-list record.",
+        "zh": "联合国教科文组织世界遗产中心，《沙赫巴兹格里摩崖法敕》，巴基斯坦预备名录。"
+      },
+      "url": "https://whc.unesco.org/en/tentativelists/1880/",
+      "note": {
+        "en": "Read 10 December 2026. Read the site record: middle-third-century BCE edicts in Kharoshthi, written right to left.",
+        "zh": "2026 年 12 月 10 日阅读。已读遗址档案：公元前 3 世纪中期法敕，以佉卢文自右向左书写。"
+      }
+    },
+    {
+      "id": "S35",
+      "text": {
+        "en": "Sri Lanka Tourism, Buddhist Places: Mihintale.",
+        "zh": "斯里兰卡旅游局，《佛教胜地：米欣特莱》。"
+      },
+      "url": "https://www.srilanka.travel/buddhist-places/attractions",
+      "note": {
+        "en": "Read 10 December 2026. Read the official account identifying Mihintale with the Mahavamsa tradition of Mahinda and Devanampiyatissa in the third century BCE. Used as evidence of the tradition, not a precisely dated eyewitness arrival record.",
+        "zh": "2026 年 12 月 10 日阅读。已读官方介绍：米欣特莱与《大史》中公元前 3 世纪摩哂陀会见天爱帝须的传统相关。用来证明这项传统，而非精确纪日的目击抵达记录。"
+      }
+    },
+    {
+      "id": "S200",
+      "text": {
+        "en": "NCERT, Our Pasts II, Delhi: 12th to 15th Century",
+        "zh": "NCERT《我们的过去 II》：德里，12—15 世纪"
+      },
+      "url": "https://ncert.nic.in/textbook/pdf/gess103.pdf",
+      "note": {
+        "en": "Read PDF: Aybak 1206; Raziyya 1236–1240; Persian administration, military slavery, iqta, local chiefs and Mongol pressure. Some text in the delivered PDF does not extract correctly; only legible passages used.",
+        "zh": "已读 PDF：1206 年艾伊拜克、1236—1240 年拉齐娅、波斯语行政、军事奴隶、伊克塔、地方首领和蒙古压力。文件部分文字提取异常，只采用可读段落。"
+      }
+    },
+    {
+      "id": "S201",
+      "text": {
+        "en": "Vincent A. Smith, The Oxford History of India (1923), book IV, chapter 1",
+        "zh": "文森特·史密斯《牛津印度史》（1923），第四编第一章"
+      },
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Asia/India/_Texts/OXFHOI/4/1%2A.html",
+      "note": {
+        "en": "Read the public-domain chapter for the 1175 advance, Tarain 1191/1192 and Aybak enthronement at Lahore. Its religious and racial generalisations are rejected; its dated chronology is used cautiously alongside NCERT.",
+        "zh": "已读公版章节，用于 1175 年进军、1191/1192 年塔拉因及艾伊拜克在拉合尔登位。拒用书中的宗教和种族概括，年代谨慎结合 NCERT 使用。"
+      }
+    },
+    {
+      "id": "S202",
+      "text": {
+        "en": "Audrey Truschke, The Power of the Islamic Sword in Narrating the Death of Indian Buddhism (2018)",
+        "zh": "奥黛丽·特鲁施克：《叙述印度佛教消亡时的伊斯兰之剑》（2018）"
+      },
+      "url": "https://www.academia.edu/36543162/The_Power_of_the_Islamic_Sword_in_Narrating_the_Death_of_Indian_Buddhism",
+      "note": {
+        "en": "Read discussion of Bihar/Nalanda identifications and Dharmasvamin, printed pp. 418–423. Nalanda is not named in Juzjani’s raid account; teaching continued in the 1230s. About 1200 is an editorial broad date, not an established destruction day.",
+        "zh": "已读印刷页 418—423 对比哈尔、那烂陀辨认和达磨斯瓦明的讨论。朱兹贾尼的袭击记载没有点名那烂陀；1230 年代仍有教学。约 1200 年是宽泛编年，不是确定毁坏日期。"
+      }
+    },
+    {
+      "id": "S203",
+      "text": {
+        "en": "NCERT, Themes in Indian History II, Through the Eyes of Travellers; Barbara Watson Andaya, Negotiating Ambiguities",
+        "zh": "NCERT《印度史主题 II》旅行者；芭芭拉·沃森·安达亚《协商模糊地带》"
+      },
+      "url": "https://journals.gmu.edu/whc/article/download/3676/2071?inline=1",
+      "note": {
+        "en": "Read Andaya on Ibn Battuta, Queen Khadija and resistance to his rules in the Maldives. NCERT indexed extract https://ncert.nic.in/textbook/pdf/lehs201.pdf gives Sind 1333 and service in Delhi; the full PDF transfer failed. Maldives event uses decade precision because arrival dates vary.",
+        "zh": "已读安达亚关于白图泰、哈迪嘉女王与当地抵抗其规条的段落。NCERT 的 lehs201.pdf 可读索引摘录记信德 1333 年和德里任职，完整 PDF 传输失败。马尔代夫到达年份不一，事件采用宽泛年代。"
+      }
+    },
+    {
+      "id": "S204",
+      "text": {
+        "en": "Amir Khusrau, Tarikh-i Alai, translated extracts in Elliot and Dowson, vol. III",
+        "zh": "阿米尔·霍斯鲁《阿拉乌丁史》，埃利奥特与道森第三卷译节"
+      },
+      "url": "https://indicmandala.com/tarikh-i-alai/",
+      "note": {
+        "en": "Read campaign section: Delhi November 1310, Devagiri, Dwarasamudra, Kaveri corridor, Madurai in 1311. Many minor place identifications are uncertain and omitted. Warangal was a separate expedition, not a stop on this southern march. Court praise and plunder figures are not adopted as verified counts.",
+        "zh": "已读南征段：1310 年 11 月德里、提婆耆厘、曷萨拉都城、高韦里河一带、1311 年马杜赖。未定的小地名不画。瓦朗加尔属于另一次远征，不接入这条路线。不把宫廷颂词和战利品数字当作核实统计。"
+      }
+    },
+    {
+      "id": "S205",
+      "text": {
+        "en": "Sharaf al-Din Ali Yazdi, Zafarnama, in Elliot and Dowson, History of India, vol. III, section XIX",
+        "zh": "沙拉夫丁·阿里·雅兹迪《武功记》，埃利奥特与道森《印度史》第三卷第十九节"
+      },
+      "url": "https://persian.packhum.org/text/080201013/all",
+      "note": {
+        "en": "Read Yazdi section, not the preceding pseudomemoir: claim of 100,000 prisoners, more or less, killed near Loni; Delhi sack and itinerary Bannu–Indus–Tulamba–Ajodhan–Bhatnir–Fatehabad–Samana–Kaithal–Panipat–Loni–Delhi. Number is a rounded court-chronicle claim, not a census. Colonial editorial language is not adopted.",
+        "zh": "已读雅兹迪部分，不是前面的伪回忆录：洛尼附近杀俘“约 10 万”的说法、德里洗劫，以及班努—印度河—图兰巴—阿朱丹—巴特尼尔—法塔哈巴德—萨马纳—凯塔尔—帕尼帕特—洛尼—德里路线。数字只是宫廷编年史声称的整数。不沿用殖民编辑的评语。"
+      }
+    },
+    {
+      "id": "S206",
+      "text": {
+        "en": "Encyclopaedia Iranica, Abu Taleb Hosayni Arizi",
+        "zh": "《伊朗百科全书》：阿布·塔利卜·侯赛尼·阿里齐"
+      },
+      "url": "https://www.iranicaonline.org/articles/abo-taleb-hosaym-arizi/",
+      "note": {
+        "en": "Read entry: Persian Malfuzat/Tuzuk presented in 1637–1638; widely regarded as apocryphal. First-person narration is not proof of Timur’s authorship.",
+        "zh": "已读条目：波斯文《言行录》1637—1638 年呈献，普遍被视为伪作，第一人称不证明帖木儿亲著。"
+      }
+    },
+    {
+      "id": "S207",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Group of Monuments at Hampi",
+        "zh": "联合国教科文组织世界遗产中心：亨比古迹群"
+      },
+      "url": "https://whc.unesco.org/en/list/241/",
+      "note": {
+        "en": "Read accessible UNESCO indexed text: capital on Tungabhadra, Talikota 1565 and six months of pillage. Does not establish a death toll.",
+        "zh": "已读可访问的 UNESCO 索引正文：栋格珀德拉河畔都城、1565 年塔利科塔及洗劫持续 6 个月，不据此推算死亡人数。"
+      }
+    },
+    {
+      "id": "S208",
+      "text": {
+        "en": "Noorul Hasan Ansari, Bahmanid Dynasty, Encyclopaedia Iranica",
+        "zh": "努尔·哈桑·安萨里：《巴赫曼尼王朝》，《伊朗百科全书》"
+      },
+      "url": "https://www.iranicaonline.org/articles/bahmanid-dynasty-a-dynasty-founded-in-748-1347-in-the-deccan-sanskrit-daksia-lit/",
+      "note": {
+        "en": "Read entry: founded 1347, Gulbarga then Bidar; disintegration into five named successor sultanates, a process beginning before the final dynastic end.",
+        "zh": "已读条目：1347 年建立，先都古尔伯加、后比达尔；逐渐分裂为具名的 5 个苏丹国，不将此过程误写成单年事件。"
+      }
+    },
+    {
+      "id": "S209",
+      "text": {
+        "en": "Richard M. Eaton, Adelsahis, Encyclopaedia Iranica",
+        "zh": "理查德·伊顿：《阿迪勒沙希王朝》，《伊朗百科全书》"
+      },
+      "url": "https://www.iranicaonline.org/articles/adelsahis-a-dynasty/",
+      "note": {
+        "en": "Read entry for Bijapur, Raichur plain, alliances with and against Vijayanagara, 1565 coalition, annexation 1686. Religious affiliation did not fix alliances.",
+        "zh": "已读比贾布尔、赖久尔平原、与毗奢耶那伽罗结盟及交战、1565 年联军、1686 年吞并；宗教身份不固定决定盟友。"
+      }
+    },
+    {
+      "id": "S210",
+      "text": {
+        "en": "NCERT, Themes in Indian History II, An Imperial Capital: Vijayanagara",
+        "zh": "NCERT《印度史主题 II》：帝国都城毗奢耶那伽罗"
+      },
+      "url": "https://www.ncert.nic.in/textbook/pdf/lehs203.pdf",
+      "note": {
+        "en": "Read accessible indexed passages on traditional 1336 foundation, Harihara and Bukka, Abdur Razzaq, Paes and Nuniz, and Paes’s gardens/waterways. Full PDF transfer was incomplete; no details beyond readable passages are claimed.",
+        "zh": "已读可访问的索引段落：传统建国年份 1336、诃里诃罗与布卡、拉扎克、派斯、努尼斯及花园水渠。完整 PDF 传输不全，不引用未读部分。"
+      }
+    },
+    {
+      "id": "S211",
+      "text": {
+        "en": "Anonymous voyage journal, A Journal of the First Voyage of Vasco da Gama, Ravenstein translation (1898)",
+        "zh": "匿名航海日记《达伽马首次航行记》，拉文斯坦译（1898）"
+      },
+      "url": "https://www.gutenberg.org/files/46440/46440-h/46440-h.htm",
+      "note": {
+        "en": "Read final crossing: Malindi departure 24 April 1498 and anchorage near Calicut 20 May. Open-sea points west of Kerala are schematic; no day-by-day track is implied.",
+        "zh": "已读最后横渡：1498 年 4 月 24 日离马林迪，5 月 20 日在卡利卡特附近停泊。喀拉拉以西海上点位为示意，不表示逐日船位。"
+      }
+    },
+    {
+      "id": "S212",
+      "text": {
+        "en": "Bhavani Raman, Oceanic Mobility and the Empire of the Pass System (2023)",
+        "zh": "巴瓦尼·拉曼：《海上流动与通行证帝国》（2023）"
+      },
+      "url": "https://www.cambridge.org/core/journals/law-and-history-review/article/oceanic-mobility-and-the-empire-of-the-pass-system/BD64E93B3FCDE195B7DAA56276060896",
+      "note": {
+        "en": "Read Raman (2023): shipping passes, fees, cargo identification, armed enforcement and competing protection. Portuguese monopoly claims did not mean actual control of the whole ocean.",
+        "zh": "已读拉曼（2023）：船证、费用、货物登记、武力执行和竞争保护。葡萄牙垄断主张不等于实际控制整片海洋。"
+      }
+    },
+    {
+      "id": "S213",
+      "text": {
+        "en": "Miguel Rodrigues Lourenco (2023), Goa Inquisition study, Religions 14(12), 1498",
+        "zh": "米格尔·罗德里格斯·洛伦索（2023），果阿宗教裁判所研究，《宗教》14(12),1498"
+      },
+      "url": "https://www.mdpi.com/2077-1444/14/12/1498",
+      "note": {
+        "en": "Read study: established 1560; prosecution of baptised Christians for earlier Hindu rites, evolving jurisdiction and losses of trial records. No total of victims is inferred.",
+        "zh": "已读研究：1560 年设立，受洗基督徒因保留印度教礼仪受审，管辖范围变化及档案散失，不推算受害总数。"
+      }
+    },
+    {
+      "id": "S214",
+      "text": {
+        "en": "G. B. Malleson, Akbar (1892), chapter 4, Babar’s Invasions of India",
+        "zh": "G. B. 马勒森《阿克巴》（1892），第四章巴布尔进军"
+      },
+      "url": "https://www.ibiblio.org/britishraj/MallesonAkbar/chapter04.html",
+      "note": {
+        "en": "Read final march: Khyber–Peshawar–Indus–Sialkot–Pasrur–Kalanaur–Milwat–Rupar–Ambala–Sarsawa–Panipat, April 1526. Used for route only; racial/religious generalisations and army counts are not adopted.",
+        "zh": "已读末次进军：开伯尔—白沙瓦—印度河—锡亚尔科特—帕斯鲁尔—卡拉瑙尔—米尔瓦特—鲁帕尔—安巴拉—萨尔萨瓦—帕尼帕特，1526 年 4 月。只取路线，不沿用宗教种族概括或兵力数字。"
+      }
+    },
+    {
+      "id": "S215",
+      "text": {
+        "en": "NCERT, Our Pasts II, The Mughals, 16th to 17th Century",
+        "zh": "NCERT《我们的过去 II》：莫卧儿，16—17 世纪"
+      },
+      "url": "https://www.ncert.nic.in/textbook/pdf/gess104.pdf",
+      "note": {
+        "en": "Read PDF: Babur, Kabul, Rajput marriages, mansab/jagir revenue assignments, diverse recruitment, taxation and peasants, Nur Jahan, regional successors. Use chronology with museum and other sources because the current PDF omits some old tables.",
+        "zh": "已读 PDF：巴布尔、喀布尔、拉杰普特联姻、曼萨布与税收分配、不同背景任官、税收与农民、努尔贾汗、地方继起者。现版删除了部分旧表，年代另与博物馆等来源互证。"
+      }
+    },
+    {
+      "id": "S216",
+      "text": {
+        "en": "Pratyay Nath, The wrath of God: legitimization and limits of Mughal military violence",
+        "zh": "普拉蒂亚伊·纳特：《神之震怒：莫卧儿军事暴力的合法化与限度》"
+      },
+      "url": "https://www.degruyterbrill.com/document/doi/10.7765/9781526140616.00017/pdf?licenseType=open-access",
+      "note": {
+        "en": "Read printed p.161: Akbar ordered Chittor massacre in 1568; contemporary accounts report about 30,000 garrison and general population deaths. Attributed textual estimate, not a modern count.",
+        "zh": "已读印刷页 161：阿克巴于 1568 年下令奇托尔屠杀，同时代记载称守军与普通人口约 3 万人死亡。注明史料估计，不作现代核实数字。"
+      }
+    },
+    {
+      "id": "S217",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Taj Mahal",
+        "zh": "联合国教科文组织世界遗产中心：泰姬陵"
+      },
+      "url": "https://whc.unesco.org/en/list/252/",
+      "note": {
+        "en": "Read accessible UNESCO text: Shah Jahan memorial to Mumtaz Mahal at Agra, work starting 1632, main mausoleum completed 1648, associated buildings by 1653.",
+        "zh": "已读可访问的 UNESCO 正文：沙贾汗在阿格拉纪念穆姆塔兹，1632 年开工，主体 1648 年完成，附属建筑至 1653 年。"
+      }
+    },
+    {
+      "id": "S218",
+      "text": {
+        "en": "NCERT, Devotional Paths to the Divine; The Concise Oxford Dictionary of World Religions, Tegh Bahadur",
+        "zh": "NCERT《虔信之路》；《牛津世界宗教简明词典》得格·巴哈都尔条"
+      },
+      "url": "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/tegh-bahadur-guru",
+      "note": {
+        "en": "Read Oxford dictionary entry for 1675 execution and Sikh tradition; NCERT https://ncert.nic.in/textbook/pdf/gess106.pdf accessible excerpt states Jahangir ordered Arjun’s execution in 1606. Uses year only because commemorative dates/calendars differ.",
+        "zh": "已读牛津词典条目，核对 1675 年处决与锡克传统；NCERT gess106.pdf 可读摘录记贾汉吉尔 1606 年下令处死阿尔琼。纪念日期与历法有差别，只写年份。"
+      }
+    },
+    {
+      "id": "S219",
+      "text": {
+        "en": "Cambridge University Press, Buddhism and Comparative Constitutional Law, Himalayan Asia, section 4.2",
+        "zh": "剑桥大学出版社《佛教与比较宪法》喜马拉雅亚洲，第 4.2 节"
+      },
+      "url": "https://www.cambridge.org/core/books/buddhism-and-comparative-constitutional-law/himalayan-asia/10146D1BD089C99893970DAAB4EDD31A",
+      "note": {
+        "en": "Read section on Ngawang Namgyal’s arrival in 1616, valley fortresses, unification and developing Drukpa administration in 1630s/1640s. A process, not the creation of all modern borders in 1616.",
+        "zh": "已读阿旺朗杰 1616 年到达、河谷城堡、统一及 1630/1640 年代行政形成。是过程，不是 1616 年立即确立全部现代边界。"
+      }
+    },
+    {
+      "id": "S220",
+      "text": {
+        "en": "Richard M. Eaton, Temple Desecration and Indo-Muslim States, part II (2001)",
+        "zh": "理查德·伊顿：《寺庙毁坏与印度穆斯林政权》，第二部分（2001）"
+      },
+      "url": "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
+      "note": {
+        "en": "Read named cases: Banaras Vishvanath September 1669 and Mathura Keshava Deva early 1670, political contexts and orders protecting other temples. Explanations of motive are scholarly interpretations, not an excuse for destruction.",
+        "zh": "已读具名案例：1669 年 9 月贝拿勒斯毗湿婆那、1670 年初马图拉克舍伐·提婆，以及政治背景与保护其他寺庙的命令。动机解释是史家诠释，不用来开脱破坏。"
+      }
+    },
+    {
+      "id": "S221",
+      "text": {
+        "en": "Arne Bigsten and Christer Ljungwall, Kina – en ekonomi i forandring, Ekonomisk Debatt 28(4), 2000",
+        "zh": "阿尔内·比格斯滕与克里斯特·永瓦尔：《变化中的中国经济》，《经济论辩》28(4)，2000"
+      },
+      "url": "https://www.nationalekonomi.se/wp-content/uploads/2000/01/28-4-ab.pdf",
+      "note": {
+        "en": "Read Table 2, printed p.347, reproducing Maddison 1998 p.40: India 22.6% of world GDP in 1700. This is the older estimate, not an independent measurement or exactly Mughal territory.",
+        "zh": "已读印刷页 347 表 2，转载麦迪森 1998 年第 40 页：1700 年印度占世界 GDP 22.6%。是较早版本，不是独立测量，也不严格等于莫卧儿领土。"
+      }
+    },
+    {
+      "id": "S222",
+      "text": {
+        "en": "NCERT, Our Pasts II, Eighteenth-Century Political Formations",
+        "zh": "NCERT《我们的过去 II》：18 世纪政治格局"
+      },
+      "url": "https://ncert.nic.in/textbook/pdf/gess108.pdf",
+      "note": {
+        "en": "Read accessible indexed passages: peshwas, chauth, tribute beyond direct administration, Sindhia/Gaekwad/Bhonsle houses and expansion 1720–1761. Full PDF delivery was incomplete. Quarter share independently read in Ibrahim Khan’s translated chronicle, S225.",
+        "zh": "已读可访问的索引段落：佩什瓦、乔特、直接统治以外的贡赋、信地亚/盖克瓦德/本斯拉家族、1720—1761 年扩张。完整 PDF 传输不全；四分之一税额另由已读易卜拉欣汗编年史 S225 核对。"
+      }
+    },
+    {
+      "id": "S223",
+      "text": {
+        "en": "Encyclopaedia Iranica, India vii: Relations in the Afsharid and Zand periods",
+        "zh": "《伊朗百科全书》印度第七部分：阿夫沙尔与赞德时期关系"
+      },
+      "url": "https://www.iranicaonline.org/articles/india-vii-relations-the-afsharid-and-zand-periods/",
+      "note": {
+        "en": "Read Nadir Shah campaign, Karnal, Delhi massacre on 22 March 1739, about 20,000 inhabitants of different religions killed. Approximate scholarly estimate; no verified victim list.",
+        "zh": "已读纳迪尔沙远征、卡尔纳尔及 1739 年 3 月 22 日德里屠杀：约 2 万不同宗教居民被杀。是学术近似估计，没有核实遇难者名单。"
+      }
+    },
+    {
+      "id": "S224",
+      "text": {
+        "en": "Banglapedia, Maratha Raids",
+        "zh": "《孟加拉百科全书》：马拉塔袭掠"
+      },
+      "url": "https://en.banglapedia.org/index.php?title=Maratha_Raids",
+      "note": {
+        "en": "Read repeated raids 1742–1751, Burdwan/Katwa/Murshidabad, burned villages, flight east across the Ganges, deserted textile centres and grain shortage. No secure death total; spec start 1741 not confirmed. Marker is Burdwan, one affected place, not the whole affected area.",
+        "zh": "已读 1742—1751 年反复袭掠、布尔德万/卡特瓦/穆尔希达巴德、焚村、渡恒河东逃、纺织中心荒废和缺粮。没有可靠死亡总数；提纲中的 1741 年起点未获核实。点位取受影响的布尔德万，不表示全部灾区。"
+      }
+    },
+    {
+      "id": "S225",
+      "text": {
+        "en": "Ibrahim Khan, Chronicle of the Marathas, late eighteenth century, Fuller translation, Jackson volume IV appendix 2",
+        "zh": "易卜拉欣汗《马拉塔编年史》，18 世纪后期，富勒译，杰克逊第四卷附录二"
+      },
+      "url": "https://www.ibiblio.org/britishraj/Jackson4/appendix02.html",
+      "note": {
+        "en": "Read chauth quarter share; Kunjpura executions by Marathas; Ahmad Shah crossing near Baghpat in October 1760; Panipat 1761, captive labourers and captured commanders including Ibrahim Khan Gardi. Not an eyewitness diary; no numerical massacre total adopted.",
+        "zh": "已读乔特四分之一税额；马拉塔在昆杰普拉杀俘；艾哈迈德沙于 1760 年 10 月在巴格帕特附近渡河；1761 年帕尼帕特、劳工被掳及加尔迪等被俘将领。不当作亲历日记，不引用屠杀总数。"
+      }
+    },
+    {
+      "id": "S226",
+      "text": {
+        "en": "Reserve Bank of India, historical world GDP shares table citing Maddison 2006",
+        "zh": "印度储备银行：引麦迪森 2006 年的历史世界 GDP 占比表"
+      },
+      "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22341",
+      "note": {
+        "en": "Read Table 1: India 24.4% of world GDP in 1700, revised from the older 22.6% reproduced in S221. Historical regional reconstruction, not measured Mughal state GDP.",
+        "zh": "已读表 1：1700 年印度占世界 GDP 24.4%，不同于 S221 转载的较早 22.6%。是历史区域重建，不是莫卧儿国家的实测 GDP。"
+      }
+    },
+    {
+      "id": "S227",
+      "text": {
+        "en": "Tamara I. Sears, Following River Routes and Artistic Transmissions, Ars Orientalis 45",
+        "zh": "塔玛拉·西尔斯：《沿河路线与艺术传播》，《东方艺术》45"
+      },
+      "url": "https://quod.lib.umich.edu/cgi/p/pod/dod-idx/following-river-routes-and-artistic-transmissions.pdf?c=ars%3Bidno%3D13441566.0045.003%3Bformat%3Dpdf",
+      "note": {
+        "en": "Read accessible map and discussion of Ibn Battuta’s 1342 route via Gwalior, Narwar, Chanderi, Ujjain, Dhar, Burhanpur and Daulatabad. Used only as a later documented road corridor for schematic 1327 relocation; it is not a record of the migrants’ daily stops.",
+        "zh": "已读可访问的地图和白图泰 1342 年路线讨论：瓜廖尔、纳尔瓦尔、钱德里、乌贾因、达尔、布尔汉普尔和道拉塔巴德。仅用较晚的道路记录表示 1327 年迁都的大致通道，不声称是迁民逐日宿营地。"
+      }
+    },
+    {
+      "id": "S228",
+      "text": {
+        "en": "Laurence Lockhart, Nadir Shah (1938), Invasion of India: Qandahar to Karnal",
+        "zh": "劳伦斯·洛克哈特《纳迪尔沙》（1938）：从坎大哈到卡尔纳尔"
+      },
+      "url": "https://ignca.gov.in/Asi_data/35134.pdf",
+      "note": {
+        "en": "Read indexed printed p.129: Peshawar, Attock bridge, Jhelum crossing towards Wazirabad; Iranica S223 gives Lahore–Karnal–Delhi. Exact intermediate camps and Indus crossing date not claimed.",
+        "zh": "已读索引印刷页 129：白沙瓦、阿托克浮桥、渡杰赫勒姆往瓦济拉巴德；S223 给拉合尔—卡尔纳尔—德里。不声称掌握全部宿营地或确切渡印度河日期。"
+      }
+    },
+    {
+      "id": "S229",
+      "text": {
+        "en": "Hari Ram Gupta, Marathas and Panipat (Panjab University, 1961)",
+        "zh": "哈里·拉姆·古普塔《马拉塔与帕尼帕特》（旁遮普大学，1961）"
+      },
+      "url": "https://ignca.gov.in/Asi_data/38167.pdf",
+      "note": {
+        "en": "Read indexed extracts pp.123–126 only; full PDF delivery failed. Ahmad Shah’s personal army used Bolan/Derajat/Bannu, then Indus–Lahore–Goindwal–Khizrabad near Rupar–Sirhind–Ambala–Taraori–Saharanpur in 1759. Do not confuse Jahan Khan’s Khyber advance guard with Ahmad Shah’s route. S225 supports final Baghpat–Panipat branch.",
+        "zh": "仅已读索引摘录第 123—126 页，完整 PDF 传输失败。1759 年艾哈迈德沙本军经博兰/德拉贾特/班努，再往印度河—拉合尔—戈因德瓦尔—鲁帕尔附近—西尔欣德—安巴拉—塔拉奥里—萨哈兰普尔。勿与贾汉汗经开伯尔的先遣军混同。S225 核对最后巴格帕特—帕尼帕特段。"
+      }
+    },
+    {
+      "id": "S230",
+      "text": {
+        "en": "Metropolitan Museum of Art, The Art of the Mughals before 1600",
+        "zh": "纽约大都会艺术博物馆：1600 年以前的莫卧儿艺术"
+      },
+      "url": "https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600",
+      "note": {
+        "en": "Read 1555 restoration, Akbar’s 1556–1605 reign, Gujarat, Bengal and religious dialogues. Does not supply exact conquest years for all regions.",
+        "zh": "已读 1555 年复位、1556—1605 年阿克巴在位、古吉拉特、孟加拉及宗教对话。不提供每个地区的确切征服年份。"
+      }
+    },
+    {
+      "id": "S231",
+      "text": {
+        "en": "National Gallery of Victoria, Mughal painting under Akbar",
+        "zh": "维多利亚国家美术馆：阿克巴时代的莫卧儿绘画"
+      },
+      "url": "https://www.ngv.vic.gov.au/essay/mughal-painting-under-akbar-the-melbourne-hamza-nama-and-akbar-nama-paintings/",
+      "note": {
+        "en": "Read discussion of Hemu’s defeat at Panipat on 5 November 1556.",
+        "zh": "已读 1556 年 11 月 5 日帕尼帕特赫穆战败的讨论。"
+      }
+    },
+    {
+      "id": "S232",
+      "text": {
+        "en": "Jadunath Sarkar, Shivaji and His Times (1919)",
+        "zh": "贾杜纳特·萨卡尔《西瓦吉与他的时代》（1919）"
+      },
+      "url": "https://en.wikisource.org/wiki/Shivaji_and_His_Times",
+      "note": {
+        "en": "Read Wikisource contents and the digitised first-edition coronation passage p.246 via Commons scan: Raigad/Raigarh, June 1674. Public-domain scholarly monograph, not a Wikipedia article. Scan: https://upload.wikimedia.org/wikipedia/commons/b/b6/Shivaji_and_his_times_%28IA_shivajihistimes00sarkrich%29.pdf",
+        "zh": "已读维基文库目录及 Commons 第一版扫描第 246 页加冕段：赖加德，1674 年 6 月。是公版学术专著，不是维基百科条目。扫描链接见英文备注。"
+      }
+    },
+    {
+      "id": "S233",
+      "text": {
+        "en": "Matteo Salvadore, Between the Red Sea Slave Trade and the Goa Inquisition: The Odyssey of Gabriel, a 16th-Century Ethiopian Jew (2020)",
+        "zh": "马泰奥·萨尔瓦多雷：《红海奴隶贸易与果阿宗教裁判所之间：16 世纪埃塞俄比亚犹太人加布里埃尔的经历》（2020）"
+      },
+      "url": "https://elearning.unito.it/scienzeumanistiche/pluginfile.php/537918/mod_resource/content/1/Between%20the%20Red%20Sea%20Slave%20Trade%20and%20the%20Goa%20Inquisition.pdf",
+      "note": {
+        "en": "Read discussion of detention, interrogation and torture procedures through Gabriel’s case; not used to infer a complete victim total.",
+        "zh": "已读以加布里埃尔个案讨论拘押、审讯及酷刑程序的文字，不据此推断受害总数。"
+      }
+    },
+    {
+      "id": "S234",
+      "text": {
+        "en": "Sri Lanka Ministry of Education, History 7, Sri Lanka after the Fall of the Kingdom of Polonnaruwa",
+        "zh": "斯里兰卡教育部《历史 7》：波隆纳鲁沃王国衰落以后的斯里兰卡"
+      },
+      "url": "https://www.e-thaksalawa.moe.gov.lk/moodle/pluginfile.php/22965/mod_resource/content/1/cha%206.pdf",
+      "note": {
+        "en": "Read accessible indexed p.125: Kotte fortress and Alakeshvara family, Zheng He returned in 1411, defeated Weera Alakeshvara and took him prisoner to China. The proposed NUS Ming Shi-lu URL returned 404 and is not cited as read evidence.",
+        "zh": "已读可访问的索引页 125：科特堡垒、亚烈苦奈儿家族，以及郑和于 1411 年返回、击败并俘虏亚烈苦奈儿往中国。原拟明实录 NUS 网址返回 404，不将其当作已读证据。"
+      }
+    },
+    {
+      "id": "S235",
+      "text": {
+        "en": "F. C. Danvers, Report on Portuguese Records Relating to the East Indies, Ceylon section",
+        "zh": "F. C. 丹弗斯《有关东印度的葡萄牙档案报告》，锡兰节"
+      },
+      "url": "https://sabrizain.org/malaya/library/portrecords.pdf",
+      "note": {
+        "en": "Read accessible printed p.127: conventional arrival 1505, but voyage may be end of 1505 or early 1506. Chapter uses about 1505. No exact landing place asserted.",
+        "zh": "已读可访问的印刷页 127：惯常写 1505 年，但航行可能在 1505 年底或 1506 年初。正文取约 1505 年，不断定登陆点。"
+      }
+    },
+    {
+      "id": "S236",
+      "text": {
+        "en": "Cambridge University Press, The Portuguese in the East: introductory excerpt",
+        "zh": "剑桥大学出版社《东方的葡萄牙人》导论节选"
+      },
+      "url": "https://assets.cambridge.org/97805218/46448/excerpt/9780521846448_excerpt.pdf",
+      "note": {
+        "en": "Read excerpt stating Goa conquered in 1510, Portuguese maritime connections and expansion through coastal bases. Exact day not used.",
+        "zh": "已读果阿于 1510 年被征服，以及海路联系和沿海据点扩张的段落，不采用确切日。"
+      }
+    },
+    {
+      "id": "S237",
+      "text": {
+        "en": "Vincent A. Smith, The Oxford History of India (1923), book IV, chapter 2",
+        "zh": "文森特·史密斯《牛津印度史》（1923），第四编第二章"
+      },
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Asia/India/_Texts/OXFHOI/4/2%2A.html",
+      "note": {
+        "en": "Read Daulatabad transfer chronology 1327 and return, alongside Barani’s translated account in S205 URL, section XV. This old synthesis is used for dates, not its religious periodisation or evaluative language.",
+        "zh": "已读 1327 年迁都道拉塔巴德及返回的编年，结合 S205 网址第十五节巴拉尼译文。只用旧专著编年，不沿用宗教分期及评价词。"
+      }
+    },
+    {
+      "id": "S238",
+      "text": {
+        "en": "Renu Abraham, PhD thesis (University of Kent, 2020), chapter 6.1",
+        "zh": "雷努·亚伯拉罕，肯特大学博士论文（2020），第 6.1 节"
+      },
+      "url": "https://kar.kent.ac.uk/84828/1/62abraham2020phdfinal.pdf",
+      "note": {
+        "en": "Read indexed printed p.183 on the 1502 Miri burning, citing the contemporary Calcoen account p.33: 380 men plus women and children. A witness claim, not a verified passenger manifest.",
+        "zh": "已读索引印刷页 183，1502 年米里号焚船，引用同时代《Calcoen》第 33 页：380 名男子，另有妇女儿童。是目击者说法，不是核实乘客名单。"
+      }
+    },
+    {
+      "id": "S239",
+      "text": {
+        "en": "Alexandre Coello de la Rosa and Joao Vicente Melo, The Jesuit Encounters with Islam in the Asia-Pacific",
+        "zh": "亚历山大·科埃略·德拉罗萨与若昂·维森特·梅洛：《耶稣会在亚太与伊斯兰的相遇》"
+      },
+      "url": "https://repositori.upf.edu/bitstream/10230/60372/1/Coello_bri_jesu.pdf",
+      "note": {
+        "en": "Read accessible excerpt on Aurangzeb restoring jizya in 1679 and negotiated exemptions. Used for the date and existence of the tax, not a single explanation of motive.",
+        "zh": "已读可访问段落：奥朗则布于 1679 年恢复吉兹亚税，以及协商后的豁免。用于核对年代与政策存在，不将其当作动机的唯一解释。"
+      }
+    },
+    {
+      "id": "S240",
+      "text": {
+        "en": "Encyclopaedia Iranica, Safine-ye Solaymani",
+        "zh": "《伊朗百科全书》：《苏莱曼之舟》"
+      },
+      "url": "https://www.iranicaonline.org/articles/safine-ye-solaymani/",
+      "note": {
+        "en": "Read discussion of the Persian mission account: Bijapur fell in 1686 and Golconda/Hyderabad in 1687. Only years used because exact dates vary between accounts.",
+        "zh": "已读波斯使团记述的讨论：比贾布尔于 1686 年陷落，戈尔康达／海德拉巴于 1687 年陷落。不同记载的确切日期有差异，只用年份。"
+      }
+    },
+    {
+      "id": "S241",
+      "text": {
+        "en": "Encyclopaedia Iranica, Hyderabad i: History",
+        "zh": "《伊朗百科全书》：海德拉巴历史"
+      },
+      "url": "https://www.iranicaonline.org/articles/hyderabad/hyderabad-i-history/",
+      "note": {
+        "en": "Read regional history for Nizam-ul-Mulk/Asaf Jah and the development of autonomous Hyderabad in the eighteenth century; 1724 as the conventional dynastic beginning is corroborated by Getty TGN record 8698275.",
+        "zh": "已读地方史，核对尼扎姆／阿萨夫贾及 18 世纪海德拉巴自主的形成；1724 年这一惯常王朝起点另由 Getty TGN 记录 8698275 核对。"
+      }
+    },
+    {
+      "id": "S400",
+      "text": {
+        "en": "National Army Museum, “Armies of the East India Company”: foundation in 1600, locally recruited armies, Buxar, revenue and expansion against Mysore and the Marathas.",
+        "zh": "英国国家陆军博物馆《东印度公司的军队》：1600 年成立、本地招募的军队、布克萨尔、税收及对迈索尔、马拉塔的扩张。"
+      },
+      "url": "https://www.nam.ac.uk/explore/armies-east-india-company"
+    },
+    {
+      "id": "S401",
+      "text": {
+        "en": "Western Australian Museum, “VOC – United Dutch East India Company”: the Dutch companies amalgamated in 1602.",
+        "zh": "西澳大利亚博物馆《荷兰联合东印度公司》：荷兰各公司于 1602 年合并。"
+      },
+      "url": "https://museum.wa.gov.au/explore/dirk-hartog/voc-united-dutch-east-india-company/"
+    },
+    {
+      "id": "S402",
+      "text": {
+        "en": "Esther Fihl and Caroline Lillelund, National Museum of Denmark, “Danish Era (1620–1845)” (2015): Tranquebar, textile workers and the Danish settlement.",
+        "zh": "埃斯特·菲尔、卡罗琳·利勒隆德，丹麦国家博物馆《丹麦时期（1620—1845）》（2015）：特兰奎巴、纺织工人与丹麦商站。"
+      },
+      "url": "https://en.natmus.dk/historical-knowledge/historical-knowledge-the-world/asia/india/tranquebar/danish-era-1620-1845/"
+    },
+    {
+      "id": "S403",
+      "text": {
+        "en": "Puducherry District government, “History”: François Martin’s trading centre in 1674 and Anglo-French wars.",
+        "zh": "本地治里区政府《历史》：弗朗索瓦·马丁于 1674 年设商站，以及英法战争。"
+      },
+      "url": "https://puducherry-dt.gov.in/history/"
+    },
+    {
+      "id": "S404",
+      "text": {
+        "en": "National Army Museum, “Battle of Plassey”: 23 June 1757, Mir Jafar’s agreement with Clive; Holwell’s disputed claim that 123 of 146 prisoners died in 1756.",
+        "zh": "英国国家陆军博物馆《普拉西之战》：1757 年 6 月 23 日、米尔·贾法尔与克莱武的密约；霍尔韦尔对 1756 年囚禁事件的争议说法：146 人中 123 人死亡。"
+      },
+      "url": "https://www.nam.ac.uk/explore/battle-plassey",
+      "note": {
+        "en": "The prisoner figures are an interested survivor’s claim, not an independently verified count.",
+        "zh": "囚犯数字是利害相关的幸存者的说法，不是独立核实的统计。"
+      }
+    },
+    {
+      "id": "S405",
+      "text": {
+        "en": "Sirajul Islam, Banglapedia, “Diwani”: Shah Alam’s farman of 12 August 1765 appointed the Company diwan of Bengal, Bihar and Orissa.",
+        "zh": "西拉杰尔·伊斯兰，孟加拉百科《迪瓦尼》：沙阿·阿拉姆于 1765 年 8 月 12 日任命公司掌管孟加拉、比哈尔、奥里萨的税收。"
+      },
+      "url": "https://en.banglapedia.org/index.php/Diwani"
+    },
+    {
+      "id": "S406",
+      "text": {
+        "en": "Atiur Rahman, Banglapedia, “Famine”: drought, flooding, revenue demands and profiteering in 1769–70; the traditional estimate of ten million deaths.",
+        "zh": "阿蒂乌尔·拉赫曼，孟加拉百科《饥荒》：1769—1770 年的干旱、洪水、税收与粮食牟利；传统死亡估计为 1,000 万。"
+      },
+      "url": "https://en.banglapedia.org/index.php/Famine",
+      "note": {
+        "en": "The traditional total is disputed; it is not a census count.",
+        "zh": "传统数字有争议，并非人口登记的统计。"
+      }
+    },
+    {
+      "id": "S407",
+      "text": {
+        "en": "Vinita Damodaran, “Famine in Bengal: A Comparison of the 1770 Famine in Bengal and the 1897 Famine in Chotanagpur”, in Mauch and Pfister (eds), Natural Disasters, Cultural Responses (2009): Hastings’s 1772 one-third claim and ecological/social causes.",
+        "zh": "维尼塔·达莫达兰《孟加拉的饥荒：1770 年孟加拉与 1897 年乔塔那格浦尔饥荒的比较》，载《自然灾害与文化回应》（2009）：黑斯廷斯于 1772 年所说的三分之一，以及生态、社会因素。"
+      },
+      "url": "https://www.hist.unibe.ch/unibe/portal/fak_historisch/dga/hist/content/e11168/e52524/e69145/e186327/e1752851/pane1753040/e1752847/16_MauchPfister-Catastr-Band-09_ger.pdf"
+    },
+    {
+      "id": "S408",
+      "text": {
+        "en": "Wikipedia, “Great Bengal famine of 1770”, modern-scholarship section, read 10 December 2026: reports Rajat Datta’s revised estimate of 1.2 million and objections to contemporary population estimates.",
+        "zh": "维基百科《1770 年孟加拉大饥荒》，现代研究部分，2026 年 12 月 10 日读取：转述拉贾特·达塔的 120 万估计及对当时人口数字的质疑。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770",
+      "note": {
+        "en": "Wikipedia-only for the 1.2 million estimate. Datta’s underlying book was not accessible; this remains weak and requires scholarly verification.",
+        "zh": "120 万这个数字只核读了维基百科，未读到达塔原书，仍属弱证据，须以学术原文复核。"
+      }
+    },
+    {
+      "id": "S409",
+      "text": {
+        "en": "Lewin B. Bowring, Haidar Ali and Tipu Sultan (1893), Internet Archive full text: Coorg deportations, coercion in Malabar, and warfare involving Mysore and the Marathas.",
+        "zh": "卢因·B. 鲍林《海德尔·阿里与提普苏丹》（1893），互联网档案馆全文：库尔格的驱逐、马拉巴尔的宗教强制，以及迈索尔、马拉塔之间的战争。"
+      },
+      "url": "https://archive.org/stream/haidaralitipusul00bowriala/haidaralitipusul00bowriala_djvu.txt",
+      "note": {
+        "en": "A former colonial administrator’s strongly hostile retrospective account; coercion is attributed, and his unverified mass totals are not adopted.",
+        "zh": "作者是前殖民官员，回顾性记述明显敌视提普；正文注明叙述者，不采用其未经核实的大规模人数。"
+      }
+    },
+    {
+      "id": "S410",
+      "text": {
+        "en": "Macquarie University, Lachlan and Elizabeth Macquarie Archive, “Seringapatam 1799: Chronology”: assault on 4 May, Tipu’s death and looting that night.",
+        "zh": "麦考瑞大学麦考瑞档案《1799 年塞林伽巴丹：年表》：5 月 4 日攻城、提普死亡及当夜劫掠。"
+      },
+      "url": "https://www.mq.edu.au/macquarie-archive/seringapatam/chronology.html"
+    },
+    {
+      "id": "S411",
+      "text": {
+        "en": "Andrea Matles Savada (ed.), Nepal: A Country Study (Library of Congress, 1991), “The Making of Modern Nepal”, text mirror: Prithvi Narayan Shah and the Kathmandu Valley conquest.",
+        "zh": "安德烈娅·马特尔斯·萨瓦达编《尼泊尔国情研究》（美国国会图书馆，1991）《现代尼泊尔的形成》，文字镜像：普里特维·纳拉扬·沙阿及对加德满都谷地的征服。"
+      },
+      "url": "https://countrystudies.us/nepal/9.htm"
+    },
+    {
+      "id": "S412",
+      "text": {
+        "en": "Savada (ed.), Nepal: A Country Study (1991), “The Enclosing of Nepal”, text mirror: the Anglo-Nepalese War of 1814–16 and territorial losses under the Sagauli settlement.",
+        "zh": "萨瓦达编《尼泊尔国情研究》（1991）《尼泊尔的边界收缩》，文字镜像：1814—1816 年英尼战争及萨高利和约下的领土损失。"
+      },
+      "url": "https://countrystudies.us/nepal/11.htm"
+    },
+    {
+      "id": "S413",
+      "text": {
+        "en": "James Heitzman and Robert L. Worden (eds), India: A Country Study (Library of Congress, 1995), “The British Empire in India”, text mirror: subsidiary alliances, annexations and the textile economy.",
+        "zh": "詹姆斯·海茨曼、罗伯特·沃登编《印度国情研究》（美国国会图书馆，1995）《英国在印度的帝国》，文字镜像：附属同盟、吞并及纺织经济。"
+      },
+      "url": "https://countrystudies.us/india/16.htm",
+      "note": {
+        "en": "Not used for its erroneous classification of Awadh under lapse; Awadh was annexed on alleged misgovernment, as S414 explains.",
+        "zh": "不采用其把奥德归为无嗣失权的说法；奥德以所谓治理不善为由被吞并，见 S414。"
+      }
+    },
+    {
+      "id": "S414",
+      "text": {
+        "en": "National Army Museum, “Why did the Indian Rebellion happen?”: service grievances, cartridges, annexation of Awadh and differing choices by soldiers, rulers and peasants.",
+        "zh": "英国国家陆军博物馆《印度起义为什么发生？》：军中待遇、弹药、吞并奥德，以及士兵、王公、农民的不同选择。"
+      },
+      "url": "https://www.nam.ac.uk/explore/why-did-indian-mutiny-happen"
+    },
+    {
+      "id": "S415",
+      "text": {
+        "en": "National Army Museum, “Decisive events of the Indian Rebellion”: Meerut, Delhi, Kanpur, Lucknow and Jhansi; gives 120 women and children murdered at Kanpur and thousands hanged in British reprisals.",
+        "zh": "英国国家陆军博物馆《印度起义的关键事件》：密拉特、德里、坎普尔、勒克瑙、詹西；列坎普尔被杀妇孺 120 人、英国报复中被绞死者数以千计。"
+      },
+      "url": "https://www.nam.ac.uk/explore/decisive-events-indian-mutiny",
+      "note": {
+        "en": "The Kanpur count is this museum’s estimate, not a settled total; no reliable bounded estimate for all reprisals is supplied.",
+        "zh": "坎普尔人数是本馆估计，并非定数；该文未给全部报复行动的可靠死亡区间。"
+      }
+    },
+    {
+      "id": "S416",
+      "text": {
+        "en": "National Army Museum, “Second Sikh War”: annexation of Punjab following the war of 1848–49.",
+        "zh": "英国国家陆军博物馆《第二次锡克战争》：1848—1849 年战争之后吞并旁遮普。"
+      },
+      "url": "https://www.nam.ac.uk/explore/second-sikh-war"
+    },
+    {
+      "id": "S417",
+      "text": {
+        "en": "Heitzman and Worden (eds), India: A Country Study (1995), “After the Sepoy Rebellion”, text mirror: direct Crown rule, treaties with princes, 562 rulers and about 40 percent of territory.",
+        "zh": "海茨曼、沃登编《印度国情研究》（1995）《起义之后》，文字镜像：王室直辖、与王公的条约、562 位统治者及约 40% 的领土。"
+      },
+      "url": "https://countrystudies.us/india/18.htm",
+      "note": {
+        "en": "A broad retrospective estimate, not a precise count for 1858; the Company’s legal dissolution date is checked separately in S447.",
+        "zh": "这是回顾性概数，并非 1858 年的精确统计；公司的法律解散日期另核于 S447。"
+      }
+    },
+    {
+      "id": "S418",
+      "text": {
+        "en": "P. C. Biswas, Santals of the Santal Parganas (1956), IGNCA scan, printed pp. 9–10, account of the 1855 rising: debt, moneylenders, Sidhu and Kanhu, and suppression.",
+        "zh": "P. C. 比斯瓦斯《桑塔尔帕尔加纳的桑塔尔人》（1956），英迪拉·甘地国家艺术中心扫描本，印刷页 9—10：1855 年起义中的债务、放贷者、西杜、坎胡及镇压。"
+      },
+      "url": "https://ignca.gov.in/Asi_data/5092.pdf",
+      "note": {
+        "en": "Title page and printed pp. 9–10 visually read. Page 10 has an apparent 1857/1855 date error; the account reports several hundred Santals killed at Mahespur, not a total for the whole rising.",
+        "zh": "已目读书名页及印刷页 9—10；第 10 页有明显的 1857/1855 年份问题，记述马赫什普尔有数百桑塔尔人被杀，不是整场起义的总数。"
+      }
+    },
+    {
+      "id": "S419",
+      "text": {
+        "en": "National Institute of Disaster Management, Disaster Management in India: table of historical disasters gives 5.5 million deaths in the southern Indian famine of 1876–78.",
+        "zh": "印度国家灾害管理研究所《印度的灾害管理》：历史灾害表列 1876—1878 年南印度饥荒死亡 550 万。"
+      },
+      "url": "https://nidm.gov.in/PDF/pubs/DM%20in%20India.pdf",
+      "note": {
+        "en": "The PDF table was downloaded and its text read; table 1.2 attributes historical figures to CRED/EM-DAT. Scope differs from wider all-India estimates.",
+        "zh": "已下载并核读 PDF 表格；表 1.2 将历史数字归于 CRED/EM-DAT；统计范围与全次大陆的较高估计不同。"
+      }
+    },
+    {
+      "id": "S420",
+      "text": {
+        "en": "Dominic Davies, DPhil thesis (University of Oxford, 2015), indexed discussion of Mike Davis: estimates 6.1–10.3 million deaths in the drought-famines of 1876–79.",
+        "zh": "多米尼克·戴维斯，牛津大学博士论文（2015），搜索索引所载对迈克·戴维斯的讨论：1876—1879 年旱灾饥荒估计死亡 610 万至 1,030 万。"
+      },
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A369d5ffb-fea5-44ae-9b15-4087a28ead0a/files/m9f502f76fc074765eb71293f88430f1f",
+      "note": {
+        "en": "Search extract only; Davis’s original table was not read. The period extends to 1879, unlike S419.",
+        "zh": "仅读搜索摘录，未核读戴维斯原表；统计时段到 1879 年，与 S419 不同。"
+      }
+    },
+    {
+      "id": "S421",
+      "text": {
+        "en": "Genine Loo, “Hear Ye Hear Ye”, BiblioAsia, National Library Board Singapore (2016): the Straits Settlements’ transfer from Calcutta to London in 1867.",
+        "zh": "Genine Loo《政府公告》，新加坡国家图书馆《BiblioAsia》（2016）：海峡殖民地于 1867 年由加尔各答转归伦敦管辖。"
+      },
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-11-issue-4-jan-mar-2016-straits-government-gazette/"
+    },
+    {
+      "id": "S422",
+      "text": {
+        "en": "Heitzman and Worden (eds), India: A Country Study (1995), “The Independence Movement”, text mirror: Congress in 1885, swadeshi, the League and the 1911 capital announcement.",
+        "zh": "海茨曼、沃登编《印度国情研究》（1995）《独立运动》，文字镜像：1885 年国大党、斯瓦德希运动、穆斯林联盟及 1911 年迁都宣布。"
+      },
+      "url": "https://countrystudies.us/india/19.htm"
+    },
+    {
+      "id": "S423",
+      "text": {
+        "en": "Banglapedia, “Partition of Bengal, 1905”: division on 16 October 1905, its administrative rationale, opposition and reversal.",
+        "zh": "孟加拉百科《1905 年孟加拉分割》：1905 年 10 月 16 日分省、行政理由、反对及撤销。"
+      },
+      "url": "https://en.banglapedia.org/index.php/Partition_of_Bengal,_1905"
+    },
+    {
+      "id": "S424",
+      "text": {
+        "en": "Banglapedia, “Muslim League”: foundation in Dhaka on 30 December 1906 and the earlier Aligarh movement of Sir Syed Ahmad Khan.",
+        "zh": "孟加拉百科《穆斯林联盟》：1906 年 12 月 30 日在达卡成立，以及赛义德·艾哈迈德汗较早的阿里格尔运动。"
+      },
+      "url": "https://en.banglapedia.org/index.php/Muslim_League"
+    },
+    {
+      "id": "S425",
+      "text": {
+        "en": "Timothy Robinson and Jon Lunn, House of Commons Library, “Jallianwala Bagh massacre” (8 April 2019): 13 April 1919, unarmed gathering and the official inquiry’s 379 deaths.",
+        "zh": "蒂莫西·罗宾逊、乔恩·伦恩，英国下议院图书馆《贾利安瓦拉园屠杀》（2019 年 4 月 8 日）：1919 年 4 月 13 日、无武装集会及官方调查列出的 379 名死者。"
+      },
+      "url": "https://commonslibrary.parliament.uk/research-briefings/CDP-2019-0085/"
+    },
+    {
+      "id": "S426",
+      "text": {
+        "en": "Hansard, Westminster Hall debate “Jallianwala Bagh Massacre”, 9 April 2019: speakers contrast 379 officially recorded deaths with more than 1,000 in Indian estimates.",
+        "zh": "英国议会记录《贾利安瓦拉园屠杀》辩论，2019 年 4 月 9 日：发言者并列官方记录的 379 人与印度方面超过 1,000 人的估计。"
+      },
+      "url": "https://hansard.parliament.uk/commons/2019-04-09/debates/A5FB9CDE-F333-46BB-9336-5F9C9500726B/JallianwalaBaghMassacre",
+      "note": {
+        "en": "The original Congress inquiry was not read; the higher figure is attributed to Indian estimates as reported in Parliament.",
+        "zh": "未核读国大党调查原文；较高数字按议会所转述的印度方面估计署名。"
+      }
+    },
+    {
+      "id": "S427",
+      "text": {
+        "en": "Gandhi Heritage Portal, Sabarmati Ashram Preservation and Memorial Trust, “The March”: dated stages from 12 March to arrival at Dandi on 5 April 1930; salt law broken on 6 April.",
+        "zh": "甘地遗产门户、萨巴尔马蒂静修院保护纪念信托《进军》：1930 年 3 月 12 日出发、4 月 5 日到丹迪的逐日停留地，4 月 6 日违反食盐法。"
+      },
+      "url": "https://dr.gandhiheritageportal.org/gu/dandi-march-details",
+      "note": {
+        "en": "Coordinates join a selection of recorded stops; street alignment and linear animation are approximate, despite the dated itinerary.",
+        "zh": "坐标连接部分有记录的停留地；虽有逐日日程，街道走向及匀速动画仍属示意。"
+      }
+    },
+    {
+      "id": "S428",
+      "text": {
+        "en": "Gandhi Heritage Portal, “Bhatgam, District Surat”: the Salt March from Sabarmati to Dandi described as 385 km.",
+        "zh": "甘地遗产门户《苏拉特区巴特冈》：萨巴尔马蒂到丹迪的食盐进军约 385 公里。"
+      },
+      "url": "https://www.gandhiheritageportal.org/gandhi_heritage_site/writeup/MzY%3D"
+    },
+    {
+      "id": "S429",
+      "text": {
+        "en": "Cormac Ó Gráda, “Making Famine History”, Journal of Economic Literature 45(1), 2007, open UCD manuscript: Bengal estimates and a scholarly consensus around 2.1 million deaths.",
+        "zh": "科马克·奥格拉达《让饥荒成为历史》，《经济文献杂志》45(1)，2007，UCD 开放稿：孟加拉死亡估计及约 210 万的学界常用值。"
+      },
+      "url": "https://researchrepository.ucd.ie/server/api/core/bitstreams/f57a2154-08a1-44a8-b865-75d1d51a4fcb/content"
+    },
+    {
+      "id": "S430",
+      "text": {
+        "en": "Senjuti Mallik, “Colonial Biopolitics and the Great Bengal Famine of 1943”, GeoJournal (online 2022), full text in PMC: about three million deaths, wartime priorities, denial policies and unequal relief.",
+        "zh": "森朱蒂·马利克《殖民生命政治与 1943 年孟加拉大饥荒》，《地理学刊》（2022 年上线），PMC 全文：约 300 万死者、战时优先次序、拒止政策及不平等救济。"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735018/"
+    },
+    {
+      "id": "S431",
+      "text": {
+        "en": "Amartya Sen, “Ingredients of Famine Analysis: Availability and Entitlements”, Quarterly Journal of Economics 96(3), 1981, scanned reprint: Bengal analysis, especially printed p. 442, food availability versus access.",
+        "zh": "阿马蒂亚·森《饥荒分析的要素：供应与获取权利》，《经济学季刊》96(3)，1981，扫描重印：孟加拉分析，特别是印刷页 442，区别食物供应与获取食物的能力。"
+      },
+      "url": "https://navdanyainternational.org/wp-content/uploads/2014/12/SenQJE81.pdf",
+      "note": {
+        "en": "Scanned page 442 visually read; not an OCR-derived quotation or a claim to have read the full paper.",
+        "zh": "已目读扫描本印刷页 442；不作 OCR 引文，也不声称核读全文。"
+      }
+    },
+    {
+      "id": "S432",
+      "text": {
+        "en": "Simon James Bytheway, “The Moplah Rebellion Reconsidered: Islamic Insurrection in Southern India, 1921–1922”, Journal of International Studies 6 (2010), full text: agrarian grievances, coercion against Hindus, British repression and 64 suffocation deaths in a prisoner wagon.",
+        "zh": "西蒙·詹姆斯·拜瑟韦《重看莫普拉起义：1921—1922 年南印度的伊斯兰起义》，《国际研究杂志》6（2010），全文：土地矛盾、对印度教徒的强制、英国镇压及囚犯车厢中 64 人窒息死亡。"
+      },
+      "url": "https://e-journal.uum.edu.my/index.php/jis/article/download/7907/953"
+    },
+    {
+      "id": "S433",
+      "text": {
+        "en": "Srinivas Vaddanam, Press Information Bureau of India, “The Quit India Movement in Andhra and Telangana” (2017): 8 August launch, sabotage and police firing at Tenali on 12 August 1942, killing three named protesters.",
+        "zh": "斯里尼瓦斯·瓦达南，印度新闻信息局《安得拉与特伦甘纳的退出印度运动》（2017）：8 月 8 日发起、破坏交通及 1942 年 8 月 12 日泰纳利警察开枪杀死 3 位具名抗议者。"
+      },
+      "url": "https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=48&relid=169423"
+    },
+    {
+      "id": "S434",
+      "text": {
+        "en": "British High Commission New Delhi, “India and UK commemorate fallen soldiers in World War 1” (9 November 2018): over 1.3 million servicemen.",
+        "zh": "英国驻新德里高级专员公署《印度与英国纪念一战阵亡将士》（2018 年 11 月 9 日）：130 多万军人参战。"
+      },
+      "url": "https://www.gov.uk/government/news/india-and-uk-commemorate-fallen-soldiers-in-world-war-1"
+    },
+    {
+      "id": "S435",
+      "text": {
+        "en": "National Army Museum, Diya Gupta book event “India in the Second World War: An Emotional History” (2023): around 2.5 million served over the whole war.",
+        "zh": "英国国家陆军博物馆、迪娅·古普塔新书活动《二战中的印度：一部情感史》（2023）：整个战争期间约 250 万人服役。"
+      },
+      "url": "https://www.nam.ac.uk/whats-on/india-second-world-war-emotional-history",
+      "note": {
+        "en": "The figure is the whole-war total, not the army’s strength in 1943; the book itself was not read.",
+        "zh": "这是整个战争的累计数，不是 1943 年的兵力；未核读书本。"
+      }
+    },
+    {
+      "id": "S436",
+      "text": {
+        "en": "Savada (ed.), Bhutan: A Country Study (1991), “British Intrusion, 1772–1907”, text mirror: Duar War and Treaty of Sinchula, 11 November 1865.",
+        "zh": "萨瓦达编《不丹国情研究》（1991）《英国势力进入，1772—1907》，文字镜像：杜阿尔战争及 1865 年 11 月 11 日《辛楚拉条约》。"
+      },
+      "url": "https://countrystudies.us/bhutan/9.htm"
+    },
+    {
+      "id": "S437",
+      "text": {
+        "en": "Savada (ed.), Bhutan: A Country Study (1991), “Establishment of the Hereditary Monarchy, 1907”, text mirror: Wangchuck monarchy and Treaty of Punakha, 8 January 1910.",
+        "zh": "萨瓦达编《不丹国情研究》（1991）《1907 年世袭君主制的建立》，文字镜像：旺楚克王朝及 1910 年 1 月 8 日《普那卡条约》。"
+      },
+      "url": "https://countrystudies.us/bhutan/10.htm"
+    },
+    {
+      "id": "S438",
+      "text": {
+        "en": "Election Commission of Sri Lanka, “Our History”: Donoughmore reforms and the State Council in 1931, with adult franchise for men and women.",
+        "zh": "斯里兰卡选举委员会《本会历史》：1931 年多诺莫尔改革与国务委员会，成年男女取得选举权。"
+      },
+      "url": "https://elections.gov.lk/en/aboutus/aboutus_history_E.html"
+    },
+    {
+      "id": "S439",
+      "text": {
+        "en": "Sri Lanka National Library and Documentation Services Board, CDNLAO country report (2015), historical overview: Dutch takeover in 1658, British coastal takeover in 1796 and island-wide rule in 1815.",
+        "zh": "斯里兰卡国家图书馆与文献服务局，CDNLAO 国情报告（2015）历史概述：1658 年荷兰接管、1796 年英国取得沿海、1815 年统治全岛。"
+      },
+      "url": "https://www.ndl.go.jp/en/cdnlao/meetings/pdf/AR2015_Sri_Lanka.pdf"
+    },
+    {
+      "id": "S440",
+      "text": {
+        "en": "Chinese Foreign Ministry note to India, 26 December 1959, reproduced in The Nehru Archive: China’s rejection of the McMahon Line and of the British-Tibetan agreement.",
+        "zh": "中国外交部 1959 年 12 月 26 日致印度照会，尼赫鲁档案转载：中国不承认麦克马洪线及英藏协定的立场。"
+      },
+      "url": "https://nehruarchive.in/documents/ministry-of-foreign-affairs-of-china-to-the-embassy-of-india-in-china-26-december-1959-yz119"
+    },
+    {
+      "id": "S441",
+      "text": {
+        "en": "US Department of State, Foreign Relations of the United States, 1961–1963, vol. XIX, document 181, historical note: McMahon Line and China’s non-ratification of the Simla Convention.",
+        "zh": "美国国务院《美国对外关系文件，1961—1963》19 卷第 181 号文件历史注：麦克马洪线及中国未批准西姆拉公约。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v19/d181"
+    },
+    {
+      "id": "S442",
+      "text": {
+        "en": "Heitzman and Worden (eds), India: A Country Study (1995), “Mahatma Gandhi”, text mirror: non-cooperation, Chauri Chaura, Salt March and provincial autonomy under the 1935 Act.",
+        "zh": "海茨曼、沃登编《印度国情研究》（1995）《圣雄甘地》，文字镜像：不合作、乔里乔拉、食盐进军及 1935 年法案的省自治。"
+      },
+      "url": "https://countrystudies.us/india/20.htm"
+    },
+    {
+      "id": "S443",
+      "text": {
+        "en": "Muhammad Ali Jinnah, Lahore address, March 1940; Pakistan Information Ministry text (1983) transcribed for Columbia University by Frances Pritchett: the argument that Hindus and Muslims were separate nations.",
+        "zh": "穆罕默德·阿里·真纳，1940 年 3 月拉合尔演讲；巴基斯坦新闻部 1983 年文本，弗朗西斯·普里切特为哥伦比亚大学转录：印度教徒与穆斯林分属不同民族的主张。"
+      },
+      "url": "https://franpritchett.com/00islamlinks/txt_jinnah_lahore_1940.html"
+    },
+    {
+      "id": "S444",
+      "text": {
+        "en": "Zardas Shuk-man Lee, “The Indian National Army and the Making of Indian Nationalism in Japanese-Occupied Malaya”, The Historical Journal (2025), open Cambridge article: Mohan Singh’s INA and Bose’s later leadership.",
+        "zh": "李淑敏《印度国民军与日占马来亚印度民族主义的形成》，《历史学刊》（2025），剑桥开放论文：莫汉·辛格的国民军与鲍斯后来的领导。"
+      },
+      "url": "https://www.cambridge.org/core/journals/historical-journal/article/indian-national-army-and-the-making-of-indian-nationalism-in-japaneseoccupied-malaya/CCA89C3F046DFFFA2870CD1B6035171A"
+    },
+    {
+      "id": "S445",
+      "text": {
+        "en": "Savada (ed.), Nepal: A Country Study (1991), “The Ranas”, text mirror: hereditary prime ministers and the restricted monarchy.",
+        "zh": "萨瓦达编《尼泊尔国情研究》（1991）《拉纳家族》，文字镜像：世袭首相及受限制的王权。"
+      },
+      "url": "https://countrystudies.us/nepal/15.htm"
+    },
+    {
+      "id": "S446",
+      "text": {
+        "en": "Supreme Court of India, “Centenary of Dr. B.R. Ambedkar’s enrolment as an advocate”: Mahad conference of 19–20 March 1927 and the struggle for access to public water.",
+        "zh": "印度最高法院《安贝德卡尔律师登记百周年》：1927 年 3 月 19—20 日马哈德会议及争取公共水源使用权。"
+      },
+      "url": "https://www.sci.gov.in/centenary-of-dr-b-r-ambedkars-enrolment-as-an-advocate/"
+    },
+    {
+      "id": "S447",
+      "text": {
+        "en": "East India Stock Dividend Redemption Act 1873, section 36, official scanned statute: Company dissolution on 1 June 1874, distinct from the end of its government in 1858.",
+        "zh": "《1873 年东印度股票股息赎回法》第 36 条，英国官方法规扫描本：1874 年 6 月 1 日公司解散，有别于 1858 年结束统治。"
+      },
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/36-37/17/pdfs/ukpga_18730017_en.pdf"
+    },
+    {
+      "id": "S448",
+      "text": {
+        "en": "Misbah Umar, “Azad’s Scheme of Composite Nationalism: Content and Logic”, JSSH 25(1), abstract: Azad opposed the League’s separate-homeland demand.",
+        "zh": "米斯巴·乌马尔《阿扎德的复合民族主义方案：内容与逻辑》，JSSH 25(1)，摘要：阿扎德反对穆斯林联盟另建家园的要求。"
+      },
+      "url": "https://ojs.aiou.edu.pk/index.php/jssh/article/view/1554",
+      "note": {
+        "en": "Abstract read; the full paper was not read.",
+        "zh": "已读摘要，未核读全文。"
+      }
+    },
+    {
+      "id": "S449",
+      "text": {
+        "en": "Government of India Act 1935, official statutory text: Crown powers and the distinction between provinces and Indian states; provincial autonomy also summarised in S442.",
+        "zh": "《1935 年印度政府法》官方法规文本：王室权力及直辖省份与土邦之别；省自治另由 S442 概述。"
+      },
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5and1Edw8/26/2/part/I/made/data.html"
+    },
+    {
+      "id": "S450",
+      "text": {
+        "en": "National Army Museum, “A timeline of Burma and the Army”: wars beginning in 1824 and 1852 and separate Crown Colony status from 1 April 1937.",
+        "zh": "英国国家陆军博物馆《缅甸与军队年表》：1824、1852 年起的战争，以及 1937 年 4 月 1 日起单列的王室殖民地地位。"
+      },
+      "url": "https://www.nam.ac.uk/explore/timeline-burma-army",
+      "note": {
+        "en": "Not used for the page’s conflicting day of Upper Burma’s 1886 annexation; the chapter does not assign a day to that event.",
+        "zh": "不采用该页对 1886 年吞并上缅甸所列的有分歧日期；本章不给该事件指定日。"
+      }
+    },
+    {
+      "id": "S451",
+      "text": {
+        "en": "Nabi Sahak, The Origins of Anglo-Afghan Relations: Clarifying the Political Status of Durand Line 1893–2021, King’s College London PhD (2021), appendix J reproduces the 1893 agreement.",
+        "zh": "纳比·萨哈克《英阿关系的起源：厘清杜兰德线的政治地位，1893—2021》，伦敦国王学院博士论文（2021），附录 J 转载 1893 年协定。"
+      },
+      "url": "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/159766467/2021_Sahak_Nabi_1669501_ethesis.pdf"
+    },
+    {
+      "id": "S452",
+      "text": {
+        "en": "National Army Museum, “First Sikh War”: Ranjit Singh’s kingdom, his death in 1839 and the ensuing succession conflicts.",
+        "zh": "英国国家陆军博物馆《第一次锡克战争》：兰吉特·辛格的王国、1839 年去世及随后的继位冲突。"
+      },
+      "url": "https://www.nam.ac.uk/explore/first-sikh-war"
+    },
+    {
+      "id": "S453",
+      "text": {
+        "en": "Romesh Chunder Dutt, The Economic History of India in the Victorian Age (1904), chapter “Auckland and Ellenborough”, digitised text: British wars in Afghanistan and annexation of Sindh after Miani and Hyderabad in 1843.",
+        "zh": "罗梅什·钱德拉·杜特《维多利亚时代印度经济史》（1904）《奥克兰与埃伦伯勒》数字文本：英国在阿富汗的战争，以及 1843 年米亚尼、海得拉巴战役之后吞并信德。"
+      },
+      "url": "https://akshara.ink/books/economic-history-india-victorian-age-dutt/chapters/04-chapter-i-auckland-and-ellenborough/"
+    },
+    {
+      "id": "S454",
+      "text": {
+        "en": "Bhagat Singh and B.K. Dutt, Assembly Bomb Case joint statement, June 1929, authorised transcription at Marxists Internet Archive: acknowledgement of the bombing and their revolutionary programme.",
+        "zh": "巴格特·辛格与 B.K. 杜特，1929 年 6 月议会炸弹案共同声明，马克思主义文库获准转录：承认投弹及其革命纲领。"
+      },
+      "url": "https://www.marxists.org/archive/bhagat-singh/1929/06/06.htm"
+    },
+    {
+      "id": "S455",
+      "text": {
+        "en": "Muhammad Iqbal, Allahabad address, 29 December 1930, transcribed from Iqbal Academy’s Speeches, Writings, and Statements of Iqbal for Columbia University.",
+        "zh": "穆罕默德·伊克巴尔，1930 年 12 月 29 日安拉阿巴德演讲，依据伊克巴尔学院《演讲、著述与声明集》为哥伦比亚大学转录。"
+      },
+      "url": "https://franpritchett.com/00islamlinks/txt_iqbal_1930.html"
+    },
+    {
+      "id": "S456",
+      "text": {
+        "en": "British Library, India Office Records IOR/R/20 catalogue description: British administration of Aden through Bombay and India, followed by Crown Colony administration in 1937.",
+        "zh": "英国图书馆印度事务部档案 IOR/R/20 目录说明：亚丁经孟买与印度方面行政，1937 年后为王室殖民地。"
+      },
+      "url": "https://searcharchives.bl.uk/catalog/033-000243090"
+    },
+    {
+      "id": "S457",
+      "text": {
+        "en": "Royal Hampshire Regiment Museum, “The 37th and the Indian Mutiny, 1857–1859”: a different Kanpur estimate, around 200 women and children originally imprisoned; indiscriminate British reprisals.",
+        "zh": "皇家汉普郡团博物馆《第 37 团与 1857—1859 年印度兵变》：坎普尔的另一估计，最初被囚禁的妇孺约 200 人；英国的不分对象的报复。"
+      },
+      "url": "https://www.royalhampshireregiment.org/about-the-museum/timeline/37th-indian-mutiny-1857-1859/",
+      "note": {
+        "en": "The 200 are prisoners, not all killed on 15 July. No false 120–200 death range is constructed. The page’s Company dissolution date is corrected by S447.",
+        "zh": "200 指囚犯，不能全算作 7 月 15 日被杀者；不拼成 120—200 的虚假死亡区间。该页的公司解散年份由 S447 校正。"
+      }
+    },
+    {
+      "id": "S458",
+      "text": {
+        "en": "Dictionary of National Biography (1885–1900), “Neill, James George Smith”, Wikisource transcription: firing on villages at Allahabad in June 1857 and Neill’s later coercive execution orders at Kanpur.",
+        "zh": "《英国人物传记辞典》（1885—1900）《詹姆斯·乔治·史密斯·尼尔》，维基文库转录：1857 年 6 月在阿拉哈巴德向村庄开火，以及后来在坎普尔的强制处决命令。"
+      },
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Neill,_James_George_Smith",
+      "note": {
+        "en": "Historical pro-imperial biography, read as an attributed documentary account, not as endorsement of its praise or religious labels.",
+        "zh": "这是一篇赞扬帝国的历史传记，仅取有署名的文献记述，不采用其赞词及宗教标签。"
+      }
+    },
+    {
+      "id": "S459",
+      "text": {
+        "en": "Kama Maclean, “The History of a Legend: Accounting for Popular Histories of Revolutionary Nationalism in India”, Modern Asian Studies, abstract: Bhagat Singh executed in 1931 after the Lahore Conspiracy Case.",
+        "zh": "卡玛·麦克莱恩《传奇的历史：印度革命民族主义通俗历史的解释》，《现代亚洲研究》摘要：巴格特·辛格因拉合尔阴谋案于 1931 年被处决。"
+      },
+      "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/history-of-a-legend-accounting-for-popular-histories-of-revolutionary-nationalism-in-india/F5D741B0A54D2EFC7DB87EB1E43DFA61",
+      "note": {
+        "en": "Abstract and author metadata read; the full article was not read. The event uses year precision.",
+        "zh": "已核读摘要与作者信息，未核读全文；事件采用年份精度。"
+      }
+    },
+    {
+      "id": "S460",
+      "text": {
+        "en": "Maldives President’s Office, radio-address release of 23 July 2010: British protectorate from 1887, preceding independence in 1965.",
+        "zh": "马尔代夫总统府，2010 年 7 月 23 日广播讲话公告：1887 年起为英国保护国，1965 年独立。"
+      },
+      "url": "https://presidency.gov.mv/Press/Article/1361"
+    },
+    {
+      "id": "S461",
+      "text": {
+        "en": "National Remote Sensing Centre, School Bhuvan NCERT, Dandi March teaching atlas (2020): recorded locations and mapping exercise. The PDF was downloaded; the Kareli and Mahi-crossing map pages were visually read.",
+        "zh": "印度国家遥感中心 School Bhuvan NCERT《食盐进军》教学图册（2020）：停留地与制图练习；已下载 PDF，目读卡雷利及马希河过河段地图。"
+      },
+      "url": "https://bhuvan-app1.nrsc.gov.in/moe_ncert/help/Dandi_march.pdf",
+      "note": {
+        "en": "For locality placement only; dates follow the Gandhi Heritage Portal where the atlas differs. No satellite image is redistributed.",
+        "zh": "只用来定位；图册日期与甘地遗产门户不一致处依门户，不再分发卫星影像。"
+      }
+    },
+    {
+      "id": "S600",
+      "text": {
+        "en": "The National Archives, Partition of British India: archival reports, boundary map and survivor testimony.",
+        "zh": "英国国家档案馆，《英属印度的分治》：档案报告、分界图与幸存者口述。"
+      },
+      "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/",
+      "note": {
+        "en": "Includes attacks on Lahore–Amritsar convoys and refugee trains. Read the transcribed documents, not just the introduction.",
+        "zh": "读了文件转录，不只读导言；包括拉合尔—阿姆利则车队与难民列车遭袭的报告。"
+      }
+    },
+    {
+      "id": "S601",
+      "text": {
+        "en": "Partition Museum, The Partition: estimates 200,000–1 million dead and up to 20 million affected; chronology of elections, the Cabinet Mission and division of Punjab and Bengal.",
+        "zh": "分治博物馆，《分治》：估计死亡 20 万至 100 万、受影响者最多 2,000 万；选举、内阁使团、旁遮普和孟加拉分割的经过。"
+      },
+      "url": "https://www.partitionmuseum.org/partition-of-india",
+      "note": {
+        "en": "The lower death estimate is used; 20 million refers to people affected, a wider category than border-crossers.",
+        "zh": "采用死亡估计下限；2,000 万是受影响人数，范围比越境者更广。"
+      }
+    },
+    {
+      "id": "S602",
+      "text": {
+        "en": "Stanford Libraries, The 1947 Partition of South Asia: up to 2 million dead and approximately 14 million refugees.",
+        "zh": "斯坦福大学图书馆，《1947 年南亚分治》：死亡最多 200 万、难民约 1,400 万。"
+      },
+      "url": "https://guides.library.stanford.edu/1947Partition",
+      "note": {
+        "en": "Library research guide, not a new demographic study; upper death estimate.",
+        "zh": "图书馆研究指南，并非新的人口学研究；死亡区间上限。"
+      }
+    },
+    {
+      "id": "S603",
+      "text": {
+        "en": "Kenneth Hill, William Seltzer, Jennifer Leaning, S. J. Malik and S. S. Russell, The Demographic Impact of Partition: Bengal in 1947 (IUSSP, 2005), introduction.",
+        "zh": "肯尼思·希尔、威廉·塞尔策、詹妮弗·利宁、S. J. 马利克、S. S. 拉塞尔，《分治的人口影响：1947 年的孟加拉》（2005 年国际人口科学研究联盟会议），导言。"
+      },
+      "url": "https://ipc2005.popconf.org/papers/52236",
+      "note": {
+        "en": "Read the introductory estimate in the indexed paper. Different periods and definitions explain part of the variation.",
+        "zh": "读了论文可检索的导言估计；统计时段与定义不同，是差异的部分原因。"
+      }
+    },
+    {
+      "id": "S604",
+      "text": {
+        "en": "LUMS Digital Archive, Partition Abductions 1947: official missing/abducted reports and the recovery programme.",
+        "zh": "拉合尔管理科学大学数字档案馆，《1947 年分治中的掳拐》：官方失踪、被掳报告与寻回计划。"
+      },
+      "url": "https://archive.lums.edu.pk/app/abducted-persons/abducted-persons.html",
+      "note": {
+        "en": "Reports about 50,000 Muslim and 33,000 Hindu/Sikh women and children missing or abducted; Butalia estimates 75,000 women. By 1955, 20,728 Muslim and 9,032 Hindu/Sikh women recovered. These are different categories, not a single total.",
+        "zh": "报告约 5 万名穆斯林妇孺、3.3 万名印度教与锡克教妇孺失踪或被掳；布塔利娅估计被掳妇女 7.5 万。到 1955 年寻回穆斯林妇女 20,728 人、印度教与锡克教妇女 9,032 人。类别不同，不能相加作一个总数。"
+      }
+    },
+    {
+      "id": "S605",
+      "text": {
+        "en": "Mike Thomson, Hyderabad 1948: India’s hidden massacre, BBC News, 24 September 2013, reporting the Sunderlal investigation.",
+        "zh": "迈克·汤姆森，《1948 年海德拉巴：印度被掩藏的屠杀》，BBC，2013 年 9 月 24 日，转述森德拉尔调查。"
+      },
+      "url": "https://www.bbc.co.uk/news/magazine-24159594",
+      "note": {
+        "en": "Read the syndicated article at bbc.com.im/news/magazine-24159594. It reports 27,000–40,000 deaths and army/police involvement; the original report was not independently transcribed.",
+        "zh": "读到 bbc.com.im/news/magazine-24159594 的转载全文；其转述死亡 2.7 万至 4 万、军警参与暴行。没有独立核读报告原件。"
+      }
+    },
+    {
+      "id": "S606",
+      "text": {
+        "en": "John Braithwaite and Bina D’Costa, Cascades of Violence (ANU Press, 2018), chapter 5, India and Kashmir.",
+        "zh": "约翰·布雷思韦特、比娜·德科斯塔，《暴力的连锁》（澳大利亚国立大学出版社，2018）第 5 章：印度与克什米尔。"
+      },
+      "url": "https://press-files.anu.edu.au/downloads/press/n4135/html/ch05.xhtml",
+      "note": {
+        "en": "Read the historical sections on Partition, Poonch, Jammu, accession and the Pandit exodus. The Partition passage explicitly surveys 500,000–2 million deaths; its upper figure supports the chapter range, with the lower estimate from [S603].",
+        "zh": "读了分治、旁遮、查谟、加入文书与潘迪特出走等历史章节。分治段明确综述死亡 50 万至 200 万，本章采用其上限，下限另据 [S603]。"
+      }
+    },
+    {
+      "id": "S607",
+      "text": {
+        "en": "Braithwaite and D’Costa, Cascades of Violence, chapter 6, Pakistan: Balochistan and military rule.",
+        "zh": "布雷思韦特、德科斯塔，《暴力的连锁》第 6 章：巴基斯坦、俾路支与军事统治。"
+      },
+      "url": "https://press-files.anu.edu.au/downloads/press/n4135/html/ch06.xhtml"
+    },
+    {
+      "id": "S608",
+      "text": {
+        "en": "Indian Independence Act 1947, original enacted text, sections 1 and 7.",
+        "zh": "1947 年《印度独立法》原始颁行文本，第 1、7 条。"
+      },
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/enacted",
+      "note": {
+        "en": "The Act ends British paramountcy over princely states; it does not settle each state’s accession.",
+        "zh": "法律终止英国对土邦的最高权力，没有替各土邦决定加入哪国。"
+      }
+    },
+    {
+      "id": "S609",
+      "text": {
+        "en": "UNMOGIP, Background: UN resolutions, January 1949 observers and the Kashmir ceasefire.",
+        "zh": "联合国印巴军事观察组，《背景》：联合国决议、1949 年 1 月观察员与克什米尔停火。"
+      },
+      "url": "https://unmogip.unmissions.org/en/unmogip-background",
+      "note": {
+        "en": "Mission history; also distinguishes the post-1972 positions of India and Pakistan on its mandate.",
+        "zh": "联合国任务团史；也说明 1972 年后印度与巴基斯坦对其任务授权的不同立场。"
+      }
+    },
+    {
+      "id": "S610",
+      "text": {
+        "en": "Kolkata Partition Museum, Chronicling Resettlement: survivor journeys through Khulna, Benapole, Petrapole and Bongaon.",
+        "zh": "加尔各答分治博物馆，《记录重新安家》：幸存者经库尔纳、贝纳波尔、佩特拉波尔、邦冈迁移的口述。"
+      },
+      "url": "https://kolkata-partition-museum.org/chronicling-resettlement/",
+      "note": {
+        "en": "Read the site with curl after its expired TLS certificate blocked automated opening. The route is representative of post-Partition movement, not a dated convoy in August 1947.",
+        "zh": "网站证书过期，自动打开受阻后用 curl 读取。路线代表分治后的迁移通道，并非 1947 年 8 月某支车队的逐日记录。"
+      }
+    },
+    {
+      "id": "S611",
+      "text": {
+        "en": "UK Parliament, Ceylon Independence Act 1947, enacted text: independence on 4 February 1948.",
+        "zh": "英国议会，1947 年《锡兰独立法》颁行文本：1948 年 2 月 4 日独立。"
+      },
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/11-12/7/enacted",
+      "note": {
+        "en": "Read the Act. The appointed date is also confirmed by the Sri Lanka Tea Board, Independence and After: https://srilankateaboard.lk/ceylon-tea/history-of-ceylon-tea/independence-and-after/",
+        "zh": "已读法律；指定独立日另由斯里兰卡茶叶局《独立及其后》确认。"
+      }
+    },
+    {
+      "id": "S612",
+      "text": {
+        "en": "Gandhi Smriti and Darshan Samiti, Gandhi Smriti: the site of Gandhi’s assassination on 30 January 1948.",
+        "zh": "甘地纪念与思想协会，甘地纪念馆：甘地于 1948 年 1 月 30 日遇刺的地点。"
+      },
+      "url": "https://www.gandhismriti.gov.in/",
+      "note": {
+        "en": "Institutional site; the assassin’s identity is also documented in the trial history.",
+        "zh": "纪念机构网站；凶手身份另见审判史。"
+      }
+    },
+    {
+      "id": "S613",
+      "text": {
+        "en": "Shivshankar Menon, Choices: Inside the Making of India’s Foreign Policy (Brookings, 2016), chapter 1, Pacifying the Border.",
+        "zh": "希夫尚卡尔·梅农，《抉择：印度外交政策的制定》（布鲁金斯，2016）第 1 章《稳定边界》。"
+      },
+      "url": "https://www.brookings.edu/wp-content/uploads/2016/07/chapter-one-_-choices-9780815729105.pdf",
+      "note": {
+        "en": "Former Indian foreign secretary: 1,383 Indian soldiers killed, 1,696 missing, 3,968 captured in 1962; Chinese losses 722 killed. This is his retrospective account, not independently checked casualty rolls.",
+        "zh": "印度前外交秘书回忆：1962 年印度军人死亡 1,383 人、失踪 1,696 人、被俘 3,968 人；中国军人死亡 722 人。未独立核对双方名册。"
+      }
+    },
+    {
+      "id": "S614",
+      "text": {
+        "en": "Report of the Officials of India and China on the Boundary Question, 1961, text in The Nehru Archive.",
+        "zh": "1961 年《中印官员边界问题报告》，尼赫鲁档案馆收录文本。"
+      },
+      "url": "https://nehruarchive.in/documents/report-of-the-officials-of-the-governments-of-india-and-the-peoples-republic-of-china-on-the-boundary-question-14-february-1961-lvxj9k",
+      "note": {
+        "en": "Presents separate Indian and Chinese historical arguments, including 1842, the 1899 proposal and the eastern boundary. Neither account is adopted as a sovereignty judgment here.",
+        "zh": "分别列出印度与中国的历史论据，包括 1842 年、1899 年建议与东段边界；本章不把任何一方论据当作主权判决。"
+      }
+    },
+    {
+      "id": "S615",
+      "text": {
+        "en": "Indian Ministry of Defence, History of the Indo-Pak War, 1965, chapter 11, Casualties and Loss of Territory, reproduced by Bharat Rakshak.",
+        "zh": "印度国防部，《1965 年印巴战争史》第 11 章《伤亡与领土损失》，Bharat Rakshak 收录。"
+      },
+      "url": "https://www.bharat-rakshak.com/archives/OfficialHistory/1965War/1965Chapter11.pdf",
+      "note": {
+        "en": "Printed p.320: 2,862 Indian personnel killed including subsequent ceasefire violations; quotes Pakistan’s defence minister on 4 December 1965 giving 1,033 Pakistani dead, versus Indian estimate of 5,800. The Pakistani statement was not read separately.",
+        "zh": "印刷页 320：连同随后停火违例，印度军人死亡 2,862 人；转引巴基斯坦国防部长 1965 年 12 月 4 日报告本方死亡 1,033 人，印度估计巴方死亡 5,800 人。未另读巴方声明原件。"
+      }
+    },
+    {
+      "id": "S616",
+      "text": {
+        "en": "Simla Agreement, 2 July 1972, treaty text published by India’s Ministry of External Affairs.",
+        "zh": "1972 年 7 月 2 日《西姆拉协定》，印度外交部公布的条约文本。"
+      },
+      "url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/PA72B1578.pdf",
+      "note": {
+        "en": "Line of Control to be respected without prejudice to either side’s recognised position; bilateral negotiations or other mutually agreed peaceful means.",
+        "zh": "双方尊重控制线，不影响各自立场；以双边谈判或双方同意的其他和平方式解决争端。"
+      }
+    },
+    {
+      "id": "S617",
+      "text": {
+        "en": "UNHCR, UNHCR honoured by Bangladesh for helping millions in 1971 conflict, 27 March 2012.",
+        "zh": "联合国难民署，《孟加拉国表彰难民署在 1971 年援助难民》，2012 年 3 月 27 日。"
+      },
+      "url": "https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict",
+      "note": {
+        "en": "About 10 million civilians fled into India; relief and repatriation context.",
+        "zh": "约 1,000 万平民逃入印度；介绍救济与返乡背景。"
+      }
+    },
+    {
+      "id": "S618",
+      "text": {
+        "en": "Hamoodur Rahman Commission, Supplementary Report (1974), chapter 2, Alleged Atrocities, online transcript.",
+        "zh": "哈穆杜尔·拉赫曼委员会，1974 年补充报告第 2 章《被指控的暴行》，在线转录。"
+      },
+      "url": "https://www.bangla2000.com/bangladesh/Independence-War/Report-Hamoodur-Rahman/chapter2.shtm",
+      "note": {
+        "en": "Read with curl despite a hostname certificate mismatch. The commission quotes about 26,000 deaths from army reporting, disputes Bangladesh’s 3 million, and records testimony about killings, rape and targeting Hindus. Its 26,000 is not an independent total for the whole war.",
+        "zh": "证书域名不符，使用 curl 读取。委员会转引军方约 2.6 万死亡，质疑孟加拉国的 300 万，并记录杀戮、强奸及针对印度教徒的证词。2.6 万并非全战争的独立统计。"
+      }
+    },
+    {
+      "id": "S619",
+      "text": {
+        "en": "PLOS ONE, Death toll among the Bangladeshi refugees of the 1971 war (2025), introduction reviewing wartime death estimates.",
+        "zh": "《PLOS ONE》，《1971 年战争中孟加拉难民的死亡人数》（2025），导言综述战争死亡估计。"
+      },
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0320760",
+      "note": {
+        "en": "The literature review includes 300,000 and Bangladesh’s official 3 million. Those are war-wide estimates, distinct from this paper’s new refugee mortality estimate, which is not used here.",
+        "zh": "文献综述列出 30 万和孟加拉国官方 300 万；这是战争总体估计，不同于本文新算的难民死亡估计，本章没有采用后者。"
+      }
+    },
+    {
+      "id": "S620",
+      "text": {
+        "en": "US Consulate General Dacca, dissent telegram of 6 April 1971 (the Blood telegram), FRUS 1969–1976, XI, document 19.",
+        "zh": "美国驻达卡总领馆，1971 年 4 月 6 日异议电报（布拉德电报），《美国对外关系文件》1969—1976，第 11 卷第 19 件。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v11/d19",
+      "note": {
+        "en": "Contemporary diplomats used the term genocide; this does not constitute a court judgment.",
+        "zh": "当时的外交官使用了“种族灭绝”一词；这不是法庭判决。"
+      }
+    },
+    {
+      "id": "S621",
+      "text": {
+        "en": "Banglapedia, Language Movement; UNESCO, International Mother Language Day.",
+        "zh": "孟加拉百科全书，《语言运动》；联合国教科文组织，《国际母语日》。"
+      },
+      "url": "https://en.banglapedia.org/index.php/Language_Movement",
+      "note": {
+        "en": "Police firing on 21 February 1952; Bengali recognised in 1956. UNESCO’s page confirms the 1999 proclamation and observance since 2000: https://www.unesco.org/en/days/mother-language",
+        "zh": "1952 年 2 月 21 日警察开枪；1956 年孟加拉语获承认。教科文组织网页确认 1999 年宣布、2000 年起纪念：https://www.unesco.org/en/days/mother-language"
+      }
+    },
+    {
+      "id": "S622",
+      "text": {
+        "en": "House of Lords, Goa, 20 December 1961, Hansard: British minister’s account of the UN Security Council vote.",
+        "zh": "英国上议院，《果阿》，1961 年 12 月 20 日议事录：大臣报告安理会表决。"
+      },
+      "url": "https://api.parliament.uk/historic-hansard/lords/1961/dec/20/goa",
+      "note": {
+        "en": "Withdrawal draft: 7 in favour, 4 against, including Soviet veto; a participant’s account of the vote.",
+        "zh": "要求印度撤军的草案获 7 票赞成、4 票反对，包括苏联否决；这是参与国的表决记录。"
+      }
+    },
+    {
+      "id": "S623",
+      "text": {
+        "en": "Braithwaite and D’Costa, Cascades of Violence, chapter 9: Bhutan, Nepal and South Asia’s peripheries.",
+        "zh": "布雷思韦特、德科斯塔，《暴力的连锁》第 9 章：不丹、尼泊尔与南亚边缘地区。"
+      },
+      "url": "https://press-files.anu.edu.au/downloads/press/n4135/html/ch09.xhtml"
+    },
+    {
+      "id": "S624",
+      "text": {
+        "en": "US Department of State, Country Report on Human Rights Practices for 2011: Sri Lanka (ecoi.net copy), discussion of the LLRC and UN panel.",
+        "zh": "美国国务院，《2011 年斯里兰卡人权报告》（ecoi.net 收录），讨论斯里兰卡教训与和解委员会及联合国专家小组。"
+      },
+      "url": "https://www.ecoi.net/en/document/1228771.html",
+      "note": {
+        "en": "LLRC acknowledged civilian casualties and recommended some investigations, but did not find systematic government targeting; a summary of the LLRC, not a substitute for its full text.",
+        "zh": "和解委员会承认平民伤亡、建议调查部分事件，但没有认定政府系统性攻击平民；此为报告摘要，未取代全文核读。"
+      }
+    },
+    {
+      "id": "S625",
+      "text": {
+        "en": "UN Secretary-General’s Panel of Experts on Accountability in Sri Lanka, 31 March 2011, executive summary and paragraphs 134–137.",
+        "zh": "联合国秘书长斯里兰卡问责问题专家小组报告，2011 年 3 月 31 日，摘要及第 134—137 段。"
+      },
+      "url": "https://www.refworld.org/sites/default/files/legacy-pdf/en/2011-3/4db7b23e2.pdf",
+      "note": {
+        "en": "UN country team estimated 7,721 killed August 2008–13 May 2009, before counting became impossible; panel could not rule out up to 40,000 civilian deaths. Different coverage and methods: not a statistical confidence interval.",
+        "zh": "联合国驻地团队估计 2008 年 8 月至 2009 年 5 月 13 日死亡 7,721 人，此后无法统计；专家小组认为不能排除最多 4 万平民死亡。覆盖时段与方法不同，不是统计置信区间。"
+      }
+    },
+    {
+      "id": "S626",
+      "text": {
+        "en": "Human Rights Watch, India: No Justice for 1984 Anti-Sikh Bloodshed, 29 October 2014.",
+        "zh": "人权观察，《印度：1984 年对锡克教徒的杀戮仍未获公正处理》，2014 年 10 月 29 日。"
+      },
+      "url": "https://www.hrw.org/news/2014/10/29/india-no-justice-1984-anti-sikh-bloodshed",
+      "note": {
+        "en": "Reports 2,733 Sikhs killed in Delhi, political incitement and police complicity; discusses the preceding Golden Temple assault.",
+        "zh": "报告德里 2,733 名锡克教徒被杀，涉及政治人物煽动、警察参与或纵容；也交代此前的金庙行动。"
+      }
+    },
+    {
+      "id": "S627",
+      "text": {
+        "en": "Amnesty International, Sri Lanka: The Indian Peace Keeping Force and “disappearances”, 31 August 1990, ASA 37/030/1990.",
+        "zh": "国际特赦组织，《斯里兰卡：印度维和部队与“失踪”》，1990 年 8 月 31 日。"
+      },
+      "url": "https://www.amnesty.org/en/documents/asa37/030/1990/en/",
+      "note": {
+        "en": "Documents 43 reported disappearances during the 1987–1990 deployment and allegations of torture and extrajudicial killings.",
+        "zh": "记录 1987—1990 年部署期间的 43 起失踪报告，以及酷刑和法外杀人的指控。"
+      }
+    },
+    {
+      "id": "S628",
+      "text": {
+        "en": "Immigration and Refugee Board of Canada, IPKF killings at the Jaffna Hospital in October 1987, 7 April 1989.",
+        "zh": "加拿大移民与难民委员会，《1987 年 10 月印度维和部队在贾夫纳医院的杀戮》，1989 年 4 月 7 日。"
+      },
+      "url": "https://www.ecoi.net/en/document/1091436.html",
+      "note": {
+        "en": "Reports conflicting accounts and an undetermined number of patients/staff killed; Indian authorities denied shooting them. Avoids presenting the later 60–70 estimate as a verified count.",
+        "zh": "记录互相冲突的说法，病人与医护死者总数不明；印度当局否认向他们开枪。本章不把后来的 60—70 人估计当作核实统计。"
+      }
+    },
+    {
+      "id": "S629",
+      "text": {
+        "en": "International Crisis Group, Sri Lanka’s Muslims: Caught in the Crossfire, Asia Report 134, 29 May 2007.",
+        "zh": "国际危机组织，《斯里兰卡穆斯林：夹在战火之间》，亚洲报告 134，2007 年 5 月 29 日。"
+      },
+      "url": "https://www.justice.gov/file/278261/dl?inline=",
+      "note": {
+        "en": "Read the sections on mosque massacres in 1990 and the expulsion from the north; LTTE denied responsibility for mosque attacks.",
+        "zh": "读了 1990 年清真寺屠杀与北部穆斯林被逐各节；猛虎组织否认对清真寺袭击负责。"
+      }
+    },
+    {
+      "id": "S630",
+      "text": {
+        "en": "Braithwaite and D’Costa, Cascades of Violence, chapter 8, Crime–war in Sri Lanka.",
+        "zh": "布雷思韦特、德科斯塔，《暴力的连锁》第 8 章：斯里兰卡。"
+      },
+      "url": "https://press-files.anu.edu.au/downloads/press/n4135/html/ch08.xhtml",
+      "note": {
+        "en": "Black July, LTTE suicide attacks, JVP killings and state repression; read the historical sections.",
+        "zh": "黑七月、猛虎组织自杀式袭击、人民解放阵线杀戮与政府镇压；已读历史各节。"
+      }
+    },
+    {
+      "id": "S631",
+      "text": {
+        "en": "OHCHR, Nepal Conflict Report 2012, executive summary (UN Nepal archive).",
+        "zh": "联合国人权高专办，《2012 年尼泊尔冲突报告》摘要（联合国尼泊尔档案）。"
+      },
+      "url": "https://un.info.np/Net/NeoDocs/View/3277",
+      "note": {
+        "en": "Records credible allegations of unlawful killings, disappearances, torture and sexual violence by state forces and Maoists; official OHCHR download blocked, archive summary read.",
+        "zh": "记录政府军与毛派非法杀人、失踪、酷刑及性暴力的可信指控；高专办原站下载受阻，读到联合国档案摘要。"
+      }
+    },
+    {
+      "id": "S632",
+      "text": {
+        "en": "UNHCR, Resettlement Handbook (2011), the Bhutanese refugee situation.",
+        "zh": "联合国难民署，《重新安置手册》（2011），不丹难民情况。"
+      },
+      "url": "https://www.unhcr.org/in/sites/en-in/files/legacy-pdf/46f7c0ee2.pdf",
+      "note": {
+        "en": "Handbook section 2.2: more than 100,000 ethnic Nepalis displaced from Bhutan to Nepal, 1988–1993; citizenship and cultural restrictions. The underlying individual citizenship records were not checked.",
+        "zh": "手册第 2.2 节：1988—1993 年逾 10 万尼泊尔裔居民从不丹流离至尼泊尔，涉及国籍与文化限制；未核对个人国籍档案。"
+      }
+    },
+    {
+      "id": "S633",
+      "text": {
+        "en": "India Ministry of External Affairs, Land Boundary Agreement between India and Bangladesh, FAQ (2015).",
+        "zh": "印度外交部，《印度与孟加拉国陆地边界协定》问答（2015）。"
+      },
+      "url": "https://www.mea.gov.in/Uploads/PublicationDocs/25214_faq_final.pdf",
+      "note": {
+        "en": "111 Indian enclaves in Bangladesh and 51 Bangladeshi enclaves in India; residents could stay with new citizenship or move. Read downloaded text.",
+        "zh": "孟加拉国境内 111 块印度飞地、印度境内 51 块孟加拉国飞地；居民可留居取得新国籍或迁移。已下载核读。"
+      }
+    },
+    {
+      "id": "S634",
+      "text": {
+        "en": "Bhutan Ministry of Foreign Affairs, Press Release on Doklam, 29 June 2017.",
+        "zh": "不丹外交部，2017 年 6 月 29 日洞朗问题新闻稿。"
+      },
+      "url": "https://www.mfa.gov.bt/press-release-272/",
+      "note": {
+        "en": "Bhutan’s account and protest concerning Chinese road construction; a claimant’s statement.",
+        "zh": "不丹对中国修路的叙述与抗议；属争议一方的声明。"
+      }
+    },
+    {
+      "id": "S635",
+      "text": {
+        "en": "India Press Information Bureau, Defence Minister’s statement in Rajya Sabha, 17 September 2020.",
+        "zh": "印度新闻局，国防部长在联邦院的声明，2020 年 9 月 17 日。"
+      },
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1655521&lang=2&reg=48",
+      "note": {
+        "en": "Names Santosh Babu and 19 other Indian soldiers killed at Galwan. Official Indian account.",
+        "zh": "列出桑托什·巴布及另外 19 名在加勒万死亡的印度军人；印度官方说法。"
+      }
+    },
+    {
+      "id": "S636",
+      "text": {
+        "en": "Chinese Foreign Ministry press conference, 19 February 2021 (Chinese embassy in Botswana).",
+        "zh": "中国外交部，2021 年 2 月 19 日记者会（中国驻博茨瓦纳使馆收录）。"
+      },
+      "url": "https://bw.china-embassy.gov.cn/eng/fyrth/202102/t20210219_9517230.htm",
+      "note": {
+        "en": "Confirms the PLA Daily announcement of four Chinese deaths in the June 2020 clash; official Chinese account.",
+        "zh": "确认《解放军报》公布 2020 年 6 月冲突中中国军人死亡 4 人；中国官方说法。"
+      }
+    },
+    {
+      "id": "S637",
+      "text": {
+        "en": "Nepal Ministry of Foreign Affairs, Report on Nepal’s Foreign Affairs 2019–2020, section on India.",
+        "zh": "尼泊尔外交部，《2019—2020 年尼泊尔外交报告》，印度一节。"
+      },
+      "url": "https://giwmscdntwo.gov.np/media/pdf_upload/Report-on-Nepals-Foreign-Affairs_MOFA_2019-2020%20%281%29_k76ulp2.pdf",
+      "note": {
+        "en": "Read the indexed official report excerpt, not the complete PDF. Nepal published its revised map on 20 May 2020, claiming Limpiyadhura, Lipulekh and Kalapani. This records a claim, not a control change.",
+        "zh": "读到官方报告的可检索节选，未通读 PDF。尼泊尔于 2020 年 5 月 20 日公布新图，主张林皮亚杜拉、利普列克与卡拉帕尼；这是主张，不是控制改变。"
+      }
+    },
+    {
+      "id": "S638",
+      "text": {
+        "en": "House of Commons Library, Kashmir: Renewed India-Pakistan tensions, May 2025.",
+        "zh": "英国下议院图书馆，《克什米尔：印巴紧张再起》，2025 年 5 月。"
+      },
+      "url": "https://commonslibrary.parliament.uk/research-briefings/CBP-10264/",
+      "note": {
+        "en": "Pahalgam attack, India’s allegations, Pakistan’s denial, military exchanges and the 10 May ceasefire.",
+        "zh": "帕哈尔加姆袭击、印度指控、巴基斯坦否认、军事交火及 5 月 10 日停火。"
+      }
+    },
+    {
+      "id": "S639",
+      "text": {
+        "en": "International IDEA, Bangladesh: August 2024, Democracy Tracker.",
+        "zh": "国际民主和选举援助研究所，《孟加拉国：2024 年 8 月》，民主追踪。"
+      },
+      "url": "https://www.idea.int/democracytracker/report/bangladesh/august-2024",
+      "note": {
+        "en": "Hasina’s departure amid protests and the Yunus interim government.",
+        "zh": "哈西娜在抗议中离境，尤努斯主持临时政府。"
+      }
+    },
+    {
+      "id": "S640",
+      "text": {
+        "en": "UNHCR, Rohingya emergency: flight from Myanmar into Bangladesh from August 2017.",
+        "zh": "联合国难民署，《罗兴亚紧急情况》：2017 年 8 月起从缅甸逃入孟加拉国。"
+      },
+      "url": "https://www.unhcr.org/emergencies/rohingya-emergency",
+      "note": {
+        "en": "Used only for the dated movement and Cox’s Bazar location; later population updates are outside the topic cutoff.",
+        "zh": "只用于迁移日期与科克斯巴扎尔地点；截止日之后的人口更新不用于本章。"
+      }
+    },
+    {
+      "id": "S641",
+      "text": {
+        "en": "US Department of State, Background Note: Maldives, 13 November 2009.",
+        "zh": "美国国务院，《背景资料：马尔代夫》，2009 年 11 月 13 日。"
+      },
+      "url": "https://2009-2017.state.gov/outofdate/bgn/maldives/144873.htm",
+      "note": {
+        "en": "Read the indexed US government background note. Full page and government constitution download blocked. Dates retained at year precision; Commonwealth observers independently confirm 1965, 1968 and 2008.",
+        "zh": "读到美国政府背景资料的可检索文字；全文及本国宪法下载受阻。只用年份，英联邦观察员另确认 1965、1968、2008 年。"
+      }
+    },
+    {
+      "id": "S642",
+      "text": {
+        "en": "FAOLEX, Constitution of the Kingdom of Bhutan: adoption on 18 July 2008 and parliamentary constitutional monarchy.",
+        "zh": "联合国粮农组织法律资料库，《不丹王国宪法》：2008 年 7 月 18 日通过、议会君主立宪。"
+      },
+      "url": "https://www.fao.org/faolex/en/documents/LEX-FAOC117663/constitution-of-the-kingdom-of-bhutan-btn-2008",
+      "note": {
+        "en": "Read the indexed official FAO legal summary; the full constitutional PDF was not retrieved.",
+        "zh": "读到粮农组织官方法律摘要的可检索文字，未取得宪法全文。"
+      }
+    },
+    {
+      "id": "S643",
+      "text": {
+        "en": "Jammu and Kashmir Reorganisation Act 2019, sections 3–4; enacted text transcribed on Wikisource.",
+        "zh": "《2019 年查谟和克什米尔重组法》第 3—4 条，Wikisource 收录的颁行文本。"
+      },
+      "url": "https://en.wikisource.org/wiki/Jammu_and_Kashmir_Reorganisation_Act,_2019",
+      "note": {
+        "en": "Read the legal text’s territorial reorganisation provisions. The India Code copy was inaccessible; Wikisource is a transcription, not Wikipedia commentary. Special-status removal also checked against Indian government announcement PRID 1581308.",
+        "zh": "读了法律中的领土行政重组条款。印度法典版本无法取得；Wikisource 是法律转录，并非维基百科评论。取消特殊地位另对照印度政府 PRID 1581308 公告。"
+      }
+    },
+    {
+      "id": "S644",
+      "text": {
+        "en": "UK House of Commons Foreign Affairs Committee, Fourth Report (2007), Security in South Asia, paragraphs 103–105.",
+        "zh": "英国下议院外交委员会，2007 年第四报告《南亚安全》第 103—105 段。"
+      },
+      "url": "https://publications.parliament.uk/pa/cm200607/cmselect/cmfaff/55/5507.htm",
+      "note": {
+        "en": "Kashmir accession and plebiscite dispute, 1949 ceasefire, 1965, Simla, Siachen and Kargil.",
+        "zh": "克什米尔加入与公投争议、1949 年停火、1965 年战争、西姆拉、锡亚琴与卡吉尔。"
+      }
+    },
+    {
+      "id": "S645",
+      "text": {
+        "en": "Collective for Historical Dialogue & Memory, memorialising the Kattankudy mosque massacres.",
+        "zh": "历史对话与记忆集体，《纪念卡坦库迪清真寺屠杀》。"
+      },
+      "url": "https://chdmlka.org/location/memorializing-massacres-at-majithul-meera-grand-mosque-al-masjidul-hussainiya-mosque-kattankudy-batticaloa-district/",
+      "note": {
+        "en": "147 Muslim men and boys killed on 3 August 1990; memorial record.",
+        "zh": "1990 年 8 月 3 日，147 名穆斯林男子和少年被杀；纪念档案。"
+      }
+    },
+    {
+      "id": "S646",
+      "text": {
+        "en": "India Ministry of External Affairs, written answer on border disputes, annexure ru500.",
+        "zh": "印度外交部，边界争议书面答复，附件 ru500。"
+      },
+      "url": "https://www.mea.gov.in/Images/pdf1/ru500.pdf",
+      "note": {
+        "en": "India’s account of Sir Creek, the boundary with Nepal and the Bangladesh land boundary settlement.",
+        "zh": "印度对爵士湾、印尼边界与印孟陆界协定的说明。"
+      }
+    },
+    {
+      "id": "S647",
+      "text": {
+        "en": "Government of Puducherry, History: de facto transfer on 1 November 1954.",
+        "zh": "本地治里政府，《历史》：1954 年 11 月 1 日实际移交。"
+      },
+      "url": "https://py.gov.in/history"
+    },
+    {
+      "id": "S648",
+      "text": {
+        "en": "India Press Information Bureau, Sikkim Statehood Day, 16 May 2023.",
+        "zh": "印度新闻局，《锡金建邦日》，2023 年 5 月 16 日。"
+      },
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1924577&lang=2&reg=48",
+      "note": {
+        "en": "Confirms incorporation on 16 May 1975. Parliamentary constitutional history records the Thirty-sixth Amendment: https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf. Referendum conditions were not independently verified.",
+        "zh": "确认 1975 年 5 月 16 日并入；印度议会宪法修订史记录第三十六修正案。没有独立核查公投条件。"
+      }
+    },
+    {
+      "id": "S649",
+      "text": {
+        "en": "Banglapedia, War of Liberation, The: 1970 election, Operation Searchlight and Dhaka surrender.",
+        "zh": "孟加拉百科全书，《解放战争》：1970 年选举、探照灯行动与达卡投降。"
+      },
+      "url": "https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The",
+      "note": {
+        "en": "The page gives the joint command and surrender chronology, not the prisoner total.",
+        "zh": "页面说明联合指挥与投降经过，没有给出战俘总数。"
+      }
+    },
+    {
+      "id": "S650",
+      "text": {
+        "en": "UNHCR High Commissioner Sadruddin Aga Khan, statement to ECOSOC, 16 July 1971; US Congressional Record, 26 July 1971, refugee reports.",
+        "zh": "联合国难民署高级专员萨德鲁丁·阿迦汗，1971 年 7 月 16 日在经社理事会的声明；美国国会记录，1971 年 7 月 26 日难民报告。"
+      },
+      "url": "https://www.unhcr.org/publications/statement-prince-sadruddin-aga-khan-united-nations-high-commissioner-refugees-united",
+      "note": {
+        "en": "Reception in West Bengal, Tripura, Assam and Meghalaya; Bongaon is documented in Congressional Record p.27139: https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt21/pdf/GPO-CRECB-1971-pt21-1-1.pdf. Route uses the documented Jessore–Bongaon corridor, not a convoy itinerary.",
+        "zh": "西孟加拉、特里普拉、阿萨姆与梅加拉亚接收难民；美国国会记录第 27139 页记载邦冈。路线采用有记录的杰索尔—邦冈通道，不代表某支队伍的逐日行程。"
+      }
+    },
+    {
+      "id": "S651",
+      "text": {
+        "en": "China–Pakistan Boundary Agreement, 2 March 1963, official Chinese treaty scan, Article 6.",
+        "zh": "1963 年 3 月 2 日《中巴边界协定》，中国官方条约扫描，第 6 条。"
+      },
+      "url": "https://treaty.mfa.gov.cn/tykfiles/20180718/1531876411689.pdf",
+      "note": {
+        "en": "Read the indexed Article 6; renegotiation after settlement of the Kashmir dispute.",
+        "zh": "读到可检索的第 6 条：克什米尔问题解决后重新谈判。"
+      }
+    },
+    {
+      "id": "S652",
+      "text": {
+        "en": "Braithwaite and D’Costa, Cascades of Violence, chapter 7, Bangladesh: Bihari civilians, the Hill Tracts and the 1975 coup.",
+        "zh": "布雷思韦特、德科斯塔，《暴力的连锁》第 7 章：比哈尔平民、吉大港山区与 1975 年政变。"
+      },
+      "url": "https://press-files.anu.edu.au/downloads/press/n4135/html/ch07.xhtml"
+    },
+    {
+      "id": "S653",
+      "text": {
+        "en": "Bangladesh Supreme Court, Criminal Appeal 143 of 2014, evidence on the abduction and killing of intellectuals.",
+        "zh": "孟加拉国最高法院，2014 年第 143 号刑事上诉案，知识分子被掳及被杀证据。"
+      },
+      "url": "https://supremecourt.gov.bd/translation/process.php?file=808562_Criminal_Appeal_No._143_Of_2014.pdf",
+      "note": {
+        "en": "Indexed testimony of Alim Chowdhury’s widow; Shahidullah Kaiser’s disappearance is also recorded in the source-linked Muktijuddho archive: https://muktijuddho.org/en/people/shahidullah-kaiser/. Full judgment not read.",
+        "zh": "读到阿利姆·乔杜里遗孀的可检索证词；凯撒失踪也见附原始资料链接的 Muktijuddho 档案。未通读判决。"
+      }
+    },
+    {
+      "id": "S654",
+      "text": {
+        "en": "OHCHR Investigation on Sri Lanka, A/HRC/30/CRP.2 (2015), contextual background.",
+        "zh": "联合国人权高专办斯里兰卡调查，A/HRC/30/CRP.2（2015），背景章节。"
+      },
+      "url": "https://www.ecoi.net/en/file/local/1261191/1930_1475231531_55ffb1d04.pdf",
+      "note": {
+        "en": "Background confirms the July 1983 attacks; the chapter uses no disputed Black July death total.",
+        "zh": "背景确认 1983 年 7 月的袭击；本章未采用有争议的黑七月死亡总数。"
+      }
+    },
+    {
+      "id": "S655",
+      "text": {
+        "en": "William Hague, Statement on the Indian Operation at Sri Harmandir Sahib in 1984, UK Parliament, 4 February 2014.",
+        "zh": "威廉·黑格，《1984 年金庙军事行动声明》，英国议会，2014 年 2 月 4 日。"
+      },
+      "url": "https://www.gov.uk/government/speeches/statement-on-the-indian-operation-at-sri-harmandir-sahib-in-1984",
+      "note": {
+        "en": "Records the main assault on 5–7 June and pilgrim deaths. The Akal Takht damage is also recorded in India’s Supreme Court: https://api.sci.gov.in/jonew/judis/16677.pdf.",
+        "zh": "记录主要攻击在 6 月 5—7 日、朝圣者死亡；阿卡尔塔克特受损另见印度最高法院判决。"
+      }
+    },
+    {
+      "id": "S656",
+      "text": {
+        "en": "Immigration and Refugee Board of Canada, Various incidents which have occurred in Sri Lanka since 1983, 13 April 1989.",
+        "zh": "加拿大移民与难民委员会，《1983 年以来斯里兰卡的若干事件》，1989 年 4 月 13 日。"
+      },
+      "url": "https://www.ecoi.net/de/dokument/1040392.html",
+      "note": {
+        "en": "Reports the Anuradhapura attack on 14 May 1985, citing contemporary reporting.",
+        "zh": "据当时报道记录 1985 年 5 月 14 日阿努拉德普勒袭击。"
+      }
+    },
+    {
+      "id": "S657",
+      "text": {
+        "en": "OHCHR-Bangkok press release, No steps taken by India or Pakistan to improve human rights situation in Kashmir, 8 July 2019, reproduced by RYT9.",
+        "zh": "联合国人权高专办曼谷办公室新闻稿，《印巴均未采取措施改善克什米尔人权》，2019 年 7 月 8 日，RYT9 收录。"
+      },
+      "url": "https://www.ryt9.com/en/prg/228880",
+      "note": {
+        "en": "Read the full press release and HRW’s 10 July summary; the full 2018/2019 PDFs were blocked. India’s rejection is reported in the Indian Express of 8 July 2019.",
+        "zh": "读了新闻稿全文及人权观察 7 月 10 日摘要；2018、2019 年报告全文下载受阻。印度拒绝报告的立场见《印度快报》2019 年 7 月 8 日。"
+      }
+    },
+    {
+      "id": "S658",
+      "text": {
+        "en": "Human Rights Watch, Behind the Kashmir Conflict, Background, July 1999.",
+        "zh": "人权观察，《克什米尔冲突的背后》，背景，1999 年 7 月。"
+      },
+      "url": "https://www.hrw.org/reports/1999/kashmir/back.htm",
+      "note": {
+        "en": "Targeted killings and threats against Pandits, exodus, and abuses by security forces and armed groups; an error in its accession year is not adopted.",
+        "zh": "针对潘迪特的杀戮与威胁、出走，以及安全部队与武装团体侵权；未采用该页误写的加入年份。"
+      }
+    },
+    {
+      "id": "S659",
+      "text": {
+        "en": "Human Rights Watch, Behind the Kashmir Conflict, Background (1999): nuclear tests in May 1998 and the Kargil deployment.",
+        "zh": "人权观察，《克什米尔冲突的背后》，背景（1999）：1998 年 5 月核试验与卡吉尔部署。"
+      },
+      "url": "https://www.hrw.org/reports/1999/kashmir/back.htm"
+    },
+    {
+      "id": "S660",
+      "text": {
+        "en": "India Ministry of External Affairs, parliamentary answer on Doklam, question 2251 (2017).",
+        "zh": "印度外交部，2017 年议会第 2251 号洞朗问题答复。"
+      },
+      "url": "https://sansad.in/getFile/annex/245/Au2251.pdf?source=pqars",
+      "note": {
+        "en": "Confirms disengagement on 28 August 2017; a participant’s account.",
+        "zh": "确认 2017 年 8 月 28 日脱离接触；为参与方的说法。"
+      }
+    },
+    {
+      "id": "S661",
+      "text": {
+        "en": "House of Commons Foreign Affairs Committee, Fourth Report (2007), paragraph 100: visit across Wagah from Amritsar to Lahore.",
+        "zh": "英国下议院外交委员会，2007 年第四报告第 100 段：从阿姆利则经瓦加前往拉合尔的实地访问。"
+      },
+      "url": "https://publications.parliament.uk/pa/cm200607/cmselect/cmfaff/55/5507.htm",
+      "note": {
+        "en": "Modern geographic corroboration of the crossing corridor; not evidence of a particular 1947 convoy or daily route.",
+        "zh": "核对过境通道的现代地理位置，并非 1947 年某支车队或逐日路线的证据。"
+      }
+    },
+    {
+      "id": "S662",
+      "text": {
+        "en": "Indian official history of the 1971 war, chapter 18, prisoners of war and civil internees (ETH Zurich archive copy).",
+        "zh": "印度官方 1971 年战争史第 18 章：战俘与平民被拘留者，苏黎世联邦理工学院档案收录。"
+      },
+      "url": "https://phpisn.ethz.ch/lory1.ethz.ch/collections/coll_india/documents/1971Chapter18.pdf",
+      "note": {
+        "en": "Visually checked printed p.753 (PDF p.13): the Eastern Theatre joint command held 92,208 prisoners of war and civil internees on 15 March 1972, including military personnel, civilians and families. This dated theatre count is not a total for every captive in both theatres.",
+        "zh": "已目视核对印刷页 753（PDF 第 13 页）：1972 年 3 月 15 日，东部战区联合指挥部共拘押 92,208 名战俘与平民被拘留者，包括军人、平民与家属；不是两个战区全部被俘者的总数。"
+      }
+    },
+    {
+      "id": "S663",
+      "text": {
+        "en": "Indian High Commission, Colombo, External Affairs Minister’s statement on Sri Lanka (2011): maritime agreements of 1974 and 1976.",
+        "zh": "印度驻科伦坡高级专员公署，外交部长 2011 年关于斯里兰卡的声明：1974、1976 年海界协定。"
+      },
+      "url": "https://www.hcicolombo.gov.in/section/speeches-and-interviews/statement-excerpts-by-minister-of-external-affairs-shri-s-m-krishna-on-the-steps-taken-by-government-of-india-goi-for-relief-and-resettlement-of-tamils-in-sri-lanka/",
+      "note": {
+        "en": "Kachchativu lies on Sri Lanka’s side. Parliamentary answer of 13 December 2001 confirms access for fishermen and pilgrims under the 1974 agreement; fishing rights remain contested.",
+        "zh": "卡恰提武在斯里兰卡一侧；2001 年 12 月 13 日议会答复确认 1974 年协定中的渔民与朝圣者往来规定，捕鱼权仍有争议。"
+      }
+    },
+    {
+      "id": "S664",
+      "text": {
+        "en": "UK–Burma treaty on recognition of Burmese independence, signed 17 October 1947, entered into force 4 January 1948; UN Treaty Series, volume 70, no.904.",
+        "zh": "英国与缅甸承认独立条约，1947 年 10 月 17 日签署、1948 年 1 月 4 日生效；《联合国条约集》第 70 卷第 904 号。"
+      },
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2070/volume-70-I-904-English.pdf"
+    },
+    {
+      "id": "S665",
+      "text": {
+        "en": "Sciences Po Mass Violence and Resistance, India from 1900 to 1947, 6 November 2007.",
+        "zh": "巴黎政治学院《大规模暴力与抵抗》，《1900—1947 年的印度》，2007 年 11 月 6 日。"
+      },
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/india-1900-1947.html",
+      "note": {
+        "en": "Scholarly chronological overview of Calcutta, Noakhali, Bihar and Rawalpindi killings.",
+        "zh": "关于加尔各答、诺阿卡利、比哈尔、拉瓦尔品第杀戮的学术年表。"
+      }
+    },
+    {
+      "id": "S666",
+      "text": {
+        "en": "British Library, catalogue of Wavell’s letter to Pethick-Lawrence, 27 November 1946, IOR/L/PO/10/23.",
+        "zh": "大英图书馆，韦维尔致佩西克-劳伦斯信函目录，1946 年 11 月 27 日，IOR/L/PO/10/23。"
+      },
+      "url": "https://searcharchives.bl.uk/?q=041-000810491&sort=hierarchy",
+      "note": {
+        "en": "Catalogue summary identifies Hindu aggression against Muslims at Garhmukteshwar. Original letter not digitised in this catalogue.",
+        "zh": "目录摘要明确写出加尔穆克特斯瓦尔印度教徒对穆斯林的攻击；此目录未提供信函数字原件。"
+      }
+    },
+    {
+      "id": "S667",
+      "text": {
+        "en": "Mohita Bhatia, Rethinking Conflict at the Margins: Dalits and Borderland Hindus in Jammu and Kashmir (Cambridge University Press, 2020), historical sections on Rajouri and Mirpur.",
+        "zh": "莫希塔·巴蒂亚，《重新思考边缘地区的冲突：查谟和克什米尔的达利特与边地印度教徒》（剑桥大学出版社，2020），拉焦里、米尔布尔历史章节。"
+      },
+      "url": "https://dokumen.pub/rethinking-conflict-at-the-margins-dalits-and-borderland-hindus-in-jammu-and-kashmir-9781108836029.html",
+      "note": {
+        "en": "Read the searchable third-party copy, including the account of Rajouri’s fall in November 1947. No death total is adopted.",
+        "zh": "读了第三方可检索文本，包括 1947 年 11 月拉焦里陷落的记述；未采用死亡总数。"
+      }
+    },
+    {
+      "id": "S668",
+      "text": {
+        "en": "Yearbook of the United Nations 1947–48, Question of Junagadh and Other States, p.400.",
+        "zh": "《联合国年鉴》1947—1948 年，《朱纳格特及其他土邦问题》，第 400 页。"
+      },
+      "url": "https://cdn.un.org/unyearbook/yun/pdf/1947-48/1947-48_422.pdf",
+      "note": {
+        "en": "Records both Indian and Pakistani statements: accession, Indian control and Pakistan’s objection to the plebiscite’s conditions.",
+        "zh": "同时记录印巴陈述：加入、印度接管，以及巴基斯坦对公投条件的质疑。"
+      }
+    },
+    {
+      "id": "S669",
+      "text": {
+        "en": "The Baluch Qaum of Kalat State: Challenging the Ideological and Territorial Boundaries of Pakistan, chapter 14 in Muslims against the Muslim League (Cambridge University Press, 2017), published summary.",
+        "zh": "《卡拉特邦的俾路支民族：挑战巴基斯坦的意识形态与领土边界》，载《反对穆斯林联盟的穆斯林》（剑桥大学出版社，2017）第 14 章，出版摘要。"
+      },
+      "url": "https://www.cambridge.org/core/books/abs/muslims-against-the-muslim-league/baluch-qaum-of-kalat-state-challenging-the-ideological-and-territorial-boundaries-of-pakistan/1B320316009EE0E13981AAD26389D7BD",
+      "note": {
+        "en": "Summary confirms accession in March 1948. Only summary read. Indian cabinet minutes of 29 March, in the Nehru Archive, give 28 March in an editorial footnote; the event therefore uses month precision.",
+        "zh": "摘要确认 1948 年 3 月加入，只读摘要。尼赫鲁档案收录的 3 月 29 日内阁记录，编者脚注写 3 月 28 日，因此事件只用月份精度。"
+      }
+    },
+    {
+      "id": "S670",
+      "text": {
+        "en": "Mara Malagodi, Nepal’s Constitutional Foundations between Revolution and Cold War (1950–60), Law and History Review (2023).",
+        "zh": "玛拉·马拉戈迪，《革命与冷战之间尼泊尔的宪政基础（1950—1960）》，《法律与历史评论》（2023）。"
+      },
+      "url": "https://www.cambridge.org/core/journals/law-and-history-review/article/nepals-constitutional-foundations-between-revolution-and-cold-war-195060/87516947B4492A964F899ED361AF7EEA",
+      "note": {
+        "en": "Read the section on the 1951 transition, royal return and compromise. The event uses February rather than selecting a single day for the process.",
+        "zh": "读了 1951 年转型、国王回国与妥协的章节；事件用 2 月，不把整个过程归于某一天。"
+      }
+    },
+    {
+      "id": "S671",
+      "text": {
+        "en": "India Press Information Bureau, The Emergency: constitutional and administrative changes, June 2025 factsheet.",
+        "zh": "印度新闻局，《紧急状态：宪法与行政变化》，2025 年 6 月资料。"
+      },
+      "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=149224&lang=2&reg=3",
+      "note": {
+        "en": "Read the official retrospective: 25 June 1975–21 March 1977, detention, censorship and restriction of rights.",
+        "zh": "读了官方回顾：1975 年 6 月 25 日至 1977 年 3 月 21 日，拘押、审查与限制权利。"
+      }
+    }
+  ]
 }

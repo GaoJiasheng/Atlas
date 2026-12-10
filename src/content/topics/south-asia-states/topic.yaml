@@ -12,7 +12,29 @@ tags: [beyond-syllabus, asia, map]
 moe: []
 illustration: south-asia-states
 status: draft
-# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
-# blocLabels:
-#   axis: { en: "Central Powers", zh: "同盟国" }
-#   allied: { en: "Allies (Entente)", zh: "协约国" }
+datePrecision: year
+basemap:
+  region:
+    bounds: [60, -1, 100, 39]
+    maxBounds: [58, -3, 102, 41]
+    land: south-asia-plate
+    rivers: south-asia-plate-rivers
+  maxZoom: 9
+colorBy: entity
+blocLabels:
+  neutral: { en: "States and rulers", zh: "国家与政权" }
+  out: { en: "No longer on the map", zh: "已不在图上" }
+strings:
+  joined: { en: "On the map from", zh: "地图上始见" }
+  left: { en: "On the map until", zh: "地图上止于" }
+  notYet: { en: "Not yet on the map", zh: "尚未见于地图" }
+datedLayers:
+  - { id: kashmir-ceasefire-1949, file: south-asia-states-ceasefire-1949, kind: line, certainty: approximate, color: token:ink-2, label: { en: "1949 ceasefire line (approximate; not an international border)", zh: "1949年停火线（大致位置；不是国界）" } }
+  - { id: line-of-control, file: south-asia-states-loc, kind: line, certainty: approximate, color: token:ink-2, label: { en: "Line of Control from 1972 (approximate; not an international border)", zh: "1972年起的控制线（大致位置；不是国界）" } }
+  - { id: lac-china-india, file: south-asia-states-lac, kind: line, certainty: approximate, color: token:ink-2, label: { en: "LAC (Natural Earth approximation of today's alignment; differs locally from 1962)", zh: "实际控制线（据Natural Earth近似表示今日走向；局部与1962年不同）" } }
+  - { id: mcmahon-line, file: south-asia-states-mcmahon, kind: line, certainty: approximate, color: token:ink-2, label: { en: "McMahon Line (approximate modern alignment; China does not recognise the 1914 agreement)", zh: "麦克马洪线（近似采用今日走向；中国不承认1914年协定）" } }
+  - { id: maldives-sites-sa, file: south-asia-states-island-sites, kind: point, color: token:ink-2, label: { en: "Maldives (island location; historical control not mapped)", zh: "马尔代夫（岛屿位置；未绘历史控制区）" } }
+  - { id: gupta-vakataka-alliance-sa, file: south-asia-states-gupta-vakataka-alliance, kind: area, color: token:ink-2, label: { en: "Gupta–Vakataka alliance, not a single state (approximate)", zh: "笈多—伐迦陀迦同盟，并非一国（示意）" } }
+  - { id: durand-line, file: south-asia-states-durand, kind: line, certainty: approximate, color: token:ink-2, label: { en: "Durand Line (approximate present alignment; Afghanistan disputes its status)", zh: "杜兰德线（近似采用今日走向；阿富汗对其地位有异议）" } }
+  - { id: radcliffe-line, file: south-asia-states-radcliffe, kind: line, certainty: approximate, color: token:ink-2, label: { en: "Partition boundary, 1947 (CShapes approximation of Punjab and Bengal division)", zh: "1947年分治线（据CShapes近似表示旁遮普与孟加拉的划分）" } }
+  - { id: doklam-site-sa, file: south-asia-states-doklam-site, kind: point, color: token:ink-2, label: { en: "Doklam / Doklam (Bhutan–China dispute; detailed control not resolved)", zh: "洞朗／多克拉姆（不丹与中国有争议；未确定详细控制范围）" } }

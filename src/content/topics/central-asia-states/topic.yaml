@@ -12,7 +12,31 @@ tags: [beyond-syllabus, asia, map]
 moe: []
 illustration: central-asia-states
 status: draft
-# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
-# blocLabels:
-#   axis: { en: "Central Powers", zh: "同盟国" }
-#   allied: { en: "Allies (Entente)", zh: "协约国" }
+datePrecision: year
+basemap:
+  region:
+    bounds: [44, 24, 100, 56]
+    maxBounds: [42, 22, 102, 58]
+    land: central-asia-states-region
+    rivers: central-asia-states-rivers
+  maxZoom: 9
+colorBy: entity
+blocLabels:
+  neutral: { en: "Peoples, khanates and states", zh: "部族、汗国与国家" }
+  out: { en: "No longer on the map", zh: "已不在图上" }
+strings:
+  joined: { en: "On the map from", zh: "地图上始见" }
+  left: { en: "On the map until", zh: "地图上止于" }
+  notYet: { en: "Not yet on the map", zh: "尚未见于地图" }
+
+datedLayers:
+  - {"id":"loc-ca","file":"central-asia-states-loc","kind":"line","certainty":"approximate","color":"token:ink-2","label":{"en":"Kashmir Line of Control (1972; approximate, Natural Earth)","zh":"克什米尔控制线（1972年；据Natural Earth，近似）"}}
+  - {"id":"lac-ca","file":"central-asia-states-lac","kind":"line","certainty":"approximate","color":"token:ink-2","label":{"en":"India–China Line of Actual Control (modern approximation, Natural Earth; not a surveyed line)","zh":"中印实际控制线（据Natural Earth的现代近似线，非勘定边界）"}}
+  - {"id":"durand-line-ca","file":"central-asia-states-durand","kind":"line","certainty":"approximate","color":"token:ink-2","label":{"en":"Durand Line (1893; approximate modern boundary; disputed by Afghan governments)","zh":"杜兰德线（1893年；现代边界近似线，阿富汗历届政府有异议）"}}
+  - {"id":"claim-jammu-and-kashmir-ca","file":"central-asia-states-claim-jammu-and-kashmir-ca","kind":"area","color":"token:ink-2","label":{"en":"Jammu and Kashmir (Indian-administered; claimed by Pakistan)","zh":"查谟和克什米尔（印度管辖；巴基斯坦主张）"}}
+  - {"id":"claim-aksai-chin-ca","file":"central-asia-states-claim-aksai-chin-ca","kind":"area","color":"token:ink-2","label":{"en":"Aksai Chin (China-administered; claimed by India)","zh":"阿克赛钦（中国管辖；印度主张）"}}
+  - {"id":"claim-arunachal-pradesh-ca","file":"central-asia-states-claim-arunachal-pradesh-ca","kind":"area","color":"token:ink-2","label":{"en":"Arunachal Pradesh (Indian-administered; claimed by China)","zh":"阿鲁纳恰尔邦（印度管辖；中国主张）"}}
+  - {"id":"claim-shaksam-valley-ca","file":"central-asia-states-claim-shaksam-valley-ca","kind":"area","color":"token:ink-2","label":{"en":"Shaksgam (China-administered; ceded by Pakistan; claimed by India)","zh":"沙克斯干（中国管辖；巴基斯坦移交，印度主张）"}}
+  - {"id":"claim-gilgit-baltistan-ca","file":"central-asia-states-claim-gilgit-baltistan-ca","kind":"area","color":"token:ink-2","label":{"en":"Gilgit-Baltistan (Pakistan-administered; claimed by India)","zh":"吉尔吉特—巴尔蒂斯坦（巴基斯坦管辖；印度主张）"}}
+  - {"id":"claim-siachen-glacier-ca","file":"central-asia-states-claim-siachen-glacier-ca","kind":"area","color":"token:ink-2","label":{"en":"Siachen (Indian military control since 1984; claimed by India and Pakistan)","zh":"锡亚琴（1984年起印度军事控制；印度、巴基斯坦均主张）"}}
+  - {"id":"claim-azad-kashmir-ca","file":"central-asia-states-claim-azad-kashmir-ca","kind":"area","color":"token:ink-2","label":{"en":"Azad Kashmir (Pakistan-administered; claimed by India)","zh":"阿扎德克什米尔（巴基斯坦管辖；印度主张）"}}

@@ -1,32 +1,170 @@
 ---
-# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
-# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
-# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
-id: background
-order: 0
-kind: background
-title: { en: "Background", zh: "背景" }
-sensitive: false
-state:
-  camera: { center: [20, 25], zoom: 1.6 }
-  layers: [base, control]
-  summary:
-    en: "One sentence: what a reader needs to know before chapter 01."
-    zh: "一句话：读第 01 章之前需要知道什么。"
-  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
-  note:
-    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
-    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+{
+  "id": "background",
+  "order": 0,
+  "title": {
+    "en": "Background: steppe and oasis",
+    "zh": "背景：草原与绿洲"
+  },
+  "sensitive": false,
+  "state": {
+    "time": "-0500",
+    "camera": {
+      "center": [
+        70,
+        42
+      ],
+      "zoom": 3.2
+    },
+    "layers": [
+      "base",
+      "control",
+      "movements",
+      "battles",
+      "sites"
+    ],
+    "highlight": [
+      "site-samarkand-ca",
+      "site-bukhara-ca",
+      "site-merv-ca",
+      "site-kashgar-ca"
+    ],
+    "index": [
+      "saka-achaemenid",
+      "site-samarkand-ca",
+      "site-bukhara-ca",
+      "site-merv-ca",
+      "site-kashgar-ca"
+    ],
+    "summary": {
+      "en": "Grasslands, irrigated oases, deserts and mountain passes shaped Central Asia before today’s borders. Pastoralists and townspeople traded, fought and depended on one another.",
+      "zh": "今天的国界出现以前，中亚已有草原、灌溉绿洲、沙漠与山口交织的生活。牧民与城里人贸易、交战，也彼此依靠。"
+    },
+    "beats": [
+      {
+        "t": "-0500",
+        "camera": {
+          "center": [
+            70,
+            45
+          ],
+          "zoom": 3.2
+        },
+        "highlight": [
+          "saka-achaemenid"
+        ],
+        "caption": {
+          "en": "About 500 BCE: Achaemenid territory lies south of the steppe. The Saka marker locates a wider pastoral world; the uncoloured grasslands have people and political alliances, but no Saka territory polygon in this dataset.",
+          "zh": "约公元前 500 年：阿契美尼德领土在草原南侧。萨卡标记指向更广阔的牧民世界；未着色的草原上有人群与政治联盟，只是数据没有萨卡疆域面。"
+        }
+      },
+      {
+        "t": "-0500",
+        "camera": {
+          "center": [
+            67,
+            39
+          ],
+          "zoom": 3.8
+        },
+        "highlight": [
+          "site-samarkand-ca",
+          "site-bukhara-ca",
+          "site-merv-ca",
+          "site-kashgar-ca"
+        ],
+        "caption": {
+          "en": "About 500 BCE: location diamonds mark Samarkand, Bukhara, Merv and Kashgar across the oasis belt. These are geographic reference points across the story, not a claim that every later city already had its later size or name.",
+          "zh": "约公元前 500 年：地点菱形标出绿洲带上的撒马尔罕、布哈拉、梅尔夫与喀什。这些是全书的地理参照，并不表示各城当时已有后来的规模或名称。"
+        }
+      },
+      {
+        "t": "-0500",
+        "camera": {
+          "center": [
+            65,
+            38
+          ],
+          "zoom": 4.4
+        },
+        "highlight": [
+          "saka-achaemenid"
+        ],
+        "caption": {
+          "en": "About 500 BCE: Achaemenid control reaches Bactria and Sogdiana near the Amu Darya. These approximate imperial limits precede the national borders that appear near the end of this topic.",
+          "zh": "约公元前 500 年：阿契美尼德的统治伸到阿姆河附近的巴克特里亚与粟特。这些帝国边缘只是近似范围，与本主题末尾才出现的民族国家边界不同。"
+        }
+      }
+    ],
+    "note": {
+      "en": "Colours show actual control at the frame’s date, not legitimacy or claims. Before 1800, and for nomadic powers, boundaries are approximate: steppe colour indicates a rough reach of tribute and recruitment. Blank areas contain local communities and polities the data do not draw; they are not empty land. Dates are years; captions identify earlier or later frames. Quantities are rounded and sourced, with separately sourced limits when estimates differ. Map data come from Cliopatria, CShapes and Natural Earth; the sources panel records their provenance. Accounts include the ruled and displaced, and attribute partisan terms to their users. The topic stops on 31 December 2025; Xinjiang’s narrative stops in 1949.",
+      "zh": "颜色表示该幅地图日期的实际控制，不表示合法性或领土宣称。1800 年以前以及游牧政权的边界都是近似范围；草原颜色大致表示征贡、招集军队所能到达之处。空白处也有居民和地方政权，只是资料没有画出，绝非无人之地。日期按年份显示，沿用较早或较晚版图时字幕会说明。数量取整并链接来源；估计不同时，区间两端各注出处。地图采用 Cliopatria、CShapes 与 Natural Earth，来源面板记有数据依据。叙述也从被统治者与流离者的处境出发，各方的专用说法注明是谁的用语。本主题截至 2025 年 12 月 31 日，新疆的历史叙述止于 1949 年。"
+    }
+  },
+  "kind": "background"
+}
 ---
 
 <Lang en>
 
-The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+This story begins before 500 BCE and ends in 2025. Here Central Asia means today's <Num s="S1">five</Num> republics—Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan—together with Afghanistan. The UN statistical grouping places Afghanistan in Southern Asia; this topic includes it because its history crosses the Amu Darya. The map follows neighbouring lands when their rulers shaped this region.
+
+Northward, the <FlyTo preset="kazakh-steppe">steppe</FlyTo> connects the Black Sea grasslands with the <FlyTo preset="mongolian-plateau">Mongolian Plateau</FlyTo>. <Term id="nomadic-pastoralism-ca">Nomadic pastoralism</Term> means moving herds between seasonal pastures. Southward, <Term id="oasis-ca">oases</Term> support farms and cities where water reaches dry ground. The Amu Darya, Syr Darya and Zarafshan carry mountain snowmelt towards settlements such as Samarkand and Bukhara. The Karakum, Kyzylkum and Taklamakan deserts separate watered districts; the Tian Shan, Pamirs and Hindu Kush channel movement through valleys and passes. [S2, S3]
+
+Regional names help us follow the story: <FlyTo preset="transoxiana"><Term id="transoxiana-ca">Transoxiana</Term></FlyTo>, <FlyTo preset="khorasan">Khorasan</FlyTo>, <FlyTo preset="semirechye">Semirechye</FlyTo>, <FlyTo preset="fergana">Fergana</FlyTo>, <FlyTo preset="tarim">Tarim</FlyTo> and <FlyTo preset="dzungaria-ili">Dzungaria and Ili</FlyTo>. These were never a single fixed country. Pastoralists and farmers exchanged livestock, grain and cloth, intermarried and sometimes fought over tribute and water. [S3]
+
+<Term id="turkic-iranian-ca">Iranian and Turkic languages</Term> became especially widespread; language does not describe a single people or way of life. The opening frame shows an imperial frontier. For the older worlds beside it, follow <TopicLink slug="ancient-civilisations" ch="china">early China</TopicLink> and <TopicLink slug="ancient-civilisations" ch="indian-subcontinent">the Indian subcontinent</TopicLink>; for the nineteenth-century name Silk Road, see <TopicLink slug="silk-road" ch="background">Silk Road background</TopicLink>.
+
+<More title={{ en: "Moving with the seasons", zh: "随季节转场" }}>
+
+Moving was skilled work. Families needed to know where animals could find grass, water and winter shelter. Horses carried riders; sheep supplied food and wool. Some households farmed as well as herded. Towns supplied goods herders needed, and herders brought animals and animal products to town. [S3]
+
+A leader could gather mounted followers across a wide area, but had to keep allies, distribute resources and secure grazing. An alliance could grow quickly or split when leadership and access to wealth changed. Steppe colour represents these relationships roughly, without implying that every camp had the same daily administration.
+
+</More>
+
+<More title={{ en: "Rivers with several names", zh: "同一条河，不同的名字" }}>
+
+The Amu Darya is the Oxus of Greek texts and the 乌浒水 of Chinese accounts. The Syr Darya is the Jaxartes, also called 药杀水. Transoxiana means the land beyond the Oxus; the Arabic Mawarannahr likewise means beyond the river, looking from Khorasan towards Samarkand and Bukhara. The region usually lies between the Amu Darya and Syr Darya, but writers used its edges differently. Regional names preserve a writer's viewpoint. [S2, S4]
+
+</More>
+
+<More title={{ en: "Why so many names end in -stan", zh: "国名里的“斯坦”" }}>
+
+The Persian ending -stan means a place or land. Kazakhstan, for example, names the land of the Kazakhs; it does not mean that everyone there is Kazakh. Peoples, languages and place names developed over time. The Soviet drawing of national republics, told later in this topic, helped give the present states their territorial shape. [S1, S25]
+
+</More>
 
 </Lang>
 
 <Lang zh>
 
-背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+本主题从公元前 500 年以前讲起，写到 2025 年。这里的中亚包括今天的<Num s="S1">五</Num>国——哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦、土库曼斯坦、乌兹别克斯坦——以及阿富汗。联合国统计分类把阿富汗列在南亚；本书把它纳入，是因为它的历史一直跨越阿姆河，与河中和呼罗珊相连。
+
+北面的<FlyTo preset="kazakh-steppe">草原</FlyTo>，向西连到黑海，向东通往<FlyTo preset="mongolian-plateau">蒙古高原</FlyTo>。<Term id="nomadic-pastoralism-ca">游牧</Term>是带着牲畜随季节转场。南面的<Term id="oasis-ca">绿洲</Term>则靠水养活农田与城市。阿姆河、锡尔河、泽拉夫尚河把山地融雪送向平原；卡拉库姆、克孜勒库姆、塔克拉玛干沙漠隔开水源，天山、帕米尔、兴都库什山脉使交通沿山谷和山口展开。[S2, S3]
+
+地图上的<FlyTo preset="transoxiana"><Term id="transoxiana-ca">河中</Term></FlyTo>、<FlyTo preset="khorasan">呼罗珊</FlyTo>、<FlyTo preset="semirechye">七河</FlyTo>、<FlyTo preset="fergana">费尔干纳</FlyTo>、<FlyTo preset="tarim">塔里木</FlyTo>、<FlyTo preset="dzungaria-ili">准噶尔与伊犁</FlyTo>，都不是固定的一国。牧民与农民交换牲畜、粮食和布匹，也通婚、争水、交战，生活始终相连。[S3]
+
+<Term id="turkic-iranian-ca">伊朗语族与突厥语族</Term>的语言广泛传播，但语言不等于族群，更不能直接变成国界。开场画的是帝国边缘，后来才出现今天的国家。邻区历史见<TopicLink slug="ancient-civilisations" ch="china">古代中国</TopicLink>与<TopicLink slug="ancient-civilisations" ch="indian-subcontinent">印度次大陆</TopicLink>；“丝绸之路”这个 19 世纪的名称，见<TopicLink slug="silk-road" ch="background">丝路背景章</TopicLink>。
+
+<More title={{ en: "Moving with the seasons", zh: "随季节转场" }}>
+
+转场需要知识：哪里有草，哪里有水，冬天哪里能避风。马供人骑乘，羊提供食物与羊毛；有的家庭也种田。城里人供应牧民需要的货物，牧民把牲畜与畜产品送到城里。[S3]
+
+草原首领能把远处的骑兵聚集起来，却也必须维系盟友、分配物资、保障牧场。联盟可能迅速扩大，也会因领袖更替、利益改变而分裂。地图上一大片颜色，只能粗略表示这些关系，不能理解成每座营地都由同一套官员直接管理。
+
+</More>
+
+<More title={{ en: "Rivers with several names", zh: "同一条河，不同的名字" }}>
+
+阿姆河在希腊文献里叫 Oxus，中文古籍里称乌浒水；锡尔河是 Jaxartes，也叫药杀水。Transoxiana 的意思是“乌浒河以外”，阿拉伯语 Mawarannahr 也是“河外之地”：这是从呼罗珊望向撒马尔罕、布哈拉的说法。“河中”通常指阿姆河与锡尔河之间，但不同作者心中的边缘并不完全相同。地名也留下了观察者站在哪里的痕迹。[S2, S4]
+
+</More>
+
+<More title={{ en: "Why so many names end in -stan", zh: "国名里的“斯坦”" }}>
+
+波斯语的 -stan 是“地方、土地”的意思。“哈萨克斯坦”就是哈萨克人的土地，却不表示国内居民全是哈萨克人。族群、语言与地名是在历史中形成的。后文讲到的苏联民族划界，才把一些族名与特定共和国的领土结合起来。[S1, S25]
+
+</More>
 
 </Lang>

@@ -1,3 +1,341 @@
 {
-  "terms": []
+  "terms": [
+    {
+      "id": "mahajanapada",
+      "term": {
+        "en": "Mahajanapada",
+        "zh": "十六雄国"
+      },
+      "definition": {
+        "en": "A “great realm” of the early historic subcontinent. Buddhist and Jain texts list great states, with differing names; some were monarchies and others oligarchies ruled by elite groups.",
+        "zh": "早期次大陆的“大国”。佛教、耆那教文献的名单并不完全相同；有些由国王统治，有些由少数家族共治，并非现代民主国家。"
+      }
+    },
+    {
+      "id": "ashokan-dhamma",
+      "term": {
+        "en": "Ashoka’s dhamma",
+        "zh": "阿育王的正法"
+      },
+      "definition": {
+        "en": "An ethical programme in Ashoka’s inscriptions: care for parents, restraint in harming living beings, fair treatment of dependants and respect for religious traditions. It was not a requirement that every subject become Buddhist.",
+        "zh": "阿育王铭文提倡的伦理：照顾父母、减少伤害生命、善待受支配者、尊重不同宗教传统，不等于命令所有臣民改信佛教。"
+      }
+    },
+    {
+      "id": "varna-jati-sa",
+      "term": {
+        "en": "Caste: varna and jati",
+        "zh": "种姓：瓦尔纳与阇提"
+      },
+      "definition": {
+        "en": "Varna is a broad prescriptive social ranking in Brahmanical texts; jati refers to particular birth-based groups, often linked to marriage and occupation. Their relationship varied across places and times. Colonial classification later made some identities more rigid.",
+        "zh": "瓦尔纳是婆罗门规范文本中的大等级，阇提是与出生、婚姻和职业相连的具体群体。两者关系随地区与时代变化；殖民时期的分类又使部分身份更固定。"
+      }
+    },
+    {
+      "id": "sangam",
+      "term": {
+        "en": "Sangam literature",
+        "zh": "桑伽姆文学"
+      },
+      "definition": {
+        "en": "Early Tamil poems, assembled and transmitted over time, about love, warfare, rulers and livelihoods. Later tradition associates them with learned assemblies; they are not a single contemporary chronicle.",
+        "zh": "长期汇集、传承的早期泰米尔诗歌，写爱情、战争、统治者与生活；后世把它们与学者集会相联系，不是同一时代写成的一部编年史。"
+      }
+    },
+    {
+      "id": "mill-periodisation-sa",
+      "term": {
+        "en": "The Hindu–Muslim–British periodisation",
+        "zh": "“印度教—穆斯林—英国”分期"
+      },
+      "definition": {
+        "en": "A colonial scheme associated with James Mill’s History of British India (1817). It labels precolonial societies by rulers’ religion and colonial rule by nationality, obscuring regional differences and shared institutions. This topic uses dates and dynasties.",
+        "zh": "与詹姆斯·密尔 1817 年《英属印度史》相联系的殖民时代分期。它按宗教称呼前殖民社会，却按国籍称呼英国统治，遮蔽区域差异与共同制度；本主题按年代和王朝叙述。"
+      }
+    },
+    {
+      "id": "sultanate",
+      "term": {
+        "en": "Sultanate",
+        "zh": "苏丹国"
+      },
+      "definition": {
+        "en": "A state ruled by a sultan, a title used by many Muslim sovereigns. Its subjects could follow different religions.",
+        "zh": "由苏丹统治的国家。苏丹是许多穆斯林君主使用的头衔，居民可以信奉不同宗教。"
+      },
+      "see": [
+        "iqta",
+        "mamluk-sa"
+      ]
+    },
+    {
+      "id": "iqta",
+      "term": {
+        "en": "Iqta",
+        "zh": "伊克塔"
+      },
+      "definition": {
+        "en": "An assignment of revenue from a territory to an officer who maintained troops and order. It did not necessarily confer private ownership of the land.",
+        "zh": "将某地税收分配给负责养兵和维持秩序的官员，不等于授予土地私人所有权。"
+      },
+      "see": [
+        "sultanate",
+        "mansabdar"
+      ]
+    },
+    {
+      "id": "mamluk-sa",
+      "term": {
+        "en": "Mamluk / “Slave Dynasty”",
+        "zh": "马穆鲁克／“奴隶王朝”"
+      },
+      "definition": {
+        "en": "Mamluk means someone owned as a slave. Some early Delhi rulers had been enslaved, trained for military service and then freed; the name does not describe all rulers or subjects.",
+        "zh": "马穆鲁克意为曾被拥有的奴隶。德里早期部分统治者曾被奴役、接受军事训练，后来获释；名称不能概括所有君主或居民。"
+      },
+      "see": [
+        "sultanate"
+      ]
+    },
+    {
+      "id": "mansabdar",
+      "term": {
+        "en": "Mansabdar",
+        "zh": "曼萨布达尔"
+      },
+      "definition": {
+        "en": "A Mughal imperial officer holding a graded rank that determined status, pay and military obligations. Revenue assignments helped finance service.",
+        "zh": "持有莫卧儿帝国官阶的官员，等级规定地位、俸禄和军事责任，税收分配为其服务提供经费。"
+      },
+      "see": [
+        "iqta"
+      ]
+    },
+    {
+      "id": "jizya",
+      "term": {
+        "en": "Jizya",
+        "zh": "吉兹亚税"
+      },
+      "definition": {
+        "en": "A poll tax imposed on eligible non-Muslim subjects under some Muslim rulers. Exemptions and collection differed; Akbar abolished it and Aurangzeb restored it in 1679.",
+        "zh": "部分穆斯林君主向符合征税条件的非穆斯林居民征收的人头税，豁免及执行有差异。阿克巴废除，奥朗则布于 1679 年恢复。"
+      },
+      "see": [
+        "sultanate"
+      ]
+    },
+    {
+      "id": "cartaz",
+      "term": {
+        "en": "Cartaz",
+        "zh": "卡尔塔兹"
+      },
+      "definition": {
+        "en": "A Portuguese shipping pass specifying a vessel’s permitted voyage and cargo. Armed enforcement tried to make Asian maritime trade pay fees and use Portuguese-controlled ports.",
+        "zh": "葡萄牙的海上通行证，规定船只获准航程和货物，以武力执行，试图使亚洲海贸缴费并使用葡萄牙控制的港口。"
+      },
+      "see": []
+    },
+    {
+      "id": "chauth",
+      "term": {
+        "en": "Chauth",
+        "zh": "乔特税"
+      },
+      "definition": {
+        "en": "A Maratha claim to a quarter of assessed revenue. A right to tribute could extend beyond directly administered land, so it was not the same as continuous territorial control.",
+        "zh": "马拉塔索取核定税额四分之一的权利，纳贡范围可以超过直接管辖土地，不等于持续控制整片领土。"
+      },
+      "see": []
+    },
+    {
+      "id": "diwani",
+      "term": {
+        "en": "Diwani",
+        "zh": "迪瓦尼"
+      },
+      "definition": {
+        "en": "The office or authority responsible for collecting provincial revenue under the Mughals. The Company’s grant in Bengal made taxes a source of its political and military power.",
+        "zh": "莫卧儿制度下管理省级税收的职权。公司取得孟加拉等地的迪瓦尼后，可用税收支持行政与军队。"
+      }
+    },
+    {
+      "id": "princely-state",
+      "term": {
+        "en": "Princely state",
+        "zh": "土邦"
+      },
+      "definition": {
+        "en": "A territory governed by a local hereditary ruler under British superior authority. Its internal administration differed from that of a direct British province.",
+        "zh": "在英国上位权力下，由本地世袭王公治理的领地，其内部行政有别于英国直辖省份。"
+      },
+      "see": [
+        "paramountcy",
+        "doctrine-of-lapse"
+      ]
+    },
+    {
+      "id": "paramountcy",
+      "term": {
+        "en": "Paramountcy",
+        "zh": "最高权力"
+      },
+      "definition": {
+        "en": "The British claim to superior authority over princely rulers, exercised through treaties, residents and intervention. Its limits were not fixed by a single uniform law.",
+        "zh": "英国自认凌驾土邦王公的权力，经条约、驻扎官与干预行使；其范围并非由一部统一法律固定。"
+      },
+      "see": [
+        "princely-state"
+      ]
+    },
+    {
+      "id": "doctrine-of-lapse",
+      "term": {
+        "en": "Doctrine of lapse",
+        "zh": "无嗣失权"
+      },
+      "definition": {
+        "en": "A Company annexation policy that refused to recognise some adopted heirs as successors to rulers. Annexing Awadh on alleged misgovernment was a different policy.",
+        "zh": "公司拒绝承认一些王公的养子继位，并据此吞并其领土的政策；以所谓治理不善吞并奥德是另一回事。"
+      },
+      "see": [
+        "princely-state"
+      ]
+    },
+    {
+      "id": "communalism-sa",
+      "term": {
+        "en": "Communalism in South Asia",
+        "zh": "南亚语境中的教派主义"
+      },
+      "definition": {
+        "en": "Politics that treats religious communities as separate political interests, often in competition. It does not mean that everyone sharing a religion supports the same political programme.",
+        "zh": "把宗教社群视为不同、往往互相竞争的政治利益集团的政治方式；不表示同一信仰的人都支持同一政治方案。"
+      }
+    },
+    {
+      "id": "swadeshi-sa",
+      "term": {
+        "en": "Swadeshi",
+        "zh": "斯瓦德希运动"
+      },
+      "definition": {
+        "en": "Support for locally made goods, often paired with a boycott of imported products; it became a major form of political protest against Bengal’s division.",
+        "zh": "支持本地产品、常与抵制进口货并行的运动，是反对孟加拉分省的重要抗议方式。"
+      },
+      "see": [
+        "satyagraha-sa"
+      ]
+    },
+    {
+      "id": "satyagraha-sa",
+      "term": {
+        "en": "Satyagraha",
+        "zh": "坚持真理"
+      },
+      "definition": {
+        "en": "Gandhi’s method of nonviolent resistance, including refusing cooperation with laws or institutions considered unjust and accepting punishment for doing so.",
+        "zh": "甘地主张的非暴力抵抗，包括拒绝配合被认为不公的法律或机构，并承受由此而来的惩罚。"
+      },
+      "see": [
+        "swadeshi-sa"
+      ]
+    },
+    {
+      "id": "caste-sa",
+      "term": {
+        "en": "Caste: varna and jati",
+        "zh": "种姓：瓦尔纳与阇提"
+      },
+      "definition": {
+        "en": "A changing set of inherited social identities and hierarchies: broad varna categories coexist with many local jati communities. Colonial classification could harden distinctions; Dalit movements challenged exclusion.",
+        "zh": "随历史变化的世袭社会身份与等级。宽泛的瓦尔纳类别与众多地方阇提社群并存，殖民分类可能固化区别，达利特运动则挑战排斥。"
+      }
+    },
+    {
+      "id": "communalism",
+      "term": {
+        "en": "Communalism",
+        "zh": "教派主义"
+      },
+      "definition": {
+        "en": "In South Asian politics, treating religious communities as separate political blocs with supposedly opposed interests. It does not describe every religious belief or every member of a community.",
+        "zh": "南亚政治中，把宗教社群视为利益彼此对立的政治集团的思维与动员方式；并非指所有宗教信仰或某社群的全部成员。"
+      },
+      "see": [
+        "partition-sa"
+      ]
+    },
+    {
+      "id": "partition-sa",
+      "term": {
+        "en": "Partition",
+        "zh": "分治"
+      },
+      "definition": {
+        "en": "The division of British India into India and Pakistan in 1947, including the division of Punjab and Bengal and the accompanying displacement. Princely-state accession was a related but distinct process.",
+        "zh": "1947 年英属印度分成印度与巴基斯坦，包括旁遮普、孟加拉的分割与随之而来的迁移。土邦加入哪国是相关但不同的过程。"
+      },
+      "see": [
+        "instrument-of-accession"
+      ]
+    },
+    {
+      "id": "instrument-of-accession",
+      "term": {
+        "en": "Instrument of Accession",
+        "zh": "加入文书"
+      },
+      "definition": {
+        "en": "A legal document through which a princely ruler accepted a dominion’s authority over specified matters. A ruler’s signature was not a popular referendum.",
+        "zh": "土邦王公同意某自治领对指定事务行使权力的法律文件。王公签名并不等于居民公投。"
+      },
+      "see": [
+        "partition-sa"
+      ]
+    },
+    {
+      "id": "line-of-control",
+      "term": {
+        "en": "Line of Control",
+        "zh": "控制线"
+      },
+      "definition": {
+        "en": "The military division between Indian- and Pakistani-administered parts of Kashmir named in the 1972 Simla Agreement. Respect for it did not settle the sovereignty dispute.",
+        "zh": "1972 年《西姆拉协定》所称的克什米尔印巴军事分隔线。尊重该线并不表示主权争议已经解决。"
+      },
+      "see": [
+        "line-of-actual-control"
+      ]
+    },
+    {
+      "id": "line-of-actual-control",
+      "term": {
+        "en": "Line of Actual Control",
+        "zh": "实际控制线"
+      },
+      "definition": {
+        "en": "The description of the India–China military division in disputed Himalayan areas. The sides do not agree on all its alignments; it is different from Kashmir’s India–Pakistan Line of Control.",
+        "zh": "中印在喜马拉雅争议地区军事控制分隔的称呼，双方对部分线位理解不同；它不同于克什米尔的印巴控制线。"
+      },
+      "see": [
+        "line-of-control"
+      ]
+    },
+    {
+      "id": "enclave",
+      "term": {
+        "en": "Enclave",
+        "zh": "飞地"
+      },
+      "definition": {
+        "en": "A piece of one state’s territory surrounded by another state. India and Bangladesh exchanged their enclaves in 2015, changing both jurisdiction and residents’ citizenship choices.",
+        "zh": "一国被另一国领土包围的土地。印孟于 2015 年交换飞地，改变了管辖，也给居民留下或迁移的国籍选择。"
+      },
+      "see": []
+    }
+  ]
 }

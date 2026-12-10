@@ -1,1 +1,3814 @@
-[]
+[
+  {
+    "id": "saka-achaemenid",
+    "t": "-0500",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Saka peoples and the Persian frontier",
+      "zh": "萨卡各部与波斯边缘"
+    },
+    "summary": {
+      "en": "About 500 BCE: Saka communities lived beside the Achaemenid northeastern provinces. This point is a regional locator, not a Saka capital.",
+      "zh": "约前 500 年：萨卡人群生活在阿契美尼德东北行省边缘。此点仅作地区参照，不是萨卡首都。"
+    },
+    "sources": [
+      "S5",
+      "S6"
+    ],
+    "at": [
+      67,
+      41.3
+    ],
+    "detail": {
+      "en": "The opening dataset has no Saka polygon. An uncoloured steppe does not imply empty land.",
+      "zh": "开场数据没有萨卡疆域面，草原空白不表示无人。"
+    }
+  },
+  {
+    "id": "alexander-sogdiana",
+    "t": "-0329",
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Alexander at Maracanda",
+      "zh": "亚历山大到达马拉坎达"
+    },
+    "summary": {
+      "en": "329 BCE: Alexander crosses the Oxus and reaches Maracanda, today Samarkand; Spitamenes and local allies resist the conquest.",
+      "zh": "前 329 年：亚历山大越过阿姆河，到达马拉坎达（今撒马尔罕）；斯皮塔米尼斯与当地盟友抵抗征服。"
+    },
+    "sources": [
+      "S5",
+      "S7"
+    ],
+    "at": [
+      66.98,
+      39.66
+    ],
+    "until": "-0327",
+    "sensitive": true
+  },
+  {
+    "id": "cyropolis-killings-ca",
+    "t": "-0329",
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Killings around Cyropolis",
+      "zh": "居鲁士城一带的杀戮"
+    },
+    "summary": {
+      "en": "Arrian describes men killed and women and children carried away during Alexander’s conquest near the Syr Darya.",
+      "zh": "阿里安记述亚历山大在锡尔河附近征服时，男子被杀，妇女儿童被掠走。"
+    },
+    "sources": [
+      "S7"
+    ],
+    "at": [
+      69.2,
+      40.1
+    ],
+    "detail": {
+      "en": "Arrian reports about 8,000 killed in the first capture of Cyropolis; this is an ancient literary total, not a verified count. The marker is near Khujand: the exact site is disputed. The victims are remembered because conquest changed households as well as rulers.",
+      "zh": "阿里安称首次攻入居鲁士城时约 8,000 人被杀；这是古代文献数字，并非核实统计。标记在苦盏附近，确切遗址有争论。今天记住受害者，是因为征服改变的不只是统治者，还有家庭。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "greco-bactria-ca",
+    "t": "-0250",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "A Greek kingdom in Bactria",
+      "zh": "巴克特里亚的希腊王国"
+    },
+    "summary": {
+      "en": "Around the mid-third century BCE, Greek rulers in Bactria become independent of the Seleucid kings; the marker is Bactra, today Balkh.",
+      "zh": "约前 3 世纪中叶，巴克特里亚的希腊统治者脱离塞琉古诸王而独立；标记在巴克特拉，即今巴尔赫。"
+    },
+    "sources": [
+      "S5",
+      "S8"
+    ],
+    "at": [
+      66.9,
+      36.76
+    ],
+    "detail": {
+      "en": "The conventional date is approximate; coins and later accounts establish the kingdom better than its exact founding year.",
+      "zh": "惯用年代为近似值；钱币与后世记载对王国存在的证明，比确切建国年份更可靠。"
+    }
+  },
+  {
+    "id": "yuezhi-bactria",
+    "t": "-0130",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Yuezhi near Bactria",
+      "zh": "巴克特里亚附近的月氏"
+    },
+    "summary": {
+      "en": "By about 130 BCE, Chinese accounts place the Yuezhi north of the Oxus, exercising power over Bactria.",
+      "zh": "约前 130 年，中国文献把月氏记在阿姆河北岸，并已控制大夏。"
+    },
+    "sources": [
+      "S8",
+      "S9"
+    ],
+    "at": [
+      67.3,
+      37.3
+    ],
+    "detail": {
+      "en": "Regional locator near Termez, not a securely identified royal camp. Migration displaced Saka and other communities; the route is approximate.",
+      "zh": "以铁尔梅兹附近作地区参照，不是已确证的王庭位置。迁徙挤压了塞人等人群，路线为示意。"
+    }
+  },
+  {
+    "id": "kushan-kanishka",
+    "t": "0127",
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Kanishka and the Kushan realm",
+      "zh": "迦腻色伽与贵霜"
+    },
+    "summary": {
+      "en": "Kanishka’s era is commonly placed from 127 CE; the Kushan realm links Bactria with northern India.",
+      "zh": "迦腻色伽纪元通常从 127 年起算；贵霜连接巴克特里亚与北印度。"
+    },
+    "sources": [
+      "S8",
+      "S10",
+      "S12"
+    ],
+    "at": [
+      71.58,
+      34.02
+    ],
+    "detail": {
+      "en": "The marker is Purushapura, today Peshawar. The era’s start need not be the accession year, and the eastern territorial limit remains approximate.",
+      "zh": "标记在富楼沙，即今白沙瓦。纪元起年未必就是登基年，东部领土边缘仍属近似。"
+    }
+  },
+  {
+    "id": "site-samarkand-ca",
+    "t": "-0500",
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Samarkand / Maracanda",
+      "zh": "撒马尔罕／马拉坎达"
+    },
+    "summary": {
+      "en": "Location guide to the Zarafshan oasis city, called Maracanda in the accounts of Alexander.",
+      "zh": "泽拉夫尚河绿洲城市的地点参照，亚历山大记载称马拉坎达。"
+    },
+    "sources": [
+      "S5"
+    ],
+    "at": [
+      66.98,
+      39.66
+    ]
+  },
+  {
+    "id": "site-bukhara-ca",
+    "t": "-0500",
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Bukhara",
+      "zh": "布哈拉"
+    },
+    "summary": {
+      "en": "Location guide to the Bukhara oasis, later the Samanid capital; not a city-founding date.",
+      "zh": "布哈拉绿洲地点参照，后为萨曼首都；此日期不代表建城。"
+    },
+    "sources": [
+      "S22"
+    ],
+    "at": [
+      64.42,
+      39.77
+    ]
+  },
+  {
+    "id": "site-merv-ca",
+    "t": "-0500",
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Merv, near modern Mary",
+      "zh": "梅尔夫，今马雷附近"
+    },
+    "summary": {
+      "en": "Location guide to the Merv oasis on the Murgab; not a claim about its size in the opening frame.",
+      "zh": "穆尔加布河梅尔夫绿洲的地点参照，不表示开场年代的城市规模。"
+    },
+    "sources": [
+      "S2",
+      "S24"
+    ],
+    "at": [
+      62.19,
+      37.66
+    ]
+  },
+  {
+    "id": "site-kashgar-ca",
+    "t": "-0500",
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Kashgar",
+      "zh": "喀什"
+    },
+    "summary": {
+      "en": "Location guide to Kashgar at the western end of the Tarim oases; the date is an index anchor, not a foundation claim.",
+      "zh": "塔里木西端喀什的地点参照；日期只是索引锚点，不主张建城年代。"
+    },
+    "sources": [
+      "S9"
+    ],
+    "at": [
+      75.99,
+      39.47
+    ]
+  },
+  {
+    "id": "site-issyk-ca",
+    "t": "-0400",
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Issyk burial",
+      "zh": "伊塞克墓"
+    },
+    "summary": {
+      "en": "The Saka elite burial near Almaty associated with the Golden Man’s gold ornaments; the period and location are approximate.",
+      "zh": "阿拉木图附近萨卡贵族墓，与“金人”金饰有关；年代和定位为近似。"
+    },
+    "sources": [
+      "S6"
+    ],
+    "at": [
+      77.48,
+      43.25
+    ]
+  },
+  {
+    "id": "site-pazyryk-ca",
+    "t": "-0400",
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Pazyryk burials",
+      "zh": "巴泽雷克墓群"
+    },
+    "summary": {
+      "en": "Frozen tombs in the Altai preserved clothing, horse equipment and perishable materials.",
+      "zh": "阿尔泰的冰冻墓葬保存了衣物、马具与易腐材料。"
+    },
+    "sources": [
+      "S11"
+    ],
+    "at": [
+      88.06,
+      50.75
+    ]
+  },
+  {
+    "id": "hephthalite-rise-ca",
+    "t": "0450",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Hephthalite power in Tokharistan",
+      "zh": "吐火罗斯坦的嚈哒势力"
+    },
+    "summary": {
+      "en": "In the fifth century Hephthalite power spreads across Tokharistan and Sogdiana; Balkh is a regional locator, not a securely dated founding capital.",
+      "zh": "5 世纪，嚈哒势力扩及吐火罗斯坦与粟特；巴尔赫仅作地区参照，不冒充有确切建国日期的首都。"
+    },
+    "sources": [
+      "S14"
+    ],
+    "at": [
+      66.9,
+      36.76
+    ]
+  },
+  {
+    "id": "turkic-khaganate-552",
+    "t": "0552",
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Rise of the Turkic khaganate",
+      "zh": "突厥汗国兴起"
+    },
+    "summary": {
+      "en": "552: Bumin’s Ashina-led forces overthrow Rouran power and establish a khaganate.",
+      "zh": "552 年：土门领导的阿史那氏势力推翻柔然，建立汗国。"
+    },
+    "sources": [
+      "S14"
+    ],
+    "at": [
+      88,
+      47.5
+    ],
+    "detail": {
+      "en": "The point marks the broad Altai homeland, not a documented site of the founding ceremony.",
+      "zh": "点位标出阿尔泰腹地，不是文献确证的建国仪式现场。"
+    }
+  },
+  {
+    "id": "khaganate-split",
+    "t": "0583",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Eastern and western Turkic rulers",
+      "zh": "东西突厥统治者"
+    },
+    "summary": {
+      "en": "Late sixth century: eastern and western rulers contend within the Turkic ruling house; around 583 is a conventional marker for a gradual division.",
+      "zh": "6 世纪后期：突厥王族东西统治者竞争；约 583 年是渐进分裂过程的惯用标记。"
+    },
+    "sources": [
+      "S14",
+      "S34"
+    ],
+    "at": [
+      75.2,
+      42.8
+    ],
+    "detail": {
+      "en": "Suyab is a western regional locator. Scholarship also proposes 581 and later dates; the map’s 600 frame is schematic.",
+      "zh": "碎叶只作西部地区参照。学界另有 581 年或更晚年代说；600 年版图属示意。"
+    }
+  },
+  {
+    "id": "tang-western-turks",
+    "t": "0657",
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Tang defeat of the Western Turks",
+      "zh": "唐击败西突厥"
+    },
+    "summary": {
+      "en": "657: Tang armies capture Ashina Helu and end his independent Western Turkic power. The marker locates the Ili region, not a precisely identified battlefield.",
+      "zh": "657 年：唐军俘虏阿史那贺鲁，终结其独立的西突厥势力。标记在伊犁地区，不是已确证的战场点。"
+    },
+    "sources": [
+      "S14"
+    ],
+    "at": [
+      81.3,
+      43.9
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "qutayba-sogdiana",
+    "t": "0712",
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Qutayba takes Samarkand",
+      "zh": "屈底波攻取撒马尔罕"
+    },
+    "summary": {
+      "en": "712: Samarkand surrenders to Qutayba’s Umayyad army; a garrison and tribute secure the conquest.",
+      "zh": "712 年：撒马尔罕向屈底波的倭马亚军队投降，驻军与贡赋维持征服后的控制。"
+    },
+    "sources": [
+      "S16"
+    ],
+    "at": [
+      66.98,
+      39.66
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "paykent-706-ca",
+    "t": "0706",
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Paykent taken and its defenders killed",
+      "zh": "沛肯特陷落与守军被杀"
+    },
+    "summary": {
+      "en": "706: Qutayba’s army takes Paykent in the Bukhara oasis, killing defenders and destroying the town’s defences.",
+      "zh": "706 年：屈底波军队攻取布哈拉绿洲的沛肯特，杀死守军，摧毁防御。"
+    },
+    "sources": [
+      "S16"
+    ],
+    "at": [
+      64.0,
+      39.5
+    ],
+    "detail": {
+      "en": "UNESCO’s account describes the town taken twice and destroyed. No reliable civilian death total is given. The victims are remembered because urban conquest could destroy the community whose wealth armies sought.",
+      "zh": "教科文组织著作记述该城被攻取两次并遭摧毁，未给可信平民死亡总数。今天记住受害者，是因为征服可能毁掉军队所争夺财富的来源——城市社群。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "mount-mugh-722-ca",
+    "t": "0722",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Devashtich’s last refuge",
+      "zh": "迪瓦什蒂奇最后的避难地"
+    },
+    "summary": {
+      "en": "722: Panjikent’s ruler Devashtich is captured and executed after retreating to Mount Mugh. His archive preserves a local record of conquest.",
+      "zh": "722 年：片治肯特统治者迪瓦什蒂奇退往穆格山后被俘、处死，其文书保留了征服中的地方记录。"
+    },
+    "sources": [
+      "S19"
+    ],
+    "at": [
+      68.47,
+      39.45
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "tang-suyab-748-ca",
+    "t": "0748",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Tang forces take Suyab",
+      "zh": "唐军攻取碎叶"
+    },
+    "summary": {
+      "en": "748: Tang forces enter Semirechye and capture Suyab amid Türgesh internal conflict.",
+      "zh": "748 年：突骑施内争之际，唐军进入七河，攻取碎叶。"
+    },
+    "sources": [
+      "S14"
+    ],
+    "at": [
+      75.2,
+      42.8
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "talas-ca",
+    "t": "0751",
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Talas",
+      "zh": "怛罗斯之战"
+    },
+    "summary": {
+      "en": "751: Abbasid and Karluk forces defeat Gao Xianzhi’s Tang army near the Talas River.",
+      "zh": "751 年：阿拔斯与葛逻禄军队在怛罗斯河附近击败高仙芝的唐军。"
+    },
+    "sources": [
+      "S14",
+      "S17"
+    ],
+    "at": [
+      71.37,
+      42.9
+    ],
+    "detail": {
+      "en": "Taraz marks the river district, not a securely established battlefield. The battle checked Tang expansion; the rebellion from 755 and subsequent troop withdrawals were also decisive. No army-size estimates are used.",
+      "zh": "塔拉兹标出河流地区，并非确证战场。战斗阻住唐朝扩张，755 年起的叛乱与此后抽兵也很关键。不采用兵力估计。"
+    },
+    "sides": {
+      "attacker": "abbasid",
+      "defender": "tang"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "an-lushan-ca",
+    "t": "0755",
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "An Lushan rebellion",
+      "zh": "安史之乱"
+    },
+    "summary": {
+      "en": "755: rebellion begins in the Tang northeast, outside this map plate, drawing western troops east and changing the Central Asian balance.",
+      "zh": "755 年：叛乱在本图版以外的唐朝东北部爆发，西部兵力东调，改变中亚形势。"
+    },
+    "sources": [
+      "S14",
+      "S17",
+      "S20"
+    ],
+    "mapVisibility": "timeline-only",
+    "until": "0763",
+    "sensitive": true
+  },
+  {
+    "id": "orkhon-inscriptions-ca",
+    "t": "0732",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Orkhon inscriptions",
+      "zh": "鄂尔浑碑文"
+    },
+    "summary": {
+      "en": "732 and 735: the Kül Tigin and Bilge Khagan monuments record royal Turkic accounts of empire, dependence and renewal. The monuments stand east of this plate.",
+      "zh": "732、735 年：阙特勤碑与毗伽可汗碑写下王室对帝国、依附与再兴的突厥语叙述；碑址在本图版以东。"
+    },
+    "sources": [
+      "S18"
+    ],
+    "mapVisibility": "timeline-only",
+    "until": "0735"
+  },
+  {
+    "id": "uyghur-khaganate-ends",
+    "t": "0840",
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Uyghur empire falls; migration to oases",
+      "zh": "回鹘帝国崩溃，居民迁向绿洲"
+    },
+    "summary": {
+      "en": "840: Kyrgyz forces overthrow the Uyghur steppe empire. Groups later settle around Turfan and in Gansu; the marker is the destination Qocho, not the battle site.",
+      "zh": "840 年：黠戛斯击败回鹘草原帝国。部分人此后迁居吐鲁番附近与河西；点位在目的地高昌，不是战场。"
+    },
+    "sources": [
+      "S17",
+      "S21"
+    ],
+    "at": [
+      89.53,
+      42.85
+    ]
+  },
+  {
+    "id": "samanids-bukhara",
+    "t": "0874",
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Samanid government in Bukhara",
+      "zh": "萨曼治理布哈拉"
+    },
+    "summary": {
+      "en": "874: Ismail is sent to govern Bukhara; the city later becomes the Samanid capital and a centre of Persian literature and Arabic scholarship.",
+      "zh": "874 年：伊斯玛仪奉派治理布哈拉，该城后来成为萨曼首都、波斯文学与阿拉伯语学术中心。"
+    },
+    "sources": [
+      "S22"
+    ],
+    "at": [
+      64.42,
+      39.77
+    ]
+  },
+  {
+    "id": "karakhanids-bukhara-999",
+    "t": "0999",
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Karakhanids take Bukhara",
+      "zh": "喀喇汗取得布哈拉"
+    },
+    "summary": {
+      "en": "999: Nasr ibn Ali takes Bukhara; Samanid lands are divided between the Karakhanids in Transoxiana and Ghaznavids south of the Oxus.",
+      "zh": "999 年：纳斯尔·伊本·阿里取得布哈拉；萨曼领土分入河中的喀喇汗与阿姆河南面的伽色尼。"
+    },
+    "sources": [
+      "S22",
+      "S24"
+    ],
+    "at": [
+      64.42,
+      39.77
+    ]
+  },
+  {
+    "id": "dandanaqan",
+    "t": "1040",
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Dandanaqan",
+      "zh": "丹丹坎"
+    },
+    "summary": {
+      "en": "1040: Seljuk forces defeat the Ghaznavids near Merv and secure Khorasan. The point is an approximate location between Merv and Sarakhs.",
+      "zh": "1040 年：塞尔柱在梅尔夫附近击败伽色尼，取得呼罗珊；点位近似定位梅尔夫与撒拉赫斯之间。"
+    },
+    "sources": [
+      "S24"
+    ],
+    "at": [
+      61.3,
+      37.4
+    ],
+    "sides": {
+      "attacker": "seljuks",
+      "defender": "ghaznavids"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "qatwan",
+    "t": "1141",
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Qatwan",
+      "zh": "卡特万"
+    },
+    "summary": {
+      "en": "1141: Qara Khitai forces defeat Sultan Sanjar and his Karakhanid ally near Samarkand. The battlefield’s precise position is uncertain.",
+      "zh": "1141 年：西辽军在撒马尔罕附近击败桑贾尔及其喀喇汗盟友，战场确切位置不明。"
+    },
+    "sources": [
+      "S4",
+      "S26",
+      "S32"
+    ],
+    "at": [
+      66.9,
+      39.85
+    ],
+    "sides": {
+      "attacker": "qara-khitai",
+      "defender": "seljuks"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "khwarazm-peak",
+    "t": "1215",
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Khwarazm’s expanding empire",
+      "zh": "花剌子模扩张中的帝国"
+    },
+    "summary": {
+      "en": "By 1215 Khwarazm’s shahs rule across Transoxiana, Khorasan and much of Iran. Gurganj, today Kunya-Urgench, marks the dynasty’s homeland.",
+      "zh": "到 1215 年，花剌子模沙阿统治河中、呼罗珊与伊朗大片地区。玉龙杰赤（今库尼亚—乌尔根奇）标出王朝根基地。"
+    },
+    "sources": [
+      "S26",
+      "S27"
+    ],
+    "at": [
+      59.16,
+      42.32
+    ]
+  },
+  {
+    "id": "khwarazm-samarkand-1212-ca",
+    "t": "1212",
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Samarkand revolt and reprisals",
+      "zh": "撒马尔罕叛乱与报复"
+    },
+    "summary": {
+      "en": "Samarkand residents kill Khwarazmians in a revolt; Muhammad’s forces retake and sack the city, and kill Karakhanid family members.",
+      "zh": "撒马尔罕居民在叛乱中杀害花剌子模人；摩诃末的军队夺回并攻掠该城，杀害喀喇汗王族成员。"
+    },
+    "sources": [
+      "S27",
+      "S32"
+    ],
+    "at": [
+      66.98,
+      39.66
+    ],
+    "detail": {
+      "en": "No reliable combined toll is given in the sources read. These victims are remembered because conflict between dynasties could turn neighbours and residents into targets.",
+      "zh": "读到的来源没有可信合计死亡数。今天记住受害者，是因为王朝冲突也可能把邻人与城市居民变成目标。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "site-avicenna-ca",
+    "t": "0980",
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Ibn Sina’s Bukhara",
+      "zh": "伊本·西那求学的布哈拉"
+    },
+    "summary": {
+      "en": "Ibn Sina was born at Afshana nearby and studied in Bukhara; this city marker is not an exact birth-site location, and the traditional birth year is uncertain.",
+      "zh": "伊本·西那生于附近阿夫沙纳，在布哈拉求学。点位不是确切出生点，传统出生年份也有疑问。"
+    },
+    "sources": [
+      "S28"
+    ],
+    "at": [
+      64.42,
+      39.77
+    ]
+  },
+  {
+    "id": "site-biruni-ca",
+    "t": "0973",
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Al-Biruni’s Khwarazm",
+      "zh": "比鲁尼的花剌子模"
+    },
+    "summary": {
+      "en": "The scholar came from Kath in Khwarazm. The marker approximately locates the Kath/Beruni district.",
+      "zh": "学者来自花剌子模的卡特；标记近似定位卡特／比鲁尼地区。"
+    },
+    "sources": [
+      "S29"
+    ],
+    "at": [
+      60.74,
+      41.69
+    ]
+  },
+  {
+    "id": "site-kashgari-ca",
+    "t": "1074",
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Kashgar and Mahmud al-Kashgari",
+      "zh": "喀什与喀什噶里"
+    },
+    "summary": {
+      "en": "Kashgar locates the cultural world of the Compendium of the Languages of the Turks, compiled in the 1070s; the book was not necessarily written at this point.",
+      "zh": "喀什标出 1070 年代《突厥语大词典》的文化世界，不表示这本书必在此点写成。"
+    },
+    "sources": [
+      "S31"
+    ],
+    "at": [
+      75.99,
+      39.47
+    ]
+  },
+  {
+    "id": "tang-chach-750-ca",
+    "t": "0750",
+    "at": [
+      69.24,
+      41.3
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Tang violence at Chach",
+      "zh": "唐军在石国的暴力"
+    },
+    "summary": {
+      "en": "Gao Xianzhi’s campaign against Chach brings killing and enslavement; this is the Tashkent oasis, not a precisely located killing ground.",
+      "zh": "高仙芝征战石国，伴随杀戮与奴役；点位在塔什干绿洲，不是确证的杀戮现场。"
+    },
+    "detail": {
+      "en": "Yang’s study places this campaign within Tang practices of pillage and enslavement. No reliable toll is used. These victims are remembered because the same rules for writing conquest apply to Tang and caliphal armies.",
+      "zh": "杨劭允的研究把这场征战置于唐军劫掠与奴役的惯例中。本条不采用不可靠死亡数。今天记住受害者，是因为唐军与哈里发国军队的征服，都应以同一标准记录。"
+    },
+    "sources": [
+      "S33"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "military-slavery-ca",
+    "t": "0900",
+    "at": [
+      64.42,
+      39.77
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Military slavery under the Samanids",
+      "zh": "萨曼统治下的军奴"
+    },
+    "summary": {
+      "en": "The Samanid state recruits enslaved soldiers and profits from slave-trade corridors; some commanders later form ruling dynasties.",
+      "zh": "萨曼国家招募军奴，也从奴隶贸易通道获利；一些将领后来建立王朝。"
+    },
+    "sources": [
+      "S23"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "bukhara-ismailis-1044-ca",
+    "t": "1044",
+    "until": "1045",
+    "at": [
+      64.42,
+      39.77
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Killing of Ismaili supporters in Bukhara",
+      "zh": "布哈拉伊斯玛仪派支持者被杀"
+    },
+    "summary": {
+      "en": "The Karakhanid ruler Ibrahim ibn Nasr orders a killing of Ismaili sympathisers in Bukhara.",
+      "zh": "喀喇汗统治者伊卜拉欣·伊本·纳斯尔下令杀害布哈拉的伊斯玛仪派支持者。"
+    },
+    "detail": {
+      "en": "Bosworth reports the massacre from Ibn al-Athir; no reliable total is supplied. These victims are remembered because cities famous for learning could also be places of persecution.",
+      "zh": "博斯沃思据伊本·阿西尔记述此屠杀，未给可信总数。今天记住受害者，是因为以学术闻名的城市，也可能发生迫害。"
+    },
+    "sources": [
+      "S22"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "seljuks-khorasan-ca",
+    "t": "1035",
+    "at": [
+      60.23,
+      37.96
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Seljuk migration and warfare in Khorasan",
+      "zh": "塞尔柱迁徙与呼罗珊战事"
+    },
+    "summary": {
+      "en": "Seljuk-led groups cross into Khorasan, where their rise includes plundering and warfare before the victory at Dandanaqan. Nisa is a regional route locator.",
+      "zh": "塞尔柱领导的人群进入呼罗珊，其兴起伴随劫掠与战争，随后在丹丹坎获胜。尼萨为地区路线参照。"
+    },
+    "sources": [
+      "S24",
+      "S32"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "otrar-ca",
+    "t": "1218",
+    "at": [
+      68.3,
+      42.85
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Merchants killed at Otrar",
+      "zh": "讹答剌商人被杀"
+    },
+    "summary": {
+      "en": "The governor’s killing of merchants and the subsequent dispute preceded the Mongol campaign.",
+      "zh": "守将杀害商人，随后发生的交涉成为蒙古出征的前因。"
+    },
+    "sources": [
+      "S200"
+    ],
+    "detail": {
+      "en": "The governor’s killing of merchants and the subsequent dispute preceded the Mongol campaign.",
+      "zh": "守将杀害商人，随后发生的交涉成为蒙古出征的前因。"
+    }
+  },
+  {
+    "id": "mongol-bukhara-ca",
+    "t": "1220",
+    "at": [
+      64.42,
+      39.77
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Bukhara sacked",
+      "zh": "布哈拉遭劫掠"
+    },
+    "summary": {
+      "en": "Mongol forces took the city, killed inhabitants and divided captives for forced service.",
+      "zh": "蒙古军队夺城，杀害居民，把俘虏分派服役。"
+    },
+    "sources": [
+      "S200"
+    ],
+    "detail": {
+      "en": "Mongol forces took the city, killed inhabitants and divided captives for forced service.",
+      "zh": "蒙古军队夺城，杀害居民，把俘虏分派服役。"
+    }
+  },
+  {
+    "id": "mongol-samarkand-ca",
+    "t": "1220",
+    "at": [
+      66.98,
+      39.65
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Samarkand falls",
+      "zh": "撒马尔罕陷落"
+    },
+    "summary": {
+      "en": "After the city surrendered, Mongol troops killed groups of defenders and deported artisans.",
+      "zh": "城市投降后，蒙古军队杀害部分守军并强迁工匠。"
+    },
+    "sources": [
+      "S200"
+    ],
+    "detail": {
+      "en": "After the city surrendered, Mongol troops killed groups of defenders and deported artisans.",
+      "zh": "城市投降后，蒙古军队杀害部分守军并强迁工匠。"
+    }
+  },
+  {
+    "id": "urgench-1221",
+    "t": "1221",
+    "at": [
+      59.08,
+      42.32
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Gurganj destroyed",
+      "zh": "玉龙杰赤被毁"
+    },
+    "summary": {
+      "en": "Mongol armies destroyed Gurganj, near today’s Kunya-Urgench; its population suffered massacre and enslavement.",
+      "zh": "蒙古军队毁坏玉龙杰赤，即今天库尼亚—乌尔根奇附近的古城，居民遭到杀害和奴役。"
+    },
+    "sources": [
+      "S200"
+    ],
+    "detail": {
+      "en": "Mongol armies destroyed Gurganj, near today’s Kunya-Urgench; its population suffered massacre and enslavement.",
+      "zh": "蒙古军队毁坏玉龙杰赤，即今天库尼亚—乌尔根奇附近的古城，居民遭到杀害和奴役。"
+    }
+  },
+  {
+    "id": "merv-ca",
+    "t": "1221",
+    "at": [
+      62.19,
+      37.66
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Massacre at Merv",
+      "zh": "梅尔夫屠杀"
+    },
+    "summary": {
+      "en": "After surrender, inhabitants were taken outside Merv and killed; the chronicles’ enormous totals cannot be read as a census.",
+      "zh": "投降后居民被赶到梅尔夫城外杀害；编年史中的巨大数字不能当成人口统计。"
+    },
+    "sources": [
+      "S200",
+      "S201"
+    ],
+    "detail": {
+      "en": "After surrender, inhabitants were taken outside Merv and killed; the chronicles’ enormous totals cannot be read as a census.",
+      "zh": "投降后居民被赶到梅尔夫城外杀害；编年史中的巨大数字不能当成人口统计。"
+    }
+  },
+  {
+    "id": "nishapur-ca",
+    "t": "1221-04",
+    "at": [
+      58.82,
+      36.21
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Nishapur destroyed",
+      "zh": "尼沙普尔被毁"
+    },
+    "summary": {
+      "en": "Mass killing and forced removal of skilled workers followed the Mongol capture.",
+      "zh": "蒙古军队夺城后实施杀戮，强行带走技术工人。"
+    },
+    "sources": [
+      "S200",
+      "S201"
+    ],
+    "detail": {
+      "en": "Mass killing and forced removal of skilled workers followed the Mongol capture.",
+      "zh": "蒙古军队夺城后实施杀戮，强行带走技术工人。"
+    }
+  },
+  {
+    "id": "chagatai-division-ca",
+    "t": "1300",
+    "at": [
+      76.9,
+      43.92
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Chagatai realm",
+      "zh": "察合台领地"
+    },
+    "summary": {
+      "en": "Transoxiana, Semirechye and much of the Tarim region belonged to the Chagatai sphere; the frame shows the successor khanates.",
+      "zh": "河中、七河及塔里木盆地大部属察合台势力范围；本帧显示蒙古诸后继汗国。"
+    },
+    "sources": [
+      "S202"
+    ],
+    "detail": {
+      "en": "Transoxiana, Semirechye and much of the Tarim region belonged to the Chagatai sphere; the frame shows the successor khanates.",
+      "zh": "河中、七河及塔里木盆地大部属察合台势力范围；本帧显示蒙古诸后继汗国。"
+    }
+  },
+  {
+    "id": "timur-samarkand",
+    "t": "1370",
+    "at": [
+      66.98,
+      39.65
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Timur takes power",
+      "zh": "帖木儿掌权"
+    },
+    "summary": {
+      "en": "After defeating Amir Husayn at Balkh, Timur ruled from Samarkand without claiming Chinggisid descent.",
+      "zh": "在巴尔赫击败侯赛因后，帖木儿以撒马尔罕为都，自身不属于成吉思汗后裔。"
+    },
+    "sources": [
+      "S202",
+      "S204"
+    ],
+    "detail": {
+      "en": "After defeating Amir Husayn at Balkh, Timur ruled from Samarkand without claiming Chinggisid descent.",
+      "zh": "在巴尔赫击败侯赛因后，帖木儿以撒马尔罕为都，自身不属于成吉思汗后裔。"
+    }
+  },
+  {
+    "id": "timur-isfahan-ca",
+    "t": "1387",
+    "at": [
+      51.68,
+      32.65
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Timur’s massacre at Isfahan",
+      "zh": "帖木儿在伊斯法罕的屠杀"
+    },
+    "summary": {
+      "en": "After residents killed tax collectors, Timur ordered reprisals against the city; chronicles report 70,000 deaths, not a verified count.",
+      "zh": "居民杀死征税者后，帖木儿下令报复全城；编年史称死者 7 万，并非核实人数。"
+    },
+    "sources": [
+      "S205"
+    ],
+    "detail": {
+      "en": "After residents killed tax collectors, Timur ordered reprisals against the city; chronicles report 70,000 deaths, not a verified count.",
+      "zh": "居民杀死征税者后，帖木儿下令报复全城；编年史称死者 7 万，并非核实人数。"
+    }
+  },
+  {
+    "id": "timur-delhi-ca",
+    "t": "1398-12",
+    "at": [
+      77.23,
+      28.66
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Delhi sacked by Timur",
+      "zh": "帖木儿劫掠德里"
+    },
+    "summary": {
+      "en": "Prisoners were killed before battle, and Delhi was sacked after it fell; artisans were taken away.",
+      "zh": "战前俘虏被杀，德里陷落后遭劫掠，工匠被强行带走。"
+    },
+    "sources": [
+      "S206",
+      "S239"
+    ],
+    "detail": {
+      "en": "Prisoners were killed before battle, and Delhi was sacked after it fell; artisans were taken away.",
+      "zh": "战前俘虏被杀，德里陷落后遭劫掠，工匠被强行带走。"
+    }
+  },
+  {
+    "id": "timur-baghdad-ca",
+    "t": "1401",
+    "at": [
+      44.37,
+      33.34
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Timur’s massacre at Baghdad",
+      "zh": "帖木儿在巴格达的屠杀"
+    },
+    "summary": {
+      "en": "After taking Baghdad, Timur ordered mass killing; medieval numerical claims remain uncertain.",
+      "zh": "攻占巴格达后，帖木儿下令大规模杀戮；中世纪记载的数字不能确定。"
+    },
+    "sources": [
+      "S244"
+    ],
+    "detail": {
+      "en": "After taking Baghdad, Timur ordered mass killing; medieval numerical claims remain uncertain.",
+      "zh": "攻占巴格达后，帖木儿下令大规模杀戮；中世纪记载的数字不能确定。"
+    }
+  },
+  {
+    "id": "timur-ankara-ca",
+    "t": "1402-07-28",
+    "at": [
+      32.85,
+      40.1
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ottoman defeat at Ankara",
+      "zh": "奥斯曼军队在安卡拉战败"
+    },
+    "summary": {
+      "en": "Timur defeated Bayezid I and captured the Ottoman ruler; this was a raid far beyond his Central Asian base.",
+      "zh": "帖木儿击败并俘虏奥斯曼君主巴耶济德一世，远征已远离中亚根据地。"
+    },
+    "sources": [
+      "S206"
+    ],
+    "detail": {
+      "en": "Timur defeated Bayezid I and captured the Ottoman ruler; this was a raid far beyond his Central Asian base.",
+      "zh": "帖木儿击败并俘虏奥斯曼君主巴耶济德一世，远征已远离中亚根据地。"
+    }
+  },
+  {
+    "id": "timur-dies-otrar",
+    "t": "1405",
+    "at": [
+      68.3,
+      42.85
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Timur dies at Otrar",
+      "zh": "帖木儿死于讹答剌"
+    },
+    "summary": {
+      "en": "Timur died while preparing a campaign against Ming China; succession disputes followed.",
+      "zh": "帖木儿出征明朝途中病死，继承者随后发生争夺。"
+    },
+    "sources": [
+      "S203",
+      "S204"
+    ],
+    "detail": {
+      "en": "Timur died while preparing a campaign against Ming China; succession disputes followed.",
+      "zh": "帖木儿出征明朝途中病死，继承者随后发生争夺。"
+    }
+  },
+  {
+    "id": "ulugh-beg-observatory",
+    "t": "1420",
+    "at": [
+      67.01,
+      39.67
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Ulugh Beg’s observatory",
+      "zh": "兀鲁伯天文台"
+    },
+    "summary": {
+      "en": "In the 1420s Ulugh Beg supported an observatory and a community of astronomers at Samarkand. The marker represents the decade; sources differ on the foundation year.",
+      "zh": "1420 年代，兀鲁伯在撒马尔罕支持天文台及天文学者群体。标记代表该十年；不同来源所记创建年份不一。"
+    },
+    "sources": [
+      "S246"
+    ],
+    "detail": {
+      "en": "In the 1420s Ulugh Beg supported an observatory and a community of astronomers at Samarkand. The marker represents the decade; sources differ on the foundation year.",
+      "zh": "1420 年代，兀鲁伯在撒马尔罕支持天文台及天文学者群体。标记代表该十年；不同来源所记创建年份不一。"
+    }
+  },
+  {
+    "id": "kazakh-foundation-ca",
+    "t": "1465",
+    "at": [
+      73.35,
+      43.55
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Formation of the Kazakh khanate",
+      "zh": "哈萨克汗国的形成"
+    },
+    "summary": {
+      "en": "Kerei and Janibek broke with Abu’l-Khayr’s Uzbek confederation; about 1465–1466 is the conventional foundation date, not a surviving founding charter.",
+      "zh": "克烈、贾尼别克脱离阿布尔海尔的乌兹别克联盟；约 1465—1466 年是通行建国日期，并无传世建国文书。"
+    },
+    "sources": [
+      "S223"
+    ],
+    "detail": {
+      "en": "Kerei and Janibek broke with Abu’l-Khayr’s Uzbek confederation; about 1465–1466 is the conventional foundation date, not a surviving founding charter.",
+      "zh": "克烈、贾尼别克脱离阿布尔海尔的乌兹别克联盟；约 1465—1466 年是通行建国日期，并无传世建国文书。"
+    }
+  },
+  {
+    "id": "shaybani-1507",
+    "t": "1507",
+    "at": [
+      62.2,
+      34.35
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Shaybani takes Herat",
+      "zh": "昔班尼夺取赫拉特"
+    },
+    "summary": {
+      "en": "After taking Samarkand, Muhammad Shaybani captured Herat, displacing the Timurid court.",
+      "zh": "穆罕默德·昔班尼继撒马尔罕后夺取赫拉特，取代帖木儿宫廷。"
+    },
+    "sources": [
+      "S207",
+      "S236"
+    ],
+    "detail": {
+      "en": "After taking Samarkand, Muhammad Shaybani captured Herat, displacing the Timurid court.",
+      "zh": "穆罕默德·昔班尼继撒马尔罕后夺取赫拉特，取代帖木儿宫廷。"
+    }
+  },
+  {
+    "id": "babur-kabul",
+    "t": "1504-10",
+    "at": [
+      69.17,
+      34.52
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Babur takes Kabul",
+      "zh": "巴布尔夺取喀布尔"
+    },
+    "summary": {
+      "en": "The Timurid prince established a base south of the Hindu Kush, before his later conquest in India.",
+      "zh": "帖木儿后裔巴布尔在兴都库什以南建立根据地，后来才进入印度征服。"
+    },
+    "sources": [
+      "S208"
+    ],
+    "detail": {
+      "en": "The Timurid prince established a base south of the Hindu Kush, before his later conquest in India.",
+      "zh": "帖木儿后裔巴布尔在兴都库什以南建立根据地，后来才进入印度征服。"
+    }
+  },
+  {
+    "id": "bukhara-slavery-ca",
+    "t": "1600",
+    "at": [
+      64.42,
+      39.77
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Bukhara’s trade and enslaved people",
+      "zh": "布哈拉的贸易与被奴役者"
+    },
+    "summary": {
+      "en": "Caravans exchanged textiles and livestock, and trafficked people captured in raids. The marker represents a city-wide trade, not a precisely located market stall.",
+      "zh": "商队交换纺织品、牲畜，也贩卖袭击中掳来的人。标记代表全城交易，并非某个确定摊位。"
+    },
+    "sources": [
+      "S207",
+      "S209"
+    ],
+    "detail": {
+      "en": "Caravans exchanged textiles and livestock, and trafficked people captured in raids. The marker represents a city-wide trade, not a precisely located market stall.",
+      "zh": "商队交换纺织品、牲畜，也贩卖袭击中掳来的人。标记代表全城交易，并非某个确定摊位。"
+    }
+  },
+  {
+    "id": "khiva-slavery-ca",
+    "t": "1600",
+    "at": [
+      60.36,
+      41.38
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Slave markets of Khiva",
+      "zh": "希瓦的奴隶市场"
+    },
+    "summary": {
+      "en": "Persians, Russians and Kalmyks appear among the enslaved; capture and sale linked the oasis to distant frontiers.",
+      "zh": "被奴役者包括波斯人、俄罗斯人和卡尔梅克人，掳掠与贩卖把绿洲同遥远边疆连在一起。"
+    },
+    "sources": [
+      "S209"
+    ],
+    "detail": {
+      "en": "Persians, Russians and Kalmyks appear among the enslaved; capture and sale linked the oasis to distant frontiers.",
+      "zh": "被奴役者包括波斯人、俄罗斯人和卡尔梅克人，掳掠与贩卖把绿洲同遥远边疆连在一起。"
+    }
+  },
+  {
+    "id": "dzungar-1635-ca",
+    "t": "1635",
+    "at": [
+      81.3,
+      43.95
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Dzungar state",
+      "zh": "准噶尔政权"
+    },
+    "summary": {
+      "en": "An Oirat Mongol state grew in Dzungaria during the 1630s and later imposed tribute on Tarim oasis rulers. The 1635 marker represents a disputed process of consolidation, not an agreed single founding day.",
+      "zh": "1630 年代，卫拉特蒙古人在准噶尔建立政权，后来使塔里木绿洲统治者纳贡。1635 年标记代表存在争议的整合过程，不表示公认的单一建国日。"
+    },
+    "sources": [
+      "S210"
+    ],
+    "detail": {
+      "en": "An Oirat Mongol state grew in Dzungaria during the 1630s and later imposed tribute on Tarim oasis rulers. The 1635 marker represents a disputed process of consolidation, not an agreed single founding day.",
+      "zh": "1630 年代，卫拉特蒙古人在准噶尔建立政权，后来使塔里木绿洲统治者纳贡。1635 年标记代表存在争议的整合过程，不表示公认的单一建国日。"
+    }
+  },
+  {
+    "id": "aqtaban-1723",
+    "t": "1723",
+    "at": [
+      69.6,
+      42.32
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Dzungar attacks and Kazakh flight",
+      "zh": "准噶尔进攻与哈萨克逃亡"
+    },
+    "summary": {
+      "en": "Dzungar attacks displaced Kazakh communities; memory calls this Aqtaban Shubyryndy, the Barefooted Flight. No reliable total is supplied here.",
+      "zh": "准噶尔进攻迫使哈萨克社群离散，后人称为“赤脚逃难”；此处不作无可靠依据的总数估计。"
+    },
+    "sources": [
+      "S240",
+      "S210"
+    ],
+    "detail": {
+      "en": "Dzungar attacks displaced Kazakh communities; memory calls this Aqtaban Shubyryndy, the Barefooted Flight. No reliable total is supplied here.",
+      "zh": "准噶尔进攻迫使哈萨克社群离散，后人称为“赤脚逃难”；此处不作无可靠依据的总数估计。"
+    }
+  },
+  {
+    "id": "junior-zhuz-1731-ca",
+    "t": "1731",
+    "at": [
+      61.0,
+      49.0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Junior Zhuz allegiance to Russia",
+      "zh": "小玉兹向俄国称臣"
+    },
+    "summary": {
+      "en": "Abu’l-Khayr sought Russian backing; the oath did not give Russia immediate control over all Kazakh pastures. The point represents the steppe relationship, not a precise ceremony site.",
+      "zh": "阿布尔海尔寻求俄国支持；誓约并未使俄国立即控制全部哈萨克牧场。点位代表草原政治关系，并非确切仪式地点。"
+    },
+    "sources": [
+      "S209"
+    ],
+    "detail": {
+      "en": "Abu’l-Khayr sought Russian backing; the oath did not give Russia immediate control over all Kazakh pastures. The point represents the steppe relationship, not a precise ceremony site.",
+      "zh": "阿布尔海尔寻求俄国支持；誓约并未使俄国立即控制全部哈萨克牧场。点位代表草原政治关系，并非确切仪式地点。"
+    }
+  },
+  {
+    "id": "durrani-1747",
+    "t": "1747",
+    "at": [
+      65.74,
+      31.62
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ahmad Shah at Kandahar",
+      "zh": "艾哈迈德沙在坎大哈掌权"
+    },
+    "summary": {
+      "en": "An assembly chose Ahmad Shah, beginning the Durrani state whose centre lay in today’s Afghanistan.",
+      "zh": "集会推选艾哈迈德沙，由此建立以今天阿富汗为中心的杜兰尼政权。"
+    },
+    "sources": [
+      "S213"
+    ],
+    "detail": {
+      "en": "An assembly chose Ahmad Shah, beginning the Durrani state whose centre lay in today’s Afghanistan.",
+      "zh": "集会推选艾哈迈德沙，由此建立以今天阿富汗为中心的杜兰尼政权。"
+    }
+  },
+  {
+    "id": "durrani-delhi-1757-ca",
+    "t": "1757",
+    "at": [
+      77.23,
+      28.66
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Durrani forces sack Delhi",
+      "zh": "杜兰尼军队劫掠德里"
+    },
+    "summary": {
+      "en": "Ahmad Shah’s Indian campaigns brought plunder and civilian suffering in Delhi and Punjab; his later victory at Panipat did not create a permanently administered Indian empire.",
+      "zh": "艾哈迈德沙在印度的远征带来德里、旁遮普的劫掠与平民苦难；后来帕尼帕特的胜利没有建成长期直接管理的印度帝国。"
+    },
+    "sources": [
+      "S237",
+      "S243"
+    ],
+    "detail": {
+      "en": "Ahmad Shah’s Indian campaigns brought plunder and civilian suffering in Delhi and Punjab; his later victory at Panipat did not create a permanently administered Indian empire.",
+      "zh": "艾哈迈德沙在印度的远征带来德里、旁遮普的劫掠与平民苦难；后来帕尼帕特的胜利没有建成长期直接管理的印度帝国。"
+    }
+  },
+  {
+    "id": "qing-dzungaria",
+    "t": "1755",
+    "at": [
+      81.3,
+      43.95
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Qing conquest of Dzungaria",
+      "zh": "清朝征服准噶尔"
+    },
+    "summary": {
+      "en": "The 1755 intervention became renewed war after Amursana’s revolt; extermination orders, smallpox, flight and enslavement destroyed the Dzungar population.",
+      "zh": "1755 年出兵后，阿睦尔撒纳反叛引发再度战争；杀戮命令、天花、逃亡与奴役使准噶尔社会遭到毁灭。"
+    },
+    "sources": [
+      "S210",
+      "S211"
+    ],
+    "until": "1759",
+    "detail": {
+      "en": "The 1755 intervention became renewed war after Amursana’s revolt; extermination orders, smallpox, flight and enslavement destroyed the Dzungar population.",
+      "zh": "1755 年出兵后，阿睦尔撒纳反叛引发再度战争；杀戮命令、天花、逃亡与奴役使准噶尔社会遭到毁灭。"
+    }
+  },
+  {
+    "id": "kalmyk-exodus",
+    "t": "1771",
+    "at": [
+      80.8,
+      44.3
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "title": {
+      "en": "Torghut migration reaches Ili",
+      "zh": "土尔扈特迁徙抵达伊犁"
+    },
+    "summary": {
+      "en": "Migrants left the Volga under Russian pressure; raids, hunger and disease killed many before the survivors received Qing relief and assigned lands.",
+      "zh": "迁徙者因俄国压力离开伏尔加河，沿途袭击、饥饿、疾病造成大量死亡；生还者得到清廷救济，随后被指定安置。"
+    },
+    "sources": [
+      "S212"
+    ],
+    "detail": {
+      "en": "Migrants left the Volga under Russian pressure; raids, hunger and disease killed many before the survivors received Qing relief and assigned lands.",
+      "zh": "迁徙者因俄国压力离开伏尔加河，沿途袭击、饥饿、疾病造成大量死亡；生还者得到清廷救济，随后被指定安置。"
+    }
+  },
+  {
+    "id": "khan-office-abolished-ca",
+    "t": "1822",
+    "at": [
+      69.0,
+      49.0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Khanly authority dismantled",
+      "zh": "汗位制度被取消"
+    },
+    "summary": {
+      "en": "Russian administrative reforms dismantled Kazakh khanly authority during the nineteenth century, replacing personal allegiances with territorial administration.",
+      "zh": "俄国在十九世纪以行政改革取消哈萨克汗位，以地域管辖取代君主间称臣关系。"
+    },
+    "sources": [
+      "S224"
+    ],
+    "detail": {
+      "en": "Russian administrative reforms dismantled Kazakh khanly authority during the nineteenth century, replacing personal allegiances with territorial administration.",
+      "zh": "俄国在十九世纪以行政改革取消哈萨克汗位，以地域管辖取代君主间称臣关系。"
+    }
+  },
+  {
+    "id": "kenesary",
+    "t": "1837",
+    "at": [
+      69.5,
+      49.0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kenesary’s resistance",
+      "zh": "克涅萨尔的抵抗"
+    },
+    "summary": {
+      "en": "Kenesary Kasymov resisted Russian advance and Kokand’s power; his movement ended with his death in 1847.",
+      "zh": "克涅萨尔·卡瑟莫夫反抗俄国南进与浩罕势力，1847 年他死去，运动结束。"
+    },
+    "sources": [
+      "S224"
+    ],
+    "until": "1847",
+    "detail": {
+      "en": "Kenesary Kasymov resisted Russian advance and Kokand’s power; his movement ended with his death in 1847.",
+      "zh": "克涅萨尔·卡瑟莫夫反抗俄国南进与浩罕势力，1847 年他死去，运动结束。"
+    }
+  },
+  {
+    "id": "first-anglo-afghan",
+    "t": "1839",
+    "at": [
+      69.17,
+      34.52
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "First Anglo-Afghan War",
+      "zh": "第一次英国—阿富汗战争"
+    },
+    "summary": {
+      "en": "British and Indian troops replaced Dost Mohammad with Shah Shuja; an occupation and Afghan revolt followed.",
+      "zh": "英印军队以沙舒贾取代多斯特·穆罕默德，随之而来的是占领与阿富汗起义。"
+    },
+    "sources": [
+      "S215"
+    ],
+    "until": "1842",
+    "detail": {
+      "en": "British and Indian troops replaced Dost Mohammad with Shah Shuja; an occupation and Afghan revolt followed.",
+      "zh": "英印军队以沙舒贾取代多斯特·穆罕默德，随之而来的是占领与阿富汗起义。"
+    }
+  },
+  {
+    "id": "kabul-retreat-1842-ca",
+    "t": "1842-01-06",
+    "at": [
+      69.37,
+      34.43
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "title": {
+      "en": "Retreat from Kabul",
+      "zh": "从喀布尔撤退"
+    },
+    "summary": {
+      "en": "Soldiers and camp followers retreated towards Jalalabad; attacks, exposure and hunger destroyed the column, while captives and some other survivors lived.",
+      "zh": "军人与随营人员向贾拉拉巴德撤退，袭击、严寒、饥饿摧毁队伍；仍有俘虏及其他生还者。"
+    },
+    "sources": [
+      "S215",
+      "S241"
+    ],
+    "until": "1842-01-13",
+    "detail": {
+      "en": "Soldiers and camp followers retreated towards Jalalabad; attacks, exposure and hunger destroyed the column, while captives and some other survivors lived.",
+      "zh": "军人与随营人员向贾拉拉巴德撤退，袭击、严寒、饥饿摧毁队伍；仍有俘虏及其他生还者。"
+    }
+  },
+  {
+    "id": "istalif-1842-ca",
+    "t": "1842-09",
+    "at": [
+      69.1,
+      34.83
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "British reprisals at Istalif",
+      "zh": "英军在伊斯塔利夫的报复"
+    },
+    "summary": {
+      "en": "Returning British forces sacked Istalif; punishment fell on civilians as well as combatants.",
+      "zh": "返回的英军劫掠伊斯塔利夫，报复同时落到平民与战斗人员身上。"
+    },
+    "sources": [
+      "S225"
+    ],
+    "detail": {
+      "en": "Returning British forces sacked Istalif; punishment fell on civilians as well as combatants.",
+      "zh": "返回的英军劫掠伊斯塔利夫，报复同时落到平民与战斗人员身上。"
+    }
+  },
+  {
+    "id": "kabul-bazaar-1842-ca",
+    "t": "1842-10",
+    "at": [
+      69.17,
+      34.52
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Kabul bazaar destroyed",
+      "zh": "喀布尔市场被毁"
+    },
+    "summary": {
+      "en": "British forces demolished the bazaar before withdrawing; destruction of livelihoods formed part of retaliation.",
+      "zh": "英军撤出前拆毁市场，破坏生计成为报复的一部分。"
+    },
+    "sources": [
+      "S215"
+    ],
+    "detail": {
+      "en": "British forces demolished the bazaar before withdrawing; destruction of livelihoods formed part of retaliation.",
+      "zh": "英军撤出前拆毁市场，破坏生计成为报复的一部分。"
+    }
+  },
+  {
+    "id": "aq-masjid-1853-ca",
+    "t": "1853",
+    "at": [
+      65.51,
+      44.85
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Aq Masjid captured",
+      "zh": "阿克梅切季被夺取"
+    },
+    "summary": {
+      "en": "Russia captured Kokand’s fortress, renamed it Fort Perovsky; the city is now Kyzylorda.",
+      "zh": "俄军夺取浩罕堡垒，改名彼罗夫斯克堡，即今天克孜勒奥尔达。"
+    },
+    "sources": [
+      "S209"
+    ],
+    "detail": {
+      "en": "Russia captured Kokand’s fortress, renamed it Fort Perovsky; the city is now Kyzylorda.",
+      "zh": "俄军夺取浩罕堡垒，改名彼罗夫斯克堡，即今天克孜勒奥尔达。"
+    }
+  },
+  {
+    "id": "tashkent-1865",
+    "t": "1865-06",
+    "at": [
+      69.24,
+      41.31
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Russia takes Tashkent",
+      "zh": "俄军夺取塔什干"
+    },
+    "summary": {
+      "en": "Chernyaev’s troops took Tashkent from Kokand; merchants’ interests and armed resistance both shaped the outcome.",
+      "zh": "切尔尼亚耶夫部夺取浩罕的塔什干，商人利益与武装抵抗都影响局势。"
+    },
+    "sources": [
+      "S209"
+    ],
+    "detail": {
+      "en": "Chernyaev’s troops took Tashkent from Kokand; merchants’ interests and armed resistance both shaped the outcome.",
+      "zh": "切尔尼亚耶夫部夺取浩罕的塔什干，商人利益与武装抵抗都影响局势。"
+    }
+  },
+  {
+    "id": "turkestan-1867-ca",
+    "t": "1867-07",
+    "at": [
+      69.24,
+      41.31
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Russian Turkestan established",
+      "zh": "俄属突厥斯坦设立"
+    },
+    "summary": {
+      "en": "Tashkent became the centre of a military governorate-general.",
+      "zh": "塔什干成为军事总督区的中心。"
+    },
+    "sources": [
+      "S209"
+    ],
+    "detail": {
+      "en": "Tashkent became the centre of a military governorate-general.",
+      "zh": "塔什干成为军事总督区的中心。"
+    }
+  },
+  {
+    "id": "bukhara-1868",
+    "t": "1868",
+    "at": [
+      66.98,
+      39.65
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bukhara loses autonomy",
+      "zh": "布哈拉失去自主"
+    },
+    "summary": {
+      "en": "After defeats near Samarkand, the emir accepted Russian terms; the resulting dependency is commonly called a protectorate, though the treaty lacked that formal clause.",
+      "zh": "撒马尔罕附近战败后，埃米尔接受俄国条件；形成通常称为“保护国”的依附关系，但条约未写正式保护国条款。"
+    },
+    "sources": [
+      "S209"
+    ],
+    "detail": {
+      "en": "After defeats near Samarkand, the emir accepted Russian terms; the resulting dependency is commonly called a protectorate, though the treaty lacked that formal clause.",
+      "zh": "撒马尔罕附近战败后，埃米尔接受俄国条件；形成通常称为“保护国”的依附关系，但条约未写正式保护国条款。"
+    }
+  },
+  {
+    "id": "khiva-1873",
+    "t": "1873-06-10",
+    "at": [
+      60.36,
+      41.38
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Russia occupies Khiva",
+      "zh": "俄军占领希瓦"
+    },
+    "summary": {
+      "en": "Converging columns took Khiva; the subsequent treaty removed its independent foreign policy while leaving the khan in office.",
+      "zh": "各路俄军会合占领希瓦，后来的条约取消其独立外交，汗仍保留职位。"
+    },
+    "sources": [
+      "S209",
+      "S226"
+    ],
+    "detail": {
+      "en": "Converging columns took Khiva; the subsequent treaty removed its independent foreign policy while leaving the khan in office.",
+      "zh": "各路俄军会合占领希瓦，后来的条约取消其独立外交，汗仍保留职位。"
+    }
+  },
+  {
+    "id": "yomut-1873-ca",
+    "t": "1873-07",
+    "at": [
+      59.7,
+      41.6
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Punitive attack on Yomut Turkmen",
+      "zh": "对约穆特土库曼人的惩罚性进攻"
+    },
+    "summary": {
+      "en": "Kaufman sent forces against Yomut communities; civilians were killed and settlements destroyed after the fall of Khiva.",
+      "zh": "希瓦陷落后，考夫曼派兵进攻约穆特社群，杀害平民并毁坏聚落。"
+    },
+    "sources": [
+      "S209",
+      "S226"
+    ],
+    "detail": {
+      "en": "Kaufman sent forces against Yomut communities; civilians were killed and settlements destroyed after the fall of Khiva.",
+      "zh": "希瓦陷落后，考夫曼派兵进攻约穆特社群，杀害平民并毁坏聚落。"
+    }
+  },
+  {
+    "id": "kokand-1876",
+    "t": "1876",
+    "at": [
+      70.94,
+      40.53
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kokand annexed",
+      "zh": "浩罕被吞并"
+    },
+    "summary": {
+      "en": "Russia suppressed the revolt against Khudayar and Russian influence, then abolished the khanate and made Fergana an oblast.",
+      "zh": "俄国镇压反抗胡达雅尔及俄国势力的起义，取消汗国，设费尔干纳州。"
+    },
+    "sources": [
+      "S209"
+    ],
+    "detail": {
+      "en": "Russia suppressed the revolt against Khudayar and Russian influence, then abolished the khanate and made Fergana an oblast.",
+      "zh": "俄国镇压反抗胡达雅尔及俄国势力的起义，取消汗国，设费尔干纳州。"
+    }
+  },
+  {
+    "id": "geok-tepe",
+    "t": "1881-01-24",
+    "at": [
+      57.97,
+      38.16
+    ],
+    "kind": "battle",
+    "importance": 2,
+    "title": {
+      "en": "Storming of Gök-Tepe",
+      "zh": "攻陷盖奥克泰佩"
+    },
+    "summary": {
+      "en": "Skobelev’s army breached the Teke fortress after a siege; a separate marker records the killing of fugitives.",
+      "zh": "斯科别列夫部围城后攻破帖克堡垒，另以标记记逃亡者被杀。"
+    },
+    "sources": [
+      "S209",
+      "S238"
+    ],
+    "sides": {
+      "attacker": "russian-empire",
+      "defender": "turkmen-tribes"
+    },
+    "result": "attacker",
+    "detail": {
+      "en": "Skobelev’s army breached the Teke fortress after a siege; a separate marker records the killing of fugitives.",
+      "zh": "斯科别列夫部围城后攻破帖克堡垒，另以标记记逃亡者被杀。"
+    }
+  },
+  {
+    "id": "geok-tepe-massacre-ca",
+    "t": "1881-01-24",
+    "at": [
+      58.03,
+      38.2
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Killing after Gök-Tepe fell",
+      "zh": "盖奥克泰佩陷落后的杀戮"
+    },
+    "summary": {
+      "en": "Russian cavalry pursued people leaving the fortress, including civilians. Estimates vary; Bregel gives about 15,000 Teke deaths for the capture overall.",
+      "zh": "俄国骑兵追杀离开堡垒的人，包括平民。估计不一；布雷格尔给出攻陷过程全部帖克死者约 1.5 万。"
+    },
+    "sources": [
+      "S209",
+      "S238"
+    ],
+    "detail": {
+      "en": "Russian cavalry pursued people leaving the fortress, including civilians. Estimates vary; Bregel gives about 15,000 Teke deaths for the capture overall.",
+      "zh": "俄国骑兵追杀离开堡垒的人，包括平民。估计不一；布雷格尔给出攻陷过程全部帖克死者约 1.5 万。"
+    }
+  },
+  {
+    "id": "merv-annexed-1884-ca",
+    "t": "1884",
+    "at": [
+      61.84,
+      37.6
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Merv under Russian rule",
+      "zh": "梅尔夫归俄国统治"
+    },
+    "summary": {
+      "en": "Russian pressure brought the oasis near present-day Mary under imperial rule.",
+      "zh": "俄国的军事压力使今天马雷附近的绿洲归帝国统治。"
+    },
+    "sources": [
+      "S209"
+    ],
+    "detail": {
+      "en": "Russian pressure brought the oasis near present-day Mary under imperial rule.",
+      "zh": "俄国的军事压力使今天马雷附近的绿洲归帝国统治。"
+    }
+  },
+  {
+    "id": "panjdeh-1885-ca",
+    "t": "1885-03-30",
+    "at": [
+      62.75,
+      35.96
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Panjdeh crisis",
+      "zh": "潘杰危机"
+    },
+    "summary": {
+      "en": "Russian troops took a position held by Afghanistan, bringing Russia and Britain close to war before a border compromise.",
+      "zh": "俄军夺取阿富汗守军阵地，几乎引发英俄战争，后来以边界妥协收场。"
+    },
+    "sources": [
+      "S217"
+    ],
+    "detail": {
+      "en": "Russian troops took a position held by Afghanistan, bringing Russia and Britain close to war before a border compromise.",
+      "zh": "俄军夺取阿富汗守军阵地，几乎引发英俄战争，后来以边界妥协收场。"
+    }
+  },
+  {
+    "id": "dungan-uprisings-ca",
+    "t": "1862",
+    "at": [
+      87.6,
+      43.8
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Uprisings and civilian killing in Xinjiang",
+      "zh": "新疆起事与平民遇害"
+    },
+    "summary": {
+      "en": "Rebellions spread from northwest China into Xinjiang; local coalitions and Qing forces killed civilians. This point is a regional locator, not a single massacre site.",
+      "zh": "起事从中国西北扩展到新疆，各地联盟与清军均杀害平民。此点代表区域，不是某一屠杀现场。"
+    },
+    "sources": [
+      "S218",
+      "S227"
+    ],
+    "until": "1878",
+    "detail": {
+      "en": "Rebellions spread from northwest China into Xinjiang; local coalitions and Qing forces killed civilians. This point is a regional locator, not a single massacre site.",
+      "zh": "起事从中国西北扩展到新疆，各地联盟与清军均杀害平民。此点代表区域，不是某一屠杀现场。"
+    }
+  },
+  {
+    "id": "yaqub-beg",
+    "t": "1865",
+    "at": [
+      75.99,
+      39.47
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Yaqub Beg’s state",
+      "zh": "阿古柏政权"
+    },
+    "summary": {
+      "en": "A Kokand officer built a state around Kashgar, negotiating with Britain, Russia and the Ottoman court; his rule also used coercion.",
+      "zh": "浩罕军官阿古柏以喀什为中心建立政权，与英俄、奥斯曼宫廷交涉，统治亦使用强制。"
+    },
+    "sources": [
+      "S218",
+      "S227"
+    ],
+    "until": "1877",
+    "detail": {
+      "en": "A Kokand officer built a state around Kashgar, negotiating with Britain, Russia and the Ottoman court; his rule also used coercion.",
+      "zh": "浩罕军官阿古柏以喀什为中心建立政权，与英俄、奥斯曼宫廷交涉，统治亦使用强制。"
+    }
+  },
+  {
+    "id": "ili-occupation-1871-ca",
+    "t": "1871",
+    "at": [
+      81.3,
+      43.95
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Russia occupies Ili",
+      "zh": "俄国占领伊犁"
+    },
+    "summary": {
+      "en": "Russian forces occupied the Ili valley; the St Petersburg treaty later returned most of it to Qing rule.",
+      "zh": "俄军占领伊犁河谷，后来的《圣彼得堡条约》把大部交还清朝。"
+    },
+    "sources": [
+      "S227"
+    ],
+    "detail": {
+      "en": "Russian forces occupied the Ili valley; the St Petersburg treaty later returned most of it to Qing rule.",
+      "zh": "俄军占领伊犁河谷，后来的《圣彼得堡条约》把大部交还清朝。"
+    }
+  },
+  {
+    "id": "qing-xinjiang-1878-ca",
+    "t": "1878-01",
+    "at": [
+      79.93,
+      37.12
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Qing control restored through war",
+      "zh": "清军以战争重新控制新疆"
+    },
+    "summary": {
+      "en": "Zuo Zongtang’s campaign restored Qing power; reprisals, executions and flight accompanied conquest. Khotan fell in January 1878.",
+      "zh": "左宗棠的战役重新建立清朝控制，征服伴随报复、处决与逃亡；和田于 1878 年 1 月陷落。"
+    },
+    "sources": [
+      "S218",
+      "S227"
+    ],
+    "detail": {
+      "en": "Zuo Zongtang’s campaign restored Qing power; reprisals, executions and flight accompanied conquest. Khotan fell in January 1878.",
+      "zh": "左宗棠的战役重新建立清朝控制，征服伴随报复、处决与逃亡；和田于 1878 年 1 月陷落。"
+    }
+  },
+  {
+    "id": "ili-treaty-1881-ca",
+    "t": "1881",
+    "at": [
+      81.3,
+      43.95
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of St Petersburg",
+      "zh": "《圣彼得堡条约》"
+    },
+    "summary": {
+      "en": "The agreement returned most of occupied Ili to Qing control while Russia retained border land. Marker locates the affected valley, not the signing city.",
+      "zh": "协议将被占伊犁大部交还清朝，俄国保留边地。标记指向有关河谷，并非签约城市。"
+    },
+    "sources": [
+      "S227"
+    ],
+    "detail": {
+      "en": "The agreement returned most of occupied Ili to Qing control while Russia retained border land. Marker locates the affected valley, not the signing city.",
+      "zh": "协议将被占伊犁大部交还清朝，俄国保留边地。标记指向有关河谷，并非签约城市。"
+    }
+  },
+  {
+    "id": "xinjiang-province-1884-ca",
+    "t": "1884",
+    "at": [
+      87.6,
+      43.8
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Xinjiang becomes a province",
+      "zh": "新疆建省"
+    },
+    "summary": {
+      "en": "The Qing made Xinjiang a province with its capital at Dihua, now Ürümchi.",
+      "zh": "清朝设新疆省，以迪化、即今天乌鲁木齐为省会。"
+    },
+    "sources": [
+      "S218",
+      "S227"
+    ],
+    "detail": {
+      "en": "The Qing made Xinjiang a province with its capital at Dihua, now Ürümchi.",
+      "zh": "清朝设新疆省，以迪化、即今天乌鲁木齐为省会。"
+    }
+  },
+  {
+    "id": "second-anglo-afghan-ca",
+    "t": "1878",
+    "at": [
+      69.17,
+      34.52
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Second Anglo-Afghan War",
+      "zh": "第二次英国—阿富汗战争"
+    },
+    "summary": {
+      "en": "British and Indian forces intervened again; settlement placed Afghan foreign relations under British control.",
+      "zh": "英印军队再次出兵，战后安排使英国控制阿富汗外交。"
+    },
+    "sources": [
+      "S222"
+    ],
+    "until": "1880",
+    "detail": {
+      "en": "British and Indian forces intervened again; settlement placed Afghan foreign relations under British control.",
+      "zh": "英印军队再次出兵，战后安排使英国控制阿富汗外交。"
+    }
+  },
+  {
+    "id": "hazara-war-1891-ca",
+    "t": "1891",
+    "at": [
+      66.1,
+      32.8
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "War against the Hazaras",
+      "zh": "对哈扎拉人的战争"
+    },
+    "summary": {
+      "en": "Abdur Rahman’s forces conquered Hazarajat, massacred residents, confiscated land and sold captives into slavery.",
+      "zh": "阿卜杜·拉赫曼军队征服哈扎拉贾特，屠杀居民、没收土地、掳卖俘虏。"
+    },
+    "sources": [
+      "S219"
+    ],
+    "until": "1893",
+    "detail": {
+      "en": "Abdur Rahman’s forces conquered Hazarajat, massacred residents, confiscated land and sold captives into slavery.",
+      "zh": "阿卜杜·拉赫曼军队征服哈扎拉贾特，屠杀居民、没收土地、掳卖俘虏。"
+    }
+  },
+  {
+    "id": "durand-agreement-ca",
+    "t": "1893-11-12",
+    "at": [
+      69.17,
+      34.52
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Durand agreement",
+      "zh": "杜兰德协议"
+    },
+    "summary": {
+      "en": "Abdur Rahman and Mortimer Durand agreed spheres of influence; the line divided Pashtun and Baluch communities.",
+      "zh": "阿卜杜·拉赫曼与莫蒂默·杜兰德划定势力范围，分割普什图、俾路支社群。"
+    },
+    "sources": [
+      "S217"
+    ],
+    "detail": {
+      "en": "Abdur Rahman and Mortimer Durand agreed spheres of influence; the line divided Pashtun and Baluch communities.",
+      "zh": "阿卜杜·拉赫曼与莫蒂默·杜兰德划定势力范围，分割普什图、俾路支社群。"
+    }
+  },
+  {
+    "id": "wakhan-1895-ca",
+    "t": "1895-03-11",
+    "at": [
+      73.3,
+      37.05
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Wakhan buffer corridor",
+      "zh": "瓦罕缓冲走廊"
+    },
+    "summary": {
+      "en": "Anglo-Russian agreement and field demarcation left Afghan territory between Russian and British spheres in the Pamirs.",
+      "zh": "英俄协议及实地划界使阿富汗领土在帕米尔分隔俄英势力。"
+    },
+    "sources": [
+      "S217"
+    ],
+    "detail": {
+      "en": "Anglo-Russian agreement and field demarcation left Afghan territory between Russian and British spheres in the Pamirs.",
+      "zh": "英俄协议及实地划界使阿富汗领土在帕米尔分隔俄英势力。"
+    }
+  },
+  {
+    "id": "convention-1907",
+    "t": "1907",
+    "at": [
+      69.17,
+      34.52
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Anglo-Russian convention",
+      "zh": "英俄协约"
+    },
+    "summary": {
+      "en": "Russia accepted Afghanistan outside its sphere and Britain pledged not to annex it; Afghan consent was not secured. Point marks Afghanistan, not the signing in St Petersburg.",
+      "zh": "俄国接受阿富汗在其势力范围之外，英国承诺不吞并；协约未取得阿富汗同意。标记代表阿富汗，并非圣彼得堡签约处。"
+    },
+    "sources": [
+      "S245"
+    ],
+    "detail": {
+      "en": "Russia accepted Afghanistan outside its sphere and Britain pledged not to annex it; Afghan consent was not secured. Point marks Afghanistan, not the signing in St Petersburg.",
+      "zh": "俄国接受阿富汗在其势力范围之外，英国承诺不吞并；协约未取得阿富汗同意。标记代表阿富汗，并非圣彼得堡签约处。"
+    }
+  },
+  {
+    "id": "cotton-railways-ca",
+    "t": "1888",
+    "at": [
+      66.98,
+      39.65
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Railways and cotton",
+      "zh": "铁路与棉花"
+    },
+    "summary": {
+      "en": "The Transcaspian railway reached Samarkand; transport connected Fergana’s cotton growers to Russian mills and altered food supply.",
+      "zh": "外里海铁路到达撒马尔罕，运输把费尔干纳棉农与俄国纺织厂相连，也改变粮食供应。"
+    },
+    "sources": [
+      "S209"
+    ],
+    "detail": {
+      "en": "The Transcaspian railway reached Samarkand; transport connected Fergana’s cotton growers to Russian mills and altered food supply.",
+      "zh": "外里海铁路到达撒马尔罕，运输把费尔干纳棉农与俄国纺织厂相连，也改变粮食供应。"
+    }
+  },
+  {
+    "id": "jadid-schools-ca",
+    "t": "1900",
+    "at": [
+      66.98,
+      39.65
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Jadid schools and print",
+      "zh": "扎吉德学校与报刊"
+    },
+    "summary": {
+      "en": "Reformers including Behbudiy used new-method schools and print to debate society under local rulers and Russian colonial power. The point marks a centre, not a single opening day.",
+      "zh": "别赫布迪等改革者以新式学校与报刊讨论本地统治者和俄国殖民权力之下的社会。点位代表活动中心，并非某校开学之日。"
+    },
+    "sources": [
+      "S221"
+    ],
+    "detail": {
+      "en": "Reformers including Behbudiy used new-method schools and print to debate society under local rulers and Russian colonial power. The point marks a centre, not a single opening day.",
+      "zh": "别赫布迪等改革者以新式学校与报刊讨论本地统治者和俄国殖民权力之下的社会。点位代表活动中心，并非某校开学之日。"
+    }
+  },
+  {
+    "id": "revolt-1916-ca",
+    "t": "1916-07",
+    "at": [
+      72.45,
+      42.45
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Revolt, repression and Urkun",
+      "zh": "起义、镇压与“大逃亡”"
+    },
+    "summary": {
+      "en": "Labour conscription triggered revolt; rebels killed Russian settlers, and imperial troops and armed settlers killed local civilians. Refugees fled into Xinjiang through mountain passes.",
+      "zh": "征召劳工令引起起义，起义者杀害俄国移民；帝国军队与武装移民杀害本地平民，难民翻山逃往新疆。"
+    },
+    "sources": [
+      "S220",
+      "S228"
+    ],
+    "until": "1917",
+    "detail": {
+      "en": "Labour conscription triggered revolt; rebels killed Russian settlers, and imperial troops and armed settlers killed local civilians. Refugees fled into Xinjiang through mountain passes.",
+      "zh": "征召劳工令引起起义，起义者杀害俄国移民；帝国军队与武装移民杀害本地平民，难民翻山逃往新疆。"
+    }
+  },
+  {
+    "id": "kokand-autonomy",
+    "t": "1918-02",
+    "at": [
+      70.94,
+      40.53
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Kokand autonomy crushed",
+      "zh": "浩罕自治被镇压"
+    },
+    "summary": {
+      "en": "Tashkent Soviet forces destroyed the Turkestan autonomy established in late 1917; civilians were killed in the assault and burning of Kokand.",
+      "zh": "塔什干苏维埃部队攻破 1917 年底成立的突厥斯坦自治政府；浩罕城的攻打和焚毁造成平民死亡。"
+    },
+    "sources": [
+      "S403",
+      "S445"
+    ],
+    "detail": {
+      "en": "The autonomy was a local attempt to govern after Russia’s revolutions. Its suppression helped widen armed resistance. A firm civilian total is not established here. It is remembered because the struggle over government also destroyed civilian homes.",
+      "zh": "俄国革命后，当地人试图通过自治决定政权。镇压扩大了武装抵抗；本条未采用无法核实的平民总数。今天记住它，是因为争夺政权同时摧毁了平民的家园。"
+    }
+  },
+  {
+    "id": "alash-autonomy-ca",
+    "t": "1917-12",
+    "at": [
+      80.23,
+      50.41
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Alash autonomy",
+      "zh": "阿拉什自治"
+    },
+    "summary": {
+      "en": "Kazakh leaders organised Alash autonomy; its leaders later faced accommodation with, and repression by, Soviet power.",
+      "zh": "哈萨克领袖组织阿拉什自治；此后有人与苏维埃合作，也有人遭镇压。"
+    },
+    "sources": [
+      "S445"
+    ]
+  },
+  {
+    "id": "basmachi",
+    "t": "1918",
+    "at": [
+      71.3,
+      40.4
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "The Basmachi war",
+      "zh": "巴斯马奇战争"
+    },
+    "summary": {
+      "en": "Armed resistance and Soviet counterinsurgency spread across the region; both insurgents and Soviet forces harmed civilians.",
+      "zh": "武装抵抗和苏军反游击战扩展到全区；抵抗者与苏维埃部队都曾伤害平民。"
+    },
+    "sources": [
+      "S403",
+      "S411"
+    ],
+    "until": "1931",
+    "detail": {
+      "en": "Basmachi, meaning raiders, was the Soviet label. Participants had different local, religious and political aims; reformers also worked with the Bolsheviks. Punitive expeditions, requisitions, robbery and killings made villagers vulnerable to all sides. The memory preserves choices hidden by a simple liberator-versus-bandit story.",
+      "zh": "“巴斯马奇”意为袭击者，是苏联方面的称呼。参加者的地方、宗教及政治目标各异，也有改革者加入布尔什维克一方。惩罚性扫荡、征粮、抢掠与杀戮使村民受到各方伤害。记住它，才能看见“解放者与匪徒”说法掩盖的处境。"
+    }
+  },
+  {
+    "id": "red-army-bukhara-ca",
+    "t": "1920-09",
+    "at": [
+      64.42,
+      39.77
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bukhara and Khiva become Soviet republics",
+      "zh": "布哈拉、希瓦成为苏维埃共和国"
+    },
+    "summary": {
+      "en": "The Red Army overthrew the old rulers of Khiva and Bukhara in 1920; Khorezm and Bukhara People’s Soviet Republics followed.",
+      "zh": "红军于 1920 年推翻希瓦与布哈拉旧统治者，随后建立花剌子模及布哈拉人民苏维埃共和国。"
+    },
+    "sources": [
+      "S445"
+    ]
+  },
+  {
+    "id": "delimitation-1924",
+    "t": "1924",
+    "at": [
+      69.24,
+      41.31
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "National-territorial delimitation",
+      "zh": "民族划界"
+    },
+    "summary": {
+      "en": "Soviet and local party leaders reorganised Central Asia into named national territories, with later revisions.",
+      "zh": "苏联及本地党政领袖按民族名称重组中亚领土，此后继续调整。"
+    },
+    "sources": [
+      "S402",
+      "S445"
+    ],
+    "until": "1936-12-05",
+    "detail": {
+      "en": "Uzbek and Turkmen union republics were created in 1924, Tajikistan became a union republic in 1929, Kazakhstan and Kyrgyzstan in 1936. Fergana remained mixed in language and settlement. The first map with all these internal boundaries is dated 1937, not 1924.",
+      "zh": "1924 年成立乌兹别克及土库曼加盟共和国；塔吉克于 1929 年、哈萨克及吉尔吉斯于 1936 年成为加盟共和国。费尔干纳的语言及聚落仍然混居。本图最早画全这些内界的地图日期为 1937 年，不是 1924 年。"
+    }
+  },
+  {
+    "id": "kazakh-famine-ca",
+    "t": "1930",
+    "at": [
+      73.1,
+      49.8
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Kazakh famine: Asharshylyq",
+      "zh": "哈萨克大饥荒：Asharshylyq"
+    },
+    "summary": {
+      "en": "Livestock seizures, forced settlement and collectivisation produced famine and flight; estimates of deaths in Kazakhstan differ.",
+      "zh": "牲畜征收、强制定居与集体化造成饥荒和逃亡；哈萨克斯坦死亡总数存在不同估计。"
+    },
+    "sources": [
+      "S400",
+      "S401",
+      "S455"
+    ],
+    "until": "1933",
+    "detail": {
+      "en": "The NBER survey gives about 1–1.5 million deaths; Cameron gives at least 1.5 million and over a million refugees to neighbouring territories. These are not counts of foreign emigrants alone. Survivor Zh. Abishuly recalled his family’s livestock and grain being taken. Remembered because state policies destroyed lives and pastoral livelihoods.",
+      "zh": "NBER 综述给出约 100 万至 150 万死者；卡梅伦给出至少 150 万死者，以及逃往邻区的超过 100 万饥民。这不是单算出国移民。幸存者阿比舒勒回忆家中牲畜、粮食遭征收。今天记住它，是因为国家政策摧毁了生命与牧业生计。"
+    }
+  },
+  {
+    "id": "deportations",
+    "t": "1937-09",
+    "at": [
+      65.5,
+      44.85
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Deported peoples in Central Asia",
+      "zh": "被驱逐到中亚的各族居民"
+    },
+    "summary": {
+      "en": "Koreans, Volga Germans, Chechens, Ingush, Crimean Tatars and Meskhetian Turks were among the peoples forcibly sent to Central Asia.",
+      "zh": "朝鲜人、伏尔加德意志人、车臣人、印古什人、克里米亚鞑靼人、梅斯赫特土耳其人等被强迫迁往中亚。"
+    },
+    "sources": [
+      "S406",
+      "S407",
+      "S446",
+      "S447",
+      "S405",
+      "S456",
+      "S460"
+    ],
+    "until": "1944-12",
+    "detail": {
+      "en": "Koreans were deported in 1937; Volga Germans in 1941; North Caucasian peoples, Crimean Tatars and Meskhetian Turks in 1944. Families endured freight trains, hunger, disease and restricted movement as special settlers. These were collective punishments, not individual trials. Their descendants’ communities and demands for return keep the memory present.",
+      "zh": "朝鲜人于 1937 年、伏尔加德意志人于 1941 年、北高加索各族、克里米亚鞑靼人及梅斯赫特土耳其人于 1944 年遭驱逐。家庭在货车厢中受饥饿、疾病折磨，迁入特别居住区后行动受限。这是集体惩罚，没有逐人审判。后代社群和返乡诉求使这段记忆延续。"
+    }
+  },
+  {
+    "id": "karlag-purges-ca",
+    "t": "1931",
+    "at": [
+      72.7,
+      49.65
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Karlag and political purges",
+      "zh": "卡拉干达劳改营与政治清洗"
+    },
+    "summary": {
+      "en": "Forced labour camps and the Great Terror imprisoned and killed people, including local writers and political leaders.",
+      "zh": "强迫劳动营与大清洗囚禁、杀害居民，包括当地作家和政治领袖。"
+    },
+    "sources": [
+      "S400",
+      "S445"
+    ],
+    "until": "1959",
+    "detail": {
+      "en": "Karlag’s administrative centre was Dolinka near Karaganda. Labour built agriculture and industry under coercion. Wartime evacuation also brought factories and civilians east, a different movement from deportation. Remembered because industrial growth must include the histories of those forced to build it.",
+      "zh": "卡拉干达附近多林卡是劳改营管理中心。农业与工业建设使用强制劳动。战时工厂及平民向东疏散则是另一类迁移。记住它，是为了让工业发展的历史包括被迫建设者的经历。"
+    }
+  },
+  {
+    "id": "etr-1933-ca",
+    "t": "1933-11-12",
+    "at": [
+      75.99,
+      39.47
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kashgar’s East Turkestan Islamic Republic",
+      "zh": "喀什“东突厥斯坦伊斯兰共和国”"
+    },
+    "summary": {
+      "en": "A short-lived republic was proclaimed amid the Hami rebellion and wider warfare; it collapsed in 1934.",
+      "zh": "哈密起事及全疆战争中出现短命政权，1934 年崩溃。"
+    },
+    "sources": [
+      "S404"
+    ]
+  },
+  {
+    "id": "kizil-kashgar-ca",
+    "t": "1933-06",
+    "at": [
+      76,
+      39.4
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Kizil and Kashgar: attacks on civilians",
+      "zh": "克孜尔与喀什：针对平民的袭击"
+    },
+    "summary": {
+      "en": "Turkic fighters killed retreating Hui and Han civilians near Kizil in 1933; Ma Zhongying’s forces later killed Uyghur civilians at Kashgar.",
+      "zh": "1933 年突厥语族武装在克孜尔附近杀害撤退中的回族、汉族平民；此后马仲英部在喀什杀害维吾尔族平民。"
+    },
+    "sources": [
+      "S404",
+      "S448"
+    ],
+    "until": "1934-02",
+    "detail": {
+      "en": "The separate actions must not be treated as collective guilt of entire peoples or retrospectively all attributed to the Kashgar republic. No firm combined toll is used. Remembered because ethnic labels must not hide responsibility for particular acts.",
+      "zh": "这些行动不能变成对整个族群的归罪，也不能全部追溯归给喀什政权。本条不采用无法核实的合计死者。记住它，是为了让族群名称不掩盖具体施暴者的责任。"
+    }
+  },
+  {
+    "id": "sheng-purges-ca",
+    "t": "1937",
+    "at": [
+      87.62,
+      43.82
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Sheng Shicai’s purges",
+      "zh": "盛世才的清洗"
+    },
+    "summary": {
+      "en": "Sheng and Soviet advisers imprisoned and killed suspected opponents; he later turned away from Soviet support.",
+      "zh": "盛世才与苏联顾问囚禁、杀害被疑为对手者；此后他又转而反苏。"
+    },
+    "sources": [
+      "S404"
+    ],
+    "until": "1944",
+    "detail": {
+      "en": "Uyghur leaders, Chinese officials and communists were among the victims. Soviet troops also suppressed southern forces in 1937. Remembered because successive changes of alliance offered civilians no dependable protection.",
+      "zh": "受害者包括维吾尔领袖、汉族官员和共产党人；1937 年苏军亦镇压南疆各部。今天记住它，是因为反复变化的联盟未能给平民可靠保障。"
+    }
+  },
+  {
+    "id": "etr-1944-ca",
+    "t": "1944-11",
+    "at": [
+      81.33,
+      43.92
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ili’s East Turkestan Republic",
+      "zh": "伊犁“东突厥斯坦共和国”"
+    },
+    "summary": {
+      "en": "A Soviet-backed movement established a republic in Ili, later controlling the Three Districts; PRC historiography calls this the Three Districts Revolution.",
+      "zh": "苏联支持的运动在伊犁建立政权，后来控制三区；中华人民共和国史学称之为“三区革命”。"
+    },
+    "sources": [
+      "S404"
+    ],
+    "until": "1949"
+  },
+  {
+    "id": "ili-violence-ca",
+    "t": "1944-11",
+    "at": [
+      81.33,
+      43.92
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Civilian violence in the Ili war",
+      "zh": "伊犁战争中的平民暴力"
+    },
+    "summary": {
+      "en": "Rebel forces killed Han residents; Nationalist forces and Soviet-backed forces also committed violence during the conflict.",
+      "zh": "起事武装杀害汉族居民；国民政府部队与苏联支持的武装也在战事中施暴。"
+    },
+    "sources": [
+      "S404"
+    ],
+    "until": "1945",
+    "detail": {
+      "en": "Local grievances and Soviet military sponsorship both mattered. The map’s approximate Three Districts outline is not evidence for every reported killing. Remembered because sovereignty narratives can erase civilian neighbours.",
+      "zh": "本地不满和苏联军事扶持都影响了局势。地图的三区示意外界不能证明每宗杀戮。记住它，是因为主权叙事容易抹去普通邻人的经历。"
+    }
+  },
+  {
+    "id": "pla-xinjiang-1949",
+    "t": "1949-10",
+    "at": [
+      87.62,
+      43.82
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "PLA enters Xinjiang",
+      "zh": "中国人民解放军进入新疆"
+    },
+    "summary": {
+      "en": "Xinjiang’s Nationalist military and civil authorities surrendered in September; PLA units entered in October. The CCP calls this peaceful liberation.",
+      "zh": "新疆国民政府军政当局于 9 月通电投降，解放军部队于 10 月进入；中共称之为“和平解放”。"
+    },
+    "sources": [
+      "S404"
+    ]
+  },
+  {
+    "id": "afghan-independence-1919-ca",
+    "t": "1919-08",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Afghanistan’s foreign-policy independence",
+      "zh": "阿富汗取得外交自主"
+    },
+    "summary": {
+      "en": "After the Third Anglo-Afghan War, Amanullah gained control of foreign affairs; reform and rebellion followed.",
+      "zh": "第三次英阿战争后，阿曼努拉取得外交自主；此后改革与反抗相继发生。"
+    },
+    "sources": [
+      "S444",
+      "S445"
+    ],
+    "detail": {
+      "en": "Amanullah’s reforms met resistance and he fell in 1929. Zahir Shah reigned 1933–1973. Daoud overthrew the monarchy in 1973 and established a republic.",
+      "zh": "阿曼努拉的改革遭到反抗，1929 年下台；查希尔沙于 1933—1973 年在位。达乌德 1973 年推翻君主制，建立共和国。"
+    }
+  },
+  {
+    "id": "daoud-republic-ca",
+    "t": "1973-07",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Daoud ends the monarchy",
+      "zh": "达乌德结束君主制"
+    },
+    "summary": {
+      "en": "Daoud’s coup ended Zahir Shah’s monarchy and established an Afghan republic.",
+      "zh": "达乌德政变结束查希尔沙的君主制，建立阿富汗共和国。"
+    },
+    "sources": [
+      "S444",
+      "S445"
+    ]
+  },
+  {
+    "id": "semipalatinsk-test-ca",
+    "t": "1949-08-29",
+    "at": [
+      78.5,
+      50.43
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "title": {
+      "en": "Semipalatinsk nuclear tests",
+      "zh": "塞米巴拉金斯克核试验"
+    },
+    "summary": {
+      "en": "The Soviet Union began nuclear testing west of Semipalatinsk, today Semey; radioactive fallout reached nearby settlements.",
+      "zh": "苏联在塞米巴拉金斯克（今塞梅伊）以西开始核试验，放射性沉降物到达邻近聚落。"
+    },
+    "sources": [
+      "S408"
+    ],
+    "until": "1989",
+    "detail": {
+      "en": "IARC records 456 tests in 1949–1989. Its study cohorts count exposed residents, not everyone harmed. Nuclear-test survivors’ demands for health care and recognition are why the site remains a place of memory.",
+      "zh": "国际癌症研究机构记录 1949—1989 年共有 456 次试验。其研究队列统计受暴露居民，不是所有受害者。幸存者争取医疗照顾及承认，使试验场至今仍是纪念地点。"
+    }
+  },
+  {
+    "id": "virgin-lands-baikonur-ca",
+    "t": "1954",
+    "at": [
+      63.34,
+      45.92
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Virgin Lands and Baikonur",
+      "zh": "垦荒运动与拜科努尔"
+    },
+    "summary": {
+      "en": "Virgin Lands cultivation began in 1954; Baikonur was established in 1955, connecting the Kazakh steppe with the Soviet space programme.",
+      "zh": "1954 年开始垦荒运动；1955 年建设拜科努尔，使哈萨克草原与苏联航天计划相连。"
+    },
+    "sources": [
+      "S445",
+      "S449"
+    ]
+  },
+  {
+    "id": "aral-diversion-ca",
+    "t": "1960",
+    "at": [
+      60,
+      45
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "title": {
+      "en": "Water diverted from the Aral basin",
+      "zh": "咸海流域的引水"
+    },
+    "summary": {
+      "en": "Irrigation drew water from the Amu Darya and Syr Darya; the Aral Sea shrank and fishing communities lost livelihoods.",
+      "zh": "灌溉从阿姆河及锡尔河引水，咸海萎缩，渔业社群失去生计。"
+    },
+    "sources": [
+      "S409"
+    ],
+    "until": "2025-12-31",
+    "detail": {
+      "en": "Salt and agricultural chemicals on the exposed bed were carried by dust. The shoreline shown on this basemap is not a dated animation of the lake. Remembered because an economic plan changed the water and health of communities far downstream.",
+      "zh": "裸露湖床上的盐和农业化学物随尘土扩散。底图湖岸不是逐年湖面动画。今天记住它，是因为一项经济规划改变了下游居民的水源与健康。"
+    }
+  },
+  {
+    "id": "saur-1978",
+    "t": "1978-04-27",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The PDPA takes power",
+      "zh": "人民民主党夺权"
+    },
+    "summary": {
+      "en": "The People’s Democratic Party of Afghanistan overthrew Daoud; reforms and repression provoked resistance.",
+      "zh": "阿富汗人民民主党推翻达乌德；改革与镇压引发反抗。"
+    },
+    "sources": [
+      "S414"
+    ]
+  },
+  {
+    "id": "kerala-puli-charkhi-ca",
+    "t": "1979",
+    "at": [
+      71.15,
+      34.87
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Kerala and Pul-i Charkhi",
+      "zh": "克拉拉与普勒查尔希"
+    },
+    "summary": {
+      "en": "Government forces killed civilians at Kerala; political prisoners disappeared or were executed at Pul-i Charkhi prison near Kabul.",
+      "zh": "政府军在克拉拉杀害平民；喀布尔附近普勒查尔希监狱的政治犯遭失踪或处决。"
+    },
+    "sources": [
+      "S414"
+    ],
+    "detail": {
+      "en": "AJP’s witness accounts put Kerala deaths above 1,000 and disagree between March and April. Prison deaths have no agreed total here. Remembered because families still need names and an account of what happened.",
+      "zh": "阿富汗正义项目的证言称克拉拉死者超过 1,000，日期在 3 月与 4 月之间有分歧。本条不为监狱死者设定统一总数。记住它，是因为家庭仍需要名字和事件真相。"
+    }
+  },
+  {
+    "id": "soviet-afghanistan-1979",
+    "t": "1979-12-25",
+    "at": [
+      67.42,
+      37.22
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Soviet military intervention in Afghanistan",
+      "zh": "苏联出兵阿富汗"
+    },
+    "summary": {
+      "en": "Soviet forces crossed from Central Asia and removed Amin; many countries and historians call it an invasion. Moscow claimed an invitation.",
+      "zh": "苏军从中亚越境并推翻阿明；许多国家和史家称为入侵，莫斯科声称是应邀出兵。"
+    },
+    "sources": [
+      "S410",
+      "S411",
+      "S412"
+    ]
+  },
+  {
+    "id": "soviet-war-civilians-ca",
+    "t": "1980",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Civilians in the Soviet–Afghan war",
+      "zh": "苏阿战争中的平民"
+    },
+    "summary": {
+      "en": "Soviet and Afghan government operations destroyed villages; resistance groups also attacked civilians and killed prisoners.",
+      "zh": "苏军及阿富汗政府军作战摧毁村庄；抵抗组织也袭击平民、杀害俘虏。"
+    },
+    "sources": [
+      "S411",
+      "S414",
+      "S459"
+    ],
+    "until": "1989",
+    "detail": {
+      "en": "Anti-Soviet organisations called themselves mujahideen. Pakistan, the United States and Saudi Arabia supported groups through Pakistan; Iran supported others. Aid and weapons did not remove obligations to civilians. Remembered because Cold War alliances can conceal responsibility on every side.",
+      "zh": "抗苏组织自称“穆贾希丁”；巴基斯坦、美国和沙特通过巴基斯坦援助部分组织，伊朗支持其他组织。获得援助和武器不免除保护平民的责任。记住它，是因为冷战阵营容易遮蔽各方责任。"
+    }
+  },
+  {
+    "id": "jeltoqsan-1986",
+    "t": "1986-12",
+    "at": [
+      76.95,
+      43.24
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Jeltoqsan protests in Alma-Ata",
+      "zh": "阿拉木图十二月示威"
+    },
+    "summary": {
+      "en": "Protests against Moscow’s replacement of Kazakhstan’s party leader were forcibly dispersed.",
+      "zh": "反对莫斯科更换哈萨克党领导人的示威遭武力驱散。"
+    },
+    "sources": [
+      "S445"
+    ]
+  },
+  {
+    "id": "fergana-1989-ca",
+    "t": "1989-06",
+    "at": [
+      71.78,
+      40.39
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Violence against Meskhetian Turks",
+      "zh": "针对梅斯赫特土耳其人的暴力"
+    },
+    "summary": {
+      "en": "Meskhetian Turks in Fergana were attacked and many were evacuated, renewing displacement for a community deported in 1944.",
+      "zh": "费尔干纳的梅斯赫特土耳其人遭袭并被疏散；这个 1944 年遭驱逐的社群再次流离失所。"
+    },
+    "sources": [
+      "S403",
+      "S445"
+    ]
+  },
+  {
+    "id": "osh-1990-ca",
+    "t": "1990-06",
+    "at": [
+      72.8,
+      40.52
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Kyrgyz–Uzbek violence in Osh",
+      "zh": "奥什吉尔吉斯族与乌兹别克族暴力冲突"
+    },
+    "summary": {
+      "en": "Land and political tensions in southern Kyrgyzstan turned into attacks between communities.",
+      "zh": "吉尔吉斯斯坦南部的土地及政治矛盾演变成族群间袭击。"
+    },
+    "sources": [
+      "S403"
+    ]
+  },
+  {
+    "id": "soviet-withdrawal-1989",
+    "t": "1989-02-15",
+    "at": [
+      67.42,
+      37.22
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Last Soviet troops leave",
+      "zh": "最后的苏军撤出"
+    },
+    "summary": {
+      "en": "The final Soviet forces crossed the Friendship Bridge near Termez; Afghanistan’s war continued.",
+      "zh": "最后一批苏军从铁尔梅兹附近友谊桥撤出，阿富汗战争仍在继续。"
+    },
+    "sources": [
+      "S411",
+      "S413",
+      "S454"
+    ]
+  },
+  {
+    "id": "independence-1991",
+    "t": "1991-12-16",
+    "at": [
+      76.95,
+      43.24
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Independence of the Central Asian republics",
+      "zh": "中亚各共和国独立"
+    },
+    "summary": {
+      "en": "By December, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan had declared independence.",
+      "zh": "到 12 月，哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦、土库曼斯坦、乌兹别克斯坦均已宣布独立。"
+    },
+    "sources": [
+      "S419",
+      "S420",
+      "S421",
+      "S422",
+      "S423"
+    ],
+    "detail": {
+      "en": "Declarations: Uzbekistan and Kyrgyzstan 31 August; Tajikistan 9 September; Turkmenistan 27 October; Kazakhstan 16 December. The marker is Alma-Ata, today Almaty, where the Kazakh declaration was adopted. The former republican lines became international frontiers.",
+      "zh": "宣布独立：乌兹别克斯坦、吉尔吉斯斯坦 8 月 31 日；塔吉克斯坦 9 月 9 日；土库曼斯坦 10 月 27 日；哈萨克斯坦 12 月 16 日。标记位于哈萨克独立法通过之地阿拉木图；原共和国界变成国界。"
+    }
+  },
+  {
+    "id": "tajik-civil-war",
+    "t": "1992-05",
+    "at": [
+      68.78,
+      38.56
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Tajikistan’s civil war",
+      "zh": "塔吉克斯坦内战"
+    },
+    "summary": {
+      "en": "Government and opposition forces, divided by political and regional networks, fought a war with killings and forced displacement.",
+      "zh": "受政治与地域网络影响的政府及反对派武装交战，伴随杀戮和强迫迁移。"
+    },
+    "sources": [
+      "S417"
+    ],
+    "until": "1997-06-27",
+    "detail": {
+      "en": "UN estimates range from 50,000 to 100,000 dead. The government and United Tajik Opposition signed the General Agreement in Moscow on 27 June 1997. Russia, Iran and the UN helped the negotiations. Remembered because peace followed civilian suffering and negotiated compromises.",
+      "zh": "联合国报告估计死者为 5 万至 10 万。1997 年 6 月 27 日政府与塔吉克联合反对派在莫斯科签订总协议，俄罗斯、伊朗与联合国协助谈判。记住它，是因为平民的苦难与谈判妥协都属于和平的历史。"
+    }
+  },
+  {
+    "id": "kabul-civil-war-ca",
+    "t": "1992-04",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Kabul fought over by rival factions",
+      "zh": "各派争夺喀布尔"
+    },
+    "summary": {
+      "en": "After Najibullah’s government collapsed, rival forces shelled residential districts, abducted residents and killed civilians.",
+      "zh": "纳吉布拉政府倒台后，各派炮击居民区、绑架居民、杀害平民。"
+    },
+    "sources": [
+      "S415"
+    ],
+    "until": "1996-09",
+    "detail": {
+      "en": "Hekmatyar’s Hezb-e Islami, Massoud’s Jamiat / Shura-e Nazar, Dostum’s Junbish, Wahdat and Sayyaf’s Ittihad had changing alliances. HRW documents abuses by all these forces. Remembered because later alliances must not erase earlier crimes.",
+      "zh": "希克马蒂亚尔的伊斯兰党、马苏德的伊斯兰促进会与监委会、杜斯塔姆的民族伊斯兰运动、统一党、赛义夫的伊斯兰联盟反复结盟。人权观察记录这些武装各自的暴行。记住它，是为了不让后来的联盟抹去早年的罪行。"
+    }
+  },
+  {
+    "id": "afshar-1993-ca",
+    "t": "1993-02-11",
+    "at": [
+      69.1,
+      34.55
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Afshar operation",
+      "zh": "阿夫沙尔行动"
+    },
+    "summary": {
+      "en": "Jamiat and Ittihad attacked the Wahdat-held district; civilians were killed, abducted and subjected to sexual violence.",
+      "zh": "伊斯兰促进会及伊斯兰联盟攻打统一党控制的街区，平民遭杀害、绑架及性暴力。"
+    },
+    "sources": [
+      "S415"
+    ],
+    "detail": {
+      "en": "Hazara residents were singled out. The HRW investigation includes surviving family members’ testimony. Remembered because the loss of homes and missing relatives outlasted the operation.",
+      "zh": "哈扎拉居民遭到针对性搜捕。人权观察调查收录幸存家庭的证言。记住它，是因为行动结束后，失去家园和亲人失踪的痛苦仍然持续。"
+    }
+  },
+  {
+    "id": "taliban-kabul-1996",
+    "t": "1996-09-27",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Taliban takes Kabul",
+      "zh": "塔利班进入喀布尔"
+    },
+    "summary": {
+      "en": "The Taliban captured Kabul; the United Front held parts of the north-east. The map does not draw that internal front line.",
+      "zh": "塔利班攻占喀布尔，联合阵线控制东北部分地区；本图未画出其内部战线。"
+    },
+    "sources": [
+      "S414",
+      "S416"
+    ]
+  },
+  {
+    "id": "mazar-prisoners-1997-ca",
+    "t": "1997-05",
+    "at": [
+      67.11,
+      36.71
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Taliban prisoners killed by Malik’s forces",
+      "zh": "马利克部杀害塔利班俘虏"
+    },
+    "summary": {
+      "en": "After the Taliban’s failed entry into Mazar-i Sharif, captured Taliban soldiers were summarily executed.",
+      "zh": "塔利班进入马扎里沙里夫失败后，被俘士兵遭即决处决。"
+    },
+    "sources": [
+      "S416"
+    ],
+    "until": "1997-07",
+    "detail": {
+      "en": "HRW reports approximately 2,000 prisoners killed by Malik’s forces and others. This does not justify later reprisals against civilians. Remembered because captured soldiers also retain the right to life.",
+      "zh": "人权观察记述约 2,000 名俘虏遭马利克部等杀害；这不能为后来对平民的报复辩护。记住它，是因为被俘士兵同样有生命权。"
+    }
+  },
+  {
+    "id": "mazar-1998",
+    "t": "1998-08-08",
+    "at": [
+      67.11,
+      36.71
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Taliban massacre at Mazar-i Sharif",
+      "zh": "塔利班在马扎里沙里夫的屠杀"
+    },
+    "summary": {
+      "en": "After taking the city, Taliban forces killed civilians and systematically targeted Hazaras.",
+      "zh": "塔利班攻城后杀害平民，系统搜捕哈扎拉人。"
+    },
+    "sources": [
+      "S416"
+    ],
+    "detail": {
+      "en": "HRW estimated at least 2,000 killed and possibly many more. Its report also names Iranian diplomatic personnel and a journalist among the victims. Remembered because ethnic and religious identification was used to select people for killing.",
+      "zh": "人权观察估计至少 2,000 人死亡，实际可能更多；报告也记录伊朗外交人员及记者遇害。记住它，是因为族群和宗教身份成为选择杀害对象的依据。"
+    }
+  },
+  {
+    "id": "bamiyan-2001",
+    "t": "2001-03",
+    "at": [
+      67.83,
+      34.83
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Bamiyan Buddhas destroyed",
+      "zh": "巴米扬大佛被毁"
+    },
+    "summary": {
+      "en": "The Taliban destroyed the standing Buddha statues, damaging a shared record of Afghanistan’s religious history.",
+      "zh": "塔利班摧毁立佛，破坏阿富汗宗教历史的共同遗产。"
+    },
+    "sources": [
+      "S418"
+    ]
+  },
+  {
+    "id": "massoud-september-ca",
+    "t": "2001-09-09",
+    "at": [
+      69.5,
+      37.1
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Massoud assassinated before September attacks",
+      "zh": "马苏德在九月袭击前遇刺"
+    },
+    "summary": {
+      "en": "United Front commander Ahmad Shah Massoud was assassinated; al-Qaeda attacked the United States on 11 September.",
+      "zh": "联合阵线指挥官艾哈迈德·沙阿·马苏德遇刺；9 月 11 日基地组织袭击美国。"
+    },
+    "sources": [
+      "S414",
+      "S424"
+    ]
+  },
+  {
+    "id": "us-afghanistan-2001",
+    "t": "2001-10-07",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "US-led military intervention in Afghanistan",
+      "zh": "美国领导的联军出兵阿富汗"
+    },
+    "summary": {
+      "en": "US-led forces attacked al-Qaeda and the Taliban; many describe the intervention as an invasion. Taliban forces lost major cities later that year.",
+      "zh": "美国领导的联军攻击基地组织及塔利班；许多人称之为入侵。塔利班于当年稍后失去主要城市。"
+    },
+    "sources": [
+      "S424"
+    ]
+  },
+  {
+    "id": "dasht-leili-ca",
+    "t": "2001-12",
+    "at": [
+      65.75,
+      36.65
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Prisoner deaths at Dasht-i Leili",
+      "zh": "达什特—莱利俘虏死亡"
+    },
+    "summary": {
+      "en": "Taliban prisoners died during transport by Dostum’s forces after surrender at Kunduz; bodies were buried near Sheberghan.",
+      "zh": "塔利班俘虏在昆都士投降后由杜斯塔姆部押送，途中死亡者被葬在希比尔甘附近。"
+    },
+    "sources": [
+      "S414"
+    ],
+    "detail": {
+      "en": "Witnesses describe suffocation in sealed containers. The final number and command responsibility remain contested; no fixed toll is given. Remembered because victory does not remove the duty to protect prisoners.",
+      "zh": "证人记述密闭集装箱导致窒息；最终死者及指挥责任仍有争议，本条不设固定数字。记住它，是因为战胜后仍有保护俘虏的义务。"
+    }
+  },
+  {
+    "id": "bonn-2001",
+    "t": "2001-12-05",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bonn political settlement",
+      "zh": "波恩政治安排"
+    },
+    "summary": {
+      "en": "Afghan delegates agreed in Bonn to an interim authority led by Hamid Karzai; the map anchor is Kabul, its seat.",
+      "zh": "阿富汗代表在波恩同意设立卡尔扎伊领导的临时当局；地图锚点位于其驻地喀布尔。"
+    },
+    "sources": [
+      "S424"
+    ],
+    "detail": {
+      "en": "The Taliban were not participants. A transitional administration followed in 2002 and the 2004 constitution established the Islamic Republic. NATO led ISAF from 2003; formal institutions did not mean the government controlled every district.",
+      "zh": "塔利班没有参加。2002 年成立过渡行政当局，2004 年宪法确立伊斯兰共和国；北约从 2003 年起领导国际安全援助部队。正式制度不等于政府控制每个地区。"
+    }
+  },
+  {
+    "id": "andijan-2005",
+    "t": "2005-05-13",
+    "at": [
+      72.35,
+      40.78
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Andijan killings",
+      "zh": "安集延杀戮"
+    },
+    "summary": {
+      "en": "After an armed prison break and mass demonstrations, security forces fired on largely unarmed civilians.",
+      "zh": "武装劫狱及群众示威后，安全部队向大多手无寸铁的平民开火。"
+    },
+    "sources": [
+      "S430",
+      "S431"
+    ],
+    "detail": {
+      "en": "The government put all deaths at 187 and called the events terrorism; HRW and OSCE describe hundreds of civilians killed. These are different categories, not interchangeable counts. Remembered because survivors and families have demanded an independent inquiry.",
+      "zh": "政府称全部死者共 187 人，把事件称为恐怖活动；人权观察及欧安组织记述数百名平民遇害。统计对象不同，不能直接互换。记住它，是因为幸存者及家属仍要求独立调查。"
+    }
+  },
+  {
+    "id": "osh-2010",
+    "t": "2010-06-10",
+    "at": [
+      72.8,
+      40.52
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Violence in southern Kyrgyzstan",
+      "zh": "吉尔吉斯斯坦南部暴力事件"
+    },
+    "summary": {
+      "en": "Kyrgyz and Uzbek residents were killed; the international inquiry found organised attacks on Uzbek neighbourhoods and failures by state forces.",
+      "zh": "吉尔吉斯族及乌兹别克族居民遇害；国际调查发现针对乌兹别克族街区的有组织攻击及国家部队失职。"
+    },
+    "sources": [
+      "S432"
+    ],
+    "until": "2010-06-15",
+    "detail": {
+      "en": "KIC paragraphs 222–223 accept an estimate of about 470 deaths, 74% Uzbek. Official counts then stood at 418 (Health Ministry) and 426 (Prosecutor General); these are separate institutional counts, not an agreed final total. Both communities suffered. The inquiry documented military involvement in attacks on Uzbek neighbourhoods; the government disputed its findings. Remembered because unequal accountability prolongs harm.",
+      "zh": "KIC 第 222—223 段接受约 470 人死亡、74% 为乌兹别克族的估计。当时卫生部报 418 人，总检察长报 426 人；是各机构不同统计，不是最终共识。两个社群都受害。调查记录军人参与攻击乌兹别克族街区；政府质疑结论。记住它，是因为不平等问责会延续伤害。"
+    }
+  },
+  {
+    "id": "zhanaozen-2011-ca",
+    "t": "2011-12-16",
+    "at": [
+      52.86,
+      43.34
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Police shootings at Zhanaozen",
+      "zh": "扎瑙津警察枪击"
+    },
+    "summary": {
+      "en": "Police used lethal force after unrest at the oil workers’ protest, killing people including strikers.",
+      "zh": "石油工人抗议现场发生动乱后，警察使用致命武力，死者包括罢工工人。"
+    },
+    "sources": [
+      "S433"
+    ],
+    "detail": {
+      "en": "HRW reports 12 killed by police in Zhanaozen. This is not a complete count of all deaths in the wider region. Remembered because labour grievances and accountability for lethal force both remain part of the history.",
+      "zh": "人权观察报告扎瑙津有 12 人被警察杀害；这不是周边所有死者的合计。记住它，是因为劳工诉求与致命武力的问责同属这段历史。"
+    }
+  },
+  {
+    "id": "kunduz-hospital-2015-ca",
+    "t": "2015-10-03",
+    "at": [
+      68.87,
+      36.73
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "US airstrike on Kunduz hospital",
+      "zh": "美军空袭昆都士医院"
+    },
+    "summary": {
+      "en": "US airstrikes destroyed the MSF trauma hospital, killing patients, staff and caretakers.",
+      "zh": "美军空袭摧毁无国界医生创伤医院，患者、员工及陪护遇害。"
+    },
+    "sources": [
+      "S426"
+    ],
+    "detail": {
+      "en": "MSF’s final count was 42 dead. Remembered because a hospital’s protection must hold during fighting, regardless of who controls the surrounding city.",
+      "zh": "无国界医生最后统计为 42 人死亡。记住它，是因为无论城市由谁控制，战时都必须保护医院。"
+    }
+  },
+  {
+    "id": "afghan-civilian-toll-ca",
+    "t": "2009",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "UNAMA records civilian harm",
+      "zh": "联合国阿富汗援助团记录平民伤亡"
+    },
+    "summary": {
+      "en": "UNAMA’s verified records attribute civilian deaths and injuries to anti-government forces, government forces and international forces.",
+      "zh": "联合国阿富汗援助团的核实记录将平民死伤归于反政府武装、政府部队与国际部队。"
+    },
+    "sources": [
+      "S425",
+      "S457",
+      "S458"
+    ],
+    "until": "2021-08",
+    "detail": {
+      "en": "In 2020: 3,035 killed and 5,785 injured; 62% of combined casualties attributed to anti-government forces, 25% to pro-government forces, with other cases unattributed or crossfire. These are not lifetime war totals or death-only shares. Remembered because verification makes particular victims visible.",
+      "zh": "2020 年：3,035 人死亡、5,785 人受伤；死伤合计中 62% 归于反政府武装、25% 归于亲政府力量，其余包括无法归责及交火。不代表整场战争总数，也不是只算死亡的比例。记住它，是因为核实让具体受害者被看见。"
+    }
+  },
+  {
+    "id": "doha-2020-ca",
+    "t": "2020-02-29",
+    "at": [
+      51.53,
+      25.29
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "US–Taliban Doha agreement",
+      "zh": "美国—塔利班多哈协议"
+    },
+    "summary": {
+      "en": "The United States and Taliban agreed a withdrawal framework in Doha; the Afghan government was not a signatory.",
+      "zh": "美国与塔利班在多哈同意撤军框架；阿富汗政府不是签署方。"
+    },
+    "sources": [
+      "S424"
+    ]
+  },
+  {
+    "id": "taliban-kabul-2021",
+    "t": "2021-08-15",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Taliban returns to Kabul",
+      "zh": "塔利班重返喀布尔"
+    },
+    "summary": {
+      "en": "The republic’s government collapsed and Taliban forces entered Kabul as foreign troops withdrew.",
+      "zh": "外国军队撤离时，共和国政府崩溃，塔利班进入喀布尔。"
+    },
+    "sources": [
+      "S424",
+      "S429"
+    ]
+  },
+  {
+    "id": "kabul-airport-2021",
+    "t": "2021-08-26",
+    "at": [
+      69.21,
+      34.56
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Islamic State attack at Kabul airport",
+      "zh": "伊斯兰国在喀布尔机场的袭击"
+    },
+    "summary": {
+      "en": "An Islamic State Khorasan Province suicide bombing killed Afghan civilians and US service personnel during the evacuation.",
+      "zh": "“伊斯兰国呼罗珊省”在撤离期间发动自杀式炸弹袭击，杀害阿富汗平民及美军人员。"
+    },
+    "sources": [
+      "S424",
+      "S427"
+    ],
+    "detail": {
+      "en": "No single combined Afghan and US death total is supplied here because the reviewed sources use different revisions. Remembered because people seeking an escape route became targets.",
+      "zh": "所读资料的修订口径不同，本条不合计阿富汗及美军死者。记住它，是因为寻找逃生通道的人反而成为袭击对象。"
+    }
+  },
+  {
+    "id": "kabul-drone-2021-ca",
+    "t": "2021-08-29",
+    "at": [
+      69.16,
+      34.56
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "US drone strike kills civilians",
+      "zh": "美军无人机杀害平民"
+    },
+    "summary": {
+      "en": "A US strike hit aid worker Zemari Ahmadi’s family compound; the Pentagon later admitted the target had been mistaken.",
+      "zh": "美军空袭击中援助人员泽马赖·艾哈迈迪的家庭院落；五角大楼后来承认误判目标。"
+    },
+    "sources": [
+      "S427"
+    ],
+    "detail": {
+      "en": "The US investigation said as many as 10 civilians, including up to 7 children, died. The strike was on 29 August, not the day of the final US departure. Remembered because an admission of error cannot replace the people killed.",
+      "zh": "美方调查称最多 10 名平民死亡，包括最多 7 名儿童。空袭发生于 8 月 29 日，不是美军最后离开的那天。记住它，是因为承认错误不能使死者复生。"
+    }
+  },
+  {
+    "id": "taliban-reprisals-ca",
+    "t": "2021-08-15",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Reprisals and restrictions under Taliban rule",
+      "zh": "塔利班统治下的报复与限制"
+    },
+    "summary": {
+      "en": "UN reporting records killings of former officials despite an amnesty, and exclusions of women and girls from education and work.",
+      "zh": "联合国记录大赦后仍有前官员被杀，以及女性受教育和工作受到排斥。"
+    },
+    "sources": [
+      "S428",
+      "S429"
+    ],
+    "until": "2025-12-31",
+    "detail": {
+      "en": "UNAMA documented at least 218 extrajudicial killings of former officials and security personnel by June 2023. Restrictions on secondary and university education continued in 2025. Remembered because changes of government do not remove rights to life, learning or work.",
+      "zh": "截至 2023 年 6 月，援助团记录至少 218 起前官员及安全人员遭法外处决；2025 年仍限制中学及大学教育。记住它，是因为政权更替不应剥夺生命、学习与工作的权利。"
+    }
+  },
+  {
+    "id": "kazakhstan-2022",
+    "t": "2022-01",
+    "at": [
+      76.95,
+      43.24
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Kazakhstan’s January unrest",
+      "zh": "哈萨克斯坦一月动乱"
+    },
+    "summary": {
+      "en": "Fuel-price protests widened into political demonstrations and violent unrest; authorities used lethal force and detainees were tortured.",
+      "zh": "燃料涨价抗议扩大为政治示威及暴力动乱；当局使用致命武力，被拘者遭酷刑。"
+    },
+    "sources": [
+      "S434"
+    ],
+    "detail": {
+      "en": "Official national total: 238 dead, including 19 law-enforcement personnel and 6 people who died from torture. The total is not all peaceful protesters and not all persons shot by police. Remembered because families need individual investigations, beyond a collective label.",
+      "zh": "官方全国总数：238 人死亡，包括 19 名执法人员、6 名遭酷刑死亡者。不能把总数全算成和平示威者或全算成警察射杀者。记住它，是因为家庭需要逐案调查，不能只给死者一个集体标签。"
+    }
+  },
+  {
+    "id": "nukus-2022-ca",
+    "t": "2022-07-01",
+    "at": [
+      59.61,
+      42.46
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Nukus protests and killings",
+      "zh": "努库斯抗议与杀戮"
+    },
+    "summary": {
+      "en": "Protests over proposed changes to Karakalpakstan’s constitutional status were met with excessive and lethal force.",
+      "zh": "反对改变卡拉卡尔帕克斯坦宪法地位的抗议遭过度及致命武力。"
+    },
+    "sources": [
+      "S435"
+    ],
+    "until": "2022-07-02",
+    "detail": {
+      "en": "HRW cites the official total of 21 dead and documents unjustified weapons use. The constitutional proposals were withdrawn. Remembered because local autonomy and the policing of protest have human consequences.",
+      "zh": "人权观察引述官方 21 人死亡的总数，并记录不当武器使用；有关修宪建议撤回。记住它，是因为地方自治及抗议处理方式都关系人的生命。"
+    }
+  },
+  {
+    "id": "gbao-2022-ca",
+    "t": "2022-05",
+    "at": [
+      71.55,
+      37.49
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Gorno-Badakhshan security operation",
+      "zh": "戈尔诺—巴达赫尚安全行动"
+    },
+    "summary": {
+      "en": "Tajik authorities used lethal force and mass arrests in the Pamiri region, calling the operation counterterrorism.",
+      "zh": "塔吉克当局在帕米尔居民地区使用致命武力及大规模拘捕，称行动为反恐。"
+    },
+    "sources": [
+      "S436"
+    ],
+    "detail": {
+      "en": "Reported deaths and circumstances differ; no firm toll is adopted. Khorog is the regional anchor; the operation also affected Rushan. Remembered because minority communities’ accounts need independent scrutiny alongside official claims.",
+      "zh": "死亡与经过的报道存在分歧，本条不采用确定总数；地图锚点为州府霍罗格，行动也波及鲁尚。记住它，是因为少数群体的经历需要与官方说法一起接受独立核查。"
+    }
+  },
+  {
+    "id": "border-clashes-ca",
+    "t": "2021-04",
+    "at": [
+      70.85,
+      39.95
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Kyrgyz–Tajik border fighting",
+      "zh": "吉尔吉斯斯坦—塔吉克斯坦边境战斗"
+    },
+    "summary": {
+      "en": "Fighting in 2021 and 2022 killed civilians, damaged homes and displaced border communities on both sides.",
+      "zh": "2021、2022 年的战斗杀害平民、毁坏住宅，使边境两侧居民流离失所。"
+    },
+    "sources": [
+      "S437",
+      "S450"
+    ],
+    "until": "2022-09",
+    "detail": {
+      "en": "The 2025 agreement followed decades of disputed delimitation. This map uses older Natural Earth geometry and does not show every treaty parcel. Remembered because routes to fields, water and schools crossed contested lines.",
+      "zh": "2025 年协议接续了数十年的划界争议。本图用较旧的 Natural Earth 几何，不逐块画出条约地段。记住它，是因为通往田地、水源和学校的道路穿过争议界线。"
+    }
+  },
+  {
+    "id": "border-treaties-2025",
+    "t": "2025-03-13",
+    "at": [
+      74.6,
+      42.87
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Kyrgyz–Tajik border treaty",
+      "zh": "吉尔吉斯斯坦—塔吉克斯坦边界条约"
+    },
+    "summary": {
+      "en": "The presidents signed a state-border treaty in Bishkek; map geometry predates this settlement.",
+      "zh": "两国总统在比什凯克签订国界条约；地图几何早于此次划界。"
+    },
+    "sources": [
+      "S437"
+    ]
+  },
+  {
+    "id": "uzbek-kyrgyz-border-2023-ca",
+    "t": "2023-01-27",
+    "at": [
+      74.6,
+      42.87
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kyrgyz–Uzbek border ratifications exchanged",
+      "zh": "吉乌交换边界条约批准书"
+    },
+    "summary": {
+      "en": "The two governments exchanged ratification instruments for a treaty on sections of their border.",
+      "zh": "两国政府交换部分国界条约批准书。"
+    },
+    "sources": [
+      "S438"
+    ]
+  },
+  {
+    "id": "pamir-border-ca",
+    "t": "2011",
+    "at": [
+      73.6,
+      38.3
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "China–Central Asia boundary settlements",
+      "zh": "中国与中亚的边界安排"
+    },
+    "summary": {
+      "en": "Agreements with the independent Central Asian states delimited the Chinese frontier; the Tajik settlement included a transfer of disputed Pamir land.",
+      "zh": "中国与独立中亚各国达成划界协议；塔吉克安排包括移交帕米尔部分争议土地。"
+    },
+    "sources": [
+      "S441"
+    ],
+    "detail": {
+      "en": "Tajik official history lists boundary agreements in 1999 and 2002. The exact area transferred in 2011 is omitted pending a readable primary record.",
+      "zh": "塔方官方沿革列有 1999、2002 年边界协议。2011 年移交面积暂不写入，待取得可读原始记录。"
+    }
+  },
+  {
+    "id": "caspian-2018-ca",
+    "t": "2018-08-12",
+    "at": [
+      51.17,
+      43.65
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Caspian legal-status convention",
+      "zh": "里海法律地位公约"
+    },
+    "summary": {
+      "en": "Caspian coastal presidents signed a legal-status convention at Aktau; seabed divisions still required agreements.",
+      "zh": "里海沿岸各国总统在阿克套签订法律地位公约；海床划分仍需协议。"
+    },
+    "sources": [
+      "S442"
+    ]
+  },
+  {
+    "id": "kok-aral-dam-ca",
+    "t": "2005",
+    "at": [
+      60.73,
+      46.1
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Kok-Aral dam and partial recovery",
+      "zh": "科卡拉尔大坝与局部恢复"
+    },
+    "summary": {
+      "en": "The dam retained Syr Darya water in the North Aral; northern recovery did not restore the southern lake.",
+      "zh": "大坝将锡尔河水留在北咸海；北部恢复不等于南部湖面也恢复。"
+    },
+    "sources": [
+      "S409",
+      "S443"
+    ]
+  },
+  {
+    "id": "afghan-recognition-2025-ca",
+    "t": "2025-07-03",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Russia recognises Taliban authorities",
+      "zh": "俄罗斯承认塔利班当局"
+    },
+    "summary": {
+      "en": "Russia formally recognised the Taliban government; control of territory and international recognition remain different questions.",
+      "zh": "俄罗斯正式承认塔利班政府；控制领土与国际承认仍是不同问题。"
+    },
+    "sources": [
+      "S439",
+      "S451"
+    ]
+  },
+  {
+    "id": "rogun-water-ca",
+    "t": "2024-12-17",
+    "at": [
+      69.77,
+      38.68
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Rogun and shared rivers",
+      "zh": "罗贡与跨境河流"
+    },
+    "summary": {
+      "en": "Hydropower on the Vakhsh links Tajik electricity needs, reservoir resettlement and downstream irrigation.",
+      "zh": "瓦赫什河水电把塔吉克电力需求、水库移民及下游灌溉连在一起。"
+    },
+    "sources": [
+      "S453"
+    ]
+  },
+  {
+    "id": "central-asian-populations-ca",
+    "t": "2024",
+    "at": [
+      69.24,
+      41.31
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Populations and languages across borders",
+      "zh": "跨越边界的人口与语言"
+    },
+    "summary": {
+      "en": "The region’s states contain mixed populations and languages; the 2024 World Bank population estimates total about 125 million with Afghanistan.",
+      "zh": "各国居民及语言多元；按世界银行 2024 年估计，加上阿富汗合计约 1.25 亿人。"
+    },
+    "detail": {
+      "en": "The marker in Tashkent is a regional reference, not a demographic centre. Kazakh, Kyrgyz, Turkmen and Uzbek belong to the Turkic family; Tajik, Dari and Pashto to the Iranian family. Russian and minority languages also cross borders.",
+      "zh": "塔什干标记为地区参考点，不是人口中心。哈萨克语、吉尔吉斯语、土库曼语、乌兹别克语属突厥语族；塔吉克语、达里语及普什图语属伊朗语族。俄语和少数群体语言也跨越国界。"
+    },
+    "sources": [
+      "S452",
+      "S445"
+    ]
+  }
+]

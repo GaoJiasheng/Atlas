@@ -1,34 +1,7590 @@
 {
-  "_comment": "Placeholders to edit: pipeline.plannedKeyframes (how many control keyframes the spec lists) and pipeline.focus (boxes [w,s,e,n] the chapters zoom into; the default is Europe). Datasets, ohm sets, svg/raster maps and keyframes are filled in step by step (skill atlas-history-topic, references/geo-runbook.md).",
   "datasets": {
+    "clio": {
+      "ref": "S900",
+      "title": "Cliopatria v0.2.2, explicit dated SEA extract",
+      "file": "cliopatria-subset.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Dated polity polygons; exact inclusive FromYear/ToYear; approximate boundaries",
+      "author": "Seshat Global History Databank"
+    },
     "cshapes": {
-      "ref": "G1",
-      "title": "CShapes 2.0 (GW version), borders of independent states and dependent territories 1886-2019",
-      "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
+      "ref": "S901",
+      "title": "CShapes 2.0, GW version",
       "file": "cshapes-2.0.geojson",
+      "url": "https://icr.ethz.ch/data/cshapes/",
       "page": "https://icr.ethz.ch/data/cshapes/",
-      "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
       "license": "CC BY-NC-SA 4.0",
-      "role": "sovereign and colonial base borders on each keyframe date"
+      "role": "Colonial and independent borders 1886–2019",
+      "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann and Gleditsch"
+    },
+    "ne-countries": {
+      "ref": "S902",
+      "title": "Natural Earth 1:10m de facto countries, 5.1.2",
+      "file": "ne_10m_admin_0_countries.geojson",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "license": "public domain",
+      "role": "2025 frame and independent cross-check of modern national outlines",
+      "author": "Natural Earth"
+    },
+    "ne-admin1": {
+      "ref": "S904",
+      "title": "Natural Earth 1:10m admin-1",
+      "file": "ne_10m_admin_1_states_provinces.geojson",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "license": "public domain",
+      "role": "Only to restrict broad Srivijaya influence polygon to south Sumatra core proxy",
+      "author": "Natural Earth"
+    },
+    "check-K0": {
+      "ref": "S900",
+      "title": "Unmodified dated Cliopatria records for K0",
+      "file": "check-K0.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Same-source geometry QA (not independent verification)",
+      "author": "Seshat"
+    },
+    "check-modern": {
+      "ref": "S901",
+      "title": "CShapes on 2019-12-30",
+      "file": "check-modern.geojson",
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "Independent modern-frame comparison (not a 2025 control survey)",
+      "author": "CShapes authors"
+    },
+    "check-K2": {
+      "ref": "S900",
+      "title": "Unmodified dated Cliopatria records for K2",
+      "file": "check-K2.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Same-source geometry QA (not independent verification)",
+      "author": "Seshat"
+    },
+    "check-K3": {
+      "ref": "S900",
+      "title": "Unmodified dated Cliopatria records for K3",
+      "file": "check-K3.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Same-source geometry QA (not independent verification)",
+      "author": "Seshat"
+    },
+    "check-K4": {
+      "ref": "S900",
+      "title": "Unmodified dated Cliopatria records for K4",
+      "file": "check-K4.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Same-source geometry QA (not independent verification)",
+      "author": "Seshat"
+    },
+    "check-K5": {
+      "ref": "S900",
+      "title": "Unmodified dated Cliopatria records for K5",
+      "file": "check-K5.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Same-source geometry QA (not independent verification)",
+      "author": "Seshat"
+    },
+    "check-K6": {
+      "ref": "S900",
+      "title": "Unmodified dated Cliopatria records for K6",
+      "file": "check-K6.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Same-source geometry QA (not independent verification)",
+      "author": "Seshat"
+    },
+    "check-K7": {
+      "ref": "S900",
+      "title": "Unmodified dated Cliopatria records for K7",
+      "file": "check-K7.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Same-source geometry QA (not independent verification)",
+      "author": "Seshat"
+    },
+    "check-K8": {
+      "ref": "S900",
+      "title": "Unmodified dated Cliopatria records for K8",
+      "file": "check-K8.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Same-source geometry QA (not independent verification)",
+      "author": "Seshat"
+    },
+    "check-K9": {
+      "ref": "S900",
+      "title": "Unmodified dated Cliopatria records for K9",
+      "file": "check-K9.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Same-source geometry QA (not independent verification)",
+      "author": "Seshat"
+    },
+    "check-K11": {
+      "ref": "S900",
+      "title": "Unmodified dated Cliopatria records for K11",
+      "file": "check-K11.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Same-source geometry QA (not independent verification)",
+      "author": "Seshat"
+    },
+    "dei-1888": {
+      "ref": "S900",
+      "title": "Cliopatria Dutch East Indies 1885–1889",
+      "file": "clio-dei-1888.geojson",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "license": "CC BY 4.0",
+      "role": "Conservative extent mask; Borneo and New Guinea interiors omitted",
+      "author": "Seshat"
+    },
+    "occupation": {
+      "ref": "S922",
+      "title": "May 1942 administrative occupation approximation",
+      "file": "ww2-1942.geojson",
+      "url": "https://history.army.mil/html/books/072/72-2/index.html",
+      "page": "https://history.army.mil/html/books/072/72-2/index.html",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "CShapes / NE / CC0 OHM / CC BY geoBoundaries rebuild; no BY-SA trace",
+      "author": "Atlas derivation; sources S901, S904, S920–S923"
+    },
+    "ohm-supplements": {
+      "ref": "S920",
+      "title": "OHM dated port and colonial units",
+      "file": "ohm-sea-supplements.geojson",
+      "url": "https://www.openhistoricalmap.org/copyright",
+      "page": "https://www.openhistoricalmap.org/copyright",
+      "license": "CC0",
+      "role": "Secondary dated polygons with tag audit; port-based approximations only",
+      "author": "OpenHistoricalMap contributors"
+    },
+    "atlas-mongol": {
+      "ref": "S910",
+      "title": "Shepherd 1911 p92 Mongol dominions 1300–1405",
+      "file": "atlas/shepherd-mongol-1300-1405.jpg",
+      "url": "https://maps.lib.utexas.edu/maps/historical/history_shepherd_1911.html",
+      "page": "https://maps.lib.utexas.edu/maps/historical/history_shepherd_1911.html",
+      "license": "public domain",
+      "role": "Independent scan cross-check; not traced, no registration residual",
+      "author": "William R. Shepherd (1911)"
+    },
+    "atlas-portuguese": {
+      "ref": "S911",
+      "title": "Shepherd 1911 p112 Portuguese colonial ports (mixed dates)",
+      "file": "atlas/shepherd-portuguese-1498-1580.jpg",
+      "url": "https://maps.lib.utexas.edu/maps/historical/history_shepherd_1911.html",
+      "page": "https://maps.lib.utexas.edu/maps/historical/history_shepherd_1911.html",
+      "license": "public domain",
+      "role": "Independent scan cross-check; not traced, no registration residual",
+      "author": "William R. Shepherd (1911)"
+    },
+    "atlas-dutch": {
+      "ref": "S912",
+      "title": "Shepherd 1911 p128 Dutch expansion 1602–1641",
+      "file": "atlas/shepherd-dutch-1602-1641.jpg",
+      "url": "https://maps.lib.utexas.edu/maps/historical/history_shepherd_1911.html",
+      "page": "https://maps.lib.utexas.edu/maps/historical/history_shepherd_1911.html",
+      "license": "public domain",
+      "role": "Independent scan cross-check; not traced, no registration residual",
+      "author": "William R. Shepherd (1911)"
+    },
+    "atlas-asia": {
+      "ref": "S913",
+      "title": "Shepherd 1911 pp170–171 Asia since 1801",
+      "file": "atlas/shepherd-asia-since-1801.jpg",
+      "url": "https://maps.lib.utexas.edu/maps/historical/history_shepherd_1911.html",
+      "page": "https://maps.lib.utexas.edu/maps/historical/history_shepherd_1911.html",
+      "license": "public domain",
+      "role": "Independent scan cross-check; not traced, no registration residual",
+      "author": "William R. Shepherd (1911)"
+    },
+    "atlas-burma": {
+      "ref": "S914",
+      "title": "Imperial Gazetteer Burma central 1907–1909 (later comparison)",
+      "file": "atlas/igi-burma-central.jpg",
+      "url": "https://dsal.uchicago.edu/maps/gazetteer/index.html",
+      "page": "https://dsal.uchicago.edu/maps/gazetteer/index.html",
+      "license": "public domain",
+      "role": "Independent scan cross-check; not traced, no registration residual",
+      "author": "J. G. Bartholomew (1907–1909)"
+    },
+    "pd-burma-1942": {
+      "ref": "S924",
+      "title": "Japanese advance in Burma, 20 January - 19 March 1942 (Map 3)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Japanese_advance_in_Burma%2C_20_January-19_March_1942.jpg",
+      "file": "burma-1942-cmh.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_advance_in_Burma,_20_January-19_March_1942.jpg",
+      "author": "C. F. Romanus, R. Sunderland, Stilwell's Mission to China (US Army CMH, 1953)",
+      "license": "Public domain (US Government work)",
+      "role": "dates for the Burma cut (Moulmein 30 Jan, Sittang 21 Feb, Pegu/Rangoon 7-8 Mar)"
+    },
+    "pd-dei-1942": {
+      "ref": "S925",
+      "title": "Netherlands East Indies 1941: Japanese centrifugal offensive, Dec 1941 - Apr 1942 (Map 10)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pacific_War_-_Dutch_East_Indies_1941-42_-_Map.jpg",
+      "file": "dei-1941-42-usma.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pacific_War_-_Dutch_East_Indies_1941-42_-_Map.jpg",
+      "author": "US Military Academy, Department of History",
+      "license": "Public domain (US Government work)",
+      "role": "dates for the DEI / Philippines cut (landings and surrenders before 9 Mar 1942)"
+    },
+    "pd-china-1940": {
+      "ref": "S926",
+      "title": "Japanese Occupation, 1940 — China 1900–1949, map 4 (original USMA raster)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Japanese_Occupation_-_Map.jpg",
+      "file": "Japanese_Occupation_-_Map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Occupation_-_Map.jpg",
+      "author": "US Military Academy, Department of History; cartography Edward J. Krasnoborski / Frank Martini",
+      "license": "Public domain (US Government work)",
+      "role": "Independently registered and colour-traced original, replacing G3; no geometry or registration pixels copied from its CC BY-SA SVG derivative"
     }
   },
-  "ohm": {},
-  "svg": {},
-  "raster": {},
-  "keyframes": [],
+  "keyframes": [
+    {
+      "id": "K0",
+      "t": "0150-01-01",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "steps": [
+        {
+          "holder": "funan",
+          "label": {
+            "en": "Funan",
+            "zh": "扶南"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Funan 51–206",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K0",
+              "record": 0
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "pyu",
+          "label": {
+            "en": "Pyu city-states",
+            "zh": "骠国诸城"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Pyu City-States 84–849",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K0",
+              "record": 1
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "Han dynasty",
+            "zh": "汉朝"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Han Dynasty 117–153",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K0",
+              "record": 2
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional source geometry QA",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-K0"
+        }
+      ]
+    },
+    {
+      "id": "K2",
+      "t": "0800-01-01",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "steps": [
+        {
+          "holder": "pyu",
+          "label": {
+            "en": "Pyu city-states",
+            "zh": "骠国诸城"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Pyu City-States 84–849",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "record": 0
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "champa",
+          "label": {
+            "en": "Linyi–Champa",
+            "zh": "林邑—占婆"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Chámpa 718–805",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "record": 2
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "srivijaya",
+          "label": {
+            "en": "Srivijaya (south Sumatra core proxy)",
+            "zh": "室利佛逝（南苏门答腊核心区示意）"
+          },
+          "src": [
+            "S900",
+            "S904"
+          ],
+          "note": "Cliopatria Srivijaya 718–859; broad maritime sphere excluded; modern administrative core proxy",
+          "from": {
+            "intersect": [
+              {
+                "geojson": "clio",
+                "where": {
+                  "frame": "K2",
+                  "record": 3
+                }
+              },
+              {
+                "admin1": "Indonesia",
+                "names": [
+                  "Sumatera Selatan",
+                  "Jambi",
+                  "Bangka-Belitung"
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sailendra-medang",
+          "label": {
+            "en": "Medang (Mataram)",
+            "zh": "马打兰（含夏连特拉）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Mataram Kingdom 741–824",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "record": 6
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "Tang dynasty",
+            "zh": "唐朝"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Tang Dynasty 793–829",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "record": 10
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "chenla",
+          "label": {
+            "en": "Chenla",
+            "zh": "真腊"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Water Chenla 800–805",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "record": 12
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "nanzhao",
+          "label": {
+            "en": "Nanzhao",
+            "zh": "南诏"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Nanzhao 800–829",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "record": 13
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "chenla",
+          "label": {
+            "en": "Chenla",
+            "zh": "真腊"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Land Chenla 800–805",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "record": 14
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "khmer",
+          "label": {
+            "en": "Angkor",
+            "zh": "吴哥"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Khmer Empire 800–805",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "record": 15
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional source geometry QA",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-K2"
+        }
+      ]
+    },
+    {
+      "id": "K3",
+      "t": "1000-01-01",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "steps": [
+        {
+          "holder": "srivijaya",
+          "label": {
+            "en": "Srivijaya (south Sumatra core proxy)",
+            "zh": "室利佛逝（南苏门答腊核心区示意）"
+          },
+          "src": [
+            "S900",
+            "S904"
+          ],
+          "note": "Cliopatria Srivijaya 860–1138; broad maritime sphere excluded; modern administrative core proxy",
+          "from": {
+            "intersect": [
+              {
+                "geojson": "clio",
+                "where": {
+                  "frame": "K3",
+                  "record": 2
+                }
+              },
+              {
+                "admin1": "Indonesia",
+                "names": [
+                  "Sumatera Selatan",
+                  "Jambi",
+                  "Bangka-Belitung"
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "khmer",
+          "label": {
+            "en": "Angkor",
+            "zh": "吴哥"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Khmer Empire 875–1027",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "record": 3
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "champa",
+          "label": {
+            "en": "Linyi–Champa",
+            "zh": "林邑—占婆"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Chámpa 875–1071",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "record": 4
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sailendra-medang",
+          "label": {
+            "en": "Medang (Mataram)",
+            "zh": "马打兰（含夏连特拉）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Mataram Kingdom 896–1009",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "record": 6
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "pyu",
+          "label": {
+            "en": "Pyu city-states",
+            "zh": "骠国诸城"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Pyu City-States 960–1045",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "record": 9
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "pagan",
+          "label": {
+            "en": "Pagan (Bagan)",
+            "zh": "蒲甘"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Pagan Kingdom 960–1045",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "record": 11
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "dali",
+          "label": {
+            "en": "Dali",
+            "zh": "大理"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Kingdom of Dali 970–1055",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "record": 12
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "dai-viet",
+          "label": {
+            "en": "Dai Co Viet",
+            "zh": "大瞿越"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Đại Việt 980–1055",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "record": 13
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "Northern Song",
+            "zh": "北宋"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Northern Song 990–1039",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "record": 14
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional source geometry QA",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-K3"
+        }
+      ]
+    },
+    {
+      "id": "K4",
+      "t": "1200-01-01",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "steps": [
+        {
+          "holder": "dali",
+          "label": {
+            "en": "Dali",
+            "zh": "大理"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Kingdom of Dali 1056–1259",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "record": 2
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "Southern Song",
+            "zh": "南宋"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Southern Song 1139–1240",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "record": 3
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "srivijaya",
+          "label": {
+            "en": "Srivijaya (south Sumatra core proxy)",
+            "zh": "室利佛逝（南苏门答腊核心区示意）"
+          },
+          "src": [
+            "S900",
+            "S904"
+          ],
+          "note": "Cliopatria Srivijaya 1139–1201; broad maritime sphere excluded; modern administrative core proxy",
+          "from": {
+            "intersect": [
+              {
+                "geojson": "clio",
+                "where": {
+                  "frame": "K4",
+                  "record": 4
+                }
+              },
+              {
+                "admin1": "Indonesia",
+                "names": [
+                  "Sumatera Selatan",
+                  "Jambi",
+                  "Bangka-Belitung"
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "kediri",
+          "label": {
+            "en": "Kediri",
+            "zh": "谏义里"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Kediri Kingdom 1139–1226",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "record": 8
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "pagan",
+          "label": {
+            "en": "Pagan (Bagan)",
+            "zh": "蒲甘"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Pagan Kingdom 1188–1240",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "record": 10
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "khmer",
+          "label": {
+            "en": "Angkor",
+            "zh": "吴哥"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Khmer Empire 1188–1205",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "record": 11
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "dai-viet",
+          "label": {
+            "en": "Dai Viet",
+            "zh": "大越"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Đại Việt 1188–1205",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "record": 13
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "champa",
+          "label": {
+            "en": "Linyi–Champa",
+            "zh": "林邑—占婆"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Chámpa 1188–1205",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "record": 15
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional source geometry QA",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-K4"
+        }
+      ]
+    },
+    {
+      "id": "K5",
+      "t": "1300-01-01",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "steps": [
+        {
+          "holder": "champa",
+          "label": {
+            "en": "Linyi–Champa",
+            "zh": "林邑—占婆"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Chámpa 1220–1313",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "record": 3
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "khmer",
+          "label": {
+            "en": "Angkor",
+            "zh": "吴哥"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Khmer Empire 1241–1313",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "record": 4
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "pasai",
+          "label": {
+            "en": "Samudera–Pasai",
+            "zh": "须文达那—巴赛"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Samudera Pasai Sultanate 1272–1351",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "record": 6
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "Yuan dynasty",
+            "zh": "元朝"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Yuan Dynasty 1294–1351",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "record": 9
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sukhothai",
+          "label": {
+            "en": "Sukhothai",
+            "zh": "素可泰"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sukhothai Kingdom 1294–1343",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "record": 11
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "majapahit",
+          "label": {
+            "en": "Majapahit (Java core)",
+            "zh": "满者伯夷（爪哇核心区）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Majapahit 1294–1343; island part containing Trowulan only; claimed dependencies omitted",
+          "from": {
+            "parts": {
+              "geojson": "clio",
+              "where": {
+                "frame": "K5",
+                "record": 12
+              }
+            },
+            "at": [
+              [
+                112.4,
+                -7.55
+              ]
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "shan-states",
+          "label": {
+            "en": "Shan states",
+            "zh": "掸邦诸国"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Shan States 1294–1325",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "record": 13
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "hanthawaddy",
+          "label": {
+            "en": "Hanthawaddy (Pegu)",
+            "zh": "勃固"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Hanthawaddy Kingdom 1294–1374",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "record": 15
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "lan-na",
+          "label": {
+            "en": "Lan Na",
+            "zh": "兰纳"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Lan Na Kingdom 1294–1343",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "record": 18
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "dai-viet",
+          "label": {
+            "en": "Dai Viet",
+            "zh": "大越"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Đại Việt 1294–1313",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "record": 20
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional source geometry QA",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-K5"
+        },
+        {
+          "name": "Shepherd 1911 p92 Mongol dominions 1300–1405",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "atlas-mongol"
+        }
+      ]
+    },
+    {
+      "id": "K6",
+      "t": "1400-01-01",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "steps": [
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei",
+            "zh": "文莱"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Brunei 1363–1491",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 5
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "lan-na",
+          "label": {
+            "en": "Lan Na",
+            "zh": "兰纳"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Lan Na Kingdom 1363–1452",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 6
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "pasai",
+          "label": {
+            "en": "Samudera–Pasai",
+            "zh": "须文达那—巴赛"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Samudera Pasai Sultanate 1363–1458",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 7
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "champa",
+          "label": {
+            "en": "Linyi–Champa",
+            "zh": "林邑—占婆"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Chámpa 1363–1428",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 8
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "majapahit",
+          "label": {
+            "en": "Majapahit (Java core)",
+            "zh": "满者伯夷（爪哇核心区）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Majapahit 1363–1401; island part containing Trowulan only; claimed dependencies omitted",
+          "from": {
+            "parts": {
+              "geojson": "clio",
+              "where": {
+                "frame": "K6",
+                "record": 9
+              }
+            },
+            "at": [
+              [
+                112.4,
+                -7.55
+              ]
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "ava",
+          "label": {
+            "en": "Ava",
+            "zh": "阿瓦"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Ava Kingdom 1375–1428",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 11
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sukhothai",
+          "label": {
+            "en": "Sukhothai",
+            "zh": "素可泰"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sukhothai Kingdom 1375–1421",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 12
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "hanthawaddy",
+          "label": {
+            "en": "Hanthawaddy (Pegu)",
+            "zh": "勃固"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Hanthawaddy Kingdom 1375–1428",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 14
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "khmer",
+          "label": {
+            "en": "Angkor",
+            "zh": "吴哥"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Khmer Empire 1375–1439",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 15
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "lan-xang",
+          "label": {
+            "en": "Lan Xang",
+            "zh": "澜沧"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Lan Xang 1385–1406",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 17
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "shan-states",
+          "label": {
+            "en": "Shan states",
+            "zh": "掸邦诸国"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Shan States 1385–1428",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 18
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "Ming dynasty",
+            "zh": "明朝"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Ming Dynasty 1385–1401",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 19
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "dai-viet",
+          "label": {
+            "en": "Dai Viet",
+            "zh": "大越"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Đại Việt 1385–1406",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 21
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "ayutthaya",
+          "label": {
+            "en": "Ayutthaya",
+            "zh": "阿瑜陀耶"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Ayutthaya Kingdom 1395–1449",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "record": 23
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional source geometry QA",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-K6"
+        }
+      ]
+    },
+    {
+      "id": "K7",
+      "t": "1500-01-01",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "steps": [
+        {
+          "holder": "pasai",
+          "label": {
+            "en": "Samudera–Pasai",
+            "zh": "须文达那—巴赛"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Samudera Pasai Sultanate 1459–1515",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 0
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "lan-na",
+          "label": {
+            "en": "Lan Na",
+            "zh": "兰纳"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Lan Na Kingdom 1459–1506",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 2
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sulu",
+          "label": {
+            "en": "Sulu",
+            "zh": "苏禄"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Sulu 1459–1506",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 3
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "ayutthaya",
+          "label": {
+            "en": "Ayutthaya",
+            "zh": "阿瑜陀耶"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Ayutthaya Kingdom 1459–1506",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 4
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "melaka",
+          "label": {
+            "en": "Melaka",
+            "zh": "马六甲"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Malacca 1459–1511",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 6
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "shan-states",
+          "label": {
+            "en": "Shan states",
+            "zh": "掸邦诸国"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Shan States 1468–1501",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 7
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "Ming dynasty",
+            "zh": "明朝"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Ming Dynasty 1468–1515",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 9
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "demak",
+          "label": {
+            "en": "Demak",
+            "zh": "淡目"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Demak Sultanate 1475–1518",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 11
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "dai-viet",
+          "label": {
+            "en": "Dai Viet",
+            "zh": "大越"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Lê Dynasty 1475–1528",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 12
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "lan-xang",
+          "label": {
+            "en": "Lan Xang",
+            "zh": "澜沧"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Lan Xang 1475–1528",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 13
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "champa",
+          "label": {
+            "en": "Linyi–Champa",
+            "zh": "林邑—占婆"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Chámpa 1475–1539",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 14
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "cambodia",
+          "label": {
+            "en": "Cambodia",
+            "zh": "柬埔寨"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Cambodia 1475–1539",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 15
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "mrauk-u",
+          "label": {
+            "en": "Arakan (Mrauk U)",
+            "zh": "若开"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Kingdom of Mrauk U 1482–1528",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 16
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "majapahit",
+          "label": {
+            "en": "Majapahit (Java core)",
+            "zh": "满者伯夷（爪哇核心区）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Majapahit 1482–1518; island part containing Trowulan only; claimed dependencies omitted",
+          "from": {
+            "parts": {
+              "geojson": "clio",
+              "where": {
+                "frame": "K7",
+                "record": 18
+              }
+            },
+            "at": [
+              [
+                112.4,
+                -7.55
+              ]
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "ava",
+          "label": {
+            "en": "Ava",
+            "zh": "阿瓦"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Ava Kingdom 1487–1501",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 20
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "hanthawaddy",
+          "label": {
+            "en": "Hanthawaddy (Pegu)",
+            "zh": "勃固"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Hanthawaddy Kingdom 1487–1539",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 22
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei",
+            "zh": "文莱"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Brunei 1497–1501",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "record": 23
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional source geometry QA",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-K7"
+        },
+        {
+          "name": "Shepherd 1911 p112 Portuguese colonial ports (mixed dates)",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "atlas-portuguese"
+        }
+      ]
+    },
+    {
+      "id": "K8",
+      "t": "1600-01-01",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "steps": [
+        {
+          "holder": "gowa-makassar",
+          "label": {
+            "en": "Gowa–Makassar",
+            "zh": "望加锡（戈瓦）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Gowa 1512–1669",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 0
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "maguindanao",
+          "label": {
+            "en": "Maguindanao",
+            "zh": "马京达瑙"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Maguindanao 1521–1608",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 4
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sulu",
+          "label": {
+            "en": "Sulu",
+            "zh": "苏禄"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Sulu 1529–1672",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 6
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "champa",
+          "label": {
+            "en": "Linyi–Champa",
+            "zh": "林邑—占婆"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Chámpa 1540–1652",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 8
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "aceh",
+          "label": {
+            "en": "Aceh",
+            "zh": "亚齐"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Aceh 1572–1608",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 10
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "banten",
+          "label": {
+            "en": "Banten",
+            "zh": "万丹"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Banten 1572–1618",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 11
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "johor",
+          "label": {
+            "en": "Johor–Riau",
+            "zh": "柔佛—廖内"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Johor 1572–1608",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 12
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "mataram-sultanate",
+          "label": {
+            "en": "Mataram Sultanate",
+            "zh": "马打兰苏丹国"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Mataram Sultanate 1588–1618",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 14
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "nguyen-lords",
+          "label": {
+            "en": "Nguyen lords (under nominal Le dynasty)",
+            "zh": "阮主（黎朝名义下）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Nguyễn lords 1588–1652",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 15
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei",
+            "zh": "文莱"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Brunei 1588–1618",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 16
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "mrauk-u",
+          "label": {
+            "en": "Arakan (Mrauk U)",
+            "zh": "若开"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Kingdom of Mrauk U 1588–1669",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 17
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "mac",
+          "label": {
+            "en": "Mac dynasty",
+            "zh": "莫朝"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Mạc Dynasty 1595–1652",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 20
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "cambodia",
+          "label": {
+            "en": "Cambodia",
+            "zh": "柬埔寨"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Cambodia 1595–1652",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 21
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "trinh",
+          "label": {
+            "en": "Trinh lords (under nominal Le dynasty)",
+            "zh": "郑主（黎朝名义下）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Trịnh lords 1595–1647",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 22
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "toungoo",
+          "label": {
+            "en": "Toungoo",
+            "zh": "东吁"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Toungoo Dynasty 1600–1618",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 24
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "lan-na",
+          "label": {
+            "en": "Lan Na",
+            "zh": "兰纳"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Lan Na 1600–1618",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 27
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "Ming dynasty",
+            "zh": "明朝"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Ming Dynasty 1600–1618",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 29
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "ayutthaya",
+          "label": {
+            "en": "Ayutthaya",
+            "zh": "阿瑜陀耶"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Ayutthaya Kingdom 1600–1618",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 30
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "spain",
+          "label": {
+            "en": "Philippines (Spanish colony)",
+            "zh": "菲律宾（西班牙殖民地）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Spanish Empire 1600–1608",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 31
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "lan-xang",
+          "label": {
+            "en": "Lan Xang",
+            "zh": "澜沧"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Lan Xang 1600–1647",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "record": 32
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Melaka (approximate administrative envelope)",
+            "zh": "葡属马六甲（行政区范围示意）"
+          },
+          "src": [
+            "S920",
+            "S911"
+          ],
+          "note": "OHM Melaka component only; other Portuguese envelopes rejected (Ternate remained in source after 1575 expulsion); exact hinterland unverified",
+          "from": {
+            "parts": {
+              "geojson": "ohm-supplements",
+              "where": {
+                "ohm": 2864424
+              }
+            },
+            "at": [
+              [
+                102.25,
+                2.2
+              ]
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional source geometry QA",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-K8"
+        },
+        {
+          "name": "Shepherd 1911 p112 Portuguese colonial ports (mixed dates)",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "atlas-portuguese"
+        }
+      ]
+    },
+    {
+      "id": "K9",
+      "t": "1700-01-01",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "steps": [
+        {
+          "holder": "maguindanao",
+          "label": {
+            "en": "Maguindanao",
+            "zh": "马京达瑙"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Maguindanao 1612–1852",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 4
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "aceh",
+          "label": {
+            "en": "Aceh",
+            "zh": "亚齐"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Aceh 1640–1861",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 9
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "lan-xang",
+          "label": {
+            "en": "Lan Xang",
+            "zh": "澜沧"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Lan Xang 1659–1708",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 12
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "mrauk-u",
+          "label": {
+            "en": "Arakan (Mrauk U)",
+            "zh": "若开"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Kingdom of Mrauk U 1670–1740",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 14
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sulu",
+          "label": {
+            "en": "Sulu",
+            "zh": "苏禄"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Sulu 1673–1747",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 17
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei",
+            "zh": "文莱"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Brunei 1673–1751",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 18
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "dai-viet",
+          "label": {
+            "en": "Dai Viet",
+            "zh": "大越"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Đại Việt 1677–1802",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 19
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "trinh",
+          "label": {
+            "en": "Trinh lords (under nominal Le dynasty)",
+            "zh": "郑主（黎朝名义下）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Trịnh lords 1677–1708",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 20
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "banten",
+          "label": {
+            "en": "Banten",
+            "zh": "万丹"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Banten 1677–1808",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 21
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "mataram-sultanate",
+          "label": {
+            "en": "Mataram Sultanate",
+            "zh": "马打兰苏丹国"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Mataram Sultanate 1683–1705",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 22
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "johor",
+          "label": {
+            "en": "Johor–Riau",
+            "zh": "柔佛—廖内"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Johor 1691–1726",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 25
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "restored-toungoo",
+          "label": {
+            "en": "Restored Toungoo",
+            "zh": "复兴东吁"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Toungoo Dynasty 1696–1733",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 27
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "cambodia",
+          "label": {
+            "en": "Cambodia",
+            "zh": "柬埔寨"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Cambodia 1700–1701",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 28
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "Qing dynasty",
+            "zh": "清朝"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Qing Dynasty 1700–1701",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 30
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "spain",
+          "label": {
+            "en": "Philippines (Spanish colony)",
+            "zh": "菲律宾（西班牙殖民地）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Spanish Empire 1700–1701",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 32
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "ayutthaya",
+          "label": {
+            "en": "Ayutthaya",
+            "zh": "阿瑜陀耶"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Ayutthaya Kingdom 1700–1701",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 33
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "VOC",
+            "zh": "荷兰东印度公司"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Dutch East India Company 1700–1712",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 34
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "nguyen-lords",
+          "label": {
+            "en": "Nguyen lords (under nominal Le dynasty)",
+            "zh": "阮主（黎朝名义下）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Nguyễn lords 1700–1708",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "record": 35
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional source geometry QA",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-K9"
+        },
+        {
+          "name": "Shepherd 1911 p128 Dutch expansion 1602–1641",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "atlas-dutch"
+        }
+      ]
+    },
+    {
+      "id": "K11",
+      "t": "1870-01-01",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "steps": [
+        {
+          "holder": "champasak",
+          "label": {
+            "en": "Champasak",
+            "zh": "占巴塞"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Kingdom of Champasak 1828–1884",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 5
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sulu",
+          "label": {
+            "en": "Sulu",
+            "zh": "苏禄"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Sulu 1853–1879",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 11
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "siam",
+          "label": {
+            "en": "Siam–Thailand",
+            "zh": "暹罗—泰国"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Rattanakosin Kingdom 1853–1876",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 14
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "luang-prabang",
+          "label": {
+            "en": "Luang Prabang",
+            "zh": "琅勃拉邦"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Kingdom of Luang Phrabang 1856–1872",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 15
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese settlements",
+            "zh": "葡萄牙据点"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Portuguese Colonies 1859–1910",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 16
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "British India / colonial possessions",
+            "zh": "英属印度及英国殖民据点"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria British Raj 1859–1879",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 17
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "konbaung",
+          "label": {
+            "en": "Konbaung",
+            "zh": "贡榜"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Burma 1859–1884",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 19
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "aceh",
+          "label": {
+            "en": "Aceh",
+            "zh": "亚齐"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Aceh 1862–1872",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 20
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "johor",
+          "label": {
+            "en": "Johor–Riau",
+            "zh": "柔佛—廖内"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Johor 1862–1884",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 21
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "spain",
+          "label": {
+            "en": "Philippines (Spanish colony)",
+            "zh": "菲律宾（西班牙殖民地）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Spanish Empire 1865–1872",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 22
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Netherlands East Indies (mapped control)",
+            "zh": "荷属东印度（资料所示控制区）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Dutch East Indies 1866–1872",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 24
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "Qing dynasty",
+            "zh": "清朝"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Qing Dynasty 1868–1872",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 27
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "france",
+          "label": {
+            "en": "Cochinchina colony / Cambodia protectorate",
+            "zh": "交趾支那殖民地／柬埔寨保护国"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria French Indochina 1870–1870",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 29
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "dai-viet",
+          "label": {
+            "en": "Dai Nam (Nguyen dynasty)",
+            "zh": "大南（阮朝）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Nguyễn Dynasty 1870–1884",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 31
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "British India / colonial possessions",
+            "zh": "英属印度及英国殖民据点"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria British Colonial Empire 1870–1870",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 32
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sarawak",
+          "label": {
+            "en": "Sarawak (Brooke rule; independent before 1888)",
+            "zh": "砂拉越（布鲁克统治，1888年前独立）"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Kingdom of Sarawak 1870–1889",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 33
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei",
+            "zh": "文莱"
+          },
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria Sultanate of Brunei 1870–1884",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "record": 34
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional source geometry QA",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-K11"
+        },
+        {
+          "name": "Shepherd 1911 pp170–171 Asia since 1801",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "atlas-asia"
+        }
+      ]
+    },
+    {
+      "id": "K12",
+      "t": "1888-12-31",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "steps": [
+        {
+          "holder": "china",
+          "label": {
+            "en": "Qing dynasty",
+            "zh": "清朝"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes China, valid 31.12.1885 23:00:00 to 15.04.1895 23:00:00",
+          "from": {
+            "cshapes": [
+              710
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Burma province, British India",
+            "zh": "英属印度缅甸省"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "CShapes India, valid 31.12.1885 23:00:00 to 10.11.1893 23:00:00",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  750
+                ]
+              },
+              {
+                "geojson": "ne-countries",
+                "where": {
+                  "ADM0_A3": "MMR"
+                }
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "siam",
+          "label": {
+            "en": "Siam",
+            "zh": "暹罗"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Thailand, valid 31.12.1885 23:00:00 to 01.10.1893 23:00:00",
+          "from": {
+            "cshapes": [
+              800
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "france",
+          "label": {
+            "en": "Cambodia (French protectorate)",
+            "zh": "柬埔寨（法国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Cambodia (Kampuchea), valid 31.12.1885 23:00:00 to 01.10.1893 23:00:00",
+          "from": {
+            "cshapes": [
+              811
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "france",
+          "label": {
+            "en": "Vietnam (French colony / protectorates)",
+            "zh": "越南（法国殖民地／保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Vietnam (Annam/Cochin China/Tonkin), valid 31.05.1887 23:00:00 to 31.12.1892 23:00:00",
+          "from": {
+            "cshapes": [
+              815
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Unfederated Malay States (British protection)",
+            "zh": "马来属邦（受英国保护）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Unfederated Malay States, valid 31.12.1885 23:00:00 to 08.03.1909 23:00:00",
+          "from": {
+            "cshapes": [
+              822
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "North Borneo (British protectorate)",
+            "zh": "北婆罗洲（英国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Sabah (North Borneo), valid 11.05.1888 23:00:00 to 18.06.1889 23:00:00",
+          "from": {
+            "cshapes": [
+              823
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sarawak",
+          "label": {
+            "en": "Sarawak (Brooke rule; British protection)",
+            "zh": "砂拉越（布鲁克统治；受英国保护）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Sarawak, valid 13.06.1888 23:00:00 to 18.06.1889 23:00:00",
+          "from": {
+            "cshapes": [
+              824
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Straits Settlements (British colony)",
+            "zh": "海峡殖民地（英国殖民地）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Straits Settlements, valid 31.12.1885 23:00:00 to 30.03.1946 23:00:00",
+          "from": {
+            "cshapes": [
+              827
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei (British protectorate)",
+            "zh": "文莱（英国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Brunei, valid 16.09.1888 23:00:00 to 30.12.1983 23:00:00",
+          "from": {
+            "cshapes": [
+              835
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "spain",
+          "label": {
+            "en": "Philippines (Spanish colony)",
+            "zh": "菲律宾（西班牙殖民地）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Philippines, valid 31.12.1885 23:00:00 to 09.12.1898 23:00:00",
+          "from": {
+            "cshapes": [
+              840
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Netherlands East Indies (mapped areas; Borneo / Papua interiors omitted)",
+            "zh": "荷属东印度（资料所示区域；未绘婆罗洲、巴布亚内陆）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Indonesia, valid 31.12.1885 23:00:00 to 18.06.1889 23:00:00",
+          "from": {
+            "intersect": [
+              {
+                "parts": {
+                  "cshapes": [
+                    850
+                  ]
+                },
+                "at": [
+                  [
+                    114,
+                    -1
+                  ],
+                  [
+                    138,
+                    -5
+                  ]
+                ],
+                "drop": true
+              },
+              {
+                "geojson": "dei-1888"
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Timor",
+            "zh": "葡属帝汶"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes East Timor, valid 31.12.1885 23:00:00 to 15.07.1976 23:00:00",
+          "from": {
+            "cshapes": [
+              860
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Perak (British protectorate)",
+            "zh": "霹雳（英国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes pre-federation Malay protectorate",
+          "from": {
+            "cshapes": [
+              8201
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Selangore (British protectorate)",
+            "zh": "雪兰莪（英国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes pre-federation Malay protectorate",
+          "from": {
+            "cshapes": [
+              8202
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Pahang (British protectorate)",
+            "zh": "彭亨（英国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes pre-federation Malay protectorate",
+          "from": {
+            "cshapes": [
+              8203
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Natural Earth coast / national-outline comparison (modern reference)",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "ne-countries"
+        },
+        {
+          "name": "Imperial Gazetteer Burma central 1907–1909 (later comparison)",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "atlas-burma"
+        }
+      ]
+    },
+    {
+      "id": "K13",
+      "t": "1910-01-01",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "steps": [
+        {
+          "holder": "china",
+          "label": {
+            "en": "Qing dynasty",
+            "zh": "清朝"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes China, valid 31.12.1898 23:00:00 to 30.12.1912 23:00:00",
+          "from": {
+            "cshapes": [
+              710
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Burma province, British India",
+            "zh": "英属印度缅甸省"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "CShapes India, valid 31.12.1898 23:00:00 to 01.07.1914 23:00:00",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  750
+                ]
+              },
+              {
+                "geojson": "ne-countries",
+                "where": {
+                  "ADM0_A3": "MMR"
+                }
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "siam",
+          "label": {
+            "en": "Siam",
+            "zh": "暹罗"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Thailand, valid 09.03.1909 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              800
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "france",
+          "label": {
+            "en": "Cambodia (French protectorate)",
+            "zh": "柬埔寨（法国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Cambodia (Kampuchea), valid 22.03.1907 23:00:00 to 07.11.1953 23:00:00",
+          "from": {
+            "cshapes": [
+              811
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "france",
+          "label": {
+            "en": "Laos (French protectorate)",
+            "zh": "老挝（法国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Laos, valid 14.01.1896 23:00:00 to 29.04.1954 23:00:00",
+          "from": {
+            "cshapes": [
+              812
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "france",
+          "label": {
+            "en": "Vietnam (French colony / protectorates)",
+            "zh": "越南（法国殖民地／保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Vietnam (Annam/Cochin China/Tonkin), valid 02.10.1893 23:00:00 to 29.04.1954 23:00:00",
+          "from": {
+            "cshapes": [
+              815
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Federated Malay States (British protectorate)",
+            "zh": "马来联邦（英国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Federated Malay States, valid 09.03.1909 23:00:00 to 30.03.1946 23:00:00",
+          "from": {
+            "cshapes": [
+              821
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Unfederated Malay States (British protection)",
+            "zh": "马来属邦（受英国保护）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Unfederated Malay States, valid 09.03.1909 23:00:00 to 30.03.1946 23:00:00",
+          "from": {
+            "cshapes": [
+              822
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "North Borneo (British protectorate)",
+            "zh": "北婆罗洲（英国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Sabah (North Borneo), valid 19.06.1889 23:00:00 to 13.07.1946 23:00:00",
+          "from": {
+            "cshapes": [
+              823
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "sarawak",
+          "label": {
+            "en": "Sarawak (Brooke rule; British protection)",
+            "zh": "砂拉越（布鲁克统治；受英国保护）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Sarawak, valid 19.06.1889 23:00:00 to 29.06.1946 23:00:00",
+          "from": {
+            "cshapes": [
+              824
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Straits Settlements (British colony)",
+            "zh": "海峡殖民地（英国殖民地）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Straits Settlements, valid 31.12.1885 23:00:00 to 30.03.1946 23:00:00",
+          "from": {
+            "cshapes": [
+              827
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei (British protectorate)",
+            "zh": "文莱（英国保护国）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Brunei, valid 16.09.1888 23:00:00 to 30.12.1983 23:00:00",
+          "from": {
+            "cshapes": [
+              835
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "usa",
+          "label": {
+            "en": "Philippines (United States colony)",
+            "zh": "菲律宾（美国殖民地）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Philippines, valid 10.12.1898 23:00:00 to 02.07.1946 23:00:00",
+          "from": {
+            "cshapes": [
+              840
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Netherlands East Indies",
+            "zh": "荷属东印度"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Indonesia, valid 19.06.1889 23:00:00 to 15.08.1945 23:00:00",
+          "from": {
+            "cshapes": [
+              850
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Timor",
+            "zh": "葡属帝汶"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes East Timor, valid 31.12.1885 23:00:00 to 15.07.1976 23:00:00",
+          "from": {
+            "cshapes": [
+              860
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Natural Earth coast / national-outline comparison (modern reference)",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "ne-countries"
+        },
+        {
+          "name": "Shepherd 1911 pp170–171 Asia since 1801",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "atlas-asia"
+        }
+      ]
+    },
+    {
+      "id": "K14",
+      "t": "1942-05-20",
+      "method": "Rebuilt 1942-05-20 administrative occupation approximation from licence-compatible WW2 selectors: CShapes, NE admin1, CC0 OHM, geoBoundaries Putao; no old work-cache geometry. All approximate; continuing resistance and front uncertainty labelled.",
+      "steps": [
+        {
+          "holder": "china",
+          "label": {
+            "en": "Republic of China",
+            "zh": "中华民国"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes China, valid 12.03.1921 23:00:00 to 13.08.1945 23:00:00",
+          "from": {
+            "cshapes": [
+              710
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Burma (Japanese occupation; approximate extent)",
+            "zh": "缅甸（日军占领，范围示意）"
+          },
+          "src": [
+            "S901",
+            "S921",
+            "S922",
+            "S923"
+          ],
+          "note": "Country envelope minus 2019 Putao district; district boundary is only an administrative approximation around British-held Fort Hertz, not a surveyed 1942 front. Eastern Shan and retreating forces remain unresolved.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 0
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Far northern Burma (British-held Fort Hertz area; approximate)",
+            "zh": "缅甸极北部（英方控制的赫兹堡一带，示意）"
+          },
+          "src": [
+            "S901",
+            "S921",
+            "S923"
+          ],
+          "note": "2019 Putao district proxy; British Fort Hertz confirmed by official RAF narrative.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 1
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "siam",
+          "label": {
+            "en": "Thailand (1941 borders)",
+            "zh": "泰国（1941 年边界）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "WW2 dated OHM selector r2874870; secondary-only relation without source tag.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 2
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "French Indochina (Japanese military presence; French administration)",
+            "zh": "法属印度支那（日军进驻，法国行政管理）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "WW2 dated OHM selector r2745895; secondary-only relation without source tag.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 3
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Malaya and Singapore (Japanese-occupied)",
+            "zh": "马来亚与新加坡（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S925",
+            "S922"
+          ],
+          "note": "Dated CShapes administrative boundary, not a claim of uniform ground occupation.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 4
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Malaya and Singapore (Japanese-occupied)",
+            "zh": "马来亚与新加坡（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S925",
+            "S922"
+          ],
+          "note": "Dated CShapes administrative boundary, not a claim of uniform ground occupation.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 5
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Malaya and Singapore (Japanese-occupied)",
+            "zh": "马来亚与新加坡（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S925",
+            "S922"
+          ],
+          "note": "Dated CShapes administrative boundary, not a claim of uniform ground occupation.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 6
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "British Borneo (Japanese-occupied)",
+            "zh": "英属婆罗洲（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S925",
+            "S922"
+          ],
+          "note": "Dated CShapes administrative boundary, not a claim of uniform ground occupation.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 7
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "British Borneo (Japanese-occupied)",
+            "zh": "英属婆罗洲（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S925",
+            "S922"
+          ],
+          "note": "Dated CShapes administrative boundary, not a claim of uniform ground occupation.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 8
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "British Borneo (Japanese-occupied)",
+            "zh": "英属婆罗洲（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S925",
+            "S922"
+          ],
+          "note": "Dated CShapes administrative boundary, not a claim of uniform ground occupation.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 9
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Philippines (Japanese occupation; resistance continued)",
+            "zh": "菲律宾（日军占领，抵抗仍持续）"
+          },
+          "src": [
+            "S901",
+            "S925",
+            "S922"
+          ],
+          "note": "Countrywide administrative approximation following May surrender orders; local surrenders continued through June and guerrillas remained.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 10
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Portuguese Timor (Japanese occupation; resistance continued)",
+            "zh": "葡属帝汶（日军占领，抵抗仍持续）"
+          },
+          "src": [
+            "S901",
+            "S925",
+            "S922"
+          ],
+          "note": "Dated CShapes administrative boundary, not a claim of uniform ground occupation.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 11
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Netherlands East Indies (Japanese occupation; approximate)",
+            "zh": "荷属东印度（日军占领，示意）"
+          },
+          "src": [
+            "S901",
+            "S925",
+            "S922"
+          ],
+          "note": "CShapes island envelopes; southeastern Moluccan components retained Netherlands because July invasions postdate the frame. Local occupation/resistance is not resolved.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 12
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Dutch New Guinea, Bird’s Head (Japanese occupation; approximate)",
+            "zh": "荷属新几内亚鸟首半岛（日军占领，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S925"
+          ],
+          "note": "WW2 K7 Papua Barat selector reused as administrative proxy for April 1942 occupation; not a traced front.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 13
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 14
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 15
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 16
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 17
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 18
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 19
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 20
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 21
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 22
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 23
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 24
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 25
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 26
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch New Guinea and southeastern Moluccas (outside Japanese occupation; approximate)",
+            "zh": "荷属新几内亚与摩鹿加东南部（日军占领区以外，示意）"
+          },
+          "src": [
+            "S901",
+            "S904",
+            "S922"
+          ],
+          "note": "New Guinea interior/south from WW2 K7 selector; Aru/Kei/Tanimbar and adjacent sourced island components retained pending July 1942 invasions.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 27
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 28
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 29
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 30
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 31
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 32
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 33
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 34
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 35
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 36
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 37
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman and Nicobar Islands (Japanese-occupied)",
+            "zh": "安达曼—尼科巴群岛（日军占领）"
+          },
+          "src": [
+            "S901",
+            "S920"
+          ],
+          "note": "Real CShapes India island components cross-checked against OHM r2961652, start 1942-03-23.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 38
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Japanese-occupied China (1940 map; approximate for 1942)",
+            "zh": "日占中国（据 1940 年地图，1942 年范围示意）"
+          },
+          "src": [
+            "S901",
+            "S926"
+          ],
+          "note": "Independent original PD USMA palette trace, 29 controls; 1940 extent retained as approximate for May 1942. 40 km coastal fill only in the SOURCE MAP sea, then clipped to dated CShapes China; inland fronts not buffered.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 39
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Japanese-occupied China (1940 map; approximate for 1942)",
+            "zh": "日占中国（据 1940 年地图，1942 年范围示意）"
+          },
+          "src": [
+            "S901",
+            "S926"
+          ],
+          "note": "Independent original PD USMA palette trace, 29 controls; 1940 extent retained as approximate for May 1942. 40 km coastal fill only in the SOURCE MAP sea, then clipped to dated CShapes China; inland fronts not buffered.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 40
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Hainan (Japanese occupation; island envelope, interior resistance)",
+            "zh": "海南（日军占领的岛屿示意，内陆抵抗持续）"
+          },
+          "src": [
+            "S901",
+            "S929",
+            "S930"
+          ],
+          "note": "Complete dated CShapes Hainan island, following WW2 selector; administrative envelope only. FRUS confirms February 1939 occupation; US 1943 Hainan survey records coastal Japanese control and guerrilla-held interior, including April 1942 fighting. No exact internal front source.",
+          "from": {
+            "geojson": "occupation",
+            "where": {
+              "piece": 41
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "USMA DEI landings / surrender chronology (not a traced occupation front)",
+          "center": [
+            113,
+            4
+          ],
+          "zoom": 3.5,
+          "source": "pd-dei-1942"
+        },
+        {
+          "name": "US Army Burma March 1942 (earlier than May frame)",
+          "center": [
+            98,
+            20
+          ],
+          "zoom": 4.6,
+          "source": "pd-burma-1942"
+        },
+        {
+          "name": "USMA China 1940 original (dated proxy in 1942)",
+          "center": [
+            110,
+            25
+          ],
+          "zoom": 4.5,
+          "source": "pd-china-1940"
+        }
+      ]
+    },
+    {
+      "id": "K16",
+      "t": "1954-07-21",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "steps": [
+        {
+          "holder": "china",
+          "label": {
+            "en": "People’s Republic of China",
+            "zh": "中华人民共和国"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes China, valid 01.10.1950 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              710
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "burma-myanmar",
+          "label": {
+            "en": "Burma",
+            "zh": "缅甸"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Myanmar (Burma), valid 03.01.1948 23:00:00 to 04.11.2005 23:00:00",
+          "from": {
+            "cshapes": [
+              775
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "siam",
+          "label": {
+            "en": "Thailand",
+            "zh": "泰国"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Thailand, valid 09.03.1909 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              800
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "cambodia",
+          "label": {
+            "en": "Cambodia",
+            "zh": "柬埔寨"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Cambodia (Kampuchea), valid 08.11.1953 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              811
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "laos",
+          "label": {
+            "en": "Laos",
+            "zh": "老挝"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Laos, valid 30.04.1954 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              812
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "north-vietnam",
+          "label": {
+            "en": "North Vietnam (provisional Geneva regrouping zone)",
+            "zh": "北越（日内瓦临时集结区）"
+          },
+          "src": [
+            "S901",
+            "S906"
+          ],
+          "note": "CShapes Vietnam, Democratic Republic of, valid 30.04.1954 23:00:00 to 29.04.1975 23:00:00",
+          "from": {
+            "cshapes": [
+              816
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "south-vietnam",
+          "label": {
+            "en": "South Vietnam (provisional Geneva regrouping zone)",
+            "zh": "南越（日内瓦临时集结区）"
+          },
+          "src": [
+            "S901",
+            "S906"
+          ],
+          "note": "CShapes Vietnam, Republic of, valid 30.04.1954 23:00:00 to 29.04.1975 23:00:00",
+          "from": {
+            "cshapes": [
+              817
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Federation of Malaya (British)",
+            "zh": "马来亚联合邦（英国统治）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Malaysia, valid 31.03.1946 23:00:00 to 29.08.1957 23:00:00",
+          "from": {
+            "cshapes": [
+              820
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "North Borneo (British colony)",
+            "zh": "北婆罗洲（英国殖民地）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Sabah (North Borneo), valid 14.07.1946 23:00:00 to 14.09.1963 23:00:00",
+          "from": {
+            "cshapes": [
+              823
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Sarawak (British colony)",
+            "zh": "砂拉越（英国殖民地）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Sarawak, valid 30.06.1946 23:00:00 to 14.09.1963 23:00:00",
+          "from": {
+            "cshapes": [
+              824
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "Singapore (British colony)",
+            "zh": "新加坡（英国殖民地）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Singapore, valid 31.03.1946 23:00:00 to 30.12.1962 23:00:00",
+          "from": {
+            "cshapes": [
+              830
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei (British protection)",
+            "zh": "文莱（受英国保护）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Brunei, valid 16.09.1888 23:00:00 to 30.12.1983 23:00:00",
+          "from": {
+            "cshapes": [
+              835
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "philippines",
+          "label": {
+            "en": "Philippines",
+            "zh": "菲律宾"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Philippines, valid 16.07.1948 23:00:00 to 27.05.1976 23:00:00",
+          "from": {
+            "cshapes": [
+              840
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "indonesia",
+          "label": {
+            "en": "Indonesia",
+            "zh": "印度尼西亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Indonesia, valid 28.12.1949 23:00:00 to 15.09.1969 23:00:00",
+          "from": {
+            "cshapes": [
+              850
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "netherlands",
+          "label": {
+            "en": "Netherlands New Guinea",
+            "zh": "荷属新几内亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes West Irian (Dutch New Guinea), valid 28.12.1949 23:00:00 to 13.08.1962 23:00:00",
+          "from": {
+            "cshapes": [
+              851
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Timor",
+            "zh": "葡属帝汶"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes East Timor, valid 31.12.1885 23:00:00 to 15.07.1976 23:00:00",
+          "from": {
+            "cshapes": [
+              860
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Natural Earth coast / national-outline comparison (modern reference)",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "ne-countries"
+        }
+      ]
+    },
+    {
+      "id": "K17",
+      "t": "1965-08-09",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "steps": [
+        {
+          "holder": "burma-myanmar",
+          "label": {
+            "en": "Burma",
+            "zh": "缅甸"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Myanmar (Burma), valid 03.01.1948 23:00:00 to 04.11.2005 23:00:00",
+          "from": {
+            "cshapes": [
+              775
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "siam",
+          "label": {
+            "en": "Thailand",
+            "zh": "泰国"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Thailand, valid 09.03.1909 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              800
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "cambodia",
+          "label": {
+            "en": "Cambodia",
+            "zh": "柬埔寨"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Cambodia (Kampuchea), valid 08.11.1953 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              811
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "laos",
+          "label": {
+            "en": "Laos",
+            "zh": "老挝"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Laos, valid 30.04.1954 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              812
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "north-vietnam",
+          "label": {
+            "en": "Democratic Republic of Vietnam",
+            "zh": "越南民主共和国"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Vietnam, Democratic Republic of, valid 30.04.1954 23:00:00 to 29.04.1975 23:00:00",
+          "from": {
+            "cshapes": [
+              816
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "south-vietnam",
+          "label": {
+            "en": "Republic of Vietnam",
+            "zh": "越南共和国"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Vietnam, Republic of, valid 30.04.1954 23:00:00 to 29.04.1975 23:00:00",
+          "from": {
+            "cshapes": [
+              817
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "malaysia",
+          "label": {
+            "en": "Malaysia",
+            "zh": "马来西亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Malaysia, valid 08.08.1965 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              820
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "singapore",
+          "label": {
+            "en": "Singapore",
+            "zh": "新加坡"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Singapore, valid 08.08.1965 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              830
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei (British protection)",
+            "zh": "文莱（受英国保护）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Brunei, valid 16.09.1888 23:00:00 to 30.12.1983 23:00:00",
+          "from": {
+            "cshapes": [
+              835
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "philippines",
+          "label": {
+            "en": "Philippines",
+            "zh": "菲律宾"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Philippines, valid 16.07.1948 23:00:00 to 27.05.1976 23:00:00",
+          "from": {
+            "cshapes": [
+              840
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "indonesia",
+          "label": {
+            "en": "Indonesia",
+            "zh": "印度尼西亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Indonesia, valid 28.12.1949 23:00:00 to 15.09.1969 23:00:00",
+          "from": {
+            "cshapes": [
+              850
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "indonesia",
+          "label": {
+            "en": "West Irian (Indonesian administration since 1963)",
+            "zh": "西伊里安（1963年起由印尼管辖）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes West Irian (Dutch New Guinea), valid 30.04.1963 23:00:00 to 15.09.1969 23:00:00",
+          "from": {
+            "cshapes": [
+              851
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Timor",
+            "zh": "葡属帝汶"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes East Timor, valid 31.12.1885 23:00:00 to 15.07.1976 23:00:00",
+          "from": {
+            "cshapes": [
+              860
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "People’s Republic of China",
+            "zh": "中华人民共和国"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "NE de facto Chinese boundary used at eastern Himalaya; historical local changes unrepresented",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "CHN"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Natural Earth coast / national-outline comparison (modern reference)",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "ne-countries"
+        }
+      ]
+    },
+    {
+      "id": "K18",
+      "t": "1976-07-17",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "steps": [
+        {
+          "holder": "burma-myanmar",
+          "label": {
+            "en": "Burma",
+            "zh": "缅甸"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Myanmar (Burma), valid 03.01.1948 23:00:00 to 04.11.2005 23:00:00",
+          "from": {
+            "cshapes": [
+              775
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "siam",
+          "label": {
+            "en": "Thailand",
+            "zh": "泰国"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Thailand, valid 09.03.1909 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              800
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "cambodia",
+          "label": {
+            "en": "Democratic Kampuchea",
+            "zh": "民主柬埔寨"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Cambodia (Kampuchea), valid 08.11.1953 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              811
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "laos",
+          "label": {
+            "en": "Lao People’s Democratic Republic",
+            "zh": "老挝人民民主共和国"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Laos, valid 30.04.1954 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              812
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "vietnam",
+          "label": {
+            "en": "Vietnam",
+            "zh": "越南"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Vietnam, Democratic Republic of, valid 30.04.1975 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              816
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "malaysia",
+          "label": {
+            "en": "Malaysia",
+            "zh": "马来西亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Malaysia, valid 08.08.1965 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              820
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "singapore",
+          "label": {
+            "en": "Singapore",
+            "zh": "新加坡"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Singapore, valid 08.08.1965 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              830
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei (British protection)",
+            "zh": "文莱（受英国保护）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Brunei, valid 16.09.1888 23:00:00 to 30.12.1983 23:00:00",
+          "from": {
+            "cshapes": [
+              835
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "philippines",
+          "label": {
+            "en": "Philippines",
+            "zh": "菲律宾"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Philippines, valid 28.05.1976 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              840
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "indonesia",
+          "label": {
+            "en": "Indonesia",
+            "zh": "印度尼西亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Indonesia, valid 16.07.1976 23:00:00 to 18.05.2002 22:00:00",
+          "from": {
+            "cshapes": [
+              850
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "People’s Republic of China",
+            "zh": "中华人民共和国"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "NE de facto Chinese boundary used at eastern Himalaya; historical local changes unrepresented",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "CHN"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "indonesia",
+          "label": {
+            "en": "East Timor (Indonesian occupation; annexation not recognised by the UN)",
+            "zh": "东帝汶（印尼占领；联合国不承认吞并）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "East Timor outline from independence record; Indonesian occupation in 1976",
+          "from": {
+            "cshapes": [
+              860
+            ],
+            "at": "2002-05-20"
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Natural Earth coast / national-outline comparison (modern reference)",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "ne-countries"
+        }
+      ]
+    },
+    {
+      "id": "K19",
+      "t": "2002-05-20",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "steps": [
+        {
+          "holder": "burma-myanmar",
+          "label": {
+            "en": "Myanmar",
+            "zh": "缅甸"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Myanmar (Burma), valid 03.01.1948 23:00:00 to 04.11.2005 23:00:00",
+          "from": {
+            "cshapes": [
+              775
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "siam",
+          "label": {
+            "en": "Thailand",
+            "zh": "泰国"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Thailand, valid 09.03.1909 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              800
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "cambodia",
+          "label": {
+            "en": "Cambodia",
+            "zh": "柬埔寨"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Cambodia (Kampuchea), valid 08.11.1953 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              811
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "laos",
+          "label": {
+            "en": "Lao People’s Democratic Republic",
+            "zh": "老挝人民民主共和国"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Laos, valid 30.04.1954 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              812
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "vietnam",
+          "label": {
+            "en": "Vietnam",
+            "zh": "越南"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Vietnam, Democratic Republic of, valid 30.04.1975 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              816
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "malaysia",
+          "label": {
+            "en": "Malaysia",
+            "zh": "马来西亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Malaysia, valid 08.08.1965 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              820
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "singapore",
+          "label": {
+            "en": "Singapore",
+            "zh": "新加坡"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Singapore, valid 08.08.1965 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              830
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei",
+            "zh": "文莱"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Brunei, valid 31.12.1983 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              835
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "philippines",
+          "label": {
+            "en": "Philippines",
+            "zh": "菲律宾"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Philippines, valid 28.05.1976 23:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              840
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "indonesia",
+          "label": {
+            "en": "Indonesia",
+            "zh": "印度尼西亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes Indonesia, valid 19.05.2002 22:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              850
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "timor-leste",
+          "label": {
+            "en": "Timor-Leste",
+            "zh": "东帝汶"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes East Timor, valid 19.05.2002 22:00:00 to 30.12.2019 23:00:00",
+          "from": {
+            "cshapes": [
+              860
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "People’s Republic of China",
+            "zh": "中华人民共和国"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "NE de facto Chinese boundary used at eastern Himalaya; historical local changes unrepresented",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "CHN"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Natural Earth coast / national-outline comparison (modern reference)",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "ne-countries"
+        }
+      ]
+    },
+    {
+      "id": "K20",
+      "t": "2025-12-31",
+      "method": "Natural Earth 5.1.2 default de facto country polygons, clipped to plate; South China Sea disputed island features excluded; Myanmar internal control not mapped.",
+      "steps": [
+        {
+          "holder": "burma-myanmar",
+          "label": {
+            "en": "Myanmar (post-2021 internal control not mapped)",
+            "zh": "缅甸（未绘2021年后各方内部控制区）"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "MMR"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "siam",
+          "label": {
+            "en": "Thailand",
+            "zh": "泰国"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "THA"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "laos",
+          "label": {
+            "en": "Laos",
+            "zh": "老挝"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "LAO"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "cambodia",
+          "label": {
+            "en": "Cambodia",
+            "zh": "柬埔寨"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "KHM"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "vietnam",
+          "label": {
+            "en": "Vietnam",
+            "zh": "越南"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "VNM"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "malaysia",
+          "label": {
+            "en": "Malaysia",
+            "zh": "马来西亚"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "MYS"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "singapore",
+          "label": {
+            "en": "Singapore",
+            "zh": "新加坡"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "SGP"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "indonesia",
+          "label": {
+            "en": "Indonesia",
+            "zh": "印度尼西亚"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "IDN"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "brunei",
+          "label": {
+            "en": "Brunei",
+            "zh": "文莱"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "BRN"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "philippines",
+          "label": {
+            "en": "Philippines",
+            "zh": "菲律宾"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "PHL"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "timor-leste",
+          "label": {
+            "en": "Timor-Leste",
+            "zh": "东帝汶"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "TLS"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "label": {
+            "en": "People’s Republic of China",
+            "zh": "中华人民共和国"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth default de facto country geometry; no South China Sea islands or claims",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "CHN"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Independent CShapes 2019 comparison",
+          "center": [
+            113,
+            8
+          ],
+          "zoom": 3.4,
+          "source": "check-modern"
+        }
+      ]
+    }
+  ],
   "pipeline": {
-    "plannedKeyframes": 8,
+    "plannedKeyframes": 18,
+    "budgetMB": 2.5,
     "focus": [
       [
+        90,
         -12,
-        28,
-        62,
-        72
+        142,
+        29
       ]
     ],
+    "fineStartKm": 1,
+    "fineStepKm": 0.25,
+    "coarseKm": 15,
+    "islandsKm2": {
+      "focus": 20,
+      "coarse": 300
+    },
     "coast": {
+      "enabled": true,
+      "land": "public/geo/southeast-asia-states-region.json",
+      "detailLand": null,
       "detailBox": null,
-      "detailLand": null
+      "worldBox": [
+        90,
+        -12,
+        142,
+        29
+      ],
+      "gapKm": 4,
+      "islandKm2": 20
+    },
+    "regionLand": {
+      "mapshaper": true,
+      "minIslandKm2": 10,
+      "budgetKB": 300,
+      "simplifyKm": 1,
+      "quantization": 400000
     }
   }
 }

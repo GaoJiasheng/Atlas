@@ -1,0 +1,103 @@
+{
+  "release": "v0.2.2",
+  "frames": [
+    {
+      "id": "K0",
+      "t": "0150-01-01",
+      "approximate": true
+    },
+    {
+      "id": "K2",
+      "t": "0800-01-01",
+      "approximate": true
+    },
+    {
+      "id": "K3",
+      "t": "1000-01-01",
+      "approximate": true
+    },
+    {
+      "id": "K4",
+      "t": "1200-01-01",
+      "approximate": true
+    },
+    {
+      "id": "K5",
+      "t": "1300-01-01",
+      "approximate": true
+    },
+    {
+      "id": "K6",
+      "t": "1400-01-01",
+      "approximate": true
+    },
+    {
+      "id": "K7",
+      "t": "1500-01-01",
+      "approximate": true
+    },
+    {
+      "id": "K8",
+      "t": "1600-01-01",
+      "approximate": true
+    },
+    {
+      "id": "K9",
+      "t": "1700-01-01",
+      "approximate": true
+    },
+    {
+      "id": "K11",
+      "t": "1870-01-01",
+      "approximate": true
+    },
+    {
+      "id": "K12",
+      "t": "1888-12-31",
+      "approximate": false
+    },
+    {
+      "id": "K13",
+      "t": "1910-01-01",
+      "approximate": false
+    },
+    {
+      "id": "K14",
+      "t": "1942-05-20",
+      "approximate": true
+    },
+    {
+      "id": "K16",
+      "t": "1954-07-21",
+      "approximate": false
+    },
+    {
+      "id": "K17",
+      "t": "1965-08-09",
+      "approximate": false
+    },
+    {
+      "id": "K18",
+      "t": "1976-07-17",
+      "approximate": false
+    },
+    {
+      "id": "K19",
+      "t": "2002-05-20",
+      "approximate": false
+    },
+    {
+      "id": "K20",
+      "t": "2025-12-31",
+      "approximate": false
+    }
+  ],
+  "omitted": {
+    "K1": "550, redundant between early frames",
+    "K10": "1820, survey recommends omit for 18-frame set",
+    "K15": "1946, no reusable dated independent control polygons found"
+  },
+  "changes": {
+    "K12": "1886 moved to 1888-12-31 for northern Borneo units"
+  }
+}

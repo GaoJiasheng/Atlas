@@ -1,0 +1,98 @@
+{
+  "funan": [
+    "src/content/topics/ancient-civilisations/data/entities.json"
+  ],
+  "china": [
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/ww2/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ],
+  "srivijaya": [
+    "src/content/topics/silk-road/data/entities.json",
+    "src/content/topics/ancient-civilisations/data/entities.json"
+  ],
+  "majapahit": [
+    "src/content/topics/silk-road/data/entities.json",
+    "src/content/topics/ancient-civilisations/data/entities.json"
+  ],
+  "melaka": [
+    "src/content/topics/ancient-civilisations/data/entities.json"
+  ],
+  "johor": [
+    "src/content/topics/singapore-1819-1965/data/entities.json"
+  ],
+  "brunei": [
+    "src/content/topics/singapore-1819-1965/data/entities.json"
+  ],
+  "khmer": [
+    "src/content/topics/ancient-civilisations/data/entities.json"
+  ],
+  "toungoo": [
+    "src/content/topics/europe-states/data/entities.json"
+  ],
+  "konbaung": [
+    "src/content/topics/europe-states/data/entities.json"
+  ],
+  "sukhothai": [
+    "src/content/topics/ancient-civilisations/data/entities.json"
+  ],
+  "siam": [
+    "src/content/topics/singapore-1819-1965/data/entities.json",
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ],
+  "dai-viet": [
+    "src/content/topics/europe-states/data/entities.json"
+  ],
+  "portugal": [
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/ww2/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ],
+  "spain": [
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/ww2/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ],
+  "netherlands": [
+    "src/content/topics/singapore-1819-1965/data/entities.json",
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/ww2/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ],
+  "france": [
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/ww2/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ],
+  "usa": [
+    "src/content/topics/singapore-1819-1965/data/entities.json",
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/ww2/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ],
+  "japan": [
+    "src/content/topics/singapore-1819-1965/data/entities.json",
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/china-1911-1949/data/entities.json",
+    "src/content/topics/ww2/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ],
+  "indonesia": [
+    "src/content/topics/singapore-1819-1965/data/entities.json"
+  ],
+  "philippines": [
+    "src/content/topics/ww2/data/entities.json"
+  ],
+  "malaya": [
+    "src/content/topics/singapore-1819-1965/data/presets.json",
+    "src/content/topics/ww2/data/presets.json"
+  ],
+  "malaysia": [
+    "src/content/topics/singapore-1819-1965/data/entities.json"
+  ],
+  "singapore": [
+    "src/content/topics/singapore-1819-1965/data/entities.json",
+    "src/content/topics/dinosaur-earth/data/presets.json"
+  ]
+}

@@ -1,3 +1,144 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": "southeast-asia",
+      "label": {
+        "en": "Southeast Asia",
+        "zh": "东南亚"
+      },
+      "camera": {
+        "center": [
+          116,
+          7
+        ],
+        "zoom": 3.4
+      }
+    },
+    {
+      "id": "mainland",
+      "label": {
+        "en": "Mainland Southeast Asia",
+        "zh": "东南亚大陆"
+      },
+      "camera": {
+        "center": [
+          103,
+          17
+        ],
+        "zoom": 4.5
+      }
+    },
+    {
+      "id": "straits",
+      "label": {
+        "en": "Strait of Melaka",
+        "zh": "马六甲海峡"
+      },
+      "camera": {
+        "center": [
+          101.5,
+          2
+        ],
+        "zoom": 5.1
+      }
+    },
+    {
+      "id": "java-sea",
+      "label": {
+        "en": "Java Sea and Maluku",
+        "zh": "爪哇海与马鲁古"
+      },
+      "camera": {
+        "center": [
+          118,
+          -4
+        ],
+        "zoom": 4.3
+      }
+    },
+    {
+      "id": "philippines-sea",
+      "label": {
+        "en": "Philippines",
+        "zh": "菲律宾"
+      },
+      "camera": {
+        "center": [
+          123,
+          12
+        ],
+        "zoom": 4.6
+      }
+    },
+    {
+      "id": "mekong",
+      "label": {
+        "en": "Lower Mekong",
+        "zh": "湄公河下游"
+      },
+      "camera": {
+        "center": [
+          105,
+          13
+        ],
+        "zoom": 5
+      }
+    },
+    {
+      "id": "irrawaddy",
+      "label": {
+        "en": "Irrawaddy valley",
+        "zh": "伊洛瓦底江流域"
+      },
+      "camera": {
+        "center": [
+          96,
+          20
+        ],
+        "zoom": 4.9
+      }
+    },
+    {
+      "id": "south-china-sea",
+      "label": {
+        "en": "South China Sea",
+        "zh": "南海"
+      },
+      "camera": {
+        "center": [
+          114,
+          13
+        ],
+        "zoom": 4
+      }
+    },
+    {
+      "id": "timor-papua",
+      "label": {
+        "en": "Timor and western New Guinea",
+        "zh": "帝汶与新几内亚西部"
+      },
+      "camera": {
+        "center": [
+          131,
+          -6
+        ],
+        "zoom": 4.4
+      }
+    },
+    {
+      "id": "singapore-strait",
+      "label": {
+        "en": "Singapore Strait",
+        "zh": "新加坡海峡"
+      },
+      "camera": {
+        "center": [
+          103.8,
+          1.25
+        ],
+        "zoom": 7.2
+      }
+    }
+  ]
 }

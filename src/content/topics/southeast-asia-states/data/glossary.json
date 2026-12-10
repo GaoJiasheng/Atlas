@@ -1,3 +1,213 @@
 {
-  "terms": []
+  "terms": [
+    {
+      "id": "mandala-sea",
+      "term": {
+        "en": "Mandala",
+        "zh": "曼陀罗"
+      },
+      "definition": {
+        "en": "A historian’s model for power strongest around a ruler’s centre and weaker or overlapping farther away. It does not describe every Southeast Asian state or a surveyed border.",
+        "zh": "史家用来理解王权的一种模型：中心附近权力较强，越远越弱，也可能与别的中心重叠。它不适用于所有东南亚国家，也不是测绘出的国界。"
+      },
+      "see": []
+    },
+    {
+      "id": "international-recognition-sea",
+      "term": {
+        "en": "International recognition",
+        "zh": "国际承认"
+      },
+      "definition": {
+        "en": "Other states’ acceptance of a state or its authority. Recognition and legal claims can differ from who actually controls a place.",
+        "zh": "其他国家对某个国家或其权力的接受。承认、法律主张与一个地方实际由谁控制，可能并不一致。"
+      },
+      "see": []
+    },
+    {
+      "id": "indianisation",
+      "term": {
+        "en": "Indianisation",
+        "zh": "印度化"
+      },
+      "definition": {
+        "en": "A debated historical term for the spread and local adaptation of Indian religions, scripts and ideas of kingship. Earlier writers stressed outside influence; later studies emphasize local selection and transformation.",
+        "zh": "史学上有争议的概念，指印度宗教、文字、王权观念的传播与本地改造。较早研究着重外来影响，后来的研究强调当地人的选择与转化。"
+      },
+      "see": []
+    },
+    {
+      "id": "tribute",
+      "term": {
+        "en": "Tribute",
+        "zh": "朝贡"
+      },
+      "definition": {
+        "en": "A court’s language for gifts and embassies that it described as acknowledging its superiority. Visitors could also seek trade access, titles or diplomatic ties; an embassy alone does not prove territorial rule.",
+        "zh": "朝廷把使团与赠礼解释为承认其尊位时使用的说法。来访者也可能为通商、封号或外交往来而来；遣使不能单独证明领土统治。"
+      },
+      "see": []
+    },
+    {
+      "id": "port-state",
+      "term": {
+        "en": "Port-state / entrepot",
+        "zh": "港口国家／转口港"
+      },
+      "definition": {
+        "en": "A polity whose power depended heavily on ports and the transfer of goods between ships and markets. Its alliances and reach could extend across water without continuous control of inland territory.",
+        "zh": "权力很大程度上依靠港口及船只、市场之间转运货物的政权。联盟可以跨海延伸，不代表内陆领土连续受它控制。"
+      },
+      "see": []
+    },
+    {
+      "id": "tribute-sea",
+      "term": {
+        "en": "Tribute",
+        "zh": "朝贡"
+      },
+      "definition": {
+        "en": "Gifts and diplomatic missions presented as acknowledgement of a ruler’s superior status. Courts could understand the relationship differently; sending tribute did not by itself transfer direct government or sovereignty.",
+        "zh": "以礼物和使团表达对君主地位的承认。各方可能有不同理解；遣使朝贡本身并不等于交出行政统治或主权。"
+      }
+    },
+    {
+      "id": "sultanate-sea",
+      "term": {
+        "en": "Sultanate",
+        "zh": "苏丹国"
+      },
+      "definition": {
+        "en": "A state ruled by a sultan, a title used by Muslim sovereigns. The title alone does not tell us how much land the ruler controlled or whether every subject was Muslim.",
+        "zh": "以苏丹为君主的国家；苏丹是穆斯林君主使用的称号。称号本身不能证明实际控制范围，也不表示全体臣民都是穆斯林。"
+      }
+    },
+    {
+      "id": "voc-sea",
+      "term": {
+        "en": "Dutch East India Company (VOC)",
+        "zh": "荷兰东印度公司（VOC）"
+      },
+      "definition": {
+        "en": "A Dutch company chartered in 1602 with a trading monopoly and state-granted powers to make treaties, build forts and wage war in Asia. It governed settlements and participated in conquest, forced labour and slavery.",
+        "zh": "1602 年获特许的荷兰公司，拥有贸易垄断权，以及国家授予的订约、筑堡和战争权力。它治理据点，也参与征服、强制劳动与奴役。"
+      }
+    },
+    {
+      "id": "protectorate-sea",
+      "term": {
+        "en": "Protectorate",
+        "zh": "保护国"
+      },
+      "definition": {
+        "en": "A political arrangement in which a stronger power controls another polity’s foreign relations and may supervise government. The degree of local self-rule varied.",
+        "zh": "强国掌握另一政权的外交，甚至监督其行政的安排；地方保有多少自治，因时因地而异。"
+      }
+    },
+    {
+      "id": "buffer-state-sea",
+      "term": {
+        "en": "Buffer state",
+        "zh": "缓冲国"
+      },
+      "definition": {
+        "en": "A state between rival powers whose continued separate existence helps keep their territories apart; it may still face coercion and unequal treaties.",
+        "zh": "位于竞争强国之间、其单独存在能使双方领土不直接相接的国家；仍可能承受胁迫与不平等条约。"
+      }
+    },
+    {
+      "id": "cultivation-system-term-sea",
+      "term": {
+        "en": "Cultivation System",
+        "zh": "强迫种植制度"
+      },
+      "definition": {
+        "en": "The colonial system introduced in Java in 1830 that required villages to provide export crops or labour for the Dutch government.",
+        "zh": "荷兰殖民政府从 1830 年起在爪哇推行的制度，要求村庄提供出口作物或劳役。"
+      }
+    },
+    {
+      "id": "self-determination-sea",
+      "term": {
+        "en": "Self-determination",
+        "zh": "民族自决"
+      },
+      "definition": {
+        "en": "The principle that a people should decide its political future. Movements disagreed over who belonged to the people and the borders of their future states.",
+        "zh": "人民应能决定自身政治前途的原则。各运动对谁属于这个共同体、未来国家的边界在哪里，常有分歧。"
+      }
+    },
+    {
+      "id": "emergency-rule-sea",
+      "term": {
+        "en": "Emergency",
+        "zh": "紧急状态"
+      },
+      "definition": {
+        "en": "Exceptional legal powers claimed by a government during a crisis. In Malaya the colonial name covered a war against the Malayan Communist Party and restrictions including detention without trial.",
+        "zh": "政府在危机中采用特别法律权力的状态。马来亚殖民当局用此名称指与马共的战争，措施包括未经审判的拘留。"
+      },
+      "see": []
+    },
+    {
+      "id": "national-self-determination",
+      "term": {
+        "en": "National self-determination",
+        "zh": "民族自决"
+      },
+      "definition": {
+        "en": "The principle that a people can determine its political status. Disputes arise over who is entitled to decide, which territory is concerned and whether a vote is free.",
+        "zh": "人民自行决定政治地位的原则。争论常在于谁有权决定、涉及哪片领土，以及投票是否自由。"
+      },
+      "see": []
+    },
+    {
+      "id": "domino-theory",
+      "term": {
+        "en": "Domino theory",
+        "zh": "多米诺理论"
+      },
+      "definition": {
+        "en": "A Cold War argument that communist victory in a country would lead neighbouring states to follow. US leaders used it to justify intervention; it was a prediction, not a geographical rule.",
+        "zh": "冷战时期认为某国由共产党掌权会使邻国相继如此的说法。美国领导人曾据此解释干预，但它是预测，并非地理规律。"
+      },
+      "see": []
+    },
+    {
+      "id": "genocide-sea",
+      "term": {
+        "en": "Genocide",
+        "zh": "种族灭绝"
+      },
+      "definition": {
+        "en": "Under the Genocide Convention, specified acts committed with intent to destroy, in whole or in part, a national, ethnic, racial or religious group as such. A large death toll alone does not establish the necessary intent.",
+        "zh": "依《灭绝种族罪公约》，蓄意全部或局部消灭某民族、人种、种族或宗教团体而实施的特定行为。死亡人数多本身并不能证明这种意图。"
+      },
+      "see": []
+    },
+    {
+      "id": "asean-sea",
+      "term": {
+        "en": "ASEAN",
+        "zh": "东盟"
+      },
+      "definition": {
+        "en": "The Association of Southeast Asian Nations, an intergovernmental association founded in Bangkok. Members retain their sovereignty; membership does not merge their territory or governments.",
+        "zh": "东南亚国家联盟，在曼谷成立的政府间组织。成员保留主权；加入并不合并领土或政府。"
+      },
+      "see": []
+    },
+    {
+      "id": "eez-unclos-sea",
+      "term": {
+        "en": "Exclusive economic zone and UNCLOS",
+        "zh": "专属经济区与海洋法公约"
+      },
+      "definition": {
+        "en": "An exclusive economic zone gives a coastal state rights over resources and certain activities offshore, under the UN Convention on the Law of the Sea. It is not equivalent to sovereignty over land or all uses of the sea.",
+        "zh": "依《联合国海洋法公约》，沿海国在专属经济区内享有资源及特定活动的权利。这不等于陆地领土主权，也不等于拥有海上一切活动的权利。"
+      },
+      "see": []
+    }
+  ]
 }

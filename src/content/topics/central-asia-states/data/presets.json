@@ -1,3 +1,186 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": "default",
+      "label": {
+        "en": "Whole region",
+        "zh": "中亚全景"
+      },
+      "camera": {
+        "center": [
+          72,
+          41
+        ],
+        "zoom": 3.2
+      }
+    },
+    {
+      "id": "central-asia",
+      "label": {
+        "en": "Central Asia",
+        "zh": "中亚"
+      },
+      "camera": {
+        "center": [
+          70,
+          42
+        ],
+        "zoom": 3.4
+      }
+    },
+    {
+      "id": "transoxiana",
+      "label": {
+        "en": "Transoxiana",
+        "zh": "河中"
+      },
+      "camera": {
+        "center": [
+          65,
+          40
+        ],
+        "zoom": 5
+      }
+    },
+    {
+      "id": "fergana",
+      "label": {
+        "en": "Fergana Valley",
+        "zh": "费尔干纳谷地"
+      },
+      "camera": {
+        "center": [
+          71.5,
+          40.6
+        ],
+        "zoom": 6
+      }
+    },
+    {
+      "id": "kazakh-steppe",
+      "label": {
+        "en": "Kazakh steppe",
+        "zh": "哈萨克草原"
+      },
+      "camera": {
+        "center": [
+          68,
+          49
+        ],
+        "zoom": 4
+      }
+    },
+    {
+      "id": "semirechye",
+      "label": {
+        "en": "Semirechye",
+        "zh": "七河"
+      },
+      "camera": {
+        "center": [
+          77,
+          44
+        ],
+        "zoom": 5
+      }
+    },
+    {
+      "id": "dzungaria-ili",
+      "label": {
+        "en": "Dzungaria and Ili",
+        "zh": "准噶尔与伊犁"
+      },
+      "camera": {
+        "center": [
+          83,
+          45
+        ],
+        "zoom": 4.8
+      }
+    },
+    {
+      "id": "tarim",
+      "label": {
+        "en": "Tarim Basin",
+        "zh": "塔里木盆地"
+      },
+      "camera": {
+        "center": [
+          82,
+          39
+        ],
+        "zoom": 4.8
+      }
+    },
+    {
+      "id": "khorasan",
+      "label": {
+        "en": "Khorasan",
+        "zh": "呼罗珊"
+      },
+      "camera": {
+        "center": [
+          60,
+          36
+        ],
+        "zoom": 5
+      }
+    },
+    {
+      "id": "afghanistan-ca",
+      "label": {
+        "en": "Afghanistan",
+        "zh": "阿富汗"
+      },
+      "camera": {
+        "center": [
+          66,
+          34
+        ],
+        "zoom": 5
+      }
+    },
+    {
+      "id": "pamirs-wakhan",
+      "label": {
+        "en": "Pamirs and Wakhan",
+        "zh": "帕米尔与瓦罕"
+      },
+      "camera": {
+        "center": [
+          73,
+          37
+        ],
+        "zoom": 6
+      }
+    },
+    {
+      "id": "aral-sea",
+      "label": {
+        "en": "Aral Sea",
+        "zh": "咸海"
+      },
+      "camera": {
+        "center": [
+          59,
+          45
+        ],
+        "zoom": 5.5
+      }
+    },
+    {
+      "id": "mongolian-plateau",
+      "label": {
+        "en": "Mongolian Plateau (western edge)",
+        "zh": "蒙古高原西部"
+      },
+      "camera": {
+        "center": [
+          94,
+          47
+        ],
+        "zoom": 4.5
+      }
+    }
+  ]
 }

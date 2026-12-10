@@ -1,0 +1,366 @@
+{
+  "datasets": {
+    "pd-china-1940": {
+      "ref": "S926",
+      "title": "Japanese Occupation, 1940 — China 1900–1949, map 4 (original USMA raster)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Japanese_Occupation_-_Map.jpg",
+      "file": "Japanese_Occupation_-_Map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Japanese_Occupation_-_Map.jpg",
+      "author": "US Military Academy, Department of History; cartography Edward J. Krasnoborski / Frank Martini",
+      "license": "Public domain (US Government work)",
+      "role": "Independently registered and colour-traced original, replacing G3; no geometry or registration pixels copied from its CC BY-SA SVG derivative"
+    }
+  },
+  "raster": {
+    "pd-china-1940": {
+      "dataset": "pd-china-1940",
+      "projection": "auto",
+      "palette": {
+        "#eef6f4": "land",
+        "#a8dfe9": "_sea",
+        "#e5acd1": "occupied",
+        "#ff8d0d": "foreign"
+      },
+      "tolerance": 28,
+      "land": [
+        "land",
+        "occupied",
+        "foreign"
+      ],
+      "sea": [
+        "_sea"
+      ],
+      "exclude": [
+        [
+          0,
+          0,
+          242,
+          121
+        ]
+      ],
+      "minRegionPx": 25,
+      "maxResidualKm": 60,
+      "controlPoints": [
+        {
+          "name": "Lhasa",
+          "lnglat": [
+            91.117,
+            29.65
+          ],
+          "svg": [
+            52,
+            560
+          ]
+        },
+        {
+          "name": "Xining",
+          "lnglat": [
+            101.778,
+            36.617
+          ],
+          "svg": [
+            373,
+            342
+          ]
+        },
+        {
+          "name": "Lanzhou",
+          "lnglat": [
+            103.834,
+            36.061
+          ],
+          "svg": [
+            430,
+            359
+          ]
+        },
+        {
+          "name": "Yinchuan",
+          "lnglat": [
+            106.231,
+            38.487
+          ],
+          "svg": [
+            491,
+            270
+          ]
+        },
+        {
+          "name": "Xi'an",
+          "lnglat": [
+            108.94,
+            34.341
+          ],
+          "svg": [
+            575,
+            410
+          ]
+        },
+        {
+          "name": "Chengdu",
+          "lnglat": [
+            104.066,
+            30.657
+          ],
+          "svg": [
+            456,
+            547
+          ]
+        },
+        {
+          "name": "Chongqing",
+          "lnglat": [
+            106.551,
+            29.563
+          ],
+          "svg": [
+            514,
+            581
+          ]
+        },
+        {
+          "name": "Kunming",
+          "lnglat": [
+            102.712,
+            25.04
+          ],
+          "svg": [
+            405,
+            737
+          ]
+        },
+        {
+          "name": "Guiyang",
+          "lnglat": [
+            106.713,
+            26.578
+          ],
+          "svg": [
+            527,
+            681
+          ]
+        },
+        {
+          "name": "Guilin",
+          "lnglat": [
+            110.29,
+            25.274
+          ],
+          "svg": [
+            643,
+            715
+          ]
+        },
+        {
+          "name": "Nanning",
+          "lnglat": [
+            108.32,
+            22.817
+          ],
+          "svg": [
+            590,
+            804
+          ]
+        },
+        {
+          "name": "Guangzhou",
+          "lnglat": [
+            113.264,
+            23.129
+          ],
+          "svg": [
+            748,
+            779
+          ]
+        },
+        {
+          "name": "Changsha",
+          "lnglat": [
+            112.939,
+            28.228
+          ],
+          "svg": [
+            721,
+            609
+          ]
+        },
+        {
+          "name": "Hankou",
+          "lnglat": [
+            114.27,
+            30.583
+          ],
+          "svg": [
+            746,
+            514
+          ]
+        },
+        {
+          "name": "Xiamen",
+          "lnglat": [
+            118.089,
+            24.479
+          ],
+          "svg": [
+            910,
+            695
+          ]
+        },
+        {
+          "name": "Wenzhou",
+          "lnglat": [
+            120.672,
+            28
+          ],
+          "svg": [
+            950,
+            573
+          ]
+        },
+        {
+          "name": "Shanghai",
+          "lnglat": [
+            121.473,
+            31.23
+          ],
+          "svg": [
+            955,
+            455
+          ]
+        },
+        {
+          "name": "Qingdao",
+          "lnglat": [
+            120.383,
+            36.067
+          ],
+          "svg": [
+            893,
+            296
+          ]
+        },
+        {
+          "name": "Jinan",
+          "lnglat": [
+            117,
+            36.675
+          ],
+          "svg": [
+            793,
+            297
+          ]
+        },
+        {
+          "name": "Beijing",
+          "lnglat": [
+            116.397,
+            39.907
+          ],
+          "svg": [
+            759,
+            190
+          ]
+        },
+        {
+          "name": "Taiyuan",
+          "lnglat": [
+            112.549,
+            37.87
+          ],
+          "svg": [
+            670,
+            277
+          ]
+        },
+        {
+          "name": "Kaifeng",
+          "lnglat": [
+            114.307,
+            34.797
+          ],
+          "svg": [
+            728,
+            376
+          ]
+        },
+        {
+          "name": "Zhangjiakou",
+          "lnglat": [
+            114.884,
+            40.811
+          ],
+          "svg": [
+            710,
+            170
+          ]
+        },
+        {
+          "name": "Shenyang",
+          "lnglat": [
+            123.431,
+            41.805
+          ],
+          "svg": [
+            921,
+            94
+          ]
+        },
+        {
+          "name": "Seoul",
+          "lnglat": [
+            126.978,
+            37.566
+          ],
+          "svg": [
+            1040,
+            204
+          ]
+        },
+        {
+          "name": "Dalian",
+          "lnglat": [
+            121.614,
+            38.914
+          ],
+          "svg": [
+            895,
+            198
+          ]
+        },
+        {
+          "name": "Taipei",
+          "lnglat": [
+            121.565,
+            25.033
+          ],
+          "svg": [
+            997,
+            669
+          ]
+        },
+        {
+          "name": "Mandalay",
+          "lnglat": [
+            96.084,
+            21.975
+          ],
+          "svg": [
+            187,
+            837
+          ]
+        },
+        {
+          "name": "Myitkyina",
+          "lnglat": [
+            97.395,
+            25.383
+          ],
+          "svg": [
+            247,
+            710
+          ]
+        }
+      ]
+    }
+  }
+}

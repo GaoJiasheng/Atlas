@@ -1,0 +1,854 @@
+{
+  "frames": [
+    {
+      "id": "K0",
+      "t": "-0500",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "shepherd-persia"
+        }
+      ],
+      "holders": 1,
+      "ids": [
+        "achaemenid"
+      ],
+      "features": 1,
+      "rings": {
+        "rings": 7,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 69,
+        "p50": 0.09,
+        "p95": 0.16,
+        "p99": 0.19,
+        "max": 0.19
+      },
+      "over10km": []
+    },
+    {
+      "id": "K2",
+      "t": "0150",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K2"
+        }
+      ],
+      "holders": 6,
+      "ids": [
+        "han",
+        "kushan",
+        "parthia",
+        "wusun",
+        "xianbei-ca",
+        "xiongnu"
+      ],
+      "features": 6,
+      "rings": {
+        "rings": 15,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 306,
+        "p50": 0.03,
+        "p95": 0.16,
+        "p99": 0.29,
+        "max": 0.68
+      },
+      "over10km": []
+    },
+    {
+      "id": "K3",
+      "t": "0600",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K3"
+        }
+      ],
+      "holders": 7,
+      "ids": [
+        "eastern-turks",
+        "kyrgyz-khaganate",
+        "sasanian",
+        "sui-ca",
+        "turk-shahis-ca",
+        "tuyuhun-ca",
+        "western-turks"
+      ],
+      "features": 7,
+      "rings": {
+        "rings": 16,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 320,
+        "p50": 0.06,
+        "p95": 0.16,
+        "p99": 0.27,
+        "max": 0.32
+      },
+      "over10km": []
+    },
+    {
+      "id": "K4",
+      "t": "0751",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K4"
+        }
+      ],
+      "holders": 8,
+      "ids": [
+        "abbasid",
+        "kimek-kipchak-ca",
+        "kyrgyz-khaganate",
+        "oghuz-ca",
+        "tang",
+        "tibetan-empire",
+        "turk-shahis-ca",
+        "uyghur-khaganate"
+      ],
+      "features": 8,
+      "rings": {
+        "rings": 20,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 437,
+        "p50": 0.04,
+        "p95": 0.16,
+        "p99": 0.32,
+        "max": 1.03
+      },
+      "over10km": []
+    },
+    {
+      "id": "K5",
+      "t": "0950",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K5"
+        }
+      ],
+      "holders": 10,
+      "ids": [
+        "buyids-ca",
+        "karakhanids",
+        "khotan-ca",
+        "kimek-kipchak-ca",
+        "kyrgyz-khaganate",
+        "liao-ca",
+        "oghuz-ca",
+        "qocho-uyghurs",
+        "samanids",
+        "tibet-ca"
+      ],
+      "features": 10,
+      "rings": {
+        "rings": 21,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 468,
+        "p50": 0.05,
+        "p95": 0.17,
+        "p99": 0.39,
+        "max": 1.24
+      },
+      "over10km": []
+    },
+    {
+      "id": "K7",
+      "t": "1215",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K7"
+        }
+      ],
+      "holders": 8,
+      "ids": [
+        "abbasid",
+        "delhi-sultanate-ca",
+        "khwarazm",
+        "kimek-kipchak-ca",
+        "kyrgyz-khaganate",
+        "mongol-empire",
+        "qara-khitai",
+        "tibet-ca"
+      ],
+      "features": 8,
+      "rings": {
+        "rings": 19,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 429,
+        "p50": 0.06,
+        "p95": 0.18,
+        "p99": 0.32,
+        "max": 1.57
+      },
+      "over10km": []
+    },
+    {
+      "id": "K8",
+      "t": "1300",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "shepherd-mongols"
+        }
+      ],
+      "holders": 5,
+      "ids": [
+        "chagatai-khanate",
+        "delhi-sultanate-ca",
+        "golden-horde",
+        "ilkhanate",
+        "yuan"
+      ],
+      "features": 5,
+      "rings": {
+        "rings": 12,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 373,
+        "p50": 0.01,
+        "p95": 0.16,
+        "p99": 0.29,
+        "max": 0.66
+      },
+      "over10km": []
+    },
+    {
+      "id": "K9",
+      "t": "1405",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "shepherd-mongols"
+        }
+      ],
+      "holders": 8,
+      "ids": [
+        "delhi-sultanate-ca",
+        "golden-horde",
+        "ming-ca",
+        "moghulistan",
+        "northern-yuan-ca",
+        "oirats-ca",
+        "tibet-ca",
+        "timurids"
+      ],
+      "features": 8,
+      "rings": {
+        "rings": 18,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 433,
+        "p50": 0.07,
+        "p95": 0.17,
+        "p99": 0.39,
+        "max": 0.66
+      },
+      "over10km": []
+    },
+    {
+      "id": "K10",
+      "t": "1594",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K10"
+        }
+      ],
+      "holders": 11,
+      "ids": [
+        "bukhara",
+        "kazakh-khanate",
+        "khiva",
+        "ming-ca",
+        "mughal",
+        "muscovy",
+        "northern-yuan-ca",
+        "oirats-ca",
+        "safavid",
+        "tibet-ca",
+        "yarkent-khanate"
+      ],
+      "features": 11,
+      "rings": {
+        "rings": 15,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 613,
+        "p50": 0.03,
+        "p95": 0.18,
+        "p99": 0.42,
+        "max": 6.57
+      },
+      "over10km": []
+    },
+    {
+      "id": "K11",
+      "t": "1720",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K11"
+        }
+      ],
+      "holders": 13,
+      "ids": [
+        "bukhara",
+        "dzungar-khanate",
+        "hotaki-ca",
+        "kalmyk-khanate",
+        "kazakh-khanate",
+        "khiva",
+        "kokand",
+        "mughal",
+        "nogai-horde",
+        "qing",
+        "russian-empire",
+        "safavid",
+        "tibet-ca"
+      ],
+      "features": 13,
+      "rings": {
+        "rings": 24,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 739,
+        "p50": 0.01,
+        "p95": 0.18,
+        "p99": 0.32,
+        "max": 0.61
+      },
+      "over10km": []
+    },
+    {
+      "id": "K12",
+      "t": "1760",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K12"
+        }
+      ],
+      "holders": 11,
+      "ids": [
+        "bukhara",
+        "durrani",
+        "kalmyk-khanate",
+        "kazakh-khanate",
+        "khiva",
+        "kokand",
+        "mughal",
+        "qing",
+        "russian-empire",
+        "tibet-ca",
+        "zand-ca"
+      ],
+      "features": 11,
+      "rings": {
+        "rings": 17,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 696,
+        "p50": 0.01,
+        "p95": 0.2,
+        "p99": 0.47,
+        "max": 6.25
+      },
+      "over10km": []
+    },
+    {
+      "id": "K13",
+      "t": "1840",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "joppen-1848"
+        }
+      ],
+      "holders": 10,
+      "ids": [
+        "afghanistan",
+        "british-india",
+        "bukhara",
+        "kazakh-khanate",
+        "khiva",
+        "kokand",
+        "persia-qajar",
+        "qing",
+        "russian-empire",
+        "sikh-empire"
+      ],
+      "features": 10,
+      "rings": {
+        "rings": 13,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 685,
+        "p50": 0.01,
+        "p95": 0.16,
+        "p99": 0.32,
+        "max": 7.23
+      },
+      "over10km": []
+    },
+    {
+      "id": "K14",
+      "t": "1873-08-12",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "shepherd-asia"
+        }
+      ],
+      "holders": 9,
+      "ids": [
+        "afghanistan",
+        "british-india",
+        "bukhara",
+        "kashmir-ca",
+        "khiva",
+        "kokand",
+        "persia-qajar",
+        "qing",
+        "russian-empire"
+      ],
+      "features": 9,
+      "rings": {
+        "rings": 26,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 1262,
+        "p50": 0.01,
+        "p95": 0.76,
+        "p99": 1.25,
+        "max": 1.54
+      },
+      "over10km": []
+    },
+    {
+      "id": "K15",
+      "t": "1914-06-28",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "igi-nwfp"
+        }
+      ],
+      "holders": 8,
+      "ids": [
+        "afghanistan",
+        "british-india",
+        "bukhara",
+        "iran",
+        "khiva",
+        "republic-of-china",
+        "russian-empire",
+        "tibet-ca"
+      ],
+      "features": 8,
+      "rings": {
+        "rings": 9,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 3442,
+        "p50": 0.01,
+        "p95": 0.89,
+        "p99": 1.31,
+        "max": 1.52
+      },
+      "over10km": []
+    },
+    {
+      "id": "K16",
+      "t": "1937-01-01",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "cia-ussr"
+        }
+      ],
+      "holders": 12,
+      "ids": [
+        "afghanistan",
+        "british-india",
+        "iran",
+        "kazakh-ssr",
+        "kirghiz-ssr",
+        "mongolia",
+        "republic-of-china",
+        "soviet-union",
+        "tajik-ssr",
+        "tibet-ca",
+        "turkmen-ssr",
+        "uzbek-ssr"
+      ],
+      "features": 12,
+      "rings": {
+        "rings": 56,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 11803,
+        "p50": 0.01,
+        "p95": 0.81,
+        "p99": 1.39,
+        "max": 3.4
+      },
+      "over10km": []
+    },
+    {
+      "id": "K17",
+      "t": "1945",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "cia-sinkiang"
+        }
+      ],
+      "holders": 13,
+      "ids": [
+        "afghanistan",
+        "british-india",
+        "etr-1944",
+        "iran",
+        "kazakh-ssr",
+        "kirghiz-ssr",
+        "mongolia",
+        "republic-of-china",
+        "soviet-union",
+        "tajik-ssr",
+        "tibet-ca",
+        "turkmen-ssr",
+        "uzbek-ssr"
+      ],
+      "features": 13,
+      "rings": {
+        "rings": 75,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 11307,
+        "p50": 0.01,
+        "p95": 0.83,
+        "p99": 1.42,
+        "max": 3.66
+      },
+      "over10km": []
+    },
+    {
+      "id": "K18",
+      "t": "1950",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "cia-ussr"
+        }
+      ],
+      "holders": 13,
+      "ids": [
+        "afghanistan",
+        "india",
+        "iran",
+        "kazakh-ssr",
+        "kirghiz-ssr",
+        "mongolia",
+        "pakistan",
+        "prc",
+        "soviet-union",
+        "tajik-ssr",
+        "tibet-ca",
+        "turkmen-ssr",
+        "uzbek-ssr"
+      ],
+      "features": 13,
+      "rings": {
+        "rings": 59,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 12488,
+        "p50": 0.01,
+        "p95": 0.83,
+        "p99": 1.39,
+        "max": 3.4
+      },
+      "over10km": []
+    },
+    {
+      "id": "K19",
+      "t": "1992-06-01",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-ne"
+        }
+      ],
+      "holders": 12,
+      "ids": [
+        "afghan-govt-1992",
+        "china",
+        "india",
+        "iran",
+        "kazakhstan",
+        "kyrgyzstan",
+        "mongolia",
+        "pakistan",
+        "russia",
+        "tajikistan",
+        "turkmenistan",
+        "uzbekistan"
+      ],
+      "features": 19,
+      "rings": {
+        "rings": 41,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 6959,
+        "p50": 0.01,
+        "p95": 0.79,
+        "p99": 1.22,
+        "max": 2.27
+      },
+      "over10km": []
+    },
+    {
+      "id": "K21",
+      "t": "2002-07-01",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-ne"
+        }
+      ],
+      "holders": 12,
+      "ids": [
+        "afghanistan",
+        "china",
+        "india",
+        "iran",
+        "kazakhstan",
+        "kyrgyzstan",
+        "mongolia",
+        "pakistan",
+        "russia",
+        "tajikistan",
+        "turkmenistan",
+        "uzbekistan"
+      ],
+      "features": 19,
+      "rings": {
+        "rings": 41,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 6959,
+        "p50": 0.01,
+        "p95": 0.79,
+        "p99": 1.22,
+        "max": 2.27
+      },
+      "over10km": []
+    },
+    {
+      "id": "K22",
+      "t": "2025-12-31",
+      "method": "Nearest boundary distance of retained interior source vertices (km); source uncertainty is additional",
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-cshapes"
+        }
+      ],
+      "holders": 12,
+      "ids": [
+        "china",
+        "india",
+        "iran",
+        "kazakhstan",
+        "kyrgyzstan",
+        "mongolia",
+        "pakistan",
+        "russia",
+        "tajikistan",
+        "taliban",
+        "turkmenistan",
+        "uzbekistan"
+      ],
+      "features": 19,
+      "rings": {
+        "rings": 48,
+        "zeroArea": 0,
+        "selfCrossing": 0
+      },
+      "deviation": {
+        "n": 10744,
+        "p50": 0.01,
+        "p95": 0.84,
+        "p99": 1.26,
+        "max": 1.76
+      },
+      "over10km": []
+    }
+  ],
+  "probes": 7
+}

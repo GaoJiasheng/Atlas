@@ -1,1 +1,5007 @@
-[]
+[
+  {
+    "id": "site-mohenjo-daro-sa",
+    "t": "-2600",
+    "at": [
+      68.138,
+      27.325
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Mohenjo-daro: an Indus city",
+      "zh": "摩亨佐-达罗：印度河城市"
+    },
+    "summary": {
+      "en": "A planned urban settlement of the mature Indus civilisation, in today’s Pakistan.",
+      "zh": "印度河文明成熟时期的规划城市，在今巴基斯坦。"
+    },
+    "sources": [
+      "S3",
+      "S2"
+    ]
+  },
+  {
+    "id": "site-harappa-sa",
+    "t": "-2600",
+    "at": [
+      72.865,
+      30.63
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Harappa: an Indus city",
+      "zh": "哈拉帕：印度河城市"
+    },
+    "summary": {
+      "en": "Harappa and Mohenjo-daro belonged to the same broad urban civilisation; no readable royal archive identifies its political boundaries.",
+      "zh": "哈拉帕与摩亨佐-达罗属于同一城市文明；尚无可读的王室档案供确定政权边界。"
+    },
+    "sources": [
+      "S1",
+      "S3",
+      "S2"
+    ]
+  },
+  {
+    "id": "vedic-punjab-sa",
+    "t": "-1500",
+    "at": [
+      73.5,
+      31.0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Vedic traditions in the northwest",
+      "zh": "西北的吠陀传统"
+    },
+    "summary": {
+      "en": "A regional marker for Vedic traditions and Indo-European-speaking migrations in the second millennium BCE, not a single arrival site or a precise migration year.",
+      "zh": "标示公元前第二千纪西北吠陀传统及印欧语人群迁入的区域，不表示单一抵达地点或精确迁入年份。"
+    },
+    "sources": [
+      "S2",
+      "S4"
+    ]
+  },
+  {
+    "id": "magadha-rise-sa",
+    "t": "-0500",
+    "at": [
+      85.42,
+      25.03
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Magadha: Rajagriha and the Ganges plain",
+      "zh": "摩揭陀：王舍城与恒河平原"
+    },
+    "summary": {
+      "en": "Magadha rose among the great states; its early capital Rajagriha is today Rajgir.",
+      "zh": "摩揭陀在诸大国中兴起，早期都城王舍城是今天的拉杰吉尔。"
+    },
+    "sources": [
+      "S1"
+    ]
+  },
+  {
+    "id": "buddha-bodh-gaya",
+    "t": "-0500",
+    "at": [
+      84.991,
+      24.696
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Bodh Gaya: the Buddha’s enlightenment",
+      "zh": "菩提伽耶：佛陀成道之地"
+    },
+    "summary": {
+      "en": "Buddhist tradition places the Buddha’s enlightenment here. The year is a broad teaching marker: dates for his life remain disputed.",
+      "zh": "佛教传统认为佛陀在此成道。年份仅作宽泛标示，其生卒年代仍有争论。"
+    },
+    "sources": [
+      "S5",
+      "S16"
+    ]
+  },
+  {
+    "id": "site-mahavira-vaishali-sa",
+    "t": "-0500",
+    "at": [
+      85.13,
+      25.99
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Vaishali and Mahavira’s world",
+      "zh": "毗舍离与大雄的时代"
+    },
+    "summary": {
+      "en": "A centre of the Vajji confederacy in the Ganges plain, associated with Jain and Buddhist traditions.",
+      "zh": "恒河平原跋耆联盟的中心，与耆那教和佛教传统相连。"
+    },
+    "sources": [
+      "S1"
+    ]
+  },
+  {
+    "id": "nanda-magadha-sa",
+    "t": "-0350",
+    "at": [
+      85.137,
+      25.61
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Nandas at Pataliputra",
+      "zh": "华氏城的难陀王朝"
+    },
+    "summary": {
+      "en": "The Nandas extended Magadhan power before Chandragupta Maurya; the marker year is approximate.",
+      "zh": "难陀王朝在旃陀罗笈多之前扩大摩揭陀势力；点位年份为近似。"
+    },
+    "sources": [
+      "S1"
+    ]
+  },
+  {
+    "id": "alexander-hydaspes",
+    "t": "-0326",
+    "at": [
+      73.66,
+      32.83
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Alexander and Porus at the Hydaspes",
+      "zh": "亚历山大与波罗斯：希达斯皮斯河"
+    },
+    "summary": {
+      "en": "Alexander defeated Porus beside the Hydaspes, today’s Jhelum, and retained him as a subordinate ruler; the battlefield is approximately located.",
+      "zh": "亚历山大在希达斯皮斯河（今杰赫勒姆河）击败波罗斯，随后让他继续作为附属国王统治；战场为大致位置。"
+    },
+    "sources": [
+      "S6"
+    ]
+  },
+  {
+    "id": "chandragupta-maurya",
+    "t": "-0321",
+    "at": [
+      85.137,
+      25.61
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Chandragupta establishes Mauryan power",
+      "zh": "旃陀罗笈多建立孔雀王朝"
+    },
+    "summary": {
+      "en": "Chandragupta replaced the Nandas around 321 BCE, ruling from Pataliputra, today Patna.",
+      "zh": "约前 321 年，旃陀罗笈多取代难陀王朝，以华氏城（今巴特那）为都。"
+    },
+    "sources": [
+      "S1"
+    ]
+  },
+  {
+    "id": "seleucus-treaty",
+    "t": "-0303",
+    "at": [
+      69.2,
+      34.5
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Settlement with Seleucus: northwest frontier",
+      "zh": "与塞琉古和议：西北边境"
+    },
+    "summary": {
+      "en": "About 305–303 BCE the rulers reached a settlement that transferred northwestern territories to Chandragupta.",
+      "zh": "约前 305—前 303 年，双方达成和议，西北若干领土转归旃陀罗笈多。"
+    },
+    "sources": [
+      "S7"
+    ],
+    "detail": {
+      "en": "The point marks a region south of the Hindu Kush, not a known meeting place. The exact boundary and terms are reconstructed from later Greek and Roman accounts.",
+      "zh": "点位标示兴都库什以南区域，不是已知会面地点。具体边线和条款依据后出的希腊罗马记载重建。"
+    }
+  },
+  {
+    "id": "kalinga-war-sa",
+    "t": "-0261",
+    "at": [
+      85.84,
+      20.19
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Kalinga: conquest and deportation",
+      "zh": "羯陵伽：征服与掳迁"
+    },
+    "summary": {
+      "en": "Ashoka’s Rock Edict XIII claims 100,000 killed and 150,000 deported, with many more dead. These are the conqueror’s figures.",
+      "zh": "阿育王第十三摩崖法敕自称 10 万人被杀、15 万人被掳，另有更多人死去；这是征服者的数字。"
+    },
+    "sources": [
+      "S5"
+    ],
+    "detail": {
+      "en": "The war is conventionally dated c. 261 BCE, while the inscription gives a regnal year. Dhauli is an inscription site in Kalinga, not a precisely known battlefield; its own edict series omits XIII. The passage is remembered for recording the cost of conquest in the king’s own words.",
+      "zh": "战争通常定为约前 261 年，原铭文用在位年纪时。道里是羯陵伽境内的铭文地点，并非确知战场，当地敕令系列未刻第十三章。今天仍记住此事，是因为国王自己的文字记下了征服的代价。"
+    }
+  },
+  {
+    "id": "ashoka-edicts",
+    "t": "-0250",
+    "at": [
+      72.25,
+      34.2
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ashoka’s edicts: Shahbazgarhi",
+      "zh": "阿育王法敕：沙赫巴兹格里"
+    },
+    "summary": {
+      "en": "The northwestern rock edicts use Kharoshthi script. Other inscriptions use Brahmi, Greek or Aramaic.",
+      "zh": "西北此处的摩崖法敕使用佉卢文，其他地区铭文使用婆罗米文、希腊文或阿拉米文。"
+    },
+    "sources": [
+      "S1",
+      "S5",
+      "S34"
+    ]
+  },
+  {
+    "id": "site-kandahar-edict-sa",
+    "t": "-0250",
+    "at": [
+      65.7,
+      31.61
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Kandahar: Greek and Aramaic edict",
+      "zh": "坎大哈：希腊文与阿拉米文法敕"
+    },
+    "summary": {
+      "en": "The bilingual inscription addresses a northwestern audience in languages different from most Mauryan inscriptions.",
+      "zh": "双语铭文以不同于多数孔雀铭文的语言，向西北读者传达王命。"
+    },
+    "sources": [
+      "S1",
+      "S5"
+    ]
+  },
+  {
+    "id": "site-brahmagiri-edict-sa",
+    "t": "-0250",
+    "at": [
+      76.82,
+      14.82
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Brahmagiri: a southern Ashokan edict",
+      "zh": "婆罗摩耆厘：南方的阿育王铭文"
+    },
+    "summary": {
+      "en": "An Ashokan inscription in present-day Karnataka helps locate imperial messages in the south; inscriptions do not give a surveyed frontier.",
+      "zh": "今卡纳塔克境内的阿育王铭文，显示王命传达至南方；铭文并不能给出测绘边界。"
+    },
+    "sources": [
+      "S1",
+      "S5"
+    ]
+  },
+  {
+    "id": "mahinda-sri-lanka-sa",
+    "t": "-0250",
+    "at": [
+      80.51,
+      8.35
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Mahinda and Buddhism in Sri Lanka",
+      "zh": "摩哂陀与斯里兰卡佛教"
+    },
+    "summary": {
+      "en": "Sri Lankan Buddhist tradition associates Mahinda with the arrival of Buddhist teaching in the third century BCE.",
+      "zh": "斯里兰卡佛教传统把公元前 3 世纪佛教传入与摩哂陀相联系。"
+    },
+    "sources": [
+      "S16",
+      "S35"
+    ],
+    "detail": {
+      "en": "The date is approximate; the marker is at Mihintale, a place associated with this tradition, not evidence of Mauryan annexation.",
+      "zh": "年份为近似，点位在与该传统相关的米欣特莱，不表示孔雀王朝曾兼并全岛。"
+    }
+  },
+  {
+    "id": "shunga-185bce",
+    "t": "-0185",
+    "at": [
+      85.137,
+      25.61
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Shungas replace the Mauryas",
+      "zh": "巽伽取代孔雀王朝"
+    },
+    "summary": {
+      "en": "Pushyamitra Shunga killed the last Mauryan ruler and took power around 185 BCE.",
+      "zh": "约前 185 年，普沙密多罗·巽伽杀死末代孔雀国王而掌权。"
+    },
+    "sources": [
+      "S9"
+    ]
+  },
+  {
+    "id": "kanishka-sa",
+    "t": "0127",
+    "at": [
+      71.58,
+      34.0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kanishka’s era and Peshawar",
+      "zh": "迦腻色伽纪元与白沙瓦"
+    },
+    "summary": {
+      "en": "About 127 CE begins the era associated with Kanishka; Purushapura, today Peshawar, was a Kushan royal centre.",
+      "zh": "约 127 年，与迦腻色伽相联系的纪元开始；布路沙布逻（今白沙瓦）是贵霜王权中心。"
+    },
+    "sources": [
+      "S10",
+      "S11"
+    ]
+  },
+  {
+    "id": "satavahana-height",
+    "t": "0150",
+    "at": [
+      75.38,
+      19.48
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Satavahanas and the Deccan",
+      "zh": "百乘王朝与德干"
+    },
+    "summary": {
+      "en": "The Satavahanas ruled parts of the Deccan while contesting western routes with the Western Satraps. Paithan is a representative royal centre.",
+      "zh": "百乘王朝统治德干部分地区，与西部总督争夺西部交通线；点位以派坦这一王权中心为代表。"
+    },
+    "sources": [
+      "S1",
+      "S12"
+    ]
+  },
+  {
+    "id": "sangam-kingdoms",
+    "t": "0150",
+    "at": [
+      78.12,
+      9.92
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Tamil kingdoms and Sangam poetry",
+      "zh": "泰米尔诸国与桑伽姆诗歌"
+    },
+    "summary": {
+      "en": "Chera, Chola and Pandya rulers appear in early Tamil poetry and coinage. Madurai represents the Pandya centre, not all of Tamilakam.",
+      "zh": "早期泰米尔诗歌和钱币中可见哲罗、朱罗、潘地亚诸王；马杜赖点位代表潘地亚中心，不代表整个泰米尔地区。"
+    },
+    "sources": [
+      "S1",
+      "S13"
+    ]
+  },
+  {
+    "id": "site-muziris-sa",
+    "t": "0100",
+    "at": [
+      76.21,
+      10.17
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Muziris: the Periyar estuary",
+      "zh": "穆奇里斯：佩里亚尔河口"
+    },
+    "summary": {
+      "en": "The Periplus describes a pepper port frequented by ships from Arabia and the Greek-speaking world. Its exact location is debated.",
+      "zh": "《航行记》记述此胡椒港有来自阿拉伯与希腊语世界的船舶，具体遗址仍有争论。"
+    },
+    "sources": [
+      "S12",
+      "S13"
+    ]
+  },
+  {
+    "id": "anuradhapura-sa",
+    "t": "0150",
+    "at": [
+      80.397,
+      8.345
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Anuradhapura: an island kingdom",
+      "zh": "阿努拉德普勒：岛上的王国"
+    },
+    "summary": {
+      "en": "Anuradhapura was a royal and Buddhist centre in Sri Lanka, linked to the mainland but governed separately.",
+      "zh": "阿努拉德普勒是斯里兰卡的王权与佛教中心，与大陆相联系，也有自己的统治者。"
+    },
+    "sources": [
+      "S14",
+      "S16"
+    ]
+  },
+  {
+    "id": "samudragupta-campaigns",
+    "t": "0350",
+    "at": [
+      81.885,
+      25.43
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Samudragupta’s campaigns in a royal inscription",
+      "zh": "王室铭文中的萨穆陀罗笈多征战"
+    },
+    "summary": {
+      "en": "Harishena praises the destruction of northern rulers and the capture and release of twelve southern kings.",
+      "zh": "诃利先那赞颂国王“根除”北方诸王，并俘虏后释放南方 12 位国王。"
+    },
+    "sources": [
+      "S15"
+    ],
+    "detail": {
+      "en": "The pillar at Prayag/Allahabad, today Prayagraj, records the victor’s categories, not the victims’ experiences. It gives no reliable death toll. The violence is remembered because imperial achievement was celebrated while the conquered rarely left their own record.",
+      "zh": "普罗耶伽／安拉阿巴德（今普拉亚格拉杰）石柱记录征服者的分类，不能代表受害者的经历，也不给可靠死亡总数。今天仍要记住这些战争，因为帝王功绩受到赞颂，被征服者却很少留下自己的记录。"
+    }
+  },
+  {
+    "id": "faxian-sa",
+    "t": "0405",
+    "at": [
+      85.137,
+      25.61
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Faxian at Pataliputra",
+      "zh": "法显到访华氏城"
+    },
+    "summary": {
+      "en": "During his journey of 399–414, Faxian sought Buddhist texts and observed monasteries and society; c. 405 is approximate.",
+      "zh": "法显在 399—414 年间的行程中寻访佛典、观察寺院和社会；约 405 年是近似取时。"
+    },
+    "sources": [
+      "S16"
+    ]
+  },
+  {
+    "id": "huna-raids",
+    "t": "0515",
+    "at": [
+      72.87,
+      32.48
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Huna expansion and Mihirakula’s remembered persecution",
+      "zh": "胡那扩张与米希拉库拉迫害的记忆"
+    },
+    "summary": {
+      "en": "Huna rulers entered the northwest as Gupta power weakened. Xuanzang later attributed destruction of Buddhist foundations to Mihirakula.",
+      "zh": "笈多衰弱时，胡那诸王进入西北。玄奘后来把佛寺破坏记在米希拉库拉名下。"
+    },
+    "sources": [
+      "S19"
+    ],
+    "detail": {
+      "en": "The point marks the Takka/Sakala region, not the whole extent of destruction. Beal’s translation reports 1,600 foundations in Gandhara; this is a later narrative claim, not a count established by archaeology.",
+      "zh": "点位代表磔迦／奢羯罗区域，不是全部破坏范围。Beal 译本称犍陀罗有 1,600 处佛教设施遭毁；这是后出叙事的说法，不是考古核实统计。"
+    }
+  },
+  {
+    "id": "harsha-kannauj",
+    "t": "0606",
+    "at": [
+      79.92,
+      27.05
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Harsha and Kannauj",
+      "zh": "戒日王与曲女城"
+    },
+    "summary": {
+      "en": "Harsha, ruling c. 606–647, made Kannauj a northern royal centre; his power did not extend over the whole peninsula.",
+      "zh": "约 606—647 年在位的戒日王以曲女城为北方王权中心，未统治整个半岛。"
+    },
+    "sources": [
+      "S1",
+      "S19"
+    ]
+  },
+  {
+    "id": "xuanzang-sa",
+    "t": "0640",
+    "at": [
+      79.92,
+      27.05
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Xuanzang in Harsha’s world",
+      "zh": "玄奘所见的戒日王时代"
+    },
+    "summary": {
+      "en": "The Chinese Buddhist traveller described Harsha and the kingdoms he encountered. The marker uses the map’s 640 frame, not an exact date of audience.",
+      "zh": "中国僧人玄奘记述戒日王及沿途诸国；点位取地图 640 年帧，并非确知觐见日。"
+    },
+    "sources": [
+      "S1",
+      "S19"
+    ]
+  },
+  {
+    "id": "site-vatapi-sa",
+    "t": "0642",
+    "at": [
+      75.68,
+      15.92
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Vatapi: Chalukya and Pallava conflict",
+      "zh": "伐多毗：遮娄其与帕拉瓦交战"
+    },
+    "summary": {
+      "en": "The Pallavas attacked the Chalukya capital, today Badami; local tradition remembers a captured Ganesha image.",
+      "zh": "帕拉瓦军攻打遮娄其都城伐多毗（今巴达米），当地传统还记述象头神像被夺走。"
+    },
+    "sources": [
+      "S20"
+    ]
+  },
+  {
+    "id": "sindh-712",
+    "t": "0712",
+    "at": [
+      68.89,
+      27.72
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Umayyad conquest of Sindh",
+      "zh": "倭马亚军征服信德"
+    },
+    "summary": {
+      "en": "Muhammad bin Qasim’s army defeated Dahir and established Umayyad rule in Sindh. The point marks the Aror region; it is not the site of every battle.",
+      "zh": "穆罕默德·本·卡西姆军击败达希尔，在信德建立倭马亚统治；点位代表阿罗尔地区，不表示每场战斗都在此。"
+    },
+    "sources": [
+      "S1",
+      "S25"
+    ]
+  },
+  {
+    "id": "tripartite-struggle",
+    "t": "0800",
+    "at": [
+      79.92,
+      27.05
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Rival dynasties contest Kannauj",
+      "zh": "诸王朝争夺曲女城"
+    },
+    "summary": {
+      "en": "The Palas, Gurjara-Pratiharas and Rashtrakutas repeatedly fought over the Ganges plain and Kannauj.",
+      "zh": "帕拉、瞿折罗—普腊蒂哈腊与罗湿陀罗拘陀反复争夺恒河平原和曲女城。"
+    },
+    "sources": [
+      "S18",
+      "S23"
+    ],
+    "until": "0916"
+  },
+  {
+    "id": "kalapriya-plunder-sa",
+    "t": "0916",
+    "at": [
+      79.73,
+      26.12
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Rashtrakuta attack on a rival’s temple",
+      "zh": "罗湿陀罗拘陀攻击对手寺庙"
+    },
+    "summary": {
+      "en": "Eaton discusses Indra III’s destruction of the Kalapriya temple in war against the Pratiharas; the date and Kalpi-region marker are approximate.",
+      "zh": "Eaton 记述因陀罗三世在对普腊蒂哈腊战争中毁坏卡拉普里亚寺；年份与卡尔皮区域点位均为近似。"
+    },
+    "sources": [
+      "S20"
+    ]
+  },
+  {
+    "id": "chola-sri-lanka-993",
+    "t": "0993",
+    "at": [
+      80.397,
+      8.345
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Chola conquest and destruction at Anuradhapura",
+      "zh": "朱罗征服与阿努拉德普勒的破坏"
+    },
+    "summary": {
+      "en": "Rajaraja’s forces occupied northern Sri Lanka and destroyed the old royal centre; later Chola campaigns extended the occupation.",
+      "zh": "罗阇罗阇军占领斯里兰卡北部并破坏旧王都，后续朱罗战争又扩大占领。"
+    },
+    "sources": [
+      "S14",
+      "S29"
+    ],
+    "detail": {
+      "en": "UNESCO associates the abandonment of the old capital with the attack of 993; this does not mean the whole island fell at once. No reliable death toll is supplied.",
+      "zh": "联合国教科文组织把旧都被弃与 993 年进攻相联系，不表示全岛在同一年失守；未给出可靠死亡数字。"
+    }
+  },
+  {
+    "id": "thanjavur-1010",
+    "t": "1010",
+    "at": [
+      79.132,
+      10.783
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Thanjavur: Rajaraja’s great temple",
+      "zh": "坦焦尔：罗阇罗阇的大庙"
+    },
+    "summary": {
+      "en": "The Brihadisvara temple was consecrated around 1010; royal building and conquest belonged to the same political world.",
+      "zh": "布里哈迪斯瓦拉庙约于 1010 年奉献，王室营建与征服属于同一政治世界。"
+    },
+    "sources": [
+      "S22"
+    ]
+  },
+  {
+    "id": "chola-ganges-1019",
+    "t": "1022",
+    "at": [
+      87.5,
+      23.3
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Rajendra’s Ganges expedition, c. 1021–1024",
+      "zh": "拉金德拉远征恒河，约 1021—1024 年"
+    },
+    "summary": {
+      "en": "Chola inscriptions celebrate a northern expedition and water brought from the Ganges; they do not demonstrate permanent annexation of Bengal.",
+      "zh": "朱罗铭文赞颂北征并运回恒河水，不足以证明长期兼并孟加拉。"
+    },
+    "sources": [
+      "S23",
+      "S24"
+    ],
+    "detail": {
+      "en": "The point represents the Bengal campaign region, not a known battle site. The inherited id ends 1019, but the displayed date follows the inscription-based approximate chronology.",
+      "zh": "点位代表孟加拉战区，不是确知战场；沿用标识虽以 1019 结尾，显示日期按铭文研究的近似年代。"
+    }
+  },
+  {
+    "id": "somnath-1025",
+    "t": "1026",
+    "at": [
+      70.401,
+      20.888
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Somnath: Mahmud’s raid of 1025–1026",
+      "zh": "索姆纳特：马哈茂德于 1025—1026 年的袭击"
+    },
+    "summary": {
+      "en": "Mahmud’s army attacked and plundered Somnath and damaged its temple. The expedition began in 1025; the assault is commonly placed in 1026.",
+      "zh": "马哈茂德军进攻、劫掠索姆纳特并破坏寺庙；远征始于 1025 年，攻城常定于 1026 年。"
+    },
+    "sources": [
+      "S20",
+      "S21"
+    ],
+    "detail": {
+      "en": "Religious praise in chronicles and the pursuit of movable wealth both shaped the accounts. Medieval death and treasure totals are not reliable census counts, so none is repeated here. The event remains part of debates over religion, violence and public memory.",
+      "zh": "编年史的宗教赞颂与夺取财富都影响叙述。中古死亡和财宝数字不是可靠清点，这里不转述。今天仍记住此事，因为它继续影响宗教、暴力与公共记忆的争论。"
+    }
+  },
+  {
+    "id": "chola-srivijaya-1025-sa",
+    "t": "1025",
+    "at": [
+      79.84,
+      10.76
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Chola attacks on Srivijaya: a linked story",
+      "zh": "朱罗袭击室利佛逝：延伸阅读"
+    },
+    "summary": {
+      "en": "Chola forces attacked ports associated with Srivijaya. This marker is at Nagapattinam, a maritime centre, not a verified fleet departure port; no sea route is drawn.",
+      "zh": "朱罗军袭击与室利佛逝相联系的港口。点位在海贸中心那伽帕蒂南，并非核实过的船队出发港；不画航线。"
+    },
+    "sources": [
+      "S24",
+      "S30"
+    ]
+  },
+  {
+    "id": "northwest-successors-sa",
+    "t": "-0100",
+    "at": [
+      72.84,
+      33.75
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Northwestern kingdoms after the Mauryas",
+      "zh": "孔雀之后的西北诸国"
+    },
+    "summary": {
+      "en": "Indo-Greek, Indo-Scythian and Indo-Parthian rulers held changing territories around the northwest. Taxila is a regional reference point, not their common capital at one moment.",
+      "zh": "印度—希腊、印度—斯基泰、印度—帕提亚诸王在西北先后拥有变化的领土。塔克西拉仅作区域参照，不表示它在同一时刻是各国共同首都。"
+    },
+    "sources": [
+      "S1",
+      "S11"
+    ]
+  },
+  {
+    "id": "gupta-rise-320-sa",
+    "t": "0320",
+    "at": [
+      85.137,
+      25.61
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Gupta power and the Vakataka alliance",
+      "zh": "笈多兴起与瓦卡塔卡联姻"
+    },
+    "summary": {
+      "en": "Gupta rule expanded from the northern plain; Chandragupta II’s daughter Prabhavati married into the Vakataka ruling family in the Deccan.",
+      "zh": "笈多由北方平原扩张；旃陀罗笈多二世之女波罗婆婆蒂嫁入德干瓦卡塔卡王室。"
+    },
+    "sources": [
+      "S1",
+      "S17"
+    ]
+  },
+  {
+    "id": "chalukya-pallava-sa",
+    "t": "0640",
+    "at": [
+      75.68,
+      15.92
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Chalukyas and Pallavas: southern centres",
+      "zh": "遮娄其与帕拉瓦：南方中心"
+    },
+    "summary": {
+      "en": "The Chalukyas ruled from the western Deccan and the Pallavas from Kanchipuram. Pulakeshin II checked Harsha’s southward advance.",
+      "zh": "遮娄其以德干西部为中心，帕拉瓦以建志为中心，补罗稽舍二世阻止戒日王继续南下。"
+    },
+    "sources": [
+      "S32"
+    ]
+  },
+  {
+    "id": "site-pala-monasteries-sa",
+    "t": "0800",
+    "at": [
+      85.443,
+      25.136
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Pala patronage: Nalanda and Vikramashila",
+      "zh": "帕拉赞助：那烂陀与超戒寺"
+    },
+    "summary": {
+      "en": "Pala rulers supported Buddhist monasteries and learning in Bihar and Bengal. The point marks Nalanda; Vikramashila stood farther east.",
+      "zh": "帕拉诸王赞助比哈尔、孟加拉的佛寺与学术；点位标示那烂陀，超戒寺在更东面。"
+    },
+    "sources": [
+      "S23"
+    ]
+  },
+  {
+    "id": "chola-maldives-sa",
+    "t": "1014",
+    "at": [
+      73.51,
+      4.18
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Chola campaigns in the Maldives",
+      "zh": "朱罗在马尔代夫的战争"
+    },
+    "summary": {
+      "en": "Accounts of Rajaraja’s expansion include the Maldives. The Male-area point locates the archipelago, not a known battle site or continuous occupation boundary.",
+      "zh": "罗阇罗阇扩张的记述包括马尔代夫。马累附近点位仅标示群岛，不是确知战场或连续占领边界。"
+    },
+    "sources": [
+      "S30"
+    ]
+  },
+  {
+    "id": "site-merchant-associations-sa",
+    "t": "1000",
+    "at": [
+      79.84,
+      10.76
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Southern merchant associations",
+      "zh": "南方商人行会"
+    },
+    "summary": {
+      "en": "Manigramam and Ayyavole connected southern ports with Sri Lanka and Southeast Asia. Nagapattinam represents a maritime centre; it is not a claim that every guild was founded there.",
+      "zh": "马尼格拉玛姆、阿耶沃雷把南方港口与斯里兰卡、东南亚连起来。那伽帕蒂南代表海贸中心，不表示各行会都创立于此。"
+    },
+    "sources": [
+      "S28",
+      "S30"
+    ]
+  },
+  {
+    "id": "tarain-1192",
+    "t": "1192",
+    "at": [
+      76.93,
+      29.8
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "The second battle of Tarain",
+      "zh": "第二次塔拉因之战"
+    },
+    "summary": {
+      "en": "Muhammad of Ghur defeated Prithviraj Chauhan, reversing his defeat of the previous year.",
+      "zh": "穆罕默德·古里击败普里特维拉贾·乔汉，扭转前一年的败局。"
+    },
+    "sources": [
+      "S201"
+    ],
+    "sides": {
+      "attacker": "ghurid",
+      "defender": "chauhan"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "nalanda-c1200",
+    "t": "1200",
+    "at": [
+      85.443,
+      25.136
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Buddhist centres damaged around 1200",
+      "zh": "约 1200 年佛教中心遭破坏"
+    },
+    "summary": {
+      "en": "Conquest in Bihar killed monks and damaged institutions; the point is Nalanda, not an exactly dated battlefield.",
+      "zh": "比哈尔的征服造成僧侣被杀及寺院受损；点位取那烂陀，不是确切定年的战场。"
+    },
+    "sources": [
+      "S202"
+    ],
+    "detail": {
+      "en": "Juzjani does not name Nalanda. Identifications with Odantapuri and accounts of teaching in the 1230s complicate a single-destruction story.",
+      "zh": "朱兹贾尼没有点名那烂陀；欧丹多富梨寺的辨认及 1230 年代仍有教学的记载，使单次毁坏说法需要保留。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "delhi-sultanate-1206",
+    "t": "1206",
+    "at": [
+      77.187,
+      28.524
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Aybak becomes sultan",
+      "zh": "艾伊拜克成为苏丹"
+    },
+    "summary": {
+      "en": "Qutbuddin Aybak became an independent ruler; Delhi became the centre associated with the new sultanate.",
+      "zh": "库特卜丁·艾伊拜克成为独立君主；德里成为新苏丹国的中心。"
+    },
+    "sources": [
+      "S200",
+      "S201"
+    ],
+    "detail": {
+      "en": "Aybak was enthroned at Lahore; the Delhi marker identifies the sultanate, not the ceremony’s location.",
+      "zh": "艾伊拜克在拉合尔登位；德里的点表示苏丹国，不表示仪式地点。"
+    }
+  },
+  {
+    "id": "razia-sa",
+    "t": "1236",
+    "at": [
+      77.23,
+      28.65
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Raziyya rules at Delhi",
+      "zh": "拉齐娅统治德里"
+    },
+    "summary": {
+      "en": "Raziyya became sultan and tried to rule independently against opposition from nobles.",
+      "zh": "拉齐娅成为苏丹，试图独立执政，遭贵族反对。"
+    },
+    "sources": [
+      "S200"
+    ],
+    "until": "1240"
+  },
+  {
+    "id": "mongol-raids-sa",
+    "t": "1299",
+    "at": [
+      77.2,
+      28.7
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Mongol pressure on Delhi",
+      "zh": "蒙古军队威胁德里"
+    },
+    "summary": {
+      "en": "Mongol attacks on northwestern approaches made defence and a large standing army urgent for the sultans.",
+      "zh": "蒙古军多次进攻西北通道，迫使苏丹加强防御并维持大军。"
+    },
+    "sources": [
+      "S200",
+      "S205"
+    ],
+    "until": "1306"
+  },
+  {
+    "id": "malik-kafur-1311",
+    "t": "1311",
+    "at": [
+      78.119,
+      9.92
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Malik Kafur reaches Madurai",
+      "zh": "马利克·卡富尔到达马杜赖"
+    },
+    "summary": {
+      "en": "Alauddin Khalji’s general raided the southern kingdoms and took tribute and temple wealth.",
+      "zh": "阿拉乌丁·卡尔吉的将领袭掠南方诸国，索取贡物并夺走寺庙财富。"
+    },
+    "sources": [
+      "S204"
+    ],
+    "detail": {
+      "en": "The route combines attested places with approximate road corridors; Warangal belonged to a separate expedition. These campaigns did not create uniform permanent control.",
+      "zh": "路线以记载地点和大致道路通道组成；瓦朗加尔属于另一次远征。军队到达不等于永久而均一的统治。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "daulatabad-1327",
+    "t": "1327",
+    "at": [
+      75.214,
+      19.944
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The move to Daulatabad",
+      "zh": "迁都道拉塔巴德"
+    },
+    "summary": {
+      "en": "Muhammad bin Tughluq ordered a move from Delhi to Devagiri, renamed Daulatabad, and later allowed return.",
+      "zh": "穆罕默德·宾·图格鲁克下令从德里迁往改称道拉塔巴德的提婆耆厘，后来允许返回。"
+    },
+    "sources": [
+      "S237",
+      "S205"
+    ],
+    "detail": {
+      "en": "Chronicles describe coercion and suffering. The drawn corridor uses later documented roads, not an itinerary of every migrant.",
+      "zh": "编年史记有强制与苦难。所画通道采用较晚记录的道路，不是每位迁民的行程表。"
+    }
+  },
+  {
+    "id": "ibn-battuta-delhi-sa",
+    "t": "1333",
+    "at": [
+      77.21,
+      28.61
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ibn Battuta in Delhi",
+      "zh": "伊本·白图泰在德里"
+    },
+    "summary": {
+      "en": "The Moroccan traveller entered the subcontinent and served the sultan as a judge.",
+      "zh": "摩洛哥旅行者来到次大陆，为苏丹担任法官。"
+    },
+    "sources": [
+      "S203",
+      "S200"
+    ]
+  },
+  {
+    "id": "ibn-battuta-maldives-sa",
+    "t": "1342",
+    "at": [
+      73.51,
+      4.175
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ibn Battuta in the Maldives, 1340s",
+      "zh": "1340 年代白图泰在马尔代夫"
+    },
+    "summary": {
+      "en": "Ibn Battuta served as a judge under Queen Khadija and encountered resistance to his rules.",
+      "zh": "白图泰在哈迪嘉女王统治下任法官，推行规条时遇到抵抗。"
+    },
+    "sources": [
+      "S203"
+    ],
+    "detail": {
+      "en": "The point is Male. Andaya dates arrival to 1342; other chronologies differ, so the title and prose use the 1340s.",
+      "zh": "点位为马累。安达亚取到达年为 1342 年，其他编年有差异，因此标题和正文写 1340 年代。"
+    }
+  },
+  {
+    "id": "timur-delhi-1398",
+    "t": "1398-12",
+    "at": [
+      77.23,
+      28.66
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Timur sacks Delhi",
+      "zh": "帖木儿洗劫德里"
+    },
+    "summary": {
+      "en": "Timur’s army killed prisoners before battle and killed or enslaved residents during the sack.",
+      "zh": "帖木儿军队战前杀俘，洗城时又杀害或掳走居民。"
+    },
+    "sources": [
+      "S205",
+      "S206"
+    ],
+    "detail": {
+      "en": "Yazdi claims about 100,000 captives were killed near Loni. This rounded court-chronicle figure is not verified; the much later first-person memoir is widely regarded as inauthentic.",
+      "zh": "雅兹迪称洛尼附近约 10 万俘虏被杀。这个宫廷编年史整数未经核实；晚出的第一人称回忆录普遍被视为伪作。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "vijayanagara-1336",
+    "t": "1336",
+    "at": [
+      76.46,
+      15.335
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Vijayanagara’s traditional foundation",
+      "zh": "毗奢耶那伽罗的传统建国年份"
+    },
+    "summary": {
+      "en": "Harihara and Bukka are associated with the foundation of the kingdom whose capital grew at Hampi.",
+      "zh": "诃里诃罗与布卡被记作建国者，都城在亨比发展起来。"
+    },
+    "sources": [
+      "S210",
+      "S207"
+    ]
+  },
+  {
+    "id": "bahmani-1347",
+    "t": "1347",
+    "at": [
+      76.835,
+      17.33
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Bahmani Sultanate forms",
+      "zh": "巴赫曼尼苏丹国建立"
+    },
+    "summary": {
+      "en": "Hasan Bahman Shah established a Deccan sultanate with its first capital at Gulbarga.",
+      "zh": "哈桑·巴赫曼沙建立德干苏丹国，最初都城在古尔伯加。"
+    },
+    "sources": [
+      "S208",
+      "S209"
+    ],
+    "detail": {
+      "en": "After Bahmani fragmentation, Bijapur, Ahmadnagar, Golconda, Bidar and Berar became separate sultanates. The fertile Raichur country between Krishna and Tungabhadra was contested with Vijayanagara.",
+      "zh": "巴赫曼尼分裂后，比贾布尔、阿赫迈德讷格尔、戈尔康达、比达尔和比拉尔成为独立苏丹国，并与毗奢耶那伽罗争夺克里希纳河和栋格珀德拉河之间的赖久尔地区。"
+    }
+  },
+  {
+    "id": "kotte-1411-sa",
+    "t": "1411",
+    "at": [
+      79.91,
+      6.89
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Zheng He captures Alakeshvara",
+      "zh": "郑和俘获亚烈苦奈儿"
+    },
+    "summary": {
+      "en": "Ming forces captured Alakeshvara in Sri Lanka and took him to the Ming court.",
+      "zh": "明军在斯里兰卡俘获亚烈苦奈儿，将他带往明朝宫廷。"
+    },
+    "sources": [
+      "S234",
+      "S235"
+    ],
+    "detail": {
+      "en": "Kotte was one centre on an island with other powers, including Jaffna in the north and later Kandy in the interior. The marker identifies a regional centre, not Chinese annexation of the island.",
+      "zh": "科特是岛上中心之一，北部还有贾夫纳，后来内陆又有康提。点位表示地方中心，不表示中国吞并岛屿。"
+    }
+  },
+  {
+    "id": "calicut-1498-sa",
+    "t": "1498-05-20",
+    "at": [
+      75.78,
+      11.25
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Vasco da Gama off Calicut",
+      "zh": "达伽马抵达卡利卡特外海"
+    },
+    "summary": {
+      "en": "A Portuguese fleet anchored near Calicut after crossing from Malindi with a pilot.",
+      "zh": "葡萄牙船队在领航员引导下从马林迪横渡，停泊在卡利卡特附近。"
+    },
+    "sources": [
+      "S211"
+    ]
+  },
+  {
+    "id": "goa-1510",
+    "t": "1510",
+    "at": [
+      73.91,
+      15.5
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Portuguese conquest of Goa",
+      "zh": "葡萄牙征服果阿"
+    },
+    "summary": {
+      "en": "Portuguese forces seized Goa from Bijapur and made it a major base.",
+      "zh": "葡军从比贾布尔手中夺取果阿，把它建成主要基地。"
+    },
+    "sources": [
+      "S236",
+      "S209"
+    ]
+  },
+  {
+    "id": "panipat-1526",
+    "t": "1526-04-21",
+    "at": [
+      76.97,
+      29.39
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "The first battle of Panipat",
+      "zh": "第一次帕尼帕特之战"
+    },
+    "summary": {
+      "en": "Babur defeated Ibrahim Lodi, who was killed; Mughal forces occupied Delhi and Agra.",
+      "zh": "巴布尔击败易卜拉欣·洛迪，洛迪战死，莫卧儿军队占领德里和阿格拉。"
+    },
+    "sources": [
+      "S214",
+      "S215"
+    ],
+    "sides": {
+      "attacker": "mughal",
+      "defender": "delhi-sultanate"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "sher-shah-1540",
+    "t": "1540",
+    "at": [
+      79.92,
+      27.05
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Sher Shah displaces Humayun",
+      "zh": "舍尔沙取代胡马雍"
+    },
+    "summary": {
+      "en": "Sher Shah defeated Humayun and developed the Sur state’s roads, coinage and revenue administration.",
+      "zh": "舍尔沙击败胡马雍，发展苏尔政权的道路、货币和税务行政。"
+    },
+    "sources": [
+      "S200",
+      "S230"
+    ],
+    "detail": {
+      "en": "The marker is Kannauj, associated with the decisive campaign; the administrative programme developed over his reign.",
+      "zh": "点位取关键战役附近的曲女城；行政措施在其统治期间逐渐展开。"
+    }
+  },
+  {
+    "id": "panipat-1556",
+    "t": "1556-11-05",
+    "at": [
+      76.98,
+      29.4
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "The second battle of Panipat",
+      "zh": "第二次帕尼帕特之战"
+    },
+    "summary": {
+      "en": "Akbar’s army under Bairam Khan defeated Hemu, consolidating the Mughal return.",
+      "zh": "拜拉姆汗指挥阿克巴军队击败赫穆，巩固莫卧儿复位。"
+    },
+    "sources": [
+      "S231"
+    ],
+    "sides": {
+      "attacker": "mughal",
+      "defender": "sur"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "talikota-1565",
+    "t": "1565",
+    "at": [
+      76.18,
+      16.48
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Talikota and the sack of Hampi",
+      "zh": "塔利科塔与亨比洗劫"
+    },
+    "summary": {
+      "en": "A coalition of Deccan sultanates defeated Vijayanagara’s army; the capital at Hampi was subsequently pillaged.",
+      "zh": "德干诸苏丹国联军击败毗奢耶那伽罗军队，随后洗劫亨比都城。"
+    },
+    "sources": [
+      "S207",
+      "S209"
+    ],
+    "detail": {
+      "en": "Talikota is a conventional battle-area marker, not a surveyed army position. The capital lay farther south; the dynasty continued after it moved its court.",
+      "zh": "塔利科塔是惯常战区点位，不是测定的军队位置；都城在更南面，宫廷迁走后王朝仍延续。"
+    },
+    "sides": {
+      "attacker": "bijapur",
+      "defender": "vijayanagara"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "chittorgarh-1568",
+    "t": "1568",
+    "at": [
+      74.65,
+      24.89
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Killings after the fall of Chittorgarh",
+      "zh": "奇托尔加尔陷落后的杀戮"
+    },
+    "summary": {
+      "en": "Akbar ordered a massacre after capturing the fort of Mewar.",
+      "zh": "阿克巴攻下梅瓦尔的堡垒后，下令屠杀。"
+    },
+    "sources": [
+      "S216"
+    ],
+    "detail": {
+      "en": "Contemporary texts claim about 30,000 deaths among garrison and general population; not a modern verified count.",
+      "zh": "当时文本称守军和普通人口约有 3 万人死亡，并非现代核实统计。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "goa-inquisition-sa",
+    "t": "1560",
+    "at": [
+      73.91,
+      15.5
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "The Goa Inquisition",
+      "zh": "果阿宗教裁判所"
+    },
+    "summary": {
+      "en": "A tribunal investigated and punished religious offences, including older rites retained by Christian converts.",
+      "zh": "法庭调查并惩处宗教罪名，包括改信基督教者仍保留原有礼仪。"
+    },
+    "sources": [
+      "S213",
+      "S233"
+    ],
+    "detail": {
+      "en": "Records document detention and coercive procedures; surviving archives are incomplete and do not justify a complete victim total. Matteo Salvadore reconstructs the trials of Gabriel, an enslaved Ethiopian whose life crossed Jewish, Muslim and Christian communities.",
+      "zh": "记录显示拘押与强制审讯程序；存留档案不全，不足以推断受害总数。萨尔瓦多雷重建了埃塞俄比亚被奴役者加布里埃尔的审判，他的人生经过犹太、穆斯林和基督教社群。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "akbar-expansion-sa",
+    "t": "1605",
+    "at": [
+      78.04,
+      27.18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Akbar’s empire at his death",
+      "zh": "阿克巴去世时的帝国"
+    },
+    "summary": {
+      "en": "Akbar’s conquests and alliances joined much of the northern plain, Gujarat and Bengal under Mughal authority.",
+      "zh": "阿克巴通过征服与结盟，把北方平原大部、古吉拉特和孟加拉纳入莫卧儿权力范围。"
+    },
+    "sources": [
+      "S230",
+      "S215"
+    ],
+    "detail": {
+      "en": "Agra anchors an empire-wide process rather than a single conquest. The chapter also discusses Kashmir; exact regional conquest dates are not inferred from this overview.",
+      "zh": "阿格拉的点表示全帝国的发展过程，不是单次征服。正文也谈克什米尔，不从这篇概述推断各地确切征服年份。"
+    }
+  },
+  {
+    "id": "guru-arjun-1606-sa",
+    "t": "1606",
+    "at": [
+      74.31,
+      31.59
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Guru Arjun executed at Lahore",
+      "zh": "上师阿尔琼在拉合尔被处死"
+    },
+    "summary": {
+      "en": "Jahangir ordered the execution of the Sikh Guru Arjun.",
+      "zh": "贾汉吉尔下令处死锡克教上师阿尔琼。"
+    },
+    "sources": [
+      "S218"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "zhabdrung-bhutan",
+    "t": "1616",
+    "at": [
+      89.64,
+      27.59
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ngawang Namgyal arrives in Bhutan",
+      "zh": "阿旺朗杰来到不丹"
+    },
+    "summary": {
+      "en": "The Zhabdrung began a process of unification through alliances, religious authority and fortified monasteries.",
+      "zh": "夏宗开始通过结盟、宗教权威和城堡寺院逐渐统一。"
+    },
+    "sources": [
+      "S219"
+    ],
+    "detail": {
+      "en": "The marker is in the western valleys near Chagri; it does not imply all modern Bhutan was unified in 1616.",
+      "zh": "点位取西部查格里一带河谷，不表示 1616 年已统一今天不丹全部地区。"
+    }
+  },
+  {
+    "id": "taj-mahal",
+    "t": "1632",
+    "at": [
+      78.042,
+      27.175
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Taj Mahal at Agra",
+      "zh": "阿格拉的泰姬陵"
+    },
+    "summary": {
+      "en": "Shah Jahan commissioned a mausoleum for Mumtaz Mahal, with work beginning in 1632.",
+      "zh": "沙贾汗为穆姆塔兹·玛哈尔兴建陵墓，1632 年动工。"
+    },
+    "sources": [
+      "S217"
+    ]
+  },
+  {
+    "id": "shivaji-1674",
+    "t": "1674-06",
+    "at": [
+      73.446,
+      18.234
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Shivaji crowned at Raigad",
+      "zh": "西瓦吉在赖加德加冕"
+    },
+    "summary": {
+      "en": "Shivaji’s coronation formalised the kingship of a growing Maratha state.",
+      "zh": "西瓦吉加冕，为正在发展的马拉塔政权确立王位。"
+    },
+    "sources": [
+      "S232"
+    ]
+  },
+  {
+    "id": "tegh-bahadur-1675",
+    "t": "1675",
+    "at": [
+      77.231,
+      28.656
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Guru Tegh Bahadur executed",
+      "zh": "上师得格·巴哈都尔被处死"
+    },
+    "summary": {
+      "en": "The Sikh guru was executed at Delhi under Aurangzeb.",
+      "zh": "锡克教上师在奥朗则布统治下于德里被处决。"
+    },
+    "sources": [
+      "S218"
+    ],
+    "detail": {
+      "en": "Sikh tradition remembers resistance to religious coercion; narratives of the immediate political and religious causes differ.",
+      "zh": "锡克教传统记其抵抗宗教强制；直接的政治和宗教起因有不同叙述。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "kashi-1669-sa",
+    "t": "1669-09",
+    "at": [
+      83.01,
+      25.31
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Vishvanath temple destroyed",
+      "zh": "毗湿婆那神庙被毁"
+    },
+    "summary": {
+      "en": "Aurangzeb ordered the destruction of the important temple at Banaras.",
+      "zh": "奥朗则布下令毁坏贝拿勒斯的重要神庙。"
+    },
+    "sources": [
+      "S220"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "mathura-1670-sa",
+    "t": "1670",
+    "at": [
+      77.67,
+      27.5
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Keshava Deva temple destroyed",
+      "zh": "克舍伐·提婆神庙被毁"
+    },
+    "summary": {
+      "en": "Aurangzeb ordered the destruction of the temple at Mathura after unrest in the region.",
+      "zh": "当地发生动乱后，奥朗则布下令毁坏马图拉的神庙。"
+    },
+    "sources": [
+      "S220"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "jizya-1679",
+    "t": "1679",
+    "at": [
+      77.24,
+      28.66
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Aurangzeb restores jizya",
+      "zh": "奥朗则布恢复吉兹亚税"
+    },
+    "summary": {
+      "en": "A poll tax on eligible non-Muslim subjects was restored, reversing Akbar’s abolition.",
+      "zh": "向符合条件的非穆斯林居民征收的人头税恢复，改变了阿克巴废除该税的政策。"
+    },
+    "sources": [
+      "S220",
+      "S218",
+      "S239"
+    ]
+  },
+  {
+    "id": "deccan-1687",
+    "t": "1687",
+    "at": [
+      78.4,
+      17.38
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bijapur and Golconda annexed",
+      "zh": "比贾布尔与戈尔康达被吞并"
+    },
+    "summary": {
+      "en": "Aurangzeb annexed Bijapur in 1686 and Golconda in 1687, extending Mughal territory southwards.",
+      "zh": "奥朗则布于 1686 年吞并比贾布尔，1687 年吞并戈尔康达，向南扩展帝国。"
+    },
+    "sources": [
+      "S209",
+      "S215",
+      "S240"
+    ]
+  },
+  {
+    "id": "aurangzeb-1707",
+    "t": "1707",
+    "at": [
+      74.75,
+      19.1
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Aurangzeb dies in the Deccan",
+      "zh": "奥朗则布在德干去世"
+    },
+    "summary": {
+      "en": "A vast imperial outline concealed the difficulty of financing warfare and enforcing revenue demands.",
+      "zh": "庞大帝国轮廓背后，是为战争筹款和征收税收的困难。"
+    },
+    "sources": [
+      "S215",
+      "S222"
+    ]
+  },
+  {
+    "id": "hyderabad-1724-sa",
+    "t": "1724",
+    "at": [
+      78.49,
+      17.39
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Hyderabad gains autonomy",
+      "zh": "海德拉巴走向自主"
+    },
+    "summary": {
+      "en": "The nizam established a regional power while retaining a formal relationship with the Mughal emperor.",
+      "zh": "尼扎姆建立地方政权，形式上仍与莫卧儿皇帝保持关系。"
+    },
+    "sources": [
+      "S215",
+      "S222",
+      "S241"
+    ],
+    "detail": {
+      "en": "Hyderabad, Awadh and the Bengal nawabs developed regional power while maintaining formal links to the Mughal emperor. Their autonomy was a process, not identical independence ceremonies.",
+      "zh": "海德拉巴、奥德和孟加拉纳瓦卜在保持与莫卧儿皇帝形式联系的同时，发展地方权力。自主是逐渐形成的，不是相同的独立仪式。"
+    }
+  },
+  {
+    "id": "nadir-shah-1739",
+    "t": "1739-03-22",
+    "at": [
+      77.23,
+      28.66
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Nadir Shah’s massacre at Delhi",
+      "zh": "纳迪尔沙在德里屠杀"
+    },
+    "summary": {
+      "en": "After victory at Karnal, Nadir Shah occupied Delhi and ordered the killing of residents following clashes.",
+      "zh": "卡尔纳尔获胜后，纳迪尔沙占领德里，并在冲突后下令杀害居民。"
+    },
+    "sources": [
+      "S223"
+    ],
+    "detail": {
+      "en": "Iranica estimates about 20,000 deaths among people of different religions. A rounded estimate, not a verified list. The Peacock Throne was taken to Iran.",
+      "zh": "《伊朗百科全书》估计不同宗教居民约有 2 万人死亡，是近似估计，不是核实的名册。孔雀宝座被带往伊朗。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "bargi-raids",
+    "t": "1742",
+    "at": [
+      87.86,
+      23.23
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Bargi raids in Bengal",
+      "zh": "孟加拉的巴尔吉袭掠"
+    },
+    "summary": {
+      "en": "Maratha raids burned villages, disrupted textile centres and displaced inhabitants.",
+      "zh": "马拉塔袭掠焚烧村庄、破坏纺织中心，迫使居民逃离。"
+    },
+    "sources": [
+      "S224"
+    ],
+    "until": "1751",
+    "sensitive": true
+  },
+  {
+    "id": "panipat-1761",
+    "t": "1761-01-14",
+    "at": [
+      76.97,
+      29.39
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "The third battle of Panipat",
+      "zh": "第三次帕尼帕特之战"
+    },
+    "summary": {
+      "en": "Ahmad Shah Durrani and allied forces defeated the Maratha army; captives were killed or enslaved afterwards.",
+      "zh": "艾哈迈德沙·杜兰尼及盟军击败马拉塔军队，战后俘虏被杀害或掳为奴隶。"
+    },
+    "sources": [
+      "S225",
+      "S229"
+    ],
+    "detail": {
+      "en": "The aftermath included labourers as captives and executions of captured commanders. No securely verified separate aftermath death total is given.",
+      "zh": "战后有劳工被掳及被俘将领遭处决；不列未经可靠核实的独立战后死亡总数。"
+    },
+    "sides": {
+      "attacker": "durrani",
+      "defender": "maratha"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "hampi-sack-1565-sa",
+    "t": "1565",
+    "at": [
+      76.46,
+      15.335
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "The sack of Hampi",
+      "zh": "亨比洗劫"
+    },
+    "summary": {
+      "en": "Deccan coalition armies pillaged Vijayanagara’s capital after Talikota. The dynasty continued at other capitals.",
+      "zh": "德干联军在塔利科塔战后洗劫毗奢耶那伽罗都城，王朝仍在其他都城延续。"
+    },
+    "sources": [
+      "S207",
+      "S210"
+    ]
+  },
+  {
+    "id": "panipat-aftermath-sa",
+    "t": "1761-01",
+    "at": [
+      76.98,
+      29.38
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Captives after Panipat",
+      "zh": "帕尼帕特战后的俘虏"
+    },
+    "summary": {
+      "en": "Durrani’s army and allies killed or enslaved captives; Ibrahim Khan’s chronicle names the captured commander Ibrahim Khan Gardi.",
+      "zh": "杜兰尼军及盟军杀害或奴役俘虏；易卜拉欣汗编年史点名记述被俘将领加尔迪。"
+    },
+    "sources": [
+      "S225"
+    ]
+  },
+  {
+    "id": "miri-1502-sa",
+    "t": "1502-10",
+    "at": [
+      75.25,
+      12.02
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "The pilgrim ship Miri burned",
+      "zh": "朝圣船米里号被焚"
+    },
+    "summary": {
+      "en": "Vasco da Gama’s fleet plundered and burned a ship carrying Muslim pilgrims off Malabar. The point marks the Mount Deli coastal area, not an exact ship position.",
+      "zh": "达伽马船队在马拉巴尔外海劫掠并焚烧载有穆斯林朝圣者的船。点位取德利山附近沿海，不是确切船位。"
+    },
+    "sources": [
+      "S238"
+    ]
+  },
+  {
+    "id": "eic-1600",
+    "t": "1600-12-31",
+    "at": [
+      -0.09,
+      51.51
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "English East India Company founded",
+      "zh": "英国东印度公司成立"
+    },
+    "summary": {
+      "en": "The charter was issued in London, outside this map plate; it did not confer rule over South Asian territory.",
+      "zh": "特许状在本图版外的伦敦颁发，并不授予对南亚土地的统治权。"
+    },
+    "sources": [
+      "S400"
+    ]
+  },
+  {
+    "id": "voc-founded-sa",
+    "t": "1602",
+    "at": [
+      4.9,
+      52.37
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Dutch East India Company founded",
+      "zh": "荷兰东印度公司成立"
+    },
+    "summary": {
+      "en": "Dutch trading companies were combined as the VOC; the point is Amsterdam, outside this regional plate.",
+      "zh": "荷兰贸易公司合并为联合东印度公司；事件点在区域图版外的阿姆斯特丹。"
+    },
+    "sources": [
+      "S401"
+    ]
+  },
+  {
+    "id": "tranquebar-1620-sa",
+    "t": "1620",
+    "at": [
+      79.855,
+      11.029
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Danish trading station at Tranquebar",
+      "zh": "丹麦在特兰奎巴设商站"
+    },
+    "summary": {
+      "en": "A Danish settlement joined an existing Indian town and textile-producing hinterland.",
+      "zh": "丹麦商站设在已有的南亚城镇及纺织产区中。"
+    },
+    "sources": [
+      "S402"
+    ]
+  },
+  {
+    "id": "voc-ceylon-1658",
+    "t": "1658",
+    "at": [
+      80.016,
+      9.661
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Dutch takeover of Portuguese coastal Ceylon",
+      "zh": "荷兰接管葡萄牙在锡兰的沿海据点"
+    },
+    "summary": {
+      "en": "The remaining Portuguese coastal possessions passed to Dutch control; Kandy remained distinct inland. The marker is at Jaffna.",
+      "zh": "葡萄牙余下沿海据点转归荷兰，内陆康提仍另有政权；事件点在贾夫纳。"
+    },
+    "sources": [
+      "S439"
+    ]
+  },
+  {
+    "id": "pondicherry-1674",
+    "t": "1674",
+    "at": [
+      79.83,
+      11.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "French trading centre at Pondicherry",
+      "zh": "法国在本地治里发展商站"
+    },
+    "summary": {
+      "en": "François Martin developed the French trading centre, now Puducherry.",
+      "zh": "弗朗索瓦·马丁发展法国商站，即今本地治里。"
+    },
+    "sources": [
+      "S403"
+    ]
+  },
+  {
+    "id": "carnatic-wars",
+    "t": "1740",
+    "at": [
+      79.42,
+      12.9
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Company wars in the Carnatic",
+      "zh": "卡纳蒂克的公司战争"
+    },
+    "summary": {
+      "en": "From the 1740s, British and French companies backed rival local claimants in wars linked to European conflicts; Arcot is a regional anchor.",
+      "zh": "1740 年代起，英法公司支持本地不同的王位竞争者，战事与欧洲战争相连；阿尔科特为区域定位点。"
+    },
+    "sources": [
+      "S400",
+      "S403"
+    ],
+    "until": "1763"
+  },
+  {
+    "id": "black-hole-1756-sa",
+    "t": "1756-06-20",
+    "at": [
+      88.35,
+      22.57
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Calcutta’s disputed “Black Hole” account",
+      "zh": "加尔各答有争议的“黑洞”记述"
+    },
+    "summary": {
+      "en": "Prisoners died after Fort William fell. Holwell claimed 123 deaths among 146 prisoners; historians dispute the account and numbers.",
+      "zh": "威廉堡陷落后有囚犯死亡；霍尔韦尔声称 146 名囚犯中 123 人死亡，史家对记述及人数有争议。"
+    },
+    "sources": [
+      "S404"
+    ],
+    "detail": {
+      "en": "Holwell’s testimony later helped justify British revenge and conquest. The dead and the political use of their story both require remembrance.",
+      "zh": "霍尔韦尔的证词后来被用来为英国报复和征服辩护；死者及其故事被政治利用的过程，都需要记住。"
+    }
+  },
+  {
+    "id": "plassey-sa",
+    "t": "1757-06-23",
+    "at": [
+      88.25,
+      23.8
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Plassey: alliance and battle",
+      "zh": "普拉西：密约与战斗"
+    },
+    "summary": {
+      "en": "Clive’s Company army defeated Siraj-ud-Daulah after a secret agreement with Mir Jafar, who withheld his forces.",
+      "zh": "克莱武的公司军队在与米尔·贾法尔达成密约、后者不出力作战后，击败西拉杰·乌德·道拉。"
+    },
+    "sources": [
+      "S404"
+    ],
+    "sides": {
+      "attacker": "company-india",
+      "defender": "bengal-nawabs"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "buxar-1764",
+    "t": "1764",
+    "at": [
+      83.98,
+      25.56
+    ],
+    "kind": "battle",
+    "importance": 2,
+    "title": {
+      "en": "Company victory at Buxar",
+      "zh": "公司在布克萨尔获胜"
+    },
+    "summary": {
+      "en": "Company troops defeated the allied forces of Mir Qasim, Awadh and the Mughal emperor. The victory preceded the revenue grant of 1765.",
+      "zh": "公司军队击败米尔·卡西姆、奥德与莫卧儿皇帝的联合部队，次年取得征税权。"
+    },
+    "sources": [
+      "S400"
+    ],
+    "sides": {
+      "attacker": "company-india",
+      "defender": "mughal"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "diwani-1765",
+    "t": "1765-08-12",
+    "at": [
+      81.85,
+      25.44
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Bengal revenue rights granted",
+      "zh": "授予孟加拉等地的税收权"
+    },
+    "summary": {
+      "en": "At Allahabad, now Prayagraj, Shah Alam appointed the Company diwan of Bengal, Bihar and Orissa; a fiscal grant was not a modern surveyed border.",
+      "zh": "沙阿·阿拉姆在安拉阿巴德（今普拉亚格拉杰）任命公司掌管孟加拉、比哈尔、奥里萨税收；财政授权并非现代测量国界。"
+    },
+    "sources": [
+      "S405",
+      "S415"
+    ]
+  },
+  {
+    "id": "gorkha-kathmandu-1768",
+    "t": "1768",
+    "at": [
+      85.32,
+      27.71
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Gorkha takes Kathmandu",
+      "zh": "廓尔喀占领加德满都"
+    },
+    "summary": {
+      "en": "Prithvi Narayan Shah’s conquest brought Kathmandu into the expanding Gorkha kingdom; valley consolidation continued afterwards.",
+      "zh": "普里特维·纳拉扬·沙阿征服加德满都，将其纳入扩张中的廓尔喀王国；谷地整合此后继续。"
+    },
+    "sources": [
+      "S411"
+    ]
+  },
+  {
+    "id": "bengal-famine-1770",
+    "t": "1769",
+    "at": [
+      88.27,
+      24.18
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Famine in Bengal and Bihar",
+      "zh": "孟加拉与比哈尔饥荒"
+    },
+    "summary": {
+      "en": "Crop failure, revenue demands and market pressures caused severe hunger and disease. Death estimates remain disputed. The point at Murshidabad is an anchor, not the disaster’s full extent.",
+      "zh": "歉收、税收要求与市场压力带来严重饥饿及疫病，死亡估计仍有争议；穆尔希达巴德的点只是定位，并非灾区全貌。"
+    },
+    "sources": [
+      "S406",
+      "S407",
+      "S408"
+    ],
+    "until": "1770",
+    "detail": {
+      "en": "Traditional estimates reach ten million; Wikipedia reports Datta’s revision of about 1.2 million, not checked against his book. The famine is remembered because revenue collection continued amid mass distress.",
+      "zh": "传统估计高达 1,000 万；维基百科转述达塔约 120 万的修订值，本主题未核读原书。今天仍要记住这场饥荒，因为大规模灾难中征税仍在继续。"
+    }
+  },
+  {
+    "id": "mysore-wars-sa",
+    "t": "1767",
+    "at": [
+      76.69,
+      12.42
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Wars against Mysore",
+      "zh": "与迈索尔的战争"
+    },
+    "summary": {
+      "en": "Company forces and changing South Asian allies fought Haidar Ali and Tipu Sultan; the sequence ended in 1799.",
+      "zh": "公司及不断变化的南亚盟友与海德尔·阿里、提普苏丹交战，战争延续至 1799 年。"
+    },
+    "sources": [
+      "S400",
+      "S409"
+    ],
+    "until": "1799-05-04"
+  },
+  {
+    "id": "tipu-coorg-malabar-sa",
+    "t": "1780",
+    "at": [
+      75.74,
+      12.42
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Coorg and Malabar: coercion under Tipu",
+      "zh": "库尔格与马拉巴尔：提普治下的强制"
+    },
+    "summary": {
+      "en": "Colonial accounts describe deportation and forced conversion among Coorg and Malabar communities. The point at Madikeri represents a wider region; the decade is approximate.",
+      "zh": "殖民记述描述库尔格、马拉巴尔一些社群遭驱逐、强迫改宗；马迪凯里的点代表更大范围，起始年代取整。"
+    },
+    "sources": [
+      "S409"
+    ],
+    "until": "1789",
+    "detail": {
+      "en": "Bowring’s hostile retrospective account is attributed rather than treated as a neutral census. These episodes are remembered because resistance to Company conquest did not protect all local communities from a ruler’s coercion.",
+      "zh": "鲍林的回顾性记述明显敌视提普，须注明叙述者，不能当作中立人口统计。今天仍要记住这些经历，因为抵抗公司征服并不表示治下所有社群免受强制。"
+    }
+  },
+  {
+    "id": "ceylon-british-1796",
+    "t": "1796",
+    "at": [
+      79.86,
+      6.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "British takeover of Dutch Ceylon",
+      "zh": "英国接管荷属锡兰"
+    },
+    "summary": {
+      "en": "British forces took the Dutch coastal possessions; Kandy remained a separate kingdom inland.",
+      "zh": "英国军队取得荷兰沿海据点，康提仍是内陆另一个王国。"
+    },
+    "sources": [
+      "S439"
+    ]
+  },
+  {
+    "id": "seringapatam-1799",
+    "t": "1799-05-04",
+    "at": [
+      76.69,
+      12.42
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Capture of Seringapatam",
+      "zh": "塞林伽巴丹被攻占"
+    },
+    "summary": {
+      "en": "Company and allied forces took Tipu Sultan’s capital; he died in the fighting. British soldiers looted the town after capture.",
+      "zh": "公司及盟军攻占提普苏丹的都城，他在战斗中死亡；英国士兵随后劫掠城镇。"
+    },
+    "sources": [
+      "S410"
+    ],
+    "detail": {
+      "en": "The looting is remembered because victory transferred property and security away from inhabitants as well as changing the ruler.",
+      "zh": "今天仍要记住劫掠，因为战争胜利不只换了统治者，也使居民失去财产与安全。"
+    },
+    "sides": {
+      "attacker": "company-india",
+      "defender": "mysore"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "kandy-1815",
+    "t": "1815",
+    "at": [
+      80.64,
+      7.29
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Britain annexes Kandy",
+      "zh": "英国吞并康提"
+    },
+    "summary": {
+      "en": "British takeover ended the separate Kandyan kingdom and extended colonial rule inland from the coast.",
+      "zh": "英国接管结束了独立存在的康提王国，殖民统治从沿海扩至内陆。"
+    },
+    "sources": [
+      "S439"
+    ]
+  },
+  {
+    "id": "sugauli-1816",
+    "t": "1816",
+    "at": [
+      84.74,
+      26.76
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Sugauli settlement after the Anglo-Nepalese War",
+      "zh": "英尼战争后的萨高利和约"
+    },
+    "summary": {
+      "en": "The settlement reduced Nepal’s territory, including lands west of the Kali River and parts of the Tarai; some lowland territory was later returned. The treaty was drafted in 1815 and implemented in 1816.",
+      "zh": "和约使尼泊尔失去卡利河以西及特莱等地，部分平原土地后来归还；条约于 1815 年拟定，1816 年实施。"
+    },
+    "sources": [
+      "S412"
+    ]
+  },
+  {
+    "id": "maratha-war-1818",
+    "t": "1818",
+    "at": [
+      73.86,
+      18.52
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "End of the final Company–Maratha war",
+      "zh": "最后一次公司—马拉塔战争结束"
+    },
+    "summary": {
+      "en": "Defeat and the end of the Peshwa’s rule at Poona consolidated Company dominance; other Maratha dynasties survived under British supremacy.",
+      "zh": "战败与浦那佩什瓦统治的结束巩固了公司优势；其他马拉塔王朝在英国支配下继续存在。"
+    },
+    "sources": [
+      "S400",
+      "S413"
+    ]
+  },
+  {
+    "id": "ranjit-singh-lahore",
+    "t": "1799",
+    "at": [
+      74.35,
+      31.58
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ranjit Singh at Lahore",
+      "zh": "兰吉特·辛格与拉合尔"
+    },
+    "summary": {
+      "en": "Ranjit Singh built a Sikh kingdom centred on Lahore; his death in 1839 was followed by succession conflicts.",
+      "zh": "兰吉特·辛格建立以拉合尔为中心的锡克王国；1839 年去世后出现继位冲突。"
+    },
+    "sources": [
+      "S452"
+    ]
+  },
+  {
+    "id": "burma-wars-sa",
+    "t": "1824",
+    "at": [
+      96.16,
+      16.8
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Wars in Burma and British expansion",
+      "zh": "缅甸战争与英国扩张"
+    },
+    "summary": {
+      "en": "Wars beginning in 1824 and 1852 extended British control in Burma; this marker at Rangoon, now Yangon, anchors a much wider theatre.",
+      "zh": "1824 年和 1852 年起的战争扩大了英国在缅甸的控制；仰光的事件点仅为广大战区的定位。"
+    },
+    "sources": [
+      "S450"
+    ],
+    "until": "1853"
+  },
+  {
+    "id": "afghan-war-1839-sa",
+    "t": "1839",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "First Anglo-Afghan War",
+      "zh": "第一次英阿战争"
+    },
+    "summary": {
+      "en": "British forces intervened to install Shah Shuja, then withdrew after war and disastrous losses. The Central Asia topic develops the Afghan history.",
+      "zh": "英国出兵扶植沙阿·舒贾，随后在战争与重大损失后撤退；阿富汗历史由中亚主题展开。"
+    },
+    "sources": [
+      "S453"
+    ],
+    "until": "1842"
+  },
+  {
+    "id": "sindh-1843",
+    "t": "1843",
+    "at": [
+      68.37,
+      25.39
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "British annexation of Sindh",
+      "zh": "英国吞并信德"
+    },
+    "summary": {
+      "en": "Napier’s victories at Miani and Hyderabad were followed by annexation of the Talpur rulers’ territory.",
+      "zh": "纳皮尔在米亚尼与海得拉巴获胜后，塔尔普尔诸王领地被吞并。"
+    },
+    "sources": [
+      "S453"
+    ]
+  },
+  {
+    "id": "punjab-1849",
+    "t": "1849-03-29",
+    "at": [
+      74.35,
+      31.58
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Punjab annexed after the Sikh wars",
+      "zh": "锡克战争后旁遮普被吞并"
+    },
+    "summary": {
+      "en": "British victory in the Second Sikh War ended the Sikh kingdom’s separate government.",
+      "zh": "英国在第二次锡克战争中获胜，锡克王国独立的政府结束。"
+    },
+    "sources": [
+      "S416"
+    ]
+  },
+  {
+    "id": "lapse-annexations-sa",
+    "t": "1848",
+    "at": [
+      74,
+      17.68
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Annexations under the doctrine of lapse",
+      "zh": "无嗣失权政策下的吞并"
+    },
+    "summary": {
+      "en": "The Company refused to recognise some adopted successors and annexed states, beginning with Satara. Awadh’s annexation used a separate pretext.",
+      "zh": "公司拒绝承认一些养子继承人，从萨塔拉等邦开始吞并；奥德被吞并另用理由。"
+    },
+    "sources": [
+      "S413",
+      "S414"
+    ],
+    "until": "1856"
+  },
+  {
+    "id": "santal-1855",
+    "t": "1855-06",
+    "at": [
+      87.63,
+      24.98
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Santal rising and its suppression",
+      "zh": "桑塔尔起义与镇压"
+    },
+    "summary": {
+      "en": "Sidhu and Kanhu led resistance against debt, landlords and colonial authority. British suppression killed Santals; the point at Bhognadih locates the movement’s origins.",
+      "zh": "西杜、坎胡领导反抗债务、地主与殖民权力；英国镇压杀死桑塔尔人，事件点在起义发源地博格纳迪赫。"
+    },
+    "sources": [
+      "S418"
+    ],
+    "until": "1856",
+    "detail": {
+      "en": "The deaths are remembered because the loss of land and autonomy is easily missed in histories focused on courts and armies. No verified death total is adopted.",
+      "zh": "今天仍要记住这些死者，因为以宫廷、军队为中心的历史容易遗漏失去土地与自主权的人；不采用未核实的死亡总数。"
+    }
+  },
+  {
+    "id": "awadh-1856",
+    "t": "1856",
+    "at": [
+      80.95,
+      26.85
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Annexation of Awadh",
+      "zh": "吞并奥德"
+    },
+    "summary": {
+      "en": "The Company deposed Wajid Ali Shah on alleged misgovernment, rather than absence of an heir.",
+      "zh": "公司以所谓治理不善废黜瓦吉德·阿里·沙阿，并非因其无继承人。"
+    },
+    "sources": [
+      "S414"
+    ]
+  },
+  {
+    "id": "rising-1857",
+    "t": "1857-05-10",
+    "at": [
+      77.71,
+      28.99
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Rising begins at Meerut",
+      "zh": "密拉特起义开始"
+    },
+    "summary": {
+      "en": "Soldiers rebelled at Meerut and moved to Delhi; the movement drew in people with different aims across northern and central districts.",
+      "zh": "士兵在密拉特起义，前往德里；北部、中部不同目标的人先后参加。"
+    },
+    "sources": [
+      "S414",
+      "S415"
+    ]
+  },
+  {
+    "id": "kanpur-1857",
+    "t": "1857-07-15",
+    "at": [
+      80.35,
+      26.47
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Bibighar killings at Cawnpore",
+      "zh": "坎普尔比比加尔杀戮"
+    },
+    "summary": {
+      "en": "Captors killed British women and children held in the Bibighar. The National Army Museum estimates 120 victims.",
+      "zh": "比比加尔内被囚禁的英国妇女儿童遭杀害，英国国家陆军博物馆估计遇难者 120 人。"
+    },
+    "sources": [
+      "S415",
+      "S457"
+    ],
+    "detail": {
+      "en": "The estimate is not a complete verified register. The atrocity was used to encourage British vengeance; it is remembered without treating it as justification for further killing.",
+      "zh": "该估计不是完整核实的名册；暴行曾被用来鼓动英国报复，今天记住它，不应成为继续杀戮的理由。"
+    }
+  },
+  {
+    "id": "allahabad-reprisals-sa",
+    "t": "1857-06",
+    "at": [
+      81.85,
+      25.44
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "British reprisals at Allahabad",
+      "zh": "英国在阿拉哈巴德的报复"
+    },
+    "summary": {
+      "en": "In June, Neill’s forces fired on villages around Allahabad; punitive operations accompanied the British reconquest. The local toll is not established by the sources read.",
+      "zh": "6 月，尼尔部队向阿拉哈巴德附近村庄开火，惩罚行动伴随英国重新占领；本次读到的来源不足以确定当地死亡总数。"
+    },
+    "sources": [
+      "S458"
+    ],
+    "detail": {
+      "en": "These killings are remembered because punishment extended beyond participants in the rising to civilians.",
+      "zh": "今天仍要记住这些杀戮，因为惩罚从起义参加者扩大到平民。"
+    }
+  },
+  {
+    "id": "delhi-1857",
+    "t": "1857-09-21",
+    "at": [
+      77.24,
+      28.65
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Delhi retaken: killing and looting",
+      "zh": "德里再被攻占：杀戮与劫掠"
+    },
+    "summary": {
+      "en": "After taking Delhi, British-led troops looted the city and killed inhabitants; reprisals elsewhere included indiscriminate executions.",
+      "zh": "英国指挥的部队攻占德里后劫掠城市、杀害居民，其他地区的报复也包括不分对象的处决。"
+    },
+    "sources": [
+      "S415",
+      "S457"
+    ],
+    "detail": {
+      "en": "No reliable combined range for all reprisals is provided by the sources read here. The victims are remembered because retaking a city did not distinguish all combatants from civilians.",
+      "zh": "本次读到的来源未提供全部报复行动的可靠死亡区间。今天仍要记住受害者，因为攻占城市时并未始终区分战斗人员与平民。"
+    }
+  },
+  {
+    "id": "lucknow-1857-sa",
+    "t": "1857-06-30",
+    "at": [
+      80.93,
+      26.86
+    ],
+    "kind": "siege",
+    "importance": 2,
+    "title": {
+      "en": "Siege of Lucknow Residency",
+      "zh": "勒克瑙驻扎官邸被围"
+    },
+    "summary": {
+      "en": "Rebels besieged the British Residency; relief attempts and fighting continued through the autumn.",
+      "zh": "起义者围困英国驻扎官邸，解围行动与战斗持续至秋季。"
+    },
+    "sources": [
+      "S415"
+    ],
+    "until": "1857-11"
+  },
+  {
+    "id": "jhansi-1857-sa",
+    "t": "1857-06",
+    "at": [
+      78.57,
+      25.45
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Jhansi and Lakshmibai",
+      "zh": "詹西与拉克希米巴伊"
+    },
+    "summary": {
+      "en": "Jhansi became a centre of the rising; its queen had earlier sought recognition of an adopted heir.",
+      "zh": "詹西成为起义中心，其女王此前曾争取承认养子的继承权。"
+    },
+    "sources": [
+      "S414",
+      "S415"
+    ]
+  },
+  {
+    "id": "crown-rule-1858",
+    "t": "1858-11-01",
+    "at": [
+      88.35,
+      22.57
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Proclamation of Crown rule",
+      "zh": "宣布王室统治"
+    },
+    "summary": {
+      "en": "The Crown replaced the Company as governing authority and promised to respect treaties with princes. The Company legally survived until 1874. Calcutta anchors the imperial administration.",
+      "zh": "王室取代公司行使统治权，承诺尊重与王公的条约；公司在法律上继续存在至 1874 年，加尔各答的点代表行政中心。"
+    },
+    "sources": [
+      "S417",
+      "S447"
+    ]
+  },
+  {
+    "id": "duar-war-1865",
+    "t": "1865-11-11",
+    "at": [
+      89.44,
+      26.82
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Sinchula treaty after the Duar War",
+      "zh": "杜阿尔战争后的辛楚拉条约"
+    },
+    "summary": {
+      "en": "Bhutan ceded Duar territory after war with Britain, retaining a separate government in the mountains.",
+      "zh": "不丹在与英国战争后割让杜阿尔地区，山地仍保有自己的政府。"
+    },
+    "sources": [
+      "S436"
+    ]
+  },
+  {
+    "id": "straits-transfer-1867-sa",
+    "t": "1867-04-01",
+    "at": [
+      103.85,
+      1.29
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Straits Settlements transferred to London",
+      "zh": "海峡殖民地转归伦敦"
+    },
+    "summary": {
+      "en": "The Straits Settlements ceased to be governed through British India and became a Crown Colony under London; Singapore is east of this map plate.",
+      "zh": "海峡殖民地不再经英属印度管辖，成为向伦敦负责的王室殖民地；新加坡在本图版以东。"
+    },
+    "sources": [
+      "S421"
+    ]
+  },
+  {
+    "id": "famine-1876",
+    "t": "1876",
+    "at": [
+      78.14,
+      11.66
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Southern famine of 1876–78",
+      "zh": "1876—1878 年南方饥荒"
+    },
+    "summary": {
+      "en": "Failed rains, lost incomes, high prices and inadequate relief caused hunger and disease in direct provinces and princely states. Salem is a regional anchor.",
+      "zh": "雨水不足、收入丧失、粮价上涨与救济不足，使直辖省份、土邦都出现饥饿与疫病；塞勒姆为区域定位点。"
+    },
+    "sources": [
+      "S419",
+      "S420"
+    ],
+    "until": "1878",
+    "detail": {
+      "en": "A government table gives 5.5 million deaths for 1876–78; a search-indexed Oxford thesis reports Davis’s wider 6.1–10.3 million for 1876–79. Scope and dates differ. The famine is remembered because relief choices affected who survived.",
+      "zh": "政府表列 1876—1878 年死亡 550 万；牛津论文搜索摘录转述戴维斯较大范围、1876—1879 年的估计为 610 万至 1,030 万。地域与时段不同。今天仍要记住这场饥荒，因为救济选择影响了谁能活下来。"
+    }
+  },
+  {
+    "id": "inc-1885",
+    "t": "1885",
+    "at": [
+      72.82,
+      18.97
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Indian National Congress founded",
+      "zh": "印度国民大会党成立"
+    },
+    "summary": {
+      "en": "An association founded at Bombay sought greater political representation; its initial membership was chiefly educated professional elites.",
+      "zh": "在孟买成立的团体要求扩大政治代表权，早期成员主要是受教育的专业精英。"
+    },
+    "sources": [
+      "S422"
+    ]
+  },
+  {
+    "id": "durand-line-1893",
+    "t": "1893",
+    "at": [
+      69.17,
+      34.53
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Durand agreement",
+      "zh": "杜兰德协定"
+    },
+    "summary": {
+      "en": "The Afghan amir and British India agreed on spheres and a frontier; Kabul anchors the agreement, not a surveyed line on this event layer.",
+      "zh": "阿富汗埃米尔与英属印度议定势力范围及边界；喀布尔事件点定位协定，并非本事件层测量的边界线。"
+    },
+    "sources": [
+      "S451"
+    ]
+  },
+  {
+    "id": "bengal-partition-1905",
+    "t": "1905-10-16",
+    "at": [
+      88.35,
+      22.57
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Bengal divided; swadeshi opposition",
+      "zh": "孟加拉分省与斯瓦德希运动"
+    },
+    "summary": {
+      "en": "Britain divided the province, citing administrative needs. Opposition organised boycotts; reactions differed between groups and regions.",
+      "zh": "英国以行政需要为由分割该省，反对者组织抵制，不同社群与地区反应有别。"
+    },
+    "sources": [
+      "S423"
+    ]
+  },
+  {
+    "id": "muslim-league-1906",
+    "t": "1906-12-30",
+    "at": [
+      90.4,
+      23.74
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "All-India Muslim League founded",
+      "zh": "全印穆斯林联盟成立"
+    },
+    "summary": {
+      "en": "Leaders meeting at Dhaka formed an organisation to represent Muslim political interests; support and demands changed over time.",
+      "zh": "在达卡集会的领袖成立代表穆斯林政治利益的组织，其支持者及诉求随时间改变。"
+    },
+    "sources": [
+      "S424"
+    ]
+  },
+  {
+    "id": "bhutan-monarchy-1907-sa",
+    "t": "1907",
+    "at": [
+      89.86,
+      27.59
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Wangchuck monarchy established",
+      "zh": "旺楚克王朝建立"
+    },
+    "summary": {
+      "en": "Ugyen Wangchuck became hereditary monarch after the breakdown of the earlier dual political system; the marker is at Punakha.",
+      "zh": "原有政教双轨体制瓦解后，乌颜·旺楚克成为世袭君主；事件点在普那卡。"
+    },
+    "sources": [
+      "S437"
+    ]
+  },
+  {
+    "id": "punakha-1910-sa",
+    "t": "1910-01-08",
+    "at": [
+      89.86,
+      27.59
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Punakha",
+      "zh": "普那卡条约"
+    },
+    "summary": {
+      "en": "Britain promised non-interference in Bhutan’s internal administration; Bhutan accepted British advice on external relations.",
+      "zh": "英国承诺不干预不丹内政，不丹接受英国对外关系指导。"
+    },
+    "sources": [
+      "S437"
+    ]
+  },
+  {
+    "id": "delhi-capital-1911-sa",
+    "t": "1911-12-12",
+    "at": [
+      77.21,
+      28.61
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bengal division reversed; capital move announced",
+      "zh": "撤销孟加拉分省并宣布迁都"
+    },
+    "summary": {
+      "en": "The imperial government announced the reversal of the 1905 partition and transfer of the capital from Calcutta to Delhi.",
+      "zh": "帝国政府宣布撤销 1905 年分省，并把首都从加尔各答迁至德里。"
+    },
+    "sources": [
+      "S422",
+      "S423"
+    ]
+  },
+  {
+    "id": "mcmahon-line-1914",
+    "t": "1914-07-03",
+    "at": [
+      77.17,
+      31.1
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Simla convention and McMahon Line",
+      "zh": "西姆拉公约与麦克马洪线"
+    },
+    "summary": {
+      "en": "Britain and Tibet concluded the convention; China did not sign the final text and rejected it. India later treated the line as its eastern boundary. The point is Simla, not the line itself.",
+      "zh": "英国与西藏达成公约，中国未签署最后文本并不承认；印度后来将该线视为东段边界。事件点是西姆拉，不是界线本身。"
+    },
+    "sources": [
+      "S440",
+      "S441"
+    ]
+  },
+  {
+    "id": "jallianwala-1919",
+    "t": "1919-04-13",
+    "at": [
+      74.88,
+      31.62
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Jallianwala Bagh massacre",
+      "zh": "贾利安瓦拉园屠杀"
+    },
+    "summary": {
+      "en": "Troops commanded by Reginald Dyer fired on an unarmed gathering. The official inquiry recorded 379 deaths; later Indian estimates exceed 1,000.",
+      "zh": "戴尔指挥的部队向无武装集会开枪；官方调查记录死亡 379 人，后来印度方面估计超过 1,000 人。"
+    },
+    "sources": [
+      "S425",
+      "S426"
+    ],
+    "detail": {
+      "en": "The original Congress inquiry was not read; its alternative total should not be presented here as directly checked. The victims are remembered because the killing broke confidence in colonial promises of lawful government.",
+      "zh": "未核读国大党调查原文，不能把其另一总数写成已直接核实。今天仍要记住受害者，因为屠杀摧毁了对殖民当局依法治理承诺的信任。"
+    }
+  },
+  {
+    "id": "non-cooperation-1920",
+    "t": "1920",
+    "at": [
+      88.35,
+      22.57
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Non-cooperation movement",
+      "zh": "不合作运动"
+    },
+    "summary": {
+      "en": "Gandhi and Congress organised withdrawal from colonial institutions; Gandhi suspended the movement after killings of policemen at Chauri Chaura in 1922. Calcutta anchors its Congress adoption.",
+      "zh": "甘地与国大党组织退出殖民机构，1922 年乔里乔拉警察被杀后甘地停止运动；加尔各答点定位国大党采纳行动。"
+    },
+    "sources": [
+      "S442"
+    ],
+    "until": "1922"
+  },
+  {
+    "id": "malabar-1921-sa",
+    "t": "1921-08-20",
+    "at": [
+      75.94,
+      11.04
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Malabar rising and communal violence",
+      "zh": "马拉巴尔起义与教派暴力"
+    },
+    "summary": {
+      "en": "Some Mappila rebels killed Hindus and coerced conversions; British punitive operations included summary executions. Colonial reports also exaggerated some allegations.",
+      "zh": "一些马皮拉起义者杀害印度教徒、强迫改宗，英国惩罚行动包括草率处决；殖民报道也夸大过部分指控。"
+    },
+    "sources": [
+      "S432"
+    ],
+    "until": "1922",
+    "detail": {
+      "en": "Tenant grievances, religious mobilisation and repression all require attention. Victims are remembered without making their faith a justification for violence.",
+      "zh": "佃农不满、宗教动员与镇压都须看见；记住受害者，不应把其信仰变成暴力的理由。"
+    }
+  },
+  {
+    "id": "wagon-tragedy-1921-sa",
+    "t": "1921-11-19",
+    "at": [
+      75.92,
+      10.91
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Prisoner-wagon deaths after Tirur",
+      "zh": "蒂鲁尔囚犯车厢死亡事件"
+    },
+    "summary": {
+      "en": "Bytheway records 64 prisoners suffocating in a sealed railway wagon on the journey towards Coimbatore. The marker is Tirur, the loading point.",
+      "zh": "拜瑟韦记述，开往哥印拜陀的密封铁路货车中有 64 名囚犯窒息死亡；标记在装车地蒂鲁尔。"
+    },
+    "sources": [
+      "S432"
+    ],
+    "detail": {
+      "en": "The dead are remembered because prisoners remained entitled to humane treatment during the suppression of a rising.",
+      "zh": "今天仍要记住死者，因为镇压起义时，囚犯仍应受到人道对待。"
+    }
+  },
+  {
+    "id": "ambedkar-mahad-1927-sa",
+    "t": "1927-03-20",
+    "at": [
+      73.42,
+      18.08
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ambedkar’s Mahad water campaign",
+      "zh": "安贝德卡尔争取马哈德用水权"
+    },
+    "summary": {
+      "en": "Dalits asserted access to a public water source, challenging caste exclusion as well as the limits of political representation.",
+      "zh": "达利特人争取使用公共水源，挑战种姓排斥与政治代表权的局限。"
+    },
+    "sources": [
+      "S446"
+    ]
+  },
+  {
+    "id": "salt-march-1930",
+    "t": "1930-04-05",
+    "at": [
+      72.79,
+      20.89
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Salt marchers reach Dandi",
+      "zh": "食盐进军到达丹迪"
+    },
+    "summary": {
+      "en": "Marchers arrived on 5 April; Gandhi broke the salt law the following morning. The recorded route from Sabarmati is about 385 km in the Heritage Portal’s account.",
+      "zh": "进军者于 4 月 5 日抵达，甘地次晨违反食盐法；遗产门户记述从萨巴尔马蒂出发的路线约 385 公里。"
+    },
+    "sources": [
+      "S427",
+      "S428"
+    ]
+  },
+  {
+    "id": "bhagat-singh-1931-sa",
+    "t": "1931",
+    "at": [
+      74.35,
+      31.58
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bhagat Singh executed at Lahore",
+      "zh": "巴格特·辛格在拉合尔被处决"
+    },
+    "summary": {
+      "en": "The revolutionary nationalist was executed by the British authorities. His 1929 court statement set out a programme different from Gandhi’s nonviolent method.",
+      "zh": "这位革命民族主义者被英国当局处决，其 1929 年法庭声明阐述了有别于甘地非暴力方法的纲领。"
+    },
+    "sources": [
+      "S454",
+      "S459"
+    ]
+  },
+  {
+    "id": "ceylon-franchise-1931-sa",
+    "t": "1931",
+    "at": [
+      79.86,
+      6.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Adult franchise under Donoughmore reforms",
+      "zh": "多诺莫尔改革下的成年选举权"
+    },
+    "summary": {
+      "en": "Ceylon’s State Council system introduced voting rights for adult men and women, while British colonial rule continued.",
+      "zh": "锡兰国务委员会制度实行成年男女选举权，英国殖民统治仍继续。"
+    },
+    "sources": [
+      "S438"
+    ]
+  },
+  {
+    "id": "act-1935",
+    "t": "1935-08-02",
+    "at": [
+      77.21,
+      28.61
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Government of India Act",
+      "zh": "印度政府法"
+    },
+    "summary": {
+      "en": "The Act expanded provincial autonomy within an imperial constitution; the projected all-India federation was not established. Delhi anchors its Indian administration, not enactment in London.",
+      "zh": "法案在帝国宪制内扩大省自治，拟议的全印度联邦并未成立；德里点定位印度行政，不表示法案在此通过。"
+    },
+    "sources": [
+      "S449",
+      "S442"
+    ]
+  },
+  {
+    "id": "burma-separated-1937",
+    "t": "1937-04-01",
+    "at": [
+      94.5,
+      20.5
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Burma separated from British India",
+      "zh": "缅甸从英属印度分出"
+    },
+    "summary": {
+      "en": "Burma became a separate British colony, not an independent country. Aden was also separated in 1937. The point anchors Burma’s western side within this plate.",
+      "zh": "缅甸成为单列的英国殖民地，并非独立国家；亚丁也于 1937 年分出。事件点在本图版内的缅甸西部。"
+    },
+    "sources": [
+      "S450",
+      "S456"
+    ]
+  },
+  {
+    "id": "lahore-resolution-1940",
+    "t": "1940-03",
+    "at": [
+      74.31,
+      31.59
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Muslim League’s Lahore Resolution",
+      "zh": "穆斯林联盟拉合尔决议"
+    },
+    "summary": {
+      "en": "The League demanded independent states in Muslim-majority zones; Jinnah argued for separate nationhood, while other Muslims opposed separation.",
+      "zh": "联盟要求在穆斯林占多数的地区建立独立国家，真纳主张不同民族地位，其他穆斯林则反对分离。"
+    },
+    "sources": [
+      "S443",
+      "S448",
+      "S455"
+    ],
+    "detail": {
+      "en": "The resolution did not draw the 1947 boundary. Month precision avoids confusing its presentation with final passage during the session.",
+      "zh": "决议没有画出 1947 年边界；用月份精度，避免混同会议中的提出与最终通过日期。"
+    }
+  },
+  {
+    "id": "quit-india-1942",
+    "t": "1942-08-08",
+    "at": [
+      72.81,
+      18.96
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Quit India resolution",
+      "zh": "退出印度决议"
+    },
+    "summary": {
+      "en": "Congress demanded an end to British rule. Arrests were followed by protests, sabotage and armed suppression in different regions.",
+      "zh": "国大党要求英国结束统治，逮捕领导人后，各地出现抗议、破坏交通及武力镇压。"
+    },
+    "sources": [
+      "S433"
+    ]
+  },
+  {
+    "id": "tenali-1942-sa",
+    "t": "1942-08-12",
+    "at": [
+      80.65,
+      16.24
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Police firing at Tenali",
+      "zh": "泰纳利警察开枪"
+    },
+    "summary": {
+      "en": "Police killed three people during protests and attacks on railway property after the Quit India arrests.",
+      "zh": "退出印度运动中领导人被捕后，泰纳利出现抗议及对铁路设施的攻击，警察开枪杀死 3 人。"
+    },
+    "sources": [
+      "S433"
+    ],
+    "detail": {
+      "en": "The named dead were Bhaskaruni Lakshminarayana, Majeti Subbarao and Sripathi Panditaradhyula Srigiri Rao. Their names preserve the local human cost behind a national movement.",
+      "zh": "死者是 Bhaskaruni Lakshminarayana、Majeti Subbarao、Sripathi Panditaradhyula Srigiri Rao；保留姓名，是记住全国运动背后的本地个人代价。"
+    }
+  },
+  {
+    "id": "bose-ina-1943-sa",
+    "t": "1943-07",
+    "at": [
+      103.85,
+      1.29
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bose leads the reorganised INA",
+      "zh": "鲍斯领导重组的印度国民军"
+    },
+    "summary": {
+      "en": "Bose took leadership in Singapore with Japanese support, after the earlier INA under Mohan Singh. Singapore is east of this regional plate.",
+      "zh": "鲍斯在日本支持下于新加坡接掌国民军，此前已有莫汉·辛格领导的国民军；新加坡在本区域图版以东。"
+    },
+    "sources": [
+      "S444"
+    ]
+  },
+  {
+    "id": "rana-rule-sa",
+    "t": "1846",
+    "at": [
+      85.32,
+      27.71
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Rana hereditary prime ministers",
+      "zh": "拉纳家族世袭首相"
+    },
+    "summary": {
+      "en": "The Rana family concentrated authority in hereditary prime ministerships while retaining the Shah monarchy.",
+      "zh": "拉纳家族通过世袭首相掌握权力，保留沙阿王室。"
+    },
+    "sources": [
+      "S445"
+    ]
+  },
+  {
+    "id": "bengal-famine-1943",
+    "t": "1943",
+    "at": [
+      88.35,
+      22.57
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Bengal famine",
+      "zh": "孟加拉饥荒"
+    },
+    "summary": {
+      "en": "Hunger and disease killed about 2.1–3 million people amid war, rising prices and unequal access to food. Calcutta anchors a crisis centred largely on rural households.",
+      "zh": "战争、涨价与获取粮食机会不平等之下，饥饿、疫病使约 210 万至 300 万人死亡；加尔各答点定位主要打击乡村家庭的危机。"
+    },
+    "sources": [
+      "S429",
+      "S430",
+      "S431"
+    ],
+    "until": "1944",
+    "detail": {
+      "en": "The lower estimate is discussed by Ó Gráda; Mallik uses the upper one. Sen emphasised purchasing power and entitlements; other scholars stressed harvest loss. The victims are remembered because wartime priorities left food and protection distributed unequally.",
+      "zh": "下限据奥格拉达综述，上限据马利克；森强调购买力与获取食物的权利，其他学者更重视歉收。今天仍要记住受害者，因为战时优先次序使食物与保护分配不均。"
+    }
+  },
+  {
+    "id": "maldives-protectorate-1887",
+    "t": "1887",
+    "at": [
+      73.51,
+      4.18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Maldives becomes a British protectorate",
+      "zh": "马尔代夫成为英国保护国"
+    },
+    "summary": {
+      "en": "The sultan retained internal government while external relations came under British protection and supervision through Ceylon.",
+      "zh": "苏丹保留内部政府，对外关系经锡兰方面受到英国保护与监督。"
+    },
+    "sources": [
+      "S460"
+    ]
+  },
+  {
+    "id": "site-hyderabad-princely-sa",
+    "t": "1858",
+    "at": [
+      78.48,
+      17.38
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Hyderabad: a princely government",
+      "zh": "海德拉巴：土邦政府"
+    },
+    "summary": {
+      "en": "This city anchors a princely government within the later British imperial system, distinct from a direct province. The point is a place reference, not a separate new annexation in 1858.",
+      "zh": "这座城市定位后来英国帝国体系内的土邦政府，有别于直辖省份；这是地点参考，不表示 1858 年另有一次新吞并。"
+    },
+    "sources": [
+      "S413",
+      "S417"
+    ]
+  },
+  {
+    "id": "site-mysore-princely-sa",
+    "t": "1858",
+    "at": [
+      76.65,
+      12.3
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Mysore: a princely government",
+      "zh": "迈索尔：土邦政府"
+    },
+    "summary": {
+      "en": "This city anchors a princely government within the later British imperial system, distinct from a direct province. The point is a place reference, not a separate new annexation in 1858.",
+      "zh": "这座城市定位后来英国帝国体系内的土邦政府，有别于直辖省份；这是地点参考，不表示 1858 年另有一次新吞并。"
+    },
+    "sources": [
+      "S413",
+      "S417"
+    ]
+  },
+  {
+    "id": "direct-action-day",
+    "t": "1946-08-16",
+    "at": [
+      88.36,
+      22.57
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Calcutta killings",
+      "zh": "加尔各答杀戮"
+    },
+    "summary": {
+      "en": "After the Muslim League’s Direct Action Day, Hindu and Muslim civilians were killed in Calcutta, now Kolkata.",
+      "zh": "穆斯林联盟“直接行动日”之后，印度教与穆斯林平民在加尔各答（今 Kolkata）遭杀害。"
+    },
+    "sources": [
+      "S600",
+      "S601",
+      "S665"
+    ],
+    "until": "1946-08-19",
+    "sensitive": true
+  },
+  {
+    "id": "noakhali-bihar-1946",
+    "t": "1946-10",
+    "at": [
+      91.1,
+      22.85
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Noakhali and Bihar killings",
+      "zh": "诺阿卡利与比哈尔杀戮"
+    },
+    "summary": {
+      "en": "Muslim attackers targeted Hindus in Noakhali; subsequent Hindu attacks in Bihar targeted Muslims. The anchor is Noakhali, not the whole affected area.",
+      "zh": "诺阿卡利的穆斯林袭击者针对印度教徒，随后比哈尔的印度教袭击者针对穆斯林。标记在诺阿卡利，不代表全部受灾地区。"
+    },
+    "sources": [
+      "S601",
+      "S606",
+      "S665"
+    ],
+    "until": "1946-11",
+    "sensitive": true
+  },
+  {
+    "id": "garh-1946-sa",
+    "t": "1946-11",
+    "at": [
+      78.1,
+      28.79
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Garhmukteshwar killings",
+      "zh": "加尔穆克特斯瓦尔杀戮"
+    },
+    "summary": {
+      "en": "Hindu crowds attacked and killed Muslims around Garhmukteshwar during the widening violence before Partition.",
+      "zh": "分治前暴力扩大期间，印度教人群在加尔穆克特斯瓦尔一带袭击并杀害穆斯林。"
+    },
+    "sources": [
+      "S666"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "rawalpindi-1947",
+    "t": "1947-03",
+    "at": [
+      73.05,
+      33.6
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Rawalpindi district killings",
+      "zh": "拉瓦尔品第地区杀戮"
+    },
+    "summary": {
+      "en": "Muslim attackers killed Sikhs and Hindus in villages around Rawalpindi; women were abducted and families fled.",
+      "zh": "穆斯林袭击者在拉瓦尔品第周边村落杀害锡克教徒和印度教徒，妇女被掳，家庭逃难。"
+    },
+    "sources": [
+      "S601",
+      "S604",
+      "S665"
+    ],
+    "until": "1947-03",
+    "sensitive": true
+  },
+  {
+    "id": "june-3-plan",
+    "t": "1947-06-03",
+    "at": [
+      77.21,
+      28.61
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Partition plan announced",
+      "zh": "分治方案公布"
+    },
+    "summary": {
+      "en": "Mountbatten announced the agreed plan for British withdrawal and division into India and Pakistan; Britain’s Independence Act followed in July.",
+      "zh": "蒙巴顿公布英国撤出、分为印度和巴基斯坦的议定方案；英国议会于 7 月通过《印度独立法》。"
+    },
+    "sources": [
+      "S600",
+      "S601",
+      "S608"
+    ]
+  },
+  {
+    "id": "independence-1947",
+    "t": "1947-08-15",
+    "at": [
+      77.21,
+      28.61
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "India and Pakistan independent",
+      "zh": "印度与巴基斯坦独立"
+    },
+    "summary": {
+      "en": "Pakistan celebrates independence on 14 August and India on 15 August. The boundary awards were made public after the ceremonies.",
+      "zh": "巴基斯坦于 8 月 14 日、印度于 15 日庆祝独立，分界方案在典礼后才公布。"
+    },
+    "sources": [
+      "S600",
+      "S601",
+      "S608"
+    ]
+  },
+  {
+    "id": "radcliffe-award",
+    "t": "1947-08-17",
+    "at": [
+      74.57,
+      31.6
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Radcliffe boundary published",
+      "zh": "拉德克利夫分界公布"
+    },
+    "summary": {
+      "en": "The Punjab and Bengal awards were published after independence. This point marks the Punjab crossing corridor, not the entire boundary.",
+      "zh": "旁遮普与孟加拉分界方案在独立后公布。标记位于旁遮普过境通道，不代表整条界线。"
+    },
+    "sources": [
+      "S600",
+      "S601"
+    ]
+  },
+  {
+    "id": "punjab-1947",
+    "t": "1947-08",
+    "at": [
+      74.87,
+      31.63
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Punjab: killings and flight",
+      "zh": "旁遮普：杀戮与逃难"
+    },
+    "summary": {
+      "en": "Muslims fled west; Hindus and Sikhs fled east. Armed groups attacked villages, convoys and trains on both sides of the new boundary.",
+      "zh": "穆斯林向西逃难，印度教徒和锡克教徒向东；新界线两边的武装都袭击村庄、车队与列车。"
+    },
+    "sources": [
+      "S600",
+      "S601",
+      "S602",
+      "S603",
+      "S604"
+    ],
+    "until": "1947-12",
+    "sensitive": true
+  },
+  {
+    "id": "jammu-1947",
+    "t": "1947-10",
+    "at": [
+      74.86,
+      32.73
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Jammu: Muslims killed and expelled",
+      "zh": "查谟：穆斯林被杀与被逐"
+    },
+    "summary": {
+      "en": "State forces and Hindu and Sikh attackers killed and expelled Muslims in Jammu province; local totals remain disputed.",
+      "zh": "土邦军队及印度教、锡克教袭击者在查谟省杀害、驱逐穆斯林，当地总数仍有争议。"
+    },
+    "sources": [
+      "S606"
+    ],
+    "until": "1947-11",
+    "sensitive": true
+  },
+  {
+    "id": "mirpur-rajouri-1947-sa",
+    "t": "1947-11",
+    "at": [
+      73.75,
+      33.15
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Mirpur and Rajouri killings",
+      "zh": "米尔布尔与拉焦里杀戮"
+    },
+    "summary": {
+      "en": "Muslim armed groups killed Hindu and Sikh residents during the Kashmir war. The anchor is Mirpur; the event also covers Rajouri.",
+      "zh": "克什米尔战争中，穆斯林武装杀害印度教与锡克教居民。标记在米尔布尔，事件也包括拉焦里。"
+    },
+    "sources": [
+      "S667"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "kashmir-accession",
+    "t": "1947-10-26",
+    "at": [
+      74.86,
+      32.73
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Kashmir accession signed",
+      "zh": "克什米尔加入文书签署"
+    },
+    "summary": {
+      "en": "Hari Singh signed accession to India after revolt and entry of tribal forces from Pakistan. Pakistan disputes the accession and invokes the promised plebiscite.",
+      "zh": "起义及来自巴基斯坦的部落武装进入后，哈里·辛格签署加入印度文书；巴基斯坦不接受，并强调承诺的公投。"
+    },
+    "sources": [
+      "S606",
+      "S644"
+    ]
+  },
+  {
+    "id": "kashmir-war-1947",
+    "t": "1947-10-27",
+    "at": [
+      74.8,
+      34.08
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Kashmir war",
+      "zh": "克什米尔战争"
+    },
+    "summary": {
+      "en": "Indian troops arrived at Srinagar; fighting with tribal forces, local forces and later Pakistan’s regular army left Kashmir divided.",
+      "zh": "印度军队抵达斯利那加，与部落武装、地方武装及后来巴基斯坦正规军的战斗，使克什米尔被分开。"
+    },
+    "sources": [
+      "S606",
+      "S609",
+      "S644"
+    ],
+    "until": "1949-01-01",
+    "sides": {
+      "attacker": "pakistan",
+      "defender": "india"
+    },
+    "result": "inconclusive"
+  },
+  {
+    "id": "junagadh-1947-sa",
+    "t": "1947-11",
+    "at": [
+      70.46,
+      21.52
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "India takes control of Junagadh",
+      "zh": "印度接管朱纳格特"
+    },
+    "summary": {
+      "en": "The ruler had acceded to Pakistan. India assumed administration; a later plebiscite favoured India, while Pakistan disputed the takeover.",
+      "zh": "王公此前选择加入巴基斯坦；印度接管行政，后来公投支持印度，巴基斯坦质疑接管。"
+    },
+    "sources": [
+      "S668"
+    ]
+  },
+  {
+    "id": "gandhi-killed-1948",
+    "t": "1948-01-30",
+    "at": [
+      77.21,
+      28.6
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Gandhi assassinated",
+      "zh": "甘地遇刺"
+    },
+    "summary": {
+      "en": "Nathuram Godse, a Hindu nationalist, shot Gandhi in Delhi after Gandhi’s efforts to stop communal killing.",
+      "zh": "印度教民族主义者纳图拉姆·戈德塞在德里刺杀甘地；此前甘地一直争取停止教派杀戮。"
+    },
+    "sources": [
+      "S612"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "ceylon-1948",
+    "t": "1948-02-04",
+    "at": [
+      79.86,
+      6.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ceylon independent",
+      "zh": "锡兰独立"
+    },
+    "summary": {
+      "en": "Ceylon became independent within the Commonwealth; it became the republic of Sri Lanka in 1972.",
+      "zh": "锡兰在英联邦内独立；1972 年成为斯里兰卡共和国。"
+    },
+    "sources": [
+      "S611"
+    ]
+  },
+  {
+    "id": "hyderabad-1948",
+    "t": "1948-09-13",
+    "at": [
+      78.49,
+      17.39
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Hyderabad: annexation and killings",
+      "zh": "海德拉巴：并入与杀戮"
+    },
+    "summary": {
+      "en": "India’s Operation Polo ended the nizam’s rule. The Sunderlal investigation reported mass killings, mainly of Muslims, in the surrounding violence.",
+      "zh": "印度“波罗行动”结束尼扎姆统治；森德拉尔调查报告相关暴力中的大规模杀戮，死者主要为穆斯林。"
+    },
+    "sources": [
+      "S605"
+    ],
+    "until": "1948-12",
+    "detail": {
+      "en": "The investigation estimated 27,000–40,000 dead and recorded army and police participation in crimes. Razakar violence and armed opposition preceded the Indian operation; the estimate concerns the wider violence, not only battlefield deaths.",
+      "zh": "调查估计死亡 2.7 万至 4 万，并记录军警参与罪行。此前已有拉扎卡尔民兵暴力与武装反抗；估计涵盖更广的暴力，并非只计战场死亡。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "kalat-1948",
+    "t": "1948-03",
+    "at": [
+      66.59,
+      29.03
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kalat accedes to Pakistan",
+      "zh": "卡拉特加入巴基斯坦"
+    },
+    "summary": {
+      "en": "Kalat’s khan signed accession. Baloch nationalists contest the pressure and procedures surrounding the decision.",
+      "zh": "卡拉特的汗签署加入文书，俾路支民族主义者质疑决定背后的压力与程序。"
+    },
+    "sources": [
+      "S669"
+    ]
+  },
+  {
+    "id": "ceasefire-1949",
+    "t": "1949-01-01",
+    "at": [
+      74.8,
+      34.08
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Kashmir ceasefire",
+      "zh": "克什米尔停火"
+    },
+    "summary": {
+      "en": "A UN-mediated ceasefire stopped the first India–Pakistan war. The ceasefire line was recorded later in the Karachi Agreement, without settling sovereignty.",
+      "zh": "联合国斡旋的停火结束首次印巴战争；停火线后来在《卡拉奇协定》中记录，没有解决主权归属。"
+    },
+    "sources": [
+      "S609",
+      "S644"
+    ]
+  },
+  {
+    "id": "tibet-1950",
+    "t": "1950-10",
+    "at": [
+      91.13,
+      29.65
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Chinese army enters Tibet",
+      "zh": "中国军队进入西藏"
+    },
+    "summary": {
+      "en": "The People’s Liberation Army entered Tibet in 1950; its presence changed the strategic setting of the Himalayan boundary. Lhasa is a regional reference anchor.",
+      "zh": "1950 年中华人民共和国军队进入西藏，改变喜马拉雅边界的军事格局；拉萨标记仅作地区定位。"
+    },
+    "sources": [
+      "S613",
+      "S614"
+    ]
+  },
+  {
+    "id": "nepal-1951",
+    "t": "1951-02",
+    "at": [
+      85.32,
+      27.72
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Rana rule ends in Nepal",
+      "zh": "尼泊尔拉纳统治结束"
+    },
+    "summary": {
+      "en": "The hereditary Rana premiership ended after opposition and negotiation; the king returned, but stable parliamentary government did not follow immediately.",
+      "zh": "反对运动与谈判后，拉纳世袭首相统治结束，国王回国，但稳定的议会政府并未立即建立。"
+    },
+    "sources": [
+      "S670"
+    ]
+  },
+  {
+    "id": "language-movement-1952-sa",
+    "t": "1952-02-21",
+    "at": [
+      90.4,
+      23.73
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Bengali language demonstrators shot",
+      "zh": "孟加拉语示威者遭枪击"
+    },
+    "summary": {
+      "en": "Police fired on demonstrators seeking recognition of Bengali. The anniversary later became International Mother Language Day.",
+      "zh": "警察向争取承认孟加拉语的示威者开枪，纪念日后来成为国际母语日。"
+    },
+    "sources": [
+      "S621"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "french-india-1954",
+    "t": "1954-11-01",
+    "at": [
+      79.83,
+      11.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "French settlements transferred",
+      "zh": "法国据点移交"
+    },
+    "summary": {
+      "en": "France transferred de facto administration of its remaining Indian settlements to India; legal transfer followed later.",
+      "zh": "法国把在次大陆剩余据点的实际行政权移交印度，法律移交在后来完成。"
+    },
+    "sources": [
+      "S647"
+    ]
+  },
+  {
+    "id": "sinhala-only-1956",
+    "t": "1956",
+    "at": [
+      79.86,
+      6.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Sinhala Only Act",
+      "zh": "僧伽罗语唯一法"
+    },
+    "summary": {
+      "en": "Ceylon made Sinhala the sole official language, excluding Tamil from equivalent status and intensifying demands for equal rights.",
+      "zh": "锡兰只承认僧伽罗语的官方地位，没有给予泰米尔语同等地位，平等权利诉求因而增强。"
+    },
+    "sources": [
+      "S630"
+    ]
+  },
+  {
+    "id": "goa-1961",
+    "t": "1961-12-19",
+    "at": [
+      73.83,
+      15.49
+    ],
+    "kind": "surrender",
+    "importance": 3,
+    "title": {
+      "en": "Portuguese surrender in Goa",
+      "zh": "葡萄牙军队在果阿投降"
+    },
+    "summary": {
+      "en": "Indian forces took Goa, Daman and Diu. India called the action liberation; Portugal called it aggression.",
+      "zh": "印度军队夺取果阿、达曼、第乌；印度称行动为“解放”，葡萄牙称之为侵略。"
+    },
+    "sources": [
+      "S622"
+    ]
+  },
+  {
+    "id": "sino-indian-war-1962",
+    "t": "1962-10-20",
+    "at": [
+      91.86,
+      27.59
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "India–China border war",
+      "zh": "中印边界战争"
+    },
+    "summary": {
+      "en": "China attacked Indian posts in the western and eastern sectors. After a unilateral ceasefire it withdrew in the east and retained Aksai Chin in the west. The anchor is Tawang.",
+      "zh": "中国在东西段进攻印度据点；单方面停火后从东段撤退，在西段保持对阿克赛钦的控制。标记在达旺。"
+    },
+    "sources": [
+      "S613",
+      "S614"
+    ],
+    "until": "1962-11-21",
+    "sides": {
+      "attacker": "china",
+      "defender": "india"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "china-pakistan-1963",
+    "t": "1963-03-02",
+    "at": [
+      76.6,
+      36.2
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "China–Pakistan boundary agreement",
+      "zh": "中巴边界协定"
+    },
+    "summary": {
+      "en": "The agreement delimited a boundary through the northern Kashmir region, including the Shaksgam area. India rejects it; the text provides for renegotiation after a Kashmir settlement.",
+      "zh": "协定划定克什米尔北部一带边界，涉及沙克斯甘地区；印度不接受，文本规定克什米尔问题解决后重新谈判。"
+    },
+    "sources": [
+      "S614",
+      "S651"
+    ]
+  },
+  {
+    "id": "war-1965",
+    "t": "1965-08-05",
+    "at": [
+      74.36,
+      31.55
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "India–Pakistan war",
+      "zh": "印巴战争"
+    },
+    "summary": {
+      "en": "Infiltration into Kashmir and subsequent offensives expanded into war in Punjab; a ceasefire took effect on 23 September. Lahore is a theatre anchor.",
+      "zh": "克什米尔渗透行动及随后攻势扩展为旁遮普战争，9 月 23 日停火。拉合尔为战区定位。"
+    },
+    "sources": [
+      "S615",
+      "S644"
+    ],
+    "until": "1965-09-23",
+    "sides": {
+      "attacker": "pakistan",
+      "defender": "india"
+    },
+    "result": "inconclusive"
+  },
+  {
+    "id": "tashkent-1966",
+    "t": "1966-01-10",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Tashkent withdrawal agreement",
+      "zh": "塔什干撤军协定"
+    },
+    "summary": {
+      "en": "India and Pakistan agreed at Tashkent to withdraw to their prewar positions. The signing city lies outside this regional map.",
+      "zh": "印度与巴基斯坦在塔什干同意撤回战前位置；签署城市在本区域图版以外。"
+    },
+    "sources": [
+      "S615",
+      "S644"
+    ],
+    "mapVisibility": "timeline-only"
+  },
+  {
+    "id": "maldives-1965",
+    "t": "1965",
+    "at": [
+      73.51,
+      4.18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Maldives independent",
+      "zh": "马尔代夫独立"
+    },
+    "summary": {
+      "en": "The Maldives ended its British protected status; the sultanate continued until the republic was restored in 1968.",
+      "zh": "马尔代夫结束英国保护国地位，苏丹制延续到 1968 年恢复共和。"
+    },
+    "sources": [
+      "S641"
+    ]
+  },
+  {
+    "id": "maldives-republic-1968-sa",
+    "t": "1968",
+    "at": [
+      73.51,
+      4.18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Maldives becomes a republic",
+      "zh": "马尔代夫改为共和国"
+    },
+    "summary": {
+      "en": "The Maldives ended the sultanate and became a republic; independence had already been achieved in 1965.",
+      "zh": "马尔代夫结束苏丹制，改行共和；此前已于 1965 年独立。"
+    },
+    "sources": [
+      "S641"
+    ]
+  },
+  {
+    "id": "war-1971",
+    "t": "1971-03-25",
+    "at": [
+      90.4,
+      23.73
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Operation Searchlight and the 1971 war",
+      "zh": "探照灯行动与 1971 年战争"
+    },
+    "summary": {
+      "en": "Pakistan’s army attacked Bengali opposition and civilians; allied militias participated in killings, rape and persecution, particularly of Hindus.",
+      "zh": "巴基斯坦军队攻击孟加拉反对力量与平民，相关民兵参与杀戮、强奸与迫害，尤其针对印度教徒。"
+    },
+    "sources": [
+      "S618",
+      "S619",
+      "S620",
+      "S649"
+    ],
+    "until": "1971-12-16",
+    "sensitive": true
+  },
+  {
+    "id": "dhaka-1971",
+    "t": "1971-12-16",
+    "at": [
+      90.4,
+      23.73
+    ],
+    "kind": "surrender",
+    "importance": 3,
+    "title": {
+      "en": "Surrender in Dhaka",
+      "zh": "达卡投降"
+    },
+    "summary": {
+      "en": "Pakistan’s Eastern Command surrendered to the joint Indian and Bangladesh command. Bangladesh became a separate state; the map frame begins the following day.",
+      "zh": "巴基斯坦东部军区向印度与孟加拉国联合指挥部投降，孟加拉国成为独立国家；地图帧从次日开始。"
+    },
+    "sources": [
+      "S617",
+      "S649"
+    ]
+  },
+  {
+    "id": "bihari-violence-1971-sa",
+    "t": "1971-03",
+    "at": [
+      91.8,
+      22.36
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Violence against Bihari civilians",
+      "zh": "针对比哈尔平民的暴力"
+    },
+    "summary": {
+      "en": "Bengali armed groups killed Urdu-speaking Bihari civilians during the conflict. Many survivors remained displaced after independence. Chittagong is a regional anchor.",
+      "zh": "孟加拉武装在冲突中杀害讲乌尔都语的比哈尔平民，许多幸存者独立后继续失所；吉大港为地区定位。"
+    },
+    "sources": [
+      "S652"
+    ],
+    "until": "1971-12",
+    "sensitive": true
+  },
+  {
+    "id": "intellectuals-1971-sa",
+    "t": "1971-12-14",
+    "at": [
+      90.36,
+      23.75
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Abduction and killing of intellectuals",
+      "zh": "知识分子遭掳走杀害"
+    },
+    "summary": {
+      "en": "Pakistani forces and allied militias targeted intellectuals during the war. Physician Alim Chowdhury was killed; writer Shahidullah Kaiser was abducted and never found.",
+      "zh": "巴基斯坦军队与相关民兵在战争中针对知识分子；医生阿利姆·乔杜里被杀，作家沙希杜拉·凯撒遭掳后下落不明。"
+    },
+    "sources": [
+      "S649",
+      "S653"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "simla-1972",
+    "t": "1972-07-02",
+    "at": [
+      77.17,
+      31.1
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Simla Agreement",
+      "zh": "西姆拉协定"
+    },
+    "summary": {
+      "en": "India and Pakistan agreed to respect the Line of Control without prejudice to their positions and to seek peaceful settlement through agreed means.",
+      "zh": "印度与巴基斯坦同意尊重控制线、不影响各自立场，并以议定的和平方式解决问题。"
+    },
+    "sources": [
+      "S616"
+    ]
+  },
+  {
+    "id": "sri-lanka-1972",
+    "t": "1972-05-22",
+    "at": [
+      79.86,
+      6.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ceylon becomes Sri Lanka",
+      "zh": "锡兰改名斯里兰卡"
+    },
+    "summary": {
+      "en": "A new republican constitution renamed Ceylon Sri Lanka; language and minority-rights grievances remained unresolved.",
+      "zh": "新共和宪法把锡兰改名斯里兰卡，语言与少数族群权利的不满没有解决。"
+    },
+    "sources": [
+      "S630"
+    ]
+  },
+  {
+    "id": "sikkim-1975",
+    "t": "1975-05-16",
+    "at": [
+      88.61,
+      27.33
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Sikkim becomes part of India",
+      "zh": "锡金并入印度"
+    },
+    "summary": {
+      "en": "After Indian military intervention and a referendum ending the monarchy, Sikkim became an Indian state through constitutional amendment.",
+      "zh": "印度军事介入、结束君主制的公投之后，印度以宪法修正案把锡金纳为一个邦。"
+    },
+    "sources": [
+      "S648"
+    ]
+  },
+  {
+    "id": "emergency-1975-sa",
+    "t": "1975-06-25",
+    "at": [
+      77.21,
+      28.61
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "India’s Emergency",
+      "zh": "印度紧急状态"
+    },
+    "summary": {
+      "en": "Emergency rule restricted civil liberties and political opposition from 1975 to 1977; it did not alter India’s external borders.",
+      "zh": "1975—1977 年紧急状态限制公民自由与政治反对活动，没有改变印度对外边界。"
+    },
+    "sources": [
+      "S671"
+    ],
+    "until": "1977-03-21"
+  },
+  {
+    "id": "bangladesh-coup-1975-sa",
+    "t": "1975-08-15",
+    "at": [
+      90.38,
+      23.75
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Mujibur Rahman killed in coup",
+      "zh": "穆吉布·拉赫曼在政变中被杀"
+    },
+    "summary": {
+      "en": "Army officers killed Bangladesh’s founding leader and members of his family during a coup; military influence over government increased.",
+      "zh": "军官在政变中杀害孟加拉国建国领导人及家属，军方对政权的影响增强。"
+    },
+    "sources": [
+      "S652"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "pakistan-coups-sa",
+    "t": "1977",
+    "at": [
+      73.05,
+      33.69
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Military takeovers in Pakistan",
+      "zh": "巴基斯坦军事接管"
+    },
+    "summary": {
+      "en": "The army took power in 1977 and again in 1999, interrupting civilian government without changing the international boundary.",
+      "zh": "军队在 1977 年及 1999 年接管，打断文官政府，国际边界未因此改变。"
+    },
+    "sources": [
+      "S607"
+    ],
+    "until": "1999"
+  },
+  {
+    "id": "black-july-1983",
+    "t": "1983-07-24",
+    "at": [
+      79.86,
+      6.93
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Black July: anti-Tamil killings",
+      "zh": "黑七月：针对泰米尔人的杀戮"
+    },
+    "summary": {
+      "en": "Sinhalese mobs killed Tamils and destroyed homes and businesses; state personnel participated or failed to protect civilians.",
+      "zh": "僧伽罗暴徒杀害泰米尔人、毁坏住宅与商店，国家人员有人参与、有人未保护平民。"
+    },
+    "sources": [
+      "S630",
+      "S654"
+    ],
+    "until": "1983-07-30",
+    "sensitive": true
+  },
+  {
+    "id": "siachen-1984",
+    "t": "1984-04",
+    "at": [
+      77.1,
+      35.2
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Siachen positions occupied",
+      "zh": "锡亚琴据点被占据"
+    },
+    "summary": {
+      "en": "India occupied key glacier positions; fighting with Pakistan followed north of the agreed endpoint of the mapped control line. The sector remains undemarcated.",
+      "zh": "印度占据冰川关键据点，印巴随后在已标定控制线终点以北交战，此地段仍未划界。"
+    },
+    "sources": [
+      "S644"
+    ]
+  },
+  {
+    "id": "blue-star-1984",
+    "t": "1984-06-05",
+    "at": [
+      74.88,
+      31.62
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Operation Blue Star",
+      "zh": "蓝星行动"
+    },
+    "summary": {
+      "en": "India’s army assaulted armed militants in Amritsar’s Golden Temple complex. Soldiers, militants and pilgrims were killed; the Akal Takht was badly damaged.",
+      "zh": "印度军队攻打阿姆利则金庙内的武装人员，士兵、武装分子与朝圣者都有死亡，阿卡尔塔克特建筑严重受损。"
+    },
+    "sources": [
+      "S626",
+      "S655"
+    ],
+    "until": "1984-06-07",
+    "sensitive": true
+  },
+  {
+    "id": "anti-sikh-1984-sa",
+    "t": "1984-10-31",
+    "at": [
+      77.21,
+      28.61
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Anti-Sikh killings",
+      "zh": "针对锡克教徒的杀戮"
+    },
+    "summary": {
+      "en": "After Indira Gandhi’s assassination, organised mobs killed Sikhs in Delhi and other cities. HRW records 2,733 killed in Delhi.",
+      "zh": "英迪拉·甘地遇刺后，有组织的暴徒在德里等城市杀害锡克教徒；人权观察记载德里死亡 2,733 人。"
+    },
+    "sources": [
+      "S626"
+    ],
+    "until": "1984-11-03",
+    "sensitive": true
+  },
+  {
+    "id": "anuradhapura-1985-sa",
+    "t": "1985-05-14",
+    "at": [
+      80.4,
+      8.34
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Anuradhapura civilians attacked",
+      "zh": "阿努拉德普勒平民遭袭"
+    },
+    "summary": {
+      "en": "LTTE gunmen killed Sinhalese civilians at Anuradhapura, including people at a Buddhist sacred site.",
+      "zh": "猛虎组织枪手在阿努拉德普勒杀害僧伽罗平民，包括佛教圣地中的人。"
+    },
+    "sources": [
+      "S656"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "ipkf-1987",
+    "t": "1987-07-29",
+    "at": [
+      80.02,
+      9.67
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Indian Peace Keeping Force",
+      "zh": "印度维和部队"
+    },
+    "summary": {
+      "en": "Indian troops deployed under the Indo–Sri Lanka Accord and fought the LTTE. Reports document torture, killing and disappearance allegations, including the Jaffna hospital incident.",
+      "zh": "印度军队依据印斯协定部署并与猛虎组织交战，报告记录酷刑、杀戮与失踪指控，包括贾夫纳医院事件。"
+    },
+    "sources": [
+      "S627",
+      "S628"
+    ],
+    "until": "1990-03",
+    "sensitive": true
+  },
+  {
+    "id": "jvp-1987-sa",
+    "t": "1987",
+    "at": [
+      80.22,
+      6.05
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "JVP uprising and state repression",
+      "zh": "人民解放阵线起义与政府镇压"
+    },
+    "summary": {
+      "en": "The JVP killed opponents; government forces and allied groups abducted, tortured and killed suspected supporters in southern Sri Lanka. Galle is a regional anchor.",
+      "zh": "人民解放阵线杀害反对者，政府军及相关武装在斯里兰卡南部掳走、拷打、杀害嫌疑支持者；加勒为地区定位。"
+    },
+    "sources": [
+      "S630"
+    ],
+    "until": "1989",
+    "sensitive": true
+  },
+  {
+    "id": "kashmir-1989",
+    "t": "1989",
+    "at": [
+      74.82,
+      34.08
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Kashmir insurgency and abuses",
+      "zh": "克什米尔叛乱与侵权"
+    },
+    "summary": {
+      "en": "Armed groups attacked civilians and state forces; security forces committed killings, torture and disappearances. UN reports also describe restrictions in Pakistan-administered Kashmir.",
+      "zh": "武装团体袭击平民与政府部队，安全部队有杀戮、酷刑与失踪行为；联合国报告也讨论巴基斯坦管辖地区的限制。"
+    },
+    "sources": [
+      "S606",
+      "S657"
+    ],
+    "until": "2025-12-31",
+    "sensitive": true
+  },
+  {
+    "id": "pandit-exodus-1990-sa",
+    "t": "1990-01",
+    "at": [
+      74.82,
+      34.08
+    ],
+    "kind": "evacuation",
+    "importance": 2,
+    "title": {
+      "en": "Kashmiri Pandits flee",
+      "zh": "克什米尔潘迪特出走"
+    },
+    "summary": {
+      "en": "Targeted killings, threats and widening insecurity drove the valley’s Hindu Pandit community to flee, many to Jammu and Delhi.",
+      "zh": "定点杀戮、威胁与扩大的不安全感，促使谷地印度教潘迪特社群逃离，许多人前往查谟、德里。"
+    },
+    "sources": [
+      "S606",
+      "S658"
+    ],
+    "until": "1990-12"
+  },
+  {
+    "id": "bhutan-1990",
+    "t": "1990",
+    "at": [
+      89.38,
+      26.85
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Lhotshampa displacement",
+      "zh": "洛沙姆帕人失所"
+    },
+    "summary": {
+      "en": "Citizenship restrictions and cultural policies helped drive Nepali-speaking people out of Bhutan to Nepal via India; Bhutan disputed many refugees’ nationality.",
+      "zh": "国籍限制与文化政策促使讲尼泊尔语的居民离开不丹，经印度前往尼泊尔；不丹质疑许多难民的国籍。"
+    },
+    "sources": [
+      "S623",
+      "S632"
+    ],
+    "until": "1993",
+    "sensitive": true
+  },
+  {
+    "id": "kattankudy-1990-sa",
+    "t": "1990-08-03",
+    "at": [
+      81.73,
+      7.68
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Kattankudy mosque killings",
+      "zh": "卡坦库迪清真寺杀戮"
+    },
+    "summary": {
+      "en": "Muslim worshippers were killed in mosque attacks attributed to the LTTE, which denied responsibility. The memorial records 147 dead.",
+      "zh": "穆斯林礼拜者在归于猛虎组织的清真寺袭击中被杀，组织否认负责；纪念档案记载死亡 147 人。"
+    },
+    "sources": [
+      "S629",
+      "S645"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "muslim-expulsion-1990-sa",
+    "t": "1990-10",
+    "at": [
+      80.02,
+      9.67
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Northern Muslims expelled",
+      "zh": "北部穆斯林被驱逐"
+    },
+    "summary": {
+      "en": "The LTTE ordered Muslim residents to leave northern Sri Lanka, stripping families of homes and property.",
+      "zh": "猛虎组织命令穆斯林居民离开斯里兰卡北部，使家庭失去住宅与财产。"
+    },
+    "sources": [
+      "S629"
+    ],
+    "until": "1990-10-31",
+    "sensitive": true
+  },
+  {
+    "id": "rajiv-killed-1991-sa",
+    "t": "1991-05-21",
+    "at": [
+      79.94,
+      12.97
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Rajiv Gandhi assassinated",
+      "zh": "拉吉夫·甘地遇刺"
+    },
+    "summary": {
+      "en": "An LTTE suicide bomber killed former Indian prime minister Rajiv Gandhi and others at an election meeting in Sriperumbudur.",
+      "zh": "猛虎组织自杀式袭击者在斯里佩鲁姆布杜尔的竞选集会上杀害印度前总理拉吉夫·甘地等人。"
+    },
+    "sources": [
+      "S630"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "nepal-war-1996",
+    "t": "1996-02-13",
+    "at": [
+      82.65,
+      28.3
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Nepal’s civil war",
+      "zh": "尼泊尔内战"
+    },
+    "summary": {
+      "en": "Maoist rebels fought government forces. UN records describe credible allegations of killings, torture, disappearances and sexual violence by both. Rolpa is a regional anchor.",
+      "zh": "毛派武装与政府军交战，联合国记录双方杀戮、酷刑、失踪及性暴力的可信指控；罗尔帕为地区定位。"
+    },
+    "sources": [
+      "S623",
+      "S631"
+    ],
+    "until": "2006-11-21",
+    "sensitive": true
+  },
+  {
+    "id": "nuclear-1998",
+    "t": "1998-05-11",
+    "at": [
+      71.75,
+      27.1
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Indian and Pakistani nuclear tests",
+      "zh": "印度与巴基斯坦核试验"
+    },
+    "summary": {
+      "en": "India tested nuclear devices at Pokhran; Pakistan followed at Chagai later in May. The anchor marks Pokhran, not all test sites.",
+      "zh": "印度在博克兰进行核试验，巴基斯坦随后于 5 月下旬在查盖试验；标记在博克兰，不代表全部试验点。"
+    },
+    "sources": [
+      "S644",
+      "S659"
+    ],
+    "until": "1998-05-30"
+  },
+  {
+    "id": "kargil-1999",
+    "t": "1999-05",
+    "at": [
+      76.13,
+      34.55
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Kargil conflict",
+      "zh": "卡吉尔冲突"
+    },
+    "summary": {
+      "en": "Pakistani troops and fighters occupied positions across the Line of Control; Indian forces retook them during fighting in the mountains.",
+      "zh": "巴基斯坦军人与武装人员跨过控制线占据据点，印度军队在山地战斗中夺回。"
+    },
+    "sources": [
+      "S644",
+      "S659"
+    ],
+    "until": "1999-07",
+    "sides": {
+      "attacker": "pakistan",
+      "defender": "india"
+    },
+    "result": "defender"
+  },
+  {
+    "id": "ceasefire-sri-lanka-2002-sa",
+    "t": "2002-02-22",
+    "at": [
+      80.4,
+      9.38
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Sri Lanka ceasefire",
+      "zh": "斯里兰卡停火"
+    },
+    "summary": {
+      "en": "The government and LTTE agreed a ceasefire, but political negotiations failed to produce a lasting settlement. Kilinochchi locates a former LTTE centre.",
+      "zh": "政府与猛虎组织达成停火，政治谈判却未形成持久解决；基利诺奇标记定位原猛虎组织中心。"
+    },
+    "sources": [
+      "S625",
+      "S630"
+    ]
+  },
+  {
+    "id": "nepal-republic-2008",
+    "t": "2008-05-28",
+    "at": [
+      85.32,
+      27.72
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Nepal becomes a republic",
+      "zh": "尼泊尔成为共和国"
+    },
+    "summary": {
+      "en": "The Constituent Assembly abolished the monarchy after the peace process ending the civil war.",
+      "zh": "结束内战的和平进程后，制宪会议废除君主制。"
+    },
+    "sources": [
+      "S623"
+    ]
+  },
+  {
+    "id": "bhutan-2008",
+    "t": "2008",
+    "at": [
+      89.64,
+      27.47
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bhutan’s constitutional monarchy",
+      "zh": "不丹君主立宪"
+    },
+    "summary": {
+      "en": "Bhutan held its first National Assembly election and adopted a constitution for parliamentary government under a constitutional monarch.",
+      "zh": "不丹首次举行国民议会选举，并通过宪法建立君主立宪下的议会政府。"
+    },
+    "sources": [
+      "S642"
+    ]
+  },
+  {
+    "id": "maldives-2008-sa",
+    "t": "2008",
+    "at": [
+      73.51,
+      4.18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Maldives multiparty constitution",
+      "zh": "马尔代夫多党宪法"
+    },
+    "summary": {
+      "en": "A new constitution provided the framework for multiparty democracy, with separation of powers and fundamental rights.",
+      "zh": "新宪法规定多党民主、权力分立与基本权利框架。"
+    },
+    "sources": [
+      "S641"
+    ]
+  },
+  {
+    "id": "sri-lanka-2009",
+    "t": "2009-05-19",
+    "at": [
+      80.79,
+      9.28
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Sri Lanka war’s final phase",
+      "zh": "斯里兰卡战争最后阶段"
+    },
+    "summary": {
+      "en": "Government forces defeated the LTTE amid civilian deaths. UN experts found credible allegations of crimes by both sides; the LLRC reached different conclusions on government responsibility.",
+      "zh": "政府军击败猛虎组织期间平民大量死亡；联合国专家认定各方罪行都有可信指控，和解委员会对政府责任有不同结论。"
+    },
+    "sources": [
+      "S624",
+      "S625"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "enclaves-2015",
+    "t": "2015-08-01",
+    "at": [
+      89.47,
+      26.18
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "India–Bangladesh enclave exchange",
+      "zh": "印孟飞地交换"
+    },
+    "summary": {
+      "en": "India and Bangladesh exchanged enclaves under the land boundary settlement; residents could stay with new citizenship or move. The marker represents the Cooch Behar–Kurigram enclave region.",
+      "zh": "印孟依据陆界协定交换飞地，居民可留下取得新国籍或迁移；标记代表库奇比哈尔—库里格拉姆飞地区域。"
+    },
+    "sources": [
+      "S633"
+    ]
+  },
+  {
+    "id": "doklam-2017",
+    "t": "2017-06-16",
+    "at": [
+      88.93,
+      27.3
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Doklam standoff",
+      "zh": "洞朗对峙"
+    },
+    "summary": {
+      "en": "Bhutan protested Chinese road building in disputed territory. Indian and Chinese troops confronted each other before disengagement in August.",
+      "zh": "不丹抗议中国在争议地区修路，印度与中国军人在当地对峙，8 月脱离接触。"
+    },
+    "sources": [
+      "S634",
+      "S660"
+    ],
+    "until": "2017-08-28"
+  },
+  {
+    "id": "rohingya-bangladesh-2017-sa",
+    "t": "2017-08-25",
+    "at": [
+      92.14,
+      21.19
+    ],
+    "kind": "evacuation",
+    "importance": 2,
+    "title": {
+      "en": "Rohingya seek refuge in Bangladesh",
+      "zh": "罗兴亚人在孟加拉国避难"
+    },
+    "summary": {
+      "en": "People fleeing violence in Myanmar’s Rakhine State crossed into Bangladesh, many settling in camps around Cox’s Bazar.",
+      "zh": "逃离缅甸若开邦暴力的人们进入孟加拉国，许多人在科克斯巴扎尔一带营地避难。"
+    },
+    "sources": [
+      "S640"
+    ],
+    "until": "2017-12"
+  },
+  {
+    "id": "article-370-2019",
+    "t": "2019-08-05",
+    "at": [
+      74.82,
+      34.08
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kashmir status and reorganisation",
+      "zh": "克什米尔地位与行政重组"
+    },
+    "summary": {
+      "en": "India removed Jammu and Kashmir’s special constitutional status and later divided it into Jammu and Kashmir and Ladakh union territories; international claims remained disputed.",
+      "zh": "印度取消查谟和克什米尔的宪法特殊地位，随后分设查谟和克什米尔、拉达克中央直辖区；国际主权争议仍在。"
+    },
+    "sources": [
+      "S643",
+      "S657"
+    ]
+  },
+  {
+    "id": "nepal-map-2020-sa",
+    "t": "2020-05-20",
+    "at": [
+      80.99,
+      30.2
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Nepal’s revised map",
+      "zh": "尼泊尔新版地图"
+    },
+    "summary": {
+      "en": "Nepal’s map included Kalapani, Lipulekh and Limpiyadhura, administered by India. Publication changed the stated claim, not control on the ground.",
+      "zh": "尼泊尔新版地图列入印度管辖的卡拉帕尼、利普列克与林皮亚杜拉；公布地图改变主张，不改变地面控制。"
+    },
+    "sources": [
+      "S637"
+    ]
+  },
+  {
+    "id": "galwan-2020",
+    "t": "2020-06-15",
+    "at": [
+      78.18,
+      34.77
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Galwan Valley clash",
+      "zh": "加勒万河谷冲突"
+    },
+    "summary": {
+      "en": "India reported 20 soldiers killed; China later announced 4 dead. These are separate official reports, not a joint independently verified count.",
+      "zh": "印度公布本方死亡 20 人，中国后来公布本方死亡 4 人；这是分别公布的官方数字，并非共同独立核实统计。"
+    },
+    "sources": [
+      "S635",
+      "S636"
+    ],
+    "sides": {
+      "attacker": "china",
+      "defender": "india"
+    },
+    "result": "inconclusive"
+  },
+  {
+    "id": "bangladesh-2024-sa",
+    "t": "2024-08-05",
+    "at": [
+      90.4,
+      23.73
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bangladesh’s government changes",
+      "zh": "孟加拉国政府更迭"
+    },
+    "summary": {
+      "en": "Amid mass protests Sheikh Hasina left the country; an interim government led by Muhammad Yunus took office in August.",
+      "zh": "大规模抗议中谢赫·哈西娜离境，穆罕默德·尤努斯主持的临时政府于 8 月就任。"
+    },
+    "sources": [
+      "S639"
+    ]
+  },
+  {
+    "id": "india-pakistan-2025",
+    "t": "2025-04-22",
+    "at": [
+      75.32,
+      34.01
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Pahalgam killings and military crisis",
+      "zh": "帕哈尔加姆杀戮与军事危机"
+    },
+    "summary": {
+      "en": "India blamed Pakistan after gunmen killed civilians at Pahalgam; Pakistan denied involvement. Military strikes followed in May and a ceasefire was agreed on 10 May.",
+      "zh": "枪手在帕哈尔加姆杀害平民，印度指责巴基斯坦，巴方否认；5 月双方军事打击，10 日同意停火。"
+    },
+    "sources": [
+      "S638"
+    ],
+    "until": "2025-05-10",
+    "sensitive": true
+  },
+  {
+    "id": "autonomy-movements-sa",
+    "t": "1975",
+    "at": [
+      92.2,
+      23.65
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Independence and autonomy movements",
+      "zh": "独立与自治运动"
+    },
+    "summary": {
+      "en": "Movements in Kashmir, Punjab, northeast India, Balochistan, the Chittagong Hill Tracts and Sri Lanka pursued differing goals. The anchor represents the Hill Tracts, not all these movements.",
+      "zh": "克什米尔、旁遮普、印度东北、俾路支、吉大港山区与斯里兰卡的运动诉求不同；标记仅定位吉大港山区，不代表所有运动。"
+    },
+    "sources": [
+      "S606",
+      "S607",
+      "S652",
+      "S630"
+    ],
+    "until": "2025-12-31"
+  },
+  {
+    "id": "burma-independent-1948-sa",
+    "t": "1948-01-04",
+    "at": [
+      96.16,
+      16.8
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Burma independent",
+      "zh": "缅甸独立"
+    },
+    "summary": {
+      "en": "Burma became an independent republic separately from India and Pakistan; the Southeast Asia topic follows its history.",
+      "zh": "缅甸与印巴分开成为独立共和国，后续历史见东南亚主题。"
+    },
+    "sources": [
+      "S664"
+    ]
+  },
+  {
+    "id": "kachchativu-1974-sa",
+    "t": "1974-06",
+    "at": [
+      79.52,
+      9.38
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kachchativu maritime boundary",
+      "zh": "卡恰提武海界"
+    },
+    "summary": {
+      "en": "The India–Sri Lanka maritime settlement placed Kachchativu on Sri Lanka’s side; fishing and access rights continued to generate disputes.",
+      "zh": "印斯海界协定把卡恰提武划在斯里兰卡一侧，捕鱼与往来权利继续引发争议。"
+    },
+    "sources": [
+      "S663"
+    ]
+  },
+  {
+    "id": "disputed-boundaries-sa",
+    "t": "2025-12-31",
+    "at": [
+      68.85,
+      23.82
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Claims and control at the cutoff",
+      "zh": "截止时点的主张与控制"
+    },
+    "summary": {
+      "en": "Sir Creek remains disputed between India and Pakistan. The same rule is used for Kashmir, Aksai Chin, Arunachal Pradesh, Kalapani and Doklam: distinguish administration from sovereignty claims.",
+      "zh": "印巴对爵士湾仍有争议；克什米尔、阿克赛钦、阿鲁纳恰尔邦、卡拉帕尼与洞朗也采用同一规则：区分管辖与主权主张。"
+    },
+    "sources": [
+      "S614",
+      "S634",
+      "S637",
+      "S644",
+      "S646"
+    ],
+    "detail": {
+      "en": "The map does not adjudicate sovereignty. Its lines use approximate modern data and cannot resolve different local understandings of military positions.",
+      "zh": "地图不裁定主权；线采用近似的现代资料，不能解决对局部军事位置的不同理解。"
+    }
+  }
+]

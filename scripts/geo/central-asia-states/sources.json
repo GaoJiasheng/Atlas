@@ -1,34 +1,5506 @@
 {
-  "_comment": "Placeholders to edit: pipeline.plannedKeyframes (how many control keyframes the spec lists) and pipeline.focus (boxes [w,s,e,n] the chapters zoom into; the default is Europe). Datasets, ohm sets, svg/raster maps and keyframes are filled in step by step (skill atlas-history-topic, references/geo-runbook.md).",
   "datasets": {
     "cshapes": {
-      "ref": "G1",
-      "title": "CShapes 2.0 (GW version), borders of independent states and dependent territories 1886-2019",
-      "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
+      "ref": "G2",
+      "title": "CShapes 2.0, Schvitz et al. (2022)",
       "file": "cshapes-2.0.geojson",
-      "page": "https://icr.ethz.ch/data/cshapes/",
-      "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
       "license": "CC BY-NC-SA 4.0",
-      "role": "sovereign and colonial base borders on each keyframe date"
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "role": "Dated national and protectorate boundaries"
+    },
+    "cliopatria": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2, Seshat Global History Databank",
+      "file": "cliopatria-subset.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Exact-year POLITY records, clipped and simplified; no relationship envelopes"
+    },
+    "disputes": {
+      "ref": "G4",
+      "title": "Natural Earth default-view disputed area masks",
+      "file": "dispute-masks.geojson",
+      "license": "Public domain",
+      "url": "https://www.naturalearthdata.com/",
+      "page": "https://www.naturalearthdata.com/",
+      "role": "Same NE default polygons on both regional topics; actual administration and claims"
+    },
+    "ne": {
+      "ref": "G3",
+      "title": "Natural Earth 1:10m Admin 0 countries, default de facto view",
+      "file": "ne_10m_admin_0_countries.geojson",
+      "license": "Public domain",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "role": "Modern national envelopes"
+    },
+    "raw-K0": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K0",
+      "file": "check-K0.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K2": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K2",
+      "file": "check-K2.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K3": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K3",
+      "file": "check-K3.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K4": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K4",
+      "file": "check-K4.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K5": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K5",
+      "file": "check-K5.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K7": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K7",
+      "file": "check-K7.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K8": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K8",
+      "file": "check-K8.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K9": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K9",
+      "file": "check-K9.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K10": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K10",
+      "file": "check-K10.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K11": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K11",
+      "file": "check-K11.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K12": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K12",
+      "file": "check-K12.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K13": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K13",
+      "file": "check-K13.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K14": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K14",
+      "file": "check-K14.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K15": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K15",
+      "file": "check-K15.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K16": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K16",
+      "file": "check-K16.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K17": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K17",
+      "file": "check-K17.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K18": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K18",
+      "file": "check-K18.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K19": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K19",
+      "file": "check-K19.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K21": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K21",
+      "file": "check-K21.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K22": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K22",
+      "file": "check-K22.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "check-ne": {
+      "ref": "G3",
+      "title": "Natural Earth default countries",
+      "file": "ne_10m_admin_0_countries.geojson",
+      "license": "Public domain",
+      "url": "https://www.naturalearthdata.com/",
+      "page": "https://www.naturalearthdata.com/",
+      "role": "Cross-check"
+    },
+    "check-cshapes": {
+      "ref": "G2",
+      "title": "CShapes 2019-12-30 (comparison only)",
+      "file": "check-cshapes.geojson",
+      "license": "CC BY-NC-SA 4.0",
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "role": "Cross-check"
+    },
+    "shepherd-persia": {
+      "ref": "G10",
+      "title": "Map of the Achaemenid Empire.jpg",
+      "file": "shepherd-persia.jpg",
+      "license": "Public domain",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Map_of_the_Achaemenid_Empire.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Achaemenid_Empire.jpg",
+      "author": "William R. Shepherd, Historical Atlas, 1923/1926; PD original scan",
+      "role": "Visual comparison only; never traced into geometry"
+    },
+    "shepherd-mongols": {
+      "ref": "G11",
+      "title": "Mongol dominions.jpg",
+      "file": "shepherd-mongols.jpg",
+      "license": "Public domain",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Mongol_dominions.jpg/1280px-Mongol_dominions.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mongol_dominions.jpg",
+      "author": "William R. Shepherd, Historical Atlas, 1923, The Mongol Dominions 1300–1405",
+      "role": "Independent comparison only, not traced"
+    },
+    "joppen-1848": {
+      "ref": "G13",
+      "title": "India in 1848 Joppen.jpg",
+      "file": "joppen-1848.jpg",
+      "license": "Public domain",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/India_in_1848_Joppen.jpg/1280px-India_in_1848_Joppen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:India_in_1848_Joppen.jpg",
+      "author": "Charles Joppen, Historical Atlas of India, Longmans 1907",
+      "role": "Independent comparison only, not traced"
+    },
+    "igi-nwfp": {
+      "ref": "G14",
+      "title": "Map of the North-West Frontier Province and Kashmir from The Imperial Gazetteer of India (1907-1909).jpg",
+      "file": "igi-nwfp.jpg",
+      "license": "Public domain",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Map_of_the_North-West_Frontier_Province_and_Kashmir_from_The_Imperial_Gazetteer_of_India_%281907-1909%29.jpg/960px-Map_of_the_North-West_Frontier_Province_and_Kashmir_from_The_Imperial_Gazetteer_of_India_%281907-1909%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_North-West_Frontier_Province_and_Kashmir_from_The_Imperial_Gazetteer_of_India_(1907-1909).jpg",
+      "author": "John G. Bartholomew; Imperial Gazetteer of India vol.19, opposite p.218, 1907–1909",
+      "role": "Independent comparison only, not traced"
+    },
+    "shepherd-asia": {
+      "ref": "G12",
+      "title": "Shepherd-c-170-171.jpg",
+      "file": "shepherd-asia.jpg",
+      "license": "Public domain",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Shepherd-c-170-171.jpg/960px-Shepherd-c-170-171.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shepherd-c-170-171.jpg",
+      "author": "William R. Shepherd, Historical Atlas, Henry Holt 1911, pp.170–171",
+      "role": "Independent comparison only, not traced"
+    },
+    "cia-ussr": {
+      "ref": "G15",
+      "title": "Union of Soviet Socialist Republics (USSR) - DPLA - 22b0d2ee5c984c252ebab646df0bbf7f.jpg",
+      "file": "cia-ussr.jpg",
+      "license": "Public domain",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Union_of_Soviet_Socialist_Republics_%28USSR%29_-_DPLA_-_22b0d2ee5c984c252ebab646df0bbf7f.jpg/960px-Union_of_Soviet_Socialist_Republics_%28USSR%29_-_DPLA_-_22b0d2ee5c984c252ebab646df0bbf7f.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Union_of_Soviet_Socialist_Republics_(USSR)_-_DPLA_-_22b0d2ee5c984c252ebab646df0bbf7f.jpg",
+      "author": "Central Intelligence Agency, 1949; NARA 159083367",
+      "role": "Independent comparison only, not traced"
+    },
+    "cia-central-asia": {
+      "ref": "G16",
+      "title": "Economic Regions, Union of Soviet Socialist Republics (USSR)- Central Asiatic Region - DPLA - 108a3b275d7b2be59e6835550486e368.jpg",
+      "file": "cia-central-asia.jpg",
+      "license": "Public domain",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Economic_Regions%2C_Union_of_Soviet_Socialist_Republics_%28USSR%29-_Central_Asiatic_Region_-_DPLA_-_108a3b275d7b2be59e6835550486e368.jpg/960px-Economic_Regions%2C_Union_of_Soviet_Socialist_Republics_%28USSR%29-_Central_Asiatic_Region_-_DPLA_-_108a3b275d7b2be59e6835550486e368.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Economic_Regions,_Union_of_Soviet_Socialist_Republics_(USSR)-_Central_Asiatic_Region_-_DPLA_-_108a3b275d7b2be59e6835550486e368.jpg",
+      "author": "US government map, 1946; NARA 159081215",
+      "role": "Independent comparison only, not traced"
+    },
+    "cia-sinkiang": {
+      "ref": "G17",
+      "title": "Union of Soviet Socialist Republics (USSR) Ethno-Linguistic Groups in Sinkiang - DPLA - 58d8e4d45e81bcc3948de782e4660aeb.jpg",
+      "file": "cia-sinkiang.jpg",
+      "license": "Public domain",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Union_of_Soviet_Socialist_Republics_%28USSR%29_Ethno-Linguistic_Groups_in_Sinkiang_-_DPLA_-_58d8e4d45e81bcc3948de782e4660aeb.jpg/960px-Union_of_Soviet_Socialist_Republics_%28USSR%29_Ethno-Linguistic_Groups_in_Sinkiang_-_DPLA_-_58d8e4d45e81bcc3948de782e4660aeb.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Union_of_Soviet_Socialist_Republics_(USSR)_Ethno-Linguistic_Groups_in_Sinkiang_-_DPLA_-_58d8e4d45e81bcc3948de782e4660aeb.jpg",
+      "author": "Central Intelligence Agency, 1950, map 11519 CIA 4-50",
+      "role": "Independent check only, not traced"
+    },
+    "cia-kashmir": {
+      "ref": "G18",
+      "title": "Kashmir region 2004.jpg",
+      "file": "cia-kashmir.jpg",
+      "license": "Public domain",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kashmir_region_2004.jpg/960px-Kashmir_region_2004.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg",
+      "author": "Central Intelligence Agency, 2004",
+      "role": "Independent check only, not traced"
     }
   },
-  "ohm": {},
+  "ohm": {
+    "ssr": {
+      "date": "1937-01-01",
+      "relations": {
+        "2697958": "Kazakh SSR",
+        "2697962": "Uzbek SSR",
+        "2697963": "Kirghiz SSR",
+        "2697965": "Tajik SSR",
+        "2697968": "Turkmen SSR"
+      }
+    },
+    "protectorates": {
+      "date": "1873-08-12",
+      "relations": {
+        "2851348": "Khanate of Khiva",
+        "2961275": "Emirate of Bukhara"
+      }
+    }
+  },
   "svg": {},
   "raster": {},
-  "keyframes": [],
+  "keyframes": [
+    {
+      "id": "K0",
+      "t": "-0500",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; Saka peoples have no Central Asian polygon; uncoloured steppe is not uninhabited.",
+      "steps": [
+        {
+          "note": "K0: Achaemenid Empire exact-year Cliopatria v0.2.2",
+          "holder": "achaemenid",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K0",
+              "holder": "achaemenid"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "shepherd-persia"
+        }
+      ]
+    },
+    {
+      "id": "K2",
+      "t": "0150",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; Kushan extent follows one schematic reconstruction; no Kangju polygon.",
+      "steps": [
+        {
+          "note": "K2: Parthian Empire exact-year Cliopatria v0.2.2",
+          "holder": "parthia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K2",
+              "holder": "parthia"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K2: Kushan Empire exact-year Cliopatria v0.2.2",
+          "holder": "kushan",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K2",
+              "holder": "kushan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K2: Han Dynasty + Protectorate of the Western Regions exact-year Cliopatria v0.2.2",
+          "holder": "han",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K2",
+              "holder": "han"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K2: Wusun exact-year Cliopatria v0.2.2",
+          "holder": "wusun",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K2",
+              "holder": "wusun"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K2: Xiongnu exact-year Cliopatria v0.2.2",
+          "holder": "xiongnu",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K2",
+              "holder": "xiongnu"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K2: Xianbei exact-year Cliopatria v0.2.2",
+          "holder": "xianbei-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K2",
+              "holder": "xianbei-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K2"
+        }
+      ]
+    },
+    {
+      "id": "K3",
+      "t": "0600",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; Sogdian cities lie within Western Turkic sphere; no separate city-state polygon. Western Regions protectorate not shown as a surviving Han administration.",
+      "steps": [
+        {
+          "note": "K3: Sasanian Empire exact-year Cliopatria v0.2.2",
+          "holder": "sasanian",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "holder": "sasanian"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K3: Western Göktürks exact-year Cliopatria v0.2.2",
+          "holder": "western-turks",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "holder": "western-turks"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Western Turks (including Sogdian cities; approximate sphere)",
+            "zh": "西突厥（含粟特城邦；势力范围示意）"
+          }
+        },
+        {
+          "note": "K3: Eastern Göktürks exact-year Cliopatria v0.2.2",
+          "holder": "eastern-turks",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "holder": "eastern-turks"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K3: Turk Shahis exact-year Cliopatria v0.2.2",
+          "holder": "turk-shahis-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "holder": "turk-shahis-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K3: Tuyuhun exact-year Cliopatria v0.2.2",
+          "holder": "tuyuhun-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "holder": "tuyuhun-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K3: Sui Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "sui-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "holder": "sui-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K3: Yenisei Kyrgyz exact-year Cliopatria v0.2.2",
+          "holder": "kyrgyz-khaganate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "holder": "kyrgyz-khaganate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K3"
+        }
+      ]
+    },
+    {
+      "id": "K4",
+      "t": "0751",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; No Karluk polygon; no inference from Talas battle point to a territorial boundary.",
+      "steps": [
+        {
+          "note": "K4: Abbasid Caliphate exact-year Cliopatria v0.2.2",
+          "holder": "abbasid",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "holder": "abbasid"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K4: Tang Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "tang",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "holder": "tang"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K4: Tibetan Empire exact-year Cliopatria v0.2.2",
+          "holder": "tibetan-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "holder": "tibetan-empire"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K4: Uyghur Khaganate exact-year Cliopatria v0.2.2",
+          "holder": "uyghur-khaganate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "holder": "uyghur-khaganate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K4: Yenisei Kyrgyz exact-year Cliopatria v0.2.2",
+          "holder": "kyrgyz-khaganate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "holder": "kyrgyz-khaganate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K4: Oghuz Turks exact-year Cliopatria v0.2.2",
+          "holder": "oghuz-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "holder": "oghuz-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K4: Kimek-Kipchak confederation exact-year Cliopatria v0.2.2",
+          "holder": "kimek-kipchak-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "holder": "kimek-kipchak-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K4: Turk Shahis exact-year Cliopatria v0.2.2",
+          "holder": "turk-shahis-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "holder": "turk-shahis-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K4"
+        }
+      ]
+    },
+    {
+      "id": "K5",
+      "t": "0950",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; ",
+      "steps": [
+        {
+          "note": "K5: Samanid Empire exact-year Cliopatria v0.2.2",
+          "holder": "samanids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "holder": "samanids"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K5: Kara-Khanids exact-year Cliopatria v0.2.2",
+          "holder": "karakhanids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "holder": "karakhanids"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K5: Qocho Kingdom exact-year Cliopatria v0.2.2",
+          "holder": "qocho-uyghurs",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "holder": "qocho-uyghurs"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K5: Kingdom of Khotan exact-year Cliopatria v0.2.2",
+          "holder": "khotan-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "holder": "khotan-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K5: Oghuz Turks exact-year Cliopatria v0.2.2",
+          "holder": "oghuz-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "holder": "oghuz-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K5: Kimek-Kipchak confederation exact-year Cliopatria v0.2.2",
+          "holder": "kimek-kipchak-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "holder": "kimek-kipchak-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K5: Yenisei Kyrgyz exact-year Cliopatria v0.2.2",
+          "holder": "kyrgyz-khaganate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "holder": "kyrgyz-khaganate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K5: Tibetans exact-year Cliopatria v0.2.2",
+          "holder": "tibet-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "holder": "tibet-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K5: Abbasid Caliphate/Buyid Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "buyids-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "holder": "buyids-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K5: Liao Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "liao-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "holder": "liao-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K5"
+        }
+      ]
+    },
+    {
+      "id": "K7",
+      "t": "1215",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; Ghurid record ends in 1209; no anachronistic Ghurid fill. Naiman rule in Qara Khitai stated in label.",
+      "steps": [
+        {
+          "note": "K7: Khwarezmid Empire exact-year Cliopatria v0.2.2",
+          "holder": "khwarazm",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "holder": "khwarazm"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K7: Kara-Khitans exact-year Cliopatria v0.2.2",
+          "holder": "qara-khitai",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "holder": "qara-khitai"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Qara Khitai (Kuchlug’s Naiman rule; approximate)",
+            "zh": "西辽（屈出律的乃蛮统治；示意）"
+          }
+        },
+        {
+          "note": "K7: Mongol Empire exact-year Cliopatria v0.2.2",
+          "holder": "mongol-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "holder": "mongol-empire"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K7: Kimek-Kipchak confederation exact-year Cliopatria v0.2.2",
+          "holder": "kimek-kipchak-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "holder": "kimek-kipchak-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K7: Yenisei Kyrgyz exact-year Cliopatria v0.2.2",
+          "holder": "kyrgyz-khaganate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "holder": "kyrgyz-khaganate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K7: Tibetans exact-year Cliopatria v0.2.2",
+          "holder": "tibet-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "holder": "tibet-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K7: Abbasid Caliphate exact-year Cliopatria v0.2.2",
+          "holder": "abbasid",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "holder": "abbasid"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K7: (Delhi Sultanate) exact-year Cliopatria v0.2.2",
+          "holder": "delhi-sultanate-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "holder": "delhi-sultanate-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K7"
+        }
+      ]
+    },
+    {
+      "id": "K8",
+      "t": "1300",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; ",
+      "steps": [
+        {
+          "note": "K8: Yuan Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "yuan",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "holder": "yuan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K8: Golden Horde exact-year Cliopatria v0.2.2",
+          "holder": "golden-horde",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "holder": "golden-horde"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K8: Ilkhanate exact-year Cliopatria v0.2.2",
+          "holder": "ilkhanate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "holder": "ilkhanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K8: Chagatai Khanate exact-year Cliopatria v0.2.2",
+          "holder": "chagatai-khanate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "holder": "chagatai-khanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K8: (Delhi Sultanate) exact-year Cliopatria v0.2.2",
+          "holder": "delhi-sultanate-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "holder": "delhi-sultanate-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "shepherd-mongols"
+        }
+      ]
+    },
+    {
+      "id": "K9",
+      "t": "1405",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; Eastern Chagatai polity labelled Moghulistan; not the later undivided Chagatai Khanate.",
+      "steps": [
+        {
+          "note": "K9: Timurid Empire exact-year Cliopatria v0.2.2",
+          "holder": "timurids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "holder": "timurids"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K9: Golden Horde exact-year Cliopatria v0.2.2",
+          "holder": "golden-horde",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "holder": "golden-horde"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K9: Chagatai Khanate exact-year Cliopatria v0.2.2",
+          "holder": "moghulistan",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "holder": "moghulistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Moghulistan (eastern Chagatai polity; approximate)",
+            "zh": "蒙兀儿斯坦（东察合台政权；示意）"
+          }
+        },
+        {
+          "note": "K9: Northern Yuan exact-year Cliopatria v0.2.2",
+          "holder": "northern-yuan-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "holder": "northern-yuan-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K9: Four Oirats exact-year Cliopatria v0.2.2",
+          "holder": "oirats-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "holder": "oirats-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K9: Ming Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "ming-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "holder": "ming-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K9: Tibet exact-year Cliopatria v0.2.2",
+          "holder": "tibet-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "holder": "tibet-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K9: (Delhi Sultanate) exact-year Cliopatria v0.2.2",
+          "holder": "delhi-sultanate-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "holder": "delhi-sultanate-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "shepherd-mongols"
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "t": "1594",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; Moved from 1600 to 1594. Direct point tests show the erroneous Samarkand-to-Kazakh assignment starts in Cliopatria 1595, not 1598; 1594 is the final exact-year record with Samarkand in Bukhara. Yarkent groups eastern/western Moghulistan records; approximate.",
+      "steps": [
+        {
+          "note": "K10: Tsardom of Russia exact-year Cliopatria v0.2.2",
+          "holder": "muscovy",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "muscovy"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K10: Safavid Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "safavid",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "safavid"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K10: Mughal Empire exact-year Cliopatria v0.2.2",
+          "holder": "mughal",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "mughal"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K10: Khanate of Bukhara exact-year Cliopatria v0.2.2",
+          "holder": "bukhara",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "bukhara"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K10: Khanate of Khiva exact-year Cliopatria v0.2.2",
+          "holder": "khiva",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "khiva"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K10: Kazakh Khanate exact-year Cliopatria v0.2.2",
+          "holder": "kazakh-khanate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "kazakh-khanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K10: Eastern Moghulistan + Western Moghulistan exact-year Cliopatria v0.2.2",
+          "holder": "yarkent-khanate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "yarkent-khanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Yarkent Khanate (Moghulistan records grouped; approximate)",
+            "zh": "叶尔羌汗国（合并蒙兀儿斯坦记录；示意）"
+          }
+        },
+        {
+          "note": "K10: Oirat Confederation exact-year Cliopatria v0.2.2",
+          "holder": "oirats-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "oirats-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K10: Northern Yuan exact-year Cliopatria v0.2.2",
+          "holder": "northern-yuan-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "northern-yuan-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K10: Ming Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "ming-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "ming-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K10: Tibet exact-year Cliopatria v0.2.2",
+          "holder": "tibet-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "holder": "tibet-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K10"
+        }
+      ]
+    },
+    {
+      "id": "K11",
+      "t": "1720",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; ",
+      "steps": [
+        {
+          "note": "K11: Tsardom of Russia exact-year Cliopatria v0.2.2",
+          "holder": "russian-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "russian-empire"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Tsardom of Russia",
+            "zh": "沙皇俄国"
+          }
+        },
+        {
+          "note": "K11: Safavid Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "safavid",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "safavid"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Mughal Empire exact-year Cliopatria v0.2.2",
+          "holder": "mughal",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "mughal"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Khanate of Bukhara exact-year Cliopatria v0.2.2",
+          "holder": "bukhara",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "bukhara"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Khanate of Khiva exact-year Cliopatria v0.2.2",
+          "holder": "khiva",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "khiva"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Khanate of Kokand exact-year Cliopatria v0.2.2",
+          "holder": "kokand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "kokand"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Kazakh Khanate exact-year Cliopatria v0.2.2",
+          "holder": "kazakh-khanate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "kazakh-khanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Kalmyk Khanate exact-year Cliopatria v0.2.2",
+          "holder": "kalmyk-khanate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "kalmyk-khanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Nogai Horde exact-year Cliopatria v0.2.2",
+          "holder": "nogai-horde",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "nogai-horde"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Dzungar Khanate exact-year Cliopatria v0.2.2",
+          "holder": "dzungar-khanate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "dzungar-khanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Qing Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "qing",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "qing"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Hotaki Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "hotaki-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "hotaki-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K11: Tibet exact-year Cliopatria v0.2.2",
+          "holder": "tibet-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K11",
+              "holder": "tibet-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K11"
+        }
+      ]
+    },
+    {
+      "id": "K12",
+      "t": "1760",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; all boundaries approximate; ",
+      "steps": [
+        {
+          "note": "K12: Russian Empire exact-year Cliopatria v0.2.2",
+          "holder": "russian-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "russian-empire"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K12: Zand Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "zand-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "zand-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K12: Mughal Empire exact-year Cliopatria v0.2.2",
+          "holder": "mughal",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "mughal"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K12: Khanate of Bukhara exact-year Cliopatria v0.2.2",
+          "holder": "bukhara",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "bukhara"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K12: Khanate of Khiva exact-year Cliopatria v0.2.2",
+          "holder": "khiva",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "khiva"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K12: Khanate of Kokand exact-year Cliopatria v0.2.2",
+          "holder": "kokand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "kokand"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K12: Kazakh Khanate exact-year Cliopatria v0.2.2",
+          "holder": "kazakh-khanate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "kazakh-khanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K12: Kalmyk Khanate exact-year Cliopatria v0.2.2",
+          "holder": "kalmyk-khanate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "kalmyk-khanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K12: Durrani Empire exact-year Cliopatria v0.2.2",
+          "holder": "durrani",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "durrani"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K12: Qing Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "qing",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "qing"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K12: Tibet exact-year Cliopatria v0.2.2",
+          "holder": "tibet-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "holder": "tibet-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "raw-K12"
+        }
+      ]
+    },
+    {
+      "id": "K13",
+      "t": "1840",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; Direct records cover 1840; south-edge check is 1848, not same-date validation. Nomadic Kazakh sphere approximate.",
+      "steps": [
+        {
+          "note": "K13: Russian Empire exact-year Cliopatria v0.2.2",
+          "holder": "russian-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "holder": "russian-empire"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K13: Qajar Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "persia-qajar",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "holder": "persia-qajar"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K13: Emirate of Bukhara exact-year Cliopatria v0.2.2",
+          "holder": "bukhara",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "holder": "bukhara"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K13: Khanate of Khiva exact-year Cliopatria v0.2.2",
+          "holder": "khiva",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "holder": "khiva"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K13: Khanate of Kokand exact-year Cliopatria v0.2.2",
+          "holder": "kokand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "holder": "kokand"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K13: Kazakh Khanate exact-year Cliopatria v0.2.2",
+          "holder": "kazakh-khanate",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "holder": "kazakh-khanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K13: Durrani Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "afghanistan",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "holder": "afghanistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Afghanistan (British-backed Shah Shuja; national envelope)",
+            "zh": "阿富汗（英国支持的沙阿·舒贾；国家外框）"
+          }
+        },
+        {
+          "note": "K13: Sikh Empire exact-year Cliopatria v0.2.2",
+          "holder": "sikh-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "holder": "sikh-empire"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K13: British East India Company exact-year Cliopatria v0.2.2",
+          "holder": "british-india",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "holder": "british-india"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K13: Qing Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "qing",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "holder": "qing"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "joppen-1848"
+        }
+      ]
+    },
+    {
+      "id": "K14",
+      "t": "1873-08-12",
+      "method": "Cliopatria v0.2.2, exact inclusive-year records; cropped to regional plate; OHM protectorates override Russian imperial outline. Yaqub Beg absent: Tarim gap retained, no invented control polygon.",
+      "steps": [
+        {
+          "note": "K14: Russian Empire exact-year Cliopatria v0.2.2",
+          "holder": "russian-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K14",
+              "holder": "russian-empire"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K14: Qajar Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "persia-qajar",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K14",
+              "holder": "persia-qajar"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K14: Khanate of Kokand exact-year Cliopatria v0.2.2",
+          "holder": "kokand",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K14",
+              "holder": "kokand"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K14: Emirate of Afghanistan exact-year Cliopatria v0.2.2",
+          "holder": "afghanistan",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K14",
+              "holder": "afghanistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K14: British Raj exact-year Cliopatria v0.2.2",
+          "holder": "british-india",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K14",
+              "holder": "british-india"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K14: Qing Dynasty exact-year Cliopatria v0.2.2",
+          "holder": "qing",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K14",
+              "holder": "qing"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K14: Kashmir and Jammu exact-year Cliopatria v0.2.2",
+          "holder": "kashmir-ca",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K14",
+              "holder": "kashmir-ca"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "OHM Emirate of Bukhara Russian protectorate",
+          "holder": "bukhara",
+          "label": {
+            "en": "Bukhara (Russian protectorate)",
+            "zh": "布哈拉（俄国保护国）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2961275,
+            "set": "protectorates"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "OHM Khanate of Khiva Russian protectorate",
+          "holder": "khiva",
+          "label": {
+            "en": "Khiva (Russian protectorate)",
+            "zh": "希瓦汗国（俄国保护国）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2851348,
+            "set": "protectorates"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "shepherd-asia"
+        }
+      ]
+    },
+    {
+      "id": "K15",
+      "t": "1914-06-28",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; CShapes Bokhara and Khiva separate; south-edge boundaries include British cartographic claims.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1914-06-28",
+          "holder": "russian-empire",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1914-06-28"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1914-06-28",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1914-06-28"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1914-06-28",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1914-06-28"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1914-06-28",
+          "holder": "republic-of-china",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1914-06-28"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 711 on 1914-06-28",
+          "holder": "tibet-ca",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1914-06-28"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1914-06-28",
+          "holder": "british-india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1914-06-28"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "British India (southern edge; mapped boundaries include claims)",
+            "zh": "英属印度（图版南缘；源图边界包含主张）"
+          }
+        },
+        {
+          "note": "CShapes GW 7020 on 1914-06-28",
+          "holder": "bukhara",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              7020
+            ],
+            "at": "1914-06-28"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Bukhara (Russian protectorate)",
+            "zh": "布哈拉（俄国保护国）"
+          }
+        },
+        {
+          "note": "CShapes GW 7030 on 1914-06-28",
+          "holder": "khiva",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              7030
+            ],
+            "at": "1914-06-28"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Khiva (Russian protectorate)",
+            "zh": "希瓦汗国（俄国保护国）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "igi-nwfp"
+        }
+      ]
+    },
+    {
+      "id": "K16",
+      "t": "1937-01-01",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Moved from 1926: five SSRs available after 1936-12-05; 1924 delimitation remains an event.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1937-01-01",
+          "holder": "soviet-union",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1937-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1937-01-01",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1937-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1937-01-01",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1937-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1937-01-01",
+          "holder": "republic-of-china",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1937-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 711 on 1937-01-01",
+          "holder": "tibet-ca",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1937-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 1937-01-01",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "1937-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1937-01-01",
+          "holder": "british-india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1937-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "British India (southern edge; mapped boundaries include claims)",
+            "zh": "英属印度（图版南缘；源图边界包含主张）"
+          }
+        },
+        {
+          "note": "Dated OHM Kazakh SSR, 1937-01-01",
+          "holder": "kazakh-ssr",
+          "label": {
+            "en": "Kazakh SSR (Soviet Union)",
+            "zh": "哈萨克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697958,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Uzbek SSR, 1937-01-01",
+          "holder": "uzbek-ssr",
+          "label": {
+            "en": "Uzbek SSR (Soviet Union)",
+            "zh": "乌兹别克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697962,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Kirghiz SSR, 1937-01-01",
+          "holder": "kirghiz-ssr",
+          "label": {
+            "en": "Kirghiz SSR (Soviet Union)",
+            "zh": "吉尔吉斯苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697963,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Tajik SSR, 1937-01-01",
+          "holder": "tajik-ssr",
+          "label": {
+            "en": "Tajik SSR (Soviet Union)",
+            "zh": "塔吉克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697965,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Turkmen SSR, 1937-01-01",
+          "holder": "turkmen-ssr",
+          "label": {
+            "en": "Turkmen SSR (Soviet Union)",
+            "zh": "土库曼苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697968,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "cia-ussr"
+        }
+      ]
+    },
+    {
+      "id": "K17",
+      "t": "1945",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Cliopatria 1945–1949 Three Districts polygon is approximate and single-source; 1950 CIA plate is ethnolinguistic, not a control map.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1945-01-01",
+          "holder": "soviet-union",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1945-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1945-01-01",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1945-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1945-01-01",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1945-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1945-01-01",
+          "holder": "republic-of-china",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1945-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 711 on 1945-01-01",
+          "holder": "tibet-ca",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1945-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 1945-01-01",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "1945-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1945-01-01",
+          "holder": "british-india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1945-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "British India (southern edge; mapped boundaries include claims)",
+            "zh": "英属印度（图版南缘；源图边界包含主张）"
+          }
+        },
+        {
+          "note": "Dated OHM Kazakh SSR, 1945",
+          "holder": "kazakh-ssr",
+          "label": {
+            "en": "Kazakh SSR (Soviet Union)",
+            "zh": "哈萨克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697958,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Uzbek SSR, 1945",
+          "holder": "uzbek-ssr",
+          "label": {
+            "en": "Uzbek SSR (Soviet Union)",
+            "zh": "乌兹别克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697962,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Kirghiz SSR, 1945",
+          "holder": "kirghiz-ssr",
+          "label": {
+            "en": "Kirghiz SSR (Soviet Union)",
+            "zh": "吉尔吉斯苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697963,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Tajik SSR, 1945",
+          "holder": "tajik-ssr",
+          "label": {
+            "en": "Tajik SSR (Soviet Union)",
+            "zh": "塔吉克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697965,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Turkmen SSR, 1945",
+          "holder": "turkmen-ssr",
+          "label": {
+            "en": "Turkmen SSR (Soviet Union)",
+            "zh": "土库曼苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697968,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "K17: East Turkestan Republic exact-year Cliopatria v0.2.2",
+          "holder": "etr-1944",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K17",
+              "holder": "etr-1944"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "East Turkestan Republic (Ili government; PRC historiography: Three Districts Revolution)",
+            "zh": "东突厥斯坦共和国（伊宁政权；中华人民共和国史学称三区革命）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "cia-sinkiang"
+        }
+      ]
+    },
+    {
+      "id": "K18",
+      "t": "1950",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; CShapes national borders; five dated OHM SSRs, not modern boundaries back-projected.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1950-01-01",
+          "holder": "soviet-union",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1950-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1950-01-01",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1950-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1950-01-01",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1950-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1950-01-01",
+          "holder": "prc",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1950-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "minus": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Aksai Chin"
+            }
+          }
+        },
+        {
+          "note": "CShapes GW 711 on 1950-01-01",
+          "holder": "tibet-ca",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1950-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 1950-01-01",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "1950-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1950-01-01",
+          "holder": "india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1950-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "minus": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Aksai Chin"
+            }
+          },
+          "label": {
+            "en": "India (CShapes outline; Tawang administration before 1951 unresolved)",
+            "zh": "印度（CShapes外框；未细分1951年前达旺管辖范围）"
+          }
+        },
+        {
+          "note": "CShapes GW 770 on 1950-01-01",
+          "holder": "pakistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "1950-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Kazakh SSR, 1950",
+          "holder": "kazakh-ssr",
+          "label": {
+            "en": "Kazakh SSR (Soviet Union)",
+            "zh": "哈萨克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697958,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Uzbek SSR, 1950",
+          "holder": "uzbek-ssr",
+          "label": {
+            "en": "Uzbek SSR (Soviet Union)",
+            "zh": "乌兹别克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697962,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Kirghiz SSR, 1950",
+          "holder": "kirghiz-ssr",
+          "label": {
+            "en": "Kirghiz SSR (Soviet Union)",
+            "zh": "吉尔吉斯苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697963,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Tajik SSR, 1950",
+          "holder": "tajik-ssr",
+          "label": {
+            "en": "Tajik SSR (Soviet Union)",
+            "zh": "塔吉克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697965,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Turkmen SSR, 1950",
+          "holder": "turkmen-ssr",
+          "label": {
+            "en": "Turkmen SSR (Soviet Union)",
+            "zh": "土库曼苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697968,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "cia-ussr"
+        }
+      ]
+    },
+    {
+      "id": "K19",
+      "t": "1992-06-01",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Afghan government nominal national envelope only: internal factional control not resolved.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1992-06-01",
+          "holder": "russia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1992-06-01",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1992-06-01",
+          "holder": "afghan-govt-1992",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Afghan government (national envelope; factional control unresolved)",
+            "zh": "阿富汗政府（国家外框；未细分各派控制区）"
+          }
+        },
+        {
+          "note": "CShapes GW 701 on 1992-06-01",
+          "holder": "turkmenistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              701
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 702 on 1992-06-01",
+          "holder": "tajikistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              702
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 703 on 1992-06-01",
+          "holder": "kyrgyzstan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              703
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 704 on 1992-06-01",
+          "holder": "uzbekistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              704
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 705 on 1992-06-01",
+          "holder": "kazakhstan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              705
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1992-06-01",
+          "holder": "china",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 1992-06-01",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1992-06-01",
+          "holder": "india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 770 on 1992-06-01",
+          "holder": "pakistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "1992-06-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Jammu and Kashmir",
+          "holder": "india",
+          "label": {
+            "en": "Jammu and Kashmir (Indian-administered; claimed by Pakistan)",
+            "zh": "查谟和克什米尔（印度管辖；巴基斯坦主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Jammu and Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Aksai Chin",
+          "holder": "china",
+          "label": {
+            "en": "Aksai Chin (China-administered; claimed by India)",
+            "zh": "阿克赛钦（中国管辖；印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Aksai Chin"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Arunachal Pradesh",
+          "holder": "india",
+          "label": {
+            "en": "Arunachal Pradesh (Indian-administered; claimed by China)",
+            "zh": "阿鲁纳恰尔邦（印度管辖；中国主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Arunachal Pradesh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Shaksam Valley",
+          "holder": "china",
+          "label": {
+            "en": "Shaksgam (China-administered; ceded by Pakistan; claimed by India)",
+            "zh": "沙克斯干（中国管辖；巴基斯坦移交，印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Shaksam Valley"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Gilgit-Baltistan",
+          "holder": "pakistan",
+          "label": {
+            "en": "Gilgit-Baltistan (Pakistan-administered; claimed by India)",
+            "zh": "吉尔吉特—巴尔蒂斯坦（巴基斯坦管辖；印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Gilgit-Baltistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Siachen Glacier",
+          "holder": "india",
+          "label": {
+            "en": "Siachen (Indian military control since 1984; claimed by India and Pakistan)",
+            "zh": "锡亚琴（1984年起印度军事控制；印度、巴基斯坦均主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Siachen Glacier"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Azad Kashmir",
+          "holder": "pakistan",
+          "label": {
+            "en": "Azad Kashmir (Pakistan-administered; claimed by India)",
+            "zh": "阿扎德克什米尔（巴基斯坦管辖；印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Azad Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-ne"
+        }
+      ]
+    },
+    {
+      "id": "K21",
+      "t": "2002-07-01",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Afghan Transitional Administration national envelope, not a claim of uniform effective control.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 2002-07-01",
+          "holder": "russia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 2002-07-01",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 2002-07-01",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Afghanistan (Transitional Administration; national envelope)",
+            "zh": "阿富汗（过渡行政当局；国家外框）"
+          }
+        },
+        {
+          "note": "CShapes GW 701 on 2002-07-01",
+          "holder": "turkmenistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              701
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 702 on 2002-07-01",
+          "holder": "tajikistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              702
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 703 on 2002-07-01",
+          "holder": "kyrgyzstan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              703
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 704 on 2002-07-01",
+          "holder": "uzbekistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              704
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 705 on 2002-07-01",
+          "holder": "kazakhstan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              705
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 2002-07-01",
+          "holder": "china",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 2002-07-01",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 2002-07-01",
+          "holder": "india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 770 on 2002-07-01",
+          "holder": "pakistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "2002-07-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Jammu and Kashmir",
+          "holder": "india",
+          "label": {
+            "en": "Jammu and Kashmir (Indian-administered; claimed by Pakistan)",
+            "zh": "查谟和克什米尔（印度管辖；巴基斯坦主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Jammu and Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Aksai Chin",
+          "holder": "china",
+          "label": {
+            "en": "Aksai Chin (China-administered; claimed by India)",
+            "zh": "阿克赛钦（中国管辖；印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Aksai Chin"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Arunachal Pradesh",
+          "holder": "india",
+          "label": {
+            "en": "Arunachal Pradesh (Indian-administered; claimed by China)",
+            "zh": "阿鲁纳恰尔邦（印度管辖；中国主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Arunachal Pradesh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Shaksam Valley",
+          "holder": "china",
+          "label": {
+            "en": "Shaksgam (China-administered; ceded by Pakistan; claimed by India)",
+            "zh": "沙克斯干（中国管辖；巴基斯坦移交，印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Shaksam Valley"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Gilgit-Baltistan",
+          "holder": "pakistan",
+          "label": {
+            "en": "Gilgit-Baltistan (Pakistan-administered; claimed by India)",
+            "zh": "吉尔吉特—巴尔蒂斯坦（巴基斯坦管辖；印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Gilgit-Baltistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Siachen Glacier",
+          "holder": "india",
+          "label": {
+            "en": "Siachen (Indian military control since 1984; claimed by India and Pakistan)",
+            "zh": "锡亚琴（1984年起印度军事控制；印度、巴基斯坦均主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Siachen Glacier"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Azad Kashmir",
+          "holder": "pakistan",
+          "label": {
+            "en": "Azad Kashmir (Pakistan-administered; claimed by India)",
+            "zh": "阿扎德克什米尔（巴基斯坦管辖；印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Azad Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-ne"
+        }
+      ]
+    },
+    {
+      "id": "K22",
+      "t": "2025-12-31",
+      "method": "Natural Earth default control view; cropped to regional plate; Natural Earth default control view; post-2022 Kyrgyz–Uzbek and Kyrgyz–Tajik boundary settlements absent; Taliban authorities colour with recognition status in label.",
+      "steps": [
+        {
+          "note": "NE default control: Russia",
+          "holder": "russia",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Russia"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ]
+        },
+        {
+          "note": "NE default control: China",
+          "holder": "china",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "China"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ],
+          "label": {
+            "en": "China (Xinjiang; post-1949 history outside this topic)",
+            "zh": "中国（新疆；1949年后的历史不在本主题范围内）"
+          }
+        },
+        {
+          "note": "NE default control: Iran",
+          "holder": "iran",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Iran"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ]
+        },
+        {
+          "note": "NE default control: Afghanistan",
+          "holder": "taliban",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Afghanistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ],
+          "label": {
+            "en": "Afghanistan (Taliban authorities; recognised by few states as of 2025)",
+            "zh": "阿富汗（塔利班当局；截至2025年底只获少数国家承认）"
+          }
+        },
+        {
+          "note": "NE default control: Pakistan",
+          "holder": "pakistan",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Pakistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ]
+        },
+        {
+          "note": "NE default control: India",
+          "holder": "india",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "India"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ]
+        },
+        {
+          "note": "NE default control: Mongolia",
+          "holder": "mongolia",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Mongolia"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ]
+        },
+        {
+          "note": "NE default control: Kazakhstan",
+          "holder": "kazakhstan",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Kazakhstan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ]
+        },
+        {
+          "note": "NE default control: Kyrgyzstan",
+          "holder": "kyrgyzstan",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Kyrgyzstan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ]
+        },
+        {
+          "note": "NE default control: Tajikistan",
+          "holder": "tajikistan",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Tajikistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ]
+        },
+        {
+          "note": "NE default control: Turkmenistan",
+          "holder": "turkmenistan",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Turkmenistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ]
+        },
+        {
+          "note": "NE default control: Uzbekistan",
+          "holder": "uzbekistan",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Uzbekistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ]
+        },
+        {
+          "note": "NE default control: Siachen Glacier",
+          "holder": "india",
+          "from": {
+            "geojson": "ne",
+            "where": {
+              "ADMIN": "Siachen Glacier"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "src": [
+            "G3"
+          ],
+          "label": {
+            "en": "Siachen (Indian military control since 1984; claimed by India and Pakistan)",
+            "zh": "锡亚琴（1984年起印度军事控制；印度、巴基斯坦均主张）"
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Jammu and Kashmir",
+          "holder": "india",
+          "label": {
+            "en": "Jammu and Kashmir (Indian-administered; claimed by Pakistan)",
+            "zh": "查谟和克什米尔（印度管辖；巴基斯坦主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Jammu and Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Aksai Chin",
+          "holder": "china",
+          "label": {
+            "en": "Aksai Chin (China-administered; claimed by India)",
+            "zh": "阿克赛钦（中国管辖；印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Aksai Chin"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Arunachal Pradesh",
+          "holder": "india",
+          "label": {
+            "en": "Arunachal Pradesh (Indian-administered; claimed by China)",
+            "zh": "阿鲁纳恰尔邦（印度管辖；中国主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Arunachal Pradesh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Shaksam Valley",
+          "holder": "china",
+          "label": {
+            "en": "Shaksgam (China-administered; ceded by Pakistan; claimed by India)",
+            "zh": "沙克斯干（中国管辖；巴基斯坦移交，印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Shaksam Valley"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Gilgit-Baltistan",
+          "holder": "pakistan",
+          "label": {
+            "en": "Gilgit-Baltistan (Pakistan-administered; claimed by India)",
+            "zh": "吉尔吉特—巴尔蒂斯坦（巴基斯坦管辖；印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Gilgit-Baltistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Siachen Glacier",
+          "holder": "india",
+          "label": {
+            "en": "Siachen (Indian military control since 1984; claimed by India and Pakistan)",
+            "zh": "锡亚琴（1984年起印度军事控制；印度、巴基斯坦均主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Siachen Glacier"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "NE modern default control corrects CShapes dispute view: Azad Kashmir",
+          "holder": "pakistan",
+          "label": {
+            "en": "Azad Kashmir (Pakistan-administered; claimed by India)",
+            "zh": "阿扎德克什米尔（巴基斯坦管辖；印度主张）"
+          },
+          "src": [
+            "G3",
+            "G4"
+          ],
+          "from": {
+            "geojson": "disputes",
+            "where": {
+              "name": "Azad Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-cshapes"
+        }
+      ]
+    }
+  ],
   "pipeline": {
-    "plannedKeyframes": 8,
+    "plannedKeyframes": 20,
+    "budgetMB": 2.5,
     "focus": [
       [
-        -12,
-        28,
-        62,
-        72
+        44,
+        24,
+        100,
+        56
       ]
     ],
+    "coarseKm": 10,
+    "islandsKm2": {
+      "focus": 4,
+      "coarse": 4
+    },
     "coast": {
+      "land": "public/geo/central-asia-states-region.json",
       "detailBox": null,
-      "detailLand": null
+      "detailLand": null,
+      "worldBox": [
+        43.75,
+        23.75,
+        100.25,
+        56.25
+      ],
+      "gapKm": 0.1,
+      "islandKm2": 4
+    },
+    "regionLand": {
+      "mapshaper": true,
+      "minIslandKm2": 4,
+      "budgetKB": 200
     }
   }
 }

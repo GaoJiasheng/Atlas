@@ -1,3 +1,2812 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "id": "S900",
+      "text": {
+        "en": "Cliopatria v0.2.2, Seshat Global History Databank, dated polity polygons.",
+        "zh": "Seshat全球历史数据库Cliopatria v0.2.2，带年代的政体多边形。"
+      },
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "note": {
+        "en": "CC BY 4.0. Exact inclusive FromYear/ToYear queries; no nearest-year borrowing. Approximate administrative reconstructions, with maritime claims excluded where identifiable.",
+        "zh": "CC BY 4.0。严格按起止年（含首尾）筛选，不借用临近年代。属行政区拼合的近似复原，能辨认的海上主张已剔除。"
+      }
+    },
+    {
+      "id": "S901",
+      "text": {
+        "en": "Schvitz, Rüegger, Girardin, Cederman, Weidmann and Gleditsch, CShapes 2.0, 1886–2019 (2022).",
+        "zh": "Schvitz等，CShapes 2.0历史国界及属地数据库，1886—2019年（2022）。"
+      },
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "note": {
+        "en": "CC BY-NC-SA 4.0. Dated colonial units and national boundaries; administrative envelopes do not resolve local insurgent control. Changes and exact dates are recorded in the map ledger.",
+        "zh": "CC BY-NC-SA 4.0。提供带日期的殖民单位与国界；行政区外框不代表各地叛乱或战争中的实控细节。改动和具体取用日期见地图账本。"
+      }
+    },
+    {
+      "id": "S902",
+      "text": {
+        "en": "Natural Earth 1:10m Admin 0 countries, default de facto view, v5.1.2.",
+        "zh": "Natural Earth 1:1000万国家图层，默认实际控制口径，v5.1.2。"
+      },
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "note": {
+        "en": "Public domain. Country outlines for the 2025 frame; this release is not a 2025 field survey. Myanmar internal control after 2021 is deliberately unrepresented. No South China Sea claim geometry imported.",
+        "zh": "公有领域。用作2025年帧的国界轮廓，并非2025年实地调查。未绘2021年后缅甸内部各方控制区，未引入南海主张几何。"
+      }
+    },
+    {
+      "id": "S903",
+      "text": {
+        "en": "Natural Earth 1:10m land (world-atlas redistribution) and rivers / lake centre lines.",
+        "zh": "Natural Earth 1:1000万陆地（world-atlas转发版）与河流、湖泊中心线。"
+      },
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "note": {
+        "en": "Public domain. Modern coastline and eight river systems clipped to the regional plate; historical delta migration and reclamation are not reconstructed.",
+        "zh": "公有领域。今天的海岸和八条水系裁入区域图版；未复原历史三角洲迁移和填海。"
+      }
+    },
+    {
+      "id": "S904",
+      "text": {
+        "en": "Natural Earth 1:10m Admin 1 states and provinces, v5.1.2.",
+        "zh": "Natural Earth 1:1000万一级行政区，v5.1.2。"
+      },
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "note": {
+        "en": "Public domain. South Sumatra/Jambi/Bangka-Belitung proxy limits Srivijaya’s broad maritime polygon; Papua Barat is a coarse 1942 Bird’s Head occupation proxy. Neither is a surveyed historical frontier.",
+        "zh": "公有领域。以南苏门答腊、占碑、邦加—勿里洞作为室利佛逝核心区的行政代理，以西巴布亚省作为1942年鸟首半岛占领区的粗略代理，均非实测历史边界。"
+      }
+    },
+    {
+      "id": "S905",
+      "text": {
+        "en": "Natural Earth 1:10m Admin 0 land boundary lines, default view.",
+        "zh": "Natural Earth 1:1000万陆地国界线，默认口径。"
+      },
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_boundary_lines_land.geojson",
+      "note": {
+        "en": "Public domain. India–China disputed segments are shown as an approximate modern LAC, not a surveyed 1962 ceasefire line. Kashmir/LoC/Aksai Chin are west of this plate and not drawn.",
+        "zh": "公有领域。中印争议边界段作为今天实控线的近似表示，并非1962年停火线实测。克什米尔、控制线、阿克赛钦在本图版以西，未绘。"
+      }
+    },
+    {
+      "id": "S906",
+      "text": {
+        "en": "Geneva Agreement on the Cessation of Hostilities in Vietnam, 20 July 1954; Final Declaration, 21 July 1954, FRUS 1952–1954, volume XVI, documents 1035 and 1038.",
+        "zh": "1954年7月20日《越南停止敌对行动协定》及7月21日最后宣言，美国《对外关系文件》1952—1954年第16卷，第1035、1038号文件。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1952-54v16/d1035",
+      "note": {
+        "en": "Articles 1–2 and 14–15 describe provisional regrouping zones and staged transfers; the declaration says the line was not a political boundary. K16 labels zones, not precise control on 21 July. The inaccessible 1946 Indochina scan was not used as a verified cross-check.",
+        "zh": "第1—2、14—15条说明临时集结区及分期移交；最后宣言明确该线不是政治边界。K16标注集结区，不冒充7月21日的精确实控。未能取得的1946年印度支那扫描图不算已核对。"
+      }
+    },
+    {
+      "id": "S907",
+      "text": {
+        "en": "United Nations, UNMISET background: East Timor’s occupation, referendum and independence.",
+        "zh": "联合国东帝汶支助团背景资料：东帝汶被占领、公投与独立。"
+      },
+      "url": "https://peacekeeping.un.org/sites/default/files/past/unmiset/background.html",
+      "note": {
+        "en": "Official search-index text read; live page inaccessible. UN did not recognise Indonesia’s integration. K18 colour follows occupation; the label explicitly withholds recognition.",
+        "zh": "已读官方搜索索引原文，实时网页未能打开。联合国不承认印尼将东帝汶并入。K18颜色按占领，标注明确写不承认吞并。"
+      }
+    },
+    {
+      "id": "S910",
+      "text": {
+        "en": "William R. Shepherd, Historical Atlas (Henry Holt, New York, 1911), p. 92: Mongol dominions 1300–1405.",
+        "zh": "威廉·谢泼德《历史地图集》（纽约Henry Holt，1911），第92页：蒙古诸政权（1300—1405）。"
+      },
+      "url": "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-092.jpg",
+      "note": {
+        "en": "Public domain. Scan downloaded and inspected; comparison only, no tracing or registration. Its dates and omissions are documented in atlas-crosschecks.md; broad colours are not assumed to mean control.",
+        "zh": "公有领域。已下载并看图；只作对照，未描摹或配准。年代与缺漏见atlas-crosschecks.md，不把大面积色块直接当成实控。"
+      }
+    },
+    {
+      "id": "S911",
+      "text": {
+        "en": "William R. Shepherd, Historical Atlas (Henry Holt, New York, 1911), p. 112: Portuguese colonial ports, mixed dates.",
+        "zh": "威廉·谢泼德《历史地图集》（纽约Henry Holt，1911），第112页：葡萄牙殖民港口，混合年代。"
+      },
+      "url": "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-112.jpg",
+      "note": {
+        "en": "Public domain. Scan downloaded and inspected; comparison only, no tracing or registration. Its dates and omissions are documented in atlas-crosschecks.md; broad colours are not assumed to mean control.",
+        "zh": "公有领域。已下载并看图；只作对照，未描摹或配准。年代与缺漏见atlas-crosschecks.md，不把大面积色块直接当成实控。"
+      }
+    },
+    {
+      "id": "S912",
+      "text": {
+        "en": "William R. Shepherd, Historical Atlas (Henry Holt, New York, 1911), p. 128: Dutch expansion 1602–1641, inset.",
+        "zh": "威廉·谢泼德《历史地图集》（纽约Henry Holt，1911），第128页：荷兰扩张（1602—1641），插图。"
+      },
+      "url": "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-128.jpg",
+      "note": {
+        "en": "Public domain. Scan downloaded and inspected; comparison only, no tracing or registration. Its dates and omissions are documented in atlas-crosschecks.md; broad colours are not assumed to mean control.",
+        "zh": "公有领域。已下载并看图；只作对照，未描摹或配准。年代与缺漏见atlas-crosschecks.md，不把大面积色块直接当成实控。"
+      }
+    },
+    {
+      "id": "S913",
+      "text": {
+        "en": "William R. Shepherd, Historical Atlas (Henry Holt, New York, 1911), p. 170–171: Growth of European and Japanese dominions in Asia since 1801.",
+        "zh": "威廉·谢泼德《历史地图集》（纽约Henry Holt，1911），第170–171页：1801年以来欧洲与日本在亚洲的扩张。"
+      },
+      "url": "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-170-171.jpg",
+      "note": {
+        "en": "Public domain. Scan downloaded and inspected; comparison only, no tracing or registration. Its dates and omissions are documented in atlas-crosschecks.md; broad colours are not assumed to mean control.",
+        "zh": "公有领域。已下载并看图；只作对照，未描摹或配准。年代与缺漏见atlas-crosschecks.md，不把大面积色块直接当成实控。"
+      }
+    },
+    {
+      "id": "S914",
+      "text": {
+        "en": "J. G. Bartholomew, Imperial Gazetteer of India, Burma north/central/south maps, volume 9, 1907–1909.",
+        "zh": "巴塞洛缪《印度帝国地名辞典》第9卷，缅甸北、中、南部图，1907—1909年。"
+      },
+      "url": "https://dsal.uchicago.edu/maps/gazetteer/index.html",
+      "note": {
+        "en": "Public-domain original maps, inspected scans; not the 1931 revised atlas. Later than K12 by about two decades. Karenni Native States are distinguished on the scan but aggregated in CShapes.",
+        "zh": "已查看扫描的公有领域原图，不是1931年修订版。比K12晚约二十年。图中将克伦尼土邦另色区分，CShapes却合并处理。"
+      }
+    },
+    {
+      "id": "S915",
+      "text": {
+        "en": "CIA NIE-5 map supplement, 5 January 1951: Dissident Activities in Indochina (3 November 1950), reproduced in NARA Pentagon Papers IV.A.2, printed map 5D.",
+        "zh": "中情局NIE-5地图附件，1951年1月5日：《印度支那反政府活动（1950年11月3日）》，NARA《五角大楼文件》IV.A.2所收5D图。"
+      },
+      "url": "https://www.archives.gov/research/pentagon-papers",
+      "note": {
+        "en": "US government map, public domain; actual map inspected. Hatching means rebels challenge authority, not exclusive control. Supports omission of an optional 1951 control frame. Adjacent third-party Bodard/RAND maps are excluded.",
+        "zh": "美国政府地图，公有领域，已实际看图。斜线表示反政府力量挑战当局，并非排他实控区，因此不增设1951年控制区帧。相邻Bodard、RAND第三方地图已排除。"
+      }
+    },
+    {
+      "id": "S916",
+      "text": {
+        "en": "ASEAN Secretariat, About ASEAN and Timor-Leste admission release, 26 October 2025.",
+        "zh": "东盟秘书处《关于东盟》及2025年10月26日东帝汶入盟公告。"
+      },
+      "url": "https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/",
+      "note": {
+        "en": "Official indexed membership paragraph and dedicated admission release read; live access blocked. Membership outline dates follow the Secretariat; modern country outlines provide geometry, not the web page.",
+        "zh": "已读官方索引的成员日期段落及专项公告，实时访问受阻。入盟日期据秘书处，几何取今天的国家轮廓，不取网页图片。"
+      }
+    },
+    {
+      "id": "S917",
+      "text": {
+        "en": "US Department of State, Office of the Historian, Southeast Asia Treaty Organization (SEATO), 1954.",
+        "zh": "美国国务院历史学家办公室：《东南亚条约组织，1954年》。"
+      },
+      "url": "https://history.state.gov/milestones/1953-1960/seato",
+      "note": {
+        "en": "Page read. Thailand and Philippines were the only Southeast Asian member states. Laos, Cambodia and South Vietnam had treaty protection but were not members; they are not outlined as members.",
+        "zh": "已读网页。泰国和菲律宾是东南亚仅有的成员国；老挝、柬埔寨、南越受条约保护，但不是成员，故未画为成员。"
+      }
+    },
+    {
+      "id": "S918",
+      "text": {
+        "en": "New Zealand Ministry for Culture and Heritage, New Zealand signs Manila Pact.",
+        "zh": "新西兰文化与遗产部：《新西兰签署马尼拉条约》。"
+      },
+      "url": "https://nzhistory.govt.nz/new-zealand-signs-the-manila-pact",
+      "note": {
+        "en": "Page read. Pact signed 8 September 1954; organization established February 1955. Overlay begins at the pact and is labelled accordingly.",
+        "zh": "已读网页。1954年9月8日签约，组织于1955年2月成立；叠加层从条约开始，标注据此措辞。"
+      }
+    },
+    {
+      "id": "S919",
+      "text": {
+        "en": "FRUS 1977–1980, volume XXII, document 17, memorandum of conversation, 30 September 1977.",
+        "zh": "美国《对外关系文件》1977—1980年第22卷，第17号文件，1977年9月30日谈话备忘录。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1977-80v22/d17",
+      "note": {
+        "en": "Page 69 read: SEATO ceased on 30 June 1977, the outline’s exclusive end date.",
+        "zh": "已读第69页：东南亚条约组织于1977年6月30日终止，叠加层从该日起不再显示。"
+      }
+    },
+    {
+      "id": "S920",
+      "text": {
+        "en": "OpenHistoricalMap contributors, dated administrative relations; individual IDs and complete tag audit in ww2-reuse.md.",
+        "zh": "OpenHistoricalMap贡献者，带日期的行政区关系；关系编号与完整标签核查见ww2-reuse.md。"
+      },
+      "url": "https://www.openhistoricalmap.org/copyright",
+      "note": {
+        "en": "Default CC0; all ten imported relations checked for licence exceptions and source tags. They have no source tags and remain secondary. Tidore r2948785 is rejected: underlying geometry is CC BY-SA and dated 1800.",
+        "zh": "默认CC0；已查十条关系的许可例外与来源标签。它们没有来源标签，只作次级依据。蒂多雷r2948785已拒用：底本几何为CC BY-SA且年代是1800年。"
+      }
+    },
+    {
+      "id": "S921",
+      "text": {
+        "en": "geoBoundaries gbOpen Myanmar ADM2, MMR-ADM2-60261553, 2019 districts; Myanmar Analytics Project / USAID Burma, build 2023-12-12.",
+        "zh": "geoBoundaries开放版缅甸二级行政区MMR-ADM2-60261553，2019年区划；Myanmar Analytics Project／USAID Burma，2023年12月12日构建。"
+      },
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/MMR/ADM2/geoBoundaries-MMR-ADM2-metaData.json",
+      "note": {
+        "en": "CC BY 4.0 in metadata. Puta-O district is a modern administrative proxy around Fort Hertz, not the 1942 British perimeter.",
+        "zh": "元数据写CC BY 4.0。葡萄县只作赫兹堡周边的今天行政区代理，不是1942年英军控制区边界。"
+      }
+    },
+    {
+      "id": "S922",
+      "text": {
+        "en": "Mary H. Williams, compiler, Chronology 1941–1945, US Army in World War II (1960), printed pp. 37 and 47.",
+        "zh": "玛丽·威廉斯编《1941—1945年大事记》，美国陆军二战史（1960），印刷第37、47页。"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo90095/pdf/GOVPUB-D114-PURL-gpo90095.pdf",
+      "note": {
+        "en": "Public-domain US government work; actual text read. May surrender orders and continued implementation; Myitkyina occupation; Aru/Kei/Tanimbar invasion on 30 July, after K14. Dates cross-check vector selection; no geometry traced.",
+        "zh": "美国政府公有领域作品，已读原文。核对5月投降令及后续执行、密支那被占领，以及7月30日（K14之后）阿鲁、卡伊、塔宁巴尔遭入侵。只核日期，不描几何。"
+      }
+    },
+    {
+      "id": "S923",
+      "text": {
+        "en": "Air Ministry, Air Historical Branch, The Campaigns in the Far East, volume V, Air Supply Operations in Burma 1942–1945, May 1949 draft, printed pp. 1–2.",
+        "zh": "英国空军部空军历史处《远东战役》第5卷《1942—1945年缅甸空运行动》，1949年5月草稿，印刷第1—2页。"
+      },
+      "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/campaigns-in-the-far-east-vol-v-air-supply-operations-in-burma-1942-1945/",
+      "note": {
+        "en": "Official narrative actually read. Fort Hertz remained an Allied garrison and RAF supply began on 9 May 1942. Factual cross-check only; no geometry or protected expression copied.",
+        "zh": "已读官方战史：赫兹堡仍有盟军驻军，1942年5月9日开始皇家空军补给。只核对事实，未复制地图几何或受保护表达。"
+      }
+    },
+    {
+      "id": "S924",
+      "text": {
+        "en": "Romanus and Sunderland, Stilwell’s Mission to China, Map 3: Japanese advance in Burma, 20 January–19 March 1942.",
+        "zh": "罗马努斯、桑德兰《史迪威赴华使命》第3图：1942年1月20日至3月19日日军在缅甸推进。"
+      },
+      "url": "https://commons.wikimedia.org/wiki/File:Japanese_advance_in_Burma,_20_January-19_March_1942.jpg",
+      "note": {
+        "en": "US Army government work, public domain; donor WW2 cached image inspected. Earlier than May: date/location cross-check only, not the May front.",
+        "zh": "美国陆军政府作品，公有领域，已查看二战主题缓存原图。早于5月，只核日期地点，不冒充5月战线。"
+      }
+    },
+    {
+      "id": "S925",
+      "text": {
+        "en": "US Military Academy, Department of History, Map 10: Netherlands East Indies 1941–1942, Japanese centrifugal offensive.",
+        "zh": "美国西点军校历史系第10图：1941—1942年荷属东印度，日军向各方向进攻。"
+      },
+      "url": "https://commons.wikimedia.org/wiki/File:Pacific_War_-_Dutch_East_Indies_1941-42_-_Map.jpg",
+      "note": {
+        "en": "Public-domain US government work; cached original image inspected. Landings and surrender dates cross-check the administrative occupation approximation; no geometry traced.",
+        "zh": "美国政府公有领域作品，已查看缓存原图。登陆、投降日期用来核对行政区占领示意，未描摹几何。"
+      }
+    },
+    {
+      "id": "S926",
+      "text": {
+        "en": "US Military Academy, Japanese Occupation, 1940, China 1900–1949 map 4, original public-domain raster.",
+        "zh": "美国西点军校《1940年日本占领区》，中国1900—1949年第4图，公有领域原始位图。"
+      },
+      "url": "https://commons.wikimedia.org/wiki/File:Japanese_Occupation_-_Map.jpg",
+      "note": {
+        "en": "Original image independently downloaded, viewed and registered with 29 control points; fitted RMS 20.1 km, maximum 53.7 km; leave-one-out maximum 70.8 km. Used as an explicitly dated 1940 proxy in 1942, not an exact 1942 front. No BY-SA derivative geometry used.",
+        "zh": "已独立下载、看图并以29个控制点配准原图。拟合均方根20.1公里、最大53.7公里；留一法最大70.8公里。1942年帧明确标为1940年代理，不冒充1942年精确战线，未用BY-SA衍生几何。"
+      }
+    },
+    {
+      "id": "S927",
+      "text": {
+        "en": "United Nations Peace Operations, UN Temporary Executive Authority in West New Guinea, 1962–1963.",
+        "zh": "联合国和平行动：西新几内亚联合国临时行政机构，1962—1963年。"
+      },
+      "url": "https://peacekeeping.un.org/en/united-nations-temporary-executive-authority-untea-of-west-new-guinea-west-irian-1962-1963",
+      "note": {
+        "en": "Official text read: authority from 1 October 1962, transfer to Indonesia on 1 May 1963. K17 overrides CShapes’ separate West Irian code to Indonesian colour.",
+        "zh": "已读官方原文：1962年10月1日起联合国管辖，1963年5月1日移交印尼。K17虽保留CShapes西伊里安轮廓，颜色改归印尼。"
+      }
+    },
+    {
+      "id": "S928",
+      "text": {
+        "en": "National Library Board Singapore, European Perceptions of Malacca in the Early Modern Period, BiblioAsia (2014).",
+        "zh": "新加坡国家图书馆管理局《近代早期欧洲人眼中的马六甲》，BiblioAsia（2014）。"
+      },
+      "url": "https://biblioasia.nlb.gov.sg/chapters-of-asia/chapters-on-asia-2014-european-perceptions-of-malacca-in-the-early-modern-period/",
+      "note": {
+        "en": "Library research text read in official search result: Portuguese capture 1511, Dutch capture 1641. Supports K8 Portuguese Melaka label; the exact hinterland polygon remains approximate.",
+        "zh": "已读官方搜索结果中的图书馆研究原文：葡萄牙于1511年占领、荷兰于1641年占领。用于K8葡属马六甲标注，腹地轮廓仍属近似。"
+      }
+    },
+    {
+      "id": "S929",
+      "text": {
+        "en": "FRUS 1939, volume III, document 95: Ambassador Grew telegram, Tokyo, 10 February 1939.",
+        "zh": "美国《对外关系文件》1939年第3卷第95号文件，格鲁大使1939年2月10日东京电报。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1939v03/d95",
+      "note": {
+        "en": "Primary contemporary report of Japanese Army/Navy landings on Hainan that morning. This dates the occupation, not uniform control of the whole island.",
+        "zh": "同时代原始报告，记日军当天上午登陆海南。只用于占领起始日期，不证明控制全岛。"
+      }
+    },
+    {
+      "id": "S930",
+      "text": {
+        "en": "US Office of Strategic Services, Research and Analysis Branch, R&A No. 742, Survey of Hainan, 1 June 1942; second edition 30 June 1943, paragraph 27, printed p. 27.",
+        "zh": "美国战略情报局研究分析处R&A第742号《海南调查》，1942年6月1日初版、1943年6月30日第2版，第27段，印刷第27页。"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/NDL4010605_No._742%2C_30_June_1943%2C_survey_of_Hainan._Report_No._22-c%288%29%2C_USSBS_Index_Section_6.pdf",
+      "note": {
+        "en": "Public-domain US government survey, title page and paragraph actually read. Japanese coastal control and a guerrilla-held central core; resistance continued in April 1942. K14 island envelope is labelled approximate, with interior resistance stated.",
+        "zh": "公有领域美国政府调查，已读扉页及该段。日军控制沿海，游击队控制中部，1942年4月仍在抵抗。K14的岛屿外框标为示意，并说明内陆抵抗持续。"
+      }
+    },
+    {
+      "id": "S1",
+      "text": {
+        "en": "Peter Bellwood, “Southeast Asia before history”, The Cambridge History of Southeast Asia, vol. 1 (1992), language distribution and Austronesian dispersal.",
+        "zh": "Peter Bellwood〈东南亚的史前时期〉，《剑桥东南亚史》第 1 卷（1992）：语言分布与南岛语族扩散。"
+      },
+      "url": "https://uodiyala.edu.iq/uploads/PDF%20ELIBRARY%20UODIYALA/EL45/Cambridge%20History%20of%20Southeast%20Asia%201.%20To%201800.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Read the language-distribution discussion, map 2.5 and dispersal section; used for the Taiwan–Philippines–Borneo–western islands model. Dates on the schematic route are broad teaching anchors, not a voyage record.",
+        "zh": "2026 年 12 月 10 日读。读语言分布、图 2.5 与扩散讨论；用于台湾—菲律宾—婆罗洲—西部群岛的模型。示意路线的年代只是宽泛的教学锚点，不是航海记录。"
+      }
+    },
+    {
+      "id": "S2",
+      "text": {
+        "en": "Maximilian Larena et al., “Multiple migrations to the Philippines during the last 50,000 years”, PNAS (2021), abstract.",
+        "zh": "Maximilian Larena 等〈过去五万年间迁入菲律宾的多次迁徙〉，《美国国家科学院院刊》（2021），摘要。"
+      },
+      "url": "https://pnas.org/doi/full/10.1073/pnas.2026132118",
+      "note": {
+        "en": "Read 10 December 2026. The abstract challenges an exclusive recent out-of-Taiwan model of people, farming and language moving together; it does not refute the linguistic family tree.",
+        "zh": "2026 年 12 月 10 日读。摘要反对把人口、农业、语言都解释成近期一次出台湾扩散的单一模型，并非否定语言谱系。"
+      }
+    },
+    {
+      "id": "S3",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Ban Chiang Archaeological Site.",
+        "zh": "联合国教科文组织世界遗产中心：班清考古遗址。"
+      },
+      "url": "https://whc.unesco.org/en/list/575",
+      "note": {
+        "en": "Read 10 December 2026. Used for farming, animal husbandry, pottery and bronze working, not the disputed earliest bronze chronology.",
+        "zh": "2026 年 12 月 10 日读。用于稻作、家畜、制陶、青铜工艺，不采用有争议的最早冶铜年代。"
+      }
+    },
+    {
+      "id": "S4",
+      "text": {
+        "en": "Vietnam National Museum of History, “Collection of Dong Son bronze drums, c. 2,500–2,000 BP”.",
+        "zh": "越南国家历史博物馆：东山铜鼓藏品。"
+      },
+      "url": "https://baotanglichsu.vn/en/Articles/1556/35784/collection-of-dong-son-bronze-drums-c-2-500-2-000-bp.html",
+      "note": {
+        "en": "Read 10 December 2026. Used for the Dong Son culture and drums. The site marker is the eponymous archaeological site near Thanh Hoa, not a capital or a boundary.",
+        "zh": "2026 年 12 月 10 日读。用于东山文化与铜鼓；标记是清化附近的同名遗址，不是首都或国界。"
+      }
+    },
+    {
+      "id": "S5",
+      "text": {
+        "en": "Nguyen Kim Dung, “The Sa Huynh Culture in Ancient Regional Trade Networks: A Comparative Study of Ornaments”, ANU Press (2017).",
+        "zh": "Nguyen Kim Dung〈古代区域贸易网络中的沙黄文化：装饰品比较研究〉，澳大利亚国立大学出版社（2017）。"
+      },
+      "url": "https://press-files.anu.edu.au/downloads/press/n2320/html/ch18.xhtml",
+      "note": {
+        "en": "Read 10 December 2026. Read introduction, site distribution and exchange evidence; jars, ornaments and regional contacts do not establish a state boundary.",
+        "zh": "2026 年 12 月 10 日读。读引言、遗址分布与交换证据；瓮棺、饰品和跨区域联系不能证明国家边界。"
+      }
+    },
+    {
+      "id": "S6",
+      "text": {
+        "en": "Royal Air Force Air Historical Branch, Campaigns in the Far East, vol. IV: South East Asia, November 1943–August 1945, opening account.",
+        "zh": "英国皇家空军历史部门《远东战役》第 4 卷：东南亚，1943 年 11 月至 1945 年 8 月，开篇。"
+      },
+      "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/campaigns-in-the-far-east-vol-iv-south-east-asia-nov-1943-aug-1945/",
+      "note": {
+        "en": "Read 10 December 2026. The command assumed operational responsibility in November 1943. This documents wartime use, not the first-ever use of the regional name.",
+        "zh": "2026 年 12 月 10 日读。司令部于 1943 年 11 月接掌作战指挥；证明战时使用这一名称，不声称它首次创造了该地理名。"
+      }
+    },
+    {
+      "id": "S7",
+      "text": {
+        "en": "ASEAN, Instrument of Accession of Timor-Leste to the ASEAN Charter (2025).",
+        "zh": "东盟：东帝汶加入《东盟宪章》的文书（2025）。"
+      },
+      "url": "https://agreement.asean.org/media/download/20251031093959.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Used for the region’s eleven sovereign states at the topic cutoff, including Timor-Leste.",
+        "zh": "2026 年 12 月 10 日读。用于本主题截止时东南亚的 11 个主权国家，包括东帝汶。"
+      }
+    },
+    {
+      "id": "S8",
+      "text": {
+        "en": "Harold Brookfield, “Scott and Others on History in the Southeast Asian Uplands: A Review Essay” (2011), abstract.",
+        "zh": "Harold Brookfield〈斯科特及其他学者论东南亚山地史：评论文章〉（2011），摘要。"
+      },
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/14442213.2011.624066",
+      "note": {
+        "en": "Read 10 December 2026. Only the abstract was read: the review calls for upland societies to be studied in their own right as well as through relations with lowland states. No detailed quotation from Scott is claimed.",
+        "zh": "2026 年 12 月 10 日读。仅读摘要：评论主张研究山地社会自身的变化，不只从它们与平原国家的关系来理解；不冒称读过斯科特全文。"
+      }
+    },
+    {
+      "id": "S9",
+      "text": {
+        "en": "Georges Cœdès, The Indianized States of Southeast Asia, English edition (1968), early kingdoms and eleventh–thirteenth-century mainland chapters.",
+        "zh": "赛代斯《东南亚印度化国家史》，1968 年英文本，早期王国及 11—13 世纪大陆各节。"
+      },
+      "url": "https://cdn.angkordatabase.asia/libs/docs/The-Indianized-States-of-Southeast-Asia-by-George-Coedes-z-lib.org.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Downloaded and read relevant passages: Kang Tai and Zhu Ying about 245–250; Linyi about 192; Kutai/Taruma inscriptions; Chenla; 767 raid; Nanzhao 832; Jayavarman II and retrospective inscription; 1044 Pagan and Cham campaign; Khmer–Cham wars and occupation 1203–1220. This older synthesis is attributed where identification or chronology is debated. No ancient army or death totals are treated as counts.",
+        "zh": "2026 年 12 月 10 日读。下载并读相关段落：康泰、朱应约 245—250 年；林邑约 192 年；古戴与多罗磨碑铭；真腊；767 年袭击；南诏 832 年；阇耶跋摩二世及后出碑文；1044 年蒲甘与占婆战事；高棉与占婆战争及 1203—1220 年占领。辨识和年代有争议处注明这是较早的综合研究；不把古书兵数或死者数当成统计。"
+      }
+    },
+    {
+      "id": "S10",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Pyu Ancient Cities.",
+        "zh": "联合国教科文组织世界遗产中心：骠国古城。"
+      },
+      "url": "https://whc.unesco.org/en/list/1444/",
+      "note": {
+        "en": "Read 10 December 2026. Halin, Beikthano and Sri Ksetra: three walled, moated cities in irrigated landscapes, flourishing between 200 BCE and 900 CE; inscription in 2014. This does not prove they formed a single centralized state.",
+        "zh": "2026 年 12 月 10 日读。汉林、毗湿奴城、室利差呾罗：有壕沟、城墙与灌溉景观的 3 座城市，约前 200 年至公元 900 年兴盛；2014 年列入世界遗产。不能由此断定它们属于单一中央集权国家。"
+      }
+    },
+    {
+      "id": "S11",
+      "text": {
+        "en": "ICOMOS, My Son Sanctuary evaluation (1999), and World Heritage Committee decision.",
+        "zh": "国际古迹遗址理事会：美山圣地评估（1999）。"
+      },
+      "url": "https://whc.unesco.org/document/204/",
+      "note": {
+        "en": "Read 10 December 2026. Read the My Son evaluation: religious centre in central Vietnam, early foundation narrative and adaptation of external traditions. Linyi–Champa continuity is qualified in the chapter.",
+        "zh": "2026 年 12 月 10 日读。读美山评估：越南中部的宗教中心、早期建国叙事与对外来传统的改造；正文不把林邑与占婆的连续性当作定论。"
+      }
+    },
+    {
+      "id": "S12",
+      "text": {
+        "en": "I. W. Mabbett, “The ‘Indianization’ of Southeast Asia: Reflections on the Historical Sources”, JSEAS 8/2 (1977), publisher abstract.",
+        "zh": "I. W. Mabbett〈东南亚的“印度化”：对历史史料的思考〉，《东南亚研究杂志》8/2（1977），出版方摘要。"
+      },
+      "url": "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/indianization-of-southeast-asia-reflections-on-the-historical-sources/E70DF10D33A2F7C60CDD38D6313CFC1D",
+      "note": {
+        "en": "Read 10 December 2026. Read the public abstract only, on inscriptions, religious remains and mostly Chinese foreign accounts; no claim to have read the full paywalled article.",
+        "zh": "2026 年 12 月 10 日读。仅读公开摘要，涉及碑铭、宗教遗存与以中文为主的外来记载；不冒称读过付费全文。"
+      }
+    },
+    {
+      "id": "S13",
+      "text": {
+        "en": "Noriyoshi Hiratsuka, annotated translation of Dai Viet su ky toan thu, part 6, sections on the Trung reign and Eastern Han rule, Hiroshima Shudo University repository.",
+        "zh": "平塚顺良《大越史记全书译注》（6），征女王纪、属东汉纪等，广岛修道大学学术库。"
+      },
+      "url": "https://shudo-u.repo.nii.ac.jp/record/2000105/files/KK27206.pdf",
+      "note": {
+        "en": "Read 10 December 2026: the annotation reproduces the Hou Hanshu campaign passage under Jianwu 19 (43 CE), naming Ma Yuan and Trung Trac. A scholarly annotated transcription supports the year and suppression; ancient troop and casualty totals are not repeated.",
+        "zh": "2026 年 12 月 10 日读：译注在建武十九年（公元 43 年）下转录《后汉书》战事段，记马援与征侧。以学术校注支持年代与镇压事实，不采用古书兵数或死伤总数。"
+      }
+    },
+    {
+      "id": "S14",
+      "text": {
+        "en": "Edward J. Rielly, “Trung Sisters”, EBSCO Research Starters (2022).",
+        "zh": "Edward J. Rielly〈征氏姐妹〉，EBSCO Research Starters（2022）。"
+      },
+      "url": "https://www.ebsco.com/research-starters/womens-studies-and-feminism/trung-sisters/",
+      "note": {
+        "en": "Read 10 December 2026: public overview gives rebellion in 40 CE and deaths in 43; checked against the scholarly annotated primary text [S13]. No death toll is used.",
+        "zh": "2026 年 12 月 10 日读：公开概述记 40 年起兵、43 年去世；以 S13 的学术校注原文互核。不写死亡人数。"
+      }
+    },
+    {
+      "id": "S15",
+      "text": {
+        "en": "Yijing, A Record of the Buddhist Religion as Practised in India and the Malay Archipelago, J. Takakusu translation (1896), introduction, life and travels.",
+        "zh": "义净《南海寄归内法传》，高楠顺次郎 1896 年英译本，引言中的义净生平与旅行。"
+      },
+      "url": "https://archive.org/stream/recordofbuddhist00ichi/recordofbuddhist00ichi_djvu.txt",
+      "note": {
+        "en": "Read 10 December 2026. Read voyage passage: Guangzhou departure in lunar month eleven of 671, Persian ship, arrival at Bhoga, six months learning Sanskrit grammar, then Malayu and Kedah. Route includes only Guangzhou–Palembang, conventional identification of Bhoga; sea bends are schematic, not recorded intermediate calls.",
+        "zh": "2026 年 12 月 10 日读。读航海段：671 年农历十一月从广州搭波斯船出发，到佛逝学习梵文语法 6 个月，再到末罗游与羯荼。路线只画广州—巨港，以巨港作为佛逝的通常辨识；海上折点为示意，不声称中途逐港停靠。"
+      }
+    },
+    {
+      "id": "S16",
+      "text": {
+        "en": "Anton O. Zakharov, “Constructing the Polity of Sriwijaya in the 7th–8th Centuries: The View According to the Inscriptions”, Indonesian Studies Working Papers 9 (2009).",
+        "zh": "Anton O. Zakharov〈从碑铭看 7—8 世纪室利佛逝政权的建构〉，Indonesian Studies Working Papers 9（2009）。"
+      },
+      "url": "https://www.academia.edu/13135972/_Constructing_the_Polity_of_Sriwijaya_in_the_7th_8th_Centuries_The_View_According_to_the_Inscriptions_Indonesian_Studies_Working_Papers_No_9_July_2009_14_pp",
+      "note": {
+        "en": "Read 10 December 2026. Read accessible text: Kedukan Bukit 682, Talang Tuwo 684, Kota Kapur 686, oath and curses. Dates vary in other conversions, including 683 for Kedukan Bukit; no exact day is asserted.",
+        "zh": "2026 年 12 月 10 日读。读可访问正文：格杜干武吉 682 年、多郎杜沃 684 年、哥打加布 686 年，以及誓言与诅咒。另有历法换算把格杜干武吉定为 683 年；不写精确日。"
+      }
+    },
+    {
+      "id": "S17",
+      "text": {
+        "en": "John N. Miksic, “Śrīvijaya”, The Oxford World History of Empire, vol. 2 (2021), abstract.",
+        "zh": "John N. Miksic〈室利佛逝〉，《牛津世界帝国史》第 2 卷（2021），摘要。"
+      },
+      "url": "https://academic.oup.com/book/39071/chapter-abstract/338392642",
+      "note": {
+        "en": "Read 10 December 2026. Public abstract read via search extraction: recognition in 1918, south Sumatran capital and maritime network; control over trade rather than continuous land. Full chapter not read.",
+        "zh": "2026 年 12 月 10 日读。通过搜索提取读到公开摘要：1918 年辨认出王国、苏门答腊南部中心与海上网络；掌握商路不等于连续领土。未读完整章节。"
+      }
+    },
+    {
+      "id": "S18",
+      "text": {
+        "en": "Vi An Lu, “The Annan Protectorate in northern Vietnam during the Tang period (679–907)”, Journal of the Royal Asiatic Society 35 (2025).",
+        "zh": "Vi An Lu〈唐代越南北部的安南都护府（679—907）〉，《皇家亚洲学会杂志》35（2025）。"
+      },
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0330A3F32086B5B1AEFC262A54FBF023/S1356186325000136a.pdf/div-class-title-the-annan-protectorate-in-northern-vietnam-during-the-tang-period-679-907-div.pdf",
+      "note": {
+        "en": "Read 10 December 2026: downloaded full article, including 679 establishment and the section on Nanzhao’s capture of the centre in 863 and Tang return in 866. Annan is a Tang administrative name, not all modern Vietnam.",
+        "zh": "2026 年 12 月 10 日读：下载全文，读 679 年设府、863 年南诏攻取治所及 866 年唐军返回的段落。安南是唐朝行政名称，不指今天越南全境。"
+      }
+    },
+    {
+      "id": "S19",
+      "text": {
+        "en": "UNESCO, Borobudur: Mountain of a Thousand Buddhas, documentary catalogue entry (1996).",
+        "zh": "联合国教科文组织《婆罗浮屠》纪录片目录说明（1996）。"
+      },
+      "url": "https://www.unesco.org/archives/multimedia/document-88",
+      "note": {
+        "en": "Read 10 December 2026. Used only for construction about 800 under Sailendra rulers.",
+        "zh": "2026 年 12 月 10 日读。仅用于约 800 年在夏连特拉统治下建成的年代。"
+      }
+    },
+    {
+      "id": "S20",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Prambanan Temple Compounds.",
+        "zh": "联合国教科文组织世界遗产中心：普兰巴南寺庙群。"
+      },
+      "url": "https://whc.unesco.org/en/list/642",
+      "note": {
+        "en": "Read 10 December 2026: description and statement of value support Hindu and Buddhist complexes in the same region. Page’s century labels differ; the 856 inscription date is checked against [S28].",
+        "zh": "2026 年 12 月 10 日读：说明与价值声明支持同一区域存在印度教、佛教建筑群。网页世纪标注不一，856 年碑铭年代以 S28 核对。"
+      }
+    },
+    {
+      "id": "S21",
+      "text": {
+        "en": "Pierre Asselin, “From Dai Viet to the August Revolution”, Vietnam’s American War (2018), public chapter text.",
+        "zh": "Pierre Asselin〈从大越到八月革命〉，《越南的美国战争》（2018），公开章节正文。"
+      },
+      "url": "https://www.cambridge.org/core/books/vietnams-american-war/from-dai-viet-to-the-august-revolution/7AF21F5B668178AE16BDF3CED570FB3E",
+      "note": {
+        "en": "Read 10 December 2026. Read opening sections: 938 victory and 939 kingship, Ly 1009, Dai Viet 1054, southward conquest. No claim of a timeless nation is adopted.",
+        "zh": "2026 年 12 月 10 日读。读开头数节：938 年白藤江取胜与 939 年称王、1009 年李朝、1054 年大越、向南征服。不采用把古代视为固定民族国家的说法。"
+      }
+    },
+    {
+      "id": "S22",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Angkor.",
+        "zh": "联合国教科文组织世界遗产中心：吴哥。"
+      },
+      "url": "https://whc.unesco.org/en/list/668",
+      "note": {
+        "en": "Read 10 December 2026. Reservoirs, dykes, canals and communication routes; used to explain the material basis of royal power, not to redraw the site as a territorial frontier.",
+        "zh": "2026 年 12 月 10 日读。水库、堤坝、水渠与道路；用于解释王权的物质基础，不用遗址范围充当国家边界。"
+      }
+    },
+    {
+      "id": "S23",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Bagan.",
+        "zh": "联合国教科文组织世界遗产中心：蒲甘。"
+      },
+      "url": "https://whc.unesco.org/en/list/1588/",
+      "note": {
+        "en": "Read 10 December 2026. 3,595 recorded monuments, not all stupas: rounded to about 3,600 monuments. Used for merit-making and royal donation, eleventh–thirteenth centuries.",
+        "zh": "2026 年 12 月 10 日读。登记古迹 3,595 处，并非全为佛塔；正文取整为约 3,600 处。用于 11—13 世纪功德、王室捐献。"
+      }
+    },
+    {
+      "id": "S24",
+      "text": {
+        "en": "Eileen Lustig and Terry Lustig, “New insights into ‘les interminables listes nominatives d’esclaves’ from numerical analyses of the personnel in Angkorian inscriptions”, Aséanie 31 (2013).",
+        "zh": "Eileen Lustig、Terry Lustig〈从吴哥碑铭人员数据分析重新理解奴役人口名录〉，《Aséanie》31（2013）。"
+      },
+      "url": "https://www.persee.fr/doc/asean_0859-9009_2013_num_31_1_2272",
+      "note": {
+        "en": "Read 10 December 2026. Read accessible opening page: inheritance, punishment, capture and possibly debt; villages transferred to support temple labour. Distinguishes unfreedom from a single uniform worker status.",
+        "zh": "2026 年 12 月 10 日读。读可访问首页：依附关系来自世袭、惩罚、俘虏，也可能来自债务；村落可为提供寺院劳役而转让。不能把所有劳动者的身份视为相同。"
+      }
+    },
+    {
+      "id": "S25",
+      "text": {
+        "en": "J. G. de Casparis and I. W. Mabbett, “Religion and Popular Beliefs of Southeast Asia before c. 1500”, The Cambridge History of Southeast Asia, vol. 1, discussion of temple endowments and labour.",
+        "zh": "J. G. de Casparis、I. W. Mabbett〈约 1500 年以前东南亚的宗教与民间信仰〉，《剑桥东南亚史》第 1 卷，寺院捐献与劳役段。"
+      },
+      "url": "https://uodiyala.edu.iq/uploads/PDF%20ELIBRARY%20UODIYALA/EL45/Cambridge%20History%20of%20Southeast%20Asia%201.%20To%201800.pdf",
+      "note": {
+        "en": "Read 10 December 2026. Read printed pages 302–303: merit, tax-exempt endowments, ritual service and actual servitude. These different statuses are set alongside Lustig’s emphasis on constrained labour.",
+        "zh": "2026 年 12 月 10 日读。读印刷页 302—303：功德、免税捐献、仪式性奉献与实际奴役。与 Lustig 对受约束劳动的强调并列。"
+      }
+    },
+    {
+      "id": "S26",
+      "text": {
+        "en": "Tansen Sen, “The Military Campaigns of Rajendra Chola and the Chola–Srivijaya–China Triangle”, Nagapattinam to Suvarnadwipa, publisher summary.",
+        "zh": "Tansen Sen〈拉金德拉注辇的军事远征与注辇—室利佛逝—中国三角关系〉，《从纳加帕蒂南到金洲》，出版方摘要。"
+      },
+      "url": "https://www.cambridge.org/core/books/abs/nagapattinam-to-suvarnadwipa/military-campaigns-of-rajendra-chola-and-the-cholasrivijayachina-triangle/36E17A821F83D1081AF8A7C8FBB6B234",
+      "note": {
+        "en": "Read 10 December 2026. Read summary only: Rajendra’s 1025 raids on ports; trade interference is the author’s explanation, not a proven sole motive. No day-by-day itinerary survives in the passage read.",
+        "zh": "2026 年 12 月 10 日读。仅读摘要：拉金德拉在 1025 年袭击港口；贸易受阻是作者解释，并非已证实的唯一动机。读到的材料没有逐日路线。"
+      }
+    },
+    {
+      "id": "S27",
+      "text": {
+        "en": "David Chandler, A History of Cambodia, fourth edition (2008), account of Angkorian society.",
+        "zh": "David Chandler《柬埔寨史》第 4 版（2008），吴哥社会段。"
+      },
+      "url": "https://djvu.online/file/4gJTgZq1Tw6cs",
+      "note": {
+        "en": "Read 10 December 2026. Read accessible passage on household slaves and Zhou Daguan’s account; used to distinguish palace/household servitude from temple roles. No household totals reproduced.",
+        "zh": "2026 年 12 月 10 日读。读可访问的家庭奴役与周达观记载段，用于区分王宫、家庭中的奴役与寺院职役；不转引户均数量。"
+      }
+    },
+    {
+      "id": "S28",
+      "text": {
+        "en": "Andri Restiyadi, “The Reliefs of Ramayana and Krsna Story at Lara Jonggrang Temple and Reign Shift of the Ancient Mataram in 9th Century AD”, Berkala Arkeologi 40/1 (2020).",
+        "zh": "Andri Restiyadi〈普兰巴南罗摩衍那与黑天故事浮雕及 9 世纪古马打兰王权更替〉，《Berkala Arkeologi》40/1（2020）。"
+      },
+      "url": "https://ejournal.brin.go.id/berkalaarkeologi/article/download/4213/3028/12511",
+      "note": {
+        "en": "Read 10 December 2026: the article’s transcription, translation and discussion associate the Sivagrha inscription of 856 with the temple’s inauguration. No claim that every structure was complete is made.",
+        "zh": "2026 年 12 月 10 日读：文章录文、翻译与讨论把 856 年湿婆宫碑与寺院落成仪式联系起来；不据此声称每座建筑均已完工。"
+      }
+    },
+    {
+      "id": "S29",
+      "text": {
+        "en": "Rosita Dellios, “Mandala: from sacred origins to sovereign affairs in traditional Southeast Asia” (2003), Bond University research catalogue abstract.",
+        "zh": "Rosita Dellios〈曼陀罗：从神圣起源到传统东南亚的王权事务〉（2003），邦德大学研究目录摘要。"
+      },
+      "url": "https://research.bond.edu.au/en/publications/mandala-from-sacred-origins-to-sovereign-affairs-in-traditional-s/",
+      "note": {
+        "en": "Read 10 December 2026: abstract identifies Wolters and the model’s origins. Only public abstract read; no assertion of a uniform system across the region.",
+        "zh": "2026 年 12 月 10 日读：摘要提及 Wolters 与模型来源；仅读公开摘要，不宣称全区都采用同一制度。"
+      }
+    },
+    {
+      "id": "S200",
+      "text": {
+        "en": "Bush and Hallock, Incorporating Southeast Asia into the World History Curriculum, historical overview (University of Washington Southeast Asia Center), pp. 25–30 and maps 10–11.",
+        "zh": "Bush、Hallock《将东南亚纳入世界历史课程》，历史概述（华盛顿大学东南亚中心），第 25—30 页与图 10—11。"
+      },
+      "url": "https://jsis.washington.edu/csead/wp-content/uploads/sites/7/2020/06/Bush_Hallock-SEA-Historical-Overview.pdf",
+      "note": {
+        "en": "Read the text and maps. Summarises Vu Hong Lien’s SOAS dissertation: 1258, Champa 1282–83, Dai Viet 1285 and 1287–88; supply attacks, withdrawals and the Bach Dang ambush. No army or death totals adopted. Maps supply Lang Son–Chi Lang–Van Kiep–Thang Long and the coastal approach through Van Don.",
+        "zh": "已读正文与地图。概述武红莲的伦敦大学亚非学院论文：1258 年、1282—1283 年占婆、1285 与 1287—1288 年大越；补给受袭、撤军与白藤江伏击。不采用兵力或死亡总数。地图用于谅山—支棱—万劫—升龙与经过云屯的海路。"
+      }
+    },
+    {
+      "id": "S201",
+      "text": {
+        "en": "Wikipedia, First Mongol invasion of Burma (read 10 December 2026).",
+        "zh": "维基百科《第一次蒙古入侵缅甸》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Burma",
+      "note": {
+        "en": "Wikipedia only. Used for Dali 1253, Bhamo–Tagaung advance and the dispute about reaching Pagan in 1287. Lieberman and Aung-Thwin are cited by the page but were not directly read. The route stops at Tagaung and represents the 1283–87 campaigns together.",
+        "zh": "仅维基百科。用于 1253 年大理、八莫—太公城进军，以及 1287 年是否抵达蒲甘的争论。网页引用的 Lieberman、Aung-Thwin 原著未直接读到。路线止于太公城，合示 1283—1287 年的战役。"
+      }
+    },
+    {
+      "id": "S202",
+      "text": {
+        "en": "Michael Flecker, Early Chinese Voyaging in the South China Sea: Implications on Territorial Claims, Journal of Maritime Studies and National Integration 1:1 (2017), p. 11.",
+        "zh": "Michael Flecker《早期中国在南海的航行》，《海洋研究与国家整合学刊》1:1（2017），第 11 页。"
+      },
+      "url": "https://ejournal2.undip.ac.id/index.php/jmsni/article/download/1367/1024",
+      "note": {
+        "en": "Page image read. Quotes the Yuan commander Shi Bi’s account via Stuart Robson: Quanzhou, Paracels, coast of Giao-chi and Champa, uncertain Western Tung Islands, Karimata and Bilitung. Unidentified islands are omitted from the route; intervening sea points are schematic.",
+        "zh": "已读页面图像。经 Stuart Robson 转引元将史弼记载：泉州、七洲洋、交趾与占婆海岸、地望不明的西董岛、卡里马塔、勿里洞。不画未辨明的岛；其间海上点为示意。"
+      }
+    },
+    {
+      "id": "S203",
+      "text": {
+        "en": "Wayan Jarrah Sastrawan, Was Majapahit really an empire? New Mandala (2019).",
+        "zh": "Wayan Jarrah Sastrawan《满者伯夷真是帝国吗？》，New Mandala（2019）。"
+      },
+      "url": "https://www.newmandala.org/was-majapahit-really-an-empire/",
+      "note": {
+        "en": "Historian’s readings of inscriptions and chronicles, Palapa oath, Bubat 1357, Desavarnana 1365, direct administration versus overlordship, and late-fourteenth-century action against Palembang. The attack’s exact 1377 date is not established by this article.",
+        "zh": "史家依据碑铭、编年史讨论帕拉帕誓言、1357 年布巴特、1365 年宫廷诗、直接统治与宗主权，以及 14 世纪后期攻巨港。此文不能确证进攻发生于 1377 年。"
+      }
+    },
+    {
+      "id": "S204",
+      "text": {
+        "en": "Derek Heng, Sang Nila Utama: Separating Myth from Reality, BiblioAsia (NLB, 7 July 2020).",
+        "zh": "Derek Heng《山尼拉乌他玛：区分神话与现实》，BiblioAsia（国家图书馆，2020 年 7 月 7 日）。"
+      },
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-16-issue-2-jul-sep-2020-sang-nila/",
+      "note": {
+        "en": "Scholar’s comparison of Wang Dayuan (c.1349), Malay Annals and Portuguese accounts. Malay Annals: flight after Javanese conquest; Pires: Parameswara’s usurpation, Siamese reprisal and flight via Muar. These are attributed traditions, not a reconciled itinerary.",
+        "zh": "学者比较约 1349 年汪大渊、《马来纪年》与葡萄牙记录。《马来纪年》为爪哇攻城后出逃；皮雷斯为拜里迷苏剌夺位、避暹罗报复、经麻坡出逃。分别归属原记载，不强行合并。"
+      }
+    },
+    {
+      "id": "S205",
+      "text": {
+        "en": "Wikipedia, Lanna Kingdom (read 10 December 2026).",
+        "zh": "维基百科《兰纳王国》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Lan_Na",
+      "note": {
+        "en": "Wikipedia only for Chiang Mai as Mangrai’s capital in 1296; a city-foundation marker, not a claim that Lan Na began only then.",
+        "zh": "仅维基百科，用于孟莱在 1296 年建清迈为都；事件是建都，并非断言兰纳这一年才出现。"
+      }
+    },
+    {
+      "id": "S206",
+      "text": {
+        "en": "Wikipedia, Lan Xang (read 10 December 2026).",
+        "zh": "维基百科《澜沧》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Lan_Xang",
+      "note": {
+        "en": "Wikipedia only for Fa Ngum and the conventional foundation in 1353, centred at Muang Sua, later Luang Prabang.",
+        "zh": "仅维基百科，用于法昂与 1353 年传统建国年；中心在勐苏瓦，后称琅勃拉邦。"
+      }
+    },
+    {
+      "id": "S207",
+      "text": {
+        "en": "Kate Woodley, Towards a Re-interpretation of Early Islamisation Processes in Southeast Asia, ANU Undergraduate Research Journal 2 (2010).",
+        "zh": "Kate Woodley《重新解释东南亚早期伊斯兰化过程》，《澳大利亚国立大学本科研究学刊》2（2010）。"
+      },
+      "url": "https://press-files.anu.edu.au/downloads/press/n1676/html/13-woodley.xhtml?page=16&referer=",
+      "note": {
+        "en": "Discussion of Malik al-Salih’s 1297 gravestone and the limits of traveller testimony. A secondary scholarly survey; the stone itself was not inspected.",
+        "zh": "讨论马立克·萨利赫 1297 年墓碑及游记的局限。属于学术综述，未亲验墓碑。"
+      }
+    },
+    {
+      "id": "S208",
+      "text": {
+        "en": "Geoff Wade, Ming China and Southeast Asia in the 15th Century: A Reappraisal, ARI Working Paper 28 (NUS, July 2004), especially pp. 7–10, 23, 35.",
+        "zh": "Geoff Wade《15 世纪明朝与东南亚：重新评价》，新加坡国立大学亚洲研究所工作论文 28（2004 年 7 月），尤其第 7—10、23、35 页。"
+      },
+      "url": "https://ari.nus.edu.sg/wp-content/uploads/2018/10/wps04_028.pdf",
+      "note": {
+        "en": "Read the paper’s discussion of annexation, levies, book destruction and artisans. Printed p.35, note 222, cites Ming Taizong shilu 71.6a for 7,700 artisans transferred in 1407. This is a recorded shipment, not the total displaced. Original Ming entry and complete Vietnamese chronicles not read independently.",
+        "zh": "已读吞并、征役、毁书与工匠讨论。印刷第 35 页注 222 据《明太宗实录》71.6a 记 1407 年迁走工匠 7,700 人，仅该次记录，不是全部被迁者。未独立读明实录原条与完整越南编年史。"
+      }
+    },
+    {
+      "id": "S209",
+      "text": {
+        "en": "Martin Polkinghorne, Reconfiguring kingdoms: The end of Angkor and the emergence of Early Modern period Cambodia, in Angkor: Exploring Cambodia’s Sacred City (Asian Civilisations Museum, 2018), pp. 252–271.",
+        "zh": "Martin Polkinghorne《王国重组：吴哥的终结与近世柬埔寨的形成》，《吴哥：探索柬埔寨圣城》（亚洲文明博物馆，2018），第 252—271 页。"
+      },
+      "url": "https://angkordatabase.asia/libs/docs/publications/reconfiguring-kingdoms-the-end-of-angkor-and-the-emergence-of-early-modern-period-cambodia/Polkinghorne_M._2018_._Reconfiguring_Kin.pdf",
+      "note": {
+        "en": "Read the discussion of the chronicle date 1431, long-term change and continuing occupation. Treats a sudden total abandonment as misleading. No death total asserted.",
+        "zh": "已读 1431 年编年史日期、长期变化与持续居住的讨论。不把变迁写成突然全部废弃；不编死亡数。"
+      }
+    },
+    {
+      "id": "S210",
+      "text": {
+        "en": "Wikipedia, Champa–Dai Viet War (1471) (read 10 December 2026).",
+        "zh": "维基百科《占婆—大越战争（1471）》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Champa%E2%80%93%C4%90%E1%BA%A1i_Vi%E1%BB%87t_War_(1471)",
+      "note": {
+        "en": "Wikipedia only: historical-account figures of over 60,000 killed and over 30,000 captured, attributed there to modern histories drawing on Vietnamese records; originals not read. Both languages explicitly label these transmitted figures, not verified victim counts. Alleged additional executions are not added because of possible overlap. Panduranga persisted until 1832.",
+        "zh": "仅维基百科：记被杀超过 6 万、被俘超过 3 万；网页转引依据越南史料的现代史著，原著未读到。中英文明确说是传述数字，不是逐名核实。另称处决数字可能重叠，不累加。宾童龙延续至 1832 年。"
+      }
+    },
+    {
+      "id": "S211",
+      "text": {
+        "en": "A. C. S. Peacock, Notes on some Persian documents from early modern Southeast Asia, Sejarah 27:1 (2018), pp. 81–97.",
+        "zh": "A. C. S. Peacock《近世东南亚波斯文文书札记》，《Sejarah》27:1（2018），第 81—97 页。"
+      },
+      "url": "https://ejournal.um.edu.my/index.php/SEJARAH/article/download/11691/8321/25815",
+      "note": {
+        "en": "Read discussion of Melaka’s multilingual merchants and Pires’s eighty-four languages. This is a reported observation, not a language census; Pires’s original manuscript not read.",
+        "zh": "已读马六甲多语商人及皮雷斯“84 种语言”的讨论。这是记述，不是语言普查；未读皮雷斯手稿原文。"
+      }
+    },
+    {
+      "id": "S212",
+      "text": {
+        "en": "Peter Sluglett, Insight 55: The Spread of Islam in Southeast Asia c.1275–c.1625 (NUS Middle East Institute, 1 March 2012).",
+        "zh": "Peter Sluglett《东南亚伊斯兰的传播，约 1275—1625》，洞见 55（新加坡国立大学中东研究所，2012 年 3 月 1 日）。"
+      },
+      "url": "https://mei.nus.edu.sg/publication/insight-55-the-spread-of-islam-in-southeast-asia-c-1275-c-1625/",
+      "note": {
+        "en": "Read survey of trade, Sufis, conversion, Brunei/Sulu, Maluku and Java. Demak’s chronology is explicitly obscure; no exact foundation in 1475 asserted.",
+        "zh": "已读贸易、苏非派、改宗、文莱／苏禄、马鲁古与爪哇的综述。淡目的年代明确有疑问，不把 1475 年建国写为定论。"
+      }
+    },
+    {
+      "id": "S213",
+      "text": {
+        "en": "Wikipedia, Capture of Malacca (1511) (read 10 December 2026); same narrative basis as Europe source S213.",
+        "zh": "维基百科《攻占马六甲（1511）》（2026 年 12 月 10 日读）；与欧洲主题 S213 同口径。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)",
+      "note": {
+        "en": "Wikipedia only. Read the crossing, sack and aftermath sections: approach from Cochin, three days of plunder, selected houses spared, Sultan Mahmud’s continuing resistance. Differing August dates exist; this chapter uses year precision. Letters quoted by the page not read directly.",
+        "zh": "仅维基百科。已读渡海、洗劫与后续：从科钦来、劫掠三天、部分住户免遭抢掠、苏丹继续抵抗。8 月具体日期有异，本章只用年份。网页引述的书信未直接读到。"
+      }
+    },
+    {
+      "id": "S214",
+      "text": {
+        "en": "Antonio Pigafetta and other contemporaries, The First Voyage Round the World by Magellan, tr. Lord Stanley (Hakluyt Society, 1874), Project Gutenberg 74723.",
+        "zh": "安东尼奥·皮加费塔等同时代人《麦哲伦的第一次环球航行》，斯坦利勋爵译（哈克卢特学会，1874），古登堡计划 74723。"
+      },
+      "url": "https://www.gutenberg.org/cache/epub/74723/pg74723-images.html",
+      "note": {
+        "en": "Read the Philippine and Maluku narrative: Homonhon, Mazaua, Cebu, Mactan 27 April 1521, Bohol, Palawan, Brunei, return to Palawan, Tidore 8 November. Mazaua’s modern identification and connecting sea lanes are approximate. The full circumnavigation is in Europe; only the regional legs are drawn here.",
+        "zh": "已读菲律宾与马鲁古段：霍蒙洪、马扎瓦、宿务、1521 年 4 月 27 日麦克坦、薄荷、巴拉望、文莱、返回巴拉望、11 月 8 日蒂多雷。马扎瓦的现代位置与点间海路只作近似。完整环球航线见欧洲，本章只画本区航段。"
+      }
+    },
+    {
+      "id": "S215",
+      "text": {
+        "en": "New Netherland Institute, Spices and Spying: How the Dutch Found Their Way to the East Indies.",
+        "zh": "新尼德兰研究所《香料与谍报：荷兰人怎样找到东印度航路》。"
+      },
+      "url": "https://newnetherlandinstitute.org/content/spices-and-spying-how-the-dutch-found-their-way-to-the-east-indies/",
+      "note": {
+        "en": "Read the account of the 1595–97 expedition and Van Linschoten’s direction to use Sunda Strait rather than Portuguese-controlled Melaka. Open-sea approach and bay waypoints are editorial interpolation.",
+        "zh": "已读 1595—1597 年船队及林斯霍滕指引走巽他海峡、避葡属马六甲的记载。外海进路与海湾间点为编者近似连接。"
+      }
+    },
+    {
+      "id": "S216",
+      "text": {
+        "en": "Ethan Hawkley, Violence and Imagination: Conquering the Chinese and Creating the Philippines, 1574–1603, World History Connected 14:3 (2017).",
+        "zh": "Ethan Hawkley《暴力与想象：征服华人与塑造菲律宾，1574—1603》，《World History Connected》14:3（2017）。"
+      },
+      "url": "https://journals.gmu.edu/whc/article/download/4019/2228?inline=1",
+      "note": {
+        "en": "Read article: Eng Kang’s execution and denial, the commonly reported 20,000 killed in 1603, colonial allies and trade; Cebu 1565, Manila 1571, silk-for-silver exchange. The death figure is a historical estimate, not a verified list.",
+        "zh": "已读全文：Eng Kang 被处死及其否认、1603 年常用死亡估计 2 万、殖民盟军及贸易；1565 年宿务、1571 年马尼拉与丝银贸易。死亡数为历史估计，非核实名册。"
+      }
+    },
+    {
+      "id": "S217",
+      "text": {
+        "en": "Harriet Zurndorfer, Oceans of history, seas of change, International Journal of Asian Studies 13:1 (2016), pp. 61–94, especially pp. 78–79.",
+        "zh": "Harriet Zurndorfer《历史的海洋，变化的海域》，《亚洲研究国际学刊》13:1（2016），第 61—94 页，尤其第 78—79 页。"
+      },
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/60BF038D98F14B102E04E9F28F0BF6E8/S1479591415000194a.pdf/oceans_of_history_seas_of_change_recent_revisionist_writing_in_western_languages_about_china_and_east_asian_maritime_history_during_the_period_15001630.pdf",
+      "note": {
+        "en": "Read discussion of 1603 and 1639 Chinese revolts and Spanish violence, and Ming non-intervention. No precise 1639 toll adopted.",
+        "zh": "已读 1603、1639 年华人起事、西班牙暴力与明朝未干预的讨论。不采用 1639 年精确死亡数。"
+      }
+    },
+    {
+      "id": "S218",
+      "text": {
+        "en": "H. M. A. Leow, The Violent History Behind Nutmeg, JSTOR Daily (14 May 2026), drawing on Phillip Winn (2010).",
+        "zh": "H. M. A. Leow《肉豆蔻背后的暴力史》，JSTOR Daily（2026 年 5 月 14 日），参考 Phillip Winn（2010）。"
+      },
+      "url": "https://daily.jstor.org/the-violent-history-behind-nutmeg/",
+      "note": {
+        "en": "Read article. Same figures as Europe S218: 13,000–15,000 population before conquest, about 1,000 Bandanese surviving in slavery. Both range endpoints are from this article. Winn’s original was not read; the text avoids turning the population difference into a death toll or claiming refugees did not survive elsewhere.",
+        "zh": "已读文章。与欧洲 S218 一致：征服前 1.3 万至 1.5 万，约 1,000 名班达人幸存并被奴役。区间两端同出本文。未读 Winn 原著；不把人口差额当死亡数，也不否认另有外逃幸存者。"
+      }
+    },
+    {
+      "id": "S219",
+      "text": {
+        "en": "Markus Vink, The World’s Oldest Trade: Dutch Slavery and Slave Trade in the Indian Ocean in the Seventeenth Century, Journal of World History 14:2 (2003), pp. 131–177 (author-text mirror).",
+        "zh": "Markus Vink《“世界上最古老的贸易”：17 世纪荷兰在印度洋的奴隶制与奴隶贸易》，《世界史学刊》14:2（2003），第 131—177 页（作者文本镜像）。"
+      },
+      "url": "https://sabrizain.org/malaya/library/dutchslavery.pdf",
+      "note": {
+        "en": "Read supply-market sections: Portuguese traders outside Estado jurisdiction and Arakanese raiding in Bengal; Bali and Makassar/Sulawesi supplying Batavia and other VOC settlements. No invented single voyage or captive count. Includes almost 10,000 enslaved archipelago people imported to Batavia on Asian vessels in 1653–82; not the entire trade.",
+        "zh": "已读来源市场段：葡萄牙国家管辖之外的商人、若开在孟加拉掳人；巴厘、望加锡／苏拉威西向巴达维亚及其他荷兰据点供应奴役人口。不编单次航行或人数。 另记 1653—1682 年亚洲船只运往巴达维亚的群岛奴役人口近 1 万，非全部贸易。"
+      }
+    },
+    {
+      "id": "S220",
+      "text": {
+        "en": "Wikipedia, Treaty of Bongaya (read 10 December 2026).",
+        "zh": "维基百科《邦加亚条约》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Bongaya",
+      "note": {
+        "en": "Wikipedia only for 18 November 1667 treaty and exclusion of other European traders; Vink independently confirms the 1667/1669 fall of Makassar. Arung Palakka’s alliance is discussed in the cited Andaya literature, not read in full.",
+        "zh": "仅维基百科用于 1667 年 11 月 18 日条约及排除其他欧洲商人；Vink 独立确认望加锡在 1667／1669 年败落。阿隆·帕拉卡结盟见其引用的 Andaya 研究，未读原著全文。"
+      }
+    },
+    {
+      "id": "S221",
+      "text": {
+        "en": "Wikipedia, Mataram Sultanate (read 10 December 2026), Batavia campaign section.",
+        "zh": "维基百科《马打兰苏丹国》（2026 年 12 月 10 日读），巴达维亚战役段。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Mataram",
+      "note": {
+        "en": "Wikipedia only for Sultan Agung’s unsuccessful sieges of 1628 and 1629.",
+        "zh": "仅维基百科用于苏丹阿贡在 1628、1629 年围攻巴达维亚未果。"
+      }
+    },
+    {
+      "id": "S222",
+      "text": {
+        "en": "Wikipedia, Ayutthaya Kingdom (read 10 December 2026).",
+        "zh": "维基百科《阿瑜陀耶王国》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Ayutthaya_Kingdom",
+      "note": {
+        "en": "Wikipedia only for conventional 1351 foundation and Japanese, Portuguese and Dutch communities. Community marker uses the city, not a claim that they all shared one quarter.",
+        "zh": "仅维基百科用于传统 1351 年建国及日本、葡萄牙、荷兰社群。社群标记取城市，不表示它们住在同一街区。"
+      }
+    },
+    {
+      "id": "S223",
+      "text": {
+        "en": "Nationaal Archief, Octrooi voor de VOC (1602), charter images, transcription and historical explanation.",
+        "zh": "荷兰国家档案馆《VOC 特许状（1602）》，原件图像、转写与历史说明。"
+      },
+      "url": "https://www.nationaalarchief.nl/beleven/onderwijs/bronnenbox/octrooi-voor-de-voc-1602",
+      "note": {
+        "en": "Read charter scope and state-conferred powers, Jayakarta’s destruction in 1619, Banda 1621 and Melaka 1641. This archive describes Banda as genocide; the chapter describes the acts without claiming a court judgment.",
+        "zh": "已读特许范围、国家授予的权力、1619 年毁雅加德拉、1621 年班达与 1641 年马六甲。档案馆称班达为种族灭绝；本章写具体行为，不声称已有法庭判决。"
+      }
+    },
+    {
+      "id": "S224",
+      "text": {
+        "en": "Wikipedia, Sangley Rebellion (1639) (read 10 December 2026).",
+        "zh": "维基百科《1639 年华人起事》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Sangley_Rebellion_(1639)",
+      "note": {
+        "en": "Wikipedia only for coercive farming demands preceding revolt and massacre. Zurndorfer independently corroborates the year and violence, not these specific coercion details.",
+        "zh": "仅维基百科用于起事与屠杀前的强制耕作要求。Zurndorfer 独立核对年份与暴力，未独立核对这项强制细节。"
+      }
+    },
+    {
+      "id": "S225",
+      "text": {
+        "en": "Wikipedia, Mrauk U (read 10 December 2026).",
+        "zh": "维基百科《妙乌》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Mrauk_U",
+      "note": {
+        "en": "Wikipedia only for foundation as Arakan’s capital in 1430.",
+        "zh": "仅维基百科，用于 1430 年建为若开都城。"
+      }
+    },
+    {
+      "id": "S226",
+      "text": {
+        "en": "Wikipedia, Le Loi (read 10 December 2026).",
+        "zh": "维基百科《黎利》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/L%C3%AA_L%E1%BB%A3i",
+      "note": {
+        "en": "Wikipedia only for accession and foundation of Later Le in 1428; Wade independently covers the occupation and withdrawal in 1427.",
+        "zh": "仅维基百科用于 1428 年即位及后黎朝建立；Wade 独立讨论占领与 1427 年撤军。"
+      }
+    },
+    {
+      "id": "S227",
+      "text": {
+        "en": "British Library, Add MS 12397: Undang-undang Melaka, catalogue entry.",
+        "zh": "大英图书馆 Add MS 12397《马六甲法典》目录条。"
+      },
+      "url": "https://searcharchives.bl.uk/catalog/040-002042162",
+      "note": {
+        "en": "Catalogue read: surviving Malay legal manuscript copied in Singapore in 1821, edited by Liaw Yock Fang. Used to distinguish later copies from a contemporary fifteenth-century original; not proof that every provision operated unchanged.",
+        "zh": "已读目录：现存马来法律抄本于 1821 年在新加坡抄写，廖育芳曾校订。用于区分后抄本与 15 世纪原件；不证明所有条文始终不变。"
+      }
+    },
+    {
+      "id": "S228",
+      "text": {
+        "en": "Robert Cribb, Historical Atlas of Indonesia (2000), section 3.7, readable online text excerpt.",
+        "zh": "Robert Cribb《印度尼西亚历史地图集》（2000），第 3.7 节，可读网络文字摘录。"
+      },
+      "url": "https://www.scribd.com/document/1011547065/Robert-Cribb-Historical-Atlas-of-Indonesia-2000",
+      "note": {
+        "en": "Only the accessible text excerpt was read: Jambi c.1377, Palembang c.1389, versus the common Palembang-1377 chronology. Used to disclose uncertainty, not to digitise any copyrighted map. No exact route claimed.",
+        "zh": "仅读到可见文字摘录：约 1377 年占碑、约 1389 年巨港，与常用“1377 年攻巨港”不同。用于说明不确定性，不描摹版权地图，也不声称精确航线。"
+      }
+    },
+    {
+      "id": "S229",
+      "text": {
+        "en": "Wikipedia, Sukhothai Kingdom (read 10 December 2026).",
+        "zh": "维基百科《素可泰王国》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Sukhothai_Kingdom",
+      "note": {
+        "en": "Wikipedia only for conventional emergence c.1238; the topic does not equate this polity with all of modern Thailand.",
+        "zh": "仅维基百科用于传统的约 1238 年兴起；不把该政权等同于今天整个泰国。"
+      }
+    },
+    {
+      "id": "S230",
+      "text": {
+        "en": "Matthias Gerner, discussion of Tai migration hypotheses, Orientierungen 35 (2025), accessible PDF search extract.",
+        "zh": "Matthias Gerner《Orientierungen》第 35 期（2025）中关于泰语支迁徙假说的讨论，可读 PDF 搜索摘录。"
+      },
+      "url": "https://ostasien-verlag.de/zeitschriften/orientierungen/or/details/35_Gerner.pdf",
+      "note": {
+        "en": "Search extract only: critiques the hypothesis linking all Tai migration to the fall of Dali in 1253; entire article not readable. Chapter uses a cautious synthesis, not genetic ancestry as political identity.",
+        "zh": "仅读搜索摘录：批评把泰语支全部迁徙归于 1253 年大理灭亡的假说；全文未能读取。本章谨慎概述，不把遗传来源等同政治身份。"
+      }
+    },
+    {
+      "id": "S231",
+      "text": {
+        "en": "Wikipedia, Johor Sultanate (read 10 December 2026).",
+        "zh": "维基百科《柔佛苏丹国》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Johor_Sultanate",
+      "note": {
+        "en": "Wikipedia only for 1528 foundation by Alauddin Riayat Shah II and alliance in Melaka’s 1641 capture. Do not imply Mahmud founded Johor immediately in 1511.",
+        "zh": "仅维基百科用于阿拉乌丁·利亚·沙二世在 1528 年建立柔佛及 1641 年夺马六甲的结盟。不把它说成马哈茂德在 1511 年立即建立柔佛。"
+      }
+    },
+    {
+      "id": "S232",
+      "text": {
+        "en": "Sheldon Clyde B. Jago-on and Bobby C. Orillaneda, Archaeological Researches on the Manila Galleon Wrecks in the Philippines, chapter 7 (author-uploaded text).",
+        "zh": "Sheldon Clyde B. Jago-on、Bobby C. Orillaneda《菲律宾马尼拉大帆船沉船的考古研究》，第 7 章（作者上传文本）。"
+      },
+      "url": "https://www.academia.edu/41258279/Chapter_7_Archaeological_Researches_on_the_Manila_Galleon_Wrecks_in_the_Philippines",
+      "note": {
+        "en": "Read local sailing instructions: San Bernardino and Biri, then east of Catanduanes and north towards Japan. The drawn Manila-to-Pacific segment joins navigable channels schematically and ends at the regional plate edge; it is not a voyage log.",
+        "zh": "已读本地航行指引：经过圣贝纳迪诺与比里，再向卡坦端内斯以东、往日本方向北行。绘制段从马尼拉沿可航行海峡近似连接，止于区域图版边缘，不是逐日航海记录。"
+      }
+    },
+    {
+      "id": "S233",
+      "text": {
+        "en": "Wikipedia, Kingdom of Ava (read 10 December 2026).",
+        "zh": "维基百科《阿瓦王国》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Ava_Kingdom",
+      "note": {
+        "en": "Wikipedia only for the capital and the late-medieval polity. The site marker locates the named court, not a newly asserted territorial boundary.",
+        "zh": "仅维基百科用于都城与中古后期政权。地点标记定位该王廷，不另作边界主张。"
+      }
+    },
+    {
+      "id": "S234",
+      "text": {
+        "en": "Wikipedia, Hanthawaddy kingdom (read 10 December 2026).",
+        "zh": "维基百科《汉达瓦底王国》（2026 年 12 月 10 日读）。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Hanthawaddy_Kingdom",
+      "note": {
+        "en": "Wikipedia only for the capital and the late-medieval polity. The site marker locates the named court, not a newly asserted territorial boundary.",
+        "zh": "仅维基百科用于都城与中古后期政权。地点标记定位该王廷，不另作边界主张。"
+      }
+    },
+    {
+      "id": "S400",
+      "text": {
+        "en": "Pamaree Surakiat, “Thai–Burmese warfare during the sixteenth century”, Journal of the Siam Society 93 (2005), 69–100. Toungoo expansion, captives, northern route via Martaban, Myawaddy, Tak and Kamphaeng Phet; 1564 and 1569.",
+        "zh": "Pamaree Surakiat《16 世纪的暹缅战争》，《暹罗学会会刊》93（2005），69–100 页：东吁扩张、掳人及经莫塔马、妙瓦底、达、甘烹碧的北路，1564、1569 年战事。"
+      },
+      "url": "https://thesiamsociety.org/wp-content/uploads/2005/03/JSS_093_0c_PamareeSurakiat_ThaiBurmeseWarfareDuring16thCentu.pdf",
+      "note": {
+        "en": "Full PDF read. Routes join recorded towns; not daily itineraries.",
+        "zh": "已读全文 PDF。路线连接记载中的城镇，不是逐日行程。"
+      }
+    },
+    {
+      "id": "S401",
+      "text": {
+        "en": "Sunait Chutintaranond, “The Image of the Burmese Enemy in Thai Perceptions and Historical Writings”, Journal of the Siam Society 80.1 (1992): the destruction of Ayutthaya, captives and the later construction of national memory.",
+        "zh": "Sunait Chutintaranond《泰国认知与历史书写中的缅甸敌人形象》，《暹罗学会会刊》80.1（1992）：阿瑜陀耶的毁坏、俘虏与后来的国家记忆。"
+      },
+      "url": "https://www.thesiamsociety.org/wp-content/uploads/1992/03/JSS_080_1l_SunaitChutintaranond_ImageOfBurmeseEnemy.pdf"
+    },
+    {
+      "id": "S402",
+      "text": {
+        "en": "Yingcong Dai, “A Disguised Defeat: The Myanmar Campaign of the Qing Dynasty”, Modern Asian Studies 38.1 (2004), 145–189, published extract: Qing invasions, disease and the commanders’ truce at the end of 1769.",
+        "zh": "戴莹聪《被掩饰的失败：清朝的缅甸战役》，《现代亚洲研究》38.1（2004），145–189 页，公开节选：清军入侵、疾病与 1769 年底将领议和。"
+      },
+      "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/disguised-defeat-the-myanmar-campaign-of-the-qing-dynasty/63CA69CE98806A12469BA642B1306CF7",
+      "note": {
+        "en": "Public extract read, not the paywalled article. No army or casualty totals used.",
+        "zh": "已读公开节选，未读付费全文；不采用兵力或死亡总数。"
+      }
+    },
+    {
+      "id": "S403",
+      "text": {
+        "en": "Chusei Suzuki, “Sino-Burmese Relations: War to Peace, 1766–1790”, Southeast Asia: History and Culture (1981), English abstract: four expeditions; 1769 truce; border rulers and incompatible understandings of tribute.",
+        "zh": "铃木中正《中缅关系：从战争到和平，1766–1790》，《东南亚：历史与文化》（1981），英文摘要：四次远征、1769 年停战、边地统治者与双方不同的朝贡观。"
+      },
+      "url": "https://www.jstage.jst.go.jp/article/sea1971/1981/10/1981_10_3/_article/-char/en"
+    },
+    {
+      "id": "S404",
+      "text": {
+        "en": "David K. Wyatt, “Siam and Laos, 1767–1827”, Journal of Southeast Asian History 4.2 (1963), 19–47, public extract: Chao Anu’s 1827 advance, Siamese counterattack, destruction of Vientiane and forced resettlement.",
+        "zh": "David K. Wyatt《暹罗与老挝，1767–1827》，《东南亚历史学刊》4.2（1963），19–47 页，公开节选：昭阿努进军、暹军反攻、毁万象及强制迁民。"
+      },
+      "url": "https://www.cambridge.org/core/journals/journal-of-southeast-asian-history/article/abs/siam-and-laos-17671827/5E7FC0DE01826F3BFCEA08E737EC7039"
+    },
+    {
+      "id": "S405",
+      "text": {
+        "en": "Ronald J. Cima (ed.), Vietnam: A Country Study (Federal Research Division, 1987), “Partition and the Advent of the Europeans”; online text: Mac, Trinh and Nguyen rivalry, settlement in the Mekong delta.",
+        "zh": "Ronald J. Cima 主编《越南国情研究》（美国联邦研究部，1987）〈分裂与欧洲人到来〉在线正文：莫、郑、阮的争夺及湄公河三角洲移民。"
+      },
+      "url": "https://countrystudies.us/vietnam/12.htm"
+    },
+    {
+      "id": "S406",
+      "text": {
+        "en": "Vietnam: A Country Study (1987), “The Tay Son Rebellion”: uprising in 1771, Qui Nhon, Gia Dinh, Phu Xuan in 1801 and Thang Long in 1802.",
+        "zh": "《越南国情研究》（1987）〈西山起义〉：1771 年起义、归仁、嘉定、1801 年富春和 1802 年升龙。"
+      },
+      "url": "https://countrystudies.us/vietnam/13.htm"
+    },
+    {
+      "id": "S407",
+      "text": {
+        "en": "George Dutton, The Tay Son Uprising (University of Hawai‘i Press, 2006), online indexed passage on the 1782 massacre of ethnic Chinese around Saigon and the divided allegiances of Chinese communities.",
+        "zh": "George Dutton《西山起义》（夏威夷大学出版社，2006）：在线索引段落记载 1782 年西贡一带华人被屠杀，以及华人社群不同的政治选择。"
+      },
+      "url": "https://pdfcoffee.com/the-tay-son-uprising-george-dutton-2006pdf-pdf-free.html",
+      "note": {
+        "en": "Only search-indexed passage was readable; mirror retry failed. No death figure used. Requires human checking against the book.",
+        "zh": "只读到搜索索引中的相关段落；重试镜像失败。不采用死亡数字，须人工对照原书。"
+      }
+    },
+    {
+      "id": "S408",
+      "text": {
+        "en": "Nicolas Weber, “The destruction and assimilation of Campā (1832–35) as seen from Cam sources”, Journal of Southeast Asian Studies 43.1 (2012), 158–180: public abstract and references; Cham ariya accounts of incorporation and cultural coercion.",
+        "zh": "Nicolas Weber《从占文史料看占婆的毁灭与同化（1832–35）》，《东南亚研究学刊》43.1（2012），158–180 页：公开摘要与参考资料；占族叙事诗记载并入越南及文化强制。"
+      },
+      "url": "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/destruction-and-assimilation-of-campa-183235-as-seen-from-cam-sources/3BE62801898A772227D5E66235245065",
+      "note": {
+        "en": "Abstract read; no detailed decree or casualty claim is made.",
+        "zh": "已读摘要；不据此陈述具体法令或死亡数字。"
+      }
+    },
+    {
+      "id": "S409",
+      "text": {
+        "en": "Thailand: A Country Study (Federal Research Division, 1987), “The Bangkok Period, 1767–1932”: Taksin’s reunification and capital at Thonburi.",
+        "zh": "《泰国国情研究》（美国联邦研究部，1987）〈曼谷时期〉：郑信重新整合暹罗及吞武里都城。"
+      },
+      "url": "https://countrystudies.us/thailand/13.htm"
+    },
+    {
+      "id": "S410",
+      "text": {
+        "en": "Thailand: A Country Study (1987), “The Chakkri Dynasty”: Rama I, Bangkok in 1782, and rivalry with Vietnam over Cambodia.",
+        "zh": "《泰国国情研究》（1987）〈节基王朝〉：拉玛一世、1782 年曼谷及与越南争夺柬埔寨。"
+      },
+      "url": "https://countrystudies.us/thailand/14.htm"
+    },
+    {
+      "id": "S411",
+      "text": {
+        "en": "National Army Museum, “A timeline of Burma and the Army”: wars of 1824–26, 1852 and 1885; Minhla, Mandalay, annexation, resistance, Saya San and separate Crown Colony in 1937.",
+        "zh": "英国国家陆军博物馆〈缅甸与军队时间线〉：英缅战争、敏拉、曼德勒、吞并、抵抗、萨耶山及 1937 年单设直辖殖民地。"
+      },
+      "url": "https://www.nam.ac.uk/explore/timeline-burma-army",
+      "note": {
+        "en": "Museum chronology differs from other accounts on the exact formal annexation day; chapter uses year 1886 only.",
+        "zh": "博物馆与其他记载的正式吞并日期不同；本章只用 1886 年。"
+      }
+    },
+    {
+      "id": "S412",
+      "text": {
+        "en": "National University of Singapore Libraries, Historical Sources of Singapore Law, “Statutes, Ordinances & Treaties”: Anglo-Dutch treaty of 17 March 1824 and Singapore cession treaty of 2 August.",
+        "zh": "新加坡国立大学图书馆〈新加坡法律史料：法规与条约〉：1824 年 3 月 17 日英荷条约及 8 月 2 日新加坡割让条约。"
+      },
+      "url": "https://libguides.nus.edu.sg/SGlawhistory/statutes"
+    },
+    {
+      "id": "S413",
+      "text": {
+        "en": "Indonesia: A Country Study (Federal Research Division, 1992), “The Java War and Cultivation System”: up to 200,000 Javanese deaths from fighting and indirect causes; Diponegoro’s capture in 1830; crop requisitions and famine in the 1840s.",
+        "zh": "《印度尼西亚国情研究》（美国联邦研究部，1992）〈爪哇战争与强迫种植制度〉：战斗及间接原因造成爪哇人死亡多达 20 万；1830 年蒙谷被捕、作物征收及 1840 年代饥荒。"
+      },
+      "url": "https://countrystudies.us/indonesia/11.htm",
+      "note": {
+        "en": "A rounded retrospective estimate, not a register of deaths.",
+        "zh": "后来的约数估计，不是逐人统计。"
+      }
+    },
+    {
+      "id": "S414",
+      "text": {
+        "en": "Indonesia: A Country Study (1992), “Dutch Expansion in Sumatra”: bombardment of Aceh in 1873, occupation of the capital in 1874 and continuing guerrilla resistance.",
+        "zh": "《印度尼西亚国情研究》（1992）〈荷兰在苏门答腊扩张〉：1873 年炮击亚齐、1874 年占都及持续游击抵抗。"
+      },
+      "url": "https://countrystudies.us/indonesia/12.htm",
+      "note": {
+        "en": "The study dates the war to 1903; 1904 is often used for the major campaigns, but neither means all resistance stopped.",
+        "zh": "该书写到 1903 年；大规模战役也常写到 1904 年，两者都不表示抵抗全部结束。"
+      }
+    },
+    {
+      "id": "S415",
+      "text": {
+        "en": "Ons Land / Indisch Herinneringscentrum, “Badung puputan”: 20 September 1906, royal procession, collective death and colonial rifle and artillery fire at Denpasar and Pamecutan.",
+        "zh": "荷兰 Ons Land／印度尼西亚历史纪念中心〈巴东布普坦〉：1906 年 9 月 20 日，登巴萨与帕梅楚坦王室队伍、集体赴死及殖民军步枪与炮火。"
+      },
+      "url": "https://www.onsland.nl/gebeurtenissen/badung%20puputan"
+    },
+    {
+      "id": "S416",
+      "text": {
+        "en": "Vietnam: A Country Study (1987), “Under French Rule”: Tourane 1858, Saigon 1859, treaty 1862, Cambodia 1863, western Cochinchina 1867, protectorate treaties 1883–84 and Can Vuong resistance.",
+        "zh": "《越南国情研究》（1987）〈法国统治下〉：1858 年岘港、1859 年西贡、1862 年条约、1863 年柬埔寨、1867 年交趾支那西部、1883–84 年保护条约及勤王抵抗。"
+      },
+      "url": "https://countrystudies.us/vietnam/15.htm",
+      "note": {
+        "en": "French naval movement is a schematic coastal connection between the named ports, not a ship’s log.",
+        "zh": "法国舰队路线是所记港口之间的示意海路，不是航海日志。"
+      }
+    },
+    {
+      "id": "S417",
+      "text": {
+        "en": "Thailand: A Country Study (1987), “Chulalongkorn’s Reforms”: ministries, provincial centralisation, taxation and abolition of slavery and corvée.",
+        "zh": "《泰国国情研究》（1987）〈朱拉隆功改革〉：部制、地方集权、税制与废除奴隶制和徭役。"
+      },
+      "url": "https://countrystudies.us/thailand/16.htm"
+    },
+    {
+      "id": "S418",
+      "text": {
+        "en": "Thailand: A Country Study (1987), “The Crisis of 1893”: French gunboats, loss of Lao territories, later cessions and Siam as a buffer between colonial powers.",
+        "zh": "《泰国国情研究》（1987）〈1893 年危机〉：法国炮舰、老挝属地的割让、后续条约及暹罗作为殖民势力之间的缓冲国。"
+      },
+      "url": "https://countrystudies.us/thailand/17.htm"
+    },
+    {
+      "id": "S419",
+      "text": {
+        "en": "US Department of State, Office of the Historian, “The Philippine-American War, 1899–1902”: over 4,200 American and 20,000 Filipino combatant deaths; as many as 200,000 civilian deaths from violence, famine and disease; abuses by both forces.",
+        "zh": "美国国务院历史办公室〈美菲战争，1899–1902〉：美军死亡逾 4,200、菲律宾战斗人员逾 20,000；暴力、饥荒和疾病使平民死亡多达 20 万；双方的暴行。"
+      },
+      "url": "https://history.state.gov/milestones/1899-1913/war",
+      "note": {
+        "en": "These civilian estimates are not a range with an independently verified lower bound. Combatant figures are deaths, not necessarily deaths in battle only.",
+        "zh": "平民数字没有可独立核实的区间下限；军人数字是死亡，不宜全称阵亡。"
+      }
+    },
+    {
+      "id": "S420",
+      "text": {
+        "en": "US House of Representatives, “The Philippines, 1898–1946”: war, annexation, 1935 Commonwealth and movement towards independence.",
+        "zh": "美国众议院〈菲律宾，1898–1946〉：战争、吞并、1935 年自治邦与独立进程。"
+      },
+      "url": "https://history.house.gov/Exhibitions-and-Publications/APA/Historical-essays/Exclusion-and-Empire/The-Philippines/"
+    },
+    {
+      "id": "S421",
+      "text": {
+        "en": "James Francis Warren, “Saltwater slavers and captives in the Sulu Zone, 1768–1878” (2010), Murdoch University repository abstract: Iranun and Samal-Balangingi raiding and captive labour.",
+        "zh": "James Francis Warren〈苏禄地区的海上掳人者与俘虏，1768–1878〉（2010），默多克大学资料库摘要：伊拉农与萨马—巴兰金吉袭掠及被掳劳工。"
+      },
+      "url": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Saltwater-slavers-and-captives-in-the/991005542213207891",
+      "note": {
+        "en": "Search-indexed repository abstract read; direct retrieval failed. No numerical estimate used.",
+        "zh": "已读搜索索引中的资料库摘要；直接读取失败。不采用数量估计。"
+      }
+    },
+    {
+      "id": "S422",
+      "text": {
+        "en": "FRUS 1909, document 498, Anglo-Siamese Treaty and boundary protocol, signed 10 March 1909: transfer of Siamese rights over Kelantan, Terengganu, Kedah and Perlis.",
+        "zh": "《美国外交文件》1909 年第 498 件：1909 年 3 月 10 日英暹条约及边界议定书，暹罗移交吉兰丹、登嘉楼、吉打、玻璃市的相关权利。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1909/d498"
+    },
+    {
+      "id": "S423",
+      "text": {
+        "en": "FRUS 1883, document 485: contemporary English translation of the Treaty of Hue, 25 August 1883; French control of foreign relations and permanent occupation at Thuan An.",
+        "zh": "《美国外交文件》1883 年第 485 件：1883 年 8 月 25 日顺化条约的当时英译，法国控制对外交涉并驻兵顺安。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1883/d485",
+      "note": {
+        "en": "Route 1883 is only from the Thuan An river entrance to Hue, not the whole Tonkin campaign.",
+        "zh": "1883 年路线只表示从顺安河口到顺化，不代表整个北圻战役。"
+      }
+    },
+    {
+      "id": "S424",
+      "text": {
+        "en": "Indonesia: A Country Study (1992), “The Growth of National Consciousness”: Budi Utomo 1908, Sarekat Islam 1912, Sukarno’s organisation 1927 and youth language movement.",
+        "zh": "《印度尼西亚国情研究》（1992）〈民族意识的成长〉：1908 年至善社、1912 年伊斯兰联盟、1927 年苏加诺的组织与青年语言运动。"
+      },
+      "url": "https://countrystudies.us/indonesia/14.htm"
+    },
+    {
+      "id": "S425",
+      "text": {
+        "en": "Vietnam: A Country Study (1987), “Ho Chi Minh and the Communist Movement”: Yen Bai revolt in February 1930, executions and bombing of sheltering villages; communist unification.",
+        "zh": "《越南国情研究》（1987）〈胡志明与共产主义运动〉：1930 年 2 月安沛起义、处决及轰炸收容起义者的村庄；共产党组织的合并。"
+      },
+      "url": "https://countrystudies.us/vietnam/18.htm"
+    },
+    {
+      "id": "S426",
+      "text": {
+        "en": "Thailand: A Country Study (1987), “1932 Coup”: People’s Party, end of absolute monarchy and constitutional government.",
+        "zh": "《泰国国情研究》（1987）〈1932 年政变〉：人民党、君主专制的结束及立宪。"
+      },
+      "url": "https://countrystudies.us/thailand/19.htm"
+    },
+    {
+      "id": "S427",
+      "text": {
+        "en": "Thailand: A Country Study (1987), “Phibun and the Nationalist Regime”: change of name to Thailand in 1939, state nationalism and discrimination.",
+        "zh": "《泰国国情研究》（1987）〈銮披汶与民族主义政权〉：1939 年改名泰国、国家民族主义与歧视政策。"
+      },
+      "url": "https://countrystudies.us/thailand/20.htm"
+    },
+    {
+      "id": "S428",
+      "text": {
+        "en": "Thailand: A Country Study (1987), “World War II”: Franco-Thai territorial settlement, December 1941 passage and alliance with Japan, Malay and Shan territories, Free Thai resistance and Allied bombing.",
+        "zh": "《泰国国情研究》（1987）〈第二次世界大战〉：法泰领土安排、1941 年 12 月日军过境及结盟、马来与掸邦领土、自由泰运动和盟军轰炸。"
+      },
+      "url": "https://countrystudies.us/thailand/21.htm"
+    },
+    {
+      "id": "S429",
+      "text": {
+        "en": "Vietnam: A Country Study (1987), “World War II and Japanese Occupation”: September 1940 entry, Vichy French administration and suppression of uprisings.",
+        "zh": "《越南国情研究》（1987）〈二战与日本占领〉：1940 年 9 月日军进入、维希法国行政及对起义的镇压。"
+      },
+      "url": "https://countrystudies.us/vietnam/20.htm"
+    },
+    {
+      "id": "S430",
+      "text": {
+        "en": "Australian War Memorial, “Stolen Years: The Burma–Thailand Railway”: captive workforce about 60,000 POWs and 200,000 Asian labourers; perhaps 75,000 Asian labourers dead by completion.",
+        "zh": "澳大利亚战争纪念馆〈被偷走的岁月：泰缅铁路〉：约 6 万战俘、20 万亚洲劳工；完工时亚洲劳工死亡约 75,000 人。"
+      },
+      "url": "https://www.awm.gov.au/visit/exhibitions/stolenyears/ww2/japan/burmathai",
+      "note": {
+        "en": "The page’s POW total differs from other estimates; only its Asian lower estimate is used in the comparison.",
+        "zh": "该页战俘死亡总数与其他估计不同；比较时只用它的亚洲劳工较低估计。"
+      }
+    },
+    {
+      "id": "S431",
+      "text": {
+        "en": "Joan Beaumont and Andrea Witcomb, “The Thai-Burma railway: asymmetrical and transnational memories” (2015), ANU published abstract: possibly 100,000 Asian labourer deaths and around 12,000 Allied prisoner deaths.",
+        "zh": "Joan Beaumont、Andrea Witcomb〈泰缅铁路：不对称与跨国记忆〉（2015），澳国立大学公开摘要：亚洲劳工可能死亡 10 万、盟军战俘约 12,000。"
+      },
+      "url": "https://researchportalplus.anu.edu.au/en/publications/the-thai-burma-railway-aysmmetrical-and-transnational-memories/",
+      "note": {
+        "en": "Asian estimates differ, not a statistical confidence interval. Figures apply to construction; later camp deaths are not interchangeable.",
+        "zh": "亚洲劳工数字是不同估计，不是统计置信区间。数字指施工期间，不能与后来营地死亡混算。"
+      }
+    },
+    {
+      "id": "S432",
+      "text": {
+        "en": "Ken MacLean, “History Reformatted: Vietnam’s Great Famine (1944–45) in Archival Form”, Southeast Asian Studies 5.2 (2016): official estimate about two million; archive methods, requisitions, weather and memory.",
+        "zh": "Ken MacLean〈重新编排历史：档案形式中的越南大饥荒〉，《东南亚研究》5.2（2016）：官方约 200 万的估计、档案方法、征粮、天气与记忆。"
+      },
+      "url": "https://englishkyoto-seas.org/2016/08/vol-5-no-2-ken-maclean/"
+    },
+    {
+      "id": "S433",
+      "text": {
+        "en": "Gregg Huff, World War II and Southeast Asia (2020), chapter 7, “Food and Famine in Southeast Asia”, public summary: one million famine deaths in Tonkin and North Annam.",
+        "zh": "Gregg Huff《二战与东南亚》（2020）第 7 章〈东南亚的粮食与饥荒〉公开摘要：北圻和安南北部饥荒死亡 100 万。"
+      },
+      "url": "https://www.cambridge.org/core/books/abs/world-war-ii-and-southeast-asia/food-and-famine-in-southeast-asia/C35C0C2332F13BB6EB5E975E2A80A441",
+      "note": {
+        "en": "Published summary read, not full chapter. Compared with the Vietnamese official estimate discussed by MacLean.",
+        "zh": "已读出版方摘要，未读章节全文；与 MacLean 讨论的越南官方估计并列。"
+      }
+    },
+    {
+      "id": "S434",
+      "text": {
+        "en": "Government of Japan, Kono Statement, 4 August 1993: military involvement in comfort stations, recruitment against women’s will, coercion and apology; continuing litigation.",
+        "zh": "日本政府 1993 年 8 月 4 日河野谈话：军方参与慰安所、违背妇女意愿的招募、强制、道歉及诉讼。"
+      },
+      "url": "https://www.mofa.go.jp/a_o/rp/page25e_000343.html"
+    },
+    {
+      "id": "S435",
+      "text": {
+        "en": "UN Special Rapporteur Radhika Coomaraswamy, E/CN.4/1996/53/Add.1 (1996), mission report on military sexual slavery in wartime; UN catalogue and report title.",
+        "zh": "联合国特别报告员拉迪卡·库马拉斯瓦米，E/CN.4/1996/53/Add.1（1996），关于战时军事性奴役的访问报告；联合国目录与报告标题。"
+      },
+      "url": "https://digitallibrary.un.org/record/228137/",
+      "note": {
+        "en": "Catalogue read. Used for the report’s characterisation only; no numerical claim.",
+        "zh": "已读目录，仅用于报告对制度的定性，不用于数字。"
+      }
+    },
+    {
+      "id": "S436",
+      "text": {
+        "en": "American Battle Monuments Commission, “February 2025 marks 80 years since Battle of Manila”: over 100,000 civilians dead; US artillery photograph.",
+        "zh": "美国战争纪念碑委员会〈马尼拉战役 80 周年〉：平民死亡逾 10 万，并附美军炮击照片。"
+      },
+      "url": "https://www.abmc.gov/news-events/news/february-2025-marks-80-years-battle-manila/"
+    },
+    {
+      "id": "S437",
+      "text": {
+        "en": "American Battle Monuments Commission, “Remembering ... Bataan ... Clarence H. White” (2017): forced march, deaths mainly Filipino, no official death count; named victim Clarence H. White.",
+        "zh": "美国战争纪念碑委员会〈纪念巴丹死亡行军与克拉伦斯·怀特〉（2017）：强迫行军、死者多为菲律宾人、没有官方死亡总数及具名遇难者怀特。"
+      },
+      "url": "https://www.abmc.gov/news-events/news/remembering-75th-anniversary-bataan-death-march-and-maj-clarence-h-white/"
+    },
+    {
+      "id": "S438",
+      "text": {
+        "en": "US Military Academy, “Malaya, 1941: Japanese centrifugal offensive, December 1941–January 1942”, public-domain map 7b, via Commons; source of the existing ww2 topic’s Malaya routes, reused without coordinate changes.",
+        "zh": "美国西点军校《1941 年马来亚：日军攻势，1941 年 12 月至 1942 年 1 月》，7b 公有领域地图，经共享资源读取；沿用二战主题的马来亚路线，坐标不改。"
+      },
+      "url": "https://commons.wikimedia.org/wiki/File:Pacific_War_-_Malaya_1941-42_-_Map.jpg",
+      "note": {
+        "en": "Commons source and licence metadata and the existing ww2 route ledger were read. Original image download was blocked; the copied route has not been independently retraced in this job.",
+        "zh": "已读共享资源的来源、许可资料及现有二战主题路线表。原图下载受阻；本任务未独立重新描绘所复制的路线。"
+      }
+    },
+    {
+      "id": "S439",
+      "text": {
+        "en": "US Army Center of Military History, “Invasion of the Philippines, 1941”, public-domain map via Commons; source of the ww2 topic’s Lingayen–Manila route, reused unchanged.",
+        "zh": "美国陆军军事历史中心《1941 年入侵菲律宾》，公有领域地图，经共享资源读取；沿用二战主题林加延—马尼拉路线，坐标不改。"
+      },
+      "url": "https://commons.wikimedia.org/wiki/File:Invasion_of_the_Philippines,_1941.jpg",
+      "note": {
+        "en": "Commons source and licence metadata and the existing ww2 route ledger were read. Original image download was blocked; the copied route has not been independently retraced in this job.",
+        "zh": "已读共享资源的来源、许可资料及现有二战主题路线表。原图下载受阻；本任务未独立重新描绘所复制的路线。"
+      }
+    },
+    {
+      "id": "S440",
+      "text": {
+        "en": "National Museum of Australia, “Burma–Thailand Railway”: construction October 1942–October 1943, forced labour, disease and malnutrition.",
+        "zh": "澳大利亚国家博物馆〈泰缅铁路〉：1942 年 10 月至 1943 年 10 月施工、强迫劳动、疾病与营养不良。"
+      },
+      "url": "https://www.nma.gov.au/defining-moments/resources/burma-thailand-railway"
+    },
+    {
+      "id": "S441",
+      "text": {
+        "en": "National Library Board, BiblioAsia, “The Sook Ching” (2017), including survivor testimony: screening and killings after the surrender, Singapore and Malaya; uncertain death totals.",
+        "zh": "新加坡国家图书馆管理局《BiblioAsia》〈肃清〉（2017），含幸存者见证：投降后的筛查与杀害、新加坡和马来亚及不确定的死亡总数。"
+      },
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-12-issue-4-jan-mar-2017-the-sook-ching/"
+    },
+    {
+      "id": "S442",
+      "text": {
+        "en": "King Mongkut’s University of Technology Thonburi Library, “King Taksin”, chapter 4: compares Thai and Burmese chronicles of the 1765–67 campaign, routes through Chiang Mai and Phitsanulok.",
+        "zh": "泰国吞武里先皇科技大学图书馆〈郑信〉第 4 章：比较泰缅史书中的 1765–67 年战争，经清迈与彭世洛的路线。"
+      },
+      "url": "https://www.lib.kmutt.ac.th/en/king-taksin-chapter4/"
+    },
+    {
+      "id": "S443",
+      "text": {
+        "en": "National Army Museum collection, “Staff officers of the Upper Burma Field Force, 1885”: steamer advance up the Irrawaddy towards Mandalay.",
+        "zh": "英国国家陆军博物馆藏品〈1885 年上缅甸野战部队参谋〉：汽船沿伊洛瓦底江上溯曼德勒。"
+      },
+      "url": "https://collection.nam.ac.uk/detail.php?acc=1989-12-6-9"
+    },
+    {
+      "id": "S444",
+      "text": {
+        "en": "Vietnam: A Country Study (1987), “The Nguyen Dynasty and Expanding French Influence”: Gia Long in 1802, Hue, Minh Mang and coercive policies and rivalry over Cambodia.",
+        "zh": "《越南国情研究》（1987）〈阮朝与法国影响扩大〉：1802 年嘉隆、顺化、明命帝的强制政策及争夺柬埔寨。"
+      },
+      "url": "https://countrystudies.us/vietnam/14.htm"
+    },
+    {
+      "id": "S445",
+      "text": {
+        "en": "Indonesia: A Country Study (1992), “The Japanese Occupation, 1942–45”: occupation administrations, extraction, nationalism and coerced romusha.",
+        "zh": "《印度尼西亚国情研究》（1992）〈日本占领，1942–45〉：占领行政、征收、民族运动与强征罗姆夏劳工。"
+      },
+      "url": "https://countrystudies.us/indonesia/15.htm",
+      "note": {
+        "en": "The online text misdates Singapore’s surrender to 1941; that typo is not used. No romusha death count inferred from repatriation figures.",
+        "zh": "网页把新加坡投降误写成 1941 年，本章不采用；不从遣返人数推算劳工死亡。"
+      }
+    },
+    {
+      "id": "S446",
+      "text": {
+        "en": "US Department of State, International Boundary Study 40 (revised 1966), Cambodia–Thailand: treaty of 23 March 1907, Battambang, Siem Reap, Sisophon, Dan Sai and Trat.",
+        "zh": "美国国务院《国际边界研究》第 40 号（1966 年修订），柬泰边界：1907 年条约中的马德望、暹粒、诗梳风、丹赛和达叻。"
+      },
+      "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs040.pdf"
+    },
+    {
+      "id": "S447",
+      "text": {
+        "en": "National Army Museum, “On This Day: March 1945”: Burma National Army changed sides on 27 March 1945.",
+        "zh": "英国国家陆军博物馆〈1945 年 3 月的今天〉：缅甸国民军于 3 月 27 日转向反日。"
+      },
+      "url": "https://www.nam.ac.uk/explore/march-1945"
+    },
+    {
+      "id": "S448",
+      "text": {
+        "en": "Thomas A. Bruno, “The Violent End of Insurgency on Samar, 1901–1902”, Army History 79 (2011), published opening: Balangiga attack and US punitive expeditions.",
+        "zh": "Thomas A. Bruno〈萨马岛抵抗的暴力终结，1901–1902〉，《陆军史》79（2011）公开开篇：巴兰吉加袭击及美军惩罚性远征。"
+      },
+      "url": "https://history.army.mil/Portals/143/Images/Publications/ArmyHistoryMag/pdf/20102019/AH79%28W%29r.pdf",
+      "note": {
+        "en": "Opening read via search extract; no casualty or orders quoted.",
+        "zh": "开篇通过搜索节选读取；不引死亡数字或具体命令。"
+      }
+    },
+    {
+      "id": "S449",
+      "text": {
+        "en": "Michael C. Hawkins, “Managing a Massacre: Savagery, Civility, and Gender in Moro Province in the Wake of Bud Dajo”, Philippine Studies 59.1 (2011), 83–105, indexed article passage: Muslim families at Bud Dajo and colonial justifications.",
+        "zh": "Michael C. Hawkins〈管理一场屠杀：达乔山事件后摩洛省的野蛮、文明与性别〉，《菲律宾研究》59.1（2011），83–105 页，索引段落：达乔山穆斯林家庭与殖民当局的辩解。"
+      },
+      "url": "https://www.academia.edu/16744481/Managing_a_Massacre_Savagery_Civility_and_Gender_in_Moro_Province_in_the_Wake_of_Bud_Dajo",
+      "note": {
+        "en": "Indexed passage only; no disputed death figure used. Author and bibliographic identity checked against Ateneo’s repository; PDF access failed.",
+        "zh": "只读到索引段落；不采用有争议的死亡数字。作者与书目信息已对照雅典耀大学资料库；PDF 未能读取。"
+      }
+    },
+    {
+      "id": "S450",
+      "text": {
+        "en": "Sabah State Attorney-General’s Chambers, “Agreement between Her Majesty’s Government and the British North Borneo Company” (1888), preamble and articles: 1881 charter, British protection, company administration.",
+        "zh": "沙巴州律政司署〈英国政府与英属北婆罗洲公司协定〉（1888）前言与条文：1881 年特许状、英国保护与公司行政。"
+      },
+      "url": "https://sagc.sabah.gov.my/sites/default/files/law/AgreementBetweenHerMajestysGovernmentAndTheBritishNorthBorneoCompany.pdf"
+    },
+    {
+      "id": "S451",
+      "text": {
+        "en": "National Library Board, BiblioAsia, “Making History” (2019): Singapore treaties, Melaka and Bengkulu exchange, and the partition of the Johor-Riau world.",
+        "zh": "新加坡国家图书馆管理局《BiblioAsia》〈创造历史〉（2019）：新加坡条约、马六甲与明古连交换及柔佛—廖内世界的分割。"
+      },
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-15-issue-1-apr-jun-2019-making-history/"
+    },
+    {
+      "id": "S452",
+      "text": {
+        "en": "The National WWII Museum, “1945 Podcast: Beginning of the End”: Battle of Manila, Japanese massacre of civilians and American artillery.",
+        "zh": "美国国家二战博物馆〈1945 年播客：终结的开始〉：马尼拉战役、日军屠杀平民与美军炮火。"
+      },
+      "url": "https://www.nationalww2museum.org/war/podcasts/1945/podcast-1-part-1-beginning-end"
+    },
+    {
+      "id": "S453",
+      "text": {
+        "en": "Brooke Heritage Trust, “Brooke Trust Story” and its historical collection: James Brooke became ruler in September 1841.",
+        "zh": "布鲁克历史信托〈信托的故事〉及历史藏品：詹姆斯·布鲁克在 1841 年 9 月成为统治者。"
+      },
+      "url": "https://www.brooketrust.org/brooke-trust-story",
+      "note": {
+        "en": "The trust’s celebratory interpretation is not adopted; only the dated institutional fact is used.",
+        "zh": "不采用该信托的赞颂性解释，只用有日期的制度事实。"
+      }
+    },
+    {
+      "id": "S454",
+      "text": {
+        "en": "Sivachandralingam Sundara Raja, “The Early British Administrators in the Malay States, 1874–1909”, SEJARAH 24.1 (2015), published abstract: Pangkor, residents and Federation of 1896.",
+        "zh": "Sivachandralingam Sundara Raja〈马来诸邦早期英国行政官，1874–1909〉，《SEJARAH》24.1（2015）公开摘要：邦咯、参政司与 1896 年联邦。"
+      },
+      "url": "https://mjcs.um.edu.my/index.php/SEJARAH/article/view/9310"
+    },
+    {
+      "id": "S455",
+      "text": {
+        "en": "National Library Board, “On Paper: Singapore Before 1867” (2019): transfer of Straits Settlements administration to London in 1867.",
+        "zh": "新加坡国家图书馆管理局〈纸上：1867 年以前的新加坡〉（2019）：1867 年海峡殖民地行政转交伦敦。"
+      },
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-15-issue-3-oct-dec-2019-singapore-before-1867/"
+    },
+    {
+      "id": "S456",
+      "text": {
+        "en": "Paul A. Kramer, “Race-Making and Colonial Violence in the U.S. Empire: The Philippine-American War as Race War”, Asia-Pacific Journal (2006), footnote 140: uncertain Filipino civilian deaths, estimates as high as 250,000.",
+        "zh": "Paul A. Kramer〈美国帝国的种族建构与殖民暴力：作为种族战争的美菲战争〉，《亚太学刊》（2006）注 140：菲律宾平民死亡不确定，估计上至 25 万。"
+      },
+      "url": "https://www.cambridge.org/core/journals/asia-pacific-journal/article/racemaking-and-colonial-violence-in-the-us-empire-the-philippineamerican-war-as-race-war/75DB0C892F368B0EBE53BC6442C85B84",
+      "note": {
+        "en": "The cited works in the footnote were not separately read; the survey itself is the source. It says civilian casualties, interpreted here in the paragraph’s mortality context.",
+        "zh": "注释所引著作未逐一另读；引用的是综述本身。原文称平民 casualties，此处依该段死亡语境理解。"
+      }
+    },
+    {
+      "id": "S457",
+      "text": {
+        "en": "Klungkung Regency civil-registration office, “Puputan Klungkung” (2023), local commemorative account of April 1908.",
+        "zh": "克隆孔县民事登记部门〈克隆孔布普坦〉（2023），记述 1908 年 4 月的地方纪念文章。"
+      },
+      "url": "https://disdukcapil.klungkungkab.go.id/puputan-klungkung/",
+      "note": {
+        "en": "Read the chronological account; its heroic language is not adopted.",
+        "zh": "已读年代记述，不采用其赞颂性语言。"
+      }
+    },
+    {
+      "id": "S458",
+      "text": {
+        "en": "Vietnam: A Country Study (1987), “Establishment of the Viet Minh”: resistance, Japanese overthrow of French administration on 9 March 1945 and Bao Dai’s Japanese-backed government.",
+        "zh": "《越南国情研究》（1987）〈越盟成立〉：抵抗、1945 年 3 月 9 日日军推翻法国行政及日本支持的保大政权。"
+      },
+      "url": "https://countrystudies.us/vietnam/21.htm"
+    },
+    {
+      "id": "S459",
+      "text": {
+        "en": "Philippines: A Country Study (1991), “World War II”: surrender on Corregidor in May 1942, nominal republic of October 1943, divided choices and guerrilla resistance.",
+        "zh": "《菲律宾国情研究》（1991）〈第二次世界大战〉：1942 年 5 月科雷希多投降、1943 年 10 月名义共和国、不同选择及游击抵抗。"
+      },
+      "url": "https://countrystudies.us/philippines/21.htm"
+    },
+    {
+      "id": "S460",
+      "text": {
+        "en": "Laos: A Country Study (1994), “Nationalist Stirrings”: Japanese coup of 9 March 1945 and plans to end the protectorate treaties.",
+        "zh": "《老挝国情研究》（1994）〈民族运动的萌芽〉：1945 年 3 月 9 日日军政变及结束保护条约的计划。"
+      },
+      "url": "https://countrystudies.us/laos/12.htm"
+    },
+    {
+      "id": "S461",
+      "text": {
+        "en": "Australian War Memorial, “Stolen Years”, railway map: Non Pladuk, Bampong, Tamarkan, Kinsayok, Hintok, Hell Fire Pass, Three Pagodas Pass and Thanbyuzayat.",
+        "zh": "澳大利亚战争纪念馆〈被偷走的岁月〉铁路地图：农巴杜、班蓬、塔玛坎、金赛育、欣托、地狱火关、三塔关与丹彪扎亚。"
+      },
+      "url": "https://www.awm.gov.au/sites/default/files/styles/main_content/public/55116/image/ww2burma.jpg?itok=x1aVczMP",
+      "note": {
+        "en": "Original image inspected; route is schematic, not georeferenced or copied as boundary geometry.",
+        "zh": "已查看原图；路线为示意，不是配准结果，也未用来描绘边界。"
+      }
+    },
+    {
+      "id": "S462",
+      "text": {
+        "en": "Brooke Heritage Trust, “History of Sarawak”, 1888 entry: British responsibility for security and foreign relations, internal autonomy.",
+        "zh": "布鲁克历史信托〈砂拉越历史〉1888 年条目：英国负责安全及外交，保留内部自治。"
+      },
+      "url": "https://www.brooketrust.org/history-of-sarawak"
+    },
+    {
+      "id": "S463",
+      "text": {
+        "en": "David P. Chandler, “The Kingdom of Kampuchea, March–October 1945”, Journal of Southeast Asian Studies 17.1 (1986), public extract: Japanese-backed independence declaration of 12 March 1945.",
+        "zh": "David P. Chandler〈柬埔寨王国，1945 年 3–10 月〉，《东南亚研究学刊》17.1（1986）公开节选：日本支持下的独立声明。"
+      },
+      "url": "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/kingdom-of-kampuchea-marchoctober-1945-japanesesponsored-independence-in-cambodia-in-world-war-ii/71168461E76636ACCD5888985FDDCEAC",
+      "note": {
+        "en": "Read the public extract or indexed institutional entry only; not an assertion of reading the complete volume.",
+        "zh": "只读公开节选或索引中的机构条目，不表示已读完整卷册。"
+      }
+    },
+    {
+      "id": "S464",
+      "text": {
+        "en": "Laos: A Country Study (1994), “Events in 1945”: Japanese pressure and Sisavang Vong’s proclamation ending the protectorate in April 1945.",
+        "zh": "《老挝国情研究》（1994）〈1945 年事件〉：日本施压及西萨旺·冯于 4 月宣布结束保护关系。"
+      },
+      "url": "https://countrystudies.us/laos/13.htm",
+      "note": {
+        "en": "Read the public extract or indexed institutional entry only; not an assertion of reading the complete volume.",
+        "zh": "只读公开节选或索引中的机构条目，不表示已读完整卷册。"
+      }
+    },
+    {
+      "id": "S465",
+      "text": {
+        "en": "Mahani Awang, “Women and Warfare in Malaysia and Singapore, 1941–1989”, BiblioAsia (2010): MPAJA, resistance and diverse civilian experiences.",
+        "zh": "Mahani Awang〈马来西亚与新加坡的妇女与战争，1941–1989〉，《BiblioAsia》（2010）：马来亚人民抗日军、抵抗与不同平民经历。"
+      },
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-6-issue-1-apr-2010-malaysia-singapore-women-warfare/",
+      "note": {
+        "en": "Read the public extract or indexed institutional entry only; not an assertion of reading the complete volume.",
+        "zh": "只读公开节选或索引中的机构条目，不表示已读完整卷册。"
+      }
+    },
+    {
+      "id": "S466",
+      "text": {
+        "en": "US Office of the Historian, “Japan, China, the United States and the Road to Pearl Harbor, 1937–41”: Japanese southern advance and Burma Road supplies.",
+        "zh": "美国历史办公室〈日本、中国、美国与通往珍珠港之路，1937–41〉：日本南进与滇缅公路补给。"
+      },
+      "url": "https://history.state.gov/milestones/1937-1945/pearl-harbor",
+      "note": {
+        "en": "Read the public extract or indexed institutional entry only; not an assertion of reading the complete volume.",
+        "zh": "只读公开节选或索引中的机构条目，不表示已读完整卷册。"
+      }
+    },
+    {
+      "id": "S467",
+      "text": {
+        "en": "Indonesian Ministry of Education and Culture, Indonesia: Journey to the History of Culture, Youth Pledge Museum entry: declaration on 28 October 1928.",
+        "zh": "印度尼西亚教育文化部《印度尼西亚：历史文化之旅》青年誓言博物馆条目：1928 年 10 月 28 日的宣言。"
+      },
+      "url": "https://repositori.kemendikdasmen.go.id/8160/1/INDONESIA%20JOURNEY%20TO%20THE%20HISTORY%20OF%20CULTURE.pdf",
+      "note": {
+        "en": "Read the public extract or indexed institutional entry only; not an assertion of reading the complete volume.",
+        "zh": "只读公开节选或索引中的机构条目，不表示已读完整卷册。"
+      }
+    },
+    {
+      "id": "S468",
+      "text": {
+        "en": "Nicolas Weber, Securing and Developing the Southwestern Region: The Role of the Cham and Malay Colonies in Vietnam (18th-19th centuries), JESHO 54 (2011), 739-772: forced migration and assimilation of Cham and Khmer communities.",
+        "zh": "Nicolas Weber《保障与发展西南地区：越南的占族及马来人移民区》，JESHO 54（2011），739-772 页：占族与高棉人的强迁与同化。"
+      },
+      "url": "https://cdn.angkordatabase.asia/libs/docs/publications/the-role-of-the-cham-and-malay-colonies-in-vietnam-18th-19th-centuries/Securing_and_Developing_the_Southwestern.pdf",
+      "note": {
+        "en": "Abstract, introduction and assimilation passage read; underlying annals and manuscripts not separately consulted.",
+        "zh": "已读摘要、引言及同化政策段落；未另行查看它引用的实录与手稿。"
+      }
+    },
+    {
+      "id": "S469",
+      "text": {
+        "en": "FRUS 1945, volume VI, document 921, note 6: treaty transfer to Thailand on 20 August 1943 of the northern Malay states and Kengtung and Mong Pan.",
+        "zh": "《美国外交文件》1945 年第六卷第 921 件注 6：1943 年向泰国移交马来半岛北部诸州及景栋、勐班。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1945v06/d921"
+    },
+    {
+      "id": "S470",
+      "text": {
+        "en": "FRUS 1945, volume VI, document 440: Japanese acceptance of Potsdam terms via Switzerland; note 93 dates the rescript broadcast to 15 August 1945, Japan time.",
+        "zh": "《美国外交文件》1945 年第六卷第 440 件：日本经瑞士传达接受波茨坦条款，注 93 记载诏书广播日期为日本时间 1945 年 8 月 15 日。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1945v06/d440"
+    },
+    {
+      "id": "S600",
+      "text": {
+        "en": "NIOD, Indische Kamp Archieven, “Bersiap”: independence proclamation, British return, attacks on Dutch, Indo-European, Chinese and Indonesian civilians, 1945–1946.",
+        "zh": "NIOD 荷属东印度营地档案《准备期》：独立宣言、英军返回，以及荷兰人、欧亚混血者、华人和印尼平民遭袭，1945—1946 年。"
+      },
+      "url": "https://www.indischekamparchieven.nl/en/occupation-and-bersiap/bersiap",
+      "note": {
+        "en": "Read the archive account; no single Bersiap death total is adopted.",
+        "zh": "已读档案馆叙述；不采用单一的准备期死亡总数。"
+      }
+    },
+    {
+      "id": "S601",
+      "text": {
+        "en": "Dutch cabinet, first response to the Indonesia 1945–1950 research programme, 17 February 2022: systematic and widespread extreme violence; responsibility of political and military authorities; Rawagede and South Sulawesi.",
+        "zh": "荷兰内阁 2022 年 2 月 17 日对印尼独立战争研究的首份回应：军队系统、广泛使用极端暴力，政治和军事当局负有责任；涉及拉瓦格德及南苏拉威西。"
+      },
+      "url": "https://www.tweedekamer.nl/kamerstukken/brieven_regering/detail?did=2022D06385&id=2022Z03062"
+    },
+    {
+      "id": "S602",
+      "text": {
+        "en": "Asser Institute, International Crimes Database, Wisah Binti Silan et al. v. the Netherlands, judgment of 14 September 2011: executions at Rawagede on 9 December 1947; state liability.",
+        "zh": "阿瑟研究所国际罪行数据库：维萨等诉荷兰案，2011 年 9 月 14 日判决；1947 年 12 月 9 日拉瓦格德处决案及国家赔偿责任。"
+      },
+      "url": "https://www.internationalcrimesdatabase.org/Case/1006/Silan-et-al-v-The-Netherlands",
+      "note": {
+        "en": "Read the scholarly case digest, not the inaccessible original judgment.",
+        "zh": "已读学术机构的判决摘要；原判决网页无法读取。"
+      }
+    },
+    {
+      "id": "S603",
+      "text": {
+        "en": "Asser Institute case digest, Dutch authorities’ estimate of 150 killed at Rawagede.",
+        "zh": "阿瑟研究所判决摘要所载荷兰当局的拉瓦格德死亡估计：150 人。"
+      },
+      "url": "https://www.internationalcrimesdatabase.org/Case/1006/Silan-et-al-v-The-Netherlands",
+      "note": {
+        "en": "Attributed estimate, not a judicially established death count.",
+        "zh": "这是注明归属的估计，并非法院核定的人数。"
+      }
+    },
+    {
+      "id": "S604",
+      "text": {
+        "en": "Asser Institute case digest, victims’ association estimate of 431 killed at Rawagede.",
+        "zh": "阿瑟研究所判决摘要所载受害者协会的拉瓦格德死亡估计：431 人。"
+      },
+      "url": "https://www.internationalcrimesdatabase.org/Case/1006/Silan-et-al-v-The-Netherlands",
+      "note": {
+        "en": "The digest also reports a rounded 400 in its procedural history; the chapter identifies the association’s 431 explicitly.",
+        "zh": "摘要在诉讼经过中另用约 400 人；正文明确将 431 人归于受害者协会。"
+      }
+    },
+    {
+      "id": "S605",
+      "text": {
+        "en": "Harry Poeze and Henk Schulte Nordholt, Merdeka (2024), chapter “Civil War February–November 1948”: Madiun and the Republic’s internal conflict.",
+        "zh": "哈里·普泽、亨克·斯许尔特·诺德霍尔特《独立》（2024）“1948 年内战”章：茉莉芬及共和国内部冲突。"
+      },
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9789048560844-011/html",
+      "note": {
+        "en": "Publisher metadata and indexed passages read; full chapter unavailable. No toll used.",
+        "zh": "已读出版方书目信息及搜索收录段落；未取得全章，不采用死亡数字。"
+      }
+    },
+    {
+      "id": "S606",
+      "text": {
+        "en": "National Army Museum, “Malayan Emergency”: 1948–1960 conflict, attacks on plantations and workers’ homes; over 400,000 people resettled in 500 new villages by the end of 1951.",
+        "zh": "英国国家陆军博物馆《马来亚紧急状态》：1948—1960 年冲突、种植园及工人住处遇袭；截至 1951 年底，逾 40 万人被迁入 500 座新村。"
+      },
+      "url": "https://www.nam.ac.uk/explore/malayan-emergency"
+    },
+    {
+      "id": "S607",
+      "text": {
+        "en": "UK Supreme Court, Keyu [2015] UKSC 69, opening and factual account: 24 unarmed civilians killed by a Scots Guards patrol at Batang Kali on 11–12 December 1948.",
+        "zh": "英国最高法院 Keyu 案 [2015] UKSC 69：1948 年 12 月 11—12 日，苏格兰卫队巡逻队在峇当加里枪杀 24 名无武装平民。"
+      },
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/69",
+      "note": {
+        "en": "Official judgment read via the National Archives.",
+        "zh": "经英国国家档案馆读到正式判决。"
+      }
+    },
+    {
+      "id": "S608",
+      "text": {
+        "en": "US National Archives, Remembering Vietnam, episodes 1–4: proclamation on 2 September 1945, French return and the Geneva settlement.",
+        "zh": "美国国家档案馆《记住越南》第 1—4 节：1945 年 9 月 2 日独立宣言、法国返回及日内瓦安排。"
+      },
+      "url": "https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-1-4"
+    },
+    {
+      "id": "S609",
+      "text": {
+        "en": "Christopher Goscha, UQAM Historical Dictionary of the Indochina War, “Haiphong Incident (20–23 November 1946)”: French naval artillery and disputed death estimates.",
+        "zh": "克里斯托弗·戈沙，魁北克大学蒙特利尔分校《印度支那战争历史词典》“海防事件”：法国舰炮攻击及有争议的死亡估计。"
+      },
+      "url": "https://indochine.uqam.ca/en/historical-dictionary/573.html",
+      "note": {
+        "en": "The chapter does not turn the often repeated 6,000 into a settled count.",
+        "zh": "正文不把常见的 6,000 人说法当作核定总数。"
+      }
+    },
+    {
+      "id": "S610",
+      "text": {
+        "en": "David Biggs, Footprints of War, “Three: Resistance”, University of Washington Press: the Viet Minh purge of rival nationalists after the 1946 agreement.",
+        "zh": "戴维·比格斯《战争的足迹》“抵抗”章，华盛顿大学出版社：1946 年协定后越盟清洗其他民族主义者。"
+      },
+      "url": "https://uw.manifoldapp.org/read/cc30e6e0-481b-4182-8266-27bbbb9a1b00/section/d98091b7-f57e-4904-b28d-f59b7c7c60f3"
+    },
+    {
+      "id": "S611",
+      "text": {
+        "en": "Tuong Vu, “In the Service of World Revolution”, Journal of Cold War Studies: land reform executions, approximately 15,000, and acknowledged misclassification.",
+        "zh": "武祥《为世界革命服务》，《冷战研究期刊》：土地改革约处决 1.5 万人，以及当局承认的错误划分。"
+      },
+      "url": "https://profile.uoregon.edu/sites/default/files/JCWS%20article.pdf",
+      "note": {
+        "en": "Read the article and its note 30; this is a scholarly estimate citing Vietnamese economic history, not a verified list.",
+        "zh": "已读论文及注 30；这是援引越南经济史的学术估计，并非逐人核对名册。"
+      }
+    },
+    {
+      "id": "S612",
+      "text": {
+        "en": "US Department of State, Office of the Historian, “Dien Bien Phu & the Fall of French Indochina, 1954”: battle, Geneva regroupment and Eisenhower’s domino argument.",
+        "zh": "美国国务院历史办公室《奠边府与法属印度支那的终结》：战役、日内瓦集结区及艾森豪威尔的多米诺说法。"
+      },
+      "url": "https://history.state.gov/milestones/1953-1960/dien-bien-phu"
+    },
+    {
+      "id": "S613",
+      "text": {
+        "en": "Final Declaration of the Geneva Conference, 21 July 1954, reproduced in US congressional documents.",
+        "zh": "1954 年 7 月 21 日日内瓦会议最后宣言，美国国会文件所载文本。"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-94hhrg72523p4/pdf/CHRG-94hhrg72523p4.pdf",
+      "note": {
+        "en": "Read indexed declaration text: temporary military demarcation, not a territorial boundary; proposed elections in July 1956.",
+        "zh": "已读搜索收录的宣言正文：军事分界为临时安排，并非领土边界；提议 1956 年 7 月选举。"
+      }
+    },
+    {
+      "id": "S614",
+      "text": {
+        "en": "US Department of State, Background Notes: Philippines, October 2000: independence on 4 July 1946 and the Huk rebellion.",
+        "zh": "美国国务院《菲律宾背景资料》（2000 年 10 月）：1946 年 7 月 4 日独立及胡克运动。"
+      },
+      "url": "https://1997-2001.state.gov/background_notes/philippines_0010_bgn.html"
+    },
+    {
+      "id": "S615",
+      "text": {
+        "en": "Burma Independence Act 1947, original enacted text: appointed day 4 January 1948.",
+        "zh": "《1947 年缅甸独立法》原始文本：1948 年 1 月 4 日为独立生效日。"
+      },
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/11-12/3/pdfs/ukpga_19470003_en.pdf"
+    },
+    {
+      "id": "S616",
+      "text": {
+        "en": "National Archives of Singapore, “Law of the Land: Constitutional Documents”: self-government, Malaysia on 16 September 1963, Brunei’s non-entry, Singapore on 9 August 1965.",
+        "zh": "新加坡国家档案馆《国之法：宪制文件》：自治、1963 年 9 月 16 日马来西亚成立、文莱未加入、1965 年 8 月 9 日新加坡独立。"
+      },
+      "url": "https://corporate.nas.gov.sg/discover-archives/media/lawoftheland/"
+    },
+    {
+      "id": "S617",
+      "text": {
+        "en": "United Nations, UNSF background: New York Agreement 15 August 1962, UNTEA administration from October 1962, transfer to Indonesia on 1 May 1963.",
+        "zh": "联合国西新几内亚安全部队背景资料：1962 年 8 月 15 日纽约协定、同年 10 月联合国临时管理、1963 年 5 月 1 日移交印尼。"
+      },
+      "url": "https://police.un.org/sites/default/files/past/unsfbackgr.html"
+    },
+    {
+      "id": "S618",
+      "text": {
+        "en": "National Army Museum, “Indonesian Confrontation”: Brunei revolt, Borneo border raids and the end of the conflict in 1966.",
+        "zh": "英国国家陆军博物馆《印尼对抗》：文莱起义、婆罗洲边境袭击及 1966 年冲突结束。"
+      },
+      "url": "https://www.nam.ac.uk/explore/indonesian-confrontation"
+    },
+    {
+      "id": "S619",
+      "text": {
+        "en": "ASEAN Secretariat, “About ASEAN”: founding states and all accession dates, including Timor-Leste.",
+        "zh": "东盟秘书处《东盟简介》：创始成员及历次加入日期，包括东帝汶。"
+      },
+      "url": "https://asean.org/about-asean/"
+    },
+    {
+      "id": "S620",
+      "text": {
+        "en": "National Security Archive, Brad Simpson, “U.S. Embassy Tracked Indonesia Mass Murder 1965”, 17 October 2017: six generals killed; army-led mass killings; US embassy documentation.",
+        "zh": "国家安全档案馆布拉德·辛普森《美国使馆追踪印尼 1965 年大屠杀》，2017 年 10 月 17 日：六名将领被杀、军队领导的屠杀及美国使馆文件。"
+      },
+      "url": "https://nsarchive.gwu.edu/briefing-book/indonesia/2017-10-17/indonesia-mass-murder-1965-us-embassy-files"
+    },
+    {
+      "id": "S621",
+      "text": {
+        "en": "Matthew Woolgar, Modern Asian Studies, “Ethnic politics, the Cold War, and subnational dynamics”: scholarly estimate around 500,000 killed in Indonesia in 1965–1966.",
+        "zh": "马修·伍尔加，《现代亚洲研究》“族群政治、冷战与地方动态”：1965—1966 年印尼死亡约 50 万人的学术估计。"
+      },
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EB3D970A289CDAA4D3EDFD350E9CCAED/S0026749X22000592a.pdf/ethnic_politics_the_cold_war_and_subnational_dynamics_the_indonesian_communist_party_the_ethnic_chinese_minority_and_antichinese_activities_in_west_java_194967.pdf",
+      "note": {
+        "en": "Article and note 110 read; approximately 500,000 is the estimate cited there.",
+        "zh": "已读论文与注 110；其所引死亡估计约 50 万人。"
+      }
+    },
+    {
+      "id": "S622",
+      "text": {
+        "en": "“Crimes against Humanity in Indonesia (1965–1966)”, Oxford Handbook of Atrocity Crimes: up to one million killed and one and a half million detained.",
+        "zh": "《暴行罪牛津手册》“印尼的危害人类罪（1965—1966）”：死亡可达 100 万，另有 150 万人被拘押。"
+      },
+      "url": "https://academic.oup.com/edited-volume/42558/chapter-abstract/357101604",
+      "note": {
+        "en": "Read the indexed abstract only; full chapter inaccessible. Upper estimate is attributed explicitly.",
+        "zh": "只读到搜索收录摘要，未取得全章；上限数字明确注明出处。"
+      }
+    },
+    {
+      "id": "S623",
+      "text": {
+        "en": "David Easter, “British Intelligence and Propaganda during the Confrontation, 1963–66”, King’s College London research record: aggressive British propaganda campaign, especially after the 1965 attempted coup.",
+        "zh": "戴维·伊斯特《对抗期间的英国情报与宣传》，伦敦国王学院研究记录：英国主动开展宣传行动，1965 年未遂政变后尤甚。"
+      },
+      "url": "https://kclpure.kcl.ac.uk/portal/en/publications/british-intelligence-and-propaganda-during-the-confrontation-1963/",
+      "note": {
+        "en": "Read abstract, not underlying classified files.",
+        "zh": "已读论文摘要，未直接读取所依据的档案。"
+      }
+    },
+    {
+      "id": "S624",
+      "text": {
+        "en": "Indonesian Cabinet Secretariat, President Joko Widodo’s statement, 11 January 2023: acknowledgement of gross human rights violations, including 1965–1966, May 1998, Aceh and Papua.",
+        "zh": "印尼内阁秘书处，佐科总统 2023 年 1 月 11 日讲话：承认包括 1965—1966 年、1998 年五月、亚齐及巴布亚事件在内的严重侵犯人权行为。"
+      },
+      "url": "https://setkab.go.id/en/statement-of-president-of-the-republic-of-indonesia-on-the-report-of-team-for-non-judicial-resolution-of-past-gross-human-rights-violations-ppham-at-merdeka-palace-jakarta-january-11-2023/"
+    },
+    {
+      "id": "S625",
+      "text": {
+        "en": "US Army University Press, Maintaining the High Ground: My Lai, 16 March 1968; memorial lists 504 victims; helicopter crew intervened.",
+        "zh": "美国陆军大学出版社《坚守道德高地》：1968 年 3 月 16 日美莱；纪念碑列 504 名死者；直升机机组介入制止杀戮。"
+      },
+      "url": "https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-books/Maintaining-the-High-Gd-interactive-book.pdf",
+      "note": {
+        "en": "Read indexed text. Count describes the memorial, not an independently re-counted total.",
+        "zh": "已读搜索收录正文；人数指纪念碑名单，并非本书独立清点。"
+      }
+    },
+    {
+      "id": "S626",
+      "text": {
+        "en": "US National Archives, Remembering Vietnam, episodes 5–8 and 9–12: escalation, Tet, civilian suffering and 1973 withdrawal.",
+        "zh": "美国国家档案馆《记住越南》第 5—8、9—12 节：战争升级、春节攻势、平民遭遇与 1973 年撤军。"
+      },
+      "url": "https://www.archives.gov/exhibits/remembering-vietnam-online-exhibit-episodes-5-8",
+      "note": {
+        "en": "Used alongside the scholarly Vietnam and refugee accounts; Hue death totals are not adopted.",
+        "zh": "与越南史学及难民资料合读；不采用顺化死亡总数。"
+      }
+    },
+    {
+      "id": "S627",
+      "text": {
+        "en": "US State Department, “Special Report: U.S. Conventional Weapons Destruction in Laos”, 17 July 2018: more than two million tons of bombs, 1964–1973, and continuing UXO danger.",
+        "zh": "美国国务院《老挝常规武器销毁特别报告》，2018 年 7 月 17 日：1964—1973 年投弹逾 200 万吨，以及未爆弹持续造成的危险。"
+      },
+      "url": "https://2017-2021.state.gov/special-report-u-s-conventional-weapons-destruction-in-laos/"
+    },
+    {
+      "id": "S628",
+      "text": {
+        "en": "US National Archives, Vietnam War U.S. Military Fatal Casualty Statistics: 58,220 records in the transferred DCAS extract.",
+        "zh": "美国国家档案馆《越南战争美军死亡统计》：移交的国防伤亡档案摘录含 58,220 条死亡记录。"
+      },
+      "url": "https://www.archives.gov/research/military/vietnam-war/casualty-statistics"
+    },
+    {
+      "id": "S629",
+      "text": {
+        "en": "Gerald Ford Presidential Library, 1995 press clipping reproducing Vietnam’s official report: nearly two million civilians, 1.1 million communist combatants and 223,748 South Vietnamese soldiers killed.",
+        "zh": "福特总统图书馆 1995 年剪报所载越南官方统计：近 200 万平民、110 万共产党一方战斗人员及 223,748 名南越军人死亡。"
+      },
+      "url": "https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0412/041200085repro.pdf",
+      "note": {
+        "en": "Archival clipping PDF read directly; the original Vietnamese statistical release has not been read. Retain this distinction in review.",
+        "zh": "已直接阅读档案剪报 PDF，未读越南原始统计公报；审核时须保留这一差别。"
+      }
+    },
+    {
+      "id": "S630",
+      "text": {
+        "en": "Obermeyer, Murray and Gakidou, BMJ (2008), “Fifty years of violent war deaths”: survey estimate 3.8 million violent war deaths in Vietnam, 1955–2002.",
+        "zh": "奥伯迈耶、默里、加基杜，《英国医学杂志》（2008）“五十年的战争暴力死亡”：问卷推算越南 1955—2002 年战争暴力死亡约 380 万。"
+      },
+      "url": "https://www.bmj.com/content/336/7659/1482",
+      "note": {
+        "en": "Different period and method from official wartime totals; do not add the estimates together.",
+        "zh": "时期与算法均不同于官方战争总数，不可相加。"
+      }
+    },
+    {
+      "id": "S631",
+      "text": {
+        "en": "Yale Cambodian Genocide Program: approximately 1.7 million deaths, 1975–1979.",
+        "zh": "耶鲁大学柬埔寨种族灭绝研究计划：1975—1979 年死亡约 170 万。"
+      },
+      "url": "https://macmillan.yale.edu/gsp/research-collection/cambodian-genocide-program"
+    },
+    {
+      "id": "S632",
+      "text": {
+        "en": "Patrick Heuveline, UCLA interview on Cambodia, 2025: demographic uncertainty range 1.2–2.8 million deaths, 1975–1979.",
+        "zh": "帕特里克·厄韦利纳，2025 年加州大学洛杉矶分校访谈：1975—1979 年柬埔寨死亡的人口学不确定区间为 120 万至 280 万。"
+      },
+      "url": "https://newsroom.ucla.edu/stories/patrick-heuveline-khmer-rouge-long-term-impact-on-cambodia",
+      "note": {
+        "en": "Wider uncertainty range, not a competing precise census.",
+        "zh": "这是较宽的不确定范围，不是另一份精确人口清点。"
+      }
+    },
+    {
+      "id": "S633",
+      "text": {
+        "en": "ECCC, Case 002/02 trial record and 2018–2022 Court Report: forced displacement, security centres and genocide findings concerning the Cham and Vietnamese.",
+        "zh": "柬埔寨特别法庭 002/02 案记录及 2018—2022 年报告：强迫迁移、拘禁中心及有关占族、越南族的种族灭绝认定。"
+      },
+      "url": "https://www.eccc.gov.kh/en/cases/case-002/trial-02",
+      "note": {
+        "en": "2018: Nuon Chea convicted of genocide of Cham and Vietnamese; Khieu Samphan of Vietnamese. Khieu Samphan’s conviction upheld in 2022.",
+        "zh": "2018 年：农谢被判对占族及越南族种族灭绝，乔森潘被判对越南族种族灭绝；后者于 2022 年维持原判。"
+      }
+    },
+    {
+      "id": "S634",
+      "text": {
+        "en": "HRDAG, Timor-Leste FAQs, statistical work for CAVR: minimum estimate 102,800 conflict-related deaths in 1974–1999; 18,600 killings/disappearances; 84,200 excess hunger/illness deaths.",
+        "zh": "人权数据分析组为东帝汶真相委员会所作统计答问：1974—1999 年冲突相关死亡最低估计 102,800 人；被杀或失踪 18,600 人；超出和平基线的饥饿、疾病死亡 84,200 人。"
+      },
+      "url": "https://hrdag.org/timorlestefaqs/",
+      "note": {
+        "en": "Overall margin ±12,000; non-combatants. This is an estimated minimum, not a complete list or a 1975–1979-only count.",
+        "zh": "总数误差约正负 1.2 万；不含战斗人员。这是最低估计，并非完整名册，也并非仅指 1975—1979 年。"
+      }
+    },
+    {
+      "id": "S635",
+      "text": {
+        "en": "HRDAG, Timor-Leste FAQs, question 9: adjusted upper estimate of 183,000 excess deaths from hunger and illness.",
+        "zh": "人权数据分析组东帝汶答问第 9 项：校正后，超出和平基线的饥饿、疾病死亡上限估计为 183,000 人。"
+      },
+      "url": "https://hrdag.org/timorlestefaqs/",
+      "note": {
+        "en": "The FAQ calls this an upper estimate for hunger/illness deaths, not the same category as total violent killings. Assumptions account for families with no surviving witness.",
+        "zh": "原文将其称为饥饿、疾病死亡上限，并非暴力杀害总数；算法为全家无人存活作证的情况作调整。"
+      }
+    },
+    {
+      "id": "S636",
+      "text": {
+        "en": "Frédéric Durand, Sciences Po Mass Violence and Resistance, “Three centuries of violence and struggle in East Timor”, 2011: invasion, occupation, famine and 1999 church attacks.",
+        "zh": "弗雷德里克·迪朗，巴黎政治学院《东帝汶三百年的暴力与斗争》（2011）：出兵、占领、饥荒及 1999 年教堂袭击。"
+      },
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/three-centuries-violence-and-struggle-east-timor-1726-2008.html"
+    },
+    {
+      "id": "S637",
+      "text": {
+        "en": "UN Security Council resolution 384 (1975): respect for East Timor’s territorial integrity and self-determination; withdrawal of Indonesian forces.",
+        "zh": "联合国安理会第 384 号决议（1975）：尊重东帝汶领土完整与自决，要求印尼军队撤出。"
+      },
+      "url": "https://docs.un.org/en/S/RES/384(1975)"
+    },
+    {
+      "id": "S638",
+      "text": {
+        "en": "Joint Chiefs of Staff, The War in Vietnam 1971–1973, concluding retrospective: 1975 coastal advances through Hue, Da Nang, Phan Rang, Phan Thiet and Xuan Loc to Saigon.",
+        "zh": "美国参谋长联席会议《越南战争 1971—1973》结尾回顾：1975 年经顺化、岘港、潘郎、潘切、春禄向西贡推进。"
+      },
+      "url": "https://www.jcs.mil/Portals/36/Documents/History/Vietnam/Vietnam_1971-1973.pdf",
+      "note": {
+        "en": "Coastal axis only; not a reconstruction of every unit or the Central Highlands offensive. Waypoints joined approximately.",
+        "zh": "仅画沿海方向，不代表所有部队或西原攻势；各节点间为示意连接。"
+      }
+    },
+    {
+      "id": "S639",
+      "text": {
+        "en": "US diplomatic records, FRUS 1964–1968, Laos, document 397; FRUS 1969–1976, Vietnam, document 125: Mu Gia, Ban Karai, Route 92 and Tchepone supply corridors.",
+        "zh": "美国外交档案：老挝卷第 397 号、越南卷第 125 号文件；穆嘉、班卡莱、92 号路与车邦补给走廊。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v07/d125",
+      "note": {
+        "en": "Only the Mu Gia entry corridor into Laos is drawn, using pass and town locations. The network continued well beyond this short segment. Adjacent passes are separate branches, not consecutive stops.",
+        "zh": "只按隘口与城镇位置画穆嘉进入老挝的短段，网络在此以外仍延伸。相邻隘口是不同支路，不能串成先后节点。"
+      }
+    },
+    {
+      "id": "S640",
+      "text": {
+        "en": "UNHCR, The State of the World’s Refugees 2000, chapter 4, “Flight from Indochina”, map 4.1: sea departures and first-asylum countries.",
+        "zh": "联合国难民署《世界难民状况 2000》第 4 章及图 4.1：海上出逃与最初庇护国。"
+      },
+      "url": "https://www.unhcr.org/us/sites/en-us/files/legacy-pdf/3ebf9bad0.pdf",
+      "note": {
+        "en": "Read the indexed chapter and map heading. Routes are schematic directions to Malaysia and Indonesia, not recorded voyages. A much-repeated 200,000–400,000 drowning total is not adopted.",
+        "zh": "已读收录的章节及地图标题；路线只示意往马来西亚、印尼的方向，不是单船航程。不采用常被转引的 20 万至 40 万溺亡总数。"
+      }
+    },
+    {
+      "id": "S641",
+      "text": {
+        "en": "Sciences Po, “Cambodia from 1945”: Khmer Rouge rule, border warfare and Vietnamese capture of Phnom Penh on 7 January 1979.",
+        "zh": "巴黎政治学院《1945 年以来的柬埔寨》：红色高棉统治、边境战争及越军于 1979 年 1 月 7 日进入金边。"
+      },
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/news/cambodia-from-1945/"
+    },
+    {
+      "id": "S642",
+      "text": {
+        "en": "Vietnam News, “Freeing Cambodia from genocide: Revisiting the old battlefields”, 2024: veterans’ account of the Neak Luong axis, January 1979.",
+        "zh": "《越南新闻》2024 年“重访旧战场”：老兵讲述 1979 年 1 月乃良方向的作战。"
+      },
+      "url": "https://vietnamnews.vn/society/1638935/freeing-cambodia-from-genocide-revisiting-the-old-battlefields.html",
+      "note": {
+        "en": "Read indexed account; route joined via the Route 1 corridor. Article misplaces Neak Luong in Svay Rieng province; coordinates use the actual Mekong crossing.",
+        "zh": "已读收录叙述；路线沿 1 号公路示意连接。原文把乃良误置于柴桢省；坐标采用实际湄公河渡口。"
+      }
+    },
+    {
+      "id": "S643",
+      "text": {
+        "en": "Edward O’Dowd, “The Battle of Lang Son, February–March 1979”, scholarly chapter hosted by US Army TRADOC: Chinese invasion and urban destruction.",
+        "zh": "爱德华·奥多德“1979 年谅山之战”，美国陆军训练与条令司令部所载学术章节：中国出兵及城市破坏。"
+      },
+      "url": "https://oe.tradoc.army.mil/wp-content/uploads/2024/04/U-Day-3-Edward-Dowd-Chapter-5-Battle-for-Lang-Son-Chinese-Military-Str.pdf"
+    },
+    {
+      "id": "S644",
+      "text": {
+        "en": "Human Rights Watch, 30 Years of Hun Sen (2015): Vietnamese occupation and the K5 forced-labour programme.",
+        "zh": "人权观察《洪森三十年》（2015）：越南占领与 K5 强迫劳动计划。"
+      },
+      "url": "https://www.hrw.org/report/2015/01/12/30-years-hun-sen/violence-repression-and-corruption-cambodia"
+    },
+    {
+      "id": "S645",
+      "text": {
+        "en": "Human Rights Watch, Descent into Chaos (2011), historical chronology: police and right-wing groups’ attack at Thammasat on 6 October 1976.",
+        "zh": "人权观察《陷入混乱》（2011）历史年表：1976 年 10 月 6 日警察及右翼组织袭击法政大学。"
+      },
+      "url": "https://www.hrw.org/report/2011/05/03/descent-chaos/thailands-2010-red-shirt-protests-and-government-crackdown"
+    },
+    {
+      "id": "S646",
+      "text": {
+        "en": "Narrating the racial riots of 13 May 1969: gender and postmemory in Malaysian literature, South East Asia Research (2021): communal violence and contested memory.",
+        "zh": "《东南亚研究》（2021）“叙述五一三种族暴乱”：族群暴力及有争议的记忆。"
+      },
+      "url": "https://www.tandfonline.com/doi/full/10.1080/0967828X.2021.1914515",
+      "note": {
+        "en": "Read abstract/indexed passages; no toll adopted.",
+        "zh": "已读摘要及收录段落；不采用死亡人数。"
+      }
+    },
+    {
+      "id": "S647",
+      "text": {
+        "en": "Philippine Official Gazette, Constitution Day: martial law announced on 23 September 1972 and post-1986 constitutional change.",
+        "zh": "菲律宾政府公报《宪法日》：1972 年 9 月 23 日宣布戒严，以及 1986 年后的宪制改变。"
+      },
+      "url": "https://officialgazette.gov.ph/constitutions/constitution-day/"
+    },
+    {
+      "id": "S648",
+      "text": {
+        "en": "Brunei Ministry of Foreign Affairs, About Us: full independence on 1 January 1984.",
+        "zh": "文莱外交部《简介》：1984 年 1 月 1 日完全独立。"
+      },
+      "url": "https://www.mfa.gov.bn/Pages/About-Us%20Tab.aspx"
+    },
+    {
+      "id": "S649",
+      "text": {
+        "en": "Congressional Research Service, Burma’s 2010 Elections (2010): 1988 crackdown, 1989 name change and the unimplemented 1990 election result.",
+        "zh": "美国国会研究处《缅甸 2010 年选举》（2010）：1988 年镇压、1989 年改名及未获落实的 1990 年选举结果。"
+      },
+      "url": "https://www.everycrsreport.com/reports/R41218.html"
+    },
+    {
+      "id": "S650",
+      "text": {
+        "en": "United Nations peacekeeping, UNTAC background: Paris Agreements 23 October 1991, mission in 1992–1993 and May 1993 election.",
+        "zh": "联合国维和柬埔寨临时权力机构背景资料：1991 年 10 月 23 日巴黎协定、1992—1993 年任务及 1993 年 5 月选举。"
+      },
+      "url": "https://peacekeeping.un.org/sites/default/files/past/untacbackgr2.html"
+    },
+    {
+      "id": "S651",
+      "text": {
+        "en": "US State Department, Indonesia human rights report for 1998: Suharto’s resignation, anti-Chinese violence and sexual violence, Aceh and Papua.",
+        "zh": "美国国务院《1998 年印尼人权报告》：苏哈托辞职、针对华人的暴力与性暴力、亚齐及巴布亚。"
+      },
+      "url": "https://1997-2001.state.gov/global/human_rights/1998_hrp_report/indonesi.html"
+    },
+    {
+      "id": "S652",
+      "text": {
+        "en": "Human Rights Watch, “The Violence”, Indonesia report (1998): estimated 1,198 deaths in Jakarta’s May riots and organised attacks on Chinese neighbourhoods.",
+        "zh": "人权观察 1998 年印尼报告“暴力”节：雅加达五月暴乱死亡估计 1,198 人，华人社区受到有组织袭击。"
+      },
+      "url": "https://www.hrw.org/legacy/reports98/indonesia3/violence.htm",
+      "note": {
+        "en": "Estimate for Jakarta; victims were not all ethnic Chinese.",
+        "zh": "这是雅加达的估计，死者并非全是华人。"
+      }
+    },
+    {
+      "id": "S653",
+      "text": {
+        "en": "UN Secretary-General, September 1999 referendum announcement: 78.5% rejected special autonomy within Indonesia.",
+        "zh": "联合国秘书长 1999 年 9 月公布公投结果：78.5% 反对在印尼内实行特别自治。"
+      },
+      "url": "https://digitallibrary.un.org/record/279320"
+    },
+    {
+      "id": "S654",
+      "text": {
+        "en": "Timor-Leste government, “Succession of governments, general elections and legislatures”: 30 August 1999 consultation and restoration of independence on 20 May 2002.",
+        "zh": "东帝汶政府《政府、选举与议会沿革》：1999 年 8 月 30 日全民协商及 2002 年 5 月 20 日恢复独立。"
+      },
+      "url": "https://timor-leste.gov.tl/?lang=pt&p=1602"
+    },
+    {
+      "id": "S655",
+      "text": {
+        "en": "UNESCO-IOC / NOAA International Tsunami Information Center, 2004 tsunami retrospective: 227,898 dead or missing across the Indian Ocean.",
+        "zh": "联合国教科文组织政府间海洋学委员会／美国海洋大气局国际海啸信息中心：2004 年海啸在印度洋地区造成 227,898 人死亡或失踪。"
+      },
+      "url": "https://legacy.itic.ioc-unesco.org/legacy.itic.ioc-unesco.org/index62bf.html?Itemid=1373&id=1940%3A10-years-since-dec-26-2004-indian-ocean-tsunami&option=com_content&view=article",
+      "note": {
+        "en": "Rounded to over 227,000 in the body; regional disaster total, not Aceh alone.",
+        "zh": "正文取整为逾 22.7 万；这是整个灾区的总数，并非亚齐一地。"
+      }
+    },
+    {
+      "id": "S656",
+      "text": {
+        "en": "Crisis Management Initiative, Aceh Peace Process: agreement between Indonesia and the Free Aceh Movement signed on 15 August 2005.",
+        "zh": "危机管理倡议组织《亚齐和平进程》：印尼政府与自由亚齐运动于 2005 年 8 月 15 日签署协议。"
+      },
+      "url": "https://acehpeaceprocess.net/"
+    },
+    {
+      "id": "S657",
+      "text": {
+        "en": "Human Rights Watch, Aceh campaign archive (2001–2003): abuses of civilians by Indonesian security forces and GAM.",
+        "zh": "人权观察亚齐资料（2001—2003）：印尼安全部队与自由亚齐运动侵犯平民人权。"
+      },
+      "url": "https://www.hrw.org/legacy/campaigns/indonesia/aceh.htm"
+    },
+    {
+      "id": "S658",
+      "text": {
+        "en": "South China Sea arbitral tribunal, award press release, 12 July 2016, PCA registry: no ruling on land sovereignty or boundary delimitation; final and binding award under UNCLOS.",
+        "zh": "南海仲裁庭 2016 年 7 月 12 日裁决新闻稿，常设仲裁法院任书记处：不裁定陆地领土主权或划定边界；依海洋法公约裁决具有终局约束力。"
+      },
+      "url": "https://docs.pca-cpa.org/2016/07/PH-CN-20160712-Press-Release-No-11-English.pdf",
+      "note": {
+        "en": "Full PDF could not be opened; indexed sections read. Historical-rights conclusion cross-checked against the published award’s indexed text.",
+        "zh": "全文 PDF 无法打开；已读搜索收录段落。“历史性权利”结论另对照裁决收录正文。"
+      }
+    },
+    {
+      "id": "S659",
+      "text": {
+        "en": "Chinese Ministry of Foreign Affairs, statement on the 12 July 2016 award, republished by China’s embassy in Vanuatu: rejection of the award and tribunal jurisdiction.",
+        "zh": "中国外交部对 2016 年 7 月 12 日裁决的声明，驻瓦努阿图使馆转载：拒绝裁决与仲裁庭管辖。"
+      },
+      "url": "https://vu.china-embassy.gov.cn/eng/sgdt/202210/t20221021_10789553.htm"
+    },
+    {
+      "id": "S660",
+      "text": {
+        "en": "UN Independent International Fact-Finding Mission on Myanmar, A/HRC/39/64 (2018): killings, sexual violence, village destruction and evidence warranting investigation of senior military officials for genocide.",
+        "zh": "联合国缅甸独立国际事实调查团 A/HRC/39/64（2018）：杀害、性暴力、焚村，以及应调查军方高级官员是否犯种族灭绝的证据。"
+      },
+      "url": "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/FFM-Myanmar/A_HRC_39_64.pdf"
+    },
+    {
+      "id": "S661",
+      "text": {
+        "en": "UNHCR operational update, December 2017: approximately 655,000 arrivals since 25 August; Maungdaw/Buthidaung origins and Teknaf entry area.",
+        "zh": "联合国难民署 2017 年 12 月行动通报：8 月 25 日后约 65.5 万人抵达；来自孟都、布帝洞等地，经代格纳夫一带入境。"
+      },
+      "url": "https://data.unhcr.org/en/documents/download/61455",
+      "note": {
+        "en": "Dated December 2017 snapshot, not the eventual cumulative total. Corridor waypoints are approximate and do not represent every refugee’s path. Corridor waypoints checked against the October 2017 response-plan map (S702).",
+        "zh": "这是 2017 年 12 月的时点统计，并非之后累计总数；走廊节点为示意，不代表每个人的路线。 走廊节点另据 2017 年 10 月响应计划地图核对（S702）。"
+      }
+    },
+    {
+      "id": "S662",
+      "text": {
+        "en": "International Court of Justice, press release 19 December 2025: merits hearings in The Gambia v. Myanmar scheduled for January 2026.",
+        "zh": "国际法院 2025 年 12 月 19 日新闻稿：冈比亚诉缅甸案实体听证定于 2026 年 1 月举行。"
+      },
+      "url": "https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/178/178-20251219-pre-01-00-en.pdf",
+      "note": {
+        "en": "Establishes procedural status at the topic cutoff; later outcomes deliberately excluded.",
+        "zh": "用于确定本主题截止日的程序状态；后来的结果不纳入。"
+      }
+    },
+    {
+      "id": "S663",
+      "text": {
+        "en": "OHCHR Myanmar Team, Annual update: Overview of developments in 2025, published February 2026: AAPP minimum 7,646 civilian deaths since the coup; military responsibility for the vast majority of incidents; abuses by anti-military groups.",
+        "zh": "联合国人权高专办缅甸小组《2025 年发展年度综述》，2026 年 2 月发表：援引援助政治犯协会自政变后至少 7,646 名平民被军方杀害的记录；军方对绝大多数事件负责，反军方武装也有侵害。"
+      },
+      "url": "https://bangkok.ohchr.org/sites/default/files/documents/2026-02/ohchr_myanmar_annual_update_2025.pdf",
+      "note": {
+        "en": "End-2025 reporting window. The report cites AAPP; it is not an independently verified OHCHR census. Access blackouts cause undercounting.",
+        "zh": "统计窗口截至 2025 年底。报告援引援助政治犯协会，并非人权高专办独立人口清点；通信中断造成漏计。"
+      }
+    },
+    {
+      "id": "S664",
+      "text": {
+        "en": "OHCHR, Philippines report press release, 4 June 2020: official figures indicate at least 8,663 deaths in the anti-drug campaign since 2016.",
+        "zh": "联合国人权高专办 2020 年 6 月 4 日菲律宾报告新闻稿：官方数字显示自 2016 年起禁毒行动中至少 8,663 人死亡。"
+      },
+      "url": "https://bangkok.ohchr.org/news/2020/news-release-philippines-un-report-details-widespread-human-rights-violations-and"
+    },
+    {
+      "id": "S665",
+      "text": {
+        "en": "International Criminal Court, “Rodrigo Roa Duterte in ICC custody”, 12 March 2025; “hearing on confirmation of charges postponed”, 8 September 2025.",
+        "zh": "国际刑事法院：2025 年 3 月 12 日杜特尔特被移交法院；同年 9 月 8 日确认指控听证延期。"
+      },
+      "url": "https://www.icc-cpi.int/news/duterte-case-hearing-confirmation-charges-postponed",
+      "note": {
+        "en": "Procedural status only as at 31 December 2025; allegations are not convictions.",
+        "zh": "只叙述截至 2025 年底的程序状态；指控不等于定罪。"
+      }
+    },
+    {
+      "id": "S666",
+      "text": {
+        "en": "Singapore Ministry of Foreign Affairs, Pedra Branca: ICJ judgment 23 May 2008, Pedra Branca to Singapore, Middle Rocks to Malaysia; South Ledge depends on territorial waters.",
+        "zh": "新加坡外交部白礁资料：国际法院 2008 年 5 月 23 日判白礁属新加坡、中岩礁属马来西亚；南礁归所在领海的国家。"
+      },
+      "url": "https://www.mfa.gov.sg/about-mfa/key-issues/pedra-branca/"
+    },
+    {
+      "id": "S667",
+      "text": {
+        "en": "ICJ case 102, Ligitan and Sipadan: judgment of 17 December 2002 awarding sovereignty to Malaysia.",
+        "zh": "国际法院第 102 案：2002 年 12 月 17 日判利吉丹与西巴丹主权属于马来西亚。"
+      },
+      "url": "https://icj-web.leman.un-icc.cloud/case/102"
+    },
+    {
+      "id": "S668",
+      "text": {
+        "en": "ICJ case 151: 11 November 2013 interpretation of the 1962 Preah Vihear judgment, temple promontory under Cambodian sovereignty.",
+        "zh": "国际法院第 151 案：2013 年 11 月 11 日解释 1962 年柏威夏寺判决，寺庙所在岬地属柬埔寨。"
+      },
+      "url": "https://icj-web.leman.un-icc.cloud/case/151"
+    },
+    {
+      "id": "S669",
+      "text": {
+        "en": "ASEAN, “Forging a New Era: Timor-Leste Admitted into ASEAN”, 26 October 2025: eleventh member state.",
+        "zh": "东盟《东帝汶加入东盟》，2025 年 10 月 26 日：成为第 11 个成员国。"
+      },
+      "url": "https://asean.org/forging-a-new-era-Timor-Leste-admitted-into-asean/"
+    },
+    {
+      "id": "S670",
+      "text": {
+        "en": "ASEAN Chair’s statement, 27 December 2025: Cambodian–Thai Joint Statement and immediate ceasefire.",
+        "zh": "东盟主席 2025 年 12 月 27 日声明：泰柬联合声明及立即停火安排。"
+      },
+      "url": "https://asean.org/wp-content/uploads/2025/12/ASEAN-CHAIRS-STATEMENT-ON-THE-OUTCOMES-OF-THE-3RD-GBC-BETWEEN-CAMBODIA-AND-THAILAND-ON-27-DECEMBER-2025.pdf"
+    },
+    {
+      "id": "S671",
+      "text": {
+        "en": "Thai MFA briefing, 30 December 2025: ceasefire in effect since 27 December and completion of the monitoring period.",
+        "zh": "泰国外交部 2025 年 12 月 30 日简报：27 日起停火及观察期结束。"
+      },
+      "url": "https://www.mfa.go.th/en/content/press-briefing-summary-301225-en?cate=5d5bcb4e15e39c306000683e",
+      "note": {
+        "en": "One party’s official account, paired with ASEAN’s statement; no final settlement or resolved border is implied.",
+        "zh": "这是当事一方的官方叙述，与东盟声明并列；不表示争端已经解决。"
+      }
+    },
+    {
+      "id": "S672",
+      "text": {
+        "en": "Philippine Supreme Court, Philippine Reports volume 958: 2019 Bangsamoro Organic Law plebiscite.",
+        "zh": "菲律宾最高法院《菲律宾判例汇编》第 958 卷：2019 年邦萨摩洛组织法公投。"
+      },
+      "url": "https://elibrary.judiciary.gov.ph/assets/pdf/philrep_ebooks/Volume_958.pdf"
+    },
+    {
+      "id": "S673",
+      "text": {
+        "en": "Philippine Senate, History of the Senate: 1986 People Power and restoration of constitutional government.",
+        "zh": "菲律宾参议院《参议院历史》：1986 年人民力量运动及宪政恢复。"
+      },
+      "url": "https://senate.gov.ph/about/history-of-the-senate"
+    },
+    {
+      "id": "S674",
+      "text": {
+        "en": "United Nations, Genocide Convention (1948), Article II: definition of genocide.",
+        "zh": "联合国《灭绝种族罪公约》（1948）第 2 条：种族灭绝定义。"
+      },
+      "url": "https://www.un.org/en/genocide-prevention/1948-convention"
+    },
+    {
+      "id": "S675",
+      "text": {
+        "en": "Sean R. Tyler, The Army Lawyer (2024), “Competing Claims in the South China Sea”: claimants, effective control, distinction between islands and maritime entitlements.",
+        "zh": "肖恩·泰勒，《陆军律师》（2024）“南海竞争性主张”：主张方、实际控制、岛屿主权与海洋权利的区别。"
+      },
+      "url": "https://tjaglcs.army.mil/Periodicals/The-Army-Lawyer/tal-2024-issue-1/Post/5762/Feature-Competing-Claims-in-the-South-China-Sea"
+    },
+    {
+      "id": "S676",
+      "text": {
+        "en": "Congressional Research Service, Papua, Indonesia: Issues for Congress (2006): 1969 representative vote, manipulation and objections to its freedom.",
+        "zh": "美国国会研究处《印尼巴布亚：国会议题》（2006）：1969 年代表表决、操纵及对其自由程度的质疑。"
+      },
+      "url": "https://www.everycrsreport.com/files/20060119_RL33260_83faa668a406c8876b651246cfdf56ce3e9336c9.pdf"
+    },
+    {
+      "id": "S677",
+      "text": {
+        "en": "Human Rights Watch, “Indonesia: Renewed Fighting Threatens West Papua Civilians”, 29 May 2025: killings and displacement amid security-force and separatist operations.",
+        "zh": "人权观察，2025 年 5 月 29 日“战事再起威胁巴布亚平民”：安全部队与分离武装行动中的杀害及迁移。"
+      },
+      "url": "https://www.hrw.org/news/2025/05/29/indonesia-renewed-fighting-threatens-west-papua-civilians"
+    },
+    {
+      "id": "S678",
+      "text": {
+        "en": "Malaysia permanent mission, note verbale to the United Nations, 27 June 2024: rejection of the Philippine claim to Sabah.",
+        "zh": "马来西亚常驻联合国代表团 2024 年 6 月 27 日普通照会：拒绝菲律宾对沙巴的主张。"
+      },
+      "url": "https://www.un.org/depts/los/clcs_new/submissions_files/phl1/20240627MysNvUn001.pdf"
+    },
+    {
+      "id": "S679",
+      "text": {
+        "en": "ASEAN Charter, Article 2: sovereign equality, peaceful settlement and non-interference in members’ internal affairs.",
+        "zh": "《东盟宪章》第 2 条：主权平等、和平解决争端及不干涉成员内政。"
+      },
+      "url": "https://asean.org/wp-content/uploads/2021/08/2012-The-ASEAN-Charter-in-English-and-ASEAN-Languages-May.pdf"
+    },
+    {
+      "id": "S680",
+      "text": {
+        "en": "National Library Board, BiblioAsia, “Konfrontasi: Singapore’s Experience of an Undeclared War” (2024): MacDonald House bombing, 10 March 1965.",
+        "zh": "新加坡国家图书馆《书香》“对抗：新加坡未宣之战的经历”（2024）：1965 年 3 月 10 日麦唐纳大厦爆炸。"
+      },
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-19-issue-4-jan-mar-2024-singapore-malaysia-indonesia-konfrontasi-confrontation/"
+    },
+    {
+      "id": "S681",
+      "text": {
+        "en": "US State Department, Indonesia human rights report for 2016: Komnas HAM’s 2012 findings on 1965–1966.",
+        "zh": "美国国务院《2016 年印尼人权报告》：印尼国家人权委员会 2012 年对 1965—1966 年事件的调查结论。"
+      },
+      "url": "https://2021-2025.state.gov/reports/2016-country-reports-on-human-rights-practices/indonesia/"
+    },
+    {
+      "id": "S682",
+      "text": {
+        "en": "Graham A. Cosmas, US Army Center of Military History, MACV: The Years of Withdrawal, 1968–1973: Hue executions and civilian deaths caused by US and allied operations.",
+        "zh": "格雷厄姆·科斯马斯，美国陆军军史中心《越南军事援助司令部：撤军年代》：顺化处决，以及美军与盟军行动造成的平民死亡。"
+      },
+      "url": "https://history.army.mil/portals/143/Images/Publications/catalog/91-7.pdf"
+    },
+    {
+      "id": "S683",
+      "text": {
+        "en": "Wikipedia, “Battle of Dili”, read 10 December 2026: follow-up paratroop sorties from Kupang/Penfui after the initial assault.",
+        "zh": "维基百科《帝力之战》，2026 年 12 月 10 日阅读：最初进攻后，从古邦本富伊机场起飞的后续空降航次。"
+      },
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Dili",
+      "note": {
+        "en": "Wikipedia-only for the Kupang follow-up route; not used for invasion death figures. Initial aircraft came from Madiun and approached from the east; the drawn corridor represents later sorties only, with no claimed flight track.",
+        "zh": "古邦后续航线仅据维基百科，不用于死亡数字。首批飞机从茉莉芬起飞、从东面接近帝力；本图仅示意后续航次，不主张准确飞行轨迹。"
+      }
+    },
+    {
+      "id": "S684",
+      "text": {
+        "en": "US National Intelligence Estimate 63.3–55, 26 July 1955, FRUS document 306: Laos achieved independence within the French Union in 1953.",
+        "zh": "美国国家情报评估 63.3—55，1955 年 7 月 26 日，外交档案第 306 号：老挝于 1953 年在法兰西联邦内独立。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v21/d306"
+    },
+    {
+      "id": "S685",
+      "text": {
+        "en": "NIOD, “Indonesian War of Independence (in numbers)”: Bersiap victims, including uncertainty over inclusion of Ambonese victims.",
+        "zh": "NIOD《印尼独立战争的数字》：准备期受害者，包括安汶人是否计入的争议。"
+      },
+      "url": "https://www.niod.nl/en/questions/indonesian-war-of-independence-in-numbers/"
+    },
+    {
+      "id": "S686",
+      "text": {
+        "en": "IHO meeting record, Vietnamese statement of 26 June 2024: South China Sea / East Sea / Bien Dong naming; Marine Regions IHO Sea Area entry cross-check.",
+        "zh": "国际水文组织会议所载越南 2024 年 6 月 26 日声明：South China Sea／East Sea／Bien Dong 的名称；另核对海洋区域地名库。"
+      },
+      "url": "https://iho.int/uploads/user/Inter-Regional%20Coordination/GEBCO/SCUFN/SCUFN37/SCUFN37_Statement_Viet_Nam_26%20JUNE%202024.pdf"
+    },
+    {
+      "id": "S687",
+      "text": {
+        "en": "Philippine Supreme Court, Philippine Reports volume 932: Administrative Order 29 (2012), West Philippine Sea naming.",
+        "zh": "菲律宾最高法院《菲律宾判例汇编》第 932 卷：2012 年第 29 号行政命令与西菲律宾海名称。"
+      },
+      "url": "https://elibrary.judiciary.gov.ph/assets/pdf/philrep_ebooks/Volume_932.pdf"
+    },
+    {
+      "id": "S688",
+      "text": {
+        "en": "Indonesian Cabinet Secretariat, 2017 updated national map announcement: North Natuna Sea name.",
+        "zh": "印尼内阁秘书处 2017 年更新国家地图公告：北纳土纳海名称。"
+      },
+      "url": "https://setkab.go.id/tegaskan-batas-wilayah-nkri-pemerintah-terbitkan-peta-mutakhir/"
+    },
+    {
+      "id": "S689",
+      "text": {
+        "en": "Taiwan Ministry of Foreign Affairs, “ROC position on the South China Sea Arbitration”, 12 July 2016: rejection of the award, Taiping Island and exclusion from proceedings.",
+        "zh": "台湾外交部门，2016 年 7 月 12 日对南海仲裁的立场：拒绝裁决、太平岛及未获参与程序。"
+      },
+      "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1330&s=34146&sms=274"
+    },
+    {
+      "id": "S690",
+      "text": {
+        "en": "International Crisis Group, Asia Report 315, Competing Visions of International Order in the South China Sea, 29 November 2021: occupied Spratly features, Vietnam at least 21, Philippines 9, China 7, Malaysia 5, Taiwan 1; Brunei none.",
+        "zh": "国际危机组织亚洲报告第 315 号，2021 年 11 月 29 日：南沙被占地物，越南至少 21 处、菲律宾 9 处、中国 7 处、马来西亚 5 处、台湾 1 处，文莱没有。"
+      },
+      "url": "https://www.crisisgroup.org/asia/north-east-asia/china/315-competing-visions-international-order-south-china-sea",
+      "note": {
+        "en": "Dated 2021 inventory, read in indexed report passages; PDF blocked. Feature counts differ from numbers of platforms, buildings or outposts and are not a fresh 2025 survey.",
+        "zh": "2021 年清单，据搜索收录的报告段落阅读；PDF 受阻。地物数量不同于平台、建筑或据点数量，并非 2025 年新调查。"
+      }
+    },
+    {
+      "id": "S691",
+      "text": {
+        "en": "Congressional Research Service, R42930, Maritime Territorial Disputes in East Asia, 14 May 2014: each claimant’s grounds and the 2012 Scarborough standoff.",
+        "zh": "美国国会研究处 R42930，2014 年 5 月 14 日：东亚海洋领土争议、各方主张依据及 2012 年黄岩岛对峙。"
+      },
+      "url": "https://www.everycrsreport.com/reports/R42930.html"
+    },
+    {
+      "id": "S692",
+      "text": {
+        "en": "ASEAN and China, Declaration on the Conduct of Parties in the South China Sea, 4 November 2002, text reproduced by the World and Japan database.",
+        "zh": "东盟与中国，2002 年 11 月 4 日《南海各方行为宣言》；日本“世界与日本”数据库所载文本。"
+      },
+      "url": "https://worldjpn.net/documents/texts/asean/20021104.D1E.html"
+    },
+    {
+      "id": "S693",
+      "text": {
+        "en": "ASEAN foreign ministers, joint communiqué, Kuala Lumpur, 9 July 2025: Code of Conduct negotiations continuing after completion of the draft’s third reading.",
+        "zh": "东盟外长 2025 年 7 月 9 日吉隆坡联合公报：行为准则草案完成三读后，谈判仍在继续。"
+      },
+      "url": "https://www.kln.gov.my/web/guest/press-release-mfa-news/-/asset_publisher/qATm4A3OuCWG/content/joint-communique-of-the-58th-asean-foreign-ministers-meeting-kuala-lumpur-9-july-2025",
+      "note": {
+        "en": "Indexed official text read; direct retrieval did not provide the full document.",
+        "zh": "已读官方文本的搜索收录段落；直接读取未取得全文。"
+      }
+    },
+    {
+      "id": "S694",
+      "text": {
+        "en": "Joseph Franco, RSIS Commentary 044/2013, “The Sabah-Sulu Crisis”, 12 March 2013: armed Kiram followers at Tanduo, Lahad Datu; fighting and Malaysian military-police operations.",
+        "zh": "约瑟夫·弗兰科，南洋理工大学拉惹勒南国际关系学院第 044/2013 号评论，2013 年 3 月 12 日：基拉姆的武装追随者在拿笃丹多村，与马来西亚军警交战。"
+      },
+      "url": "https://www.rsis.edu.sg/wp-content/uploads/2014/07/RSIS04420132.pdf"
+    },
+    {
+      "id": "S695",
+      "text": {
+        "en": "Indonesia’s note verbale to the United Nations, 12 June 2020: rejection of China’s historic-rights claim and invocation of UNCLOS and the 2016 award.",
+        "zh": "印尼 2020 年 6 月 12 日致联合国照会：反对中国历史性权利主张，并援引海洋法公约及 2016 年裁决。"
+      },
+      "url": "https://digitallibrary.un.org/record/3941072/files/2020_06_12_IDN_NV_UN_002_ENG.pdf",
+      "note": {
+        "en": "Indexed official text read; direct retrieval did not provide the full document.",
+        "zh": "已读官方文本的搜索收录段落；直接读取未取得全文。"
+      }
+    },
+    {
+      "id": "S696",
+      "text": {
+        "en": "Brunei Ministry of Foreign Affairs, statement on the South China Sea, 20 July 2020: negotiations under UNCLOS, peaceful dialogue and a Code of Conduct.",
+        "zh": "文莱外交部 2020 年 7 月 20 日南海声明：依海洋法公约谈判、和平对话及行为准则。"
+      },
+      "url": "https://www.mfa.gov.bn/Lists/Press%20Room/news.aspx?id=841"
+    },
+    {
+      "id": "S697",
+      "text": {
+        "en": "US Office of the Historian, “Southeast Asia Treaty Organization (SEATO), 1954”: members, neutrality of Burma and Indonesia, and protocol states.",
+        "zh": "美国国务院历史办公室《东南亚条约组织，1954 年》：成员、缅甸与印尼保持中立，以及条约附议书的保护对象。"
+      },
+      "url": "https://history.state.gov/milestones/1953-1960/seato"
+    },
+    {
+      "id": "S698",
+      "text": {
+        "en": "US National Archives, Tonkin Gulf Resolution (1964): real 2 August clash, false 4 August attack report, and congressional authority for escalation.",
+        "zh": "美国国家档案馆《东京湾决议》：8 月 2 日真实交火、8 月 4 日未发生的袭击报告，以及国会授权扩大参战。"
+      },
+      "url": "https://www.archives.gov/milestone-documents/tonkin-gulf-resolution"
+    },
+    {
+      "id": "S699",
+      "text": {
+        "en": "US Energy Information Administration, South China Sea, updated 21 March 2024: historical and UNCLOS-based claims, Natuna maritime rights and geographical scope.",
+        "zh": "美国能源信息署《南海》，2024 年 3 月 21 日更新：历史及公约权利主张、纳土纳海洋权利与地理范围。"
+      },
+      "url": "https://www.eia.gov/international/analysis/regions-of-interest/South_China_Sea/"
+    },
+    {
+      "id": "S700",
+      "text": {
+        "en": "Congressional Research Service, RL31183 (2001), China’s Maritime Territorial Claims: the 1974 Paracel battle, 1988 Chinese–Vietnamese fighting and 1995 Mischief Reef occupation.",
+        "zh": "美国国会研究处 RL31183（2001），《中国的海洋领土主张》：1974 年西沙海战、1988 年中越交火及 1995 年美济礁占据。"
+      },
+      "url": "https://www.everycrsreport.com/reports/RL31183.html"
+    },
+    {
+      "id": "S701",
+      "text": {
+        "en": "Médecins Sans Frontières, Brief on the situation of Rohingyas fleeing Myanmar to Bangladesh, February 2017: earlier flight in 1978 and 1991–1992, and security-force and mob violence in 2012.",
+        "zh": "无国界医生，2017 年 2 月罗兴亚人逃往孟加拉国简报：1978、1991—1992 年出逃，以及 2012 年安全部队与暴民的暴力。"
+      },
+      "url": "https://www.msf.org/sites/default/files/2020-10/201702_MSF_brief_on_the_situation_of_Rohingyas_fleeing_Myanmar_to_Bangladesh.pdf"
+    },
+    {
+      "id": "S702",
+      "text": {
+        "en": "Inter-Sector Coordination Group, Rohingya Refugee Crisis Humanitarian Response Plan, October 2017, map on PDF page 2: Maungdaw, Teknaf, Nhilla, Whykong, Ukhia and Kutupalong geography.",
+        "zh": "跨部门协调小组，2017 年 10 月罗兴亚难民危机人道响应计划，PDF 第 2 页地图：孟都、代格纳夫、尼拉、惠康、乌基亚与库图帕朗的地理位置。"
+      },
+      "url": "https://bangladesh.unfpa.org/sites/default/files/pub-pdf/2017_HRP_Bangladesh_041017_2.pdf"
+    },
+    {
+      "id": "S703",
+      "text": {
+        "en": "Getty Thesaurus of Geographic Names, Mu Gia Pass, record 1108486: pass coordinates, approximately 17.678 N, 105.766 E.",
+        "zh": "盖蒂地理名称辞典，穆嘉隘口，第 1108486 条：坐标约北纬 17.678 度、东经 105.766 度。"
+      },
+      "url": "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=&nation=vietnam&place=&subjectid=1108486"
+    },
+    {
+      "id": "S704",
+      "text": {
+        "en": "NGA gazetteer entry for Ban Na Phao reproduced at geographic.org; OpenStreetMap-derived Ban Langkhang location cross-check at Mapcarta. Waypoints locate towns, not a recovered historical road track.",
+        "zh": "美国国家地理空间情报局纳泡地名记录，由 geographic.org 转载；郎康位置另据 Mapcarta 所载开放街图核对。节点定位城镇，不是复原的历史道路轨迹。"
+      },
+      "url": "https://geographic.org/geographic_names/name.php?c=laos&fid=3637&uni=-3671403",
+      "note": {
+        "en": "Ban Langkhang cross-check: https://mapcarta.com/15670948 (17.56343 N, 105.72735 E). The entry segment is intentionally short; it does not connect an inferred line all the way to Tchepone.",
+        "zh": "郎康另核对 Mapcarta 第 15670948 条，北纬 17.56343 度、东经 105.72735 度。只画入口短段，不把推测的线延伸到车邦。"
+      }
+    },
+    {
+      "id": "S705",
+      "text": {
+        "en": "Sciences Po, Burma (Myanmar) 1930–2007, scholarly chronology, 19 October 2009: Burman militia attack near Palaw on 24 December 1948, at least 80 Karen villagers killed; communist bombing of a train near Mandalay on 26 March 1955, 30 passengers killed.",
+        "zh": "巴黎政治学院《缅甸 1930—2007》学术年表，2009 年 10 月 19 日：1948 年 12 月 24 日缅族民兵在巴劳附近杀害至少 80 名克伦村民；1955 年 3 月 26 日共产党武装在曼德勒附近炸火车，30 名乘客死亡。"
+      },
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/burma-myanmar-1930-2007.html",
+      "note": {
+        "en": "Chronology read directly; it cites Lintner, Smith and Callahan. The underlying books were not read for these figures.",
+        "zh": "已直接阅读学术年表；所据为林特纳、史密斯及卡拉汉。没有为这些数字另读所引专著。"
+      }
+    }
+  ]
 }

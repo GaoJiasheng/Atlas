@@ -1,0 +1,90 @@
+{
+  "accessed": "2026-12-10",
+  "inputs": [
+    {
+      "file": "cliopatria/cliopatria.geojson",
+      "bytes": 177317136,
+      "sha256": "b099e8dd5efb1e7572b3ad59f5b69e2229fcd1688a46aaaefcb45cd99eb6d8d9"
+    },
+    {
+      "file": "cshapes-2.0.geojson",
+      "bytes": 26344671,
+      "sha256": "384b1ea90b9419f30a858d7ec237c85a22c60d1b35b5f85f215a1204f9989d42"
+    },
+    {
+      "file": "ne_10m_admin_0_countries.geojson",
+      "bytes": 13287234,
+      "sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255"
+    },
+    {
+      "file": "ne_10m_admin_0_disputed_areas.geojson",
+      "bytes": 701323,
+      "sha256": "9cafef8b7dfb6b164dc58f218f981f4ace9f716f6c03795d4c62d1ac9f3d50f5"
+    },
+    {
+      "file": "ne_10m_admin_0_boundary_lines_land.geojson",
+      "bytes": 2284669,
+      "sha256": "74d9c16229c095fde65943a9919e337682f044bcebccb120764f38edf3b70f4a"
+    },
+    {
+      "file": "ne_10m_rivers_lake_centerlines.geojson",
+      "bytes": 7307743,
+      "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a"
+    },
+    {
+      "file": "ohm-ssr.json",
+      "bytes": 3575218,
+      "sha256": "267e9a5070539381eb7d8ef2e4d5ff95c97dad205a4904ea70110ab71aefc0ab"
+    },
+    {
+      "file": "ohm-protectorates.json",
+      "bytes": 33765,
+      "sha256": "2c0e3099fe185a9f18f1c08927012074d55176bbdfb431e8992fbf225fc8ea95"
+    },
+    {
+      "file": "shepherd-persia.jpg",
+      "bytes": 1152339,
+      "sha256": "865b2372987f10d522ace66ea018ecf59d7a0b74ed2dc2f871359005c0c2851b"
+    },
+    {
+      "file": "shepherd-mongols.jpg",
+      "bytes": 467401,
+      "sha256": "bc1253066c0e2c0dea7995c1bf33094077d96820d41c2999c8c3e43d900e9a04"
+    },
+    {
+      "file": "joppen-1848.jpg",
+      "bytes": 854658,
+      "sha256": "2a6fdc2ce165dec12b2e8bf15b6ea12feaa69c8a165e567fcec78125d3027ca2"
+    },
+    {
+      "file": "igi-nwfp.jpg",
+      "bytes": 248966,
+      "sha256": "e078c9cbe4d11446589288c8004510a5eca073c515736b5b2a65a8614f85243d"
+    },
+    {
+      "file": "shepherd-asia.jpg",
+      "bytes": 383803,
+      "sha256": "897a4344dd1384f7177ab737defe404d28ebd17d0a1eedd330d9a187698593ab"
+    },
+    {
+      "file": "cia-ussr.jpg",
+      "bytes": 172799,
+      "sha256": "990272ee3e03eabbe0be1889199275e134ab89e36ae6ed6c4d5d6c0a99be982e"
+    },
+    {
+      "file": "cia-central-asia.jpg",
+      "bytes": 143184,
+      "sha256": "7045b64aab95d16e4700f1e323359311c468415d2f2899b0e716018cb7969883"
+    },
+    {
+      "file": "cia-sinkiang.jpg",
+      "bytes": 234617,
+      "sha256": "ce0653befab2e5e89fad3727636f8fd5dbc49ff8ec5108ee4943a363155daeda"
+    },
+    {
+      "file": "cia-kashmir.jpg",
+      "bytes": 471967,
+      "sha256": "142c435099b91755049ca2fa5a034dcc15baf78ef801536dacc7eef092abc3f6"
+    }
+  ]
+}

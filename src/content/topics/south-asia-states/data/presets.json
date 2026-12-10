@@ -1,3 +1,172 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": "south-asia-view",
+      "label": {
+        "en": "South Asia",
+        "zh": "南亚"
+      },
+      "camera": {
+        "center": [
+          80,
+          20
+        ],
+        "zoom": 3.3
+      }
+    },
+    {
+      "id": "default-view",
+      "label": {
+        "en": "Subcontinent",
+        "zh": "次大陆"
+      },
+      "camera": {
+        "center": [
+          80,
+          21
+        ],
+        "zoom": 3.5
+      }
+    },
+    {
+      "id": "indus-ganges-view",
+      "label": {
+        "en": "Indus–Ganges plain",
+        "zh": "印度河—恒河平原"
+      },
+      "camera": {
+        "center": [
+          78,
+          28
+        ],
+        "zoom": 4.8
+      }
+    },
+    {
+      "id": "deccan-view",
+      "label": {
+        "en": "Deccan",
+        "zh": "德干高原"
+      },
+      "camera": {
+        "center": [
+          77,
+          18
+        ],
+        "zoom": 5
+      }
+    },
+    {
+      "id": "tamil-south-view",
+      "label": {
+        "en": "Tamil south",
+        "zh": "泰米尔地区与斯里兰卡北部"
+      },
+      "camera": {
+        "center": [
+          79,
+          10
+        ],
+        "zoom": 5.6
+      }
+    },
+    {
+      "id": "sri-lanka-view",
+      "label": {
+        "en": "Sri Lanka",
+        "zh": "斯里兰卡"
+      },
+      "camera": {
+        "center": [
+          80.7,
+          7.8
+        ],
+        "zoom": 6.4
+      }
+    },
+    {
+      "id": "bengal-view",
+      "label": {
+        "en": "Bengal",
+        "zh": "孟加拉"
+      },
+      "camera": {
+        "center": [
+          89.5,
+          24
+        ],
+        "zoom": 5.8
+      }
+    },
+    {
+      "id": "punjab-view",
+      "label": {
+        "en": "Punjab",
+        "zh": "旁遮普"
+      },
+      "camera": {
+        "center": [
+          73.7,
+          31
+        ],
+        "zoom": 5.8
+      }
+    },
+    {
+      "id": "kashmir-view",
+      "label": {
+        "en": "Kashmir and Aksai Chin",
+        "zh": "克什米尔与阿克赛钦"
+      },
+      "camera": {
+        "center": [
+          76.8,
+          34.5
+        ],
+        "zoom": 5.5
+      }
+    },
+    {
+      "id": "himalaya-east-view",
+      "label": {
+        "en": "Eastern Himalaya",
+        "zh": "喜马拉雅山东段"
+      },
+      "camera": {
+        "center": [
+          90,
+          28
+        ],
+        "zoom": 5.6
+      }
+    },
+    {
+      "id": "maldives-view",
+      "label": {
+        "en": "Maldives",
+        "zh": "马尔代夫"
+      },
+      "camera": {
+        "center": [
+          73.1,
+          3.2
+        ],
+        "zoom": 6
+      }
+    },
+    {
+      "id": "konkan-malabar-view",
+      "label": {
+        "en": "Konkan and Malabar",
+        "zh": "康坎与马拉巴尔海岸"
+      },
+      "camera": {
+        "center": [
+          74.5,
+          13
+        ],
+        "zoom": 5.3
+      }
+    }
+  ]
 }

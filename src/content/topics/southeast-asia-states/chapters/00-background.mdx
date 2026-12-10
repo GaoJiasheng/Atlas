@@ -1,32 +1,172 @@
 ---
-# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
-# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
-# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
-id: background
-order: 0
-kind: background
-title: { en: "Background", zh: "背景" }
-sensitive: false
-state:
-  camera: { center: [20, 25], zoom: 1.6 }
-  layers: [base, control]
-  summary:
-    en: "One sentence: what a reader needs to know before chapter 01."
-    zh: "一句话：读第 01 章之前需要知道什么。"
-  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
-  note:
-    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
-    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+{
+  "id": "background",
+  "order": 0,
+  "title": {
+    "en": "Background: land, sea and monsoon",
+    "zh": "背景：陆地、海洋与季风"
+  },
+  "sensitive": false,
+  "state": {
+    "time": "0150",
+    "camera": {
+      "center": [
+        110,
+        10
+      ],
+      "zoom": 3.8
+    },
+    "layers": [
+      "base",
+      "control",
+      "movements",
+      "battles",
+      "sites"
+    ],
+    "highlight": [
+      "site-oc-eo",
+      "site-dong-son"
+    ],
+    "index": [
+      "site-austronesian-taiwan-sea",
+      "site-sa-huynh-sea",
+      "site-ban-chiang-sea",
+      "site-oc-eo",
+      "site-dong-son"
+    ],
+    "summary": {
+      "en": "River plains supported courts and rice fields; seas connected communities long before the kingdoms drawn here. The opening map is an approximate view of 150 CE.",
+      "zh": "河流平原养活王廷与稻田，海洋很早就把不同社会连起来。开篇地图是公元 150 年的近似图景。"
+    },
+    "beats": [
+      {
+        "t": "-1500",
+        "camera": {
+          "center": [
+            122,
+            17
+          ],
+          "zoom": 4.2
+        },
+        "highlight": [
+          "site-austronesian-taiwan-sea"
+        ],
+        "caption": {
+          "en": "Before the Common Era: the Taiwan marker introduces a model of southward Austronesian voyaging through the Philippines. The first territory frame is later, at 150 CE; the marker does not identify an ancient departure port.",
+          "zh": "公元前：台湾标记引出南岛语族经菲律宾向南航海的模型。第一幅版图要到公元 150 年；标记不表示某个已知古港。"
+        }
+      },
+      {
+        "t": "-0500",
+        "camera": {
+          "center": [
+            106,
+            17
+          ],
+          "zoom": 4.4
+        },
+        "highlight": [
+          "site-dong-son",
+          "site-sa-huynh-sea",
+          "site-ban-chiang-sea"
+        ],
+        "caption": {
+          "en": "Before the Common Era: Dong Son, Sa Huynh and Ban Chiang are archaeological reference points. Their markers show communities and exchange, not the borders of kingdoms.",
+          "zh": "公元前：东山、沙黄、班清都是考古参照点。标记说明社会与交流，不是王国的疆界。"
+        }
+      },
+      {
+        "t": "0150",
+        "camera": {
+          "center": [
+            105,
+            16
+          ],
+          "zoom": 4.4
+        },
+        "highlight": [
+          "site-oc-eo",
+          "site-dong-son"
+        ],
+        "caption": {
+          "en": "About 150 CE: the first coloured frame places Funan near the lower Mekong and Han rule around the Red River. Oc Eo and Dong Son are site markers; uncoloured land was inhabited too.",
+          "zh": "约公元 150 年：首幅着色版图标出湄公河下游的扶南与红河一带的汉朝统治。沃奥、东山是遗址标记；没有着色的地方也有人居住。"
+        }
+      }
+    ],
+    "note": {
+      "en": "Colours indicate actual control at the frame date, not legitimacy, territorial claims or tribute. Borders before 1824 are schematic core areas, drawn dashed; boundaries of mobile or nomadic powers are approximate too. Blank land contains local polities and communities the data do not draw, not empty country. Cities use period names, with modern names at first mention. Dates are years; quantities are rounded and sourced, with separately sourced limits when estimates differ. The basemap uses today’s coasts and rivers, which have changed since antiquity. Frames come from the map-source ledger; textual sources are linked in the chapter index and source list. Events stop at 31 December 2025. The final Myanmar frame does not draw the parties’ actual control after 2021; Maritime claims are described without coloured claim areas.",
+      "zh": "颜色表示版图日期的实际控制，不表示合法性、领土主张或朝贡关系。1824 年以前只画核心地区，边界一律为示意虚线；流动、游牧势力的边界也属近似。空白处有资料未画出的地方政权和社会，不是无人地带。城市用当时的名称，首次出现附今天名字。日期显示年份；数量取整并列来源，估计有分歧时区间两端分别注源。底图采用今天的海岸与河流，古今已有变化。版图出处见地图来源表，文字出处可从章节索引与来源表查到。本主题截至 2025 年 12 月 31 日。缅甸末帧不显示 2021 年后各方实控；海上主张用文字说明，不画主张面。"
+    }
+  },
+  "kind": "background"
+}
 ---
 
 <Lang en>
 
-The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+This background runs from prehistory to about 150 CE. On the mainland, the Irrawaddy, Salween, Chao Phraya, Mekong and Red River connect mountain country with farming plains and coastal markets. In the archipelago, straits join neighbouring seas. Water could carry people and goods between places that were hard to reach overland. For today’s geography, see <TopicLink slug="southeast-asia" ch="countries-and-seas">countries and seas</TopicLink>.
+
+Seasonally reversing winds, the monsoons, shaped sailing departures and return journeys. Ports offered shelter, supplies and buyers while crews waited for suitable winds. These were inhabited trading worlds before Indian and Chinese courts began describing them. <TopicLink slug="silk-road" ch="monsoon-seas">The monsoon seas</TopicLink> follows their wider connections.
+
+A widely used linguistic and archaeological model traces Austronesian-speaking voyagers from Taiwan through the Philippines into the islands farther south, with later branches towards the west. Genetic research also finds older migrations and extensive mixing: languages, farming and ancestry did not move as a single package. The model explains a direction of dispersal, not a voyage by an identifiable people with a fixed national border. [S1](https://uodiyala.edu.iq/uploads/PDF%20ELIBRARY%20UODIYALA/EL45/Cambridge%20History%20of%20Southeast%20Asia%201.%20To%201800.pdf), [S2](https://pnas.org/doi/full/10.1073/pnas.2026132118)
+
+Ban Chiang preserves farming and metalworking; Dong Son bronze drums and Sa Huynh ornaments reveal skilled production and exchange. These archaeological cultures cannot simply be coloured as kingdoms. Local people selected and reshaped ideas arriving from abroad. By about 150, the map begins to show early centres of power, including Funan near the lower Mekong; it leaves much of this inhabited region undrawn.
+
+<More title={{ en: "A recent regional name", zh: "一个较晚通行的区域名称" }}>
+
+“Southeast Asia” became more widely used during the Second World War, when the Allies created South East Asia Command in 1943. Its military theatre did not have the same limits as the region in today’s atlases. This topic uses the modern regional convention: the mainland and archipelago now containing <Num s="S7">eleven</Num> sovereign states, including Timor-Leste. Ancient rulers did not see themselves as members of this modern group. [S6](https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/campaigns-in-the-far-east-vol-iv-south-east-asia-nov-1943-aug-1945/)
+
+The map colours places by control, while labels explain claims and <Term id="international-recognition-sea">international recognition</Term>. These can differ. This reading rule applies equally to local rulers, Chinese dynasties, colonial powers and present governments.
+
+</More>
+
+<More title={{ en: "Mountain communities and royal centres", zh: "山地社会与平原王廷" }}>
+
+A court could more easily collect grain and labour from a settled rice plain than from dispersed mountain communities. Some upland communities traded forest products with the plains while retaining their own leaders. Historians use <Term id="mandala-sea">mandala</Term> for a pattern of power strongest at a centre and weaker or overlapping farther away. It is a model, not a rule for every place. [S29](https://research.bond.edu.au/en/publications/mandala-from-sacred-origins-to-sovereign-affairs-in-traditional-s/)
+
+Scholars debate how far movement into the hills was a deliberate way to avoid taxation, forced labour or war. Critics also ask that mountain societies be studied through their own histories, rather than only through their relations with states. Blank map space cannot answer that debate: it means the data do not draw those communities. [S8](https://www.tandfonline.com/doi/abs/10.1080/14442213.2011.624066)
+
+</More>
+
+<More title={{ en: "Language families are not state borders", zh: "语系不是国界" }}>
+
+Austronesian languages include Malay, Javanese, many Philippine languages and Cham on the mainland. Austroasiatic includes Khmer, Mon and Vietnamese. Tai languages include Thai and Lao; Tibeto-Burman includes Burmese and Pyu; Hmong-Mien languages are spoken in upland communities across northern parts of the region. These families cross today’s borders, and neighbours may speak languages from different families. Shared language does not prove common ancestry or political unity. The following chapters trace courts and territories, not a succession of unchanging ethnic nations. [S1](https://uodiyala.edu.iq/uploads/PDF%20ELIBRARY%20UODIYALA/EL45/Cambridge%20History%20of%20Southeast%20Asia%201.%20To%201800.pdf)
+
+</More>
 
 </Lang>
 
 <Lang zh>
 
-背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+背景章从史前讲到约公元 150 年。大陆上的伊洛瓦底江、萨尔温江、湄南河、湄公河、红河，把山地、农耕平原和沿海市场连接起来。群岛之间则由海峡沟通。陆路难走的地方，水路有时更方便运人、运货。今天的地理，可参看<TopicLink slug="southeast-asia" ch="countries-and-seas">国家与海洋</TopicLink>。
+
+季风随季节转向，出海与回航都要等合适的风。港口提供避风、补给和交易的地方。印度、中国的王廷开始记录这些地方以前，当地人早已有自己的生活与航海网络。更广的海路见<TopicLink slug="silk-road" ch="monsoon-seas">季风之海</TopicLink>。
+
+语言学和考古学常用的模型，是南岛语族人群从台湾经菲律宾向南航海，再分支向西扩散。遗传学也发现更早的迁徙和长期混合，不能把语言、稻作、血缘看成同时搬走的一整包东西。图上的方向说明一种扩散模型，不代表某个国家出航。[S1](https://uodiyala.edu.iq/uploads/PDF%20ELIBRARY%20UODIYALA/EL45/Cambridge%20History%20of%20Southeast%20Asia%201.%20To%201800.pdf)、[S2](https://pnas.org/doi/full/10.1073/pnas.2026132118)
+
+班清留下农耕和冶金的证据，东山铜鼓、沙黄饰品反映工艺与交流；这些考古文化不能直接画成王国。本地社会也会选择、改造外来的观念。地理也在变化。约 150 年的地图开始画出扶南等政治中心，但大片有人生活的地区仍未画出。
+
+<More title={{ en: "A recent regional name", zh: "一个较晚通行的区域名称" }}>
+
+“东南亚”在第二次世界大战期间更为通行，盟军于 1943 年设立东南亚司令部。它负责的战区，并不等于今天地图集里的东南亚。本主题采用今天的区域划分，包括大陆与群岛上的 <Num s="S7">11</Num> 个主权国家，东帝汶也在其中。古代统治者并不把自己看作这个现代区域的一员。[S6](https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/campaigns-in-the-far-east-vol-iv-south-east-asia-nov-1943-aug-1945/)
+
+本主题以颜色表示控制，以标注交代主张和<Term id="international-recognition-sea">国际承认</Term>。这些事情可能并不一致。对本地王国、中国历代王朝、殖民国家和今天的政府，都用同一条阅读规则。
+
+</More>
+
+<More title={{ en: "Mountain communities and royal centres", zh: "山地社会与平原王廷" }}>
+
+王廷较容易从定居的稻作平原征粮、征役，却不容易管到分散的山地聚落。有些山地社会向平原交换林产品，同时保留自己的首领。史家用<Term id="mandala-sea">曼陀罗</Term>来解释一种王权格局：中心较强，越远越弱，也可能和别的中心重叠。它是一种模型，不适用于所有地方。[S29](https://research.bond.edu.au/en/publications/mandala-from-sacred-origins-to-sovereign-affairs-in-traditional-s/)
+
+人们迁入山地，有多少是为了躲避赋税、强迫劳役和战争，学界仍有讨论。批评者也提醒，山地社会有自己的历史，不能只从它们与平原国家的关系去理解。地图的空白回答不了这个问题；它只表示资料没有画出那些社会。[S8](https://www.tandfonline.com/doi/abs/10.1080/14442213.2011.624066)
+
+</More>
+
+<More title={{ en: "Language families are not state borders", zh: "语系不是国界" }}>
+
+马来语、爪哇语、菲律宾的许多语言，以及大陆上的占语，都属南岛语系；高棉语、孟语、越南语属南亚语系。泰语、老挝语属侗台语系；缅语、骠语属藏缅语族；苗瑶语系的语言分布在本区北部不少山地社会。这些语系跨越今天的国界，邻居之间也可能说不同语系的语言。语言相近，不能证明血缘相同或政治统一。后面的章节追踪王廷与控制区，不把它们写成一个个永远不变的民族国家。[S1](https://uodiyala.edu.iq/uploads/PDF%20ELIBRARY%20UODIYALA/EL45/Cambridge%20History%20of%20Southeast%20Asia%201.%20To%201800.pdf)
+
+</More>
 
 </Lang>

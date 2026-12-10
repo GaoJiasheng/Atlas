@@ -1,0 +1,52 @@
+{
+  "sites": [
+    {
+      "id": "site-paracel-sea",
+      "kind": "site",
+      "title": {
+        "en": "Paracel (Xisha) Islands",
+        "zh": "西沙群岛（帕拉塞尔群岛）"
+      },
+      "at": [
+        111.201368,
+        15.783461
+      ],
+      "sources": [
+        "S902"
+      ],
+      "note": "Natural Earth disputed-area LABEL_X/Y only; no polygon imported. Content job owns events.json."
+    },
+    {
+      "id": "site-spratly-sea",
+      "kind": "site",
+      "title": {
+        "en": "Spratly (Nansha) Islands",
+        "zh": "南沙群岛（斯普拉特利群岛）"
+      },
+      "at": [
+        115.81956,
+        10.72954
+      ],
+      "sources": [
+        "S902"
+      ],
+      "note": "Natural Earth disputed-area LABEL_X/Y only; no polygon imported. Content job owns events.json."
+    },
+    {
+      "id": "site-scarborough-sea",
+      "kind": "site",
+      "title": {
+        "en": "Scarborough Shoal (Huangyan Island)",
+        "zh": "黄岩岛（斯卡伯勒浅滩）"
+      },
+      "at": [
+        117.753812,
+        15.152039
+      ],
+      "sources": [
+        "S902"
+      ],
+      "note": "Natural Earth disputed-area LABEL_X/Y only; no polygon imported. Content job owns events.json."
+    }
+  ]
+}

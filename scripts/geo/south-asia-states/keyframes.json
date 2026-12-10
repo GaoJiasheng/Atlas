@@ -1,0 +1,762 @@
+{
+  "release": "v0.2.2",
+  "frames": [
+    {
+      "id": "K1",
+      "t": "-0250",
+      "year": -250,
+      "holders": [
+        {
+          "holder": "seleucid",
+          "names": [
+            "Seleucid Empire"
+          ]
+        },
+        {
+          "holder": "maurya",
+          "names": [
+            "Maurya Empire"
+          ]
+        },
+        {
+          "holder": "tamil-kingdoms",
+          "names": [
+            "Early Cheras",
+            "Early Cholas",
+            "Early Pandyas"
+          ]
+        },
+        {
+          "holder": "anuradhapura",
+          "names": [
+            "Anurādhapura"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K2",
+      "t": "0150",
+      "year": 150,
+      "holders": [
+        {
+          "holder": "kushan",
+          "names": [
+            "Kushan Empire"
+          ]
+        },
+        {
+          "holder": "satavahana",
+          "names": [
+            "Satavahana Dynasty"
+          ]
+        },
+        {
+          "holder": "western-satraps",
+          "names": [
+            "Western Satraps"
+          ]
+        },
+        {
+          "holder": "indo-scythians",
+          "names": [
+            "Indo-Scythians"
+          ]
+        },
+        {
+          "holder": "tamil-kingdoms",
+          "names": [
+            "Early Cheras",
+            "Early Cholas",
+            "Early Pandyas"
+          ]
+        },
+        {
+          "holder": "anuradhapura",
+          "names": [
+            "Anurādhapura"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K3",
+      "t": "0400",
+      "year": 400,
+      "holders": [
+        {
+          "holder": "gupta",
+          "names": [
+            "Gupta Empire"
+          ]
+        },
+        {
+          "holder": "vakataka",
+          "names": [
+            "Vakataka Kingdom"
+          ]
+        },
+        {
+          "holder": "western-satraps",
+          "names": [
+            "Western Satraps"
+          ]
+        },
+        {
+          "holder": "kadamba-sa",
+          "names": [
+            "Kadamba Empire"
+          ]
+        },
+        {
+          "holder": "kalabhra",
+          "names": [
+            "Kalabhra Dynasty"
+          ]
+        },
+        {
+          "holder": "pallava",
+          "names": [
+            "Late Pallava Empire"
+          ]
+        },
+        {
+          "holder": "kamarupa",
+          "names": [
+            "Kamarupa Kingdom"
+          ]
+        },
+        {
+          "holder": "kidarites-sa",
+          "names": [
+            "Kidarites"
+          ]
+        },
+        {
+          "holder": "anuradhapura",
+          "names": [
+            "Anurādhapura"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K4",
+      "t": "0640",
+      "year": 640,
+      "holders": [
+        {
+          "holder": "harsha",
+          "names": [
+            "Harsha's Empire"
+          ]
+        },
+        {
+          "holder": "chalukya",
+          "names": [
+            "Chalukya Dynasty"
+          ]
+        },
+        {
+          "holder": "pallava",
+          "names": [
+            "Late Pallava Empire"
+          ]
+        },
+        {
+          "holder": "pandya",
+          "names": [
+            "Pandya Dynasty"
+          ]
+        },
+        {
+          "holder": "maitraka-sa",
+          "names": [
+            "Maitraka Dynasty"
+          ]
+        },
+        {
+          "holder": "kashmir",
+          "names": [
+            "Karkota Dynasty",
+            "Kashmir"
+          ]
+        },
+        {
+          "holder": "tibetan-empire",
+          "names": [
+            "Tibetan Empire"
+          ]
+        },
+        {
+          "holder": "kamarupa",
+          "names": [
+            "Kamarupa Kingdom"
+          ]
+        },
+        {
+          "holder": "anuradhapura",
+          "names": [
+            "Anurādhapura"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K5",
+      "t": "1030",
+      "year": 1030,
+      "holders": [
+        {
+          "holder": "ghaznavid",
+          "names": [
+            "Ghaznavid Empire"
+          ]
+        },
+        {
+          "holder": "western-chalukya",
+          "names": [
+            "Western Chalukya Empire"
+          ]
+        },
+        {
+          "holder": "chola",
+          "names": [
+            "Chola Empire"
+          ]
+        },
+        {
+          "holder": "pala",
+          "names": [
+            "Pala Empire"
+          ]
+        },
+        {
+          "holder": "paramara",
+          "names": [
+            "Paramara Dynasty"
+          ]
+        },
+        {
+          "holder": "chandela",
+          "names": [
+            "Chandela Kingdom"
+          ]
+        },
+        {
+          "holder": "chauhan",
+          "names": [
+            "Chauhan Dynasty"
+          ]
+        },
+        {
+          "holder": "gurjara-pratihara",
+          "names": [
+            "Gurjara-Pratihara Dynasty"
+          ]
+        },
+        {
+          "holder": "kashmir",
+          "names": [
+            "Lohara Dynasty",
+            "Kashmir"
+          ]
+        },
+        {
+          "holder": "habbari-sindh",
+          "names": [
+            "Sind-Habbari Dynasty"
+          ]
+        },
+        {
+          "holder": "kamarupa",
+          "names": [
+            "Kamarupa Kingdom"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K6",
+      "t": "1330",
+      "year": 1330,
+      "holders": [
+        {
+          "holder": "delhi-sultanate",
+          "names": [
+            "(Delhi Sultanate)"
+          ]
+        },
+        {
+          "holder": "hoysala",
+          "names": [
+            "Hoysala Kingdom"
+          ]
+        },
+        {
+          "holder": "eastern-ganga",
+          "names": [
+            "Eastern Ganga Kingdom"
+          ]
+        },
+        {
+          "holder": "kashmir",
+          "names": [
+            "Kashmir"
+          ]
+        },
+        {
+          "holder": "jaffna",
+          "names": [
+            "Jaffna kingdom"
+          ]
+        },
+        {
+          "holder": "gampola",
+          "names": [
+            "Ceylon kingdoms"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K7",
+      "t": "1398",
+      "year": 1398,
+      "holders": [
+        {
+          "holder": "timurid",
+          "names": [
+            "Timurid Empire"
+          ]
+        },
+        {
+          "holder": "delhi-sultanate",
+          "names": [
+            "(Delhi Sultanate)"
+          ]
+        },
+        {
+          "holder": "vijayanagara",
+          "names": [
+            "Vijayanagara Empire"
+          ]
+        },
+        {
+          "holder": "bahmani",
+          "names": [
+            "Bahmani Sultanate"
+          ]
+        },
+        {
+          "holder": "bengal-sultanate",
+          "names": [
+            "Sultanate of Bengal"
+          ]
+        },
+        {
+          "holder": "jaunpur",
+          "names": [
+            "Jaunpur Sultanate"
+          ]
+        },
+        {
+          "holder": "eastern-ganga",
+          "names": [
+            "Eastern Ganga Kingdom"
+          ]
+        },
+        {
+          "holder": "kashmir-sultanate",
+          "names": [
+            "Kashmiri Sultanate"
+          ]
+        },
+        {
+          "holder": "samma-sa",
+          "names": [
+            "Sind-Samma Dynasty"
+          ]
+        },
+        {
+          "holder": "gampola",
+          "names": [
+            "Kingdom of Gampola"
+          ]
+        },
+        {
+          "holder": "jaffna",
+          "names": [
+            "Jaffna kingdom"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K8",
+      "t": "1525",
+      "year": 1525,
+      "holders": [
+        {
+          "holder": "timurid",
+          "names": [
+            "Timurid Empire"
+          ]
+        },
+        {
+          "holder": "delhi-sultanate",
+          "names": [
+            "(Delhi Sultanate)"
+          ]
+        },
+        {
+          "holder": "vijayanagara",
+          "names": [
+            "Vijayanagara Empire"
+          ]
+        },
+        {
+          "holder": "bengal-sultanate",
+          "names": [
+            "Sultanate of Bengal"
+          ]
+        },
+        {
+          "holder": "kashmir-sultanate",
+          "names": [
+            "Kashmiri Sultanate"
+          ]
+        },
+        {
+          "holder": "samma-sa",
+          "names": [
+            "Sind-Samma Dynasty"
+          ]
+        },
+        {
+          "holder": "ahmadnagar",
+          "names": [
+            "Ahmadnagar Sultanate"
+          ]
+        },
+        {
+          "holder": "bijapur",
+          "names": [
+            "Bijapur Sultanate"
+          ]
+        },
+        {
+          "holder": "golconda",
+          "names": [
+            "Golconda Sultanate"
+          ]
+        },
+        {
+          "holder": "bidar",
+          "names": [
+            "Bidar Sultanate"
+          ]
+        },
+        {
+          "holder": "berar",
+          "names": [
+            "Berar Sultanate"
+          ]
+        },
+        {
+          "holder": "mrauk-u",
+          "names": [
+            "Kingdom of Mrauk U"
+          ]
+        },
+        {
+          "holder": "jaffna",
+          "names": [
+            "Jaffna kingdom"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K9",
+      "t": "1605",
+      "year": 1605,
+      "holders": [
+        {
+          "holder": "mughal",
+          "names": [
+            "Mughal Empire"
+          ]
+        },
+        {
+          "holder": "bijapur",
+          "names": [
+            "Bijapur Sultanate"
+          ]
+        },
+        {
+          "holder": "golconda",
+          "names": [
+            "Golconda Sultanate"
+          ]
+        },
+        {
+          "holder": "ahmadnagar",
+          "names": [
+            "Ahmadnagar Sultanate"
+          ]
+        },
+        {
+          "holder": "bidar",
+          "names": [
+            "Bidar Sultanate"
+          ]
+        },
+        {
+          "holder": "mysore",
+          "names": [
+            "Kingdom of Mysore"
+          ]
+        },
+        {
+          "holder": "madurai-nayaks-sa",
+          "names": [
+            "Nayaks of Madurai"
+          ]
+        },
+        {
+          "holder": "mrauk-u",
+          "names": [
+            "Kingdom of Mrauk U"
+          ]
+        },
+        {
+          "holder": "portuguese-ceylon",
+          "names": [
+            "Portuguese Ceylon"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K10",
+      "t": "1707",
+      "year": 1707,
+      "holders": [
+        {
+          "holder": "mughal",
+          "names": [
+            "Mughal Empire"
+          ]
+        },
+        {
+          "holder": "bhutan",
+          "names": [
+            "Kingdom of Bhutan"
+          ]
+        },
+        {
+          "holder": "mysore",
+          "names": [
+            "Kingdom of Mysore"
+          ]
+        },
+        {
+          "holder": "madurai-nayaks-sa",
+          "names": [
+            "Nayaks of Madurai"
+          ]
+        },
+        {
+          "holder": "dutch-ceylon",
+          "names": [
+            "Dutch Ceylon"
+          ]
+        },
+        {
+          "holder": "mrauk-u",
+          "names": [
+            "Kingdom of Mrauk U"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K11",
+      "t": "1761",
+      "year": 1761,
+      "holders": [
+        {
+          "holder": "durrani",
+          "names": [
+            "Durrani Empire"
+          ]
+        },
+        {
+          "holder": "mughal",
+          "names": [
+            "Mughal Empire"
+          ]
+        },
+        {
+          "holder": "maratha",
+          "names": [
+            "Maratha Empire"
+          ]
+        },
+        {
+          "holder": "hyderabad",
+          "names": [
+            "Hyderabad State"
+          ]
+        },
+        {
+          "holder": "bengal-nawabs",
+          "names": [
+            "Nawabs of Bengal"
+          ]
+        },
+        {
+          "holder": "awadh",
+          "names": [
+            "Nawab of Awadh"
+          ]
+        },
+        {
+          "holder": "carnatic",
+          "names": [
+            "Carnatic Sultanate"
+          ]
+        },
+        {
+          "holder": "mysore",
+          "names": [
+            "Kingdom of Mysore"
+          ]
+        },
+        {
+          "holder": "company-india",
+          "names": [
+            "British East India Company"
+          ]
+        },
+        {
+          "holder": "bhutan",
+          "names": [
+            "Kingdom of Bhutan"
+          ]
+        },
+        {
+          "holder": "dutch-ceylon",
+          "names": [
+            "Dutch Ceylon"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K13",
+      "t": "1857-05-11",
+      "year": 1857,
+      "holders": [
+        {
+          "holder": "company-india",
+          "names": [
+            "British East India Company"
+          ],
+          "year": 1856
+        },
+        {
+          "holder": "kashmir",
+          "names": [
+            "Kashmir and Jammu"
+          ]
+        },
+        {
+          "holder": "nepal",
+          "names": [
+            "Kingdom of Nepal"
+          ]
+        },
+        {
+          "holder": "bhutan",
+          "names": [
+            "Kingdom of Bhutan"
+          ]
+        },
+        {
+          "holder": "afghanistan",
+          "names": [
+            "Emirate of Afghanistan"
+          ]
+        },
+        {
+          "holder": "mughal",
+          "names": [
+            "Mughal Empire"
+          ]
+        }
+      ],
+      "approximate": true
+    },
+    {
+      "id": "K15",
+      "t": "1937-04-01",
+      "year": 1937,
+      "approximate": false
+    },
+    {
+      "id": "K16",
+      "t": "1947-08-17",
+      "year": 1947,
+      "approximate": false
+    },
+    {
+      "id": "K17",
+      "t": "1949-01-01",
+      "year": 1949,
+      "approximate": false
+    },
+    {
+      "id": "K18",
+      "t": "1962-11-21",
+      "year": 1962,
+      "approximate": false
+    },
+    {
+      "id": "K19",
+      "t": "1971-12-17",
+      "year": 1971,
+      "approximate": false
+    },
+    {
+      "id": "K20",
+      "t": "1975-05-16",
+      "year": 1975,
+      "approximate": false
+    },
+    {
+      "id": "K21",
+      "t": "2025-12-31",
+      "year": 2025,
+      "approximate": false
+    }
+  ],
+  "dropped": {
+    "K0": "500 BCE poorly supported; pre-Maurya context uses event points, no territory",
+    "K12": "1818 redundant and direct/indirect rule not separated in primary vector",
+    "K14": "optional 1886 omitted",
+    "LTTE": "no verified redistributable control geometry"
+  }
+}

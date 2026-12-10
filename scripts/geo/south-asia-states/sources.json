@@ -1,8 +1,7 @@
 {
-  "_comment": "Placeholders to edit: pipeline.plannedKeyframes (how many control keyframes the spec lists) and pipeline.focus (boxes [w,s,e,n] the chapters zoom into; the default is Europe). Datasets, ohm sets, svg/raster maps and keyframes are filled in step by step (skill atlas-history-topic, references/geo-runbook.md).",
   "datasets": {
     "cshapes": {
-      "ref": "G1",
+      "ref": "S901",
       "title": "CShapes 2.0 (GW version), borders of independent states and dependent territories 1886-2019",
       "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
       "file": "cshapes-2.0.geojson",
@@ -10,25 +9,7627 @@
       "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
       "license": "CC BY-NC-SA 4.0",
       "role": "sovereign and colonial base borders on each keyframe date"
+    },
+    "clio": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Cliopatria v0.2.2, exact dated records",
+      "file": "cliopatria-subset.geojson",
+      "role": "pre-1886 approximate territorial outlines"
+    },
+    "ne-countries": {
+      "ref": "S902",
+      "title": "Natural Earth 5.1.2: Countries, default de facto view",
+      "url": "https://www.naturalearthdata.com/",
+      "file": "ne_10m_admin_0_countries.geojson",
+      "page": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "author": "Natural Earth contributors",
+      "license": "public domain",
+      "role": "Countries, default de facto view"
+    },
+    "ne-disputed": {
+      "ref": "S902",
+      "title": "Natural Earth 5.1.2: Breakaway and disputed areas",
+      "url": "https://www.naturalearthdata.com/",
+      "file": "ne_10m_admin_0_disputed_areas.geojson",
+      "page": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "author": "Natural Earth contributors",
+      "license": "public domain",
+      "role": "Breakaway and disputed areas"
+    },
+    "ne-lines": {
+      "ref": "S902",
+      "title": "Natural Earth 5.1.2: Boundary lines, disputed and control lines",
+      "url": "https://www.naturalearthdata.com/",
+      "file": "ne-lines.geojson",
+      "page": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "author": "Natural Earth contributors",
+      "license": "public domain",
+      "role": "Boundary lines, disputed and control lines"
+    },
+    "ne-admin1": {
+      "ref": "S902",
+      "title": "Natural Earth 5.1.2: States and provinces",
+      "url": "https://www.naturalearthdata.com/",
+      "file": "ne_10m_admin_1_states_provinces.geojson",
+      "page": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "author": "Natural Earth contributors",
+      "license": "public domain",
+      "role": "States and provinces"
+    },
+    "overlays": {
+      "ref": "S903",
+      "title": "OpenHistoricalMap dated CC0 overlays",
+      "url": "https://www.openhistoricalmap.org/",
+      "file": "overlays.geojson",
+      "page": "https://www.openhistoricalmap.org/copyright",
+      "author": "OpenHistoricalMap contributors",
+      "license": "CC0 1.0",
+      "role": "dated missing states; recursive license audit in OVERLAYS.md"
+    },
+    "check-K1": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K1",
+      "file": "check-K1.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K2": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K2",
+      "file": "check-K2.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K3": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K3",
+      "file": "check-K3.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K4": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K4",
+      "file": "check-K4.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K5": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K5",
+      "file": "check-K5.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K6": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K6",
+      "file": "check-K6.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K7": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K7",
+      "file": "check-K7.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K8": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K8",
+      "file": "check-K8.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K9": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K9",
+      "file": "check-K9.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K10": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K10",
+      "file": "check-K10.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K11": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K11",
+      "file": "check-K11.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K13": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Raw published source outlines for K13",
+      "file": "check-K13.geojson",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K15": {
+      "ref": "S901",
+      "title": "Raw published source outlines for K15",
+      "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
+      "file": "check-K15.geojson",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K16": {
+      "ref": "S901",
+      "title": "Raw published source outlines for K16",
+      "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
+      "file": "check-K16.geojson",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K17": {
+      "ref": "S901",
+      "title": "Raw published source outlines for K17",
+      "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
+      "file": "check-K17.geojson",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K18": {
+      "ref": "S901",
+      "title": "Raw published source outlines for K18",
+      "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
+      "file": "check-K18.geojson",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K19": {
+      "ref": "S901",
+      "title": "Raw published source outlines for K19",
+      "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
+      "file": "check-K19.geojson",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K20": {
+      "ref": "S901",
+      "title": "Raw published source outlines for K20",
+      "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
+      "file": "check-K20.geojson",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "check-K21": {
+      "ref": "S902",
+      "title": "Raw published source outlines for K21",
+      "url": "https://www.naturalearthdata.com/",
+      "file": "check-K21.geojson",
+      "page": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "author": "Natural Earth contributors",
+      "license": "public domain",
+      "role": "primary-source sanity check, not independent atlas check"
+    },
+    "atlas-K1": {
+      "ref": "S904",
+      "title": "Joppen 1907: India 250 BCE (same nominal year)",
+      "file": "atlas-checks/preview-India_in_250_BCE_Joppen.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:India_in_250_BCE_Joppen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:India_in_250_BCE_Joppen.jpg",
+      "author": "Charles Joppen / Longmans 1907",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K2": {
+      "ref": "S904",
+      "title": "Joppen 1907: 2nd century CE (not exactly 150)",
+      "file": "atlas-checks/preview-Joppen_1907_India_in_the_2nd_Century_A.D.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Joppen_1907_India_in_the_2nd_Century_A.D.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Joppen_1907_India_in_the_2nd_Century_A.D.jpg",
+      "author": "Charles Joppen / Longmans 1907",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K3": {
+      "ref": "S904",
+      "title": "Joppen 1907: India 350 CE (50 years earlier)",
+      "file": "atlas-checks/preview-India_in_350_CE_Joppen.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:India_in_350_CE_Joppen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:India_in_350_CE_Joppen.jpg",
+      "author": "Charles Joppen / Longmans 1907",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K5": {
+      "ref": "S904",
+      "title": "Joppen 1907: India 1022 (8 years earlier)",
+      "file": "atlas-checks/preview-India_in_1022_Joppen.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:India_in_1022_Joppen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:India_in_1022_Joppen.jpg",
+      "author": "Charles Joppen / Longmans 1907",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K7": {
+      "ref": "S904",
+      "title": "Joppen 1907: India 1398",
+      "file": "atlas-checks/preview-India_in_1398_Joppen.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:India_in_1398_Joppen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:India_in_1398_Joppen.jpg",
+      "author": "Charles Joppen / Longmans 1907",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K8": {
+      "ref": "S904",
+      "title": "Joppen 1907: India 1525",
+      "file": "atlas-checks/preview-India_in_1525_Joppen_Hi_Def.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:India_in_1525_Joppen_Hi_Def.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:India_in_1525_Joppen_Hi_Def.jpg",
+      "author": "Charles Joppen / Longmans 1907",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K9": {
+      "ref": "S904",
+      "title": "Joppen 1907: India 1605",
+      "file": "atlas-checks/preview-India_in1605_Joppen_Hi_Def.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:India_in1605_Joppen_Hi_Def.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:India_in1605_Joppen_Hi_Def.jpg",
+      "author": "Charles Joppen / Longmans 1907",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K10": {
+      "ref": "S904",
+      "title": "Joppen 1907: India 1700 (7 years earlier)",
+      "file": "atlas-checks/preview-India_in_1700_Joppen.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:India_in_1700_Joppen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:India_in_1700_Joppen.jpg",
+      "author": "Charles Joppen / Longmans 1907",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K11": {
+      "ref": "S904",
+      "title": "Joppen 1907: India 1751 (10 years earlier)",
+      "file": "atlas-checks/preview-Joppen_map-India_in_1751_published_1907_by_Longmans.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Joppen_map-India_in_1751_published_1907_by_Longmans.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Joppen_map-India_in_1751_published_1907_by_Longmans.jpg",
+      "author": "Charles Joppen / Longmans 1907",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K13": {
+      "ref": "S905",
+      "title": "Imperial Gazetteer 1907: 1857 (right half)",
+      "file": "atlas-checks/Map_BEIC_1837-1857.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Map_BEIC_1837-1857.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Map_BEIC_1837-1857.jpg",
+      "author": "J. G. Bartholomew / Imperial Gazetteer",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K15": {
+      "ref": "S905",
+      "title": "Imperial Gazetteer 1909 (28 years earlier)",
+      "file": "atlas-checks/British_Indian_Empire_1909_Imperial_Gazetteer_of_India.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:British_Indian_Empire_1909_Imperial_Gazetteer_of_India.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:British_Indian_Empire_1909_Imperial_Gazetteer_of_India.jpg",
+      "author": "J. G. Bartholomew / Imperial Gazetteer",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K21": {
+      "ref": "S906",
+      "title": "CIA Kashmir region 2004 (21 years earlier; claims distinguished from control)",
+      "file": "atlas-checks/preview-Kashmir_region_2004.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg",
+      "author": "CIA (US Government)",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "clio-coasts": {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "author": "Seshat Global History Databank / Cliopatria contributors",
+      "license": "CC BY 4.0",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "ref": "S900",
+      "title": "Cliopatria v0.2.2, exact dated records",
+      "file": "clio-coasts.geojson",
+      "role": "pre-1886 approximate territorial outlines"
+    },
+    "atlas-K17": {
+      "ref": "S906",
+      "title": "CIA Kashmir 2004 (55 years later; comparison only)",
+      "file": "atlas-checks/preview-Kashmir_region_2004.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg",
+      "author": "CIA (US Government)",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "atlas-K18": {
+      "ref": "S906",
+      "title": "CIA December 1962: Chinese 1956/1960 CLAIM lines, not LAC",
+      "file": "atlas-checks/Chinese_claim_lines_in_Ladakh_-_map_by_CIA.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Chinese_claim_lines_in_Ladakh_-_map_by_CIA.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Chinese_claim_lines_in_Ladakh_-_map_by_CIA.png",
+      "author": "CIA (US Government)",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
+    },
+    "princely-1857": {
+      "ref": "S905",
+      "title": "Public-domain 1857 atlas colour mask",
+      "url": "https://commons.wikimedia.org/wiki/File:Map_BEIC_1837-1857.jpg",
+      "file": "princely-1857.geojson",
+      "author": "J. G. Bartholomew / Imperial Gazetteer",
+      "license": "public domain",
+      "role": "raster georeferencing, residuals in PRINCELY-TRACE.md"
+    },
+    "mysore-1857": {
+      "ref": "S905",
+      "title": "Public-domain 1857 atlas colour mask",
+      "url": "https://commons.wikimedia.org/wiki/File:Map_BEIC_1837-1857.jpg",
+      "file": "mysore-1857.geojson",
+      "author": "J. G. Bartholomew / Imperial Gazetteer",
+      "license": "public domain",
+      "role": "raster georeferencing, residuals in PRINCELY-TRACE.md"
+    },
+    "princely-1937": {
+      "ref": "S905",
+      "title": "Public-domain 1909 proxy for 1937 atlas colour mask",
+      "url": "https://commons.wikimedia.org/wiki/File:British_Indian_Empire_1909_Imperial_Gazetteer_of_India.jpg",
+      "file": "princely-1937.geojson",
+      "author": "J. G. Bartholomew / Imperial Gazetteer",
+      "license": "public domain",
+      "role": "raster georeferencing, residuals in PRINCELY-TRACE.md"
+    },
+    "mysore-1937": {
+      "ref": "S905",
+      "title": "Public-domain 1909 proxy for 1937 atlas colour mask",
+      "url": "https://commons.wikimedia.org/wiki/File:British_Indian_Empire_1909_Imperial_Gazetteer_of_India.jpg",
+      "file": "mysore-1937.geojson",
+      "author": "J. G. Bartholomew / Imperial Gazetteer",
+      "license": "public domain",
+      "role": "raster georeferencing, residuals in PRINCELY-TRACE.md"
+    },
+    "medieval-1398": {
+      "ref": "S904",
+      "title": "Joppen 1907: India1398 graticule-registered Malwa/Khandesh",
+      "url": "https://commons.wikimedia.org/wiki/File:India_in_1398_Joppen.jpg",
+      "file": "medieval-1398.geojson",
+      "author": "Charles Joppen / Longmans 1907",
+      "license": "public domain",
+      "role": "actual scan colour extraction; MEDIEVAL-TRACE.md gives control points and residuals"
+    },
+    "junagadh-1879": {
+      "ref": "S907",
+      "title": "Bombay Gazette Steam Press 1879: Map of Junagadh State, Kathiawar",
+      "url": "https://www.geographicus.com/P/AntiqueMap/junagadh-bombaygazette-1879",
+      "file": "junagadh-1947.geojson",
+      "author": "Bombay Gazette Steam Press, 1879; scan Geographicus",
+      "license": "public domain original; scan free reuse",
+      "role": "approximate mainland proxy for 1947, 68-year gap; JUNAGADH-TRACE.md"
+    },
+    "atlas-K16": {
+      "ref": "S906",
+      "title": "CIA Kashmir 2004 (57 years later; later control only, not a 1947 validation)",
+      "file": "atlas-checks/preview-Kashmir_region_2004.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg",
+      "author": "CIA (US Government)",
+      "license": "public domain",
+      "role": "independent comparison only; not traced"
     }
   },
   "ohm": {},
   "svg": {},
   "raster": {},
-  "keyframes": [],
+  "keyframes": [
+    {
+      "id": "K1",
+      "t": "-0250",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "seleucid",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria -250 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K1",
+              "holder": "seleucid"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "maurya",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria -250 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K1",
+              "holder": "maurya"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tamil-kingdoms",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria -250 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K1",
+              "holder": "tamil-kingdoms"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "anuradhapura",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria -250 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K1",
+              "holder": "anuradhapura"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K1"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K1"
+        }
+      ]
+    },
+    {
+      "id": "K2",
+      "t": "0150",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "kushan",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 150 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "holder": "kushan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "satavahana",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 150 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "holder": "satavahana"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "western-satraps",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 150 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "holder": "western-satraps"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "indo-scythians",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 150 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "holder": "indo-scythians"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tamil-kingdoms",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 150 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "holder": "tamil-kingdoms"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "anuradhapura",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 150 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "holder": "anuradhapura"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K2"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K2"
+        }
+      ]
+    },
+    {
+      "id": "K3",
+      "t": "0400",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "gupta",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "gupta"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "vakataka",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "vakataka"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "western-satraps",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "western-satraps"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kadamba-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "kadamba-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kalabhra",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "kalabhra"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pallava",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "pallava"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kamarupa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "kamarupa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kidarites-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "kidarites-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "anuradhapura",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "anuradhapura"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K3"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K3"
+        }
+      ]
+    },
+    {
+      "id": "K4",
+      "t": "0640",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "harsha",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "harsha"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "chalukya",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "chalukya"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pallava",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "pallava"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pandya",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "pandya"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "maitraka-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "maitraka-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kashmir",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tibetan-empire",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "tibetan-empire"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kamarupa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "kamarupa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "anuradhapura",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "anuradhapura"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K4"
+        }
+      ]
+    },
+    {
+      "id": "K5",
+      "t": "1030",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "ghaznavid",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "ghaznavid"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "western-chalukya",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "western-chalukya"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "chola",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "chola"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pala",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "pala"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "paramara",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "paramara"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "chandela",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "chandela"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "chauhan",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "chauhan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "gurjara-pratihara",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "gurjara-pratihara"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kashmir",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "habbari-sindh",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "habbari-sindh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kamarupa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "kamarupa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K5"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K5"
+        }
+      ]
+    },
+    {
+      "id": "K6",
+      "t": "1330",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "delhi-sultanate",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "delhi-sultanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Delhi Sultanate (Tughlaq dynasty)",
+            "zh": "德里苏丹国（图格鲁克王朝）"
+          }
+        },
+        {
+          "holder": "hoysala",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "hoysala"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "eastern-ganga",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "eastern-ganga"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kashmir",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "jaffna",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "jaffna"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "gampola",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "gampola"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K6"
+        }
+      ]
+    },
+    {
+      "id": "K7",
+      "t": "1398",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "timurid",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "timurid"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "delhi-sultanate",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "delhi-sultanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "vijayanagara",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "vijayanagara"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bahmani",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "bahmani"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bengal-sultanate",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "bengal-sultanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "jaunpur",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "jaunpur"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "eastern-ganga",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "eastern-ganga"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kashmir-sultanate",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "kashmir-sultanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "samma-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "samma-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "gampola",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "gampola"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "jaffna",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "jaffna"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "malwa",
+          "src": [
+            "S904"
+          ],
+          "note": "medieval-1398",
+          "from": {
+            "geojson": "medieval-1398",
+            "where": {
+              "holder": "malwa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Malwa (autonomous governors; atlas1398)",
+            "zh": "马尔瓦（地方总督自治；据1398年图）"
+          }
+        },
+        {
+          "holder": "khandesh-sa",
+          "src": [
+            "S904"
+          ],
+          "note": "medieval-1398",
+          "from": {
+            "geojson": "medieval-1398",
+            "where": {
+              "holder": "khandesh-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "gujarat-sultanate",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated gujarat-sultanate-1398",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "gujarat-sultanate-1398"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K7"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K7"
+        }
+      ]
+    },
+    {
+      "id": "K8",
+      "t": "1525",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "timurid",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "timurid"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "delhi-sultanate",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "delhi-sultanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Delhi Sultanate (Lodi dynasty)",
+            "zh": "德里苏丹国（洛迪王朝）"
+          }
+        },
+        {
+          "holder": "vijayanagara",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "vijayanagara"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bengal-sultanate",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "bengal-sultanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kashmir-sultanate",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "kashmir-sultanate"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "samma-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "samma-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ahmadnagar",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "ahmadnagar"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bijapur",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "bijapur"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "golconda",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "golconda"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bidar",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "bidar"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "berar",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "berar"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "mrauk-u",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "mrauk-u"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "jaffna",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "jaffna"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "gujarat-sultanate",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated gujarat-sultanate-1525",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "gujarat-sultanate-1525"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "malwa",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated malwa-1525",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "malwa-1525"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "portuguese-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated portuguese-india-1525",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "portuguese-india-1525"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K8"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K8"
+        }
+      ]
+    },
+    {
+      "id": "K9",
+      "t": "1605",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "mughal",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "mughal"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bijapur",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "bijapur"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "golconda",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "golconda"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ahmadnagar",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "ahmadnagar"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bidar",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "bidar"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "mysore",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "mysore"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "madurai-nayaks-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "madurai-nayaks-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "mrauk-u",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "mrauk-u"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "portuguese-ceylon",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "portuguese-ceylon"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kandy",
+          "src": [
+            "S900",
+            "S902"
+          ],
+          "note": "NE Sri Lanka land minus dated Cliopatria Portuguese Ceylon; approximate complement, atlas does not independently confirm interior",
+          "from": {
+            "difference": [
+              {
+                "geojson": "ne-countries",
+                "where": {
+                  "ADMIN": "Sri Lanka"
+                }
+              },
+              {
+                "geojson": "clio-coasts",
+                "where": {
+                  "id": "K9"
+                }
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "portuguese-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated portuguese-india-1605",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "portuguese-india-1605"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K9"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K9"
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "t": "1707",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "mughal",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "mughal"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "bhutan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "mysore",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "mysore"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "madurai-nayaks-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "madurai-nayaks-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "dutch-ceylon",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "dutch-ceylon"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "mrauk-u",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "mrauk-u"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kandy",
+          "src": [
+            "S900",
+            "S902"
+          ],
+          "note": "NE Sri Lanka land minus dated Cliopatria Dutch Ceylon; approximate complement, atlas does not independently confirm interior",
+          "from": {
+            "difference": [
+              {
+                "geojson": "ne-countries",
+                "where": {
+                  "ADMIN": "Sri Lanka"
+                }
+              },
+              {
+                "geojson": "clio-coasts",
+                "where": {
+                  "id": "K10"
+                }
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "maratha",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated maratha-1707",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "maratha-1707"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "portuguese-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated portuguese-india-1707",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "portuguese-india-1707"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "french-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated french-india-1707",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "french-india-1707"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K10"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K10"
+        }
+      ]
+    },
+    {
+      "id": "K11",
+      "t": "1761",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "durrani",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "durrani"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "mughal",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "mughal"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "maratha",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "maratha"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "hyderabad",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "hyderabad"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bengal-nawabs",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "bengal-nawabs"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "awadh",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "awadh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "carnatic",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "carnatic"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "mysore",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "mysore"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "company-india",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "company-india"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "bhutan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "dutch-ceylon",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "dutch-ceylon"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kandy",
+          "src": [
+            "S900",
+            "S902"
+          ],
+          "note": "NE Sri Lanka land minus dated Cliopatria Dutch Ceylon; approximate complement, atlas does not independently confirm interior",
+          "from": {
+            "difference": [
+              {
+                "geojson": "ne-countries",
+                "where": {
+                  "ADMIN": "Sri Lanka"
+                }
+              },
+              {
+                "geojson": "clio-coasts",
+                "where": {
+                  "id": "K11"
+                }
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sikh",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated sikh-1761",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "sikh-1761"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "portuguese-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated portuguese-india-1761",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "portuguese-india-1761"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K11"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K11"
+        }
+      ]
+    },
+    {
+      "id": "K13",
+      "t": "1857-05-11",
+      "method": "Cliopatria exact-year records; approximate historical outlines. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "company-india",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1856 POLITY record; schematic; 1856 pre-rebellion baseline, not all shifting local control in 1857",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "company-india"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "kashmir",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "nepal",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "nepal"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "bhutan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "afghanistan",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "afghanistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "mughal",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "mughal"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Delhi (rebellion-year Mughal court)",
+            "zh": "德里（起义时期的莫卧儿朝廷）"
+          }
+        },
+        {
+          "holder": "portuguese-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated portuguese-india-1857",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "portuguese-india-1857"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "french-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated french-india-1857",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "french-india-1857"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "british-ceylon",
+          "src": [
+            "S902",
+            "S904"
+          ],
+          "note": "British rule of whole island since 1815; NE coastline, no historical frontier reconstructed",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Sri Lanka"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "British Ceylon (present island outline)",
+            "zh": "英属锡兰（采用今日岛屿轮廓）"
+          }
+        },
+        {
+          "holder": "princely-states",
+          "src": [
+            "S905"
+          ],
+          "note": "princely-1857",
+          "from": {
+            "geojson": "princely-1857",
+            "where": {
+              "class": "princely-states"
+            }
+          },
+          "clip": {
+            "intersect": [
+              {
+                "bbox": [
+                  60,
+                  -1,
+                  100,
+                  39
+                ]
+              },
+              {
+                "geojson": "clio",
+                "where": {
+                  "frame": "K13",
+                  "holder": "company-india"
+                }
+              }
+            ]
+          },
+          "label": {
+            "en": "Princely states (British indirect rule; 1857 atlas)",
+            "zh": "土邦（英国间接统治；据1857年复原）"
+          }
+        },
+        {
+          "holder": "mysore",
+          "src": [
+            "S905"
+          ],
+          "note": "mysore-1857",
+          "from": {
+            "geojson": "mysore-1857",
+            "where": {
+              "class": "mysore"
+            }
+          },
+          "clip": {
+            "intersect": [
+              {
+                "bbox": [
+                  60,
+                  -1,
+                  100,
+                  39
+                ]
+              },
+              {
+                "geojson": "clio",
+                "where": {
+                  "frame": "K13",
+                  "holder": "company-india"
+                }
+              }
+            ]
+          },
+          "label": {
+            "en": "Mysore (atlas reconstruction)",
+            "zh": "迈索尔（据历史地图复原）"
+          }
+        },
+        {
+          "holder": "princely-states",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated princely-states-1857",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "princely-states-1857"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Other mapped princely states (OHM)",
+            "zh": "其他已绘土邦（OHM）"
+          }
+        },
+        {
+          "holder": "hyderabad",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated hyderabad-1857",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "hyderabad-1857"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kashmir",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated kashmir-1857",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "kashmir-1857"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "gwalior",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated gwalior-1857",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "gwalior-1857"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "baroda",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated baroda-1857",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "baroda-1857"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "travancore",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated travancore-1857",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "travancore-1857"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kalat",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated kalat-1857",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "kalat-1857"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sikkim",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated sikkim",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "sikkim"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K13"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K13"
+        }
+      ]
+    },
+    {
+      "id": "K15",
+      "t": "1937-04-01",
+      "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "afghanistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 700 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 710 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "tibet-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 711 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Tibet (self-governing; China claimed sovereignty)",
+            "zh": "西藏（自行治理；中国主张主权）"
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "company-india",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 750 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "British India (directly administered provinces)",
+            "zh": "英属印度（直辖省份）"
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "myanmar",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 775 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              775
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "British Burma (separate colony from 1937)",
+            "zh": "英属缅甸（1937年起单列殖民地）"
+          }
+        },
+        {
+          "holder": "british-ceylon",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 780 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              780
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "nepal",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 790 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              790
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 760 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              760
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "maldives-protectorate",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 781 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              781
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "portuguese-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated portuguese-india-1937",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "portuguese-india-1937"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "french-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated french-india-1937",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "french-india-1937"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "princely-states",
+          "src": [
+            "S905"
+          ],
+          "note": "princely-1937",
+          "from": {
+            "geojson": "princely-1937",
+            "where": {
+              "class": "princely-states"
+            }
+          },
+          "clip": {
+            "intersect": [
+              {
+                "bbox": [
+                  60,
+                  -1,
+                  100,
+                  39
+                ]
+              },
+              {
+                "cshapes": [
+                  750
+                ],
+                "at": "1937-04-01"
+              }
+            ]
+          },
+          "label": {
+            "en": "Princely states (British indirect rule; 1909 proxy atlas)",
+            "zh": "土邦（英国间接统治；据1909年图近似复原）"
+          }
+        },
+        {
+          "holder": "mysore",
+          "src": [
+            "S905"
+          ],
+          "note": "mysore-1937",
+          "from": {
+            "geojson": "mysore-1937",
+            "where": {
+              "class": "mysore"
+            }
+          },
+          "clip": {
+            "intersect": [
+              {
+                "bbox": [
+                  60,
+                  -1,
+                  100,
+                  39
+                ]
+              },
+              {
+                "cshapes": [
+                  750
+                ],
+                "at": "1937-04-01"
+              }
+            ]
+          },
+          "label": {
+            "en": "Mysore (atlas reconstruction)",
+            "zh": "迈索尔（据历史地图复原）"
+          }
+        },
+        {
+          "holder": "princely-states",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated princely-states-1937",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "princely-states-1937"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Other mapped princely states (OHM)",
+            "zh": "其他已绘土邦（OHM）"
+          }
+        },
+        {
+          "holder": "hyderabad",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated hyderabad-1937",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "hyderabad-1937"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kashmir",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated kashmir-1937",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "kashmir-1937"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "gwalior",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated gwalior-1937",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "gwalior-1937"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "baroda",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated baroda-1937",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "baroda-1937"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "travancore",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated travancore-1937",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "travancore-1937"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kalat",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated kalat-1937",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "kalat-1937"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "mysore",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated mysore-1937-proxy",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "mysore-1937-proxy"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Mysore (1947 state outline, approximate proxy for 1937)",
+            "zh": "迈索尔（近似借用1947年土邦轮廓）"
+          }
+        },
+        {
+          "holder": "sikkim",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated sikkim",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "sikkim"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K15"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "atlas-K15"
+        }
+      ]
+    },
+    {
+      "id": "K16",
+      "t": "1947-08-17",
+      "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "afghanistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 700 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 710 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "tibet-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 711 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Tibet (self-governing; China claimed sovereignty)",
+            "zh": "西藏（自行治理；中国主张主权）"
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 750 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 770 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "myanmar",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 775 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              775
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "British Burma (separate colony from 1937)",
+            "zh": "英属缅甸（1937年起单列殖民地）"
+          }
+        },
+        {
+          "holder": "british-ceylon",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 780 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              780
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "nepal",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 790 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              790
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 760 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              760
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "maldives-protectorate",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 781 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              781
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "goa-portuguese",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated portuguese-india-1947",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "portuguese-india-1947"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "french-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated french-india-1947",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "french-india-1947"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kashmir",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated kashmir-1947",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "kashmir-1947"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Jammu and Kashmir (accession undecided)",
+            "zh": "查谟和克什米尔（土邦尚未决定加入哪一国）"
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "hyderabad",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated hyderabad-1947",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "hyderabad-1947"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Hyderabad (not acceded)",
+            "zh": "海德拉巴（尚未加入）"
+          }
+        },
+        {
+          "holder": "kalat",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated kalat-1947",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "kalat-1947"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Kalat (not acceded)",
+            "zh": "卡拉特（尚未加入）"
+          }
+        },
+        {
+          "holder": "tibet-sa",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated tibet-1947; ONLY Tawang/Arunachal intersection, not the broad cultural Tibet envelope",
+          "from": {
+            "intersect": [
+              {
+                "geojson": "overlays",
+                "where": {
+                  "id": "tibet-1947"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Arunachal Pradesh"
+                }
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Tawang (Tibet / Kashag administration before 1951)",
+            "zh": "达旺（1951年前由西藏噶厦政府治理）"
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "junagadh",
+          "src": [
+            "S907"
+          ],
+          "note": "junagadh-1879",
+          "from": {
+            "geojson": "junagadh-1879",
+            "where": {
+              "holder": "junagadh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Junagadh (not acceded; mainland outline from1879, approximate)",
+            "zh": "朱纳格特（尚未加入；近似采用1879年主体轮廓）"
+          },
+          "minus": {
+            "geojson": "overlays",
+            "where": {
+              "id": "portuguese-india-1947"
+            }
+          }
+        },
+        {
+          "holder": "sikkim",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated sikkim",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "sikkim"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K16"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            76.5,
+            34.2
+          ],
+          "zoom": 5,
+          "source": "atlas-K16"
+        }
+      ]
+    },
+    {
+      "id": "K17",
+      "t": "1949-01-01",
+      "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "afghanistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 700 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 710 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "tibet-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 711 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Tibet (self-governing; China claimed sovereignty)",
+            "zh": "西藏（自行治理；中国主张主权）"
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 750 at 1949-01-05; 4-day dataset offset",
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 770 at 1949-01-05; 4-day dataset offset",
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "myanmar",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 775 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              775
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sri-lanka",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 780 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              780
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "nepal",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 790 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              790
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 760 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              760
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "maldives-protectorate",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 781 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              781
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "goa-portuguese",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated portuguese-india-1949",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "portuguese-india-1949"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "french-india",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated french-india-1949",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "french-india-1949"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tibet-sa",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated tibet-1947; ONLY Tawang/Arunachal intersection, not the broad cultural Tibet envelope",
+          "from": {
+            "intersect": [
+              {
+                "geojson": "overlays",
+                "where": {
+                  "id": "tibet-1947"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Arunachal Pradesh"
+                }
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Tawang (Tibet / Kashag administration before 1951)",
+            "zh": "达旺（1951年前由西藏噶厦政府治理）"
+          },
+          "minus": {
+            "union": [
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Aksai Chin"
+                }
+              },
+              {
+                "geojson": "ne-disputed",
+                "where": {
+                  "BRK_NAME": "Siachen Glacier"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "holder": "sikkim",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated sikkim",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "sikkim"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K17"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            76.5,
+            34.2
+          ],
+          "zoom": 5,
+          "source": "atlas-K17"
+        }
+      ]
+    },
+    {
+      "id": "K18",
+      "t": "1962-11-21",
+      "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "afghanistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 700 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 710 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 750 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 770 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Siachen Glacier"
+            }
+          }
+        },
+        {
+          "holder": "myanmar",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 775 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              775
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sri-lanka",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 780 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              780
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "nepal",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 790 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              790
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 760 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              760
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "maldives-protectorate",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 781 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              781
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sikkim",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated sikkim",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "sikkim"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Jammu and Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Jammu and Kashmir (India administers; Pakistan claims)",
+            "zh": "查谟和克什米尔（印度管辖；巴基斯坦主张主权）"
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Gilgit-Baltistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Gilgit-Baltistan (Pakistan administers; India claims)",
+            "zh": "吉尔吉特—巴尔蒂斯坦（巴基斯坦管辖；印度主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Siachen Glacier"
+            }
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Azad Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Azad Jammu and Kashmir (Pakistan administers; India claims)",
+            "zh": "阿扎德查谟和克什米尔（巴基斯坦管辖；印度主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Siachen Glacier"
+            }
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Aksai Chin"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Aksai Chin (China administers; India claims)",
+            "zh": "阿克赛钦（中国管辖；印度主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Shaksam Valley"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Shaksgam Valley (Pakistan administers; India claims; 1963 agreement not yet signed)",
+            "zh": "沙克斯甘谷地（巴基斯坦管辖；印度主张主权；1963年协定尚未签署）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Siachen Glacier"
+            }
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Arunachal Pradesh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Arunachal Pradesh (India administers; China claims as ‘Zangnan’)",
+            "zh": "阿鲁纳恰尔邦（印度管辖；中国称“藏南”并主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Demchok"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Demchok sector (India administers; China claims)",
+            "zh": "典角一带（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Samdu Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Samdu valleys (India administers; China claims)",
+            "zh": "桑都谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Tirpani Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Tirpani valleys (India administers; China claims)",
+            "zh": "提尔帕尼谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bara Hotii Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Barahoti valleys (India administers; China claims)",
+            "zh": "巴拉霍蒂谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (northwest valleys)"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Northwestern Bhutan valleys (Bhutan administers; China claims)",
+            "zh": "不丹西北部谷地（不丹管辖；中国主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K18"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            76.5,
+            34.2
+          ],
+          "zoom": 5,
+          "source": "atlas-K18"
+        }
+      ]
+    },
+    {
+      "id": "K19",
+      "t": "1971-12-17",
+      "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "afghanistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 700 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 710 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 750 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 770 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Siachen Glacier"
+            }
+          }
+        },
+        {
+          "holder": "bangladesh",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 771 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              771
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "myanmar",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 775 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              775
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sri-lanka",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 780 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              780
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "nepal",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 790 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              790
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 760 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              760
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "maldives",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 781 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              781
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sikkim",
+          "src": [
+            "S903"
+          ],
+          "note": "OHM exact-dated sikkim",
+          "from": {
+            "geojson": "overlays",
+            "where": {
+              "id": "sikkim"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Jammu and Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Jammu and Kashmir (India administers; Pakistan claims)",
+            "zh": "查谟和克什米尔（印度管辖；巴基斯坦主张主权）"
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Gilgit-Baltistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Gilgit-Baltistan (Pakistan administers; India claims)",
+            "zh": "吉尔吉特—巴尔蒂斯坦（巴基斯坦管辖；印度主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Siachen Glacier"
+            }
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Azad Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Azad Jammu and Kashmir (Pakistan administers; India claims)",
+            "zh": "阿扎德查谟和克什米尔（巴基斯坦管辖；印度主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Siachen Glacier"
+            }
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Aksai Chin"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Aksai Chin (China administers; India claims)",
+            "zh": "阿克赛钦（中国管辖；印度主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Shaksam Valley"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Shaksgam Valley (China administers; India rejects 1963 boundary agreement)",
+            "zh": "沙克斯甘谷地（中国管辖；印度不承认1963年划界协定）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Arunachal Pradesh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Arunachal Pradesh (India administers; China claims as ‘Zangnan’)",
+            "zh": "阿鲁纳恰尔邦（印度管辖；中国称“藏南”并主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Demchok"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Demchok sector (India administers; China claims)",
+            "zh": "典角一带（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Samdu Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Samdu valleys (India administers; China claims)",
+            "zh": "桑都谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Tirpani Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Tirpani valleys (India administers; China claims)",
+            "zh": "提尔帕尼谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bara Hotii Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Barahoti valleys (India administers; China claims)",
+            "zh": "巴拉霍蒂谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (northwest valleys)"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Northwestern Bhutan valleys (Bhutan administers; China claims)",
+            "zh": "不丹西北部谷地（不丹管辖；中国主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K19"
+        }
+      ]
+    },
+    {
+      "id": "K20",
+      "t": "1975-05-16",
+      "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "afghanistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 700 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 710 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 750 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 770 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Siachen Glacier"
+            }
+          }
+        },
+        {
+          "holder": "bangladesh",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 771 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              771
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "myanmar",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 775 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              775
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sri-lanka",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 780 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              780
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "nepal",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 790 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              790
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 760 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              760
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "maldives",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 781 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              781
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Jammu and Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Jammu and Kashmir (India administers; Pakistan claims)",
+            "zh": "查谟和克什米尔（印度管辖；巴基斯坦主张主权）"
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Gilgit-Baltistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Gilgit-Baltistan (Pakistan administers; India claims)",
+            "zh": "吉尔吉特—巴尔蒂斯坦（巴基斯坦管辖；印度主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Siachen Glacier"
+            }
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Azad Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Azad Jammu and Kashmir (Pakistan administers; India claims)",
+            "zh": "阿扎德查谟和克什米尔（巴基斯坦管辖；印度主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Siachen Glacier"
+            }
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Aksai Chin"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Aksai Chin (China administers; India claims)",
+            "zh": "阿克赛钦（中国管辖；印度主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Shaksam Valley"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Shaksgam Valley (China administers; India rejects 1963 boundary agreement)",
+            "zh": "沙克斯甘谷地（中国管辖；印度不承认1963年划界协定）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Arunachal Pradesh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Arunachal Pradesh (India administers; China claims as ‘Zangnan’)",
+            "zh": "阿鲁纳恰尔邦（印度管辖；中国称“藏南”并主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Demchok"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Demchok sector (India administers; China claims)",
+            "zh": "典角一带（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Samdu Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Samdu valleys (India administers; China claims)",
+            "zh": "桑都谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Tirpani Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Tirpani valleys (India administers; China claims)",
+            "zh": "提尔帕尼谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bara Hotii Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Barahoti valleys (India administers; China claims)",
+            "zh": "巴拉霍蒂谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (northwest valleys)"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Northwestern Bhutan valleys (Bhutan administers; China claims)",
+            "zh": "不丹西北部谷地（不丹管辖；中国主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K20"
+        }
+      ]
+    },
+    {
+      "id": "K21",
+      "t": "2025-12-31",
+      "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
+      "steps": [
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "India"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Pakistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bangladesh",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Bangladesh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "nepal",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Nepal"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Bhutan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "sri-lanka",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Sri Lanka"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "maldives",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Maldives"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "China"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "afghanistan",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Afghanistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Afghanistan (Taliban authorities)",
+            "zh": "阿富汗（塔利班当局）"
+          }
+        },
+        {
+          "holder": "myanmar",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Myanmar"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "iran-sa",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Iran"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Siachen Glacier"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Siachen Glacier (India controls since 1984; Pakistan claims; boundary undelimited)",
+            "zh": "锡亚琴冰川（印度自1984年控制；巴基斯坦主张主权；界线未划定）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Jammu and Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Jammu and Kashmir (India administers; Pakistan claims)",
+            "zh": "查谟和克什米尔（印度管辖；巴基斯坦主张主权）"
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Gilgit-Baltistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Gilgit-Baltistan (Pakistan administers; India claims)",
+            "zh": "吉尔吉特—巴尔蒂斯坦（巴基斯坦管辖；印度主张主权）"
+          }
+        },
+        {
+          "holder": "pakistan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Azad Kashmir"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Azad Jammu and Kashmir (Pakistan administers; India claims)",
+            "zh": "阿扎德查谟和克什米尔（巴基斯坦管辖；印度主张主权）"
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Aksai Chin"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Aksai Chin (China administers; India claims)",
+            "zh": "阿克赛钦（中国管辖；印度主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "china",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Shaksam Valley"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Shaksgam Valley (China administers; India rejects 1963 boundary agreement)",
+            "zh": "沙克斯甘谷地（中国管辖；印度不承认1963年划界协定）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Arunachal Pradesh"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Arunachal Pradesh (India administers; China claims as ‘Zangnan’)",
+            "zh": "阿鲁纳恰尔邦（印度管辖；中国称“藏南”并主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Demchok"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Demchok sector (India administers; China claims)",
+            "zh": "典角一带（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Samdu Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Samdu valleys (India administers; China claims)",
+            "zh": "桑都谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Tirpani Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Tirpani valleys (India administers; China claims)",
+            "zh": "提尔帕尼谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bara Hotii Valleys"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Barahoti valleys (India administers; China claims)",
+            "zh": "巴拉霍蒂谷地（印度管辖；中国主张主权）"
+          }
+        },
+        {
+          "holder": "bhutan",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (northwest valleys)"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Northwestern Bhutan valleys (Bhutan administers; China claims)",
+            "zh": "不丹西北部谷地（不丹管辖；中国主张主权）"
+          },
+          "minus": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Bhutan (Chumbi salient)"
+            }
+          }
+        },
+        {
+          "holder": "india",
+          "src": [
+            "S902"
+          ],
+          "note": "NE default actual-control geometry; approximate modern line on historical frame",
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Near Om Parvat"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Kalapani area (India administers; Nepal claims)",
+            "zh": "卡拉帕尼一带（印度管辖；尼泊尔主张主权）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Subcontinent",
+          "center": [
+            80,
+            21
+          ],
+          "zoom": 3.8,
+          "source": "check-K21"
+        },
+        {
+          "name": "Independent atlas / date-gap check",
+          "center": [
+            76.5,
+            34.2
+          ],
+          "zoom": 5,
+          "source": "atlas-K21"
+        }
+      ]
+    }
+  ],
   "pipeline": {
-    "plannedKeyframes": 8,
+    "plannedKeyframes": 19,
+    "budgetMB": 2.5,
     "focus": [
       [
-        -12,
-        28,
-        62,
-        72
+        60,
+        -1,
+        100,
+        39
       ]
     ],
+    "coarseKm": 15,
+    "islandsKm2": {
+      "focus": 1,
+      "coarse": 30
+    },
+    "regionLand": {
+      "mapshaper": true,
+      "minIslandKm2": 0.05,
+      "simplifyKm": 0.5,
+      "budgetKB": 200
+    },
     "coast": {
+      "land": "public/geo/south-asia-plate.json",
       "detailBox": null,
-      "detailLand": null
+      "detailLand": null,
+      "islandKm2": 0.05,
+      "gapKm": 4,
+      "outsideKm": 2
+    },
+    "clean": {
+      "snapDeg": 5e-05,
+      "sliverKm2": 0.05
     }
   }
 }

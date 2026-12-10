@@ -1,0 +1,812 @@
+{
+  "release": "v0.2.2",
+  "dropped": {
+    "K1": "Optional; omitted to keep core set concise.",
+    "K6": "Cliopatria riverine Transoxiana gap 1085–1211.",
+    "K20": "No verified redistributable 1996–2001 faction-control geometry."
+  },
+  "frames": [
+    {
+      "id": "K0",
+      "t": "-0500",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "achaemenid",
+          "names": [
+            "Achaemenid Empire"
+          ]
+        }
+      ],
+      "check": "shepherd-persia",
+      "note": "Saka peoples have no Central Asian polygon; uncoloured steppe is not uninhabited."
+    },
+    {
+      "id": "K2",
+      "t": "0150",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "parthia",
+          "names": [
+            "Parthian Empire"
+          ]
+        },
+        {
+          "holder": "kushan",
+          "names": [
+            "Kushan Empire"
+          ]
+        },
+        {
+          "holder": "han",
+          "names": [
+            "Han Dynasty",
+            "Protectorate of the Western Regions"
+          ]
+        },
+        {
+          "holder": "wusun",
+          "names": [
+            "Wusun"
+          ]
+        },
+        {
+          "holder": "xiongnu",
+          "names": [
+            "Xiongnu"
+          ]
+        },
+        {
+          "holder": "xianbei-ca",
+          "names": [
+            "Xianbei"
+          ]
+        }
+      ],
+      "check": null,
+      "note": "Kushan extent follows one schematic reconstruction; no Kangju polygon."
+    },
+    {
+      "id": "K3",
+      "t": "0600",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "sasanian",
+          "names": [
+            "Sasanian Empire"
+          ]
+        },
+        {
+          "holder": "western-turks",
+          "names": [
+            "Western Göktürks"
+          ]
+        },
+        {
+          "holder": "eastern-turks",
+          "names": [
+            "Eastern Göktürks"
+          ]
+        },
+        {
+          "holder": "turk-shahis-ca",
+          "names": [
+            "Turk Shahis"
+          ]
+        },
+        {
+          "holder": "tuyuhun-ca",
+          "names": [
+            "Tuyuhun"
+          ]
+        },
+        {
+          "holder": "sui-ca",
+          "names": [
+            "Sui Dynasty"
+          ]
+        },
+        {
+          "holder": "kyrgyz-khaganate",
+          "names": [
+            "Yenisei Kyrgyz"
+          ]
+        }
+      ],
+      "check": null,
+      "note": "Sogdian cities lie within Western Turkic sphere; no separate city-state polygon. Western Regions protectorate not shown as a surviving Han administration."
+    },
+    {
+      "id": "K4",
+      "t": "0751",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "abbasid",
+          "names": [
+            "Abbasid Caliphate"
+          ]
+        },
+        {
+          "holder": "tang",
+          "names": [
+            "Tang Dynasty"
+          ]
+        },
+        {
+          "holder": "tibetan-empire",
+          "names": [
+            "Tibetan Empire"
+          ]
+        },
+        {
+          "holder": "uyghur-khaganate",
+          "names": [
+            "Uyghur Khaganate"
+          ]
+        },
+        {
+          "holder": "kyrgyz-khaganate",
+          "names": [
+            "Yenisei Kyrgyz"
+          ]
+        },
+        {
+          "holder": "oghuz-ca",
+          "names": [
+            "Oghuz Turks"
+          ]
+        },
+        {
+          "holder": "kimek-kipchak-ca",
+          "names": [
+            "Kimek-Kipchak confederation"
+          ]
+        },
+        {
+          "holder": "turk-shahis-ca",
+          "names": [
+            "Turk Shahis"
+          ]
+        }
+      ],
+      "check": null,
+      "note": "No Karluk polygon; no inference from Talas battle point to a territorial boundary."
+    },
+    {
+      "id": "K5",
+      "t": "0950",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "samanids",
+          "names": [
+            "Samanid Empire"
+          ]
+        },
+        {
+          "holder": "karakhanids",
+          "names": [
+            "Kara-Khanids"
+          ]
+        },
+        {
+          "holder": "qocho-uyghurs",
+          "names": [
+            "Qocho Kingdom"
+          ]
+        },
+        {
+          "holder": "khotan-ca",
+          "names": [
+            "Kingdom of Khotan"
+          ]
+        },
+        {
+          "holder": "oghuz-ca",
+          "names": [
+            "Oghuz Turks"
+          ]
+        },
+        {
+          "holder": "kimek-kipchak-ca",
+          "names": [
+            "Kimek-Kipchak confederation"
+          ]
+        },
+        {
+          "holder": "kyrgyz-khaganate",
+          "names": [
+            "Yenisei Kyrgyz"
+          ]
+        },
+        {
+          "holder": "tibet-ca",
+          "names": [
+            "Tibetans"
+          ]
+        },
+        {
+          "holder": "buyids-ca",
+          "names": [
+            "Abbasid Caliphate/Buyid Dynasty"
+          ]
+        },
+        {
+          "holder": "liao-ca",
+          "names": [
+            "Liao Dynasty"
+          ]
+        }
+      ],
+      "check": null,
+      "note": ""
+    },
+    {
+      "id": "K7",
+      "t": "1215",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "khwarazm",
+          "names": [
+            "Khwarezmid Empire"
+          ]
+        },
+        {
+          "holder": "qara-khitai",
+          "names": [
+            "Kara-Khitans"
+          ]
+        },
+        {
+          "holder": "mongol-empire",
+          "names": [
+            "Mongol Empire"
+          ]
+        },
+        {
+          "holder": "kimek-kipchak-ca",
+          "names": [
+            "Kimek-Kipchak confederation"
+          ]
+        },
+        {
+          "holder": "kyrgyz-khaganate",
+          "names": [
+            "Yenisei Kyrgyz"
+          ]
+        },
+        {
+          "holder": "tibet-ca",
+          "names": [
+            "Tibetans"
+          ]
+        },
+        {
+          "holder": "abbasid",
+          "names": [
+            "Abbasid Caliphate"
+          ]
+        },
+        {
+          "holder": "delhi-sultanate-ca",
+          "names": [
+            "(Delhi Sultanate)"
+          ]
+        }
+      ],
+      "check": null,
+      "note": "Ghurid record ends in 1209; no anachronistic Ghurid fill. Naiman rule in Qara Khitai stated in label."
+    },
+    {
+      "id": "K8",
+      "t": "1300",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "yuan",
+          "names": [
+            "Yuan Dynasty"
+          ]
+        },
+        {
+          "holder": "golden-horde",
+          "names": [
+            "Golden Horde"
+          ]
+        },
+        {
+          "holder": "ilkhanate",
+          "names": [
+            "Ilkhanate"
+          ]
+        },
+        {
+          "holder": "chagatai-khanate",
+          "names": [
+            "Chagatai Khanate"
+          ]
+        },
+        {
+          "holder": "delhi-sultanate-ca",
+          "names": [
+            "(Delhi Sultanate)"
+          ]
+        }
+      ],
+      "check": "shepherd-mongols",
+      "note": ""
+    },
+    {
+      "id": "K9",
+      "t": "1405",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "timurids",
+          "names": [
+            "Timurid Empire"
+          ]
+        },
+        {
+          "holder": "golden-horde",
+          "names": [
+            "Golden Horde"
+          ]
+        },
+        {
+          "holder": "moghulistan",
+          "names": [
+            "Chagatai Khanate"
+          ]
+        },
+        {
+          "holder": "northern-yuan-ca",
+          "names": [
+            "Northern Yuan"
+          ]
+        },
+        {
+          "holder": "oirats-ca",
+          "names": [
+            "Four Oirats"
+          ]
+        },
+        {
+          "holder": "ming-ca",
+          "names": [
+            "Ming Dynasty"
+          ]
+        },
+        {
+          "holder": "tibet-ca",
+          "names": [
+            "Tibet"
+          ]
+        },
+        {
+          "holder": "delhi-sultanate-ca",
+          "names": [
+            "(Delhi Sultanate)"
+          ]
+        }
+      ],
+      "check": "shepherd-mongols",
+      "note": "Eastern Chagatai polity labelled Moghulistan; not the later undivided Chagatai Khanate."
+    },
+    {
+      "id": "K10",
+      "t": "1594",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "muscovy",
+          "names": [
+            "Tsardom of Russia"
+          ]
+        },
+        {
+          "holder": "safavid",
+          "names": [
+            "Safavid Dynasty"
+          ]
+        },
+        {
+          "holder": "mughal",
+          "names": [
+            "Mughal Empire"
+          ]
+        },
+        {
+          "holder": "bukhara",
+          "names": [
+            "Khanate of Bukhara"
+          ]
+        },
+        {
+          "holder": "khiva",
+          "names": [
+            "Khanate of Khiva"
+          ]
+        },
+        {
+          "holder": "kazakh-khanate",
+          "names": [
+            "Kazakh Khanate"
+          ]
+        },
+        {
+          "holder": "yarkent-khanate",
+          "names": [
+            "Eastern Moghulistan",
+            "Western Moghulistan"
+          ]
+        },
+        {
+          "holder": "oirats-ca",
+          "names": [
+            "Oirat Confederation"
+          ]
+        },
+        {
+          "holder": "northern-yuan-ca",
+          "names": [
+            "Northern Yuan"
+          ]
+        },
+        {
+          "holder": "ming-ca",
+          "names": [
+            "Ming Dynasty"
+          ]
+        },
+        {
+          "holder": "tibet-ca",
+          "names": [
+            "Tibet"
+          ]
+        }
+      ],
+      "check": null,
+      "note": "Moved from 1600 to 1594. Direct point tests show the erroneous Samarkand-to-Kazakh assignment starts in Cliopatria 1595, not 1598; 1594 is the final exact-year record with Samarkand in Bukhara. Yarkent groups eastern/western Moghulistan records; approximate."
+    },
+    {
+      "id": "K11",
+      "t": "1720",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "russian-empire",
+          "names": [
+            "Tsardom of Russia"
+          ]
+        },
+        {
+          "holder": "safavid",
+          "names": [
+            "Safavid Dynasty"
+          ]
+        },
+        {
+          "holder": "mughal",
+          "names": [
+            "Mughal Empire"
+          ]
+        },
+        {
+          "holder": "bukhara",
+          "names": [
+            "Khanate of Bukhara"
+          ]
+        },
+        {
+          "holder": "khiva",
+          "names": [
+            "Khanate of Khiva"
+          ]
+        },
+        {
+          "holder": "kokand",
+          "names": [
+            "Khanate of Kokand"
+          ]
+        },
+        {
+          "holder": "kazakh-khanate",
+          "names": [
+            "Kazakh Khanate"
+          ]
+        },
+        {
+          "holder": "kalmyk-khanate",
+          "names": [
+            "Kalmyk Khanate"
+          ]
+        },
+        {
+          "holder": "nogai-horde",
+          "names": [
+            "Nogai Horde"
+          ]
+        },
+        {
+          "holder": "dzungar-khanate",
+          "names": [
+            "Dzungar Khanate"
+          ]
+        },
+        {
+          "holder": "qing",
+          "names": [
+            "Qing Dynasty"
+          ]
+        },
+        {
+          "holder": "hotaki-ca",
+          "names": [
+            "Hotaki Dynasty"
+          ]
+        },
+        {
+          "holder": "tibet-ca",
+          "names": [
+            "Tibet"
+          ]
+        }
+      ],
+      "check": null,
+      "note": ""
+    },
+    {
+      "id": "K12",
+      "t": "1760",
+      "approximate": true,
+      "holders": [
+        {
+          "holder": "russian-empire",
+          "names": [
+            "Russian Empire"
+          ]
+        },
+        {
+          "holder": "zand-ca",
+          "names": [
+            "Zand Dynasty"
+          ]
+        },
+        {
+          "holder": "mughal",
+          "names": [
+            "Mughal Empire"
+          ]
+        },
+        {
+          "holder": "bukhara",
+          "names": [
+            "Khanate of Bukhara"
+          ]
+        },
+        {
+          "holder": "khiva",
+          "names": [
+            "Khanate of Khiva"
+          ]
+        },
+        {
+          "holder": "kokand",
+          "names": [
+            "Khanate of Kokand"
+          ]
+        },
+        {
+          "holder": "kazakh-khanate",
+          "names": [
+            "Kazakh Khanate"
+          ]
+        },
+        {
+          "holder": "kalmyk-khanate",
+          "names": [
+            "Kalmyk Khanate"
+          ]
+        },
+        {
+          "holder": "durrani",
+          "names": [
+            "Durrani Empire"
+          ]
+        },
+        {
+          "holder": "qing",
+          "names": [
+            "Qing Dynasty"
+          ]
+        },
+        {
+          "holder": "tibet-ca",
+          "names": [
+            "Tibet"
+          ]
+        }
+      ],
+      "check": null,
+      "note": ""
+    },
+    {
+      "id": "K13",
+      "t": "1840",
+      "approximate": false,
+      "holders": [
+        {
+          "holder": "russian-empire",
+          "names": [
+            "Russian Empire"
+          ]
+        },
+        {
+          "holder": "persia-qajar",
+          "names": [
+            "Qajar Dynasty"
+          ]
+        },
+        {
+          "holder": "bukhara",
+          "names": [
+            "Emirate of Bukhara"
+          ]
+        },
+        {
+          "holder": "khiva",
+          "names": [
+            "Khanate of Khiva"
+          ]
+        },
+        {
+          "holder": "kokand",
+          "names": [
+            "Khanate of Kokand"
+          ]
+        },
+        {
+          "holder": "kazakh-khanate",
+          "names": [
+            "Kazakh Khanate"
+          ]
+        },
+        {
+          "holder": "afghanistan",
+          "names": [
+            "Durrani Dynasty"
+          ]
+        },
+        {
+          "holder": "sikh-empire",
+          "names": [
+            "Sikh Empire"
+          ]
+        },
+        {
+          "holder": "british-india",
+          "names": [
+            "British East India Company"
+          ]
+        },
+        {
+          "holder": "qing",
+          "names": [
+            "Qing Dynasty"
+          ]
+        }
+      ],
+      "check": "joppen-1848",
+      "note": "Direct records cover 1840; south-edge check is 1848, not same-date validation. Nomadic Kazakh sphere approximate."
+    },
+    {
+      "id": "K14",
+      "t": "1873-08-12",
+      "approximate": false,
+      "holders": [
+        {
+          "holder": "russian-empire",
+          "names": [
+            "Russian Empire"
+          ]
+        },
+        {
+          "holder": "persia-qajar",
+          "names": [
+            "Qajar Dynasty"
+          ]
+        },
+        {
+          "holder": "kokand",
+          "names": [
+            "Khanate of Kokand"
+          ]
+        },
+        {
+          "holder": "afghanistan",
+          "names": [
+            "Emirate of Afghanistan"
+          ]
+        },
+        {
+          "holder": "british-india",
+          "names": [
+            "British Raj"
+          ]
+        },
+        {
+          "holder": "qing",
+          "names": [
+            "Qing Dynasty"
+          ]
+        },
+        {
+          "holder": "kashmir-ca",
+          "names": [
+            "Kashmir and Jammu"
+          ]
+        }
+      ],
+      "check": "shepherd-asia",
+      "note": "OHM protectorates override Russian imperial outline. Yaqub Beg absent: Tarim gap retained, no invented control polygon."
+    },
+    {
+      "id": "K15",
+      "t": "1914-06-28",
+      "cshapes": true,
+      "check": "igi-nwfp",
+      "note": "CShapes Bokhara and Khiva separate; south-edge boundaries include British cartographic claims."
+    },
+    {
+      "id": "K16",
+      "t": "1937-01-01",
+      "cshapes": true,
+      "ssr": true,
+      "check": "cia-ussr",
+      "note": "Moved from 1926: five SSRs available after 1936-12-05; 1924 delimitation remains an event."
+    },
+    {
+      "id": "K17",
+      "t": "1945",
+      "cshapes": true,
+      "ssr": true,
+      "etr": true,
+      "check": "cia-sinkiang",
+      "note": "Cliopatria 1945–1949 Three Districts polygon is approximate and single-source; 1950 CIA plate is ethnolinguistic, not a control map."
+    },
+    {
+      "id": "K18",
+      "t": "1950",
+      "cshapes": true,
+      "ssr": true,
+      "check": "cia-ussr",
+      "note": "CShapes national borders; five dated OHM SSRs, not modern boundaries back-projected."
+    },
+    {
+      "id": "K19",
+      "t": "1992-06-01",
+      "cshapes": true,
+      "check": "check-ne",
+      "note": "Afghan government nominal national envelope only: internal factional control not resolved."
+    },
+    {
+      "id": "K21",
+      "t": "2002-07-01",
+      "cshapes": true,
+      "check": "check-ne",
+      "note": "Afghan Transitional Administration national envelope, not a claim of uniform effective control."
+    },
+    {
+      "id": "K22",
+      "t": "2025-12-31",
+      "ne": true,
+      "check": "check-cshapes",
+      "note": "Natural Earth default control view; post-2022 Kyrgyz–Uzbek and Kyrgyz–Tajik boundary settlements absent; Taliban authorities colour with recognition status in label."
+    }
+  ]
+}

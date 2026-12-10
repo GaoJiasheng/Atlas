@@ -1,1 +1,768 @@
-[]
+[
+  {
+    "id": "funan",
+    "name": {
+      "en": "Funan",
+      "zh": "扶南"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-6",
+    "joined": "0150-01-01",
+    "left": "0800-01-01"
+  },
+  {
+    "id": "champa",
+    "name": {
+      "en": "Linyi–Champa",
+      "zh": "林邑—占婆"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-4",
+    "joined": "0800-01-01",
+    "left": "1700-01-01"
+  },
+  {
+    "id": "pyu",
+    "name": {
+      "en": "Pyu city-states",
+      "zh": "骠国诸城"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-8",
+    "joined": "0150-01-01",
+    "left": "1200-01-01"
+  },
+  {
+    "id": "dvaravati",
+    "name": {
+      "en": "Dvaravati",
+      "zh": "堕罗钵底"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "0550",
+    "left": "0800"
+  },
+  {
+    "id": "chenla",
+    "name": {
+      "en": "Chenla",
+      "zh": "真腊"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-5",
+    "joined": "0800-01-01",
+    "left": "1000-01-01"
+  },
+  {
+    "id": "tarumanagara",
+    "name": {
+      "en": "Tarumanagara",
+      "zh": "多罗磨"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "0550",
+    "left": "0800"
+  },
+  {
+    "id": "china",
+    "name": {
+      "en": "Chinese dynasties",
+      "zh": "中国历代王朝"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "0150-01-01"
+  },
+  {
+    "id": "nanzhao",
+    "name": {
+      "en": "Nanzhao",
+      "zh": "南诏"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-7",
+    "joined": "0800-01-01",
+    "left": "1000-01-01"
+  },
+  {
+    "id": "dali",
+    "name": {
+      "en": "Dali",
+      "zh": "大理"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-6",
+    "joined": "1000-01-01",
+    "left": "1300-01-01"
+  },
+  {
+    "id": "srivijaya",
+    "name": {
+      "en": "Srivijaya",
+      "zh": "室利佛逝"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-4",
+    "joined": "0800-01-01",
+    "left": "1300-01-01"
+  },
+  {
+    "id": "sailendra-medang",
+    "name": {
+      "en": "Medang (Mataram)",
+      "zh": "马打兰（含夏连特拉）"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-3",
+    "joined": "0800-01-01",
+    "left": "1200-01-01"
+  },
+  {
+    "id": "kediri",
+    "name": {
+      "en": "Kediri",
+      "zh": "谏义里"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-8",
+    "joined": "1200-01-01",
+    "left": "1300-01-01"
+  },
+  {
+    "id": "singhasari",
+    "name": {
+      "en": "Singhasari",
+      "zh": "新柯沙里"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1222",
+    "left": "1293"
+  },
+  {
+    "id": "majapahit",
+    "name": {
+      "en": "Majapahit",
+      "zh": "满者伯夷"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-5",
+    "joined": "1300-01-01",
+    "left": "1600-01-01"
+  },
+  {
+    "id": "pasai",
+    "name": {
+      "en": "Samudera–Pasai",
+      "zh": "须文达那—巴赛"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1300-01-01",
+    "left": "1600-01-01"
+  },
+  {
+    "id": "melaka",
+    "name": {
+      "en": "Melaka",
+      "zh": "马六甲"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-6",
+    "joined": "1500-01-01",
+    "left": "1600-01-01"
+  },
+  {
+    "id": "johor",
+    "name": {
+      "en": "Johor–Riau",
+      "zh": "柔佛—廖内"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-8",
+    "joined": "1600-01-01",
+    "left": "1888-12-31"
+  },
+  {
+    "id": "aceh",
+    "name": {
+      "en": "Aceh",
+      "zh": "亚齐"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-4",
+    "joined": "1600-01-01",
+    "left": "1888-12-31"
+  },
+  {
+    "id": "demak",
+    "name": {
+      "en": "Demak",
+      "zh": "淡目"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-3",
+    "joined": "1500-01-01",
+    "left": "1600-01-01"
+  },
+  {
+    "id": "banten",
+    "name": {
+      "en": "Banten",
+      "zh": "万丹"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-4",
+    "joined": "1600-01-01",
+    "left": "1870-01-01"
+  },
+  {
+    "id": "mataram-sultanate",
+    "name": {
+      "en": "Mataram Sultanate",
+      "zh": "马打兰苏丹国"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1600-01-01",
+    "left": "1870-01-01"
+  },
+  {
+    "id": "yogyakarta-surakarta",
+    "name": {
+      "en": "Yogyakarta and Surakarta",
+      "zh": "日惹与梭罗"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1755"
+  },
+  {
+    "id": "gowa-makassar",
+    "name": {
+      "en": "Gowa–Makassar",
+      "zh": "望加锡（戈瓦）"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-7",
+    "joined": "1600-01-01",
+    "left": "1700-01-01"
+  },
+  {
+    "id": "ternate",
+    "name": {
+      "en": "Ternate",
+      "zh": "德那地"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1500"
+  },
+  {
+    "id": "tidore",
+    "name": {
+      "en": "Tidore",
+      "zh": "蒂多雷"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1500"
+  },
+  {
+    "id": "brunei",
+    "name": {
+      "en": "Brunei",
+      "zh": "文莱"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1400-01-01"
+  },
+  {
+    "id": "sulu",
+    "name": {
+      "en": "Sulu",
+      "zh": "苏禄"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-2",
+    "joined": "1500-01-01",
+    "left": "1888-12-31"
+  },
+  {
+    "id": "maguindanao",
+    "name": {
+      "en": "Maguindanao",
+      "zh": "马京达瑙"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-5",
+    "joined": "1600-01-01",
+    "left": "1870-01-01"
+  },
+  {
+    "id": "khmer",
+    "name": {
+      "en": "Angkor",
+      "zh": "吴哥"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-7",
+    "joined": "0800-01-01",
+    "left": "1500-01-01"
+  },
+  {
+    "id": "pagan",
+    "name": {
+      "en": "Pagan (Bagan)",
+      "zh": "蒲甘"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-2",
+    "joined": "1000-01-01",
+    "left": "1300-01-01"
+  },
+  {
+    "id": "ava",
+    "name": {
+      "en": "Ava",
+      "zh": "阿瓦"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-8",
+    "joined": "1400-01-01",
+    "left": "1600-01-01"
+  },
+  {
+    "id": "hanthawaddy",
+    "name": {
+      "en": "Hanthawaddy (Pegu)",
+      "zh": "勃固"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-3",
+    "joined": "1300-01-01",
+    "left": "1600-01-01"
+  },
+  {
+    "id": "mrauk-u",
+    "name": {
+      "en": "Arakan (Mrauk U)",
+      "zh": "若开"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-5",
+    "joined": "1500-01-01",
+    "left": "1870-01-01"
+  },
+  {
+    "id": "shan-states",
+    "name": {
+      "en": "Shan states",
+      "zh": "掸邦诸国"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-4",
+    "joined": "1300-01-01",
+    "left": "1600-01-01"
+  },
+  {
+    "id": "toungoo",
+    "name": {
+      "en": "Toungoo",
+      "zh": "东吁"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-7",
+    "joined": "1600-01-01",
+    "left": "1700-01-01"
+  },
+  {
+    "id": "restored-toungoo",
+    "name": {
+      "en": "Restored Toungoo",
+      "zh": "复兴东吁"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-6",
+    "joined": "1700-01-01",
+    "left": "1870-01-01"
+  },
+  {
+    "id": "konbaung",
+    "name": {
+      "en": "Konbaung",
+      "zh": "贡榜"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-7",
+    "joined": "1870-01-01",
+    "left": "1888-12-31"
+  },
+  {
+    "id": "sukhothai",
+    "name": {
+      "en": "Sukhothai",
+      "zh": "素可泰"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-8",
+    "joined": "1300-01-01",
+    "left": "1500-01-01"
+  },
+  {
+    "id": "lan-na",
+    "name": {
+      "en": "Lan Na",
+      "zh": "兰纳"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-2",
+    "joined": "1300-01-01",
+    "left": "1700-01-01"
+  },
+  {
+    "id": "ayutthaya",
+    "name": {
+      "en": "Ayutthaya",
+      "zh": "阿瑜陀耶"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1400-01-01",
+    "left": "1870-01-01"
+  },
+  {
+    "id": "siam",
+    "name": {
+      "en": "Siam–Thailand",
+      "zh": "暹罗—泰国"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-6",
+    "joined": "1870-01-01"
+  },
+  {
+    "id": "lan-xang",
+    "name": {
+      "en": "Lan Xang",
+      "zh": "澜沧"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-3",
+    "joined": "1400-01-01",
+    "left": "1870-01-01"
+  },
+  {
+    "id": "vientiane",
+    "name": {
+      "en": "Vientiane",
+      "zh": "万象"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1707",
+    "left": "1828"
+  },
+  {
+    "id": "luang-prabang",
+    "name": {
+      "en": "Luang Prabang",
+      "zh": "琅勃拉邦"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-5",
+    "joined": "1870-01-01",
+    "left": "1888-12-31"
+  },
+  {
+    "id": "champasak",
+    "name": {
+      "en": "Champasak",
+      "zh": "占巴塞"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1870-01-01",
+    "left": "1888-12-31"
+  },
+  {
+    "id": "dai-viet",
+    "name": {
+      "en": "Dai Viet",
+      "zh": "大越"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-2",
+    "joined": "1000-01-01",
+    "left": "1888-12-31"
+  },
+  {
+    "id": "mac",
+    "name": {
+      "en": "Mac dynasty",
+      "zh": "莫朝"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-8",
+    "joined": "1600-01-01",
+    "left": "1700-01-01"
+  },
+  {
+    "id": "trinh",
+    "name": {
+      "en": "Trinh lords",
+      "zh": "郑主"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-5",
+    "joined": "1600-01-01",
+    "left": "1870-01-01"
+  },
+  {
+    "id": "nguyen-lords",
+    "name": {
+      "en": "Nguyen lords",
+      "zh": "阮主"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-6",
+    "joined": "1600-01-01",
+    "left": "1870-01-01"
+  },
+  {
+    "id": "tay-son",
+    "name": {
+      "en": "Tay Son",
+      "zh": "西山"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1771",
+    "left": "1802"
+  },
+  {
+    "id": "portugal",
+    "name": {
+      "en": "Portugal",
+      "zh": "葡萄牙"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-2",
+    "joined": "1600-01-01",
+    "left": "1976-07-17"
+  },
+  {
+    "id": "spain",
+    "name": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-3",
+    "joined": "1600-01-01",
+    "left": "1910-01-01"
+  },
+  {
+    "id": "netherlands",
+    "name": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-7",
+    "joined": "1700-01-01",
+    "left": "1965-08-09"
+  },
+  {
+    "id": "britain",
+    "name": {
+      "en": "Britain",
+      "zh": "英国"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-2",
+    "joined": "1870-01-01",
+    "left": "1965-08-09"
+  },
+  {
+    "id": "france",
+    "name": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-8",
+    "joined": "1870-01-01",
+    "left": "1942-05-20"
+  },
+  {
+    "id": "usa",
+    "name": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-5",
+    "joined": "1910-01-01",
+    "left": "1942-05-20"
+  },
+  {
+    "id": "japan",
+    "name": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-3",
+    "joined": "1942-05-20",
+    "left": "1954-07-21"
+  },
+  {
+    "id": "indonesia",
+    "name": {
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-3",
+    "joined": "1954-07-21"
+  },
+  {
+    "id": "north-vietnam",
+    "name": {
+      "en": "Democratic Republic of Vietnam",
+      "zh": "越南民主共和国"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-3",
+    "joined": "1954-07-21",
+    "left": "1976-07-17"
+  },
+  {
+    "id": "south-vietnam",
+    "name": {
+      "en": "State of Vietnam–Republic of Vietnam",
+      "zh": "越南国—越南共和国"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1954-07-21",
+    "left": "1976-07-17"
+  },
+  {
+    "id": "vietnam",
+    "name": {
+      "en": "Vietnam",
+      "zh": "越南"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-6",
+    "joined": "1976-07-17"
+  },
+  {
+    "id": "laos",
+    "name": {
+      "en": "Laos",
+      "zh": "老挝"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-7",
+    "joined": "1954-07-21"
+  },
+  {
+    "id": "cambodia",
+    "name": {
+      "en": "Cambodia",
+      "zh": "柬埔寨"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-5",
+    "joined": "1500-01-01"
+  },
+  {
+    "id": "burma-myanmar",
+    "name": {
+      "en": "Burma–Myanmar",
+      "zh": "缅甸"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-4",
+    "joined": "1954-07-21"
+  },
+  {
+    "id": "philippines",
+    "name": {
+      "en": "Philippines",
+      "zh": "菲律宾"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-2",
+    "joined": "1954-07-21"
+  },
+  {
+    "id": "malaya",
+    "name": {
+      "en": "Malaya",
+      "zh": "马来亚"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1946-04-01",
+    "left": "1963-09-16"
+  },
+  {
+    "id": "malaysia",
+    "name": {
+      "en": "Malaysia",
+      "zh": "马来西亚"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-2",
+    "joined": "1965-08-09"
+  },
+  {
+    "id": "singapore",
+    "name": {
+      "en": "Singapore",
+      "zh": "新加坡"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1965-08-09"
+  },
+  {
+    "id": "timor-leste",
+    "name": {
+      "en": "Timor-Leste",
+      "zh": "东帝汶"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-4",
+    "joined": "2002-05-20"
+  },
+  {
+    "id": "untea",
+    "name": {
+      "en": "UN Temporary Executive Authority",
+      "zh": "联合国临时行政机构"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-1",
+    "joined": "1962-10-01",
+    "left": "1963-05-01"
+  },
+  {
+    "id": "sarawak",
+    "name": {
+      "en": "Sarawak (Brooke rule)",
+      "zh": "砂拉越（布鲁克统治）"
+    },
+    "bloc": "neutral",
+    "joined": "1870-01-01",
+    "left": "1942-05-20",
+    "color": "token:holder-4"
+  }
+]

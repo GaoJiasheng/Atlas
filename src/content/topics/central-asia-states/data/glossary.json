@@ -1,3 +1,201 @@
 {
-  "terms": []
+  "terms": [
+    {
+      "id": "nomadic-pastoralism-ca",
+      "term": {
+        "en": "Nomadic pastoralism",
+        "zh": "游牧"
+      },
+      "definition": {
+        "en": "A way of raising livestock by moving between seasonal pastures. Some households also farmed or traded; movement followed resources and established social arrangements.",
+        "zh": "带牲畜在季节性牧场之间移动的生计。有的家庭也种田、经商；转场依靠水草知识与社会关系。"
+      },
+      "see": [
+        "oasis-ca"
+      ]
+    },
+    {
+      "id": "oasis-ca",
+      "term": {
+        "en": "Oasis",
+        "zh": "绿洲"
+      },
+      "definition": {
+        "en": "A watered area supporting vegetation and settlement within an arid region. Central Asian oasis farming often depended on canals carrying river or mountain water.",
+        "zh": "干旱地区中有水、能生长植物并供人居住的地方。中亚绿洲农业常靠渠道引入河水或山地水源。"
+      },
+      "see": [
+        "nomadic-pastoralism-ca",
+        "transoxiana-ca"
+      ]
+    },
+    {
+      "id": "transoxiana-ca",
+      "term": {
+        "en": "Transoxiana / Mawarannahr",
+        "zh": "河中"
+      },
+      "definition": {
+        "en": "A variable historical region beyond the Oxus, usually between the Amu Darya and Syr Darya. The name looks across the river from Khorasan; it does not describe a fixed state.",
+        "zh": "通常指阿姆河与锡尔河之间、边缘随时代改变的历史地区。名称从呼罗珊望向阿姆河以外，并不是固定国家。"
+      },
+      "see": [
+        "oasis-ca"
+      ]
+    },
+    {
+      "id": "turkic-iranian-ca",
+      "term": {
+        "en": "Turkic and Iranian languages",
+        "zh": "突厥语族／伊朗语族"
+      },
+      "definition": {
+        "en": "Language groupings, not names for fixed races or states. Kazakh, Kyrgyz, Uzbek and Turkmen are Turkic; Tajik and Pashto are Iranian. People can change language without a complete replacement of population.",
+        "zh": "语言分类，不是固定种族或国家名称。哈萨克语、吉尔吉斯语、乌兹别克语、土库曼语属突厥语族；塔吉克语、普什图语属伊朗语族。语言改变不等于人口全部更换。"
+      },
+      "see": [
+        "sogdians-ca"
+      ]
+    },
+    {
+      "id": "khan-khagan-ca",
+      "term": {
+        "en": "Khan / khagan / khanate",
+        "zh": "汗／可汗／汗国"
+      },
+      "definition": {
+        "en": "Khan and khagan were titles used by Turkic and Mongol rulers; khagan often signalled senior rank. A khanate is a polity under such a ruler, with forms of control that varied across times and places.",
+        "zh": "汗与可汗是突厥、蒙古统治者使用的头衔，可汗往往表示较高地位。汗国是其统治的政体，各时代与地区的控制方式并不相同。"
+      },
+      "see": [
+        "nomadic-pastoralism-ca"
+      ]
+    },
+    {
+      "id": "sogdians-ca",
+      "term": {
+        "en": "Sogdians",
+        "zh": "粟特人"
+      },
+      "definition": {
+        "en": "Iranian-speaking people of the oasis regions around Samarkand, Bukhara and Panjikent. Their cities had separate rulers; merchants, farmers, craftspeople and officials also lived far from the homeland.",
+        "zh": "撒马尔罕、布哈拉、片治肯特等绿洲地区说伊朗语的人群。各城有自己的统治者，商人、农民、工匠和官员也迁居远方。"
+      },
+      "see": [
+        "transoxiana-ca",
+        "turkic-iranian-ca"
+      ]
+    },
+    {
+      "id": "ghulam-ca",
+      "term": {
+        "en": "Ghulam",
+        "zh": "古拉姆（军奴）"
+      },
+      "definition": {
+        "en": "In this context, a soldier purchased or otherwise held in slavery and trained within a ruler’s military household. Some became powerful commanders or rulers; their rise did not remove the coercion of the system.",
+        "zh": "本主题指被购买或以其他方式奴役、在统治者军事家内组织中受训的士兵。有人成为将领或君主，其升迁不能抹去制度的强制性质。"
+      },
+      "see": []
+    },
+    {
+      "id": "khanate",
+      "term": {
+        "en": "Khan, khagan and khanate",
+        "zh": "汗、可汗与汗国"
+      },
+      "definition": {
+        "en": "Khan is a ruler’s title; khagan often claims authority over other khans. A khanate is a realm ruled by a khan, whose authority may concern people and seasonal pastures rather than a fixed frontier.",
+        "zh": "汗是统治者称号，可汗常表示凌驾其他汗之上的权位。汗国由汗统治；其权力可能针对人群和季节牧场，并无固定边界。"
+      }
+    },
+    {
+      "id": "genocide-ca",
+      "term": {
+        "en": "Genocide",
+        "zh": "种族灭绝"
+      },
+      "definition": {
+        "en": "Under the 1948 convention, specified acts committed with intent to destroy all or part of a national, ethnic, racial or religious group. Applying the term to earlier events is a historical argument, distinct from a court judgment.",
+        "zh": "1948 年公约规定：意图全部或局部毁灭某个民族、族裔、种族或宗教团体而实施的特定行为。把它用于更早事件是历史解释，与法庭判决有别。"
+      }
+    },
+    {
+      "id": "protectorate",
+      "term": {
+        "en": "Protectorate",
+        "zh": "保护国"
+      },
+      "definition": {
+        "en": "A political arrangement in which a stronger power controls a state’s external affairs, while its ruler retains some internal authority. The word “protection” does not mean that inhabitants consented.",
+        "zh": "强国控制一国对外事务、当地统治者保留部分内部权力的安排。“保护”一词不表示当地居民同意这种统治。"
+      }
+    },
+    {
+      "id": "great-game",
+      "term": {
+        "en": "“Great Game”",
+        "zh": "“大博弈”"
+      },
+      "definition": {
+        "en": "A British expression later used for British–Russian rivalry in Asia. It describes an imperial viewpoint; Afghans and Central Asians pursued their own aims and bore the costs.",
+        "zh": "英国人使用、后来被用于英俄在亚洲争夺的说法，带有帝国视角。阿富汗人与中亚各地居民有自己的目标，也承担争夺的代价。"
+      }
+    },
+    {
+      "id": "national-delimitation",
+      "term": {
+        "en": "National delimitation",
+        "zh": "民族划界"
+      },
+      "definition": {
+        "en": "The Soviet reorganisation of territory into named national units. Local leaders and Moscow both shaped the lines; people and languages did not separate neatly along them.",
+        "zh": "苏联把领土重组为以民族命名的行政单位；莫斯科与本地领袖都参与划线，人口和语言并未沿边界整齐分开。"
+      }
+    },
+    {
+      "id": "union-republic",
+      "term": {
+        "en": "Union republic",
+        "zh": "加盟共和国"
+      },
+      "definition": {
+        "en": "A constituent republic of the USSR with its own named territory and institutions, within a state whose Communist Party concentrated power. It was not an independent country.",
+        "zh": "苏联内部拥有自身名称、领土和机构的共和国，权力集中于共产党；不等于独立国家。"
+      }
+    },
+    {
+      "id": "collectivisation",
+      "term": {
+        "en": "Collectivisation",
+        "zh": "集体化"
+      },
+      "definition": {
+        "en": "The transfer of farming and herding into state-directed collective units. Under Stalin it involved coercion, requisitions and forced settlement, contributing to famine.",
+        "zh": "把农牧业纳入国家主导的集体单位。斯大林时期伴随强制、征收及强制定居，促成饥荒。"
+      }
+    },
+    {
+      "id": "international-recognition-ca",
+      "term": {
+        "en": "International recognition",
+        "zh": "国际承认"
+      },
+      "definition": {
+        "en": "A state’s acceptance of another state or government in international relations. Controlling territory, maintaining diplomatic contact and receiving UN credentials are related but distinct matters.",
+        "zh": "一国在国际关系中接受另一国家或政府的地位。实际控制、外交接触及取得联合国代表资格彼此有关，却不是同一件事。"
+      }
+    },
+    {
+      "id": "enclave-ca",
+      "term": {
+        "en": "Enclave",
+        "zh": "飞地"
+      },
+      "definition": {
+        "en": "A piece of one state’s territory surrounded by another state. Access roads, water and the rights of residents require agreements across the border.",
+        "zh": "某国被另一国家领土包围的一块土地；通行道路、水源及居民权利需要跨境安排。"
+      }
+    }
+  ]
 }

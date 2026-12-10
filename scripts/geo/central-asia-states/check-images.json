@@ -1,0 +1,92 @@
+{
+  "shepherd-persia": {
+    "ref": "G10",
+    "title": "Map of the Achaemenid Empire.jpg",
+    "file": "shepherd-persia.jpg",
+    "license": "Public domain",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Map_of_the_Achaemenid_Empire.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Achaemenid_Empire.jpg",
+    "author": "William R. Shepherd, Historical Atlas, 1923/1926; PD original scan",
+    "role": "Visual comparison only; never traced into geometry"
+  },
+  "shepherd-mongols": {
+    "ref": "G11",
+    "title": "Mongol dominions.jpg",
+    "file": "shepherd-mongols.jpg",
+    "license": "Public domain",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Mongol_dominions.jpg/1280px-Mongol_dominions.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mongol_dominions.jpg",
+    "author": "William R. Shepherd, Historical Atlas, 1923, The Mongol Dominions 1300–1405",
+    "role": "Independent comparison only, not traced"
+  },
+  "joppen-1848": {
+    "ref": "G13",
+    "title": "India in 1848 Joppen.jpg",
+    "file": "joppen-1848.jpg",
+    "license": "Public domain",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/India_in_1848_Joppen.jpg/1280px-India_in_1848_Joppen.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:India_in_1848_Joppen.jpg",
+    "author": "Charles Joppen, Historical Atlas of India, Longmans 1907",
+    "role": "Independent comparison only, not traced"
+  },
+  "igi-nwfp": {
+    "ref": "G14",
+    "title": "Map of the North-West Frontier Province and Kashmir from The Imperial Gazetteer of India (1907-1909).jpg",
+    "file": "igi-nwfp.jpg",
+    "license": "Public domain",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Map_of_the_North-West_Frontier_Province_and_Kashmir_from_The_Imperial_Gazetteer_of_India_%281907-1909%29.jpg/960px-Map_of_the_North-West_Frontier_Province_and_Kashmir_from_The_Imperial_Gazetteer_of_India_%281907-1909%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_North-West_Frontier_Province_and_Kashmir_from_The_Imperial_Gazetteer_of_India_(1907-1909).jpg",
+    "author": "John G. Bartholomew; Imperial Gazetteer of India vol.19, opposite p.218, 1907–1909",
+    "role": "Independent comparison only, not traced"
+  },
+  "shepherd-asia": {
+    "ref": "G12",
+    "title": "Shepherd-c-170-171.jpg",
+    "file": "shepherd-asia.jpg",
+    "license": "Public domain",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Shepherd-c-170-171.jpg/960px-Shepherd-c-170-171.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shepherd-c-170-171.jpg",
+    "author": "William R. Shepherd, Historical Atlas, Henry Holt 1911, pp.170–171",
+    "role": "Independent comparison only, not traced"
+  },
+  "cia-ussr": {
+    "ref": "G15",
+    "title": "Union of Soviet Socialist Republics (USSR) - DPLA - 22b0d2ee5c984c252ebab646df0bbf7f.jpg",
+    "file": "cia-ussr.jpg",
+    "license": "Public domain",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Union_of_Soviet_Socialist_Republics_%28USSR%29_-_DPLA_-_22b0d2ee5c984c252ebab646df0bbf7f.jpg/960px-Union_of_Soviet_Socialist_Republics_%28USSR%29_-_DPLA_-_22b0d2ee5c984c252ebab646df0bbf7f.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Union_of_Soviet_Socialist_Republics_(USSR)_-_DPLA_-_22b0d2ee5c984c252ebab646df0bbf7f.jpg",
+    "author": "Central Intelligence Agency, 1949; NARA 159083367",
+    "role": "Independent comparison only, not traced"
+  },
+  "cia-central-asia": {
+    "ref": "G16",
+    "title": "Economic Regions, Union of Soviet Socialist Republics (USSR)- Central Asiatic Region - DPLA - 108a3b275d7b2be59e6835550486e368.jpg",
+    "file": "cia-central-asia.jpg",
+    "license": "Public domain",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Economic_Regions%2C_Union_of_Soviet_Socialist_Republics_%28USSR%29-_Central_Asiatic_Region_-_DPLA_-_108a3b275d7b2be59e6835550486e368.jpg/960px-Economic_Regions%2C_Union_of_Soviet_Socialist_Republics_%28USSR%29-_Central_Asiatic_Region_-_DPLA_-_108a3b275d7b2be59e6835550486e368.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Economic_Regions,_Union_of_Soviet_Socialist_Republics_(USSR)-_Central_Asiatic_Region_-_DPLA_-_108a3b275d7b2be59e6835550486e368.jpg",
+    "author": "US government map, 1946; NARA 159081215",
+    "role": "Independent comparison only, not traced"
+  },
+  "cia-sinkiang": {
+    "ref": "G17",
+    "title": "Union of Soviet Socialist Republics (USSR) Ethno-Linguistic Groups in Sinkiang - DPLA - 58d8e4d45e81bcc3948de782e4660aeb.jpg",
+    "file": "cia-sinkiang.jpg",
+    "license": "Public domain",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Union_of_Soviet_Socialist_Republics_%28USSR%29_Ethno-Linguistic_Groups_in_Sinkiang_-_DPLA_-_58d8e4d45e81bcc3948de782e4660aeb.jpg/960px-Union_of_Soviet_Socialist_Republics_%28USSR%29_Ethno-Linguistic_Groups_in_Sinkiang_-_DPLA_-_58d8e4d45e81bcc3948de782e4660aeb.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Union_of_Soviet_Socialist_Republics_(USSR)_Ethno-Linguistic_Groups_in_Sinkiang_-_DPLA_-_58d8e4d45e81bcc3948de782e4660aeb.jpg",
+    "author": "Central Intelligence Agency, 1950, map 11519 CIA 4-50",
+    "role": "Independent check only, not traced"
+  },
+  "cia-kashmir": {
+    "ref": "G18",
+    "title": "Kashmir region 2004.jpg",
+    "file": "cia-kashmir.jpg",
+    "license": "Public domain",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kashmir_region_2004.jpg/960px-Kashmir_region_2004.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kashmir_region_2004.jpg",
+    "author": "Central Intelligence Agency, 2004",
+    "role": "Independent check only, not traced"
+  }
+}

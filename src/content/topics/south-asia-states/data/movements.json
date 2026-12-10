@@ -1,1 +1,860 @@
-[]
+[
+  {
+    "id": "samudragupta-south-sa",
+    "from": "0345",
+    "to": "0360",
+    "linger": "0415",
+    "holder": "gupta",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Southern campaign: inscription places, approximate",
+      "zh": "南征：铭文地点连线，示意"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          81.885,
+          25.43
+        ],
+        [
+          81.63,
+          21.25
+        ],
+        [
+          81.95,
+          19.08
+        ],
+        [
+          82.25,
+          17.12
+        ],
+        [
+          81.1,
+          16.81
+        ],
+        [
+          80.05,
+          13.63
+        ],
+        [
+          79.7,
+          12.84
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mahmud-somnath-route-sa",
+    "from": "1025",
+    "to": "1026",
+    "linger": "1030",
+    "holder": "ghaznavid",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Mahmud to Somnath: approximate route",
+      "zh": "马哈茂德赴索姆纳特：示意路线"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.47,
+          30.2
+        ],
+        [
+          70.92,
+          26.96
+        ],
+        [
+          72.12,
+          23.85
+        ],
+        [
+          72.13,
+          23.58
+        ],
+        [
+          71.68,
+          22.73
+        ],
+        [
+          71.46,
+          21.73
+        ],
+        [
+          71.05,
+          20.83
+        ],
+        [
+          70.401,
+          20.888
+        ]
+      ]
+    }
+  },
+  {
+    "id": "kafur-south-sa",
+    "from": "1310-11",
+    "to": "1311-04",
+    "holder": "delhi-sultanate",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Malik Kafur to Madurai (approximate)",
+      "zh": "马利克·卡富尔南征马杜赖（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          77.21,
+          28.61
+        ],
+        [
+          78.18,
+          26.22
+        ],
+        [
+          78.14,
+          24.71
+        ],
+        [
+          75.86,
+          23.18
+        ],
+        [
+          76.23,
+          21.31
+        ],
+        [
+          75.21,
+          19.94
+        ],
+        [
+          76.64,
+          14.22
+        ],
+        [
+          75.99,
+          13.21
+        ],
+        [
+          76.9,
+          12.42
+        ],
+        [
+          78.12,
+          9.92
+        ]
+      ]
+    },
+    "linger": "1330-12-31"
+  },
+  {
+    "id": "delhi-daulatabad-sa",
+    "from": "1327",
+    "to": "1328",
+    "holder": "delhi-sultanate",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Delhi to Daulatabad: relocation corridor (approximate)",
+      "zh": "德里迁往道拉塔巴德的大致通道（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          77.21,
+          28.61
+        ],
+        [
+          78.18,
+          26.22
+        ],
+        [
+          77.9,
+          25.64
+        ],
+        [
+          78.14,
+          24.71
+        ],
+        [
+          75.78,
+          23.18
+        ],
+        [
+          75.3,
+          22.6
+        ],
+        [
+          76.21,
+          21.31
+        ],
+        [
+          75.21,
+          19.94
+        ]
+      ]
+    },
+    "linger": "1330-12-31"
+  },
+  {
+    "id": "timur-delhi-route-sa",
+    "from": "1398-09",
+    "to": "1398-12",
+    "holder": "timurid",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Timur to Delhi (approximate)",
+      "zh": "帖木儿进军德里（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          70.6,
+          32.99
+        ],
+        [
+          71.43,
+          31.82
+        ],
+        [
+          72.23,
+          30.53
+        ],
+        [
+          73.39,
+          30.34
+        ],
+        [
+          74.29,
+          29.58
+        ],
+        [
+          75.46,
+          29.52
+        ],
+        [
+          76.2,
+          30.16
+        ],
+        [
+          76.4,
+          29.8
+        ],
+        [
+          76.97,
+          29.39
+        ],
+        [
+          77.29,
+          28.75
+        ],
+        [
+          77.23,
+          28.66
+        ]
+      ]
+    },
+    "linger": "1399"
+  },
+  {
+    "id": "gama-calicut-route-sa",
+    "from": "1498-04-24",
+    "to": "1498-05-20",
+    "holder": "portuguese-india",
+    "kind": "sea",
+    "certainty": "approximate",
+    "label": {
+      "en": "Malindi to Calicut: final crossing (approximate)",
+      "zh": "马林迪至卡利卡特的最后横渡（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          60,
+          5.8
+        ],
+        [
+          63,
+          7
+        ],
+        [
+          66,
+          8.2
+        ],
+        [
+          69,
+          9.6
+        ],
+        [
+          72,
+          10.8
+        ],
+        [
+          74.5,
+          11.5
+        ],
+        [
+          75.65,
+          11.45
+        ],
+        [
+          75.78,
+          11.25
+        ]
+      ]
+    },
+    "linger": "1510-12-31"
+  },
+  {
+    "id": "babur-panipat-route-sa",
+    "from": "1525-11-17",
+    "to": "1526-04-21",
+    "holder": "mughal",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Babur to Panipat (approximate)",
+      "zh": "巴布尔进军帕尼帕特（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          69.17,
+          34.53
+        ],
+        [
+          70.45,
+          34.43
+        ],
+        [
+          71.11,
+          34.05
+        ],
+        [
+          71.58,
+          34.01
+        ],
+        [
+          72.23,
+          33.77
+        ],
+        [
+          73.05,
+          32.93
+        ],
+        [
+          74.54,
+          32.49
+        ],
+        [
+          74.66,
+          32.26
+        ],
+        [
+          75.15,
+          32.01
+        ],
+        [
+          75.73,
+          31.95
+        ],
+        [
+          76.52,
+          30.97
+        ],
+        [
+          76.78,
+          30.38
+        ],
+        [
+          77.42,
+          30.0
+        ],
+        [
+          76.97,
+          29.39
+        ]
+      ]
+    },
+    "linger": "1526-12-31"
+  },
+  {
+    "id": "nadir-delhi-route-sa",
+    "from": "1738",
+    "to": "1739-03-22",
+    "holder": "mughal",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Nadir Shah against the Mughal Empire (approximate)",
+      "zh": "纳迪尔沙进攻莫卧儿帝国（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          69.17,
+          34.53
+        ],
+        [
+          70.45,
+          34.43
+        ],
+        [
+          71.58,
+          34.01
+        ],
+        [
+          72.23,
+          33.77
+        ],
+        [
+          73.73,
+          32.94
+        ],
+        [
+          74.12,
+          32.44
+        ],
+        [
+          74.34,
+          31.58
+        ],
+        [
+          75.85,
+          30.9
+        ],
+        [
+          76.4,
+          30.64
+        ],
+        [
+          76.78,
+          30.38
+        ],
+        [
+          76.99,
+          29.69
+        ],
+        [
+          77.23,
+          28.66
+        ]
+      ]
+    },
+    "linger": "1739-12-31"
+  },
+  {
+    "id": "durrani-panipat-route-sa",
+    "from": "1759",
+    "to": "1761-01-14",
+    "holder": "durrani",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Ahmad Shah’s southern approach to Panipat (approximate)",
+      "zh": "艾哈迈德沙经南路进军帕尼帕特（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          65.71,
+          31.63
+        ],
+        [
+          66.99,
+          30.18
+        ],
+        [
+          67.5,
+          29.85
+        ],
+        [
+          70.9,
+          31.83
+        ],
+        [
+          70.6,
+          32.99
+        ],
+        [
+          71.43,
+          31.82
+        ],
+        [
+          74.34,
+          31.58
+        ],
+        [
+          75.12,
+          31.37
+        ],
+        [
+          76.52,
+          30.97
+        ],
+        [
+          76.4,
+          30.64
+        ],
+        [
+          76.78,
+          30.38
+        ],
+        [
+          76.93,
+          29.8
+        ],
+        [
+          77.55,
+          29.97
+        ],
+        [
+          77.22,
+          28.94
+        ],
+        [
+          76.97,
+          29.39
+        ]
+      ]
+    },
+    "linger": "1761-12-31"
+  },
+  {
+    "id": "salt-march-route-sa",
+    "from": "1930-03-12",
+    "to": "1930-04-05",
+    "linger": "1930-04-06",
+    "holder": "company-india",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Salt March: recorded stops, approximate joins",
+      "zh": "食盐进军：停留地有记录，连接线为示意"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          72.58,
+          23.061
+        ],
+        [
+          72.598,
+          22.918
+        ],
+        [
+          72.591,
+          22.856
+        ],
+        [
+          72.699,
+          22.714
+        ],
+        [
+          72.864,
+          22.691
+        ],
+        [
+          72.951,
+          22.564
+        ],
+        [
+          72.898,
+          22.407
+        ],
+        [
+          72.8247,
+          22.2708
+        ],
+        [
+          72.8624,
+          22.1991
+        ],
+        [
+          72.8054,
+          22.0526
+        ],
+        [
+          72.872,
+          21.994
+        ],
+        [
+          72.996,
+          21.705
+        ],
+        [
+          73.005,
+          21.626
+        ],
+        [
+          72.737,
+          21.373
+        ],
+        [
+          72.831,
+          21.17
+        ],
+        [
+          72.873,
+          21.13
+        ],
+        [
+          72.924,
+          20.951
+        ],
+        [
+          72.831,
+          20.923
+        ],
+        [
+          72.79,
+          20.89
+        ]
+      ]
+    }
+  },
+  {
+    "id": "partition-punjab-east-sa",
+    "holder": "india",
+    "from": "1947-08-17",
+    "to": "1947-12-31",
+    "linger": "1949-01-02",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Punjab: Hindus and Sikhs eastwards (approximate)",
+      "zh": "旁遮普：印度教徒与锡克教徒东迁（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.36,
+          31.55
+        ],
+        [
+          74.45,
+          31.59
+        ],
+        [
+          74.55,
+          31.6
+        ],
+        [
+          74.57,
+          31.6
+        ],
+        [
+          74.6,
+          31.6
+        ],
+        [
+          74.73,
+          31.63
+        ],
+        [
+          74.87,
+          31.63
+        ]
+      ]
+    }
+  },
+  {
+    "id": "partition-punjab-west-sa",
+    "holder": "pakistan",
+    "from": "1947-08-17",
+    "to": "1947-12-31",
+    "linger": "1949-01-02",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Punjab: Muslims westwards (approximate)",
+      "zh": "旁遮普：穆斯林西迁（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.87,
+          31.63
+        ],
+        [
+          74.73,
+          31.63
+        ],
+        [
+          74.6,
+          31.6
+        ],
+        [
+          74.57,
+          31.6
+        ],
+        [
+          74.55,
+          31.6
+        ],
+        [
+          74.45,
+          31.59
+        ],
+        [
+          74.36,
+          31.55
+        ]
+      ]
+    }
+  },
+  {
+    "id": "partition-bengal-west-sa",
+    "holder": "india",
+    "from": "1947-08-17",
+    "to": "1949-01-01",
+    "linger": "1950-12-31",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Bengal: Hindu refugees westwards (approximate)",
+      "zh": "孟加拉：印度教难民西迁（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          89.55,
+          22.82
+        ],
+        [
+          89.4,
+          23.02
+        ],
+        [
+          89.21,
+          23.17
+        ],
+        [
+          89.09,
+          23.1
+        ],
+        [
+          88.9,
+          23.04
+        ],
+        [
+          88.88,
+          23.04
+        ],
+        [
+          88.82,
+          23.05
+        ]
+      ]
+    }
+  },
+  {
+    "id": "partition-bengal-east-sa",
+    "holder": "pakistan",
+    "from": "1947-08-17",
+    "to": "1949-01-01",
+    "linger": "1950-12-31",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Bengal: Muslim refugees eastwards (approximate)",
+      "zh": "孟加拉：穆斯林难民东迁（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          88.82,
+          23.05
+        ],
+        [
+          88.88,
+          23.04
+        ],
+        [
+          88.9,
+          23.04
+        ],
+        [
+          89.09,
+          23.1
+        ],
+        [
+          89.21,
+          23.17
+        ],
+        [
+          89.4,
+          23.02
+        ],
+        [
+          89.55,
+          22.82
+        ]
+      ]
+    }
+  },
+  {
+    "id": "refugees-bongaon-1971-sa",
+    "holder": "bangladesh",
+    "from": "1971-03-25",
+    "to": "1971-12-16",
+    "linger": "1975-05-17",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "1971 refugees towards Bongaon (approximate)",
+      "zh": "1971 年难民前往邦冈（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          89.21,
+          23.17
+        ],
+        [
+          89.15,
+          23.14
+        ],
+        [
+          89.09,
+          23.07
+        ],
+        [
+          89,
+          23.05
+        ],
+        [
+          88.9,
+          23.04
+        ],
+        [
+          88.88,
+          23.04
+        ],
+        [
+          88.82,
+          23.05
+        ]
+      ]
+    }
+  }
+]

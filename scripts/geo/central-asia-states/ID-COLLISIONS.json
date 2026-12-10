@@ -1,0 +1,95 @@
+{
+  "achaemenid": [
+    "src/content/topics/ancient-civilisations/data/entities.json"
+  ],
+  "xiongnu": [
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "kushan": [
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "parthia": [
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "han": [
+    "src/content/topics/silk-road/data/entities.json",
+    "src/content/topics/warring-states/data/entities.json",
+    "src/content/topics/ancient-civilisations/data/entities.json"
+  ],
+  "sasanian": [
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "western-turks": [
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "tang": [
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "abbasid": [
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "khwarazm": [
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "golden-horde": [
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "ilkhanate": [
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "yuan": [
+    "src/content/topics/silk-road/data/entities.json"
+  ],
+  "timurids": [
+    "src/content/topics/europe-states/data/entities.json"
+  ],
+  "nogai-horde": [
+    "src/content/topics/europe-states/data/entities.json"
+  ],
+  "safavid": [
+    "src/content/topics/europe-states/data/entities.json"
+  ],
+  "mughal": [
+    "src/content/topics/europe-states/data/entities.json"
+  ],
+  "kalmyk-khanate": [
+    "src/content/topics/europe-states/data/entities.json"
+  ],
+  "qing": [
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/china-1911-1949/data/entities.json"
+  ],
+  "durrani": [
+    "src/content/topics/europe-states/data/entities.json"
+  ],
+  "soviet-union": [
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/china-1911-1949/data/entities.json"
+  ],
+  "xinjiang-gov": [
+    "src/content/topics/china-1911-1949/data/entities.json"
+  ],
+  "mongolia": [
+    "src/content/topics/china-1911-1949/data/entities.json"
+  ],
+  "india": [
+    "src/content/topics/ww2/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ],
+  "kazakhstan": [
+    "src/content/topics/europe-states/data/entities.json"
+  ],
+  "united-front": [
+    "src/content/topics/china-1911-1949/data/glossary.json"
+  ],
+  "russia": [
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ],
+  "china": [
+    "src/content/topics/europe-states/data/entities.json",
+    "src/content/topics/ww2/data/entities.json",
+    "src/content/topics/ww1/data/entities.json"
+  ]
+}

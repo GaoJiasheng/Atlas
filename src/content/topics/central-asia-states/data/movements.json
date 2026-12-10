@@ -1,1 +1,1296 @@
-[]
+[
+  {
+    "id": "yuezhi-west-ca",
+    "from": "-0176",
+    "to": "-0130",
+    "holder": "yuezhi",
+    "label": {
+      "en": "Yuezhi westward migration (approximate)",
+      "zh": "月氏西迁（示意）"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          94.66,
+          40.14
+        ],
+        [
+          93.51,
+          42.83
+        ],
+        [
+          87.62,
+          43.82
+        ],
+        [
+          81.33,
+          43.91
+        ],
+        [
+          71.37,
+          42.9
+        ],
+        [
+          69.24,
+          41.3
+        ],
+        [
+          71.78,
+          40.38
+        ],
+        [
+          66.98,
+          39.66
+        ],
+        [
+          67.3,
+          37.3
+        ]
+      ]
+    },
+    "linger": "0151"
+  },
+  {
+    "id": "uyghurs-west-ca",
+    "from": "0840",
+    "to": "0850",
+    "holder": "qocho-uyghurs",
+    "label": {
+      "en": "Uyghur migration towards Qocho (approximate)",
+      "zh": "回鹘迁往高昌（示意）"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          102.66,
+          47.43
+        ],
+        [
+          96.84,
+          47.74
+        ],
+        [
+          91.64,
+          48.0
+        ],
+        [
+          89.18,
+          44.0
+        ],
+        [
+          82.96,
+          41.72
+        ],
+        [
+          86.56,
+          42.06
+        ],
+        [
+          89.17,
+          42.95
+        ],
+        [
+          89.53,
+          42.85
+        ]
+      ]
+    },
+    "linger": "0951"
+  },
+  {
+    "id": "seljuks-west-ca",
+    "from": "1025",
+    "to": "1043",
+    "holder": "seljuks",
+    "label": {
+      "en": "Seljuk advance into Khorasan and Iran (approximate)",
+      "zh": "塞尔柱进入呼罗珊与伊朗（示意）"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          66.0,
+          43.5
+        ],
+        [
+          64.42,
+          39.77
+        ],
+        [
+          63.58,
+          39.07
+        ],
+        [
+          60.23,
+          37.96
+        ],
+        [
+          61.16,
+          36.54
+        ],
+        [
+          61.3,
+          37.4
+        ],
+        [
+          58.79,
+          36.21
+        ],
+        [
+          54.35,
+          36.17
+        ],
+        [
+          51.45,
+          35.59
+        ]
+      ]
+    },
+    "linger": "1142"
+  },
+  {
+    "id": "mongol-transoxiana-route-ca",
+    "from": "1219",
+    "to": "1220",
+    "linger": "1221",
+    "holder": "mongol-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Mongol campaign in Transoxiana (approximate)",
+      "zh": "蒙古征河中（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3,
+          42.85
+        ],
+        [
+          65.69,
+          40.56
+        ],
+        [
+          64.42,
+          39.77
+        ],
+        [
+          66.98,
+          39.65
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mongol-khorasan-route-ca",
+    "from": "1221-01",
+    "to": "1221-04",
+    "linger": "1222",
+    "holder": "mongol-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Tolui’s Khorasan campaign (approximate)",
+      "zh": "拖雷征呼罗珊（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          62.19,
+          37.66
+        ],
+        [
+          61.16,
+          36.54
+        ],
+        [
+          59.51,
+          36.48
+        ],
+        [
+          58.82,
+          36.21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "timur-delhi-route-ca",
+    "from": "1398-09",
+    "to": "1398-12",
+    "linger": "1405",
+    "holder": "timurids",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Timur’s march towards Delhi (approximate)",
+      "zh": "帖木儿远征德里（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          70.6,
+          32.99
+        ],
+        [
+          71.55,
+          32.96
+        ],
+        [
+          72.24,
+          30.53
+        ],
+        [
+          73.39,
+          30.34
+        ],
+        [
+          74.3,
+          29.58
+        ],
+        [
+          75.03,
+          29.53
+        ],
+        [
+          75.46,
+          29.51
+        ],
+        [
+          76.97,
+          29.39
+        ],
+        [
+          77.29,
+          28.75
+        ],
+        [
+          77.23,
+          28.66
+        ]
+      ]
+    }
+  },
+  {
+    "id": "timur-ankara-route-ca",
+    "from": "1402-05",
+    "to": "1402-07-28",
+    "linger": "1405",
+    "holder": "timurids",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Timur’s Anatolian campaign (approximate)",
+      "zh": "帖木儿远征安卡拉（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          39.03,
+          39.6
+        ],
+        [
+          37.02,
+          39.75
+        ],
+        [
+          35.49,
+          38.72
+        ],
+        [
+          34.16,
+          39.15
+        ],
+        [
+          32.86,
+          39.93
+        ],
+        [
+          32.85,
+          40.1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "shaybani-south-route-ca",
+    "from": "1500",
+    "to": "1507",
+    "linger": "1510",
+    "holder": "uzbek-khanate",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Shaybani’s southern conquests (approximate)",
+      "zh": "昔班尼南下征服（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.3,
+          42.85
+        ],
+        [
+          69.24,
+          41.31
+        ],
+        [
+          66.98,
+          39.65
+        ],
+        [
+          64.42,
+          39.77
+        ],
+        [
+          65.8,
+          38.86
+        ],
+        [
+          66.9,
+          36.76
+        ],
+        [
+          62.2,
+          34.35
+        ]
+      ]
+    }
+  },
+  {
+    "id": "babur-kabul-route-ca",
+    "from": "1504",
+    "to": "1504-10",
+    "linger": "1526",
+    "holder": "timurids",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Babur’s move towards Kabul (approximate)",
+      "zh": "巴布尔前往喀布尔（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.18,
+          37.41
+        ],
+        [
+          67.28,
+          37.23
+        ],
+        [
+          68.02,
+          36.26
+        ],
+        [
+          67.63,
+          35.49
+        ],
+        [
+          68.68,
+          35.61
+        ],
+        [
+          68.96,
+          35.04
+        ],
+        [
+          69.17,
+          34.52
+        ]
+      ]
+    }
+  },
+  {
+    "id": "qing-ili-route-ca",
+    "from": "1755-03",
+    "to": "1755-07",
+    "linger": "1759",
+    "holder": "qing",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Qing western army into Ili (approximate)",
+      "zh": "清军西路进伊犁（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          93.01,
+          43.6
+        ],
+        [
+          91.55,
+          43.75
+        ],
+        [
+          90.29,
+          44.02
+        ],
+        [
+          87.6,
+          43.8
+        ],
+        [
+          85.83,
+          44.33
+        ],
+        [
+          83.26,
+          44.57
+        ],
+        [
+          82.07,
+          44.9
+        ],
+        [
+          81.3,
+          43.95
+        ]
+      ]
+    }
+  },
+  {
+    "id": "torghut-east-route-ca",
+    "from": "1771-01",
+    "to": "1771-07",
+    "linger": "1772",
+    "holder": "kalmyk-khanate",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Torghut migration east from the Volga (approximate)",
+      "zh": "土尔扈特从伏尔加河东迁（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          47.15,
+          47.4
+        ],
+        [
+          51.88,
+          47.1
+        ],
+        [
+          58.14,
+          48.83
+        ],
+        [
+          63.49,
+          49.63
+        ],
+        [
+          66.95,
+          48.65
+        ],
+        [
+          74.98,
+          46.84
+        ],
+        [
+          80.0,
+          44.17
+        ],
+        [
+          80.8,
+          44.3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "british-afghanistan-1839-ca",
+    "from": "1839-01",
+    "to": "1839-08",
+    "linger": "1842",
+    "holder": "british-india",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "British-Indian advance to Kabul (approximate)",
+      "zh": "英印军队进喀布尔（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          68.85,
+          27.7
+        ],
+        [
+          67.92,
+          28.55
+        ],
+        [
+          67.66,
+          29.47
+        ],
+        [
+          66.99,
+          30.18
+        ],
+        [
+          66.58,
+          30.83
+        ],
+        [
+          65.72,
+          31.61
+        ],
+        [
+          66.89,
+          32.11
+        ],
+        [
+          68.42,
+          33.55
+        ],
+        [
+          69.17,
+          34.52
+        ]
+      ]
+    }
+  },
+  {
+    "id": "kabul-retreat-route-ca",
+    "from": "1842-01-06",
+    "to": "1842-01-13",
+    "linger": "1843",
+    "holder": "british-india",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Kabul retreat corridor (approximate)",
+      "zh": "喀布尔撤退通道（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          69.17,
+          34.52
+        ],
+        [
+          69.37,
+          34.43
+        ],
+        [
+          69.51,
+          34.37
+        ],
+        [
+          69.72,
+          34.33
+        ],
+        [
+          69.83,
+          34.39
+        ],
+        [
+          70.03,
+          34.42
+        ],
+        [
+          70.46,
+          34.43
+        ]
+      ]
+    }
+  },
+  {
+    "id": "russia-khiva-north-ca",
+    "from": "1873-02",
+    "to": "1873-06-10",
+    "linger": "1881",
+    "holder": "russian-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Russian Orenburg column to Khiva (approximate)",
+      "zh": "俄军奥伦堡一路攻希瓦（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          55.1,
+          51.77
+        ],
+        [
+          58.14,
+          48.83
+        ],
+        [
+          58.7,
+          46.0
+        ],
+        [
+          58.36,
+          43.85
+        ],
+        [
+          58.9,
+          43.07
+        ],
+        [
+          60.0,
+          42.5
+        ],
+        [
+          60.36,
+          41.38
+        ]
+      ]
+    }
+  },
+  {
+    "id": "russia-khiva-east-ca",
+    "from": "1873-03",
+    "to": "1873-06-10",
+    "linger": "1881",
+    "holder": "russian-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Kaufman’s eastern approach to Khiva (approximate)",
+      "zh": "考夫曼从东面进希瓦（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          69.24,
+          41.31
+        ],
+        [
+          67.84,
+          40.12
+        ],
+        [
+          66.6,
+          40.0
+        ],
+        [
+          64.7,
+          40.0
+        ],
+        [
+          62.5,
+          40.8
+        ],
+        [
+          61.15,
+          41.05
+        ],
+        [
+          60.71,
+          41.32
+        ],
+        [
+          60.36,
+          41.38
+        ]
+      ]
+    }
+  },
+  {
+    "id": "russia-khiva-caspian-ca",
+    "from": "1873-04",
+    "to": "1873-06-10",
+    "linger": "1881",
+    "holder": "russian-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Russian Kinderly column to Khiva (approximate)",
+      "zh": "俄军金德尔湾一路攻希瓦（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          52.72,
+          42.83
+        ],
+        [
+          53.4,
+          43.15
+        ],
+        [
+          54.8,
+          43.6
+        ],
+        [
+          56.2,
+          43.5
+        ],
+        [
+          58.36,
+          43.85
+        ],
+        [
+          58.9,
+          43.07
+        ],
+        [
+          60.36,
+          41.38
+        ]
+      ]
+    }
+  },
+  {
+    "id": "urkun-bedel-route-ca",
+    "from": "1916-08",
+    "to": "1916-12",
+    "linger": "1917",
+    "holder": "russian-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Urkun flight via Bedel (approximate)",
+      "zh": "经别迭里的大逃亡（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          74.6,
+          42.87
+        ],
+        [
+          75.85,
+          42.63
+        ],
+        [
+          76.19,
+          42.46
+        ],
+        [
+          77.3,
+          42.15
+        ],
+        [
+          78.08,
+          41.98
+        ],
+        [
+          78.42,
+          41.42
+        ],
+        [
+          79.15,
+          41.22
+        ],
+        [
+          80.26,
+          41.17
+        ]
+      ]
+    }
+  },
+  {
+    "id": "urkun-karkara-route-ca",
+    "from": "1916-08",
+    "to": "1916-12",
+    "linger": "1917",
+    "holder": "russian-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Urkun flight via Karkara (approximate)",
+      "zh": "经卡尔卡拉的大逃亡（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          78.39,
+          42.49
+        ],
+        [
+          79.2,
+          42.65
+        ],
+        [
+          79.2,
+          42.83
+        ],
+        [
+          80.07,
+          42.8
+        ],
+        [
+          81.76,
+          43.22
+        ],
+        [
+          81.3,
+          43.95
+        ]
+      ]
+    }
+  },
+  {
+    "id": "korean-deportation-ca",
+    "to": "1937-11",
+    "linger": "1938-12-31",
+    "holder": "soviet-union",
+    "label": {
+      "en": "Korean deportation: receiving corridor, approximate",
+      "zh": "朝鲜人驱逐：安置通道示意"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          99.18,
+          56.15
+        ],
+        [
+          95.72,
+          56.21
+        ],
+        [
+          90.5,
+          56.27
+        ],
+        [
+          82.92,
+          55.03
+        ],
+        [
+          83.78,
+          53.35
+        ],
+        [
+          81.22,
+          51.51
+        ],
+        [
+          80.25,
+          50.41
+        ],
+        [
+          80.43,
+          47.97
+        ],
+        [
+          79.68,
+          46.95
+        ],
+        [
+          78.15,
+          45.25
+        ],
+        [
+          76.95,
+          43.24
+        ],
+        [
+          72.72,
+          42.91
+        ],
+        [
+          71.37,
+          42.9
+        ],
+        [
+          69.59,
+          42.32
+        ],
+        [
+          69.24,
+          41.31
+        ]
+      ]
+    },
+    "from": "1937-09"
+  },
+  {
+    "id": "chechen-deportation-ca",
+    "to": "1944-03-31",
+    "linger": "1945-12-31",
+    "holder": "soviet-union",
+    "label": {
+      "en": "Chechen and Ingush deportation: receiving branch, approximate",
+      "zh": "车臣、印古什人驱逐：安置支线示意"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.03,
+          51.53
+        ],
+        [
+          48.47,
+          53.15
+        ],
+        [
+          50.15,
+          53.2
+        ],
+        [
+          55.1,
+          51.77
+        ],
+        [
+          57.17,
+          50.28
+        ],
+        [
+          57.42,
+          49.47
+        ],
+        [
+          59.61,
+          47.83
+        ],
+        [
+          61.67,
+          46.8
+        ],
+        [
+          62.15,
+          45.85
+        ],
+        [
+          65.5,
+          44.85
+        ],
+        [
+          68.78,
+          42.43
+        ],
+        [
+          71.37,
+          42.9
+        ]
+      ]
+    },
+    "from": "1944-02-23"
+  },
+  {
+    "id": "crimean-tatar-deportation-ca",
+    "to": "1944-06-30",
+    "linger": "1945-12-31",
+    "holder": "soviet-union",
+    "label": {
+      "en": "Crimean Tatar deportation: Uzbek receiving corridor, approximate",
+      "zh": "克里米亚鞑靼人驱逐：乌兹别克安置通道示意"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.03,
+          51.53
+        ],
+        [
+          48.47,
+          53.15
+        ],
+        [
+          50.15,
+          53.2
+        ],
+        [
+          55.1,
+          51.77
+        ],
+        [
+          57.17,
+          50.28
+        ],
+        [
+          57.42,
+          49.47
+        ],
+        [
+          59.61,
+          47.83
+        ],
+        [
+          61.67,
+          46.8
+        ],
+        [
+          62.15,
+          45.85
+        ],
+        [
+          65.5,
+          44.85
+        ],
+        [
+          68.78,
+          42.43
+        ],
+        [
+          69.59,
+          42.32
+        ],
+        [
+          69.24,
+          41.31
+        ]
+      ]
+    },
+    "from": "1944-05-18"
+  },
+  {
+    "id": "soviet-entry-termez-ca",
+    "to": "1980-01-15",
+    "linger": "1980-12-31",
+    "holder": "soviet-union",
+    "label": {
+      "en": "Soviet entry via Termez and Salang, approximate",
+      "zh": "苏军经铁尔梅兹、萨朗进入，示意"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          67.31,
+          37.22
+        ],
+        [
+          67.42,
+          37.22
+        ],
+        [
+          67.58,
+          37.04
+        ],
+        [
+          67.7,
+          36.7
+        ],
+        [
+          68.04,
+          36.15
+        ],
+        [
+          68.71,
+          35.95
+        ],
+        [
+          68.89,
+          35.69
+        ],
+        [
+          69.04,
+          35.31
+        ],
+        [
+          69.17,
+          35.05
+        ],
+        [
+          69.17,
+          34.53
+        ]
+      ]
+    },
+    "from": "1979-12-25"
+  },
+  {
+    "id": "soviet-entry-kushka-ca",
+    "to": "1980-01-15",
+    "linger": "1980-12-31",
+    "holder": "soviet-union",
+    "label": {
+      "en": "Soviet entry via Kushka and Herat, approximate",
+      "zh": "苏军经库什卡、赫拉特进入，示意"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          62.35,
+          35.28
+        ],
+        [
+          62.28,
+          35.25
+        ],
+        [
+          62.08,
+          35.12
+        ],
+        [
+          62.08,
+          34.87
+        ],
+        [
+          62.18,
+          34.35
+        ],
+        [
+          62.15,
+          33.3
+        ],
+        [
+          62.47,
+          32.37
+        ],
+        [
+          63.43,
+          32.2
+        ],
+        [
+          65.71,
+          31.63
+        ]
+      ]
+    },
+    "from": "1979-12-27"
+  },
+  {
+    "id": "soviet-withdrawal-route-ca",
+    "to": "1989-02-15",
+    "linger": "1989-12-31",
+    "holder": "soviet-union",
+    "label": {
+      "en": "Soviet withdrawal to Termez, approximate",
+      "zh": "苏军撤向铁尔梅兹，示意"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          69.17,
+          34.53
+        ],
+        [
+          69.17,
+          35.05
+        ],
+        [
+          69.04,
+          35.31
+        ],
+        [
+          68.89,
+          35.69
+        ],
+        [
+          68.71,
+          35.95
+        ],
+        [
+          68.04,
+          36.15
+        ],
+        [
+          67.7,
+          36.7
+        ],
+        [
+          67.58,
+          37.04
+        ],
+        [
+          67.42,
+          37.22
+        ],
+        [
+          67.31,
+          37.22
+        ]
+      ]
+    },
+    "from": "1988-05-15"
+  },
+  {
+    "id": "kabul-airlift-route-ca",
+    "to": "2021-08-30",
+    "linger": "2021-12-31",
+    "holder": "islamic-republic",
+    "label": {
+      "en": "Kabul–Al Udeid evacuation air corridor, schematic",
+      "zh": "喀布尔—乌代德撤离空中通道示意"
+    },
+    "kind": "air",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          69.21,
+          34.57
+        ],
+        [
+          69.5,
+          32.0
+        ],
+        [
+          67.0,
+          29.0
+        ],
+        [
+          64.5,
+          25.0
+        ],
+        [
+          61.0,
+          24.5
+        ],
+        [
+          58.0,
+          24.5
+        ],
+        [
+          56.5,
+          25.8
+        ],
+        [
+          55.5,
+          26.3
+        ],
+        [
+          53.5,
+          26.0
+        ],
+        [
+          51.32,
+          25.12
+        ]
+      ]
+    },
+    "from": "2021-08-15"
+  }
+]

@@ -1,32 +1,98 @@
 ---
-# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
-# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
-# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
 id: background
 order: 0
 kind: background
-title: { en: "Background", zh: "背景" }
+title: { en: "Background: the Indus and the Vedic age", zh: "背景：印度河文明与吠陀时代" }
 sensitive: false
 state:
-  camera: { center: [20, 25], zoom: 1.6 }
-  layers: [base, control]
+  time: "-0500"
+  camera: { center: [76, 26], zoom: 4.4 }
+  layers: [base, control, battles, sites]
+  highlight: [magadha-rise-sa]
+  index: [site-mohenjo-daro-sa, site-harappa-sa, vedic-punjab-sa, magadha-rise-sa, buddha-bodh-gaya, site-mahavira-vaishali-sa]
   summary:
-    en: "One sentence: what a reader needs to know before chapter 01."
-    zh: "一句话：读第 01 章之前需要知道什么。"
-  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
+    en: "Rivers, mountains and seasonal rains shaped different societies across South Asia. Indus cities preceded the Vedic traditions; by about 500 BCE, states and new religious communities were growing on the Ganges plain."
+    zh: "大河、山地和季节雨塑造了南亚不同的社会。印度河城市早于吠陀传统；约前 500 年，恒河平原上的国家与新的宗教社群正在成长。"
   note:
-    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
-    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+    en: "Colours represent actual control as far as the evidence allows, not legitimacy or claims. Premodern borders, especially those of mobile or nomadic powers, are approximate; blank areas contain local polities the dataset does not draw, not empty land. Early outlines come from Cliopatria and published historical maps; modern outlines use CShapes and Natural Earth. Before 1947, geographical ‘India’ means the subcontinent, not today’s republic. Disputed places follow the same control rule; labels explain claims, and ceasefire or control lines are not international borders. Rivers and coasts are modern reference features. Dates display years; city names follow their period, with modern names on first mention. Quantities carry sources, rounded where appropriate; conflicting estimates retain their attribution. This topic stops at 31 December 2025."
+    zh: "颜色按现有证据表示实际控制，不表示合法性或领土主张。殖民时代以前的边界，尤其流动或游牧政权的边界，多为近似；空白处也有地方政权，只是数据没有画出来，并非无人之地。早期轮廓据 Cliopatria 与已出版历史地图，近现代据 CShapes 和 Natural Earth。1947 年以前，作为地理名称的“印度”指次大陆，不等同今天的共和国。有争议地区也按实际控制上色，标注说明主张；停火线、控制线不是国界。河道与海岸用今天的位置作参照。日期显示年份，地名用当时名称，初次出现附今名。数量注明来源，适当取整，估计有分歧时保留归属。本主题写到 2025 年 12 月 31 日。"
+  beats:
+    - t: "-2600"
+      camera: { center: [70.5, 28.8], zoom: 4.8 }
+      highlight: [site-mohenjo-daro-sa, site-harappa-sa]
+      caption:
+        en: "About 2600 BCE: the points mark Mohenjo-daro and Harappa in the Indus plains. No political territory is reconstructed for this date; the first coloured frame belongs to about 250 BCE."
+        zh: "约前 2600 年：点位标出印度河平原的摩亨佐-达罗与哈拉帕。这里不重建当时的政权疆界；第一幅着色版图属于约前 250 年。"
+    - t: "-1500"
+      camera: { center: [73.5, 31], zoom: 5.0 }
+      highlight: [vedic-punjab-sa]
+      caption:
+        en: "About 1500 BCE: a marker in Punjab locates the northwestern setting of early Vedic traditions. It marks a broad region, with no migration boundary or single arrival point drawn."
+        zh: "约前 1500 年：旁遮普的点位提示早期吠陀传统所处的西北区域，不画迁徙边界，也不表示人群都在同一地点抵达。"
+    - t: "-0500"
+      camera: { center: [82, 26], zoom: 4.8 }
+      highlight: [magadha-rise-sa, site-mahavira-vaishali-sa]
+      caption:
+        en: "About 500 BCE: Rajagriha and Vaishali locate a kingdom and a confederacy on the northern plain. No territory is coloured here: the evidence was too weak for a great-states frame. The first territorial frame is Mauryan, at 250 BCE."
+        zh: "约前 500 年：王舍城和毗舍离标出北方平原上的王国与联盟。大国疆域证据不足，因此此时不着色；第一幅疆域帧是前 250 年的孔雀王朝。"
 ---
 
 <Lang en>
 
-The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+This background runs from about 2600 to 500 BCE. The Himalayas rise north of the <FlyTo preset="indus-ganges-view">Indus and Ganges plains</FlyTo>. Farther south lie the Deccan plateau and coastal lowlands. Mountains separated some communities, while passes, rivers and sea crossings connected others. Seasonal monsoon rains supported farming, but rulers also depended on wells, tanks and canals.
+
+By about 2600 BCE, the Indus civilisation had planned cities at Mohenjo-daro and Harappa, in today's Pakistan. Their streets, drains and craft workshops reveal urban life; their unread script leaves their rulers and political boundaries uncertain. Their story is told in <TopicLink slug="ancient-civilisations" ch="indian-subcontinent">Ancient civilisations</TopicLink>.
+
+Most linguistic and ancient-DNA research supports the arrival of Indo-European-speaking peoples in the northwest during the second millennium BCE, broadly about 2000–1500 BCE. This was a process of migration and mixing. The question remains debated within India. Vedic hymns were composed and transmitted in an early form of Sanskrit; later settlement and farming spread east towards the Ganges. Southern communities included speakers of Dravidian languages and people who built megalithic burials, marked by large stones. A burial style alone cannot identify its builders' language.
+
+By about 600 BCE, towns, coinage and states were expanding on the northern plain. Buddhist and Jain texts describe <Num s="S1">sixteen</Num> great states, the <Term id="mahajanapada">mahajanapadas</Term>, with differing lists. The Buddha and Mahavira taught in this world. The opening map locates centres around 500 BCE with points; uncertain state boundaries are left undrawn. No single state filled the subcontinent.
+
+<More title={{ en: "Language families cross political borders", zh: "语言家族跨越国界" }}>
+
+Indo-Aryan languages, a branch of Indo-European, are widespread across the northern plains, Nepal and Sri Lanka. Dravidian languages are especially prominent in the south, including Tamil, Telugu, Kannada and Malayalam. Sino-Tibetan languages are spoken across Himalayan and northeastern communities; Austroasiatic languages include Santali and Khasi. Languages also travel with merchants, migrants and families, so a dynasty's colour cannot tell us what every subject spoke. The [language-family guide](https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=155013&lang=2&reg=48) is a broad starting point, not a map of ancient ethnic boundaries.
+
+</More>
+
+<More title={{ en: "India, Sindh and Hindustan", zh: "“印度”“信德”“兴都斯坦”从哪里来" }}>
+
+The Sanskrit name Sindhu referred to the Indus. Related Persian and Greek forms gave rise to Hind and India; Sindh retains a related name for the lower Indus region. Hindustan has meant different territories in different periods, sometimes the northern plains and sometimes a wider region. None of these words proves that today's borders existed in antiquity. Nor does a royal family's religion describe every subject. The <Term id="mill-periodisation-sa">Hindu–Muslim–British periodisation</Term>, associated with James Mill's history published in 1817, hides much of that variety. This topic follows dates, places and dynasties instead.
+
+</More>
+
+<More title={{ en: "Monsoons, harvests and power", zh: "季风、收成与王权" }}>
+
+Wet summers helped sustain rice cultivation on the Ganges plain and in the Kaveri delta; drier regions depended on different crops and ways of storing water. A river could carry grain, tax payments and armies, while a poor harvest could leave cultivators unable to pay. Productive plains made powerful kingdoms possible without making their rise inevitable. In the Deccan and Tamil south, irrigation and coastal trade supported other centres of power. <TopicLink slug="monsoon-and-weather">Monsoons and weather</TopicLink> explains the winds; <TopicLink slug="silk-road" ch="monsoon-seas">Monsoon seas</TopicLink> follows the ships that used them.
+
+</More>
 
 </Lang>
 
 <Lang zh>
 
-背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+背景从约前 2600 年讲到前 500 年。喜马拉雅山南面是<FlyTo preset="indus-ganges-view">印度河与恒河平原</FlyTo>，再往南是德干高原和沿海低地。山地隔开一些社群，山口、河流和海路又把人们连起来。季风带来农耕所需的雨水；少雨时，井、蓄水池和渠道同样重要。
+
+约前 2600 年，印度河文明已在今巴基斯坦的摩亨佐-达罗、哈拉帕建起规划城市。街道、排水沟和作坊留下生活痕迹，但文字尚未释读，统治者是谁、边界在哪里都难确定。详见<TopicLink slug="ancient-civilisations" ch="indian-subcontinent">古代文明</TopicLink>。
+
+多数语言学与古 DNA 研究认为，约前 2000—前 1500 年，讲印欧语的人群逐渐迁入西北，与原有居民混合；这个问题在印度国内仍有争论。《吠陀》颂歌以早期梵语口传，后来聚落和农耕向恒河扩展。南方有讲达罗毗荼语的社群，也有以大石标记墓葬的巨石文化，不能仅凭墓葬断定人们说什么语言。
+
+约前 600 年，北方城市、钱币和国家发展起来。佛教、耆那教文献列出<Num s="S1">十六</Num>个大国，合称<Term id="mahajanapada">十六雄国</Term>，名单却不尽相同。佛陀和大雄就在这一环境中传教。开篇地图用点标示约前 500 年的中心，不画证据不足的诸国边界；次大陆并未成为单一国家。
+
+<More title={{ en: "Language families cross political borders", zh: "语言家族跨越国界" }}>
+
+印欧语系中的印度—雅利安语支，广布北方平原、尼泊尔与斯里兰卡。达罗毗荼语系以南方为主，包括泰米尔语、泰卢固语、卡纳达语、马拉雅拉姆语。喜马拉雅山区和东北部有汉藏语系诸语言，桑塔尔语、卡西语则属于南亚语系。商人、移民和家庭也会把语言带到远方，不能按王朝的颜色判断所有臣民的语言。[语言家族介绍](https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=155013&lang=2&reg=48)可作入门，不是古代族群的疆界图。
+
+</More>
+
+<More title={{ en: "India, Sindh and Hindustan", zh: "“印度”“信德”“兴都斯坦”从哪里来" }}>
+
+梵语“信度”（Sindhu）指印度河，经过相关的波斯语、希腊语名称，产生了 Hind、India 等叫法；下游的“信德”也保留了相关名称。“兴都斯坦”的范围随时代变化，有时偏指北方平原，有时涵盖更广。这些词都不能证明今天的国界自古存在，王室信奉什么宗教也不能概括所有臣民。1817 年密尔著作采用的<Term id="mill-periodisation-sa">“印度教—穆斯林—英国”分期</Term>，容易遮蔽这些差异；本主题按年代、地区和王朝讲述。
+
+</More>
+
+<More title={{ en: "Monsoons, harvests and power", zh: "季风、收成与王权" }}>
+
+湿润夏季帮助恒河平原与高韦里河三角洲发展稻作，干旱地区则要采用不同作物和蓄水办法。大河能运粮、运税，也能运兵；歉收时，耕作者可能连赋税都交不起。肥沃平原有助王国壮大，却不保证某个王朝必然兴起。德干与泰米尔南方也凭灌溉和海贸发展出自己的中心。风雨怎样形成，见<TopicLink slug="monsoon-and-weather">季风与天气</TopicLink>；船舶怎样借风航行，见<TopicLink slug="silk-road" ch="monsoon-seas">季风海洋</TopicLink>。
+
+</More>
 
 </Lang>
