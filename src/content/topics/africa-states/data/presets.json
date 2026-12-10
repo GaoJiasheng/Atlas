@@ -1,3 +1,214 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": "africa",
+      "label": {
+        "en": "Africa",
+        "zh": "非洲"
+      },
+      "camera": {
+        "center": [
+          18,
+          2
+        ],
+        "zoom": 2.5
+      }
+    },
+    {
+      "id": "nile-valley",
+      "label": {
+        "en": "Nile valley",
+        "zh": "尼罗河谷"
+      },
+      "camera": {
+        "center": [
+          32,
+          22
+        ],
+        "zoom": 4.2
+      }
+    },
+    {
+      "id": "maghreb",
+      "label": {
+        "en": "Maghreb",
+        "zh": "马格里布"
+      },
+      "camera": {
+        "center": [
+          3,
+          32
+        ],
+        "zoom": 4.3
+      }
+    },
+    {
+      "id": "sahel",
+      "label": {
+        "en": "Sahel",
+        "zh": "萨赫勒"
+      },
+      "camera": {
+        "center": [
+          3,
+          15
+        ],
+        "zoom": 3.8
+      }
+    },
+    {
+      "id": "west-african-coast",
+      "label": {
+        "en": "West African coast",
+        "zh": "西非沿海"
+      },
+      "camera": {
+        "center": [
+          -2,
+          8
+        ],
+        "zoom": 4.6
+      }
+    },
+    {
+      "id": "horn",
+      "label": {
+        "en": "Horn of Africa",
+        "zh": "非洲之角"
+      },
+      "camera": {
+        "center": [
+          43,
+          9
+        ],
+        "zoom": 4.6
+      }
+    },
+    {
+      "id": "great-lakes",
+      "label": {
+        "en": "Great Lakes",
+        "zh": "大湖地区"
+      },
+      "camera": {
+        "center": [
+          31,
+          -2
+        ],
+        "zoom": 5.3
+      }
+    },
+    {
+      "id": "congo-basin",
+      "label": {
+        "en": "Congo basin",
+        "zh": "刚果盆地"
+      },
+      "camera": {
+        "center": [
+          20,
+          -3
+        ],
+        "zoom": 4.4
+      }
+    },
+    {
+      "id": "swahili-coast",
+      "label": {
+        "en": "Swahili coast",
+        "zh": "斯瓦希里海岸"
+      },
+      "camera": {
+        "center": [
+          40,
+          -6
+        ],
+        "zoom": 4.8
+      }
+    },
+    {
+      "id": "zambezi-plateau",
+      "label": {
+        "en": "Zambezi plateau",
+        "zh": "赞比西高原"
+      },
+      "camera": {
+        "center": [
+          31,
+          -17
+        ],
+        "zoom": 5
+      }
+    },
+    {
+      "id": "southern-africa",
+      "label": {
+        "en": "Southern Africa",
+        "zh": "南部非洲"
+      },
+      "camera": {
+        "center": [
+          25,
+          -27
+        ],
+        "zoom": 4.5
+      }
+    },
+    {
+      "id": "madagascar-island",
+      "label": {
+        "en": "Madagascar",
+        "zh": "马达加斯加"
+      },
+      "camera": {
+        "center": [
+          47,
+          -19
+        ],
+        "zoom": 5.3
+      }
+    },
+    {
+      "id": "western-sahara",
+      "label": {
+        "en": "Western Sahara",
+        "zh": "西撒哈拉"
+      },
+      "camera": {
+        "center": [
+          -12,
+          24.5
+        ],
+        "zoom": 5.6
+      }
+    },
+    {
+      "id": "atlantic-af",
+      "label": {
+        "en": "Atlantic",
+        "zh": "大西洋"
+      },
+      "camera": {
+        "center": [
+          -25,
+          2
+        ],
+        "zoom": 2
+      }
+    },
+    {
+      "id": "indian-ocean-af",
+      "label": {
+        "en": "Indian Ocean",
+        "zh": "印度洋"
+      },
+      "camera": {
+        "center": [
+          55,
+          0
+        ],
+        "zoom": 2.6
+      }
+    }
+  ]
 }

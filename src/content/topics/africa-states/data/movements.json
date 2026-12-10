@@ -1,1 +1,982 @@
-[]
+[
+  {
+    "id": "bantu-expansion",
+    "from": "-1000",
+    "to": "-0500",
+    "holder": "bantu-speakers",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Spread of Bantu languages (very approximate)",
+      "zh": "班图诸语言的扩散（极为示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          10.4,
+          6.0
+        ],
+        [
+          11.5,
+          3.9
+        ],
+        [
+          16.0,
+          1.6
+        ],
+        [
+          18.3,
+          0.05
+        ],
+        [
+          25.2,
+          0.5
+        ],
+        [
+          29.5,
+          -1.5
+        ],
+        [
+          29.8,
+          -6.0
+        ],
+        [
+          28.3,
+          -15.4
+        ],
+        [
+          30.5,
+          -22.5
+        ],
+        [
+          30.9,
+          -28.5
+        ]
+      ]
+    },
+    "linger": "0600"
+  },
+  {
+    "id": "arab-army-maghreb",
+    "from": "0641",
+    "to": "0711",
+    "holder": "umayyad",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "0740",
+    "label": {
+      "en": "Arab armies: Egypt to the Maghreb, 641–711 (approximate)",
+      "zh": "阿拉伯军队：从埃及到马格里布，641—711（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          31.23,
+          30.0
+        ],
+        [
+          29.92,
+          31.2
+        ],
+        [
+          20.9,
+          32.5
+        ],
+        [
+          13.18,
+          32.89
+        ],
+        [
+          10.1,
+          35.68
+        ],
+        [
+          10.32,
+          36.85
+        ],
+        [
+          -1.32,
+          34.88
+        ],
+        [
+          -5.8,
+          35.77
+        ]
+      ]
+    }
+  },
+  {
+    "id": "almoravids-north",
+    "from": "1055",
+    "to": "1086-10-23",
+    "holder": "almoravids",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "1147",
+    "label": {
+      "en": "Almoravids: from the western Sahara to Spain (approximate)",
+      "zh": "阿尔摩拉维德：从撒哈拉西部到西班牙（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -15.5,
+          16.5
+        ],
+        [
+          -13.0,
+          20.5
+        ],
+        [
+          -4.27,
+          31.28
+        ],
+        [
+          -7.99,
+          31.63
+        ],
+        [
+          -5.32,
+          35.89
+        ],
+        [
+          -5.45,
+          36.13
+        ],
+        [
+          -6.9,
+          38.85
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bilma-trail",
+    "from": "1050",
+    "to": "1100",
+    "holder": "kanem-bornu",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "1250",
+    "label": {
+      "en": "Caravan road: Lake Chad to Tripoli (approximate)",
+      "zh": "商路：乍得湖至的黎波里（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          14.5,
+          14.3
+        ],
+        [
+          12.92,
+          18.69
+        ],
+        [
+          12.98,
+          20.2
+        ],
+        [
+          13.92,
+          25.92
+        ],
+        [
+          13.18,
+          32.89
+        ]
+      ]
+    }
+  },
+  {
+    "id": "taghaza-trail",
+    "from": "1300",
+    "to": "1340",
+    "holder": "mali-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "1500",
+    "label": {
+      "en": "Caravan road: Timbuktu, Taghaza and Sijilmasa (approximate)",
+      "zh": "商路：廷巴克图—塔加扎—西吉尔马萨（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -3.0,
+          16.77
+        ],
+        [
+          -3.98,
+          22.68
+        ],
+        [
+          -4.98,
+          23.6
+        ],
+        [
+          -4.27,
+          31.28
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mansa-musa-route",
+    "from": "1324-01",
+    "to": "1324-12",
+    "holder": "mali-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "1326",
+    "label": {
+      "en": "Mansa Musa's pilgrimage to Mecca, 1324 (route approximate)",
+      "zh": "曼萨·穆萨朝觐麦加，1324（路线示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -3.0,
+          16.77
+        ],
+        [
+          -0.29,
+          27.87
+        ],
+        [
+          13.92,
+          25.92
+        ],
+        [
+          25.52,
+          29.2
+        ],
+        [
+          31.24,
+          30.04
+        ],
+        [
+          35.0,
+          29.5
+        ],
+        [
+          39.6,
+          24.47
+        ],
+        [
+          39.83,
+          21.42
+        ]
+      ]
+    }
+  },
+  {
+    "id": "morocco-tondibi",
+    "from": "1590-11",
+    "to": "1591-03-13",
+    "holder": "saadis",
+    "kind": "land",
+    "certainty": "approximate",
+    "linger": "1592",
+    "label": {
+      "en": "Moroccan army across the Sahara, 1590–1591 (approximate)",
+      "zh": "摩洛哥军队穿越撒哈拉，1590—1591（示意）"
+    },
+    "strength": 4000,
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -7.99,
+          31.63
+        ],
+        [
+          -5.84,
+          30.33
+        ],
+        [
+          -4.98,
+          23.6
+        ],
+        [
+          -3.98,
+          22.68
+        ],
+        [
+          -1.4,
+          17.0
+        ],
+        [
+          -0.05,
+          16.6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "luanda-brazil",
+    "from": "1645",
+    "to": "1655",
+    "holder": "portugal",
+    "kind": "sea",
+    "label": {
+      "en": "Slave ships: Luanda to Rio de Janeiro (approximate)",
+      "zh": "贩奴船：罗安达至里约热内卢（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          13.23,
+          -8.81
+        ],
+        [
+          10,
+          -10.5
+        ],
+        [
+          0,
+          -14
+        ],
+        [
+          -15,
+          -18
+        ],
+        [
+          -30,
+          -21
+        ],
+        [
+          -38,
+          -22.5
+        ],
+        [
+          -43.17,
+          -22.9
+        ]
+      ]
+    },
+    "certainty": "approximate",
+    "linger": "1807"
+  },
+  {
+    "id": "benin-bahia",
+    "from": "1720",
+    "to": "1735",
+    "holder": "portugal",
+    "kind": "sea",
+    "label": {
+      "en": "Slave ships: Bight of Benin to Bahia (approximate)",
+      "zh": "贩奴船：贝宁湾至巴伊亚（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          2.09,
+          6.36
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          -15,
+          -5
+        ],
+        [
+          -28,
+          -10
+        ],
+        [
+          -35,
+          -12.5
+        ],
+        [
+          -38.5,
+          -12.97
+        ]
+      ]
+    },
+    "certainty": "approximate",
+    "linger": "1807"
+  },
+  {
+    "id": "goldcoast-jamaica",
+    "from": "1720",
+    "to": "1735",
+    "holder": "britain",
+    "kind": "sea",
+    "label": {
+      "en": "Slave ships: Gold Coast to Jamaica (approximate)",
+      "zh": "贩奴船：黄金海岸至牙买加（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -1.24,
+          5.1
+        ],
+        [
+          -10,
+          4
+        ],
+        [
+          -25,
+          7
+        ],
+        [
+          -45,
+          11
+        ],
+        [
+          -60,
+          14
+        ],
+        [
+          -70,
+          16.5
+        ],
+        [
+          -76.8,
+          17.97
+        ]
+      ]
+    },
+    "certainty": "approximate",
+    "linger": "1807"
+  },
+  {
+    "id": "zanzibar-muscat",
+    "from": "1780",
+    "to": "1800",
+    "holder": "oman-zanzibar",
+    "kind": "sea",
+    "label": {
+      "en": "Dhows with captives: Zanzibar to Muscat (approximate)",
+      "zh": "载俘虏的单桅帆船：桑给巴尔至马斯喀特（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          39.19,
+          -6.16
+        ],
+        [
+          41.5,
+          -2
+        ],
+        [
+          46,
+          2
+        ],
+        [
+          51,
+          8
+        ],
+        [
+          55,
+          13
+        ],
+        [
+          57.5,
+          18
+        ],
+        [
+          58.59,
+          23.61
+        ]
+      ]
+    },
+    "certainty": "approximate",
+    "linger": "1807"
+  },
+  {
+    "id": "massawa-jeddah",
+    "from": "1780",
+    "to": "1800",
+    "holder": "ottoman",
+    "kind": "sea",
+    "label": {
+      "en": "Captives across the Red Sea: Massawa to Jeddah (approximate)",
+      "zh": "红海上的俘虏：马萨瓦至吉达（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          39.45,
+          15.61
+        ],
+        [
+          39.9,
+          16.6
+        ],
+        [
+          39.8,
+          18.2
+        ],
+        [
+          39.4,
+          20
+        ],
+        [
+          39.17,
+          21.49
+        ]
+      ]
+    },
+    "certainty": "approximate",
+    "linger": "1807"
+  },
+  {
+    "id": "great-trek-natal",
+    "from": "1835",
+    "to": "1838-12-16",
+    "holder": "transvaal",
+    "kind": "land",
+    "label": {
+      "en": "Voortrekkers: the Cape to Natal (approximate)",
+      "zh": "迁徙者：从开普到纳塔尔（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          24.54,
+          -32.25
+        ],
+        [
+          25.1,
+          -30.72
+        ],
+        [
+          26.83,
+          -29.2
+        ],
+        [
+          27.0,
+          -28.52
+        ],
+        [
+          29.2,
+          -28.4
+        ],
+        [
+          30.54,
+          -28.1
+        ],
+        [
+          30.38,
+          -29.6
+        ]
+      ]
+    },
+    "certainty": "approximate",
+    "linger": "1845"
+  },
+  {
+    "id": "italy-adwa-1896",
+    "from": "1895-12",
+    "to": "1896-03-01",
+    "holder": "italy",
+    "kind": "land",
+    "label": {
+      "en": "Italian army: Asmara to Adwa (approximate)",
+      "zh": "意大利军队：阿斯马拉至阿杜瓦（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          38.93,
+          15.33
+        ],
+        [
+          38.81,
+          14.88
+        ],
+        [
+          39.18,
+          14.6
+        ],
+        [
+          39.46,
+          14.28
+        ],
+        [
+          39.15,
+          14.18
+        ],
+        [
+          38.9,
+          14.16
+        ]
+      ]
+    },
+    "certainty": "approximate",
+    "linger": "1896-10"
+  },
+  {
+    "id": "kitchener-nile-1898",
+    "from": "1896-03",
+    "to": "1898-09-02",
+    "holder": "britain",
+    "kind": "land",
+    "label": {
+      "en": "Kitchener's army up the Nile (approximate)",
+      "zh": "基奇纳的军队沿尼罗河南下（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          31.35,
+          21.8
+        ],
+        [
+          30.47,
+          19.17
+        ],
+        [
+          31.9,
+          18.5
+        ],
+        [
+          33.33,
+          19.53
+        ],
+        [
+          33.98,
+          18.02
+        ],
+        [
+          33.99,
+          17.7
+        ],
+        [
+          32.48,
+          15.65
+        ]
+      ]
+    },
+    "certainty": "approximate",
+    "linger": "1899",
+    "strength": 25800
+  },
+  {
+    "id": "italy-ethiopia-north-1935",
+    "from": "1935-10-03",
+    "to": "1936-05-05",
+    "holder": "italy",
+    "kind": "land",
+    "strength": 200000,
+    "linger": "1936-12-31",
+    "label": {
+      "en": "Italian northern army: Eritrea to Addis Ababa (approximate)",
+      "zh": "意大利北路军：从厄立特里亚到亚的斯亚贝巴（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          38.93,
+          15.33
+        ],
+        [
+          38.9,
+          14.16
+        ],
+        [
+          38.72,
+          14.13
+        ],
+        [
+          39.47,
+          13.5
+        ],
+        [
+          39.52,
+          13.27
+        ],
+        [
+          39.54,
+          12.78
+        ],
+        [
+          39.64,
+          11.13
+        ],
+        [
+          38.75,
+          9.03
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "italy-ethiopia-south-1935",
+    "from": "1935-10-03",
+    "to": "1936-05-09",
+    "holder": "italy",
+    "kind": "land",
+    "linger": "1936-12-31",
+    "label": {
+      "en": "Italian southern army: Somaliland to Harar (approximate)",
+      "zh": "意大利南路军：从意属索马里到哈勒尔（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          45.34,
+          2.04
+        ],
+        [
+          45.2,
+          4.74
+        ],
+        [
+          44.27,
+          6.73
+        ],
+        [
+          43.56,
+          8.22
+        ],
+        [
+          42.8,
+          9.35
+        ],
+        [
+          42.12,
+          9.31
+        ],
+        [
+          41.86,
+          9.6
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "britain-ethiopia-south-1941",
+    "from": "1941-01-24",
+    "to": "1941-04-06",
+    "holder": "britain",
+    "kind": "land",
+    "linger": "1941-11-27",
+    "label": {
+      "en": "Commonwealth advance from Kenya to Addis Ababa (approximate)",
+      "zh": "英联邦军从肯尼亚推进到亚的斯亚贝巴（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          42.54,
+          -0.36
+        ],
+        [
+          45.34,
+          2.04
+        ],
+        [
+          45.2,
+          4.74
+        ],
+        [
+          43.56,
+          8.22
+        ],
+        [
+          42.8,
+          9.35
+        ],
+        [
+          42.12,
+          9.31
+        ],
+        [
+          41.86,
+          9.6
+        ],
+        [
+          38.75,
+          9.03
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "ethiopia-gideon-1941",
+    "from": "1941-01-20",
+    "to": "1941-05-05",
+    "holder": "ethiopia",
+    "kind": "land",
+    "linger": "1941-11-27",
+    "label": {
+      "en": "Haile Selassie and Gideon Force: Sudan to Addis Ababa (approximate)",
+      "zh": "海尔·塞拉西与“基甸部队”：从苏丹到亚的斯亚贝巴（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          35.8,
+          11.5
+        ],
+        [
+          36.83,
+          11.27
+        ],
+        [
+          37.73,
+          10.33
+        ],
+        [
+          38.75,
+          9.03
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "britain-eritrea-1941",
+    "from": "1941-01-19",
+    "to": "1941-04-08",
+    "holder": "britain",
+    "kind": "land",
+    "linger": "1941-11-27",
+    "label": {
+      "en": "Commonwealth advance from Sudan into Eritrea (approximate)",
+      "zh": "英联邦军从苏丹攻入厄立特里亚（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          36.4,
+          15.45
+        ],
+        [
+          36.66,
+          15.11
+        ],
+        [
+          37.88,
+          15.55
+        ],
+        [
+          38.47,
+          15.78
+        ],
+        [
+          38.93,
+          15.33
+        ],
+        [
+          39.45,
+          15.61
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "green-march-1975",
+    "from": "1975-11-06",
+    "to": "1975-11-09",
+    "holder": "morocco",
+    "kind": "land",
+    "strength": 350000,
+    "linger": "1975-11-14",
+    "label": {
+      "en": "Green March (approximate)",
+      "zh": "“绿色进军”（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          -12.93,
+          27.94
+        ],
+        [
+          -12.92,
+          27.72
+        ],
+        [
+          -12.9,
+          27.6
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "afdl-kinshasa-1996",
+    "from": "1996-10-18",
+    "to": "1997-05-17",
+    "holder": "rwanda",
+    "kind": "land",
+    "linger": "1999-06-30",
+    "label": {
+      "en": "AFDL rebels with Rwandan and Ugandan troops: the Kivus to Kinshasa (approximate)",
+      "zh": "刚果解放民主力量联盟与卢旺达、乌干达军队：从基伍到金沙萨（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          29.26,
+          -1.7
+        ],
+        [
+          29.22,
+          -1.68
+        ],
+        [
+          28.86,
+          -2.5
+        ],
+        [
+          28.07,
+          -1.43
+        ],
+        [
+          25.19,
+          0.52
+        ],
+        [
+          20.87,
+          -0.22
+        ],
+        [
+          18.26,
+          0.05
+        ],
+        [
+          15.31,
+          -4.32
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  }
+]

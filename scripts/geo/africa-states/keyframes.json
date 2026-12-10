@@ -1,0 +1,3258 @@
+{
+  "release": "v0.2.2",
+  "boxes": {
+    "africa": [
+      [
+        -26,
+        -36,
+        60,
+        12
+      ],
+      [
+        -26,
+        12,
+        32.5,
+        30
+      ],
+      [
+        32.5,
+        12,
+        43.5,
+        22
+      ],
+      [
+        -20,
+        30,
+        33,
+        36.3
+      ]
+    ],
+    "eastAfrica": [
+      [
+        30,
+        -36,
+        45,
+        12
+      ]
+    ],
+    "egypt": [
+      [
+        24,
+        21,
+        37,
+        32
+      ]
+    ],
+    "africaNotEgypt": [
+      [
+        -26,
+        -36,
+        60,
+        21
+      ],
+      [
+        -26,
+        21,
+        24,
+        36.3
+      ]
+    ],
+    "maghrebSpain": [
+      [
+        -20,
+        26,
+        5,
+        36.3
+      ]
+    ],
+    "southernAfrica": [
+      [
+        10,
+        -36,
+        60,
+        -14
+      ]
+    ],
+    "transvaal": [
+      [
+        25,
+        -28,
+        33,
+        -22
+      ]
+    ],
+    "capeEtc": [
+      [
+        -26,
+        -36,
+        60,
+        -28
+      ],
+      [
+        -26,
+        -28,
+        25,
+        30
+      ]
+    ],
+    "mascarenes": [
+      [
+        54,
+        -22,
+        58.5,
+        -19
+      ]
+    ],
+    "europeMetro": [
+      [
+        -35,
+        -40,
+        70,
+        72
+      ]
+    ]
+  },
+  "frames": [
+    {
+      "id": "K0",
+      "t": "-0500",
+      "approximate": true,
+      "layers": [
+        {
+          "holder": "achaemenid",
+          "clio": [
+            "Achaemenid Empire"
+          ],
+          "label": {
+            "en": "Achaemenid Persian Empire (Egypt a satrapy since 525 BCE)",
+            "zh": "波斯阿契美尼德帝国（埃及自公元前 525 年起为其行省）"
+          }
+        },
+        {
+          "holder": "carthage",
+          "clio": [
+            "Carthage"
+          ]
+        },
+        {
+          "holder": "kush",
+          "clio": [
+            "Kingdom of Kush"
+          ]
+        }
+      ],
+      "note": "The map starts at 500 BCE: Cliopatria has no African polity west of the Nile valley before Carthage and none south of the Sahara except Kush. Blank land is not empty land.",
+      "check": {
+        "source": "shepherd-persia",
+        "name": "Persian Empire",
+        "center": [
+          35,
+          25
+        ],
+        "zoom": 3.0
+      }
+    },
+    {
+      "id": "K2",
+      "t": "0150",
+      "approximate": true,
+      "layers": [
+        {
+          "holder": "rome",
+          "clio": [
+            "Roman Empire"
+          ],
+          "label": {
+            "en": "Roman Empire",
+            "zh": "罗马帝国"
+          }
+        },
+        {
+          "holder": "kush",
+          "clio": [
+            "Kingdom of Kush"
+          ]
+        },
+        {
+          "holder": "aksum",
+          "clio": [
+            "Kingdom of Axum"
+          ]
+        }
+      ],
+      "note": "No polygon for the Garamantes or the Berber peoples beyond the Roman frontier.",
+      "check": {
+        "source": "roman-empire-125",
+        "name": "Roman Empire",
+        "center": [
+          18,
+          35
+        ],
+        "zoom": 3.2
+      }
+    },
+    {
+      "id": "K3",
+      "t": "0500",
+      "approximate": true,
+      "layers": [
+        {
+          "holder": "eastern-rome",
+          "clio": [
+            "Eastern Roman Empire"
+          ]
+        },
+        {
+          "holder": "vandals",
+          "clio": [
+            "Vandal Kingdom"
+          ]
+        },
+        {
+          "holder": "nobatia",
+          "clio": [
+            "Nobatia"
+          ]
+        },
+        {
+          "holder": "makuria",
+          "clio": [
+            "Makuria"
+          ]
+        },
+        {
+          "holder": "alodia",
+          "clio": [
+            "Alodia"
+          ]
+        },
+        {
+          "holder": "aksum",
+          "clio": [
+            "Kingdom of Axum"
+          ]
+        }
+      ],
+      "note": "The Romano-Berber kingdoms of the Maghreb interior have no polygon."
+    },
+    {
+      "id": "K4",
+      "t": "0800",
+      "approximate": true,
+      "layers": [
+        {
+          "holder": "abbasid",
+          "clio": [
+            "Abbasid Caliphate"
+          ]
+        },
+        {
+          "holder": "aghlabids",
+          "clio": [
+            "Aghlabid Dynasty"
+          ]
+        },
+        {
+          "holder": "rustamids",
+          "clio": [
+            "Rustamid Dynasty"
+          ]
+        },
+        {
+          "holder": "idrisids",
+          "clio": [
+            "Idrisids"
+          ]
+        },
+        {
+          "holder": "barghawata",
+          "clio": [
+            "Barghawata Conference"
+          ]
+        },
+        {
+          "holder": "nekor",
+          "clio": [
+            "Emirate of Nekor"
+          ]
+        },
+        {
+          "holder": "makuria",
+          "clio": [
+            "Makuria"
+          ],
+          "label": {
+            "en": "Makuria (united with Nobatia)",
+            "zh": "马库利亚（已与诺巴提亚合并）"
+          }
+        },
+        {
+          "holder": "alodia",
+          "clio": [
+            "Alodia"
+          ]
+        },
+        {
+          "holder": "aksum",
+          "clio": [
+            "Kingdom of Axum"
+          ]
+        },
+        {
+          "holder": "ghana-empire",
+          "clio": [
+            "Ghana Empire"
+          ]
+        }
+      ],
+      "note": "The Emirate of Córdoba (Umayyad, in Iberia) is outside this topic. Kanem has no polygon before 1072.",
+      "check": {
+        "source": "shepherd-califate",
+        "name": "Califate",
+        "center": [
+          25,
+          28
+        ],
+        "zoom": 2.8
+      }
+    },
+    {
+      "id": "K5",
+      "t": "1200",
+      "approximate": true,
+      "layers": [
+        {
+          "holder": "ayyubids",
+          "clio": [
+            "Ayyubid Sultanate"
+          ]
+        },
+        {
+          "holder": "almohads",
+          "clio": [
+            "Almohad Caliphate"
+          ]
+        },
+        {
+          "holder": "makuria",
+          "clio": [
+            "Makuria"
+          ]
+        },
+        {
+          "holder": "alodia",
+          "clio": [
+            "Alodia"
+          ]
+        },
+        {
+          "holder": "zagwe",
+          "clio": [
+            "Zagwe Dynasty"
+          ]
+        },
+        {
+          "holder": "ghana-empire",
+          "clio": [
+            "Ghana Empire"
+          ]
+        },
+        {
+          "holder": "takrur",
+          "clio": [
+            "Takrur"
+          ]
+        },
+        {
+          "holder": "kanem-bornu",
+          "clio": [
+            "Empire of Kanem"
+          ],
+          "label": {
+            "en": "Kanem (core around Njimi only)",
+            "zh": "加涅姆（只画出恩吉米一带的核心）"
+          }
+        }
+      ],
+      "note": "Ghana is drawn from Cliopatria; OpenHistoricalMap's Ghana (after Levtzion 1973) is the check view.",
+      "check": {
+        "source": "ohm-ghana",
+        "name": "Western Sahel",
+        "center": [
+          -6,
+          15
+        ],
+        "zoom": 4.5
+      }
+    },
+    {
+      "id": "K6",
+      "t": "1330",
+      "approximate": true,
+      "ohm": {
+        "date": "1330-01-01",
+        "relations": {
+          "2914617": "Kingdom of Great Zimbabwe",
+          "2914589": "Kongo"
+        }
+      },
+      "layers": [
+        {
+          "holder": "mamluks",
+          "clio": [
+            "Mamluk Sultanate"
+          ]
+        },
+        {
+          "holder": "marinids",
+          "clio": [
+            "Marinid Sultanate"
+          ]
+        },
+        {
+          "holder": "zayyanids",
+          "clio": [
+            "Zayyanid Dynasty"
+          ]
+        },
+        {
+          "holder": "hafsids",
+          "clio": [
+            "Hafsid Dynasty"
+          ]
+        },
+        {
+          "holder": "mali-empire",
+          "clio": [
+            "Mali Empire"
+          ]
+        },
+        {
+          "holder": "makuria",
+          "clio": [
+            "Makuria"
+          ]
+        },
+        {
+          "holder": "alodia",
+          "clio": [
+            "Alodia"
+          ]
+        },
+        {
+          "holder": "ethiopia",
+          "clio": [
+            "Ethiopian Empire"
+          ],
+          "label": {
+            "en": "Ethiopia (Solomonic dynasty)",
+            "zh": "埃塞俄比亚（所罗门王朝）"
+          }
+        },
+        {
+          "holder": "ifat",
+          "clio": [
+            "Ifat Sultanate"
+          ]
+        },
+        {
+          "holder": "kanem-bornu",
+          "clio": [
+            "Empire of Kanem"
+          ],
+          "label": {
+            "en": "Kanem (core around Njimi only)",
+            "zh": "加涅姆（只画出恩吉米一带的核心）"
+          }
+        },
+        {
+          "holder": "great-zimbabwe",
+          "ohm": 2914617
+        },
+        {
+          "holder": "kongo",
+          "ohm": 2914589,
+          "label": {
+            "en": "Kongo (early kingdom)",
+            "zh": "刚果（早期王国）"
+          }
+        }
+      ],
+      "note": "South of the Sahara only Great Zimbabwe (after Huffman 1997) and early Kongo (after Thornton 2020) have mapped extents; the Swahili city-states are sites, not areas."
+    },
+    {
+      "id": "K7",
+      "t": "1500",
+      "approximate": true,
+      "ohm": {
+        "date": "1500-01-01",
+        "relations": {
+          "2914587": "Kingdom of Mutapa",
+          "2914614": "Kingdom of Torwa"
+        }
+      },
+      "layers": [
+        {
+          "holder": "mamluks",
+          "clio": [
+            "Mamluk Sultanate"
+          ]
+        },
+        {
+          "holder": "wattasids",
+          "clio": [
+            "Wattasid Dynasty"
+          ]
+        },
+        {
+          "holder": "zayyanids",
+          "clio": [
+            "Zayyanid Dynasty"
+          ]
+        },
+        {
+          "holder": "hafsids",
+          "clio": [
+            "Hafsid Dynasty"
+          ]
+        },
+        {
+          "holder": "songhai",
+          "clio": [
+            "Songhai Empire"
+          ]
+        },
+        {
+          "holder": "mali-empire",
+          "clio": [
+            "Mali Empire"
+          ]
+        },
+        {
+          "holder": "kanem-bornu",
+          "clio": [
+            "Bornu Empire"
+          ],
+          "label": {
+            "en": "Bornu",
+            "zh": "博尔努"
+          }
+        },
+        {
+          "holder": "makuria",
+          "clio": [
+            "Makuria Kingdom"
+          ],
+          "label": {
+            "en": "Makuria (last years)",
+            "zh": "马库利亚（末期）"
+          }
+        },
+        {
+          "holder": "alodia",
+          "clio": [
+            "Alodia"
+          ]
+        },
+        {
+          "holder": "ethiopia",
+          "clio": [
+            "Ethiopian Empire"
+          ]
+        },
+        {
+          "holder": "adal",
+          "clio": [
+            "Adal Sultanate"
+          ]
+        },
+        {
+          "holder": "kongo",
+          "clio": [
+            "Kingdom of Kongo"
+          ]
+        },
+        {
+          "holder": "portugal",
+          "clio": [
+            "Kingdom of Portugal"
+          ],
+          "parts": "africa",
+          "label": {
+            "en": "Portuguese forts and islands",
+            "zh": "葡萄牙的要塞与岛屿"
+          }
+        },
+        {
+          "holder": "spain",
+          "clio": [
+            "Crown of Castile"
+          ],
+          "parts": "africa",
+          "label": {
+            "en": "Castile (Canary Islands, Melilla)",
+            "zh": "卡斯蒂利亚（加那利群岛、梅利利亚）"
+          }
+        },
+        {
+          "holder": "mutapa",
+          "ohm": 2914587
+        },
+        {
+          "holder": "torwa",
+          "ohm": 2914614
+        }
+      ],
+      "note": "Mutapa and Torwa after Huffman 1997 (OpenHistoricalMap). Jolof and Rwanda relations in OpenHistoricalMap carry no source and are not drawn."
+    },
+    {
+      "id": "K8",
+      "t": "1600",
+      "approximate": true,
+      "ohm": {
+        "date": "1600-01-01",
+        "relations": {
+          "2861415": "Regency of Algiers",
+          "2914592": "Kingdom of Matamba",
+          "2914587": "Kingdom of Mutapa",
+          "2914614": "Kingdom of Torwa"
+        }
+      },
+      "layers": [
+        {
+          "holder": "ottoman",
+          "clio": [
+            "Ottoman Empire"
+          ]
+        },
+        {
+          "holder": "algiers",
+          "ohm": 2861415,
+          "label": {
+            "en": "Regency of Algiers (Ottoman)",
+            "zh": "阿尔及尔摄政国（奥斯曼）"
+          }
+        },
+        {
+          "holder": "saadis",
+          "clio": [
+            "Saadi Sultanate"
+          ]
+        },
+        {
+          "holder": "funj",
+          "clio": [
+            "Funj Sultanate"
+          ]
+        },
+        {
+          "holder": "ethiopia",
+          "clio": [
+            "Ethiopian Empire"
+          ]
+        },
+        {
+          "holder": "kanem-bornu",
+          "clio": [
+            "Bornu Empire"
+          ],
+          "label": {
+            "en": "Bornu",
+            "zh": "博尔努"
+          }
+        },
+        {
+          "holder": "mali-empire",
+          "clio": [
+            "Mali Empire"
+          ],
+          "label": {
+            "en": "Mali (remnant)",
+            "zh": "马里（残余）"
+          }
+        },
+        {
+          "holder": "kongo",
+          "clio": [
+            "Kingdom of Kongo"
+          ]
+        },
+        {
+          "holder": "spain",
+          "clio": [
+            "Spanish Empire"
+          ],
+          "parts": "maghrebSpain",
+          "label": {
+            "en": "Spanish presidios and Canary Islands",
+            "zh": "西班牙的要塞与加那利群岛"
+          }
+        },
+        {
+          "holder": "portugal",
+          "clio": [
+            "Spanish Empire"
+          ],
+          "parts": "africa",
+          "dropParts": "maghrebSpain",
+          "label": {
+            "en": "Portuguese possessions (crown united with Spain 1580–1640)",
+            "zh": "葡萄牙属地（1580—1640 年与西班牙同一君主）"
+          }
+        },
+        {
+          "holder": "portugal",
+          "clio": [
+            "Spanish Empire"
+          ],
+          "parts": [
+            [
+              -10,
+              32,
+              -5,
+              36.3
+            ]
+          ],
+          "label": {
+            "en": "Portuguese possessions (crown united with Spain 1580–1640)",
+            "zh": "葡萄牙属地（1580—1640 年与西班牙同一君主）"
+          }
+        },
+        {
+          "holder": "matamba",
+          "ohm": 2914592
+        },
+        {
+          "holder": "mutapa",
+          "ohm": 2914587
+        },
+        {
+          "holder": "torwa",
+          "ohm": 2914614
+        }
+      ],
+      "note": "Cliopatria has no Algiers in 1600 (the Ottoman record leaves it out); OpenHistoricalMap's Regency of Algiers fills it. Ndongo has no relation valid in 1600."
+    },
+    {
+      "id": "K9",
+      "t": "1700",
+      "approximate": true,
+      "ohm": {
+        "date": "1700-01-01",
+        "relations": {
+          "2861415": "Regency of Algiers",
+          "2914587": "Kingdom of Mutapa",
+          "2914608": "Rozvi",
+          "2959844": "Luba",
+          "2914609": "Kingdom of Lunda",
+          "2962053": "Kingdom of Kongo",
+          "2914815": "Kingdom of Dahomey"
+        }
+      },
+      "layers": [
+        {
+          "holder": "ottoman",
+          "clio": [
+            "Ottoman Empire"
+          ]
+        },
+        {
+          "holder": "algiers",
+          "ohm": 2861415,
+          "label": {
+            "en": "Regency of Algiers (Ottoman)",
+            "zh": "阿尔及尔摄政国（奥斯曼）"
+          }
+        },
+        {
+          "holder": "morocco",
+          "clio": [
+            "Sharifian Empire"
+          ],
+          "label": {
+            "en": "Morocco (Alaouite dynasty)",
+            "zh": "摩洛哥（阿拉维王朝）"
+          }
+        },
+        {
+          "holder": "funj",
+          "clio": [
+            "Funj Sultanate"
+          ]
+        },
+        {
+          "holder": "ethiopia",
+          "clio": [
+            "Ethiopian Empire"
+          ]
+        },
+        {
+          "holder": "darfur",
+          "clio": [
+            "Sultanate of Darfur"
+          ]
+        },
+        {
+          "holder": "wadai",
+          "clio": [
+            "Wadai Empire"
+          ]
+        },
+        {
+          "holder": "kanem-bornu",
+          "clio": [
+            "Bornu Empire"
+          ],
+          "label": {
+            "en": "Bornu",
+            "zh": "博尔努"
+          }
+        },
+        {
+          "holder": "oyo",
+          "clio": [
+            "Oyo Empire"
+          ]
+        },
+        {
+          "holder": "dahomey",
+          "ohm": 2914815
+        },
+        {
+          "holder": "kongo",
+          "ohm": 2962053
+        },
+        {
+          "holder": "lunda",
+          "ohm": 2914609
+        },
+        {
+          "holder": "luba",
+          "ohm": 2959844
+        },
+        {
+          "holder": "mutapa",
+          "ohm": 2914587
+        },
+        {
+          "holder": "rozvi",
+          "ohm": 2914608
+        },
+        {
+          "holder": "portugal",
+          "clio": [
+            "Portuguese Empire"
+          ],
+          "parts": "africa",
+          "label": {
+            "en": "Portuguese possessions",
+            "zh": "葡萄牙属地"
+          }
+        },
+        {
+          "holder": "cape-colony",
+          "clio": [
+            "Dutch Cape Colony"
+          ]
+        },
+        {
+          "holder": "netherlands",
+          "clio": [
+            "Dutch Gold Coast"
+          ],
+          "label": {
+            "en": "Dutch Gold Coast forts",
+            "zh": "荷兰在黄金海岸的要塞"
+          }
+        },
+        {
+          "holder": "britain",
+          "clio": [
+            "English Colonial Empire"
+          ],
+          "parts": "africa",
+          "label": {
+            "en": "English Gold Coast forts",
+            "zh": "英格兰在黄金海岸的要塞"
+          }
+        },
+        {
+          "holder": "france",
+          "clio": [
+            "New France"
+          ],
+          "parts": "africa",
+          "label": {
+            "en": "French trading posts",
+            "zh": "法国商站"
+          }
+        },
+        {
+          "holder": "oman-zanzibar",
+          "clio": [
+            "Yarubid Dynasty"
+          ],
+          "parts": "eastAfrica",
+          "label": {
+            "en": "Swahili coast under Oman (Ya'ariba dynasty)",
+            "zh": "阿曼治下的斯瓦希里海岸（亚里巴王朝）"
+          }
+        }
+      ],
+      "note": "Kongo and Dahomey relations in OpenHistoricalMap have no source tag (approximate). Danish and Brandenburg forts on the Gold Coast are too small to draw."
+    },
+    {
+      "id": "K10",
+      "t": "1800",
+      "approximate": true,
+      "ohm": {
+        "date": "1799-12-31",
+        "relations": {
+          "2914815": "Kingdom of Dahomey",
+          "2962053": "Kingdom of Kongo",
+          "2914608": "Rozvi",
+          "2959844": "Luba",
+          "2698260": "Captaincy-General of Mozambique, Sofala and Rivers of Sena"
+        }
+      },
+      "layers": [
+        {
+          "holder": "ottoman",
+          "clio": [
+            "Ottoman Empire"
+          ]
+        },
+        {
+          "holder": "france",
+          "clio": [
+            "French Consulate"
+          ],
+          "parts": "egypt",
+          "label": {
+            "en": "Egypt (French-occupied 1798–1801)",
+            "zh": "埃及（1798—1801 年法国占领）"
+          }
+        },
+        {
+          "holder": "france",
+          "clio": [
+            "French Consulate"
+          ],
+          "parts": "africaNotEgypt",
+          "label": {
+            "en": "French posts and islands",
+            "zh": "法国的商站与岛屿"
+          }
+        },
+        {
+          "holder": "algiers",
+          "clio": [
+            "Regency of Algiers"
+          ]
+        },
+        {
+          "holder": "tunis",
+          "clio": [
+            "Beylik of Tunis"
+          ]
+        },
+        {
+          "holder": "tripoli",
+          "clio": [
+            "Karamanli Dynasty"
+          ]
+        },
+        {
+          "holder": "morocco",
+          "clio": [
+            "Sharifian Empire"
+          ],
+          "label": {
+            "en": "Morocco (Alaouite dynasty)",
+            "zh": "摩洛哥（阿拉维王朝）"
+          }
+        },
+        {
+          "holder": "spain",
+          "clio": [
+            "Kingdom of Spain"
+          ],
+          "parts": "africa",
+          "label": {
+            "en": "Spanish presidios",
+            "zh": "西班牙要塞"
+          }
+        },
+        {
+          "holder": "funj",
+          "clio": [
+            "Funj Sultanate"
+          ]
+        },
+        {
+          "holder": "ethiopia",
+          "clio": [
+            "Ethiopian Empire"
+          ],
+          "label": {
+            "en": "Ethiopia (Era of the Princes)",
+            "zh": "埃塞俄比亚（诸侯割据时期）"
+          }
+        },
+        {
+          "holder": "darfur",
+          "clio": [
+            "Sultanate of Darfur"
+          ]
+        },
+        {
+          "holder": "wadai",
+          "clio": [
+            "Wadai Empire"
+          ]
+        },
+        {
+          "holder": "kanem-bornu",
+          "clio": [
+            "Bornu Empire"
+          ],
+          "label": {
+            "en": "Bornu",
+            "zh": "博尔努"
+          }
+        },
+        {
+          "holder": "bamana",
+          "clio": [
+            "Bamana Empire"
+          ]
+        },
+        {
+          "holder": "oyo",
+          "clio": [
+            "Oyo Empire"
+          ]
+        },
+        {
+          "holder": "dahomey",
+          "ohm": 2914815,
+          "label": {
+            "en": "Dahomey (tributary to Oyo)",
+            "zh": "达荷美（向奥约纳贡）"
+          }
+        },
+        {
+          "holder": "asante",
+          "clio": [
+            "Ashanti Empire"
+          ]
+        },
+        {
+          "holder": "netherlands",
+          "clio": [
+            "Dutch Gold Coast"
+          ],
+          "label": {
+            "en": "Dutch Gold Coast forts",
+            "zh": "荷兰在黄金海岸的要塞"
+          }
+        },
+        {
+          "holder": "kongo",
+          "ohm": 2962053
+        },
+        {
+          "holder": "lunda",
+          "clio": [
+            "Kingdom of Lunda"
+          ]
+        },
+        {
+          "holder": "luba",
+          "ohm": 2959844
+        },
+        {
+          "holder": "rozvi",
+          "ohm": 2914608
+        },
+        {
+          "holder": "portugal",
+          "clio": [
+            "Portuguese Empire"
+          ],
+          "parts": "africa",
+          "dropParts": [
+            [
+              30,
+              -27,
+              41,
+              -10
+            ]
+          ],
+          "label": {
+            "en": "Portuguese possessions",
+            "zh": "葡萄牙属地"
+          }
+        },
+        {
+          "holder": "portugal",
+          "clio": [
+            "Portuguese Empire"
+          ],
+          "parts": [
+            [
+              30,
+              -27,
+              41,
+              -10
+            ]
+          ],
+          "clipOhm": 2698260,
+          "label": {
+            "en": "Portuguese Mozambique (coast and Zambezi valley)",
+            "zh": "葡属莫桑比克（沿海与赞比西河谷）"
+          }
+        },
+        {
+          "holder": "britain",
+          "clio": [
+            "British Cape Colony"
+          ],
+          "label": {
+            "en": "British Cape Colony and Sierra Leone",
+            "zh": "英属开普殖民地与塞拉利昂"
+          }
+        },
+        {
+          "holder": "oman-zanzibar",
+          "clio": [
+            "Sultanate of Oman"
+          ],
+          "parts": "eastAfrica",
+          "label": {
+            "en": "Swahili coast under Oman (Busaidi dynasty)",
+            "zh": "阿曼治下的斯瓦希里海岸（布赛义德王朝）"
+          }
+        },
+        {
+          "holder": "merina",
+          "clio": [
+            "Merina Kingdom"
+          ]
+        }
+      ],
+      "note": "Cliopatria's 1800 records put Egypt under the French occupation (1798–1801), so the frame shows Egypt as French. Portugal's Mozambique record is cut to the Captaincy-General in OpenHistoricalMap (coast and Zambezi valley). Luba from the relation that ends in 1800."
+    },
+    {
+      "id": "K12",
+      "t": "1880",
+      "approximate": true,
+      "ohm": {
+        "date": "1880-01-01",
+        "relations": {
+          "2914815": "Kingdom of Dahomey"
+        }
+      },
+      "layers": [
+        {
+          "holder": "ottoman",
+          "clio": [
+            "Ottoman Empire",
+            "Ottoman Tripolitania"
+          ]
+        },
+        {
+          "holder": "egypt",
+          "clio": [
+            "Khedivate of Egypt"
+          ],
+          "label": {
+            "en": "Egypt (Khedivate, with the Sudan)",
+            "zh": "埃及（赫迪夫国，含苏丹）"
+          }
+        },
+        {
+          "holder": "tunis",
+          "clio": [
+            "Beylik of Tunis"
+          ]
+        },
+        {
+          "holder": "morocco",
+          "clio": [
+            "Sharifian Empire"
+          ]
+        },
+        {
+          "holder": "france",
+          "clio": [
+            "French Africa"
+          ],
+          "label": {
+            "en": "French Algeria, Senegal and posts",
+            "zh": "法属阿尔及利亚、塞内加尔与商站"
+          }
+        },
+        {
+          "holder": "spain",
+          "clio": [
+            "Kingdom of Spain"
+          ],
+          "parts": "africa",
+          "label": {
+            "en": "Spanish possessions",
+            "zh": "西班牙属地"
+          }
+        },
+        {
+          "holder": "portugal",
+          "clio": [
+            "Kingdom of Portugal"
+          ],
+          "parts": "africa",
+          "label": {
+            "en": "Portuguese possessions",
+            "zh": "葡萄牙属地"
+          }
+        },
+        {
+          "holder": "britain",
+          "clio": [
+            "British Cape Colony"
+          ],
+          "parts": "capeEtc",
+          "label": {
+            "en": "British colonies",
+            "zh": "英国殖民地"
+          }
+        },
+        {
+          "holder": "britain",
+          "clio": [
+            "British Cape Colony"
+          ],
+          "parts": "transvaal",
+          "label": {
+            "en": "Transvaal (British-annexed 1877–1881)",
+            "zh": "德兰士瓦（1877—1881 年被英国吞并）"
+          }
+        },
+        {
+          "holder": "britain",
+          "clio": [
+            "British Gold Coast",
+            "Colony of Natal"
+          ],
+          "label": {
+            "en": "British colonies",
+            "zh": "英国殖民地"
+          }
+        },
+        {
+          "holder": "britain",
+          "clio": [
+            "British Colonial Empire"
+          ],
+          "parts": "mascarenes",
+          "label": {
+            "en": "Mauritius (British)",
+            "zh": "毛里求斯（英属）"
+          }
+        },
+        {
+          "holder": "orange-free-state",
+          "clio": [
+            "Free Orange State"
+          ]
+        },
+        {
+          "holder": "zulu",
+          "clio": [
+            "Zululand"
+          ]
+        },
+        {
+          "holder": "liberia",
+          "clio": [
+            "Republic of Liberia"
+          ]
+        },
+        {
+          "holder": "asante",
+          "clio": [
+            "Ashanti Empire"
+          ]
+        },
+        {
+          "holder": "dahomey",
+          "ohm": 2914815
+        },
+        {
+          "holder": "sokoto",
+          "clio": [
+            "Sokoto Caliphate"
+          ]
+        },
+        {
+          "holder": "kanem-bornu",
+          "clio": [
+            "Bornu Empire"
+          ],
+          "label": {
+            "en": "Bornu",
+            "zh": "博尔努"
+          }
+        },
+        {
+          "holder": "wadai",
+          "clio": [
+            "Wadai Empire"
+          ]
+        },
+        {
+          "holder": "ethiopia",
+          "clio": [
+            "Ethiopian Empire"
+          ]
+        },
+        {
+          "holder": "hobyo",
+          "clio": [
+            "Sultanate of Hobyo"
+          ]
+        },
+        {
+          "holder": "majeerteen",
+          "clio": [
+            "Majeerteen Sultanate"
+          ]
+        },
+        {
+          "holder": "oman-zanzibar",
+          "clio": [
+            "Sultanate of Zanzibar"
+          ],
+          "label": {
+            "en": "Sultanate of Zanzibar",
+            "zh": "桑给巴尔苏丹国"
+          }
+        },
+        {
+          "holder": "lunda",
+          "clio": [
+            "Kingdom of Lunda"
+          ]
+        },
+        {
+          "holder": "merina",
+          "clio": [
+            "Merina Kingdom"
+          ]
+        }
+      ],
+      "note": "The Tukulor state, Samori's state, Buganda, Bunyoro, Kongo and the Swahili mainland have no polygon in 1880; they are sites or text."
+    },
+    {
+      "id": "K13",
+      "t": "1896-12-31",
+      "approximate": true,
+      "base": {
+        "402": [
+          "portugal",
+          "Cape Verde",
+          "佛得角"
+        ],
+        "404": [
+          "portugal",
+          "Portuguese Guinea",
+          "葡属几内亚"
+        ],
+        "411": [
+          "spain",
+          "Río Muni (Spanish Guinea; claimed by treaty)",
+          "木尼河（西属几内亚；按条约主张）"
+        ],
+        "420": [
+          "britain",
+          "Gambia",
+          "冈比亚"
+        ],
+        "430": [
+          "france",
+          "French Sudan (French by treaty; interior largely not yet occupied)",
+          "法属苏丹（按条约归法国；内陆大多尚未占领）"
+        ],
+        "433": [
+          "france",
+          "Senegal",
+          "塞内加尔"
+        ],
+        "434": [
+          "france",
+          "Dahomey (conquered by France 1892–1894)",
+          "达荷美（1892—1894 年被法国征服）"
+        ],
+        "437": [
+          "france",
+          "Ivory Coast (French by treaty; interior largely not yet occupied)",
+          "象牙海岸（按条约归法国；内陆大多尚未占领）"
+        ],
+        "438": [
+          "france",
+          "French Guinea (French by treaty; interior largely not yet occupied)",
+          "法属几内亚（按条约归法国；内陆大多尚未占领）"
+        ],
+        "450": "liberia",
+        "451": [
+          "britain",
+          "Sierra Leone",
+          "塞拉利昂"
+        ],
+        "452": [
+          "britain",
+          "Gold Coast (with Asante, occupied in January 1896)",
+          "黄金海岸（含 1896 年 1 月被占领的阿散蒂）"
+        ],
+        "460": [
+          "germany",
+          "Togoland (German by treaty; interior largely not yet occupied)",
+          "多哥兰（按条约归德国；内陆大多尚未占领）"
+        ],
+        "470": [
+          "germany",
+          "Kamerun (German by treaty; interior largely not yet occupied)",
+          "喀麦隆（按条约归德国；内陆大多尚未占领）"
+        ],
+        "481": [
+          "france",
+          "French Congo (French by treaty; interior largely not yet occupied)",
+          "法属刚果（按条约归法国；内陆大多尚未占领）"
+        ],
+        "484": [
+          "france",
+          "French Congo (French by treaty; interior largely not yet occupied)",
+          "法属刚果（按条约归法国；内陆大多尚未占领）"
+        ],
+        "490": [
+          "congo-free-state",
+          "Congo Free State (King Leopold II's state; interior largely not yet occupied)",
+          "刚果自由邦（利奥波德二世的领地；内陆大多尚未占领）"
+        ],
+        "500": [
+          "britain",
+          "Uganda (British protectorate; interior largely not yet occupied)",
+          "乌干达（英国保护国；内陆大多尚未占领）"
+        ],
+        "501": [
+          "britain",
+          "British East Africa (British by treaty; interior largely not yet occupied)",
+          "英属东非（按条约归英国；内陆大多尚未占领）"
+        ],
+        "510": [
+          "germany",
+          "German East Africa (German by treaty; interior largely not yet occupied)",
+          "德属东非（按条约归德国；内陆大多尚未占领）"
+        ],
+        "511": [
+          "britain",
+          "Zanzibar (British protectorate)",
+          "桑给巴尔（英国保护国）"
+        ],
+        "521": [
+          "britain",
+          "British Somaliland (British by treaty; interior largely not yet occupied)",
+          "英属索马里兰（按条约归英国；内陆大多尚未占领）"
+        ],
+        "522": [
+          "france",
+          "French Somaliland",
+          "法属索马里兰"
+        ],
+        "530": "ethiopia",
+        "531": [
+          "italy",
+          "Eritrea",
+          "厄立特里亚"
+        ],
+        "540": [
+          "portugal",
+          "Angola (Portuguese by treaty; interior largely not yet occupied)",
+          "安哥拉（按条约归葡萄牙；内陆大多尚未占领）"
+        ],
+        "541": [
+          "portugal",
+          "Mozambique (Portuguese by treaty; interior largely not yet occupied)",
+          "莫桑比克（按条约归葡萄牙；内陆大多尚未占领）"
+        ],
+        "552": [
+          "britain",
+          "Rhodesia (British South Africa Company)",
+          "罗得西亚（英国南非公司）"
+        ],
+        "553": [
+          "britain",
+          "British Central Africa",
+          "英属中非"
+        ],
+        "561": [
+          "britain",
+          "Cape Colony",
+          "开普殖民地"
+        ],
+        "562": [
+          "britain",
+          "Natal (with Zululand)",
+          "纳塔尔（含祖鲁兰）"
+        ],
+        "563": "transvaal",
+        "564": "orange-free-state",
+        "565": [
+          "germany",
+          "German South West Africa (German by treaty; interior largely not yet occupied)",
+          "德属西南非洲（按条约归德国；内陆大多尚未占领）"
+        ],
+        "570": [
+          "britain",
+          "Basutoland",
+          "巴苏陀兰"
+        ],
+        "571": [
+          "britain",
+          "Bechuanaland",
+          "贝专纳"
+        ],
+        "572": [
+          "transvaal",
+          "Swaziland (administered by the South African Republic)",
+          "斯威士兰（由南非共和国管理）"
+        ],
+        "580": [
+          "france",
+          "Madagascar (annexed by France in 1896)",
+          "马达加斯加（1896 年被法国吞并）"
+        ],
+        "585": [
+          "france",
+          "Réunion",
+          "留尼汪"
+        ],
+        "590": [
+          "britain",
+          "Mauritius",
+          "毛里求斯"
+        ],
+        "600": "morocco",
+        "610": [
+          "spain",
+          "Río de Oro (Spanish by treaty)",
+          "里奥德奥罗（按条约归西班牙）"
+        ],
+        "615": [
+          "france",
+          "Algeria",
+          "阿尔及利亚"
+        ],
+        "616": [
+          "france",
+          "Tunisia (French protectorate)",
+          "突尼斯（法国保护国）"
+        ],
+        "640": [
+          "ottoman",
+          "Ottoman Empire (with Tripolitania)",
+          "奥斯曼帝国（含的黎波里塔尼亚）"
+        ],
+        "651": [
+          "egypt",
+          "Egypt (Khedivate; British-occupied since 1882)",
+          "埃及（赫迪夫国；1882 年起被英国占领）"
+        ],
+        "4781": [
+          "britain",
+          "Lagos",
+          "拉各斯"
+        ],
+        "4782": [
+          "britain",
+          "Niger Coast Protectorate",
+          "尼日尔海岸保护国"
+        ],
+        "5200": [
+          "italy",
+          "Italian Somaliland (Italian by treaty; interior largely not yet occupied)",
+          "意属索马里兰（按条约归意大利；内陆大多尚未占领）"
+        ],
+        "200": [
+          "britain",
+          "United Kingdom",
+          "英国本土"
+        ],
+        "220": [
+          "france",
+          "France",
+          "法国本土"
+        ],
+        "230": [
+          "spain",
+          "Spain",
+          "西班牙本土"
+        ],
+        "235": [
+          "portugal",
+          "Portugal",
+          "葡萄牙本土"
+        ],
+        "255": [
+          "germany",
+          "Germany",
+          "德国本土"
+        ],
+        "325": [
+          "italy",
+          "Italy",
+          "意大利本土"
+        ]
+      },
+      "layers": [
+        {
+          "holder": "mahdist-state",
+          "clio": [
+            "Mahdist State"
+          ]
+        },
+        {
+          "holder": "wadai",
+          "clio": [
+            "Wadai Empire"
+          ]
+        },
+        {
+          "holder": "sokoto",
+          "clio": [
+            "Sokoto Caliphate"
+          ]
+        },
+        {
+          "holder": "britain",
+          "ne": "Seychelles",
+          "label": {
+            "en": "Seychelles",
+            "zh": "塞舌尔"
+          }
+        },
+        {
+          "holder": "portugal",
+          "ne": "São Tomé and Principe",
+          "label": {
+            "en": "São Tomé and Príncipe",
+            "zh": "圣多美和普林西比"
+          }
+        }
+      ],
+      "note": "Colonial units are CShapes treaty borders (all approximate); the Mahdist State, Wadai and Sokoto are Cliopatria's 1895–1897 records painted over them. Samori Touré's state, Rabih's Bornu and the Tuareg confederations have no polygon.",
+      "check": {
+        "source": "hertslet-1909",
+        "name": "Africa (Hertslet 1909)",
+        "center": [
+          18,
+          4
+        ],
+        "zoom": 2.35
+      }
+    },
+    {
+      "id": "K14",
+      "t": "1914-06-28",
+      "base": {
+        "402": [
+          "portugal",
+          "Cape Verde",
+          "佛得角"
+        ],
+        "404": [
+          "portugal",
+          "Portuguese Guinea",
+          "葡属几内亚"
+        ],
+        "540": [
+          "portugal",
+          "Angola",
+          "安哥拉"
+        ],
+        "541": [
+          "portugal",
+          "Mozambique",
+          "莫桑比克"
+        ],
+        "411": [
+          "spain",
+          "Spanish Guinea",
+          "西属几内亚"
+        ],
+        "602": [
+          "spain",
+          "Spanish Morocco",
+          "西属摩洛哥"
+        ],
+        "610": [
+          "spain",
+          "Río de Oro",
+          "里奥德奥罗"
+        ],
+        "420": [
+          "britain",
+          "Gambia",
+          "冈比亚"
+        ],
+        "451": [
+          "britain",
+          "Sierra Leone",
+          "塞拉利昂"
+        ],
+        "452": [
+          "britain",
+          "Gold Coast",
+          "黄金海岸"
+        ],
+        "475": [
+          "britain",
+          "Nigeria",
+          "尼日利亚"
+        ],
+        "500": [
+          "britain",
+          "Uganda",
+          "乌干达"
+        ],
+        "501": [
+          "britain",
+          "British East Africa",
+          "英属东非"
+        ],
+        "511": [
+          "britain",
+          "Zanzibar (British protectorate)",
+          "桑给巴尔（英国保护国）"
+        ],
+        "521": [
+          "britain",
+          "British Somaliland (interior held by the Dervish state until 1920)",
+          "英属索马里兰（内陆直到 1920 年仍由德尔维希国控制）"
+        ],
+        "551": [
+          "britain",
+          "Northern Rhodesia",
+          "北罗得西亚"
+        ],
+        "552": [
+          "britain",
+          "Southern Rhodesia",
+          "南罗得西亚"
+        ],
+        "553": [
+          "britain",
+          "Nyasaland",
+          "尼亚萨兰"
+        ],
+        "570": [
+          "britain",
+          "Basutoland",
+          "巴苏陀兰"
+        ],
+        "571": [
+          "britain",
+          "Bechuanaland",
+          "贝专纳"
+        ],
+        "572": [
+          "britain",
+          "Swaziland",
+          "斯威士兰"
+        ],
+        "590": [
+          "britain",
+          "Mauritius",
+          "毛里求斯"
+        ],
+        "625": [
+          "britain",
+          "Anglo-Egyptian Sudan",
+          "英埃苏丹"
+        ],
+        "432": [
+          "france",
+          "Upper Senegal and Niger",
+          "上塞内加尔—尼日尔"
+        ],
+        "433": [
+          "france",
+          "Senegal",
+          "塞内加尔"
+        ],
+        "434": [
+          "france",
+          "Dahomey",
+          "达荷美"
+        ],
+        "435": [
+          "france",
+          "Mauritania",
+          "毛里塔尼亚"
+        ],
+        "436": [
+          "france",
+          "Niger Military Territory",
+          "尼日尔军事领地"
+        ],
+        "437": [
+          "france",
+          "Ivory Coast",
+          "象牙海岸"
+        ],
+        "438": [
+          "france",
+          "French Guinea",
+          "法属几内亚"
+        ],
+        "481": [
+          "france",
+          "Gabon",
+          "加蓬"
+        ],
+        "482": [
+          "france",
+          "Ubangi-Shari",
+          "乌班吉沙里"
+        ],
+        "483": [
+          "france",
+          "Chad",
+          "乍得"
+        ],
+        "484": [
+          "france",
+          "Middle Congo",
+          "中刚果"
+        ],
+        "522": [
+          "france",
+          "French Somaliland",
+          "法属索马里兰"
+        ],
+        "580": [
+          "france",
+          "Madagascar",
+          "马达加斯加"
+        ],
+        "585": [
+          "france",
+          "Réunion",
+          "留尼汪"
+        ],
+        "600": [
+          "france",
+          "Morocco (French protectorate)",
+          "摩洛哥（法国保护国）"
+        ],
+        "615": [
+          "france",
+          "Algeria",
+          "阿尔及利亚"
+        ],
+        "616": [
+          "france",
+          "Tunisia (French protectorate)",
+          "突尼斯（法国保护国）"
+        ],
+        "460": [
+          "germany",
+          "Togoland",
+          "多哥兰"
+        ],
+        "470": [
+          "germany",
+          "Kamerun",
+          "喀麦隆"
+        ],
+        "510": [
+          "germany",
+          "German East Africa",
+          "德属东非"
+        ],
+        "565": [
+          "germany",
+          "German South West Africa",
+          "德属西南非洲"
+        ],
+        "490": [
+          "belgium",
+          "Belgian Congo",
+          "比属刚果"
+        ],
+        "531": [
+          "italy",
+          "Eritrea",
+          "厄立特里亚"
+        ],
+        "5200": [
+          "italy",
+          "Italian Somaliland",
+          "意属索马里兰"
+        ],
+        "620": [
+          "italy",
+          "Libya (Italian rule mostly along the coast; the interior resisted)",
+          "利比亚（意大利的统治多限于沿海；内陆仍在抵抗）"
+        ],
+        "560": [
+          "south-africa",
+          "Union of South Africa",
+          "南非联邦"
+        ],
+        "651": [
+          "egypt",
+          "Egypt (Ottoman suzerainty; British-occupied since 1882)",
+          "埃及（名义上属奥斯曼；1882 年起被英国占领）"
+        ],
+        "530": "ethiopia",
+        "450": "liberia",
+        "200": [
+          "britain",
+          "United Kingdom",
+          "英国本土"
+        ],
+        "220": [
+          "france",
+          "France",
+          "法国本土"
+        ],
+        "230": [
+          "spain",
+          "Spain",
+          "西班牙本土"
+        ],
+        "235": [
+          "portugal",
+          "Portugal",
+          "葡萄牙本土"
+        ],
+        "211": [
+          "belgium",
+          "Belgium",
+          "比利时本土"
+        ],
+        "255": [
+          "germany",
+          "Germany",
+          "德国本土"
+        ],
+        "325": [
+          "italy",
+          "Italy",
+          "意大利本土"
+        ]
+      },
+      "layers": [
+        {
+          "holder": "darfur",
+          "admin1": {
+            "admin": "Sudan",
+            "names": [
+              "Central Darfur",
+              "Eastern Darfur",
+              "North Darfur",
+              "Southern Darfur",
+              "Western Darfur"
+            ]
+          },
+          "approximate": true,
+          "label": {
+            "en": "Sultanate of Darfur (independent until 1916; extent approximate)",
+            "zh": "达尔富尔苏丹国（独立至 1916 年；范围示意）"
+          }
+        },
+        {
+          "holder": "britain",
+          "ne": "Seychelles",
+          "label": {
+            "en": "Seychelles",
+            "zh": "塞舌尔"
+          }
+        },
+        {
+          "holder": "portugal",
+          "ne": "São Tomé and Principe",
+          "label": {
+            "en": "São Tomé and Príncipe",
+            "zh": "圣多美和普林西比"
+          }
+        }
+      ],
+      "note": "CShapes on the day of Sarajevo (as ww1 K1 and the europe-states 1914 frame); Darfur from today's five Darfur states (Natural Earth, approximate).",
+      "check": {
+        "source": "shepherd-partition-africa",
+        "name": "Africa (Shepherd 1923)",
+        "center": [
+          18,
+          4
+        ],
+        "zoom": 2.35
+      }
+    },
+    {
+      "id": "K15",
+      "t": "1936-05-09",
+      "base": {
+        "402": [
+          "portugal",
+          "Cape Verde",
+          "佛得角"
+        ],
+        "404": [
+          "portugal",
+          "Portuguese Guinea",
+          "葡属几内亚"
+        ],
+        "540": [
+          "portugal",
+          "Angola",
+          "安哥拉"
+        ],
+        "541": [
+          "portugal",
+          "Mozambique",
+          "莫桑比克"
+        ],
+        "411": [
+          "spain",
+          "Spanish Guinea",
+          "西属几内亚"
+        ],
+        "602": [
+          "spain",
+          "Spanish Morocco",
+          "西属摩洛哥"
+        ],
+        "610": [
+          "spain",
+          "Spanish Sahara",
+          "西属撒哈拉"
+        ],
+        "420": [
+          "britain",
+          "Gambia",
+          "冈比亚"
+        ],
+        "451": [
+          "britain",
+          "Sierra Leone",
+          "塞拉利昂"
+        ],
+        "452": [
+          "britain",
+          "Gold Coast",
+          "黄金海岸"
+        ],
+        "462": [
+          "britain",
+          "British Togoland (mandate)",
+          "英属多哥兰（委任统治地）"
+        ],
+        "472": [
+          "britain",
+          "British Cameroons (mandate)",
+          "英属喀麦隆（委任统治地）"
+        ],
+        "475": [
+          "britain",
+          "Nigeria",
+          "尼日利亚"
+        ],
+        "500": [
+          "britain",
+          "Uganda",
+          "乌干达"
+        ],
+        "501": [
+          "britain",
+          "Kenya",
+          "肯尼亚"
+        ],
+        "510": [
+          "britain",
+          "Tanganyika (British mandate)",
+          "坦噶尼喀（英国委任统治地）"
+        ],
+        "511": [
+          "britain",
+          "Zanzibar (British protectorate)",
+          "桑给巴尔（英国保护国）"
+        ],
+        "521": [
+          "britain",
+          "British Somaliland",
+          "英属索马里兰"
+        ],
+        "551": [
+          "britain",
+          "Northern Rhodesia",
+          "北罗得西亚"
+        ],
+        "552": [
+          "britain",
+          "Southern Rhodesia",
+          "南罗得西亚"
+        ],
+        "553": [
+          "britain",
+          "Nyasaland",
+          "尼亚萨兰"
+        ],
+        "570": [
+          "britain",
+          "Basutoland",
+          "巴苏陀兰"
+        ],
+        "571": [
+          "britain",
+          "Bechuanaland",
+          "贝专纳"
+        ],
+        "572": [
+          "britain",
+          "Swaziland",
+          "斯威士兰"
+        ],
+        "590": [
+          "britain",
+          "Mauritius",
+          "毛里求斯"
+        ],
+        "625": [
+          "britain",
+          "Anglo-Egyptian Sudan",
+          "英埃苏丹"
+        ],
+        "432": [
+          "france",
+          "French Sudan",
+          "法属苏丹"
+        ],
+        "433": [
+          "france",
+          "Senegal",
+          "塞内加尔"
+        ],
+        "434": [
+          "france",
+          "Dahomey",
+          "达荷美"
+        ],
+        "435": [
+          "france",
+          "Mauritania",
+          "毛里塔尼亚"
+        ],
+        "436": [
+          "france",
+          "Niger",
+          "尼日尔"
+        ],
+        "437": [
+          "france",
+          "Ivory Coast",
+          "象牙海岸"
+        ],
+        "438": [
+          "france",
+          "French Guinea",
+          "法属几内亚"
+        ],
+        "461": [
+          "france",
+          "Togo (French mandate)",
+          "多哥（法国委任统治地）"
+        ],
+        "471": [
+          "france",
+          "Cameroun (French mandate)",
+          "喀麦隆（法国委任统治地）"
+        ],
+        "481": [
+          "france",
+          "Gabon",
+          "加蓬"
+        ],
+        "482": [
+          "france",
+          "Ubangi-Shari",
+          "乌班吉沙里"
+        ],
+        "483": [
+          "france",
+          "Chad",
+          "乍得"
+        ],
+        "484": [
+          "france",
+          "Middle Congo",
+          "中刚果"
+        ],
+        "522": [
+          "france",
+          "French Somaliland",
+          "法属索马里兰"
+        ],
+        "580": [
+          "france",
+          "Madagascar",
+          "马达加斯加"
+        ],
+        "585": [
+          "france",
+          "Réunion",
+          "留尼汪"
+        ],
+        "600": [
+          "france",
+          "Morocco (French protectorate)",
+          "摩洛哥（法国保护国）"
+        ],
+        "615": [
+          "france",
+          "Algeria",
+          "阿尔及利亚"
+        ],
+        "616": [
+          "france",
+          "Tunisia (French protectorate)",
+          "突尼斯（法国保护国）"
+        ],
+        "490": [
+          "belgium",
+          "Belgian Congo",
+          "比属刚果"
+        ],
+        "515": [
+          "belgium",
+          "Ruanda-Urundi (Belgian mandate)",
+          "卢旺达—乌隆迪（比利时委任统治地）"
+        ],
+        "530": [
+          "italy",
+          "Ethiopia (Italian-occupied from May 1936; resistance continued)",
+          "埃塞俄比亚（1936 年 5 月起被意大利占领；抵抗持续）"
+        ],
+        "531": [
+          "italy",
+          "Eritrea",
+          "厄立特里亚"
+        ],
+        "5200": [
+          "italy",
+          "Italian Somaliland",
+          "意属索马里兰"
+        ],
+        "620": [
+          "italy",
+          "Libya",
+          "利比亚"
+        ],
+        "560": [
+          "south-africa",
+          "Union of South Africa",
+          "南非联邦"
+        ],
+        "565": [
+          "south-africa",
+          "South West Africa (South African mandate)",
+          "西南非洲（南非委任统治地）"
+        ],
+        "651": [
+          "egypt",
+          "Kingdom of Egypt (British troops remained)",
+          "埃及王国（英军仍驻）"
+        ],
+        "450": "liberia",
+        "200": [
+          "britain",
+          "United Kingdom",
+          "英国本土"
+        ],
+        "220": [
+          "france",
+          "France",
+          "法国本土"
+        ],
+        "230": [
+          "spain",
+          "Spain",
+          "西班牙本土"
+        ],
+        "235": [
+          "portugal",
+          "Portugal",
+          "葡萄牙本土"
+        ],
+        "211": [
+          "belgium",
+          "Belgium",
+          "比利时本土"
+        ],
+        "325": [
+          "italy",
+          "Italy",
+          "意大利本土"
+        ]
+      },
+      "layers": [
+        {
+          "holder": "britain",
+          "ne": "Seychelles",
+          "label": {
+            "en": "Seychelles",
+            "zh": "塞舌尔"
+          }
+        },
+        {
+          "holder": "portugal",
+          "ne": "São Tomé and Principe",
+          "label": {
+            "en": "São Tomé and Príncipe",
+            "zh": "圣多美和普林西比"
+          }
+        }
+      ],
+      "approximateHolders": [
+        [
+          "italy",
+          "Ethiopia (Italian-occupied from May 1936; resistance continued)"
+        ]
+      ],
+      "note": "Ethiopia drawn whole as Italian-occupied (CShapes outline, approximate): on 9 May 1936 Italy held the main roads and towns; the west and south were occupied over the following months and resistance never stopped.",
+      "check": {
+        "source": "cia-horn-1949",
+        "name": "Horn of Africa",
+        "center": [
+          42,
+          9
+        ],
+        "zoom": 4.4
+      }
+    },
+    {
+      "id": "K16",
+      "t": "1950-01-01",
+      "base": {
+        "402": [
+          "portugal",
+          "Cape Verde",
+          "佛得角"
+        ],
+        "404": [
+          "portugal",
+          "Portuguese Guinea",
+          "葡属几内亚"
+        ],
+        "540": [
+          "portugal",
+          "Angola",
+          "安哥拉"
+        ],
+        "541": [
+          "portugal",
+          "Mozambique",
+          "莫桑比克"
+        ],
+        "411": [
+          "spain",
+          "Spanish Guinea",
+          "西属几内亚"
+        ],
+        "602": [
+          "spain",
+          "Spanish Morocco",
+          "西属摩洛哥"
+        ],
+        "610": [
+          "spain",
+          "Spanish Sahara",
+          "西属撒哈拉"
+        ],
+        "420": [
+          "britain",
+          "Gambia",
+          "冈比亚"
+        ],
+        "451": [
+          "britain",
+          "Sierra Leone",
+          "塞拉利昂"
+        ],
+        "452": [
+          "britain",
+          "Gold Coast",
+          "黄金海岸"
+        ],
+        "462": [
+          "britain",
+          "British Togoland (trust territory)",
+          "英属多哥兰（托管地）"
+        ],
+        "472": [
+          "britain",
+          "British Cameroons (trust territory)",
+          "英属喀麦隆（托管地）"
+        ],
+        "475": [
+          "britain",
+          "Nigeria",
+          "尼日利亚"
+        ],
+        "500": [
+          "britain",
+          "Uganda",
+          "乌干达"
+        ],
+        "501": [
+          "britain",
+          "Kenya",
+          "肯尼亚"
+        ],
+        "510": [
+          "britain",
+          "Tanganyika (British trust territory)",
+          "坦噶尼喀（英国托管地）"
+        ],
+        "511": [
+          "britain",
+          "Zanzibar (British protectorate)",
+          "桑给巴尔（英国保护国）"
+        ],
+        "521": [
+          "britain",
+          "British Somaliland",
+          "英属索马里兰"
+        ],
+        "551": [
+          "britain",
+          "Northern Rhodesia",
+          "北罗得西亚"
+        ],
+        "552": [
+          "britain",
+          "Southern Rhodesia",
+          "南罗得西亚"
+        ],
+        "553": [
+          "britain",
+          "Nyasaland",
+          "尼亚萨兰"
+        ],
+        "570": [
+          "britain",
+          "Basutoland",
+          "巴苏陀兰"
+        ],
+        "571": [
+          "britain",
+          "Bechuanaland",
+          "贝专纳"
+        ],
+        "572": [
+          "britain",
+          "Swaziland",
+          "斯威士兰"
+        ],
+        "590": [
+          "britain",
+          "Mauritius",
+          "毛里求斯"
+        ],
+        "625": [
+          "britain",
+          "Anglo-Egyptian Sudan",
+          "英埃苏丹"
+        ],
+        "531": [
+          "britain",
+          "Eritrea (British administration)",
+          "厄立特里亚（英国管理）"
+        ],
+        "5200": [
+          "britain",
+          "Somalia (British administration; Italian trusteeship from April 1950)",
+          "索马里（英国管理；1950 年 4 月起由意大利托管）"
+        ],
+        "620": [
+          "britain",
+          "Libya (British and French administration; independent December 1951)",
+          "利比亚（英法管理；1951 年 12 月独立）"
+        ],
+        "432": [
+          "france",
+          "French Sudan",
+          "法属苏丹"
+        ],
+        "433": [
+          "france",
+          "Senegal",
+          "塞内加尔"
+        ],
+        "434": [
+          "france",
+          "Dahomey",
+          "达荷美"
+        ],
+        "435": [
+          "france",
+          "Mauritania",
+          "毛里塔尼亚"
+        ],
+        "436": [
+          "france",
+          "Niger",
+          "尼日尔"
+        ],
+        "437": [
+          "france",
+          "Ivory Coast",
+          "象牙海岸"
+        ],
+        "438": [
+          "france",
+          "French Guinea",
+          "法属几内亚"
+        ],
+        "439": [
+          "france",
+          "Upper Volta",
+          "上沃尔特"
+        ],
+        "461": [
+          "france",
+          "Togo (French trust territory)",
+          "多哥（法国托管地）"
+        ],
+        "471": [
+          "france",
+          "Cameroun (French trust territory)",
+          "喀麦隆（法国托管地）"
+        ],
+        "481": [
+          "france",
+          "Gabon",
+          "加蓬"
+        ],
+        "482": [
+          "france",
+          "Ubangi-Shari",
+          "乌班吉沙里"
+        ],
+        "483": [
+          "france",
+          "Chad",
+          "乍得"
+        ],
+        "484": [
+          "france",
+          "Middle Congo",
+          "中刚果"
+        ],
+        "522": [
+          "france",
+          "French Somaliland",
+          "法属索马里兰"
+        ],
+        "580": [
+          "france",
+          "Madagascar",
+          "马达加斯加"
+        ],
+        "581": [
+          "france",
+          "Comoros",
+          "科摩罗"
+        ],
+        "585": [
+          "france",
+          "Réunion",
+          "留尼汪"
+        ],
+        "600": [
+          "france",
+          "Morocco (French protectorate)",
+          "摩洛哥（法国保护国）"
+        ],
+        "615": [
+          "france",
+          "Algeria",
+          "阿尔及利亚"
+        ],
+        "616": [
+          "france",
+          "Tunisia (French protectorate)",
+          "突尼斯（法国保护国）"
+        ],
+        "490": [
+          "belgium",
+          "Belgian Congo",
+          "比属刚果"
+        ],
+        "515": [
+          "belgium",
+          "Ruanda-Urundi (Belgian trust territory)",
+          "卢旺达—乌隆迪（比利时托管地）"
+        ],
+        "560": [
+          "south-africa",
+          "Union of South Africa",
+          "南非联邦"
+        ],
+        "565": [
+          "south-africa",
+          "South West Africa (South African rule)",
+          "西南非洲（南非统治）"
+        ],
+        "651": [
+          "egypt",
+          "Kingdom of Egypt",
+          "埃及王国"
+        ],
+        "530": "ethiopia",
+        "450": "liberia",
+        "200": [
+          "britain",
+          "United Kingdom",
+          "英国本土"
+        ],
+        "220": [
+          "france",
+          "France",
+          "法国本土"
+        ],
+        "230": [
+          "spain",
+          "Spain",
+          "西班牙本土"
+        ],
+        "235": [
+          "portugal",
+          "Portugal",
+          "葡萄牙本土"
+        ],
+        "211": [
+          "belgium",
+          "Belgium",
+          "比利时本土"
+        ]
+      },
+      "layers": [
+        {
+          "holder": "britain",
+          "ne": "Seychelles",
+          "label": {
+            "en": "Seychelles",
+            "zh": "塞舌尔"
+          }
+        },
+        {
+          "holder": "portugal",
+          "ne": "São Tomé and Principe",
+          "label": {
+            "en": "São Tomé and Príncipe",
+            "zh": "圣多美和普林西比"
+          }
+        }
+      ],
+      "note": "Former Italian colonies under British (and in the Fezzan French) administration while the UN decided their future.",
+      "check": {
+        "source": "cia-libya-1947",
+        "name": "Libya",
+        "center": [
+          17,
+          26
+        ],
+        "zoom": 4.3
+      }
+    },
+    {
+      "id": "K17",
+      "t": "1960-12-31",
+      "base": {
+        "402": [
+          "portugal",
+          "Cape Verde",
+          "佛得角"
+        ],
+        "404": [
+          "portugal",
+          "Portuguese Guinea",
+          "葡属几内亚"
+        ],
+        "540": [
+          "portugal",
+          "Angola",
+          "安哥拉"
+        ],
+        "541": [
+          "portugal",
+          "Mozambique",
+          "莫桑比克"
+        ],
+        "411": [
+          "spain",
+          "Spanish Guinea",
+          "西属几内亚"
+        ],
+        "609": [
+          "spain",
+          "Spanish Sahara",
+          "西属撒哈拉"
+        ],
+        "420": [
+          "britain",
+          "Gambia",
+          "冈比亚"
+        ],
+        "451": [
+          "britain",
+          "Sierra Leone (independent April 1961)",
+          "塞拉利昂（1961 年 4 月独立）"
+        ],
+        "472": [
+          "britain",
+          "British Cameroons (trust territory)",
+          "英属喀麦隆（托管地）"
+        ],
+        "500": [
+          "britain",
+          "Uganda",
+          "乌干达"
+        ],
+        "501": [
+          "britain",
+          "Kenya",
+          "肯尼亚"
+        ],
+        "510": [
+          "britain",
+          "Tanganyika",
+          "坦噶尼喀"
+        ],
+        "511": [
+          "britain",
+          "Zanzibar",
+          "桑给巴尔"
+        ],
+        "550": [
+          "britain",
+          "Federation of Rhodesia and Nyasaland",
+          "罗得西亚和尼亚萨兰联邦"
+        ],
+        "570": [
+          "britain",
+          "Basutoland",
+          "巴苏陀兰"
+        ],
+        "571": [
+          "britain",
+          "Bechuanaland",
+          "贝专纳"
+        ],
+        "572": [
+          "britain",
+          "Swaziland",
+          "斯威士兰"
+        ],
+        "590": [
+          "britain",
+          "Mauritius",
+          "毛里求斯"
+        ],
+        "522": [
+          "france",
+          "French Somaliland",
+          "法属索马里兰"
+        ],
+        "581": [
+          "france",
+          "Comoros",
+          "科摩罗"
+        ],
+        "585": [
+          "france",
+          "Réunion",
+          "留尼汪"
+        ],
+        "615": [
+          "france",
+          "Algeria (French; war of independence since 1954)",
+          "阿尔及利亚（法属；1954 年起独立战争）"
+        ],
+        "515": [
+          "belgium",
+          "Ruanda-Urundi (Belgian trust territory)",
+          "卢旺达—乌隆迪（比利时托管地）"
+        ],
+        "565": [
+          "south-africa",
+          "South West Africa (South African rule)",
+          "西南非洲（南非统治）"
+        ],
+        "560": "south-africa",
+        "432": "mali",
+        "433": "senegal",
+        "434": [
+          "benin",
+          "Dahomey",
+          "达荷美"
+        ],
+        "435": "mauritania",
+        "436": "niger",
+        "437": "cote-divoire",
+        "438": "guinea",
+        "439": [
+          "burkina-faso",
+          "Upper Volta",
+          "上沃尔特"
+        ],
+        "450": "liberia",
+        "452": "ghana",
+        "461": "togo",
+        "471": "cameroon",
+        "475": "nigeria",
+        "481": "gabon",
+        "482": "central-african-republic",
+        "483": "chad",
+        "484": [
+          "republic-of-the-congo",
+          "Congo (Brazzaville)",
+          "刚果（布拉柴维尔）"
+        ],
+        "490": [
+          "dr-congo",
+          "Congo (Léopoldville)",
+          "刚果（利奥波德维尔）"
+        ],
+        "520": [
+          "somalia",
+          "Somali Republic",
+          "索马里共和国"
+        ],
+        "530": [
+          "ethiopia",
+          "Ethiopia (Eritrea federated since 1952)",
+          "埃塞俄比亚（1952 年起与厄立特里亚组成联邦）"
+        ],
+        "580": [
+          "madagascar",
+          "Malagasy Republic",
+          "马尔加什共和国"
+        ],
+        "600": [
+          "morocco",
+          "Morocco (Ifni still Spanish until 1969)",
+          "摩洛哥（伊夫尼到 1969 年仍属西班牙）"
+        ],
+        "616": "tunisia",
+        "620": [
+          "libya",
+          "Kingdom of Libya",
+          "利比亚王国"
+        ],
+        "625": "sudan",
+        "651": [
+          "egypt",
+          "United Arab Republic (Egypt)",
+          "阿拉伯联合共和国（埃及）"
+        ],
+        "200": [
+          "britain",
+          "United Kingdom",
+          "英国本土"
+        ],
+        "220": [
+          "france",
+          "France",
+          "法国本土"
+        ],
+        "230": [
+          "spain",
+          "Spain",
+          "西班牙本土"
+        ],
+        "235": [
+          "portugal",
+          "Portugal",
+          "葡萄牙本土"
+        ],
+        "211": [
+          "belgium",
+          "Belgium",
+          "比利时本土"
+        ]
+      },
+      "layers": [
+        {
+          "holder": "britain",
+          "ne": "Seychelles",
+          "label": {
+            "en": "Seychelles",
+            "zh": "塞舌尔"
+          }
+        },
+        {
+          "holder": "portugal",
+          "ne": "São Tomé and Principe",
+          "label": {
+            "en": "São Tomé and Príncipe",
+            "zh": "圣多美和普林西比"
+          }
+        }
+      ],
+      "note": "The end of the 'Year of Africa' (1960). Katanga and South Kasai (1960–1963) are dated layers, not holders."
+    },
+    {
+      "id": "K18",
+      "t": "1975-11-11",
+      "base": {
+        "402": "cabo-verde",
+        "404": "guinea-bissau",
+        "540": "angola",
+        "541": "mozambique",
+        "411": "equatorial-guinea",
+        "609": [
+          "spain",
+          "Spanish Sahara (Spain withdrawing; Madrid Accords signed 14 November)",
+          "西属撒哈拉（西班牙撤离中；11 月 14 日签署马德里协议）"
+        ],
+        "420": "gambia",
+        "451": "sierra-leone",
+        "500": "uganda",
+        "501": "kenya",
+        "510": "tanzania",
+        "516": "burundi",
+        "517": "rwanda",
+        "520": "somalia",
+        "522": [
+          "france",
+          "French Territory of the Afars and the Issas",
+          "法属阿法尔和伊萨领地"
+        ],
+        "585": [
+          "france",
+          "Réunion",
+          "留尼汪"
+        ],
+        "530": [
+          "ethiopia",
+          "Ethiopia (annexed Eritrea in 1962; Eritrean war of independence)",
+          "埃塞俄比亚（1962 年吞并厄立特里亚；厄立特里亚独立战争）"
+        ],
+        "551": "zambia",
+        "552": [
+          "rhodesia",
+          "Rhodesia (unilateral independence 1965; not recognised)",
+          "罗得西亚（1965 年单方面宣布独立；未获承认）"
+        ],
+        "553": "malawi",
+        "560": "south-africa",
+        "565": [
+          "south-africa",
+          "South West Africa (South African rule; the UN ended the mandate in 1966)",
+          "西南非洲（南非统治；联合国 1966 年终止委任统治）"
+        ],
+        "570": "lesotho",
+        "571": "botswana",
+        "572": [
+          "eswatini",
+          "Swaziland",
+          "斯威士兰"
+        ],
+        "580": "madagascar",
+        "581": "comoros",
+        "590": "mauritius",
+        "432": "mali",
+        "433": "senegal",
+        "434": [
+          "benin",
+          "Dahomey",
+          "达荷美"
+        ],
+        "435": "mauritania",
+        "436": "niger",
+        "437": "cote-divoire",
+        "438": "guinea",
+        "439": [
+          "burkina-faso",
+          "Upper Volta",
+          "上沃尔特"
+        ],
+        "450": "liberia",
+        "452": "ghana",
+        "461": "togo",
+        "471": "cameroon",
+        "475": "nigeria",
+        "481": "gabon",
+        "482": "central-african-republic",
+        "483": [
+          "chad",
+          "Chad (the Aouzou Strip in the north held by Libya, 1973–1994)",
+          "乍得（北部奥祖地带 1973—1994 年由利比亚控制）"
+        ],
+        "484": "republic-of-the-congo",
+        "490": [
+          "dr-congo",
+          "Zaire",
+          "扎伊尔"
+        ],
+        "600": "morocco",
+        "615": "algeria",
+        "616": "tunisia",
+        "620": "libya",
+        "625": "sudan",
+        "651": "egypt",
+        "666": "israel",
+        "200": [
+          "britain",
+          "United Kingdom",
+          "英国本土"
+        ],
+        "220": [
+          "france",
+          "France",
+          "法国本土"
+        ],
+        "230": [
+          "spain",
+          "Spain",
+          "西班牙本土"
+        ],
+        "235": [
+          "portugal",
+          "Portugal",
+          "葡萄牙本土"
+        ]
+      },
+      "layers": [
+        {
+          "holder": "israel",
+          "admin1": {
+            "admin": "Egypt",
+            "names": [
+              "Shamal Sina'",
+              "Janub Sina'"
+            ]
+          },
+          "approximate": true,
+          "label": {
+            "en": "Sinai (Israeli-occupied 1967–1982)",
+            "zh": "西奈半岛（1967—1982 年被以色列占领）"
+          }
+        },
+        {
+          "holder": "france",
+          "neDisputed": "Mayotte",
+          "label": {
+            "en": "Mayotte (French; claimed by Comoros)",
+            "zh": "马约特（法属；科摩罗主张）"
+          }
+        },
+        {
+          "holder": "britain",
+          "ne": "Seychelles",
+          "label": {
+            "en": "Seychelles (independent June 1976)",
+            "zh": "塞舌尔（1976 年 6 月独立）"
+          }
+        },
+        {
+          "holder": "sao-tome-and-principe",
+          "ne": "São Tomé and Principe"
+        }
+      ],
+      "note": "Angola's independence day. Sinai from Egypt's two Sinai governorates (Natural Earth, approximate), the same geometry as west-asia-states."
+    },
+    {
+      "id": "K19",
+      "t": "1994-05-10",
+      "base": {
+        "402": "cabo-verde",
+        "404": "guinea-bissau",
+        "540": "angola",
+        "541": "mozambique",
+        "411": "equatorial-guinea",
+        "420": "gambia",
+        "451": "sierra-leone",
+        "500": "uganda",
+        "501": "kenya",
+        "510": "tanzania",
+        "516": "burundi",
+        "517": "rwanda",
+        "520": [
+          "somalia",
+          "Somalia (no central government since 1991)",
+          "索马里（1991 年起无中央政府）"
+        ],
+        "522": "djibouti",
+        "585": [
+          "france",
+          "Réunion",
+          "留尼汪"
+        ],
+        "530": "ethiopia",
+        "531": "eritrea",
+        "551": "zambia",
+        "552": "zimbabwe",
+        "553": "malawi",
+        "560": "south-africa",
+        "565": "namibia",
+        "570": "lesotho",
+        "571": "botswana",
+        "572": [
+          "eswatini",
+          "Swaziland",
+          "斯威士兰"
+        ],
+        "580": "madagascar",
+        "581": "comoros",
+        "590": "mauritius",
+        "432": "mali",
+        "433": "senegal",
+        "434": "benin",
+        "435": "mauritania",
+        "436": "niger",
+        "437": "cote-divoire",
+        "438": "guinea",
+        "439": "burkina-faso",
+        "450": "liberia",
+        "452": "ghana",
+        "461": "togo",
+        "471": "cameroon",
+        "475": "nigeria",
+        "481": "gabon",
+        "482": "central-african-republic",
+        "483": "chad",
+        "484": "republic-of-the-congo",
+        "490": [
+          "dr-congo",
+          "Zaire",
+          "扎伊尔"
+        ],
+        "600": "morocco",
+        "615": "algeria",
+        "616": "tunisia",
+        "620": "libya",
+        "220": [
+          "france",
+          "France",
+          "法国本土"
+        ],
+        "230": [
+          "spain",
+          "Spain",
+          "西班牙本土"
+        ],
+        "235": [
+          "portugal",
+          "Portugal",
+          "葡萄牙本土"
+        ]
+      },
+      "layers": "modern",
+      "note": "CShapes on the day of Nelson Mandela's inauguration; Egypt and Sudan (so that Bir Tawil stays uncoloured), Western Sahara (two parts along the berm), Somaliland, Mayotte, Seychelles and São Tomé and Príncipe from Natural Earth."
+    },
+    {
+      "id": "K20",
+      "t": "2011-07-09",
+      "base": {
+        "402": "cabo-verde",
+        "404": "guinea-bissau",
+        "540": "angola",
+        "541": "mozambique",
+        "411": "equatorial-guinea",
+        "420": "gambia",
+        "451": "sierra-leone",
+        "500": "uganda",
+        "501": "kenya",
+        "510": "tanzania",
+        "516": "burundi",
+        "517": "rwanda",
+        "520": "somalia",
+        "522": "djibouti",
+        "585": [
+          "france",
+          "Réunion",
+          "留尼汪"
+        ],
+        "530": "ethiopia",
+        "531": "eritrea",
+        "551": "zambia",
+        "552": "zimbabwe",
+        "553": "malawi",
+        "560": "south-africa",
+        "565": "namibia",
+        "570": "lesotho",
+        "571": "botswana",
+        "572": [
+          "eswatini",
+          "Swaziland",
+          "斯威士兰"
+        ],
+        "580": "madagascar",
+        "581": "comoros",
+        "590": "mauritius",
+        "432": "mali",
+        "433": "senegal",
+        "434": "benin",
+        "435": "mauritania",
+        "436": "niger",
+        "437": "cote-divoire",
+        "438": "guinea",
+        "439": "burkina-faso",
+        "450": "liberia",
+        "452": "ghana",
+        "461": "togo",
+        "471": "cameroon",
+        "475": "nigeria",
+        "481": "gabon",
+        "482": "central-african-republic",
+        "483": "chad",
+        "484": "republic-of-the-congo",
+        "490": "dr-congo",
+        "600": "morocco",
+        "615": "algeria",
+        "616": "tunisia",
+        "620": [
+          "libya",
+          "Libya (civil war since February 2011)",
+          "利比亚（2011 年 2 月起内战）"
+        ],
+        "220": [
+          "france",
+          "France",
+          "法国本土"
+        ],
+        "230": [
+          "spain",
+          "Spain",
+          "西班牙本土"
+        ],
+        "235": [
+          "portugal",
+          "Portugal",
+          "葡萄牙本土"
+        ]
+      },
+      "layers": "modern",
+      "note": "South Sudan's independence day (CShapes); Egypt, Sudan, South Sudan and the disputed areas from Natural Earth as on today's frame."
+    },
+    {
+      "id": "K21",
+      "t": "2025-12-31",
+      "layers": "today",
+      "note": "Natural Earth's default (de facto) view; events after 2022 that it does not show are written in the labels."
+    }
+  ]
+}

@@ -12,7 +12,23 @@ tags: [beyond-syllabus, africa, map]
 moe: []
 illustration: africa-states
 status: draft
-# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
-# blocLabels:
-#   axis: { en: "Central Powers", zh: "同盟国" }
-#   allied: { en: "Allies (Entente)", zh: "协约国" }
+datePrecision: year                 # dates are years (readout, bar labels, URL t=)
+# World basemap like ww1 / ww2 / europe-states (spec decision 5); maps from scripts/geo/africa-states/ (SOURCES-GEO.md).
+basemap: { maxZoom: 8 }
+# One colour per state (decision 9): colour-holders.ts assigns token:holder-N to entities.json.
+colorBy: entity
+blocLabels:
+  neutral: { en: "Kingdoms, empires and states", zh: "王国、帝国与国家" }
+  out: { en: "No longer on the map", zh: "已不在图上" }
+strings:
+  joined: { en: "On the map from", zh: "地图上始见" }
+  left: { en: "On the map until", zh: "地图上止于" }
+  notYet: { en: "Not yet on the map", zh: "尚未见于地图" }
+# Dated overlays (spec §4.0; scripts/geo/africa-states/build-overlays.ts). Off by default: chapters switch them on in `layers`.
+datedLayers:
+  - { id: katanga-1960, file: africa-states-katanga-1960, kind: area, color: token:ink-2, label: { en: "Katanga, declared independent 1960–1963 (area at the declaration; the area held shrank)", zh: "加丹加，1960—1963 年宣布独立（宣布时的范围；实际控制区随战事缩小）" } }
+  - { id: south-kasai-1960, file: africa-states-south-kasai-1960, kind: area, color: token:ink-2, label: { en: "South Kasai, breakaway state 1960–1962 (old Kasai-Oriental province; approximate)", zh: "南开赛，1960—1962 年的分离政权（旧东开赛省范围；示意）" } }
+  - { id: biafra-1967, file: africa-states-biafra-1967, kind: area, color: token:ink-2, label: { en: "Biafra, declared independent 1967–1970 (area at the declaration; the area held shrank)", zh: "比夫拉，1967—1970 年宣布独立（宣布时的范围；实际控制区随战事缩小）" } }
+  - { id: sinai-1967, file: africa-states-sinai-1967, kind: area, color: token:ink-2, label: { en: "Sinai, Israeli-occupied 1967–1982 (approximate)", zh: "西奈半岛，1967—1982 年被以色列占领（示意）" } }
+  - { id: western-sahara-berm, file: africa-states-western-sahara-berm, kind: line, certainty: approximate, color: token:ink-2, label: { en: "The berm: Morocco's defensive wall in Western Sahara, finished 1987 (approximate)", zh: "护堤：摩洛哥在西撒哈拉修建的防御墙，1987 年完成（示意）" } }
+  - { id: rsf-darfur-2025, file: africa-states-rsf-darfur-2025, kind: area, color: token:ink-2, label: { en: "Darfur, controlled by the Rapid Support Forces since October 2025 (approximate)", zh: "达尔富尔，2025 年 10 月起由快速支援部队控制（示意）" } }

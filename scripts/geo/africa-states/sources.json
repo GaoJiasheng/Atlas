@@ -1,34 +1,6784 @@
 {
-  "_comment": "Placeholders to edit: pipeline.plannedKeyframes (how many control keyframes the spec lists) and pipeline.focus (boxes [w,s,e,n] the chapters zoom into; the default is Europe). Datasets, ohm sets, svg/raster maps and keyframes are filled in step by step (skill atlas-history-topic, references/geo-runbook.md).",
   "datasets": {
-    "cshapes": {
+    "cliopatria": {
       "ref": "G1",
-      "title": "CShapes 2.0 (GW version), borders of independent states and dependent territories 1886-2019",
+      "title": "Cliopatria v0.2.2 (Seshat Global History Databank), extract of the records used by this topic",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "file": "cliopatria-subset.geojson",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "author": "Seshat Global History Databank (data paper doi:10.1038/s41597-025-04516-9)",
+      "license": "CC BY 4.0",
+      "role": "dated polity polygons of the frames from 500 BCE to 1880 and of the independent states on the 1896 frame (records unchanged; African parts of world records selected whole)"
+    },
+    "cshapes": {
+      "ref": "G2",
+      "title": "CShapes 2.0 (GW version), borders of independent states and dependent territories 1886–2019",
       "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
       "file": "cshapes-2.0.geojson",
       "page": "https://icr.ethz.ch/data/cshapes/",
       "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
       "license": "CC BY-NC-SA 4.0",
-      "role": "sovereign and colonial base borders on each keyframe date"
+      "role": "state and colonial borders of the frames from 1896 to 2011 (each unit mapped to its holder on the frame date)"
+    },
+    "ne-countries": {
+      "ref": "G3",
+      "title": "Natural Earth 1:10m Admin 0 – Countries (default de facto view)",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson",
+      "file": "ne_10m_admin_0_countries.geojson",
+      "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "author": "Natural Earth (naturalearthdata.com), 1:10m cultural vectors, GeoJSON from github.com/nvkelso/natural-earth-vector",
+      "license": "public domain",
+      "role": "every state on the 2025 frame; Seychelles and São Tomé and Príncipe (not in CShapes) on the frames from 1896; Western Sahara east of the berm and Somaliland from 1994"
+    },
+    "ne-disputed": {
+      "ref": "G4",
+      "title": "Natural Earth 1:10m Admin 0 – Breakaway, Disputed Areas",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_disputed_areas.geojson",
+      "file": "ne_10m_admin_0_disputed_areas.geojson",
+      "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-breakaway-disputed-areas/",
+      "author": "Natural Earth (naturalearthdata.com), 1:10m cultural vectors, GeoJSON from github.com/nvkelso/natural-earth-vector",
+      "license": "public domain",
+      "role": "Western Sahara west of the berm, Somaliland, Ilemi, Halayib, Abyei and Mayotte as separate labelled areas from 1975 / 1994"
+    },
+    "ne-admin1": {
+      "ref": "G6",
+      "title": "Natural Earth 1:10m Admin 1 – States, Provinces",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson",
+      "file": "ne_10m_admin_1_states_provinces.geojson",
+      "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "author": "Natural Earth (naturalearthdata.com), 1:10m cultural vectors, GeoJSON from github.com/nvkelso/natural-earth-vector",
+      "license": "public domain",
+      "role": "Darfur on the 1914 frame (the five Darfur states) and Sinai on the 1975 frame (the two Sinai governorates), both approximate"
+    },
+    "shepherd-persia": {
+      "ref": "G7",
+      "title": "W. R. Shepherd, Historical Atlas (1923), “The Persian Empire about 500 B.C.” (Map of the Achaemenid Empire.jpg)",
+      "file": "shepherd-persia.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Map_of_the_Achaemenid_Empire.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Achaemenid_Empire.jpg",
+      "author": "William R. Shepherd",
+      "license": "public domain",
+      "role": "check view of K0 (not traced)"
+    },
+    "roman-empire-125": {
+      "ref": "G8",
+      "title": "The Roman Empire in 125 (Roman Empire 125.svg), Wikimedia Commons, 3840 px rendition",
+      "file": "roman-empire-125.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Roman_Empire_125.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Roman_Empire_125.svg",
+      "author": "Andrein (English Wikipedia), 2009",
+      "license": "public domain",
+      "role": "check view of K2 (not traced; drawn for 125)"
+    },
+    "shepherd-califate": {
+      "ref": "G9",
+      "title": "W. R. Shepherd, Historical Atlas (1926), “The Califate in 750” (Califate 750.jpg)",
+      "file": "shepherd-califate.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Califate_750.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Califate_750.jpg",
+      "author": "William R. Shepherd",
+      "license": "public domain",
+      "role": "check view of K4 (not traced; drawn for 750)"
+    },
+    "hertslet-1909": {
+      "ref": "G10",
+      "title": "Sir Edward Hertslet, Map of Africa by Treaty, 3rd edition (HMSO, 1909), general map; Wikimedia Commons scan, 3840 px rendition",
+      "file": "hertslet-1909.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Africa_1909,_Edward_Hertslet_(Map_of_Africa_by_treaty,_3rd_edition).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Africa_1909,_Edward_Hertslet_(Map_of_Africa_by_treaty,_3rd_edition).jpg",
+      "author": "Sir Edward Hertslet (1824–1902); 3rd edition revised by R. W. Brant and H. L. Sherwood",
+      "license": "public domain",
+      "role": "check view of K13 and K14 (treaty borders of 1909; not traced)"
+    },
+    "shepherd-partition-africa": {
+      "ref": "G11",
+      "title": "W. R. Shepherd, Historical Atlas (1923), “The Partition of Africa” (Africa partition.jpg, Perry-Castañeda Library scan)",
+      "file": "shepherd-partition-africa.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Africa_partition.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Africa_partition.jpg",
+      "author": "William R. Shepherd",
+      "license": "public domain",
+      "role": "check view of K14 (not traced)"
+    },
+    "cia-horn-1949": {
+      "ref": "G12",
+      "title": "Central Intelligence Agency, “Ethiopia, Eritrea, and British, French, and Italian Somaliland” (1949), NARA via DPLA, Wikimedia Commons 3840 px rendition",
+      "file": "cia-horn-1949.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ethiopia-_Eritrea-_and_British,_French,_and_Italian_Somaliland_-_DPLA_-_90e5b1daa398258fea958f44d2052cb0.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ethiopia-_Eritrea-_and_British,_French,_and_Italian_Somaliland_-_DPLA_-_90e5b1daa398258fea958f44d2052cb0.jpg",
+      "author": "Central Intelligence Agency (US government work)",
+      "license": "public domain",
+      "role": "check view of K15 and K16 in the Horn of Africa (not traced)"
+    },
+    "cia-libya-1947": {
+      "ref": "G13",
+      "title": "Central Intelligence Agency, “Boundaries of Libya” (1947), NARA via DPLA, Wikimedia Commons 3840 px rendition",
+      "file": "cia-libya-1947.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Boundaries_of_Libya_-_DPLA_-_537dd3154ec6b52313d21a78833a3e77.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boundaries_of_Libya_-_DPLA_-_537dd3154ec6b52313d21a78833a3e77.jpg",
+      "author": "Central Intelligence Agency (US government work)",
+      "license": "public domain",
+      "role": "check view of K16 (Libya; not traced)"
+    },
+    "check-K0": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K0 as published (check view)",
+      "file": "check-K0.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K2": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K2 as published (check view)",
+      "file": "check-K2.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K3": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K3 as published (check view)",
+      "file": "check-K3.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K4": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K4 as published (check view)",
+      "file": "check-K4.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K5": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K5 as published (check view)",
+      "file": "check-K5.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K6": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K6 as published (check view)",
+      "file": "check-K6.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K7": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K7 as published (check view)",
+      "file": "check-K7.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K8": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K8 as published (check view)",
+      "file": "check-K8.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K9": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K9 as published (check view)",
+      "file": "check-K9.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K10": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K10 as published (check view)",
+      "file": "check-K10.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K12": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K12 as published (check view)",
+      "file": "check-K12.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K13": {
+      "ref": "G1",
+      "title": "Cliopatria v0.2.2: the records of K13 as published (check view)",
+      "file": "check-K13.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria/releases/tag/v0.2.2",
+      "role": "input check: the whole records before parts were selected and the coast cut"
+    },
+    "check-K14": {
+      "ref": "G2",
+      "title": "CShapes 2.0 units valid on 1914-06-28 (check view)",
+      "file": "check-K14.geojson",
+      "license": "CC BY-NC-SA 4.0",
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "role": "input check: the CShapes units as published, with their CShapes names"
+    },
+    "check-K15": {
+      "ref": "G2",
+      "title": "CShapes 2.0 units valid on 1936-05-09 (check view)",
+      "file": "check-K15.geojson",
+      "license": "CC BY-NC-SA 4.0",
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "role": "input check: the CShapes units as published, with their CShapes names"
+    },
+    "check-K16": {
+      "ref": "G2",
+      "title": "CShapes 2.0 units valid on 1950-01-01 (check view)",
+      "file": "check-K16.geojson",
+      "license": "CC BY-NC-SA 4.0",
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "role": "input check: the CShapes units as published, with their CShapes names"
+    },
+    "check-K17": {
+      "ref": "G2",
+      "title": "CShapes 2.0 units valid on 1960-12-31 (check view)",
+      "file": "check-K17.geojson",
+      "license": "CC BY-NC-SA 4.0",
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "role": "input check: the CShapes units as published, with their CShapes names"
+    },
+    "check-K18": {
+      "ref": "G2",
+      "title": "CShapes 2.0 units valid on 1975-11-11 (check view)",
+      "file": "check-K18.geojson",
+      "license": "CC BY-NC-SA 4.0",
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "role": "input check: the CShapes units as published, with their CShapes names"
+    },
+    "check-K19": {
+      "ref": "G2",
+      "title": "CShapes 2.0 units valid on 1994-05-10 (check view)",
+      "file": "check-K19.geojson",
+      "license": "CC BY-NC-SA 4.0",
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "role": "input check: the CShapes units as published, with their CShapes names"
+    },
+    "check-K20": {
+      "ref": "G2",
+      "title": "CShapes 2.0 units valid on 2011-07-09 (check view)",
+      "file": "check-K20.geojson",
+      "license": "CC BY-NC-SA 4.0",
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "role": "input check: the CShapes units as published, with their CShapes names"
+    },
+    "check-K21": {
+      "ref": "G3",
+      "title": "Natural Earth admin-0 countries, Africa (check view)",
+      "file": "check-K21.geojson",
+      "license": "public domain",
+      "url": "https://www.naturalearthdata.com/",
+      "page": "https://www.naturalearthdata.com/",
+      "role": "input check: the countries as published"
+    },
+    "ohm-ghana": {
+      "ref": "G5",
+      "title": "OpenHistoricalMap r2822617 “Ghana Empire” (0200–1250; source tag: Levtzion, Ancient Ghana and Mali, 1973)",
+      "file": "check-ohm-ghana.geojson",
+      "license": "CC0 1.0",
+      "url": "https://www.openhistoricalmap.org/relation/2822617",
+      "page": "https://www.openhistoricalmap.org/relation/2822617",
+      "role": "independent check view of the 1200 frame"
     }
   },
-  "ohm": {},
+  "ohm": {
+    "k6": {
+      "date": "1330-01-01",
+      "relations": {
+        "2914589": "Kongo",
+        "2914617": "Kingdom of Great Zimbabwe"
+      }
+    },
+    "k7": {
+      "date": "1500-01-01",
+      "relations": {
+        "2914587": "Kingdom of Mutapa",
+        "2914614": "Kingdom of Torwa"
+      }
+    },
+    "k8": {
+      "date": "1600-01-01",
+      "relations": {
+        "2861415": "Regency of Algiers",
+        "2914587": "Kingdom of Mutapa",
+        "2914592": "Kingdom of Matamba",
+        "2914614": "Kingdom of Torwa"
+      }
+    },
+    "k9": {
+      "date": "1700-01-01",
+      "relations": {
+        "2861415": "Regency of Algiers",
+        "2914587": "Kingdom of Mutapa",
+        "2914608": "Rozvi",
+        "2914609": "Kingdom of Lunda",
+        "2914815": "Kingdom of Dahomey",
+        "2959844": "Luba",
+        "2962053": "Kingdom of Kongo"
+      }
+    },
+    "k10": {
+      "date": "1799-12-31",
+      "relations": {
+        "2698260": "Captaincy-General of Mozambique, Sofala and Rivers of Sena",
+        "2914608": "Rozvi",
+        "2914815": "Kingdom of Dahomey",
+        "2959844": "Luba",
+        "2962053": "Kingdom of Kongo"
+      }
+    },
+    "k12": {
+      "date": "1880-01-01",
+      "relations": {
+        "2914815": "Kingdom of Dahomey"
+      }
+    },
+    "biafra": {
+      "date": "1968-01-01",
+      "relations": {
+        "2828654": "Biafra"
+      }
+    },
+    "ghana": {
+      "date": "1200-01-01",
+      "relations": {
+        "2822617": "Ghana Empire"
+      }
+    }
+  },
   "svg": {},
   "raster": {},
-  "keyframes": [],
+  "keyframes": [
+    {
+      "id": "K0",
+      "t": "-0500",
+      "method": "Cliopatria v0.2.2 records valid in 500 BCE, unchanged; coast of the basemap (Natural Earth 1:50m); all borders approximate. The map starts at 500 BCE: Cliopatria has no African polity west of the Nile valley before Carthage and none south of the Sahara except Kush. Blank land is not empty land.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Achaemenid Empire (valid in -500)",
+          "holder": "achaemenid",
+          "label": {
+            "en": "Achaemenid Persian Empire (Egypt a satrapy since 525 BCE)",
+            "zh": "波斯阿契美尼德帝国（埃及自公元前 525 年起为其行省）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K0",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Carthage (valid in -500)",
+          "holder": "carthage",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K0",
+              "layer": 1
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Kush (valid in -500)",
+          "holder": "kush",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K0",
+              "layer": 2
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "source": "shepherd-persia",
+          "name": "Persian Empire",
+          "center": [
+            35,
+            25
+          ],
+          "zoom": 3
+        },
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K0"
+        }
+      ]
+    },
+    {
+      "id": "K2",
+      "t": "0150",
+      "method": "Cliopatria v0.2.2 records valid in 150 CE, unchanged; coast of the basemap (Natural Earth 1:50m); all borders approximate. No polygon for the Garamantes or the Berber peoples beyond the Roman frontier.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Roman Empire (valid in 150)",
+          "holder": "rome",
+          "label": {
+            "en": "Roman Empire",
+            "zh": "罗马帝国"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K2",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Kush (valid in 150)",
+          "holder": "kush",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K2",
+              "layer": 1
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Axum (valid in 150)",
+          "holder": "aksum",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K2",
+              "layer": 2
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "source": "roman-empire-125",
+          "name": "Roman Empire",
+          "center": [
+            18,
+            35
+          ],
+          "zoom": 3.2
+        },
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K2"
+        }
+      ]
+    },
+    {
+      "id": "K3",
+      "t": "0500",
+      "method": "Cliopatria v0.2.2 records valid in 500 CE, unchanged; coast of the basemap (Natural Earth 1:50m); all borders approximate. The Romano-Berber kingdoms of the Maghreb interior have no polygon.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Eastern Roman Empire (valid in 500)",
+          "holder": "eastern-rome",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Vandal Kingdom (valid in 500)",
+          "holder": "vandals",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "layer": 1
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Nobatia (valid in 500)",
+          "holder": "nobatia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "layer": 2
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Makuria (valid in 500)",
+          "holder": "makuria",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "layer": 3
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Alodia (valid in 500)",
+          "holder": "alodia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "layer": 4
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Axum (valid in 500)",
+          "holder": "aksum",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K3",
+              "layer": 5
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K3"
+        }
+      ]
+    },
+    {
+      "id": "K4",
+      "t": "0800",
+      "method": "Cliopatria v0.2.2 records valid in 800 CE, unchanged; coast of the basemap (Natural Earth 1:50m); all borders approximate. The Emirate of Córdoba (Umayyad, in Iberia) is outside this topic. Kanem has no polygon before 1072.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Abbasid Caliphate (valid in 800)",
+          "holder": "abbasid",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Aghlabid Dynasty (valid in 800)",
+          "holder": "aghlabids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "layer": 1
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Rustamid Dynasty (valid in 800)",
+          "holder": "rustamids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "layer": 2
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Idrisids (valid in 800)",
+          "holder": "idrisids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "layer": 3
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Barghawata Conference (valid in 800)",
+          "holder": "barghawata",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "layer": 4
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Emirate of Nekor (valid in 800)",
+          "holder": "nekor",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "layer": 5
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Makuria (valid in 800)",
+          "holder": "makuria",
+          "label": {
+            "en": "Makuria (united with Nobatia)",
+            "zh": "马库利亚（已与诺巴提亚合并）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "layer": 6
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Alodia (valid in 800)",
+          "holder": "alodia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "layer": 7
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Axum (valid in 800)",
+          "holder": "aksum",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "layer": 8
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ghana Empire (valid in 800)",
+          "holder": "ghana-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K4",
+              "layer": 9
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "source": "shepherd-califate",
+          "name": "Califate",
+          "center": [
+            25,
+            28
+          ],
+          "zoom": 2.8
+        },
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K4"
+        }
+      ]
+    },
+    {
+      "id": "K5",
+      "t": "1200",
+      "method": "Cliopatria v0.2.2 records valid in 1200 CE, unchanged; coast of the basemap (Natural Earth 1:50m); all borders approximate. Ghana is drawn from Cliopatria; OpenHistoricalMap's Ghana (after Levtzion 1973) is the check view.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Ayyubid Sultanate (valid in 1200)",
+          "holder": "ayyubids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Almohad Caliphate (valid in 1200)",
+          "holder": "almohads",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "layer": 1
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Makuria (valid in 1200)",
+          "holder": "makuria",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "layer": 2
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Alodia (valid in 1200)",
+          "holder": "alodia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "layer": 3
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Zagwe Dynasty (valid in 1200)",
+          "holder": "zagwe",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "layer": 4
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ghana Empire (valid in 1200)",
+          "holder": "ghana-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "layer": 5
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Takrur (valid in 1200)",
+          "holder": "takrur",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "layer": 6
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Empire of Kanem (valid in 1200)",
+          "holder": "kanem-bornu",
+          "label": {
+            "en": "Kanem (core around Njimi only)",
+            "zh": "加涅姆（只画出恩吉米一带的核心）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K5",
+              "layer": 7
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K5"
+        }
+      ]
+    },
+    {
+      "id": "K6",
+      "t": "1330",
+      "ohm": "k6",
+      "method": "Cliopatria v0.2.2 records valid in 1330 CE, unchanged + OpenHistoricalMap relations valid on the date; coast of the basemap (Natural Earth 1:50m); all borders approximate. South of the Sahara only Great Zimbabwe (after Huffman 1997) and early Kongo (after Thornton 2020) have mapped extents; the Swahili city-states are sites, not areas.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Mamluk Sultanate (valid in 1330)",
+          "holder": "mamluks",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K6",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Marinid Sultanate (valid in 1330)",
+          "holder": "marinids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K6",
+              "layer": 1
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Zayyanid Dynasty (valid in 1330)",
+          "holder": "zayyanids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K6",
+              "layer": 2
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Hafsid Dynasty (valid in 1330)",
+          "holder": "hafsids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K6",
+              "layer": 3
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Mali Empire (valid in 1330)",
+          "holder": "mali-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K6",
+              "layer": 4
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Makuria (valid in 1330)",
+          "holder": "makuria",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K6",
+              "layer": 5
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Alodia (valid in 1330)",
+          "holder": "alodia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K6",
+              "layer": 6
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ethiopian Empire (valid in 1330)",
+          "holder": "ethiopia",
+          "label": {
+            "en": "Ethiopia (Solomonic dynasty)",
+            "zh": "埃塞俄比亚（所罗门王朝）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K6",
+              "layer": 7
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ifat Sultanate (valid in 1330)",
+          "holder": "ifat",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K6",
+              "layer": 8
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Empire of Kanem (valid in 1330)",
+          "holder": "kanem-bornu",
+          "label": {
+            "en": "Kanem (core around Njimi only)",
+            "zh": "加涅姆（只画出恩吉米一带的核心）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K6",
+              "layer": 9
+            }
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914617 Kingdom of Great Zimbabwe",
+          "holder": "great-zimbabwe",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914617
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914589 Kongo",
+          "holder": "kongo",
+          "label": {
+            "en": "Kongo (early kingdom)",
+            "zh": "刚果（早期王国）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914589
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K6"
+        }
+      ]
+    },
+    {
+      "id": "K7",
+      "t": "1500",
+      "ohm": "k7",
+      "method": "Cliopatria v0.2.2 records valid in 1500 CE, unchanged + OpenHistoricalMap relations valid on the date; coast of the basemap (Natural Earth 1:50m); all borders approximate. Mutapa and Torwa after Huffman 1997 (OpenHistoricalMap). Jolof and Rwanda relations in OpenHistoricalMap carry no source and are not drawn.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Mamluk Sultanate (valid in 1500)",
+          "holder": "mamluks",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Wattasid Dynasty (valid in 1500)",
+          "holder": "wattasids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 1
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Zayyanid Dynasty (valid in 1500)",
+          "holder": "zayyanids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 2
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Hafsid Dynasty (valid in 1500)",
+          "holder": "hafsids",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 3
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Songhai Empire (valid in 1500)",
+          "holder": "songhai",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 4
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Mali Empire (valid in 1500)",
+          "holder": "mali-empire",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 5
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Bornu Empire (valid in 1500)",
+          "holder": "kanem-bornu",
+          "label": {
+            "en": "Bornu",
+            "zh": "博尔努"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 6
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Makuria Kingdom (valid in 1500)",
+          "holder": "makuria",
+          "label": {
+            "en": "Makuria (last years)",
+            "zh": "马库利亚（末期）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 7
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Alodia (valid in 1500)",
+          "holder": "alodia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 8
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ethiopian Empire (valid in 1500)",
+          "holder": "ethiopia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 9
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Adal Sultanate (valid in 1500)",
+          "holder": "adal",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 10
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Kongo (valid in 1500)",
+          "holder": "kongo",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 11
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Portugal (valid in 1500); African parts only",
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese forts and islands",
+            "zh": "葡萄牙的要塞与岛屿"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 12
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Crown of Castile (valid in 1500); African parts only",
+          "holder": "spain",
+          "label": {
+            "en": "Castile (Canary Islands, Melilla)",
+            "zh": "卡斯蒂利亚（加那利群岛、梅利利亚）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K7",
+              "layer": 13
+            }
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914587 Kingdom of Mutapa",
+          "holder": "mutapa",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914587
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914614 Kingdom of Torwa",
+          "holder": "torwa",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914614
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K7"
+        }
+      ]
+    },
+    {
+      "id": "K8",
+      "t": "1600",
+      "ohm": "k8",
+      "method": "Cliopatria v0.2.2 records valid in 1600 CE, unchanged + OpenHistoricalMap relations valid on the date; coast of the basemap (Natural Earth 1:50m); all borders approximate. Cliopatria has no Algiers in 1600 (the Ottoman record leaves it out); OpenHistoricalMap's Regency of Algiers fills it. Ndongo has no relation valid in 1600.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Ottoman Empire (valid in 1600)",
+          "holder": "ottoman",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2861415 Regency of Algiers",
+          "holder": "algiers",
+          "label": {
+            "en": "Regency of Algiers (Ottoman)",
+            "zh": "阿尔及尔摄政国（奥斯曼）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2861415
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Saadi Sultanate (valid in 1600)",
+          "holder": "saadis",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "layer": 2
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Funj Sultanate (valid in 1600)",
+          "holder": "funj",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "layer": 3
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ethiopian Empire (valid in 1600)",
+          "holder": "ethiopia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "layer": 4
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Bornu Empire (valid in 1600)",
+          "holder": "kanem-bornu",
+          "label": {
+            "en": "Bornu",
+            "zh": "博尔努"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "layer": 5
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Mali Empire (valid in 1600)",
+          "holder": "mali-empire",
+          "label": {
+            "en": "Mali (remnant)",
+            "zh": "马里（残余）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "layer": 6
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Kongo (valid in 1600)",
+          "holder": "kongo",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "layer": 7
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Spanish Empire (valid in 1600); African parts only",
+          "holder": "spain",
+          "label": {
+            "en": "Spanish presidios and Canary Islands",
+            "zh": "西班牙的要塞与加那利群岛"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "layer": 8
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Spanish Empire (valid in 1600); African parts only",
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese possessions (crown united with Spain 1580–1640)",
+            "zh": "葡萄牙属地（1580—1640 年与西班牙同一君主）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "layer": 9
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Spanish Empire (valid in 1600); African parts only",
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese possessions (crown united with Spain 1580–1640)",
+            "zh": "葡萄牙属地（1580—1640 年与西班牙同一君主）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K8",
+              "layer": 10
+            }
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914592 Kingdom of Matamba",
+          "holder": "matamba",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914592
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914587 Kingdom of Mutapa",
+          "holder": "mutapa",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914587
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914614 Kingdom of Torwa",
+          "holder": "torwa",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914614
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K8"
+        }
+      ]
+    },
+    {
+      "id": "K9",
+      "t": "1700",
+      "ohm": "k9",
+      "method": "Cliopatria v0.2.2 records valid in 1700 CE, unchanged + OpenHistoricalMap relations valid on the date; coast of the basemap (Natural Earth 1:50m); all borders approximate. Kongo and Dahomey relations in OpenHistoricalMap have no source tag (approximate). Danish and Brandenburg forts on the Gold Coast are too small to draw.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Ottoman Empire (valid in 1700)",
+          "holder": "ottoman",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2861415 Regency of Algiers",
+          "holder": "algiers",
+          "label": {
+            "en": "Regency of Algiers (Ottoman)",
+            "zh": "阿尔及尔摄政国（奥斯曼）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2861415
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Sharifian Empire (valid in 1700)",
+          "holder": "morocco",
+          "label": {
+            "en": "Morocco (Alaouite dynasty)",
+            "zh": "摩洛哥（阿拉维王朝）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 2
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Funj Sultanate (valid in 1700)",
+          "holder": "funj",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 3
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ethiopian Empire (valid in 1700)",
+          "holder": "ethiopia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 4
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Sultanate of Darfur (valid in 1700)",
+          "holder": "darfur",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 5
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Wadai Empire (valid in 1700)",
+          "holder": "wadai",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 6
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Bornu Empire (valid in 1700)",
+          "holder": "kanem-bornu",
+          "label": {
+            "en": "Bornu",
+            "zh": "博尔努"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 7
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Oyo Empire (valid in 1700)",
+          "holder": "oyo",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 8
+            }
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914815 Kingdom of Dahomey",
+          "holder": "dahomey",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914815
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2962053 Kingdom of Kongo",
+          "holder": "kongo",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2962053
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914609 Kingdom of Lunda",
+          "holder": "lunda",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914609
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2959844 Luba",
+          "holder": "luba",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2959844
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914587 Kingdom of Mutapa",
+          "holder": "mutapa",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914587
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914608 Rozvi",
+          "holder": "rozvi",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914608
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Portuguese Empire (valid in 1700); African parts only",
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese possessions",
+            "zh": "葡萄牙属地"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 15
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Dutch Cape Colony (valid in 1700)",
+          "holder": "cape-colony",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 16
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Dutch Gold Coast (valid in 1700)",
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch Gold Coast forts",
+            "zh": "荷兰在黄金海岸的要塞"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 17
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: English Colonial Empire (valid in 1700); African parts only",
+          "holder": "britain",
+          "label": {
+            "en": "English Gold Coast forts",
+            "zh": "英格兰在黄金海岸的要塞"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 18
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: New France (valid in 1700); African parts only",
+          "holder": "france",
+          "label": {
+            "en": "French trading posts",
+            "zh": "法国商站"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 19
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Yarubid Dynasty (valid in 1700); African parts only",
+          "holder": "oman-zanzibar",
+          "label": {
+            "en": "Swahili coast under Oman (Ya'ariba dynasty)",
+            "zh": "阿曼治下的斯瓦希里海岸（亚里巴王朝）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K9",
+              "layer": 20
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K9"
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "t": "1800",
+      "ohm": "k10",
+      "method": "Cliopatria v0.2.2 records valid in 1800 CE, unchanged + OpenHistoricalMap relations valid on the date; coast of the basemap (Natural Earth 1:50m); all borders approximate. Cliopatria's 1800 records put Egypt under the French occupation (1798–1801), so the frame shows Egypt as French. Portugal's Mozambique record is cut to the Captaincy-General in OpenHistoricalMap (coast and Zambezi valley). Luba from the relation that ends in 1800.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Ottoman Empire (valid in 1800)",
+          "holder": "ottoman",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: French Consulate (valid in 1800); African parts only",
+          "holder": "france",
+          "label": {
+            "en": "Egypt (French-occupied 1798–1801)",
+            "zh": "埃及（1798—1801 年法国占领）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 1
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: French Consulate (valid in 1800); African parts only",
+          "holder": "france",
+          "label": {
+            "en": "French posts and islands",
+            "zh": "法国的商站与岛屿"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 2
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Regency of Algiers (valid in 1800)",
+          "holder": "algiers",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 3
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Beylik of Tunis (valid in 1800)",
+          "holder": "tunis",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 4
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Karamanli Dynasty (valid in 1800)",
+          "holder": "tripoli",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 5
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Sharifian Empire (valid in 1800)",
+          "holder": "morocco",
+          "label": {
+            "en": "Morocco (Alaouite dynasty)",
+            "zh": "摩洛哥（阿拉维王朝）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 6
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Spain (valid in 1800); African parts only",
+          "holder": "spain",
+          "label": {
+            "en": "Spanish presidios",
+            "zh": "西班牙要塞"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 7
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Funj Sultanate (valid in 1800)",
+          "holder": "funj",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 8
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ethiopian Empire (valid in 1800)",
+          "holder": "ethiopia",
+          "label": {
+            "en": "Ethiopia (Era of the Princes)",
+            "zh": "埃塞俄比亚（诸侯割据时期）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 9
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Sultanate of Darfur (valid in 1800)",
+          "holder": "darfur",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 10
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Wadai Empire (valid in 1800)",
+          "holder": "wadai",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 11
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Bornu Empire (valid in 1800)",
+          "holder": "kanem-bornu",
+          "label": {
+            "en": "Bornu",
+            "zh": "博尔努"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 12
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Bamana Empire (valid in 1800)",
+          "holder": "bamana",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 13
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Oyo Empire (valid in 1800)",
+          "holder": "oyo",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 14
+            }
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914815 Kingdom of Dahomey",
+          "holder": "dahomey",
+          "label": {
+            "en": "Dahomey (tributary to Oyo)",
+            "zh": "达荷美（向奥约纳贡）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914815
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ashanti Empire (valid in 1800)",
+          "holder": "asante",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 16
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Dutch Gold Coast (valid in 1800)",
+          "holder": "netherlands",
+          "label": {
+            "en": "Dutch Gold Coast forts",
+            "zh": "荷兰在黄金海岸的要塞"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 17
+            }
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2962053 Kingdom of Kongo",
+          "holder": "kongo",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2962053
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Lunda (valid in 1800)",
+          "holder": "lunda",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 19
+            }
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2959844 Luba",
+          "holder": "luba",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2959844
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914608 Rozvi",
+          "holder": "rozvi",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914608
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Portuguese Empire (valid in 1800); African parts only",
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese possessions",
+            "zh": "葡萄牙属地"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 22
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Portuguese Empire (valid in 1800); African parts only; cut to OpenHistoricalMap r2698260",
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Mozambique (coast and Zambezi valley)",
+            "zh": "葡属莫桑比克（沿海与赞比西河谷）"
+          },
+          "src": [
+            "G1",
+            "G5"
+          ],
+          "from": {
+            "intersect": [
+              {
+                "geojson": "cliopatria",
+                "where": {
+                  "frame": "K10",
+                  "layer": 23
+                }
+              },
+              {
+                "ohm": 2698260
+              }
+            ]
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: British Cape Colony (valid in 1800)",
+          "holder": "britain",
+          "label": {
+            "en": "British Cape Colony and Sierra Leone",
+            "zh": "英属开普殖民地与塞拉利昂"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 24
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Sultanate of Oman (valid in 1800); African parts only",
+          "holder": "oman-zanzibar",
+          "label": {
+            "en": "Swahili coast under Oman (Busaidi dynasty)",
+            "zh": "阿曼治下的斯瓦希里海岸（布赛义德王朝）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 25
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Merina Kingdom (valid in 1800)",
+          "holder": "merina",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K10",
+              "layer": 26
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K10"
+        }
+      ]
+    },
+    {
+      "id": "K12",
+      "t": "1880",
+      "ohm": "k12",
+      "method": "Cliopatria v0.2.2 records valid in 1880 CE, unchanged + OpenHistoricalMap relations valid on the date; coast of the basemap (Natural Earth 1:50m); all borders approximate. The Tukulor state, Samori's state, Buganda, Bunyoro, Kongo and the Swahili mainland have no polygon in 1880; they are sites or text.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Ottoman Empire + Ottoman Tripolitania (valid in 1880)",
+          "holder": "ottoman",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Khedivate of Egypt (valid in 1880)",
+          "holder": "egypt",
+          "label": {
+            "en": "Egypt (Khedivate, with the Sudan)",
+            "zh": "埃及（赫迪夫国，含苏丹）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 1
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Beylik of Tunis (valid in 1880)",
+          "holder": "tunis",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 2
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Sharifian Empire (valid in 1880)",
+          "holder": "morocco",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 3
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: French Africa (valid in 1880)",
+          "holder": "france",
+          "label": {
+            "en": "French Algeria, Senegal and posts",
+            "zh": "法属阿尔及利亚、塞内加尔与商站"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 4
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Spain (valid in 1880); African parts only",
+          "holder": "spain",
+          "label": {
+            "en": "Spanish possessions",
+            "zh": "西班牙属地"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 5
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Portugal (valid in 1880); African parts only",
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese possessions",
+            "zh": "葡萄牙属地"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 6
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: British Cape Colony (valid in 1880); African parts only",
+          "holder": "britain",
+          "label": {
+            "en": "British colonies",
+            "zh": "英国殖民地"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 7
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: British Cape Colony (valid in 1880); African parts only",
+          "holder": "britain",
+          "label": {
+            "en": "Transvaal (British-annexed 1877–1881)",
+            "zh": "德兰士瓦（1877—1881 年被英国吞并）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 8
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: British Gold Coast + Colony of Natal (valid in 1880)",
+          "holder": "britain",
+          "label": {
+            "en": "British colonies",
+            "zh": "英国殖民地"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 9
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: British Colonial Empire (valid in 1880); African parts only",
+          "holder": "britain",
+          "label": {
+            "en": "Mauritius (British)",
+            "zh": "毛里求斯（英属）"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 10
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Free Orange State (valid in 1880)",
+          "holder": "orange-free-state",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 11
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Zululand (valid in 1880)",
+          "holder": "zulu",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 12
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Republic of Liberia (valid in 1880)",
+          "holder": "liberia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 13
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ashanti Empire (valid in 1880)",
+          "holder": "asante",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 14
+            }
+          }
+        },
+        {
+          "note": "OpenHistoricalMap r2914815 Kingdom of Dahomey",
+          "holder": "dahomey",
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2914815
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Sokoto Caliphate (valid in 1880)",
+          "holder": "sokoto",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 16
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Bornu Empire (valid in 1880)",
+          "holder": "kanem-bornu",
+          "label": {
+            "en": "Bornu",
+            "zh": "博尔努"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 17
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Wadai Empire (valid in 1880)",
+          "holder": "wadai",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 18
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Ethiopian Empire (valid in 1880)",
+          "holder": "ethiopia",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 19
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Sultanate of Hobyo (valid in 1880)",
+          "holder": "hobyo",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 20
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Majeerteen Sultanate (valid in 1880)",
+          "holder": "majeerteen",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 21
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Sultanate of Zanzibar (valid in 1880)",
+          "holder": "oman-zanzibar",
+          "label": {
+            "en": "Sultanate of Zanzibar",
+            "zh": "桑给巴尔苏丹国"
+          },
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 22
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Kingdom of Lunda (valid in 1880)",
+          "holder": "lunda",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 23
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Merina Kingdom (valid in 1880)",
+          "holder": "merina",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K12",
+              "layer": 24
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K12"
+        }
+      ]
+    },
+    {
+      "id": "K13",
+      "t": "1896-12-31",
+      "base": {
+        "200": {
+          "holder": "britain",
+          "label": {
+            "en": "United Kingdom",
+            "zh": "英国本土"
+          }
+        },
+        "220": {
+          "holder": "france",
+          "label": {
+            "en": "France",
+            "zh": "法国本土"
+          }
+        },
+        "230": {
+          "holder": "spain",
+          "label": {
+            "en": "Spain",
+            "zh": "西班牙本土"
+          }
+        },
+        "235": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portugal",
+            "zh": "葡萄牙本土"
+          }
+        },
+        "255": {
+          "holder": "germany",
+          "label": {
+            "en": "Germany",
+            "zh": "德国本土"
+          }
+        },
+        "325": {
+          "holder": "italy",
+          "label": {
+            "en": "Italy",
+            "zh": "意大利本土"
+          }
+        },
+        "402": {
+          "holder": "portugal",
+          "label": {
+            "en": "Cape Verde",
+            "zh": "佛得角"
+          }
+        },
+        "404": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Guinea",
+            "zh": "葡属几内亚"
+          }
+        },
+        "411": {
+          "holder": "spain",
+          "label": {
+            "en": "Río Muni (Spanish Guinea; claimed by treaty)",
+            "zh": "木尼河（西属几内亚；按条约主张）"
+          }
+        },
+        "420": {
+          "holder": "britain",
+          "label": {
+            "en": "Gambia",
+            "zh": "冈比亚"
+          }
+        },
+        "430": {
+          "holder": "france",
+          "label": {
+            "en": "French Sudan (French by treaty; interior largely not yet occupied)",
+            "zh": "法属苏丹（按条约归法国；内陆大多尚未占领）"
+          }
+        },
+        "433": {
+          "holder": "france",
+          "label": {
+            "en": "Senegal",
+            "zh": "塞内加尔"
+          }
+        },
+        "434": {
+          "holder": "france",
+          "label": {
+            "en": "Dahomey (conquered by France 1892–1894)",
+            "zh": "达荷美（1892—1894 年被法国征服）"
+          }
+        },
+        "437": {
+          "holder": "france",
+          "label": {
+            "en": "Ivory Coast (French by treaty; interior largely not yet occupied)",
+            "zh": "象牙海岸（按条约归法国；内陆大多尚未占领）"
+          }
+        },
+        "438": {
+          "holder": "france",
+          "label": {
+            "en": "French Guinea (French by treaty; interior largely not yet occupied)",
+            "zh": "法属几内亚（按条约归法国；内陆大多尚未占领）"
+          }
+        },
+        "450": "liberia",
+        "451": {
+          "holder": "britain",
+          "label": {
+            "en": "Sierra Leone",
+            "zh": "塞拉利昂"
+          }
+        },
+        "452": {
+          "holder": "britain",
+          "label": {
+            "en": "Gold Coast (with Asante, occupied in January 1896)",
+            "zh": "黄金海岸（含 1896 年 1 月被占领的阿散蒂）"
+          }
+        },
+        "460": {
+          "holder": "germany",
+          "label": {
+            "en": "Togoland (German by treaty; interior largely not yet occupied)",
+            "zh": "多哥兰（按条约归德国；内陆大多尚未占领）"
+          }
+        },
+        "470": {
+          "holder": "germany",
+          "label": {
+            "en": "Kamerun (German by treaty; interior largely not yet occupied)",
+            "zh": "喀麦隆（按条约归德国；内陆大多尚未占领）"
+          }
+        },
+        "481": {
+          "holder": "france",
+          "label": {
+            "en": "French Congo (French by treaty; interior largely not yet occupied)",
+            "zh": "法属刚果（按条约归法国；内陆大多尚未占领）"
+          }
+        },
+        "484": {
+          "holder": "france",
+          "label": {
+            "en": "French Congo (French by treaty; interior largely not yet occupied)",
+            "zh": "法属刚果（按条约归法国；内陆大多尚未占领）"
+          }
+        },
+        "490": {
+          "holder": "congo-free-state",
+          "label": {
+            "en": "Congo Free State (King Leopold II's state; interior largely not yet occupied)",
+            "zh": "刚果自由邦（利奥波德二世的领地；内陆大多尚未占领）"
+          }
+        },
+        "500": {
+          "holder": "britain",
+          "label": {
+            "en": "Uganda (British protectorate; interior largely not yet occupied)",
+            "zh": "乌干达（英国保护国；内陆大多尚未占领）"
+          }
+        },
+        "501": {
+          "holder": "britain",
+          "label": {
+            "en": "British East Africa (British by treaty; interior largely not yet occupied)",
+            "zh": "英属东非（按条约归英国；内陆大多尚未占领）"
+          }
+        },
+        "510": {
+          "holder": "germany",
+          "label": {
+            "en": "German East Africa (German by treaty; interior largely not yet occupied)",
+            "zh": "德属东非（按条约归德国；内陆大多尚未占领）"
+          }
+        },
+        "511": {
+          "holder": "britain",
+          "label": {
+            "en": "Zanzibar (British protectorate)",
+            "zh": "桑给巴尔（英国保护国）"
+          }
+        },
+        "521": {
+          "holder": "britain",
+          "label": {
+            "en": "British Somaliland (British by treaty; interior largely not yet occupied)",
+            "zh": "英属索马里兰（按条约归英国；内陆大多尚未占领）"
+          }
+        },
+        "522": {
+          "holder": "france",
+          "label": {
+            "en": "French Somaliland",
+            "zh": "法属索马里兰"
+          }
+        },
+        "530": "ethiopia",
+        "531": {
+          "holder": "italy",
+          "label": {
+            "en": "Eritrea",
+            "zh": "厄立特里亚"
+          }
+        },
+        "540": {
+          "holder": "portugal",
+          "label": {
+            "en": "Angola (Portuguese by treaty; interior largely not yet occupied)",
+            "zh": "安哥拉（按条约归葡萄牙；内陆大多尚未占领）"
+          }
+        },
+        "541": {
+          "holder": "portugal",
+          "label": {
+            "en": "Mozambique (Portuguese by treaty; interior largely not yet occupied)",
+            "zh": "莫桑比克（按条约归葡萄牙；内陆大多尚未占领）"
+          }
+        },
+        "552": {
+          "holder": "britain",
+          "label": {
+            "en": "Rhodesia (British South Africa Company)",
+            "zh": "罗得西亚（英国南非公司）"
+          }
+        },
+        "553": {
+          "holder": "britain",
+          "label": {
+            "en": "British Central Africa",
+            "zh": "英属中非"
+          }
+        },
+        "561": {
+          "holder": "britain",
+          "label": {
+            "en": "Cape Colony",
+            "zh": "开普殖民地"
+          }
+        },
+        "562": {
+          "holder": "britain",
+          "label": {
+            "en": "Natal (with Zululand)",
+            "zh": "纳塔尔（含祖鲁兰）"
+          }
+        },
+        "563": "transvaal",
+        "564": "orange-free-state",
+        "565": {
+          "holder": "germany",
+          "label": {
+            "en": "German South West Africa (German by treaty; interior largely not yet occupied)",
+            "zh": "德属西南非洲（按条约归德国；内陆大多尚未占领）"
+          }
+        },
+        "570": {
+          "holder": "britain",
+          "label": {
+            "en": "Basutoland",
+            "zh": "巴苏陀兰"
+          }
+        },
+        "571": {
+          "holder": "britain",
+          "label": {
+            "en": "Bechuanaland",
+            "zh": "贝专纳"
+          }
+        },
+        "572": {
+          "holder": "transvaal",
+          "label": {
+            "en": "Swaziland (administered by the South African Republic)",
+            "zh": "斯威士兰（由南非共和国管理）"
+          }
+        },
+        "580": {
+          "holder": "france",
+          "label": {
+            "en": "Madagascar (annexed by France in 1896)",
+            "zh": "马达加斯加（1896 年被法国吞并）"
+          }
+        },
+        "585": {
+          "holder": "france",
+          "label": {
+            "en": "Réunion",
+            "zh": "留尼汪"
+          }
+        },
+        "590": {
+          "holder": "britain",
+          "label": {
+            "en": "Mauritius",
+            "zh": "毛里求斯"
+          }
+        },
+        "600": "morocco",
+        "610": {
+          "holder": "spain",
+          "label": {
+            "en": "Río de Oro (Spanish by treaty)",
+            "zh": "里奥德奥罗（按条约归西班牙）"
+          }
+        },
+        "615": {
+          "holder": "france",
+          "label": {
+            "en": "Algeria",
+            "zh": "阿尔及利亚"
+          }
+        },
+        "616": {
+          "holder": "france",
+          "label": {
+            "en": "Tunisia (French protectorate)",
+            "zh": "突尼斯（法国保护国）"
+          }
+        },
+        "640": {
+          "holder": "ottoman",
+          "label": {
+            "en": "Ottoman Empire (with Tripolitania)",
+            "zh": "奥斯曼帝国（含的黎波里塔尼亚）"
+          }
+        },
+        "651": {
+          "holder": "egypt",
+          "label": {
+            "en": "Egypt (Khedivate; British-occupied since 1882)",
+            "zh": "埃及（赫迪夫国；1882 年起被英国占领）"
+          }
+        },
+        "4781": {
+          "holder": "britain",
+          "label": {
+            "en": "Lagos",
+            "zh": "拉各斯"
+          }
+        },
+        "4782": {
+          "holder": "britain",
+          "label": {
+            "en": "Niger Coast Protectorate",
+            "zh": "尼日尔海岸保护国"
+          }
+        },
+        "5200": {
+          "holder": "italy",
+          "label": {
+            "en": "Italian Somaliland (Italian by treaty; interior largely not yet occupied)",
+            "zh": "意属索马里兰（按条约归意大利；内陆大多尚未占领）"
+          }
+        }
+      },
+      "method": "CShapes 2.0 on the frame date (units mapped to holders) + Cliopatria v0.2.2 records valid in 1896-12-31, unchanged + Natural Earth (de facto view); coast of the basemap (Natural Earth 1:50m); all borders approximate. Colonial units are CShapes treaty borders (all approximate); the Mahdist State, Wadai and Sokoto are Cliopatria's 1895–1897 records painted over them. Samori Touré's state, Rabih's Bornu and the Tuareg confederations have no polygon.",
+      "steps": [
+        {
+          "note": "Cliopatria v0.2.2: Mahdist State (valid in 1896)",
+          "holder": "mahdist-state",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "layer": 0
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Wadai Empire (valid in 1896)",
+          "holder": "wadai",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "layer": 1
+            }
+          }
+        },
+        {
+          "note": "Cliopatria v0.2.2: Sokoto Caliphate (valid in 1896)",
+          "holder": "sokoto",
+          "src": [
+            "G1"
+          ],
+          "from": {
+            "geojson": "cliopatria",
+            "where": {
+              "frame": "K13",
+              "layer": 2
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Seychelles",
+          "holder": "britain",
+          "label": {
+            "en": "Seychelles",
+            "zh": "塞舌尔"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Seychelles"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 São Tomé and Principe",
+          "holder": "portugal",
+          "label": {
+            "en": "São Tomé and Príncipe",
+            "zh": "圣多美和普林西比"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "São Tomé and Principe"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "source": "hertslet-1909",
+          "name": "Africa (Hertslet 1909)",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35
+        },
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K13"
+        }
+      ]
+    },
+    {
+      "id": "K14",
+      "t": "1914-06-28",
+      "base": {
+        "200": {
+          "holder": "britain",
+          "label": {
+            "en": "United Kingdom",
+            "zh": "英国本土"
+          }
+        },
+        "211": {
+          "holder": "belgium",
+          "label": {
+            "en": "Belgium",
+            "zh": "比利时本土"
+          }
+        },
+        "220": {
+          "holder": "france",
+          "label": {
+            "en": "France",
+            "zh": "法国本土"
+          }
+        },
+        "230": {
+          "holder": "spain",
+          "label": {
+            "en": "Spain",
+            "zh": "西班牙本土"
+          }
+        },
+        "235": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portugal",
+            "zh": "葡萄牙本土"
+          }
+        },
+        "255": {
+          "holder": "germany",
+          "label": {
+            "en": "Germany",
+            "zh": "德国本土"
+          }
+        },
+        "325": {
+          "holder": "italy",
+          "label": {
+            "en": "Italy",
+            "zh": "意大利本土"
+          }
+        },
+        "402": {
+          "holder": "portugal",
+          "label": {
+            "en": "Cape Verde",
+            "zh": "佛得角"
+          }
+        },
+        "404": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Guinea",
+            "zh": "葡属几内亚"
+          }
+        },
+        "411": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Guinea",
+            "zh": "西属几内亚"
+          }
+        },
+        "420": {
+          "holder": "britain",
+          "label": {
+            "en": "Gambia",
+            "zh": "冈比亚"
+          }
+        },
+        "432": {
+          "holder": "france",
+          "label": {
+            "en": "Upper Senegal and Niger",
+            "zh": "上塞内加尔—尼日尔"
+          }
+        },
+        "433": {
+          "holder": "france",
+          "label": {
+            "en": "Senegal",
+            "zh": "塞内加尔"
+          }
+        },
+        "434": {
+          "holder": "france",
+          "label": {
+            "en": "Dahomey",
+            "zh": "达荷美"
+          }
+        },
+        "435": {
+          "holder": "france",
+          "label": {
+            "en": "Mauritania",
+            "zh": "毛里塔尼亚"
+          }
+        },
+        "436": {
+          "holder": "france",
+          "label": {
+            "en": "Niger Military Territory",
+            "zh": "尼日尔军事领地"
+          }
+        },
+        "437": {
+          "holder": "france",
+          "label": {
+            "en": "Ivory Coast",
+            "zh": "象牙海岸"
+          }
+        },
+        "438": {
+          "holder": "france",
+          "label": {
+            "en": "French Guinea",
+            "zh": "法属几内亚"
+          }
+        },
+        "450": "liberia",
+        "451": {
+          "holder": "britain",
+          "label": {
+            "en": "Sierra Leone",
+            "zh": "塞拉利昂"
+          }
+        },
+        "452": {
+          "holder": "britain",
+          "label": {
+            "en": "Gold Coast",
+            "zh": "黄金海岸"
+          }
+        },
+        "460": {
+          "holder": "germany",
+          "label": {
+            "en": "Togoland",
+            "zh": "多哥兰"
+          }
+        },
+        "470": {
+          "holder": "germany",
+          "label": {
+            "en": "Kamerun",
+            "zh": "喀麦隆"
+          }
+        },
+        "475": {
+          "holder": "britain",
+          "label": {
+            "en": "Nigeria",
+            "zh": "尼日利亚"
+          }
+        },
+        "481": {
+          "holder": "france",
+          "label": {
+            "en": "Gabon",
+            "zh": "加蓬"
+          }
+        },
+        "482": {
+          "holder": "france",
+          "label": {
+            "en": "Ubangi-Shari",
+            "zh": "乌班吉沙里"
+          }
+        },
+        "483": {
+          "holder": "france",
+          "label": {
+            "en": "Chad",
+            "zh": "乍得"
+          }
+        },
+        "484": {
+          "holder": "france",
+          "label": {
+            "en": "Middle Congo",
+            "zh": "中刚果"
+          }
+        },
+        "490": {
+          "holder": "belgium",
+          "label": {
+            "en": "Belgian Congo",
+            "zh": "比属刚果"
+          }
+        },
+        "500": {
+          "holder": "britain",
+          "label": {
+            "en": "Uganda",
+            "zh": "乌干达"
+          }
+        },
+        "501": {
+          "holder": "britain",
+          "label": {
+            "en": "British East Africa",
+            "zh": "英属东非"
+          }
+        },
+        "510": {
+          "holder": "germany",
+          "label": {
+            "en": "German East Africa",
+            "zh": "德属东非"
+          }
+        },
+        "511": {
+          "holder": "britain",
+          "label": {
+            "en": "Zanzibar (British protectorate)",
+            "zh": "桑给巴尔（英国保护国）"
+          }
+        },
+        "521": {
+          "holder": "britain",
+          "label": {
+            "en": "British Somaliland (interior held by the Dervish state until 1920)",
+            "zh": "英属索马里兰（内陆直到 1920 年仍由德尔维希国控制）"
+          }
+        },
+        "522": {
+          "holder": "france",
+          "label": {
+            "en": "French Somaliland",
+            "zh": "法属索马里兰"
+          }
+        },
+        "530": "ethiopia",
+        "531": {
+          "holder": "italy",
+          "label": {
+            "en": "Eritrea",
+            "zh": "厄立特里亚"
+          }
+        },
+        "540": {
+          "holder": "portugal",
+          "label": {
+            "en": "Angola",
+            "zh": "安哥拉"
+          }
+        },
+        "541": {
+          "holder": "portugal",
+          "label": {
+            "en": "Mozambique",
+            "zh": "莫桑比克"
+          }
+        },
+        "551": {
+          "holder": "britain",
+          "label": {
+            "en": "Northern Rhodesia",
+            "zh": "北罗得西亚"
+          }
+        },
+        "552": {
+          "holder": "britain",
+          "label": {
+            "en": "Southern Rhodesia",
+            "zh": "南罗得西亚"
+          }
+        },
+        "553": {
+          "holder": "britain",
+          "label": {
+            "en": "Nyasaland",
+            "zh": "尼亚萨兰"
+          }
+        },
+        "560": {
+          "holder": "south-africa",
+          "label": {
+            "en": "Union of South Africa",
+            "zh": "南非联邦"
+          }
+        },
+        "565": {
+          "holder": "germany",
+          "label": {
+            "en": "German South West Africa",
+            "zh": "德属西南非洲"
+          }
+        },
+        "570": {
+          "holder": "britain",
+          "label": {
+            "en": "Basutoland",
+            "zh": "巴苏陀兰"
+          }
+        },
+        "571": {
+          "holder": "britain",
+          "label": {
+            "en": "Bechuanaland",
+            "zh": "贝专纳"
+          }
+        },
+        "572": {
+          "holder": "britain",
+          "label": {
+            "en": "Swaziland",
+            "zh": "斯威士兰"
+          }
+        },
+        "580": {
+          "holder": "france",
+          "label": {
+            "en": "Madagascar",
+            "zh": "马达加斯加"
+          }
+        },
+        "585": {
+          "holder": "france",
+          "label": {
+            "en": "Réunion",
+            "zh": "留尼汪"
+          }
+        },
+        "590": {
+          "holder": "britain",
+          "label": {
+            "en": "Mauritius",
+            "zh": "毛里求斯"
+          }
+        },
+        "600": {
+          "holder": "france",
+          "label": {
+            "en": "Morocco (French protectorate)",
+            "zh": "摩洛哥（法国保护国）"
+          }
+        },
+        "602": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Morocco",
+            "zh": "西属摩洛哥"
+          }
+        },
+        "610": {
+          "holder": "spain",
+          "label": {
+            "en": "Río de Oro",
+            "zh": "里奥德奥罗"
+          }
+        },
+        "615": {
+          "holder": "france",
+          "label": {
+            "en": "Algeria",
+            "zh": "阿尔及利亚"
+          }
+        },
+        "616": {
+          "holder": "france",
+          "label": {
+            "en": "Tunisia (French protectorate)",
+            "zh": "突尼斯（法国保护国）"
+          }
+        },
+        "620": {
+          "holder": "italy",
+          "label": {
+            "en": "Libya (Italian rule mostly along the coast; the interior resisted)",
+            "zh": "利比亚（意大利的统治多限于沿海；内陆仍在抵抗）"
+          }
+        },
+        "625": {
+          "holder": "britain",
+          "label": {
+            "en": "Anglo-Egyptian Sudan",
+            "zh": "英埃苏丹"
+          }
+        },
+        "651": {
+          "holder": "egypt",
+          "label": {
+            "en": "Egypt (Ottoman suzerainty; British-occupied since 1882)",
+            "zh": "埃及（名义上属奥斯曼；1882 年起被英国占领）"
+          }
+        },
+        "5200": {
+          "holder": "italy",
+          "label": {
+            "en": "Italian Somaliland",
+            "zh": "意属索马里兰"
+          }
+        }
+      },
+      "method": "CShapes 2.0 on the frame date (units mapped to holders) + Natural Earth (de facto view); coast of the basemap (Natural Earth 1:50m). CShapes on the day of Sarajevo (as ww1 K1 and the europe-states 1914 frame); Darfur from today's five Darfur states (Natural Earth, approximate).",
+      "steps": [
+        {
+          "note": "Natural Earth admin-1 Central Darfur, Eastern Darfur, North Darfur, Southern Darfur, Western Darfur",
+          "holder": "darfur",
+          "label": {
+            "en": "Sultanate of Darfur (independent until 1916; extent approximate)",
+            "zh": "达尔富尔苏丹国（独立至 1916 年；范围示意）"
+          },
+          "src": [
+            "G6"
+          ],
+          "from": {
+            "admin1": "Sudan",
+            "names": [
+              "Central Darfur",
+              "Eastern Darfur",
+              "North Darfur",
+              "Southern Darfur",
+              "Western Darfur"
+            ]
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Seychelles",
+          "holder": "britain",
+          "label": {
+            "en": "Seychelles",
+            "zh": "塞舌尔"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Seychelles"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 São Tomé and Principe",
+          "holder": "portugal",
+          "label": {
+            "en": "São Tomé and Príncipe",
+            "zh": "圣多美和普林西比"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "São Tomé and Principe"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "source": "shepherd-partition-africa",
+          "name": "Africa (Shepherd 1923)",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35
+        },
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K14"
+        }
+      ]
+    },
+    {
+      "id": "K15",
+      "t": "1936-05-09",
+      "base": {
+        "200": {
+          "holder": "britain",
+          "label": {
+            "en": "United Kingdom",
+            "zh": "英国本土"
+          }
+        },
+        "211": {
+          "holder": "belgium",
+          "label": {
+            "en": "Belgium",
+            "zh": "比利时本土"
+          }
+        },
+        "220": {
+          "holder": "france",
+          "label": {
+            "en": "France",
+            "zh": "法国本土"
+          }
+        },
+        "230": {
+          "holder": "spain",
+          "label": {
+            "en": "Spain",
+            "zh": "西班牙本土"
+          }
+        },
+        "235": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portugal",
+            "zh": "葡萄牙本土"
+          }
+        },
+        "325": {
+          "holder": "italy",
+          "label": {
+            "en": "Italy",
+            "zh": "意大利本土"
+          }
+        },
+        "402": {
+          "holder": "portugal",
+          "label": {
+            "en": "Cape Verde",
+            "zh": "佛得角"
+          }
+        },
+        "404": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Guinea",
+            "zh": "葡属几内亚"
+          }
+        },
+        "411": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Guinea",
+            "zh": "西属几内亚"
+          }
+        },
+        "420": {
+          "holder": "britain",
+          "label": {
+            "en": "Gambia",
+            "zh": "冈比亚"
+          }
+        },
+        "432": {
+          "holder": "france",
+          "label": {
+            "en": "French Sudan",
+            "zh": "法属苏丹"
+          }
+        },
+        "433": {
+          "holder": "france",
+          "label": {
+            "en": "Senegal",
+            "zh": "塞内加尔"
+          }
+        },
+        "434": {
+          "holder": "france",
+          "label": {
+            "en": "Dahomey",
+            "zh": "达荷美"
+          }
+        },
+        "435": {
+          "holder": "france",
+          "label": {
+            "en": "Mauritania",
+            "zh": "毛里塔尼亚"
+          }
+        },
+        "436": {
+          "holder": "france",
+          "label": {
+            "en": "Niger",
+            "zh": "尼日尔"
+          }
+        },
+        "437": {
+          "holder": "france",
+          "label": {
+            "en": "Ivory Coast",
+            "zh": "象牙海岸"
+          }
+        },
+        "438": {
+          "holder": "france",
+          "label": {
+            "en": "French Guinea",
+            "zh": "法属几内亚"
+          }
+        },
+        "450": "liberia",
+        "451": {
+          "holder": "britain",
+          "label": {
+            "en": "Sierra Leone",
+            "zh": "塞拉利昂"
+          }
+        },
+        "452": {
+          "holder": "britain",
+          "label": {
+            "en": "Gold Coast",
+            "zh": "黄金海岸"
+          }
+        },
+        "461": {
+          "holder": "france",
+          "label": {
+            "en": "Togo (French mandate)",
+            "zh": "多哥（法国委任统治地）"
+          }
+        },
+        "462": {
+          "holder": "britain",
+          "label": {
+            "en": "British Togoland (mandate)",
+            "zh": "英属多哥兰（委任统治地）"
+          }
+        },
+        "471": {
+          "holder": "france",
+          "label": {
+            "en": "Cameroun (French mandate)",
+            "zh": "喀麦隆（法国委任统治地）"
+          }
+        },
+        "472": {
+          "holder": "britain",
+          "label": {
+            "en": "British Cameroons (mandate)",
+            "zh": "英属喀麦隆（委任统治地）"
+          }
+        },
+        "475": {
+          "holder": "britain",
+          "label": {
+            "en": "Nigeria",
+            "zh": "尼日利亚"
+          }
+        },
+        "481": {
+          "holder": "france",
+          "label": {
+            "en": "Gabon",
+            "zh": "加蓬"
+          }
+        },
+        "482": {
+          "holder": "france",
+          "label": {
+            "en": "Ubangi-Shari",
+            "zh": "乌班吉沙里"
+          }
+        },
+        "483": {
+          "holder": "france",
+          "label": {
+            "en": "Chad",
+            "zh": "乍得"
+          }
+        },
+        "484": {
+          "holder": "france",
+          "label": {
+            "en": "Middle Congo",
+            "zh": "中刚果"
+          }
+        },
+        "490": {
+          "holder": "belgium",
+          "label": {
+            "en": "Belgian Congo",
+            "zh": "比属刚果"
+          }
+        },
+        "500": {
+          "holder": "britain",
+          "label": {
+            "en": "Uganda",
+            "zh": "乌干达"
+          }
+        },
+        "501": {
+          "holder": "britain",
+          "label": {
+            "en": "Kenya",
+            "zh": "肯尼亚"
+          }
+        },
+        "510": {
+          "holder": "britain",
+          "label": {
+            "en": "Tanganyika (British mandate)",
+            "zh": "坦噶尼喀（英国委任统治地）"
+          }
+        },
+        "511": {
+          "holder": "britain",
+          "label": {
+            "en": "Zanzibar (British protectorate)",
+            "zh": "桑给巴尔（英国保护国）"
+          }
+        },
+        "515": {
+          "holder": "belgium",
+          "label": {
+            "en": "Ruanda-Urundi (Belgian mandate)",
+            "zh": "卢旺达—乌隆迪（比利时委任统治地）"
+          }
+        },
+        "521": {
+          "holder": "britain",
+          "label": {
+            "en": "British Somaliland",
+            "zh": "英属索马里兰"
+          }
+        },
+        "522": {
+          "holder": "france",
+          "label": {
+            "en": "French Somaliland",
+            "zh": "法属索马里兰"
+          }
+        },
+        "530": {
+          "holder": "italy",
+          "label": {
+            "en": "Ethiopia (Italian-occupied from May 1936; resistance continued)",
+            "zh": "埃塞俄比亚（1936 年 5 月起被意大利占领；抵抗持续）"
+          }
+        },
+        "531": {
+          "holder": "italy",
+          "label": {
+            "en": "Eritrea",
+            "zh": "厄立特里亚"
+          }
+        },
+        "540": {
+          "holder": "portugal",
+          "label": {
+            "en": "Angola",
+            "zh": "安哥拉"
+          }
+        },
+        "541": {
+          "holder": "portugal",
+          "label": {
+            "en": "Mozambique",
+            "zh": "莫桑比克"
+          }
+        },
+        "551": {
+          "holder": "britain",
+          "label": {
+            "en": "Northern Rhodesia",
+            "zh": "北罗得西亚"
+          }
+        },
+        "552": {
+          "holder": "britain",
+          "label": {
+            "en": "Southern Rhodesia",
+            "zh": "南罗得西亚"
+          }
+        },
+        "553": {
+          "holder": "britain",
+          "label": {
+            "en": "Nyasaland",
+            "zh": "尼亚萨兰"
+          }
+        },
+        "560": {
+          "holder": "south-africa",
+          "label": {
+            "en": "Union of South Africa",
+            "zh": "南非联邦"
+          }
+        },
+        "565": {
+          "holder": "south-africa",
+          "label": {
+            "en": "South West Africa (South African mandate)",
+            "zh": "西南非洲（南非委任统治地）"
+          }
+        },
+        "570": {
+          "holder": "britain",
+          "label": {
+            "en": "Basutoland",
+            "zh": "巴苏陀兰"
+          }
+        },
+        "571": {
+          "holder": "britain",
+          "label": {
+            "en": "Bechuanaland",
+            "zh": "贝专纳"
+          }
+        },
+        "572": {
+          "holder": "britain",
+          "label": {
+            "en": "Swaziland",
+            "zh": "斯威士兰"
+          }
+        },
+        "580": {
+          "holder": "france",
+          "label": {
+            "en": "Madagascar",
+            "zh": "马达加斯加"
+          }
+        },
+        "585": {
+          "holder": "france",
+          "label": {
+            "en": "Réunion",
+            "zh": "留尼汪"
+          }
+        },
+        "590": {
+          "holder": "britain",
+          "label": {
+            "en": "Mauritius",
+            "zh": "毛里求斯"
+          }
+        },
+        "600": {
+          "holder": "france",
+          "label": {
+            "en": "Morocco (French protectorate)",
+            "zh": "摩洛哥（法国保护国）"
+          }
+        },
+        "602": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Morocco",
+            "zh": "西属摩洛哥"
+          }
+        },
+        "610": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Sahara",
+            "zh": "西属撒哈拉"
+          }
+        },
+        "615": {
+          "holder": "france",
+          "label": {
+            "en": "Algeria",
+            "zh": "阿尔及利亚"
+          }
+        },
+        "616": {
+          "holder": "france",
+          "label": {
+            "en": "Tunisia (French protectorate)",
+            "zh": "突尼斯（法国保护国）"
+          }
+        },
+        "620": {
+          "holder": "italy",
+          "label": {
+            "en": "Libya",
+            "zh": "利比亚"
+          }
+        },
+        "625": {
+          "holder": "britain",
+          "label": {
+            "en": "Anglo-Egyptian Sudan",
+            "zh": "英埃苏丹"
+          }
+        },
+        "651": {
+          "holder": "egypt",
+          "label": {
+            "en": "Kingdom of Egypt (British troops remained)",
+            "zh": "埃及王国（英军仍驻）"
+          }
+        },
+        "5200": {
+          "holder": "italy",
+          "label": {
+            "en": "Italian Somaliland",
+            "zh": "意属索马里兰"
+          }
+        }
+      },
+      "method": "CShapes 2.0 on the frame date (units mapped to holders) + Natural Earth (de facto view); coast of the basemap (Natural Earth 1:50m). Ethiopia drawn whole as Italian-occupied (CShapes outline, approximate): on 9 May 1936 Italy held the main roads and towns; the west and south were occupied over the following months and resistance never stopped.",
+      "steps": [
+        {
+          "note": "Natural Earth admin-0 Seychelles",
+          "holder": "britain",
+          "label": {
+            "en": "Seychelles",
+            "zh": "塞舌尔"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Seychelles"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 São Tomé and Principe",
+          "holder": "portugal",
+          "label": {
+            "en": "São Tomé and Príncipe",
+            "zh": "圣多美和普林西比"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "São Tomé and Principe"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "source": "cia-horn-1949",
+          "name": "Horn of Africa",
+          "center": [
+            42,
+            9
+          ],
+          "zoom": 4.4
+        },
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K15"
+        }
+      ]
+    },
+    {
+      "id": "K16",
+      "t": "1950-01-01",
+      "base": {
+        "200": {
+          "holder": "britain",
+          "label": {
+            "en": "United Kingdom",
+            "zh": "英国本土"
+          }
+        },
+        "211": {
+          "holder": "belgium",
+          "label": {
+            "en": "Belgium",
+            "zh": "比利时本土"
+          }
+        },
+        "220": {
+          "holder": "france",
+          "label": {
+            "en": "France",
+            "zh": "法国本土"
+          }
+        },
+        "230": {
+          "holder": "spain",
+          "label": {
+            "en": "Spain",
+            "zh": "西班牙本土"
+          }
+        },
+        "235": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portugal",
+            "zh": "葡萄牙本土"
+          }
+        },
+        "402": {
+          "holder": "portugal",
+          "label": {
+            "en": "Cape Verde",
+            "zh": "佛得角"
+          }
+        },
+        "404": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Guinea",
+            "zh": "葡属几内亚"
+          }
+        },
+        "411": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Guinea",
+            "zh": "西属几内亚"
+          }
+        },
+        "420": {
+          "holder": "britain",
+          "label": {
+            "en": "Gambia",
+            "zh": "冈比亚"
+          }
+        },
+        "432": {
+          "holder": "france",
+          "label": {
+            "en": "French Sudan",
+            "zh": "法属苏丹"
+          }
+        },
+        "433": {
+          "holder": "france",
+          "label": {
+            "en": "Senegal",
+            "zh": "塞内加尔"
+          }
+        },
+        "434": {
+          "holder": "france",
+          "label": {
+            "en": "Dahomey",
+            "zh": "达荷美"
+          }
+        },
+        "435": {
+          "holder": "france",
+          "label": {
+            "en": "Mauritania",
+            "zh": "毛里塔尼亚"
+          }
+        },
+        "436": {
+          "holder": "france",
+          "label": {
+            "en": "Niger",
+            "zh": "尼日尔"
+          }
+        },
+        "437": {
+          "holder": "france",
+          "label": {
+            "en": "Ivory Coast",
+            "zh": "象牙海岸"
+          }
+        },
+        "438": {
+          "holder": "france",
+          "label": {
+            "en": "French Guinea",
+            "zh": "法属几内亚"
+          }
+        },
+        "439": {
+          "holder": "france",
+          "label": {
+            "en": "Upper Volta",
+            "zh": "上沃尔特"
+          }
+        },
+        "450": "liberia",
+        "451": {
+          "holder": "britain",
+          "label": {
+            "en": "Sierra Leone",
+            "zh": "塞拉利昂"
+          }
+        },
+        "452": {
+          "holder": "britain",
+          "label": {
+            "en": "Gold Coast",
+            "zh": "黄金海岸"
+          }
+        },
+        "461": {
+          "holder": "france",
+          "label": {
+            "en": "Togo (French trust territory)",
+            "zh": "多哥（法国托管地）"
+          }
+        },
+        "462": {
+          "holder": "britain",
+          "label": {
+            "en": "British Togoland (trust territory)",
+            "zh": "英属多哥兰（托管地）"
+          }
+        },
+        "471": {
+          "holder": "france",
+          "label": {
+            "en": "Cameroun (French trust territory)",
+            "zh": "喀麦隆（法国托管地）"
+          }
+        },
+        "472": {
+          "holder": "britain",
+          "label": {
+            "en": "British Cameroons (trust territory)",
+            "zh": "英属喀麦隆（托管地）"
+          }
+        },
+        "475": {
+          "holder": "britain",
+          "label": {
+            "en": "Nigeria",
+            "zh": "尼日利亚"
+          }
+        },
+        "481": {
+          "holder": "france",
+          "label": {
+            "en": "Gabon",
+            "zh": "加蓬"
+          }
+        },
+        "482": {
+          "holder": "france",
+          "label": {
+            "en": "Ubangi-Shari",
+            "zh": "乌班吉沙里"
+          }
+        },
+        "483": {
+          "holder": "france",
+          "label": {
+            "en": "Chad",
+            "zh": "乍得"
+          }
+        },
+        "484": {
+          "holder": "france",
+          "label": {
+            "en": "Middle Congo",
+            "zh": "中刚果"
+          }
+        },
+        "490": {
+          "holder": "belgium",
+          "label": {
+            "en": "Belgian Congo",
+            "zh": "比属刚果"
+          }
+        },
+        "500": {
+          "holder": "britain",
+          "label": {
+            "en": "Uganda",
+            "zh": "乌干达"
+          }
+        },
+        "501": {
+          "holder": "britain",
+          "label": {
+            "en": "Kenya",
+            "zh": "肯尼亚"
+          }
+        },
+        "510": {
+          "holder": "britain",
+          "label": {
+            "en": "Tanganyika (British trust territory)",
+            "zh": "坦噶尼喀（英国托管地）"
+          }
+        },
+        "511": {
+          "holder": "britain",
+          "label": {
+            "en": "Zanzibar (British protectorate)",
+            "zh": "桑给巴尔（英国保护国）"
+          }
+        },
+        "515": {
+          "holder": "belgium",
+          "label": {
+            "en": "Ruanda-Urundi (Belgian trust territory)",
+            "zh": "卢旺达—乌隆迪（比利时托管地）"
+          }
+        },
+        "521": {
+          "holder": "britain",
+          "label": {
+            "en": "British Somaliland",
+            "zh": "英属索马里兰"
+          }
+        },
+        "522": {
+          "holder": "france",
+          "label": {
+            "en": "French Somaliland",
+            "zh": "法属索马里兰"
+          }
+        },
+        "530": "ethiopia",
+        "531": {
+          "holder": "britain",
+          "label": {
+            "en": "Eritrea (British administration)",
+            "zh": "厄立特里亚（英国管理）"
+          }
+        },
+        "540": {
+          "holder": "portugal",
+          "label": {
+            "en": "Angola",
+            "zh": "安哥拉"
+          }
+        },
+        "541": {
+          "holder": "portugal",
+          "label": {
+            "en": "Mozambique",
+            "zh": "莫桑比克"
+          }
+        },
+        "551": {
+          "holder": "britain",
+          "label": {
+            "en": "Northern Rhodesia",
+            "zh": "北罗得西亚"
+          }
+        },
+        "552": {
+          "holder": "britain",
+          "label": {
+            "en": "Southern Rhodesia",
+            "zh": "南罗得西亚"
+          }
+        },
+        "553": {
+          "holder": "britain",
+          "label": {
+            "en": "Nyasaland",
+            "zh": "尼亚萨兰"
+          }
+        },
+        "560": {
+          "holder": "south-africa",
+          "label": {
+            "en": "Union of South Africa",
+            "zh": "南非联邦"
+          }
+        },
+        "565": {
+          "holder": "south-africa",
+          "label": {
+            "en": "South West Africa (South African rule)",
+            "zh": "西南非洲（南非统治）"
+          }
+        },
+        "570": {
+          "holder": "britain",
+          "label": {
+            "en": "Basutoland",
+            "zh": "巴苏陀兰"
+          }
+        },
+        "571": {
+          "holder": "britain",
+          "label": {
+            "en": "Bechuanaland",
+            "zh": "贝专纳"
+          }
+        },
+        "572": {
+          "holder": "britain",
+          "label": {
+            "en": "Swaziland",
+            "zh": "斯威士兰"
+          }
+        },
+        "580": {
+          "holder": "france",
+          "label": {
+            "en": "Madagascar",
+            "zh": "马达加斯加"
+          }
+        },
+        "581": {
+          "holder": "france",
+          "label": {
+            "en": "Comoros",
+            "zh": "科摩罗"
+          }
+        },
+        "585": {
+          "holder": "france",
+          "label": {
+            "en": "Réunion",
+            "zh": "留尼汪"
+          }
+        },
+        "590": {
+          "holder": "britain",
+          "label": {
+            "en": "Mauritius",
+            "zh": "毛里求斯"
+          }
+        },
+        "600": {
+          "holder": "france",
+          "label": {
+            "en": "Morocco (French protectorate)",
+            "zh": "摩洛哥（法国保护国）"
+          }
+        },
+        "602": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Morocco",
+            "zh": "西属摩洛哥"
+          }
+        },
+        "610": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Sahara",
+            "zh": "西属撒哈拉"
+          }
+        },
+        "615": {
+          "holder": "france",
+          "label": {
+            "en": "Algeria",
+            "zh": "阿尔及利亚"
+          }
+        },
+        "616": {
+          "holder": "france",
+          "label": {
+            "en": "Tunisia (French protectorate)",
+            "zh": "突尼斯（法国保护国）"
+          }
+        },
+        "620": {
+          "holder": "britain",
+          "label": {
+            "en": "Libya (British and French administration; independent December 1951)",
+            "zh": "利比亚（英法管理；1951 年 12 月独立）"
+          }
+        },
+        "625": {
+          "holder": "britain",
+          "label": {
+            "en": "Anglo-Egyptian Sudan",
+            "zh": "英埃苏丹"
+          }
+        },
+        "651": {
+          "holder": "egypt",
+          "label": {
+            "en": "Kingdom of Egypt",
+            "zh": "埃及王国"
+          }
+        },
+        "5200": {
+          "holder": "britain",
+          "label": {
+            "en": "Somalia (British administration; Italian trusteeship from April 1950)",
+            "zh": "索马里（英国管理；1950 年 4 月起由意大利托管）"
+          }
+        }
+      },
+      "method": "CShapes 2.0 on the frame date (units mapped to holders) + Natural Earth (de facto view); coast of the basemap (Natural Earth 1:50m). Former Italian colonies under British (and in the Fezzan French) administration while the UN decided their future.",
+      "steps": [
+        {
+          "note": "Natural Earth admin-0 Seychelles",
+          "holder": "britain",
+          "label": {
+            "en": "Seychelles",
+            "zh": "塞舌尔"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Seychelles"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 São Tomé and Principe",
+          "holder": "portugal",
+          "label": {
+            "en": "São Tomé and Príncipe",
+            "zh": "圣多美和普林西比"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "São Tomé and Principe"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "source": "cia-libya-1947",
+          "name": "Libya",
+          "center": [
+            17,
+            26
+          ],
+          "zoom": 4.3
+        },
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K16"
+        }
+      ]
+    },
+    {
+      "id": "K17",
+      "t": "1960-12-31",
+      "base": {
+        "200": {
+          "holder": "britain",
+          "label": {
+            "en": "United Kingdom",
+            "zh": "英国本土"
+          }
+        },
+        "211": {
+          "holder": "belgium",
+          "label": {
+            "en": "Belgium",
+            "zh": "比利时本土"
+          }
+        },
+        "220": {
+          "holder": "france",
+          "label": {
+            "en": "France",
+            "zh": "法国本土"
+          }
+        },
+        "230": {
+          "holder": "spain",
+          "label": {
+            "en": "Spain",
+            "zh": "西班牙本土"
+          }
+        },
+        "235": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portugal",
+            "zh": "葡萄牙本土"
+          }
+        },
+        "402": {
+          "holder": "portugal",
+          "label": {
+            "en": "Cape Verde",
+            "zh": "佛得角"
+          }
+        },
+        "404": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portuguese Guinea",
+            "zh": "葡属几内亚"
+          }
+        },
+        "411": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Guinea",
+            "zh": "西属几内亚"
+          }
+        },
+        "420": {
+          "holder": "britain",
+          "label": {
+            "en": "Gambia",
+            "zh": "冈比亚"
+          }
+        },
+        "432": "mali",
+        "433": "senegal",
+        "434": {
+          "holder": "benin",
+          "label": {
+            "en": "Dahomey",
+            "zh": "达荷美"
+          }
+        },
+        "435": "mauritania",
+        "436": "niger",
+        "437": "cote-divoire",
+        "438": "guinea",
+        "439": {
+          "holder": "burkina-faso",
+          "label": {
+            "en": "Upper Volta",
+            "zh": "上沃尔特"
+          }
+        },
+        "450": "liberia",
+        "451": {
+          "holder": "britain",
+          "label": {
+            "en": "Sierra Leone (independent April 1961)",
+            "zh": "塞拉利昂（1961 年 4 月独立）"
+          }
+        },
+        "452": "ghana",
+        "461": "togo",
+        "471": "cameroon",
+        "472": {
+          "holder": "britain",
+          "label": {
+            "en": "British Cameroons (trust territory)",
+            "zh": "英属喀麦隆（托管地）"
+          }
+        },
+        "475": "nigeria",
+        "481": "gabon",
+        "482": "central-african-republic",
+        "483": "chad",
+        "484": {
+          "holder": "republic-of-the-congo",
+          "label": {
+            "en": "Congo (Brazzaville)",
+            "zh": "刚果（布拉柴维尔）"
+          }
+        },
+        "490": {
+          "holder": "dr-congo",
+          "label": {
+            "en": "Congo (Léopoldville)",
+            "zh": "刚果（利奥波德维尔）"
+          }
+        },
+        "500": {
+          "holder": "britain",
+          "label": {
+            "en": "Uganda",
+            "zh": "乌干达"
+          }
+        },
+        "501": {
+          "holder": "britain",
+          "label": {
+            "en": "Kenya",
+            "zh": "肯尼亚"
+          }
+        },
+        "510": {
+          "holder": "britain",
+          "label": {
+            "en": "Tanganyika",
+            "zh": "坦噶尼喀"
+          }
+        },
+        "511": {
+          "holder": "britain",
+          "label": {
+            "en": "Zanzibar",
+            "zh": "桑给巴尔"
+          }
+        },
+        "515": {
+          "holder": "belgium",
+          "label": {
+            "en": "Ruanda-Urundi (Belgian trust territory)",
+            "zh": "卢旺达—乌隆迪（比利时托管地）"
+          }
+        },
+        "520": {
+          "holder": "somalia",
+          "label": {
+            "en": "Somali Republic",
+            "zh": "索马里共和国"
+          }
+        },
+        "522": {
+          "holder": "france",
+          "label": {
+            "en": "French Somaliland",
+            "zh": "法属索马里兰"
+          }
+        },
+        "530": {
+          "holder": "ethiopia",
+          "label": {
+            "en": "Ethiopia (Eritrea federated since 1952)",
+            "zh": "埃塞俄比亚（1952 年起与厄立特里亚组成联邦）"
+          }
+        },
+        "540": {
+          "holder": "portugal",
+          "label": {
+            "en": "Angola",
+            "zh": "安哥拉"
+          }
+        },
+        "541": {
+          "holder": "portugal",
+          "label": {
+            "en": "Mozambique",
+            "zh": "莫桑比克"
+          }
+        },
+        "550": {
+          "holder": "britain",
+          "label": {
+            "en": "Federation of Rhodesia and Nyasaland",
+            "zh": "罗得西亚和尼亚萨兰联邦"
+          }
+        },
+        "560": "south-africa",
+        "565": {
+          "holder": "south-africa",
+          "label": {
+            "en": "South West Africa (South African rule)",
+            "zh": "西南非洲（南非统治）"
+          }
+        },
+        "570": {
+          "holder": "britain",
+          "label": {
+            "en": "Basutoland",
+            "zh": "巴苏陀兰"
+          }
+        },
+        "571": {
+          "holder": "britain",
+          "label": {
+            "en": "Bechuanaland",
+            "zh": "贝专纳"
+          }
+        },
+        "572": {
+          "holder": "britain",
+          "label": {
+            "en": "Swaziland",
+            "zh": "斯威士兰"
+          }
+        },
+        "580": {
+          "holder": "madagascar",
+          "label": {
+            "en": "Malagasy Republic",
+            "zh": "马尔加什共和国"
+          }
+        },
+        "581": {
+          "holder": "france",
+          "label": {
+            "en": "Comoros",
+            "zh": "科摩罗"
+          }
+        },
+        "585": {
+          "holder": "france",
+          "label": {
+            "en": "Réunion",
+            "zh": "留尼汪"
+          }
+        },
+        "590": {
+          "holder": "britain",
+          "label": {
+            "en": "Mauritius",
+            "zh": "毛里求斯"
+          }
+        },
+        "600": {
+          "holder": "morocco",
+          "label": {
+            "en": "Morocco (Ifni still Spanish until 1969)",
+            "zh": "摩洛哥（伊夫尼到 1969 年仍属西班牙）"
+          }
+        },
+        "609": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Sahara",
+            "zh": "西属撒哈拉"
+          }
+        },
+        "615": {
+          "holder": "france",
+          "label": {
+            "en": "Algeria (French; war of independence since 1954)",
+            "zh": "阿尔及利亚（法属；1954 年起独立战争）"
+          }
+        },
+        "616": "tunisia",
+        "620": {
+          "holder": "libya",
+          "label": {
+            "en": "Kingdom of Libya",
+            "zh": "利比亚王国"
+          }
+        },
+        "625": "sudan",
+        "651": {
+          "holder": "egypt",
+          "label": {
+            "en": "United Arab Republic (Egypt)",
+            "zh": "阿拉伯联合共和国（埃及）"
+          }
+        }
+      },
+      "method": "CShapes 2.0 on the frame date (units mapped to holders) + Natural Earth (de facto view); coast of the basemap (Natural Earth 1:50m). The end of the 'Year of Africa' (1960). Katanga and South Kasai (1960–1963) are dated layers, not holders.",
+      "steps": [
+        {
+          "note": "Natural Earth admin-0 Seychelles",
+          "holder": "britain",
+          "label": {
+            "en": "Seychelles",
+            "zh": "塞舌尔"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Seychelles"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 São Tomé and Principe",
+          "holder": "portugal",
+          "label": {
+            "en": "São Tomé and Príncipe",
+            "zh": "圣多美和普林西比"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "São Tomé and Principe"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K17"
+        }
+      ]
+    },
+    {
+      "id": "K18",
+      "t": "1975-11-11",
+      "base": {
+        "200": {
+          "holder": "britain",
+          "label": {
+            "en": "United Kingdom",
+            "zh": "英国本土"
+          }
+        },
+        "220": {
+          "holder": "france",
+          "label": {
+            "en": "France",
+            "zh": "法国本土"
+          }
+        },
+        "230": {
+          "holder": "spain",
+          "label": {
+            "en": "Spain",
+            "zh": "西班牙本土"
+          }
+        },
+        "235": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portugal",
+            "zh": "葡萄牙本土"
+          }
+        },
+        "402": "cabo-verde",
+        "404": "guinea-bissau",
+        "411": "equatorial-guinea",
+        "420": "gambia",
+        "432": "mali",
+        "433": "senegal",
+        "434": {
+          "holder": "benin",
+          "label": {
+            "en": "Dahomey",
+            "zh": "达荷美"
+          }
+        },
+        "435": "mauritania",
+        "436": "niger",
+        "437": "cote-divoire",
+        "438": "guinea",
+        "439": {
+          "holder": "burkina-faso",
+          "label": {
+            "en": "Upper Volta",
+            "zh": "上沃尔特"
+          }
+        },
+        "450": "liberia",
+        "451": "sierra-leone",
+        "452": "ghana",
+        "461": "togo",
+        "471": "cameroon",
+        "475": "nigeria",
+        "481": "gabon",
+        "482": "central-african-republic",
+        "483": {
+          "holder": "chad",
+          "label": {
+            "en": "Chad (the Aouzou Strip in the north held by Libya, 1973–1994)",
+            "zh": "乍得（北部奥祖地带 1973—1994 年由利比亚控制）"
+          }
+        },
+        "484": "republic-of-the-congo",
+        "490": {
+          "holder": "dr-congo",
+          "label": {
+            "en": "Zaire",
+            "zh": "扎伊尔"
+          }
+        },
+        "500": "uganda",
+        "501": "kenya",
+        "510": "tanzania",
+        "516": "burundi",
+        "517": "rwanda",
+        "520": "somalia",
+        "522": {
+          "holder": "france",
+          "label": {
+            "en": "French Territory of the Afars and the Issas",
+            "zh": "法属阿法尔和伊萨领地"
+          }
+        },
+        "530": {
+          "holder": "ethiopia",
+          "label": {
+            "en": "Ethiopia (annexed Eritrea in 1962; Eritrean war of independence)",
+            "zh": "埃塞俄比亚（1962 年吞并厄立特里亚；厄立特里亚独立战争）"
+          }
+        },
+        "540": "angola",
+        "541": "mozambique",
+        "551": "zambia",
+        "552": {
+          "holder": "rhodesia",
+          "label": {
+            "en": "Rhodesia (unilateral independence 1965; not recognised)",
+            "zh": "罗得西亚（1965 年单方面宣布独立；未获承认）"
+          }
+        },
+        "553": "malawi",
+        "560": "south-africa",
+        "565": {
+          "holder": "south-africa",
+          "label": {
+            "en": "South West Africa (South African rule; the UN ended the mandate in 1966)",
+            "zh": "西南非洲（南非统治；联合国 1966 年终止委任统治）"
+          }
+        },
+        "570": "lesotho",
+        "571": "botswana",
+        "572": {
+          "holder": "eswatini",
+          "label": {
+            "en": "Swaziland",
+            "zh": "斯威士兰"
+          }
+        },
+        "580": "madagascar",
+        "581": "comoros",
+        "585": {
+          "holder": "france",
+          "label": {
+            "en": "Réunion",
+            "zh": "留尼汪"
+          }
+        },
+        "590": "mauritius",
+        "600": "morocco",
+        "609": {
+          "holder": "spain",
+          "label": {
+            "en": "Spanish Sahara (Spain withdrawing; Madrid Accords signed 14 November)",
+            "zh": "西属撒哈拉（西班牙撤离中；11 月 14 日签署马德里协议）"
+          }
+        },
+        "615": "algeria",
+        "616": "tunisia",
+        "620": "libya",
+        "625": "sudan",
+        "651": "egypt",
+        "666": "israel"
+      },
+      "method": "CShapes 2.0 on the frame date (units mapped to holders) + Natural Earth (de facto view); coast of the basemap (Natural Earth 1:50m). Angola's independence day. Sinai from Egypt's two Sinai governorates (Natural Earth, approximate), the same geometry as west-asia-states.",
+      "steps": [
+        {
+          "note": "Natural Earth admin-1 Shamal Sina', Janub Sina'",
+          "holder": "israel",
+          "label": {
+            "en": "Sinai (Israeli-occupied 1967–1982)",
+            "zh": "西奈半岛（1967—1982 年被以色列占领）"
+          },
+          "src": [
+            "G6"
+          ],
+          "from": {
+            "admin1": "Egypt",
+            "names": [
+              "Shamal Sina'",
+              "Janub Sina'"
+            ]
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Mayotte",
+          "holder": "france",
+          "label": {
+            "en": "Mayotte (French; claimed by Comoros)",
+            "zh": "马约特（法属；科摩罗主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Mayotte",
+              "ADMIN": "France"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Seychelles",
+          "holder": "britain",
+          "label": {
+            "en": "Seychelles (independent June 1976)",
+            "zh": "塞舌尔（1976 年 6 月独立）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Seychelles"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 São Tomé and Principe",
+          "holder": "sao-tome-and-principe",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "São Tomé and Principe"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K18"
+        }
+      ]
+    },
+    {
+      "id": "K19",
+      "t": "1994-05-10",
+      "base": {
+        "220": {
+          "holder": "france",
+          "label": {
+            "en": "France",
+            "zh": "法国本土"
+          }
+        },
+        "230": {
+          "holder": "spain",
+          "label": {
+            "en": "Spain",
+            "zh": "西班牙本土"
+          }
+        },
+        "235": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portugal",
+            "zh": "葡萄牙本土"
+          }
+        },
+        "402": "cabo-verde",
+        "404": "guinea-bissau",
+        "411": "equatorial-guinea",
+        "420": "gambia",
+        "432": "mali",
+        "433": "senegal",
+        "434": "benin",
+        "435": "mauritania",
+        "436": "niger",
+        "437": "cote-divoire",
+        "438": "guinea",
+        "439": "burkina-faso",
+        "450": "liberia",
+        "451": "sierra-leone",
+        "452": "ghana",
+        "461": "togo",
+        "471": "cameroon",
+        "475": "nigeria",
+        "481": "gabon",
+        "482": "central-african-republic",
+        "483": "chad",
+        "484": "republic-of-the-congo",
+        "490": {
+          "holder": "dr-congo",
+          "label": {
+            "en": "Zaire",
+            "zh": "扎伊尔"
+          }
+        },
+        "500": "uganda",
+        "501": "kenya",
+        "510": "tanzania",
+        "516": "burundi",
+        "517": "rwanda",
+        "520": {
+          "holder": "somalia",
+          "label": {
+            "en": "Somalia (no central government since 1991)",
+            "zh": "索马里（1991 年起无中央政府）"
+          }
+        },
+        "522": "djibouti",
+        "530": "ethiopia",
+        "531": "eritrea",
+        "540": "angola",
+        "541": "mozambique",
+        "551": "zambia",
+        "552": "zimbabwe",
+        "553": "malawi",
+        "560": "south-africa",
+        "565": "namibia",
+        "570": "lesotho",
+        "571": "botswana",
+        "572": {
+          "holder": "eswatini",
+          "label": {
+            "en": "Swaziland",
+            "zh": "斯威士兰"
+          }
+        },
+        "580": "madagascar",
+        "581": "comoros",
+        "585": {
+          "holder": "france",
+          "label": {
+            "en": "Réunion",
+            "zh": "留尼汪"
+          }
+        },
+        "590": "mauritius",
+        "600": "morocco",
+        "615": "algeria",
+        "616": "tunisia",
+        "620": "libya"
+      },
+      "method": "CShapes 2.0 on the frame date (units mapped to holders) + Natural Earth (de facto view); coast of the basemap (Natural Earth 1:50m). CShapes on the day of Nelson Mandela's inauguration; Egypt and Sudan (so that Bir Tawil stays uncoloured), Western Sahara (two parts along the berm), Somaliland, Mayotte, Seychelles and São Tomé and Príncipe from Natural Earth.",
+      "steps": [
+        {
+          "note": "Natural Earth admin-0 Egypt",
+          "holder": "egypt",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Egypt"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Sudan",
+          "holder": "sudan",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Sudan"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth South Sudan (part of Sudan until 9 July 2011)",
+          "holder": "sudan",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "South Sudan"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Halayib Triangle",
+          "holder": "egypt",
+          "label": {
+            "en": "Halayib Triangle (administered by Egypt; claimed by Sudan)",
+            "zh": "哈拉伊卜三角（埃及管辖；苏丹主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Halayib Triangle",
+              "ADMIN": "Egypt"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Ilemi Triangle",
+          "holder": "kenya",
+          "label": {
+            "en": "Ilemi Triangle (administered by Kenya; claimed by Sudan)",
+            "zh": "伊莱米三角（肯尼亚管辖；苏丹主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Ilemi Triangle",
+              "ADMIN": "Kenya"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth \"W. Sahara\" admin. by Morocco (west of the berm)",
+          "holder": "morocco",
+          "label": {
+            "en": "Western Sahara (Moroccan-administered; claimed by the Sahrawi Arab Democratic Republic)",
+            "zh": "西撒哈拉（摩洛哥管辖；阿拉伯撒哈拉民主共和国主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "W. Sahara",
+              "ADMIN": "Morocco"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth \"Western Sahara\" (east of the berm)",
+          "holder": "polisario",
+          "label": {
+            "en": "Western Sahara (Polisario-held; claimed by Morocco)",
+            "zh": "西撒哈拉（波利萨里奥阵线控制；摩洛哥主张）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Western Sahara"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Somaliland",
+          "holder": "somaliland",
+          "label": {
+            "en": "Somaliland (self-declared 1991; internationally recognised as part of Somalia)",
+            "zh": "索马里兰（1991 年自行宣布独立；国际上普遍视为索马里的一部分）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Somaliland"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Mayotte",
+          "holder": "france",
+          "label": {
+            "en": "Mayotte (French; claimed by Comoros)",
+            "zh": "马约特（法属；科摩罗主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Mayotte",
+              "ADMIN": "France"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Seychelles",
+          "holder": "seychelles",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Seychelles"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 São Tomé and Principe",
+          "holder": "sao-tome-and-principe",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "São Tomé and Principe"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K19"
+        }
+      ]
+    },
+    {
+      "id": "K20",
+      "t": "2011-07-09",
+      "base": {
+        "220": {
+          "holder": "france",
+          "label": {
+            "en": "France",
+            "zh": "法国本土"
+          }
+        },
+        "230": {
+          "holder": "spain",
+          "label": {
+            "en": "Spain",
+            "zh": "西班牙本土"
+          }
+        },
+        "235": {
+          "holder": "portugal",
+          "label": {
+            "en": "Portugal",
+            "zh": "葡萄牙本土"
+          }
+        },
+        "402": "cabo-verde",
+        "404": "guinea-bissau",
+        "411": "equatorial-guinea",
+        "420": "gambia",
+        "432": "mali",
+        "433": "senegal",
+        "434": "benin",
+        "435": "mauritania",
+        "436": "niger",
+        "437": "cote-divoire",
+        "438": "guinea",
+        "439": "burkina-faso",
+        "450": "liberia",
+        "451": "sierra-leone",
+        "452": "ghana",
+        "461": "togo",
+        "471": "cameroon",
+        "475": "nigeria",
+        "481": "gabon",
+        "482": "central-african-republic",
+        "483": "chad",
+        "484": "republic-of-the-congo",
+        "490": "dr-congo",
+        "500": "uganda",
+        "501": "kenya",
+        "510": "tanzania",
+        "516": "burundi",
+        "517": "rwanda",
+        "520": "somalia",
+        "522": "djibouti",
+        "530": "ethiopia",
+        "531": "eritrea",
+        "540": "angola",
+        "541": "mozambique",
+        "551": "zambia",
+        "552": "zimbabwe",
+        "553": "malawi",
+        "560": "south-africa",
+        "565": "namibia",
+        "570": "lesotho",
+        "571": "botswana",
+        "572": {
+          "holder": "eswatini",
+          "label": {
+            "en": "Swaziland",
+            "zh": "斯威士兰"
+          }
+        },
+        "580": "madagascar",
+        "581": "comoros",
+        "585": {
+          "holder": "france",
+          "label": {
+            "en": "Réunion",
+            "zh": "留尼汪"
+          }
+        },
+        "590": "mauritius",
+        "600": "morocco",
+        "615": "algeria",
+        "616": "tunisia",
+        "620": {
+          "holder": "libya",
+          "label": {
+            "en": "Libya (civil war since February 2011)",
+            "zh": "利比亚（2011 年 2 月起内战）"
+          }
+        }
+      },
+      "method": "CShapes 2.0 on the frame date (units mapped to holders) + Natural Earth (de facto view); coast of the basemap (Natural Earth 1:50m). South Sudan's independence day (CShapes); Egypt, Sudan, South Sudan and the disputed areas from Natural Earth as on today's frame.",
+      "steps": [
+        {
+          "note": "Natural Earth admin-0 Egypt",
+          "holder": "egypt",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Egypt"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Sudan",
+          "holder": "sudan",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Sudan"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 South Sudan",
+          "holder": "south-sudan",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "South Sudan"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Halayib Triangle",
+          "holder": "egypt",
+          "label": {
+            "en": "Halayib Triangle (administered by Egypt; claimed by Sudan)",
+            "zh": "哈拉伊卜三角（埃及管辖；苏丹主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Halayib Triangle",
+              "ADMIN": "Egypt"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Ilemi Triangle",
+          "holder": "kenya",
+          "label": {
+            "en": "Ilemi Triangle (administered by Kenya; claimed by South Sudan)",
+            "zh": "伊莱米三角（肯尼亚管辖；南苏丹主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Ilemi Triangle",
+              "ADMIN": "Kenya"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth \"W. Sahara\" admin. by Morocco (west of the berm)",
+          "holder": "morocco",
+          "label": {
+            "en": "Western Sahara (Moroccan-administered; claimed by the Sahrawi Arab Democratic Republic)",
+            "zh": "西撒哈拉（摩洛哥管辖；阿拉伯撒哈拉民主共和国主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "W. Sahara",
+              "ADMIN": "Morocco"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth \"Western Sahara\" (east of the berm)",
+          "holder": "polisario",
+          "label": {
+            "en": "Western Sahara (Polisario-held; claimed by Morocco)",
+            "zh": "西撒哈拉（波利萨里奥阵线控制；摩洛哥主张）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Western Sahara"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Somaliland",
+          "holder": "somaliland",
+          "label": {
+            "en": "Somaliland (self-declared 1991; internationally recognised as part of Somalia)",
+            "zh": "索马里兰（1991 年自行宣布独立；国际上普遍视为索马里的一部分）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Somaliland"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Mayotte",
+          "holder": "france",
+          "label": {
+            "en": "Mayotte (French; claimed by Comoros)",
+            "zh": "马约特（法属；科摩罗主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Mayotte",
+              "ADMIN": "France"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Seychelles",
+          "holder": "seychelles",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Seychelles"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 São Tomé and Principe",
+          "holder": "sao-tome-and-principe",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "São Tomé and Principe"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Abyei",
+          "holder": "sudan",
+          "label": {
+            "en": "Abyei (administered by Sudan; claimed by South Sudan; UN force since 2011)",
+            "zh": "阿卜耶伊（苏丹管辖；南苏丹主张；2011 年起联合国部队驻扎）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Abyei",
+              "ADMIN": "Sudan"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K20"
+        }
+      ]
+    },
+    {
+      "id": "K21",
+      "t": "2025-12-31",
+      "method": "Natural Earth (de facto view); coast of the basemap (Natural Earth 1:50m). Natural Earth's default (de facto) view; events after 2022 that it does not show are written in the labels.",
+      "steps": [
+        {
+          "note": "Natural Earth admin-0 Algeria",
+          "holder": "algeria",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Algeria"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Angola",
+          "holder": "angola",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Angola"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Benin",
+          "holder": "benin",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Benin"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Botswana",
+          "holder": "botswana",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Botswana"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Burkina Faso",
+          "holder": "burkina-faso",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Burkina Faso"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Burundi",
+          "holder": "burundi",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Burundi"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Cabo Verde",
+          "holder": "cabo-verde",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Cabo Verde"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Cameroon",
+          "holder": "cameroon",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Cameroon"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Central African Republic",
+          "holder": "central-african-republic",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Central African Republic"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Chad",
+          "holder": "chad",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Chad"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Comoros",
+          "holder": "comoros",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Comoros"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Republic of the Congo",
+          "holder": "republic-of-the-congo",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Republic of the Congo"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Democratic Republic of the Congo",
+          "holder": "dr-congo",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Democratic Republic of the Congo"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Ivory Coast",
+          "holder": "cote-divoire",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Ivory Coast"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Djibouti",
+          "holder": "djibouti",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Djibouti"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Egypt",
+          "holder": "egypt",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Egypt"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Equatorial Guinea",
+          "holder": "equatorial-guinea",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Equatorial Guinea"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Eritrea",
+          "holder": "eritrea",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Eritrea"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 eSwatini",
+          "holder": "eswatini",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "eSwatini"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Ethiopia",
+          "holder": "ethiopia",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Ethiopia"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Gabon",
+          "holder": "gabon",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Gabon"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Gambia",
+          "holder": "gambia",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Gambia"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Ghana",
+          "holder": "ghana",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Ghana"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Guinea",
+          "holder": "guinea",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Guinea"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Guinea-Bissau",
+          "holder": "guinea-bissau",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Guinea-Bissau"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Kenya",
+          "holder": "kenya",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Kenya"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Lesotho",
+          "holder": "lesotho",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Lesotho"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Liberia",
+          "holder": "liberia",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Liberia"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Libya",
+          "holder": "libya",
+          "label": {
+            "en": "Libya (rival governments in Tripoli and the east since 2014)",
+            "zh": "利比亚（2014 年起的黎波里与东部两个对立政府）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Libya"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Madagascar",
+          "holder": "madagascar",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Madagascar"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Malawi",
+          "holder": "malawi",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Malawi"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Mali",
+          "holder": "mali",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Mali"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Mauritania",
+          "holder": "mauritania",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Mauritania"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Mauritius",
+          "holder": "mauritius",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Mauritius"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Morocco",
+          "holder": "morocco",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Morocco"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Mozambique",
+          "holder": "mozambique",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Mozambique"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Namibia",
+          "holder": "namibia",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Namibia"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Niger",
+          "holder": "niger",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Niger"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Nigeria",
+          "holder": "nigeria",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Nigeria"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Rwanda",
+          "holder": "rwanda",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Rwanda"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 São Tomé and Principe",
+          "holder": "sao-tome-and-principe",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "São Tomé and Principe"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Senegal",
+          "holder": "senegal",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Senegal"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Seychelles",
+          "holder": "seychelles",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Seychelles"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Sierra Leone",
+          "holder": "sierra-leone",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Sierra Leone"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Somalia",
+          "holder": "somalia",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Somalia"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 South Africa",
+          "holder": "south-africa",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "South Africa"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 South Sudan",
+          "holder": "south-sudan",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "South Sudan"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Sudan",
+          "holder": "sudan",
+          "label": {
+            "en": "Sudan (at war since April 2023)",
+            "zh": "苏丹（2023 年 4 月起内战）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Sudan"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 United Republic of Tanzania",
+          "holder": "tanzania",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "United Republic of Tanzania"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Togo",
+          "holder": "togo",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Togo"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Tunisia",
+          "holder": "tunisia",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Tunisia"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Uganda",
+          "holder": "uganda",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Uganda"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Zambia",
+          "holder": "zambia",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Zambia"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Zimbabwe",
+          "holder": "zimbabwe",
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Zimbabwe"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth France: parts in Europe and Africa (the box cuts no polygon; it leaves out the Americas)",
+          "holder": "france",
+          "label": {
+            "en": "France",
+            "zh": "法国"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "France"
+            }
+          },
+          "clip": {
+            "bbox": [
+              -35,
+              -40,
+              70,
+              72
+            ]
+          }
+        },
+        {
+          "note": "Natural Earth Spain: parts in Europe and Africa (the box cuts no polygon; it leaves out the Americas)",
+          "holder": "spain",
+          "label": {
+            "en": "Spain (with the Canary Islands, Ceuta and Melilla)",
+            "zh": "西班牙（含加那利群岛、休达、梅利利亚）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Spain"
+            }
+          },
+          "clip": {
+            "bbox": [
+              -35,
+              -40,
+              70,
+              72
+            ]
+          }
+        },
+        {
+          "note": "Natural Earth Portugal: parts in Europe and Africa (the box cuts no polygon; it leaves out the Americas)",
+          "holder": "portugal",
+          "label": {
+            "en": "Portugal (with Madeira)",
+            "zh": "葡萄牙（含马德拉群岛）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Portugal"
+            }
+          },
+          "clip": {
+            "bbox": [
+              -35,
+              -40,
+              70,
+              72
+            ]
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Halayib Triangle",
+          "holder": "egypt",
+          "label": {
+            "en": "Halayib Triangle (administered by Egypt; claimed by Sudan)",
+            "zh": "哈拉伊卜三角（埃及管辖；苏丹主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Halayib Triangle",
+              "ADMIN": "Egypt"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Ilemi Triangle",
+          "holder": "kenya",
+          "label": {
+            "en": "Ilemi Triangle (administered by Kenya; claimed by South Sudan)",
+            "zh": "伊莱米三角（肯尼亚管辖；南苏丹主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Ilemi Triangle",
+              "ADMIN": "Kenya"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Abyei",
+          "holder": "sudan",
+          "label": {
+            "en": "Abyei (administered by Sudan; claimed by South Sudan; UN force since 2011)",
+            "zh": "阿卜耶伊（苏丹管辖；南苏丹主张；2011 年起联合国部队驻扎）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Abyei",
+              "ADMIN": "Sudan"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area W. Sahara",
+          "holder": "morocco",
+          "label": {
+            "en": "Western Sahara (Moroccan-administered; claimed by the Sahrawi Arab Democratic Republic)",
+            "zh": "西撒哈拉（摩洛哥管辖；阿拉伯撒哈拉民主共和国主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "W. Sahara",
+              "ADMIN": "Morocco"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Western Sahara",
+          "holder": "polisario",
+          "label": {
+            "en": "Western Sahara (Polisario-held; claimed by Morocco)",
+            "zh": "西撒哈拉（波利萨里奥阵线控制；摩洛哥主张）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Western Sahara"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth admin-0 Somaliland",
+          "holder": "somaliland",
+          "label": {
+            "en": "Somaliland (self-declared 1991; internationally recognised as part of Somalia; Las Anod and much of Sool held since 2023 by SSC-Khaatumo, now Somalia’s North Eastern State)",
+            "zh": "索马里兰（1991 年自行宣布独立；国际上普遍视为索马里的一部分；拉斯阿诺德与苏勒大部 2023 年起由 SSC-Khaatumo 控制，今为索马里的东北州）"
+          },
+          "src": [
+            "G3"
+          ],
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Somaliland"
+            }
+          }
+        },
+        {
+          "note": "Natural Earth disputed area Mayotte",
+          "holder": "france",
+          "label": {
+            "en": "Mayotte (French; claimed by Comoros)",
+            "zh": "马约特（法属；科摩罗主张）"
+          },
+          "src": [
+            "G4"
+          ],
+          "from": {
+            "geojson": "ne-disputed",
+            "where": {
+              "BRK_NAME": "Mayotte",
+              "ADMIN": "France"
+            }
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Africa",
+          "center": [
+            18,
+            4
+          ],
+          "zoom": 2.35,
+          "source": "check-K21"
+        }
+      ]
+    }
+  ],
   "pipeline": {
-    "plannedKeyframes": 8,
+    "plannedKeyframes": 20,
+    "budgetMB": 2.5,
     "focus": [
       [
-        -12,
-        28,
-        62,
-        72
+        -26,
+        -36,
+        58.5,
+        38
       ]
     ],
+    "coarseKm": 15,
+    "islandsKm2": {
+      "focus": 20,
+      "coarse": 1000
+    },
     "coast": {
       "detailBox": null,
-      "detailLand": null
+      "detailLand": null,
+      "outsideKm": 8,
+      "islandKm2": 10
     }
   }
 }

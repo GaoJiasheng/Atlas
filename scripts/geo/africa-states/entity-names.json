@@ -1,0 +1,716 @@
+{
+  "names": {
+    "kush": {
+      "en": "Kingdom of Kush",
+      "zh": "库施王国"
+    },
+    "carthage": {
+      "en": "Carthage",
+      "zh": "迦太基"
+    },
+    "numidia": {
+      "en": "Numidia",
+      "zh": "努米底亚"
+    },
+    "mauretania": {
+      "en": "Mauretania (ancient kingdom)",
+      "zh": "毛里塔尼亚（古王国）"
+    },
+    "achaemenid": {
+      "en": "Achaemenid Persian Empire",
+      "zh": "波斯阿契美尼德帝国"
+    },
+    "ptolemaic-egypt": {
+      "en": "Ptolemaic Egypt",
+      "zh": "托勒密埃及"
+    },
+    "rome": {
+      "en": "Rome",
+      "zh": "罗马"
+    },
+    "eastern-rome": {
+      "en": "Eastern Roman (Byzantine) Empire",
+      "zh": "东罗马（拜占庭）帝国"
+    },
+    "aksum": {
+      "en": "Kingdom of Aksum",
+      "zh": "阿克苏姆王国"
+    },
+    "vandals": {
+      "en": "Vandal Kingdom",
+      "zh": "汪达尔王国"
+    },
+    "nobatia": {
+      "en": "Nobatia",
+      "zh": "诺巴提亚"
+    },
+    "makuria": {
+      "en": "Makuria",
+      "zh": "马库利亚"
+    },
+    "alodia": {
+      "en": "Alodia",
+      "zh": "阿勒瓦"
+    },
+    "umayyad": {
+      "en": "Umayyad Caliphate",
+      "zh": "倭马亚王朝"
+    },
+    "abbasid": {
+      "en": "Abbasid Caliphate",
+      "zh": "阿拔斯王朝"
+    },
+    "aghlabids": {
+      "en": "Aghlabids",
+      "zh": "阿格拉布王朝"
+    },
+    "rustamids": {
+      "en": "Rustamids",
+      "zh": "鲁斯塔姆王朝"
+    },
+    "idrisids": {
+      "en": "Idrisids",
+      "zh": "伊德里斯王朝"
+    },
+    "barghawata": {
+      "en": "Barghawata",
+      "zh": "巴尔加瓦塔"
+    },
+    "nekor": {
+      "en": "Emirate of Nekor",
+      "zh": "内库尔埃米尔国"
+    },
+    "tulunids": {
+      "en": "Tulunids",
+      "zh": "图伦王朝"
+    },
+    "fatimids": {
+      "en": "Fatimid Caliphate",
+      "zh": "法蒂玛王朝"
+    },
+    "zirids": {
+      "en": "Zirids",
+      "zh": "齐里王朝"
+    },
+    "hammadids": {
+      "en": "Hammadids",
+      "zh": "哈马德王朝"
+    },
+    "almoravids": {
+      "en": "Almoravids",
+      "zh": "阿尔摩拉维德王朝"
+    },
+    "almohads": {
+      "en": "Almohads",
+      "zh": "阿尔摩哈德王朝"
+    },
+    "ayyubids": {
+      "en": "Ayyubid Sultanate",
+      "zh": "阿尤布王朝"
+    },
+    "ghana-empire": {
+      "en": "Ghana Empire (Wagadu)",
+      "zh": "加纳帝国（瓦加杜）"
+    },
+    "takrur": {
+      "en": "Takrur",
+      "zh": "塔克鲁尔"
+    },
+    "kanem-bornu": {
+      "en": "Kanem–Bornu",
+      "zh": "加涅姆—博尔努"
+    },
+    "zagwe": {
+      "en": "Zagwe dynasty",
+      "zh": "扎格维王朝"
+    },
+    "mali-empire": {
+      "en": "Mali Empire",
+      "zh": "马里帝国"
+    },
+    "sosso": {
+      "en": "Sosso",
+      "zh": "索索"
+    },
+    "songhai": {
+      "en": "Songhai Empire",
+      "zh": "桑海帝国"
+    },
+    "marinids": {
+      "en": "Marinids",
+      "zh": "马林王朝"
+    },
+    "hafsids": {
+      "en": "Hafsids",
+      "zh": "哈夫斯王朝"
+    },
+    "zayyanids": {
+      "en": "Zayyanids",
+      "zh": "扎亚尼王朝"
+    },
+    "wattasids": {
+      "en": "Wattasids",
+      "zh": "瓦塔斯王朝"
+    },
+    "saadis": {
+      "en": "Saadi Sultanate",
+      "zh": "萨阿德王朝"
+    },
+    "morocco": {
+      "en": "Morocco",
+      "zh": "摩洛哥"
+    },
+    "mamluks": {
+      "en": "Mamluk Sultanate",
+      "zh": "马穆鲁克苏丹国"
+    },
+    "ethiopia": {
+      "en": "Ethiopia",
+      "zh": "埃塞俄比亚"
+    },
+    "ifat": {
+      "en": "Sultanate of Ifat",
+      "zh": "伊法特苏丹国"
+    },
+    "adal": {
+      "en": "Adal Sultanate",
+      "zh": "阿达勒苏丹国"
+    },
+    "kongo": {
+      "en": "Kingdom of Kongo",
+      "zh": "刚果王国"
+    },
+    "ndongo": {
+      "en": "Ndongo",
+      "zh": "恩东戈"
+    },
+    "matamba": {
+      "en": "Matamba",
+      "zh": "马坦巴"
+    },
+    "great-zimbabwe": {
+      "en": "Great Zimbabwe",
+      "zh": "大津巴布韦"
+    },
+    "mutapa": {
+      "en": "Mutapa",
+      "zh": "穆塔帕"
+    },
+    "torwa": {
+      "en": "Torwa",
+      "zh": "托尔瓦"
+    },
+    "rozvi": {
+      "en": "Rozvi",
+      "zh": "罗兹维"
+    },
+    "funj": {
+      "en": "Funj Sultanate (Sennar)",
+      "zh": "丰吉苏丹国（森纳尔）"
+    },
+    "ottoman": {
+      "en": "Ottoman Empire",
+      "zh": "奥斯曼帝国"
+    },
+    "wolof-kingdoms": {
+      "en": "Wolof kingdoms",
+      "zh": "沃洛夫诸王国"
+    },
+    "portugal": {
+      "en": "Portugal",
+      "zh": "葡萄牙"
+    },
+    "algiers": {
+      "en": "Regency of Algiers",
+      "zh": "阿尔及尔摄政国"
+    },
+    "tunis": {
+      "en": "Beylik of Tunis",
+      "zh": "突尼斯贝伊国"
+    },
+    "tripoli": {
+      "en": "Tripoli (Karamanli dynasty)",
+      "zh": "的黎波里（卡拉曼利王朝）"
+    },
+    "darfur": {
+      "en": "Sultanate of Darfur",
+      "zh": "达尔富尔苏丹国"
+    },
+    "wadai": {
+      "en": "Wadai",
+      "zh": "瓦达伊"
+    },
+    "oyo": {
+      "en": "Oyo Empire",
+      "zh": "奥约帝国"
+    },
+    "dahomey": {
+      "en": "Dahomey",
+      "zh": "达荷美"
+    },
+    "asante": {
+      "en": "Asante",
+      "zh": "阿散蒂"
+    },
+    "bamana": {
+      "en": "Bamana Empire (Segou)",
+      "zh": "班巴拉帝国（塞古）"
+    },
+    "lunda": {
+      "en": "Lunda",
+      "zh": "隆达"
+    },
+    "luba": {
+      "en": "Luba",
+      "zh": "卢巴"
+    },
+    "merina": {
+      "en": "Merina",
+      "zh": "伊默里纳"
+    },
+    "oman-zanzibar": {
+      "en": "Oman and Zanzibar (Busaidi)",
+      "zh": "阿曼与桑给巴尔（布赛义德王朝）"
+    },
+    "sokoto": {
+      "en": "Sokoto Caliphate",
+      "zh": "索科托哈里发国"
+    },
+    "massina": {
+      "en": "Massina (Hamdullahi)",
+      "zh": "马西纳（哈姆杜拉希）"
+    },
+    "hobyo": {
+      "en": "Sultanate of Hobyo",
+      "zh": "霍比亚苏丹国"
+    },
+    "majeerteen": {
+      "en": "Majeerteen Sultanate",
+      "zh": "马吉尔廷苏丹国"
+    },
+    "egypt": {
+      "en": "Egypt",
+      "zh": "埃及"
+    },
+    "zulu": {
+      "en": "Zulu Kingdom",
+      "zh": "祖鲁王国"
+    },
+    "transvaal": {
+      "en": "South African Republic (Transvaal)",
+      "zh": "南非共和国（德兰士瓦）"
+    },
+    "orange-free-state": {
+      "en": "Orange Free State",
+      "zh": "奥兰治自由邦"
+    },
+    "liberia": {
+      "en": "Liberia",
+      "zh": "利比里亚"
+    },
+    "cape-colony": {
+      "en": "Cape Colony (Dutch East India Company)",
+      "zh": "开普殖民地（荷兰东印度公司）"
+    },
+    "netherlands": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "britain": {
+      "en": "Britain",
+      "zh": "英国"
+    },
+    "france": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "spain": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "germany": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "belgium": {
+      "en": "Belgium",
+      "zh": "比利时"
+    },
+    "congo-free-state": {
+      "en": "Congo Free State",
+      "zh": "刚果自由邦"
+    },
+    "italy": {
+      "en": "Italy",
+      "zh": "意大利"
+    },
+    "mahdist-state": {
+      "en": "Mahdist State",
+      "zh": "马赫迪国家"
+    },
+    "south-africa": {
+      "en": "South Africa",
+      "zh": "南非"
+    },
+    "rif-republic": {
+      "en": "Republic of the Rif",
+      "zh": "里夫共和国"
+    },
+    "rhodesia": {
+      "en": "Rhodesia",
+      "zh": "罗得西亚"
+    },
+    "somaliland": {
+      "en": "Somaliland",
+      "zh": "索马里兰"
+    },
+    "polisario": {
+      "en": "Polisario Front (Sahrawi Arab Democratic Republic)",
+      "zh": "波利萨里奥阵线（阿拉伯撒哈拉民主共和国）"
+    },
+    "israel": {
+      "en": "Israel",
+      "zh": "以色列"
+    },
+    "algeria": {
+      "en": "Algeria",
+      "zh": "阿尔及利亚"
+    },
+    "angola": {
+      "en": "Angola",
+      "zh": "安哥拉"
+    },
+    "benin": {
+      "en": "Benin",
+      "zh": "贝宁"
+    },
+    "botswana": {
+      "en": "Botswana",
+      "zh": "博茨瓦纳"
+    },
+    "burkina-faso": {
+      "en": "Burkina Faso",
+      "zh": "布基纳法索"
+    },
+    "burundi": {
+      "en": "Burundi",
+      "zh": "布隆迪"
+    },
+    "cabo-verde": {
+      "en": "Cabo Verde",
+      "zh": "佛得角"
+    },
+    "cameroon": {
+      "en": "Cameroon",
+      "zh": "喀麦隆"
+    },
+    "central-african-republic": {
+      "en": "Central African Republic",
+      "zh": "中非共和国"
+    },
+    "chad": {
+      "en": "Chad",
+      "zh": "乍得"
+    },
+    "comoros": {
+      "en": "Comoros",
+      "zh": "科摩罗"
+    },
+    "republic-of-the-congo": {
+      "en": "Republic of the Congo",
+      "zh": "刚果共和国"
+    },
+    "dr-congo": {
+      "en": "Democratic Republic of the Congo",
+      "zh": "刚果民主共和国"
+    },
+    "cote-divoire": {
+      "en": "Côte d’Ivoire",
+      "zh": "科特迪瓦"
+    },
+    "djibouti": {
+      "en": "Djibouti",
+      "zh": "吉布提"
+    },
+    "equatorial-guinea": {
+      "en": "Equatorial Guinea",
+      "zh": "赤道几内亚"
+    },
+    "eritrea": {
+      "en": "Eritrea",
+      "zh": "厄立特里亚"
+    },
+    "eswatini": {
+      "en": "Eswatini",
+      "zh": "埃斯瓦蒂尼"
+    },
+    "gabon": {
+      "en": "Gabon",
+      "zh": "加蓬"
+    },
+    "gambia": {
+      "en": "The Gambia",
+      "zh": "冈比亚"
+    },
+    "ghana": {
+      "en": "Ghana",
+      "zh": "加纳"
+    },
+    "guinea": {
+      "en": "Guinea",
+      "zh": "几内亚"
+    },
+    "guinea-bissau": {
+      "en": "Guinea-Bissau",
+      "zh": "几内亚比绍"
+    },
+    "kenya": {
+      "en": "Kenya",
+      "zh": "肯尼亚"
+    },
+    "lesotho": {
+      "en": "Lesotho",
+      "zh": "莱索托"
+    },
+    "libya": {
+      "en": "Libya",
+      "zh": "利比亚"
+    },
+    "madagascar": {
+      "en": "Madagascar",
+      "zh": "马达加斯加"
+    },
+    "malawi": {
+      "en": "Malawi",
+      "zh": "马拉维"
+    },
+    "mali": {
+      "en": "Mali",
+      "zh": "马里"
+    },
+    "mauritania": {
+      "en": "Mauritania",
+      "zh": "毛里塔尼亚"
+    },
+    "mauritius": {
+      "en": "Mauritius",
+      "zh": "毛里求斯"
+    },
+    "mozambique": {
+      "en": "Mozambique",
+      "zh": "莫桑比克"
+    },
+    "namibia": {
+      "en": "Namibia",
+      "zh": "纳米比亚"
+    },
+    "niger": {
+      "en": "Niger",
+      "zh": "尼日尔"
+    },
+    "nigeria": {
+      "en": "Nigeria",
+      "zh": "尼日利亚"
+    },
+    "rwanda": {
+      "en": "Rwanda",
+      "zh": "卢旺达"
+    },
+    "sao-tome-and-principe": {
+      "en": "São Tomé and Príncipe",
+      "zh": "圣多美和普林西比"
+    },
+    "senegal": {
+      "en": "Senegal",
+      "zh": "塞内加尔"
+    },
+    "seychelles": {
+      "en": "Seychelles",
+      "zh": "塞舌尔"
+    },
+    "sierra-leone": {
+      "en": "Sierra Leone",
+      "zh": "塞拉利昂"
+    },
+    "somalia": {
+      "en": "Somalia",
+      "zh": "索马里"
+    },
+    "south-sudan": {
+      "en": "South Sudan",
+      "zh": "南苏丹"
+    },
+    "sudan": {
+      "en": "Sudan",
+      "zh": "苏丹"
+    },
+    "tanzania": {
+      "en": "Tanzania",
+      "zh": "坦桑尼亚"
+    },
+    "togo": {
+      "en": "Togo",
+      "zh": "多哥"
+    },
+    "tunisia": {
+      "en": "Tunisia",
+      "zh": "突尼斯"
+    },
+    "uganda": {
+      "en": "Uganda",
+      "zh": "乌干达"
+    },
+    "zambia": {
+      "en": "Zambia",
+      "zh": "赞比亚"
+    },
+    "zimbabwe": {
+      "en": "Zimbabwe",
+      "zh": "津巴布韦"
+    }
+  },
+  "starts": {
+    "kush": "-1000",
+    "carthage": "-0814",
+    "numidia": "-0202",
+    "mauretania": "-0300",
+    "achaemenid": "-0525",
+    "ptolemaic-egypt": "-0305",
+    "rome": "-0146",
+    "eastern-rome": "0395",
+    "aksum": "0100",
+    "vandals": "0429",
+    "nobatia": "0400",
+    "makuria": "0500",
+    "alodia": "0500",
+    "umayyad": "0661",
+    "abbasid": "0750",
+    "aghlabids": "0800",
+    "rustamids": "0777",
+    "idrisids": "0788",
+    "barghawata": "0744",
+    "nekor": "0710",
+    "tulunids": "0868",
+    "fatimids": "0909",
+    "zirids": "0972",
+    "hammadids": "1014",
+    "almoravids": "1040",
+    "almohads": "1121",
+    "ayyubids": "1171",
+    "ghana-empire": "0700",
+    "takrur": "0900",
+    "kanem-bornu": "0700",
+    "zagwe": "1137",
+    "mali-empire": "1235",
+    "sosso": "1180",
+    "songhai": "1464",
+    "marinids": "1244",
+    "hafsids": "1229",
+    "zayyanids": "1236",
+    "wattasids": "1472",
+    "saadis": "1549",
+    "morocco": "1666",
+    "mamluks": "1250",
+    "ethiopia": "1270",
+    "ifat": "1285",
+    "adal": "1415",
+    "kongo": "1390",
+    "ndongo": "1500",
+    "matamba": "1550",
+    "great-zimbabwe": "1220",
+    "mutapa": "1450",
+    "torwa": "1450",
+    "rozvi": "1680",
+    "funj": "1504",
+    "ottoman": "1517",
+    "wolof-kingdoms": "1350",
+    "portugal": "1415",
+    "algiers": "1516",
+    "tunis": "1705",
+    "tripoli": "1711",
+    "darfur": "1603",
+    "wadai": "1635",
+    "oyo": "1600",
+    "dahomey": "1600",
+    "asante": "1701",
+    "bamana": "1712",
+    "lunda": "1665",
+    "luba": "1585",
+    "merina": "1540",
+    "oman-zanzibar": "1698",
+    "sokoto": "1804",
+    "massina": "1818",
+    "hobyo": "1878",
+    "majeerteen": "1700",
+    "egypt": "1805",
+    "zulu": "1816",
+    "transvaal": "1852",
+    "orange-free-state": "1854",
+    "liberia": "1847",
+    "cape-colony": "1652",
+    "netherlands": "1637",
+    "britain": "1661",
+    "france": "1659",
+    "spain": "1497",
+    "germany": "1884",
+    "belgium": "1908",
+    "congo-free-state": "1885",
+    "italy": "1882",
+    "mahdist-state": "1885",
+    "south-africa": "1910-05-31",
+    "rif-republic": "1921",
+    "rhodesia": "1965-11-11",
+    "somaliland": "1991-05-18",
+    "polisario": "1976-02-27",
+    "israel": "1967-06-05",
+    "algeria": "1962-07-05",
+    "angola": "1975-11-11",
+    "benin": "1960-08-01",
+    "botswana": "1966-09-30",
+    "burkina-faso": "1960-08-05",
+    "burundi": "1962-07-01",
+    "cabo-verde": "1975-07-05",
+    "cameroon": "1960-01-01",
+    "central-african-republic": "1960-08-13",
+    "chad": "1960-08-11",
+    "comoros": "1975-07-06",
+    "republic-of-the-congo": "1960-08-15",
+    "dr-congo": "1960-06-30",
+    "cote-divoire": "1960-08-07",
+    "djibouti": "1977-06-27",
+    "equatorial-guinea": "1968-10-12",
+    "eritrea": "1993-05-24",
+    "eswatini": "1968-09-06",
+    "gabon": "1960-08-17",
+    "gambia": "1965-02-18",
+    "ghana": "1957-03-06",
+    "guinea": "1958-10-02",
+    "guinea-bissau": "1973-09-24",
+    "kenya": "1963-12-12",
+    "lesotho": "1966-10-04",
+    "libya": "1951-12-24",
+    "madagascar": "1960-06-26",
+    "malawi": "1964-07-06",
+    "mali": "1960-09-22",
+    "mauritania": "1960-11-28",
+    "mauritius": "1968-03-12",
+    "mozambique": "1975-06-25",
+    "namibia": "1990-03-21",
+    "niger": "1960-08-03",
+    "nigeria": "1960-10-01",
+    "rwanda": "1962-07-01",
+    "sao-tome-and-principe": "1975-07-12",
+    "senegal": "1960-08-20",
+    "seychelles": "1976-06-29",
+    "sierra-leone": "1961-04-27",
+    "somalia": "1960-07-01",
+    "south-sudan": "2011-07-09",
+    "sudan": "1956-01-01",
+    "tanzania": "1961-12-09",
+    "togo": "1960-04-27",
+    "tunisia": "1956-03-20",
+    "uganda": "1962-10-09",
+    "zambia": "1964-10-24",
+    "zimbabwe": "1980-04-18"
+  }
+}

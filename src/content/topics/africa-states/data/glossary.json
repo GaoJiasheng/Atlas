@@ -1,3 +1,209 @@
 {
-  "terms": []
+  "terms": [
+    {
+      "id": "sahel",
+      "term": {
+        "en": "Sahel",
+        "zh": "萨赫勒"
+      },
+      "definition": {
+        "en": "The belt of dry grassland and thorn scrub along the southern edge of the Sahara, from Senegal to Sudan. The name comes from the Arabic word for 'shore': for caravans crossing the desert, it was the far shore. Its towns were where desert trade met river and farming trade.",
+        "zh": "撒哈拉南缘从塞内加尔到苏丹的一条干草原和荆棘灌丛地带。名字来自阿拉伯语的“海岸”：对穿越沙漠的商队来说，这里就是对岸。沙漠贸易与河流、农耕贸易在这里的城镇相会。"
+      },
+      "see": [
+        "trans-saharan-trade"
+      ]
+    },
+    {
+      "id": "bantu-languages",
+      "term": {
+        "en": "Bantu languages",
+        "zh": "班图诸语言"
+      },
+      "definition": {
+        "en": "A group of more than 500 related languages, part of the Niger–Congo family, spoken by about 350 million people across central, eastern and southern Africa, among them Kiswahili, isiZulu, Kikongo and Shona. They spread from western Africa, around today's Cameroon, over several thousand years. 'Bantu' is a term of linguistics; under apartheid it was also used as an official label for black South Africans, which many reject.",
+        "zh": "尼日尔—刚果语系中的一组亲缘语言，共 500 多种，中部、东部和南部非洲约 3.5 亿人使用，包括斯瓦希里语、祖鲁语、刚果语和绍纳语。它们在几千年里从西非、今天喀麦隆一带传开。“班图”是语言学名词；种族隔离时期，南非官方也用它称呼黑人，许多人不接受这种用法。"
+      },
+      "see": [
+        "sahel"
+      ]
+    },
+    {
+      "id": "caliph-sultan",
+      "term": {
+        "en": "Caliph and sultan",
+        "zh": "哈里发与苏丹"
+      },
+      "definition": {
+        "en": "A caliph (from the Arabic khalifa, 'successor') claimed to lead the whole Muslim community as successor to the Prophet Muhammad; rival caliphs sometimes ruled at the same time, as the Abbasids in Baghdad and the Fatimids in Cairo did. A sultan ('authority') was a ruler with real power over a territory, often acknowledging a caliph in name.",
+        "zh": "哈里发（阿拉伯语“继承者”）自称作为先知穆罕默德的继承人领导全体穆斯林；有时几位哈里发同时并立，例如巴格达的阿拔斯王朝和开罗的法蒂玛王朝。苏丹（意为“权力”）是对一片领土握有实权的统治者，名义上常常承认某位哈里发。"
+      },
+      "see": [
+        "trans-saharan-trade"
+      ]
+    },
+    {
+      "id": "trans-saharan-trade",
+      "term": {
+        "en": "Trans-Saharan trade",
+        "zh": "跨撒哈拉贸易"
+      },
+      "definition": {
+        "en": "Trade by camel caravan across the Sahara between North Africa and the Sahel, regular from the 600s–700s. Gold, ivory and enslaved people went north; salt, cloth, beads and metal goods went south. Caravans took weeks to cross between oases, and the trade linked West Africa with the Mediterranean and the Muslim world.",
+        "zh": "骆驼商队在北非和萨赫勒之间穿越撒哈拉的贸易，7、8 世纪起成为常态。黄金、象牙和被奴役的人往北，盐、布匹、珠子和金属器物往南。商队要在绿洲之间走上几个星期；这种贸易把西非和地中海、伊斯兰世界连在一起。"
+      },
+      "see": [
+        "sahel",
+        "caliph-sultan"
+      ]
+    },
+    {
+      "id": "swahili",
+      "term": {
+        "en": "Swahili",
+        "zh": "斯瓦希里"
+      },
+      "definition": {
+        "en": "The towns of the East African coast from Somalia to Mozambique, their people and their language. Swahili is a Bantu language with many words borrowed from Arabic; its name comes from the Arabic word for 'coast'. Today it is spoken by tens of millions of people in East Africa.",
+        "zh": "东非从索马里到莫桑比克沿海的城镇、那里的人和他们的语言。斯瓦希里语是班图语，借入了许多阿拉伯语词，名字来自阿拉伯语的“海岸”一词。今天东非有几千万人说这种语言。"
+      }
+    },
+    {
+      "id": "atlantic-slave-trade-af",
+      "term": {
+        "en": "Atlantic slave trade",
+        "zh": "大西洋奴隶贸易"
+      },
+      "definition": {
+        "en": "The shipping of captive Africans across the Atlantic to the Americas, from the early 1500s to the 1860s. European and American ships carried the captives; most had been captured in wars and raids inside Africa and sold to the ships by African rulers and merchants. About 12.5 million people were embarked.",
+        "zh": "16 世纪初到 19 世纪 60 年代，把被俘的非洲人运过大西洋、卖到美洲的贸易。运人的是欧洲和美洲的船；被运走的人多是在非洲内部的战争和袭击中被俘，由非洲统治者和商人卖给船主。上船的约有 1,250 万人。"
+      },
+      "see": [
+        "swahili"
+      ]
+    },
+    {
+      "id": "protectorate-af",
+      "term": {
+        "en": "Protectorate",
+        "zh": "保护国"
+      },
+      "definition": {
+        "en": "A territory whose ruler keeps a title, and often runs local affairs, while a stronger state controls its foreign policy and, in practice, much else. Britain and France used the word for many African territories; the word 'protection' was their own description.",
+        "zh": "名义上保留原有统治者、往往由他管理地方事务，但外交和实际上的许多事务由一个更强的国家控制的地区。英法把许多非洲属地称为保护国；“保护”二字是它们自己的说法。"
+      },
+      "see": [
+        "effective-occupation"
+      ]
+    },
+    {
+      "id": "effective-occupation",
+      "term": {
+        "en": "Effective occupation",
+        "zh": "有效占领"
+      },
+      "definition": {
+        "en": "A rule agreed at the Berlin Conference of 1884–1885: a European state claiming an African coast had to tell the other signatories and set up enough authority there to protect trade. In practice it was often met with treaties signed by local rulers, many of whom did not understand them as giving away land.",
+        "zh": "1884—1885 年柏林会议商定的规则：欧洲国家宣称一段非洲海岸，必须通知其他签字国，并在当地建立足以保护贸易的统治。实际上往往靠当地统治者签的条约来证明，而许多统治者并不认为自己签的是出让土地。"
+      },
+      "see": [
+        "protectorate-af"
+      ]
+    },
+    {
+      "id": "genocide-af",
+      "term": {
+        "en": "Genocide",
+        "zh": "种族灭绝"
+      },
+      "definition": {
+        "en": "A crime defined by the United Nations convention of 1948: acts committed with intent to destroy, in whole or in part, a national, ethnic, racial or religious group as such. In this topic the word is used without qualification only where a court or the responsible state itself has used it; elsewhere the text says who calls an event genocide and who disagrees.",
+        "zh": "1948 年联合国公约定义的罪行：蓄意全部或部分消灭某一民族、族裔、种族或宗教群体而实施的行为。本主题只在法庭或负有责任的国家本身作出认定时直接使用这个词；其他情况写明谁称之为种族灭绝、谁不同意。"
+      }
+    },
+    {
+      "id": "indirect-rule",
+      "term": {
+        "en": "Indirect rule",
+        "zh": "间接统治"
+      },
+      "definition": {
+        "en": "A way of running a colony through existing local rulers, chiefs and courts, who kept their titles but answered to colonial officials. Britain used it widely, for example in northern Nigeria; where no chiefs existed, colonial officials sometimes created them.",
+        "zh": "通过当地原有的统治者、酋长和法庭来管理殖民地的办法：他们保留头衔，但要听命于殖民官员。英国广泛采用，例如在尼日利亚北部；在原本没有酋长的地方，殖民官员有时会自己任命。"
+      },
+      "see": [
+        "mandate-af"
+      ]
+    },
+    {
+      "id": "mandate-af",
+      "term": {
+        "en": "Mandate and trust territory",
+        "zh": "委任统治地与托管地"
+      },
+      "definition": {
+        "en": "After the First World War, Germany's African colonies were handed to Britain, France, Belgium and South Africa to run as League of Nations mandates, in theory under international supervision. After 1945 most became United Nations trust territories, which were to be prepared for self-government.",
+        "zh": "一战后，德国在非洲的殖民地交给英国、法国、比利时和南非，作为国际联盟的委任统治地管理，名义上受国际监督。1945 年后，大多数改为联合国托管地，按规定要为自治做准备。"
+      },
+      "see": [
+        "indirect-rule"
+      ]
+    },
+    {
+      "id": "apartheid",
+      "term": {
+        "en": "Apartheid",
+        "zh": "种族隔离"
+      },
+      "definition": {
+        "en": "Afrikaans for 'apartness': the system of laws by which South Africa's governments from 1948 to the early 1990s classified every person by race, kept black, Indian and mixed-race South Africans out of political power and decided where each group could live, work and go to school.",
+        "zh": "阿非利卡语，意思是“分开”：1948 年到 1990 年代初南非政府实行的一整套法律，按种族给每个人分类，把黑人、印度裔和混血的南非人排除在政治权力之外，并规定各族群能在哪里居住、工作和上学。"
+      },
+      "see": [
+        "pan-africanism"
+      ]
+    },
+    {
+      "id": "pan-africanism",
+      "term": {
+        "en": "Pan-Africanism",
+        "zh": "泛非主义"
+      },
+      "definition": {
+        "en": "The idea that Africans and people of African descent everywhere share a common cause and should work together for freedom and unity. Its congresses, from London in 1900 to Manchester in 1945, helped shape the independence movements.",
+        "zh": "认为非洲人和世界各地的非洲裔有共同的事业、应当为自由和团结而合作的主张。从 1900 年伦敦到 1945 年曼彻斯特的历次泛非大会，为各地的独立运动提供了思想和人脉。"
+      },
+      "see": [
+        "apartheid"
+      ]
+    },
+    {
+      "id": "non-self-governing-territory",
+      "term": {
+        "en": "Non-self-governing territory",
+        "zh": "非自治领土"
+      },
+      "definition": {
+        "en": "A territory whose people the United Nations considers have not yet attained a full measure of self-government, such as a colony. Western Sahara has been on the UN list since 1963; the UN calls for its future to be decided by its people.",
+        "zh": "联合国认为其人民尚未实现充分自治的领土，例如殖民地。西撒哈拉自 1963 年起列在联合国的名单上；联合国主张由当地人民决定它的前途。"
+      },
+      "see": [
+        "international-recognition-af"
+      ]
+    },
+    {
+      "id": "international-recognition-af",
+      "term": {
+        "en": "International recognition",
+        "zh": "国际承认"
+      },
+      "definition": {
+        "en": "When other states accept a government or a country as legitimate and deal with it as such. A place can run its own affairs for decades, as Somaliland has since 1991, and still be recognised by almost no one.",
+        "zh": "其他国家接受某个政府或国家的合法地位，并以此与它往来。一个地方可以几十年自己管理自己，像索马里兰 1991 年以来那样，却几乎得不到任何国家承认。"
+      },
+      "see": [
+        "non-self-governing-territory"
+      ]
+    }
+  ]
 }

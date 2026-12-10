@@ -1,32 +1,106 @@
 ---
-# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
-# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
-# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
 id: background
 order: 0
 kind: background
-title: { en: "Background", zh: "背景" }
+title: { en: "Background: one continent, many worlds", zh: "背景：一个大陆，许多个世界" }
 sensitive: false
 state:
-  camera: { center: [20, 25], zoom: 1.6 }
-  layers: [base, control]
+  time: "-0500"
+  camera: { center: [18, 2], zoom: 2.4 }
+  layers: [base, control, movements, sites]
+  highlight: [site-tassili-n-ajjer, bantu-expansion, site-jebel-irhoud]
+  index: [site-jebel-irhoud, site-tassili-n-ajjer]
   summary:
-    en: "One sentence: what a reader needs to know before chapter 01."
-    zh: "一句话：读第 01 章之前需要知道什么。"
-  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
+    en: "Africa is a continent of rainforest, savanna, desert and great rivers, where people have lived longer than anywhere else. The first map here, about 500 BCE, draws only the few states the records allow; the rest was home to many other peoples."
+    zh: "非洲有雨林、稀树草原、沙漠和大河，人类在这里生活的历史比任何地方都长。这里的第一幅地图画的是约公元前 500 年，只画出记录能支撑的少数国家；其余的土地上住着许多别的人群。"
   note:
-    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
-    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+    en: "This topic follows Africa's kingdoms, empires and states from about 1000 BCE to 31 December 2025, the date the map stops. Colours show who actually controlled an area at that date, not who claimed it or who had the right to it. Borders before 1880, and the borders of desert, forest and nomadic interiors at any date, are known only roughly and are drawn dashed. Before 1914, a colony's colour shows the line agreed in European treaties; much of the interior was not yet occupied. A blank area means the data do not draw a state there, not that nobody lived there: it was home to peoples such as the San, the Khoekhoe, the forest peoples, herders and farming societies without kings. Dates are shown as years. Names that one side gave to events or places, such as the 'Scramble for Africa' or 'pacification', are marked as that side's words. Numbers are rounded and each has a source; where sources disagree, a range is given with a source for each end. Lake Chad is drawn at its recent size, which is much smaller than it was in the 1960s."
+    zh: "本主题讲非洲的王国、帝国和国家，从约公元前 1000 年一直讲到 2025 年 12 月 31 日，地图也到这一天为止。地图上的颜色表示某一时刻一个地方实际由谁控制，不表示谁宣称拥有、谁有权拥有。1880 年以前的边界，以及任何时候沙漠、森林和游牧地带的边界，都只知道大致走向，画成虚线。1914 年以前，殖民地的颜色表示欧洲各国条约里划的线，内陆许多地方当时还没有被占领。空白处表示数据没有在那里画出国家，不表示无人居住：那里住着桑人、科伊科伊人、森林民族、游牧民和没有国王的农耕社会。日期只显示年份。某一方对事件或地方的叫法，例如“争夺非洲”“绥靖”，都注明是谁的说法。数字取整，每个数字都有来源；来源不一致时列出区间，两端各注来源。乍得湖按近年的大小画，比 1960 年代小得多。"
+  beats:
+    - t: "-0500"
+      camera: { center: [18, 2], zoom: 2.4 }
+      highlight: [site-tassili-n-ajjer]
+      caption:
+        en: "Africa from the Mediterranean to the Cape. Rainforest, savanna and desert repeat north and south of the equator. Rock paintings at Tassili n'Ajjer, deep in today's Sahara, show a land of lakes and elephants."
+        zh: "从地中海到好望角的非洲。赤道南北两侧，雨林、稀树草原和沙漠依次重复。今天撒哈拉腹地的塔西利—恩阿杰尔岩画上，是一片有湖泊和大象的土地。"
+    - t: "-0500"
+      camera: { center: [24, -6], zoom: 3.2 }
+      highlight: [bantu-expansion]
+      caption:
+        en: "The great lakes of East Africa lie along the Rift Valley. The dashed arrow traces, very roughly, how Bantu languages spread from around today's Cameroon across central, eastern and southern Africa."
+        zh: "东非的大湖沿着裂谷分布。虚线箭头大致画出班图诸语言的扩散：从今天喀麦隆一带出发，传遍中部、东部和南部非洲。"
+    - t: "-0500"
+      camera: { center: [22, 24], zoom: 3.0 }
+      highlight: [carthage, kush, achaemenid]
+      caption:
+        en: "About 500 BCE, the first map: Carthage on the coast of today's Tunisia, Kush on the middle Nile, and Egypt ruled by the kings of Persia. Blank land is not empty land."
+        zh: "约公元前 500 年，第一幅地图：今天突尼斯沿岸的迦太基，尼罗河中游的库施，以及由波斯国王统治的埃及。空白的土地并不是没有人的土地。"
 ---
 
 <Lang en>
 
-The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+Africa is the second-largest continent, about <Num s="S3">30 million</Num> square kilometres, more than <Num s="S3,S4">three times</Num> the size of China. Its climates mirror each other on either side of the equator: rainforest around the Congo basin, then savanna, then the dry belt of the <Term id="sahel">Sahel</Term>, then desert, the Sahara in the north and the Kalahari and Namib in the south, and finally Mediterranean climates at the two tips. The Sahara was not always a desert. Between about 11,000 and 6,000 years ago it had rivers and lakes, and more than <Num s="S6">15,000</Num> paintings and engravings at Tassili n'Ajjer, in today's Algeria, show elephants, giraffes and hippos.
+
+Four great rivers, the Nile, the Niger, the Congo and the Zambezi, carried people and goods for thousands of years. In the east the land is slowly splitting along the <FlyTo preset="great-lakes">Rift Valley</FlyTo>, which <TopicLink slug="continental-drift" ch="moving-today">Continental drift</TopicLink> explains.
+
+People have lived in Africa longer than anywhere else: fossils of our own species about 300,000 years old were found at Jebel Irhoud in Morocco. Africans today speak more than <Num s="S1">2,000</Num> languages. Most belong to four families: Afroasiatic in the north and the Horn, Nilo-Saharan, Niger–Congo, and Khoisan in the south. The <Term id="bantu-languages">Bantu languages</Term>, one branch of Niger–Congo, spread from western Africa, around today's Cameroon, beginning 6,000 to 4,000 years ago; about <Num s="S2">350 million</Num> people now speak them.
+
+Ancient Egypt, Africa's first great kingdom, is told in <TopicLink slug="ancient-civilisations" ch="ancient-egypt">Ancient civilisations</TopicLink>. The map here begins about 500 BCE and at first draws only Carthage, Kush and Persian-ruled Egypt. The blank areas were home to hunters, herders, farmers and fishing peoples with their own laws and leaders, who left no records that can be drawn as borders. Chapter 01 starts with Kush.
+
+<More title={{ en: "Why Africa looks small on many maps", zh: "为什么非洲在许多地图上显得小" }}>
+
+Most world maps, including web maps like this one, use the Mercator projection, which stretches land more and more the farther it lies from the equator. Greenland, near the North Pole, looks about as large as Africa. In fact Africa, about <Num s="S3">30 million</Num> square kilometres, is about <Num s="S3,S5">14 times</Num> the size of Greenland, which has about <Num s="S5">2.2 million</Num>. Because Africa sits across the equator, it is drawn close to its true size, while Europe and North America are drawn larger than they are. Keep this in mind when comparing African states with European ones in later chapters.
+
+</More>
+
+<More title={{ en: "One continent, many languages: tracing the Bantu spread", zh: "一个大陆、许多语言：从语言里看班图扩散" }}>
+
+Linguists noticed long ago that hundreds of languages from Cameroon to South Africa share words and grammar. In many of them the word for 'person' is built on the root -ntu, and 'people' is ba-ntu, which gave the family its name. Today more than <Num s="S2">500</Num> Bantu languages are spoken across about <Num s="S2">9 million</Num> square kilometres, from isiZulu and isiXhosa to Kiswahili, which more than <Num s="S1">100 million</Num> people speak.
+
+How did one family spread so far? A genetic study of <Num s="S2">1,763</Num> people, published in 2024, found that Bantu-speaking peoples moved first through the Congo rainforest and later into the savannas to the east and south, and that in each region they mixed with the people already living there. It took thousands of years and was not one march: the arrow on the map only shows its general direction.
+
+</More>
+
+<More title={{ en: "Who lived in the blank spaces", zh: "地图空白处住着谁" }}>
+
+The **San** of southern Africa lived by hunting and gathering, in small groups that shared what they found, and left rock paintings across the region. The **Khoekhoe** herded cattle and sheep near the Cape. In the rainforests of the Congo basin lived the **Mbuti**, **BaAka** and **Twa**, hunters and gatherers who traded with nearby farmers. The **Hadza** of today's Tanzania still live partly by foraging. Herding peoples moved across great distances: the **Tuareg** in the Sahara, the **Fulani** across the Sahel, the **Maasai** in East Africa, the **Nuer** and **Dinka** along the upper Nile. Many farming peoples, such as the **Igbo** and the **Tiv** in today's Nigeria, governed themselves without kings, through councils of elders, age groups and village assemblies.
+
+None of them drew borders on paper, so the datasets behind this map do not draw them either. This topic names them where they enter the story.
+
+</More>
 
 </Lang>
 
 <Lang zh>
 
-背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+非洲是第二大洲，面积约 <Num s="S3">3000 万</Num>平方公里，是中国的<Num s="S3,S4">三倍</Num>多。赤道南北两侧的气候像照镜子一样对称：刚果盆地一带是雨林，往外是稀树草原，再往外是干旱的<Term id="sahel">萨赫勒</Term>地带，然后是沙漠，北边是撒哈拉，南边是卡拉哈里和纳米布，南北两端最后都是地中海式气候。撒哈拉并不是一直是沙漠。大约 1.1 万到 6,000 年前，那里有河流和湖泊；今天阿尔及利亚境内的塔西利—恩阿杰尔，有 <Num s="S6">1.5 万</Num>多幅岩画和石刻，画着大象、长颈鹿和河马。
+
+尼罗河、尼日尔河、刚果河、赞比西河四条大河，几千年来一直运送着人和货物。东部的大地正沿着<FlyTo preset="great-lakes">东非大裂谷</FlyTo>慢慢裂开，原因见<TopicLink slug="continental-drift" ch="moving-today">大陆漂移</TopicLink>主题。
+
+人类在非洲生活的历史比任何地方都长：在摩洛哥的杰贝尔依罗，发现了约 30 万年前的现代人化石。今天的非洲人说着 <Num s="S1">2,000</Num> 多种语言，大多属于四个语系：北非和非洲之角的亚非语系、尼罗—撒哈拉语系、尼日尔—刚果语系，以及南部的科伊桑语系。尼日尔—刚果语系中的<Term id="bantu-languages">班图诸语言</Term>，从 6,000 到 4,000 年前开始，由西非、今天喀麦隆一带向外扩散，如今约有 <Num s="S2">3.5 亿</Num>人使用。
+
+非洲的第一个大王国古埃及，见<TopicLink slug="ancient-civilisations" ch="ancient-egypt">古代文明</TopicLink>主题。这里的地图从约公元前 500 年画起，起初只画出迦太基、库施和波斯治下的埃及。空白处住着狩猎者、牧人、农民和渔民，他们有自己的法律和首领，只是没有留下可以画成国界的记录。第 01 章从库施讲起。
+
+<More title={{ en: "Why Africa looks small on many maps", zh: "为什么非洲在许多地图上显得小" }}>
+
+多数世界地图，包括这样的网络地图，用的是墨卡托投影：离赤道越远，陆地被拉得越大。靠近北极的格陵兰，看上去和非洲差不多大。其实非洲约 <Num s="S3">3000 万</Num>平方公里，是格陵兰（约 <Num s="S5">220 万</Num>平方公里）的 <Num s="S3,S5">14</Num> 倍左右。非洲横跨赤道，画出来接近真实大小，欧洲和北美洲却被画大了。后面各章比较非洲国家和欧洲国家的大小时，要记得这一点。
+
+</More>
+
+<More title={{ en: "One continent, many languages: tracing the Bantu spread", zh: "一个大陆、许多语言：从语言里看班图扩散" }}>
+
+语言学家很早就发现，从喀麦隆到南非的数百种语言，在词汇和语法上有许多共同之处。其中不少语言里，“人”这个词的词根是 -ntu，“人们”就是 ba-ntu，这个语族的名字就是这么来的。今天，<Num s="S2">500</Num> 多种班图语言分布在约 <Num s="S2">900 万</Num>平方公里的土地上，从祖鲁语、科萨语一直到斯瓦希里语；说斯瓦希里语的人超过 <Num s="S1">1 亿</Num>。
+
+一个语族怎么能传得这样远？2024 年发表的一项研究分析了 <Num s="S2">1,763</Num> 人的基因，发现说班图语的人群先穿过刚果雨林，后来才进入东面和南面的稀树草原，而且在每个地方都和原来的居民通婚融合。这次扩散前后花了几千年，并不是一次行军：地图上的箭头只表示它大致的方向。
+
+</More>
+
+<More title={{ en: "Who lived in the blank spaces", zh: "地图空白处住着谁" }}>
+
+南部非洲的**桑人**以狩猎和采集为生，结成小群，找到的食物大家分享，在这一带留下了许多岩画。**科伊科伊人**在好望角一带放牧牛羊。刚果盆地的雨林里住着**姆布蒂人**、**巴阿卡人**和**特瓦人**，他们狩猎采集，也和附近的农民交换东西。今天坦桑尼亚的**哈扎人**至今仍部分靠采集为生。游牧民族往来于广阔的土地：撒哈拉的**图阿雷格人**，萨赫勒各地的**富拉尼人**，东非的**马赛人**，尼罗河上游的**努尔人**和**丁卡人**。许多农耕民族，例如今天尼日利亚的**伊博人**和**提夫人**，没有国王，靠长老会议、年龄组和村民大会管理自己。
+
+他们都没有在纸上画过边界，所以这幅地图背后的数据集也没有画出他们。本主题在他们进入故事的地方写出他们的名字。
+
+</More>
 
 </Lang>

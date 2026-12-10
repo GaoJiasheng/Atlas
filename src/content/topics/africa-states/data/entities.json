@@ -1,1 +1,1487 @@
-[]
+[
+  {
+    "id": "kush",
+    "name": {
+      "en": "Kingdom of Kush",
+      "zh": "库施王国"
+    },
+    "bloc": "neutral",
+    "joined": "-0500",
+    "color": "token:holder-6",
+    "left": "0500"
+  },
+  {
+    "id": "carthage",
+    "name": {
+      "en": "Carthage",
+      "zh": "迦太基"
+    },
+    "bloc": "neutral",
+    "joined": "-0500",
+    "color": "token:holder-7",
+    "left": "0150"
+  },
+  {
+    "id": "numidia",
+    "name": {
+      "en": "Numidia",
+      "zh": "努米底亚"
+    },
+    "bloc": "neutral",
+    "joined": "-0202"
+  },
+  {
+    "id": "mauretania",
+    "name": {
+      "en": "Mauretania (ancient kingdom)",
+      "zh": "毛里塔尼亚（古王国）"
+    },
+    "bloc": "neutral",
+    "joined": "-0300"
+  },
+  {
+    "id": "achaemenid",
+    "name": {
+      "en": "Achaemenid Persian Empire",
+      "zh": "波斯阿契美尼德帝国"
+    },
+    "bloc": "neutral",
+    "joined": "-0500",
+    "color": "token:holder-5",
+    "left": "0150"
+  },
+  {
+    "id": "ptolemaic-egypt",
+    "name": {
+      "en": "Ptolemaic Egypt",
+      "zh": "托勒密埃及"
+    },
+    "bloc": "neutral",
+    "joined": "-0305"
+  },
+  {
+    "id": "rome",
+    "name": {
+      "en": "Rome",
+      "zh": "罗马"
+    },
+    "bloc": "neutral",
+    "joined": "0150",
+    "color": "token:holder-8",
+    "left": "0500"
+  },
+  {
+    "id": "eastern-rome",
+    "name": {
+      "en": "Eastern Roman (Byzantine) Empire",
+      "zh": "东罗马（拜占庭）帝国"
+    },
+    "bloc": "neutral",
+    "joined": "0500",
+    "color": "token:holder-4",
+    "left": "0800"
+  },
+  {
+    "id": "aksum",
+    "name": {
+      "en": "Kingdom of Aksum",
+      "zh": "阿克苏姆王国"
+    },
+    "bloc": "neutral",
+    "joined": "0150",
+    "color": "token:holder-5",
+    "left": "1200"
+  },
+  {
+    "id": "vandals",
+    "name": {
+      "en": "Vandal Kingdom",
+      "zh": "汪达尔王国"
+    },
+    "bloc": "neutral",
+    "joined": "0500",
+    "color": "token:holder-3",
+    "left": "0800"
+  },
+  {
+    "id": "nobatia",
+    "name": {
+      "en": "Nobatia",
+      "zh": "诺巴提亚"
+    },
+    "bloc": "neutral",
+    "joined": "0500",
+    "color": "token:holder-3",
+    "left": "0800"
+  },
+  {
+    "id": "makuria",
+    "name": {
+      "en": "Makuria",
+      "zh": "马库利亚"
+    },
+    "bloc": "neutral",
+    "joined": "0500",
+    "color": "token:holder-7",
+    "left": "1600"
+  },
+  {
+    "id": "alodia",
+    "name": {
+      "en": "Alodia",
+      "zh": "阿勒瓦"
+    },
+    "bloc": "neutral",
+    "joined": "0500",
+    "color": "token:holder-2",
+    "left": "1600"
+  },
+  {
+    "id": "umayyad",
+    "name": {
+      "en": "Umayyad Caliphate",
+      "zh": "倭马亚王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0661"
+  },
+  {
+    "id": "abbasid",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "zh": "阿拔斯王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-8",
+    "left": "1200"
+  },
+  {
+    "id": "aghlabids",
+    "name": {
+      "en": "Aghlabids",
+      "zh": "阿格拉布王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-1",
+    "left": "1200"
+  },
+  {
+    "id": "rustamids",
+    "name": {
+      "en": "Rustamids",
+      "zh": "鲁斯塔姆王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-6",
+    "left": "1200"
+  },
+  {
+    "id": "idrisids",
+    "name": {
+      "en": "Idrisids",
+      "zh": "伊德里斯王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-7",
+    "left": "1200"
+  },
+  {
+    "id": "barghawata",
+    "name": {
+      "en": "Barghawata",
+      "zh": "巴尔加瓦塔"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-3",
+    "left": "1200"
+  },
+  {
+    "id": "nekor",
+    "name": {
+      "en": "Emirate of Nekor",
+      "zh": "内库尔埃米尔国"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-8",
+    "left": "1200"
+  },
+  {
+    "id": "tulunids",
+    "name": {
+      "en": "Tulunids",
+      "zh": "图伦王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0868"
+  },
+  {
+    "id": "fatimids",
+    "name": {
+      "en": "Fatimid Caliphate",
+      "zh": "法蒂玛王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0909"
+  },
+  {
+    "id": "zirids",
+    "name": {
+      "en": "Zirids",
+      "zh": "齐里王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0972"
+  },
+  {
+    "id": "hammadids",
+    "name": {
+      "en": "Hammadids",
+      "zh": "哈马德王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1014"
+  },
+  {
+    "id": "almoravids",
+    "name": {
+      "en": "Almoravids",
+      "zh": "阿尔摩拉维德王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1040"
+  },
+  {
+    "id": "almohads",
+    "name": {
+      "en": "Almohads",
+      "zh": "阿尔摩哈德王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "color": "token:holder-1",
+    "left": "1330"
+  },
+  {
+    "id": "ayyubids",
+    "name": {
+      "en": "Ayyubid Sultanate",
+      "zh": "阿尤布王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "color": "token:holder-2",
+    "left": "1330"
+  },
+  {
+    "id": "ghana-empire",
+    "name": {
+      "en": "Ghana Empire (Wagadu)",
+      "zh": "加纳帝国（瓦加杜）"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-2",
+    "left": "1330"
+  },
+  {
+    "id": "takrur",
+    "name": {
+      "en": "Takrur",
+      "zh": "塔克鲁尔"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "color": "token:holder-6",
+    "left": "1330"
+  },
+  {
+    "id": "kanem-bornu",
+    "name": {
+      "en": "Kanem–Bornu",
+      "zh": "加涅姆—博尔努"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "color": "token:holder-4",
+    "left": "1896-12-31"
+  },
+  {
+    "id": "zagwe",
+    "name": {
+      "en": "Zagwe dynasty",
+      "zh": "扎格维王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "color": "token:holder-8",
+    "left": "1330"
+  },
+  {
+    "id": "mali-empire",
+    "name": {
+      "en": "Mali Empire",
+      "zh": "马里帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "color": "token:holder-3",
+    "left": "1700"
+  },
+  {
+    "id": "sosso",
+    "name": {
+      "en": "Sosso",
+      "zh": "索索"
+    },
+    "bloc": "neutral",
+    "joined": "1180"
+  },
+  {
+    "id": "songhai",
+    "name": {
+      "en": "Songhai Empire",
+      "zh": "桑海帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "color": "token:holder-4",
+    "left": "1600"
+  },
+  {
+    "id": "marinids",
+    "name": {
+      "en": "Marinids",
+      "zh": "马林王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "color": "token:holder-3",
+    "left": "1500"
+  },
+  {
+    "id": "hafsids",
+    "name": {
+      "en": "Hafsids",
+      "zh": "哈夫斯王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "color": "token:holder-2",
+    "left": "1600"
+  },
+  {
+    "id": "zayyanids",
+    "name": {
+      "en": "Zayyanids",
+      "zh": "扎亚尼王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "color": "token:holder-1",
+    "left": "1600"
+  },
+  {
+    "id": "wattasids",
+    "name": {
+      "en": "Wattasids",
+      "zh": "瓦塔斯王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "color": "token:holder-8",
+    "left": "1600"
+  },
+  {
+    "id": "saadis",
+    "name": {
+      "en": "Saadi Sultanate",
+      "zh": "萨阿德王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "color": "token:holder-5",
+    "left": "1700"
+  },
+  {
+    "id": "morocco",
+    "name": {
+      "en": "Morocco",
+      "zh": "摩洛哥"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "mamluks",
+    "name": {
+      "en": "Mamluk Sultanate",
+      "zh": "马穆鲁克苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "color": "token:holder-6",
+    "left": "1600"
+  },
+  {
+    "id": "ethiopia",
+    "name": {
+      "en": "Ethiopia",
+      "zh": "埃塞俄比亚"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "ifat",
+    "name": {
+      "en": "Sultanate of Ifat",
+      "zh": "伊法特苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "color": "token:holder-6",
+    "left": "1500"
+  },
+  {
+    "id": "adal",
+    "name": {
+      "en": "Adal Sultanate",
+      "zh": "阿达勒苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "color": "token:holder-8",
+    "left": "1600"
+  },
+  {
+    "id": "kongo",
+    "name": {
+      "en": "Kingdom of Kongo",
+      "zh": "刚果王国"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "color": "token:holder-4",
+    "left": "1880"
+  },
+  {
+    "id": "ndongo",
+    "name": {
+      "en": "Ndongo",
+      "zh": "恩东戈"
+    },
+    "bloc": "neutral",
+    "joined": "1500"
+  },
+  {
+    "id": "matamba",
+    "name": {
+      "en": "Matamba",
+      "zh": "马坦巴"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "color": "token:holder-6",
+    "left": "1700"
+  },
+  {
+    "id": "great-zimbabwe",
+    "name": {
+      "en": "Great Zimbabwe",
+      "zh": "大津巴布韦"
+    },
+    "bloc": "neutral",
+    "joined": "1330",
+    "color": "token:holder-3",
+    "left": "1500"
+  },
+  {
+    "id": "mutapa",
+    "name": {
+      "en": "Mutapa",
+      "zh": "穆塔帕"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "color": "token:holder-1",
+    "left": "1800"
+  },
+  {
+    "id": "torwa",
+    "name": {
+      "en": "Torwa",
+      "zh": "托尔瓦"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "color": "token:holder-7",
+    "left": "1700"
+  },
+  {
+    "id": "rozvi",
+    "name": {
+      "en": "Rozvi",
+      "zh": "罗兹维"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-3",
+    "left": "1880"
+  },
+  {
+    "id": "funj",
+    "name": {
+      "en": "Funj Sultanate (Sennar)",
+      "zh": "丰吉苏丹国（森纳尔）"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "color": "token:holder-3",
+    "left": "1880"
+  },
+  {
+    "id": "ottoman",
+    "name": {
+      "en": "Ottoman Empire",
+      "zh": "奥斯曼帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "color": "token:holder-1",
+    "left": "1914-06-28"
+  },
+  {
+    "id": "wolof-kingdoms",
+    "name": {
+      "en": "Wolof kingdoms",
+      "zh": "沃洛夫诸王国"
+    },
+    "bloc": "neutral",
+    "joined": "1350"
+  },
+  {
+    "id": "portugal",
+    "name": {
+      "en": "Portugal",
+      "zh": "葡萄牙"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "algiers",
+    "name": {
+      "en": "Regency of Algiers",
+      "zh": "阿尔及尔摄政国"
+    },
+    "bloc": "neutral",
+    "joined": "1600",
+    "color": "token:holder-2",
+    "left": "1880"
+  },
+  {
+    "id": "tunis",
+    "name": {
+      "en": "Beylik of Tunis",
+      "zh": "突尼斯贝伊国"
+    },
+    "bloc": "neutral",
+    "joined": "1800",
+    "color": "token:holder-8",
+    "left": "1896-12-31"
+  },
+  {
+    "id": "tripoli",
+    "name": {
+      "en": "Tripoli (Karamanli dynasty)",
+      "zh": "的黎波里（卡拉曼利王朝）"
+    },
+    "bloc": "neutral",
+    "joined": "1800",
+    "color": "token:holder-2",
+    "left": "1880"
+  },
+  {
+    "id": "darfur",
+    "name": {
+      "en": "Sultanate of Darfur",
+      "zh": "达尔富尔苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-6",
+    "left": "1936-05-09"
+  },
+  {
+    "id": "wadai",
+    "name": {
+      "en": "Wadai",
+      "zh": "瓦达伊"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-7",
+    "left": "1914-06-28"
+  },
+  {
+    "id": "oyo",
+    "name": {
+      "en": "Oyo Empire",
+      "zh": "奥约帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-5",
+    "left": "1880"
+  },
+  {
+    "id": "dahomey",
+    "name": {
+      "en": "Dahomey",
+      "zh": "达荷美"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-4",
+    "left": "1896-12-31"
+  },
+  {
+    "id": "asante",
+    "name": {
+      "en": "Asante",
+      "zh": "阿散蒂"
+    },
+    "bloc": "neutral",
+    "joined": "1800",
+    "color": "token:holder-3",
+    "left": "1896-12-31"
+  },
+  {
+    "id": "bamana",
+    "name": {
+      "en": "Bamana Empire (Segou)",
+      "zh": "班巴拉帝国（塞古）"
+    },
+    "bloc": "neutral",
+    "joined": "1800",
+    "color": "token:holder-6",
+    "left": "1880"
+  },
+  {
+    "id": "lunda",
+    "name": {
+      "en": "Lunda",
+      "zh": "隆达"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-5",
+    "left": "1896-12-31"
+  },
+  {
+    "id": "luba",
+    "name": {
+      "en": "Luba",
+      "zh": "卢巴"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-4",
+    "left": "1880"
+  },
+  {
+    "id": "merina",
+    "name": {
+      "en": "Merina",
+      "zh": "伊默里纳"
+    },
+    "bloc": "neutral",
+    "joined": "1800",
+    "color": "token:holder-8",
+    "left": "1896-12-31"
+  },
+  {
+    "id": "oman-zanzibar",
+    "name": {
+      "en": "Oman and Zanzibar (Busaidi)",
+      "zh": "阿曼与桑给巴尔（布赛义德王朝）"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-2",
+    "left": "1896-12-31"
+  },
+  {
+    "id": "sokoto",
+    "name": {
+      "en": "Sokoto Caliphate",
+      "zh": "索科托哈里发国"
+    },
+    "bloc": "neutral",
+    "joined": "1880",
+    "color": "token:holder-5",
+    "left": "1914-06-28"
+  },
+  {
+    "id": "massina",
+    "name": {
+      "en": "Massina (Hamdullahi)",
+      "zh": "马西纳（哈姆杜拉希）"
+    },
+    "bloc": "neutral",
+    "joined": "1818"
+  },
+  {
+    "id": "hobyo",
+    "name": {
+      "en": "Sultanate of Hobyo",
+      "zh": "霍比亚苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1880",
+    "color": "token:holder-1",
+    "left": "1896-12-31"
+  },
+  {
+    "id": "majeerteen",
+    "name": {
+      "en": "Majeerteen Sultanate",
+      "zh": "马吉尔廷苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1880",
+    "color": "token:holder-2",
+    "left": "1896-12-31"
+  },
+  {
+    "id": "egypt",
+    "name": {
+      "en": "Egypt",
+      "zh": "埃及"
+    },
+    "bloc": "neutral",
+    "joined": "1880",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "zulu",
+    "name": {
+      "en": "Zulu Kingdom",
+      "zh": "祖鲁王国"
+    },
+    "bloc": "neutral",
+    "joined": "1880",
+    "color": "token:holder-4",
+    "left": "1896-12-31"
+  },
+  {
+    "id": "transvaal",
+    "name": {
+      "en": "South African Republic (Transvaal)",
+      "zh": "南非共和国（德兰士瓦）"
+    },
+    "bloc": "neutral",
+    "joined": "1896-12-31",
+    "color": "token:holder-6",
+    "left": "1914-06-28"
+  },
+  {
+    "id": "orange-free-state",
+    "name": {
+      "en": "Orange Free State",
+      "zh": "奥兰治自由邦"
+    },
+    "bloc": "neutral",
+    "joined": "1880",
+    "color": "token:holder-7",
+    "left": "1914-06-28"
+  },
+  {
+    "id": "liberia",
+    "name": {
+      "en": "Liberia",
+      "zh": "利比里亚"
+    },
+    "bloc": "neutral",
+    "joined": "1880",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "cape-colony",
+    "name": {
+      "en": "Cape Colony (Dutch East India Company)",
+      "zh": "开普殖民地（荷兰东印度公司）"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-8",
+    "left": "1800"
+  },
+  {
+    "id": "netherlands",
+    "name": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-6",
+    "left": "1880"
+  },
+  {
+    "id": "britain",
+    "name": {
+      "en": "Britain",
+      "zh": "英国"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-1",
+    "left": "1994-05-10"
+  },
+  {
+    "id": "france",
+    "name": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "bloc": "neutral",
+    "joined": "1700",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "spain",
+    "name": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "bloc": "neutral",
+    "joined": "1500",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "germany",
+    "name": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "bloc": "neutral",
+    "joined": "1896-12-31",
+    "color": "token:holder-4",
+    "left": "1936-05-09"
+  },
+  {
+    "id": "belgium",
+    "name": {
+      "en": "Belgium",
+      "zh": "比利时"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-5",
+    "left": "1975-11-11"
+  },
+  {
+    "id": "congo-free-state",
+    "name": {
+      "en": "Congo Free State",
+      "zh": "刚果自由邦"
+    },
+    "bloc": "neutral",
+    "joined": "1896-12-31",
+    "color": "token:holder-6",
+    "left": "1914-06-28"
+  },
+  {
+    "id": "italy",
+    "name": {
+      "en": "Italy",
+      "zh": "意大利"
+    },
+    "bloc": "neutral",
+    "joined": "1896-12-31",
+    "color": "token:holder-3",
+    "left": "1950-01-01"
+  },
+  {
+    "id": "mahdist-state",
+    "name": {
+      "en": "Mahdist State",
+      "zh": "马赫迪国家"
+    },
+    "bloc": "neutral",
+    "joined": "1896-12-31",
+    "color": "token:holder-2",
+    "left": "1914-06-28"
+  },
+  {
+    "id": "south-africa",
+    "name": {
+      "en": "South Africa",
+      "zh": "南非"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "rif-republic",
+    "name": {
+      "en": "Republic of the Rif",
+      "zh": "里夫共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1921"
+  },
+  {
+    "id": "rhodesia",
+    "name": {
+      "en": "Rhodesia",
+      "zh": "罗得西亚"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-6",
+    "left": "1994-05-10"
+  },
+  {
+    "id": "somaliland",
+    "name": {
+      "en": "Somaliland",
+      "zh": "索马里兰"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-10",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "polisario",
+    "name": {
+      "en": "Polisario Front (Sahrawi Arab Democratic Republic)",
+      "zh": "波利萨里奥阵线（阿拉伯撒哈拉民主共和国）"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-10",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "israel",
+    "name": {
+      "en": "Israel",
+      "zh": "以色列"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-7",
+    "left": "1994-05-10"
+  },
+  {
+    "id": "algeria",
+    "name": {
+      "en": "Algeria",
+      "zh": "阿尔及利亚"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "angola",
+    "name": {
+      "en": "Angola",
+      "zh": "安哥拉"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "benin",
+    "name": {
+      "en": "Benin",
+      "zh": "贝宁"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "botswana",
+    "name": {
+      "en": "Botswana",
+      "zh": "博茨瓦纳"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "burkina-faso",
+    "name": {
+      "en": "Burkina Faso",
+      "zh": "布基纳法索"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "burundi",
+    "name": {
+      "en": "Burundi",
+      "zh": "布隆迪"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "cabo-verde",
+    "name": {
+      "en": "Cabo Verde",
+      "zh": "佛得角"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "cameroon",
+    "name": {
+      "en": "Cameroon",
+      "zh": "喀麦隆"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "central-african-republic",
+    "name": {
+      "en": "Central African Republic",
+      "zh": "中非共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "chad",
+    "name": {
+      "en": "Chad",
+      "zh": "乍得"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "comoros",
+    "name": {
+      "en": "Comoros",
+      "zh": "科摩罗"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "republic-of-the-congo",
+    "name": {
+      "en": "Republic of the Congo",
+      "zh": "刚果共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "dr-congo",
+    "name": {
+      "en": "Democratic Republic of the Congo",
+      "zh": "刚果民主共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "cote-divoire",
+    "name": {
+      "en": "Côte d’Ivoire",
+      "zh": "科特迪瓦"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "djibouti",
+    "name": {
+      "en": "Djibouti",
+      "zh": "吉布提"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-10",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "equatorial-guinea",
+    "name": {
+      "en": "Equatorial Guinea",
+      "zh": "赤道几内亚"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "eritrea",
+    "name": {
+      "en": "Eritrea",
+      "zh": "厄立特里亚"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-10",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "eswatini",
+    "name": {
+      "en": "Eswatini",
+      "zh": "埃斯瓦蒂尼"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "gabon",
+    "name": {
+      "en": "Gabon",
+      "zh": "加蓬"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "gambia",
+    "name": {
+      "en": "The Gambia",
+      "zh": "冈比亚"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "ghana",
+    "name": {
+      "en": "Ghana",
+      "zh": "加纳"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "guinea",
+    "name": {
+      "en": "Guinea",
+      "zh": "几内亚"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "guinea-bissau",
+    "name": {
+      "en": "Guinea-Bissau",
+      "zh": "几内亚比绍"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "kenya",
+    "name": {
+      "en": "Kenya",
+      "zh": "肯尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "lesotho",
+    "name": {
+      "en": "Lesotho",
+      "zh": "莱索托"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "libya",
+    "name": {
+      "en": "Libya",
+      "zh": "利比亚"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "madagascar",
+    "name": {
+      "en": "Madagascar",
+      "zh": "马达加斯加"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "malawi",
+    "name": {
+      "en": "Malawi",
+      "zh": "马拉维"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "mali",
+    "name": {
+      "en": "Mali",
+      "zh": "马里"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "mauritania",
+    "name": {
+      "en": "Mauritania",
+      "zh": "毛里塔尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "mauritius",
+    "name": {
+      "en": "Mauritius",
+      "zh": "毛里求斯"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "mozambique",
+    "name": {
+      "en": "Mozambique",
+      "zh": "莫桑比克"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "namibia",
+    "name": {
+      "en": "Namibia",
+      "zh": "纳米比亚"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-10",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "niger",
+    "name": {
+      "en": "Niger",
+      "zh": "尼日尔"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "nigeria",
+    "name": {
+      "en": "Nigeria",
+      "zh": "尼日利亚"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "rwanda",
+    "name": {
+      "en": "Rwanda",
+      "zh": "卢旺达"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "sao-tome-and-principe",
+    "name": {
+      "en": "São Tomé and Príncipe",
+      "zh": "圣多美和普林西比"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "senegal",
+    "name": {
+      "en": "Senegal",
+      "zh": "塞内加尔"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "seychelles",
+    "name": {
+      "en": "Seychelles",
+      "zh": "塞舌尔"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-10",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "sierra-leone",
+    "name": {
+      "en": "Sierra Leone",
+      "zh": "塞拉利昂"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "somalia",
+    "name": {
+      "en": "Somalia",
+      "zh": "索马里"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "south-sudan",
+    "name": {
+      "en": "South Sudan",
+      "zh": "南苏丹"
+    },
+    "bloc": "neutral",
+    "joined": "2011-07-09",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "sudan",
+    "name": {
+      "en": "Sudan",
+      "zh": "苏丹"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "tanzania",
+    "name": {
+      "en": "Tanzania",
+      "zh": "坦桑尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "togo",
+    "name": {
+      "en": "Togo",
+      "zh": "多哥"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "tunisia",
+    "name": {
+      "en": "Tunisia",
+      "zh": "突尼斯"
+    },
+    "bloc": "neutral",
+    "joined": "1960-12-31",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "uganda",
+    "name": {
+      "en": "Uganda",
+      "zh": "乌干达"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "zambia",
+    "name": {
+      "en": "Zambia",
+      "zh": "赞比亚"
+    },
+    "bloc": "neutral",
+    "joined": "1975-11-11",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "zimbabwe",
+    "name": {
+      "en": "Zimbabwe",
+      "zh": "津巴布韦"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-10",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "bantu-speakers",
+    "name": {
+      "en": "Bantu-speaking peoples",
+      "zh": "说班图语的人群"
+    },
+    "bloc": "neutral",
+    "joined": "-1000",
+    "left": "0500"
+  }
+]

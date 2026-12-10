@@ -1,1 +1,4006 @@
-[]
+[
+  {
+    "id": "site-jebel-irhoud",
+    "t": "-1000",
+    "at": [
+      -8.87,
+      31.85
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Jebel Irhoud",
+      "zh": "杰贝尔依罗"
+    },
+    "summary": {
+      "en": "A cave site in Morocco where fossils of Homo sapiens about 300,000 years old were found, among the oldest known anywhere.",
+      "zh": "摩洛哥的一处洞穴遗址，出土了约 30 万年前的现代人化石，是已知最古老的之一。"
+    },
+    "sources": [
+      "S7"
+    ]
+  },
+  {
+    "id": "site-tassili-n-ajjer",
+    "t": "-1000",
+    "at": [
+      8.6,
+      25.6
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Tassili n'Ajjer rock art",
+      "zh": "塔西利—恩阿杰尔岩画"
+    },
+    "summary": {
+      "en": "A plateau in the Algerian Sahara with more than 15,000 rock paintings and engravings from the time when the Sahara was green, showing elephants, giraffes, rhinos and hippos.",
+      "zh": "阿尔及利亚撒哈拉的一片高原，有 1.5 万多幅岩画和石刻，画于撒哈拉还是绿色的时代，画着大象、长颈鹿、犀牛和河马。"
+    },
+    "sources": [
+      "S6"
+    ]
+  },
+  {
+    "id": "carthage-founded",
+    "t": "-0814",
+    "at": [
+      10.33,
+      36.85
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Carthage founded",
+      "zh": "迦太基建城"
+    },
+    "summary": {
+      "en": "By tradition in 814 BCE, merchants from Tyre in Phoenicia found Carthage, which becomes the leading trading power of the western Mediterranean.",
+      "zh": "传统上认为，公元前 814 年腓尼基城市推罗的商人建立迦太基；它后来成为地中海西部首屈一指的贸易强国。"
+    },
+    "detail": {
+      "en": "The date comes from Greek writers centuries later; the exact date and circumstances of the founding are not known.",
+      "zh": "这个年份出自几百年后的希腊作者，建城的确切年代和经过并不清楚。"
+    }
+  },
+  {
+    "id": "kush-napata",
+    "t": "-0750",
+    "at": [
+      31.83,
+      18.53
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Kush rules from Napata",
+      "zh": "库施以纳帕塔为都"
+    },
+    "summary": {
+      "en": "In the mid-700s BCE a dynasty at Napata, near the fourth cataract of the Nile, rules the kingdom of Kush and buries its kings at nearby el-Kurru.",
+      "zh": "公元前 8 世纪中叶，尼罗河第四瀑布附近纳帕塔的王朝统治着库施王国，国王葬在附近的库鲁。"
+    },
+    "sources": [
+      "S8",
+      "S9"
+    ]
+  },
+  {
+    "id": "kush-rules-egypt",
+    "t": "-0727",
+    "at": [
+      31.25,
+      29.85
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Kush conquers Egypt",
+      "zh": "库施征服埃及"
+    },
+    "summary": {
+      "en": "Around 727 BCE King Piye of Kush takes Memphis. For almost a century Kushite kings rule Egypt as its 25th Dynasty.",
+      "zh": "约公元前 727 年，库施国王皮耶攻下孟菲斯。此后将近一个世纪，库施国王作为第 25 王朝统治埃及。"
+    },
+    "detail": {
+      "en": "Piye's own victory stele records the campaign; its exact year is uncertain. His successors Shabaqo, Shebitqo and Taharqa ruled from Memphis and Thebes as pharaohs and restored Egyptian temples.",
+      "zh": "皮耶自己的胜利碑记载了这次远征，具体年份并不确定。他的继承者沙巴卡、沙比特库和塔哈尔卡以法老身份坐镇孟菲斯和底比斯，修复埃及神庙。"
+    },
+    "sources": [
+      "S8",
+      "S9"
+    ],
+    "until": "-0663"
+  },
+  {
+    "id": "assyria-thebes",
+    "t": "-0663",
+    "at": [
+      32.65,
+      25.7
+    ],
+    "kind": "siege",
+    "importance": 2,
+    "title": {
+      "en": "Assyria sacks Thebes",
+      "zh": "亚述洗劫底比斯"
+    },
+    "summary": {
+      "en": "In the 660s BCE Assyrian armies under Ashurbanipal drive the Kushite kings out of Egypt and sack Thebes.",
+      "zh": "公元前 660 年代，亚述巴尼拔的亚述军队把库施国王逐出埃及，洗劫了底比斯。"
+    },
+    "detail": {
+      "en": "Sources differ on the year: Livius gives 667/666 BCE for the sack, National Geographic 663 BCE for the defeat of Taharqa's successor Tanutamani. Kush withdrew to Napata and kept its own kingdom in the south.",
+      "zh": "各来源年份不一：Livius 把洗劫定在公元前 667/666 年，《国家地理》把打败塔哈尔卡的继承者坦韦塔玛尼定在前 663 年。库施退回纳帕塔，在南方保住了自己的王国。"
+    },
+    "sources": [
+      "S8",
+      "S9"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "carthage-destroyed",
+    "t": "-0149",
+    "at": [
+      10.32,
+      36.85
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "title": {
+      "en": "Rome destroys Carthage",
+      "zh": "罗马毁灭迦太基"
+    },
+    "summary": {
+      "en": "After a siege from 149 to 146 BCE, a Roman army storms Carthage, plunders it and destroys the city; its lands become the Roman province of Africa.",
+      "zh": "经过公元前 149 到前 146 年的围城，罗马军队攻入迦太基，劫掠之后把城市夷平；它的土地成为罗马的阿非利加行省。"
+    },
+    "detail": {
+      "en": "Appian, writing in the 2nd century CE, describes six days of street fighting and says 50,000 men and women came out of the citadel to surrender; the Senate ordered that nobody should live on the site. The figures are from a later writer on the Roman side.",
+      "zh": "公元 2 世纪的阿庇安写道，巷战打了六天，5 万名男女走出卫城投降；元老院下令不许任何人在城址居住。这些数字出自罗马一方后来的作者。"
+    },
+    "sources": [
+      "S11"
+    ],
+    "until": "-0146",
+    "sides": {
+      "attacker": "rome",
+      "defender": "carthage"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "site-meroe-pyramids",
+    "t": "-0300",
+    "at": [
+      33.75,
+      16.94
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Pyramids of Meroë",
+      "zh": "麦罗埃金字塔"
+    },
+    "summary": {
+      "en": "Royal tombs of the kingdom of Kush at its later capital, Meroë, in today's Sudan; the Nubians left more than 200 pyramids in Sudan.",
+      "zh": "库施王国后期都城麦罗埃的王陵，在今天的苏丹；努比亚人在苏丹留下了 200 多座金字塔。"
+    },
+    "sources": [
+      "S9"
+    ]
+  },
+  {
+    "id": "aksum-ezana",
+    "t": "0333",
+    "at": [
+      38.72,
+      14.13
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Ezana of Aksum becomes a Christian",
+      "zh": "阿克苏姆国王埃扎纳改信基督教"
+    },
+    "summary": {
+      "en": "Around 333 King Ezana of Aksum becomes a Christian, and the cross replaces the crescent and disc on his coins.",
+      "zh": "约 333 年，阿克苏姆国王埃扎纳改信基督教，他的钱币上的新月与圆盘换成了十字架。"
+    },
+    "detail": {
+      "en": "Ezana's inscriptions are in Ge'ez and Greek. The Syrian Christian Frumentius, later the first bishop of the Ethiopian church, probably converted him.",
+      "zh": "埃扎纳的碑文用吉兹语和希腊语写成。叙利亚基督徒弗鲁门修斯可能是劝他改信的人，后来成为埃塞俄比亚教会的第一位主教。"
+    },
+    "sources": [
+      "S13"
+    ]
+  },
+  {
+    "id": "ezana-meroe",
+    "t": "0350",
+    "at": [
+      33.73,
+      16.9
+    ],
+    "kind": "battle",
+    "importance": 2,
+    "title": {
+      "en": "Aksum's campaign against Meroë",
+      "zh": "阿克苏姆远征麦罗埃"
+    },
+    "summary": {
+      "en": "Around 350 Ezana sends a large expedition against the lands of Kush around Meroë, which was already in decline; Kush ends soon after.",
+      "zh": "约 350 年，埃扎纳派大军远征麦罗埃一带的库施领土，库施此时已经衰落，不久就灭亡了。"
+    },
+    "sources": [
+      "S13",
+      "S15"
+    ],
+    "sides": {
+      "attacker": "aksum",
+      "defender": "kush"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "vandals-carthage-af",
+    "t": "0439",
+    "at": [
+      10.32,
+      36.85
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Vandals take Carthage",
+      "zh": "汪达尔人夺取迦太基"
+    },
+    "summary": {
+      "en": "Gaiseric's Vandals and Alans, who crossed from Spain ten years earlier, take Carthage and found a kingdom in Roman Africa.",
+      "zh": "十年前从西班牙渡海而来的盖塞里克的汪达尔人和阿兰人，攻占迦太基，在罗马的阿非利加建立王国。"
+    },
+    "detail": {
+      "en": "Procopius says the Vandals and Alans were said to number no more than 50,000 men, though Gaiseric made his army look like 80,000: a small minority among the people of Roman Africa.",
+      "zh": "普罗柯比说，据说汪达尔人和阿兰人不超过 5 万人，盖塞里克却让他的军队看上去有 8 万；在罗马阿非利加的居民中，他们只是少数。"
+    },
+    "sources": [
+      "S12"
+    ]
+  },
+  {
+    "id": "byzantine-carthage-533",
+    "t": "0533-09-15",
+    "at": [
+      10.2,
+      36.8
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Eastern Rome retakes Carthage",
+      "zh": "东罗马收复迦太基"
+    },
+    "summary": {
+      "en": "An Eastern Roman army under Belisarius defeats the Vandals and enters Carthage; the Vandal kingdom ends in 534, but wars with Berber kingdoms go on for years.",
+      "zh": "贝利撒留率领的东罗马军队打败汪达尔人，进入迦太基；汪达尔王国 534 年灭亡，但与柏柏尔诸王国的战争又打了多年。"
+    },
+    "sources": [
+      "S34"
+    ]
+  },
+  {
+    "id": "nubia-christian",
+    "t": "0543",
+    "at": [
+      31.47,
+      22.2
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Nubia becomes Christian",
+      "zh": "努比亚改信基督教"
+    },
+    "summary": {
+      "en": "In 543 missionaries convert Nobadia, northernmost of three Nubian kingdoms on the Nile; Makuria follows around 568, and the kingdoms remain Christian for almost a thousand years.",
+      "zh": "543 年，传教士使尼罗河上三个努比亚王国中最北的诺巴提亚皈依基督教；马库利亚约在 568 年随后皈依，这些王国此后信奉基督教将近一千年。"
+    },
+    "sources": [
+      "S15"
+    ]
+  },
+  {
+    "id": "arab-egypt-641",
+    "t": "0641",
+    "at": [
+      29.92,
+      31.2
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "title": {
+      "en": "Arab conquest of Egypt",
+      "zh": "阿拉伯人征服埃及"
+    },
+    "summary": {
+      "en": "Arab armies of the new Muslim state defeat the Eastern Romans in Egypt; Alexandria surrenders in 642.",
+      "zh": "新兴穆斯林国家的阿拉伯军队在埃及打败东罗马，642 年亚历山大港投降。"
+    },
+    "sources": [
+      "S16",
+      "S15"
+    ],
+    "until": "0642"
+  },
+  {
+    "id": "baqt",
+    "t": "0652",
+    "at": [
+      30.74,
+      18.22
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The baqt treaty",
+      "zh": "巴克特和约"
+    },
+    "summary": {
+      "en": "After a failed siege of Dongola, Egypt's Arab rulers and the Christian kingdom of Makuria agree a treaty: enslaved people from Makuria every year in return for grain, cloth and horses.",
+      "zh": "围攻栋古拉失败后，埃及的阿拉伯统治者与基督教王国马库利亚订约：马库利亚每年交出被奴役的人，换取粮食、布匹和马匹。"
+    },
+    "detail": {
+      "en": "Later Arabic versions give 360 people a year, or 400 with forty more for officials. No copy of the original survives. The treaty kept a largely peaceful border for more than six centuries.",
+      "zh": "后世阿拉伯文版本记每年 360 人，或另加给官员的 40 人共 400 人。原件不存。这份和约让边境大体和平地维持了 6 个多世纪。"
+    },
+    "sources": [
+      "S17",
+      "S18",
+      "S15"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "kairouan",
+    "t": "0670",
+    "at": [
+      10.1,
+      35.68
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Kairouan founded",
+      "zh": "凯鲁万建城"
+    },
+    "summary": {
+      "en": "The Arab commander Uqba ibn Nafi founds Kairouan, in today's Tunisia, as a base for the conquest of the Maghreb.",
+      "zh": "阿拉伯将领欧格白·伊本·纳菲在今突尼斯建立凯鲁万，作为征服马格里布的基地。"
+    },
+    "sources": [
+      "S16"
+    ]
+  },
+  {
+    "id": "kahina",
+    "t": "0701",
+    "at": [
+      6.6,
+      35.3
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Death of al-Kahina",
+      "zh": "卡希娜之死"
+    },
+    "summary": {
+      "en": "Around 701 the Berber leader remembered as al-Kahina dies in battle against the Arab armies; the place is disputed.",
+      "zh": "约 701 年，后人称作“卡希娜”的柏柏尔女首领在与阿拉伯军队的战斗中阵亡，地点有争议。"
+    },
+    "detail": {
+      "en": "Almost all that is known of her comes from Arabic writers centuries later. She is remembered today in Algeria and elsewhere as a symbol of Amazigh resistance.",
+      "zh": "关于她的记载几乎都出自几百年后的阿拉伯作者。今天在阿尔及利亚等地，她被当作阿马齐格人抵抗的象征。"
+    },
+    "sources": [
+      "S16"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "idrisids-fez",
+    "t": "0789",
+    "at": [
+      -4.98,
+      34.06
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Idrisids found Fez",
+      "zh": "伊德里斯王朝建立非斯"
+    },
+    "summary": {
+      "en": "Idris I, a descendant of the Prophet who fled from the east, is accepted by Berber tribes and founds the settlement that becomes Fez; his son makes it the capital in 809.",
+      "zh": "从东方出逃的先知后裔伊德里斯一世，得到柏柏尔部落拥戴，建立了后来的非斯城；809 年他的儿子定都于此。"
+    },
+    "sources": [
+      "S20"
+    ]
+  },
+  {
+    "id": "fatimid-cairo",
+    "t": "0969",
+    "at": [
+      31.26,
+      30.05
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Fatimids take Egypt and found Cairo",
+      "zh": "法蒂玛王朝攻占埃及、建立开罗"
+    },
+    "summary": {
+      "en": "The Fatimid caliphs, who rose in Ifriqiya in 909, conquer Egypt and found a new capital, al-Qahira, Cairo; the mosque of al-Azhar follows in 970–972.",
+      "zh": "909 年在伊弗里奇亚兴起的法蒂玛哈里发征服埃及，建立新都开罗；970 到 972 年又修建了爱资哈尔清真寺。"
+    },
+    "sources": [
+      "S21"
+    ]
+  },
+  {
+    "id": "banu-hilal",
+    "t": "1050",
+    "at": [
+      9.4,
+      34.6
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "The Banu Hilal move into Ifriqiya",
+      "zh": "希拉勒部落进入伊弗里奇亚"
+    },
+    "summary": {
+      "en": "In the mid-1000s the Fatimids send the Banu Hilal and other Arab tribes west against their former governors in Ifriqiya, the Zirids.",
+      "zh": "11 世纪中叶，法蒂玛王朝把希拉勒等阿拉伯部落派往西方，去对付自立的伊弗里奇亚总督齐里王朝。"
+    },
+    "detail": {
+      "en": "Ibn Khaldun later blamed them for ruining the land; modern estimates of their numbers run from a few tens of thousands of fighters to about a million people. They were a major factor in the spread of Arabic in the countryside.",
+      "zh": "伊本·赫勒敦后来把土地荒废归罪于他们；现代对其人数的估计，从几万名战士到约 100 万人不等。他们是阿拉伯语传入乡村的重要原因。"
+    },
+    "sources": [
+      "S22"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "almoravids-marrakesh",
+    "t": "1070",
+    "at": [
+      -7.99,
+      31.63
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Almoravids found Marrakesh",
+      "zh": "阿尔摩拉维德王朝建立马拉喀什"
+    },
+    "summary": {
+      "en": "The Almoravids, a reform movement of Sanhaja Berbers from the western Sahara, found Marrakesh; in 1086 they cross into Spain and defeat Alfonso VI of Castile at Sagrajas.",
+      "zh": "起于撒哈拉西部桑哈贾柏柏尔人的改革运动阿尔摩拉维德建立马拉喀什；1086 年渡海进入西班牙，在萨格拉哈斯打败卡斯蒂利亚国王阿方索六世。"
+    },
+    "detail": {
+      "en": "Sources give 1062, 1070 or 1078 for the founding of Marrakesh; most modern historians use 1070. The old story that the Almoravids conquered Ghana around 1076 is now widely doubted.",
+      "zh": "马拉喀什的建城年份有 1062、1070、1078 三说，现代史家多用 1070 年。阿尔摩拉维德约 1076 年征服加纳的旧说，如今多被怀疑。"
+    },
+    "sources": [
+      "S23"
+    ]
+  },
+  {
+    "id": "almohads-maghreb",
+    "t": "1160",
+    "at": [
+      11.06,
+      35.5
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Almohads unite the Maghreb",
+      "zh": "阿尔摩哈德王朝统一马格里布"
+    },
+    "summary": {
+      "en": "With the surrender of Mahdia in 1160, the Almohads, who took Marrakesh in 1147, rule the whole Maghreb from the Atlantic to Ifriqiya.",
+      "zh": "1160 年马赫迪亚投降，1147 年已攻下马拉喀什的阿尔摩哈德王朝统治了从大西洋到伊弗里奇亚的整个马格里布。"
+    },
+    "detail": {
+      "en": "The Almohads did not accept the protected status of Jews and Christians; many fled to the Christian kingdoms of Spain or to the east. Their defeat in Spain at Las Navas de Tolosa in 1212 began their decline.",
+      "zh": "阿尔摩哈德王朝不承认犹太人和基督徒的“受保护民”身份，许多人逃往西班牙的基督教王国或东方。1212 年在西班牙拉斯纳瓦斯·德托洛萨战败后，王朝开始衰落。"
+    },
+    "sources": [
+      "S24"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "mamluks-1250",
+    "t": "1250",
+    "at": [
+      31.24,
+      30.04
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Mamluks take power in Egypt",
+      "zh": "马穆鲁克在埃及掌权"
+    },
+    "summary": {
+      "en": "Mamluk soldiers, bought as boys and trained for war, overthrow the last Ayyubid ruler of Egypt and found a state that lasts until 1517.",
+      "zh": "从小被买来、受训打仗的马穆鲁克军人推翻埃及最后一位阿尤布统治者，建立了延续到 1517 年的国家。"
+    },
+    "displayOffset": [
+      14,
+      12
+    ]
+  },
+  {
+    "id": "ghana-koumbi",
+    "t": "1068",
+    "at": [
+      -7.96,
+      15.77
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Al-Bakri describes Ghana",
+      "zh": "巴克里记述加纳"
+    },
+    "summary": {
+      "en": "In Córdoba the geographer al-Bakri describes Ghana, whose kings grew rich on the gold trade: a capital of two towns about 10 kilometres apart.",
+      "zh": "科尔多瓦的地理学家巴克里记述了靠黄金贸易致富的加纳：都城由相距约 10 公里的两座城镇组成。"
+    },
+    "detail": {
+      "en": "The ruins of Koumbi Saleh in today's Mauritania are most often identified as that capital, but historians dispute it. The Soninke called the state Wagadu.",
+      "zh": "今天毛里塔尼亚的昆比萨利赫遗址通常被认为就是这座都城，但历史学家对此有争议。索宁克人称这个国家为瓦加杜。"
+    },
+    "sources": [
+      "S25"
+    ]
+  },
+  {
+    "id": "sundiata",
+    "t": "1235",
+    "at": [
+      -7.6,
+      12.93
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Sundiata defeats the Sosso",
+      "zh": "松迪亚塔打败苏苏"
+    },
+    "summary": {
+      "en": "About 1235 Sundiata Keita defeats the Sosso king Soumaoro Kanté at Kirina and founds the empire of Mali.",
+      "zh": "约 1235 年，松迪亚塔·凯塔在基里纳打败苏苏国王苏毛罗·坎特，建立马里帝国。"
+    },
+    "detail": {
+      "en": "Sundiata's story is still told by griots, the hereditary oral historians of the Mande peoples, in the epic that bears his name.",
+      "zh": "曼丁哥各族世代相传的口述史家“格里奥”，至今仍在以他命名的史诗里讲述松迪亚塔的故事。"
+    },
+    "sources": [
+      "S26"
+    ],
+    "sides": {
+      "attacker": "mali-empire",
+      "defender": "sosso"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "mansa-musa-hajj",
+    "t": "1324-07",
+    "at": [
+      31.24,
+      30.04
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "Mansa Musa in Cairo",
+      "zh": "曼萨·穆萨在开罗"
+    },
+    "summary": {
+      "en": "On his pilgrimage to Mecca, Mansa Musa of Mali passes through Cairo and spends so much gold that, according to al-Umari, its price falls.",
+      "zh": "马里国王曼萨·穆萨前往麦加朝觐，途经开罗，据乌马里记载，他花掉的黄金多得让金价下跌。"
+    },
+    "detail": {
+      "en": "Al-Umari says the mithqal of gold fell from 25 to under 22 silver dirhams. Later writers' figures for his caravan, such as 12,000 enslaved servants and 80 camels of gold, are literary, not counts.",
+      "zh": "乌马里说一米斯卡勒黄金从 25 个银迪尔汗跌到不足 22 个。后来作者关于他商队的数字，如 1.2 万名被奴役的仆人、80 头驮金骆驼，是文学说法，不是统计。"
+    },
+    "sources": [
+      "S27",
+      "S26"
+    ],
+    "displayOffset": [
+      -14,
+      -12
+    ]
+  },
+  {
+    "id": "timbuktu-sankore",
+    "t": "1327",
+    "at": [
+      -3.01,
+      16.77
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Timbuktu: mosques and scholars",
+      "zh": "廷巴克图：清真寺与学者"
+    },
+    "summary": {
+      "en": "Mansa Musa commissions the Djinguereber mosque in Timbuktu, which with the Sankore mosque becomes a centre of Islamic learning in West Africa.",
+      "zh": "曼萨·穆萨下令在廷巴克图修建津加里贝尔清真寺，它与桑科雷清真寺一起成为西非伊斯兰学术的中心。"
+    },
+    "detail": {
+      "en": "Timbuktu's libraries hold manuscripts from the late 1200s to the early 1900s; in 2012–2013 about 350,000 were smuggled to safety in Bamako.",
+      "zh": "廷巴克图的图书馆收藏着 13 世纪末到 20 世纪初的手稿；2012—2013 年，约 35 万份被偷运到巴马科保存。"
+    },
+    "sources": [
+      "S27",
+      "S32"
+    ]
+  },
+  {
+    "id": "site-djenne",
+    "t": "1300",
+    "at": [
+      -4.555,
+      13.906
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Djenné",
+      "zh": "杰内"
+    },
+    "summary": {
+      "en": "A trading city on the inland delta of the Niger, linked by river with Timbuktu; part of Mali and, from the 1470s, of Songhai.",
+      "zh": "尼日尔河内陆三角洲上的商城，经水路与廷巴克图相连；先属马里，1470 年代起属桑海。"
+    },
+    "sources": [
+      "S28"
+    ]
+  },
+  {
+    "id": "site-kano",
+    "t": "1300",
+    "at": [
+      8.52,
+      12.0
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Kano",
+      "zh": "卡诺"
+    },
+    "summary": {
+      "en": "One of the walled Hausa city-states of today's northern Nigeria, a centre of crafts and trade on the routes to the Sahara; not drawn on the map as a state.",
+      "zh": "今天尼日利亚北部有城墙的豪萨城邦之一，是通往撒哈拉商路上的手工业和贸易中心；地图上没有把它画成国家。"
+    }
+  },
+  {
+    "id": "site-katsina",
+    "t": "1300",
+    "at": [
+      7.6,
+      12.99
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Katsina",
+      "zh": "卡齐纳"
+    },
+    "summary": {
+      "en": "A Hausa city-state west of Kano and a terminus of caravans from the Sahara; not drawn on the map as a state.",
+      "zh": "卡诺以西的豪萨城邦，撒哈拉商队的终点之一；地图上没有把它画成国家。"
+    }
+  },
+  {
+    "id": "site-ouagadougou",
+    "t": "1300",
+    "at": [
+      -1.52,
+      12.37
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Ouagadougou",
+      "zh": "瓦加杜古"
+    },
+    "summary": {
+      "en": "Centre of the Mossi kingdoms in today's Burkina Faso, which kept their own rulers beside Mali and Songhai; not drawn on the map as a state.",
+      "zh": "今天布基纳法索境内莫西诸王国的中心，在马里和桑海旁边保持着自己的统治者；地图上没有把它画成国家。"
+    }
+  },
+  {
+    "id": "sonni-ali",
+    "t": "1464",
+    "at": [
+      -0.04,
+      16.27
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Sonni Ali builds the Songhai empire",
+      "zh": "索尼·阿里建立桑海帝国"
+    },
+    "summary": {
+      "en": "From Gao, Sonni Ali (1464–1492) turns Songhai into an empire, taking Timbuktu from the Tuareg in 1468 and then Djenné.",
+      "zh": "索尼·阿里（1464—1492 年在位）以加奥为根据地，把桑海变成帝国，1468 年从图阿雷格人手中夺取廷巴克图，随后又取杰内。"
+    },
+    "sources": [
+      "S28",
+      "S26"
+    ]
+  },
+  {
+    "id": "bornu-ngazargamu",
+    "t": "1472",
+    "at": [
+      10.92,
+      13.0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Bornu builds Ngazargamu",
+      "zh": "博尔努建恩加扎尔加穆"
+    },
+    "summary": {
+      "en": "The Sayfawa kings, driven from Kanem east of Lake Chad around 1380, found a new capital, Ngazargamu, in Bornu to the west of the lake.",
+      "zh": "约 1380 年被逐出乍得湖以东加涅姆的赛法瓦国王，在湖西的博尔努建立新都恩加扎尔加穆。"
+    },
+    "detail": {
+      "en": "A century later Idris Alooma made Bornu the strongest state of the central Sahel, with muskets and instructors obtained through an alliance with the Ottomans.",
+      "zh": "一百年后，伊德里斯·阿卢马通过与奥斯曼结盟获得火枪和教官，使博尔努成为萨赫勒中部最强的国家。"
+    },
+    "sources": [
+      "S29"
+    ]
+  },
+  {
+    "id": "askia-muhammad",
+    "t": "1493",
+    "at": [
+      -0.04,
+      16.27
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Askia Muhammad takes power",
+      "zh": "阿斯基亚·穆罕默德掌权"
+    },
+    "summary": {
+      "en": "Muhammad Ture, one of Sonni Ali's generals, seizes power in Songhai; as Askia Muhammad he rules an empire of about 1.4 million square kilometres and brings scholars to Timbuktu.",
+      "zh": "索尼·阿里的将领穆罕默德·图雷夺取桑海政权；作为阿斯基亚·穆罕默德，他统治着约 140 万平方公里的帝国，并延请学者到廷巴克图讲学。"
+    },
+    "sources": [
+      "S28"
+    ],
+    "displayOffset": [
+      16,
+      0
+    ]
+  },
+  {
+    "id": "tondibi",
+    "t": "1591-03-13",
+    "at": [
+      -0.05,
+      16.6
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Tondibi",
+      "zh": "汤迪比之战"
+    },
+    "summary": {
+      "en": "A Moroccan army of about 4,000, many with firearms, which has crossed the Sahara, defeats the much larger Songhai army near Gao in about two hours.",
+      "zh": "一支穿越撒哈拉而来、约 4,000 人、许多人持火器的摩洛哥军队，在加奥附近只用大约两个小时就击败了人数多得多的桑海军队。"
+    },
+    "detail": {
+      "en": "The Tarikh al-fattash gives the Songhai army as 18,000 cavalry and 9,700 foot. After the battle the Moroccans looted Gao, Timbuktu and Djenné; Songhai broke apart, and pashas appointed from Morocco ruled Timbuktu.",
+      "zh": "《探索者编年史》记桑海军有骑兵 1.8 万、步兵 9,700。战后摩洛哥人洗劫了加奥、廷巴克图和杰内；桑海瓦解，由摩洛哥任命的帕夏统治廷巴克图。"
+    },
+    "sources": [
+      "S30",
+      "S28"
+    ],
+    "sides": {
+      "attacker": "saadis",
+      "defender": "songhai"
+    },
+    "result": "attacker",
+    "forces": {
+      "saadis": 4000,
+      "songhai": 27700
+    },
+    "sensitive": true
+  },
+  {
+    "id": "lalibela",
+    "t": "1200",
+    "at": [
+      39.04,
+      12.03
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Rock churches of Lalibela",
+      "zh": "拉利贝拉岩石教堂"
+    },
+    "summary": {
+      "en": "Around 1200, under the Zagwe king Lalibela, eleven churches are carved down into the solid rock of the Ethiopian highlands.",
+      "zh": "约 1200 年，扎格维王朝国王拉利贝拉在位时，埃塞俄比亚高原上有 11 座教堂从整块岩石中向下凿出。"
+    },
+    "sources": [
+      "S207"
+    ]
+  },
+  {
+    "id": "solomonic-1270",
+    "t": "1270",
+    "at": [
+      39.4,
+      10.6
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Yekuno Amlak takes the throne",
+      "zh": "耶库诺·阿姆拉克夺取王位"
+    },
+    "summary": {
+      "en": "Yekuno Amlak overthrows the last Zagwe king; his line, later called Solomonic, rules Ethiopia until 1974.",
+      "zh": "耶库诺·阿姆拉克推翻扎格维王朝最后一位国王；他的王朝后来称为“所罗门王朝”，统治埃塞俄比亚到 1974 年。"
+    },
+    "sources": [
+      "S209"
+    ]
+  },
+  {
+    "id": "great-zimbabwe-height",
+    "t": "1300",
+    "at": [
+      30.93,
+      -20.27
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Great Zimbabwe at its height",
+      "zh": "大津巴布韦的全盛期"
+    },
+    "summary": {
+      "en": "In the 1300s the stone city of Great Zimbabwe, between the Zambezi and Limpopo rivers, is the capital of a Shona state that trades gold to the coast.",
+      "zh": "14 世纪，赞比西河与林波波河之间的石头城大津巴布韦，是一个绍纳人国家的都城，把黄金运往海岸。"
+    },
+    "sources": [
+      "S203",
+      "S204"
+    ]
+  },
+  {
+    "id": "kilwa",
+    "t": "1331",
+    "at": [
+      39.51,
+      -8.96
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Ibn Battuta at Kilwa",
+      "zh": "伊本·白图泰到基尔瓦"
+    },
+    "summary": {
+      "en": "In the early 1330s the traveller Ibn Battuta visits Kilwa, the richest of the Swahili towns, which controls the gold trade from Sofala.",
+      "zh": "14 世纪 30 年代初，旅行家伊本·白图泰来到斯瓦希里城镇中最富的基尔瓦；它控制着来自索法拉的黄金贸易。"
+    },
+    "sources": [
+      "S200",
+      "S201"
+    ]
+  },
+  {
+    "id": "kongo-baptism-1491",
+    "t": "1491",
+    "at": [
+      14.25,
+      -6.27
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "The king of Kongo is baptised",
+      "zh": "刚果国王受洗"
+    },
+    "summary": {
+      "en": "Nzinga a Nkuwu, king of Kongo, is baptised by Portuguese priests at his capital Mbanza Kongo.",
+      "zh": "刚果国王恩津加·阿·恩库武在都城姆班扎刚果由葡萄牙神父施洗。"
+    },
+    "sources": [
+      "S214"
+    ]
+  },
+  {
+    "id": "mombasa-1505",
+    "t": "1505",
+    "at": [
+      39.67,
+      -4.04
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Portuguese sack Kilwa and Mombasa",
+      "zh": "葡萄牙人洗劫基尔瓦与蒙巴萨"
+    },
+    "summary": {
+      "en": "A Portuguese fleet under Francisco de Almeida takes Kilwa and builds a fort there, then plunders and burns Mombasa.",
+      "zh": "弗朗西斯科·德·阿尔梅达率领的葡萄牙舰队攻占基尔瓦并筑堡，随后洗劫、焚烧蒙巴萨。"
+    },
+    "sources": [
+      "S210"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "kongo-afonso",
+    "t": "1526",
+    "at": [
+      14.32,
+      -6.2
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Afonso I writes to Portugal",
+      "zh": "阿方索一世致信葡萄牙"
+    },
+    "summary": {
+      "en": "Afonso I of Kongo writes to the king of Portugal that Portuguese merchants are seizing his people every day, and asks him to stop the trade.",
+      "zh": "刚果国王阿方索一世写信给葡萄牙国王，说葡萄牙商人每天都在掳走他的人民，请求停止这种贸易。"
+    },
+    "sources": [
+      "S213",
+      "S214"
+    ]
+  },
+  {
+    "id": "adal-war",
+    "t": "1529-03",
+    "at": [
+      39.2,
+      8.7
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Shimbra Kure: Adal invades Ethiopia",
+      "zh": "辛布拉库雷之战：阿达勒进攻埃塞俄比亚"
+    },
+    "summary": {
+      "en": "Imam Ahmad ibn Ibrahim of Adal defeats the Ethiopian army at Shimbra Kure and begins fourteen years of war in the highlands.",
+      "zh": "阿达勒的伊玛目艾哈迈德·伊本·易卜拉欣在辛布拉库雷击败埃塞俄比亚军队，此后在高原上打了十四年。"
+    },
+    "sources": [
+      "S208"
+    ],
+    "sides": {
+      "attacker": "adal",
+      "defender": "ethiopia"
+    },
+    "result": "attacker",
+    "sensitive": true
+  },
+  {
+    "id": "wayna-daga-1543",
+    "t": "1543-02-21",
+    "at": [
+      37.6,
+      12.05
+    ],
+    "kind": "battle",
+    "importance": 2,
+    "title": {
+      "en": "Wayna Daga",
+      "zh": "瓦伊纳达加之战"
+    },
+    "summary": {
+      "en": "Ethiopian troops with the surviving Portuguese musketeers defeat Adal near Lake Tana; Imam Ahmad is killed and his army breaks up.",
+      "zh": "埃塞俄比亚军队和幸存的葡萄牙火枪手在塔纳湖附近击败阿达勒；伊玛目艾哈迈德阵亡，他的军队随之瓦解。"
+    },
+    "sources": [
+      "S208"
+    ],
+    "sides": {
+      "attacker": "ethiopia",
+      "defender": "adal"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "luanda-1576",
+    "t": "1576-01-25",
+    "at": [
+      13.23,
+      -8.81
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Portugal founds Luanda",
+      "zh": "葡萄牙建立罗安达"
+    },
+    "summary": {
+      "en": "Paulo Dias de Novais founds Luanda on the coast south of Kongo, a base for wars against Ndongo and for the slave trade to Brazil.",
+      "zh": "保罗·迪亚斯·德·诺瓦伊斯在刚果以南的海岸建立罗安达，作为进攻恩东戈和向巴西贩卖奴隶的据点。"
+    },
+    "sources": [
+      "S215"
+    ]
+  },
+  {
+    "id": "njinga",
+    "t": "1624",
+    "at": [
+      15.9,
+      -9.4
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Njinga rules Ndongo",
+      "zh": "恩津加统治恩东戈"
+    },
+    "summary": {
+      "en": "Njinga, who negotiated with the Portuguese at Luanda in 1622, becomes ruler of Ndongo; she later rules Matamba until her death in 1663.",
+      "zh": "1622 年曾在罗安达与葡萄牙人谈判的恩津加成为恩东戈的统治者；后来她统治马坦巴，直到 1663 年去世。"
+    },
+    "sources": [
+      "S216"
+    ]
+  },
+  {
+    "id": "gondar-1636",
+    "t": "1636",
+    "at": [
+      37.47,
+      12.6
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Gondar becomes Ethiopia's capital",
+      "zh": "贡德尔成为埃塞俄比亚首都"
+    },
+    "summary": {
+      "en": "Emperor Fasilides makes Gondar, north of Lake Tana, a fixed capital and builds castles there.",
+      "zh": "法西利达斯皇帝把塔纳湖以北的贡德尔定为固定首都，在那里修建城堡。"
+    },
+    "sources": [
+      "S219"
+    ]
+  },
+  {
+    "id": "mbwila",
+    "t": "1665-10-29",
+    "at": [
+      15.15,
+      -7.35
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Mbwila",
+      "zh": "姆布维拉之战"
+    },
+    "summary": {
+      "en": "A Portuguese army from Luanda, most of its soldiers African allies, defeats Kongo; King António I is killed and Kongo falls into civil war.",
+      "zh": "从罗安达出发、士兵多为非洲盟军的葡萄牙军队击败刚果；国王安东尼奥一世被杀，刚果陷入内战。"
+    },
+    "sources": [
+      "S217",
+      "S218"
+    ],
+    "sides": {
+      "attacker": "portugal",
+      "defender": "kongo"
+    },
+    "result": "attacker",
+    "sensitive": true
+  },
+  {
+    "id": "fort-jesus-1698",
+    "t": "1696-03-13",
+    "at": [
+      39.68,
+      -4.06
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "title": {
+      "en": "Siege of Fort Jesus",
+      "zh": "耶稣堡之围"
+    },
+    "summary": {
+      "en": "An Omani army besieges the Portuguese Fort Jesus at Mombasa for 33 months; its fall ends Portuguese power north of Mozambique.",
+      "zh": "阿曼军队围攻蒙巴萨的葡萄牙耶稣堡 33 个月；要塞陷落，葡萄牙在莫桑比克以北的势力就此结束。"
+    },
+    "sources": [
+      "S211",
+      "S212"
+    ],
+    "until": "1698-12-13",
+    "sides": {
+      "attacker": "oman-zanzibar",
+      "defender": "portugal"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "elmina",
+    "t": "1482-01-19",
+    "at": [
+      -1.35,
+      5.08
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Portugal builds Elmina",
+      "zh": "葡萄牙建埃尔米纳堡"
+    },
+    "summary": {
+      "en": "The Portuguese build the castle of São Jorge da Mina on the Gold Coast, on land granted by the local ruler, to buy gold.",
+      "zh": "葡萄牙人在当地统治者给的土地上，于黄金海岸修建“米纳的圣乔治”城堡，用来收购黄金。"
+    },
+    "sources": [
+      "S235"
+    ]
+  },
+  {
+    "id": "sao-tome-sugar",
+    "t": "1516",
+    "at": [
+      6.73,
+      0.34
+    ],
+    "kind": "atrocity",
+    "importance": 1,
+    "title": {
+      "en": "São Tomé: sugar and captives",
+      "zh": "圣多美：甘蔗与俘虏"
+    },
+    "summary": {
+      "en": "On the island of São Tomé, Portuguese planters grow sugar with enslaved Africans bought on the mainland, a model later copied in Brazil and the Caribbean.",
+      "zh": "在圣多美岛上，葡萄牙种植园主用从大陆买来的被奴役非洲人种甘蔗；这种做法后来被巴西和加勒比照搬。"
+    },
+    "sources": [
+      "S247"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "atlantic-slave-trade-af",
+    "t": "1501",
+    "at": [
+      13.23,
+      -8.81
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "The Atlantic slave trade",
+      "zh": "大西洋奴隶贸易"
+    },
+    "summary": {
+      "en": "From the 1500s to the 1860s about 12.5 million people are carried from Africa across the Atlantic; Luanda, in Angola, ships more than any other port.",
+      "zh": "从 16 世纪到 19 世纪 60 年代，约 1,250 万人被从非洲运过大西洋；安哥拉的罗安达是运出人数最多的港口。"
+    },
+    "sources": [
+      "S230",
+      "S231"
+    ],
+    "until": "1867",
+    "sensitive": true
+  },
+  {
+    "id": "asante-feyiase",
+    "t": "1701",
+    "at": [
+      -1.55,
+      6.55
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Asante wins at Feyiase",
+      "zh": "阿散蒂在费亚塞获胜"
+    },
+    "summary": {
+      "en": "Osei Tutu's Asante defeat Denkyira, their former overlord, at Feyiase; Kumasi becomes the capital of a new kingdom.",
+      "zh": "奥塞·图图率领的阿散蒂人在费亚塞击败此前的宗主登基拉；库马西成为这个新王国的都城。"
+    },
+    "sources": [
+      "S240"
+    ]
+  },
+  {
+    "id": "dahomey-allada-1724",
+    "t": "1724",
+    "at": [
+      2.15,
+      6.66
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Dahomey conquers Allada",
+      "zh": "达荷美征服阿拉达"
+    },
+    "summary": {
+      "en": "King Agaja of Dahomey conquers Allada, one of the coastal kingdoms that sold captives to European ships.",
+      "zh": "达荷美国王阿加贾征服阿拉达，这是向欧洲船只出售俘虏的沿海王国之一。"
+    },
+    "sources": [
+      "S238"
+    ]
+  },
+  {
+    "id": "ouidah",
+    "t": "1727",
+    "at": [
+      2.09,
+      6.36
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Dahomey takes Ouidah",
+      "zh": "达荷美夺取维达"
+    },
+    "summary": {
+      "en": "Dahomey conquers Ouidah, one of the busiest slave ports on the coast, and now trades with European ships directly.",
+      "zh": "达荷美攻占海岸上最繁忙的奴隶港口之一维达，从此直接与欧洲船只交易。"
+    },
+    "sources": [
+      "S238",
+      "S230"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "oyo-empire",
+    "t": "1748",
+    "at": [
+      4.1,
+      8.95
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Oyo's power over Dahomey",
+      "zh": "奥约压服达荷美"
+    },
+    "summary": {
+      "en": "After eleven campaigns, the cavalry of the Oyo empire force Dahomey to pay tribute, as Oyo dominates the trade routes inland of the Bight of Benin.",
+      "zh": "奥约帝国的骑兵出兵十一次，迫使达荷美纳贡；奥约控制着贝宁湾内陆的商路。"
+    },
+    "sources": [
+      "S239"
+    ]
+  },
+  {
+    "id": "trans-saharan-trade",
+    "t": "1600",
+    "at": [
+      13.93,
+      25.92
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Slave trade across the Sahara",
+      "zh": "跨撒哈拉奴隶贸易"
+    },
+    "summary": {
+      "en": "Caravans carry captives from the Sahel north across the desert to North Africa and Egypt, about 700,000 people in each of the 1600s and 1700s by one estimate.",
+      "zh": "商队把萨赫勒的俘虏向北穿过沙漠运到北非和埃及；有估计说 17、18 世纪每个世纪约 70 万人。"
+    },
+    "sources": [
+      "S232"
+    ],
+    "until": "1800",
+    "sensitive": true
+  },
+  {
+    "id": "red-sea-trade",
+    "t": "1600",
+    "at": [
+      39.45,
+      15.61
+    ],
+    "kind": "atrocity",
+    "importance": 1,
+    "title": {
+      "en": "Slave trade across the Red Sea",
+      "zh": "红海奴隶贸易"
+    },
+    "summary": {
+      "en": "Captives from the Ethiopian highlands and the Horn are shipped from ports such as Massawa to Arabia.",
+      "zh": "埃塞俄比亚高原和非洲之角的俘虏从马萨瓦等港口被运往阿拉伯半岛。"
+    },
+    "sources": [
+      "S232"
+    ],
+    "until": "1800",
+    "sensitive": true
+  },
+  {
+    "id": "indian-ocean-trade",
+    "t": "1700",
+    "at": [
+      40.74,
+      -15.03
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Slave trade across the Indian Ocean",
+      "zh": "印度洋奴隶贸易"
+    },
+    "summary": {
+      "en": "From the East African coast, Arab, Swahili, Omani, Portuguese and French traders ship captives to Arabia, the Gulf, India and the sugar islands of the Indian Ocean.",
+      "zh": "阿拉伯、斯瓦希里、阿曼、葡萄牙和法国商人从东非海岸把俘虏运往阿拉伯、波斯湾、印度和印度洋上的甘蔗岛屿。"
+    },
+    "sources": [
+      "S232"
+    ],
+    "until": "1800",
+    "sensitive": true
+  },
+  {
+    "id": "sierra-leone-1792",
+    "t": "1792-03-11",
+    "at": [
+      -13.23,
+      8.48
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Freetown founded",
+      "zh": "弗里敦建立"
+    },
+    "summary": {
+      "en": "More than 1,100 Black settlers from Nova Scotia, many of them once enslaved in North America, found Freetown in Sierra Leone.",
+      "zh": "1,100 多名来自新斯科舍的黑人移民在塞拉利昂建立弗里敦，其中许多人曾在北美被奴役。"
+    },
+    "sources": [
+      "S246"
+    ]
+  },
+  {
+    "id": "abolition-1807",
+    "t": "1807-03-25",
+    "at": [
+      -0.13,
+      51.5
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Britain bans the slave trade",
+      "zh": "英国禁止奴隶贸易"
+    },
+    "summary": {
+      "en": "Britain's Slave Trade Act becomes law; the United States bans imports of enslaved people from 1 January 1808.",
+      "zh": "英国《奴隶贸易法》生效成为法律；美国自 1808 年 1 月 1 日起禁止输入被奴役的人。"
+    },
+    "sources": [
+      "S244",
+      "S245"
+    ]
+  },
+  {
+    "id": "site-goree-af",
+    "t": "1677",
+    "at": [
+      -17.4,
+      14.67
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Gorée Island",
+      "zh": "戈雷岛"
+    },
+    "summary": {
+      "en": "Island off Dakar, French from 1677; a World Heritage Site and a place of memory for the whole slave trade.",
+      "zh": "达喀尔外海的小岛，1677 年起归法国；世界遗产，整场奴隶贸易的纪念地。"
+    },
+    "sources": [
+      "S237"
+    ]
+  },
+  {
+    "id": "site-cape-coast-af",
+    "t": "1664",
+    "at": [
+      -1.24,
+      5.1
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Cape Coast Castle",
+      "zh": "海岸角城堡"
+    },
+    "summary": {
+      "en": "English, later British, castle on the Gold Coast whose dungeons held captives waiting for ships.",
+      "zh": "黄金海岸上的英格兰（后为英国）城堡，地牢里关着等候上船的俘虏。"
+    },
+    "sources": [
+      "S236"
+    ]
+  },
+  {
+    "id": "site-benin-city-af",
+    "t": "1485",
+    "at": [
+      5.62,
+      6.34
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Benin City",
+      "zh": "贝宁城"
+    },
+    "summary": {
+      "en": "Capital of the kingdom of Benin, in the forest of today's southern Nigeria, home of the brass-casters of the royal court.",
+      "zh": "贝宁王国的都城，位于今尼日利亚南部的森林中，王廷黄铜铸匠的所在地。"
+    },
+    "sources": [
+      "S248"
+    ]
+  },
+  {
+    "id": "sokoto-1804",
+    "t": "1804",
+    "at": [
+      5.24,
+      13.06
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Usman dan Fodio's jihad",
+      "zh": "奥斯曼·丹·福迪奥的圣战"
+    },
+    "summary": {
+      "en": "The scholar Usman dan Fodio leads a jihad against the Hausa kings; by 1809 his followers have founded the Sokoto Caliphate.",
+      "zh": "学者奥斯曼·丹·福迪奥领导反对豪萨诸王的圣战；到 1809 年，他的追随者建立了索科托哈里发国。"
+    },
+    "sources": [
+      "S260"
+    ]
+  },
+  {
+    "id": "muhammad-ali",
+    "t": "1805-05-17",
+    "at": [
+      31.24,
+      30.04
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Muhammad Ali governs Egypt",
+      "zh": "穆罕默德·阿里统治埃及"
+    },
+    "summary": {
+      "en": "The Ottoman officer Muhammad Ali becomes governor of Egypt and builds a modern army, factories and schools.",
+      "zh": "奥斯曼军官穆罕默德·阿里成为埃及总督，建立新式军队、工厂和学校。"
+    },
+    "sources": [
+      "S262"
+    ]
+  },
+  {
+    "id": "massina-1818",
+    "t": "1818",
+    "at": [
+      -4.05,
+      14.2
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Massina founded",
+      "zh": "马西纳建国"
+    },
+    "summary": {
+      "en": "Seku Amadu founds an Islamic state in the inland delta of the Niger, with its capital at Hamdullahi.",
+      "zh": "塞库·阿马杜在尼日尔河内陆三角洲建立伊斯兰国家，都城哈姆杜拉希。"
+    },
+    "sources": [
+      "S261"
+    ]
+  },
+  {
+    "id": "egypt-sudan-1821",
+    "t": "1820",
+    "at": [
+      32.53,
+      15.6
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Egypt conquers the Sudan",
+      "zh": "埃及征服苏丹"
+    },
+    "summary": {
+      "en": "Muhammad Ali's army invades the Sudan for gold and slaves; Khartoum, founded as its camp, becomes a centre of the slave trade.",
+      "zh": "穆罕默德·阿里的军队为夺取黄金和奴隶进攻苏丹；作为军营建立的喀土穆成了奴隶贸易的中心。"
+    },
+    "sources": [
+      "S262",
+      "S263"
+    ],
+    "until": "1821",
+    "sensitive": true
+  },
+  {
+    "id": "shaka",
+    "t": "1816",
+    "at": [
+      31.45,
+      -28.85
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Shaka leads the Zulu",
+      "zh": "恰卡统领祖鲁"
+    },
+    "summary": {
+      "en": "Shaka becomes chief of the Zulu and builds a powerful kingdom by war and by absorbing neighbouring chiefdoms.",
+      "zh": "恰卡成为祖鲁人的首领，靠战争和吞并邻近的酋邦建起强大的王国。"
+    },
+    "sources": [
+      "S269",
+      "S268"
+    ]
+  },
+  {
+    "id": "algiers-1830",
+    "t": "1830-07-05",
+    "at": [
+      3.06,
+      36.75
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "France takes Algiers",
+      "zh": "法国攻占阿尔及尔"
+    },
+    "summary": {
+      "en": "A French army lands west of Algiers and takes the city; the conquest of the interior takes decades.",
+      "zh": "法军在阿尔及尔以西登陆并攻占该城；征服内陆又用了几十年。"
+    },
+    "sources": [
+      "S279"
+    ],
+    "sides": {
+      "attacker": "france",
+      "defender": "algiers"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "great-trek",
+    "t": "1835",
+    "at": [
+      24.54,
+      -32.25
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Great Trek begins",
+      "zh": "“大迁徙”开始"
+    },
+    "summary": {
+      "en": "Dutch-speaking settlers leave the British Cape Colony for the interior with their servants and herds.",
+      "zh": "讲荷兰语的移民带着仆人和牲畜离开英属开普殖民地，迁往内陆。"
+    },
+    "sources": [
+      "S271"
+    ]
+  },
+  {
+    "id": "blood-river-1838",
+    "t": "1838-12-16",
+    "at": [
+      30.54,
+      -28.1
+    ],
+    "kind": "battle",
+    "importance": 2,
+    "title": {
+      "en": "Ncome (Blood River)",
+      "zh": "恩科姆河（血河）之战"
+    },
+    "summary": {
+      "en": "Voortrekkers with guns and a wagon laager defeat the Zulu army of King Dingane at the Ncome river.",
+      "zh": "带着枪支、用牛车围成营垒的迁徙者在恩科姆河边击败丁冈国王的祖鲁军队。"
+    },
+    "sources": [
+      "S272"
+    ],
+    "sides": {
+      "attacker": "transvaal",
+      "defender": "zulu"
+    },
+    "result": "attacker",
+    "detail": {
+      "en": "The two Boer republics did not yet exist; the trekkers are shown under the colour of the Transvaal, which some of them founded in 1852.",
+      "zh": "当时两个布尔共和国还不存在；迁徙者用德兰士瓦的颜色表示，其中一部分人后来在 1852 年建立了德兰士瓦。"
+    }
+  },
+  {
+    "id": "zanzibar-sultanate",
+    "t": "1840",
+    "at": [
+      39.19,
+      -6.16
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The sultan of Oman settles in Zanzibar",
+      "zh": "阿曼苏丹定居桑给巴尔"
+    },
+    "summary": {
+      "en": "Sultan Said moves his court from Muscat to Zanzibar, whose clove plantations and caravans to the interior run on enslaved labour.",
+      "zh": "苏丹赛义德把宫廷从马斯喀特迁到桑给巴尔；那里的丁香种植园和通往内陆的商队都靠被奴役的人。"
+    },
+    "sources": [
+      "S280"
+    ]
+  },
+  {
+    "id": "dahra-1845",
+    "t": "1845-06-18",
+    "at": [
+      0.4,
+      36.1
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "The Dahra caves",
+      "zh": "达赫拉洞穴屠杀"
+    },
+    "summary": {
+      "en": "French troops light fires at the mouths of caves where Ouled Riah families have taken refuge; about 700 people die.",
+      "zh": "法军在乌莱德·里亚赫人家庭藏身的洞口点火，约 700 人死去。"
+    },
+    "sources": [
+      "S278"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "liberia-1847",
+    "t": "1847-07-26",
+    "at": [
+      -10.8,
+      6.3
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Liberia declares independence",
+      "zh": "利比里亚宣布独立"
+    },
+    "summary": {
+      "en": "Settlers sent from the United States by the American Colonization Society declare Liberia an independent republic.",
+      "zh": "美国殖民协会送去的移民宣布利比里亚为独立的共和国。"
+    },
+    "sources": [
+      "S285"
+    ]
+  },
+  {
+    "id": "tewodros",
+    "t": "1855-02-11",
+    "at": [
+      37.9,
+      12.3
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Tewodros II crowned",
+      "zh": "特沃德罗斯二世加冕"
+    },
+    "summary": {
+      "en": "After years of war between regional lords, Tewodros is crowned emperor and begins to reunite Ethiopia.",
+      "zh": "地方诸侯混战多年之后，特沃德罗斯加冕为皇帝，开始重新统一埃塞俄比亚。"
+    },
+    "sources": [
+      "S282"
+    ]
+  },
+  {
+    "id": "cattle-killing-1857",
+    "t": "1856-04",
+    "at": [
+      28.3,
+      -32.5
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "title": {
+      "en": "The Xhosa cattle-killing",
+      "zh": "科萨人杀牛运动"
+    },
+    "summary": {
+      "en": "After a prophecy, Xhosa communities kill their cattle and stop planting; tens of thousands die of hunger.",
+      "zh": "听信预言后，科萨人宰杀牲畜、停止耕种；数万人饿死。"
+    },
+    "sources": [
+      "S276",
+      "S277"
+    ],
+    "until": "1857-12",
+    "sensitive": true
+  },
+  {
+    "id": "magdala-1868",
+    "t": "1868-04-13",
+    "at": [
+      39.36,
+      11.36
+    ],
+    "kind": "battle",
+    "importance": 2,
+    "title": {
+      "en": "Magdala",
+      "zh": "马格达拉之战"
+    },
+    "summary": {
+      "en": "A British and Indian army storms Tewodros's fortress at Magdala, and the emperor takes his own life.",
+      "zh": "英印军队攻破特沃德罗斯的要塞马格达拉，皇帝自杀。"
+    },
+    "sources": [
+      "S282"
+    ],
+    "sides": {
+      "attacker": "britain",
+      "defender": "ethiopia"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "suez-canal",
+    "t": "1869-11-17",
+    "at": [
+      32.27,
+      30.6
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Suez Canal opens",
+      "zh": "苏伊士运河通航"
+    },
+    "summary": {
+      "en": "The canal from the Mediterranean to the Red Sea opens; ships from Europe no longer need to sail round Africa.",
+      "zh": "连接地中海和红海的运河通航；从欧洲来的船不必再绕过非洲。"
+    },
+    "sources": [
+      "S264"
+    ]
+  },
+  {
+    "id": "zanzibar-market-1873",
+    "t": "1873-06-05",
+    "at": [
+      39.2,
+      -6.17
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Zanzibar slave market closed",
+      "zh": "桑给巴尔奴隶市场关闭"
+    },
+    "summary": {
+      "en": "Under a treaty with Britain, Sultan Barghash closes the public slave market in Zanzibar; a cathedral is later built on the site.",
+      "zh": "根据与英国的条约，苏丹巴尔加什关闭桑给巴尔的公开奴隶市场；后来原址上建起一座大教堂。"
+    },
+    "sources": [
+      "S280"
+    ]
+  },
+  {
+    "id": "isandlwana",
+    "t": "1879-01-22",
+    "at": [
+      30.65,
+      -28.36
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Isandlwana",
+      "zh": "伊散德尔瓦纳之战"
+    },
+    "summary": {
+      "en": "A Zulu army overruns a British camp that has invaded the kingdom; more than 1,300 on the British side are killed.",
+      "zh": "祖鲁军队攻破入侵王国的英军营地；英方 1,300 多人被杀。"
+    },
+    "sources": [
+      "S273",
+      "S274"
+    ],
+    "sides": {
+      "attacker": "zulu",
+      "defender": "britain"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "ulundi-1879",
+    "t": "1879-07-04",
+    "at": [
+      31.42,
+      -28.31
+    ],
+    "kind": "battle",
+    "importance": 2,
+    "title": {
+      "en": "Ulundi",
+      "zh": "乌伦迪之战"
+    },
+    "summary": {
+      "en": "British troops defeat the Zulu army at King Cetshwayo's capital, and Britain divides the kingdom.",
+      "zh": "英军在开芝瓦约国王的都城击败祖鲁军队，英国随后把王国分割。"
+    },
+    "sources": [
+      "S274"
+    ],
+    "sides": {
+      "attacker": "britain",
+      "defender": "zulu"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "mahdi-1881",
+    "t": "1881-06-29",
+    "at": [
+      32.48,
+      13.33
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Mahdi rises in the Sudan",
+      "zh": "马赫迪在苏丹起事"
+    },
+    "summary": {
+      "en": "Muhammad Ahmad proclaims himself the Mahdi and leads a revolt against Egyptian rule in the Sudan.",
+      "zh": "穆罕默德·艾哈迈德自称马赫迪，领导反抗埃及统治苏丹的起事。"
+    },
+    "sources": [
+      "S267"
+    ]
+  },
+  {
+    "id": "egypt-1882",
+    "t": "1882-09-13",
+    "at": [
+      31.83,
+      30.55
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Tel el-Kebir: Britain occupies Egypt",
+      "zh": "泰勒凯比尔：英国占领埃及"
+    },
+    "summary": {
+      "en": "A British army defeats the Egyptian army of Colonel 'Urabi; British troops will stay in Egypt for more than seventy years.",
+      "zh": "英军击败奥拉比上校的埃及军队；此后英军在埃及驻留七十多年。"
+    },
+    "sources": [
+      "S266"
+    ],
+    "sides": {
+      "attacker": "britain",
+      "defender": "egypt"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "berlin-conference-af",
+    "t": "1884-11-15",
+    "at": [
+      13.4,
+      52.52
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Berlin Conference",
+      "zh": "柏林会议"
+    },
+    "summary": {
+      "en": "Fourteen states, none of them African, agree rules for claiming African land; the conference draws no borders.",
+      "zh": "14 个国家开会商定宣称非洲土地的规则，没有一个非洲国家在场；会议本身没有划定边界。"
+    },
+    "sources": [
+      "S300",
+      "S301"
+    ],
+    "until": "1885-02-26"
+  },
+  {
+    "id": "congo-free-state-af",
+    "t": "1885",
+    "at": [
+      15.3,
+      -4.32
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "The Congo Free State",
+      "zh": "刚果自由邦"
+    },
+    "summary": {
+      "en": "King Leopold II of the Belgians rules the Congo as his own state; forced labour for rubber and ivory brings killing, mutilation, famine and disease.",
+      "zh": "比利时国王利奥波德二世把刚果当作自己的国家统治；为采集橡胶和象牙的强迫劳动带来杀戮、断肢、饥荒和疾病。"
+    },
+    "sources": [
+      "S304",
+      "S305"
+    ],
+    "until": "1908-11-15",
+    "sensitive": true
+  },
+  {
+    "id": "khartoum-1885",
+    "t": "1884-03-18",
+    "at": [
+      32.53,
+      15.6
+    ],
+    "kind": "siege",
+    "importance": 2,
+    "title": {
+      "en": "Siege of Khartoum",
+      "zh": "喀土穆之围"
+    },
+    "summary": {
+      "en": "Mahdist forces besiege Khartoum for 313 days; they take it on 26 January 1885 and kill General Gordon and the garrison.",
+      "zh": "马赫迪军围攻喀土穆 313 天，1885 年 1 月 26 日破城，杀死戈登将军和守军。"
+    },
+    "sources": [
+      "S267"
+    ],
+    "until": "1885-01-26",
+    "sides": {
+      "attacker": "mahdist-state",
+      "defender": "egypt"
+    },
+    "result": "attacker",
+    "sensitive": true
+  },
+  {
+    "id": "dahomey-1894",
+    "t": "1894-01-15",
+    "at": [
+      1.98,
+      7.18
+    ],
+    "kind": "surrender",
+    "importance": 2,
+    "title": {
+      "en": "Dahomey surrenders to France",
+      "zh": "达荷美向法国投降"
+    },
+    "summary": {
+      "en": "After two years of war, King Behanzin of Dahomey surrenders to the French and is sent into exile.",
+      "zh": "打了两年之后，达荷美国王贝汉津向法国投降，被流放海外。"
+    },
+    "sources": [
+      "S309"
+    ]
+  },
+  {
+    "id": "madagascar-1896",
+    "t": "1896-01-01",
+    "at": [
+      47.52,
+      -18.91
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "France annexes Madagascar",
+      "zh": "法国吞并马达加斯加"
+    },
+    "summary": {
+      "en": "French troops having taken Antananarivo, France annexes the Merina kingdom and exiles Queen Ranavalona III a year later.",
+      "zh": "法军攻下塔那那利佛后，法国吞并伊默里纳王国，一年后流放女王拉纳瓦洛娜三世。"
+    },
+    "sources": [
+      "S322"
+    ]
+  },
+  {
+    "id": "kumasi-1896",
+    "t": "1896-01",
+    "at": [
+      -1.62,
+      6.69
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Britain occupies Kumasi",
+      "zh": "英国占领库马西"
+    },
+    "summary": {
+      "en": "British troops occupy the Asante capital and deport King Prempeh I; in 1900 Yaa Asantewaa leads a rising and besieges the British fort.",
+      "zh": "英军占领阿散蒂都城并放逐国王普伦佩一世；1900 年雅阿·阿散蒂瓦领导起义，围攻英国堡垒。"
+    },
+    "sources": [
+      "S310"
+    ]
+  },
+  {
+    "id": "adwa",
+    "t": "1896-03-01",
+    "at": [
+      38.9,
+      14.16
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Adwa",
+      "zh": "阿杜瓦之战"
+    },
+    "summary": {
+      "en": "The army of Emperor Menelik II defeats an Italian invasion force; Italy recognises Ethiopia's independence that October.",
+      "zh": "梅内利克二世皇帝的军队击败入侵的意大利军队；同年 10 月意大利承认埃塞俄比亚独立。"
+    },
+    "sources": [
+      "S314",
+      "S315"
+    ],
+    "sides": {
+      "attacker": "italy",
+      "defender": "ethiopia"
+    },
+    "result": "defender"
+  },
+  {
+    "id": "benin-1897",
+    "t": "1897-02-18",
+    "at": [
+      5.62,
+      6.36
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "British take Benin City",
+      "zh": "英军攻占贝宁城"
+    },
+    "summary": {
+      "en": "A British force captures Benin City; the palace burns, the Oba is exiled and thousands of brass and ivory works are carried off.",
+      "zh": "英军攻占贝宁城；王宫被烧，奥巴被流放，数千件黄铜和象牙作品被掠走。"
+    },
+    "sources": [
+      "S311",
+      "S312"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "omdurman",
+    "t": "1898-09-02",
+    "at": [
+      32.48,
+      15.65
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Omdurman",
+      "zh": "恩图曼之战"
+    },
+    "summary": {
+      "en": "Kitchener's Anglo-Egyptian army, with machine guns, destroys the Mahdist army outside Omdurman.",
+      "zh": "基奇纳率领的英埃联军用机枪在恩图曼城外击溃马赫迪军。"
+    },
+    "sources": [
+      "S316"
+    ],
+    "sides": {
+      "attacker": "britain",
+      "defender": "mahdist-state"
+    },
+    "result": "attacker",
+    "sensitive": true
+  },
+  {
+    "id": "fashoda-1898",
+    "t": "1898-09-19",
+    "at": [
+      32.12,
+      9.88
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Fashoda",
+      "zh": "法绍达事件"
+    },
+    "summary": {
+      "en": "British and French expeditions meet on the White Nile; France backs down, leaving the Nile valley to Britain.",
+      "zh": "英法两支远征队在白尼罗河相遇；法国退让，尼罗河谷归英国。"
+    },
+    "sources": [
+      "S326"
+    ]
+  },
+  {
+    "id": "samori",
+    "t": "1898-09-29",
+    "at": [
+      -7.95,
+      7.55
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Samori Ture captured",
+      "zh": "萨摩里·杜尔被俘"
+    },
+    "summary": {
+      "en": "After sixteen years of war against France, Samori Ture, ruler of the Wassoulou empire, is captured; he dies in exile in 1900.",
+      "zh": "与法国打了十六年之后，瓦苏卢帝国的统治者萨摩里·杜尔被俘，1900 年死于流放地。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "south-african-war",
+    "t": "1899-10-11",
+    "at": [
+      28.19,
+      -25.75
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "The South African War",
+      "zh": "南非战争"
+    },
+    "summary": {
+      "en": "Britain goes to war with the two Boer republics, the Transvaal and the Orange Free State; the war lasts until May 1902.",
+      "zh": "英国与德兰士瓦和奥兰治自由邦两个布尔共和国开战，战争打到 1902 年 5 月。"
+    },
+    "sources": [
+      "S325"
+    ],
+    "until": "1902-05-31",
+    "sides": {
+      "attacker": "britain",
+      "defender": "transvaal"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "boer-war-camps",
+    "t": "1900",
+    "at": [
+      26.21,
+      -29.12
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Concentration camps in South Africa",
+      "zh": "南非的集中营"
+    },
+    "summary": {
+      "en": "British forces burn farms and hold Boer families and Black Africans in separate camps, where tens of thousands die, most of them children.",
+      "zh": "英军焚烧农庄，把布尔人家庭和黑人分别关进集中营，数万人死去，多数是儿童。"
+    },
+    "sources": [
+      "S318",
+      "S319"
+    ],
+    "until": "1902-05-31",
+    "sensitive": true
+  },
+  {
+    "id": "herero-nama-genocide-af",
+    "t": "1904",
+    "at": [
+      17.24,
+      -20.5
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Genocide of the Herero and Nama",
+      "zh": "赫雷罗人和纳马人种族灭绝"
+    },
+    "summary": {
+      "en": "In German South West Africa, German troops kill Herero and Nama in battle, drive them into the desert and hold survivors in camps; Germany recognised it as genocide in 2021.",
+      "zh": "在德属西南非洲，德军在战斗中杀害赫雷罗人和纳马人，把他们赶进沙漠，把幸存者关进集中营；2021 年德国承认这是种族灭绝。"
+    },
+    "sources": [
+      "S306",
+      "S307"
+    ],
+    "until": "1908",
+    "sensitive": true
+  },
+  {
+    "id": "maji-maji",
+    "t": "1905-07",
+    "at": [
+      38.8,
+      -8.6
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "The Maji Maji war",
+      "zh": "马及马及战争"
+    },
+    "summary": {
+      "en": "In German East Africa, peoples of the south rise against forced cotton growing; German troops burn crops and villages, and famine follows.",
+      "zh": "在德属东非，南部各民族起来反抗被迫种植棉花；德军焚烧庄稼和村庄，随后发生饥荒。"
+    },
+    "sources": [
+      "S321"
+    ],
+    "until": "1907-08",
+    "sensitive": true
+  },
+  {
+    "id": "union-south-africa-1910",
+    "t": "1910-05-31",
+    "at": [
+      18.42,
+      -33.92
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Union of South Africa",
+      "zh": "南非联邦成立"
+    },
+    "summary": {
+      "en": "The Cape, Natal, the Transvaal and the Orange Free State become one self-governing British dominion, in which almost only white men can vote.",
+      "zh": "开普、纳塔尔、德兰士瓦和奥兰治自由邦合成一个自治的英国自治领，几乎只有白人男子有选举权。"
+    },
+    "sources": [
+      "S325"
+    ]
+  },
+  {
+    "id": "natives-land-act-1913",
+    "t": "1913-06-19",
+    "at": [
+      28.19,
+      -25.73
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Natives Land Act",
+      "zh": "《土著土地法》"
+    },
+    "summary": {
+      "en": "South Africa's parliament reserves only about 7 percent of the country's farmland for Black Africans.",
+      "zh": "南非议会只把全国约 7% 的耕地留给黑人。"
+    },
+    "sources": [
+      "S320"
+    ]
+  },
+  {
+    "id": "east-africa-campaign",
+    "t": "1914-08-08",
+    "until": "1918-11-25",
+    "at": [
+      37.66,
+      -6.82
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "britain",
+      "defender": "germany"
+    },
+    "result": "inconclusive",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "East Africa campaign",
+      "zh": "东非战役"
+    },
+    "summary": {
+      "en": "British, Indian, South African and African troops fight a small German-led army across German East Africa until after the armistice; more than a million Africans are made to carry their supplies.",
+      "zh": "英国、印度、南非和非洲士兵在德属东非追击一支由德国人指挥的小部队，一直打到欧洲停战之后；100 多万非洲人被迫为双方搬运物资。"
+    },
+    "detail": {
+      "en": "Britain's own figures: about 11,000 of its soldiers died, and an estimated 95,000 African carriers and labourers in its service. The German force, about 15,000 at its largest, surrendered at Abercorn in Northern Rhodesia two weeks after the armistice in Europe.",
+      "zh": "按英方自己的数字，英军士兵死亡约 1.1 万人，为英方服役的非洲挑夫和劳工估计死亡 9.5 万人。德方部队最多时约 1.5 万人，在欧洲停战两周后于北罗得西亚的阿伯康投降。"
+    },
+    "sources": [
+      "S400"
+    ]
+  },
+  {
+    "id": "egypt-1919",
+    "t": "1919-03-09",
+    "until": "1922-02-28",
+    "at": [
+      31.24,
+      30.04
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Egyptian revolution of 1919",
+      "zh": "1919 年埃及革命"
+    },
+    "summary": {
+      "en": "After Britain exiles the nationalist leader Saad Zaghlul, strikes and protests spread across Egypt; Britain declares Egypt independent, with conditions, in 1922.",
+      "zh": "英国流放民族主义领袖萨德·扎格卢勒后，罢工和抗议遍及埃及；1922 年英国宣布埃及独立，但保留驻军等权利。"
+    },
+    "detail": {
+      "en": "About 800 Egyptians were killed by July 1919. The independence of 1922 left British troops in Egypt and British control of the Suez Canal and of Sudan.",
+      "zh": "到 1919 年 7 月约有 800 名埃及人被杀。1922 年的独立仍让英军留驻埃及，苏伊士运河和苏丹也仍由英国控制。"
+    },
+    "sources": [
+      "S406"
+    ]
+  },
+  {
+    "id": "rif-war",
+    "t": "1921-07-22",
+    "until": "1926-05-27",
+    "at": [
+      -3.69,
+      35.13
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "rif-republic",
+      "defender": "spain"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Rif War: Annual",
+      "zh": "里夫战争：阿努瓦勒之战"
+    },
+    "summary": {
+      "en": "Rif fighters led by Abd el-Krim rout a Spanish army at Annual; he founds a Rif Republic, which Spain and France defeat in 1926, Spain using poison gas from 1924.",
+      "zh": "阿卜杜·克里姆率领的里夫武装在阿努瓦勒击溃西班牙军队，随后建立里夫共和国；1926 年西班牙和法国联手将其击败，西班牙自 1924 年起使用毒气。"
+    },
+    "sources": [
+      "S402"
+    ]
+  },
+  {
+    "id": "cyrenaica-camps",
+    "t": "1930-06",
+    "until": "1933-09",
+    "at": [
+      20.25,
+      31.67
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Italian camps in Cyrenaica",
+      "zh": "意大利在昔兰尼加的集中营"
+    },
+    "summary": {
+      "en": "To cut off the resistance led by Omar al-Mukhtar, Italy forces about 110,000 people of eastern Libya into desert camps; tens of thousands die.",
+      "zh": "为切断奥马尔·穆赫塔尔领导的抵抗，意大利把利比亚东部约 11 万人赶进沙漠中的集中营，数万人死去。"
+    },
+    "detail": {
+      "en": "Omar al-Mukhtar was captured and hanged at the Suluq camp in September 1931. The historian Ali Abdullatif Ahmida estimates that 60,000 to 70,000 people died.",
+      "zh": "奥马尔·穆赫塔尔于 1931 年 9 月被俘，在苏卢格营地被处绞刑。历史学家艾哈迈达估计死亡 6 万到 7 万人。"
+    },
+    "sources": [
+      "S401"
+    ]
+  },
+  {
+    "id": "italy-ethiopia-1935",
+    "t": "1935-10-03",
+    "until": "1936-05-05",
+    "at": [
+      38.9,
+      14.16
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "italy",
+      "defender": "ethiopia"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Italy invades Ethiopia",
+      "zh": "意大利入侵埃塞俄比亚"
+    },
+    "summary": {
+      "en": "Without declaring war, Italian armies invade Ethiopia from Eritrea and Italian Somaliland; using mustard gas from the air, they take Addis Ababa in May 1936.",
+      "zh": "意大利军队不宣而战，从厄立特里亚和意属索马里两路入侵埃塞俄比亚；他们从空中投放芥子气，1936 年 5 月攻占亚的斯亚贝巴。"
+    },
+    "detail": {
+      "en": "The League of Nations condemned Italy and imposed limited sanctions, then dropped them in 1936. Emperor Haile Selassie went into exile and spoke to the League in Geneva; Ethiopian fighters, called the Arbegnoch or patriots, kept up resistance in much of the country.",
+      "zh": "国际联盟谴责意大利，实施了有限的制裁，1936 年又取消。海尔·塞拉西皇帝流亡，在日内瓦的国联大会上发言；被称为“阿尔贝尼奥奇”（爱国者）的埃塞俄比亚武装在全国许多地方坚持抵抗。"
+    },
+    "sources": [
+      "S403"
+    ]
+  },
+  {
+    "id": "yekatit-12",
+    "t": "1937-02-19",
+    "until": "1937-02-21",
+    "at": [
+      38.75,
+      9.03
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Addis Ababa massacre (Yekatit 12)",
+      "zh": "亚的斯亚贝巴屠杀（耶卡提特 12 日）"
+    },
+    "summary": {
+      "en": "After two young Eritreans throw grenades at the Italian viceroy Graziani, Italian soldiers, officials and civilians kill Ethiopians in the capital for three days.",
+      "zh": "两名厄立特里亚青年向意大利总督格拉齐亚尼投掷手榴弹后，意大利士兵、官员和平民在首都连续三天杀戮埃塞俄比亚人。"
+    },
+    "detail": {
+      "en": "Estimates range from 1,400 to 6,000 in newspapers of the time and 3,000 by the historians Del Boca and Mockler to about 19,200 by Ian Campbell; Ethiopian sources give 30,000. In the following months Italian forces also killed the monks of Debre Libanos.",
+      "zh": "当时报纸的估计是 1,400 到 6,000 人，历史学家德尔博卡和莫克勒估计 3,000 人，坎贝尔估计约 19,200 人；埃塞俄比亚方面的数字是 3 万人。此后几个月，意大利军队还杀害了德布雷·利巴诺斯修道院的修士。"
+    },
+    "sources": [
+      "S404",
+      "S405"
+    ]
+  },
+  {
+    "id": "debre-libanos-1937",
+    "t": "1937-05",
+    "at": [
+      38.85,
+      9.71
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Debre Libanos massacre",
+      "zh": "德布雷·利巴诺斯屠杀"
+    },
+    "summary": {
+      "en": "On Graziani's orders, Italian troops shoot the monks and many pilgrims of Ethiopia's most important monastery, suspected of links to the attack on him.",
+      "zh": "按格拉齐亚尼的命令，意大利军队枪杀埃塞俄比亚最重要的修道院的修士和许多朝圣者，理由是怀疑他们与刺杀事件有关。"
+    },
+    "detail": {
+      "en": "Italian records give 297 monks and 23 laymen shot; Ian Campbell's research put the dead at about 1,200.",
+      "zh": "意大利的记录是枪杀修士 297 人、俗人 23 人；坎贝尔的研究认为死者约 1,200 人。"
+    },
+    "sources": [
+      "S405"
+    ]
+  },
+  {
+    "id": "ethiopia-1941",
+    "t": "1941-05-05",
+    "at": [
+      38.75,
+      9.03
+    ],
+    "kind": "liberation",
+    "importance": 3,
+    "title": {
+      "en": "Haile Selassie returns to Addis Ababa",
+      "zh": "海尔·塞拉西回到亚的斯亚贝巴"
+    },
+    "summary": {
+      "en": "British Commonwealth, African and Ethiopian forces drive the Italians out of Ethiopia; the emperor returns to his capital five years to the day after Italian troops entered it.",
+      "zh": "英联邦军队、非洲士兵和埃塞俄比亚武装把意大利人赶出埃塞俄比亚；皇帝回到首都，恰好是意军入城五周年。"
+    }
+  },
+  {
+    "id": "el-alamein-af",
+    "t": "1942-10-23",
+    "until": "1942-11-04",
+    "at": [
+      28.95,
+      30.83
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "britain",
+      "defender": "germany"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "El Alamein",
+      "zh": "阿拉曼战役"
+    },
+    "summary": {
+      "en": "British Commonwealth forces defeat the German and Italian army in Egypt's Western Desert; the fighting across Libya and Egypt leaves towns damaged and the desert full of landmines.",
+      "zh": "英联邦军队在埃及西部沙漠击败德意军队；利比亚和埃及沿海的战事毁坏了城镇，也在沙漠里留下大量地雷。"
+    }
+  },
+  {
+    "id": "thiaroye-1944",
+    "t": "1944-12-01",
+    "at": [
+      -17.38,
+      14.75
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Thiaroye massacre",
+      "zh": "蒂亚罗耶屠杀"
+    },
+    "summary": {
+      "en": "At a camp near Dakar, French troops open fire on West African soldiers back from the war who are demanding their unpaid wages.",
+      "zh": "在达喀尔附近的营地，法军向刚从战场回来、要求补发军饷的西非士兵开枪。"
+    },
+    "detail": {
+      "en": "The French military gave 35 to 75 dead; historians say nearly 400. In 2024 France acknowledged for the first time that its soldiers had carried out a massacre.",
+      "zh": "法国军方的说法是 35 到 75 人死亡，历史学家认为近 400 人。2024 年法国第一次承认其士兵实施了屠杀。"
+    },
+    "sources": [
+      "S407"
+    ]
+  },
+  {
+    "id": "setif-1945",
+    "t": "1945-05-08",
+    "until": "1945-05-31",
+    "at": [
+      5.41,
+      36.19
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Sétif and Guelma",
+      "zh": "塞提夫与盖勒马"
+    },
+    "summary": {
+      "en": "On the day the war in Europe ends, a nationalist march in Sétif turns into riots that kill 102 Europeans; French troops, aircraft and settler militias then kill thousands of Algerians.",
+      "zh": "欧洲战事结束的那一天，塞提夫的民族主义游行演变为骚乱，102 名欧洲人被杀；随后法军、飞机和移民民兵杀害了数千名阿尔及利亚人。"
+    },
+    "sources": [
+      "S408"
+    ]
+  },
+  {
+    "id": "madagascar-1947",
+    "t": "1947-03-29",
+    "until": "1948-12",
+    "at": [
+      48.2,
+      -18.95
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Malagasy uprising and its suppression",
+      "zh": "马达加斯加起义及其镇压"
+    },
+    "summary": {
+      "en": "Malagasy nationalists rise against French rule; the French army's suppression, and hunger and disease in the forests where people fled, kill tens of thousands.",
+      "zh": "马达加斯加民族主义者起来反抗法国统治；法军的镇压，加上逃进森林的人们遭受的饥饿和疾病，造成数万人死亡。"
+    },
+    "sources": [
+      "S409"
+    ]
+  },
+  {
+    "id": "manchester-1945",
+    "t": "1945-10-15",
+    "at": [
+      -2.24,
+      53.48
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Pan-African Congress in Manchester",
+      "zh": "曼彻斯特泛非大会"
+    },
+    "summary": {
+      "en": "Activists from Africa, the Caribbean and Britain, among them Kwame Nkrumah and Jomo Kenyatta, call for independence for the colonies.",
+      "zh": "来自非洲、加勒比和英国的活动人士，包括夸梅·恩克鲁玛和乔莫·肯雅塔，在会上要求殖民地独立。"
+    }
+  },
+  {
+    "id": "apartheid-1948",
+    "t": "1948-05-26",
+    "at": [
+      18.42,
+      -33.92
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Apartheid becomes law",
+      "zh": "种族隔离成为国策"
+    },
+    "summary": {
+      "en": "The National Party, elected by South Africa's white voters, begins to turn segregation into a full legal system, apartheid.",
+      "zh": "由南非白人选民选出的国民党上台，开始把种族隔离做成一整套法律制度。"
+    },
+    "detail": {
+      "en": "Most black South Africans could not vote. The Natives Land Act of 1913 had already restricted African land ownership to 7% of the country, later 13.5%; after 1948 laws classified every person by race and decided where each group could live.",
+      "zh": "大多数南非黑人没有投票权。1913 年的《土著土地法》已把非洲人能拥有的土地限制在全国的 7%，后来是 13.5%；1948 年后的法律按种族给每个人分类，并规定各族群能住在哪里。"
+    },
+    "sources": [
+      "S410"
+    ]
+  },
+  {
+    "id": "libya-1951",
+    "t": "1951-12-24",
+    "at": [
+      13.19,
+      32.89
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Libya becomes independent",
+      "zh": "利比亚独立"
+    },
+    "summary": {
+      "en": "Following a UN General Assembly decision, the former Italian colony becomes the United Kingdom of Libya under King Idris.",
+      "zh": "根据联合国大会的决定，这块意大利旧殖民地成为以伊德里斯国王为首的利比亚联合王国。"
+    }
+  },
+  {
+    "id": "mau-mau",
+    "t": "1952-10-20",
+    "until": "1960-01-12",
+    "at": [
+      36.95,
+      -0.42
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Kenya Emergency (Mau Mau)",
+      "zh": "肯尼亚紧急状态（茅茅运动）"
+    },
+    "summary": {
+      "en": "British authorities declare an emergency against the Mau Mau rising among the Kikuyu; both sides kill civilians, and tens of thousands are held in detention camps.",
+      "zh": "英国当局针对基库尤人中的茅茅起义宣布紧急状态；双方都杀害平民，数以万计的人被关进拘押营。"
+    },
+    "sources": [
+      "S411",
+      "S412"
+    ]
+  },
+  {
+    "id": "lari-1953",
+    "t": "1953-03-26",
+    "at": [
+      36.65,
+      -0.97
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Lari massacre",
+      "zh": "拉里屠杀"
+    },
+    "summary": {
+      "en": "Mau Mau fighters kill about 74 people at Lari, mostly the families of men in the colonial Home Guard.",
+      "zh": "茅茅武装在拉里杀害约 74 人，多是殖民政府“家园卫队”成员的家人。"
+    },
+    "sources": [
+      "S413"
+    ]
+  },
+  {
+    "id": "hola-1959",
+    "t": "1959-03-03",
+    "at": [
+      40.03,
+      -1.48
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Hola camp killings",
+      "zh": "霍拉营地事件"
+    },
+    "summary": {
+      "en": "Guards at the Hola detention camp beat detainees who refuse forced labour; 11 die, and the outcry in Britain speeds the end of the Emergency.",
+      "zh": "霍拉拘押营的看守殴打拒绝强迫劳动的被拘押者，11 人死亡；英国国内的舆论哗然加快了紧急状态的结束。"
+    },
+    "sources": [
+      "S411"
+    ]
+  },
+  {
+    "id": "sudan-1956",
+    "t": "1956-01-01",
+    "at": [
+      32.53,
+      15.59
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Sudan becomes independent",
+      "zh": "苏丹独立"
+    },
+    "summary": {
+      "en": "Britain and Egypt end their joint rule of Sudan; a war between the government and southern rebels has already begun.",
+      "zh": "英国和埃及结束对苏丹的共管；政府与南方反叛者之间的战争此时已经开始。"
+    }
+  },
+  {
+    "id": "morocco-tunisia-1956",
+    "t": "1956-03-02",
+    "at": [
+      -6.84,
+      34.02
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Morocco and Tunisia become independent",
+      "zh": "摩洛哥、突尼斯独立"
+    },
+    "summary": {
+      "en": "France gives up its protectorates over Morocco and, on 20 March, Tunisia; Spain hands back most of its zone in northern Morocco.",
+      "zh": "法国放弃对摩洛哥的保护权，3 月 20 日又放弃突尼斯；西班牙交还它在摩洛哥北部的大部分区域。"
+    }
+  },
+  {
+    "id": "suez-1956",
+    "t": "1956-10-29",
+    "until": "1956-11-07",
+    "at": [
+      32.3,
+      31.26
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Suez Crisis",
+      "zh": "苏伊士运河危机"
+    },
+    "summary": {
+      "en": "After Egypt nationalises the Suez Canal, Israel invades Sinai and British and French troops land at Port Said; pressure from the United States and the Soviet Union forces them to withdraw.",
+      "zh": "埃及把苏伊士运河收归国有后，以色列入侵西奈，英法军队在塞得港登陆；在美国和苏联的压力下，三国被迫撤军。"
+    }
+  },
+  {
+    "id": "ghana-1957",
+    "t": "1957-03-06",
+    "at": [
+      -0.19,
+      5.56
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Ghana becomes independent",
+      "zh": "加纳独立"
+    },
+    "summary": {
+      "en": "The Gold Coast becomes Ghana under Kwame Nkrumah, the first colony south of the Sahara to win independence after the Second World War.",
+      "zh": "黄金海岸在夸梅·恩克鲁玛领导下成为加纳，是二战后撒哈拉以南第一个独立的殖民地。"
+    }
+  },
+  {
+    "id": "guinea-1958",
+    "t": "1958-09-28",
+    "at": [
+      -13.71,
+      9.51
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Guinea says no",
+      "zh": "几内亚说“不”"
+    },
+    "summary": {
+      "en": "Offered a place in de Gaulle's French Community, more than 95% of Guinea's voters reject it; France withdraws its staff and aid, and Guinea becomes independent four days later.",
+      "zh": "面对戴高乐提出的“法兰西共同体”，几内亚 95% 以上的投票者说“不”；法国撤走人员和援助，几内亚四天后独立。"
+    },
+    "sources": [
+      "S414"
+    ]
+  },
+  {
+    "id": "algerian-war-af",
+    "t": "1954-11-01",
+    "until": "1962-07-05",
+    "at": [
+      3.06,
+      36.75
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Algerian War of Independence",
+      "zh": "阿尔及利亚独立战争"
+    },
+    "summary": {
+      "en": "The National Liberation Front (FLN) begins an armed rising against French rule; after nearly eight years of war Algeria becomes independent in July 1962.",
+      "zh": "民族解放阵线发动反抗法国统治的武装起义；经过近八年战争，阿尔及利亚于 1962 年 7 月独立。"
+    },
+    "sources": [
+      "S416"
+    ]
+  },
+  {
+    "id": "sharpeville",
+    "t": "1960-03-21",
+    "at": [
+      27.87,
+      -26.69
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Sharpeville massacre",
+      "zh": "沙佩维尔屠杀"
+    },
+    "summary": {
+      "en": "South African police fire on a crowd protesting against the pass laws, killing 69; the government then bans the ANC and the Pan Africanist Congress.",
+      "zh": "南非警察向抗议通行证法的人群开枪，69 人死亡；政府随后取缔非国大和泛非主义者大会。"
+    },
+    "sources": [
+      "S418"
+    ]
+  },
+  {
+    "id": "year-of-africa",
+    "t": "1960-01-01",
+    "until": "1960-11-28",
+    "at": [
+      11.52,
+      3.87
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "title": {
+      "en": "The Year of Africa",
+      "zh": "非洲年"
+    },
+    "summary": {
+      "en": "Seventeen African countries become independent in 1960, from Cameroon in January to Mauritania in November.",
+      "zh": "1960 年有 17 个非洲国家独立，从 1 月的喀麦隆到 11 月的毛里塔尼亚。"
+    },
+    "sources": [
+      "S415"
+    ]
+  },
+  {
+    "id": "congo-crisis",
+    "t": "1960-06-30",
+    "until": "1965-11-24",
+    "at": [
+      15.31,
+      -4.32
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Congo crisis",
+      "zh": "刚果危机"
+    },
+    "summary": {
+      "en": "Days after independence from Belgium the Congo's army mutinies, Katanga and South Kasai break away, and UN troops arrive; the crisis ends with Mobutu's seizure of power in 1965.",
+      "zh": "刚果从比利时独立几天后，军队哗变，加丹加和南开赛宣布脱离，联合国部队开进；危机以 1965 年蒙博托夺权告终。"
+    }
+  },
+  {
+    "id": "katanga-secession",
+    "t": "1960-07-11",
+    "until": "1963-01-15",
+    "at": [
+      27.48,
+      -11.66
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Katanga secedes",
+      "zh": "加丹加宣布脱离"
+    },
+    "summary": {
+      "en": "Moïse Tshombe declares the mining province of Katanga independent, with Belgian officers and mercenaries; UN forces end the secession in January 1963.",
+      "zh": "莫伊兹·冲伯在比利时军官和雇佣兵的支持下，宣布矿业省份加丹加独立；1963 年 1 月联合国部队结束了这次分离。"
+    }
+  },
+  {
+    "id": "lumumba-killed",
+    "t": "1961-01-17",
+    "at": [
+      27.4,
+      -11.6
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Patrice Lumumba is killed",
+      "zh": "帕特里斯·卢蒙巴遇害"
+    },
+    "summary": {
+      "en": "The Congo's first prime minister, deposed and arrested, is handed to the Katangan authorities and shot, with Belgian officers present.",
+      "zh": "刚果首任总理被撤职、逮捕后，被交给加丹加当局枪杀，当时有比利时军官在场。"
+    },
+    "sources": [
+      "S417"
+    ]
+  },
+  {
+    "id": "oau-1963",
+    "t": "1963-05-25",
+    "at": [
+      38.75,
+      9.03
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Organisation of African Unity founded",
+      "zh": "非洲统一组织成立"
+    },
+    "summary": {
+      "en": "The governments of 32 independent African states found the OAU in Addis Ababa; in 1964 its members agree to keep the borders they had at independence.",
+      "zh": "32 个独立非洲国家的政府在亚的斯亚贝巴成立非洲统一组织；1964 年成员国议定维持独立时的边界。"
+    },
+    "sources": [
+      "S419"
+    ]
+  },
+  {
+    "id": "cameroon-war",
+    "t": "1955-05",
+    "until": "1971",
+    "at": [
+      10.42,
+      5.48
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "War in Cameroon",
+      "zh": "喀麦隆战争"
+    },
+    "summary": {
+      "en": "French forces, and after 1960 the government of independent Cameroon, fight the Union of the Peoples of Cameroon (UPC) rebellion, centred on the Bamileke region.",
+      "zh": "法国军队，以及 1960 年后独立的喀麦隆政府，与以巴米累克地区为中心的喀麦隆人民联盟武装作战。"
+    },
+    "sources": [
+      "S422"
+    ]
+  },
+  {
+    "id": "portuguese-colonial-war",
+    "t": "1961-02-04",
+    "until": "1974-04-25",
+    "at": [
+      13.23,
+      -8.84
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Portuguese colonial wars",
+      "zh": "葡萄牙殖民地战争"
+    },
+    "summary": {
+      "en": "Armed risings begin in Angola, then Guinea-Bissau (1963) and Mozambique (1964); Portugal fights all three until its own revolution in 1974.",
+      "zh": "安哥拉首先爆发武装起义，随后是几内亚比绍（1963）和莫桑比克（1964）；葡萄牙在三地作战，直到 1974 年本国发生革命。"
+    }
+  },
+  {
+    "id": "rhodesia-udi",
+    "t": "1965-11-11",
+    "at": [
+      31.05,
+      -17.83
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Rhodesia declares independence",
+      "zh": "罗得西亚单方面宣布独立"
+    },
+    "summary": {
+      "en": "Ian Smith's white-minority government declares Rhodesia independent of Britain rather than accept majority rule; no country recognises it, and the UN imposes sanctions.",
+      "zh": "伊恩·史密斯的白人少数政府不愿接受多数统治，宣布脱离英国独立；没有任何国家承认，联合国实施制裁。"
+    }
+  },
+  {
+    "id": "biafra",
+    "t": "1967-05-30",
+    "until": "1970-01-15",
+    "at": [
+      7.5,
+      6.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Biafra declares independence",
+      "zh": "比夫拉宣布独立"
+    },
+    "summary": {
+      "en": "After massacres of Igbo in northern Nigeria in 1966, the Eastern Region declares itself the Republic of Biafra; the war that follows lasts until January 1970.",
+      "zh": "1966 年伊博人在尼日利亚北部遭到屠杀后，东区宣布成立比夫拉共和国；随之而来的战争打到 1970 年 1 月。"
+    },
+    "sources": [
+      "S420"
+    ]
+  },
+  {
+    "id": "biafra-famine",
+    "t": "1968-06",
+    "until": "1970-01-15",
+    "at": [
+      7.49,
+      5.53
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Famine in Biafra",
+      "zh": "比夫拉饥荒"
+    },
+    "summary": {
+      "en": "Nigeria's blockade and the shrinking of Biafran-held land bring famine; somewhere between half a million and two million civilians die, most of them children.",
+      "zh": "尼日利亚的封锁加上比夫拉控制区不断缩小，造成饥荒；死亡的平民在 50 万到 200 万之间，大多是儿童。"
+    },
+    "sources": [
+      "S420"
+    ]
+  },
+  {
+    "id": "amin-1971",
+    "t": "1971-01-25",
+    "until": "1979-04-11",
+    "at": [
+      32.58,
+      0.35
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Idi Amin rules Uganda",
+      "zh": "伊迪·阿明统治乌干达"
+    },
+    "summary": {
+      "en": "General Idi Amin seizes power; his regime kills tens of thousands of Ugandans and expels the country's Asian residents in 1972, until Tanzanian troops and Ugandan exiles overthrow him in 1979.",
+      "zh": "伊迪·阿明将军夺取政权；他的政权杀害了数以万计的乌干达人，1972 年驱逐全部亚裔居民，直到 1979 年被坦桑尼亚军队和乌干达流亡武装推翻。"
+    },
+    "sources": [
+      "S423"
+    ]
+  },
+  {
+    "id": "burundi-1972",
+    "t": "1972-04-29",
+    "until": "1972-08",
+    "at": [
+      29.36,
+      -3.38
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Burundi 1972",
+      "zh": "布隆迪 1972 年屠杀"
+    },
+    "summary": {
+      "en": "A Hutu-led rising kills thousands of Tutsi; the Tutsi-dominated army and its youth wing then kill Hutu across the country, above all the educated.",
+      "zh": "胡图人领导的起事杀害了数千名图西人；随后，以图西人为主的军队及其青年组织在全国杀戮胡图人，受过教育的人首当其冲。"
+    },
+    "sources": [
+      "S421"
+    ]
+  },
+  {
+    "id": "carnation-af",
+    "t": "1974-04-25",
+    "at": [
+      -9.14,
+      38.72
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Carnation Revolution in Lisbon",
+      "zh": "里斯本“康乃馨革命”"
+    },
+    "summary": {
+      "en": "Portuguese officers tired of the colonial wars overthrow the dictatorship in Lisbon; the new government agrees to leave its African colonies.",
+      "zh": "厌倦殖民地战争的葡萄牙军官推翻里斯本的独裁政权；新政府同意撤出非洲殖民地。"
+    }
+  },
+  {
+    "id": "mozambique-1975",
+    "t": "1975-06-25",
+    "at": [
+      32.57,
+      -25.97
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Mozambique becomes independent",
+      "zh": "莫桑比克独立"
+    },
+    "summary": {
+      "en": "FRELIMO takes power in Mozambique, with Samora Machel as president.",
+      "zh": "莫桑比克解放阵线执政，萨莫拉·马谢尔任总统。"
+    }
+  },
+  {
+    "id": "angola-1975",
+    "t": "1975-11-11",
+    "at": [
+      13.23,
+      -8.84
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Angola becomes independent",
+      "zh": "安哥拉独立"
+    },
+    "summary": {
+      "en": "Angola becomes independent with three movements already fighting for it, the MPLA in Luanda backed by Cuban troops, the FNLA and UNITA backed by Zaire, South Africa and the United States.",
+      "zh": "安哥拉独立时，三个运动已在争夺这个国家：占据罗安达、有古巴军队支持的安人运，以及得到扎伊尔、南非和美国支持的安解阵与安盟。"
+    },
+    "sources": [
+      "S424"
+    ]
+  },
+  {
+    "id": "western-sahara-1975",
+    "t": "1975-11-06",
+    "at": [
+      -12.9,
+      27.67
+    ],
+    "kind": "political",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Green March into Western Sahara",
+      "zh": "“绿色进军”西撒哈拉"
+    },
+    "summary": {
+      "en": "About 350,000 unarmed Moroccans cross into Spanish Sahara; a week later Spain agrees in Madrid to hand the territory to Morocco and Mauritania.",
+      "zh": "约 35 万名手无寸铁的摩洛哥人越界进入西属撒哈拉；一周后，西班牙在马德里同意把这片土地交给摩洛哥和毛里塔尼亚。"
+    },
+    "detail": {
+      "en": "The Polisario Front, which had fought Spain since 1973, proclaimed the Sahrawi Arab Democratic Republic on 27 February 1976 and fought Morocco and Mauritania; Mauritania withdrew in 1979. Many Sahrawis fled to refugee camps near Tindouf in Algeria.",
+      "zh": "1973 年起就与西班牙作战的波利萨里奥阵线于 1976 年 2 月 27 日宣布成立阿拉伯撒哈拉民主共和国，与摩洛哥和毛里塔尼亚作战；毛里塔尼亚于 1979 年退出。许多撒哈拉威人逃到阿尔及利亚廷杜夫附近的难民营。"
+    },
+    "sources": [
+      "S425"
+    ]
+  },
+  {
+    "id": "transkei-1976",
+    "t": "1976-10-26",
+    "at": [
+      28.78,
+      -31.59
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Transkei, the first 'independent' homeland",
+      "zh": "特兰斯凯：第一个“独立”的黑人家园"
+    },
+    "summary": {
+      "en": "South Africa declares the Transkei homeland independent and strips its people of South African citizenship; no other country recognises it.",
+      "zh": "南非宣布特兰斯凯“黑人家园”独立，并取消当地人的南非国籍；没有任何其他国家承认。"
+    },
+    "sources": [
+      "S438"
+    ]
+  },
+  {
+    "id": "soweto",
+    "t": "1976-06-16",
+    "at": [
+      27.86,
+      -26.25
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Soweto uprising",
+      "zh": "索韦托起义"
+    },
+    "summary": {
+      "en": "Police fire on schoolchildren marching in Soweto against being taught in Afrikaans; protests spread across South Africa and hundreds are killed.",
+      "zh": "警察向索韦托反对用阿非利卡语教学的游行学生开枪；抗议蔓延全国，数百人被打死。"
+    },
+    "sources": [
+      "S428",
+      "S429"
+    ]
+  },
+  {
+    "id": "ogaden-war",
+    "t": "1977-07-13",
+    "until": "1978-03-15",
+    "at": [
+      42.8,
+      9.35
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "somalia",
+      "defender": "ethiopia"
+    },
+    "result": "defender",
+    "importance": 2,
+    "title": {
+      "en": "Ogaden War",
+      "zh": "欧加登战争"
+    },
+    "summary": {
+      "en": "Somalia invades Ethiopia's Ogaden region; the Soviet Union switches sides, and Cuban troops and Soviet arms help Ethiopia drive the Somali army out by March 1978.",
+      "zh": "索马里入侵埃塞俄比亚的欧加登地区；苏联转而支持埃塞俄比亚，古巴军队和苏联武器帮助埃塞俄比亚在 1978 年 3 月前把索马里军队赶出去。"
+    },
+    "sources": [
+      "S431"
+    ]
+  },
+  {
+    "id": "red-terror",
+    "t": "1977",
+    "until": "1978",
+    "at": [
+      38.75,
+      9.03
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Red Terror in Ethiopia",
+      "zh": "埃塞俄比亚“红色恐怖”"
+    },
+    "summary": {
+      "en": "Ethiopia's military government, the Derg, under Mengistu Haile Mariam, crushes its civilian opponents with mass arrests, torture and killings, many of the dead young students.",
+      "zh": "门格斯图·海尔·马里亚姆领导的军政府“德格”用大规模逮捕、酷刑和杀戮镇压平民反对者，死者中有许多青年学生。"
+    },
+    "sources": [
+      "S432",
+      "S433"
+    ]
+  },
+  {
+    "id": "zimbabwe-1980",
+    "t": "1980-04-18",
+    "at": [
+      31.05,
+      -17.83
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Zimbabwe becomes independent",
+      "zh": "津巴布韦独立"
+    },
+    "summary": {
+      "en": "After a war between the Rhodesian government and the ZANU and ZAPU guerrillas, elections bring Robert Mugabe to power and Rhodesia becomes Zimbabwe.",
+      "zh": "罗得西亚政府与津民盟、津人盟游击队打了多年仗后，选举使罗伯特·穆加贝上台，罗得西亚成为津巴布韦。"
+    }
+  },
+  {
+    "id": "gukurahundi",
+    "t": "1983-01",
+    "until": "1987-12",
+    "at": [
+      28.58,
+      -20.15
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Gukurahundi in Matabeleland",
+      "zh": "马塔贝莱兰的“古库拉洪迪”"
+    },
+    "summary": {
+      "en": "Zimbabwe's army Fifth Brigade, sent against armed dissidents, kills thousands of Ndebele civilians in Matabeleland and the Midlands.",
+      "zh": "津巴布韦军队第五旅被派去打击武装异见者，在马塔贝莱兰和中部省杀害了数以千计的恩德贝莱平民。"
+    },
+    "sources": [
+      "S434"
+    ]
+  },
+  {
+    "id": "church-street-1983",
+    "t": "1983-05-20",
+    "at": [
+      28.19,
+      -25.75
+    ],
+    "kind": "atrocity",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Church Street bomb",
+      "zh": "教堂街爆炸案"
+    },
+    "summary": {
+      "en": "A car bomb set by the ANC's armed wing outside an air force building in Pretoria kills 19 people, including the two bombers.",
+      "zh": "非国大武装组织在比勒陀利亚空军大楼外引爆汽车炸弹，炸死 19 人，包括两名实施者。"
+    },
+    "sources": [
+      "S430"
+    ]
+  },
+  {
+    "id": "ethiopia-famine",
+    "t": "1983",
+    "until": "1985",
+    "at": [
+      39.52,
+      12.5
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Famine in Ethiopia",
+      "zh": "埃塞俄比亚饥荒"
+    },
+    "summary": {
+      "en": "Drought, war in Tigray and Eritrea and government policy bring famine to northern Ethiopia; at least 400,000 people die.",
+      "zh": "干旱、提格雷和厄立特里亚的战争以及政府的政策，使埃塞俄比亚北部发生饥荒，至少 40 万人死亡。"
+    },
+    "sources": [
+      "S432"
+    ]
+  },
+  {
+    "id": "cuito-cuanavale",
+    "t": "1987-08",
+    "until": "1988-03-23",
+    "at": [
+      19.17,
+      -15.17
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "south-africa",
+      "defender": "angola"
+    },
+    "result": "inconclusive",
+    "importance": 2,
+    "title": {
+      "en": "Cuito Cuanavale",
+      "zh": "奎托夸纳瓦莱之战"
+    },
+    "summary": {
+      "en": "Angolan government and Cuban troops hold the town against UNITA and the South African army; the fighting leads to the talks that end both armies' presence.",
+      "zh": "安哥拉政府军和古巴军队守住这座城镇，抵挡安盟和南非军队；这场战斗促成了让两国军队都撤走的谈判。"
+    },
+    "sources": [
+      "S436"
+    ]
+  },
+  {
+    "id": "hargeisa-1988",
+    "t": "1988-05-31",
+    "until": "1989",
+    "at": [
+      44.06,
+      9.56
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Hargeisa bombarded",
+      "zh": "哈尔格萨遭轰炸"
+    },
+    "summary": {
+      "en": "Siad Barre's government answers an offensive by the Somali National Movement by shelling and bombing Hargeisa and Burao, cities of the Isaaq clan.",
+      "zh": "西亚德·巴雷政府为回击索马里民族运动的攻势，炮击和轰炸伊萨克族聚居的城市哈尔格萨和布劳。"
+    },
+    "sources": [
+      "S435"
+    ]
+  },
+  {
+    "id": "mandela-release",
+    "t": "1990-02-11",
+    "at": [
+      18.97,
+      -33.73
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Nelson Mandela is released",
+      "zh": "曼德拉获释"
+    },
+    "summary": {
+      "en": "Nine days after President de Klerk lifts the ban on the ANC and other movements, Nelson Mandela walks out of prison after 27 years.",
+      "zh": "德克勒克总统解除对非国大等组织的禁令九天后，坐牢 27 年的纳尔逊·曼德拉走出监狱。"
+    }
+  },
+  {
+    "id": "namibia-1990",
+    "t": "1990-03-21",
+    "at": [
+      17.08,
+      -22.56
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Namibia becomes independent",
+      "zh": "纳米比亚独立"
+    },
+    "summary": {
+      "en": "Under the agreements of December 1988, Cuban troops leave Angola, South Africa leaves Namibia, and UN-supervised elections bring SWAPO to power.",
+      "zh": "按 1988 年 12 月的协议，古巴军队撤出安哥拉，南非撤出纳米比亚，联合国监督下的选举让西南非人民组织执政。"
+    }
+  },
+  {
+    "id": "somalia-1991",
+    "t": "1991-01-26",
+    "at": [
+      45.34,
+      2.04
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Somalia's government falls",
+      "zh": "索马里政府垮台"
+    },
+    "summary": {
+      "en": "Siad Barre flees Mogadishu; clan militias fight over the capital, and Somalia is left without a working central government.",
+      "zh": "西亚德·巴雷逃离摩加迪沙；各部族武装争夺首都，索马里从此没有能运作的中央政府。"
+    }
+  },
+  {
+    "id": "somaliland-1991",
+    "t": "1991-05-18",
+    "at": [
+      45.53,
+      9.52
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Somaliland declares independence",
+      "zh": "索马里兰宣布独立"
+    },
+    "summary": {
+      "en": "Meeting at Burao, leaders of the north-west declare the Republic of Somaliland within the borders of the former British protectorate; no country recognises it for 34 years.",
+      "zh": "西北部的领袖在布劳开会，在前英属保护地的范围内宣布成立索马里兰共和国；此后 34 年没有任何国家承认。"
+    }
+  },
+  {
+    "id": "eritrea-1993",
+    "t": "1993-05-24",
+    "at": [
+      38.93,
+      15.33
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Eritrea becomes independent",
+      "zh": "厄立特里亚独立"
+    },
+    "summary": {
+      "en": "Two years after its fighters took Asmara and the Derg fell, Eritrea votes almost unanimously for independence from Ethiopia.",
+      "zh": "厄立特里亚武装攻占阿斯马拉、德格政权倒台两年后，厄立特里亚几乎全票通过脱离埃塞俄比亚独立。"
+    },
+    "sources": [
+      "S439"
+    ]
+  },
+  {
+    "id": "liberia-sierra-leone-wars",
+    "t": "1989-12-24",
+    "until": "2003-08-18",
+    "at": [
+      -10.8,
+      6.3
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Wars in Liberia and Sierra Leone",
+      "zh": "利比里亚与塞拉利昂内战"
+    },
+    "summary": {
+      "en": "Charles Taylor's rising in Liberia begins a decade of wars that spread to Sierra Leone; armed groups on all sides kill civilians, use child soldiers and mutilate people.",
+      "zh": "查尔斯·泰勒在利比里亚起事，开始了蔓延到塞拉利昂、长达十多年的战争；各方武装都杀害平民、使用童兵、残害无辜。"
+    },
+    "sources": [
+      "S441"
+    ]
+  },
+  {
+    "id": "mozambique-civil-war",
+    "t": "1977",
+    "until": "1992-10-04",
+    "at": [
+      34.84,
+      -19.84
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "War in Mozambique",
+      "zh": "莫桑比克内战"
+    },
+    "summary": {
+      "en": "RENAMO, backed first by Rhodesia and then South Africa, fights the FRELIMO government until the Rome peace accords of 1992; about a million people die in the fighting and famine.",
+      "zh": "先后得到罗得西亚和南非支持的莫桑比克全国抵抗运动与解放阵线政府作战，直到 1992 年《罗马和平协定》；约 100 万人死于战斗和饥荒。"
+    },
+    "sources": [
+      "S437"
+    ]
+  },
+  {
+    "id": "sa-election-1994",
+    "t": "1994-04-27",
+    "until": "1994-05-10",
+    "at": [
+      28.19,
+      -25.75
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "South Africa's first democratic election",
+      "zh": "南非首次民主选举"
+    },
+    "summary": {
+      "en": "South Africans of all races vote together for the first time; the ANC wins 62% and Nelson Mandela becomes president on 10 May.",
+      "zh": "南非各种族的人第一次一起投票；非国大得票 62%，曼德拉于 5 月 10 日就任总统。"
+    },
+    "sources": [
+      "S440"
+    ]
+  },
+  {
+    "id": "rwanda-genocide",
+    "t": "1994-04-07",
+    "until": "1994-07-15",
+    "at": [
+      30.06,
+      -1.95
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Genocide against the Tutsi in Rwanda",
+      "zh": "卢旺达针对图西族的种族灭绝"
+    },
+    "summary": {
+      "en": "After the president's plane is shot down, Hutu extremist militias, soldiers and ordinary people kill Tutsi and moderate Hutu across Rwanda for about a hundred days.",
+      "zh": "总统座机被击落后，胡图极端民兵、士兵和普通人在卢旺达全国杀戮图西人和温和派胡图人，持续约一百天。"
+    },
+    "sources": [
+      "S442",
+      "S443"
+    ]
+  },
+  {
+    "id": "congo-wars",
+    "t": "1996-10",
+    "until": "2003-06-30",
+    "at": [
+      29.22,
+      -1.68
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "The Congo wars",
+      "zh": "刚果战争"
+    },
+    "summary": {
+      "en": "Rwanda and Uganda back a rebellion that overthrows Mobutu in 1997; a second war from 1998 draws in nine African countries, and millions die, most from hunger and disease.",
+      "zh": "卢旺达和乌干达支持的叛军于 1997 年推翻蒙博托；1998 年起的第二次战争卷入 9 个非洲国家，数百万人死亡，多数死于饥饿和疾病。"
+    },
+    "sources": [
+      "S446",
+      "S447",
+      "S460"
+    ]
+  },
+  {
+    "id": "eritrea-ethiopia-war",
+    "t": "1998-05-06",
+    "until": "2000-06-18",
+    "at": [
+      37.8,
+      14.73
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "eritrea",
+      "defender": "ethiopia"
+    },
+    "result": "inconclusive",
+    "importance": 2,
+    "title": {
+      "en": "Eritrea–Ethiopia war",
+      "zh": "厄立特里亚—埃塞俄比亚战争"
+    },
+    "summary": {
+      "en": "A border clash at Badme becomes a two-year war of trenches and offensives between the two neighbours; tens of thousands of soldiers die.",
+      "zh": "巴德梅的一次边境冲突演变成两国之间长达两年的堑壕战和攻势，数万名士兵死亡。"
+    },
+    "sources": [
+      "S448"
+    ]
+  },
+  {
+    "id": "au-2002",
+    "t": "2002-07-09",
+    "at": [
+      31.03,
+      -29.86
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "African Union founded",
+      "zh": "非洲联盟成立"
+    },
+    "summary": {
+      "en": "The African Union replaces the OAU at a summit in Durban, with the right to intervene in a member state in cases of genocide, war crimes and crimes against humanity.",
+      "zh": "非洲联盟在德班峰会上取代非洲统一组织；它有权在成员国发生种族灭绝、战争罪和危害人类罪时进行干预。"
+    },
+    "sources": [
+      "S419"
+    ]
+  },
+  {
+    "id": "darfur-war",
+    "t": "2003-04-25",
+    "until": "2020-08-31",
+    "at": [
+      22.43,
+      13.43
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "War in Darfur",
+      "zh": "达尔富尔战争"
+    },
+    "summary": {
+      "en": "Sudan's government and the Janjaweed militias it arms answer a rebellion in Darfur by burning villages and killing and driving out their non-Arab inhabitants.",
+      "zh": "苏丹政府和它武装的金戈威德民兵回击达尔富尔的叛乱，焚烧村庄，杀害、驱赶非阿拉伯裔居民。"
+    },
+    "sources": [
+      "S449"
+    ]
+  },
+  {
+    "id": "arab-spring-af",
+    "t": "2010-12-17",
+    "until": "2011-10-20",
+    "at": [
+      9.48,
+      35.04
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Arab Spring in North Africa",
+      "zh": "北非的“阿拉伯之春”"
+    },
+    "summary": {
+      "en": "Protests that begin in Sidi Bouzid topple the rulers of Tunisia in January 2011 and Egypt in February; in Libya a civil war and NATO bombing end Gaddafi's rule.",
+      "zh": "从西迪布济德开始的抗议在 2011 年 1 月推翻突尼斯的统治者，2 月推翻埃及的统治者；利比亚则爆发内战，在北约轰炸下卡扎菲政权倒台。"
+    }
+  },
+  {
+    "id": "south-sudan-2011",
+    "t": "2011-07-09",
+    "at": [
+      31.58,
+      4.85
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "South Sudan becomes independent",
+      "zh": "南苏丹独立"
+    },
+    "summary": {
+      "en": "After a referendum in which 98% vote to leave Sudan, South Sudan becomes Africa's newest state; civil war breaks out there in December 2013.",
+      "zh": "在 98% 的投票者选择脱离苏丹的公投之后，南苏丹成为非洲最年轻的国家；2013 年 12 月那里爆发内战。"
+    },
+    "sources": [
+      "S450"
+    ]
+  },
+  {
+    "id": "chibok",
+    "t": "2014-04-14",
+    "at": [
+      12.85,
+      10.87
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Chibok schoolgirls kidnapped",
+      "zh": "奇博克女生遭绑架"
+    },
+    "summary": {
+      "en": "Boko Haram kidnaps 276 schoolgirls from their school in Chibok in north-east Nigeria.",
+      "zh": "“博科圣地”从尼日利亚东北部奇博克的学校绑走 276 名女生。"
+    },
+    "sources": [
+      "S451"
+    ]
+  },
+  {
+    "id": "tigray-war",
+    "t": "2020-11-04",
+    "until": "2022-11-02",
+    "at": [
+      39.47,
+      13.5
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Tigray war",
+      "zh": "提格雷战争"
+    },
+    "summary": {
+      "en": "War between Ethiopia's federal government, with Eritrean troops and Amhara forces, and the Tigray People's Liberation Front; all sides commit atrocities, and famine follows.",
+      "zh": "埃塞俄比亚联邦政府（与厄立特里亚军队和阿姆哈拉武装一起）同提格雷人民解放阵线开战；各方都犯下暴行，随后发生饥荒。"
+    },
+    "sources": [
+      "S452"
+    ]
+  },
+  {
+    "id": "sahel-coups",
+    "t": "2020-08-18",
+    "until": "2023-07-26",
+    "at": [
+      -8.0,
+      12.64
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Coups in the Sahel",
+      "zh": "萨赫勒的政变"
+    },
+    "summary": {
+      "en": "Soldiers seize power in Mali in 2020 and 2021, Burkina Faso twice in 2022 and Niger in 2023; the three military governments turn from France to Russia and leave ECOWAS.",
+      "zh": "军人在马里（2020、2021 年）、布基纳法索（2022 年两次）和尼日尔（2023 年）夺权；三国军政府从依靠法国转向俄罗斯，并退出西共体。"
+    },
+    "sources": [
+      "S458"
+    ]
+  },
+  {
+    "id": "moura-2022",
+    "t": "2022-03-27",
+    "until": "2022-03-31",
+    "at": [
+      -4.6,
+      14.33
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Moura massacre",
+      "zh": "穆拉屠杀"
+    },
+    "summary": {
+      "en": "Malian soldiers and Russian Wagner Group fighters kill more than 300 people, most of them civilians, over five days in the town of Moura.",
+      "zh": "马里士兵和俄罗斯瓦格纳集团人员在穆拉镇五天之内杀害 300 多人，多数是平民。"
+    },
+    "sources": [
+      "S453"
+    ]
+  },
+  {
+    "id": "sudan-war-2023",
+    "t": "2023-04-15",
+    "at": [
+      32.53,
+      15.59
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "War in Sudan",
+      "zh": "苏丹战争"
+    },
+    "summary": {
+      "en": "Fighting breaks out in Khartoum between the Sudanese Armed Forces and the Rapid Support Forces, the two forces that had taken power together in 2021.",
+      "zh": "2021 年一同掌权的苏丹武装部队和快速支援部队在喀土穆开战。"
+    },
+    "sources": [
+      "S454"
+    ]
+  },
+  {
+    "id": "goma-2025",
+    "t": "2025-01-30",
+    "at": [
+      29.22,
+      -1.68
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "M23 takes Goma",
+      "zh": "M23 攻占戈马"
+    },
+    "summary": {
+      "en": "The M23 rebel group, said to be backed by Rwanda, captures Goma and then Bukavu in eastern DR Congo.",
+      "zh": "据称得到卢旺达支持的 M23 叛军攻占刚果（金）东部的戈马，随后又攻占布卡武。"
+    },
+    "sources": [
+      "S457"
+    ]
+  },
+  {
+    "id": "el-fasher-2025",
+    "t": "2025-10-26",
+    "at": [
+      25.35,
+      13.63
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "El Fasher falls",
+      "zh": "法希尔失守"
+    },
+    "summary": {
+      "en": "After a siege of more than two years the Rapid Support Forces take El Fasher, the last army-held city in Darfur, and kill thousands of its people; many reports put the dead in the tens of thousands.",
+      "zh": "经过两年多的围困，快速支援部队攻占达尔富尔最后一座由军队控制的城市法希尔，杀害了数以千计的居民，许多报道说死者数以万计。"
+    },
+    "sources": [
+      "S454"
+    ]
+  },
+  {
+    "id": "somaliland-israel-2025",
+    "t": "2025-12-26",
+    "at": [
+      44.06,
+      9.56
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Israel recognises Somaliland",
+      "zh": "以色列承认索马里兰"
+    },
+    "summary": {
+      "en": "Israel becomes the first UN member to recognise Somaliland as a state; no other UN member had done so by the end of 2025.",
+      "zh": "以色列成为第一个承认索马里兰为国家的联合国会员国；到 2025 年底，还没有别的联合国会员国这样做。"
+    },
+    "sources": [
+      "S456"
+    ]
+  }
+]
