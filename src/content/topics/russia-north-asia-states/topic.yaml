@@ -1,0 +1,18 @@
+# Russia and North Asia: How the Map Changed. Content spec: docs/92 (v1, Gavin 2026-12-11 authorised building).
+id: russia-north-asia-states
+title: { en: "Russia and North Asia: How the Map Changed", zh: "俄罗斯与北亚版图的变迁" }
+subtitle: { en: "800–2025", zh: "800–2025" }
+subject: history
+mode: time
+engine: time-scene
+stage: geo
+theme: paper
+sensitivity: open
+tags: [beyond-syllabus, asia, europe, map]
+moe: []
+illustration: russia-north-asia-states
+status: draft
+# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
+# blocLabels:
+#   axis: { en: "Central Powers", zh: "同盟国" }
+#   allied: { en: "Allies (Entente)", zh: "协约国" }
