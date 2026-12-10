@@ -1,48 +1,168 @@
 ---
-id: cold-war-battlefield
-order: 11
-title: { en: "A Cold War battlefield, 1965–1979", zh: "冷战战场（1965—1979）" }
-sensitive: true
-state:
-  time: "1979-03-31"
-  camera: { center: [115, 3], zoom: 3.9 }
-  layers: [base, control, movements, battles, sites, asean, seato]
-  highlight: [khmer-rouge-1975, saigon-1975, east-timor-1975]
-  index: [g30s-1965, indonesia-killings-1965, asean-1967, tonkin-gulf-1964-sea, tet-hue-1968, my-lai, laos-bombing, north-vietnam-bombing-sea, site-ho-chi-minh-trail-sea, cambodia-coup-1970-sea, agent-orange-sea, malaysia-may-1969-sea, philippines-martial-law-sea, paris-vietnam-1973-sea, paracels-battle-1974-sea, khmer-rouge-1975, saigon-1975, laos-republic-1975-sea, east-timor-1975, thammasat-1976-sea, vietnam-cambodia-1978, sino-vietnamese-1979, vietnam-boat-people-sea, site-tuol-sleng-sea]
-  summary:
-    en: "Local struggles became entangled with Cold War intervention: Indonesia's mass killings, wars across Vietnam, Laos and Cambodia, and Indonesia's occupation of East Timor changed lives as well as the map."
-    zh: "本地斗争与冷战干预交织：印尼大屠杀、越南老挝柬埔寨的战争，以及印尼占领东帝汶，既改变版图，也改变人的生活。"
-  beats:
-    - t: "1965-10-01"
-      camera: { center: [108.3, -6.8], zoom: 5.4 }
-      highlight: [g30s-1965]
-      caption:
-        en: "1 October 1965: the Jakarta marker locates the killings by the September movement. The August 1965 state boundaries remain on screen; the army's subsequent mass killing campaign will not create a new international border."
-        zh: "1965 年 10 月 1 日：雅加达标记定位九月运动的杀害事件。画面仍是 1965 年 8 月的国界；军队随后发动的大屠杀不会产生新的国际边界。"
-    - t: "1967-08-08"
-      camera: { center: [100.5, 13.75], zoom: 5.7 }
-      highlight: [asean-1967]
-      caption:
-        en: "8 August 1967: the Bangkok point marks ASEAN's founding. The membership outline uses modern country shapes over the 1965 state frame, rather than boundaries surveyed in 1967; membership does not merge the states."
-        zh: "1967 年 8 月 8 日：曼谷的点标出东盟成立。成员轮廓用今天的国家形状叠在 1965 年版图上，并非 1967 年实测边界；加入不会合并各国。"
-    - t: "1968-02-15"
-      camera: { center: [106.6, 17.3], zoom: 5.0 }
-      highlight: [tet-hue-1968, laos-bombing, ho-chi-minh-trail-north-sea]
-      caption:
-        en: "February 1968: Hue lies south of the division line, while Laos lies west of Vietnam. The dashed supply corridor in Laos is only the Mu Gia entry segment of the Ho Chi Minh Trail network; the colours still use the 1965 frame."
-        zh: "1968 年 2 月：顺化在分界线以南，老挝在越南以西。老挝境内的虚线补给走廊只是胡志明小道网络的穆嘉入口段；底色仍用 1965 年版图。"
-    - t: "1975-12-07"
-      camera: { center: [115, 3], zoom: 3.9 }
-      highlight: [khmer-rouge-1975, saigon-1975, east-timor-1975]
-      caption:
-        en: "7 December 1975: Phnom Penh, Saigon and Dili mark different changes of power. Colours are fading towards July 1976: Vietnam's formal unification and Indonesia's annexation of East Timor are still ahead of this beat's date."
-        zh: "1975 年 12 月 7 日：金边、西贡、帝力标出不同的权力变动。底色正过渡到 1976 年 7 月；越南正式统一与印尼吞并东帝汶，都还在本拍日期之后。"
-    - t: "1979-03-31"
-      camera: { center: [105.5, 17], zoom: 4.6 }
-      highlight: [vietnam-cambodia-1978, sino-vietnamese-1979]
-      caption:
-        en: "March 1979: the dashed route ends at Phnom Penh, captured by Vietnamese forces in January; Lang Son marks China's northern invasion. The base remains July 1976, so Cambodia's colour does not show the new government or Vietnamese occupation."
-        zh: "1979 年 3 月：虚线在金边终止，越军于 1 月进入该城；谅山标出中国从北方的进攻。底图仍为 1976 年 7 月，柬埔寨底色没有表示新政府及越南占领。"
+{
+  "id": "cold-war-battlefield",
+  "order": 11,
+  "title": {
+    "en": "A Cold War battlefield, 1965–1979",
+    "zh": "冷战战场（1965—1979）"
+  },
+  "sensitive": true,
+  "state": {
+    "time": "1976-07-17",
+    "camera": {
+      "center": [
+        115,
+        3
+      ],
+      "zoom": 3.9
+    },
+    "layers": [
+      "base",
+      "control",
+      "movements",
+      "battles",
+      "sites",
+      "asean",
+      "seato"
+    ],
+    "highlight": [
+      "khmer-rouge-1975",
+      "saigon-1975",
+      "east-timor-1975"
+    ],
+    "index": [
+      "g30s-1965",
+      "indonesia-killings-1965",
+      "asean-1967",
+      "tonkin-gulf-1964-sea",
+      "tet-hue-1968",
+      "my-lai",
+      "laos-bombing",
+      "north-vietnam-bombing-sea",
+      "site-ho-chi-minh-trail-sea",
+      "cambodia-coup-1970-sea",
+      "agent-orange-sea",
+      "malaysia-may-1969-sea",
+      "philippines-martial-law-sea",
+      "paris-vietnam-1973-sea",
+      "paracels-battle-1974-sea",
+      "khmer-rouge-1975",
+      "saigon-1975",
+      "laos-republic-1975-sea",
+      "east-timor-1975",
+      "thammasat-1976-sea",
+      "vietnam-cambodia-1978",
+      "sino-vietnamese-1979",
+      "vietnam-boat-people-sea",
+      "site-tuol-sleng-sea",
+      "route-card-ho-chi-minh-trail-north-sea",
+      "route-card-north-vietnam-coastal-advance-1975",
+      "route-card-indonesia-dili-airlift-1975",
+      "route-card-vietnam-cambodia-route-one-1978",
+      "route-card-vietnam-refugees-malaysia-sea",
+      "route-card-vietnam-refugees-indonesia-sea",
+      "concept-domino-theory",
+      "concept-genocide-sea",
+      "concept-asean-sea"
+    ],
+    "summary": {
+      "en": "War crosses Vietnam, Laos and Cambodia; Indonesia occupies East Timor. Mass killings, bombing and forced migration transform lives across the region, alongside the founding of ASEAN.",
+      "zh": "战争跨越越南、老挝与柬埔寨，印尼占领东帝汶；屠杀、轰炸与强迁改变居民生活，同期东盟成立。"
+    },
+    "beats": [
+      {
+        "t": "1965-10-01",
+        "camera": {
+          "center": [
+            108.3,
+            -6.8
+          ],
+          "zoom": 5.4
+        },
+        "highlight": [
+          "g30s-1965"
+        ],
+        "caption": {
+          "en": "October 1965: Jakarta marks the generals’ killings by the September movement. The army’s ensuing mass killings and detention will transform Indonesia without changing its international borders.",
+          "zh": "1965 年 10 月：雅加达标记九月运动杀害将领；随后军队的大屠杀与关押改变印尼社会，国界却没有变化。"
+        }
+      },
+      {
+        "t": "1967-08-08",
+        "camera": {
+          "center": [
+            100.5,
+            13.75
+          ],
+          "zoom": 5.7
+        },
+        "highlight": [
+          "asean-1967"
+        ],
+        "caption": {
+          "en": "August 1967: Bangkok marks ASEAN’s founding by neighbouring states seeking cooperation. Its membership outline crosses no new national border; the colours still show 1965.",
+          "zh": "1967 年 8 月：曼谷标记邻国为合作建立东盟；成员轮廓没有组成新国家，颜色仍显示 1965 年。"
+        }
+      },
+      {
+        "t": "1968-02-15",
+        "camera": {
+          "center": [
+            106.6,
+            17.3
+          ],
+          "zoom": 5.0
+        },
+        "highlight": [
+          "tet-hue-1968",
+          "laos-bombing",
+          "ho-chi-minh-trail-north-sea"
+        ],
+        "caption": {
+          "en": "1968: Hue marks wartime killings, and the supply route enters Laos west of divided Vietnam. Fighting and bombing crossed borders; the colours still show 1965.",
+          "zh": "1968 年：顺化标记战时杀戮，补给路线从分治越南西侧进入老挝；战斗与轰炸越过国界，颜色仍显示 1965 年。"
+        }
+      },
+      {
+        "t": "1975-12-07",
+        "camera": {
+          "center": [
+            115,
+            3
+          ],
+          "zoom": 3.9
+        },
+        "highlight": [
+          "khmer-rouge-1975",
+          "saigon-1975",
+          "east-timor-1975"
+        ],
+        "caption": {
+          "en": "December 1975: Phnom Penh, Saigon and Dili mark new rulers and Indonesia’s invasion. The colours look ahead to 1976, with united Vietnam and Indonesian-occupied East Timor.",
+          "zh": "1975 年 12 月：金边、西贡与帝力标记政权更替和印尼出兵；颜色提前显示 1976 年统一的越南及印尼占领的东帝汶。"
+        }
+      },
+      {
+        "t": "1979-03-31",
+        "camera": {
+          "center": [
+            105.5,
+            17
+          ],
+          "zoom": 4.6
+        },
+        "highlight": [
+          "vietnam-cambodia-1978",
+          "sino-vietnamese-1979"
+        ],
+        "caption": {
+          "en": "1979: Vietnam’s army enters Phnom Penh, and China attacks northern Vietnam at Lang Son. Communist-led states fight each other; the colours still show 1976, before Cambodia’s change of government.",
+          "zh": "1979 年：越军进入金边，中国进攻谅山一带；共产党执政国家彼此交战。颜色仍显示柬埔寨换政府以前的 1976 年。"
+        }
+      }
+    ]
+  }
+}
 ---
 
 <Lang en>
@@ -51,7 +171,7 @@ This chapter runs from 1965 to 1979. Indonesia’s 30 September Movement abducte
 
 Confrontation with Malaysia ended in 1966. Indonesia, Malaysia, the Philippines, Singapore and Thailand founded <Term id="asean-sea">ASEAN</Term> in Bangkok in 1967. Their governments sought regional cooperation while fearing communist movements. US leaders' <Term id="domino-theory">domino theory</Term> treated communist advances as a chain reaction. Local conflicts nevertheless had their own causes, and communist governments also fought each other.
 
-In the Vietnam War—called the Anti-American Resistance War for National Salvation in Vietnam—North Vietnam received Soviet and Chinese support; the United States backed South Vietnam and intervened directly. The war spread through Laos and Cambodia. The 1973 Paris agreement brought US withdrawal, but fighting continued. In 1975 the Khmer Rouge took Phnom Penh, North Vietnamese forces entered Saigon, and Laos became a communist-led republic. Vietnam formally united in 1976.
+In the Vietnam War—called the Anti-American Resistance War for National Salvation in Vietnam—North Vietnam received Soviet and Chinese support; the United States backed South Vietnam and intervened directly. The war spread through Laos and Cambodia. The 1973 Paris agreement brought US withdrawal, but fighting continued. In 1975 the Khmer Rouge, the common name for the Communist Party of Kampuchea, took Phnom Penh, North Vietnamese forces entered Saigon, and Laos became a communist-led republic. Vietnam formally united in 1976.
 
 Domestic repression also crossed Cold War alignments: communal killings in Malaysia in 1969, Marcos's martial law in the Philippines in 1972, and the police and right-wing attack on Thammasat University in Thailand in 1976 harmed civilians. These episodes are remembered because state security claims did not protect those labelled opponents.
 
@@ -59,7 +179,7 @@ Indonesia invaded <FlyTo preset="timor-papua">East Timor</FlyTo> in 1975. Vietna
 
 <More title={{ en: "Vietnam, Laos and Cambodia: who died, and what the totals mean", zh: "越南、老挝与柬埔寨：死者与数字的含义" }}>
 
-The totals count different things. A 1995 Vietnamese official release, preserved here through an archival press clipping, estimated nearly <Num s="S629">2 million</Num> civilian deaths, <Num s="S629">1.1 million</Num> communist combatants and <Num s="S629">223,748</Num> South Vietnamese soldiers killed. The US National Archives' transferred military file contains <Num s="S628">58,220</Num> American fatal-casualty records. A retrospective household-survey study in *BMJ* estimated <Num s="S630">3.8 million</Num> violent war deaths in Vietnam across 1955–2002. Its longer period and different method make it unsuitable for adding to those wartime figures. These records are remembered because military totals must not hide civilian lives, and no list is complete.
+The totals count different things. A 1995 press report of Vietnamese official figures gave nearly <Num s="S629">2 million</Num> civilian deaths, <Num s="S629">1.1 million</Num> communist combatants and <Num s="S629">223,748</Num> South Vietnamese soldiers killed. The US National Archives' transferred military file contains <Num s="S628">58,220</Num> American fatal-casualty records. A retrospective household-survey study in *BMJ* estimated <Num s="S630">3.8 million</Num> violent war deaths in Vietnam across 1955–2002. Its longer period and different method make it unsuitable for adding to those wartime figures. These records are remembered because military totals must not hide civilian lives, and no list is complete.
 
 In March 1968 US soldiers killed unarmed people at My Lai; its memorial lists <Num s="S625">504</Num> victims. Pilot Hugh Thompson and his crew intervened to protect villagers. During the Tet Offensive in Hue, North Vietnamese and National Liberation Front forces executed civilians and political opponents; US and South Vietnamese bombardment and fighting also killed civilians. “Viet Cong” was the South Vietnamese and American label for the NLF. Hue's graves do not establish a single cause of death for everyone buried there. These places are remembered because civilians suffered violence from forces claiming to defend their future.
 
@@ -67,7 +187,7 @@ The Ho Chi Minh Trail was a shifting supply network through Laos and Cambodia, n
 
 The 1964 Gulf of Tonkin incidents helped US leaders obtain congressional authority for escalation. The reported later attack did not occur; the earlier clash was real. In 1970 Lon Nol’s removal of Sihanouk widened Cambodia’s civil war; the Khmer Republic fought communist forces while US bombing intensified. These decisions are remembered because uncertain intelligence and outside intervention changed civilian lives.
 
-After 1975, fear of imprisonment, political persecution, economic hardship and later pressure on ethnic Chinese helped drive departures from Vietnam. Boats headed towards regional first-asylum shores; storms, attacks and pushbacks killed people whose deaths were often never recorded. The arrows towards Malaysia and Indonesia are directions, not particular voyages. Their journeys are remembered because escape did not guarantee refuge.
+After 1975, fear of imprisonment, political persecution, economic hardship and later pressure on ethnic Chinese helped drive departures from Vietnam. Boats headed towards regional first-asylum shores; storms, attacks and pushbacks killed people whose deaths were often never recorded. Their journeys are remembered because escape did not guarantee refuge.
 
 </More>
 
@@ -81,9 +201,9 @@ The New Order blamed the Communist Party collectively for the September movement
 
 </More>
 
-<More title={{ en: "The Khmer Rouge: evacuation, prison records and genocide judgments", zh: "红色高棉：迁城、监狱档案与种族灭绝判决" }}>
+<More title={{ en: "The Khmer Rouge: evacuation, prison records and court judgments", zh: "红色高棉：迁城、监狱档案与种族灭绝判决" }}>
 
-“Khmer Rouge” is the common name for the Communist Party of Kampuchea. Its forces emptied Phnom Penh in April 1975, separated families, imposed forced labour and food controls, and executed people labelled enemies. Hunger and disease killed people alongside direct murder. Yale's estimate is about <Num s="S631">1.7 million</Num> deaths in 1975–1979; demographer Patrick Heuveline gives a wider uncertainty range from <Num s="S632">1.2 million</Num> to <Num s="S632">2.8 million</Num>. These are reconstructions of missing lives, not rival exact censuses.
+Khmer Rouge forces emptied Phnom Penh in April 1975, separated families, imposed forced labour and food controls, and executed people labelled enemies. Hunger and disease killed people alongside direct murder. Yale's estimate is about <Num s="S631">1.7 million</Num> deaths in 1975–1979; demographer Patrick Heuveline gives a wider uncertainty range from <Num s="S632">1.2 million</Num> to <Num s="S632">2.8 million</Num>. These are reconstructions of missing lives, not rival exact censuses.
 
 At Tuol Sleng, the prison called S-21, interrogators used torture and produced confessions that cannot be taken as truthful evidence against the prisoners. Photographs and family testimony help identify victims. The Extraordinary Chambers in the Courts of Cambodia found Nuon Chea guilty in 2018 of <Term id="genocide-sea">genocide</Term> against Cham and Vietnamese people; Khieu Samphan was convicted of genocide against Vietnamese people. The latter conviction was upheld in 2022. This legal finding concerns intent to destroy protected groups; it does not imply that other victims mattered less. The records are remembered because they restore identities that the prison system tried to erase.
 
@@ -109,7 +229,7 @@ For excess hunger and illness deaths, its conservative estimate was <Num s="S634
 
 对抗于 1966 年结束，印尼、马来西亚、菲律宾、新加坡、泰国于 1967 年在曼谷成立<Term id="asean-sea">东盟</Term>。这些政府一面合作，一面担心共产党运动；美国领导人的<Term id="domino-theory">多米诺理论</Term>则把共产党掌权视为连锁反应。但本地冲突各有起因，共产党执政的国家也会相互作战。
 
-越南战争在越南称“抗美救国战争”。苏联与中国支持北越，美国支持南越并直接参战，战争延伸至老挝、柬埔寨。1973 年巴黎协定安排美军撤出，战事却未停。1975 年红色高棉进入金边，北越军队进入西贡，老挝成立共产党领导的共和国；越南于 1976 年正式统一。
+越南战争在越南称“抗美救国战争”。苏联与中国支持北越，美国支持南越并直接参战，战争延伸至老挝、柬埔寨。1973 年巴黎协定安排美军撤出，战事却未停。1975 年红色高棉（柬埔寨共产党的通称）进入金边，北越军队进入西贡，老挝成立共产党领导的共和国；越南于 1976 年正式统一。
 
 区域内也有镇压：1969 年马来西亚族群杀戮、1972 年菲律宾戒严、1976 年泰国警察与右翼团体袭击法政大学，都伤害平民。今天记住它们，是因为安全之名未能保护被贴上反对者标签的人。
 
@@ -117,7 +237,7 @@ For excess hunger and illness deaths, its conservative estimate was <Num s="S634
 
 <More title={{ en: "Vietnam, Laos and Cambodia: who died, and what the totals mean", zh: "越南、老挝与柬埔寨：死者与数字的含义" }}>
 
-数字所数的对象不同。1995 年越南官方公布的统计，经本书读到的档案剪报转述，估计近 <Num s="S629">200 万</Num>平民、<Num s="S629">110 万</Num>共产党一方战斗人员及 <Num s="S629">223,748</Num> 名南越军人死亡。美国国家档案馆移交保存的军人档案含 <Num s="S628">58,220</Num> 条美军死亡记录。《英国医学杂志》的回溯家庭问卷研究，则推算越南 1955—2002 年战争暴力死亡约 <Num s="S630">380 万</Num>人。时期较长、算法不同，不能与战争统计相加。今天记住这些记录，是因为军人的数字不能遮住平民，也没有任何名册完整无缺。
+各种数字的统计对象不同。1995 年报道的越南官方统计估计近 <Num s="S629">200 万</Num>平民、<Num s="S629">110 万</Num>共产党一方战斗人员及 <Num s="S629">223,748</Num> 名南越军人死亡。美国国家档案馆移交保存的军人档案含 <Num s="S628">58,220</Num> 条美军死亡记录。《英国医学杂志》的回溯家庭问卷研究，则推算越南 1955—2002 年战争暴力死亡约 <Num s="S630">380 万</Num>人。时期较长、算法不同，不能与战争统计相加。今天记住这些记录，是因为军人的数字不能遮住平民，也没有任何名册完整无缺。
 
 1968 年 3 月，美军在美莱杀害无武装村民；纪念碑列出 <Num s="S625">504</Num> 名死者。驾驶员休·汤普森及机组介入保护村民。春节攻势期间，北越与南越民族解放阵线武装在顺化处决平民及政治对手；美军、南越军队的轰炸、炮击与战斗也杀害平民。“越共”是南越政府与美国对民族解放阵线的称呼。顺化墓地中的人数，不能用来判定每个人的死因。今天记住这些地方，是因为声称保卫平民未来的武装，也伤害了平民。
 
@@ -125,7 +245,7 @@ For excess hunger and illness deaths, its conservative estimate was <Num s="S634
 
 1964 年东京湾事件让美国领导人取得国会授权、扩大参战。较早的海上交火确曾发生，后来报告的袭击却没有发生。1970 年朗诺罢黜西哈努克，柬埔寨内战扩大；高棉共和国与共产党武装交战，美军轰炸加剧。今天记住这些决定，是因为不确定的情报及外来干预改变了平民生活。
 
-1975 年后，监禁恐惧、政治迫害、经济困境，以及后来对华人的压力，推动越南人出逃。船只驶向邻国寻求庇护，风暴、袭击与被推回海上造成许多未被记录的死亡。通往马来西亚、印尼的箭头只是方向，不代表某艘船的航程。今天记住这些旅途，是因为逃离不等于获得庇护。
+1975 年后，监禁恐惧、政治迫害、经济困境，以及后来对华人的压力，推动越南人出逃。船只驶向邻国寻求庇护，风暴、袭击与被推回海上造成许多未被记录的死亡。今天记住这些旅途，是因为逃离不等于获得庇护。
 
 </More>
 
@@ -139,9 +259,9 @@ For excess hunger and illness deaths, its conservative estimate was <Num s="S634
 
 </More>
 
-<More title={{ en: "The Khmer Rouge: evacuation, prison records and genocide judgments", zh: "红色高棉：迁城、监狱档案与种族灭绝判决" }}>
+<More title={{ en: "The Khmer Rouge: evacuation, prison records and court judgments", zh: "红色高棉：迁城、监狱档案与种族灭绝判决" }}>
 
-“红色高棉”是柬埔寨共产党的通称。1975 年 4 月，其武装清空金边，拆散家庭，强迫劳动、管制食物，处决被称为敌人的人。直接杀害之外，饥饿与疾病也夺走生命。耶鲁大学估计 1975—1979 年死亡约 <Num s="S631">170 万</Num>人；人口学者厄韦利纳给出更宽的不确定区间：<Num s="S632">120 万</Num>至 <Num s="S632">280 万</Num>人。这些数字是在重建失去的生命，并非互相竞争的精确人口清点。
+1975 年 4 月，红色高棉武装清空金边，拆散家庭，强迫劳动、管制食物，处决被称为敌人的人。直接杀害之外，饥饿与疾病也夺走生命。耶鲁大学估计 1975—1979 年死亡约 <Num s="S631">170 万</Num>人；人口学者厄韦利纳给出更宽的不确定区间：<Num s="S632">120 万</Num>至 <Num s="S632">280 万</Num>人。这些数字是在重建失去的生命，并非互相竞争的精确人口清点。
 
 图斯廉监狱称为 S-21，审讯人员施用酷刑，所取“口供”不能当作指控囚犯的可靠证据。照片与家属证言帮助确认死者身份。柬埔寨特别法庭于 2018 年判农谢对占族及越南族犯<Term id="genocide-sea">种族灭绝</Term>罪；乔森潘被判对越南族犯种族灭绝罪，2022 年维持原判。法律认定涉及消灭受保护群体的意图，不表示其他受害者较不重要。今天记住这些档案，是因为它们让被监狱制度抹去的人重新有姓名。
 

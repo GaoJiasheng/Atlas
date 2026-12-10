@@ -30,7 +30,8 @@ function panel(fc:FeatureCollection,title:string){
  // Labels are keyed below the map to keep small enclaves visible; native engine places leaders separately.
  s+='</svg>';return Buffer.from(s);
 }
-mkdirSync('docs/screenshots/south-asia-states',{recursive:true});
+const output = `${D}/work/checks`;
+mkdirSync(output,{recursive:true});
 for(const k of manifest.keyframes){
  const fc=feature(data.topology,data.topology.objects[k.id]) as unknown as FeatureCollection;
  const atlas=k.checks.find((c:{source:string})=>c.source?.startsWith('atlas-'));
@@ -41,6 +42,6 @@ for(const k of manifest.keyframes){
  else {const raw=JSON.parse(readFileSync(`${D}/raw/check-${k.id}.geojson`,'utf8')) as FeatureCollection;right=await sharp(panel(raw,'Published primary source (not an independent check)')).png().toBuffer();}
  const holders=[...new Set(fc.features.map(f=>String(f.properties?.holder)))];
  const footer=`<svg width="1760" height="110" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="white"/><text x="15" y="22" font-family="sans-serif" font-size="13">${esc(source?source.title:'Primary-source comparison only')} · Browser blocked by sandbox; static render is not GPU validation</text>${[0,1,2].map(i=>`<text x="15" y="${45+i*20}" font-family="sans-serif" font-size="12">${esc(holders.slice(i*10,(i+1)*10).join(' · '))}</text>`).join('')}</svg>`;
- await sharp({create:{width:1760,height:770,channels:3,background:'#fff'}}).composite([{input:left,left:0,top:0},{input:right,left:880,top:0},{input:await sharp(Buffer.from(footer)).png().toBuffer(),left:0,top:660}]).png().toFile(`docs/screenshots/south-asia-states/geo-${k.id}.png`);
+ await sharp({create:{width:1760,height:770,channels:3,background:'#fff'}}).composite([{input:left,left:0,top:0},{input:right,left:880,top:0},{input:await sharp(Buffer.from(footer)).png().toBuffer(),left:0,top:660}]).png().toFile(`${output}/geo-${k.id}.png`);
  console.log(`${k.id}: ${holders.length} holders static comparison`);
 }

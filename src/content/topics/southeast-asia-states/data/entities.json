@@ -6,7 +6,7 @@
       "zh": "扶南"
     },
     "bloc": "neutral",
-    "color": "token:holder-6",
+    "color": "token:holder-4",
     "joined": "0150-01-01",
     "left": "0800-01-01"
   },
@@ -28,7 +28,7 @@
       "zh": "骠国诸城"
     },
     "bloc": "neutral",
-    "color": "token:holder-8",
+    "color": "token:holder-6",
     "joined": "0150-01-01",
     "left": "1200-01-01"
   },
@@ -50,7 +50,7 @@
       "zh": "真腊"
     },
     "bloc": "neutral",
-    "color": "token:holder-5",
+    "color": "token:holder-2",
     "joined": "0800-01-01",
     "left": "1000-01-01"
   },
@@ -82,7 +82,7 @@
       "zh": "南诏"
     },
     "bloc": "neutral",
-    "color": "token:holder-7",
+    "color": "token:holder-4",
     "joined": "0800-01-01",
     "left": "1000-01-01"
   },
@@ -93,7 +93,7 @@
       "zh": "大理"
     },
     "bloc": "neutral",
-    "color": "token:holder-6",
+    "color": "token:holder-3",
     "joined": "1000-01-01",
     "left": "1300-01-01"
   },
@@ -104,7 +104,7 @@
       "zh": "室利佛逝"
     },
     "bloc": "neutral",
-    "color": "token:holder-4",
+    "color": "token:holder-2",
     "joined": "0800-01-01",
     "left": "1300-01-01"
   },
@@ -115,7 +115,7 @@
       "zh": "马打兰（含夏连特拉）"
     },
     "bloc": "neutral",
-    "color": "token:holder-3",
+    "color": "token:holder-1",
     "joined": "0800-01-01",
     "left": "1200-01-01"
   },
@@ -126,7 +126,7 @@
       "zh": "谏义里"
     },
     "bloc": "neutral",
-    "color": "token:holder-8",
+    "color": "token:holder-6",
     "joined": "1200-01-01",
     "left": "1300-01-01"
   },
@@ -148,7 +148,7 @@
       "zh": "满者伯夷"
     },
     "bloc": "neutral",
-    "color": "token:holder-5",
+    "color": "token:holder-3",
     "joined": "1300-01-01",
     "left": "1600-01-01"
   },
@@ -159,7 +159,7 @@
       "zh": "须文达那—巴赛"
     },
     "bloc": "neutral",
-    "color": "token:holder-1",
+    "color": "token:holder-7",
     "joined": "1300-01-01",
     "left": "1600-01-01"
   },
@@ -170,7 +170,7 @@
       "zh": "马六甲"
     },
     "bloc": "neutral",
-    "color": "token:holder-6",
+    "color": "token:holder-3",
     "joined": "1500-01-01",
     "left": "1600-01-01"
   },
@@ -192,7 +192,7 @@
       "zh": "亚齐"
     },
     "bloc": "neutral",
-    "color": "token:holder-4",
+    "color": "token:holder-1",
     "joined": "1600-01-01",
     "left": "1888-12-31"
   },
@@ -203,7 +203,7 @@
       "zh": "淡目"
     },
     "bloc": "neutral",
-    "color": "token:holder-3",
+    "color": "token:holder-1",
     "joined": "1500-01-01",
     "left": "1600-01-01"
   },
@@ -214,7 +214,7 @@
       "zh": "万丹"
     },
     "bloc": "neutral",
-    "color": "token:holder-4",
+    "color": "token:holder-1",
     "joined": "1600-01-01",
     "left": "1870-01-01"
   },
@@ -225,7 +225,7 @@
       "zh": "马打兰苏丹国"
     },
     "bloc": "neutral",
-    "color": "token:holder-1",
+    "color": "token:holder-5",
     "joined": "1600-01-01",
     "left": "1870-01-01"
   },
@@ -246,7 +246,7 @@
       "zh": "望加锡（戈瓦）"
     },
     "bloc": "neutral",
-    "color": "token:holder-7",
+    "color": "token:holder-5",
     "joined": "1600-01-01",
     "left": "1700-01-01"
   },
@@ -287,7 +287,7 @@
       "zh": "苏禄"
     },
     "bloc": "neutral",
-    "color": "token:holder-2",
+    "color": "token:holder-8",
     "joined": "1500-01-01",
     "left": "1888-12-31"
   },
@@ -298,7 +298,7 @@
       "zh": "马京达瑙"
     },
     "bloc": "neutral",
-    "color": "token:holder-5",
+    "color": "token:holder-2",
     "joined": "1600-01-01",
     "left": "1870-01-01"
   },
@@ -320,7 +320,7 @@
       "zh": "蒲甘"
     },
     "bloc": "neutral",
-    "color": "token:holder-2",
+    "color": "token:holder-8",
     "joined": "1000-01-01",
     "left": "1300-01-01"
   },
@@ -397,7 +397,7 @@
       "zh": "贡榜"
     },
     "bloc": "neutral",
-    "color": "token:holder-7",
+    "color": "token:holder-4",
     "joined": "1870-01-01",
     "left": "1888-12-31"
   },
@@ -506,7 +506,7 @@
       "zh": "莫朝"
     },
     "bloc": "neutral",
-    "color": "token:holder-8",
+    "color": "token:holder-6",
     "joined": "1600-01-01",
     "left": "1700-01-01"
   },
@@ -594,7 +594,7 @@
       "zh": "法国"
     },
     "bloc": "neutral",
-    "color": "token:holder-8",
+    "color": "token:holder-3",
     "joined": "1870-01-01",
     "left": "1942-05-20"
   },
@@ -605,7 +605,7 @@
       "zh": "美国"
     },
     "bloc": "neutral",
-    "color": "token:holder-5",
+    "color": "token:holder-4",
     "joined": "1910-01-01",
     "left": "1942-05-20"
   },
@@ -616,9 +616,8 @@
       "zh": "日本"
     },
     "bloc": "neutral",
-    "color": "token:holder-3",
-    "joined": "1942-05-20",
-    "left": "1954-07-21"
+    "color": "token:holder-4",
+    "joined": "1888-12-31"
   },
   {
     "id": "indonesia",
@@ -627,7 +626,7 @@
       "zh": "印度尼西亚"
     },
     "bloc": "neutral",
-    "color": "token:holder-3",
+    "color": "token:holder-1",
     "joined": "1954-07-21"
   },
   {
@@ -637,7 +636,7 @@
       "zh": "越南民主共和国"
     },
     "bloc": "neutral",
-    "color": "token:holder-3",
+    "color": "token:holder-6",
     "joined": "1954-07-21",
     "left": "1976-07-17"
   },
@@ -648,7 +647,7 @@
       "zh": "越南国—越南共和国"
     },
     "bloc": "neutral",
-    "color": "token:holder-1",
+    "color": "token:holder-8",
     "joined": "1954-07-21",
     "left": "1976-07-17"
   },
@@ -689,7 +688,7 @@
       "zh": "缅甸"
     },
     "bloc": "neutral",
-    "color": "token:holder-4",
+    "color": "token:holder-8",
     "joined": "1954-07-21"
   },
   {
@@ -699,7 +698,7 @@
       "zh": "菲律宾"
     },
     "bloc": "neutral",
-    "color": "token:holder-2",
+    "color": "token:holder-8",
     "joined": "1954-07-21"
   },
   {
@@ -720,7 +719,7 @@
       "zh": "马来西亚"
     },
     "bloc": "neutral",
-    "color": "token:holder-2",
+    "color": "token:holder-3",
     "joined": "1965-08-09"
   },
   {
@@ -730,7 +729,7 @@
       "zh": "新加坡"
     },
     "bloc": "neutral",
-    "color": "token:holder-1",
+    "color": "token:holder-7",
     "joined": "1965-08-09"
   },
   {
@@ -740,7 +739,7 @@
       "zh": "东帝汶"
     },
     "bloc": "neutral",
-    "color": "token:holder-4",
+    "color": "token:holder-2",
     "joined": "2002-05-20"
   },
   {
@@ -764,5 +763,110 @@
     "joined": "1870-01-01",
     "left": "1942-05-20",
     "color": "token:holder-4"
+  },
+  {
+    "id": "taiwan-roc",
+    "name": {
+      "en": "Taiwan (Republic of China)",
+      "zh": "台湾（中华民国）"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-3",
+    "joined": "1954-07-21"
+  },
+  {
+    "id": "india-sea",
+    "name": {
+      "en": "India",
+      "zh": "印度"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-2",
+    "joined": "1954-07-21"
+  },
+  {
+    "id": "bangladesh-sea",
+    "name": {
+      "en": "Bangladesh",
+      "zh": "孟加拉国"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-7",
+    "joined": "1976-07-17"
+  },
+  {
+    "id": "pakistan-sea",
+    "name": {
+      "en": "Pakistan",
+      "zh": "巴基斯坦"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-7",
+    "joined": "1954-07-21",
+    "left": "2025-12-31"
+  },
+  {
+    "id": "papua-new-guinea-sea",
+    "name": {
+      "en": "Papua New Guinea",
+      "zh": "巴布亚新几内亚"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-5",
+    "joined": "1976-07-17"
+  },
+  {
+    "id": "australia-sea",
+    "name": {
+      "en": "Australia",
+      "zh": "澳大利亚"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-4",
+    "joined": "1910-01-01",
+    "left": "1976-07-17"
+  },
+  {
+    "id": "germany-sea",
+    "name": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-5",
+    "joined": "1888-12-31",
+    "left": "1942-05-20"
+  },
+  {
+    "id": "yijing-pilgrims-sea",
+    "name": {
+      "en": "Yijing and fellow travellers",
+      "zh": "义净及同行者"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-8",
+    "joined": "0671",
+    "left": "0700"
+  },
+  {
+    "id": "vietnamese-refugees-sea",
+    "name": {
+      "en": "Vietnamese refugees",
+      "zh": "越南难民"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-8",
+    "joined": "1975",
+    "left": "1990"
+  },
+  {
+    "id": "rohingya-refugees-sea",
+    "name": {
+      "en": "Rohingya refugees",
+      "zh": "罗兴亚难民"
+    },
+    "bloc": "neutral",
+    "color": "token:holder-8",
+    "joined": "2017"
   }
 ]

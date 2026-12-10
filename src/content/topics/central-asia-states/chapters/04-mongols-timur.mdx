@@ -1,55 +1,150 @@
 ---
-id: mongols-timur
-order: 4
-title: { en: "The Mongols and Timur, 1219–1405", zh: "蒙古与帖木儿（1219—1405）" }
-sensitive: true
-state:
-  time: "1405"
-  camera: { center: [68, 40], zoom: 3.2 }
-  layers: [base, control, movements, battles, sites]
-  highlight: [urgench-1221, timur-samarkand, timur-dies-otrar]
-  index: [otrar-ca, mongol-bukhara-ca, mongol-samarkand-ca, urgench-1221, merv-ca, nishapur-ca, chagatai-division-ca, timur-samarkand, timur-isfahan-ca, timur-delhi-ca, timur-baghdad-ca, timur-ankara-ca, timur-dies-otrar]
-  summary:
-    en: "Mongol conquest broke the power of Khwarazm. Successor khanates divided its lands; Timur later built a new empire from Samarkand, enriching his capital through conquest and the forced movement of skilled people."
-    zh: "蒙古征服摧毁花剌子模的统治，后继汗国分占其地。后来帖木儿从撒马尔罕建立新帝国，以征服和强迁技术人才充实都城。"
-  beats:
-    - t: "1221"
-      camera: { center: [60.5, 39.5], zoom: 4.2 }
-      highlight: [urgench-1221, merv-ca]
-      caption:
-        en: "1221: the markers locate destroyed Gurganj and Merv. The territorial map remains the earlier 1215 frame of Khwarazm, rather than a surveyed front line of the Mongol campaign."
-        zh: "1221 年：标记指出被毁的玉龙杰赤和梅尔夫。版图仍显示较早的 1215 年花剌子模，未画出蒙古西征的逐段前线。"
-    - t: "1300"
-      camera: { center: [72, 43], zoom: 3.5 }
-      highlight: [chagatai-division-ca]
-      caption:
-        en: "1300: the successor-khanate frame places the Chagatai realm across Transoxiana and Semirechye, with the Golden Horde north-west and the Ilkhanate south-west. Their approximate borders represent control over people, pasture and taxation."
-        zh: "1300 年：后继汗国图上，察合台领地横跨河中与七河，金帐汗国在西北，伊儿汗国在西南。示意边界表示对人群、牧场与税收的大致控制。"
-    - t: "1370"
-      camera: { center: [67, 39], zoom: 4.8 }
-      highlight: [timur-samarkand]
-      caption:
-        en: "1370: Samarkand marks Timur’s new centre of power after his victory at Balkh. The colouring remains the 1300 khanate frame; the point records a change that this earlier territorial snapshot cannot yet show."
-        zh: "1370 年：帖木儿在巴尔赫获胜后，以撒马尔罕为权力中心。着色仍是 1300 年诸汗国图，点位记录了这幅旧版图尚未显示的政权更替。"
-    - t: "1398-12"
-      camera: { center: [72, 33], zoom: 3.8 }
-      highlight: [timur-delhi-ca]
-      caption:
-        en: "December 1398: Delhi marks the sack of the city. The dashed route follows recorded campaign towns; the territorial colouring is already transitioning towards the 1405 Timurid frame, rather than mapping each conquest as it happened."
-        zh: "1398 年 12 月：德里标记记录城市遭劫掠。虚线沿史料所记城镇连线；版图已向 1405 年帖木儿帝国过渡，并非逐日重现征服。"
-    - t: "1405"
-      camera: { center: [68, 40], zoom: 3.2 }
-      highlight: [timur-dies-otrar, timur-samarkand]
-      caption:
-        en: "1405: the frame shows Timur’s empire at his death, with Samarkand its capital and Otrar marking his final campaign. Moghulistan remains outside his lasting control; the colours do not make every raided city a permanently governed province."
-        zh: "1405 年：版图显示帖木儿去世时的帝国，撒马尔罕是都城，讹答剌标出最后一次出征之地。蒙兀儿斯坦未被长期控制；远征劫掠过的城市也不都成为直辖省份。"
+{
+  "id": "mongols-timur",
+  "order": 4,
+  "title": {
+    "en": "The Mongols and Timur, 1219–1405",
+    "zh": "蒙古与帖木儿（1219—1405）"
+  },
+  "sensitive": true,
+  "state": {
+    "time": "1405",
+    "camera": {
+      "center": [
+        68,
+        40
+      ],
+      "zoom": 3.2
+    },
+    "layers": [
+      "base",
+      "control",
+      "movements",
+      "battles",
+      "sites"
+    ],
+    "highlight": [
+      "urgench-1221",
+      "timur-samarkand",
+      "timur-dies-otrar"
+    ],
+    "index": [
+      "otrar-ca",
+      "mongol-bukhara-ca",
+      "mongol-samarkand-ca",
+      "urgench-1221",
+      "merv-ca",
+      "nishapur-ca",
+      "chagatai-division-ca",
+      "timur-samarkand",
+      "timur-isfahan-ca",
+      "timur-delhi-ca",
+      "timur-baghdad-ca",
+      "timur-ankara-ca",
+      "timur-dies-otrar"
+    ],
+    "summary": {
+      "en": "Timur’s empire stretches out from Samarkand beside the successor khanates. Conquest enriches his capital while killing and displacing people in other cities.",
+      "zh": "帖木儿帝国从撒马尔罕向外伸展，邻接蒙古后继汗国。征服充实都城，也使别处居民遇害、离乡。"
+    },
+    "beats": [
+      {
+        "t": "1221",
+        "camera": {
+          "center": [
+            60.5,
+            39.5
+          ],
+          "zoom": 4.2
+        },
+        "highlight": [
+          "urgench-1221",
+          "merv-ca"
+        ],
+        "caption": {
+          "en": "1221: Gurganj and Merv mark cities devastated by Mongol conquest. The map still shows Khwarazm’s 1215 borders, before its empire collapses.",
+          "zh": "1221 年：玉龙杰赤与梅尔夫标出蒙古征服中被毁的城市；地图仍是帝国崩溃前的 1215 年花剌子模版图。"
+        }
+      },
+      {
+        "t": "1300",
+        "camera": {
+          "center": [
+            72,
+            43
+          ],
+          "zoom": 3.5
+        },
+        "highlight": [
+          "chagatai-division-ca"
+        ],
+        "caption": {
+          "en": "1300: Chagatai lands connect Transoxiana and Semirechye, between the Golden Horde and Ilkhanate. Mongol rule has divided into neighbouring khanates.",
+          "zh": "1300 年：察合台领地连接河中与七河，邻接金帐、伊儿汗国。蒙古统治已分成相邻汗国。"
+        }
+      },
+      {
+        "t": "1370",
+        "camera": {
+          "center": [
+            67,
+            39
+          ],
+          "zoom": 4.8
+        },
+        "highlight": [
+          "timur-samarkand"
+        ],
+        "caption": {
+          "en": "1370: Samarkand marks Timur’s new centre of power. The map still shows the 1300 khanates, before his conquests reshape them.",
+          "zh": "1370 年：撒马尔罕标出帖木儿的新权力中心；地图仍是他征服以前的 1300 年诸汗国版图。"
+        }
+      },
+      {
+        "t": "1398-12",
+        "camera": {
+          "center": [
+            72,
+            33
+          ],
+          "zoom": 3.8
+        },
+        "highlight": [
+          "timur-delhi-ca"
+        ],
+        "caption": {
+          "en": "December 1398: the route reaches Delhi, which Timur’s army sacks. The colours show his later empire in 1405, built through far-reaching campaigns.",
+          "zh": "1398 年 12 月：远征路线抵达被帖木儿军队劫掠的德里；着色显示他经远征建立的较晚、1405 年帝国。"
+        }
+      },
+      {
+        "t": "1405",
+        "camera": {
+          "center": [
+            68,
+            40
+          ],
+          "zoom": 3.2
+        },
+        "highlight": [
+          "timur-dies-otrar",
+          "timur-samarkand"
+        ],
+        "caption": {
+          "en": "1405: Timur’s empire stretches beyond Samarkand; Otrar marks his death during another campaign. Moghulistan remains outside his lasting control.",
+          "zh": "1405 年：帖木儿帝国从撒马尔罕向外伸展，讹答剌标出他出征途中去世之地；蒙兀儿斯坦仍未被长久控制。"
+        }
+      }
+    ]
+  }
+}
 ---
 
 <Lang en>
 
-This chapter runs from 1219 to 1405. After merchants were killed at Otrar in 1218, Chinggis Khan attacked Khwarazm. Mongol armies took Bukhara and Samarkand in 1220, then Gurganj, near today’s Kunya-Urgench, Merv and Nishapur in 1221. People were killed, enslaved or taken away for their skills. The <TopicLink slug="silk-road" ch="mongol-conquests">Silk Road chapter on the conquests</TopicLink> examines the accounts and their exaggerated totals. These cities are remembered because conquest could destroy communities as well as replace rulers. [S200, S201]
+After merchants were killed at Otrar in 1218, Chinggis Khan attacked Khwarazm. Mongol armies took Bukhara and Samarkand in 1220, then Gurganj, near today’s Kunya-Urgench, Merv and Nishapur in 1221. People were killed, enslaved or taken away for their skills. The <TopicLink slug="silk-road" ch="mongol-conquests">Silk Road chapter on the conquests</TopicLink> examines the accounts and their exaggerated totals. These cities are remembered because conquest could destroy communities as well as replace rulers. [S200, S201]
 
-After Chinggis Khan’s death, his descendants divided authority. By 1300 the Chagatai <Term id="khanate">khanate</Term> held Transoxiana and Semirechye, the Golden Horde controlled northern Khwarazm, and the Ilkhanate held Khorasan. The Chagatai realm later divided; its eastern part became known as Moghulistan. Islam spread unevenly, alongside changes in language and government. [S202]
+After Chinggis Khan’s death, his descendants divided authority. By 1300 the Chagatai khanate held Transoxiana and Semirechye, the Golden Horde controlled northern Khwarazm, and the Ilkhanate held Khorasan. The Chagatai realm later divided; its eastern part became known as Moghulistan. Islam spread unevenly, alongside changes in language and government. [S202]
 
 In 1370 Timur, a leader of the Barlas, defeated his former ally at Balkh and made Samarkand his capital. He was not descended from Chinggis Khan: marriage into the dynasty and nominal khans helped justify his rule. From this base he attacked Iran and the Golden Horde, sacked Delhi in 1398 and defeated the Ottoman ruler at Ankara in 1402. Delhi’s history continues in the <TopicLink slug="south-asia-states" ch="delhi-sultans">South Asia chapter on the Delhi sultanate</TopicLink>. [S202, S206, S235]
 
@@ -59,7 +154,7 @@ Samarkand gained monumental buildings and skilled captives; conquered cities los
 
 In independent Uzbekistan, the state museum of Timurid history commemorates Timur and his dynasty. Elsewhere his name recalls destruction. At Isfahan in 1387, after residents killed his tax collectors, Timur ordered a massacre. The chronicles report <Num s="S205">70,000</Num> dead; this is a reported medieval total, not a count historians can verify. Before taking Delhi in 1398, his army killed prisoners; it then plundered the city. Baghdad suffered mass killing in 1401. These were acts by the same ruler celebrated for Samarkand’s buildings. Their memory matters because admiration for a capital can hide the losses imposed on other cities. [S205, S206, S229, S244]
 
-The Mongol figures need the same care. Sayfi’s <Num s="S201">1,747,000</Num> dead at Nishapur is the figure discussed in the Silk Road topic. David Morgan argues that such enormous totals should not be taken literally. Rejecting a number does not erase the killings and deportations described by the sources. Remembering them requires separating evidence of violence from literary ways of describing its scale. [S200, S201]
+Mongol-era chronicles also report enormous death tolls. Sayfi’s <Num s="S201">1,747,000</Num> dead at Nishapur is the figure discussed in the Silk Road topic. David Morgan argues that such enormous totals should not be taken literally. Rejecting a number does not erase the killings and deportations described by the sources. Remembering them requires separating evidence of violence from literary ways of describing its scale. [S200, S201]
 
 </More>
 
@@ -83,9 +178,9 @@ The later literary language called Chagatai was Turkic, rather than Mongolian. B
 
 <Lang zh>
 
-本章从 1219 年讲到 1405 年。1218 年讹答剌守将杀害商人后，成吉思汗向花剌子模出兵。蒙古军队于 1220 年夺取布哈拉、撒马尔罕，次年攻破玉龙杰赤、梅尔夫和尼沙普尔。玉龙杰赤在今天库尼亚—乌尔根奇附近。居民被杀、被卖，工匠被强行带走。<TopicLink slug="silk-road" ch="mongol-conquests">丝路主题的蒙古西征章</TopicLink>细讲这些记载和夸大的数字。今天还要记住它们，因为征服改变的不只是君主，还可能毁掉居民的生活世界。[S200, S201]
+1218 年讹答剌守将杀害商人后，成吉思汗向花剌子模出兵。蒙古军队于 1220 年夺取布哈拉、撒马尔罕，次年攻破玉龙杰赤、梅尔夫和尼沙普尔。玉龙杰赤在今天库尼亚—乌尔根奇附近。居民被杀、被卖，工匠被强行带走。<TopicLink slug="silk-road" ch="mongol-conquests">丝路主题的蒙古西征章</TopicLink>细讲这些记载和夸大的数字。今天还要记住它们，因为征服改变的不只是君主，还可能毁掉居民的生活世界。[S200, S201]
 
-到 1300 年，察合台<Term id="khanate">汗国</Term>控制河中、七河，金帐汗国控制花剌子模北部，伊儿汗国占据呼罗珊。察合台领地后来分裂，东部称蒙兀儿斯坦。伊斯兰教、突厥语与城市制度逐渐影响蒙古统治集团，并非一道命令就能完成。[S202]
+到 1300 年，察合台汗国控制河中、七河，金帐汗国控制花剌子模北部，伊儿汗国占据呼罗珊。察合台领地后来分裂，东部称蒙兀儿斯坦。伊斯兰教、突厥语与城市制度逐渐影响蒙古统治集团，并非一道命令就能完成。[S202]
 
 1370 年，巴鲁剌思部首领帖木儿在巴尔赫击败旧盟友，以撒马尔罕为都。他并非成吉思汗后裔，靠联姻和名义上的汗来支持统治。他先后征战伊朗、金帐汗国，1398 年劫掠德里，1402 年在安卡拉击败奥斯曼君主。德里的后续见<TopicLink slug="south-asia-states" ch="delhi-sultans">南亚的德里苏丹国一章</TopicLink>。[S202, S206, S235]
 
@@ -95,7 +190,7 @@ The later literary language called Chagatai was Turkic, rather than Mongolian. B
 
 独立后的乌兹别克斯坦设立帖木儿王朝历史国立博物馆，纪念他及其王朝。在另一些地方，他的名字却使人想到城市被毁。1387 年，伊斯法罕居民杀死征税者后，帖木儿下令屠杀。编年史称死者 <Num s="S205">7 万</Num>，这是中世纪作者的说法，并非今天能够核实的人数。1398 年攻德里前，他的军队杀害俘虏，夺城后又大肆劫掠；1401 年巴格达也遭大规模杀戮。这些行为与撒马尔罕的营建，出自同一统治者。今天还要记住，因为只看都城的成就，容易漏掉别处居民付出的代价。[S205, S206, S229, S244]
 
-蒙古西征的数字也要这样读。赛菲所记尼沙普尔死者 <Num s="S201">1,747,000</Num> 人，与丝路主题采用的是同一来源。历史学家 Morgan 指出，这类惊人数字不能照字面理解。但数字不可靠，不等于杀戮和强迁没有发生。今天仍须记住，是为了既不抹去暴力，也不把文学性的规模描写当作统计。[S200, S201]
+蒙古西征的编年史也留下庞大的死者数字。赛菲所记尼沙普尔死者 <Num s="S201">1,747,000</Num> 人，与丝路主题采用的是同一来源。历史学家戴维·摩根指出，这类惊人数字不能照字面理解。但数字不可靠，不等于杀戮和强迁没有发生。今天仍须记住，是为了既不抹去暴力，也不把文学性的规模描写当作统计。[S200, S201]
 
 </More>
 

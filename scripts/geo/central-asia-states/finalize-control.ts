@@ -26,7 +26,7 @@ for (const f of plan.frames) {
   if (!object) continue;
   for (const g of object.geometries) {
     const props = { ...g.properties };
-    if (f.approximate || f.id === 'K14' || (f.id === 'K17' && props.holder === 'etr-1944') || (f.id === 'K13' && props.holder === 'kazakh-khanate') || String(props.holder).endsWith('-ssr')) {
+    if (f.approximate || f.id === 'K14' || (f.id === 'K17' && props.holder === 'etr-1944') || (f.id === 'K13' && props.holder === 'kazakh-khanate') || String(props.holder).endsWith('-ssr') || props.holder === 'kazakh-assr-ca' || ['bukhara-prs','khorezm-prs'].includes(String(props.holder))) {
       props.certainty = 'approximate';
       marked++;
     } else delete props.certainty;

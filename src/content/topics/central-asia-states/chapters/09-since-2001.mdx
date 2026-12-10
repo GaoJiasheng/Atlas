@@ -1,53 +1,169 @@
 ---
-id: since-2001
-order: 9
-title: { en: "From 2001 to today", zh: "2001 年至今" }
-sensitive: true
-state:
-  time: "2025-12-31"
-  camera: { center: [69, 41], zoom: 3.4 }
-  layers: [base, control, movements, battles, sites, durand-line-ca, loc-ca, lac-ca, claim-jammu-and-kashmir-ca, claim-gilgit-baltistan-ca, claim-azad-kashmir-ca, claim-aksai-chin-ca, claim-shaksam-valley-ca, claim-arunachal-pradesh-ca, claim-siachen-glacier-ca]
-  highlight: [taliban-kabul-2021, kazakhstan-2022, border-treaties-2025]
-  index: [bonn-2001, afghan-civilian-toll-ca, andijan-2005, osh-2010, zhanaozen-2011-ca, kunduz-hospital-2015-ca, doha-2020-ca, taliban-kabul-2021, kabul-airport-2021, kabul-drone-2021-ca, taliban-reprisals-ca, kazakhstan-2022, nukus-2022-ca, gbao-2022-ca, border-clashes-ca, uzbek-kyrgyz-border-2023-ca, border-treaties-2025, pamir-border-ca, caspian-2018-ca, kok-aral-dam-ca, afghan-recognition-2025-ca, rogun-water-ca, central-asian-populations-ca]
-  summary:
-    en: "Afghanistan's internationally backed republic collapsed in 2021 and Taliban authorities returned. Central Asian states negotiated borders while civilians faced war, repression and water shortages. The final map uses older boundary geometry where recent treaty lines are unavailable."
-    zh: "国际支持的阿富汗共和国于 2021 年崩溃，塔利班当局重返执政。中亚各国谈判划界，居民也承受战争、镇压及缺水。末帧未取得近期条约界线的地方仍用较旧几何。"
-  beats:
-    - t: "2002-07-01"
-      camera: { center: [67.5, 35.2], zoom: 4.3 }
-      highlight: [bonn-2001]
-      caption:
-        en: "July 2002: the Afghan transitional administration's national outline appears beside the independent Central Asian states. Kabul marks its seat; the uniform fill does not mean that its institutions control every district."
-        zh: "2002 年 7 月：阿富汗过渡行政当局的国家外界与独立的中亚各国并列。喀布尔标记是其驻地；整块着色不表示其机构已控制每个地区。"
-    - t: "2010-06-15"
-      camera: { center: [72.6, 40.7], zoom: 5.5 }
-      highlight: [andijan-2005, osh-2010]
-      caption:
-        en: "June 2010: the markers locate Andijan in Uzbekistan and Osh in Kyrgyzstan, nearby cities with different histories of civilian killing. The map retains the 2002 national boundaries; it does not map neighbourhood violence."
-        zh: "2010 年 6 月：标记指出乌兹别克斯坦安集延与吉尔吉斯斯坦奥什，两座邻近城市经历了不同的平民杀戮。地图保留 2002 年国界，没有绘出街区暴力范围。"
-    - t: "2021-08-30"
-      camera: { center: [66.5, 33.5], zoom: 4.0 }
-      highlight: [taliban-kabul-2021, kabul-airport-2021]
-      caption:
-        en: "August 2021: Kabul's markers locate the Taliban return and the airport bombing; a dashed airlift route leads towards Qatar. Territory colours are already fading towards the 2025 Taliban-authorities frame; they are not a daily record of the takeover."
-        zh: "2021 年 8 月：喀布尔标记记录塔利班重返及机场爆炸，虚线空运路线通往卡塔尔方向。领土颜色已经向 2025 年塔利班当局帧过渡，不是逐日掌权记录。"
-    - t: "2022-01-10"
-      camera: { center: [76.5, 43.4], zoom: 5.1 }
-      highlight: [kazakhstan-2022]
-      caption:
-        en: "January 2022: Almaty's marker locates a centre of Kazakhstan's unrest. The map's national outline cannot distinguish peaceful demonstrations, violent attacks, security-force shootings or deaths in detention."
-        zh: "2022 年 1 月：阿拉木图标记指出哈萨克斯坦动乱中心之一。国家外界不能区分和平示威、暴力袭击、安全部队枪击及拘押中的死亡。"
-    - t: "2025-12-31"
-      camera: { center: [69, 41], zoom: 3.4 }
-      highlight: [border-treaties-2025, afghan-recognition-2025-ca]
-      caption:
-        en: "31 December 2025: Central Asian states border Afghanistan under Taliban authorities. Bishkek marks the new Kyrgyz–Tajik treaty; the national outlines use older Natural Earth geometry and do not incorporate every recent boundary settlement."
-        zh: "2025 年 12 月 31 日：中亚各国与塔利班当局控制的阿富汗相邻。比什凯克标记指向新签吉塔条约；国家外界采用较旧的 Natural Earth 几何，未纳入所有近期划界结果。"
+{
+  "id": "since-2001",
+  "order": 9,
+  "title": {
+    "en": "From 2001 to today",
+    "zh": "2001 年至今"
+  },
+  "sensitive": true,
+  "state": {
+    "time": "2025-12-31",
+    "camera": {
+      "center": [
+        69,
+        41
+      ],
+      "zoom": 3.4
+    },
+    "layers": [
+      "base",
+      "control",
+      "movements",
+      "battles",
+      "sites",
+      "durand-line-ca",
+      "loc-ca",
+      "lac-ca",
+      "claim-jammu-and-kashmir-ca",
+      "claim-gilgit-baltistan-ca",
+      "claim-azad-kashmir-ca",
+      "claim-aksai-chin-ca",
+      "claim-shaksam-valley-ca",
+      "claim-arunachal-pradesh-ca",
+      "claim-siachen-glacier-ca"
+    ],
+    "highlight": [
+      "taliban-kabul-2021",
+      "kazakhstan-2022",
+      "border-treaties-2025"
+    ],
+    "index": [
+      "bonn-2001",
+      "afghan-civilian-toll-ca",
+      "andijan-2005",
+      "osh-2010",
+      "zhanaozen-2011-ca",
+      "kunduz-hospital-2015-ca",
+      "doha-2020-ca",
+      "taliban-kabul-2021",
+      "kabul-airport-2021",
+      "kabul-drone-2021-ca",
+      "taliban-reprisals-ca",
+      "kazakhstan-2022",
+      "nukus-2022-ca",
+      "gbao-2022-ca",
+      "border-clashes-ca",
+      "uzbek-kyrgyz-border-2023-ca",
+      "border-treaties-2025",
+      "pamir-border-ca",
+      "caspian-2018-ca",
+      "kok-aral-dam-ca",
+      "afghan-recognition-2025-ca",
+      "rogun-water-ca",
+      "central-asian-populations-ca"
+    ],
+    "summary": {
+      "en": "Central Asian states border Afghanistan under Taliban authorities. Border agreements and shared rivers link their futures; the map uses boundaries from before the recent settlements.",
+      "zh": "中亚各国邻接塔利班当局控制的阿富汗。边界协议与跨国河流联系着各国前景；地图仍用近期划界以前的边界。"
+    },
+    "beats": [
+      {
+        "t": "2002-07-01",
+        "camera": {
+          "center": [
+            67.5,
+            35.2
+          ],
+          "zoom": 4.3
+        },
+        "highlight": [
+          "bonn-2001"
+        ],
+        "caption": {
+          "en": "July 2002: Afghanistan’s transitional administration sits beside the independent Central Asian states. Kabul marks a new attempt to build government after decades of war.",
+          "zh": "2002 年 7 月：阿富汗过渡行政当局与中亚独立国家相邻。喀布尔标出多年战争后重建政府的尝试。"
+        }
+      },
+      {
+        "t": "2010-06-15",
+        "camera": {
+          "center": [
+            72.6,
+            40.7
+          ],
+          "zoom": 5.5
+        },
+        "highlight": [
+          "andijan-2005",
+          "osh-2010"
+        ],
+        "caption": {
+          "en": "June 2010: Andijan and Osh mark neighbouring places scarred by civilian killings. The map still shows 2002 borders, while communities seek safety and accountability.",
+          "zh": "2010 年 6 月：安集延、奥什标出平民遭杀害的邻近城市；地图仍是 2002 年版图，居民仍寻求安全与问责。"
+        }
+      },
+      {
+        "t": "2021-08-30",
+        "camera": {
+          "center": [
+            66.5,
+            33.5
+          ],
+          "zoom": 4
+        },
+        "highlight": [
+          "taliban-kabul-2021",
+          "kabul-airport-2021"
+        ],
+        "caption": {
+          "en": "August 2021: Kabul’s markers locate the Taliban return and airport bombing; the evacuation route leads towards Qatar. The colours show Taliban control as in 2025.",
+          "zh": "2021 年 8 月：喀布尔标出塔利班重返、机场爆炸，撤离路线通向卡塔尔；着色显示与 2025 年相同的塔利班控制。"
+        }
+      },
+      {
+        "t": "2022-01-10",
+        "camera": {
+          "center": [
+            76.5,
+            43.4
+          ],
+          "zoom": 5.1
+        },
+        "highlight": [
+          "kazakhstan-2022"
+        ],
+        "caption": {
+          "en": "January 2022: Almaty marks a centre of Kazakhstan’s unrest. Within the same national borders, protests, violent attacks and security-force killings leave families seeking answers.",
+          "zh": "2022 年 1 月：阿拉木图是哈萨克斯坦动乱的中心之一。国界未变，示威、暴力袭击与安全部队杀戮留下待查的损失。"
+        }
+      },
+      {
+        "t": "2025-12-31",
+        "camera": {
+          "center": [
+            69,
+            41
+          ],
+          "zoom": 3.4
+        },
+        "highlight": [
+          "border-treaties-2025",
+          "afghan-recognition-2025-ca"
+        ],
+        "caption": {
+          "en": "31 December 2025: Central Asian states border Taliban-controlled Afghanistan. Bishkek marks the Kyrgyz–Tajik treaty; the map still uses boundaries from before the recent settlements.",
+          "zh": "2025 年底：中亚各国邻接塔利班控制的阿富汗。比什凯克标出吉塔条约；地图仍用近期划界以前的边界。"
+        }
+      }
+    ]
+  }
+}
 ---
 
 <Lang en>
 
-This chapter runs from December 2001 to the end of 2025. The Bonn agreement created an Afghan interim authority; a transitional administration and the 2004 constitution followed. NATO led the International Security Assistance Force from 2003. Elections, schools and public services expanded, but corruption, factional power and renewed Taliban warfare limited the republic's reach.
+The Bonn agreement created an Afghan interim authority; a transitional administration and the 2004 constitution followed. NATO led the International Security Assistance Force from 2003. Elections, schools and public services expanded, but corruption, factional power and renewed Taliban warfare limited the republic's reach.
 
 Civilians suffered attacks by the Taliban and Islamic State Khorasan Province, as well as Afghan government operations and international airstrikes. In 2020 UNAMA verified about <Num s="S425">3,000</Num> civilian deaths. A US strike on Kunduz's hospital in 2015 and a mistaken Kabul drone strike in 2021 killed patients, medical workers and families. Their memory matters because protecting civilians is an obligation for every force.
 
@@ -55,7 +171,7 @@ The United States and Taliban signed the Doha withdrawal agreement in 2020. Tali
 
 Elsewhere, Andijan, Osh, Zhanaozen and the 2022 events in Kazakhstan, Nukus and Gorno-Badakhshan left deaths, displacement and demands for accountability. New agreements addressed old frontiers: Kyrgyzstan and Uzbekistan exchanged border-treaty ratifications in 2023; Kyrgyzstan and Tajikistan signed in 2025 after earlier fighting. Water still crosses those lines. The North Aral partly recovered behind a dam, while the southern lake remained depleted.
 
-At the end of 2025 the map shows independent states beside Taliban-controlled Afghanistan, with recent treaty details too small or unavailable to redraw. Xinjiang's history after 1949 lies outside this topic's scope.
+At the end of 2025 the independent states border Taliban-controlled Afghanistan. Xinjiang's history after 1949 lies outside this topic's scope.
 
 <More title={{ en: "Afghanistan's war: what the numbers count", zh: "阿富汗战争：数字究竟在数什么" }}>
 
@@ -73,7 +189,7 @@ After the Taliban takeover, UNAMA documented at least <Num s="S428">218</Num> ex
 
 In <FlyTo preset="fergana">Fergana</FlyTo>, enclaves such as Uzbekistan's Sokh and Tajikistan's Vorukh make access to fields, schools and water dependent on cross-border arrangements. Soviet internal lines became international frontiers in 1991. Fighting along the Kyrgyz–Tajik border in 2021 and 2022 killed civilians and displaced families on both sides. Human Rights Watch documented apparent laws-of-war violations by both countries in 2022. Those losses are remembered because lines negotiated far away govern daily journeys at the border.
 
-The Kyrgyz–Uzbek ratification exchange took place on 27 January 2023; the Kyrgyz–Tajik treaty was signed in Bishkek on 13 March 2025. China's boundary settlements with Kazakhstan, Kyrgyzstan and Tajikistan were negotiated after Soviet dissolution; Tajik agreements in 1999 and 2002 addressed the <FlyTo preset="pamirs-wakhan">Pamir frontier</FlyTo>, followed by implementation and transfer of disputed land. The map uses older Natural Earth geometry. It does not supply a parcel-level record of these settlements or settle the legal status of every small feature.
+The Kyrgyz–Uzbek ratification exchange took place on 27 January 2023; the Kyrgyz–Tajik treaty was signed in Bishkek on 13 March 2025. China's boundary settlements with Kazakhstan, Kyrgyzstan and Tajikistan were negotiated after Soviet dissolution; Tajik agreements in 1999 and 2002 addressed the <FlyTo preset="pamirs-wakhan">Pamir frontier</FlyTo>, followed by implementation and transfer of disputed land. The map still uses boundaries from before the recent settlements.
 
 The Amu Darya and Syr Darya link upstream hydropower with downstream irrigation. Tajikistan's Rogun project on the Vakhsh, an Amu Darya tributary, promises electricity but raises questions about reservoir filling, resettlement and downstream water. Project lenders require water-sharing arrangements and environmental safeguards; a dam is not simply a national project when its river crosses borders. The 2018 Caspian legal-status convention likewise created a framework, rather than instantly resolving every seabed division.
 
@@ -83,11 +199,11 @@ The Kok-Aral dam, completed in 2005, retained water in the North Aral and helped
 
 <More title={{ en: "Control, recognition and representation", zh: "实际控制、承认与代表权" }}>
 
-Since August 2021 the Taliban authorities have controlled Afghanistan's central institutions and call their state the “Islamic Emirate of Afghanistan.” The map colours territory by actual control. Colour is not an endorsement of a government or a judgment about legitimacy.
+Since August 2021 the Taliban authorities have controlled Afghanistan's central institutions and call their state the “Islamic Emirate of Afghanistan.” Territorial control and international recognition are separate questions.
 
-Russia formally recognised the Taliban government on 3 July 2025. Other states maintained contacts and accepted diplomats without necessarily announcing formal recognition. The UN Credentials Committee again deferred Afghanistan's competing credentials in 2025. The pre-takeover mission continued to represent Afghanistan; the Taliban did not obtain the UN seat. Accreditation in the UN, bilateral recognition and running a country's institutions are different things.
+Russia formally recognised the Taliban authorities as Afghanistan’s government on 3 July 2025. Other states maintained contacts and accepted diplomats without necessarily announcing formal recognition. The UN Credentials Committee again deferred Afghanistan's competing credentials in 2025. The pre-takeover mission continued to represent Afghanistan; the Taliban did not obtain the UN seat. Accreditation in the UN, bilateral recognition and running a country's institutions are different things.
 
-The same distinction applies to the Afghan–Pakistani frontier. Pakistan regards the Durand Line as the international boundary; successive Afghan governments have disputed its final status. Atlas draws the functioning frontier and explains the dispute, following the account of the frontier in <TopicLink slug="south-asia-states">South Asia</TopicLink>. It does not choose a claim through colour.
+The same distinction applies to the Afghan–Pakistani frontier. Pakistan regards the Durand Line as the international boundary; successive Afghan governments have disputed its final status. The frontier’s history continues in <TopicLink slug="south-asia-states">South Asia</TopicLink>.
 
 The region's residents also differ within each state. World Bank estimates for 2024 put the combined population of the Central Asian republics and Afghanistan at about <Num s="S452">125 million</Num>; that is an estimate for the previous year, not a 2025 census. Kazakh, Kyrgyz, Turkmen and Uzbek are Turkic languages; Tajik and Dari belong to the Iranian language family. Pashto, Russian and many other languages also cross political boundaries. A national map cannot stand in for a population or language map.
 
@@ -101,7 +217,7 @@ Southern Kyrgyzstan, June 2010: communal violence followed the overthrow of Pres
 
 Zhanaozen, December 2011: police firing after unrest at an oil workers' protest killed <Num s="S433">12</Num> people by the count reported by HRW. In Kazakhstan's nationwide January 2022 events, the official total was <Num s="S434">238</Num> dead, including <Num s="S434">19</Num> law-enforcement personnel and <Num s="S434">6</Num> who died from torture. Peaceful demonstrations, violent attacks and state killings must be investigated separately. Both events are remembered because labour and political grievances deserve an answer that also accounts for lethal force.
 
-In July 2022 proposed changes to Karakalpakstan's constitutional status brought protests in Nukus. Human Rights Watch documented unjustified lethal force and cited the official toll of <Num s="S435">21</Num> deaths; the proposed changes were withdrawn. In May, Tajik security operations in Gorno-Badakhshan brought lethal force, mass arrests and an information blackout affecting Pamiri communities; authorities called them counterterrorism operations. No definite death count is adopted here. These events are remembered because protecting local autonomy, minority rights and peaceful assembly requires scrutiny of government action as well as violence by protesters.
+In July 2022 proposed changes to Karakalpakstan's constitutional status brought protests in Nukus. Human Rights Watch documented unjustified lethal force and cited the official toll of <Num s="S435">21</Num> deaths; the proposed changes were withdrawn. In May, Tajik security operations in Gorno-Badakhshan brought lethal force, mass arrests and an information blackout affecting Pamiri communities; authorities called them counterterrorism operations. These events are remembered because protecting local autonomy, minority rights and peaceful assembly requires scrutiny of government action as well as violence by protesters.
 
 </More>
 
@@ -109,7 +225,7 @@ In July 2022 proposed changes to Karakalpakstan's constitutional status brought 
 
 <Lang zh>
 
-本章讲 2001 年 12 月至 2025 年底。波恩协议设立阿富汗临时当局，随后有过渡行政当局、2004 年宪法；北约从 2003 年起领导国际安全援助部队。选举、学校和公共服务扩展，但腐败、派系权力及塔利班反扑限制了共和国的控制。
+波恩协议设立阿富汗临时当局，随后有过渡行政当局、2004 年宪法；北约从 2003 年起领导国际安全援助部队。选举、学校和公共服务扩展，但腐败、派系权力及塔利班反扑限制了共和国的控制。
 
 塔利班、“伊斯兰国呼罗珊省”、阿富汗政府军及国际联军都造成平民伤亡。2020 年联合国援助团核实约 <Num s="S425">3,000</Num> 名平民死亡。美军 2015 年空袭昆都士医院、2021 年误击喀布尔院落，杀害患者、医护及家庭成员。今天记住他们，是因为各方都有保护平民的义务。
 
@@ -135,7 +251,7 @@ In July 2022 proposed changes to Karakalpakstan's constitutional status brought 
 
 在<FlyTo preset="fergana">费尔干纳</FlyTo>，乌兹别克斯坦的索赫、塔吉克斯坦的沃鲁赫等飞地，使居民能否去田地、学校及取水，取决于跨境安排。1991 年苏联内界变成国界。2021、2022 年吉塔边境战斗杀害平民，使两侧家庭逃离；人权观察记录 2022 年两国均有疑似违反战争法的行为。今天记住它，是因为远方谈判的线决定边境居民的日常道路。
 
-2023 年 1 月 27 日吉乌交换批准书；2025 年 3 月 13 日吉塔在比什凯克签约。中国与哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦在苏联解体后谈判边界；塔方于 1999、2002 年达成有关<FlyTo preset="pamirs-wakhan">帕米尔边界</FlyTo>的协议，随后实施并移交争议土地。本图仍用较旧的 Natural Earth 几何，不逐块显示各项安排，也不能裁定每个小地段的法律地位。
+2023 年 1 月 27 日吉乌交换批准书；2025 年 3 月 13 日吉塔在比什凯克签约。中国与哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦在苏联解体后谈判边界；塔方于 1999、2002 年达成有关<FlyTo preset="pamirs-wakhan">帕米尔边界</FlyTo>的协议，随后实施并移交争议土地。地图仍用近期划界以前的边界。
 
 阿姆河、锡尔河把上游水电与下游灌溉连在一起。塔吉克斯坦在阿姆河支流瓦赫什河建设罗贡水电项目，期望获得电力，也引出蓄水、居民搬迁及下游用水问题。贷款机构要求遵守分水安排及环境保障；河流跨国，大坝便不只是某一国的工程。2018 年里海法律地位公约同样提供框架，没有立即解决所有海床划分。
 
@@ -145,11 +261,11 @@ In July 2022 proposed changes to Karakalpakstan's constitutional status brought 
 
 <More title={{ en: "Control, recognition and representation", zh: "实际控制、承认与代表权" }}>
 
-2021 年 8 月起，塔利班当局控制阿富汗中央机构，自称“阿富汗伊斯兰酋长国”。地图按实际控制上色，不代表支持这个政府，也不判断合法性。
+2021 年 8 月起，塔利班当局控制阿富汗中央机构，自称“阿富汗伊斯兰酋长国”。实际控制与国际承认是不同问题。
 
-俄罗斯于 2025 年 7 月 3 日正式承认塔利班政府。其他国家保持接触、接受外交人员，不一定表示宣布正式承认。2025 年联合国全权证书委员会再次推迟处理阿富汗的相互竞争资格；政权更替前的代表团继续代表阿富汗，塔利班未取得联合国席位。联合国代表资格、双边承认及管理国家机构，是不同的事。
+俄罗斯于 2025 年 7 月 3 日正式承认塔利班当局为阿富汗政府。其他国家保持接触、接受外交人员，不一定表示宣布正式承认。2025 年联合国全权证书委员会再次推迟处理阿富汗的相互竞争资格；政权更替前的代表团继续代表阿富汗，塔利班未取得联合国席位。联合国代表资格、双边承认及管理国家机构，是不同的事。
 
-阿富汗—巴基斯坦边界也遵守同一规则：巴基斯坦视杜兰德线为国界，阿富汗历届政府则争议其最终地位。本图画实际运作的边界，并说明争议，与<TopicLink slug="south-asia-states">南亚主题</TopicLink>的边境叙述相连，不用颜色选择主张。
+阿富汗—巴基斯坦边界也遵守同一规则：巴基斯坦视杜兰德线为国界，阿富汗历届政府则争议其最终地位。相关边境历史也见<TopicLink slug="south-asia-states">南亚主题</TopicLink>。
 
 各国内部的居民也不同。按世界银行 2024 年估计，中亚各共和国与阿富汗合计约 <Num s="S452">1.25 亿</Num>人；这是前一年的估计，不是 2025 年人口普查。哈萨克语、吉尔吉斯语、土库曼语、乌兹别克语属突厥语族；塔吉克语、达里语属伊朗语族，普什图语、俄语及许多语言也跨越国界。国家地图不能代替人口、语言地图。
 
@@ -163,7 +279,7 @@ In July 2022 proposed changes to Karakalpakstan's constitutional status brought 
 
 2011 年 12 月扎瑙津：石油工人抗议现场发生动乱后，警察开枪；人权观察所报死者为 <Num s="S433">12</Num> 人。2022 年 1 月哈萨克斯坦全国事件，官方总数 <Num s="S434">238</Num> 人死亡，包括 <Num s="S434">19</Num> 名执法人员及 <Num s="S434">6</Num> 名遭酷刑死亡者。和平示威、暴力袭击及国家杀戮须分别调查。今天记住两件事，是因为劳工、政治诉求需要回应，致命武力也必须交代。
 
-2022 年 7 月，改变卡拉卡尔帕克斯坦宪法地位的建议引发努库斯抗议。人权观察记录不当致命武力，引官方 <Num s="S435">21</Num> 人死亡总数；有关修宪建议撤回。5 月塔吉克斯坦戈尔诺—巴达赫尚安全行动则带来致命武力、大规模拘捕及信息封锁，影响帕米尔社群；政府称其为反恐。本章不采用确定死亡总数。今天记住它们，是因为地方自治、少数群体及和平集会权利，需要同时检视政府行为与示威者暴力。
+2022 年 7 月，改变卡拉卡尔帕克斯坦宪法地位的建议引发努库斯抗议。人权观察记录不当致命武力，引官方 <Num s="S435">21</Num> 人死亡总数；有关修宪建议撤回。5 月塔吉克斯坦戈尔诺—巴达赫尚安全行动则带来致命武力、大规模拘捕及信息封锁，影响帕米尔社群；政府称其为反恐。今天记住它们，是因为地方自治、少数群体及和平集会权利，需要同时检视政府行为与示威者暴力。
 
 </More>
 

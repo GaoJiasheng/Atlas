@@ -85,6 +85,16 @@
       "file": "cia-kashmir.jpg",
       "bytes": 471967,
       "sha256": "142c435099b91755049ca2fa5a034dcc15baf78ef801536dacc7eef092abc3f6"
+    },
+    {
+      "file": "ohm-early-ssr.json",
+      "bytes": 2382203,
+      "sha256": "ddf598424a582c6c5846a36a6837cbe84190e58bef0dd57df325157373b96d17"
+    },
+    {
+      "file": "ohm-peoples-republics.json",
+      "bytes": 50122,
+      "sha256": "cde4189dfefa36186ba7bd45f8c026ff01052ca94ab08cd2c163899b7c415c86"
     }
   ]
 }

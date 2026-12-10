@@ -170,7 +170,11 @@
     },
     "sources": [
       "S6"
-    ]
+    ],
+    "detail": {
+      "en": "Map route: Alexander: Punjab, Indus and return (approximate).",
+      "zh": "地图路线：亚历山大：旁遮普、印度河与回程（示意）。"
+    }
   },
   {
     "id": "chandragupta-maurya",
@@ -488,8 +492,8 @@
       "S15"
     ],
     "detail": {
-      "en": "The pillar at Prayag/Allahabad, today Prayagraj, records the victor’s categories, not the victims’ experiences. It gives no reliable death toll. The violence is remembered because imperial achievement was celebrated while the conquered rarely left their own record.",
-      "zh": "普罗耶伽／安拉阿巴德（今普拉亚格拉杰）石柱记录征服者的分类，不能代表受害者的经历，也不给可靠死亡总数。今天仍要记住这些战争，因为帝王功绩受到赞颂，被征服者却很少留下自己的记录。"
+      "en": "The pillar at Prayag/Allahabad, today Prayagraj, records the victor’s categories, not the victims’ experiences. It gives no reliable death toll. The violence is remembered because imperial achievement was celebrated while the conquered rarely left their own record. Map route: Southern campaign: inscription places, approximate.",
+      "zh": "普罗耶伽／安拉阿巴德（今普拉亚格拉杰）石柱记录征服者的分类，不能代表受害者的经历，也不给可靠死亡总数。今天仍要记住这些战争，因为帝王功绩受到赞颂，被征服者却很少留下自己的记录。 地图路线：南征：铭文地点连线，示意。"
     }
   },
   {
@@ -764,8 +768,8 @@
       "S21"
     ],
     "detail": {
-      "en": "Religious praise in chronicles and the pursuit of movable wealth both shaped the accounts. Medieval death and treasure totals are not reliable census counts, so none is repeated here. The event remains part of debates over religion, violence and public memory.",
-      "zh": "编年史的宗教赞颂与夺取财富都影响叙述。中古死亡和财宝数字不是可靠清点，这里不转述。今天仍记住此事，因为它继续影响宗教、暴力与公共记忆的争论。"
+      "en": "Religious praise in chronicles and the pursuit of movable wealth both shaped the accounts. Medieval death and treasure totals are not reliable census counts, so none is repeated here. The event remains part of debates over religion, violence and public memory. Map route: Mahmud to Somnath: approximate route.",
+      "zh": "编年史的宗教赞颂与夺取财富都影响叙述。中古死亡和财宝数字不是可靠清点，这里不转述。今天仍记住此事，因为它继续影响宗教、暴力与公共记忆的争论。 地图路线：马哈茂德赴索姆纳特：示意路线。"
     }
   },
   {
@@ -1063,8 +1067,8 @@
       "S204"
     ],
     "detail": {
-      "en": "The route combines attested places with approximate road corridors; Warangal belonged to a separate expedition. These campaigns did not create uniform permanent control.",
-      "zh": "路线以记载地点和大致道路通道组成；瓦朗加尔属于另一次远征。军队到达不等于永久而均一的统治。"
+      "en": "The route combines attested places with approximate road corridors; Warangal belonged to a separate expedition. These campaigns did not create uniform permanent control. Map route: Malik Kafur to Madurai (approximate).",
+      "zh": "路线以记载地点和大致道路通道组成；瓦朗加尔属于另一次远征。军队到达不等于永久而均一的统治。 地图路线：马利克·卡富尔南征马杜赖（示意）。"
     },
     "sensitive": true
   },
@@ -1090,8 +1094,8 @@
       "S205"
     ],
     "detail": {
-      "en": "Chronicles describe coercion and suffering. The drawn corridor uses later documented roads, not an itinerary of every migrant.",
-      "zh": "编年史记有强制与苦难。所画通道采用较晚记录的道路，不是每位迁民的行程表。"
+      "en": "Chronicles describe coercion and suffering. The drawn corridor uses later documented roads, not an itinerary of every migrant. Map route: Delhi to Daulatabad: relocation corridor (approximate).",
+      "zh": "编年史记有强制与苦难。所画通道采用较晚记录的道路，不是每位迁民的行程表。 地图路线：德里迁往道拉塔巴德的大致通道（示意）。"
     }
   },
   {
@@ -1163,8 +1167,8 @@
       "S206"
     ],
     "detail": {
-      "en": "Yazdi claims about 100,000 captives were killed near Loni. This rounded court-chronicle figure is not verified; the much later first-person memoir is widely regarded as inauthentic.",
-      "zh": "雅兹迪称洛尼附近约 10 万俘虏被杀。这个宫廷编年史整数未经核实；晚出的第一人称回忆录普遍被视为伪作。"
+      "en": "Yazdi claims about 100,000 captives were killed near Loni. This rounded court-chronicle figure is not verified; the much later first-person memoir is widely regarded as inauthentic. Map route: Timur to Delhi (approximate).",
+      "zh": "雅兹迪称洛尼附近约 10 万俘虏被杀。这个宫廷编年史整数未经核实；晚出的第一人称回忆录普遍被视为伪作。 地图路线：帖木儿进军德里（示意）。"
     },
     "sensitive": true
   },
@@ -1261,7 +1265,11 @@
     },
     "sources": [
       "S211"
-    ]
+    ],
+    "detail": {
+      "en": "Map route: Malindi to Calicut: final crossing (approximate).",
+      "zh": "地图路线：马林迪至卡利卡特的最后横渡（示意）。"
+    }
   },
   {
     "id": "goa-1510",
@@ -1310,7 +1318,11 @@
       "attacker": "mughal",
       "defender": "delhi-sultanate"
     },
-    "result": "attacker"
+    "result": "attacker",
+    "detail": {
+      "en": "Map route: Babur to Panipat (approximate).",
+      "zh": "地图路线：巴布尔进军帕尼帕特（示意）。"
+    }
   },
   {
     "id": "sher-shah-1540",
@@ -1746,13 +1758,18 @@
       "zh": "卡尔纳尔获胜后，纳迪尔沙占领德里，并在冲突后下令杀害居民。"
     },
     "sources": [
-      "S223"
+      "S223",
+      "S228"
     ],
     "detail": {
-      "en": "Iranica estimates about 20,000 deaths among people of different religions. A rounded estimate, not a verified list. The Peacock Throne was taken to Iran.",
-      "zh": "《伊朗百科全书》估计不同宗教居民约有 2 万人死亡，是近似估计，不是核实的名册。孔雀宝座被带往伊朗。"
+      "en": "Iranica estimates about 20,000 deaths among people of different religions. A rounded estimate, not a verified list. The Peacock Throne was taken to Iran. Map route: Nadir Shah against the Mughal Empire (approximate).",
+      "zh": "《伊朗百科全书》估计不同宗教居民约有 2 万人死亡，是近似估计，不是核实的名册。孔雀宝座被带往伊朗。 地图路线：纳迪尔沙进攻莫卧儿帝国（示意）。"
     },
-    "sensitive": true
+    "sensitive": true,
+    "displayOffset": [
+      80,
+      80
+    ]
   },
   {
     "id": "bargi-raids",
@@ -1799,8 +1816,8 @@
       "S229"
     ],
     "detail": {
-      "en": "The aftermath included labourers as captives and executions of captured commanders. No securely verified separate aftermath death total is given.",
-      "zh": "战后有劳工被掳及被俘将领遭处决；不列未经可靠核实的独立战后死亡总数。"
+      "en": "The aftermath included labourers as captives and executions of captured commanders. No securely verified separate aftermath death total is given. Map route: Ahmad Shah’s southern approach to Panipat (approximate).",
+      "zh": "战后有劳工被掳及被俘将领遭处决；不列未经可靠核实的独立战后死亡总数。 地图路线：艾哈迈德沙经南路进军帕尼帕特（示意）。"
     },
     "sides": {
       "attacker": "durrani",
@@ -3036,7 +3053,11 @@
     "sources": [
       "S427",
       "S428"
-    ]
+    ],
+    "detail": {
+      "en": "Map route: Salt March: recorded stops, approximate joins.",
+      "zh": "地图路线：食盐进军：停留地有记录，连接线为示意。"
+    }
   },
   {
     "id": "bhagat-singh-1931-sa",
@@ -3496,7 +3517,11 @@
     "sources": [
       "S600",
       "S601"
-    ]
+    ],
+    "detail": {
+      "en": "Map route: Bengal: Muslim refugees eastwards (approximate); Bengal: Hindu refugees westwards (approximate).",
+      "zh": "地图路线：孟加拉：穆斯林难民东迁（示意）; 孟加拉：印度教难民西迁（示意）。"
+    }
   },
   {
     "id": "punjab-1947",
@@ -3523,7 +3548,11 @@
       "S604"
     ],
     "until": "1947-12",
-    "sensitive": true
+    "sensitive": true,
+    "detail": {
+      "en": "Map route: Punjab: Hindus and Sikhs eastwards (approximate); Punjab: Muslims westwards (approximate).",
+      "zh": "地图路线：旁遮普：印度教徒与锡克教徒东迁（示意）; 旁遮普：穆斯林西迁（示意）。"
+    }
   },
   {
     "id": "jammu-1947",
@@ -4046,7 +4075,11 @@
       "S649"
     ],
     "until": "1971-12-16",
-    "sensitive": true
+    "sensitive": true,
+    "detail": {
+      "en": "Map route: 1971 refugees towards Bongaon (approximate).",
+      "zh": "地图路线：1971 年难民前往邦冈（示意）。"
+    }
   },
   {
     "id": "dhaka-1971",

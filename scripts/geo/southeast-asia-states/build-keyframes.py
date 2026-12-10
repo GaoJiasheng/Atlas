@@ -59,7 +59,7 @@ for fid,t in frames:
     fr={'parts':fr,'at':[[112.4,-7.55]]}
     l=label('Majapahit (Java core)','满者伯夷（爪哇核心区）');note+='; island part containing Trowulan only; claimed dependencies omitted'
    if h in ['trinh','nguyen-lords']:l=label(entities[h]['en']+' (under nominal Le dynasty)',entities[h]['zh']+'（黎朝名义下）')
-   if h=='spain':l=label('Philippines (Spanish colony)','菲律宾（西班牙殖民地）')
+   if h=='spain':l=label('Spanish Philippines (colony)','西属菲律宾（殖民地）')
    if h=='portugal':l=label('Portuguese settlements','葡萄牙据点')
    if h=='netherlands':l=label('VOC' if y<1800 else 'Netherlands East Indies (mapped control)','荷兰东印度公司' if y<1800 else '荷属东印度（资料所示控制区）')
    if h=='sarawak':l=label('Sarawak (Brooke rule; independent before 1888)','砂拉越（布鲁克统治，1888年前独立）')
@@ -88,7 +88,7 @@ for fid,t in frames:
   day=int(t.replace('-',''));fs=[f for f in csh if (p:=f['properties']) and p['gwsyear']*10000+p['gwsmonth']*100+p['gwsday']<=day<p['gweyear']*10000+p['gwemonth']*100+p['gweday']]
   names={710:('china','Qing dynasty' if y<1912 else 'Republic of China' if y<1949 else 'People’s Republic of China','清朝' if y<1912 else '中华民国' if y<1949 else '中华人民共和国'),800:('siam','Siam' if y<1939 else 'Thailand','暹罗' if y<1939 else '泰国')}
   if y<1945:
-   names.update({750:('britain','Burma province, British India','英属印度缅甸省'),775:('britain','Burma (British colony)','缅甸（英国殖民地）'),811:('france','Cambodia (French protectorate)','柬埔寨（法国保护国）'),812:('france','Laos (French protectorate)','老挝（法国保护国）'),815:('france','Vietnam (French colony / protectorates)','越南（法国殖民地／保护国）'),821:('britain','Federated Malay States (British protectorate)','马来联邦（英国保护国）'),822:('britain','Unfederated Malay States (British protection)','马来属邦（受英国保护）'),823:('britain','North Borneo (British protectorate)','北婆罗洲（英国保护国）'),824:('brunei','Sarawak (Brooke rule; British protection)','砂拉越（布鲁克统治；受英国保护）'),827:('britain','Straits Settlements (British colony)','海峡殖民地（英国殖民地）'),835:('brunei','Brunei (British protectorate)','文莱（英国保护国）'),840:('spain' if y<1898 else 'usa','Philippines (Spanish colony)' if y<1898 else 'Philippines (United States colony)','菲律宾（西班牙殖民地）' if y<1898 else '菲律宾（美国殖民地）'),850:('netherlands','Netherlands East Indies','荷属东印度'),860:('portugal','Portuguese Timor','葡属帝汶')})
+   names.update({750:('britain','Burma province, British India','英属印度缅甸省'),775:('britain','Burma (British colony)','缅甸（英国殖民地）'),811:('france','Cambodia (French protectorate)','柬埔寨（法国保护国）'),812:('france','Laos (French protectorate)','老挝（法国保护国）'),815:('france','Vietnam (French colony / protectorates)','越南（法国殖民地／保护国）'),821:('britain','Federated Malay States (British protectorate)','马来联邦（英国保护国）'),822:('britain','Unfederated Malay States (British protection)','马来属邦（受英国保护）'),823:('britain','North Borneo (British protectorate)','北婆罗洲（英国保护国）'),824:('brunei','Sarawak (Brooke rule; British protection)','砂拉越（布鲁克统治；受英国保护）'),827:('britain','Straits Settlements (British colony)','海峡殖民地（英国殖民地）'),835:('brunei','Brunei (British protectorate)','文莱（英国保护国）'),840:('spain' if y<1898 else 'usa','Spanish Philippines (colony)' if y<1898 else 'US-ruled Philippines (colony)','西属菲律宾（殖民地）' if y<1898 else '美属菲律宾（殖民地）'),850:('netherlands','Netherlands East Indies','荷属东印度'),860:('portugal','Portuguese Timor','葡属帝汶')})
    # Sarawak needs its own id, not Brunei: below handled as dedicated mapped polity.
   else:
    names.update({775:('burma-myanmar','Burma' if y<1989 else 'Myanmar','缅甸'),811:('cambodia','Democratic Kampuchea' if y==1976 else 'Cambodia','民主柬埔寨' if y==1976 else '柬埔寨'),812:('laos','Lao People’s Democratic Republic' if y>=1976 else 'Laos','老挝人民民主共和国' if y>=1976 else '老挝'),816:('vietnam' if y>=1976 else 'north-vietnam','Vietnam' if y>=1976 else 'North Vietnam (provisional Geneva regrouping zone)','越南' if y>=1976 else '北越（日内瓦临时集结区）'),817:('south-vietnam','South Vietnam (provisional Geneva regrouping zone)','南越（日内瓦临时集结区）'),820:('britain' if y<1957 else 'malaysia','Federation of Malaya (British)' if y<1957 else 'Malaysia','马来亚联合邦（英国统治）' if y<1957 else '马来西亚'),823:('britain','North Borneo (British colony)','北婆罗洲（英国殖民地）'),824:('britain','Sarawak (British colony)','砂拉越（英国殖民地）'),830:('britain' if y<1965 else 'singapore','Singapore (British colony)' if y<1965 else 'Singapore','新加坡（英国殖民地）' if y<1965 else '新加坡'),835:('brunei','Brunei (British protection)' if y<1984 else 'Brunei','文莱（受英国保护）' if y<1984 else '文莱'),840:('philippines','Philippines','菲律宾'),850:('indonesia','Indonesia','印度尼西亚'),851:('netherlands' if y<1963 else 'indonesia','Netherlands New Guinea' if y<1963 else 'West Irian (Indonesian administration since 1963)','荷属新几内亚' if y<1963 else '西伊里安（1963年起由印尼管辖）'),860:('timor-leste' if y>=2002 else 'portugal','Timor-Leste' if y>=2002 else 'Portuguese Timor','东帝汶' if y>=2002 else '葡属帝汶')})
@@ -169,6 +169,40 @@ for f in out:
  keys={'K5':['mongol'],'K7':['portuguese'],'K8':['portuguese'],'K9':['dutch'],'K11':['asia'],'K12':['burma'],'K13':['asia']}.get(f['id'],[])
  for k in keys:
   f['checks'].append(dict(name=scans[k][1],center=[113,8],zoom=3.4,source='atlas-'+k))
+# Audit: source-covered context land at the plate edges, using the same dated datasets.
+# Modern masks select India/Bengal from British India without repainting occupied Burma.
+# Taiwan remains a separate ROC holder after 1949; labels do not award sovereignty.
+for f in out:
+ y=int(f['t'][:4]);fid=f['id'];steps=f['steps']
+ if y>=1886:
+  if fid=='K20':
+   for code,h in [('TWN','taiwan-roc'),('IND','india-sea'),('BGD','bangladesh-sea'),('PNG','papua-new-guinea-sea'),('JPN','japan')]:
+    l=entities[h]
+    if code=='TWN':l=label('Taiwan · Republic of China; PRC claims it; few states recognise the ROC','台湾（中华民国）；中华人民共和国主张拥有；仅少数国家承认中华民国')
+    steps.append(step(h,{'geojson':'ne-countries','where':{'ADM0_A3':code}},['S902','S931'] if code=='TWN' else ['S902'],'Natural Earth de facto context land, clipped to plate; status does not imply recognition',l))
+  else:
+   day=int(f['t'].replace('-',''))
+   valid=[g for g in csh if (p:=g['properties']) and p['gwsyear']*10000+p['gwsmonth']*100+p['gwsday']<=day<p['gweyear']*10000+p['gwemonth']*100+p['gweday']]
+   codes={g['properties']['gwcode'] for g in valid}
+   if 713 in codes:
+    h='japan' if y<1945 else 'china' if y<1949 else 'taiwan-roc'
+    en,zh=('Taiwan (Japanese colony)','台湾（日本殖民地）') if y<1945 else ('Taiwan (Republic of China administration)','台湾（中华民国管辖）')
+    if y>=1949:en,zh=('Taiwan · Republic of China; PRC claims it','台湾（中华民国）；中华人民共和国主张拥有')
+    if y>=1971:en+='; few states recognise the ROC';zh+='；仅少数国家承认中华民国'
+    steps.append(step(h,{'cshapes':[713]},['S901','S931'],'Dated CShapes Taiwan unit; colour follows actual administration; recognition label follows period',label(en,zh)))
+   # India includes Andaman/Nicobar; Bengal is present separately after partition.
+   for code,h,en,zh in [(750,'britain' if y<1947 else 'india-sea','British India' if y<1947 else 'India','英属印度' if y<1947 else '印度'),(770,'pakistan-sea','East Pakistan','东巴基斯坦'),(771,'bangladesh-sea','Bangladesh','孟加拉国')]:
+    if code not in codes:continue
+    masks=[{'geojson':'ne-countries','where':{'ADM0_A3':c}} for c in (['IND','BGD'] if y<1947 else ['IND'] if code==750 else ['BGD'])]
+    fr={'intersect':[{'cshapes':[code]},{'union':masks}]}
+    steps.append(step(h,fr,['S901','S902'],'Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma',label(en,zh)))
+   for code,h,en,zh in [(911,'britain' if y<1906 else 'australia-sea','British New Guinea' if y<1906 else 'Papua (Australian administration)','英属新几内亚' if y<1906 else '巴布亚（澳大利亚管辖）'),(912,'germany-sea' if y<1914 else 'australia-sea','German New Guinea' if y<1914 else 'New Guinea (Australian administration)','德属新几内亚' if y<1914 else '新几内亚（澳大利亚管辖）'),(910,'australia-sea' if y<1975 else 'papua-new-guinea-sea','Papua New Guinea (Australian administration)' if y<1975 else 'Papua New Guinea','巴布亚新几内亚（澳大利亚管辖）' if y<1975 else '巴布亚新几内亚')]:
+    if code in codes:steps.append(step(h,{'cshapes':[code]},['S901'],'Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage',label(en,zh)))
+   if 740 in codes:steps.append(step('japan',{'cshapes':[740]},['S901'],'Dated CShapes Japan, Ryukyu context only within the plate',label('Japan','日本')))
+   if fid=='K14':
+    s=step('japan',{'admin1':'India','names':['Andaman and Nicobar']},['S904','S932'],'Andamans occupied March 1942; Nicobars not until June; administrative island outline, approximate',label('Andaman Islands (Japanese occupation)','安达曼群岛（日本占领）'));s['clip']={'bbox':[90,10,96,15]};steps.append(s)
+ f['method']+=' Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.'
+
 # Original public-domain WW2 maps are visual cross-checks (China was independently re-registered).
 ww2=load(pathlib.Path('scripts/geo/ww2/sources.json'))
 for key,sid in [('pd-burma-1942','S924'),('pd-dei-1942','S925'),('pd-china-1940','S926')]:

@@ -36,7 +36,8 @@ const render=(fc:FeatureCollection,title:string)=>{
  }
  return Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H+40}"><rect width="100%" height="100%" fill="#f9f7ee"/><svg y="40" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${shapes.join('')}${labels.join('')}</svg><text x="12" y="25" font-family="sans-serif" font-size="16">${esc(title)}</text></svg>`);
 };
-mkdirSync('docs/screenshots/central-asia-states',{recursive:true});
+const OUT = `${D}/work/checks`;
+mkdirSync(OUT,{recursive:true});
 const landRaw=JSON.parse(readFileSync('public/geo/central-asia-states-region.json','utf8'));
 const land=(feature(landRaw,landRaw.objects['central-asia-states-region']) as unknown as FeatureCollection).features.filter(f=>f.properties?.kind==='land').map(f=>({...f,properties:{holder:'land'}}));
 for(const k of m.keyframes){
@@ -52,6 +53,6 @@ for(const k of m.keyframes){
   raw=await mapshaper('-i a.json -clip bbox=44,24,100,56',{a:raw});
   right=await sharp(render(raw,src?.title??'Source unavailable')).png().toBuffer();
  }
- await sharp({create:{width:W*2,height:H+40,channels:3,background:'#fff'}}).composite([{input:left,left:0,top:0},{input:right,left:W,top:0}]).png().toFile(`docs/screenshots/central-asia-states/geo-${k.id}.png`);
+ await sharp({create:{width:W*2,height:H+40,channels:3,background:'#fff'}}).composite([{input:left,left:0,top:0},{input:right,left:W,top:0}]).png().toFile(`${OUT}/geo-${k.id}.png`);
  console.log(`geo-${k.id}.png: product vs ${src?.ref??'missing'} ${src?.title??''}`);
 }

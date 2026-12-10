@@ -1,69 +1,180 @@
 ---
-id: afghan-wars-independence
-order: 8
-title: { en: "Afghanistan's wars and five new states, 1978–2001", zh: "阿富汗战争与五国独立（1978—2001）" }
-sensitive: true
-state:
-  time: "1998-08-08"
-  camera: { center: [70, 42], zoom: 3.1 }
-  layers: [base, control, movements, battles, sites, durand-line-ca, loc-ca, lac-ca, claim-jammu-and-kashmir-ca, claim-gilgit-baltistan-ca, claim-azad-kashmir-ca, claim-aksai-chin-ca, claim-shaksam-valley-ca, claim-arunachal-pradesh-ca, claim-siachen-glacier-ca]
-  highlight: [independence-1991, tajik-civil-war, mazar-1998]
-  index: [saur-1978, kerala-puli-charkhi-ca, soviet-afghanistan-1979, soviet-war-civilians-ca, jeltoqsan-1986, fergana-1989-ca, osh-1990-ca, soviet-withdrawal-1989, independence-1991, tajik-civil-war, kabul-civil-war-ca, afshar-1993-ca, taliban-kabul-1996, mazar-prisoners-1997-ca, mazar-1998, bamiyan-2001, massoud-september-ca, us-afghanistan-2001, dasht-leili-ca]
-  summary:
-    en: "Afghanistan passed from revolutionary government and Soviet intervention to civil war and Taliban rule, while the Soviet republics became independent. The 1992 map supplies national outlines only; it does not draw the Taliban–United Front line."
-    zh: "阿富汗经历革命政权、苏联出兵、内战及塔利班统治，苏联各共和国则取得独立。地图用 1992 年帧显示国家外界，没有画塔利班与联合阵线之间的战线。"
-  beats:
-    - t: "1979-12-31"
-      camera: { center: [65.5, 36.6], zoom: 4.3 }
-      highlight: [soviet-afghanistan-1979]
-      caption:
-        en: "December 1979: dashed routes enter Afghanistan from Termez and Kushka. The colours still show the 1950 frame; they do not distinguish the new Afghan republic or the areas held by armed resistance."
-        zh: "1979 年 12 月：虚线路线从铁尔梅兹、库什卡进入阿富汗。着色区仍用 1950 年帧，没有区分新的阿富汗共和国及武装抵抗控制区。"
-    - t: "1989-02-15"
-      camera: { center: [67.6, 37.2], zoom: 5.0 }
-      highlight: [soviet-withdrawal-1989]
-      caption:
-        en: "15 February 1989: the marker locates the Friendship Bridge near Termez, where the final Soviet troops leave. The dashed return corridor is approximate; the older territory frame does not show the continuing Afghan war."
-        zh: "1989 年 2 月 15 日：标记指向铁尔梅兹附近友谊桥，最后一批苏军从这里撤出。虚线撤退通道只是示意；较早的领土帧没有显示仍在继续的阿富汗战争。"
-    - t: "1992-06-01"
-      camera: { center: [68, 43], zoom: 3.1 }
-      highlight: [independence-1991, tajik-civil-war]
-      caption:
-        en: "June 1992: separate colours now show the independent Central Asian states. The markers connect their new sovereignty with civil war in Tajikistan. Afghanistan's coloured outline does not mean a single faction controls the whole country."
-        zh: "1992 年 6 月：独立的中亚各国已经分别着色。标记把新的主权国家与塔吉克斯坦内战连起来。阿富汗的整块着色不表示有一个派别控制全国。"
-    - t: "1996-09-27"
-      camera: { center: [68.6, 35.5], zoom: 4.9 }
-      highlight: [taliban-kabul-1996]
-      caption:
-        en: "27 September 1996: Kabul's marker records the Taliban takeover. The map still shows the 1992 national envelope; it does not colour Taliban territory or the north-eastern areas held by the United Front."
-        zh: "1996 年 9 月 27 日：喀布尔标记记录塔利班掌权。地图仍用 1992 年国家外界，没有分别画出塔利班领土与联合阵线控制的东北地区。"
-    - t: "2001-12-01"
-      camera: { center: [67.8, 35.7], zoom: 4.5 }
-      highlight: [us-afghanistan-2001, bamiyan-2001]
-      caption:
-        en: "December 2001: Kabul and Bamiyan mark a year of intervention and destruction. The map is fading towards the July 2002 transitional-government frame; that later national outline does not reconstruct the military front in 2001."
-        zh: "2001 年 12 月：喀布尔与巴米扬标记提示这一年的出兵和毁坏。地图正向 2002 年 7 月过渡政府帧淡变；那幅较晚的国家外界没有复原 2001 年战线。"
+{
+  "id": "afghan-wars-independence",
+  "order": 8,
+  "title": {
+    "en": "Afghanistan's wars and five new states, 1978–2001",
+    "zh": "阿富汗战争与五国独立（1978—2001）"
+  },
+  "sensitive": true,
+  "state": {
+    "time": "2001-12-01",
+    "camera": {
+      "center": [
+        70,
+        42
+      ],
+      "zoom": 3.1
+    },
+    "layers": [
+      "base",
+      "control",
+      "movements",
+      "battles",
+      "sites",
+      "durand-line-ca",
+      "loc-ca",
+      "lac-ca",
+      "claim-jammu-and-kashmir-ca",
+      "claim-gilgit-baltistan-ca",
+      "claim-azad-kashmir-ca",
+      "claim-aksai-chin-ca",
+      "claim-shaksam-valley-ca",
+      "claim-arunachal-pradesh-ca",
+      "claim-siachen-glacier-ca"
+    ],
+    "highlight": [
+      "independence-1991",
+      "tajik-civil-war",
+      "mazar-1998"
+    ],
+    "index": [
+      "saur-1978",
+      "kerala-puli-charkhi-ca",
+      "soviet-afghanistan-1979",
+      "soviet-war-civilians-ca",
+      "jeltoqsan-1986",
+      "fergana-1989-ca",
+      "osh-1990-ca",
+      "soviet-withdrawal-1989",
+      "independence-1991",
+      "tajik-civil-war",
+      "kabul-civil-war-ca",
+      "afshar-1993-ca",
+      "taliban-kabul-1996",
+      "mazar-prisoners-1997-ca",
+      "mazar-1998",
+      "bamiyan-2001",
+      "massoud-september-ca",
+      "us-afghanistan-2001",
+      "dasht-leili-ca"
+    ],
+    "summary": {
+      "en": "Independent Central Asian states stand north of Afghanistan. The map shows the later July 2002 administration, after Soviet intervention, civil war and the Taliban’s loss of major cities.",
+      "zh": "中亚独立国家位于阿富汗以北。地图显示较晚、2002 年 7 月的行政当局；此前历经苏联出兵、内战与塔利班失去主要城市。"
+    },
+    "beats": [
+      {
+        "t": "1979-12-31",
+        "camera": {
+          "center": [
+            65.5,
+            36.6
+          ],
+          "zoom": 4.3
+        },
+        "highlight": [
+          "soviet-afghanistan-1979"
+        ],
+        "caption": {
+          "en": "December 1979: Soviet routes enter Afghanistan from Termez and Kushka. Military intervention supports the Afghan government while widening a war already under way.",
+          "zh": "1979 年 12 月：苏军从铁尔梅兹、库什卡进入阿富汗，出兵支持阿富汗政府，也使已有的战争扩大。"
+        }
+      },
+      {
+        "t": "1989-02-15",
+        "camera": {
+          "center": [
+            67.6,
+            37.2
+          ],
+          "zoom": 5
+        },
+        "highlight": [
+          "soviet-withdrawal-1989"
+        ],
+        "caption": {
+          "en": "15 February 1989: the route reaches Termez as the last Soviet troops cross the Friendship Bridge. Withdrawal ends their deployment, while Afghanistan’s war continues.",
+          "zh": "1989 年 2 月 15 日：路线抵达铁尔梅兹，最后一批苏军越过友谊桥。驻军撤出，阿富汗战争仍在继续。"
+        }
+      },
+      {
+        "t": "1992-06-01",
+        "camera": {
+          "center": [
+            68,
+            43
+          ],
+          "zoom": 3.1
+        },
+        "highlight": [
+          "independence-1991",
+          "tajik-civil-war"
+        ],
+        "caption": {
+          "en": "June 1992: separate colours mark the independent Central Asian states. Tajikistan’s civil-war marker shows that new sovereignty does not bring security to every family.",
+          "zh": "1992 年 6 月：中亚独立国家分别着色。塔吉克内战标记提醒人们，新主权未使每个家庭得到安全。"
+        }
+      },
+      {
+        "t": "1996-09-27",
+        "camera": {
+          "center": [
+            68.6,
+            35.5
+          ],
+          "zoom": 4.9
+        },
+        "highlight": [
+          "taliban-kabul-1996"
+        ],
+        "caption": {
+          "en": "27 September 1996: Kabul marks the Taliban takeover after years of factional warfare. The map still shows 1992 national borders.",
+          "zh": "1996 年 9 月 27 日：喀布尔标记记录多年派系战争后的塔利班夺权；地图仍是 1992 年版图。"
+        }
+      },
+      {
+        "t": "2001-12-01",
+        "camera": {
+          "center": [
+            67.8,
+            35.7
+          ],
+          "zoom": 4.5
+        },
+        "highlight": [
+          "us-afghanistan-2001",
+          "bamiyan-2001"
+        ],
+        "caption": {
+          "en": "December 2001: Kabul and Bamiyan mark military intervention and the destruction of the Buddhas. The colours show the later transitional administration of July 2002.",
+          "zh": "2001 年 12 月：喀布尔、巴米扬标出联军出兵与大佛被毁；着色显示较晚、2002 年 7 月的过渡行政当局。"
+        }
+      }
+    ]
+  }
+}
 ---
 
 <Lang en>
 
-This chapter runs from 1978 to the end of 2001. Afghanistan's People's Democratic Party seized power in April 1978. Reforms imposed with repression provoked resistance; political prisoners disappeared and government forces killed civilians at Kerala. The Soviet military intervention began in December 1979. Many countries and historians call it an invasion; Moscow said it answered an Afghan invitation. Soviet forces also removed the Afghan leader, Hafizullah Amin.
+Afghanistan's People's Democratic Party seized power in April 1978. Reforms imposed with repression provoked resistance; political prisoners disappeared and government forces killed civilians at Kerala. The Soviet military intervention began in December 1979. Many countries and historians call it an invasion; Moscow said it answered an Afghan invitation. Soviet forces also removed the Afghan leader, Hafizullah Amin.
 
 Anti-Soviet organisations called themselves mujahideen, meaning those undertaking jihad. Pakistan, the United States, Saudi Arabia and Iran supported different groups. Soviet and Afghan government attacks devastated villages; resistance groups also killed civilians and prisoners. By February 1989, about <Num s="S413">6.2 million</Num> Afghans were refugees in Iran and Pakistan. Soviet withdrawal that month ended its troop deployment, rather than Afghanistan's war. These losses remain part of the lives of displaced families.
 
 North of the frontier, protests in Alma-Ata, violence against Meskhetian Turks in Fergana, and Kyrgyz–Uzbek clashes in Osh exposed Soviet tensions. In 1991 the <Num s="S402">five</Num> republics declared independence as the USSR collapsed. <TopicLink slug="europe-states" ch="since-1989">Europe's account of Soviet dissolution</TopicLink> follows the same change from the west. Tajikistan then suffered civil war.
 
-After Najibullah's government fell in 1992, rival Afghan forces fought over Kabul. The Taliban emerged around Kandahar, took Kabul in 1996 and fought the United Front in the north. Prisoners and civilians were massacred by opposing sides. In 2001 the Taliban destroyed the Bamiyan Buddhas; al-Qaeda assassinated Ahmad Shah Massoud and attacked the United States. The US-led military intervention—also widely called an invasion—began in October. Washington said it sought al-Qaeda and its Taliban hosts. By December the Taliban had lost the major cities. On the map, former Soviet internal boundaries have become international frontiers; Afghanistan's national outline hides changing internal control.
+After Najibullah's government fell in 1992, rival Afghan forces fought over Kabul. The Taliban emerged around Kandahar, took Kabul in 1996 and fought the United Front in the north. Prisoners and civilians were massacred by opposing sides. In 2001 the Taliban destroyed the Bamiyan Buddhas; al-Qaeda assassinated Ahmad Shah Massoud and attacked the United States. The US-led military intervention—also widely called an invasion—began in October. Washington said it sought al-Qaeda and its Taliban hosts. By December the Taliban had lost the major cities. Former Soviet internal boundaries have become international frontiers. Afghanistan’s rival forces still contest power within its borders.
 
 <More title={{ en: "1979–1989: soldiers, civilians and refugees", zh: "1979—1989：军人、平民与难民" }}>
 
-The December entry used the <FlyTo preset="afghanistan-ca">Afghan road corridors</FlyTo> from Termez through Hairatan, Pul-e Khumri and the Salang tunnel towards Kabul, and from Kushka towards Herat and Kandahar. The first crossings at Termez used pontoons; the permanent Friendship Bridge came later. Dashed lines join recorded places along these corridors, without claiming a daily march record. Withdrawal used the northern corridor again.
+The December entry used the <FlyTo preset="afghanistan-ca">Afghan road corridors</FlyTo> from Termez through Hairatan, Pul-e Khumri and the Salang tunnel towards Kabul, and from Kushka towards Herat and Kandahar. The first crossings at Termez used pontoons; the permanent Friendship Bridge came later. Withdrawal used the northern corridor again.
 
 On 14 January 1980 the UN General Assembly called for foreign troops to leave, by <Num s="S412">104</Num> votes to <Num s="S412">18</Num>, with <Num s="S412">18</Num> abstentions. Soviet claims of an invitation did not settle the international dispute.
 
-Violence preceded the Soviet entry. The Afghanistan Justice Project describes the PDPA's arrests and executions, including at Pul-i Charkhi. At Kerala, witness accounts put the dead above <Num s="S414">1,000</Num>; survivors and later press accounts disagree over March or April 1979. A single precise date would disguise that uncertainty. These events are remembered because relatives still need to know what happened to the missing.
+Violence preceded the Soviet entry. The Afghanistan Justice Project describes the PDPA's arrests and executions, including at Pul-i Charkhi. At Kerala, witness accounts put the dead above <Num s="S414">1,000</Num>; survivors and later press accounts disagree over March or April 1979. These events are remembered because relatives still need to know what happened to the missing.
 
-During Soviet operations, bombardment and reprisals killed civilians and destroyed villages. Afghan government forces tortured and executed detainees. Anti-Soviet groups also murdered officials, attacked civilians and killed captured soldiers. Neither their opposition to foreign troops nor foreign support removed their responsibility. The refugee figure of <Num s="S413">6.2 million</Num> counts people in Iran and Pakistan in February 1989, not all internal displacement. Grau and Jorgensen’s study gives <Num s="S459">14,453</Num> Soviet deaths from wounds, accidents or disease and <Num s="S459">53,753</Num> wounded or injured. These exclude Afghan government troops, resistance fighters and civilians. Estimates for those groups cannot be made into a reliable combined total here. Remembering these separate experiences prevents the Cold War from becoming a story only about outside powers.
+During Soviet operations, bombardment and reprisals killed civilians and destroyed villages. Afghan government forces tortured and executed detainees. Anti-Soviet groups also murdered officials, attacked civilians and killed captured soldiers. Neither their opposition to foreign troops nor foreign support removed their responsibility. The refugee figure of <Num s="S413">6.2 million</Num> counts people in Iran and Pakistan in February 1989, not all internal displacement. Grau and Jorgensen’s study gives <Num s="S459">14,453</Num> Soviet personnel killed or dead from wounds, accidents or disease and <Num s="S459">53,753</Num> wounded or injured. These exclude Afghan government troops, resistance fighters and civilians. Their combined losses remain uncertain. Remembering these separate experiences prevents the Cold War from becoming a story only about outside powers.
 
 </More>
 
@@ -81,7 +192,7 @@ One account therefore stresses independence arriving through Soviet collapse; an
 
 War began in 1992 between government-aligned forces and a varied opposition that included Islamic, democratic and regional networks. Regional loyalties and control of institutions mattered alongside ideology; calling it simply a religious war misses much of the conflict. Government-aligned forces and opposition groups killed civilians, expelled communities and abused prisoners. People fled within the country and across the Afghan frontier.
 
-A UN report gives an estimated <Num s="S417">50,000</Num> to <Num s="S417">100,000</Num> deaths. Both limits come from that report's range; uncertainty is substantial. On 27 June 1997 the government and the United Tajik Opposition signed a General Agreement in Moscow after UN-mediated negotiations, supported by Russia and Iran. It provided for opposition participation and the integration or demobilisation of fighters.
+A UN report gives an estimated <Num s="S417">50,000</Num> to <Num s="S417">100,000</Num> deaths. On 27 June 1997 the government and the United Tajik Opposition signed a General Agreement in Moscow after UN-mediated negotiations, supported by Russia and Iran. It provided for opposition participation and the integration or demobilisation of fighters.
 
 Peace did not restore every home or end every political dispute. It is remembered because the agreement followed civilian suffering, required bargaining among enemies and allowed displaced people to begin returning. A border newly recognised between independent states did not by itself provide security inside them.
 
@@ -103,23 +214,23 @@ In March 2001 the Taliban destroyed Bamiyan's standing Buddhas. Their empty nich
 
 <Lang zh>
 
-本章讲 1978 年至 2001 年底。阿富汗人民民主党于 1978 年 4 月夺权，在镇压中强推改革，引发反抗；政治犯失踪，政府军在克拉拉杀害平民。1979 年 12 月苏联出兵，许多国家、史家称为入侵；苏联声称应阿富汗政府之邀，苏军同时推翻了阿明。
+阿富汗人民民主党于 1978 年 4 月夺权，在镇压中强推改革，引发反抗；政治犯失踪，政府军在克拉拉杀害平民。1979 年 12 月苏联出兵，许多国家、史家称为入侵；苏联声称应阿富汗政府之邀，苏军同时推翻了阿明。
 
 抗苏组织自称“穆贾希丁”，意为从事吉哈德的人；巴基斯坦、美国、沙特及伊朗支持不同组织。苏军和阿富汗政府军摧毁村庄，抵抗组织也杀害平民及俘虏。1989 年 2 月，伊朗、巴基斯坦约有 <Num s="S413">620 万</Num>阿富汗难民。苏军当月撤出，战争却未结束；流亡家庭仍承受其后果。
 
 北面，阿拉木图示威、费尔干纳针对梅斯赫特土耳其人的暴力及奥什族群冲突显露苏联矛盾。1991 年苏联解体时，<Num s="S402">五</Num>个共和国宣布独立；<TopicLink slug="europe-states" ch="since-1989">欧洲主题</TopicLink>从西侧讲同一变化。塔吉克斯坦随后发生内战。
 
-1992 年纳吉布拉政府倒台，各派争夺喀布尔。塔利班在坎大哈兴起，1996 年进入喀布尔，与北方联合阵线交战。各方杀害平民、俘虏。2001 年塔利班毁坏巴米扬大佛；基地组织刺杀马苏德、袭击美国。10 月美国领导的联军出兵，许多人也称为入侵；美国称目标为基地组织及庇护它的塔利班。年底塔利班失去主要城市。地图上，苏联内界变成国界，阿富汗外界却掩盖了内部控制的变化。
+1992 年纳吉布拉政府倒台，各派争夺喀布尔。塔利班在坎大哈兴起，1996 年进入喀布尔，与北方联合阵线交战。各方杀害平民、俘虏。2001 年塔利班毁坏巴米扬大佛；基地组织刺杀马苏德、袭击美国。10 月美国领导的联军出兵，许多人也称为入侵；美国称目标为基地组织及庇护它的塔利班。年底塔利班失去主要城市。苏联内界变成国界，阿富汗境内各方仍在争夺权力。
 
 <More title={{ en: "1979–1989: soldiers, civilians and refugees", zh: "1979—1989：军人、平民与难民" }}>
 
-1979 年 12 月苏军沿<FlyTo preset="afghanistan-ca">阿富汗公路通道</FlyTo>进入：一路从铁尔梅兹经海拉顿、普勒胡姆里、萨朗隧道向喀布尔；另一路从库什卡向赫拉特、坎大哈。最初在铁尔梅兹用浮桥渡河，永久友谊桥是后来才建的。虚线把记录中的地点沿通道相连，不冒充逐日行军日志；撤军再次使用北方通道。
+1979 年 12 月苏军沿<FlyTo preset="afghanistan-ca">阿富汗公路通道</FlyTo>进入：一路从铁尔梅兹经海拉顿、普勒胡姆里、萨朗隧道向喀布尔；另一路从库什卡向赫拉特、坎大哈。最初在铁尔梅兹用浮桥渡河，永久友谊桥是后来才建的。撤军再次使用北方通道。
 
 1980 年 1 月 14 日，联合国大会以 <Num s="S412">104</Num> 票赞成、<Num s="S412">18</Num> 票反对、<Num s="S412">18</Num> 票弃权，要求外国军队撤出。苏联声称应邀，并未使国际争议消失。
 
-暴力发生在苏军进入之前。阿富汗正义项目记录人民民主党的拘捕、处决，包括普勒查尔希监狱。克拉拉的证言称死者超过 <Num s="S414">1,000</Num> 人；幸存者与后来新闻报道对事件发生在 1979 年 3 月还是 4 月说法不同，不宜硬定某一天。今天记住这些事件，是因为家属仍须知道失踪亲人的下落。
+暴力发生在苏军进入之前。阿富汗正义项目记录人民民主党的拘捕、处决，包括普勒查尔希监狱。克拉拉的证言称死者超过 <Num s="S414">1,000</Num> 人；幸存者与后来新闻报道对事件发生在 1979 年 3 月还是 4 月说法不同。今天记住这些事件，是因为家属仍须知道失踪亲人的下落。
 
-苏军作战中，轰炸及报复杀害平民、摧毁村庄，阿富汗政府军也拷打、处决被拘者。抗苏组织同样杀害官员、袭击平民及处决俘虏，反对外国军队或获得外国援助都不免除责任。<Num s="S413">620 万</Num>难民是 1989 年 2 月伊朗、巴基斯坦境内的人数，不包括全部国内流离失所者。格劳、约根森的研究统计苏联人员 <Num s="S459">14,453</Num> 人死于伤病、事故，<Num s="S459">53,753</Num> 人受伤；不包括阿富汗政府军、抗苏组织或平民。后几类估计不能在这里拼成可靠合计。今天分别记住他们，是为了不让冷战故事只剩外部大国。
+苏军作战中，轰炸及报复杀害平民、摧毁村庄，阿富汗政府军也拷打、处决被拘者。抗苏组织同样杀害官员、袭击平民及处决俘虏，反对外国军队或获得外国援助都不免除责任。<Num s="S413">620 万</Num>难民是 1989 年 2 月伊朗、巴基斯坦境内的人数，不包括全部国内流离失所者。格劳、约根森的研究统计苏联人员 <Num s="S459">14,453</Num> 人战死或死于伤病、事故，<Num s="S459">53,753</Num> 人受伤；不包括阿富汗政府军、抗苏组织或平民。这些群体的总损失仍不确定。今天分别记住他们，是为了不让冷战故事只剩外部大国。
 
 </More>
 
@@ -137,7 +248,7 @@ In March 2001 the Taliban destroyed Bamiyan's standing Buddhas. Their empty nich
 
 1992 年，与政府结盟的武装同多种反对派开战；反对派包括伊斯兰、民主及地域网络。除了意识形态，地域关系和机构控制也很重要，不能简单归结为宗教战争。政府一方与反对派都杀害平民、驱逐社群、虐待俘虏。居民在国内逃难，也越过阿富汗边界。
 
-联合国报告给出的死亡估计为 <Num s="S417">5 万</Num>至 <Num s="S417">10 万</Num>人；两端出于同一报告的区间，不确定性很大。1997 年 6 月 27 日，经过联合国斡旋及俄罗斯、伊朗支持，政府与塔吉克联合反对派在莫斯科签署总协议，安排反对派参与政权，并整编或解除战斗人员武装。
+联合国报告给出的死亡估计为 <Num s="S417">5 万</Num>至 <Num s="S417">10 万</Num>人；人数仍不确定。1997 年 6 月 27 日，经过联合国斡旋及俄罗斯、伊朗支持，政府与塔吉克联合反对派在莫斯科签署总协议，安排反对派参与政权，并整编或解除战斗人员武装。
 
 和平没有让每一所房屋恢复，也没有结束所有政治分歧。今天记住它，是因为协议接续了平民的苦难，需要交战者谈判妥协，并让流离失所者开始回家。独立国家之间的新国界，本身不能保障国境内居民安全。
 

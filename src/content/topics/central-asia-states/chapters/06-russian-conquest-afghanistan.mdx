@@ -1,53 +1,168 @@
 ---
-id: russian-conquest-afghanistan
-order: 6
-title: { en: "Russian conquest and Afghanistan, 1771–1916", zh: "俄国的征服与阿富汗（1771—1916）" }
-sensitive: true
-state:
-  time: "1916-12"
-  camera: { center: [69, 40], zoom: 3.6 }
-  layers: [base, control, movements, battles, sites]
-  highlight: [tashkent-1865, geok-tepe, revolt-1916-ca]
-  index: [khan-office-abolished-ca, kenesary, first-anglo-afghan, kabul-retreat-1842-ca, istalif-1842-ca, kabul-bazaar-1842-ca, aq-masjid-1853-ca, tashkent-1865, turkestan-1867-ca, bukhara-1868, khiva-1873, yomut-1873-ca, kokand-1876, geok-tepe, geok-tepe-massacre-ca, merv-annexed-1884-ca, panjdeh-1885-ca, dungan-uprisings-ca, yaqub-beg, ili-occupation-1871-ca, qing-xinjiang-1878-ca, ili-treaty-1881-ca, xinjiang-province-1884-ca, second-anglo-afghan-ca, hazara-war-1891-ca, durand-agreement-ca, wakhan-1895-ca, convention-1907, cotton-railways-ca, jadid-schools-ca, revolt-1916-ca]
-  summary:
-    en: "Russia conquered the steppe and oasis states; Britain fought in Afghanistan, and Qing armies re-established control in Xinjiang. Their frontiers restricted local choices, while new railways, cotton growing, reform movements and revolt changed life within them."
-    zh: "俄国征服草原与绿洲，英国在阿富汗作战，清军重新控制新疆。帝国边界限制当地人的选择；铁路、植棉、改革与起义又改变了边界内的生活。"
-  beats:
-    - t: "1842-01-13"
-      camera: { center: [69.8, 34.5], zoom: 6.1 }
-      highlight: [kabul-retreat-1842-ca]
-      caption:
-        en: "13 January 1842: the dashed retreat route runs east from Kabul towards Jalalabad through the mountain defiles. The map retains the earlier 1840 frame; the route and marker describe the retreat, not a change in sovereign borders."
-        zh: "1842 年 1 月 13 日：撤退虚线从喀布尔向东，穿过山间隘道通往贾拉拉巴德。版图仍是较早的 1840 年图；路线与标记记录撤退，不表示国界改变。"
-    - t: "1865-06"
-      camera: { center: [72, 40.5], zoom: 4.2 }
-      highlight: [tashkent-1865, yaqub-beg]
-      caption:
-        en: "June 1865: Tashkent marks Russia’s conquest and Kashgar marks Yaqub Beg’s emerging state. The territorial map is already transitioning from 1840 towards the later conquest frame; it does not show the exact distribution of control in June."
-        zh: "1865 年 6 月：塔什干标出俄军征服，喀什标出正在形成的阿古柏政权。版图已从 1840 年向后来征服阶段过渡，并非当年 6 月的精确控制图。"
-    - t: "1881-01-24"
-      camera: { center: [59, 40], zoom: 4.8 }
-      highlight: [khiva-1873, geok-tepe, geok-tepe-massacre-ca]
-      caption:
-        en: "24 January 1881: Gök-Tepe has separate markers for the storming and the killing of fugitives, with Khiva north-east. Territorial colouring remains the 1873 frame, so points record the new Russian possession."
-        zh: "1881 年 1 月 24 日：盖奥克泰佩分别标出攻城与逃亡者被杀，希瓦在东北。着色仍是较早的 1873 年图，俄国新占的盖奥克泰佩以事件点记录。"
-    - t: "1895-09"
-      camera: { center: [71.5, 36.5], zoom: 4.8 }
-      highlight: [durand-agreement-ca, wakhan-1895-ca]
-      caption:
-        en: "September 1895: Kabul marks the Durand agreement and the Pamir marker locates the Wakhan buffer. Territorial colouring still shows 1873, before these frontier agreements; the points record changes absent from that earlier frame."
-        zh: "1895 年 9 月：喀布尔标出杜兰德协议，帕米尔标记指出瓦罕缓冲地带。着色仍是早于这些边界协议的 1873 年图，事件点记录旧版图尚未显示的变化。"
-    - t: "1916-12"
-      camera: { center: [77, 42], zoom: 4.6 }
-      highlight: [revolt-1916-ca]
-      caption:
-        en: "1916: the marker and dashed refugee routes locate revolt, repression and flight towards Xinjiang. Territorial colouring is the 1914 frame; it shows imperial jurisdictions, not the changing reach of armed groups or the number of people crossing each pass."
-        zh: "1916 年：标记及难民虚线指出起义、镇压与逃往新疆的方向。着色采用 1914 年版图，显示帝国管辖范围，不显示武装力量的变化或各山口的过境人数。"
+{
+  "id": "russian-conquest-afghanistan",
+  "order": 6,
+  "title": {
+    "en": "Russian conquest and Afghanistan, 1771–1916",
+    "zh": "俄国的征服与阿富汗（1771—1916）"
+  },
+  "sensitive": true,
+  "state": {
+    "time": "1916-12",
+    "camera": {
+      "center": [
+        69,
+        40
+      ],
+      "zoom": 3.6
+    },
+    "layers": [
+      "base",
+      "control",
+      "movements",
+      "battles",
+      "sites"
+    ],
+    "highlight": [
+      "tashkent-1865",
+      "geok-tepe",
+      "revolt-1916-ca"
+    ],
+    "index": [
+      "khan-office-abolished-ca",
+      "kenesary",
+      "first-anglo-afghan",
+      "kabul-retreat-1842-ca",
+      "istalif-1842-ca",
+      "kabul-bazaar-1842-ca",
+      "aq-masjid-1853-ca",
+      "tashkent-1865",
+      "turkestan-1867-ca",
+      "bukhara-1868",
+      "khiva-1873",
+      "yomut-1873-ca",
+      "kokand-1876",
+      "geok-tepe",
+      "geok-tepe-massacre-ca",
+      "merv-annexed-1884-ca",
+      "panjdeh-1885-ca",
+      "dungan-uprisings-ca",
+      "yaqub-beg",
+      "ili-occupation-1871-ca",
+      "qing-xinjiang-1878-ca",
+      "ili-treaty-1881-ca",
+      "xinjiang-province-1884-ca",
+      "second-anglo-afghan-ca",
+      "hazara-war-1891-ca",
+      "durand-agreement-ca",
+      "wakhan-1895-ca",
+      "convention-1907",
+      "cotton-railways-ca",
+      "jadid-schools-ca",
+      "revolt-1916-ca"
+    ],
+    "summary": {
+      "en": "Russian rule encloses much of the steppe beside Republican Xinjiang and British India. Afghanistan remains between empires; the map shows 1914 borders.",
+      "zh": "俄国控制草原大部，邻接民国新疆与英属印度。阿富汗处于帝国之间；地图显示 1914 年版图。"
+    },
+    "beats": [
+      {
+        "t": "1842-01-13",
+        "camera": {
+          "center": [
+            69.8,
+            34.5
+          ],
+          "zoom": 6.1
+        },
+        "highlight": [
+          "kabul-retreat-1842-ca"
+        ],
+        "caption": {
+          "en": "13 January 1842: the retreat route runs from Kabul towards Jalalabad through mountain passes. The map still shows 1840 borders, before the army’s disaster.",
+          "zh": "1842 年 1 月 13 日：撤退路线从喀布尔穿越山口，通向贾拉拉巴德；地图仍是这场灾难前的 1840 年版图。"
+        }
+      },
+      {
+        "t": "1865-06",
+        "camera": {
+          "center": [
+            72,
+            40.5
+          ],
+          "zoom": 4.2
+        },
+        "highlight": [
+          "tashkent-1865",
+          "yaqub-beg"
+        ],
+        "caption": {
+          "en": "June 1865: Tashkent marks Russia’s conquest and Kashgar marks Yaqub Beg’s new state. The colours show the later map of 1873.",
+          "zh": "1865 年 6 月：塔什干标出俄军征服，喀什标出阿古柏建政；着色显示较晚的 1873 年版图。"
+        }
+      },
+      {
+        "t": "1881-01-24",
+        "camera": {
+          "center": [
+            59,
+            40
+          ],
+          "zoom": 4.8
+        },
+        "highlight": [
+          "khiva-1873",
+          "geok-tepe",
+          "geok-tepe-massacre-ca"
+        ],
+        "caption": {
+          "en": "24 January 1881: Gök-Tepe marks the Russian assault and killing of fugitives, south-west of Khiva. The map still shows 1873 borders.",
+          "zh": "1881 年 1 月 24 日：希瓦西南的盖奥克泰佩标出俄军攻城及追杀逃亡者之处；地图仍是 1873 年版图。"
+        }
+      },
+      {
+        "t": "1895-09",
+        "camera": {
+          "center": [
+            71.5,
+            36.5
+          ],
+          "zoom": 4.8
+        },
+        "highlight": [
+          "durand-agreement-ca",
+          "wakhan-1895-ca"
+        ],
+        "caption": {
+          "en": "September 1895: Kabul and the Pamirs mark agreements dividing imperial spheres and shaping Wakhan. The map still shows 1873 borders.",
+          "zh": "1895 年 9 月：喀布尔、帕米尔标出帝国划分势力范围及形成瓦罕走廊的协议；地图仍是 1873 年版图。"
+        }
+      },
+      {
+        "t": "1916-12",
+        "camera": {
+          "center": [
+            77,
+            42
+          ],
+          "zoom": 4.6
+        },
+        "highlight": [
+          "revolt-1916-ca"
+        ],
+        "caption": {
+          "en": "1916: routes cross the mountains into Xinjiang as Kazakh and Kyrgyz families flee repression. The map shows 1914 borders, enclosing much of the steppe within Russia.",
+          "zh": "1916 年：哈萨克、吉尔吉斯家庭逃避镇压，路线越山进入新疆；地图显示 1914 年版图，草原大部已属俄国。"
+        }
+      }
+    ]
+  }
+}
 ---
 
 <Lang en>
 
-This chapter runs from 1771 to 1916. Russian forts and settlers narrowed Kazakh pasturelands; nineteenth-century reforms removed khans’ authority. Kenesary Kasymov resisted from 1837 to 1847, while Kokand also expanded into Kazakh and Kyrgyz lands. British and Indian troops invaded Afghanistan in 1839 to install a friendly ruler. In 1842 their retreat from Kabul ended in killing, captivity and deaths from exposure; returning British forces punished Afghan towns. [S209, S215, S224, S225]
+Russian forts and settlers narrowed Kazakh pasturelands; nineteenth-century reforms removed khans’ authority. Kenesary Kasymov resisted from 1837 to 1847, while Kokand also expanded into Kazakh and Kyrgyz lands. British and Indian troops entered Afghanistan in 1839 to install a friendly ruler. In 1842 their retreat from Kabul ended in killing, captivity and deaths from exposure; returning British forces punished Afghan towns. [S209, S215, S224, S225]
 
 Russia captured Aq Masjid, later Fort Perovsky and today Kyzylorda, in 1853, and Tashkent in 1865. Russian Turkestan followed in 1867. Bukhara became a dependency commonly called a <Term id="protectorate">protectorate</Term> after 1868; Khiva lost independent foreign relations in 1873, and Kokand was annexed in 1876. Russian forces massacred Yomut Turkmen and killed fugitives after taking Gök-Tepe. Merv came under Russian rule in 1884; Panjdeh nearly brought war with Britain in 1885. These conquests remain remembered because imperial expansion imposed losses on civilian communities. [S209, S217, S226]
 
@@ -59,7 +174,7 @@ Railways tied oasis cotton to Russian mills. Jadid reformers used schools and ne
 
 British writers called their rivalry with Russia the <Term id="great-game">“Great Game”</Term>. Historian Malcolm Yapp traces the phrase to Arthur Conolly’s letter of 1840, where its meaning was not yet the later familiar story of espionage. Afghanistan and the khanates were societies with their own rulers, merchants, farmers and pastoralists, not pieces waiting to be moved. Some merchants sought Russian trade and stability; others resisted military rule, land seizure or local rulers. The <TopicLink slug="europe-states" ch="nations-and-empires">European empires chapter</TopicLink> views the same expansion from farther west. [S209, S216]
 
-In January 1842 about <Num s="S215">4,500</Num> British and Indian soldiers and <Num s="S215">12,000</Num> camp followers left Kabul. Afghan attacks, cold and hunger destroyed the column. Surgeon William Brydon reached Jalalabad, but he was not the sole survivor: prisoners and others lived. Later that year British troops sacked Istalif and destroyed Kabul’s bazaar in retaliation. The destruction cost Afghan civilians their homes and livelihoods. These episodes are remembered together because neither the army’s disaster nor the occupation’s retaliation explains away the other. [S215, S216, S225]
+In January 1842 about <Num s="S215">4,500</Num> British and Indian soldiers and <Num s="S215">12,000</Num> camp followers left Kabul. Afghan attacks, cold and hunger destroyed the column. Surgeon William Brydon reached Jalalabad, but he was not the sole survivor: prisoners and others lived. Later that year British troops sacked Istalif and destroyed Kabul’s bazaar in retaliation. The destruction cost Afghan civilians their homes and livelihoods. Both are remembered because soldiers’ losses and civilians’ suffering belong in the history of the occupation. [S215, S216, S225]
 
 After Khiva fell in 1873, Kaufman’s troops killed Yomut civilians and destroyed settlements. At Gök-Tepe in 1881, Skobelev’s forces stormed the fortress and pursued those fleeing, including women and children. Bregel estimates about <Num s="S209">15,000</Num> Teke deaths for the capture overall; contemporary reports use different totals and categories, so this is not a precise civilian count. The battle and subsequent killing have separate markers. They remain remembered because a map of territorial gain otherwise conceals how that gain was enforced. [S209, S226, S238]
 
@@ -69,7 +184,7 @@ After Khiva fell in 1873, Kaufman’s troops killed Yomut civilians and destroye
 
 Yaqub Beg was an officer from Kokand who arrived in Kashgar in 1865 and built a state lasting until 1877. Britain, Russia and the Ottoman court dealt with him for different strategic reasons. His diplomacy did not remove the coercion of his rule. In Khotan, he captured the ruler through deception, had him executed and sent troops into the city; several days of violence followed. [S218, S227]
 
-The revolts were not a single Muslim side against a single non-Muslim side. In Khotan, rebels killed Han and Manchu residents and also Chinese-speaking Muslims, called Dungans or Hui. Qing forces also used executions and reprisals as they re-established control. Zuo Zongtang’s campaign took the northern towns in 1876 and the southern oases in 1877–1878; Khotan fell in January 1878. The Qing called this “recovery”; here it is described as re-establishing imperial control. Reliable local totals for civilian deaths are not available in the sources read. This violence remains remembered because religious labels alone conceal who killed whom and the choices of local communities. [S218, S227]
+The revolts were not a single Muslim side against a single non-Muslim side. In Khotan, rebels killed Han and Manchu residents and also Chinese-speaking Muslims, called Dungans or Hui. Qing forces also used executions and reprisals as they re-established control. Zuo Zongtang’s campaign took the northern towns in 1876 and the southern oases in 1877–1878; Khotan fell in January 1878. The Qing called this “recovery” as their army re-established imperial control. This violence remains remembered because religious labels alone conceal who killed whom and the choices of local communities. [S218, S227]
 
 Russia returned most of occupied Ili under the 1881 Treaty of St Petersburg, retaining border territory. Qing provincial government followed in 1884. <FlyTo preset="tarim">The Tarim oases</FlyTo> and <FlyTo preset="dzungaria-ili">Ili</FlyTo> had experienced different wars and settlements; a single colour cannot convey all of them. [S218, S227]
 
@@ -87,7 +202,7 @@ The Anglo-Russian convention of 1907 sought to regulate rivalry without obtainin
 
 <More title={{ en: "1916: revolt, repression and the Urkun", zh: "1916 年：起义、镇压与“大逃亡”" }}>
 
-Land loss, wartime burdens and a labour-recruitment decree ignited revolt. Some rebels killed Russian settler families; imperial troops and armed settlers killed local civilians and destroyed settlements. Kazakhs and Kyrgyz fled towards Xinjiang, with deaths from attacks, hunger and cold on the mountain routes. Kyrgyz memory calls this flight Urkun. The dashed lines show approximate corridors, not the itinerary of every family. [S220, S228]
+Land loss, wartime burdens and a labour-recruitment decree ignited revolt. Some rebels killed Russian settler families; imperial troops and armed settlers killed local civilians and destroyed settlements. Kazakhs and Kyrgyz fled towards Xinjiang, with deaths from attacks, hunger and cold on the mountain routes. Kyrgyz memory calls this flight Urkun. [S220, S228]
 
 The RFE/RL report used by <TopicLink slug="ww1" ch="verdun-somme">the WW1 chapter</TopicLink> gives estimates from at least <Num s="S233">150,000</Num> to more than <Num s="S234">250,000</Num> deaths. The report summarises scholars without identifying comparable population counts; these figures therefore indicate disputed scale rather than a precise interval for a consistently defined population. Alexander Morrison’s scholarly account also records the brutality of repression and uncertainty of totals. [S220, S228]
 
@@ -99,7 +214,7 @@ Shaymerden Ibraimov recalled his great-grandfather Japarkul being shot as the fa
 
 <Lang zh>
 
-本章从 1771 年讲到 1916 年。俄国堡垒、移民挤压哈萨克牧场，十九世纪的行政改革取消汗位。克涅萨尔·卡瑟莫夫于 1837—1847 年抵抗，浩罕也向哈萨克、吉尔吉斯地区扩张。1839 年，英印军队出兵阿富汗，扶立亲英君主；1842 年撤出喀布尔途中，军人与随营人员被杀、被俘或死于严寒，返回的英军又报复阿富汗城镇。[S209, S215, S224, S225]
+俄国堡垒、移民挤压哈萨克牧场，十九世纪的行政改革取消汗位。克涅萨尔·卡瑟莫夫于 1837—1847 年抵抗，浩罕也向哈萨克、吉尔吉斯地区扩张。1839 年，英印军队出兵阿富汗，扶立亲英君主；1842 年撤出喀布尔途中，军人与随营人员被杀、被俘或死于严寒，返回的英军又报复阿富汗城镇。[S209, S215, S224, S225]
 
 俄军于 1853 年夺取阿克梅切季，后改名彼罗夫斯克堡，即今天克孜勒奥尔达；1865 年夺塔什干，1867 年设突厥斯坦总督区。布哈拉 1868 年后形成通常称作<Term id="protectorate">保护国</Term>的依附关系，希瓦于 1873 年失去独立外交，浩罕于 1876 年被吞并。俄军杀害约穆特平民，并在盖奥克泰佩陷落后追杀逃亡者；1884 年控制梅尔夫，翌年潘杰冲突几乎引发英俄战争。今天还要记住，因为版图扩张由平民社群承担代价。[S209, S217, S226]
 
@@ -111,7 +226,7 @@ Shaymerden Ibraimov recalled his great-grandfather Japarkul being shot as the fa
 
 英国作者把英俄争夺称为<Term id="great-game">“大博弈”</Term>。历史学家亚普追溯到康诺利 1840 年的信件，指出原来的意思还不是后来流行的间谍竞赛。阿富汗与诸汗国有自己的君主、商人、农民、牧民，居民并非等待别人落子的棋子。有商人希望扩大对俄贸易、恢复稳定，也有人抵抗军管、夺地及本地统治者。<TopicLink slug="europe-states" ch="nations-and-empires">欧洲的民族与帝国一章</TopicLink>从更西面的角度讲同一场扩张。[S209, S216]
 
-1842 年 1 月，约 <Num s="S215">4,500</Num> 名英印军人与 <Num s="S215">12,000</Num> 名随营人员离开喀布尔。阿富汗武装袭击、严寒及饥饿摧毁队伍。军医威廉·布赖登抵达贾拉拉巴德，却不是唯一生还者，还有俘虏等人活下来。同年返回的英军劫掠伊斯塔利夫，拆毁喀布尔市场，平民失去家园和生计。今天要把两者一起记住，因为撤退的灾难不能抵销占领军的报复，报复也不能解释掉途中死者。[S215, S216, S225]
+1842 年 1 月，约 <Num s="S215">4,500</Num> 名英印军人与 <Num s="S215">12,000</Num> 名随营人员离开喀布尔。阿富汗武装袭击、严寒及饥饿摧毁队伍。军医威廉·布赖登抵达贾拉拉巴德，却不是唯一生还者，还有俘虏等人活下来。同年返回的英军劫掠伊斯塔利夫，拆毁喀布尔市场，平民失去家园和生计。今天要把两者一起记住，因为军人的损失与平民的苦难，都是这场占领的历史。[S215, S216, S225]
 
 1873 年希瓦陷落后，考夫曼部杀害约穆特平民、毁坏聚落。1881 年斯科别列夫部攻破盖奥克泰佩，又追击逃出的人，其中有妇女、儿童。布雷格尔估计整个攻陷过程有约 <Num s="S209">1.5 万</Num>帖克人死亡；同期记载的总数、分类不同，不能把这当成精确的平民死者数。地图分开标出攻城与后续杀戮。今天仍须记住，因为只看领土增长，容易看不见帝国怎样迫使居民服从。[S209, S226, S238]
 
@@ -121,7 +236,7 @@ Shaymerden Ibraimov recalled his great-grandfather Japarkul being shot as the fa
 
 浩罕军官阿古柏 1865 年到喀什，建立延续至 1877 年的政权。英国、俄国、奥斯曼宫廷出于各自利益同他交涉，但外交往来没有消除统治中的强制。在和田，他以欺骗俘获当地统治者，将其处决，再让部下入城，随后发生持续多日的暴力。[S218, S227]
 
-起事各方并不是一个整齐的“穆斯林阵营”对另一个“非穆斯林阵营”。和田起事者杀害汉人、满人，也杀害说汉语的穆斯林，即东干人、回族。清军重新控制时同样实施处决与报复。左宗棠的战役于 1876 年取北疆城镇，1877—1878 年取南疆绿洲，和田于 1878 年 1 月陷落。清廷称之为“收复”，这里写重新建立帝国控制。已读来源不足以得出当地平民死亡的可靠总数。今天还要记住，因为只按宗教分边，会遮住各地居民的处境，以及谁对谁实施了暴力。[S218, S227]
+起事各方并不是一个整齐的“穆斯林阵营”对另一个“非穆斯林阵营”。和田起事者杀害汉人、满人，也杀害说汉语的穆斯林，即东干人、回族。清军重新控制时同样实施处决与报复。左宗棠的战役于 1876 年取北疆城镇，1877—1878 年取南疆绿洲，和田于 1878 年 1 月陷落。清军重新建立帝国控制，清廷称之为“收复”。今天还要记住，因为只按宗教分边，会遮住各地居民的处境，以及谁对谁实施了暴力。[S218, S227]
 
 1881 年《圣彼得堡条约》将被占伊犁大部交还清朝，俄国保留边地；1884 年清朝设新疆省。把<FlyTo preset="tarim">塔里木绿洲</FlyTo>与<FlyTo preset="dzungaria-ili">伊犁</FlyTo>分开看，它们经历了不同的战争与安置，一种颜色无法表现全部过程。[S218, S227]
 
@@ -139,7 +254,7 @@ Shaymerden Ibraimov recalled his great-grandfather Japarkul being shot as the fa
 
 <More title={{ en: "1916: revolt, repression and the Urkun", zh: "1916 年：起义、镇压与“大逃亡”" }}>
 
-土地流失、战争负担与征召劳工令引起起义。部分起义者杀害俄国移民家庭；帝国军队及武装移民杀害本地平民、毁坏聚落。哈萨克、吉尔吉斯难民逃向新疆，途中死于袭击、饥饿、严寒。吉尔吉斯人称这次逃亡为 Urkun。地图虚线只表示近似通道，并不是每个家庭都走同一条路。[S220, S228]
+土地流失、战争负担与征召劳工令引起起义。部分起义者杀害俄国移民家庭；帝国军队及武装移民杀害本地平民、毁坏聚落。哈萨克、吉尔吉斯难民逃向新疆，途中死于袭击、饥饿、严寒。吉尔吉斯人称这次逃亡为 Urkun。[S220, S228]
 
 <TopicLink slug="ww1" ch="verdun-somme">一战主题</TopicLink>采用的自由欧洲电台报道，转述至少 <Num s="S233">15 万</Num>至超过 <Num s="S234">25 万</Num>人死亡的不同估计。报道没有给出可直接比较的人口统计依据，各个数字的地域、族群口径并不统一，不能当成对同一群体精确测得的区间。历史学家莫里森的研究也记录镇压的暴力及总数的不确定性。[S220, S228]
 

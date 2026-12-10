@@ -162,6 +162,51 @@
       "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
       "role": "Input/output check, not independent corroboration"
     },
+    "raw-K15a": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K15a",
+      "file": "check-K15a.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K15d": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K15d",
+      "file": "check-K15d.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K15e": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K15e",
+      "file": "check-K15e.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K15b": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K15b",
+      "file": "check-K15b.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K15c": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K15c",
+      "file": "check-K15c.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
     "raw-K16": {
       "ref": "G1",
       "title": "Unmodified Cliopatria records for K16",
@@ -184,6 +229,33 @@
       "ref": "G1",
       "title": "Unmodified Cliopatria records for K18",
       "file": "check-K18.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K18a": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K18a",
+      "file": "check-K18a.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K18b": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K18b",
+      "file": "check-K18b.geojson",
+      "license": "CC BY 4.0",
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "role": "Input/output check, not independent corroboration"
+    },
+    "raw-K18c": {
+      "ref": "G1",
+      "title": "Unmodified Cliopatria records for K18c",
+      "file": "check-K18c.geojson",
       "license": "CC BY 4.0",
       "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
       "page": "https://github.com/Seshat-Global-History-Databank/cliopatria",
@@ -341,6 +413,20 @@
       "relations": {
         "2851348": "Khanate of Khiva",
         "2961275": "Emirate of Bukhara"
+      }
+    },
+    "early-ssr": {
+      "date": "1926-03-01",
+      "relations": {
+        "2697967": "Turkmen SSR",
+        "2851591": "Kazakh ASSR"
+      }
+    },
+    "peoples-republics": {
+      "date": "1921-01-01",
+      "relations": {
+        "2851346": "Khorezm People's Soviet Republic",
+        "2851359": "Bukharan People's Soviet Republic"
       }
     }
   },
@@ -3160,6 +3246,1040 @@
       ]
     },
     {
+      "id": "K15a",
+      "t": "1917-12-06",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Russia during civil war: CShapes national envelope, not a reconstruction of rival armies’ control. Imperial label removed.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1917-12-06",
+          "holder": "russia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1917-12-06"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Russia (civil war; national outline)",
+            "zh": "俄国（内战时期；国家外界）"
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1917-12-06",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1917-12-06"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1917-12-06",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1917-12-06"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1917-12-06",
+          "holder": "republic-of-china",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1917-12-06"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 711 on 1917-12-06",
+          "holder": "tibet-ca",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1917-12-06"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1917-12-06",
+          "holder": "british-india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1917-12-06"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "British India (southern edge; mapped boundaries include claims)",
+            "zh": "英属印度（图版南缘；源图边界包含主张）"
+          }
+        },
+        {
+          "note": "CShapes GW 7020 on 1917-12-06",
+          "holder": "bukhara",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              7020
+            ],
+            "at": "1917-12-06"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Bukhara (Russian protectorate)",
+            "zh": "布哈拉（俄国保护国）"
+          }
+        },
+        {
+          "note": "CShapes GW 7030 on 1917-12-06",
+          "holder": "khiva",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              7030
+            ],
+            "at": "1917-12-06"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Khiva (Russian protectorate)",
+            "zh": "希瓦汗国（俄国保护国）"
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-ne"
+        }
+      ]
+    },
+    {
+      "id": "K15d",
+      "t": "1921-01-01",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Dated OHM Bukharan and Khorezm People’s Soviet Republics replace the monarchies; CShapes Russian national envelope does not map civil-war fronts.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1921-01-01",
+          "holder": "russia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1921-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Russia (civil war; national outline)",
+            "zh": "俄国（内战时期；国家外界）"
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1921-01-01",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1921-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1921-01-01",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1921-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1921-01-01",
+          "holder": "republic-of-china",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1921-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 711 on 1921-01-01",
+          "holder": "tibet-ca",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1921-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1921-01-01",
+          "holder": "british-india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1921-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "British India (southern edge; mapped boundaries include claims)",
+            "zh": "英属印度（图版南缘；源图边界包含主张）"
+          }
+        },
+        {
+          "note": "Dated OHM Bukharan People's Soviet Republic; approximate, no geometry source tag",
+          "holder": "bukhara-prs",
+          "label": {
+            "en": "Bukharan People's Soviet Republic",
+            "zh": "布哈拉人民苏维埃共和国"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2851359,
+            "set": "peoples-republics"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Khorezm People's Soviet Republic; approximate, no geometry source tag",
+          "holder": "khorezm-prs",
+          "label": {
+            "en": "Khorezm People’s Soviet Republic — part shown",
+            "zh": "花剌子模人民苏维埃共和国（部分范围）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2851346,
+            "set": "peoples-republics"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-ne"
+        }
+      ]
+    },
+    {
+      "id": "K15e",
+      "t": "1922-12-30",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Soviet Union at its formation, with dated OHM Bukharan and Khorezm People’s Soviet Republics, before their 1924 dissolution.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1922-12-30",
+          "holder": "soviet-union",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1922-12-30"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Soviet Union",
+            "zh": "苏联"
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1922-12-30",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1922-12-30"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1922-12-30",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1922-12-30"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1922-12-30",
+          "holder": "republic-of-china",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1922-12-30"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 711 on 1922-12-30",
+          "holder": "tibet-ca",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1922-12-30"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 1922-12-30",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "1922-12-30"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1922-12-30",
+          "holder": "british-india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1922-12-30"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "British India (southern edge; mapped boundaries include claims)",
+            "zh": "英属印度（图版南缘；源图边界包含主张）"
+          }
+        },
+        {
+          "note": "Dated OHM Bukharan People's Soviet Republic; approximate, no geometry source tag",
+          "holder": "bukhara-prs",
+          "label": {
+            "en": "Bukharan People's Soviet Republic",
+            "zh": "布哈拉人民苏维埃共和国"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2851359,
+            "set": "peoples-republics"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Khorezm People's Soviet Republic; approximate, no geometry source tag",
+          "holder": "khorezm-prs",
+          "label": {
+            "en": "Khorezm People’s Soviet Republic — part shown",
+            "zh": "花剌子模人民苏维埃共和国（部分范围）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2851346,
+            "set": "peoples-republics"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-ne"
+        }
+      ]
+    },
+    {
+      "id": "K15b",
+      "t": "1924-10-27",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Post-delimitation Soviet national envelope plus dated OHM Turkmen SSR. Uzbek/Tajik and Kara-Kirghiz internal geometry unavailable; no later boundaries back-projected.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1924-10-27",
+          "holder": "soviet-union",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1924-10-27"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Soviet Union",
+            "zh": "苏联"
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1924-10-27",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1924-10-27"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1924-10-27",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1924-10-27"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1924-10-27",
+          "holder": "republic-of-china",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1924-10-27"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 711 on 1924-10-27",
+          "holder": "tibet-ca",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1924-10-27"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 1924-10-27",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "1924-10-27"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1924-10-27",
+          "holder": "british-india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1924-10-27"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "British India (southern edge; mapped boundaries include claims)",
+            "zh": "英属印度（图版南缘；源图边界包含主张）"
+          }
+        },
+        {
+          "note": "OHM r2697967, Turkmen SSR 1924–1936; approximate, no source tags",
+          "holder": "turkmen-ssr",
+          "label": {
+            "en": "Turkmen SSR (Soviet Union)",
+            "zh": "土库曼苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697967,
+            "set": "early-ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-ne"
+        }
+      ]
+    },
+    {
+      "id": "K15c",
+      "t": "1926-03-01",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Post-delimitation Soviet national envelope plus dated OHM Turkmen SSR and northern portion of Kazakh ASSR, approximate. The Kazakh relation omits southern territories added in 1924, including Kyzylorda and Almaty; those remain in the undivided Soviet envelope. Uzbek/Tajik and Kirghiz internal geometry unavailable; no later boundaries back-projected.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1926-03-01",
+          "holder": "soviet-union",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1926-03-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Soviet Union",
+            "zh": "苏联"
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1926-03-01",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1926-03-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1926-03-01",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1926-03-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1926-03-01",
+          "holder": "republic-of-china",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1926-03-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 711 on 1926-03-01",
+          "holder": "tibet-ca",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              711
+            ],
+            "at": "1926-03-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 1926-03-01",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "1926-03-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1926-03-01",
+          "holder": "british-india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1926-03-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "British India (southern edge; mapped boundaries include claims)",
+            "zh": "英属印度（图版南缘；源图边界包含主张）"
+          }
+        },
+        {
+          "note": "OHM r2697967, Turkmen SSR 1924–1936; approximate, no source tags",
+          "holder": "turkmen-ssr",
+          "label": {
+            "en": "Turkmen SSR (Soviet Union)",
+            "zh": "土库曼苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697967,
+            "set": "early-ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "OHM r2851591, partial northern Kazakh ASSR outline; southern 1924 additions absent; no source tags",
+          "holder": "kazakh-assr-ca",
+          "label": {
+            "en": "Kazakh ASSR — northern portion (Soviet Russia; source omits southern additions)",
+            "zh": "哈萨克自治共和国北部（苏俄；源图缺南部新增地区）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2851591,
+            "set": "early-ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "check-ne"
+        }
+      ]
+    },
+    {
       "id": "K16",
       "t": "1937-01-01",
       "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Moved from 1926: five SSRs available after 1936-12-05; 1924 delimitation remains an event.",
@@ -3183,6 +4303,10 @@
               100.25,
               56.25
             ]
+          },
+          "label": {
+            "en": "Soviet Union",
+            "zh": "苏联"
           }
         },
         {
@@ -3467,6 +4591,10 @@
               100.25,
               56.25
             ]
+          },
+          "label": {
+            "en": "Soviet Union",
+            "zh": "苏联"
           }
         },
         {
@@ -3777,6 +4905,10 @@
               100.25,
               56.25
             ]
+          },
+          "label": {
+            "en": "Soviet Union",
+            "zh": "苏联"
           }
         },
         {
@@ -4036,6 +5168,870 @@
         },
         {
           "note": "Dated OHM Turkmen SSR, 1950",
+          "holder": "turkmen-ssr",
+          "label": {
+            "en": "Turkmen SSR (Soviet Union)",
+            "zh": "土库曼苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697968,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "cia-ussr"
+        }
+      ]
+    },
+    {
+      "id": "K18a",
+      "t": "1978-01-01",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Exact-date national envelopes correct the lingering 1950 Tibet and Afghan monarchy labels.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1978-01-01",
+          "holder": "soviet-union",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1978-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Soviet Union",
+            "zh": "苏联"
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1978-01-01",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1978-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1978-01-01",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1978-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Republic of Afghanistan",
+            "zh": "阿富汗共和国"
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1978-01-01",
+          "holder": "prc",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1978-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 1978-01-01",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "1978-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1978-01-01",
+          "holder": "india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1978-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 770 on 1978-01-01",
+          "holder": "pakistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "1978-01-01"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Kazakh SSR, 1978-01-01",
+          "holder": "kazakh-ssr",
+          "label": {
+            "en": "Kazakh SSR (Soviet Union)",
+            "zh": "哈萨克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697958,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Uzbek SSR, 1978-01-01",
+          "holder": "uzbek-ssr",
+          "label": {
+            "en": "Uzbek SSR (Soviet Union)",
+            "zh": "乌兹别克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697962,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Kirghiz SSR, 1978-01-01",
+          "holder": "kirghiz-ssr",
+          "label": {
+            "en": "Kirghiz SSR (Soviet Union)",
+            "zh": "吉尔吉斯苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697963,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Tajik SSR, 1978-01-01",
+          "holder": "tajik-ssr",
+          "label": {
+            "en": "Tajik SSR (Soviet Union)",
+            "zh": "塔吉克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697965,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Turkmen SSR, 1978-01-01",
+          "holder": "turkmen-ssr",
+          "label": {
+            "en": "Turkmen SSR (Soviet Union)",
+            "zh": "土库曼苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697968,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "cia-ussr"
+        }
+      ]
+    },
+    {
+      "id": "K18b",
+      "t": "1979-12-31",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Afghan Democratic Republic with Soviet troops; national envelope, not internal resistance control.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1979-12-31",
+          "holder": "soviet-union",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1979-12-31"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Soviet Union",
+            "zh": "苏联"
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1979-12-31",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1979-12-31"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1979-12-31",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1979-12-31"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Afghanistan (Democratic Republic; Soviet troops present)",
+            "zh": "阿富汗（民主共和国；苏军驻留）"
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1979-12-31",
+          "holder": "prc",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1979-12-31"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 1979-12-31",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "1979-12-31"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1979-12-31",
+          "holder": "india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1979-12-31"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 770 on 1979-12-31",
+          "holder": "pakistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "1979-12-31"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Kazakh SSR, 1979-12-31",
+          "holder": "kazakh-ssr",
+          "label": {
+            "en": "Kazakh SSR (Soviet Union)",
+            "zh": "哈萨克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697958,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Uzbek SSR, 1979-12-31",
+          "holder": "uzbek-ssr",
+          "label": {
+            "en": "Uzbek SSR (Soviet Union)",
+            "zh": "乌兹别克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697962,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Kirghiz SSR, 1979-12-31",
+          "holder": "kirghiz-ssr",
+          "label": {
+            "en": "Kirghiz SSR (Soviet Union)",
+            "zh": "吉尔吉斯苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697963,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Tajik SSR, 1979-12-31",
+          "holder": "tajik-ssr",
+          "label": {
+            "en": "Tajik SSR (Soviet Union)",
+            "zh": "塔吉克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697965,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Turkmen SSR, 1979-12-31",
+          "holder": "turkmen-ssr",
+          "label": {
+            "en": "Turkmen SSR (Soviet Union)",
+            "zh": "土库曼苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697968,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "Regional overview",
+          "center": [
+            72,
+            41
+          ],
+          "zoom": 3.35,
+          "source": "cia-ussr"
+        }
+      ]
+    },
+    {
+      "id": "K18c",
+      "t": "1989-02-15",
+      "method": "Exact-date CShapes 2.0 + dated OHM SSRs/protectorates where applicable; cropped to regional plate; Withdrawal date retains Soviet republics and the Afghan republic, preventing premature Russian and independent-state labels.",
+      "steps": [
+        {
+          "note": "CShapes GW 365 on 1989-02-15",
+          "holder": "soviet-union",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1989-02-15"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Soviet Union",
+            "zh": "苏联"
+          }
+        },
+        {
+          "note": "CShapes GW 630 on 1989-02-15",
+          "holder": "iran",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1989-02-15"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 700 on 1989-02-15",
+          "holder": "afghanistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              700
+            ],
+            "at": "1989-02-15"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          },
+          "label": {
+            "en": "Republic of Afghanistan (after Soviet withdrawal)",
+            "zh": "阿富汗共和国（苏军撤出后）"
+          }
+        },
+        {
+          "note": "CShapes GW 710 on 1989-02-15",
+          "holder": "prc",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              710
+            ],
+            "at": "1989-02-15"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 712 on 1989-02-15",
+          "holder": "mongolia",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              712
+            ],
+            "at": "1989-02-15"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 750 on 1989-02-15",
+          "holder": "india",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              750
+            ],
+            "at": "1989-02-15"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "CShapes GW 770 on 1989-02-15",
+          "holder": "pakistan",
+          "src": [
+            "G2"
+          ],
+          "from": {
+            "cshapes": [
+              770
+            ],
+            "at": "1989-02-15"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Kazakh SSR, 1989-02-15",
+          "holder": "kazakh-ssr",
+          "label": {
+            "en": "Kazakh SSR (Soviet Union)",
+            "zh": "哈萨克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697958,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Uzbek SSR, 1989-02-15",
+          "holder": "uzbek-ssr",
+          "label": {
+            "en": "Uzbek SSR (Soviet Union)",
+            "zh": "乌兹别克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697962,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Kirghiz SSR, 1989-02-15",
+          "holder": "kirghiz-ssr",
+          "label": {
+            "en": "Kirghiz SSR (Soviet Union)",
+            "zh": "吉尔吉斯苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697963,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Tajik SSR, 1989-02-15",
+          "holder": "tajik-ssr",
+          "label": {
+            "en": "Tajik SSR (Soviet Union)",
+            "zh": "塔吉克苏维埃社会主义共和国（苏联）"
+          },
+          "src": [
+            "G5"
+          ],
+          "from": {
+            "ohm": 2697965,
+            "set": "ssr"
+          },
+          "clip": {
+            "bbox": [
+              43.75,
+              23.75,
+              100.25,
+              56.25
+            ]
+          }
+        },
+        {
+          "note": "Dated OHM Turkmen SSR, 1989-02-15",
           "holder": "turkmen-ssr",
           "label": {
             "en": "Turkmen SSR (Soviet Union)",
@@ -5469,7 +7465,7 @@
     }
   ],
   "pipeline": {
-    "plannedKeyframes": 20,
+    "plannedKeyframes": 28,
     "budgetMB": 2.5,
     "focus": [
       [

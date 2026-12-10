@@ -39,7 +39,7 @@ function render(fc: FeatureCollection, title: string, source=false): Buffer {
   }
   return Buffer.from(svg+'</g></svg>');
 }
-const OUT = 'docs/screenshots/southeast-asia-states';mkdirSync(OUT,{recursive:true});
+const OUT = `${DIR}/work/audit-renders`;mkdirSync(OUT,{recursive:true});
 for(const frame of manifest.keyframes){
  const object=control.topology.objects[frame.id];if(!object)continue;
  const fc=feature(control.topology,object) as unknown as FeatureCollection;

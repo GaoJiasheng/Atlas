@@ -104,8 +104,8 @@
       },
       "url": "https://www.iranicaonline.org/articles/afghanistan-x-political-history/",
       "note": {
-        "en": "Indexed excerpt read; full page and print PDF return access errors. Supports the broad label only; no quoted dates, figures or page numbers are asserted.",
-        "zh": "已读检索收录的节选；全文页与打印版PDF无法访问。仅支持概括性标注，不据此引具体日期、数字或页码。"
+        "en": "Full Iranica entry opened and read in the audit: Durrani state formation in 1747, imperial extent and nineteenth-century changes. Used for broad historical labels, not a surveyed border.",
+        "zh": "审校时已打开并读伊朗百科全文中 1747 年杜兰尼建政、疆域及十九世纪变化各段。用于历史名称，不作为实测边界。"
       }
     },
     {
@@ -116,8 +116,8 @@
       },
       "url": "https://www.iranicaonline.org/articles/qara-ketay/",
       "note": {
-        "en": "Indexed excerpt read; full page and print PDF return access errors. Supports the broad label only; no quoted dates, figures or page numbers are asserted.",
-        "zh": "已读检索收录的节选；全文页与打印版PDF无法访问。仅支持概括性标注，不据此引具体日期、数字或页码。"
+        "en": "Full Iranica entry opened and read in the audit: Qara Khitai origins, tributary rule and Khwarazmian/Naiman challenges. Used for broad labels; the article’s late chronology is not used to date the 1218 events.",
+        "zh": "审校时已打开并读伊朗百科全文中西辽起源、纳贡统治、花剌子模及乃蛮挑战各段。用于概括性名称；不用条目末期的年代排列来定 1218 年事件。"
       }
     },
     {
@@ -375,13 +375,13 @@
     {
       "id": "S19",
       "text": {
-        "en": "Pavel Lurje, The Castle on Mount Mugh and Its Documents, Smithsonian, The Sogdians",
-        "zh": "帕维尔·卢里耶《穆格山城堡及其文书》，史密森尼学会“粟特人”"
+        "en": "Adam Benkato, Mapping the Mount Mugh Letters and early 8th-century Sogdiana, Oxford Invisible East, 15 March 2022.",
+        "zh": "亚当·本科托《穆格山书信与八世纪初粟特的地理》，牛津大学 Invisible East，2022 年 3 月 15 日。"
       },
-      "url": "https://sogdians.si.edu/sidebars/the-castle-on-mount-mugh-and-its-documents-exemplified-by-letter-v-18/",
+      "url": "https://invisibleeast.site.ox.ac.uk/article/adam-blog",
       "note": {
-        "en": "Read indexed article text on Devashtich, the archive, letters and legal documents, and execution in 722. The sidebar and main exhibition give differing document totals; none is used here. Marker locates the Mount Mugh district approximately.",
-        "zh": "已读收录的文章正文：迪瓦什蒂奇、档案、书信契约与 722 年处死。边栏与主展文对文书数量不同，本章不采用总数。标记近似定位穆格山地区。"
+        "en": "Full scholarly article read: Panjikent sacked in 722; Devashtich fled up the Zeravshan, was captured at Mount Mugh in August and executed. Describes the mixed collection of letters, orders and legal records. Replaces the inaccessible Smithsonian sidebar. No document total adopted.",
+        "zh": "已读学者文章全文：722 年片治肯特遭劫掠，迪瓦什蒂奇沿泽拉夫尚河上逃，8 月在穆格山被俘、处死；文书包括信件、命令、法律记录。替代无法打开的史密森尼侧栏，不采用文书总数。"
       }
     },
     {
@@ -627,13 +627,13 @@
     {
       "id": "S205",
       "text": {
-        "en": "Hossein Kamaly, “Isfahan vi. Medieval Period”, Encyclopaedia Iranica",
-        "zh": "侯赛因·卡马利《伊斯法罕六：中世纪》，《伊朗百科全书》"
+        "en": "Institute of Ismaili Studies, Isfahan in the Safar-nama: Isfahan through history, section on Timur.",
+        "zh": "伊斯玛仪研究所《〈旅行记〉中的伊斯法罕：城市历史》，帖木儿段。"
       },
-      "url": "https://www.iranicaonline.org/articles/isfahan-vi-medieval-period/",
+      "url": "https://nasirkhusraw.iis.ac.uk/places/isfahan/",
       "note": {
-        "en": "Only the search-indexed final medieval passage was readable: 70,000 killed in 1387, citing Shami and Hafiz-i Abru. This is a chroniclers’ report, not a verified count.",
-        "zh": "仅能读到搜索索引中的中世纪末段落：引沙米、哈菲兹·阿布鲁，记 1387 年被杀者 70,000 人；这是编年史记载，并非核实的人数。"
+        "en": "Full institutional history read, section Massacre in Isfahan by Timur-Lang: reported 70,000 deaths in 1387 after the killing of tax collectors. This is a retrospective reported total, not a verified count. Replaces the search-only Iranica passage; the webpage is modern commentary, not Nasir Khusraw’s eyewitness account of the later massacre.",
+        "zh": "已读研究所历史页面全文，帖木儿屠杀段记 1387 年收税者被杀后，据报 7 万人遇害。这是后世转述，非核实统计。替代仅能读搜索索引的伊朗百科段落；此段是现代历史说明，不是纳赛尔·霍斯鲁对后来屠杀的亲历记述。"
       }
     },
     {
@@ -1050,10 +1050,10 @@
         "en": "UNESCO, History of Civilizations of Central Asia, vol. V (2003), p. 98: Aqtaban-shubirindi",
         "zh": "联合国教科文组织《中亚文明史》第 5 卷（2003），第 98 页：赤脚逃难"
       },
-      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000130205",
+      "url": "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_e08a67ce-fa3a-43fe-b234-58dca0d06a39?_=130205eng.pdf",
       "note": {
-        "en": "Only the indexed passage was readable: Dzungar armies moved into Kazakhstan in 1723, remembered as the great calamity. Full PDF blocked; no death figure adopted.",
-        "zh": "仅能读到索引所收段落：准噶尔军队 1723 年进入哈萨克地区，被记为大灾难。完整 PDF 受阻，不采用死亡数字。"
+        "en": "Read full UNESCO PDF, printed pp. 98–99: 1723 Dzungar attacks, killing, loss of herds, flight across rivers and displacement towards Samarkand, Khiva and Bukhara. No numerical death toll adopted.",
+        "zh": "已读 UNESCO 完整 PDF 印刷页 98—99：1723 年准噶尔进攻、杀戮、牲畜损失、渡河逃亡及迁向撒马尔罕、希瓦、布哈拉。不采用死者总数。"
       }
     },
     {
@@ -1071,13 +1071,13 @@
     {
       "id": "S242",
       "text": {
-        "en": "Kanat Yensenov et al., article on 1916 flight, scholarly PDF indexed at Dialnet",
-        "zh": "卡纳特·延谢诺夫等，1916 年逃亡研究（Dialnet 学术论文 PDF）"
+        "en": "Tolobek Abdrakhmanov and Gulzada Abdalieva, The Revolt of 1916: The flight of Kyrgyz people to China, authors’ manuscript.",
+        "zh": "托洛别克·阿布德拉赫马诺夫、古尔扎达·阿布达利耶娃《1916 年起义：吉尔吉斯人逃往中国》，作者稿。"
       },
-      "url": "https://dialnet.unirioja.es/descarga/articulo/10478199.pdf",
+      "url": "https://www.academia.edu/34219312/Tolobek_Abdrakhmanov_Gulzada_Abdalieva_docx",
       "note": {
-        "en": "Only the search-indexed refugee-route passage was readable: Torugart via Ak-Sai/At-Bashy, Bedel south of Przhevalsk, and Tekes/Kulja via Karkara. Full PDF not accessible; precise historic tracks not recovered.",
-        "zh": "仅能读到搜索索引中的难民路线段落：经阿克赛、阿特巴什至吐尔尕特，普尔热瓦尔斯克以南的别迭里，以及经卡尔卡拉到特克斯、固勒扎。完整 PDF 无法获取，未复原精确古道。"
+        "en": "Read the authors’ manuscript, The Revolt of 1916: The flight of Kyrgyz people to China, on Academia: Torugart via Ak-Sai/At-Bashy, Bedel/Kaichy to Uch Turfan and Aksu, and Karkara towards Kulja/Tekes. Archival reports and oral histories support broad corridors, not individual tracks. Replaces inaccessible Dialnet PDF.",
+        "zh": "已读 Academia 上作者稿《1916 年起义：吉尔吉斯人逃往中国》：阿克赛、阿特巴什经吐尔尕特，别迭里、凯奇通向乌什和阿克苏，卡尔卡拉通向伊犁、特克斯。档案与口述支持大致通道，不是逐人轨迹。替代打不开的 Dialnet PDF。"
       }
     },
     {
@@ -1146,10 +1146,10 @@
         "en": "Andrei Markevich, Natalya Naumenko and Nancy Qian, The Causes of Ukrainian Famine Mortality, 1932–33, NBER working paper 29089.",
         "zh": "安德烈·马尔克维奇、娜塔莉娅·瑙缅科、钱楠筠《1932—1933 年乌克兰饥荒死亡的原因》，NBER 工作论文 29089。"
       },
-      "url": "https://www.nber.org/system/files/working_papers/w29089/w29089.pdf",
+      "url": "https://economics.sas.upenn.edu/system/files/2021-11/Naumenko%20paper.pdf",
       "note": {
-        "en": "Same source as europe-states S523. PDF fetch blocked; indexed footnote read: approximately 1–1.5 million famine deaths in Kazakhstan, mostly ethnic Kazakhs. Lower estimate used with Cameron separately; no invented page reference.",
-        "zh": "与 europe-states 的 S523 同源。PDF 抓取受阻，已读索引中的脚注：哈萨克斯坦约 100 万至 150 万人死于饥荒，多数为哈萨克人。下限与卡梅伦的研究并列；未编页码。"
+        "en": "Downloaded and read the complete 2021 working-paper version hosted by the University of Pennsylvania: Kazakhstan deaths 1–1.5 million in the comparative mortality discussion. Same paper family as europe-states S523; this mirror is an earlier version, not the later NBER revision. Separate from Cameron’s estimate.",
+        "zh": "已下载并读宾夕法尼亚大学保存的完整 2021 年工作论文版本：比较死亡率段落列哈萨克斯坦死者 100 万至 150 万。与 europe-states S523 为同一论文的版本系列；此镜像是早期版本，并非 NBER 后续修订。与卡梅伦估计分列。"
       }
     },
     {
@@ -1196,8 +1196,8 @@
       },
       "url": "https://oak.go.kr/central/journallist/journaldetail.do?article_seq=23084",
       "note": {
-        "en": "Indexed text read: deportation split the Vladivostok theatre between Kyzyl-Orda and Tashkent. Full fetch unavailable.",
-        "zh": "已读索引正文：海参崴剧团在驱逐后分到克孜勒奥尔达与塔什干。未能抓取全文。"
+        "en": "Full OAK article downloaded and read in audit: after the 1937 deportation most theatre staff were in Kyzyl-Orda, a smaller group in Tashkent; subsequent Ushtobe and Alma-Ata moves. Supports receiving places, not train itineraries.",
+        "zh": "审校时已下载并读 OAK 论文全文：1937 年驱逐后，剧团大部人员在克孜勒奥尔达，小部在塔什干，后来迁往乌什托别、阿拉木图。支持接收地点，不是列车行程。"
       }
     },
     {
@@ -1376,8 +1376,8 @@
       },
       "url": "https://tile.loc.gov/storage-services/master/frd/copr/Kyrgyzstan.pdf",
       "note": {
-        "en": "Read indexed profile: declaration of separation 31 August 1991.",
-        "zh": "已读国别概况索引：1991 年 8 月 31 日宣布独立。"
+        "en": "Read official PDF pp. 1–2: declaration of separation on 31 August 1991; Kara-Kyrgyz autonomous region in 1924, autonomous republic in 1926 and union republic in 1936. Used for the independence date, not detailed boundaries.",
+        "zh": "已读官方 PDF 第 1—2 页：1991 年 8 月 31 日宣布脱离苏联，并记 1924 年自治州、1926 年自治共和国、1936 年加盟共和国的变更。用于独立日期，不据此绘制详细边界。"
       }
     },
     {
@@ -1412,8 +1412,8 @@
       },
       "url": "https://history-state.kz/en/the-declaration-on-state-sovereignty-the-herald-of-kazakhstan-s-genuine-independence/",
       "note": {
-        "en": "Read indexed text: independence law 16 December 1991.",
-        "zh": "已读索引正文：1991 年 12 月 16 日独立法。"
+        "en": "Full institute article downloaded and read in audit: the state-independence law was adopted on 16 December 1991. Distinguishes this from the sovereignty declaration of 1990.",
+        "zh": "审校时已下载并读研究所文章全文：1991 年 12 月 16 日通过国家独立法，并与 1990 年主权宣言区分。"
       }
     },
     {
@@ -1455,13 +1455,13 @@
     {
       "id": "S427",
       "text": {
-        "en": "US Lead Inspector General, FY2022 Comprehensive Oversight Plan, account of the 29 August 2021 Kabul strike.",
-        "zh": "美国牵头监察长《2022 财年综合监督计划》，关于 2021 年 8 月 29 日喀布尔空袭的记录。"
+        "en": "Matt Seyler and Luis Martinez, ABC News, US general admits drone strike near Afghan airport that killed 10 was a mistake, 17 September 2021.",
+        "zh": "马特·塞勒、路易斯·马丁内斯，ABC 新闻《美军将领承认喀布尔机场附近杀害平民的无人机空袭是错误》，2021 年 9 月 17 日。"
       },
-      "url": "https://www.oversight.gov/sites/default/files/documents/reports/2021-11/FY2022LIGCOPOCO.pdf",
+      "url": "https://abcnews.com/amp/International/us-general-admits-drone-strike-afghan-airport-killed/story?id=80084530",
       "note": {
-        "en": "Read indexed official text: McKenzie admitted 17 September that as many as 10 civilians, including up to 7 children, were killed; target not likely linked to IS-K. Date corrects spec’s 30 August.",
-        "zh": "已读官方索引正文：麦肯齐于 9 月 17 日承认，最多 10 名平民死亡，包括最多 7 名儿童；目标很可能与伊斯兰国无关。空袭日期用于更正提纲中的 8 月 30 日。"
+        "en": "Full report read: quotes McKenzie acknowledging as many as 10 civilians, up to 7 children, and Austin identifying aid worker Ahmadi as innocent. Strike dated 29 August 2021. Replaces index-only oversight PDF.",
+        "zh": "已读报道全文：引麦肯齐承认最多 10 名平民、含最多 7 名儿童死亡；奥斯汀确认援助人员艾哈迈迪无辜。空袭日期为 2021 年 8 月 29 日。替代仅能读索引的监察报告。"
       }
     },
     {
@@ -1472,8 +1472,8 @@
       },
       "url": "https://digitallibrary.un.org/record/4042573/files/A_HRC_54_21-EN.pdf?ln=en",
       "note": {
-        "en": "Read indexed report: at least 218 extrajudicial killings of former officials and security personnel between 15 August 2021 and 30 June 2023, despite announced amnesty.",
-        "zh": "已读报告索引：虽宣布大赦，2021 年 8 月 15 日至 2023 年 6 月 30 日仍至少记录 218 起前官员及安全人员遭法外处决。"
+        "en": "Official PDF downloaded and read, paragraph 49: at least 218 extrajudicial killings of former officials and security personnel, 15 August 2021–30 June 2023, despite the announced amnesty.",
+        "zh": "已下载并读官方 PDF 第 49 段：2021 年 8 月 15 日至 2023 年 6 月 30 日，至少 218 起前官员及安全人员遭法外处决，虽当局已宣布大赦。"
       }
     },
     {
@@ -1484,8 +1484,8 @@
       },
       "url": "https://digitallibrary.un.org/record/4092616/files/A_HRC_60_23-EN.pdf",
       "note": {
-        "en": "Read indexed report: girls excluded above sixth grade in 2025; university exclusion since December 2022, and employment restrictions. Does not say every woman is barred from every job.",
-        "zh": "已读报告索引：2025 年女生仍不能进入六年级以上学校；2022 年 12 月起禁止女性上大学，并限制就业。不表述为所有女性被禁止从事所有工作。"
+        "en": "Official PDF downloaded and read, paragraphs 17–18 and recommendations: 2025 exclusion of girls above sixth grade, women’s higher-education ban since December 2022, and restrictions on movement and work.",
+        "zh": "已下载并读官方 PDF 第 17—18 段及建议：2025 年女生六年级以后的教育禁令、2022 年 12 月起女性高等教育禁令，以及出行、就业限制。"
       }
     },
     {
@@ -1652,8 +1652,8 @@
       },
       "url": "https://eros.usgs.gov/earthshots/kok-aral-dam",
       "note": {
-        "en": "Read indexed text: completed 2005 to control North Aral water level.",
-        "zh": "已读索引正文：2005 年建成，用于调控北咸海水位。"
+        "en": "Full USGS Earthshots page downloaded and read: Kok-Aral dam completed in 2005, retained North Aral water and reduced salinity; southern basin not restored.",
+        "zh": "已下载并读 USGS Earthshots 页面全文：科卡拉尔大坝于 2005 年建成，帮助北咸海留水、降低盐度；未恢复南部湖面。"
       }
     },
     {
@@ -1676,20 +1676,8 @@
       },
       "url": "https://apnaorg.com/books/english/history-of-civilizations-of-central-asia-vol-6/history-of-civilizations-of-central-asia-vol-6.pdf",
       "note": {
-        "en": "Read contents and indexed passages on Soviet consolidation, republican formation and Afghan regime changes. Not used as evidence for a precise massacre total.",
-        "zh": "已读目录及苏维埃巩固、共和国形成、阿富汗政权更替的索引正文。不用来支持精确屠杀人数。"
-      }
-    },
-    {
-      "id": "S446",
-      "text": {
-        "en": "Cultural, Spatial, and Legal Displacement of the Korean Diaspora in the USSR: 1937–1945 (2018), Korean Citation Index abstract.",
-        "zh": "《苏联朝鲜离散社群的文化、空间及法律迁移：1937—1945》，2018 年，韩国引文索引摘要。"
-      },
-      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002350729",
-      "note": {
-        "en": "Read abstract only: about 172,000 ethnic Koreans sent to Kazakh and Uzbek republics, September–November 1937.",
-        "zh": "只读摘要：1937 年 9—11 月约 17.2 万朝鲜族居民被迁往哈萨克与乌兹别克共和国。"
+        "en": "Complete volume downloaded. Read printed pp. 175–177 on 1924–1926 territorial reorganisation and subsequent republic status, plus Afghan independence/reform sections. The volume presents a strongly critical interpretation of Soviet rule; local political participation is also covered through Khalid. Not used for a precise massacre toll.",
+        "zh": "已下载完整卷册。已读印刷页 175—177 的 1924—1926 年领土重组及后续共和国地位，以及阿富汗独立、改革各段。书中对苏联统治的解释批判性较强；当地政治参与另据哈立德。不用来支持精确屠杀总数。"
       }
     },
     {
@@ -1712,8 +1700,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Kizil_massacre",
       "note": {
-        "en": "Wikipedia page read for June 1933 Kizil attack on retreating Hui and Han civilians; Forbes original not obtained, no casualty figure adopted. This particular incident remains Wikipedia-only.",
-        "zh": "已读维基页面关于 1933 年 6 月克孜尔撤退途中回族与汉族平民遭袭的内容；未取得福布斯原著，不采用死者数字。此事件仍仅由维基支持。"
+        "en": "Wikipedia page read for June 1933 Kizil attack; no casualty figure adopted. Audit search found a purported Forbes PDF at Turkistani Library, but it has only seven scanned front-matter pages (1986 imprint inspected), not the relevant chapter. Full Forbes passage still unavailable; incident remains Wikipedia-only. A fuller Forbes scan was located at pahar.in during the final audit, but full-text requests returned 522/timeouts. Its indexed p. 89 describes Kizil and Yangi Hissar killings; no claim of having read the full scan is made.",
+        "zh": "已读维基关于 1933 年 6 月克孜尔袭击的页面，不采用死者数字。审校找到 Turkistani Library 标为福布斯著作的 PDF，但只有七页扫描前置页（已查看 1986 年版权页），没有相关章节。仍未取得福布斯原文；此事件仍仅由维基支持。 最后审校又在 pahar.in 找到较完整扫描本，但全文请求返回 522 或超时；索引中的第 89 页记克孜尔、英吉沙杀戮。未把它说成已读扫描全文。"
       }
     },
     {
@@ -1808,8 +1796,8 @@
       },
       "url": "https://studylib.net/doc/28056600/martin-1998",
       "note": {
-        "en": "Read opening pages: Fitzroy Maclean travelled Novosibirsk–Barnaul in September 1937 and saw a Korean deportation train. This supports that corridor segment, not every train or all other waypoints. Legal Tools PDF had been blocked; readable article mirror replaces the incomplete citation.",
-        "zh": "已读开头：麦克林于 1937 年 9 月乘新西伯利亚—巴尔瑙尔列车，看见朝鲜人驱逐列车。仅支持该段，不支持所有列车或全部途经点。Legal Tools PDF 受阻，现改引可读的论文镜像。"
+        "en": "Read article text mirror: Maclean’s September 1937 Novosibirsk–Barnaul journey witnessed a Korean deportation train. Later Korean-deportation section quotes Ezhov’s report of 171,781 deported to Kazakhstan and Uzbekistan by 29 October 1937, rounded here to about 172,000. Supports that segment and receiving republics, not every waypoint.",
+        "zh": "已读论文正文镜像：麦克林于 1937 年 9 月在新西伯利亚—巴尔瑙尔途中看见朝鲜人驱逐列车；后文朝鲜人驱逐段引叶若夫报告，至 1937 年 10 月 29 日共有 171,781 人被迁往哈萨克斯坦、乌兹别克斯坦，本主题取整约 17.2 万。仅支持该段及接收共和国，不证明所有途经点。"
       }
     },
     {
@@ -1844,8 +1832,8 @@
       },
       "url": "https://www.jsomonline.org/Publications/2007165Grau.pdf",
       "note": {
-        "en": "Read indexed article text p. 65: 14,453 Soviet personnel died from wounds, accidents or disease; 53,753 wounded or injured. Authors distinguish 40th Army deaths from other Soviet ministries. These are the article’s archival-based figures, not Afghan losses. Direct PDF fetch blocked.",
-        "zh": "已读论文索引正文第 65 页：苏联人员 14,453 人死于伤病或事故，53,753 人受伤；作者区分第 40 集团军与苏联其他部门。为论文采用的档案统计，不是阿富汗损失。直接下载 PDF 受阻。"
+        "en": "Read indexed article text p. 65: 14,453 Soviet personnel were killed or died from wounds, accidents or disease; 53,753 wounded or injured. Authors distinguish 40th Army deaths from other Soviet ministries. These are the article’s archival-based figures, not Afghan losses. Direct PDF fetch blocked.",
+        "zh": "已读论文索引正文第 65 页：苏联人员 14,453 人战死或死于伤病、事故，53,753 人受伤；作者区分第 40 集团军与苏联其他部门。为论文采用的档案统计，不是阿富汗损失。直接下载 PDF 受阻。"
       }
     },
     {

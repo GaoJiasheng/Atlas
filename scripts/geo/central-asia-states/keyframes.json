@@ -763,6 +763,41 @@
       "note": "CShapes Bokhara and Khiva separate; south-edge boundaries include British cartographic claims."
     },
     {
+      "id": "K15a",
+      "t": "1917-12-06",
+      "cshapes": true,
+      "check": "check-ne",
+      "note": "Russia during civil war: CShapes national envelope, not a reconstruction of rival armies’ control. Imperial label removed."
+    },
+    {
+      "id": "K15d",
+      "t": "1921-01-01",
+      "cshapes": true,
+      "check": "check-ne",
+      "note": "Dated OHM Bukharan and Khorezm People’s Soviet Republics replace the monarchies; CShapes Russian national envelope does not map civil-war fronts."
+    },
+    {
+      "id": "K15e",
+      "t": "1922-12-30",
+      "cshapes": true,
+      "check": "check-ne",
+      "note": "Soviet Union at its formation, with dated OHM Bukharan and Khorezm People’s Soviet Republics, before their 1924 dissolution."
+    },
+    {
+      "id": "K15b",
+      "t": "1924-10-27",
+      "cshapes": true,
+      "check": "check-ne",
+      "note": "Post-delimitation Soviet national envelope plus dated OHM Turkmen SSR. Uzbek/Tajik and Kara-Kirghiz internal geometry unavailable; no later boundaries back-projected."
+    },
+    {
+      "id": "K15c",
+      "t": "1926-03-01",
+      "cshapes": true,
+      "check": "check-ne",
+      "note": "Post-delimitation Soviet national envelope plus dated OHM Turkmen SSR and northern portion of Kazakh ASSR, approximate. The Kazakh relation omits southern territories added in 1924, including Kyzylorda and Almaty; those remain in the undivided Soviet envelope. Uzbek/Tajik and Kirghiz internal geometry unavailable; no later boundaries back-projected."
+    },
+    {
       "id": "K16",
       "t": "1937-01-01",
       "cshapes": true,
@@ -786,6 +821,30 @@
       "ssr": true,
       "check": "cia-ussr",
       "note": "CShapes national borders; five dated OHM SSRs, not modern boundaries back-projected."
+    },
+    {
+      "id": "K18a",
+      "t": "1978-01-01",
+      "cshapes": true,
+      "ssr": true,
+      "check": "cia-ussr",
+      "note": "Exact-date national envelopes correct the lingering 1950 Tibet and Afghan monarchy labels."
+    },
+    {
+      "id": "K18b",
+      "t": "1979-12-31",
+      "cshapes": true,
+      "ssr": true,
+      "check": "cia-ussr",
+      "note": "Afghan Democratic Republic with Soviet troops; national envelope, not internal resistance control."
+    },
+    {
+      "id": "K18c",
+      "t": "1989-02-15",
+      "cshapes": true,
+      "ssr": true,
+      "check": "cia-ussr",
+      "note": "Withdrawal date retains Soviet republics and the Afghan republic, preventing premature Russian and independent-state labels."
     },
     {
       "id": "K19",

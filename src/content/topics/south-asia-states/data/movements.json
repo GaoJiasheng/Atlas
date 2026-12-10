@@ -1,5 +1,115 @@
 [
   {
+    "id": "alexander-indus-route-sa",
+    "holder": "macedonian-army-sa",
+    "kind": "land",
+    "certainty": "approximate",
+    "from": "-0327",
+    "to": "-0325",
+    "linger": "-0324",
+    "label": {
+      "en": "Alexander: Punjab, Indus and return (approximate)",
+      "zh": "亚历山大：旁遮普、印度河与回程（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          71.58,
+          34.01
+        ],
+        [
+          72.23,
+          33.77
+        ],
+        [
+          72.82,
+          33.75
+        ],
+        [
+          73.73,
+          32.94
+        ],
+        [
+          74.12,
+          32.44
+        ],
+        [
+          74.87,
+          31.63
+        ],
+        [
+          75.3,
+          31.0
+        ],
+        [
+          74.12,
+          32.44
+        ],
+        [
+          73.73,
+          32.94
+        ],
+        [
+          72.95,
+          31.57
+        ],
+        [
+          71.47,
+          30.2
+        ],
+        [
+          70.9,
+          29.4
+        ],
+        [
+          69.7,
+          28.4
+        ],
+        [
+          68.87,
+          27.7
+        ],
+        [
+          68.35,
+          26.3
+        ],
+        [
+          68.0,
+          24.75
+        ],
+        [
+          66.9,
+          25.4
+        ],
+        [
+          66.57,
+          25.63
+        ],
+        [
+          65.5,
+          25.45
+        ],
+        [
+          64.3,
+          25.3
+        ],
+        [
+          62.7,
+          25.6
+        ],
+        [
+          61.1,
+          26.1
+        ],
+        [
+          60.0,
+          26.7
+        ]
+      ]
+    }
+  },
+  {
     "id": "samudragupta-south-sa",
     "from": "0345",
     "to": "0360",
@@ -393,7 +503,7 @@
     "id": "nadir-delhi-route-sa",
     "from": "1738",
     "to": "1739-03-22",
-    "holder": "mughal",
+    "holder": "afsharid-iran-sa",
     "kind": "land",
     "certainty": "approximate",
     "label": {
@@ -538,7 +648,7 @@
     "from": "1930-03-12",
     "to": "1930-04-05",
     "linger": "1930-04-06",
-    "holder": "company-india",
+    "holder": "salt-marchers-sa",
     "kind": "land",
     "certainty": "approximate",
     "label": {

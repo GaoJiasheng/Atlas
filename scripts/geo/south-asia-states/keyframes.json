@@ -31,6 +31,12 @@
           "names": [
             "Anurādhapura"
           ]
+        },
+        {
+          "holder": "yuezhi-sa",
+          "names": [
+            "Yuezhi"
+          ]
         }
       ],
       "approximate": true
@@ -76,6 +82,30 @@
           "holder": "anuradhapura",
           "names": [
             "Anurādhapura"
+          ]
+        },
+        {
+          "holder": "parthian-sa",
+          "names": [
+            "Parthian Empire"
+          ]
+        },
+        {
+          "holder": "pyu-sa",
+          "names": [
+            "Pyu City-States"
+          ]
+        },
+        {
+          "holder": "western-regions-sa",
+          "names": [
+            "Protectorate of the Western Regions"
+          ]
+        },
+        {
+          "holder": "han-sa",
+          "names": [
+            "Han Dynasty"
           ]
         }
       ],
@@ -139,6 +169,30 @@
           "names": [
             "Anurādhapura"
           ]
+        },
+        {
+          "holder": "sasanian-sa",
+          "names": [
+            "Sasanian Empire"
+          ]
+        },
+        {
+          "holder": "tuyuhun-sa",
+          "names": [
+            "Tuyuhun"
+          ]
+        },
+        {
+          "holder": "western-regions-sa",
+          "names": [
+            "Protectorate of the Western Regions"
+          ]
+        },
+        {
+          "holder": "pyu-sa",
+          "names": [
+            "Pyu City-States"
+          ]
         }
       ],
       "approximate": true
@@ -201,6 +255,42 @@
           "holder": "anuradhapura",
           "names": [
             "Anurādhapura"
+          ]
+        },
+        {
+          "holder": "sasanian-sa",
+          "names": [
+            "Sasanian Empire"
+          ]
+        },
+        {
+          "holder": "western-gokturks-sa",
+          "names": [
+            "Western Göktürks"
+          ]
+        },
+        {
+          "holder": "tuyuhun-sa",
+          "names": [
+            "Tuyuhun"
+          ]
+        },
+        {
+          "holder": "turk-shahis-sa",
+          "names": [
+            "Turk Shahis"
+          ]
+        },
+        {
+          "holder": "pyu-sa",
+          "names": [
+            "Pyu City-States"
+          ]
+        },
+        {
+          "holder": "lavo-sa",
+          "names": [
+            "Lavo Kingdom"
           ]
         }
       ],
@@ -277,6 +367,66 @@
           "names": [
             "Kamarupa Kingdom"
           ]
+        },
+        {
+          "holder": "tibet-sa",
+          "names": [
+            "Tibetans"
+          ]
+        },
+        {
+          "holder": "kara-khanids-sa",
+          "names": [
+            "Kara-Khanids"
+          ]
+        },
+        {
+          "holder": "chaulukya-sa",
+          "names": [
+            "Chaulukya Dynasty"
+          ]
+        },
+        {
+          "holder": "haripunjaya-sa",
+          "names": [
+            "Haripuñjaya"
+          ]
+        },
+        {
+          "holder": "dali-sa",
+          "names": [
+            "Kingdom of Dali"
+          ]
+        },
+        {
+          "holder": "chandra-sa",
+          "names": [
+            "Chandra Dynasty"
+          ]
+        },
+        {
+          "holder": "pyu-sa",
+          "names": [
+            "Pyu City-States"
+          ]
+        },
+        {
+          "holder": "khmer-sa",
+          "names": [
+            "Khmer Empire"
+          ]
+        },
+        {
+          "holder": "srivijaya-sa",
+          "names": [
+            "Srivijaya"
+          ]
+        },
+        {
+          "holder": "pagan-sa",
+          "names": [
+            "Pagan Kingdom"
+          ]
         }
       ],
       "approximate": true
@@ -320,6 +470,60 @@
           "holder": "gampola",
           "names": [
             "Ceylon kingdoms"
+          ]
+        },
+        {
+          "holder": "yuan-sa",
+          "names": [
+            "Yuan Dynasty"
+          ]
+        },
+        {
+          "holder": "ilkhanate-sa",
+          "names": [
+            "Ilkhanate"
+          ]
+        },
+        {
+          "holder": "chagatai-sa",
+          "names": [
+            "Chagatai Khanate"
+          ]
+        },
+        {
+          "holder": "shan-states-sa",
+          "names": [
+            "Shan States"
+          ]
+        },
+        {
+          "holder": "sukhothai-sa",
+          "names": [
+            "Sukhothai Kingdom"
+          ]
+        },
+        {
+          "holder": "sagaing-sa",
+          "names": [
+            "Sagaing Kingdom"
+          ]
+        },
+        {
+          "holder": "pinya-sa",
+          "names": [
+            "Kingdom of Pinya"
+          ]
+        },
+        {
+          "holder": "hanthawaddy-sa",
+          "names": [
+            "Hanthawaddy Kingdom"
+          ]
+        },
+        {
+          "holder": "lan-na-sa",
+          "names": [
+            "Lan Na Kingdom"
           ]
         }
       ],
@@ -394,6 +598,66 @@
           "holder": "jaffna",
           "names": [
             "Jaffna kingdom"
+          ]
+        },
+        {
+          "holder": "tibet-sa",
+          "names": [
+            "Tibet"
+          ]
+        },
+        {
+          "holder": "chagatai-sa",
+          "names": [
+            "Chagatai Khanate"
+          ]
+        },
+        {
+          "holder": "shan-states-sa",
+          "names": [
+            "Shan States"
+          ]
+        },
+        {
+          "holder": "ava-sa",
+          "names": [
+            "Ava Kingdom"
+          ]
+        },
+        {
+          "holder": "ayutthaya-sa",
+          "names": [
+            "Ayutthaya Kingdom"
+          ]
+        },
+        {
+          "holder": "majapahit-sa",
+          "names": [
+            "Majapahit"
+          ]
+        },
+        {
+          "holder": "ming-sa",
+          "names": [
+            "Ming Dynasty"
+          ]
+        },
+        {
+          "holder": "hanthawaddy-sa",
+          "names": [
+            "Hanthawaddy Kingdom"
+          ]
+        },
+        {
+          "holder": "lan-na-sa",
+          "names": [
+            "Lan Na Kingdom"
+          ]
+        },
+        {
+          "holder": "sukhothai-sa",
+          "names": [
+            "Sukhothai Kingdom"
           ]
         }
       ],
@@ -481,6 +745,84 @@
           "names": [
             "Jaffna kingdom"
           ]
+        },
+        {
+          "holder": "tibet-sa",
+          "names": [
+            "Tibet"
+          ]
+        },
+        {
+          "holder": "safavid-sa",
+          "names": [
+            "Safavid Dynasty"
+          ]
+        },
+        {
+          "holder": "eastern-moghulistan-sa",
+          "names": [
+            "Eastern Moghulistan"
+          ]
+        },
+        {
+          "holder": "northern-yuan-sa",
+          "names": [
+            "Northern Yuan"
+          ]
+        },
+        {
+          "holder": "shan-states-sa",
+          "names": [
+            "Shan States"
+          ]
+        },
+        {
+          "holder": "ayutthaya-sa",
+          "names": [
+            "Ayutthaya Kingdom"
+          ]
+        },
+        {
+          "holder": "bukhara-sa",
+          "names": [
+            "Khanate of Bukhara"
+          ]
+        },
+        {
+          "holder": "ava-sa",
+          "names": [
+            "Ava Kingdom"
+          ]
+        },
+        {
+          "holder": "ming-sa",
+          "names": [
+            "Ming Dynasty"
+          ]
+        },
+        {
+          "holder": "hanthawaddy-sa",
+          "names": [
+            "Hanthawaddy Kingdom"
+          ]
+        },
+        {
+          "holder": "toungoo-sa",
+          "names": [
+            "Toungoo Dynasty"
+          ]
+        },
+        {
+          "holder": "lan-na-sa",
+          "names": [
+            "Lan Na Kingdom"
+          ]
+        },
+        {
+          "holder": "prome-sa",
+          "names": [
+            "Prome Kingdom"
+          ]
         }
       ],
       "approximate": true
@@ -543,6 +885,72 @@
           "names": [
             "Portuguese Ceylon"
           ]
+        },
+        {
+          "holder": "tibet-sa",
+          "names": [
+            "Tibet"
+          ]
+        },
+        {
+          "holder": "safavid-sa",
+          "names": [
+            "Safavid Dynasty"
+          ]
+        },
+        {
+          "holder": "eastern-moghulistan-sa",
+          "names": [
+            "Eastern Moghulistan"
+          ]
+        },
+        {
+          "holder": "toungoo-sa",
+          "names": [
+            "Toungoo Dynasty"
+          ]
+        },
+        {
+          "holder": "tumed-sa",
+          "names": [
+            "Tümed"
+          ]
+        },
+        {
+          "holder": "ayutthaya-sa",
+          "names": [
+            "Ayutthaya Kingdom"
+          ]
+        },
+        {
+          "holder": "ming-sa",
+          "names": [
+            "Ming Dynasty"
+          ]
+        },
+        {
+          "holder": "bukhara-sa",
+          "names": [
+            "Khanate of Bukhara"
+          ]
+        },
+        {
+          "holder": "gorkha",
+          "names": [
+            "Gorkha Kingdom"
+          ]
+        },
+        {
+          "holder": "aceh-sa",
+          "names": [
+            "Sultanate of Aceh"
+          ]
+        },
+        {
+          "holder": "lan-na-sa",
+          "names": [
+            "Lan Na"
+          ]
         }
       ],
       "approximate": true
@@ -586,6 +994,60 @@
           "holder": "mrauk-u",
           "names": [
             "Kingdom of Mrauk U"
+          ]
+        },
+        {
+          "holder": "tibet-sa",
+          "names": [
+            "Tibet"
+          ]
+        },
+        {
+          "holder": "safavid-sa",
+          "names": [
+            "Safavid Dynasty"
+          ]
+        },
+        {
+          "holder": "toungoo-sa",
+          "names": [
+            "Toungoo Dynasty"
+          ]
+        },
+        {
+          "holder": "dzungar-sa",
+          "names": [
+            "Dzungar Khanate"
+          ]
+        },
+        {
+          "holder": "qing-sa",
+          "names": [
+            "Qing Dynasty"
+          ]
+        },
+        {
+          "holder": "ayutthaya-sa",
+          "names": [
+            "Ayutthaya Kingdom"
+          ]
+        },
+        {
+          "holder": "bukhara-sa",
+          "names": [
+            "Khanate of Bukhara"
+          ]
+        },
+        {
+          "holder": "gorkha",
+          "names": [
+            "Gorkha Kingdom"
+          ]
+        },
+        {
+          "holder": "aceh-sa",
+          "names": [
+            "Sultanate of Aceh"
           ]
         }
       ],
@@ -661,6 +1123,66 @@
           "names": [
             "Dutch Ceylon"
           ]
+        },
+        {
+          "holder": "qing-sa",
+          "names": [
+            "Qing Dynasty"
+          ]
+        },
+        {
+          "holder": "tibet-sa",
+          "names": [
+            "Tibet"
+          ]
+        },
+        {
+          "holder": "konbaung-sa",
+          "names": [
+            "Konbaung Dynasty"
+          ]
+        },
+        {
+          "holder": "ayutthaya-sa",
+          "names": [
+            "Ayutthaya Kingdom"
+          ]
+        },
+        {
+          "holder": "zand-sa",
+          "names": [
+            "Zand Dynasty"
+          ]
+        },
+        {
+          "holder": "bukhara-sa",
+          "names": [
+            "Khanate of Bukhara"
+          ]
+        },
+        {
+          "holder": "gorkha",
+          "names": [
+            "Gorkha Kingdom"
+          ]
+        },
+        {
+          "holder": "mrauk-u",
+          "names": [
+            "Kingdom of Mrauk U"
+          ]
+        },
+        {
+          "holder": "lan-na-sa",
+          "names": [
+            "Lan Na"
+          ]
+        },
+        {
+          "holder": "aceh-sa",
+          "names": [
+            "Sultanate of Aceh"
+          ]
         }
       ],
       "approximate": true
@@ -705,6 +1227,54 @@
           "holder": "mughal",
           "names": [
             "Mughal Empire"
+          ]
+        },
+        {
+          "holder": "qing-sa",
+          "names": [
+            "Qing Dynasty"
+          ]
+        },
+        {
+          "holder": "burma-sa",
+          "names": [
+            "Burma"
+          ]
+        },
+        {
+          "holder": "qajar-sa",
+          "names": [
+            "Qajar Dynasty"
+          ]
+        },
+        {
+          "holder": "bukhara-sa",
+          "names": [
+            "Emirate of Bukhara"
+          ]
+        },
+        {
+          "holder": "siam-sa",
+          "names": [
+            "Rattanakosin Kingdom"
+          ]
+        },
+        {
+          "holder": "khiva-sa",
+          "names": [
+            "Khanate of Khiva"
+          ]
+        },
+        {
+          "holder": "aceh-sa",
+          "names": [
+            "Sultanate of Aceh"
+          ]
+        },
+        {
+          "holder": "chiang-mai-sa",
+          "names": [
+            "Nakhon Chiang Mai"
           ]
         }
       ],

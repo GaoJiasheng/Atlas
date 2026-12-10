@@ -7,7 +7,7 @@
     },
     "bloc": "neutral",
     "joined": "-0500",
-    "color": "token:holder-2",
+    "color": "token:holder-5",
     "left": "0150"
   },
   {
@@ -36,7 +36,7 @@
     },
     "bloc": "neutral",
     "joined": "0150",
-    "color": "token:holder-6",
+    "color": "token:holder-1",
     "left": "0600"
   },
   {
@@ -56,7 +56,7 @@
     },
     "bloc": "neutral",
     "joined": "0150",
-    "color": "token:holder-4",
+    "color": "token:holder-7",
     "left": "0600"
   },
   {
@@ -67,7 +67,7 @@
     },
     "bloc": "neutral",
     "joined": "0150",
-    "color": "token:holder-1",
+    "color": "token:holder-4",
     "left": "0600"
   },
   {
@@ -87,7 +87,7 @@
     },
     "bloc": "neutral",
     "joined": "0150",
-    "color": "token:holder-8",
+    "color": "token:holder-3",
     "left": "0600"
   },
   {
@@ -98,7 +98,7 @@
     },
     "bloc": "neutral",
     "joined": "0150",
-    "color": "token:holder-7",
+    "color": "token:holder-2",
     "left": "0600"
   },
   {
@@ -109,7 +109,7 @@
     },
     "bloc": "neutral",
     "joined": "0600",
-    "color": "token:holder-7",
+    "color": "token:holder-2",
     "left": "0751"
   },
   {
@@ -138,7 +138,7 @@
     },
     "bloc": "neutral",
     "joined": "0600",
-    "color": "token:holder-1",
+    "color": "token:holder-4",
     "left": "0751"
   },
   {
@@ -149,7 +149,7 @@
     },
     "bloc": "neutral",
     "joined": "0600",
-    "color": "token:holder-3",
+    "color": "token:holder-6",
     "left": "0751"
   },
   {
@@ -169,7 +169,7 @@
     },
     "bloc": "neutral",
     "joined": "0751",
-    "color": "token:holder-6",
+    "color": "token:holder-1",
     "left": "0950"
   },
   {
@@ -180,7 +180,7 @@
     },
     "bloc": "neutral",
     "joined": "0751",
-    "color": "token:holder-3",
+    "color": "token:holder-6",
     "left": "0950"
   },
   {
@@ -191,7 +191,7 @@
     },
     "bloc": "neutral",
     "joined": "0751",
-    "color": "token:holder-5",
+    "color": "token:holder-8",
     "left": "1300"
   },
   {
@@ -220,7 +220,7 @@
     },
     "bloc": "neutral",
     "joined": "0751",
-    "color": "token:holder-5",
+    "color": "token:holder-8",
     "left": "0950"
   },
   {
@@ -231,7 +231,7 @@
     },
     "bloc": "neutral",
     "joined": "0950",
-    "color": "token:holder-7",
+    "color": "token:holder-2",
     "left": "1215"
   },
   {
@@ -242,7 +242,7 @@
     },
     "bloc": "neutral",
     "joined": "0600",
-    "color": "token:holder-7",
+    "color": "token:holder-2",
     "left": "1300"
   },
   {
@@ -253,7 +253,7 @@
     },
     "bloc": "neutral",
     "joined": "0950",
-    "color": "token:holder-7",
+    "color": "token:holder-2",
     "left": "1215"
   },
   {
@@ -273,7 +273,7 @@
     },
     "bloc": "neutral",
     "joined": "0950",
-    "color": "token:holder-8",
+    "color": "token:holder-3",
     "left": "1215"
   },
   {
@@ -293,7 +293,7 @@
     },
     "bloc": "neutral",
     "joined": "1215",
-    "color": "token:holder-2",
+    "color": "token:holder-5",
     "left": "1300"
   },
   {
@@ -304,7 +304,7 @@
     },
     "bloc": "neutral",
     "joined": "1215",
-    "color": "token:holder-3",
+    "color": "token:holder-6",
     "left": "1300"
   },
   {
@@ -324,7 +324,7 @@
     },
     "bloc": "neutral",
     "joined": "1215",
-    "color": "token:holder-8",
+    "color": "token:holder-3",
     "left": "1300"
   },
   {
@@ -335,7 +335,7 @@
     },
     "bloc": "neutral",
     "joined": "1300",
-    "color": "token:holder-1",
+    "color": "token:holder-4",
     "left": "1405"
   },
   {
@@ -346,7 +346,7 @@
     },
     "bloc": "neutral",
     "joined": "1405",
-    "color": "token:holder-7",
+    "color": "token:holder-2",
     "left": "1594"
   },
   {
@@ -357,7 +357,7 @@
     },
     "bloc": "neutral",
     "joined": "1594",
-    "color": "token:holder-1",
+    "color": "token:holder-5",
     "left": "1720"
   },
   {
@@ -368,7 +368,7 @@
     },
     "bloc": "neutral",
     "joined": "1300",
-    "color": "token:holder-3",
+    "color": "token:holder-6",
     "left": "1594"
   },
   {
@@ -379,7 +379,7 @@
     },
     "bloc": "neutral",
     "joined": "1300",
-    "color": "token:holder-2",
+    "color": "token:holder-5",
     "left": "1405"
   },
   {
@@ -390,7 +390,7 @@
     },
     "bloc": "neutral",
     "joined": "1300",
-    "color": "token:holder-4",
+    "color": "token:holder-7",
     "left": "1405"
   },
   {
@@ -401,7 +401,7 @@
     },
     "bloc": "neutral",
     "joined": "1405",
-    "color": "token:holder-8",
+    "color": "token:holder-3",
     "left": "1594"
   },
   {
@@ -421,8 +421,8 @@
     },
     "bloc": "neutral",
     "joined": "1594",
-    "color": "token:holder-5",
-    "left": "1937-01-01"
+    "color": "token:holder-7",
+    "left": "1921-01-01"
   },
   {
     "id": "khiva",
@@ -432,8 +432,8 @@
     },
     "bloc": "neutral",
     "joined": "1594",
-    "color": "token:holder-3",
-    "left": "1937-01-01"
+    "color": "token:holder-2",
+    "left": "1921-01-01"
   },
   {
     "id": "kazakh-khanate",
@@ -443,7 +443,7 @@
     },
     "bloc": "neutral",
     "joined": "1594",
-    "color": "token:holder-8",
+    "color": "token:holder-3",
     "left": "1873-08-12"
   },
   {
@@ -454,7 +454,7 @@
     },
     "bloc": "neutral",
     "joined": "1720",
-    "color": "token:holder-6",
+    "color": "token:holder-1",
     "left": "1760"
   },
   {
@@ -465,7 +465,7 @@
     },
     "bloc": "neutral",
     "joined": "1594",
-    "color": "token:holder-2",
+    "color": "token:holder-8",
     "left": "1760"
   },
   {
@@ -476,7 +476,7 @@
     },
     "bloc": "neutral",
     "joined": "1594",
-    "color": "token:holder-7",
+    "color": "token:holder-6",
     "left": "1840"
   },
   {
@@ -487,7 +487,7 @@
     },
     "bloc": "neutral",
     "joined": "1720",
-    "color": "token:holder-2",
+    "color": "token:holder-5",
     "left": "1760"
   },
   {
@@ -498,7 +498,7 @@
     },
     "bloc": "neutral",
     "joined": "1720",
-    "color": "token:holder-5",
+    "color": "token:holder-8",
     "left": "1840"
   },
   {
@@ -509,7 +509,7 @@
     },
     "bloc": "neutral",
     "joined": "1720",
-    "color": "token:holder-4",
+    "color": "token:holder-6",
     "left": "1914-06-28"
   },
   {
@@ -520,7 +520,7 @@
     },
     "bloc": "neutral",
     "joined": "1594",
-    "color": "token:holder-2",
+    "color": "token:holder-5",
     "left": "1720"
   },
   {
@@ -531,8 +531,8 @@
     },
     "bloc": "neutral",
     "joined": "1720",
-    "color": "token:holder-2",
-    "left": "1937-01-01"
+    "color": "token:holder-5",
+    "left": "1917-12-06"
   },
   {
     "id": "kokand",
@@ -542,7 +542,7 @@
     },
     "bloc": "neutral",
     "joined": "1720",
-    "color": "token:holder-1",
+    "color": "token:holder-4",
     "left": "1914-06-28"
   },
   {
@@ -553,7 +553,7 @@
     },
     "bloc": "neutral",
     "joined": "1760",
-    "color": "token:holder-6",
+    "color": "token:holder-4",
     "left": "1840"
   },
   {
@@ -593,7 +593,7 @@
     },
     "bloc": "neutral",
     "joined": "1840",
-    "color": "token:holder-5",
+    "color": "token:holder-2",
     "left": "1873-08-12"
   },
   {
@@ -615,7 +615,7 @@
     },
     "bloc": "neutral",
     "joined": "1840",
-    "color": "token:holder-4",
+    "color": "token:holder-6",
     "left": "1914-06-28"
   },
   {
@@ -625,8 +625,8 @@
       "zh": "苏联"
     },
     "bloc": "neutral",
-    "joined": "1937-01-01",
-    "color": "token:holder-7",
+    "joined": "1922-12-30",
+    "color": "token:holder-2",
     "left": "1992-06-01"
   },
   {
@@ -637,7 +637,7 @@
     },
     "bloc": "neutral",
     "joined": "1937-01-01",
-    "color": "token:holder-7",
+    "color": "token:holder-2",
     "left": "1992-06-01"
   },
   {
@@ -647,8 +647,8 @@
       "zh": "土库曼苏维埃社会主义共和国（苏联）"
     },
     "bloc": "neutral",
-    "joined": "1937-01-01",
-    "color": "token:holder-3",
+    "joined": "1924-10-27",
+    "color": "token:holder-6",
     "left": "1992-06-01"
   },
   {
@@ -659,7 +659,7 @@
     },
     "bloc": "neutral",
     "joined": "1937-01-01",
-    "color": "token:holder-6",
+    "color": "token:holder-4",
     "left": "1992-06-01"
   },
   {
@@ -670,7 +670,7 @@
     },
     "bloc": "neutral",
     "joined": "1937-01-01",
-    "color": "token:holder-2",
+    "color": "token:holder-5",
     "left": "1992-06-01"
   },
   {
@@ -681,7 +681,7 @@
     },
     "bloc": "neutral",
     "joined": "1937-01-01",
-    "color": "token:holder-1",
+    "color": "token:holder-3",
     "left": "1992-06-01"
   },
   {
@@ -691,7 +691,9 @@
       "zh": "布哈拉人民苏维埃共和国"
     },
     "bloc": "neutral",
-    "joined": "1920-09-02"
+    "joined": "1921-01-01",
+    "left": "1924-10-27",
+    "color": "token:holder-7"
   },
   {
     "id": "khorezm-prs",
@@ -700,7 +702,9 @@
       "zh": "花剌子模人民苏维埃共和国"
     },
     "bloc": "neutral",
-    "joined": "1920"
+    "joined": "1921-01-01",
+    "left": "1924-10-27",
+    "color": "token:holder-3"
   },
   {
     "id": "xinjiang-gov",
@@ -728,7 +732,7 @@
     },
     "bloc": "neutral",
     "joined": "1945",
-    "color": "token:holder-6",
+    "color": "token:holder-8",
     "left": "1950"
   },
   {
@@ -739,7 +743,7 @@
     },
     "bloc": "neutral",
     "joined": "1914-06-28",
-    "color": "token:holder-4",
+    "color": "token:holder-1",
     "left": "1950"
   },
   {
@@ -760,8 +764,8 @@
       "zh": "蒙古"
     },
     "bloc": "neutral",
-    "joined": "1937-01-01",
-    "color": "token:holder-5"
+    "joined": "1922-12-30",
+    "color": "token:holder-3"
   },
   {
     "id": "iran",
@@ -771,7 +775,7 @@
     },
     "bloc": "neutral",
     "joined": "1914-06-28",
-    "color": "token:holder-6"
+    "color": "token:holder-4"
   },
   {
     "id": "pakistan",
@@ -781,7 +785,7 @@
     },
     "bloc": "neutral",
     "joined": "1950",
-    "color": "token:holder-4"
+    "color": "token:holder-7"
   },
   {
     "id": "india",
@@ -791,7 +795,7 @@
     },
     "bloc": "neutral",
     "joined": "1950",
-    "color": "token:holder-3"
+    "color": "token:holder-1"
   },
   {
     "id": "kazakhstan",
@@ -801,7 +805,7 @@
     },
     "bloc": "neutral",
     "joined": "1992-06-01",
-    "color": "token:holder-5"
+    "color": "token:holder-7"
   },
   {
     "id": "kyrgyzstan",
@@ -821,7 +825,7 @@
     },
     "bloc": "neutral",
     "joined": "1992-06-01",
-    "color": "token:holder-2"
+    "color": "token:holder-4"
   },
   {
     "id": "turkmenistan",
@@ -831,7 +835,7 @@
     },
     "bloc": "neutral",
     "joined": "1992-06-01",
-    "color": "token:holder-4"
+    "color": "token:holder-6"
   },
   {
     "id": "uzbekistan",
@@ -841,7 +845,7 @@
     },
     "bloc": "neutral",
     "joined": "1992-06-01",
-    "color": "token:holder-3"
+    "color": "token:holder-5"
   },
   {
     "id": "afghan-govt-1992",
@@ -851,7 +855,7 @@
     },
     "bloc": "neutral",
     "joined": "1992-06-01",
-    "color": "token:holder-8",
+    "color": "token:holder-1",
     "left": "2002-07-01"
   },
   {
@@ -889,8 +893,8 @@
       "zh": "俄罗斯"
     },
     "bloc": "neutral",
-    "joined": "1992-06-01",
-    "color": "token:holder-1"
+    "joined": "1917-12-06",
+    "color": "token:holder-8"
   },
   {
     "id": "china",
@@ -900,7 +904,7 @@
     },
     "bloc": "neutral",
     "joined": "1992-06-01",
-    "color": "token:holder-7"
+    "color": "token:holder-2"
   },
   {
     "id": "xianbei-ca",
@@ -910,7 +914,7 @@
     },
     "bloc": "neutral",
     "joined": "0150",
-    "color": "token:holder-5",
+    "color": "token:holder-8",
     "left": "0600"
   },
   {
@@ -921,7 +925,7 @@
     },
     "bloc": "neutral",
     "joined": "0600",
-    "color": "token:holder-8",
+    "color": "token:holder-3",
     "left": "0950"
   },
   {
@@ -932,7 +936,7 @@
     },
     "bloc": "neutral",
     "joined": "0600",
-    "color": "token:holder-2",
+    "color": "token:holder-5",
     "left": "0751"
   },
   {
@@ -943,7 +947,7 @@
     },
     "bloc": "neutral",
     "joined": "0600",
-    "color": "token:holder-4",
+    "color": "token:holder-7",
     "left": "0751"
   },
   {
@@ -954,7 +958,7 @@
     },
     "bloc": "neutral",
     "joined": "0751",
-    "color": "token:holder-4",
+    "color": "token:holder-7",
     "left": "1215"
   },
   {
@@ -965,7 +969,7 @@
     },
     "bloc": "neutral",
     "joined": "0751",
-    "color": "token:holder-1",
+    "color": "token:holder-4",
     "left": "1300"
   },
   {
@@ -976,7 +980,7 @@
     },
     "bloc": "neutral",
     "joined": "0950",
-    "color": "token:holder-6",
+    "color": "token:holder-1",
     "left": "1215"
   },
   {
@@ -987,7 +991,7 @@
     },
     "bloc": "neutral",
     "joined": "0950",
-    "color": "token:holder-1",
+    "color": "token:holder-4",
     "left": "1215"
   },
   {
@@ -998,7 +1002,7 @@
     },
     "bloc": "neutral",
     "joined": "1215",
-    "color": "token:holder-6",
+    "color": "token:holder-1",
     "left": "1594"
   },
   {
@@ -1009,8 +1013,8 @@
     },
     "bloc": "neutral",
     "joined": "0950",
-    "color": "token:holder-5",
-    "left": "1992-06-01"
+    "color": "token:holder-7",
+    "left": "1978-01-01"
   },
   {
     "id": "ming-ca",
@@ -1020,7 +1024,7 @@
     },
     "bloc": "neutral",
     "joined": "1405",
-    "color": "token:holder-8",
+    "color": "token:holder-3",
     "left": "1720"
   },
   {
@@ -1031,7 +1035,7 @@
     },
     "bloc": "neutral",
     "joined": "1405",
-    "color": "token:holder-2",
+    "color": "token:holder-4",
     "left": "1720"
   },
   {
@@ -1042,7 +1046,7 @@
     },
     "bloc": "neutral",
     "joined": "1405",
-    "color": "token:holder-6",
+    "color": "token:holder-1",
     "left": "1720"
   },
   {
@@ -1053,7 +1057,7 @@
     },
     "bloc": "neutral",
     "joined": "1760",
-    "color": "token:holder-4",
+    "color": "token:holder-8",
     "left": "1840"
   },
   {
@@ -1064,7 +1068,7 @@
     },
     "bloc": "neutral",
     "joined": "1720",
-    "color": "token:holder-3",
+    "color": "token:holder-5",
     "left": "1760"
   },
   {
@@ -1075,7 +1079,7 @@
     },
     "bloc": "neutral",
     "joined": "0950",
-    "color": "token:holder-3",
+    "color": "token:holder-6",
     "left": "1215"
   },
   {
@@ -1086,7 +1090,38 @@
     },
     "bloc": "neutral",
     "joined": "1873-08-12",
-    "color": "token:holder-5",
+    "color": "token:holder-7",
     "left": "1914-06-28"
+  },
+  {
+    "id": "urkun-refugees-ca",
+    "name": {
+      "en": "Kazakh and Kyrgyz refugees",
+      "zh": "哈萨克与吉尔吉斯难民"
+    },
+    "bloc": "neutral",
+    "joined": "1916-07",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "kabul-evacuation-ca",
+    "name": {
+      "en": "Kabul evacuation airlift",
+      "zh": "喀布尔撤离空运"
+    },
+    "bloc": "neutral",
+    "joined": "2021-08",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "kazakh-assr-ca",
+    "name": {
+      "en": "Kazakh ASSR (Soviet Russia)",
+      "zh": "哈萨克自治共和国（苏俄）"
+    },
+    "bloc": "neutral",
+    "joined": "1926-03-01",
+    "color": "token:holder-6",
+    "left": "1937-01-01"
   }
 ]

@@ -265,7 +265,7 @@
     {
       "id": "K0",
       "t": "0150-01-01",
-      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "funan",
@@ -361,7 +361,7 @@
     {
       "id": "K2",
       "t": "0800-01-01",
-      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "pyu",
@@ -626,7 +626,7 @@
     {
       "id": "K3",
       "t": "1000-01-01",
-      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "srivijaya",
@@ -891,7 +891,7 @@
     {
       "id": "K4",
       "t": "1200-01-01",
-      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "dali",
@@ -1130,7 +1130,7 @@
     {
       "id": "K5",
       "t": "1300-01-01",
-      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "champa",
@@ -1425,7 +1425,7 @@
     {
       "id": "K6",
       "t": "1400-01-01",
-      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "brunei",
@@ -1815,7 +1815,7 @@
     {
       "id": "K7",
       "t": "1500-01-01",
-      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "pasai",
@@ -2292,7 +2292,7 @@
     {
       "id": "K8",
       "t": "1600-01-01",
-      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "gowa-makassar",
@@ -2765,8 +2765,8 @@
         {
           "holder": "spain",
           "label": {
-            "en": "Philippines (Spanish colony)",
-            "zh": "菲律宾（西班牙殖民地）"
+            "en": "Spanish Philippines (colony)",
+            "zh": "西属菲律宾（殖民地）"
           },
           "src": [
             "S900"
@@ -2873,7 +2873,7 @@
     {
       "id": "K9",
       "t": "1700-01-01",
-      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "maguindanao",
@@ -3242,8 +3242,8 @@
         {
           "holder": "spain",
           "label": {
-            "en": "Philippines (Spanish colony)",
-            "zh": "菲律宾（西班牙殖民地）"
+            "en": "Spanish Philippines (colony)",
+            "zh": "西属菲律宾（殖民地）"
           },
           "src": [
             "S900"
@@ -3368,7 +3368,7 @@
     {
       "id": "K11",
       "t": "1870-01-01",
-      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate.",
+      "method": "Exact-year Cliopatria v0.2.2 polygons, regional crop; administrative core proxy for Srivijaya; Java part for Majapahit; unmapped states left blank. All boundaries approximate. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "champasak",
@@ -3607,8 +3607,8 @@
         {
           "holder": "spain",
           "label": {
-            "en": "Philippines (Spanish colony)",
-            "zh": "菲律宾（西班牙殖民地）"
+            "en": "Spanish Philippines (colony)",
+            "zh": "西属菲律宾（殖民地）"
           },
           "src": [
             "S900"
@@ -3837,7 +3837,7 @@
     {
       "id": "K12",
       "t": "1888-12-31",
-      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "china",
@@ -4093,8 +4093,8 @@
         {
           "holder": "spain",
           "label": {
-            "en": "Philippines (Spanish colony)",
-            "zh": "菲律宾（西班牙殖民地）"
+            "en": "Spanish Philippines (colony)",
+            "zh": "西属菲律宾（殖民地）"
           },
           "src": [
             "S901"
@@ -4253,6 +4253,123 @@
               29
             ]
           }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "British India",
+            "zh": "英属印度"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  750
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "IND"
+                    }
+                  },
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "BGD"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "British New Guinea",
+            "zh": "英属新几内亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage",
+          "from": {
+            "cshapes": [
+              911
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "germany-sea",
+          "label": {
+            "en": "German New Guinea",
+            "zh": "德属新几内亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage",
+          "from": {
+            "cshapes": [
+              912
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes Japan, Ryukyu context only within the plate",
+          "from": {
+            "cshapes": [
+              740
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
         }
       ],
       "checks": [
@@ -4279,7 +4396,7 @@
     {
       "id": "K13",
       "t": "1910-01-01",
-      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "china",
@@ -4583,8 +4700,8 @@
         {
           "holder": "usa",
           "label": {
-            "en": "Philippines (United States colony)",
-            "zh": "菲律宾（美国殖民地）"
+            "en": "US-ruled Philippines (colony)",
+            "zh": "美属菲律宾（殖民地）"
           },
           "src": [
             "S901"
@@ -4651,6 +4768,148 @@
               29
             ]
           }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony)",
+            "zh": "台湾（日本殖民地）"
+          },
+          "src": [
+            "S901",
+            "S931"
+          ],
+          "note": "Dated CShapes Taiwan unit; colour follows actual administration; recognition label follows period",
+          "from": {
+            "cshapes": [
+              713
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "British India",
+            "zh": "英属印度"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  750
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "IND"
+                    }
+                  },
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "BGD"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "australia-sea",
+          "label": {
+            "en": "Papua (Australian administration)",
+            "zh": "巴布亚（澳大利亚管辖）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage",
+          "from": {
+            "cshapes": [
+              911
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "germany-sea",
+          "label": {
+            "en": "German New Guinea",
+            "zh": "德属新几内亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage",
+          "from": {
+            "cshapes": [
+              912
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes Japan, Ryukyu context only within the plate",
+          "from": {
+            "cshapes": [
+              740
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
         }
       ],
       "checks": [
@@ -4677,7 +4936,7 @@
     {
       "id": "K14",
       "t": "1942-05-20",
-      "method": "Rebuilt 1942-05-20 administrative occupation approximation from licence-compatible WW2 selectors: CShapes, NE admin1, CC0 OHM, geoBoundaries Putao; no old work-cache geometry. All approximate; continuing resistance and front uncertainty labelled.",
+      "method": "Rebuilt 1942-05-20 administrative occupation approximation from licence-compatible WW2 selectors: CShapes, NE admin1, CC0 OHM, geoBoundaries Putao; no old work-cache geometry. All approximate; continuing resistance and front uncertainty labelled. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "china",
@@ -5822,6 +6081,174 @@
               29
             ]
           }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Taiwan (Japanese colony)",
+            "zh": "台湾（日本殖民地）"
+          },
+          "src": [
+            "S901",
+            "S931"
+          ],
+          "note": "Dated CShapes Taiwan unit; colour follows actual administration; recognition label follows period",
+          "from": {
+            "cshapes": [
+              713
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "britain",
+          "label": {
+            "en": "British India",
+            "zh": "英属印度"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  750
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "IND"
+                    }
+                  },
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "BGD"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "australia-sea",
+          "label": {
+            "en": "Papua (Australian administration)",
+            "zh": "巴布亚（澳大利亚管辖）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage",
+          "from": {
+            "cshapes": [
+              911
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "australia-sea",
+          "label": {
+            "en": "New Guinea (Australian administration)",
+            "zh": "新几内亚（澳大利亚管辖）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage",
+          "from": {
+            "cshapes": [
+              912
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes Japan, Ryukyu context only within the plate",
+          "from": {
+            "cshapes": [
+              740
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Andaman Islands (Japanese occupation)",
+            "zh": "安达曼群岛（日本占领）"
+          },
+          "src": [
+            "S904",
+            "S932"
+          ],
+          "note": "Andamans occupied March 1942; Nicobars not until June; administrative island outline, approximate",
+          "from": {
+            "admin1": "India",
+            "names": [
+              "Andaman and Nicobar"
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              10,
+              96,
+              15
+            ]
+          }
         }
       ],
       "checks": [
@@ -5857,7 +6284,7 @@
     {
       "id": "K16",
       "t": "1954-07-21",
-      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "china",
@@ -6244,6 +6671,157 @@
               29
             ]
           }
+        },
+        {
+          "holder": "taiwan-roc",
+          "label": {
+            "en": "Taiwan · Republic of China; PRC claims it",
+            "zh": "台湾（中华民国）；中华人民共和国主张拥有"
+          },
+          "src": [
+            "S901",
+            "S931"
+          ],
+          "note": "Dated CShapes Taiwan unit; colour follows actual administration; recognition label follows period",
+          "from": {
+            "cshapes": [
+              713
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "india-sea",
+          "label": {
+            "en": "India",
+            "zh": "印度"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  750
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "IND"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "pakistan-sea",
+          "label": {
+            "en": "East Pakistan",
+            "zh": "东巴基斯坦"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  770
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "BGD"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "australia-sea",
+          "label": {
+            "en": "Papua New Guinea (Australian administration)",
+            "zh": "巴布亚新几内亚（澳大利亚管辖）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage",
+          "from": {
+            "cshapes": [
+              910
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes Japan, Ryukyu context only within the plate",
+          "from": {
+            "cshapes": [
+              740
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
         }
       ],
       "checks": [
@@ -6261,7 +6839,7 @@
     {
       "id": "K17",
       "t": "1965-08-09",
-      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "burma-myanmar",
@@ -6599,6 +7177,157 @@
               29
             ]
           }
+        },
+        {
+          "holder": "taiwan-roc",
+          "label": {
+            "en": "Taiwan · Republic of China; PRC claims it",
+            "zh": "台湾（中华民国）；中华人民共和国主张拥有"
+          },
+          "src": [
+            "S901",
+            "S931"
+          ],
+          "note": "Dated CShapes Taiwan unit; colour follows actual administration; recognition label follows period",
+          "from": {
+            "cshapes": [
+              713
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "india-sea",
+          "label": {
+            "en": "India",
+            "zh": "印度"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  750
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "IND"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "pakistan-sea",
+          "label": {
+            "en": "East Pakistan",
+            "zh": "东巴基斯坦"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  770
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "BGD"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "australia-sea",
+          "label": {
+            "en": "Papua New Guinea (Australian administration)",
+            "zh": "巴布亚新几内亚（澳大利亚管辖）"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage",
+          "from": {
+            "cshapes": [
+              910
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes Japan, Ryukyu context only within the plate",
+          "from": {
+            "cshapes": [
+              740
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
         }
       ],
       "checks": [
@@ -6616,7 +7345,7 @@
     {
       "id": "K18",
       "t": "1976-07-17",
-      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "burma-myanmar",
@@ -6907,6 +7636,196 @@
               29
             ]
           }
+        },
+        {
+          "holder": "taiwan-roc",
+          "label": {
+            "en": "Taiwan · Republic of China; PRC claims it; few states recognise the ROC",
+            "zh": "台湾（中华民国）；中华人民共和国主张拥有；仅少数国家承认中华民国"
+          },
+          "src": [
+            "S901",
+            "S931"
+          ],
+          "note": "Dated CShapes Taiwan unit; colour follows actual administration; recognition label follows period",
+          "from": {
+            "cshapes": [
+              713
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "india-sea",
+          "label": {
+            "en": "India",
+            "zh": "印度"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  750
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "IND"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "pakistan-sea",
+          "label": {
+            "en": "East Pakistan",
+            "zh": "东巴基斯坦"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  770
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "BGD"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "bangladesh-sea",
+          "label": {
+            "en": "Bangladesh",
+            "zh": "孟加拉国"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  771
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "BGD"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "papua-new-guinea-sea",
+          "label": {
+            "en": "Papua New Guinea",
+            "zh": "巴布亚新几内亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage",
+          "from": {
+            "cshapes": [
+              910
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes Japan, Ryukyu context only within the plate",
+          "from": {
+            "cshapes": [
+              740
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
         }
       ],
       "checks": [
@@ -6924,7 +7843,7 @@
     {
       "id": "K19",
       "t": "2002-05-20",
-      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped.",
+      "method": "CShapes 2.0 exact-day valid dependent/independent units, regional crop; colony/protectorate status in bilingual labels. No internal civil-war control mapped. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "burma-myanmar",
@@ -7214,6 +8133,196 @@
               29
             ]
           }
+        },
+        {
+          "holder": "taiwan-roc",
+          "label": {
+            "en": "Taiwan · Republic of China; PRC claims it; few states recognise the ROC",
+            "zh": "台湾（中华民国）；中华人民共和国主张拥有；仅少数国家承认中华民国"
+          },
+          "src": [
+            "S901",
+            "S931"
+          ],
+          "note": "Dated CShapes Taiwan unit; colour follows actual administration; recognition label follows period",
+          "from": {
+            "cshapes": [
+              713
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "india-sea",
+          "label": {
+            "en": "India",
+            "zh": "印度"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  750
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "IND"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "pakistan-sea",
+          "label": {
+            "en": "East Pakistan",
+            "zh": "东巴基斯坦"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  770
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "BGD"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "bangladesh-sea",
+          "label": {
+            "en": "Bangladesh",
+            "zh": "孟加拉国"
+          },
+          "src": [
+            "S901",
+            "S902"
+          ],
+          "note": "Dated CShapes unit restricted to India/Bengal plate context; modern coast mask excludes Burma",
+          "from": {
+            "intersect": [
+              {
+                "cshapes": [
+                  771
+                ]
+              },
+              {
+                "union": [
+                  {
+                    "geojson": "ne-countries",
+                    "where": {
+                      "ADM0_A3": "BGD"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "papua-new-guinea-sea",
+          "label": {
+            "en": "Papua New Guinea",
+            "zh": "巴布亚新几内亚"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes eastern New Guinea context clipped to plate; administrative envelope, not inland patrol coverage",
+          "from": {
+            "cshapes": [
+              910
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          },
+          "src": [
+            "S901"
+          ],
+          "note": "Dated CShapes Japan, Ryukyu context only within the plate",
+          "from": {
+            "cshapes": [
+              740
+            ]
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
         }
       ],
       "checks": [
@@ -7231,7 +8340,7 @@
     {
       "id": "K20",
       "t": "2025-12-31",
-      "method": "Natural Earth 5.1.2 default de facto country polygons, clipped to plate; South China Sea disputed island features excluded; Myanmar internal control not mapped.",
+      "method": "Natural Earth 5.1.2 default de facto country polygons, clipped to plate; South China Sea disputed island features excluded; Myanmar internal control not mapped. Audit adds dataset-covered Taiwan, India/Bengal, Ryukyu and eastern New Guinea context; no maritime claims.",
       "steps": [
         {
           "holder": "burma-myanmar",
@@ -7522,6 +8631,132 @@
             "geojson": "ne-countries",
             "where": {
               "ADM0_A3": "CHN"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "taiwan-roc",
+          "label": {
+            "en": "Taiwan · Republic of China; PRC claims it; few states recognise the ROC",
+            "zh": "台湾（中华民国）；中华人民共和国主张拥有；仅少数国家承认中华民国"
+          },
+          "src": [
+            "S902",
+            "S931"
+          ],
+          "note": "Natural Earth de facto context land, clipped to plate; status does not imply recognition",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "TWN"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "india-sea",
+          "label": {
+            "en": "India",
+            "zh": "印度"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth de facto context land, clipped to plate; status does not imply recognition",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "IND"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "bangladesh-sea",
+          "label": {
+            "en": "Bangladesh",
+            "zh": "孟加拉国"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth de facto context land, clipped to plate; status does not imply recognition",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "BGD"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "papua-new-guinea-sea",
+          "label": {
+            "en": "Papua New Guinea",
+            "zh": "巴布亚新几内亚"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth de facto context land, clipped to plate; status does not imply recognition",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "PNG"
+            }
+          },
+          "clip": {
+            "bbox": [
+              90,
+              -12,
+              142,
+              29
+            ]
+          }
+        },
+        {
+          "holder": "japan",
+          "label": {
+            "en": "Japan",
+            "zh": "日本"
+          },
+          "src": [
+            "S902"
+          ],
+          "note": "Natural Earth de facto context land, clipped to plate; status does not imply recognition",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADM0_A3": "JPN"
             }
           },
           "clip": {

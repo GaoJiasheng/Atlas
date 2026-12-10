@@ -214,7 +214,10 @@
       "definition": {
         "en": "Politics that treats religious communities as separate political interests, often in competition. It does not mean that everyone sharing a religion supports the same political programme.",
         "zh": "把宗教社群视为不同、往往互相竞争的政治利益集团的政治方式；不表示同一信仰的人都支持同一政治方案。"
-      }
+      },
+      "see": [
+        "partition-sa"
+      ]
     },
     {
       "id": "swadeshi-sa",
@@ -242,31 +245,6 @@
       },
       "see": [
         "swadeshi-sa"
-      ]
-    },
-    {
-      "id": "caste-sa",
-      "term": {
-        "en": "Caste: varna and jati",
-        "zh": "种姓：瓦尔纳与阇提"
-      },
-      "definition": {
-        "en": "A changing set of inherited social identities and hierarchies: broad varna categories coexist with many local jati communities. Colonial classification could harden distinctions; Dalit movements challenged exclusion.",
-        "zh": "随历史变化的世袭社会身份与等级。宽泛的瓦尔纳类别与众多地方阇提社群并存，殖民分类可能固化区别，达利特运动则挑战排斥。"
-      }
-    },
-    {
-      "id": "communalism",
-      "term": {
-        "en": "Communalism",
-        "zh": "教派主义"
-      },
-      "definition": {
-        "en": "In South Asian politics, treating religious communities as separate political blocs with supposedly opposed interests. It does not describe every religious belief or every member of a community.",
-        "zh": "南亚政治中，把宗教社群视为利益彼此对立的政治集团的思维与动员方式；并非指所有宗教信仰或某社群的全部成员。"
-      },
-      "see": [
-        "partition-sa"
       ]
     },
     {

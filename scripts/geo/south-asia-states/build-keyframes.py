@@ -1,4 +1,5 @@
-"""Build exact-dated real-data selectors. Run inventory.py before compose; --ends builds endpoints first.
+# -*- coding: utf-8 -*-
+"""Build exact-dated real-data selectors. --ends builds endpoints first.
 No nearest-year substitution: absent records fail. Plate-edge clipping selects existing geometry only.
 """
 import json,sys
@@ -28,6 +29,60 @@ if (D/'work/junagadh-1947.geojson').exists():
 # Additional edge-state ids needed by the data, distinct from spec's south-Asian ids.
 E=Path('src/content/topics/south-asia-states/data/entities.json');entities=read(E)
 extras={'tibet-sa':('Tibet','西藏'),'iran-sa':('Iran','伊朗'),'kadamba-sa':('Kadamba dynasty','迦丹巴王朝'),'maitraka-sa':('Maitraka dynasty','跋罗婆王朝'),'samma-sa':('Samma dynasty in Sindh','信德萨马王朝'),'kidarites-sa':('Kidarites','寄多罗王朝'),'madurai-nayaks-sa':('Madurai Nayaks','马杜赖纳亚克诸王'),'khandesh-sa':('Khandesh','坎德什')}
+extras.update({'aceh-sa': ('Sultanate of Aceh', '亚齐苏丹国'),
+ 'ava-sa': ('Ava Kingdom', '阿瓦王国'),
+ 'ayutthaya-sa': ('Ayutthaya Kingdom', '阿瑜陀耶王国'),
+ 'bukhara-sa': ('Emirate of Bukhara', '布哈拉'),
+ 'burma-sa': ('Burma', '缅甸王国'),
+ 'chagatai-sa': ('Chagatai Khanate', '察合台汗国'),
+ 'chandra-sa': ('Chandra Dynasty', '钱德拉王朝'),
+ 'chaulukya-sa': ('Chaulukya Dynasty', '乔卢基王朝'),
+ 'chiang-mai-sa': ('Nakhon Chiang Mai', '清迈王国'),
+ 'dali-sa': ('Kingdom of Dali', '大理国'),
+ 'dzungar-sa': ('Dzungar Khanate', '准噶尔汗国'),
+ 'eastern-moghulistan-sa': ('Eastern Moghulistan', '东部蒙兀儿斯坦'),
+ 'han-sa': ('Han Dynasty', '汉朝'),
+ 'hanthawaddy-sa': ('Hanthawaddy Kingdom', '勃固王国'),
+ 'haripunjaya-sa': ('Haripuñjaya', '骇黎朋猜'),
+ 'ilkhanate-sa': ('Ilkhanate', '伊儿汗国'),
+ 'indonesia-sa': ('Indonesia', '印度尼西亚'),
+ 'kara-khanids-sa': ('Kara-Khanids', '喀喇汗王朝'),
+ 'khiva-sa': ('Khanate of Khiva', '希瓦汗国'),
+ 'khmer-sa': ('Khmer Empire', '高棉帝国'),
+ 'konbaung-sa': ('Konbaung Dynasty', '贡榜王朝'),
+ 'lan-na-sa': ('Lan Na', '兰纳'),
+ 'lavo-sa': ('Lavo Kingdom', '罗斛王国'),
+ 'majapahit-sa': ('Majapahit', '满者伯夷'),
+ 'ming-sa': ('Ming Dynasty', '明朝'),
+ 'northern-yuan-sa': ('Northern Yuan', '北元'),
+ 'pagan-sa': ('Pagan Kingdom', '蒲甘王国'),
+ 'parthian-sa': ('Parthian Empire', '帕提亚帝国'),
+ 'pinya-sa': ('Kingdom of Pinya', '彬牙王国'),
+ 'prome-sa': ('Prome Kingdom', '卑谬王国'),
+ 'pyu-sa': ('Pyu City-States', '骠诸城邦'),
+ 'qajar-sa': ('Qajar Dynasty', '卡扎尔王朝'),
+ 'qing-sa': ('Qing Dynasty', '清朝'),
+ 'safavid-sa': ('Safavid Dynasty', '萨法维王朝'),
+ 'sagaing-sa': ('Sagaing Kingdom', '实皆王国'),
+ 'sasanian-sa': ('Sasanian Empire', '萨珊帝国'),
+ 'shan-states-sa': ('Shan States', '掸邦诸国'),
+ 'siam-sa': ('Rattanakosin Kingdom', '暹罗'),
+ 'soviet-union-sa': ('Soviet Union', '苏联'),
+ 'srivijaya-sa': ('Srivijaya', '室利佛逝'),
+ 'sukhothai-sa': ('Sukhothai Kingdom', '素可泰王国'),
+ 'tajikistan-sa': ('Tajikistan', '塔吉克斯坦'),
+ 'thailand-sa': ('Thailand', '泰国'),
+ 'toungoo-sa': ('Toungoo Dynasty', '东吁王朝'),
+ 'tumed-sa': ('Tümed', '土默特'),
+ 'turk-shahis-sa': ('Turk Shahis', '突厥沙希王朝'),
+ 'turkmenistan-sa': ('Turkmenistan', '土库曼斯坦'),
+ 'tuyuhun-sa': ('Tuyuhun', '吐谷浑'),
+ 'uzbekistan-sa': ('Uzbekistan', '乌兹别克斯坦'),
+ 'western-gokturks-sa': ('Western Göktürks', '西突厥'),
+ 'western-regions-sa': ('Protectorate of the Western Regions', '西域都护府'),
+ 'yuan-sa': ('Yuan Dynasty', '元朝'),
+ 'yuezhi-sa': ('Yuezhi', '月氏'),
+ 'zand-sa': ('Zand Dynasty', '赞德王朝')})
 ids={e['id'] for e in entities}
 # Whole-repository scan before additions; exact spec ids kept by instruction.
 other=set()
@@ -57,6 +112,108 @@ clio('K11','1761',[('durrani','Durrani Empire'),('mughal','Mughal Empire'),('mar
 clio('K13','1857-05-11',[('company-india','British East India Company'),('kashmir','Kashmir and Jammu'),('nepal','Kingdom of Nepal'),('bhutan','Kingdom of Bhutan'),('afghanistan','Emirate of Afghanistan'),('mughal','Mughal Empire')])
 frames[-1]['holders'][0]['year']=1856
 for k,t in [('K15','1937-04-01'),('K16','1947-08-17'),('K17','1949-01-01'),('K18','1962-11-21'),('K19','1971-12-17'),('K20','1975-05-16'),('K21','2025-12-31')]:frames.append(dict(id=k,t=t,year=int(t[:4]),approximate=False))
+
+# Audit: restore source-covered land at the plate edges, without claimant geometry.
+context_rows="""K1|yuezhi-sa|Yuezhi
+K2|parthian-sa|Parthian Empire
+K2|pyu-sa|Pyu City-States
+K2|western-regions-sa|Protectorate of the Western Regions
+K2|han-sa|Han Dynasty
+K3|sasanian-sa|Sasanian Empire
+K3|tuyuhun-sa|Tuyuhun
+K3|western-regions-sa|Protectorate of the Western Regions
+K3|pyu-sa|Pyu City-States
+K4|sasanian-sa|Sasanian Empire
+K4|western-gokturks-sa|Western Göktürks
+K4|tuyuhun-sa|Tuyuhun
+K4|turk-shahis-sa|Turk Shahis
+K4|pyu-sa|Pyu City-States
+K4|lavo-sa|Lavo Kingdom
+K5|tibet-sa|Tibetans
+K5|kara-khanids-sa|Kara-Khanids
+K5|chaulukya-sa|Chaulukya Dynasty
+K5|haripunjaya-sa|Haripuñjaya
+K5|dali-sa|Kingdom of Dali
+K5|chandra-sa|Chandra Dynasty
+K5|pyu-sa|Pyu City-States
+K5|khmer-sa|Khmer Empire
+K5|srivijaya-sa|Srivijaya
+K5|pagan-sa|Pagan Kingdom
+K6|yuan-sa|Yuan Dynasty
+K6|ilkhanate-sa|Ilkhanate
+K6|chagatai-sa|Chagatai Khanate
+K6|shan-states-sa|Shan States
+K6|sukhothai-sa|Sukhothai Kingdom
+K6|sagaing-sa|Sagaing Kingdom
+K6|pinya-sa|Kingdom of Pinya
+K6|hanthawaddy-sa|Hanthawaddy Kingdom
+K6|lan-na-sa|Lan Na Kingdom
+K7|tibet-sa|Tibet
+K7|chagatai-sa|Chagatai Khanate
+K7|shan-states-sa|Shan States
+K7|ava-sa|Ava Kingdom
+K7|ayutthaya-sa|Ayutthaya Kingdom
+K7|majapahit-sa|Majapahit
+K7|ming-sa|Ming Dynasty
+K7|hanthawaddy-sa|Hanthawaddy Kingdom
+K7|lan-na-sa|Lan Na Kingdom
+K7|sukhothai-sa|Sukhothai Kingdom
+K8|tibet-sa|Tibet
+K8|safavid-sa|Safavid Dynasty
+K8|eastern-moghulistan-sa|Eastern Moghulistan
+K8|northern-yuan-sa|Northern Yuan
+K8|shan-states-sa|Shan States
+K8|ayutthaya-sa|Ayutthaya Kingdom
+K8|bukhara-sa|Khanate of Bukhara
+K8|ava-sa|Ava Kingdom
+K8|ming-sa|Ming Dynasty
+K8|hanthawaddy-sa|Hanthawaddy Kingdom
+K8|toungoo-sa|Toungoo Dynasty
+K8|lan-na-sa|Lan Na Kingdom
+K8|prome-sa|Prome Kingdom
+K9|tibet-sa|Tibet
+K9|safavid-sa|Safavid Dynasty
+K9|eastern-moghulistan-sa|Eastern Moghulistan
+K9|toungoo-sa|Toungoo Dynasty
+K9|tumed-sa|Tümed
+K9|ayutthaya-sa|Ayutthaya Kingdom
+K9|ming-sa|Ming Dynasty
+K9|bukhara-sa|Khanate of Bukhara
+K9|gorkha|Gorkha Kingdom
+K9|aceh-sa|Sultanate of Aceh
+K9|lan-na-sa|Lan Na
+K10|tibet-sa|Tibet
+K10|safavid-sa|Safavid Dynasty
+K10|toungoo-sa|Toungoo Dynasty
+K10|dzungar-sa|Dzungar Khanate
+K10|qing-sa|Qing Dynasty
+K10|ayutthaya-sa|Ayutthaya Kingdom
+K10|bukhara-sa|Khanate of Bukhara
+K10|gorkha|Gorkha Kingdom
+K10|aceh-sa|Sultanate of Aceh
+K11|qing-sa|Qing Dynasty
+K11|tibet-sa|Tibet
+K11|konbaung-sa|Konbaung Dynasty
+K11|ayutthaya-sa|Ayutthaya Kingdom
+K11|zand-sa|Zand Dynasty
+K11|bukhara-sa|Khanate of Bukhara
+K11|gorkha|Gorkha Kingdom
+K11|mrauk-u|Kingdom of Mrauk U
+K11|lan-na-sa|Lan Na
+K11|aceh-sa|Sultanate of Aceh
+K13|qing-sa|Qing Dynasty
+K13|burma-sa|Burma
+K13|qajar-sa|Qajar Dynasty
+K13|bukhara-sa|Emirate of Bukhara
+K13|siam-sa|Rattanakosin Kingdom
+K13|khiva-sa|Khanate of Khiva
+K13|aceh-sa|Sultanate of Aceh
+K13|chiang-mai-sa|Nakhon Chiang Mai"""
+for row in context_rows.splitlines():
+ k,h,name=row.split("|")
+ f=next(f for f in frames if f["id"]==k)
+ f["holders"].append(dict(holder=h,names=[name]))
+
 plan=dict(release='v0.2.2',frames=frames,dropped={'K0':'500 BCE poorly supported; pre-Maurya context uses event points, no territory','K12':'1818 redundant and direct/indirect rule not separated in primary vector','K14':'optional 1886 omitted','LTTE':'no verified redistributable control geometry'})
 write(D/'keyframes.json',plan)
 all=read(R/'cliopatria/cliopatria.geojson')['features'];subset=[];table=['# Exact-dated Cliopatria inventory','', '| Frame | Holder | Record | Years | Area km² |','|---|---|---|---|---|']
@@ -64,7 +221,7 @@ for f in frames:
  for h in f.get('holders',[]):
   for name in h['names']:
    sourceyear=h.get('year',f['year'])
-   hits=[x for x in all if x['properties']['Name']==name and x['properties']['FromYear']<=sourceyear<=x['properties']['ToYear']] 
+   hits=[x for x in all if x['properties']['Name']==name and x['properties'].get('Type')=='POLITY' and x['properties']['FromYear']<=sourceyear<=x['properties']['ToYear']]
    assert hits,(f['id'],name)
    for x in hits:
     p=x['properties'];table.append(f"| {f['id']} | {h['holder']} | {name} | {p['FromYear']}–{p['ToYear']} | {p['Area']:.0f} |")
@@ -142,7 +299,7 @@ for f in frames:
  if year>=1937 and k!='K21':
   # Add CShapes first; historical overlays painted after it.
   date='1949-01-05' if k=='K17' else f['t']
-  holders={700:'afghanistan',710:'china',711:'tibet-sa',750:'company-india' if year<1947 else 'india',770:'pakistan',771:'bangladesh',775:'myanmar',780:'sri-lanka' if year>=1948 else 'british-ceylon',790:'nepal',760:'bhutan',781:'maldives' if year>=1965 else 'maldives-protectorate'}
+  holders={365:'soviet-union-sa',630:'iran-sa',800:'thailand-sa',850:'indonesia-sa',700:'afghanistan',710:'china',711:'tibet-sa',750:'company-india' if year<1947 else 'india',770:'pakistan',771:'bangladesh',775:'myanmar',780:'sri-lanka' if year>=1948 else 'british-ceylon',790:'nepal',760:'bhutan',781:'maldives' if year>=1965 else 'maldives-protectorate'}
   if year==1937:holders[775]='myanmar'
   cs=[]
   for gw,h in holders.items():
@@ -151,6 +308,10 @@ for f in frames:
    s=dict(holder=h,src=['S901'],note='CShapes GW '+str(gw)+' at '+date,**{'from':dict(cshapes=[gw],at=date)},clip=dict(bbox=[60,-1,100,39]))
    if h=='myanmar' and year<1948:s['label']=dict(en='British Burma (separate colony from 1937)',zh='英属缅甸（1937年起单列殖民地）')
    if h=='company-india':s['label']=dict(en='British India (directly administered provinces)',zh='英属印度（直辖省份）')
+   if h=='indonesia-sa' and year==1937:s['label']=dict(en='Dutch East Indies',zh='荷属东印度')
+   if h=='indonesia-sa' and 1947<=year<=1949:s['label']=dict(en='Indonesia / Dutch East Indies (independence war; internal fronts not mapped)',zh='印度尼西亚／荷属东印度（独立战争期间；未绘内部战线）')
+   if h=='indonesia-sa' and year==1937:s['label']=dict(en='Dutch East Indies',zh='荷属东印度')
+   if h=='indonesia-sa' and 1947<=year<=1949:s['label']=dict(en='Indonesia / Dutch East Indies (independence war; internal fronts not mapped)',zh='印度尼西亚／荷属东印度（独立战争期间；未绘内部战线）')
    if h=='tibet-sa':s['label']=dict(en='Tibet (self-governing; China claimed sovereignty)',zh='西藏（自行治理；中国主张主权）')
    if k=='K17' and h in ['india','pakistan']:s['note']+='; 4-day dataset offset'
    cs.append(s)
@@ -172,7 +333,7 @@ for f in frames:
   steps.append(jun)
  if k in ['K13','K15','K16','K17','K18','K19']:overlay(steps,'sikkim')
  if k=='K21':
-  for name,h in [('India','india'),('Pakistan','pakistan'),('Bangladesh','bangladesh'),('Nepal','nepal'),('Bhutan','bhutan'),('Sri Lanka','sri-lanka'),('Maldives','maldives'),('China','china'),('Afghanistan','afghanistan'),('Myanmar','myanmar'),('Iran','iran-sa')]:
+  for name,h in [('India','india'),('Pakistan','pakistan'),('Bangladesh','bangladesh'),('Nepal','nepal'),('Bhutan','bhutan'),('Sri Lanka','sri-lanka'),('Maldives','maldives'),('China','china'),('Afghanistan','afghanistan'),('Myanmar','myanmar'),('Iran','iran-sa'),('Thailand','thailand-sa'),('Indonesia','indonesia-sa'),('Turkmenistan','turkmenistan-sa'),('Tajikistan','tajikistan-sa'),('Uzbekistan','uzbekistan-sa')]:
    label=('Afghanistan (Taliban authorities)','阿富汗（塔利班当局）') if h=='afghanistan' else None
    steps.append(step(h,'ne-countries',{'ADMIN':name},label=label))
   # NE leaves Siachen separate: retain that outline but assign India's actual control since 1984.
@@ -202,7 +363,7 @@ for f in frames:
   check=read(R/'ne_10m_admin_0_countries.geojson')['features'] if k=='K21' else []
   if not check:
    def csdate(p,prefix):return f"{p[prefix+'year']:04d}-{p[prefix+'month']:02d}-{p[prefix+'day']:02d}"
-   check=[x for x in cshapesall if csdate(x['properties'],'gws')<=f['t']<=csdate(x['properties'],'gwe') and x['properties']['gwcode'] in [700,710,711,750,760,770,771,775,780,790,781]]
+   check=[x for x in cshapesall if csdate(x['properties'],'gws')<=f['t']<=csdate(x['properties'],'gwe') and x['properties']['gwcode'] in [365,630,700,710,711,750,760,770,771,775,780,790,781,800,850]]
   check=[dict(x,properties=dict(name=x['properties'].get('ADMIN',x['properties'].get('cntry_name','')))) for x in check]
  write(R/('check-'+k+'.geojson'),dict(type='FeatureCollection',features=check))
  ds['check-'+k]=dict(ds['clio'] if f.get('holders') else ds['ne-countries'] if k=='K21' else ds['cshapes'],file='check-'+k+'.geojson',title='Raw published source outlines for '+k,role='primary-source sanity check, not independent atlas check')

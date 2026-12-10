@@ -4,7 +4,7 @@
     "from": "0671",
     "to": "0672",
     "linger": "0700",
-    "holder": "china",
+    "holder": "yijing-pilgrims-sea",
     "kind": "sea",
     "certainty": "approximate",
     "label": {
@@ -1521,7 +1521,7 @@
     "id": "vietnam-refugees-malaysia-sea",
     "from": "1975-05",
     "to": "1979-07",
-    "holder": "vietnam",
+    "holder": "vietnamese-refugees-sea",
     "kind": "sea",
     "certainty": "approximate",
     "label": {
@@ -1567,7 +1567,7 @@
     "id": "vietnam-refugees-indonesia-sea",
     "from": "1975-05",
     "to": "1979-07",
-    "holder": "vietnam",
+    "holder": "vietnamese-refugees-sea",
     "kind": "sea",
     "certainty": "approximate",
     "label": {
@@ -1617,7 +1617,7 @@
     "id": "rohingya-coxs-bazar-2017",
     "from": "2017-08-25",
     "to": "2017-12-31",
-    "holder": "burma-myanmar",
+    "holder": "rohingya-refugees-sea",
     "kind": "land",
     "certainty": "approximate",
     "label": {

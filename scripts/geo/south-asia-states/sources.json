@@ -571,6 +571,28 @@
               39
             ]
           }
+        },
+        {
+          "holder": "yuezhi-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria -250 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K1",
+              "holder": "yuezhi-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
         }
       ],
       "checks": [
@@ -720,6 +742,94 @@
             "where": {
               "frame": "K2",
               "holder": "anuradhapura"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "parthian-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 150 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "holder": "parthian-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pyu-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 150 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "holder": "pyu-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "western-regions-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 150 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "holder": "western-regions-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "han-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 150 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K2",
+              "holder": "han-sa"
             }
           },
           "clip": {
@@ -955,6 +1065,94 @@
               39
             ]
           }
+        },
+        {
+          "holder": "sasanian-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "sasanian-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tuyuhun-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "tuyuhun-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "western-regions-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "western-regions-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pyu-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 400 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K3",
+              "holder": "pyu-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
         }
       ],
       "checks": [
@@ -1170,6 +1368,138 @@
             "where": {
               "frame": "K4",
               "holder": "anuradhapura"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sasanian-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "sasanian-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "western-gokturks-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "western-gokturks-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tuyuhun-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "tuyuhun-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "turk-shahis-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "turk-shahis-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pyu-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "pyu-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "lavo-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 640 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K4",
+              "holder": "lavo-sa"
             }
           },
           "clip": {
@@ -1440,6 +1770,226 @@
               39
             ]
           }
+        },
+        {
+          "holder": "tibet-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "tibet-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "kara-khanids-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "kara-khanids-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "chaulukya-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "chaulukya-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "haripunjaya-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "haripunjaya-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "dali-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "dali-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "chandra-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "chandra-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pyu-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "pyu-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "khmer-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "khmer-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "srivijaya-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "srivijaya-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pagan-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1030 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K5",
+              "holder": "pagan-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
         }
       ],
       "checks": [
@@ -1593,6 +2143,204 @@
             "where": {
               "frame": "K6",
               "holder": "gampola"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "yuan-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "yuan-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ilkhanate-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "ilkhanate-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "chagatai-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "chagatai-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "shan-states-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "shan-states-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sukhothai-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "sukhothai-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sagaing-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "sagaing-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "pinya-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "pinya-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "hanthawaddy-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "hanthawaddy-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "lan-na-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1330 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K6",
+              "holder": "lan-na-sa"
             }
           },
           "clip": {
@@ -1853,6 +2601,226 @@
             "where": {
               "frame": "K7",
               "holder": "jaffna"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tibet-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "tibet-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "chagatai-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "chagatai-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "shan-states-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "shan-states-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ava-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "ava-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ayutthaya-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "ayutthaya-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "majapahit-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "majapahit-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ming-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "ming-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "hanthawaddy-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "hanthawaddy-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "lan-na-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "lan-na-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "sukhothai-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1398 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K7",
+              "holder": "sukhothai-sa"
             }
           },
           "clip": {
@@ -2249,6 +3217,292 @@
           }
         },
         {
+          "holder": "tibet-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "tibet-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "safavid-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "safavid-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "eastern-moghulistan-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "eastern-moghulistan-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "northern-yuan-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "northern-yuan-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "shan-states-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "shan-states-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ayutthaya-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "ayutthaya-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bukhara-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "bukhara-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ava-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "ava-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ming-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "ming-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "hanthawaddy-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "hanthawaddy-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "toungoo-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "toungoo-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "lan-na-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "lan-na-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "prome-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1525 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K8",
+              "holder": "prome-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
           "holder": "gujarat-sultanate",
           "src": [
             "S903"
@@ -2537,6 +3791,248 @@
           }
         },
         {
+          "holder": "tibet-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "tibet-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "safavid-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "safavid-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "eastern-moghulistan-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "eastern-moghulistan-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "toungoo-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "toungoo-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tumed-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "tumed-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ayutthaya-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "ayutthaya-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ming-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "ming-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bukhara-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "bukhara-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "gorkha",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "gorkha"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "aceh-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "aceh-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "lan-na-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1605 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K9",
+              "holder": "lan-na-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
           "holder": "kandy",
           "src": [
             "S900",
@@ -2737,6 +4233,204 @@
             "where": {
               "frame": "K10",
               "holder": "mrauk-u"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tibet-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "tibet-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "safavid-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "safavid-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "toungoo-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "toungoo-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "dzungar-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "dzungar-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "qing-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "qing-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ayutthaya-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "ayutthaya-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bukhara-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "bukhara-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "gorkha",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "gorkha"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "aceh-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1707 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K10",
+              "holder": "aceh-sa"
             }
           },
           "clip": {
@@ -3113,6 +4807,226 @@
           }
         },
         {
+          "holder": "qing-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "qing-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tibet-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "tibet-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "konbaung-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "konbaung-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "ayutthaya-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "ayutthaya-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "zand-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "zand-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bukhara-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "bukhara-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "gorkha",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "gorkha"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "mrauk-u",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "mrauk-u"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "lan-na-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "lan-na-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "aceh-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1761 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K11",
+              "holder": "aceh-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
           "holder": "kandy",
           "src": [
             "S900",
@@ -3382,6 +5296,182 @@
           }
         },
         {
+          "holder": "qing-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "qing-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "burma-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "burma-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "qajar-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "qajar-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "bukhara-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "bukhara-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "siam-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "siam-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "khiva-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "khiva-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "aceh-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "aceh-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "chiang-mai-sa",
+          "src": [
+            "S900"
+          ],
+          "note": "Cliopatria 1857 POLITY record; schematic",
+          "from": {
+            "geojson": "clio",
+            "where": {
+              "frame": "K13",
+              "holder": "chiang-mai-sa"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
           "holder": "portuguese-india",
           "src": [
             "S903"
@@ -3447,78 +5537,6 @@
           "label": {
             "en": "British Ceylon (present island outline)",
             "zh": "英属锡兰（采用今日岛屿轮廓）"
-          }
-        },
-        {
-          "holder": "princely-states",
-          "src": [
-            "S905"
-          ],
-          "note": "princely-1857",
-          "from": {
-            "geojson": "princely-1857",
-            "where": {
-              "class": "princely-states"
-            }
-          },
-          "clip": {
-            "intersect": [
-              {
-                "bbox": [
-                  60,
-                  -1,
-                  100,
-                  39
-                ]
-              },
-              {
-                "geojson": "clio",
-                "where": {
-                  "frame": "K13",
-                  "holder": "company-india"
-                }
-              }
-            ]
-          },
-          "label": {
-            "en": "Princely states (British indirect rule; 1857 atlas)",
-            "zh": "土邦（英国间接统治；据1857年复原）"
-          }
-        },
-        {
-          "holder": "mysore",
-          "src": [
-            "S905"
-          ],
-          "note": "mysore-1857",
-          "from": {
-            "geojson": "mysore-1857",
-            "where": {
-              "class": "mysore"
-            }
-          },
-          "clip": {
-            "intersect": [
-              {
-                "bbox": [
-                  60,
-                  -1,
-                  100,
-                  39
-                ]
-              },
-              {
-                "geojson": "clio",
-                "where": {
-                  "frame": "K13",
-                  "holder": "company-india"
-                }
-              }
-            ]
-          },
-          "label": {
-            "en": "Mysore (atlas reconstruction)",
-            "zh": "迈索尔（据历史地图复原）"
           }
         },
         {
@@ -3736,6 +5754,94 @@
       "t": "1937-04-01",
       "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
       "steps": [
+        {
+          "holder": "soviet-union-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 365 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "iran-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 630 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "thailand-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 800 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              800
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "indonesia-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 850 at 1937-04-01",
+          "from": {
+            "cshapes": [
+              850
+            ],
+            "at": "1937-04-01"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Dutch East Indies",
+            "zh": "荷属东印度"
+          }
+        },
         {
           "holder": "afghanistan",
           "src": [
@@ -4030,76 +6136,6 @@
         {
           "holder": "princely-states",
           "src": [
-            "S905"
-          ],
-          "note": "princely-1937",
-          "from": {
-            "geojson": "princely-1937",
-            "where": {
-              "class": "princely-states"
-            }
-          },
-          "clip": {
-            "intersect": [
-              {
-                "bbox": [
-                  60,
-                  -1,
-                  100,
-                  39
-                ]
-              },
-              {
-                "cshapes": [
-                  750
-                ],
-                "at": "1937-04-01"
-              }
-            ]
-          },
-          "label": {
-            "en": "Princely states (British indirect rule; 1909 proxy atlas)",
-            "zh": "土邦（英国间接统治；据1909年图近似复原）"
-          }
-        },
-        {
-          "holder": "mysore",
-          "src": [
-            "S905"
-          ],
-          "note": "mysore-1937",
-          "from": {
-            "geojson": "mysore-1937",
-            "where": {
-              "class": "mysore"
-            }
-          },
-          "clip": {
-            "intersect": [
-              {
-                "bbox": [
-                  60,
-                  -1,
-                  100,
-                  39
-                ]
-              },
-              {
-                "cshapes": [
-                  750
-                ],
-                "at": "1937-04-01"
-              }
-            ]
-          },
-          "label": {
-            "en": "Mysore (atlas reconstruction)",
-            "zh": "迈索尔（据历史地图复原）"
-          }
-        },
-        {
-          "holder": "princely-states",
-          "src": [
             "S903"
           ],
           "note": "OHM exact-dated princely-states-1937",
@@ -4337,6 +6373,94 @@
       "t": "1947-08-17",
       "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
       "steps": [
+        {
+          "holder": "soviet-union-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 365 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "iran-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 630 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "thailand-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 800 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              800
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "indonesia-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 850 at 1947-08-17",
+          "from": {
+            "cshapes": [
+              850
+            ],
+            "at": "1947-08-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Indonesia / Dutch East Indies (independence war; internal fronts not mapped)",
+            "zh": "印度尼西亚／荷属东印度（独立战争期间；未绘内部战线）"
+          }
+        },
         {
           "holder": "afghanistan",
           "src": [
@@ -4883,6 +7007,94 @@
       "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
       "steps": [
         {
+          "holder": "soviet-union-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 365 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "iran-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 630 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "thailand-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 800 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              800
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "indonesia-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 850 at 1949-01-05",
+          "from": {
+            "cshapes": [
+              850
+            ],
+            "at": "1949-01-05"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          },
+          "label": {
+            "en": "Indonesia / Dutch East Indies (independence war; internal fronts not mapped)",
+            "zh": "印度尼西亚／荷属东印度（独立战争期间；未绘内部战线）"
+          }
+        },
+        {
           "holder": "afghanistan",
           "src": [
             "S901"
@@ -5301,6 +7513,90 @@
       "t": "1962-11-21",
       "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
       "steps": [
+        {
+          "holder": "soviet-union-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 365 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "iran-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 630 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "thailand-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 800 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              800
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "indonesia-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 850 at 1962-11-21",
+          "from": {
+            "cshapes": [
+              850
+            ],
+            "at": "1962-11-21"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
         {
           "holder": "afghanistan",
           "src": [
@@ -5861,6 +8157,90 @@
       "t": "1971-12-17",
       "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
       "steps": [
+        {
+          "holder": "soviet-union-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 365 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "iran-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 630 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "thailand-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 800 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              800
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "indonesia-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 850 at 1971-12-17",
+          "from": {
+            "cshapes": [
+              850
+            ],
+            "at": "1971-12-17"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
         {
           "holder": "afghanistan",
           "src": [
@@ -6433,6 +8813,90 @@
       "t": "1975-05-16",
       "method": "CShapes exact-date baseline with dated OHM missing states and documented NE dispute corrections. Plate clipped, later steps erase earlier geometry; SOURCES-GEO.md records limitations.",
       "steps": [
+        {
+          "holder": "soviet-union-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 365 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              365
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "iran-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 630 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              630
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "thailand-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 800 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              800
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "indonesia-sa",
+          "src": [
+            "S901"
+          ],
+          "note": "CShapes GW 850 at 1975-05-16",
+          "from": {
+            "cshapes": [
+              850
+            ],
+            "at": "1975-05-16"
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
         {
           "holder": "afghanistan",
           "src": [
@@ -7220,6 +9684,111 @@
             "geojson": "ne-countries",
             "where": {
               "ADMIN": "Iran"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "thailand-sa",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Thailand"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "indonesia-sa",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Indonesia"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "turkmenistan-sa",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Turkmenistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "tajikistan-sa",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Tajikistan"
+            }
+          },
+          "clip": {
+            "bbox": [
+              60,
+              -1,
+              100,
+              39
+            ]
+          }
+        },
+        {
+          "holder": "uzbekistan-sa",
+          "src": [
+            "S902"
+          ],
+          "note": "ne-countries",
+          "from": {
+            "geojson": "ne-countries",
+            "where": {
+              "ADMIN": "Uzbekistan"
             }
           },
           "clip": {

@@ -764,7 +764,7 @@
     "from": "1916-08",
     "to": "1916-12",
     "linger": "1917",
-    "holder": "russian-empire",
+    "holder": "urkun-refugees-ca",
     "kind": "land",
     "certainty": "approximate",
     "label": {
@@ -814,7 +814,7 @@
     "from": "1916-08",
     "to": "1916-12",
     "linger": "1917",
-    "holder": "russian-empire",
+    "holder": "urkun-refugees-ca",
     "kind": "land",
     "certainty": "approximate",
     "label": {
@@ -1239,7 +1239,7 @@
     "id": "kabul-airlift-route-ca",
     "to": "2021-08-30",
     "linger": "2021-12-31",
-    "holder": "islamic-republic",
+    "holder": "kabul-evacuation-ca",
     "label": {
       "en": "Kabul–Al Udeid evacuation air corridor, schematic",
       "zh": "喀布尔—乌代德撤离空中通道示意"

@@ -1,14 +1,15 @@
 """Seed only this worktree's ignored raw directory. Never modifies donor inputs.
-Large datasets are read through symlinks; smaller original PD files are downloaded.
+Inputs are copied locally before any derived cache is written.
 """
-import pathlib,urllib.request
+import pathlib,urllib.request,shutil
 D=pathlib.Path('scripts/geo/southeast-asia-states');R=D/'raw';R.mkdir(parents=True,exist_ok=True)
 donor=pathlib.Path('/Users/gavin/work/atlas/scripts/geo/europe-states/raw')
 for n in ['cliopatria','cshapes-2.0.geojson','ne_10m_admin_0_countries.geojson','ne_10m_admin_0_disputed_areas.geojson','ne_10m_admin_1_states_provinces.geojson']:
  p=R/n
  if not p.exists():
   if not (donor/n).exists():raise SystemExit(f'Missing authorized donor input: {donor/n}')
-  p.symlink_to(donor/n)
+  if (donor/n).is_dir():shutil.copytree(donor/n,p)
+  else:shutil.copy2(donor/n,p)
 def download(n,url):
  p=R/n
  if p.exists():return
@@ -25,6 +26,6 @@ for n,suffix in [('north',''),('central','c'),('south','b')]:
 for n in ['burma-1942-cmh.jpg','dei-1941-42-usma.jpg']:
  # Prefer the inspected donor originals; upstream filenames are in the WW2 manifest.
  p=R/n; original=pathlib.Path('/Users/gavin/work/atlas/scripts/geo/ww2/raw')/n
- if not p.exists() and original.exists():p.symlink_to(original)
+ if not p.exists() and original.exists():shutil.copy2(original,p)
  if not p.exists():raise SystemExit(f'Seed {n} using the exact URL in scripts/geo/ww2/sources.json; donor missing')
 print('Raw inputs ready; OHM/geoBoundaries/PD China are prepared by their topic build scripts.')

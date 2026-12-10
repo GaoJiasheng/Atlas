@@ -1,53 +1,166 @@
 ---
-id: independence-wars
-order: 10
-title: { en: "Independence and war, 1945–1965", zh: "独立与战争（1945—1965）" }
-sensitive: true
-state:
-  time: "1965-08-09"
-  camera: { center: [111, 3], zoom: 4.0 }
-  layers: [base, control, movements, battles, sites, seato]
-  highlight: [indonesia-1949, malaysia-1963-sea, separation-1965-sea]
-  index: [indonesia-proclamation-1945, drv-1945, bersiap-violence-sea, philippines-1946, haiphong-1946-sea, south-sulawesi-violence-sea, rawagede-1947-sea, burma-1948, palaw-church-1948-sea, mandalay-train-1955-sea, emergency-1948-sea, madiun-1948-sea, batang-kali-1948-sea, indonesia-1949, dien-bien-phu, geneva-1954, north-vietnam-land-reform-sea, seato-1954-sea, malaya-1957-sea, new-york-agreement-1962, brunei-revolt-1962-sea, malaysia-1963-sea, konfrontasi-sea, macdonald-house-1965-sea, separation-1965-sea]
-  summary:
-    en: "Independence movements ended colonial rule through war and negotiation, but disagreed over the states that would replace it; Vietnam divided, Malaysia formed and Singapore separated."
-    zh: "独立运动通过战争与谈判结束殖民统治，却对新国家怎样组成意见不一；越南分治，马来西亚成立，新加坡随后分出。"
-  beats:
-    - t: "1945-08-17"
-      camera: { center: [108, -5.7], zoom: 5.0 }
-      highlight: [indonesia-proclamation-1945]
-      caption:
-        en: "17 August 1945: the Jakarta point marks Indonesia's independence proclamation. The territory colours still show the May 1942 occupation frame; they do not show which republican and returning colonial forces hold each district."
-        zh: "1945 年 8 月 17 日：雅加达的点标出印尼独立宣言。底下仍是 1942 年 5 月占领图，没有表示共和军与返回的殖民军各自控制哪些地区。"
-    - t: "1949-12-27"
-      camera: { center: [117, -3], zoom: 3.9 }
-      highlight: [indonesia-1949]
-      caption:
-        en: "27 December 1949: the Jakarta marker records the Dutch transfer of sovereignty. Western New Guinea is excluded. The underlying colours remain the 1942 frame; no reliable postwar front line is drawn here."
-        zh: "1949 年 12 月 27 日：雅加达标记记录荷兰移交主权，新几内亚西部除外。底色仍为 1942 年图，本图没有画出可靠的战后控制线。"
-    - t: "1954-07-21"
-      camera: { center: [105.8, 18.8], zoom: 5.1 }
-      highlight: [dien-bien-phu, geneva-1954]
-      caption:
-        en: "21 July 1954: the new frame separates Vietnam's northern and southern regroupment zones. Dien Bien Phu lies inland near Laos; the demarcation point lies by the Ben Hai River. The line is a temporary military division."
-        zh: "1954 年 7 月 21 日：新版图区分越南南北集结区。奠边府在靠近老挝的内陆；分界点在滨海河一带。这条线是临时军事分界。"
-    - t: "1963-09-16"
-      camera: { center: [109, 3], zoom: 4.4 }
-      highlight: [malaysia-1963-sea, brunei-revolt-1962-sea]
-      caption:
-        en: "16 September 1963: Malaysia joins the peninsula to Sabah, Sarawak and Singapore; Brunei stays outside. The map is fading towards August 1965, so Singapore's separate colour anticipates its later separation."
-        zh: "1963 年 9 月 16 日：马来西亚把半岛与沙巴、砂拉越、新加坡联结起来；文莱没有加入。地图正在向 1965 年 8 月过渡，新加坡的独立颜色提前显示了后来的分家。"
-    - t: "1965-08-09"
-      camera: { center: [103.8, 1.4], zoom: 7.0 }
-      highlight: [separation-1965-sea]
-      caption:
-        en: "9 August 1965: the Singapore marker now belongs to an independent state beside Malaysia. This is the August 1965 frame; Indonesia–Malaysia Confrontation continues beyond the strait."
-        zh: "1965 年 8 月 9 日：新加坡标记如今属于马来西亚旁边的独立国家。这是 1965 年 8 月版图；海峡以外，印尼—马来西亚对抗仍在继续。"
+{
+  "id": "independence-wars",
+  "order": 10,
+  "title": {
+    "en": "Independence and war, 1945–1965",
+    "zh": "独立与战争（1945—1965）"
+  },
+  "sensitive": true,
+  "state": {
+    "time": "1965-08-09",
+    "camera": {
+      "center": [
+        111,
+        3
+      ],
+      "zoom": 4.0
+    },
+    "layers": [
+      "base",
+      "control",
+      "movements",
+      "battles",
+      "sites",
+      "seato"
+    ],
+    "highlight": [
+      "indonesia-1949",
+      "malaysia-1963-sea",
+      "separation-1965-sea"
+    ],
+    "index": [
+      "indonesia-proclamation-1945",
+      "drv-1945",
+      "bersiap-violence-sea",
+      "philippines-1946",
+      "haiphong-1946-sea",
+      "south-sulawesi-violence-sea",
+      "rawagede-1947-sea",
+      "burma-1948",
+      "palaw-church-1948-sea",
+      "mandalay-train-1955-sea",
+      "emergency-1948-sea",
+      "madiun-1948-sea",
+      "batang-kali-1948-sea",
+      "indonesia-1949",
+      "dien-bien-phu",
+      "geneva-1954",
+      "north-vietnam-land-reform-sea",
+      "seato-1954-sea",
+      "malaya-1957-sea",
+      "new-york-agreement-1962",
+      "brunei-revolt-1962-sea",
+      "malaysia-1963-sea",
+      "konfrontasi-sea",
+      "macdonald-house-1965-sea",
+      "separation-1965-sea",
+      "concept-mandala-sea",
+      "concept-tribute-sea",
+      "concept-sultanate-sea",
+      "concept-self-determination-sea",
+      "concept-emergency-rule-sea"
+    ],
+    "summary": {
+      "en": "War and negotiation replace colonial territories with independent states. Vietnam divides, Malaysia forms and Singapore separates, while rival movements disagree over who should govern.",
+      "zh": "战争与谈判使殖民属地变成独立国家；越南分治、马来西亚成立、新加坡分出，各运动仍争论谁应执政。"
+    },
+    "beats": [
+      {
+        "t": "1945-08-17",
+        "camera": {
+          "center": [
+            108,
+            -5.7
+          ],
+          "zoom": 5.0
+        },
+        "highlight": [
+          "indonesia-proclamation-1945"
+        ],
+        "caption": {
+          "en": "August 1945: Jakarta marks Indonesia’s independence proclamation. The colours still show Japanese occupation in 1942; Indonesians now face returning colonial forces and disputes over their new state.",
+          "zh": "1945 年 8 月：雅加达标记印尼宣布独立。颜色仍显示 1942 年日占版图，印尼人面对殖民军返回与建国分歧。"
+        }
+      },
+      {
+        "t": "1949-12-27",
+        "camera": {
+          "center": [
+            117,
+            -3
+          ],
+          "zoom": 3.9
+        },
+        "highlight": [
+          "indonesia-1949"
+        ],
+        "caption": {
+          "en": "December 1949: Jakarta marks the Dutch transfer of sovereignty after war and negotiation, excluding western New Guinea. The colours still show 1942, before these changes.",
+          "zh": "1949 年 12 月：雅加达标记战争与谈判后的主权移交，西新几内亚除外；颜色仍显示变迁以前的 1942 年。"
+        }
+      },
+      {
+        "t": "1954-07-21",
+        "camera": {
+          "center": [
+            105.8,
+            18.8
+          ],
+          "zoom": 5.1
+        },
+        "highlight": [
+          "dien-bien-phu",
+          "geneva-1954"
+        ],
+        "caption": {
+          "en": "July 1954: Vietnam’s northern and southern regrouping zones appear on either side of the Ben Hai River. Dien Bien Phu marks the French defeat that preceded this temporary military division.",
+          "zh": "1954 年 7 月：越南南北集结区分列滨海河两侧；奠边府标记此前法军战败，军事分界原是临时安排。"
+        }
+      },
+      {
+        "t": "1963-09-16",
+        "camera": {
+          "center": [
+            109,
+            3
+          ],
+          "zoom": 4.4
+        },
+        "highlight": [
+          "malaysia-1963-sea",
+          "brunei-revolt-1962-sea"
+        ],
+        "caption": {
+          "en": "September 1963: Malaysia links Malaya, Sabah, Sarawak and Singapore; Brunei stays outside. The colours look ahead to 1965, after Singapore’s separation.",
+          "zh": "1963 年 9 月：马来亚、沙巴、砂拉越与新加坡组成马来西亚，文莱未加入；颜色提前显示新加坡分出后的 1965 年。"
+        }
+      },
+      {
+        "t": "1965-08-09",
+        "camera": {
+          "center": [
+            103.8,
+            1.4
+          ],
+          "zoom": 7.0
+        },
+        "highlight": [
+          "separation-1965-sea"
+        ],
+        "caption": {
+          "en": "August 1965: Singapore is an independent state beside Malaysia. Across the strait, Indonesia–Malaysia Confrontation continues, showing that new borders did not end regional conflict.",
+          "zh": "1965 年 8 月：新加坡成为马来西亚旁的独立国家；海峡彼岸，印尼—马来西亚对抗仍在持续，新国界没有结束地区冲突。"
+        }
+      }
+    ]
+  }
+}
 ---
 
 <Lang en>
 
-This chapter runs from 1945 to 1965. Sukarno and Hatta proclaimed Indonesian independence on 17 August 1945; Ho Chi Minh proclaimed the Democratic Republic of Vietnam in Hanoi on 2 September. Both movements claimed <Term id="national-self-determination">national self-determination</Term>. British, Dutch and French forces returned to a region where people had already begun building new governments.
+This chapter runs from 1945 to 1965. Sukarno and Hatta proclaimed Indonesian independence on 17 August 1945; Ho Chi Minh proclaimed the Democratic Republic of Vietnam in Hanoi on 2 September. Both movements claimed national self-determination. British, Dutch and French forces returned to a region where people had already begun building new governments.
 
 Indonesian resistance, negotiations and international pressure eventually forced a Dutch transfer of sovereignty in December 1949, excluding western New Guinea. The Netherlands called its offensives of 1947 and 1948 “police actions”. <TopicLink slug="europe-states" ch="europe-divided">Europe's postwar retreat from empire</TopicLink> looks at the same change from overseas. Republican, federalist and communist projects also competed within Indonesia.
 
@@ -63,7 +176,7 @@ During the Bersiap, or “be ready”, period of 1945–1946, armed youth groups
 
 Dutch forces used summary executions, torture and village destruction. South Sulawesi in 1946–1947 and Rawagede in December 1947 became prominent cases. For Rawagede, the Asser Institute's case digest records the Dutch authorities' estimate of <Num s="S603">150</Num> killed and the victims' association's <Num s="S604">431</Num>. In 2011 widows including Wisah Binti Silan won a ruling that the Dutch state had acted unlawfully. The government-funded research programme reported in 2022 that extreme violence had been systematic and widespread; the Dutch cabinet accepted responsibility. The cases are remembered because survivors made colonial conduct answerable long after independence.
 
-The republic also fought its own opponents. In Madiun in September 1948, left-wing forces took the town; Republican troops retook it amid killings of political rivals and prisoners and subsequent reprisals. A reliable total is not established here. It is remembered because a common struggle against colonial rule did not prevent violence within the independence movement.
+The republic also fought its own opponents. In Madiun in September 1948, left-wing forces took the town; Republican troops recaptured it amid killings of political rivals and prisoners and subsequent reprisals. It is remembered because a common struggle against colonial rule did not prevent violence within the independence movement.
 
 </More>
 
@@ -79,13 +192,13 @@ Constitutional nationalists and communist fighters did not agree on who should g
 
 <More title={{ en: "Geneva's line, and violence behind the lines", zh: "日内瓦的线，以及线后方的暴力" }}>
 
-The Geneva settlement placed forces on opposite sides of a line near the <Num s="S613">17th</Num> parallel, around the Ben Hai River. The Final Declaration said this was a military arrangement, not a permanent territorial boundary. France and the Democratic Republic of Vietnam signed the Vietnam ceasefire agreement; the United States and the State of Vietnam did not accept the Final Declaration. The nationwide elections envisaged for July 1956 never took place. The State of Vietnam became the Republic of Vietnam in 1955.
+The Geneva settlement placed forces on opposite sides of a line near the 17th parallel, around the Ben Hai River. The Final Declaration said this was a military arrangement, not a permanent territorial boundary. France and the Democratic Republic of Vietnam signed the Vietnam ceasefire agreement; the United States and the State of Vietnam did not accept the Final Declaration. The nationwide elections envisaged for July 1956 never took place. The State of Vietnam became the Republic of Vietnam in 1955.
 
 War against France had already brought violence against civilians: French naval artillery struck Haiphong in November 1946, while the Viet Minh purged rival nationalist organisations. North Vietnam's land reform of 1953–1956 redistributed land but also used public accusations, imprisonment and executions. Tuong Vu cites a scholarly estimate of about <Num s="S611">15,000</Num> executions; party leaders later acknowledged “errors”. These episodes are remembered because neither independence nor social reform excuses killing civilians and political opponents.
 
 Burma’s civil war also struck civilians. On Christmas Eve 1948, Burman militias threw grenades into a church near Palaw, killing at least <Num s="S705">80</Num> Karen villagers. In March 1955 communist insurgents mined a train near Mandalay, killing <Num s="S705">30</Num> passengers. Political and ethnic communities were internally divided; Karen people did not all join the insurgency. These attacks are remembered because civilian identity and ordinary travel could become occasions for armed violence.
 
-The map's northern and southern colours show the territorial division. They do not measure popular support or draw the changing local areas held by guerrillas.
+The northern and southern colours show the division, while guerrilla control shifted within both zones.
 
 The Manila Pact of 1954 created SEATO. Within this region only Thailand and the Philippines were members; most members were outside Southeast Asia. Its outline is an alliance overlay, not a new state. Burma and Indonesia kept outside it, while its protocol extended protection to Cambodia, Laos and the non-communist zone of Vietnam without making them members.
 
@@ -105,7 +218,7 @@ Farther east, the 1962 New York Agreement transferred western New Guinea from Du
 
 <Lang zh>
 
-本章从 1945 年讲到 1965 年。苏加诺与哈达于 1945 年 8 月 17 日宣布印尼独立；胡志明于 9 月 2 日在河内宣布越南民主共和国成立。独立运动要求<Term id="national-self-determination">民族自决</Term>，英、荷、法军队却陆续返回，试图在当地人已着手建立政府的地方恢复统治。
+本章从 1945 年讲到 1965 年。苏加诺与哈达于 1945 年 8 月 17 日宣布印尼独立；胡志明于 9 月 2 日在河内宣布越南民主共和国成立。独立运动要求民族自决，英、荷、法军队却陆续返回，试图在当地人已着手建立政府的地方恢复统治。
 
 武装抵抗、谈判与国际压力促使荷兰在 1949 年 12 月移交主权，但新几内亚西部除外。荷方把 1947、1948 年的攻势称为“警察行动”。<TopicLink slug="europe-states" ch="europe-divided">欧洲战后失去殖民地的故事</TopicLink>从海外看同一变化；印尼内部的共和派、联邦派与共产党也各有主张。
 
@@ -121,7 +234,7 @@ Farther east, the 1962 New York Agreement transferred western New Guinea from Du
 
 荷军实施即决处决、酷刑与毁村。1946—1947 年南苏拉威西及 1947 年 12 月拉瓦格德的案件尤其受到关注。阿瑟研究所的判决摘要列出拉瓦格德死亡估计：荷兰当局说 <Num s="S603">150</Num> 人，受害者协会说 <Num s="S604">431</Num> 人。2011 年，包括维萨·宾蒂·西兰在内的遗孀赢得判决，法院认定荷兰国家行为违法。荷兰政府资助的研究于 2022 年指出，极端暴力是系统、广泛使用的；内阁接受责任。今天记住这些案件，是因为幸存者在独立多年后，仍让殖民当局的行为受到追究。
 
-共和国也与内部对手作战。1948 年 9 月，左翼武装控制茉莉芬，共和国军队反攻，政治对手与俘虏遭杀害，之后又有报复。本书不采用缺乏把握的死亡总数。今天记住它，是因为共同反对殖民统治，并没有阻止独立运动内部的杀戮。
+共和国也与内部对手作战。1948 年 9 月，左翼武装控制茉莉芬，共和国军队反攻，政治对手与俘虏遭杀害，之后又有报复。今天记住它，是因为共同反对殖民统治，并没有阻止独立运动内部的杀戮。
 
 </More>
 
@@ -137,13 +250,13 @@ Farther east, the 1962 New York Agreement transferred western New Guinea from Du
 
 <More title={{ en: "Geneva's line, and violence behind the lines", zh: "日内瓦的线，以及线后方的暴力" }}>
 
-日内瓦安排让军队在接近北纬 <Num s="S613">17 度</Num>、滨海河一带的线两侧集结。最后宣言说明，这是军事安排，并非永久领土边界。法国与越南民主共和国签署越南停战协定；美国与越南国没有接受最后宣言。原拟于 1956 年 7 月举行的全国选举没有实现。越南国于 1955 年改为越南共和国。
+日内瓦安排让军队在接近北纬 <Num s="S612">17</Num> 度、滨海河一带的线两侧集结。最后宣言说明，这是军事安排，并非永久领土边界。法国与越南民主共和国签署越南停战协定；美国与越南国没有接受最后宣言。原拟于 1956 年 7 月举行的全国选举没有实现。越南国于 1955 年改为越南共和国。
 
 抗法战争中，平民早已遭受暴力：1946 年 11 月法国舰炮攻击海防；越盟也清洗其他民族主义组织。1953—1956 年北越土地改革重分土地，却伴随公开斗争、监禁与处决。武祥引述学术估计，约有 <Num s="S611">1.5 万</Num>人被处决；党的领导人后来承认“错误”。今天记住这些事件，是因为独立与社会改革，都不能成为杀害平民和政治对手的理由。
 
 缅甸内战同样伤害平民。1948 年圣诞前夕，缅族民兵向巴劳附近一座教堂投掷手榴弹，杀害至少 <Num s="S705">80</Num> 名克伦村民；1955 年 3 月，共产党武装在曼德勒附近炸火车，<Num s="S705">30</Num> 名乘客死亡。族群与政治团体内部也有不同选择，并非所有克伦人都参加武装。今天记住这些袭击，是因为平民身份与日常出行，都可能成为遭受武装暴力的场合。
 
-地图上的南北颜色表示领土分治，不衡量民众支持，也没有画出游击队不断变动的地方控制区。
+地图用南北颜色显示分治；两区内部，游击队的控制范围仍在变化。
 
 1954 年《马尼拉条约》建立东南亚条约组织。本区只有泰国与菲律宾加入，多数成员在东南亚以外；叠加的轮廓表示军事组织，不是新国家。缅甸与印尼没有加入；条约附议书把柬埔寨、老挝及越南非共产党地区列为保护对象，却没有使它们成为成员。
 

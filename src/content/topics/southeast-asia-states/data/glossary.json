@@ -37,18 +37,6 @@
       "see": []
     },
     {
-      "id": "tribute",
-      "term": {
-        "en": "Tribute",
-        "zh": "朝贡"
-      },
-      "definition": {
-        "en": "A court’s language for gifts and embassies that it described as acknowledging its superiority. Visitors could also seek trade access, titles or diplomatic ties; an embassy alone does not prove territorial rule.",
-        "zh": "朝廷把使团与赠礼解释为承认其尊位时使用的说法。来访者也可能为通商、封号或外交往来而来；遣使不能单独证明领土统治。"
-      },
-      "see": []
-    },
-    {
       "id": "port-state",
       "term": {
         "en": "Port-state / entrepot",
@@ -146,18 +134,6 @@
       "definition": {
         "en": "Exceptional legal powers claimed by a government during a crisis. In Malaya the colonial name covered a war against the Malayan Communist Party and restrictions including detention without trial.",
         "zh": "政府在危机中采用特别法律权力的状态。马来亚殖民当局用此名称指与马共的战争，措施包括未经审判的拘留。"
-      },
-      "see": []
-    },
-    {
-      "id": "national-self-determination",
-      "term": {
-        "en": "National self-determination",
-        "zh": "民族自决"
-      },
-      "definition": {
-        "en": "The principle that a people can determine its political status. Disputes arise over who is entitled to decide, which territory is concerned and whether a vote is free.",
-        "zh": "人民自行决定政治地位的原则。争论常在于谁有权决定、涉及哪片领土，以及投票是否自由。"
       },
       "see": []
     },

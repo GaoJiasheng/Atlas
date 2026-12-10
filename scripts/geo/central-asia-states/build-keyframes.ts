@@ -33,11 +33,14 @@ const historicalLabels: Record<string, {en:string;zh:string}> = {
  'K13/afghanistan': label('Afghanistan (British-backed Shah Shuja; national envelope)', '阿富汗（英国支持的沙阿·舒贾；国家外框）'),
 };
 const cshapes = (date: string, frame: Frame): Step[] => {
- const mapping: Record<string,string> = {365: frame.id==='K15'?'russian-empire':frame.ssr?'soviet-union':'russia',630:'iran',700:frame.id==='K19'?'afghan-govt-1992':'afghanistan',710:frame.id==='K15'?'republic-of-china':frame.id==='K16'||frame.id==='K17'?'republic-of-china':(frame.id==='K18'?'prc':'china'),711:'tibet-ca',712:'mongolia',750:frame.id==='K15'||frame.id==='K16'||frame.id==='K17'?'british-india':'india',770:'pakistan',701:'turkmenistan',702:'tajikistan',703:'kyrgyzstan',704:'uzbekistan',705:'kazakhstan',7020:'bukhara',7030:'khiva'};
+ const mapping: Record<string,string> = {365: Number(date.slice(0,4))<1917?'russian-empire':Number(date.slice(0,4))<1922?'russia':Number(date.slice(0,4))<1991?'soviet-union':'russia',630:'iran',700:frame.id==='K19'?'afghan-govt-1992':'afghanistan',710:Number(date.slice(0,4))<1949?'republic-of-china':Number(date.slice(0,4))<1991?'prc':'china',711:'tibet-ca',712:'mongolia',750:Number(date.slice(0,4))<1947?'british-india':'india',770:'pakistan',701:'turkmenistan',702:'tajikistan',703:'kyrgyzstan',704:'uzbekistan',705:'kazakhstan',7020:'bukhara',7030:'khiva'};
  const raw=JSON.parse(readFileSync(`${DIR}/raw/cshapes-2.0.geojson`,'utf8')) as FeatureCollection;
  const day=Number(date.replaceAll('-',''));
  const valid=new Set(raw.features.filter(f=>{const p=f.properties!;return p.gwsyear*10000+p.gwsmonth*100+p.gwsday<=day&&day<p.gweyear*10000+p.gwemonth*100+p.gweday;}).map(f=>Number(f.properties?.gwcode)));
  return Object.entries(mapping).filter(([code])=>valid.has(Number(code))).map(([code,holder])=>({ note:`CShapes GW ${code} on ${date}`,holder,src:['G2'],from:{cshapes:[Number(code)],at:date},clip,
+ ...(holder==='russia'&&Number(date.slice(0,4))<1922?{label:label('Russia (civil war; national outline)','俄国（内战时期；国家外界）')}:{}),
+ ...(holder==='soviet-union'?{label:label('Soviet Union','苏联')}:{}),
+ ...(holder==='afghanistan'&&['K18a','K18b','K18c'].includes(frame.id)?{label:label(frame.id==='K18a'?'Republic of Afghanistan':frame.id==='K18b'?'Afghanistan (Democratic Republic; Soviet troops present)':'Republic of Afghanistan (after Soviet withdrawal)',frame.id==='K18a'?'阿富汗共和国':frame.id==='K18b'?'阿富汗（民主共和国；苏军驻留）':'阿富汗共和国（苏军撤出后）')}:{}),
  ...(holder==='bukhara'||holder==='khiva'?{label:label(`${names.get(holder)!.en} (Russian protectorate)`,`${names.get(holder)!.zh}（俄国保护国）`)}:{}),
  ...(holder==='british-india'?{label:label('British India (southern edge; mapped boundaries include claims)','英属印度（图版南缘；源图边界包含主张）')}:{}),
  ...(holder==='afghan-govt-1992'?{label:label('Afghan government (national envelope; factional control unresolved)','阿富汗政府（国家外框；未细分各派控制区）')}:{}),
@@ -80,6 +83,13 @@ manifest.keyframes = selected.map(f=>{
    }
   }
   steps.push({note:`${f.id}: ${h.names.join(' + ')} exact-year Cliopatria ${plan.release}`,holder:h.holder,src:['G1'],from:{geojson:'cliopatria',where:{frame:f.id,holder:h.holder}},clip,...(historicalLabels[`${f.id}/${h.holder}`]?{label:historicalLabels[`${f.id}/${h.holder}`]}:{})});
+ }
+ if(['K15d','K15e'].includes(f.id)){
+  for(const [holder,rel] of [['bukhara-prs',2851359],['khorezm-prs',2851346]] as const)steps.push({note:`Dated OHM ${names.get(holder)!.en}; approximate, no geometry source tag`,holder,label:holder==='khorezm-prs'?label('Khorezm People’s Soviet Republic — part shown', '花剌子模人民苏维埃共和国（部分范围）'):names.get(holder),src:['G5'],from:{ohm:rel,set:'peoples-republics'},clip});
+ }
+ if(['K15b','K15c'].includes(f.id)){
+  steps.push({note:'OHM r2697967, Turkmen SSR 1924–1936; approximate, no source tags',holder:'turkmen-ssr',label:label('Turkmen SSR (Soviet Union)', '土库曼苏维埃社会主义共和国（苏联）'),src:['G5'],from:{ohm:2697967,set:'early-ssr'},clip});
+  if(f.id==='K15c')steps.push({note:'OHM r2851591, partial northern Kazakh ASSR outline; southern 1924 additions absent; no source tags',holder:'kazakh-assr-ca',label:label('Kazakh ASSR — northern portion (Soviet Russia; source omits southern additions)', '哈萨克自治共和国北部（苏俄；源图缺南部新增地区）'),src:['G5'],from:{ohm:2851591,set:'early-ssr'},clip});
  }
  if(f.ssr){
   for(const [holder,[rel,name]] of Object.entries(ssrs).filter(([h])=>h.endsWith('-ssr'))){
