@@ -1,0 +1,18 @@
+# Oceania: How the Map Changed. Content spec: docs/93 (v1, Gavin 2026-12-11 authorised building).
+id: oceania-states
+title: { en: "Oceania: How the Map Changed", zh: "大洋洲版图的变迁" }
+subtitle: { en: "1500 BCE–2025 CE", zh: "公元前1500年–公元2025年" }
+subject: history
+mode: time
+engine: time-scene
+stage: geo
+theme: paper
+sensitivity: open
+tags: [beyond-syllabus, oceania, map]
+moe: []
+illustration: oceania-states
+status: draft
+# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
+# blocLabels:
+#   axis: { en: "Central Powers", zh: "同盟国" }
+#   allied: { en: "Allies (Entente)", zh: "协约国" }
