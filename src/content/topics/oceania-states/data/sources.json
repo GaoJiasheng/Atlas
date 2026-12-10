@@ -471,38 +471,30 @@
     {
       "id": "S39",
       "text": {
-        "en": "Wikipedia, 'First Fleet': two Royal Navy vessels, three storeships and six convict transports under Captain Arthur Phillip left Portsmouth on 13 May 1787 with over 1,400 convicts, marines, sailors and officials, and reached Botany Bay after more than 250 days.",
-        "zh": "维基百科《第一舰队》：两艘皇家海军舰船、三艘补给船和六艘流放犯运输船，由亚瑟·菲利普船长率领，1787 年 5 月 13 日载着 1400 多名流放犯、海军陆战队员、水手和官员从朴次茅斯出发，250 多天后到达植物学湾。"
+        "en": "Gary L. Sturgess, 'First Fleet', Dictionary of Sydney (2015): a convoy of 11 ships sailed from England on 13 May 1787, called at the Cape of Good Hope, and landed a settlement of almost 1,400 people; Phillip went ashore at Sydney Cove on 26 January 1788.",
+        "zh": "Gary L. Sturgess《第一舰队》，《悉尼词典》（2015）：由 11 艘船组成的船队于 1787 年 5 月 13 日从英格兰出发，途经好望角，送来近 1400 人的定居点；菲利普于 1788 年 1 月 26 日在悉尼湾登岸。"
       },
-      "url": "https://en.wikipedia.org/wiki/First_Fleet",
-      "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
-      }
+      "url": "https://dictionaryofsydney.org/entry/first_fleet"
     },
     {
       "id": "S40",
       "text": {
-        "en": "Wikipedia, 'Smallpox in Australia': a smallpox outbreak in 1789 devastated the Aboriginal people near the Sydney colony, killing perhaps half of them, while sparing the British; how it arrived (from the colonists, from Macassan visitors in the north, or some other way) is debated.",
-        "zh": "维基百科《澳大利亚的天花》：1789 年悉尼殖民地附近的原住民中暴发天花，死者可能占一半，英国人却几乎未受波及；病是怎么传来的（殖民者带来、经北方的望加锡人传入或其他途径）仍有争论。"
+        "en": "Keith Vincent Smith, 'Woollarawarre Bennelong', Dictionary of Sydney (2013): Bennelong said the smallpox epidemic of 1789 killed half the Aboriginal people around Sydney.",
+        "zh": "Keith Vincent Smith《沃拉拉瓦雷·本尼朗》，《悉尼词典》（2013）：本尼朗说，1789 年的天花夺去了悉尼一带一半原住民的生命。"
       },
-      "url": "https://en.wikipedia.org/wiki/Smallpox_in_Australia",
+      "url": "https://dictionaryofsydney.org/entry/woollarawarre_bennelong",
       "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
+        "en": "The figure is Bennelong's own estimate as reported in this entry.",
+        "zh": "这个数字是该词条转述的本尼朗本人的估计。"
       }
     },
     {
       "id": "S41",
       "text": {
-        "en": "Wikipedia, 'Pemulwuy': Bidjigal warrior who led armed resistance to the colonists around Sydney and Parramatta from 1790 until he was shot dead in 1802.",
-        "zh": "维基百科《佩缪尔韦》：比吉加尔人战士，1790 年起在悉尼和帕拉马塔一带领导对殖民者的武装抵抗，1802 年被枪杀。"
+        "en": "Dictionary of Sydney, 'Pemulwuy': the colonists first heard of Pemulwuy in October 1790; on 10 December 1790 he speared the governor's gamekeeper John McEntire; on 2 June 1802 he was shot dead.",
+        "zh": "《悉尼词典》“佩缪尔韦”：殖民者在 1790 年 10 月第一次听说佩缪尔韦；1790 年 12 月 10 日他用长矛刺伤总督的猎场看守麦肯泰尔；1802 年 6 月 2 日他被枪杀。"
       },
-      "url": "https://en.wikipedia.org/wiki/Pemulwuy",
-      "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
-      }
+      "url": "https://dictionaryofsydney.org/entry/pemulwuy"
     },
     {
       "id": "S42",
@@ -585,18 +577,6 @@
       }
     },
     {
-      "id": "S49",
-      "text": {
-        "en": "Wikipedia, 'Moriori': about 1,600 Moriori lived on Rēkohu (the Chatham Islands) in the mid-1830s, after influenza and other diseases had already killed some of them.",
-        "zh": "维基百科《莫里奥里人》：1830 年代中期，雷科胡（查塔姆群岛）上约有 1600 名莫里奥里人，此前已有一部分人死于流感等疾病。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Moriori",
-      "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
-      }
-    },
-    {
       "id": "S50",
       "text": {
         "en": "Wikipedia, 'Declaration of the Independence of New Zealand': He Whakaputanga was signed on 28 October 1835 by 34 northern Māori chiefs with the British Resident James Busby; by 1839 a total of 52 chiefs had signed.",
@@ -619,14 +599,10 @@
     {
       "id": "S52",
       "text": {
-        "en": "Wikipedia, 'Treaty of Waitangi': about 530 to 540 Māori, at least 13 of them women, signed the Māori-language text; only 39 signed the English text.",
-        "zh": "维基百科《怀唐伊条约》：约 530 到 540 名毛利人签署了毛利文本，其中至少 13 人是女性；签署英文本的只有 39 人。"
+        "en": "Waitangi Tribunal, 'About the Treaty': over 500 Māori signed te Tiriti in 1840, 13 of them women; a sheet with the English text was signed only at Waikato Heads and Manukau, by 39 rangatira.",
+        "zh": "怀唐伊法庭《关于条约》：1840 年有 500 多位毛利人签署条约，其中 13 位是女性；英文本只在怀卡托河口和马努考两地由 39 位酋长签署。"
       },
-      "url": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi",
-      "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
-      }
+      "url": "https://www.waitangitribunal.govt.nz/en/about/the-treaty/about-the-treaty"
     },
     {
       "id": "S53",
@@ -677,28 +653,12 @@
       }
     },
     {
-      "id": "S57",
-      "text": {
-        "en": "Wikipedia, 'International Date Line': the date line swings far east around Kiribati, so that its easternmost islands, the southern Line Islands, have the latest time on Earth (UTC+14); the change was made in 1994.",
-        "zh": "维基百科《国际日期变更线》：日期变更线绕过基里巴斯时大幅东移，使它最东边的岛屿（莱恩群岛南部）成为地球上最早进入新一天的地方（协调世界时加 14 小时）；这一调整在 1994 年作出。"
-      },
-      "url": "https://en.wikipedia.org/wiki/International_Date_Line",
-      "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
-      }
-    },
-    {
       "id": "S58",
       "text": {
-        "en": "Wikipedia, 'Moriori genocide': several hundred people of Ngāti Mutunga and Ngāti Tama, two Māori iwi then at Port Nicholson (Wellington), sailed to the Chatham Islands on the seized brig Lord Rodney, the first sailing arriving on 19 November 1835; they killed around 300 Moriori and enslaved the rest; with introduced diseases the Moriori population fell from 1,700 in 1835 to 100 in 1870; Moriori had kept a law of non-violence, Nunuku's Law, since about the 1500s.",
-        "zh": "维基百科《莫里奥里人种族灭绝》：1835 年底起，当时住在尼科尔森港（惠灵顿）的恩加蒂穆通加和恩加蒂塔马两个毛利部族的数百人，乘被强占的双桅船“罗德尼勋爵号”前往查塔姆群岛，第一批人于 1835 年 11 月 19 日到达；他们杀害了约 300 名莫里奥里人，奴役其余的人；加上外来疾病，莫里奥里人口从 1835 年的 1700 人降到 1870 年的 100 人；莫里奥里人从约 16 世纪起奉行非暴力的“努努库法则”。"
+        "en": "Moriori, the Moriori Imi Settlement Trust and the Crown, Deed of Settlement of Historical Claims (14 February 2020): in November 1835 Ngāti Mutunga and Ngāti Tama reached Rēkohu on a British ship, the Lord Rodney; Māori accounts from the 1870s put the Moriori killed in 1835–36 at around 300, about one-sixth of the population, and the survivors were enslaved; by 1870 only about 90 Moriori were left (just under 100 at the Land Court sitting of June 1870).",
+        "zh": "莫里奥里人、莫里奥里伊米和解信托与新西兰政府《历史索赔和解契约》（2020 年 2 月 14 日）：1835 年 11 月，恩加蒂穆通加和恩加蒂塔马乘英国船“罗德尼勋爵号”来到雷科胡；据 1870 年代毛利人的说法，1835—36 年被杀的莫里奥里人约 300 人，约占人口的六分之一，幸存者被奴役；到 1870 年莫里奥里人只剩约 90 人（1870 年 6 月土地法庭开庭时不到 100 人）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Moriori_genocide",
-      "note": {
-        "en": "Wikipedia, used as an index to the Waitangi Tribunal's Rekohu report and Michael King's work; the Tribunal's report could not be downloaded in full here. Range for 1835: about 1,600 ([S49]) to 1,700 (this source).",
-        "zh": "维基百科，作为怀唐伊法庭《雷科胡报告》和迈克尔·金著作的索引；法庭报告本次未能完整下载。1835 年人口区间：约 1600 人（[S49]）到 1700 人（本来源）。"
-      }
+      "url": "https://www.govt.nz/assets/Documents/OTS/Moriori/1.-Moriori-Deed-of-Settlement-Historical-Claims.pdf"
     },
     {
       "id": "S59",
@@ -715,14 +675,10 @@
     {
       "id": "S200",
       "text": {
-        "en": "Wikipedia, 'New Zealand Wars': at the peak of fighting in the 1860s about 18,000 British troops with militia faced about 4,000 Māori fighters; government side 745 killed (including civilians), Māori 2,154 killed (including civilians).",
-        "zh": "维基百科《新西兰战争》：1860 年代战事最激烈时，约 1.8 万名英军和民兵对阵约 4,000 名毛利战士；政府一方 745 人被杀（含平民），毛利人 2,154 人被杀（含平民）。"
+        "en": "Te Puni Kōkiri, 'General information about the New Zealand Wars and conflicts' (2017): several thousand people died in the wars in total, the great majority of them Māori.",
+        "zh": "毛利发展部《新西兰战争与冲突概况》（2017）：历次战争共有数千人死亡，其中绝大多数是毛利人。"
       },
-      "url": "https://en.wikipedia.org/wiki/New_Zealand_Wars",
-      "note": {
-        "en": "Wikipedia used only as an index: the government and scholarly pages it cites (NZHistory, NZETC and others) refused automated reading on the day of writing.",
-        "zh": "维基百科只作索引：它所引的政府与学术网页（NZHistory、NZETC 等）写作当天拒绝自动读取。"
-      }
+      "url": "https://tpk.govt.nz/docs/fund/tpk-wars-generalinfo-nzwarsconflicts-2017.pdf"
     },
     {
       "id": "S201",
@@ -787,14 +743,10 @@
     {
       "id": "S206",
       "text": {
-        "en": "Wikipedia, 'Te Kooti's War': on the night of 9 November 1868 Te Kooti led a party of about 100 into Poverty Bay; around 30 settlers, mostly younger men in the militia, and 37 Māori were killed; Te Kooti was pardoned in 1883.",
-        "zh": "维基百科《特·库提战争》：1868 年 11 月 9 日夜，特·库提率约 100 人进入贫穷湾；约 30 名定居者（多为年轻民兵）和 37 名毛利人被杀；特·库提于 1883 年获赦。"
+        "en": "Waitangi Tribunal, Te Manutukutuku 61 (on the Tūranga report): in Te Kooti's attacks on Matawhero, Patutahi and Ōweta in November 1868, between 50 and 70 settlers and Māori were killed.",
+        "zh": "怀唐伊法庭通讯《Te Manutukutuku》第 61 期（关于图兰加报告）：1868 年 11 月特·库提袭击玛塔维罗、帕图塔希和奥韦塔，有 50 到 70 名定居者和毛利人被杀。"
       },
-      "url": "https://en.wikipedia.org/wiki/Te_Kooti%27s_War",
-      "note": {
-        "en": "Wikipedia used only as an index: the government and scholarly pages it cites (NZHistory, NZETC and others) refused automated reading on the day of writing.",
-        "zh": "维基百科只作索引：它所引的政府与学术网页（NZHistory、NZETC 等）写作当天拒绝自动读取。"
-      }
+      "url": "https://waitangitribunal.govt.nz/assets/Te-Manutukutuku/Te-Manutukutuku-Issue-61.pdf"
     },
     {
       "id": "S207",
@@ -871,14 +823,10 @@
     {
       "id": "S213",
       "text": {
-        "en": "Wikipedia, 'Victorian gold rush': Australia's population was 437,655 in 1851 and 1,151,947 a decade later.",
-        "zh": "维基百科《维多利亚淘金热》：澳大利亚人口 1851 年为 437,655 人，十年后为 1,151,947 人。"
+        "en": "Australian Bureau of Statistics, Year Book Australia 1911, feature article on population: the population of the Australian colonies was 437,665 at the end of 1851 and 1,168,149 at the end of 1861.",
+        "zh": "澳大利亚统计局《1911 年澳大利亚年鉴》人口专文：澳大利亚各殖民地人口 1851 年底为 437,665 人，1861 年底为 1,168,149 人。"
       },
-      "url": "https://en.wikipedia.org/wiki/Victorian_gold_rush",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
+      "url": "https://www.abs.gov.au/ausstats/abs%40.nsf/featurearticlesbytitle/CC0C058E907E3C35CA2569DE00271B1E"
     },
     {
       "id": "S214",
@@ -951,14 +899,10 @@
     {
       "id": "S220",
       "text": {
-        "en": "Wikipedia, 'History of Fiji': Cakobau and his sons caught measles in Sydney; their ship was not quarantined, and in 1875–76 the epidemic killed over 40,000 Fijians, about one-third of the Fijian population.",
-        "zh": "维基百科《斐济历史》：卡科鲍父子在悉尼染上麻疹；他们乘坐的船没有被隔离，1875—76 年的麻疹疫情夺去 4 万多名斐济人的生命，约占斐济人口的三分之一。"
+        "en": "Nicole Halter and Subramani, 'Epidemics in Fiji's history', Journal of Pacific Studies 43:1 (2023), doi:10.33318/jpacs.2023.43(1)-3: the measles epidemic of 1875 took an estimated 40,000 Fijian lives, a quarter of the population; on McArthur's estimates the real figure probably lies between 30,000 and 40,000.",
+        "zh": "Nicole Halter、Subramani《斐济历史上的流行病》，《太平洋研究》第 43 卷第 1 期（2023）：1875 年的麻疹估计夺去 4 万斐济人的生命，约占人口的四分之一；按麦克阿瑟的估算，实际数字大概在 3 万到 4 万之间。"
       },
-      "url": "https://en.wikipedia.org/wiki/History_of_Fiji",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
+      "url": "https://repository.usp.ac.fj/id/eprint/14336/"
     },
     {
       "id": "S221",
@@ -1115,14 +1059,10 @@
     {
       "id": "S234",
       "text": {
-        "en": "Wikipedia, 'Immigration Restriction Act 1901': royal assent 23 December 1901; people seeking entry could be made to write out a dictated passage of fifty words.",
-        "zh": "维基百科《1901 年移民限制法》：1901 年 12 月 23 日获御准；想入境的人可能被要求写出一段口授的 50 个词的文字。"
+        "en": "Museum of Australian Democracy, Documenting a Democracy, 'Immigration Restriction Act 1901': a migrant could be required to write out a passage of 50 words in a European language chosen by the officer.",
+        "zh": "澳大利亚民主博物馆《记录民主》“1901 年移民限制法”：官员可要求移民用其指定的一种欧洲语言写出一段 50 个词的文字。"
       },
-      "url": "https://en.wikipedia.org/wiki/Immigration_Restriction_Act_1901",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
+      "url": "https://www.foundingdocs.gov.au/item-did-16.html"
     },
     {
       "id": "S241",
@@ -1151,13 +1091,13 @@
     {
       "id": "S236",
       "text": {
-        "en": "Wikipedia, 'Banaba Island' and 'History of Nauru': phosphate on Banaba was found in 1899–1900 and mined by the Pacific Phosphate Company from 1900 under an agreement giving it the right for 999 years for £50 a year; Nauru phosphate was mined from 1906 and first shipped in 1907.",
-        "zh": "维基百科《巴纳巴岛》《瑙鲁历史》：巴纳巴的磷矿于 1899—1900 年发现，1900 年起由太平洋磷矿公司开采，协议给予公司 999 年开采权、每年只付 50 英镑；瑙鲁磷矿 1906 年开采，1907 年首次装船。"
+        "en": "Julia B. Edwards, 'Phosphate mining and the relocation of the Banabans to northern Fiji in 1945', Journal de la Société des Océanistes 138–139 (2014): the company obtained mining rights on Banaba for 999 years for £50 a year; at the end of 1945, 1,003 Banabans and Gilbertese were moved to Rabi in Fiji.",
+        "zh": "Julia B. Edwards《磷矿开采与 1945 年巴纳巴人迁往斐济北部》，《大洋洲学会会刊》第 138—139 期（2014）：公司取得巴纳巴 999 年的采矿权，每年付 50 英镑；1945 年底，1003 名巴纳巴人和吉尔伯特人被迁到斐济的拉比岛。"
       },
-      "url": "https://en.wikipedia.org/wiki/Banaba_Island",
+      "url": "https://journals.openedition.org/jso/7100",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "The article dates the agreement to the start of mining in 1900–1901.",
+        "zh": "文章把协议定在 1900—1901 年开始采矿之时。"
       }
     },
     {
@@ -1179,18 +1119,6 @@
         "zh": "维基百科《库克群岛历史》：1900 年 10 月 8—9 日签署割让文书，1901 年并入新西兰殖民地的疆界。"
       },
       "url": "https://en.wikipedia.org/wiki/History_of_the_Cook_Islands",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
-    },
-    {
-      "id": "S239",
-      "text": {
-        "en": "Wikipedia, 'History of Tonga': Tāufaʻāhau (George Tupou I) united the islands in 1845; Tonga was a British protected state from 1900 to 1970.",
-        "zh": "维基百科《汤加历史》：陶法阿豪（乔治·图普一世）于 1845 年统一各岛；1900 至 1970 年汤加是英国的受保护国。"
-      },
-      "url": "https://en.wikipedia.org/wiki/History_of_Tonga",
       "note": {
         "en": "Wikipedia only: no better source could be read on the day of writing.",
         "zh": "仅维基百科：写作当天读不到更好的来源。"
@@ -1383,14 +1311,10 @@
     {
       "id": "S269",
       "text": {
-        "en": "Wikipedia, 'Battle of Saipan': 15 June – 9 July 1944; at least 8,000 civilian deaths, about 1,000 of them civilians who took their own lives, many at the cliffs at the north end of the island.",
-        "zh": "维基百科《塞班岛战役》：1944 年 6 月 15 日至 7 月 9 日；平民死亡至少 8,000 人，其中约 1,000 人自杀，许多人死在岛北端的悬崖。"
+        "en": "US National Park Service, American Memorial Park, 'Battle of Saipan': about 26,000 civilians lived on Saipan before the battle; estimates of civilian deaths vary widely, suggesting about 8,000 killed in the fighting and in the mass suicides.",
+        "zh": "美国国家公园管理局美国纪念公园《塞班岛战役》：战前塞班岛约有 2.6 万名平民；平民死亡人数估计差别很大，大约 8000 人死于战斗和集体自杀。"
       },
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Saipan",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
+      "url": "https://www.nps.gov/amme/learn/historyculture/battle-of-saipan.htm"
     },
     {
       "id": "S270",
@@ -1495,22 +1419,18 @@
     {
       "id": "S304",
       "text": {
-        "en": "Wikipedia, 'Nuclear Claims Tribunal', and Congressional Research Service report RL32811: the tribunal awarded more than $2 billion, much of it never paid; it received only $45.75 million for monetary awards.",
-        "zh": "维基百科《核索赔法庭》与美国国会研究处报告 RL32811：法庭裁定的赔偿超过 20 亿美元，大部分从未支付；它用于支付赔偿的资金只有 4,575 万美元。"
+        "en": "Congressional Research Service, 'Republic of the Marshall Islands Changed Circumstances Petition to Congress', report RL32811 (updated 30 August 2005), via EveryCRSReport: the United States conducted 67 atmospheric atomic and thermonuclear tests in the Marshall Islands; on 7 March 1946, 167 Bikini islanders were evacuated to Rongerik; the Nuclear Claims Tribunal received $45.75 million to pay awards over 15 years, out of a $150 million Nuclear Claims Fund.",
+        "zh": "美国国会研究处报告 RL32811《马绍尔群岛共和国就情况变化向国会提出的请愿》（2005 年 8 月 30 日更新），经 EveryCRSReport 读取：美国在马绍尔群岛进行了 67 次大气层原子和热核试验；1946 年 3 月 7 日，167 名比基尼人被撤到朗格里克；核索赔法庭从 1.5 亿美元的核索赔基金中获得 4575 万美元，用于 15 年内支付赔偿。"
       },
       "url": "https://www.everycrsreport.com/reports/RL32811.html"
     },
     {
       "id": "S305",
       "text": {
-        "en": "Wikipedia, 'British nuclear tests at Maralinga' and 'McClelland Royal Commission': Britain's first test, Operation Hurricane, at the Montebello Islands on 3 October 1952; twelve major British tests on Australian territory, seven of them at Maralinga in 1956–57; the Royal Commission (1984–85) found that Aboriginal people at Wallatinna experienced fallout from Totem 1 'in the form of a black mist'; people of the Ooldea mission were moved to Yalata; in 1994 the government paid the Maralinga Tjarutja $13.5 million compensation.",
-        "zh": "维基百科《英国在马拉林加的核试验》《麦克莱兰皇家委员会》：英国首次核试验“飓风”于 1952 年 10 月 3 日在蒙特贝洛群岛进行；英国在澳大利亚领土上共进行 12 次主要核试验，其中 7 次于 1956—57 年在马拉林加；皇家委员会（1984—85）认定，瓦拉廷纳的原住民受到“图腾一号”落尘影响，“以黑雾的形式”出现；乌尔迪亚传教站的人被迁到亚拉塔；1994 年政府向马拉林加·乔鲁加人支付 1,350 万澳元赔偿。"
+        "en": "Parliament of Australia, Senate Foreign Affairs, Defence and Trade Committee, report on the nuclear tests bills (2006), chapter 2: between October 1952 and October 1957 twelve British atomic weapons tests were conducted in Australia, at the Monte Bello Islands, Emu Field and Maralinga; Totem at Emu Field, 15 and 27 October 1953.",
+        "zh": "澳大利亚参议院外交、国防与贸易委员会关于核试验法案的报告（2006）第 2 章：1952 年 10 月至 1957 年 10 月，英国在澳大利亚的蒙特贝洛群岛、埃穆菲尔德和马拉林加进行了 12 次原子武器试验；埃穆菲尔德的“图腾”试验在 1953 年 10 月 15 日和 27 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/British_nuclear_tests_at_Maralinga",
-      "note": {
-        "en": "Wikipedia only; the Royal Commission report and the ARPANSA pages refused automated reading.",
-        "zh": "仅维基百科；皇家委员会报告和澳大利亚辐射防护与核安全局网页拒绝自动读取。"
-      }
+      "url": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/Foreign_Affairs_Defence_and_Trade/Completed_inquiries/2004-07/nuclear_tests_bills_06/report/c02"
     },
     {
       "id": "S306",
@@ -1527,14 +1447,10 @@
     {
       "id": "S307",
       "text": {
-        "en": "Wikipedia (French), 'Essais nucléaires français': 46 atmospheric tests in French Polynesia from 1966 to 1974 (41 with a fission explosion) and 147 underground tests from 1975 to 1996; the first, Aldébaran, at Moruroa on 2 July 1966; six tests in 1995–96, the last at Fangataufa on 27 January 1996; President Chirac announced the definitive end of French testing on 29 January 1996.",
-        "zh": "维基百科（法文）《法国核试验》：1966 至 1974 年在法属波利尼西亚进行 46 次大气层试验（其中 41 次发生裂变爆炸），1975 至 1996 年进行 147 次地下试验；第一次“毕宿五”于 1966 年 7 月 2 日在穆鲁罗瓦进行；1995—96 年 6 次，最后一次于 1996 年 1 月 27 日在方加陶法进行；希拉克总统于 1996 年 1 月 29 日宣布法国彻底停止核试验。"
+        "en": "Délégation pour le suivi des conséquences des essais nucléaires (French Polynesia), 'Il y a trente ans, le dernier tir nucléaire' (28 January 2026): from 1966 to 1974 France carried out 46 atmospheric tests in French Polynesia, and from 1974 to 1996 147 underground tests at Fangataufa and Moruroa; the first, Aldébaran, on 2 July 1966, and the last on 27 January 1996.",
+        "zh": "法属波利尼西亚核试验后果跟踪署《三十年前的最后一次核爆》（2026 年 1 月 28 日）：1966 至 1974 年法国在法属波利尼西亚进行 46 次大气层试验，1974 至 1996 年在方加陶法和穆鲁罗瓦进行 147 次地下试验；第一次“毕宿五”在 1966 年 7 月 2 日，最后一次在 1996 年 1 月 27 日。"
       },
-      "url": "https://fr.wikipedia.org/wiki/Essais_nucl%C3%A9aires_fran%C3%A7ais",
-      "note": {
-        "en": "Wikipedia only; French government summaries seen in search results give the same 193 in total.",
-        "zh": "仅维基百科；检索结果中法国政府的摘要给出同样的总数 193 次。"
-      }
+      "url": "https://www.service-public.pf/dscen/2026/01/28/il-y-a-trente-ans-le-dernier-tir-nucleaire/"
     },
     {
       "id": "S308",
@@ -1571,26 +1487,18 @@
     {
       "id": "S311",
       "text": {
-        "en": "Wikipedia, 'Gurindji strike', '1967 Australian referendum (Aboriginals)' and 'Aboriginal Tent Embassy': on 23 August 1966 about 200 Gurindji workers led by Vincent Lingiari walked off Wave Hill station; on 27 May 1967 the referendum to 'omit certain words relating to the People of the Aboriginal Race' from the constitution and count Aboriginal people 'in reckoning the Population' was carried with 90.77% of votes and majorities in all six states; the Tent Embassy was set up on 26 January 1972.",
-        "zh": "维基百科《古林吉罢工》《1967 年澳大利亚（原住民）公投》《原住民帐篷大使馆》：1966 年 8 月 23 日，文森特·林吉亚里带领约 200 名古林吉工人离开波浪山牧场；1967 年 5 月 27 日，关于删去宪法中“有关原住民种族的某些字句”、并在“计算人口时”计入原住民的公投，以 90.77% 的赞成票、六州全部多数获得通过；帐篷大使馆设立于 1972 年 1 月 26 日。"
+        "en": "Australian Electoral Commission, 'Referendum dates and results': Aboriginals, 27 May 1967, carried in all states, 90.77% yes.",
+        "zh": "澳大利亚选举委员会《历次公投日期与结果》：1967 年 5 月 27 日关于原住民的公投，各州均通过，赞成票 90.77%。"
       },
-      "url": "https://en.wikipedia.org/wiki/1967_Australian_referendum_(Aboriginals)",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
+      "url": "https://www.aec.gov.au/Elections/referendums/Referendum_Dates_and_Results.htm"
     },
     {
       "id": "S312",
       "text": {
-        "en": "Wikipedia, 'Bringing Them Home': the 1997 report of the National Inquiry into the Separation of Aboriginal and Torres Strait Islander Children from Their Families stated that between 1910 and 1970 'between one in three and one in ten' Indigenous children were forcibly removed from their families; Prime Minister Kevin Rudd apologised on 13 February 2008.",
-        "zh": "维基百科《带他们回家》：1997 年《原住民和托雷斯海峡岛民儿童与家庭分离全国调查》报告指出，1910 到 1970 年间，“三分之一到十分之一”的原住民儿童被强行带离家庭；2008 年 2 月 13 日，陆克文总理正式道歉。"
+        "en": "Human Rights and Equal Opportunity Commission, Bringing Them Home: Report of the National Inquiry into the Separation of Aboriginal and Torres Strait Islander Children from Their Families (1997; copy tabled in the NSW Parliament): 'between one in three and one in ten Indigenous children were forcibly removed from their families and communities in the period from approximately 1910 until 1970', and in some regions and periods 'undoubtedly much greater than one in ten'.",
+        "zh": "人权与平等机会委员会《带他们回家：原住民和托雷斯海峡岛民儿童与家庭分离全国调查报告》（1997；新南威尔士州议会收存本）：“约 1910 年至 1970 年间，有三分之一到十分之一的原住民儿童被强行带离家庭和社区”，在一些地区和时期“无疑远高于十分之一”。"
       },
-      "url": "https://en.wikipedia.org/wiki/Bringing_Them_Home",
-      "note": {
-        "en": "Wikipedia only; the report on the Australian Human Rights Commission site refused automated reading.",
-        "zh": "仅维基百科；澳大利亚人权委员会网站上的报告原文拒绝自动读取。"
-      }
+      "url": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/bringing_them_home_report.pdf?serverRelativeUrl=%2Flcdocs%2Fother%2F7493%2Fbringing_them_home_report.pdf"
     },
     {
       "id": "S313",
@@ -1615,13 +1523,13 @@
     {
       "id": "S340",
       "text": {
-        "en": "Wikipedia, '2018 / 2020 / 2021 New Caledonian independence referendum' (official results from the Journal officiel and the government of New Caledonia): 4 November 2018, 56.67% against independence, turnout 81.01%; 4 October 2020, 53.26% against, turnout 85.69%; 12 December 2021, 96.50% against, turnout 43.87%, with the independence parties boycotting.",
-        "zh": "维基百科《2018 / 2020 / 2021 年新喀里多尼亚独立公投》（官方结果出自《法兰西共和国公报》和新喀里多尼亚政府）：2018 年 11 月 4 日，56.67% 反对独立，投票率 81.01%；2020 年 10 月 4 日，53.26% 反对，投票率 85.69%；2021 年 12 月 12 日，独立派政党抵制，96.50% 反对，投票率 43.87%。"
+        "en": "Digithèque MJP (Université de Perpignan), pages on the New Caledonian referendums of 2018, 2020 and 2021 (reft2018nc, reft2020nc, reft2021nc): Matignon Accords signed 26 June 1988, Nouméa Accord 5 May 1998; 2018: No 56.67%, turnout 81.01%; 2020: No 53.26%, turnout 85.68%; 2021: No 96.50%, turnout 43.87%.",
+        "zh": "佩皮尼昂大学 MJP 数字文献库关于新喀里多尼亚 2018、2020、2021 年公投的页面：《马提尼翁协议》1988 年 6 月 26 日签署，《努美阿协议》1998 年 5 月 5 日签署；2018 年反对 56.67%，投票率 81.01%；2020 年反对 53.26%，投票率 85.68%；2021 年反对 96.50%，投票率 43.87%。"
       },
-      "url": "https://en.wikipedia.org/wiki/2021_New_Caledonian_independence_referendum",
+      "url": "https://mjp.univ-perp.fr/france/reft2021nc.htm",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "The 2021 figures also match the final results published by the French High Commission in Nouméa.",
+        "zh": "2021 年的数字与法国驻努美阿高级专员署公布的最终结果一致。"
       }
     },
     {
@@ -1647,34 +1555,26 @@
     {
       "id": "S343",
       "text": {
-        "en": "Wikipedia, 'Ouvéa cave hostage taking', 'Matignon Agreements (1988)', 'Nouméa Accord' and 'Jean-Marie Tjibaou': on 22 April 1988 FLNKS militants killed four gendarmes and took 27 hostage; in the assault of 5 May 1988 nineteen of the hostage-takers and two soldiers were killed, with allegations that most of the dead had been executed after capture; the Matignon Agreements were signed on 26 June 1988; Tjibaou was shot dead on 4 May 1989; the Nouméa Accord was signed on 5 May 1998.",
-        "zh": "维基百科《乌韦阿岩洞人质事件》《1988 年马提尼翁协议》《努美阿协议》《让-马里·吉巴乌》：1988 年 4 月 22 日，卡纳克社会主义民族解放阵线的武装人员杀死 4 名宪兵，扣押 27 人为人质；5 月 5 日的突击中，19 名劫持者和 2 名军人死亡，有指控说多数死者是被俘后遭处决的；《马提尼翁协议》于 1988 年 6 月 26 日签署；吉巴乌于 1989 年 5 月 4 日遭枪杀；《努美阿协议》于 1998 年 5 月 5 日签署。"
+        "en": "Encyclopaedia Universalis, chronology '22–29 avril 1988' and '5–31 mai 1988': on 22 April 1988 four gendarmes were killed and others taken hostage on Ouvéa; the assault of 5 May left nineteen independence militants and two soldiers dead.",
+        "zh": "《通用百科全书》大事记“1988 年 4 月 22—29 日”和“5 月 5—31 日”：1988 年 4 月 22 日在乌韦阿，4 名宪兵被杀，另有多人被扣为人质；5 月 5 日的突击造成 19 名独立派武装人员和 2 名军人死亡。"
       },
-      "url": "https://en.wikipedia.org/wiki/Ouv%C3%A9a_cave_hostage_taking",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
+      "url": "https://www.universalis.fr/evenement/22-29-avril-1988-elections-troublees-en-nouvelle-caledonie-et-prise-d-otages/"
     },
     {
       "id": "S344",
       "text": {
-        "en": "Wikipedia, 'Bougainville conflict': the Panguna mine began production in 1972, was then the largest open-cut mine in the world and produced more than 45% of Papua New Guinea's export revenue; many landowners opposed it for the influx of workers, its environmental effects and the profits leaving the island; fought from 1988 to 1998, with a blockade; estimates of Bougainvillean dead vary between 15,000 and 20,000; more than 300 Papua New Guinea Defence Force personnel killed; a peace agreement was reached in 2001.",
-        "zh": "维基百科《布干维尔冲突》：潘古纳铜矿 1972 年投产，当时是世界最大的露天矿，提供巴新 45% 以上的出口收入；许多土地主因外来工人涌入、环境破坏和利润外流而反对它；冲突从 1988 年持续到 1998 年，其间全岛被封锁；对布干维尔人死亡人数的估计在 1.5 万到 2 万之间；巴新国防军 300 多人死亡；2001 年达成和平协定。"
+        "en": "Parliament of Australia, Joint Standing Committee on Foreign Affairs, Defence and Trade, Bougainville: The Peace Process and Beyond (1999), chapter 2: Panguna began commercial production in April 1972 and produced about 44% of Papua New Guinea's exports; on 1 December 1988 Ona's supporters blew up a power pylon; the conflict caused the deaths of hundreds of soldiers and rebels and an estimated 10,000 to 15,000 civilians.",
+        "zh": "澳大利亚议会外交、国防与贸易联合常设委员会《布干维尔：和平进程及以后》（1999）第 2 章：潘古纳矿 1972 年 4 月投产，约占巴布亚新几内亚出口的 44%；1988 年 12 月 1 日奥纳的支持者炸毁一座输电塔；冲突造成数百名士兵和反抗者以及估计 1 万到 1.5 万名平民死亡。"
       },
-      "url": "https://en.wikipedia.org/wiki/Bougainville_conflict",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Completed_Inquiries/jfadt/Bougainville/BV_chap2"
     },
     {
       "id": "S345",
       "text": {
-        "en": "Al Jazeera, 'Papua New Guinea rejects Bougainville's bid for independence' (2 December 2026): in the 2019 referendum 97.7 per cent of Bougainville voters chose independence; recognising the result needed three-quarters of lawmakers; the civil war of the 1990s killed 15,000 people.",
-        "zh": "半岛电视台《巴布亚新几内亚拒绝布干维尔的独立请求》（2026 年 12 月 2 日）：2019 年公投中 97.7% 的布干维尔选民选择独立；承认结果需要四分之三议员支持；1990 年代的内战造成 1.5 万人死亡。"
+        "en": "RNZ, 'Overwhelming majority vote independence for Bougainville' (12 December 2019): a 97.7 percent majority voted for independence.",
+        "zh": "新西兰广播电台《布干维尔绝大多数人投票支持独立》（2019 年 12 月 12 日）：97.7% 的多数投票支持独立。"
       },
-      "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence"
+      "url": "https://www.rnz.co.nz/international/pacific-news/405298/overwhelming-majority-vote-independence-for-bougainville"
     },
     {
       "id": "S346",
@@ -1687,26 +1587,10 @@
     {
       "id": "S347",
       "text": {
-        "en": "Wikipedia, '2019 Bougainvillean independence referendum': voting 23 November – 7 December 2019; 176,928 votes for independence; 207,213 registered voters, turnout 87.38%.",
-        "zh": "维基百科《2019 年布干维尔独立公投》：投票于 2019 年 11 月 23 日至 12 月 7 日进行；176,928 票支持独立；登记选民 207,213 人，投票率 87.38%。"
+        "en": "RNZ, 'Bougainville referendum voter turnout record high for PNG' (19 December 2019): 181,067 people voted, a turnout of 87.4%; 176,928 voted for independence and 3,043 for greater autonomy.",
+        "zh": "新西兰广播电台《布干维尔公投投票率创巴新纪录》（2019 年 12 月 19 日）：181,067 人投票，投票率 87.4%；176,928 人支持独立，3,043 人支持更大自治。"
       },
-      "url": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
-    },
-    {
-      "id": "S348",
-      "text": {
-        "en": "Wikipedia, 'Regional Assistance Mission to Solomon Islands': about 200 people were killed and thousands displaced in the 'Tensions'; the mission ran from 24 July 2003 to 30 June 2017.",
-        "zh": "维基百科《所罗门群岛区域援助团》：“紧张局势”中约 200 人被杀，数千人流离失所；援助团从 2003 年 7 月 24 日持续到 2017 年 6 月 30 日。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Regional_Assistance_Mission_to_Solomon_Islands",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
+      "url": "https://www.rnz.co.nz/international/pacific-news/405859/bougainville-referendum-voter-turnout-record-high-for-png"
     },
     {
       "id": "S349",
@@ -1807,26 +1691,18 @@
     {
       "id": "S358",
       "text": {
-        "en": "Wikipedia, 'Tokelau': in the self-determination referendums of 2006 and 2007, 60.07% and 64.45% voted for self-government in free association with New Zealand, short of the two-thirds required; in 2007 the vote fell short by 16 votes.",
-        "zh": "维基百科《托克劳》：2006 年和 2007 年的自决公投中，分别有 60.07% 和 64.45% 赞成与新西兰自由联系的自治，未达到三分之二的门槛；2007 年只差 16 票。"
+        "en": "UN News, Tokelau referendum (25 October 2007): 446 of 692 valid votes, 64.4%, were for self-government in free association with New Zealand, 16 votes short of the two-thirds majority required; in February 2006 about 60% had voted yes.",
+        "zh": "联合国新闻，托克劳公投（2007 年 10 月 25 日）：692 张有效票中 446 张、即 64.4% 赞成与新西兰自由联系的自治，比三分之二的门槛少 16 票；2006 年 2 月约 60% 投了赞成票。"
       },
-      "url": "https://en.wikipedia.org/wiki/Tokelau",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
+      "url": "https://news.un.org/en/node/237132"
     },
     {
       "id": "S359",
       "text": {
-        "en": "Wikipedia, 'List of sovereign states and dependent territories in Oceania': 14 sovereign states, all UN members (Australia, Fiji, Kiribati, the Marshall Islands, the Federated States of Micronesia, Nauru, New Zealand, Palau, Papua New Guinea, Samoa, the Solomon Islands, Tonga, Tuvalu and Vanuatu); the Cook Islands and Niue are self-governing in free association with New Zealand.",
-        "zh": "维基百科《大洋洲主权国家与属地列表》：14 个主权国家，都是联合国成员（澳大利亚、斐济、基里巴斯、马绍尔群岛、密克罗尼西亚联邦、瑙鲁、新西兰、帕劳、巴布亚新几内亚、萨摩亚、所罗门群岛、汤加、图瓦卢、瓦努阿图）；库克群岛和纽埃自治，与新西兰自由联系。"
+        "en": "United Nations, 'Member States': the members in Oceania are Australia, New Zealand, Fiji, Papua New Guinea, Samoa, Solomon Islands, Vanuatu, the Marshall Islands, the Federated States of Micronesia, Palau, Kiribati, Tonga, Nauru and Tuvalu.",
+        "zh": "联合国《会员国》：大洋洲的会员国是澳大利亚、新西兰、斐济、巴布亚新几内亚、萨摩亚、所罗门群岛、瓦努阿图、马绍尔群岛、密克罗尼西亚联邦、帕劳、基里巴斯、汤加、瑙鲁和图瓦卢。"
       },
-      "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_and_dependent_territories_in_Oceania",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
+      "url": "https://www.un.org/en/about-us/member-states"
     },
     {
       "id": "S360",
@@ -1835,18 +1711,6 @@
         "zh": "维基百科《1987 年斐济政变》《2000 年斐济政变》《2006 年斐济政变》：西蒂维尼·兰布卡中校于 1987 年 5 月 14 日推翻蒂莫西·巴瓦德拉刚当选的政府，9 月 25 日再次政变，此后斐济改为共和国；1987 年斐济族和印度裔分别约占人口的 46% 和 49%；2000 年 5 月 19 日，乔治·斯佩特一伙扣押总理马亨德拉·乔杜里及其部长，最后一批人质于 7 月 13 日获释；2006 年 12 月 5 日，弗兰克·姆拜尼马拉马准将夺权。"
       },
       "url": "https://en.wikipedia.org/wiki/1987_Fijian_coups_d%27%C3%A9tat",
-      "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
-      }
-    },
-    {
-      "id": "S362",
-      "text": {
-        "en": "Wikipedia, '2024 New Caledonia unrest': riots broke out in May 2024 after a voting reform to change rules that kept up to one-fifth of the population from voting in provincial elections; under the Nouméa Accord the local electorate had been limited to pre-1998 residents and their descendants; a state of emergency was declared on 16 May; the reform was suspended in June and dropped in October 2024.",
-        "zh": "维基百科《2024 年新喀里多尼亚骚乱》：2024 年 5 月，一项选举改革要改变使多达五分之一的人口不能参加省级选举的规定，引发骚乱；依照《努美阿协议》，地方选民限于 1998 年以前的居民及其后代；5 月 16 日宣布紧急状态；改革于 6 月搁置，2024 年 10 月放弃。"
-      },
-      "url": "https://en.wikipedia.org/wiki/2024_New_Caledonia_unrest",
       "note": {
         "en": "Wikipedia only: no better source could be read on the day of writing.",
         "zh": "仅维基百科：写作当天读不到更好的来源。"
@@ -1862,6 +1726,434 @@
       "note": {
         "en": "Wikipedia only: no better source could be read on the day of writing.",
         "zh": "仅维基百科：写作当天读不到更好的来源。"
+      }
+    },
+    {
+      "id": "S404",
+      "text": {
+        "en": "Nicholas Clements, 'Tasmania's Black War: a tragic case of lest we remember?', The Conversation (2014): 223 colonists were killed and 226 wounded; the Black Line involved 550 soldiers and 1,650 settlers and convicts; about 200 Aboriginal survivors were exiled to Flinders Island in the early 1830s.",
+        "zh": "Nicholas Clements《塔斯马尼亚的黑色战争》，The Conversation（2014）：223 名殖民者被杀、226 人受伤；“黑线”行动出动 550 名士兵和 1650 名移民与流放犯；1830 年代初约 200 名原住民幸存者被流放到弗林德斯岛。"
+      },
+      "url": "https://theconversation.com/tasmanias-black-war-a-tragic-case-of-lest-we-remember-25663"
+    },
+    {
+      "id": "S405",
+      "text": {
+        "en": "Lyndall Ryan, 'Noted works: The Black War', The Conversation (2014), reviewing Nicholas Clements: of about 1,000 Aboriginal people in the war zone, Clements estimates that more than 600 were killed by the colonists; Governor Arthur proclaimed martial law in November 1828.",
+        "zh": "Lyndall Ryan《书评：黑色战争》，The Conversation（2014），评 Nicholas Clements 的著作：战区约 1000 名原住民中，克莱门茨估计有 600 多人被殖民者杀害；阿瑟总督于 1828 年 11 月宣布戒严。"
+      },
+      "url": "https://theconversation.com/noted-works-the-black-war-29344"
+    },
+    {
+      "id": "S406",
+      "text": {
+        "en": "SBS NITV, 'The Black Line: the story of the biggest-ever military campaign against Aboriginal people' (7 October 2026): on 7 October 1830 more than 2,200 settlers, soldiers, police and convicts formed a line across the settled districts; after six weeks they had captured one boy and one elderly man, and two palawa were reported killed; the campaign was abandoned on 24 November 1830.",
+        "zh": "SBS 原住民电视台《黑线：针对原住民规模最大的一次军事行动》（2026 年 10 月 7 日）：1830 年 10 月 7 日，2200 多名移民、士兵、警察和流放犯在定居区排成一线；六周后只抓到一个男孩和一位老人，另有两名帕拉瓦人被报告打死；行动于 1830 年 11 月 24 日放弃。"
+      },
+      "url": "https://www.sbs.com.au/nitv/article/the-black-line-the-story-of-the-biggest-military-campaign/q74r8erfu"
+    },
+    {
+      "id": "S409",
+      "text": {
+        "en": "Museum of Australian Democracy, Documenting a Democracy, Tasmania: Lieutenant John Bowen set up a settlement at Risdon on the Derwent in the second half of 1803.",
+        "zh": "澳大利亚民主博物馆《记录民主》塔斯马尼亚条目：1803 年下半年，约翰·鲍恩中尉在德文特河畔的里斯登建立定居点。"
+      },
+      "url": "https://www.foundingdocs.gov.au/item-did-69.html"
+    },
+    {
+      "id": "S410",
+      "text": {
+        "en": "Museum of Australian Democracy, timeline 'Creating a nation': 18 June 1829, the Swan River Colony is proclaimed by James Stirling; 23 February 1836, Letters Patent proclaim the province of South Australia.",
+        "zh": "澳大利亚民主博物馆时间线《建立一个国家》：1829 年 6 月 18 日斯特林宣布成立斯旺河殖民地；1836 年 2 月 23 日英王特许状宣布设立南澳大利亚省。"
+      },
+      "url": "https://explore.moadoph.gov.au/timelines/creating-a-nation.html"
+    },
+    {
+      "id": "S411",
+      "text": {
+        "en": "Colonial Frontier Massacres in Australia 1788–1930 (University of Newcastle, stage 5.0, 2024), group summaries: after Hornet Bank (11 colonists killed, 27 October 1857), the reprisals against the Yiman have an estimated total of 170 killed; after Cullin-la-Ringo (19 colonists killed, 17 October 1861), four reprisal massacres of Gayiri people have an estimated total of 109 killed; at Coniston the official figure was 31, and the Central Land Council estimates the true toll at double that, 62.",
+        "zh": "纽卡斯尔大学《澳大利亚殖民边疆屠杀 1788—1930》（第 5.0 版，2024）分组汇总：霍恩特银行（1857 年 10 月 27 日，11 名殖民者被杀）之后对 Yiman 人的报复，估计共 170 人被杀；库林—拉—林戈（1861 年 10 月 17 日，19 名殖民者被杀）之后对 Gayiri 人的四次报复屠杀，估计共 109 人被杀；科尼斯顿的官方数字是 31 人，中部土地委员会估计实际是其两倍，即 62 人。"
+      },
+      "url": "https://c21ch.newcastle.edu.au/colonialmassacres/groups.php",
+      "note": {
+        "en": "Each figure is the database's minimum estimate. Licence CC BY-NC 4.0.",
+        "zh": "每个数字都是该数据库的最低估计。许可 CC BY-NC 4.0。"
+      }
+    },
+    {
+      "id": "S413",
+      "text": {
+        "en": "Museum of Australian Democracy, timeline 'Equal rights': Gurindji stockmen strike at Wave Hill station, 23 August 1966; Dictation Test abolished, 8 October 1958; Racial Discrimination Act, 11 June 1975; Mabo case recognises native title, 3 June 1992; Native Title Act, 24 December 1993; national Apology, 13 February 2008.",
+        "zh": "澳大利亚民主博物馆时间线《平等权利》：1966 年 8 月 23 日古林吉牧工在波浪山牧场罢工；1958 年 10 月 8 日废除听写测验；1975 年 6 月 11 日通过《种族歧视法》；1992 年 6 月 3 日马博案承认原住民土地权；1993 年 12 月 24 日通过《原住民土地权法》；2008 年 2 月 13 日国会正式道歉。"
+      },
+      "url": "https://explore.moadoph.gov.au/timelines/equal-rights.html"
+    },
+    {
+      "id": "S414",
+      "text": {
+        "en": "Marshall Clark and Sally K. May (eds), Macassan History and Heritage (ANU Press, 2013), chapter 1: Macassan voyages to northern Australia date back to at least the 1700s; Macknight's revised view is that the trepang industry was in full swing by the 1780s, with possible earlier visits from the 1750s.",
+        "zh": "Marshall Clark、Sally K. May 编《望加锡人的历史与遗产》（澳大利亚国立大学出版社，2013）第 1 章：望加锡人航行到澳大利亚北部至少可追溯到 18 世纪；麦克奈特修订后的看法是，海参业在 1780 年代全面兴起，1750 年代起可能已有零星来访。"
+      },
+      "url": "https://press-files.anu.edu.au/downloads/press/p241301/html/ch01.xhtml"
+    },
+    {
+      "id": "S415",
+      "text": {
+        "en": "Western Australian Museum, 'Pre-1616': in early 1606 the Duyfken made landfall at the Pennefather River on the western side of Cape York Peninsula.",
+        "zh": "西澳大利亚博物馆《1616 年以前》：1606 年初，“杜伊夫肯号”在约克角半岛西侧的彭尼法瑟河登陆。"
+      },
+      "url": "https://museum.wa.gov.au/explore/dirk-hartog/pre-1616"
+    },
+    {
+      "id": "S417",
+      "text": {
+        "en": "Clive Moore, 'Australian South Sea Islanders in Queensland', Queensland State Archives (2013, reposted 2016): over 62,000 indenture contracts were issued between 1863 and 1904, involving about 50,000 individuals, 95 per cent of them adolescent and young adult males; more than 14,564 Islander labourers died in Queensland between 1868 and 1906, with about another 100 in 1863–67; the official number allowed to remain was 1,654, though later estimates suggest about 2,000 stayed.",
+        "zh": "Clive Moore《昆士兰的澳大利亚南海岛民》，昆士兰州档案馆（2013，2016 年重刊）：1863 至 1904 年签发了 6.2 万多份契约，涉及约 5 万人，其中 95% 是青少年和年轻男子；1868 至 1906 年有 14,564 名以上岛民劳工死在昆士兰，1863—67 年另有约 100 人；官方准许留下的是 1654 人，后来的估计是约 2000 人留了下来。"
+      },
+      "url": "https://blogs.archives.qld.gov.au/2016/05/27/australian-south-sea-islanders-in-queensland/"
+    },
+    {
+      "id": "S421",
+      "text": {
+        "en": "Waikato Raupatu Claims Settlement Act 1995 (reprint as at 1 August 2020): the Crown 'unjustly confiscated approximately 1.2 million acres of land from the Tainui iwi'; the Crown apologises that it 'acted unjustly … in sending its forces across the Mangataawhiri in July 1863 and in unfairly labelling Waikato as rebels'.",
+        "zh": "《1995 年怀卡托没收土地索赔和解法》（2020 年 8 月 1 日重印本）：英王“不公正地没收了泰努伊各部族约 120 万英亩土地”；英王道歉，承认“1863 年 7 月派兵越过曼加塔维里，并不公正地把怀卡托人称为叛乱者”是不公正的。"
+      },
+      "url": "https://waikatotainui.com/wp-content/uploads/2020/11/Waikato-Raupatu-Claims-Settlement-Act-1995.pdf"
+    },
+    {
+      "id": "S429",
+      "text": {
+        "en": "Blount Report, Affairs in Hawaii (1893), p. 597 (University of Hawaiʻi at Mānoa Library digital collection): account of the forces landed from USS Boston at Honolulu on 16 January 1893: 162 officers, sailors, marines and musicians.",
+        "zh": "《布朗特报告：夏威夷事务》（1893）第 597 页（夏威夷大学马诺阿分校图书馆数字馆藏）：1893 年 1 月 16 日从“波士顿号”登陆火奴鲁鲁的兵力：军官、水兵、陆战队员和乐手共 162 人。"
+      },
+      "url": "https://libweb.hawaii.edu/digicoll/annexation/blount/br0597.php"
+    },
+    {
+      "id": "S430",
+      "text": {
+        "en": "US National Archives, 'Petition Against the Annexation of Hawaii' (teaching page): the 1897 petitions were signed by 21,269 Native Hawaiians; the Blount Commission found that Liliʻuokalani had been overthrown illegally; the annexation resolution was signed by President McKinley on 7 July 1898.",
+        "zh": "美国国家档案馆《反对兼并夏威夷请愿书》（教学页面）：1897 年的请愿书有 21,269 名夏威夷原住民签名；布朗特调查团认定利留卡拉尼是被非法推翻的；麦金莱总统于 1898 年 7 月 7 日签署兼并决议。"
+      },
+      "url": "https://www.archives.gov/education/lessons/hawaii-petition"
+    },
+    {
+      "id": "S432",
+      "text": {
+        "en": "James Burney, A Chronological History of the Voyages and Discoveries in the South Sea (1803–1817), translating Abel Tasman's journal (Project Gutenberg Australia): on 19 December 1642 three of the Zeehaen's men were killed and one mortally wounded by Māori in canoes.",
+        "zh": "James Burney《南海航行与发现编年史》（1803—1817），译述阿贝尔·塔斯曼的航海日志（澳大利亚古登堡计划）：1642 年 12 月 19 日，“泽汉号”有 3 人被独木舟上的毛利人杀死，1 人受了致命伤。"
+      },
+      "url": "https://gutenberg.net.au/ebooks06/0600611h.html"
+    },
+    {
+      "id": "S433",
+      "text": {
+        "en": "H. E. Maude, Slavers in Paradise: The Peruvian Labour Trade in Polynesia, 1862–1864 (ANU Press, 1981), appendix tables: 3,634 islanders recruited (1,915 Polynesians, 1,407 Easter Islanders, 312 Micronesians); the 1,407 taken from Easter Island were 34 per cent of its estimated population; only 257 of the recruited Polynesians survived.",
+        "zh": "H. E. Maude《天堂里的奴隶贩子：秘鲁在波利尼西亚的劳工贸易，1862—1864》（澳大利亚国立大学出版社，1981）附表：共掳走 3634 名岛民（波利尼西亚人 1915 名、复活节岛人 1407 名、密克罗尼西亚人 312 名）；复活节岛被掳走的 1407 人占该岛估计人口的 34%；被掳走的波利尼西亚人只有 257 人活了下来。"
+      },
+      "url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/3c0e6dec-e02a-40e5-a1aa-b51e6ce22ea7/content"
+    },
+    {
+      "id": "S434",
+      "text": {
+        "en": "Academia Sinica, Lapita pottery database, site 13A (Lapita, New Caledonia): the site lies on the Foué peninsula at Koné and was excavated by Gifford and Shutler in 1952; 'Lapita' is a misspelling of a Kanak name for the beach.",
+        "zh": "台湾中研院拉皮塔陶器数据库 13A 号遗址（新喀里多尼亚拉皮塔）：遗址位于科内的富埃半岛，1952 年由吉福德和舒特勒发掘；“拉皮塔”是当地卡纳克人一处海滩名字的误写。"
+      },
+      "url": "https://lapita.ihp.sinica.edu.tw/info.php?id=10"
+    },
+    {
+      "id": "S435",
+      "text": {
+        "en": "Caroline Roullier and others, 'Historical collections reveal patterns of diffusion of sweet potato in Oceania obscured by modern plant movements and recombination', PNAS 110 (2013), abstract: strong support for prehistoric transfer of sweet potato from South America (the Peru–Ecuador region) into Polynesia.",
+        "zh": "Caroline Roullier 等《历史标本揭示红薯在大洋洲的传播路径》，《美国国家科学院院刊》第 110 卷（2013），摘要：有力支持红薯在史前从南美洲（秘鲁—厄瓜多尔一带）传入波利尼西亚。"
+      },
+      "url": "https://doi.org/10.1073/pnas.1211049110"
+    },
+    {
+      "id": "S436",
+      "text": {
+        "en": "Scientific American (from Nature News), 'Easter Island statues might have been \"walked\" out of quarry' (2012): Carl Lipo and Terry Hunt's team of 18 people, with three ropes, 'walked' a 3-metre, 4.4-tonne concrete copy of a moai 100 metres in under an hour; Jo Anne Van Tilburg called it a stunt rather than an experiment.",
+        "zh": "《科学美国人》（转载《自然》新闻）《复活节岛石像也许是“走”出采石场的》（2012）：卡尔·利波和特里·亨特带领 18 人，用三根绳子让一尊 3 米高、4.4 吨的摩艾混凝土复制品在不到一小时内“走”了 100 米；乔·安妮·范·蒂尔堡认为这是表演而不是实验。"
+      },
+      "url": "https://www.scientificamerican.com/article/easter-island-statues-might-have-been-walked-out-of-quarry"
+    },
+    {
+      "id": "S437",
+      "text": {
+        "en": "US Department of State, Office of the Historian, 'Tonga': the islands were united in 1845 under King George Tupou I and became a constitutional monarchy in 1875; in 1900 the king signed a Treaty of Friendship and Protectorship with Britain; Tonga became fully independent within the Commonwealth on 4 June 1970.",
+        "zh": "美国国务院历史文献办公室《汤加》：1845 年乔治·图普一世统一各岛，1875 年成为君主立宪国；1900 年国王与英国签订《友好与保护条约》；1970 年 6 月 4 日汤加在英联邦内完全独立。"
+      },
+      "url": "https://history.state.gov/countries/tonga"
+    },
+    {
+      "id": "S438",
+      "text": {
+        "en": "Brij V. Lal, 'Origins of the Girmitiyas', in Chalo Jahaji (ANU Press): a full set of 60,965 emigration passes for the Indian indentured labourers taken to Fiji (1879–1916) is preserved in Fiji.",
+        "zh": "Brij V. Lal《契约劳工的来历》，收入《Chalo Jahaji》（澳大利亚国立大学出版社）：运往斐济的印度契约劳工（1879—1916）的移民证共 60,965 张，全套保存在斐济。"
+      },
+      "url": "https://press-files.anu.edu.au/downloads/press/p212781/pdf/5.-Origins-of-the-Girmitiyas.pdf"
+    },
+    {
+      "id": "S440",
+      "text": {
+        "en": "US National Park Service, War in the Pacific National Historical Park, 'Imperial Japanese occupation of Guam (1941–1944)': the occupation lasted from 10 December 1941 to 21 July 1944; on 10 July 1944 about 18,000 people were ordered to relocate to camps; dozens of CHamoru were beaten, beheaded or raped in the final days.",
+        "zh": "美国国家公园管理局太平洋战争国家历史公园《日本占领关岛（1941—1944）》：占领从 1941 年 12 月 10 日持续到 1944 年 7 月 21 日；1944 年 7 月 10 日，约 1.8 万人被勒令迁入营地；占领的最后几天，数十名查莫罗人遭殴打、斩首或强奸。"
+      },
+      "url": "https://www.nps.gov/wapa/learn/historyculture/imperial-japanese-occupation.htm"
+    },
+    {
+      "id": "S441",
+      "text": {
+        "en": "Guampedia, 'War atrocities: Tinta and Faha massacres': on 15 July 1944, 30 people from Malesso' were taken to a cave at Tinta and attacked, and 14 survived; the next day, 30 men were killed at Faha, with no survivors.",
+        "zh": "关岛百科《战争暴行：廷塔与法哈屠杀》：1944 年 7 月 15 日，马勒索村 30 人被带到廷塔的一处岩洞遭杀害，14 人幸存；次日，30 名男子在法哈被杀，无人生还。"
+      },
+      "url": "https://www.guampedia.com/war-atrocities-tinta-and-faha-massacres/"
+    },
+    {
+      "id": "S443",
+      "text": {
+        "en": "US Department of the Interior, statement of David B. Cohen on Guam war claims (21 July 2004): approximately a thousand people died during the occupation.",
+        "zh": "美国内政部，戴维·科恩关于关岛战争索赔的证词（2004 年 7 月 21 日）：占领期间约 1000 人死亡。"
+      },
+      "url": "https://www.doi.gov/oia/statements/07212004"
+    },
+    {
+      "id": "S444",
+      "text": {
+        "en": "Associated Press via PBS NewsHour, 'Guam residents who suffered 1940s war atrocities receive compensation' (27 February 2020): more than 1,100 are estimated to have died during the occupation.",
+        "zh": "美联社（PBS NewsHour 转载）《遭受 1940 年代战争暴行的关岛居民获得赔偿》（2020 年 2 月 27 日）：估计占领期间有 1100 多人死亡。"
+      },
+      "url": "https://www.pbs.org/newshour/nation/guam-residents-who-suffered-1940s-war-atrocities-receive-compensation"
+    },
+    {
+      "id": "S446",
+      "text": {
+        "en": "Walter Burroughs, 'Nauru – the Pleasant Isle', Naval Historical Review (March 2013): exports of phosphate began from 1907; of the 1,200 Islanders deported as labour, only 737 survivors returned after the war.",
+        "zh": "Walter Burroughs《瑙鲁：快乐岛》，《海军历史评论》（2013 年 3 月）：磷矿自 1907 年开始出口；被押去做苦工的 1200 名岛民，战后只有 737 名幸存者回来。"
+      },
+      "url": "https://navyhistory.au/nauru-the-pleasant-isle/"
+    },
+    {
+      "id": "S447",
+      "text": {
+        "en": "Simon Miller, 'Nauru: pleasant island to Pacific solution', State Library of Queensland blog (22 January 2013): 1,200 Nauruans were deported to Truk; only 732 survived to be repatriated; the 49 patients of the leprosy station were put in an old boat that was towed off the coast and sunk.",
+        "zh": "Simon Miller《瑙鲁：从快乐岛到“太平洋方案”》，昆士兰州立图书馆博客（2013 年 1 月 22 日）：1200 名瑙鲁人被押往特鲁克，只有 732 人活着被遣返；麻风病院的 49 名病人被装上一条旧船，拖出海岸后沉没。"
+      },
+      "url": "https://www.slq.qld.gov.au/blog/nauru-pleasant-island-pacific-solution"
+    },
+    {
+      "id": "S448",
+      "text": {
+        "en": "Banaban Heritage Society, 'Banaba under Japanese occupation': Kabunare was the only survivor of the 143 men left behind on Banaba; 349 people died on Banaba during the occupation; the commander, Suzuki Naoomi, was executed as a war criminal.",
+        "zh": "巴纳巴遗产协会《日本占领下的巴纳巴》：留在巴纳巴的 143 名男子中，卡布纳雷是唯一的幸存者；占领期间共有 349 人死在巴纳巴；指挥官铃木直臣作为战犯被处决。"
+      },
+      "url": "https://www.banaban.com/banaba-under-japanese-occupation-ww",
+      "note": {
+        "en": "A community heritage site; Pastor Rusia's account of 1946, quoted by the journalist Michael Field (2022), puts the dead at 'over one hundred'.",
+        "zh": "这是一个社区遗产网站；记者迈克尔·菲尔德（2022）引用鲁西亚牧师 1946 年的说法，死者“超过一百人”。"
+      }
+    },
+    {
+      "id": "S450",
+      "text": {
+        "en": "Brad Manera, 'The Battle of the Bismarck Sea', Australian War Memorial: about 2,890 Japanese soldiers and sailors were killed; Allied aircraft were sent to strafe Japanese life rafts and rescue vessels.",
+        "zh": "Brad Manera《俾斯麦海海战》，澳大利亚战争纪念馆：约 2890 名日本士兵和水兵被杀；盟军飞机奉命扫射日军的救生筏和救援船。"
+      },
+      "url": "https://www.awm.gov.au/articles/blog/battle-of-bismarck-sea"
+    },
+    {
+      "id": "S451",
+      "text": {
+        "en": "US National Park Service, War in the Pacific NHP, 'Tarawa' (npshistory.com copy): Betio was held by some 4,800 Japanese naval troops; only 17 Japanese defenders and 129 Korean workers survived.",
+        "zh": "美国国家公园管理局太平洋战争国家历史公园《塔拉瓦》（npshistory.com 收存本）：贝蒂奥岛由约 4800 名日本海军部队据守；只有 17 名日本守军和 129 名朝鲜劳工幸存。"
+      },
+      "url": "https://npshistory.com/publications/wapa/npswapa/PacTheaterCAmp/Tarawa.htm"
+    },
+    {
+      "id": "S453",
+      "text": {
+        "en": "Arms Control Today, 'UN urges US to address Marshall Islands nuclear legacy' (November 2026): the Nuclear Claims Tribunal assessed more than $2.3 billion in personal injury and property damage claims.",
+        "zh": "《今日军控》《联合国敦促美国处理马绍尔群岛核遗留问题》（2026 年 11 月）：核索赔法庭裁定的人身伤害和财产损失赔偿超过 23 亿美元。"
+      },
+      "url": "https://www.armscontrol.org/act/2026-11/news-briefs/un-urges-us-address-marshall-islands-nuclear-legacy"
+    },
+    {
+      "id": "S454",
+      "text": {
+        "en": "National Security Archive, Electronic Briefing Book 459 (28 February 2014): the Bravo test of 1 March 1954 had an explosive yield of 15 megatons.",
+        "zh": "美国国家安全档案馆电子简报第 459 号（2014 年 2 月 28 日）：1954 年 3 月 1 日的“喝彩”试验当量为 1500 万吨。"
+      },
+      "url": "https://nsarchive2.gwu.edu/nukevault/ebb459/"
+    },
+    {
+      "id": "S456",
+      "text": {
+        "en": "UK Ministry of Defence, 'UK atmospheric nuclear weapons tests', factsheet 1: between 1952 and 1958 the UK carried out 21 atmospheric nuclear tests, 12 in Australia and 9 at Christmas Island (Kiritimati) and Malden Island.",
+        "zh": "英国国防部《英国大气层核试验》第 1 号情况说明：1952 至 1958 年英国进行了 21 次大气层核试验，12 次在澳大利亚，9 次在圣诞岛（基里蒂马蒂）和莫尔登岛。"
+      },
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/82777/ntvfactsheet1.pdf",
+      "note": {
+        "en": "The factsheet counts the 9 Pacific tests under Christmas Island; its own site table lists the first Grapple tests at Malden Island.",
+        "zh": "情况说明把 9 次太平洋试验都记在圣诞岛名下，但它自己的场地表把最早几次“格拉普尔”试验列在莫尔登岛。"
+      }
+    },
+    {
+      "id": "S458",
+      "text": {
+        "en": "UN Office for Disarmament Affairs, 'South Pacific Nuclear Free Zone Treaty (Treaty of Rarotonga)': opened for signature on 6 August 1985 and entered into force on 11 December 1986.",
+        "zh": "联合国裁军事务厅《南太平洋无核区条约（拉罗汤加条约）》：1985 年 8 月 6 日开放签署，1986 年 12 月 11 日生效。"
+      },
+      "url": "https://disarmament.unoda.org/en/nwfz/treaty-rarotonga"
+    },
+    {
+      "id": "S461",
+      "text": {
+        "en": "Bundesarchiv (German Federal Archives), 'Aufruhr auf Ponape': the rising began on 18 October 1910; after a summary trial on 22–23 February 1911, 15 death sentences were passed and carried out the next day; the other Sokehs people were deported via Yap to Palau.",
+        "zh": "德国联邦档案馆《波纳佩起义》：起义始于 1910 年 10 月 18 日；1911 年 2 月 22—23 日的简易审判判处 15 人死刑，次日执行；其余索克斯人经雅浦被流放到帕劳。"
+      },
+      "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/geschichtsgalerien/aufruhr-auf-ponape/"
+    },
+    {
+      "id": "S462",
+      "text": {
+        "en": "Dirk H. R. Spennemann, An Annotated Bibliography of German Language Sources on the Mariana Islands, introduction: by a treaty dated 12 February 1899 Germany bought the Carolines, Palau and the Marianas except Guam from Spain for 25 million pesetas.",
+        "zh": "Dirk H. R. Spennemann《马里亚纳群岛德语文献注释书目》导言：根据 1899 年 2 月 12 日的条约，德国以 2500 万比塞塔从西班牙买下加罗林群岛、帕劳和除关岛以外的马里亚纳群岛。"
+      },
+      "url": "https://marshall.csu.edu.au/CNMI/CNMIBIB/Introduction.html"
+    },
+    {
+      "id": "S463",
+      "text": {
+        "en": "Foreign Relations of the United States 1899, document 625: the convention between the United States, Germany and Britain signed in Washington on 2 December 1899; the United States renounces its claims to Upolu and Savaiʻi in favour of Germany, and Germany and Britain renounce theirs to Tutuila in favour of the United States.",
+        "zh": "《美国对外关系文件 1899》第 625 号：美、德、英 1899 年 12 月 2 日在华盛顿签订的条约；美国放弃对乌波卢和萨瓦伊的要求，归德国；德、英放弃对图图伊拉的要求，归美国。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1899/d625"
+    },
+    {
+      "id": "S466",
+      "text": {
+        "en": "Les Nouvelles Calédoniennes, 'Ataï, icône de la révolte et de l'identité kanak' (17 August 2026): historians estimate the Kanak dead of the 1878 war at between 1,000 and 2,000 at the very least.",
+        "zh": "《新喀里多尼亚新闻》《阿塔伊：起义与卡纳克认同的象征》（2026 年 8 月 17 日）：历史学家估计，1878 年战争中卡纳克人至少死亡 1000 到 2000 人。"
+      },
+      "url": "https://www.lnc.nc/article/atai-icone-de-la-revolte-et-de-l-identite-kanak"
+    },
+    {
+      "id": "S474",
+      "text": {
+        "en": "UN News, 'General Assembly adds French Polynesia to UN decolonization list' (17 May 2013).",
+        "zh": "联合国新闻《联合国大会把法属波利尼西亚列入非殖民化名单》（2013 年 5 月 17 日）。"
+      },
+      "url": "https://news.un.org/en/story/2013/05/440012-general-assembly-adds-french-polynesia-un-decolonization-list"
+    },
+    {
+      "id": "S475",
+      "text": {
+        "en": "Lowy Institute, The Interpreter, 'RAMSI ten years' (24 July 2013): the violence of the tensions claimed some 200 lives and drove well over 20,000 people from their homes; the first elements of the Regional Assistance Mission arrived in Honiara on 24 July 2003.",
+        "zh": "洛伊研究所《解读者》《RAMSI 十年》（2013 年 7 月 24 日）：“紧张局势”中的暴力约造成 200 人死亡，2 万多人逃离家园；地区援助团的先头部队于 2003 年 7 月 24 日抵达霍尼亚拉。"
+      },
+      "url": "https://www.lowyinstitute.org/the-interpreter/ramsi-ten-years"
+    },
+    {
+      "id": "S476",
+      "text": {
+        "en": "RNZ, 'Tonga marks one year since unprecedented Nukuʻalofa riot' (16 November 2007): the riots claimed eight lives.",
+        "zh": "新西兰广播电台《汤加纪念努库阿洛法骚乱一周年》（2007 年 11 月 16 日）：骚乱造成 8 人死亡。"
+      },
+      "url": "https://www.rnz.co.nz/international/pacific-news/173965/tonga-marks-one-year-since-unprecedented-nuku'alofa-riot"
+    },
+    {
+      "id": "S477",
+      "text": {
+        "en": "UN Security Council resolution 956 (10 November 1994), text on Digithèque MJP: the new Compact of Free Association for Palau entered into force on 1 October 1994, and the Trusteeship Agreement ceased to apply to Palau.",
+        "zh": "联合国安理会第 956 号决议（1994 年 11 月 10 日），MJP 数字文献库所载文本：帕劳新的《自由联系协定》于 1994 年 10 月 1 日生效，托管协定对帕劳不再适用。"
+      },
+      "url": "https://mjp.univ-perp.fr/constit/pw1994.htm"
+    },
+    {
+      "id": "S478",
+      "text": {
+        "en": "Prime Minister of Australia, media release 'Entry into force of historic Australia–Tuvalu Falepili Union' (28 August 2024): the treaty, signed at the 2023 Pacific Islands Forum meeting in the Cook Islands, will enable up to 280 Tuvaluan citizens a year to come to Australia.",
+        "zh": "澳大利亚总理媒体稿《澳大利亚—图瓦卢“法莱皮利联盟”生效》（2024 年 8 月 28 日）：条约在库克群岛举行的 2023 年太平洋岛国论坛会议期间签署，每年可让至多 280 名图瓦卢公民移居澳大利亚。"
+      },
+      "url": "https://www.pm.gov.au/media/entry-force-historic-australia-tuvalu-falepili-union"
+    },
+    {
+      "id": "S479",
+      "text": {
+        "en": "UN News (29 March 2023): the General Assembly adopted by consensus a resolution, put forward by Vanuatu, asking the International Court of Justice for an advisory opinion on states' obligations in respect of climate change.",
+        "zh": "联合国新闻（2023 年 3 月 29 日）：联合国大会以协商一致方式通过瓦努阿图提出的决议，请国际法院就各国在气候变化方面的义务发表咨询意见。"
+      },
+      "url": "https://news.un.org/en/story/2023/03/1135142"
+    },
+    {
+      "id": "S480",
+      "text": {
+        "en": "NOAA National Centers for Environmental Information, 'January 15, 2022 Tonga volcanic eruption and tsunami': the eruption of Hunga Tonga–Hunga Haʻapai reached its peak at about 4:47 pm local time on 15 January 2022.",
+        "zh": "美国国家海洋和大气管理局国家环境信息中心《2022 年 1 月 15 日汤加火山爆发与海啸》：洪阿汤加—洪阿哈阿帕伊火山于 2022 年 1 月 15 日当地时间约下午 4 时 47 分达到喷发高峰。"
+      },
+      "url": "https://www.ncei.noaa.gov/node/6041"
+    },
+    {
+      "id": "S481",
+      "text": {
+        "en": "Republic of Kiribati, submission to the UN Commission on the Limits of the Continental Shelf, executive summary (2012): the total land area of Kiribati is 811 km².",
+        "zh": "基里巴斯共和国向联合国大陆架界限委员会提交的划界案执行摘要（2012）：基里巴斯陆地总面积 811 平方公里。"
+      },
+      "url": "https://www.un.org/Depts/los/clcs_new/submissions_files/kir64_2012/kir_es_doc.pdf"
+    },
+    {
+      "id": "S482",
+      "text": {
+        "en": "Commonwealth Secretariat, 'Tuvalu': area 25.6 square kilometres.",
+        "zh": "英联邦秘书处《图瓦卢》：面积 25.6 平方公里。"
+      },
+      "url": "https://thecommonwealth.org/our-member-countries/tuvalu"
+    },
+    {
+      "id": "S484",
+      "text": {
+        "en": "R. H. van Gent (Utrecht University), 'Recent adjustments to the International Date Line': in 1994 Kiribati announced that it would move the date line; Friday 30 December 1994 was followed by Sunday 1 January 1995.",
+        "zh": "R. H. van Gent（乌得勒支大学）《国际日期变更线近来的调整》：1994 年基里巴斯宣布调整日期变更线；1994 年 12 月 30 日星期五之后，直接是 1995 年 1 月 1 日星期日。"
+      },
+      "url": "https://webspace.science.uu.nl/~gent0113/idl/idl_recent.htm"
+    },
+    {
+      "id": "S488",
+      "text": {
+        "en": "RNZ, 'France won't cede disputed islands to Vanuatu' (19 March 2019): France and Vanuatu both claim Matthew and Hunter islands, and France is not willing to cede its control of them.",
+        "zh": "新西兰广播电台《法国不会把争议岛屿让给瓦努阿图》（2019 年 3 月 19 日）：法国和瓦努阿图都宣称拥有马修岛和亨特岛，法国不愿放弃对它们的控制。"
+      },
+      "url": "https://www.rnz.co.nz/international/pacific-news/385048/france-won-t-cede-disputed-islands-to-vanuatu"
+    },
+    {
+      "id": "S402",
+      "text": {
+        "en": "Australian Museum, 'Unfinished business: Maralinga': after the McClelland Royal Commission of 1985, in 1994 the Australian Government paid the Maralinga Tjarutja a compensation settlement of $13.5 million.",
+        "zh": "澳大利亚博物馆《未了之事：马拉林加》：1985 年麦克莱兰皇家委员会之后，1994 年澳大利亚政府向马拉林加·乔鲁加人支付了 1350 万澳元的赔偿。"
+      },
+      "url": "https://australian.museum/learn/first-nations/unfinished-business/unfinished-business-maralinga/"
+    },
+    {
+      "id": "S403",
+      "text": {
+        "en": "Royal Commission into British Nuclear Tests in Australia (1985), conclusions and recommendations, as reproduced by Friends of the Earth Australia: 'There is no reason to disbelieve Aboriginal accounts that the Black Mist occurred and that it made some people sick'; the Totem 1 firing did not take into account the people at Wallatinna and Welbourn Hill downwind.",
+        "zh": "英国在澳核试验皇家委员会（1985）结论与建议，澳大利亚地球之友转载本：“没有理由不相信原住民关于黑雾确实出现、并使一些人生病的说法”；“图腾一号”试验没有考虑到下风处瓦拉廷纳和韦尔本山的居民。"
+      },
+      "url": "https://nuclear.foe.org.au/wp-content/uploads/Royal-Commission-conclusionsrecs.pdf",
+      "note": {
+        "en": "The official report on the Parliament of Australia site could not be read automatically; this is a reproduction by an advocacy group.",
+        "zh": "澳大利亚议会网站上的官方报告无法自动读取；这是一个倡议团体的转载本。"
+      }
+    },
+    {
+      "id": "S473",
+      "text": {
+        "en": "French Senate, report no. 38 (2024–2025), 16 October 2024: violence broke out on 13 May 2024; damage was put at more than two billion euros by early July 2024; the constitutional reform of the electorate was abandoned after the Prime Minister's general policy speech of 1 October 2024.",
+        "zh": "法国参议院第 38 号报告（2024—2025 会期），2024 年 10 月 16 日：暴力事件于 2024 年 5 月 13 日爆发；到 2024 年 7 月初，损失估计超过 20 亿欧元；总理 2024 年 10 月 1 日发表施政演说后，扩大选民范围的修宪计划被放弃。"
+      },
+      "url": "https://www.senat.fr/rap/l24-038/l24-038_mono.html",
+      "note": {
+        "en": "At the time of this report the deaths numbered 13; later counts give 14 [S341].",
+        "zh": "报告发表时死亡人数为 13 人；后来的统计为 14 人［S341］。"
       }
     }
   ]

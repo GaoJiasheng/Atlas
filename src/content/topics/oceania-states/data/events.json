@@ -143,7 +143,8 @@
       "zh": "点位是大致位置，标在新爱尔兰岛外的阿尼尔（菲尼）群岛。"
     },
     "sources": [
-      "S9"
+      "S9",
+      "S434"
     ]
   },
   {
@@ -186,7 +187,8 @@
     },
     "sources": [
       "S16",
-      "S7"
+      "S7",
+      "S434"
     ]
   },
   {
@@ -509,6 +511,7 @@
       "zh": "荷兰船“杜伊夫肯号”测绘约克角西岸，在彭尼法瑟河登岸，这是欧洲人在澳大利亚第一次有记录的登陆。"
     },
     "sources": [
+      "S415",
       "S30"
     ]
   },
@@ -530,6 +533,7 @@
       "zh": "毛利人驾独木舟袭击在两艘荷兰船之间划行的小艇，杀死 4 名水手；塔斯曼没有在奥特亚罗瓦登岸就离开了。"
     },
     "sources": [
+      "S432",
       "S31"
     ]
   },
@@ -619,6 +623,7 @@
       "zh": "来自苏拉威西望加锡的船队每年来到北部海岸，采集、熏制海参卖到中国，并与约尔古人等民族交换往来。"
     },
     "sources": [
+      "S414",
       "S35"
     ]
   },
@@ -665,7 +670,8 @@
       "zh": "为观测金星凌日而来的“奋进号”停泊在马塔瓦伊湾；赖阿特阿岛的航海家图帕伊亚上船担任向导和翻译。"
     },
     "sources": [
-      "S38"
+      "S38",
+      "S36"
     ]
   },
   {
@@ -794,8 +800,8 @@
       "zh": "第一舰队到达瓦拉内（悉尼湾）"
     },
     "summary": {
-      "en": "Eleven British ships carrying more than 1,400 convicts, marines, sailors and officials land at Warrane, on Gadigal Country, and found a penal colony.",
-      "zh": "11 艘英国船载着 1400 多名流放犯、海军陆战队员、水手和官员，在加迪加尔人土地上的瓦拉内登岸，建立流放殖民地。"
+      "en": "Eleven British ships carrying almost 1,400 convicts, marines, sailors and officials land at Warrane, on Gadigal Country, and found a penal colony.",
+      "zh": "11 艘英国船载着近 1400 名流放犯、海军陆战队员、水手和官员，在加迪加尔人土地上的瓦拉内登岸，建立流放殖民地。"
     },
     "sources": [
       "S39"
@@ -967,10 +973,12 @@
       "zh": "范迪门地的“黑色战争”"
     },
     "summary": {
-      "en": "Colonists and palawa fight across eastern Tasmania; hundreds of Aboriginal people and about 200 colonists are killed.",
-      "zh": "殖民者与帕拉瓦人在塔斯马尼亚东部交战；数百名原住民和约 200 名殖民者被杀。"
+      "en": "Colonists and palawa fight across eastern Tasmania; hundreds of Aboriginal people and more than 200 colonists are killed.",
+      "zh": "殖民者与帕拉瓦人在塔斯马尼亚东部交战；数百名原住民和 200 多名殖民者被杀。"
     },
     "sources": [
+      "S405",
+      "S404",
       "S42"
     ],
     "sensitive": true
@@ -989,11 +997,12 @@
       "zh": "“黑线”行动"
     },
     "summary": {
-      "en": "Under martial law, Governor Arthur sends soldiers, police and settlers in a line across the settled districts to drive Aboriginal people south-east; the 2,200 men capture two people and kill two.",
-      "zh": "戒严之下，亚瑟总督派士兵、警察和移民排成一线横扫定居区，想把原住民赶到东南角；2200 人的队伍最后只抓到两人、打死两人。"
+      "en": "Under martial law, Governor Arthur sends more than 2,200 soldiers, police, settlers and convicts in a line across the settled districts to drive Aboriginal people south-east; after six weeks they have captured a boy and an old man, and two palawa are reported killed.",
+      "zh": "戒严之下，阿瑟总督派 2200 多名士兵、警察、移民和流放犯排成一线横扫定居区，想把原住民赶到东南角；六周后只抓到一个男孩和一位老人，另有两名帕拉瓦人被报告打死。"
     },
     "sources": [
-      "S42"
+      "S406",
+      "S404"
     ]
   },
   {
@@ -1103,12 +1112,11 @@
       "zh": "雷科胡的莫里奥里人遭杀害与奴役"
     },
     "summary": {
-      "en": "Ngāti Mutunga and Ngāti Tama arrive on the Chatham Islands, kill about 300 Moriori and enslave the rest.",
-      "zh": "恩加蒂穆通加和恩加蒂塔马两个部族来到查塔姆群岛，杀害约 300 名莫里奥里人，奴役其余的人。"
+      "en": "Ngāti Mutunga and Ngāti Tama arrive on the Chatham Islands, kill about 300 Moriori, about one in six, and enslave the rest.",
+      "zh": "恩加蒂穆通加和恩加蒂塔马两个部族来到查塔姆群岛，杀害约 300 名莫里奥里人，约占六分之一，奴役其余的人。"
     },
     "sources": [
-      "S58",
-      "S49"
+      "S58"
     ],
     "sensitive": true
   },
@@ -1216,8 +1224,8 @@
       "zh": "《怀唐伊条约》（Te Tiriti o Waitangi）"
     },
     "summary": {
-      "en": "At Waitangi rangatira sign a treaty with the British Crown; over the next months about 540 sign, almost all the Māori text, which does not say the same as the English.",
-      "zh": "各位酋长在怀唐伊与英王签订条约；此后几个月里约有 540 人签署，几乎都签的是毛利文本，而毛利文本和英文本说的不是同一回事。"
+      "en": "At Waitangi rangatira sign a treaty with the British Crown; over the next months more than 500 sign, almost all of them the Māori text, which does not say the same as the English.",
+      "zh": "各位酋长在怀唐伊与英王签订条约；此后几个月里有 500 多人签署，几乎都签在毛利文本上，而毛利文本和英文本说的不是同一回事。"
     },
     "sources": [
       "S51",
@@ -1343,7 +1351,8 @@
     },
     "sources": [
       "S204",
-      "S205"
+      "S205",
+      "S421"
     ]
   },
   {
@@ -1387,12 +1396,12 @@
       "zh": "玛塔维罗杀戮"
     },
     "summary": {
-      "en": "Te Kooti's fighters attack settlers and Māori at Matawhero in Poverty Bay at night; about 30 settlers and 37 Māori are killed.",
-      "zh": "特·库提的武装夜袭贫穷湾玛塔维罗的定居者和毛利人；约 30 名定居者和 37 名毛利人被杀。"
+      "en": "Te Kooti's fighters attack settlers and Māori at Matawhero and nearby in Poverty Bay at night; between 50 and 70 people are killed.",
+      "zh": "特·库提的武装夜袭贫穷湾玛塔维罗一带的定居者和毛利人，50 到 70 人被杀。"
     },
     "detail": {
-      "en": "Te Kooti had been held without trial on the Chatham Islands and escaped in 1868 with almost 200 prisoners and their families. Many of the people killed at Matawhero were militiamen who had fought against him, and their families. He was pursued for four years and pardoned in 1883.",
-      "zh": "特·库提曾未经审判被关押在查塔姆群岛，1868 年带着近 200 名囚徒及其家人逃回。在玛塔维罗被杀的人，许多是与他交过战的民兵和他们的家人。他被追捕了四年，1883 年获赦。"
+      "en": "Te Kooti had been held without trial on the Chatham Islands and escaped in 1868 with almost 200 prisoners and their families. Many of the people killed were militiamen who had fought against him, and their families. He was pursued for four years and pardoned in 1883.",
+      "zh": "特·库提曾未经审判被关押在查塔姆群岛，1868 年带着近 200 名囚徒及其家人逃回。被杀的人中，许多是与他交过战的民兵和他们的家人。他被追捕了四年，1883 年获赦。"
     },
     "sources": [
       "S206"
@@ -1445,12 +1454,12 @@
       "zh": "土著警察和定居者（包括幸存的弗雷泽兄弟）在道森河上游连续数月追杀 Yiman 人。"
     },
     "detail": {
-      "en": "The Colonial Frontier Massacres project records three massacres of Yiman people between November 1857 and April 1858 with at least 80, 70 and 20 dead. Other estimates put the dead at about 150, or in the hundreds.",
-      "zh": "“殖民边疆屠杀”项目记录了 1857 年 11 月至 1858 年 4 月间对 Yiman 人的三次屠杀，死亡人数分别至少为 80、70、20 人。其他估计约为 150 人，或数以百计。"
+      "en": "The Colonial Frontier Massacres project records three massacres of Yiman people between November 1857 and April 1858, with at least 80, 70 and 20 dead, and puts the total killed in the reprisals at 170.",
+      "zh": "“殖民边疆屠杀”项目记录了 1857 年 11 月至 1858 年 4 月间对 Yiman 人的三次屠杀，死亡分别至少 80、70、20 人，报复行动中被杀的总数为 170 人。"
     },
     "sources": [
       "S209",
-      "S210"
+      "S411"
     ]
   },
   {
@@ -1500,11 +1509,12 @@
       "zh": "袭击之后的几周里，警察、土著警察和定居者在诺戈河一带杀害 Gayiri 人。"
     },
     "detail": {
-      "en": "The Colonial Frontier Massacres project records two massacres, of at least 30 and 60 people, between 25 and 28 October 1861; older accounts claim up to 370 dead. Many of those killed were not involved in the attack.",
-      "zh": "“殖民边疆屠杀”项目记录了 1861 年 10 月 25 日至 28 日的两次屠杀，死亡分别至少 30 人和 60 人；旧的说法称死者多达 370 人。许多遇难者与那次袭击无关。"
+      "en": "The Colonial Frontier Massacres project records four reprisal massacres of Gayiri people, with at least 109 dead in all; older accounts claim up to 370. Many of those killed had nothing to do with the attack.",
+      "zh": "“殖民边疆屠杀”项目记录了四次针对 Gayiri 人的报复屠杀，死者共至少 109 人；旧的说法称多达 370 人。许多遇难者与那次袭击毫无关系。"
     },
     "sources": [
       "S209",
+      "S411",
       "S211"
     ]
   },
@@ -1543,8 +1553,8 @@
       "zh": "澳大利亚淘金热"
     },
     "summary": {
-      "en": "Gold is found in New South Wales and Victoria; within ten years Australia's colonial population more than doubles.",
-      "zh": "新南威尔士和维多利亚发现金矿；十年内，澳大利亚各殖民地的人口增加一倍多。"
+      "en": "Gold is found in New South Wales and Victoria; in ten years the population of the Australian colonies grows from about 440,000 to about 1.17 million.",
+      "zh": "新南威尔士和维多利亚发现金矿；十年间，澳大利亚各殖民地的人口从约 44 万增至约 117 万。"
     },
     "sources": [
       "S213"
@@ -1609,14 +1619,15 @@
       "zh": "秘鲁奴隶船洗劫波利尼西亚"
     },
     "summary": {
-      "en": "Ships recruiting for Peru seize or trick about 3,600 Polynesians, a third of the people of Rapa Nui among them; most die within a year.",
-      "zh": "为秘鲁招工的船只绑架或诱骗约 3,600 名波利尼西亚人，其中包括拉帕努伊三分之一的人口；多数人一年内死去。"
+      "en": "Ships recruiting for Peru seize or trick about 3,600 Pacific Islanders, a third of the people of Rapa Nui among them; only a few hundred survive.",
+      "zh": "为秘鲁招工的船只绑架或诱骗约 3600 名太平洋岛民，其中包括拉帕努伊三分之一的人口；活下来的只有几百人。"
     },
     "detail": {
-      "en": "At Rapa Nui in December 1862 crews of eight ships surrounded villages and captured 1,407 people. Others were taken from Niue, Samoa, Tokelau, Tuvalu and other islands. Peru stopped the trade in 1863; returning survivors carried smallpox home, and by 1877 only 111 people lived on Rapa Nui.",
-      "zh": "1862 年 12 月，八艘船的船员在拉帕努伊包围村庄，抓走 1,407 人。纽埃、萨摩亚、托克劳、图瓦卢等地也有人被掳。秘鲁于 1863 年叫停这项贸易；返乡的幸存者把天花带回岛上，到 1877 年拉帕努伊只剩 111 人。"
+      "en": "At Rapa Nui in December 1862 crews of eight ships surrounded villages; in all 1,407 people were taken from the island. Others were taken from Niue, Samoa, Tokelau, Tuvalu and other islands. Peru stopped the trade in 1863; returning survivors carried smallpox home, and by 1877 only 111 people lived on Rapa Nui.",
+      "zh": "1862 年 12 月，八艘船的船员在拉帕努伊包围村庄；全岛前后共被掳走 1407 人。纽埃、萨摩亚、托克劳、图瓦卢等地也有人被掳。秘鲁于 1863 年叫停这项贸易；返乡的幸存者把天花带回岛上，到 1877 年拉帕努伊只剩 111 人。"
     },
     "sources": [
+      "S433",
       "S216",
       "S218"
     ]
@@ -1707,8 +1718,8 @@
       "zh": "斐济麻疹"
     },
     "summary": {
-      "en": "Measles brought back from Sydney on an unquarantined ship kills more than 40,000 Fijians, about a third of the population.",
-      "zh": "由一艘未经隔离的船从悉尼带回的麻疹，夺去 4 万多名斐济人的生命，约占人口的三分之一。"
+      "en": "Measles brought back from Sydney on an unquarantined ship kills between 30,000 and 40,000 Fijians, about a quarter of the population.",
+      "zh": "一艘未经隔离的船从悉尼带回麻疹，夺去 3 万到 4 万名斐济人的生命，约占人口的四分之一。"
     },
     "sources": [
       "S220"
@@ -1728,11 +1739,12 @@
       "zh": "印度契约劳工抵达斐济"
     },
     "summary": {
-      "en": "The Leonidas lands 498 workers from Calcutta at Levuka, the first of more than 61,000 brought to Fiji's plantations by 1916.",
-      "zh": "“列奥尼达斯号”在莱武卡让 498 名来自加尔各答的劳工上岸；到 1916 年，共有 6.1 万多人被运到斐济的种植园。"
+      "en": "The Leonidas lands 498 workers from Calcutta at Levuka, the first of about 61,000 brought to Fiji's plantations by 1916.",
+      "zh": "“列奥尼达斯号”在莱武卡让 498 名来自加尔各答的劳工上岸；到 1916 年，共约 6.1 万人被运到斐济的种植园。"
     },
     "sources": [
-      "S222"
+      "S222",
+      "S438"
     ]
   },
   {
@@ -1750,15 +1762,16 @@
       "zh": "1878 年卡纳克起义"
     },
     "summary": {
-      "en": "Kanak clans of central New Caledonia led by the high chief Ataï rise against land seizures; about 200 French and 1,000 Kanak people die.",
-      "zh": "新喀里多尼亚中部的卡纳克各氏族在大酋长阿塔伊带领下起来反抗夺地；约 200 名法国人和 1,000 名卡纳克人死亡。"
+      "en": "Kanak clans of central New Caledonia led by the high chief Ataï rise against land seizures; about 200 colonists and soldiers and, by historians' estimates, at least 1,000 to 2,000 Kanak die.",
+      "zh": "新喀里多尼亚中部的卡纳克各氏族在大酋长阿塔伊带领下起来反抗夺地；约 200 名殖民者和军人死亡，据历史学家估计，卡纳克人至少死亡 1000 到 2000 人。"
     },
     "detail": {
       "en": "Kanak people had been shut out of the colonial economy and confined to reserves. Disease as well as war cut their numbers: the Kanak population fell from about 60,000 in 1878 to 27,100 in 1921.",
       "zh": "卡纳克人被排斥在殖民地经济之外，被限制在保留地里。战争和疾病使人口锐减：卡纳克人口从 1878 年的约 6 万降到 1921 年的 27,100。"
     },
     "sources": [
-      "S215"
+      "S215",
+      "S466"
     ]
   },
   {
@@ -1884,6 +1897,7 @@
     },
     "sources": [
       "S224",
+      "S429",
       "S225"
     ]
   },
@@ -1901,10 +1915,11 @@
       "zh": "反兼并请愿"
     },
     "summary": {
-      "en": "Hawaiian groups collect 21,269 signatures against annexation by the United States, more than half of the Native Hawaiian adults.",
-      "zh": "夏威夷人的团体征集到 21,269 个反对美国兼并的签名，超过夏威夷原住民成年人的一半。"
+      "en": "Hawaiian groups collect 21,269 signatures against annexation by the United States.",
+      "zh": "夏威夷人的团体征集到 21,269 个反对美国兼并的签名。"
     },
     "sources": [
+      "S430",
       "S226"
     ]
   },
@@ -1947,6 +1962,7 @@
       "zh": "1898 年把关岛和菲律宾输给美国之后，西班牙把加罗林群岛、帕劳和北马里亚纳群岛卖给德国。"
     },
     "sources": [
+      "S462",
       "S228"
     ]
   },
@@ -1993,6 +2009,7 @@
       "zh": "列强各自支持的萨摩亚酋长之间打了多年内战之后，德、英、美三国瓜分萨摩亚：西部归德国，图图伊拉和东部诸岛归美国。"
     },
     "sources": [
+      "S463",
       "S229"
     ]
   },
@@ -2014,7 +2031,7 @@
       "zh": "自 1845 年由乔治·图普一世统一的汤加王国与英国签约，但保留国王和本国的内政。"
     },
     "sources": [
-      "S239"
+      "S437"
     ]
   },
   {
@@ -2097,15 +2114,16 @@
       "zh": "南海岛民被逐出昆士兰"
     },
     "summary": {
-      "en": "Australia begins deporting most of the roughly 10,000 Pacific Islanders still working in Queensland; only about 2,500 are allowed to stay.",
-      "zh": "澳大利亚开始遣返仍在昆士兰干活的约 1 万名太平洋岛民中的大多数；只有约 2,500 人获准留下。"
+      "en": "Australia begins deporting most of the roughly 10,000 Pacific Islanders still working in Queensland; officially 1,654 are allowed to stay, and about 2,000 remain.",
+      "zh": "澳大利亚开始遣返仍在昆士兰干活的约 1 万名太平洋岛民中的大多数；官方准许留下的是 1654 人，最后约 2000 人留了下来。"
     },
     "detail": {
       "en": "Many had lived in Queensland for decades, married there or had no safe home to return to. Their descendants are today's Australian South Sea Islander community.",
       "zh": "许多人在昆士兰已经住了几十年，在那里成了家，或者回去已无安身之处。他们的后代就是今天澳大利亚的南海岛民社区。"
     },
     "sources": [
-      "S217"
+      "S217",
+      "S417"
     ]
   },
   {
@@ -2164,15 +2182,16 @@
       "zh": "巴纳巴与瑙鲁的磷矿开采"
     },
     "summary": {
-      "en": "A British company begins digging phosphate on Banaba, and from 1906 on Nauru, shipping the islands' soil to fertilise farms in Australia and New Zealand.",
-      "zh": "一家英国公司开始在巴纳巴开采磷矿，1906 年起又在瑙鲁开采，把岛上的土运去给澳大利亚和新西兰的农田施肥。"
+      "en": "A British company begins digging phosphate on Banaba, and from 1907 ships it from Nauru as well, carrying the islands' soil away to fertilise farms in Australia and New Zealand.",
+      "zh": "一家英国公司开始在巴纳巴开采磷矿，1907 年起又从瑙鲁运出磷矿，把岛上的土运去给澳大利亚和新西兰的农田施肥。"
     },
     "detail": {
       "en": "On Banaba the company claimed the right to mine for 999 years for £50 a year. By the end of mining much of both islands' interior was stripped bare.",
       "zh": "在巴纳巴，公司声称以每年 50 英镑取得 999 年的开采权。开采结束时，两座岛的内陆大半已被挖空。"
     },
     "sources": [
-      "S236"
+      "S236",
+      "S446"
     ]
   },
   {
@@ -2216,6 +2235,7 @@
       "zh": "一名修路的强迫劳工遭到鞭打后，索克斯人杀死德国地区专员、另外三名官员和五名岛民。"
     },
     "sources": [
+      "S461",
       "S230"
     ]
   },
@@ -2234,11 +2254,11 @@
       "zh": "索克斯起义后的处决与流放"
     },
     "summary": {
-      "en": "German forces put down the rising; 15 men are executed and all 426 Sokehs people are exiled to Palau.",
-      "zh": "德军镇压起义；15 人被处决，全部 426 名索克斯人被流放到帕劳。"
+      "en": "German forces put down the rising; after a summary trial 15 men are executed, and the other Sokehs people are exiled to Palau.",
+      "zh": "德军镇压起义；经过简易审判，15 人被处决，其余索克斯人被流放到帕劳。"
     },
     "sources": [
-      "S230"
+      "S461"
     ]
   },
   {
@@ -2339,6 +2359,7 @@
     },
     "sources": [
       "S257",
+      "S411",
       "S258"
     ]
   },
@@ -2584,6 +2605,7 @@
       "zh": "美澳飞机摧毁一支向新几内亚运兵的日本船队；随后飞机和巡逻艇向落水的幸存者开火。"
     },
     "sources": [
+      "S450",
       "S266"
     ]
   },
@@ -2634,7 +2656,7 @@
     },
     "sources": [
       "S264",
-      "S274"
+      "S451"
     ]
   },
   {
@@ -2653,15 +2675,17 @@
       "zh": "瑙鲁人被押往楚克"
     },
     "summary": {
-      "en": "Japanese forces ship 1,200 Nauruans to Truk (Chuuk) in two groups; hundreds die there of hunger and bombing before the survivors return in 1946.",
-      "zh": "日军分两批把 1,200 名瑙鲁人运往特鲁克（楚克）；数百人在那里死于饥饿和轰炸，幸存者于 1946 年回到瑙鲁。"
+      "en": "Japanese forces ship 1,200 Nauruans to Truk (Chuuk) in two groups; hundreds die there of hunger and bombing, and fewer than 740 return in 1946.",
+      "zh": "日军分两批把 1200 名瑙鲁人运往特鲁克（楚克）；数百人在那里死于饥饿和轰炸，1946 年回到瑙鲁的不到 740 人。"
     },
     "detail": {
-      "en": "The first group of 598 left on 30 June 1943 and the second, of 602, on 16 August. In 1943 Japanese troops also killed 39 Nauruans who had leprosy.",
-      "zh": "第一批 598 人于 1943 年 6 月 30 日、第二批 602 人于 8 月 16 日被运走。同在 1943 年，日军还杀害了 39 名患麻风病的瑙鲁人。"
+      "en": "The first group of 598 left on 30 June 1943 and the second, of 602, on 16 August. Japanese troops also killed the patients of Nauru's leprosy station: one account says 49 people were put in an old boat that was towed out to sea and sunk.",
+      "zh": "第一批 598 人于 1943 年 6 月 30 日、第二批 602 人于 8 月 16 日被运走。日军还杀害了瑙鲁麻风病院的病人：一种记载说，49 人被装上一条旧船，拖到海上弄沉。"
     },
     "sources": [
-      "S271"
+      "S271",
+      "S446",
+      "S447"
     ]
   },
   {
@@ -2707,8 +2731,8 @@
       "zh": "塞班岛"
     },
     "summary": {
-      "en": "US forces take Saipan; at least 8,000 civilians die, about a thousand of them by their own hand, many at the cliffs at the north of the island.",
-      "zh": "美军夺取塞班岛；至少 8,000 名平民死亡，其中约一千人自杀，许多人死在岛北端的悬崖。"
+      "en": "US forces take Saipan; about 8,000 civilians die in the fighting and in mass suicides, many at the cliffs at the north of the island.",
+      "zh": "美军夺取塞班岛；约 8000 名平民死于战斗和集体自杀，许多人死在岛北端的悬崖。"
     },
     "sources": [
       "S269"
@@ -2735,15 +2759,18 @@
       "zh": "美军夺回关岛"
     },
     "summary": {
-      "en": "US forces land on Guam, held by Japan since December 1941. Before the landing Japanese soldiers killed Chamorro civilians and forced most of the island's people into camps such as Manenggon.",
-      "zh": "美军在 1941 年 12 月起被日本占领的关岛登陆。登陆前，日军杀害查莫罗平民，并把岛上大多数人强行赶进马嫩贡等营地。"
+      "en": "US forces land on Guam, held by Japan since December 1941. In the last weeks of the occupation Japanese soldiers killed CHamoru civilians at Tinta and Faha and forced about 18,000 people into camps such as Manenggon.",
+      "zh": "美军在 1941 年 12 月起被日本占领的关岛登陆。占领的最后几周，日军在廷塔和法哈杀害查莫罗平民，并把约 1.8 万人强行赶进马嫩贡等营地。"
     },
     "detail": {
-      "en": "About 600 civilians died during the battle. Chamorro people mark 21 July as Liberation Day; Japanese families remember the soldiers who died on the island.",
-      "zh": "战役期间约 600 名平民死亡。查莫罗人把 7 月 21 日定为“解放日”；日本的家属则纪念死在岛上的士兵。"
+      "en": "About 1,000 to 1,100 people died during the occupation. CHamoru people mark 21 July as Liberation Day; Japanese families remember the soldiers who died on the island.",
+      "zh": "占领期间约有 1000 到 1100 人死亡。查莫罗人把 7 月 21 日定为“解放日”；日本的家属则纪念死在岛上的士兵。"
     },
     "sources": [
-      "S270"
+      "S440",
+      "S441",
+      "S443",
+      "S444"
     ]
   },
   {
@@ -2761,14 +2788,15 @@
       "zh": "巴纳巴屠杀"
     },
     "summary": {
-      "en": "Days after Japan's surrender announcement, Japanese troops on Banaba (Ocean Island) kill between 150 and 200 Gilbertese labourers; one man survives.",
-      "zh": "日本宣布投降几天后，巴纳巴（大洋岛）的日军杀害 150 至 200 名吉尔伯特劳工；只有一人幸存。"
+      "en": "Days after Japan's surrender announcement, Japanese troops on Banaba (Ocean Island) kill the Gilbertese labourers left on the island; of 143 men, one survives.",
+      "zh": "日本宣布投降几天后，巴纳巴（大洋岛）的日军杀害了留在岛上的吉尔伯特劳工；143 名男子中只有一人幸存。"
     },
     "detail": {
       "en": "The survivor, Kabunare Koura, hid until December 1945 and then told what had happened. The Banabans who had been taken away were resettled on Rabi Island in Fiji.",
       "zh": "幸存者卡布纳雷·科乌拉一直躲到 1945 年 12 月，才说出发生了什么。被运走的巴纳巴人后来被安置在斐济的拉比岛。"
     },
     "sources": [
+      "S448",
       "S272"
     ]
   },
@@ -2795,8 +2823,8 @@
       "zh": "1946 至 1958 年，美国在比基尼和埃尼威托克共进行 67 次核试验。比基尼人几经迁徙，1970 年代被送回，1978 年又被迁走。"
     },
     "sources": [
+      "S304",
       "S301",
-      "S303",
       "S314"
     ]
   },
@@ -2841,6 +2869,7 @@
     },
     "sources": [
       "S302",
+      "S454",
       "S303"
     ]
   },
@@ -2884,7 +2913,8 @@
       "zh": "英国在埃穆菲尔德的核试验产生的落尘飘到瓦拉廷纳的原住民上空，他们形容那是一团黑雾。"
     },
     "sources": [
-      "S305"
+      "S305",
+      "S403"
     ]
   },
   {
@@ -2908,10 +2938,11 @@
     },
     "detail": {
       "en": "People had been moved from the Ooldea mission to Yalata. A Royal Commission reported in 1985. The land was cleaned up and handed back, and in 1994 the Maralinga Tjarutja received $13.5 million in compensation.",
-      "zh": "原住民此前已从乌尔迪亚传教站被迁到亚拉塔。皇家委员会于 1985 年提交报告。土地经过清理后归还，1994 年马拉林加·乔鲁加人获得 1,350 万澳元赔偿。"
+      "zh": "原住民此前已从乌尔迪亚传教站被迁到亚拉塔。皇家委员会于 1985 年提交报告。土地经过清理后归还，1994 年马拉林加·乔鲁加人获得 1350 万澳元赔偿。"
     },
     "sources": [
-      "S305"
+      "S305",
+      "S402"
     ]
   },
   {
@@ -2934,6 +2965,7 @@
       "zh": "英国在莫尔登岛和基里蒂马蒂（圣诞岛）试验氢弹，1962 年美国也在那里试验。"
     },
     "sources": [
+      "S456",
       "S306"
     ]
   },
@@ -2956,8 +2988,8 @@
       "zh": "法国在穆鲁罗瓦进行在波利尼西亚的第一次核试验；此后到 1996 年，在穆鲁罗瓦和方加陶法共进行 193 次试验。"
     },
     "detail": {
-      "en": "46 tests were in the atmosphere, up to 1974, and 147 underground, from 1975.",
-      "zh": "其中 46 次在大气层中进行（至 1974 年），147 次在地下进行（1975 年起）。"
+      "en": "46 tests were in the atmosphere, up to 1974, and 147 underground, from 1974.",
+      "zh": "其中 46 次在大气层中进行（至 1974 年），147 次在地下进行（1974 年起）。"
     },
     "sources": [
       "S307"
@@ -3044,7 +3076,7 @@
       "zh": "汤加与英国的条约结束，王国收回全部外交权。"
     },
     "sources": [
-      "S308"
+      "S437"
     ]
   },
   {
@@ -3213,7 +3245,7 @@
       "zh": "文森特·林吉亚里带领约 200 名古林吉工人离开一家英国公司的牧场，先是要求公平工资，后来要求归还土地。"
     },
     "sources": [
-      "S311"
+      "S413"
     ]
   },
   {
@@ -3238,8 +3270,8 @@
       "zh": "1962 年，联邦选举权已扩大到全体原住民。1972 年 1 月，原住民活动人士在国会大厦外搭起“帐篷大使馆”，要求土地权。"
     },
     "sources": [
-      "S310",
-      "S311"
+      "S311",
+      "S310"
     ]
   },
   {
@@ -3334,7 +3366,7 @@
       "zh": "南太平洋论坛成员签署条约，宣布南太平洋为无核区。"
     },
     "sources": [
-      "S350"
+      "S458"
     ]
   },
   {
@@ -3408,7 +3440,8 @@
       "zh": "有指控说，几名卡纳克死者是被俘后才被杀的。几周后《马提尼翁协议》带来和平；1989 年 5 月，独立派领袖让-马里·吉巴乌在乌韦阿被一名反对协议的卡纳克人枪杀。"
     },
     "sources": [
-      "S343"
+      "S343",
+      "S340"
     ]
   },
   {
@@ -3431,8 +3464,8 @@
       "zh": "弗朗西斯·奥纳带领土地主拿起武器反对潘古纳铜矿，铜矿关闭；巴新军队与布干维尔革命军随即开战，全岛被封锁。"
     },
     "detail": {
-      "en": "Estimates of Bougainvillean deaths, from fighting, killings between local groups and illness during the blockade, range from 15,000 to 20,000; more than 300 Papua New Guinea soldiers died. A truce was agreed in 1997–98 in talks held in New Zealand.",
-      "zh": "对布干维尔人死亡的估计（包括战斗、当地各派之间的杀戮和封锁期间的疾病）在 1.5 万到 2 万人之间；巴新士兵 300 多人死亡。1997—98 年在新西兰举行的谈判达成停火。"
+      "en": "An Australian parliamentary committee estimated the dead at hundreds of soldiers and rebels and 10,000 to 15,000 civilians, from fighting, killings between local groups and illness during the blockade. A truce was agreed in 1997–98 in talks held in New Zealand.",
+      "zh": "澳大利亚议会的一个委员会估计，死者包括数百名士兵和反抗者，以及死于战斗、当地各派相互杀戮和封锁期间疾病的 1 万到 1.5 万名平民。1997—98 年在新西兰举行的谈判达成停火。"
     },
     "sources": [
       "S344"
@@ -3460,6 +3493,7 @@
       "zh": "1982 年发起诉讼的埃迪·马博在判决前几个月去世。国会于 1993 年通过《原住民土地权法》。"
     },
     "sources": [
+      "S413",
       "S351"
     ]
   },
@@ -3481,6 +3515,7 @@
       "zh": "帕劳与美国的《自由联系协定》生效；联合国托管地的最后一部分独立。"
     },
     "sources": [
+      "S477",
       "S349"
     ]
   },
@@ -3502,7 +3537,8 @@
       "zh": "法国结束 1995 年不顾太平洋各地抗议重启的最后一轮 6 次试验；两天后，希拉克总统宣布法国停止核试验。"
     },
     "sources": [
-      "S307"
+      "S307",
+      "S350"
     ]
   },
   {
@@ -3546,7 +3582,7 @@
       "zh": "瓜达尔卡纳尔和马莱塔的武装团体在霍尼亚拉周围为土地和工作而争斗；约 200 人被杀，数千人流离失所，直到 2003 年澳大利亚牵头的区域援助团到来。"
     },
     "sources": [
-      "S348"
+      "S475"
     ]
   },
   {
@@ -3585,10 +3621,11 @@
       "zh": "努库阿洛法骚乱"
     },
     "summary": {
-      "en": "Protests for faster democratic reform turn into riots that burn much of central Nukuʻalofa; six people die.",
-      "zh": "要求加快民主改革的抗议演变成骚乱，努库阿洛法市中心大片被烧；6 人死亡。"
+      "en": "Protests for faster democratic reform turn into riots that burn much of central Nukuʻalofa; six to eight people die.",
+      "zh": "要求加快民主改革的抗议演变成骚乱，努库阿洛法市中心大片被烧；6 到 8 人死亡。"
     },
     "sources": [
+      "S476",
       "S353"
     ]
   },
@@ -3610,6 +3647,7 @@
       "zh": "陆克文总理在国会向“被偷走的一代”，即被强行带离家庭的原住民和托雷斯海峡岛民儿童，正式道歉。"
     },
     "sources": [
+      "S413",
       "S312"
     ]
   },
@@ -3660,8 +3698,8 @@
     },
     "sources": [
       "S345",
-      "S346",
-      "S347"
+      "S347",
+      "S346"
     ]
   },
   {
@@ -3683,6 +3721,7 @@
       "zh": "一座海底火山猛烈喷发；海啸和火山灰袭击汤加，4 人死亡。"
     },
     "sources": [
+      "S480",
       "S353"
     ]
   },
@@ -3725,8 +3764,8 @@
       "zh": "澳大利亚与图瓦卢签署条约，每年让至多 280 名图瓦卢人获得在澳大利亚居住的权利，因为海平面上升威胁着这些低矮的环礁。"
     },
     "sources": [
-      "S354",
-      "S356"
+      "S478",
+      "S354"
     ]
   },
   {
@@ -3754,8 +3793,8 @@
     },
     "sources": [
       "S341",
-      "S342",
-      "S362"
+      "S473",
+      "S342"
     ]
   },
   {
@@ -3797,7 +3836,8 @@
       "zh": "应联合国大会在瓦努阿图倡议下提出的请求，国际法院就各国在气候变化方面依国际法负有的义务发表咨询意见。"
     },
     "sources": [
-      "S355"
+      "S355",
+      "S479"
     ]
   },
   {
