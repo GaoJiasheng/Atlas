@@ -97,6 +97,12 @@ export const entitySchema = z
     left: timePoint.optional(),
     /** Override the bloc colour. Prefer a token. */
     color: colorRef.optional(),
+    /**
+     * `colorBy: entity`: entities with the same group deliberately share one colour
+     * (e.g. Soviet republics inside the USSR, an occupied area in the occupier's colour).
+     * `pnpm validate` does not warn about neighbours in the same group.
+     */
+    colourGroup: kebabId.optional(),
   })
   .strict();
 export type Entity = z.output<typeof entitySchema>;
@@ -869,10 +875,11 @@ export function timeSceneTopicIssues(topic: TopicLike, data: TimeSceneGeoData, r
   if (topic.colorBy === 'entity') {
     const holders = holderAdjacency(data.control);
     const colour = new Map(data.entities.map((e) => [e.id, e.color]));
+    const group = new Map(data.entities.map((e) => [e.id, e.colourGroup]));
     for (const id of holders.keys())
       if (!colour.get(id)) issues.push({ level: 'warning', file: 'data/entities.json', message: `colorBy: entity: "${id}" has no color (a fallback holder colour is used; run scripts/geo/lib/colour-holders.ts)` });
     for (const [a, b] of colourConflicts(holders, (id) => colour.get(id)))
-      issues.push({ level: 'warning', file: 'data/entities.json', message: `colorBy: entity: neighbours "${a}" and "${b}" share ${colour.get(a)} (run scripts/geo/lib/colour-holders.ts)` });
+      if (!group.get(a) || group.get(a) !== group.get(b)) issues.push({ level: 'warning', file: 'data/entities.json', message: `colorBy: entity: neighbours "${a}" and "${b}" share ${colour.get(a)} (run scripts/geo/lib/colour-holders.ts)` });
   }
   return issues;
 }

@@ -907,7 +907,7 @@ basemap:
 列国地图（几十个国家，都不分阵营）用不了三个阵营色。`topic.yaml` 写 `colorBy: entity`：
 
 - 每个实体 `color: "token:holder-N"`（N = 1…8）：`tokens.css` 的 `--holder-1 … --holder-8`，paper / cinema 各一套，低饱和、按 Paul Tol 的色盲安全 "muted" 色板（靛、沙、玫、青、橄榄、天蓝、酒红、绿；前四个差别最大，着色算法最常用它们）。只有一个含义："多国地图上区分相邻的国家，国名写在图上"。
-- 分配：`pnpm tsx scripts/geo/lib/colour-holders.ts --topic <slug> [--keep] [--write]`（`lib/holders.ts`：`holderAdjacency` 统计所有关键帧里共用边界的 holder 对——TopoJSON 按弧、GeoJSON 按线段，只碰到一个角不算相邻；`assignHolderColours` 用 DSatur，空闲色里取用得最少的；`--keep` 保留已写且不冲突的）。需要 8 色以上时报冲突、退出码 1。没写 `color` 的实体按在 entities.json 里的顺序补一个 holder 色（`withEntityColours`，不保证相邻不同色）；`pnpm validate` 对缺色、相邻同色给 warning。
+- 分配：`pnpm tsx scripts/geo/lib/colour-holders.ts --topic <slug> [--keep] [--write]`（`lib/holders.ts`：`holderAdjacency` 统计所有关键帧里共用边界的 holder 对——TopoJSON 按弧、GeoJSON 按线段，只碰到一个角不算相邻；`assignHolderColours` 用 DSatur，空闲色里取用得最少的；`--keep` 保留已写且不冲突的）。需要 8 色以上时报冲突、退出码 1。没写 `color` 的实体按在 entities.json 里的顺序补一个 holder 色（`withEntityColours`，不保证相邻不同色）；`pnpm validate` 对缺色、相邻同色给 warning。有意同色的相邻实体（苏联各加盟共和国、占领区用占领方的颜色）给它们写同一个 `colourGroup: <kebab-id>`，validate 不再对同组的相邻同色报 warning；`colour-holders.ts` 不认分组，这类主题自己保证组内同色（例：`scripts/geo/russia-north-asia-states/colour-groups.ts`）。
 - 地图淡底、斜线、领土名称、引线、参与卡都用实体自己的颜色（与 `color` 覆盖同一条路径）。`bloc` 一律写 `neutral`，`blocLabels.neutral` 写这一类的名字。
 - **图例**：不再按 6 个实体一刀切合成"诸国"一行：列出**当前主导关键帧**里的每个 holder（面积大的在前，播放头换帧时更新），各自的色块；手机宽度（< 640 px）排成两列（`.ts-overlay[data-legend="entities"]`）。不出"已退出战争"那一行（被兼并的国家，土地已经换了 holder）。
 
