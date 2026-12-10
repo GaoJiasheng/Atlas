@@ -1,3 +1,3804 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "id": "S900",
+      "text": {
+        "en": "CShapes 2.0 — Schvitz, Rüegger, Girardin, Cederman, Weidmann and Gleditsch (2022)",
+        "zh": "CShapes 2.0 历史边界数据库（Schvitz等，2022年）"
+      },
+      "url": "https://icr.ethz.ch/data/cshapes/",
+      "note": {
+        "en": "CC BY-NC-SA 4.0. Dated borders of independent states and dependencies, 1886–2019. Occupied-territory and Hatay encodings corrected here.",
+        "zh": "许可CC BY-NC-SA 4.0。1886—2019年的国家与属地边界；本图另行纠正被占领土、哈塔伊等编码。"
+      }
+    },
+    {
+      "id": "S901",
+      "text": {
+        "en": "Cliopatria v0.2.2 — Seshat Global History Databank",
+        "zh": "Cliopatria v0.2.2（Seshat全球历史数据库）"
+      },
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "note": {
+        "en": "CC BY 4.0. Approximate historical polygons; exact inclusive record-year selection except documented 1640 segment for the 1639 Ottoman–Safavid boundary.",
+        "zh": "许可CC BY 4.0。历史边界为近似；按记录起止年份选择，1639年奥斯曼—萨法维边界采用相邻的1640年段以纠正巴格达的滞后。"
+      }
+    },
+    {
+      "id": "S902",
+      "text": {
+        "en": "OpenHistoricalMap contributors — audited CC0 relation exports",
+        "zh": "OpenHistoricalMap贡献者：经许可检查的CC0关系导出"
+      },
+      "url": "https://www.openhistoricalmap.org/copyright",
+      "note": {
+        "en": "Default CC0. All recursive relation/way/node licence tags inspected; no explicit override in the used exports. Individual source-map provenance remains incomplete.",
+        "zh": "默认许可CC0。已检查所用关系及其递归成员的许可标签，未发现另行授权；部分要素未说明最初制图来源。"
+      }
+    },
+    {
+      "id": "S903",
+      "text": {
+        "en": "Natural Earth — 1:10m land, rivers, countries, disputed areas and provinces",
+        "zh": "Natural Earth：1:10m陆地、河流、国家、争议区与省界"
+      },
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "note": {
+        "en": "Public domain. Today’s coastline and river courses are used throughout; no reconstruction of ancient shorelines. SOVEREIGNT is not used to infer Palestinian sovereignty.",
+        "zh": "公有领域。全时段沿用今天的海岸与河道，不复原古海岸；不以SOVEREIGNT字段判断巴勒斯坦的主权地位。"
+      }
+    },
+    {
+      "id": "S904",
+      "text": {
+        "en": "William R. Shepherd, Historical Atlas (1911; Ottoman dismemberment sheet, 1923)",
+        "zh": "威廉·谢泼德《历史地图集》（1911年；奥斯曼解体图采用1923年版）"
+      },
+      "url": "https://archive.org/details/historicalatlas00shep_0",
+      "note": {
+        "en": "Public domain. Downloaded plates visually inspected as independent cross-checks only; not traced or georeferenced. Individual dates and gaps recorded in atlas-crosschecks.json.",
+        "zh": "公有领域。已查看下载图面，仅作独立核对，不描摹、不配准；各图日期差与覆盖缺口见atlas-crosschecks.json。"
+      }
+    },
+    {
+      "id": "S905",
+      "text": {
+        "en": "US government map checks — CIA 1973/1990 and Department of State 1994",
+        "zh": "美国政府地图核对：中央情报局1973、1990年图及国务院1994年图"
+      },
+      "url": "https://www.loc.gov/item/94686405/",
+      "note": {
+        "en": "Public domain government works, checked against imprints and rights pages. The 1994 Caucasus scan shows former autonomous boundaries, not the Artsakh ceasefire control perimeter.",
+        "zh": "美国政府公有领域作品，已核对署名与许可页。1994年高加索图标的是原自治单位边界，不能验证阿尔察赫停火控制线。"
+      }
+    },
+    {
+      "id": "S910",
+      "text": {
+        "en": "UN Security Council resolution 478 (1980)",
+        "zh": "联合国安理会第478号决议（1980年）"
+      },
+      "url": "https://mandates.un.org/mandate/S/RES/478(1980)",
+      "note": {
+        "en": "The Council censured Israel’s Jerusalem Basic Law and regarded legislative/administrative changes to Jerusalem’s character or status as invalid. It decided not to recognize the Basic Law and called for withdrawal of diplomatic missions from Jerusalem. Legal-status evidence, not a municipal-boundary description. Registry OCR mixes adjacent-resolution material after the operative text; no vote count is taken from that OCR.",
+        "zh": "不承认以色列改变耶路撒冷地位的基本法与相关措施；该文本不提供市界几何。"
+      }
+    },
+    {
+      "id": "S911",
+      "text": {
+        "en": "UN Security Council resolution 497 (1981)",
+        "zh": "联合国安理会第497号决议（1981年）"
+      },
+      "url": "https://mandates.un.org/mandate/S/RES/497(1981)",
+      "note": {
+        "en": "The Council declared Israel’s imposition of its laws, jurisdiction and administration in the occupied Syrian Golan Heights invalid, demanding rescission. Fourth Geneva Convention provisions continued to apply to Syrian territory occupied since June 1967. No measured boundary or recognition count follows. The adoption date is also stated in the official UNISPAL resolution extract at https://www.un.org/unispal/document/auto-insert-180751/.",
+        "zh": "宣布以色列在被占戈兰实施法律、管辖与行政的决定无法律效力。"
+      }
+    },
+    {
+      "id": "S912",
+      "text": {
+        "en": "US proclamation recognizing Golan Heights as part of Israel",
+        "zh": "美国关于承认戈兰高地的公告（2019年）"
+      },
+      "url": "https://trumpwhitehouse.archives.gov/presidential-actions/proclamation-recognizing-golan-heights-part-state-israel/",
+      "note": {
+        "en": "The United States formally recognized the Golan Heights as part of Israel on 25 March 2019. Primary evidence of US recognition only. The proclamation’s political justification is not adopted as neutral fact. It does not override UNSC 497 or establish a recognition count.",
+        "zh": "仅证明美国的承认立场；不代替安理会第497号决议。"
+      }
+    },
+    {
+      "id": "S913",
+      "text": {
+        "en": "Official UN summary of ICJ Order of 17 November 2023, Armenia v. Azerbaijan",
+        "zh": "联合国所载国际法院2023年11月17日命令摘要"
+      },
+      "url": "https://legal.un.org/icjsummaries/documents/english/261.pdf",
+      "note": {
+        "en": "The summary records Azerbaijani full control over Nagorno-Karabakh after its operation beginning 19 September 2023. It also records displacement of Armenian residents and their continuing vulnerability. Supports removing a separate Artsakh holder by 2025. This was a provisional-measures proceeding, not a final merits judgment on every alleged violation. It supplies no 1994 ceasefire polygon.",
+        "zh": "记述2023年9月军事行动后阿塞拜疆完全控制纳戈尔诺—卡拉巴赫；不是边界测量。"
+      }
+    },
+    {
+      "id": "S914",
+      "text": {
+        "en": "UN team completes mission to Karabakh",
+        "zh": "联合国团队完成卡拉巴赫实地访问（2023年）"
+      },
+      "url": "https://azerbaijan.un.org/en/248051-un-team-completes-mission-karabakh",
+      "note": {
+        "en": "The mission visited on 1 October 2023, travelling through Aghdam, Khankendi and the Lachin road. It observed Azerbaijani government preparations to restore health services and utilities in Khankendi and few remaining residents. Short visit with limited rural access, not a comprehensive investigation of the preceding conflict. No population or casualty estimate is used for map labels.",
+        "zh": "报告阿塞拜疆政府在当地恢复公共服务的准备与居民离散；不提供控制区矢量。"
+      }
+    },
+    {
+      "id": "S915",
+      "text": {
+        "en": "USG DiCarlo Security Council briefing on Syria’s transition",
+        "zh": "联合国关于叙利亚过渡局势的安理会通报（2025年）"
+      },
+      "url": "https://dppa.un.org/en/speeches-and-statements/usg-dicarlo-briefs-security-council-on-syrias-transition-security",
+      "note": {
+        "en": "Assad fled in the events culminating on 8 December 2024; the subsequent government began restoring institutions and integrating armed factions. Implementation of the 10 March 2025 government–SDF agreement remained pending near year end; tensions persisted in the north and east. The briefing discusses Sweida instability and Israeli incursions in southern Syria. Corroborates divided control at the 2025 cutoff without defining faction polygons. January 2026 advances and integration arrangements are excluded.",
+        "zh": "说明过渡当局、东北部力量与南部局势，支持单列国家底色并注明内部控制分割。"
+      }
+    },
+    {
+      "id": "S916",
+      "text": {
+        "en": "UNDOF Press Statement",
+        "zh": "联合国脱离接触观察员部队声明（2024年12月13日）"
+      },
+      "url": "https://peacekeeping.un.org/en/news/undof-press-statement",
+      "note": {
+        "en": "UNDOF observed increased Israeli military movements within the area of separation from 7 December 2024. As of 13 December, Israeli military personnel remained at multiple locations in the separation area. UNDOF said these deployments violated the 1974 Disengagement Agreement. Supports an Israeli-entry label from December 2024, not colouring the whole buffer as Israeli control. It supplies no exact control polygon. Its observed-movement date is 7 December, rather than assuming all incursions began 8 December.",
+        "zh": "确认以军进入隔离区多个地点，违反1974年协议；本图不臆画逐日进军范围。"
+      }
+    },
+    {
+      "id": "S917",
+      "text": {
+        "en": "Secretary-General remarks to media on Yemen",
+        "zh": "联合国秘书长就也门向媒体发表的讲话（2025年12月）"
+      },
+      "url": "https://osesgy.unmissions.org/en/node/77743",
+      "note": {
+        "en": "STC-affiliated forces advanced on Hadramawt and al-Mahra earlier in December 2025. The remarks separately refer to Houthi-controlled areas and Houthi de facto authorities. The UN called for dialogue and preservation of Yemen’s territorial integrity. Advances are verified, but no complete 31 December control polygon is supplied. Government reconquest in January 2026 is after the map cutoff and excluded.",
+        "zh": "说明南方过渡委员会推进与冲突升级；支持注明各方分治而不画缺乏许可来源的内部战线。"
+      }
+    },
+    {
+      "id": "S918",
+      "text": {
+        "en": "OCHA Humanitarian Situation Update 331, Gaza Strip",
+        "zh": "联合国人道协调厅加沙人道局势更新331（2025年10月）"
+      },
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-331-gaza-strip",
+      "note": {
+        "en": "The ceasefire took effect at noon on 10 October 2025; Israeli forces redeployed to new operational lines. The report distinguishes areas where forces remained from areas where coordination for internal aid movement was no longer required. Corroborates divided control after the ceasefire. No exact 53% label or traced withdrawal line is derived.",
+        "zh": "记述停火后的黄线与军事控制；不将报道示意图描摹为几何。"
+      }
+    },
+    {
+      "id": "S919",
+      "text": {
+        "en": "OCHA Humanitarian Situation Update 351, Gaza Strip",
+        "zh": "联合国人道协调厅加沙人道局势更新351（2025年12月）"
+      },
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-351-gaza-strip",
+      "note": {
+        "en": "Immediately before cutoff, Israeli military deployment continued beyond the Yellow Line, with restricted or prohibited access there. The line remained largely unmarked on the ground; strikes, demolition and displacement continued nearby. The report states deployment in over 50% of the Strip, rather than an exact 53%. Use a general divided-control label. This source does not establish that the remainder had a single fully effective authority, or supply a reusable control polygon.",
+        "zh": "截至2025年底，加沙仍有以军控制区与受限通行地区；标签不用未经验证的精确比例。"
+      }
+    },
+    {
+      "id": "S920",
+      "text": {
+        "en": "OCHA Humanitarian Impact of Israeli Settlements and Other Infrastructure in the West Bank, printed page 122",
+        "zh": "联合国人道协调厅《定居点及其他基础设施对西岸的人道影响》（2007年），印刷页122"
+      },
+      "url": "https://www.ochaopt.org/sites/default/files/ocharpt_update30july2007.pdf",
+      "note": {
+        "en": "Areas A+B comprise approximately 40% of West Bank land under Palestinian administrative jurisdiction. Area C, around 60%, remains under Israeli control. The same page distinguishes Area A Palestinian Authority control from Area B Palestinian civil and Israeli security control. Rounded Oslo administrative shares, not sovereign-control shares or a 2025 tactical-control census. Do not backdate the A/B/C framework before Oslo II (1995). The map separately distinguishes Jerusalem, nature reserves and Hebron H2.",
+        "zh": "A、B区合计约四成由巴勒斯坦权力机构民事管辖，C区约六成由以色列控制；B区安全权仍由以色列掌握，不等于主权控制。"
+      }
+    },
+    {
+      "id": "S921",
+      "text": {
+        "en": "US Department of State Office of the Geographer Guidance Bulletin 34",
+        "zh": "美国国务院地理学家办公室指导公报34（2018年）"
+      },
+      "url": "https://data.geodata.state.gov/guidance/DoS_Bulletin_34-Tiran-and-Sanafir-2018.pdf",
+      "note": {
+        "en": "US government maps were instructed to depict Tiran and Sanafir as Saudi Arabian. Egypt recognized Saudi sovereignty during the 2016 maritime delimitation process; the agreement entered into force in July 2017. The bulletin describes Egyptian effective control since 1950 and previous Saudi claims. Confirms July 2017 entry into force, not the separate June 24 ratification date. Sovereignty, administration and maritime/security arrangements are distinct. Do not retain the older NE Egypt/Saudi dispute label for 2025.",
+        "zh": "确认蒂朗、塞纳菲尔移交沙特的条约于2017年7月生效，因此2025年不沿用Natural Earth过时的埃及管辖属性。"
+      }
+    },
+    {
+      "id": "S922",
+      "text": {
+        "en": "Qatar Ministry of Foreign Affairs Historical Overview",
+        "zh": "卡塔尔外交部历史概览"
+      },
+      "url": "https://mofa.gov.qa/en/state-of-qatar/Key-Facts-and-Information/historical-overview",
+      "note": {
+        "en": "Qatar concluded a protection treaty with Britain in 1916. The page links the end of Ottoman rule to the First World War and its consequences. Confirms the year only, not an exact signing day. A 1914 frame should not describe Qatar as a British protectorate based on a 1916 treaty. Broad earlier Ottoman-history claims on the page are not used for geometry.",
+        "zh": "英国保护条约签于1916年，因此1914年不标为英国保护国。"
+      }
+    },
+    {
+      "id": "S923",
+      "text": {
+        "en": "Kuwait Government Online: Kuwait history",
+        "zh": "科威特政府在线：科威特历史"
+      },
+      "url": "https://e.gov.kw/sites/kgoenglish/Pages/Visitors/AboutKuwait/GoverningBodyOverView.aspx",
+      "note": {
+        "en": "The official extract dates the British agreement to 23 January 1899. Independence and cancellation of the 1899 treaty are dated 19 June 1961. Official search extract only. Useful for status dates, with no boundary geometry or complete diplomatic history verified.",
+        "zh": "官方搜索摘录：1899年保护条约与1961年独立。全文请求返回403，仅据可读摘录；几何及日期另见OHM记录。"
+      }
+    },
+    {
+      "id": "S924",
+      "text": {
+        "en": "C. E. Bosworth, Ghaznavids, Encyclopaedia Iranica (2001)",
+        "zh": "C. E. 博斯沃思：伽色尼王朝，《伊朗百科全书》（2001年）"
+      },
+      "url": "https://www.iranicaonline.org/articles/ghaznavids/",
+      "note": {
+        "en": "The final Ghaznavid ruler surrendered Lahore in1186. The stale Ghaznavid fringe in the1190 Cliopatria record is omitted; no replacement boundary is invented.",
+        "zh": "最后的伽色尼统治者于1186年在拉合尔投降，因此不采用Cliopatria在1190年仍标出的过时边缘地块；不臆画替代边界。"
+      }
+    },
+    {
+      "id": "S1",
+      "text": {
+        "en": "United Nations Statistics Division, M49 geographical groupings. Western Asia includes Cyprus and the South Caucasus; Iran is in Southern Asia.",
+        "zh": "联合国统计司 M49 地理分区：西亚包括塞浦路斯、南高加索，伊朗属南亚。"
+      },
+      "url": "https://unstats.un.org/unsd/methodology/m49/",
+      "note": {
+        "en": "Read online. This topic adds Iran as an explicit editorial region, not as a claim about the UN classification.",
+        "zh": "已读在线表；本主题按历史联系加入伊朗，并非更改联合国分区。"
+      }
+    },
+    {
+      "id": "S2",
+      "text": {
+        "en": "OpenStax, World History, volume 1, section 4.1, From Old Babylon to the Medes: the Fertile Crescent, Assyrian expansion and Nineveh.",
+        "zh": "OpenStax《世界史》上卷 4.1：新月沃土、亚述扩张与尼尼微。"
+      },
+      "url": "https://openstax.org/books/world-history-volume-1/pages/4-1-from-old-babylon-to-the-medes"
+    },
+    {
+      "id": "S3",
+      "text": {
+        "en": "R. S. Ayers and D. W. Westcot, FAO, Water Quality for Agriculture, section 8.7: ancient Mesopotamian salinity, inadequate drainage and a shift towards barley.",
+        "zh": "艾尔斯、西科特，粮农组织《农业用水水质》8.7：古代两河盐碱化、排水不足及改种大麦。"
+      },
+      "url": "https://www.fao.org/4/T0234e/T0234E09.htm"
+    },
+    {
+      "id": "S4",
+      "text": {
+        "en": "Guillemette Crouzet, Inventing the Middle East: The Early History of a Problematic Geographical Concept (1902–3), Digital Archive of the Middle East, University of Exeter.",
+        "zh": "吉耶梅特·克鲁泽《发明中东：一个地理概念的早期历史（1902—1903）》，埃克塞特大学中东数字档案。"
+      },
+      "url": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/15408",
+      "note": {
+        "en": "Read the introductory text and its linked annotated document.",
+        "zh": "阅读介绍及所附注释文献。"
+      }
+    },
+    {
+      "id": "S5",
+      "text": {
+        "en": "UN Secretariat, Editorial directive ST/CS/SER.A/29/Rev.1 (14 May 1999): use of Persian Gulf, Shatt al-Arab and geographical names.",
+        "zh": "联合国秘书处编辑指令 ST/CS/SER.A/29/Rev.1（1999 年 5 月 14 日）：波斯湾、阿拉伯河等地名用法。"
+      },
+      "url": "https://commons.wikimedia.org/wiki/File:ST_CS_SER.A_29_Rev.1-EN.pdf",
+      "note": {
+        "en": "Official document reproduced on Commons; the document is evidence of Secretariat terminology, not an adjudication of sovereignty.",
+        "zh": "Commons 收录的官方文件；用于说明秘书处用词，不用来判断领土主权。"
+      }
+    },
+    {
+      "id": "S6",
+      "text": {
+        "en": "UNESCO, Cultural space of the Bedu in Petra and Wadi Rum: settled and mobile communities, pastoral knowledge and desert environments.",
+        "zh": "联合国教科文组织《佩特拉、瓦迪拉姆贝都因人的文化空间》：定居与游动人群、牧业知识和沙漠环境。"
+      },
+      "url": "https://ich.unesco.org/en/RL/cultural-space-of-the-bedu-in-petra-and-wadi-rum-00122",
+      "note": {
+        "en": "Page blocked; only the UNESCO search extract and official UNESCO video description were readable. Used only for the general description, without counts.",
+        "zh": "网页受阻；仅读到教科文组织搜索摘录及官方视频介绍。只支持概括性描述，不引数量。"
+      }
+    },
+    {
+      "id": "S7",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Old Incense Trade Routes, Yemen tentative-list submission: Sabaean and Hadramite cities, water engineering and caravan trade.",
+        "zh": "联合国教科文组织世界遗产中心《古代乳香贸易路线》，也门预备名单申报：赛伯伊、哈德拉毛城市、水利和商队贸易。"
+      },
+      "url": "https://whc.unesco.org/en/tentativelists/6862",
+      "note": {
+        "en": "A state nomination published by UNESCO, not a World Heritage inscription or a modern route survey.",
+        "zh": "这是教科文组织刊载的国家申报文本，并非已经列入遗产或现代路线勘测。"
+      }
+    },
+    {
+      "id": "S8",
+      "text": {
+        "en": "The Metropolitan Museum of Art, Assyria to Iberia: Art and Culture in the Iron Age (2014), chronological table: Samaria 722, Nineveh 612, Jerusalem 587 and Babylon 539 BCE.",
+        "zh": "大都会博物馆《从亚述到伊比利亚：铁器时代的艺术与文化》（2014）年表：撒玛利亚前 722、尼尼微前 612、耶路撒冷前 587、巴比伦前 539。"
+      },
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Assyria_to_Iberia_Art_and_Culture_in_the_Iron_Age.pdf",
+      "note": {
+        "en": "Read chronological table. Jerusalem 587 is the topic convention; some scholarly works use 586.",
+        "zh": "已读年表。本主题采用前 587 年，部分学术著作采用前 586 年。"
+      }
+    },
+    {
+      "id": "S9",
+      "text": {
+        "en": "Karen Radner, Mass deportation: the Assyrian resettlement policy, Assyrian Empire Builders, UCL / ORACC, updated 2024. Over subsequent centuries, hundreds of thousands, if not millions, were relocated.",
+        "zh": "卡伦·拉德纳《大规模迁徙：亚述的移民政策》，伦敦大学学院／ORACC，2024 更新：此后数世纪迁徙涉及数十万、甚至数百万人。"
+      },
+      "url": "https://oracc.museum.upenn.edu/saao/aebp/essentials/governors/massdeportation/index.html",
+      "note": {
+        "en": "Full text read by direct retrieval. This qualitative empire-wide scale is not a new numerical estimate for Samaria. It discusses administrative provisioning as well as compulsion.",
+        "zh": "已直接读取全文。整个帝国的概括性规模，不是撒玛利亚人口的新估计；文章兼论供应安排与强制。"
+      }
+    },
+    {
+      "id": "S10",
+      "text": {
+        "en": "Grant Frame, The Royal Inscriptions of Sargon II, King of Assyria, RINAP 2: online discussion of Samaria’s deportees, the royal claim of 27,290 and variant readings.",
+        "zh": "格兰特·弗雷姆《亚述王萨尔贡二世王室铭文》，RINAP 2：在线校本讨论撒玛利亚被迁者、王室自述 27,290 人及异文。"
+      },
+      "url": "https://oracc.museum.upenn.edu/rinap/rinap2/Q006482",
+      "note": {
+        "en": "Read the indexed scholarly edition and variant-reading notes; full ORACC page and book PDF were blocked. The number is explicitly attributed to royal texts, not an independent census.",
+        "zh": "已读学术校本索引及异文说明，ORACC 全页与全书 PDF 受阻。数字明确归于王室文本，非独立统计。"
+      }
+    },
+    {
+      "id": "S11",
+      "text": {
+        "en": "The Metropolitan Museum of Art, The Cyrus Cylinder and Ancient Persia (2013): restoration, return, no explicit reference to Jews, and the modern human-rights interpretation.",
+        "zh": "大都会博物馆《居鲁士圆柱与古代波斯》（2013）：修复、回乡、未点名犹太人，以及现代人权解读。"
+      },
+      "url": "https://www.metmuseum.org/exhibitions/listings/2013/cyrus-cylinder"
+    },
+    {
+      "id": "S12",
+      "text": {
+        "en": "The Metropolitan Museum of Art, The Achaemenid Persian Empire (550–330 B.C.): Cyrus, Opis, Babylon, Darius, satraps, roads and Persepolis.",
+        "zh": "大都会博物馆《阿契美尼德波斯帝国（前 550—前 330）》：居鲁士、奥皮斯、巴比伦、大流士、行省、御道与波斯波利斯。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-achaemenid-persian-empire-550-330-b-c",
+      "note": {
+        "en": "Read historical section; the essay has a mistaken Salamis year, not repeated here.",
+        "zh": "已读历史部分；文中萨拉米斯年份有误，本主题未沿用。"
+      }
+    },
+    {
+      "id": "S13",
+      "text": {
+        "en": "Maciej Münnich, Strangers par excellence: Arabs in the Neo-Assyrian Royal Inscriptions, discussion of Zabibe and Samsi and the royal inscriptions naming them.",
+        "zh": "马切伊·明尼赫《特别的外来者：新亚述王室铭文中的阿拉伯人》，论扎比比、沙姆西及铭文。"
+      },
+      "url": "https://repozytorium.kul.pl/server/api/core/bitstreams/19697116-a37b-4187-ac05-d3693ae537ba/content",
+      "note": {
+        "en": "Read the indexed scholarly PDF passage listing the queens and inscription references. Their map point denotes northern Arabian context, not a precisely located court.",
+        "zh": "已读学术 PDF 列举女王及铭文的段落。地名点表示北阿拉伯背景，不是准确的宫廷所在地。"
+      }
+    },
+    {
+      "id": "S14",
+      "text": {
+        "en": "Muhammad A. Dandamayev, Cyrus iv. The Cyrus Cylinder, Encyclopaedia Iranica: a Babylonian building inscription composed in a Mesopotamian royal tradition.",
+        "zh": "穆罕默德·丹达马耶夫《居鲁士四：居鲁士圆柱》，《伊朗百科全书》：两河王室传统下的巴比伦建筑铭文。"
+      },
+      "url": "https://www.iranicaonline.org/articles/cyrus-iv/"
+    },
+    {
+      "id": "S15",
+      "text": {
+        "en": "Jeremiah 52:12–30, New American Bible, USCCB: burning of Jerusalem, executions and deportation list totalling 4,600.",
+        "zh": "《耶利米书》52:12—30，美国天主教主教团《新美国圣经》：耶路撒冷被焚、处决与合计 4,600 人的迁徙名单。"
+      },
+      "url": "https://bible.usccb.org/bible/jeremiah/52",
+      "note": {
+        "en": "An ancient literary list, not a count of every war victim or everyone who left Judah.",
+        "zh": "古代文本名单，并非战争所有受害者或所有离开犹大者的总数。"
+      }
+    },
+    {
+      "id": "S16",
+      "text": {
+        "en": "Arrian, Anabasis of Alexander, translated E. J. Chinnock: books 1–3 for the route, 2.24 for Tyre (about 8,000 killed, about 30,000 sold), 3.18 for burning the palace.",
+        "zh": "阿里安《亚历山大远征记》，奇诺克译：第 1—3 卷路线，2.24 推罗（约 8,000 人被杀、约 3 万人被卖），3.18 焚毁宫殿。"
+      },
+      "url": "https://www.gutenberg.org/cache/epub/46976/pg46976.txt",
+      "note": {
+        "en": "Full public-domain translation read. Arrian wrote centuries later; totals are ancient claims. Recorded towns are joined schematically, not a daily marching log. Chinnock’s editorial note 930 dates Ipsus to 301 BCE; this date is editorial, not a statement in Arrian’s narrative.",
+        "zh": "已读公版译本。作者晚于事件数世纪，数字是古代说法；路线按所记城镇示意连接，并非逐日行军记录。 译者第 930 注将伊普苏斯之战定于前 301 年；日期来自编者注，不是阿里安叙事中的断言。"
+      }
+    },
+    {
+      "id": "S17",
+      "text": {
+        "en": "Diodorus Siculus, Library 17.46, translated C. Bradford Welles, University of Chicago LacusCurtius: over 7,000 killed fighting, at least 2,000 executed, over 13,000 remaining captives at Tyre.",
+        "zh": "狄奥多罗斯《历史文库》17.46，韦尔斯译，芝加哥大学 LacusCurtius：推罗战死超过 7,000，处决至少 2,000，剩余俘虏超过 1.3 万。"
+      },
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17C*.html",
+      "note": {
+        "en": "Full passage read. Categories differ from Arrian and must not be added to his figures or blended into a range.",
+        "zh": "已读段落。分类与阿里安不同，不能与其数字相加或拼成区间。"
+      }
+    },
+    {
+      "id": "S18",
+      "text": {
+        "en": "The Metropolitan Museum of Art, The Seleucid Empire (323–64 B.C.): succession, Antioch and Seleucia, war with the Ptolemies, Hasmonaeans, Parthian capture of Seleucia and Pompey.",
+        "zh": "大都会博物馆《塞琉古帝国（前 323—前 64）》：继业、安条克与塞琉西亚、托勒密战争、哈斯蒙尼、帕提亚取塞琉西亚与庞培。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-seleucid-empire-323-64-b-c"
+    },
+    {
+      "id": "S19",
+      "text": {
+        "en": "The Metropolitan Museum of Art, The Parthian Empire (247 B.C.–224 A.D.): Parni origins, Arsacids, competition with Rome and Ctesiphon.",
+        "zh": "大都会博物馆《帕提亚帝国（前 247—224）》：帕尔尼起源、阿尔萨息王朝、与罗马竞争及泰西封。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-parthian-empire-247-b-c-224-a-d"
+    },
+    {
+      "id": "S20",
+      "text": {
+        "en": "Flavius Josephus, The Wars of the Jews 6.9.3, William Whiston translation: 1.1 million dead during the siege and 97,000 captives during the whole war.",
+        "zh": "约瑟夫斯《犹太战争》6.9.3，惠斯顿译：围城死者 110 万，整场战争被俘者 9.7 万。"
+      },
+      "url": "https://www.gutenberg.org/files/2850/2850-h/2850-h.htm",
+      "note": {
+        "en": "Same work, translation and passage as europe-states S1; read at Gutenberg because Perseus was unavailable. Ancient claims from an author with the Roman side, not modern counts.",
+        "zh": "与 europe-states S1 同一作品、译本、段落；Perseus 不通，改读 Gutenberg。作者身在罗马一方，数字为古代说法，非现代统计。"
+      }
+    },
+    {
+      "id": "S21",
+      "text": {
+        "en": "Cassius Dio, Roman History 69.12–14, Earnest Cary translation, LacusCurtius: the Bar Kokhba war and the claim of 580,000 killed in raids and battles, excluding other causes.",
+        "zh": "卡西乌斯·狄奥《罗马史》69.12—14，凯里译，LacusCurtius：巴尔·科赫巴战争，战斗、袭击死者 58 万的自述，不含其他死因。"
+      },
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/69*.html",
+      "note": {
+        "en": "Read full chapter. A later Roman literary claim, not a verified casualty census.",
+        "zh": "已读全章；较晚的罗马文献说法，非核实的死者名册。"
+      }
+    },
+    {
+      "id": "S22",
+      "text": {
+        "en": "Eusebius, Church History 4.6, McGiffert translation: defeat of the revolt and prohibition on Jews entering the area of Jerusalem.",
+        "zh": "优西比乌《教会史》4.6，麦吉弗特译：起义被镇压及犹太人被禁入耶路撒冷地区。"
+      },
+      "url": "https://www.newadvent.org/fathers/250104.htm",
+      "note": {
+        "en": "A Christian author writing later; used for the prohibition, without adopting his hostile characterisation of the rebels.",
+        "zh": "较晚的基督教作者；用于禁入记载，不沿用其对反抗者的敌意措辞。"
+      }
+    },
+    {
+      "id": "S23",
+      "text": {
+        "en": "Erich Kettenhofen, Trajan, Encyclopaedia Iranica: 114–117 campaigns, Ctesiphon, Tigris voyage to Characene, revolts and withdrawal; sources and chronology are incomplete.",
+        "zh": "埃里希·克滕霍芬《图拉真》，《伊朗百科全书》：114—117 年战事、泰西封、沿底格里斯河到卡拉塞尼、起义与撤出；史料、年代并不完整。"
+      },
+      "url": "https://www.iranicaonline.org/articles/trajan/"
+    },
+    {
+      "id": "S24",
+      "text": {
+        "en": "Cassius Dio, Roman History 68.26–33, Earnest Cary translation, LacusCurtius: Babylon, canal plans, Ctesiphon and the Persian Gulf, then revolts and destruction.",
+        "zh": "卡西乌斯·狄奥《罗马史》68.26—33，凯里译：巴比伦、开渠计划、泰西封和波斯湾，其后起义与破坏。"
+      },
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68*.html",
+      "note": {
+        "en": "Full text read. Route combines the recorded Euphrates approach with the Tigris voyage; ancient river courses and Charax location are approximate.",
+        "zh": "已读全文。路线结合所记幼发拉底河进路和底格里斯河航程；古河道与卡拉克斯位置为近似。"
+      }
+    },
+    {
+      "id": "S25",
+      "text": {
+        "en": "Blair Fowlkes-Childs and the Metropolitan Museum of Art, The Sasanian Empire (224–651 A.D.): Ardashir, Shapur, Edessa, religion and western wars.",
+        "zh": "布莱尔·福克斯—蔡尔兹与大都会博物馆《萨珊帝国（224—651）》：阿尔达希尔、沙普尔、埃德萨、宗教与西方战争。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d"
+    },
+    {
+      "id": "S26",
+      "text": {
+        "en": "Marie Louise Chaumont, Armenia and Iran ii. The pre-Islamic period, Encyclopaedia Iranica: Armenian monarchies, conversion, religious coercion, Avarayr and subsequent settlements.",
+        "zh": "玛丽—路易丝·肖蒙《亚美尼亚与伊朗二：伊斯兰以前》，《伊朗百科全书》：王朝、改宗、宗教强制、阿瓦拉伊尔与此后安排。"
+      },
+      "url": "https://www.iranicaonline.org/articles/armenia-ii/",
+      "note": {
+        "en": "Avarayr is located in the Artaz plain near modern Churs; point marks the conventional area, not a securely excavated battlefield. Armenia’s conversion is traditionally 301; the dating is debated.",
+        "zh": "阿瓦拉伊尔置于今丘尔斯附近阿尔塔兹平原，为惯用区域，并非考古确认的战场。改宗传统定于 301 年，年代有争论。"
+      }
+    },
+    {
+      "id": "S27",
+      "text": {
+        "en": "James Howard-Johnston, Khosrow II, Encyclopaedia Iranica: political aims, campaigns of 624–627, sanctuary destruction, Constantinople and peace by 630.",
+        "zh": "詹姆斯·霍华德—约翰斯顿《霍斯劳二世》，《伊朗百科全书》：政治目的、624—627 年战事、毁圣所、君士坦丁堡与 630 年议和。"
+      },
+      "url": "https://www.iranicaonline.org/articles/khosrow-ii/",
+      "note": {
+        "en": "Read campaign sections. Composite route omits intervening manoeuvres and the movements of allied Turkish armies; it is not a continuous daily itinerary.",
+        "zh": "已读战事部分；合成路线省略中间机动及突厥盟军行动，并非连续逐日行程。"
+      }
+    },
+    {
+      "id": "S28",
+      "text": {
+        "en": "Hagith Sivan, Jerusalem and Iran, Encyclopaedia Iranica: Persian Jerusalem, Christian and Jewish accounts, disputed destruction and changes in policy.",
+        "zh": "哈吉特·西万《耶路撒冷与伊朗》，《伊朗百科全书》：波斯统治、基督徒与犹太人的记载、破坏程度争议及政策转向。"
+      },
+      "url": "https://www.iranicaonline.org/articles/jerusalem-and-iran/",
+      "note": {
+        "en": "The survey judges deaths and destruction smaller than Christian narratives suggest, without supplying a new numerical total.",
+        "zh": "作者认为实际破坏、死亡小于基督教文本所述，但未给出新的总数。"
+      }
+    },
+    {
+      "id": "S29",
+      "text": {
+        "en": "Antiochus Strategos / Strategios, Account of the Sack of Jerusalem in 614, F. C. Conybeare translation, English Historical Review 25 (1910), 502–517: a textual total of 66,509.",
+        "zh": "安条克·斯特拉泰吉奥斯《614 年耶路撒冷陷落记》，康尼比尔译，《英国历史评论》25（1910），502—517 页：文献列总数 66,509。"
+      },
+      "url": "https://www.tertullian.org/fathers/antiochus_strategos_capture.htm",
+      "note": {
+        "en": "Read the public-domain translation and its editorial introduction. The Greek original is lost; the Georgian transmission has variant figures. This is an attributed claim, not a verified count; compare S28.",
+        "zh": "已读公版译文及编者介绍。希腊原本已佚，格鲁吉亚传本有数字异文；这是有归属的说法，非核实统计，参见 S28。"
+      }
+    },
+    {
+      "id": "S30",
+      "text": {
+        "en": "Norbert Nebes, The Martyrs of Najran and the End of the Himyar, in The Qur’an in Context (2010), 27–59: crisis of 523; at p. 48, Simeon’s letter gives 2,000 martyrs, possibly exaggerated and only part of the oasis population.",
+        "zh": "诺贝特·内贝斯《奈季兰殉教者与希木叶尔的终结》，收入《语境中的古兰经》（2010），27—59 页：523 年危机；第 48 页西缅信称 2,000 名殉教者，可能夸大且仅为绿洲部分人口。"
+      },
+      "url": "https://www.gw.uni-jena.de/phifakmedia/19325/54-the-martyrs-of-najran-and-the-end-of-the-himyar-in-a-neuwirth-et-al-ed-the-qurdan-in-context-leiden-2010-s-27-59.pdf",
+      "note": {
+        "en": "Read scholarly text through the indexed PDF, including the dating argument and the letter’s figure. Texts do not support blaming Jews or Christians as whole communities.",
+        "zh": "已读 PDF 学术正文，包括定年论证及书信数字；不得让犹太人、基督徒整个群体承担责任。"
+      }
+    },
+    {
+      "id": "S31",
+      "text": {
+        "en": "Almut Hintze, Who are the Zoroastrians?, British Academy Review 28 (2016): Iranian and Central Asian roots, Ahura Mazda, ritual fire and Parsi migration.",
+        "zh": "阿尔穆特·欣策《琐罗亚斯德教徒是谁？》，《英国学术院评论》28（2016）：伊朗、中亚根源、阿胡拉·马兹达、仪式之火与帕西人迁徙。"
+      },
+      "url": "https://www.thebritishacademy.ac.uk/publishing/review/28/who-are-zoroastrians/"
+    },
+    {
+      "id": "S32",
+      "text": {
+        "en": "United Nations, Definitions of Genocide and Related Crimes: Article II of the 1948 Genocide Convention, requiring intent to destroy a protected group wholly or partly.",
+        "zh": "联合国《种族灭绝与相关罪行定义》：1948 年公约第二条要求全部或部分毁灭受保护群体的意图。"
+      },
+      "url": "https://www.un.org/en/genocide-prevention/definition",
+      "note": {
+        "en": "The UN page was readable in indexed text; the topic’s more restrictive narrator-voice rule is an editorial convention, not part of the treaty.",
+        "zh": "已读联合国索引正文；本主题对叙述者用词的更严格限制是编辑约定，并非条约条款。"
+      }
+    },
+    {
+      "id": "S33",
+      "text": {
+        "en": "ICRC, What does the law say about the responsibilities of the Occupying Power in the occupied Palestinian territory? (26 July 2024): effective control, no acquisition of sovereignty, and annexation.",
+        "zh": "红十字国际委员会《国际法如何规定被占领巴勒斯坦领土占领方的责任？》（2024 年 7 月 26 日）：有效控制、不取得主权与兼并。"
+      },
+      "url": "https://www.icrc.org/en/document/ihl-occupying-power-responsibilities-occupied-palestinian-territories",
+      "note": {
+        "en": "Read definitions and general rules. Used to explain modern legal terms, not to apply modern treaties retroactively to ancient empires.",
+        "zh": "已读定义与一般规则；解释现代法律术语，不把现代条约追溯适用于古代帝国。"
+      }
+    },
+    {
+      "id": "S34",
+      "text": {
+        "en": "United Nations, About UN Membership: recognition of a state or government is an act other states and governments may grant or withhold.",
+        "zh": "联合国《联合国会员资格》：国家、政府的承认由其他国家、政府给予或保留。"
+      },
+      "url": "https://www.un.org/en/about-us/about-un-membership",
+      "note": {
+        "en": "Read indexed official text; membership and recognition are distinct.",
+        "zh": "已读官方索引正文；会员资格与承认不是同一回事。"
+      }
+    },
+    {
+      "id": "S35",
+      "text": {
+        "en": "Linda Komaroff and Suzan Yalman, The Birth of Islam, Metropolitan Museum of Art: Mecca, first revelations in 610, migration to Medina in 622 and the calendar.",
+        "zh": "琳达·科马罗夫、苏赞·亚尔曼《伊斯兰教的诞生》，大都会博物馆：麦加、610 年初次启示、622 年迁往麦地那及历法。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-birth-of-islam"
+    },
+    {
+      "id": "S36",
+      "text": {
+        "en": "Plutarch, Life of Alexander 73–76, Bernadotte Perrin translation: last days and death at Babylon in 323 BCE.",
+        "zh": "普鲁塔克《亚历山大传》73—76，佩林译：前 323 年在巴比伦的末日与死亡。"
+      },
+      "url": "https://lexundria.com/plut_alex/76/prr",
+      "note": {
+        "en": "Ancient-civilisations S319 also identifies these sections. Its archived Britannica page was unavailable here; this chapter uses the directly read ancient account.",
+        "zh": "ancient-civilisations S319 也列此段；该主题的不列颠存档本次无法读取，本章采用直接读到的古代记载。"
+      }
+    },
+    {
+      "id": "S37",
+      "text": {
+        "en": "Katharina Heyden, Construction, Performance, and Interpretation of a Shared Holy Place: Late Antique Mamre, Entangled Religions 11.1 (2020), note 12: Jerome’s reports of captives sold after the Bar Kokhba war.",
+        "zh": "卡塔琳娜·海登《共享圣地的建造、实践与诠释：古代晚期的幔利》，Entangled Religions 11.1（2020），注 12：耶柔米记巴尔·科赫巴战后贩卖俘虏。"
+      },
+      "url": "https://beta.coproduced-religions.org/storage/publications/heyden-2020_late-antique-mamre-1693554223.pdf",
+      "note": {
+        "en": "Read scholarly passage and footnote; Jerome’s original commentary was not separately read.",
+        "zh": "已读学术正文与注释，未另读耶柔米原注释全文。"
+      }
+    },
+    {
+      "id": "S38",
+      "text": {
+        "en": "A. K. Grayson translation, Nabonidus Chronicle, column III, via Livius: Opis, Sippar and the entry into Babylon in 539 BCE.",
+        "zh": "格雷森译《那波尼德编年史》第三栏，Livius：前 539 年奥皮斯、锡帕尔与进入巴比伦。"
+      },
+      "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle",
+      "note": {
+        "en": "Read translated primary text. The advance was by Cyrus’s army; the chronicle distinguishes the army’s entry from Cyrus’s later arrival.",
+        "zh": "已读一手文本译文。进军者是居鲁士军队；编年史区分军队入城与居鲁士后来抵达。"
+      }
+    },
+    {
+      "id": "S39",
+      "text": {
+        "en": "Muhammad A. Dandamayev, Babylonia i. History in the Median and Achaemenid periods, Encyclopaedia Iranica: the Diyala approach, Opis, Sippar and Babylon.",
+        "zh": "丹达马耶夫《巴比伦尼亚一：米底与阿契美尼德时期》，《伊朗百科全书》：沿迪亚拉河进军、奥皮斯、锡帕尔和巴比伦。"
+      },
+      "url": "https://www.iranicaonline.org/articles/babylonia/babylonia-i/",
+      "note": {
+        "en": "Approach corridor only. Opis’s exact site and the Tigris crossing remain uncertain; no precise ancient river channel is claimed.",
+        "zh": "仅支持进军走廊；奥皮斯确址与渡河地点仍不确定，不声称复原古河道。"
+      }
+    },
+    {
+      "id": "S40",
+      "text": {
+        "en": "UNESCO World Heritage Centre, Incense Route—Desert Cities in the Negev: Nabataean trade and water management.",
+        "zh": "联合国教科文组织世界遗产中心《乳香之路：内盖夫沙漠城市》：纳巴泰贸易与水利。"
+      },
+      "url": "https://whc.unesco.org/en/list/1107/"
+    },
+    {
+      "id": "S41",
+      "text": {
+        "en": "The Metropolitan Museum of Art, Assyria to Iberia exhibition: alliance against Assyria and destruction of Nineveh, Babylonian and Persian succession.",
+        "zh": "大都会博物馆《从亚述到伊比利亚》展览：反亚述联盟、尼尼微被毁及巴比伦、波斯的继起。"
+      },
+      "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia"
+    },
+    {
+      "id": "S42",
+      "text": {
+        "en": "Erle Leichty, Royal Inscriptions of Esarhaddon (RINAP 4), campaign narratives: Aphek, Raphia and the march into Egypt; Memphis in 671 BCE.",
+        "zh": "埃尔勒·莱希蒂《阿萨尔哈东王室铭文》（RINAP 4），远征记载：阿费克、拉菲亚与进入埃及，前 671 年孟斐斯。"
+      },
+      "url": "https://oracc.museum.upenn.edu/rinap/rinap4/Q003263",
+      "note": {
+        "en": "Full ORACC retrieval failed. Aphek–Raphia was read in indexed passages reproducing Fragment F (Q003263), also cited by the scholarly Assyria–Egypt study; Memphis checked in S43. Intermediate coast-road towns are geographic interpolation.",
+        "zh": "ORACC 全文读取失败；阿费克—拉菲亚据索引中重刊 Fragment F（Q003263）的译文，并见亚述—埃及关系学术研究所引，孟斐斯另据 S43 核对。中间海岸道路城镇为地理插值。"
+      }
+    },
+    {
+      "id": "S43",
+      "text": {
+        "en": "British Museum, Egypt and Sudan Newsletter 6 (2019): Esarhaddon’s initial conquest of Memphis in 671 BCE, followed by later campaigns and Egyptian resistance.",
+        "zh": "大英博物馆《埃及与苏丹通讯》6（2019）：阿萨尔哈东前 671 年首次征服孟斐斯、后续远征与埃及抵抗。"
+      },
+      "url": "https://www.britishmuseum.org/sites/default/files/2020-06/British-Museum_Egypt_Sudan_Newsletter6_2019_0.pdf"
+    },
+    {
+      "id": "S44",
+      "text": {
+        "en": "Encyclopaedia Iranica, Georgia iii. Iranian elements in Georgian art and archaeology: adoption of Christianity in the fourth century.",
+        "zh": "《伊朗百科全书》〈格鲁吉亚三：艺术、考古中的伊朗因素〉：4 世纪采用基督教。"
+      },
+      "url": "https://www.iranicaonline.org/articles/georgia-iii-art-and-archaeology/",
+      "note": {
+        "en": "The approximate 330 date is conventional; the article supports the century, not an exact conversion year.",
+        "zh": "约 330 年是惯用近似日期；文章支持世纪，不支持精确改宗年。"
+      }
+    },
+    {
+      "id": "S45",
+      "text": {
+        "en": "UNESCO, Landmarks of the Ancient Kingdom of Saba, Marib: ancient city, temples and irrigation landscape.",
+        "zh": "联合国教科文组织《古代赛伯伊王国的地标：马里卜》：古城、神庙与灌溉景观。"
+      },
+      "url": "https://whc.unesco.org/en/list/1700",
+      "note": {
+        "en": "Read indexed UNESCO description and related tentative-list text S7; no monument dimensions or visitor counts used.",
+        "zh": "已读教科文组织索引介绍及 S7 申报文本，不引建筑尺寸、访客数。"
+      }
+    },
+    {
+      "id": "S46",
+      "text": {
+        "en": "Natural Earth 1:10m physical geography regions, v5.1.2 distribution: Anatolia, Nafud, Syrian Desert, Rub al-Khali, Zagros, Caucasus and Arabian Peninsula labels. Public domain.",
+        "zh": "Natural Earth 1:10m 自然地理区，v5.1.2 分发版：安纳托利亚、内夫得、叙利亚沙漠、鲁卜哈利、扎格罗斯、高加索、阿拉伯半岛地名，公有领域。"
+      },
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-physical-labels/",
+      "note": {
+        "en": "Read dataset GeoJSON from the v5.1.2 repository and publisher’s terms. Points locate broad regions; no physical-region polygons are added to control data.",
+        "zh": "已读 v5.1.2 仓库 GeoJSON 和发布方条款。点仅定位大致区域，不向控制区数据添加自然区域多边形。"
+      }
+    },
+    {
+      "id": "S47",
+      "text": {
+        "en": "The Metropolitan Museum of Art, The Year One: Art of the Ancient World East and West, section The Nabataeans: Roman incorporation under Trajan in 106.",
+        "zh": "大都会博物馆《公元元年：古代世界东西方艺术》之〈纳巴泰人〉：106 年图拉真时期并入罗马。"
+      },
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Year_One_Art_of_the_Ancient_World_East_and_West.pdf",
+      "note": {
+        "en": "Read indexed museum-book passage; full PDF retrieval failed. No quantity from this passage is used.",
+        "zh": "已读博物馆著作索引段落，全文 PDF 读取失败，不引用其数量。"
+      }
+    },
+    {
+      "id": "S48",
+      "text": {
+        "en": "Eckart Ehlers, Nomadism ii. Iran, Encyclopaedia Iranica: ecological complementarity, Zagros communities, Kord and Lor, and mixed mobile economies.",
+        "zh": "埃卡特·埃勒斯《游牧二：伊朗》，《伊朗百科全书》：生态互补、扎格罗斯人群、库尔德与卢尔、流动混合经济。"
+      },
+      "url": "https://www.iranicaonline.org/articles/nomadism/nomadism-ii-iran/",
+      "note": {
+        "en": "Read full entry. Modern ethnic labels in the background refer to the topic’s whole span, not a claim that all names can be projected back to 900 BCE.",
+        "zh": "已读全文。背景章的现代族名涉及主题全时段，不表示所有名称可追溯至前 900 年。"
+      }
+    },
+    {
+      "id": "S49",
+      "text": {
+        "en": "Sarah Brooks, The Byzantine State under Justinian I, Metropolitan Museum of Art: Hagia Sophia rebuilt in 532–537 as the capital’s cathedral.",
+        "zh": "萨拉·布鲁克斯《查士丁尼一世治下的东罗马国家》，大都会博物馆：圣索菲亚于 532—537 年重建，为首都主教座堂。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-byzantine-state-under-justinian-i-justinian-the-great"
+    },
+    {
+      "id": "S50",
+      "text": {
+        "en": "Rüdiger Schmitt, Bisotun iii. Darius’s Inscriptions, Encyclopaedia Iranica: work beginning around 520 BCE, royal account of accession and suppression of rebels.",
+        "zh": "吕迪格·施米特《贝希斯敦三：大流士铭文》，《伊朗百科全书》：约前 520 年开始施工，王室对继位、镇压起义的自述。"
+      },
+      "url": "https://www.iranicaonline.org/articles/bisotun-iii/"
+    },
+    {
+      "id": "S51",
+      "text": {
+        "en": "Encyclopaedia Iranica, Baluchistan i. Geography, History and Ethnography: changing regional names, migration and the diversity of Baluch communities.",
+        "zh": "《伊朗百科全书》〈俾路支斯坦一：地理、历史与民族志〉：地区名称变化、迁移与俾路支人群的多样性。"
+      },
+      "url": "https://www.iranicaonline.org/articles/baluchistan-index/baluchistan-i/",
+      "note": {
+        "en": "Read indexed introductory passages; repeated retrieval of the body failed. Used for a broad regional reference, without dates or population totals.",
+        "zh": "已读索引中的介绍段落，正文反复读取失败；仅用于大致地区定位，不引年代或人口数字。"
+      }
+    },
+    {
+      "id": "S52",
+      "text": {
+        "en": "US Department of State, Foreign Relations of the United States, 1935, volume I, document 338, editorial note: Iran came into official use instead of Persia in 1935.",
+        "zh": "美国国务院《美国对外关系文件》1935 年第 1 卷第 338 件编者注：1935 年外交名称以伊朗代替波斯。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1935v01/d338"
+    },
+    {
+      "id": "S53",
+      "text": {
+        "en": "The Gaugamela Project, Jagiellonian University / Land of Nineveh Archaeological Project: fieldwork and competing battlefield identifications, with the project’s case for the western Navkur Plain near Tell Gomel.",
+        "zh": "雅盖隆大学／尼尼微地区考古项目《高加米拉项目》：调查、不同战场定位及项目对泰勒戈梅勒附近纳夫库尔平原西部的论证。"
+      },
+      "url": "https://www.terradininive.com/il-progetto-gaugamela/?lang=en",
+      "note": {
+        "en": "Read research-team account. The event point marks a broad candidate area, not the exact positions of troops or a surveyed battlefield perimeter.",
+        "zh": "已读研究团队说明；事件点表示大致候选区域，并非军队准确位置或勘定的战场界线。"
+      }
+    },
+    {
+      "id": "S54",
+      "text": {
+        "en": "Karen Radner, High Visibility Punishment and Deterrent: Impalement in Assyrian Warfare and Legal Practice, Zeitschrift für Altorientalische und Biblische Rechtsgeschichte 21 (2015), 103–128: royal inscriptions, images and the public purpose of punishment.",
+        "zh": "卡伦·拉德纳《公开刑罚与威慑：亚述战争和法律实践中的桩刑》，Zeitschrift für Altorientalische und Biblische Rechtsgeschichte 21（2015），103—128 页：王室铭文、图像与公开刑罚的目的。"
+      },
+      "url": "https://epub.ub.uni-muenchen.de/27695/1/Radner_High_visibility_Punishment.pdf",
+      "note": {
+        "en": "Read the scholarly analysis. No graphic description is reproduced and no unverified mass-execution total is adopted.",
+        "zh": "已读学术分析；不复述血腥细节，不采用未经核实的集体处决总数。"
+      }
+    },
+    {
+      "id": "S55",
+      "text": {
+        "en": "Brian Turner with Gabriel Moss, Ryan Horne and Jamie Ditzel, Pliny Database version 2, NYU Institute for the Study of the Ancient World (February 2025): geographic cross-checks for Ephesus, Dura/Europus and Egyptian Heliopolis.",
+        "zh": "布赖恩·特纳与莫斯、霍恩、迪策尔，《普林尼数据库》第 2 版，纽约大学古代世界研究所（2025 年 2 月）：核对以弗所、杜拉—欧罗波斯和埃及赫利奥波利斯位置。"
+      },
+      "url": "https://isaw.nyu.edu/research/pliny-the-elder/pliny_database_ver_2.pdf",
+      "note": {
+        "en": "Read the gazetteer entries and coordinates. Used only to locate towns, not as evidence that an army stopped there. Pleiades pages were blocked; this scholarly compilation was readable.",
+        "zh": "已读地名条目与坐标。只用于城镇定位，不作为军队曾停留的证据；Pleiades 网页受阻，此学术汇编可读。"
+      }
+    },
+    {
+      "id": "S56",
+      "text": {
+        "en": "Alireza Shapur Shahbazi, Carrhae, Encyclopaedia Iranica, published 1990, updated 2013.",
+        "zh": "沙赫巴齐《卡莱》，《伊朗百科全书》，1990 年刊，2013 年更新。"
+      },
+      "url": "https://www.iranicaonline.org/articles/carrhae-harran-town-in-mesopotamia-where-in-may-53-b/",
+      "note": {
+        "en": "Read the scholarly entry. Supports the battle in 53 BCE and the cavalry victory; the chapter does not adopt its disputed day or army totals.",
+        "zh": "已读学术条目；支持前 53 年战役及骑兵获胜。正文未采用有争议的具体日期或兵力数字。"
+      }
+    },
+    {
+      "id": "S200",
+      "text": {
+        "en": "Michael G. Morony, “Arab ii. Arab Conquest of Iran”, Encyclopaedia Iranica.",
+        "zh": "迈克尔·莫罗尼《阿拉伯二：征服伊朗》，《伊朗百科全书》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/arab-ii/",
+      "note": {
+        "en": "Read conquest narrative: negotiated settlements, Khanaqin killings and captives, Nahavand 642; Qadisiyya–Ctesiphon–Jalula–Holwan corridor. Chronologies vary; routes are approximate, with no troop totals.",
+        "zh": "已读征服叙述：议和、哈奈金杀戮与俘虏、642 年纳哈万德，以及卡迪西亚至泰西封、贾卢拉、胡勒万的走廊。年代有异，路线为示意，不采用兵力总数。"
+      }
+    },
+    {
+      "id": "S201",
+      "text": {
+        "en": "D. Gershon Lewental, “Qadesiya, Battle of”, Encyclopaedia Iranica.",
+        "zh": "格尔雄·卢恩塔尔《卡迪西亚之战》，《伊朗百科全书》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/qadesiya-battle/",
+      "note": {
+        "en": "Read chronology and historiography. Most scholars place the battle in 636 or 637; earlier datings exist. The event uses year 636 as a locator and explains the uncertainty.",
+        "zh": "已读年代与史学讨论，多数学者定于 636 或 637 年，亦有更早说法。事件以 636 年定位，说明不确定性。"
+      }
+    },
+    {
+      "id": "S202",
+      "text": {
+        "en": "Elton L. Daniel, “Conversion ii. Of Iranians to Islam”, Encyclopaedia Iranica.",
+        "zh": "埃尔顿·丹尼尔《改宗二：伊朗人改信伊斯兰》，《伊朗百科全书》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/conversion-ii/",
+      "note": {
+        "en": "Read gradual conversion and motives; no reconstructed population percentages adopted. Dhimmi protections, taxation and restrictions varied by time and place.",
+        "zh": "已读渐进改宗与动机，不采用重建的人口比例；迪米的保护、税负和限制随时地变化。"
+      }
+    },
+    {
+      "id": "S203",
+      "text": {
+        "en": "Elton L. Daniel, “Arab iii. Arab Settlements in Iran”, Encyclopaedia Iranica.",
+        "zh": "埃尔顿·丹尼尔《阿拉伯三：在伊朗的定居》，《伊朗百科全书》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/arab-iii/",
+      "note": {
+        "en": "Read Iraq section: protected status, peasants retained on land, Kufa and Basra garrisons; no camp-city population estimates used.",
+        "zh": "已读伊拉克段：受保护地位、留在土地上的农民、库法与巴士拉驻军；不采用军营城市人口估数。"
+      }
+    },
+    {
+      "id": "S204",
+      "text": {
+        "en": "Meir Litvak, “Karbala”, Encyclopaedia Iranica.",
+        "zh": "梅厄·利特瓦克《卡尔巴拉》，《伊朗百科全书》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/karbala/",
+      "note": {
+        "en": "Read Husayn killed 10 October 680; 72 armed companions is a traditional number, not a verified count; women and children captured; Ashura remembrance.",
+        "zh": "已读侯赛因于 680 年 10 月 10 日遇害；72 名武装同伴是传统说法，并非核实统计；妇孺被俘及阿舒拉纪念。"
+      }
+    },
+    {
+      "id": "S205",
+      "text": {
+        "en": "Al-Tabari, The History, vol. XXXVII, The Abbasid Recovery, trans. Philip M. Fields (SUNY, 1987).",
+        "zh": "塔巴里《历史》第 37 卷《阿拔斯的复兴》，菲尔兹英译（纽约州立大学，1987）。"
+      },
+      "url": "https://ghayb.com/wp-content/uploads/2016/09/Tabari_Volume_37.pdf",
+      "note": {
+        "en": "Read printed pp. 25–26, 121–122, 136, 139–140 and foreword: Zanj revolt 869–883, about 14 years; Basra massacre 871, government executions of captives in 880, surrender offers. Pro-Abbasid primary narrative; no overall toll used.",
+        "zh": "已读印刷页 25—26、121—122、136、139—140 及前言：869—883 年赞吉起义，约 14 年；871 年巴士拉屠杀、880 年政府军处决俘虏与招降。原始叙述倾向阿拔斯政府，不采用整体死亡数。"
+      }
+    },
+    {
+      "id": "S206",
+      "text": {
+        "en": "Farhad Daftary, “Carmatians”, Encyclopaedia Iranica.",
+        "zh": "法尔哈德·达夫塔里《卡尔马特派》，《伊朗百科全书》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/carmatians-ismailis/",
+      "note": {
+        "en": "Read 930 Mecca massacre and Black Stone removal to al-Ahsa. No verified death count supplied. Qarmatian and Fatimid leadership had broken apart.",
+        "zh": "已读 930 年麦加屠杀与黑石被带往哈萨，无可靠死者总数；卡尔马特与法蒂玛领导层已分裂。"
+      }
+    },
+    {
+      "id": "S207",
+      "text": {
+        "en": "Farhad Daftary, “Fatimids”, Encyclopaedia Iranica.",
+        "zh": "法尔哈德·达夫塔里《法蒂玛王朝》，《伊朗百科全书》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/fatimids/",
+      "note": {
+        "en": "Read rival caliphate, Egypt 969 and shifting Syrian dominions; Shiʿi Buyids opposed Fatimids. Syria event is a regional locator, not a claim that every Syrian city changed ruler together.",
+        "zh": "已读 竞争的哈里发国、969 年埃及与不断变化的叙利亚领地；什叶派白益反对法蒂玛。叙利亚事件为地区定位，不表示所有城市同时易手。"
+      }
+    },
+    {
+      "id": "S208",
+      "text": {
+        "en": "Cyril Toumanoff, “Bagratids”, Encyclopaedia Iranica.",
+        "zh": "西里尔·图马诺夫《巴格拉季昂王朝》，《伊朗百科全书》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/bagratids-dynasty/",
+      "note": {
+        "en": "Read Armenian kingship 884 and Georgian consolidation culminating in 1008; no claim that all Georgian lands were united at once.",
+        "zh": "已读 884 年亚美尼亚王权恢复及至 1008 年的格鲁吉亚整合，不宣称各地同时统一。"
+      }
+    },
+    {
+      "id": "S209",
+      "text": {
+        "en": "Ludwig Paul, “Persian Language i. Early New Persian”, Encyclopaedia Iranica.",
+        "zh": "路德维希·保罗《波斯语一：早期新波斯语》，《伊朗百科全书》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/persian-language-1-early-new-persian/",
+      "note": {
+        "en": "Read Persian continuity, Arabic script and literary development under eastern dynasties including the Samanids.",
+        "zh": "已读波斯语延续、阿拉伯字母与萨曼等东方王朝时期的文学发展。"
+      }
+    },
+    {
+      "id": "S210",
+      "text": {
+        "en": "Suzan Yalman, after Linda Komaroff, “The Art of the Umayyad Period”, Metropolitan Museum of Art (2001).",
+        "zh": "亚尔曼据科马罗夫《倭马亚时期的艺术》，大都会艺术博物馆（2001）。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750",
+      "note": {
+        "en": "Read succession after 632, Damascus capital and Dome of the Rock 691. The chapter identifies “Rightly Guided” as a Sunni traditional name.",
+        "zh": "已读 632 年后继承、大马士革都城与 691 年圆顶清真寺；章节注明“正统”为逊尼派传统称谓。"
+      }
+    },
+    {
+      "id": "S211",
+      "text": {
+        "en": "Suzan Yalman, after Linda Komaroff, “The Art of the Abbasid Period”, Metropolitan Museum of Art (2001).",
+        "zh": "亚尔曼据科马罗夫《阿拔斯时期的艺术》，大都会艺术博物馆（2001）。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-art-of-the-abbasid-period-750-1258",
+      "note": {
+        "en": "Read Abbasid succession 750, Baghdad founded 762, Buyid entry 945 and Seljuk entry 1055; caliphal authority increasingly nominal.",
+        "zh": "已读 750 年阿拔斯继位、762 年建巴格达、945 年白益入城、1055 年塞尔柱入城及哈里发权威变化。"
+      }
+    },
+    {
+      "id": "S212",
+      "text": {
+        "en": "Al-Baladhuri, account of Yarmuk, trans. Philip K. Hitti, Fordham Medieval Sourcebook.",
+        "zh": "巴拉祖里《雅尔穆克之战》，希提英译，福特汉姆大学中世纪资料库。"
+      },
+      "url": "https://sourcebooks.fordham.edu/source/yarmuk.asp",
+      "note": {
+        "en": "Read primary excerpt; editor dates battle 20 August 636. Chronicle army and casualty totals are not used.",
+        "zh": "已读原始节录；编者定于 636 年 8 月 20 日，不采用编年史兵力与伤亡总数。"
+      }
+    },
+    {
+      "id": "S213",
+      "text": {
+        "en": "Al-Baladhuri, The Origins of the Islamic State, trans. Hitti (1916), p. 200.",
+        "zh": "巴拉祖里《伊斯兰国家的起源》，希提英译（1916），第 200 页。"
+      },
+      "url": "https://en.wikisource.org/wiki/Page:Baladhuri-Hitti1916.djvu/216",
+      "note": {
+        "en": "Read primary page: Damascus–Qara–Homs advance and negotiated protection at Homs. Waypoints joined schematically, not a day-by-day itinerary.",
+        "zh": "已读原文页：大马士革—卡拉—霍姆斯推进与霍姆斯议和保护；地点间示意连接，并非逐日行程。"
+      }
+    },
+    {
+      "id": "S214",
+      "text": {
+        "en": "Djalal Khaleghi-Motlagh, “Ferdowsi i. Life”, Encyclopaedia Iranica (1999).",
+        "zh": "贾拉勒·哈莱吉—莫特拉格《菲尔多西一：生平》，《伊朗百科全书》（1999）。"
+      },
+      "url": "https://www.iranicaonline.org/articles/ferdowsi-i/",
+      "note": {
+        "en": "Read completion of the Shahnameh around 1010; no poem-length or population quantity adopted.",
+        "zh": "已读约 1010 年完成《列王纪》，不采用诗歌篇幅或人口数量。"
+      }
+    },
+    {
+      "id": "S250",
+      "text": {
+        "en": "Department of Medieval Art and the Cloisters, “The Crusades”, Metropolitan Museum of Art (2001; revised 2014).",
+        "zh": "中世纪艺术与修道院分馆部《十字军》，大都会艺术博物馆（2001，2014 修订）。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-crusades-1095-1291",
+      "note": {
+        "en": "Read conquest, coastal holdings, trade across religious lines, 1204 and Acre 1291.",
+        "zh": "已读征服、沿海据点、跨教派贸易、1204 年与 1291 年阿卡。"
+      }
+    },
+    {
+      "id": "S251",
+      "text": {
+        "en": "Fulcher of Chartres, capture of Jerusalem, in A. C. Krey, The First Crusade (1921), Fordham Sourcebook.",
+        "zh": "沙特尔的富歇《攻占耶路撒冷》，收入克雷《第一次十字军》（1921），福特汉姆资料库。"
+      },
+      "url": "https://sourcebooks.fordham.edu/source/cde-jlem.asp",
+      "note": {
+        "en": "Read account claiming almost 10,000 killed in Temple area; Fulcher arrived after the capture. Same source and figure as Europe S111, a medieval claim, not a secure count. Also read Gesta coastal itinerary.",
+        "zh": "已读圣殿区近 1 万人遇害之说；富歇于城破后才到。与欧洲 S111 同来源同数字，是中世纪说法，不是可靠统计；也读《事迹》沿海行程。"
+      }
+    },
+    {
+      "id": "S252",
+      "text": {
+        "en": "Ibn al-Athir and Ibn al-Qalanisi, Muslim accounts of Jerusalem, Gabrieli/Costello translations, UWM course collection.",
+        "zh": "伊本·阿西尔与伊本·盖拉尼西对耶路撒冷的记述，加布里埃利编、科斯特洛译，威斯康星大学密尔沃基分校课程资料。"
+      },
+      "url": "https://sites.uwm.edu/carlin/?p=1017",
+      "note": {
+        "en": "Read using curl: Ibn al-Athir claims over 70,000 at al-Aqsa; Ibn al-Qalanisi describes synagogue burning. Same as Europe S403. Late narrative figures are not reliable counts.",
+        "zh": "已用 curl 读全文：伊本·阿西尔称阿克萨有 7 万多人遇害；盖拉尼西记焚烧会堂。与欧洲 S403 相同；后出记载的数字并非可靠统计。"
+      }
+    },
+    {
+      "id": "S253",
+      "text": {
+        "en": "Joseph Tarzi, “Edessa in the Era of Patriarch Michael the Syrian”, Hugoye 3.2 (2000), p. 216.",
+        "zh": "约瑟夫·塔尔齐《叙利亚人米迦勒宗主教时代的埃德萨》，《Hugoye》3.2（2000），第 216 页。"
+      },
+      "url": "https://raw.githubusercontent.com/Beth-Mardutho/hugoye-data/master/pdf/vol3/HV3N2Tarzi.pdf",
+      "note": {
+        "en": "Read scholarly discussion of Syriac chronicles: about 6,000 killed on first day in 1144. Attributed medieval estimate; not a verified count.",
+        "zh": "已读学术文章讨论叙利亚语编年史：1144 年首日约 6,000 人被杀，属中世纪估数，并非核实统计。"
+      }
+    },
+    {
+      "id": "S254",
+      "text": {
+        "en": "Itinerarium Peregrinorum, book 4 chapter 4, trans. James Brundage, Fordham: Richard I massacres prisoners.",
+        "zh": "《朝圣者行程记》第四卷第四章，布伦戴奇译，福特汉姆：理查一世屠杀俘虏。"
+      },
+      "url": "https://sourcebooks.fordham.edu/source/1191hostages.asp",
+      "note": {
+        "en": "Read 2,700 Muslim hostages killed; editorial date 20 August 1191, decision 16 August. Same source and number as Europe S400; partisan crusader chronicle.",
+        "zh": "已读 2,700 名穆斯林人质被杀；编者定于 1191 年 8 月 20 日，决定为 16 日。与欧洲 S400 同来源同数字，记载偏向十字军。"
+      }
+    },
+    {
+      "id": "S255",
+      "text": {
+        "en": "Hadia Dajani-Shakeel, “Some Medieval Accounts of Salah al-Din’s Recovery of Jerusalem”, Fordham.",
+        "zh": "哈迪娅·达贾尼—沙基尔《中世纪记载中的萨拉丁取得耶路撒冷》，福特汉姆。"
+      },
+      "url": "https://sourcebooks.fordham.edu/med/salahdin.asp",
+      "note": {
+        "en": "Read 1187 surrender, ransom, releases, enslavement of those unable to pay and native Christian arrangements. No overall enslaved total used.",
+        "zh": "已读 1187 年投降、赎身、释放、无力赎身者被奴役及本地基督徒安排；不采用被奴役总数。"
+      }
+    },
+    {
+      "id": "S256",
+      "text": {
+        "en": "Suzan Yalman, “The Art of the Seljuq Period in Anatolia”, Metropolitan Museum of Art (2001).",
+        "zh": "苏珊·亚尔曼《安纳托利亚塞尔柱时期的艺术》，大都会艺术博物馆（2001）。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-art-of-the-seljuq-period-in-anatolia-1081-1307",
+      "note": {
+        "en": "Read Baghdad 1055, Manzikert 1071, Rum and Konya; changes in settlement were gradual.",
+        "zh": "已读 1055 年巴格达、1071 年曼齐刻尔特、鲁姆与科尼亚；人口定居变化渐进。"
+      }
+    },
+    {
+      "id": "S257",
+      "text": {
+        "en": "De Expugnatione Terrae Sanctae, Hattin 1187, Fordham Medieval Sourcebook.",
+        "zh": "《圣地陷落记》记 1187 年哈丁，福特汉姆中世纪资料库。"
+      },
+      "url": "https://sourcebooks.fordham.edu/source/1187hattin.asp",
+      "note": {
+        "en": "Read executions of Templars and Hospitallers after capture; no numerical execution total in excerpt.",
+        "zh": "已读被俘圣殿与医院骑士遭处决；节录没有处决总数。"
+      }
+    },
+    {
+      "id": "S258",
+      "text": {
+        "en": "Itinerarium Peregrinorum, peace of 1192, Fordham Medieval Sourcebook.",
+        "zh": "《朝圣者行程记》记 1192 年和约，福特汉姆中世纪资料库。"
+      },
+      "url": "https://sourcebooks.fordham.edu/source/1192peace.asp",
+      "note": {
+        "en": "Read Jerusalem remaining under Saladin, Christian Jaffa and pilgrim access; no disputed duration used.",
+        "zh": "已读耶路撒冷归萨拉丁、基督徒保有雅法及朝觐通行；不采用有争议的期限。"
+      }
+    },
+    {
+      "id": "S259",
+      "text": {
+        "en": "Georgian National Academy of Sciences, Georgian Encyclopedia, “Didgori Battle”.",
+        "zh": "格鲁吉亚国家科学院《格鲁吉亚百科全书》“迪德戈里之战”。"
+      },
+      "url": "https://georgianencyclopedia.ge/index.php/en/form_eng/692",
+      "note": {
+        "en": "Read victory 12 August 1121 and David IV; enormous army figures not adopted.",
+        "zh": "已读 1121 年 8 月 12 日大卫四世获胜，不采用巨大兵力数字。"
+      }
+    },
+    {
+      "id": "S260",
+      "text": {
+        "en": "“T’amar Bagrationi (1184–1210)”, Encyclopedia 2.3 (2022).",
+        "zh": "《塔玛尔·巴格拉季昂（1184—1210）》，《Encyclopedia》2.3（2022）。"
+      },
+      "url": "https://www.mdpi.com/2673-8392/2/3/100",
+      "note": {
+        "en": "Read sole rule from 1184, expansion and patronage; death date disputed, omitted from chapter.",
+        "zh": "已读 1184 年单独执政、扩张与文化赞助；卒年有争议，章节未采用。"
+      }
+    },
+    {
+      "id": "S261",
+      "text": {
+        "en": "Metropolitan Museum of Art, Armenia! exhibition galleries (2018).",
+        "zh": "大都会艺术博物馆《亚美尼亚！》展厅说明（2018）。"
+      },
+      "url": "https://www.metmuseum.org/exhibitions/listings/2018/armenia/exhibition-galleries",
+      "note": {
+        "en": "Read Cilician kingdom, Levon, Sis and Mediterranean relationships.",
+        "zh": "已读奇里乞亚王国、莱翁、西斯与地中海关系。"
+      }
+    },
+    {
+      "id": "S262",
+      "text": {
+        "en": "Frederick II and Patriarch Gerold, letters on the crusade of 1229, Fordham Medieval Sourcebook.",
+        "zh": "腓特烈二世与宗主教杰罗尔德关于 1229 年十字军的信，福特汉姆中世纪资料库。"
+      },
+      "url": "https://sourcebooks.fordham.edu/source/fred2cdelets.asp",
+      "note": {
+        "en": "Read opposed Christian accounts and continued Muslim control of Islamic sanctuaries.",
+        "zh": "已读基督徒内部相反立场，以及伊斯兰宗教场所仍由穆斯林控制。"
+      }
+    },
+    {
+      "id": "S263",
+      "text": {
+        "en": "Philip de Novare, Frederick II’s crusade, Fordham Medieval Sourcebook.",
+        "zh": "诺瓦拉的菲利普记腓特烈二世十字军，福特汉姆中世纪资料库。"
+      },
+      "url": "https://sourcebooks.fordham.edu/source/1228frederick2.asp",
+      "note": {
+        "en": "Read editorial continuation for Khwarazmian capture of Jerusalem in 1244; this is editorial history, not Philip’s own testimony to that event.",
+        "zh": "1244 年花剌子模攻占耶路撒冷据已读的编者续述，不是菲利普对该事的亲历。"
+      }
+    },
+    {
+      "id": "S264",
+      "text": {
+        "en": "Peter Frankopan, The First Crusade: The Call from the East, publisher sample, route map.",
+        "zh": "彼得·弗兰科潘《第一次十字军：东方的呼唤》，出版社试读本行程图。"
+      },
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780099555032/9780099555032-sample.pdf",
+      "note": {
+        "en": "Read and visually inspected PDF page 18: main army via Nicaea, Dorylaion, Pisidian Antioch, Ikonion, Herakleia, Kaisereia, Coxon, Marash and Antioch. Tarsus/Adana branch not used.",
+        "zh": "已读并查看 PDF 第 18 页地图：主力经尼西亚、多里莱翁、皮西迪亚安条克、科尼亚、赫拉克利亚、凯撒利亚、科克松、马拉什至安条克；未采用塔尔苏斯、阿达纳支线。"
+      }
+    },
+    {
+      "id": "S265",
+      "text": {
+        "en": "Baha ed-Din, The Life of Saladin, Palestine Pilgrims’ Text Society translation (1897), pp. 116–118.",
+        "zh": "巴哈丁《萨拉丁传》，巴勒斯坦朝圣者文献学会英译（1897），第 116—118 页。"
+      },
+      "url": "https://queriesonislam.wordpress.com/wp-content/uploads/2011/01/life-of-saladin.pdf",
+      "note": {
+        "en": "Read Hattin, Tiberias, Acre, Tibnin, Sidon, Beirut, Ascalon and Jerusalem sequence. Coast connectors schematic; Tyre resisted. Old converted intermediate dates contain errors, not adopted.",
+        "zh": "已读哈丁、太巴列、阿卡、提卜宁、西顿、贝鲁特、亚实基伦、耶路撒冷次序；沿海连接为示意，推罗未被攻占。旧译历法换算有误，不采用中途日期。"
+      }
+    },
+    {
+      "id": "S266",
+      "text": {
+        "en": "Andrew Peacock, “Saljuqs iii. Saljuqs of Rum”, Encyclopaedia Iranica.",
+        "zh": "安德鲁·皮科克《塞尔柱三：鲁姆塞尔柱》，《伊朗百科全书》。"
+      },
+      "url": "https://www.iranicaonline.org/articles/saljuqs/saljuqs-iii/",
+      "note": {
+        "en": "Read competing Turkish leaders, Eastern Roman civil wars and gradual settlement.",
+        "zh": "已读突厥领袖竞争、东罗马内战与渐进移民。"
+      }
+    },
+    {
+      "id": "S267",
+      "text": {
+        "en": "William of Tyre, fall of Edessa, Fordham Medieval Sourcebook.",
+        "zh": "提尔的威廉《埃德萨陷落》，福特汉姆中世纪资料库。"
+      },
+      "url": "https://sourcebooks.web.fordham.edu/source/tyre-edessa.asp",
+      "note": {
+        "en": "Read 1144 killing of inhabitants and fatal crush at citadel; Latin Christian perspective.",
+        "zh": "已读 1144 年杀害居民与城堡前的致命拥挤，属拉丁基督教视角。"
+      }
+    },
+    {
+      "id": "S268",
+      "text": {
+        "en": "Niketas Choniates, sack of Constantinople in 1204, Fordham Medieval Sourcebook.",
+        "zh": "尼基塔斯·霍尼亚提斯记 1204 年君士坦丁堡被劫，福特汉姆中世纪资料库。"
+      },
+      "url": "https://sourcebooks.fordham.edu/source/choniates1.asp",
+      "note": {
+        "en": "Read plunder, killing and damage to churches; survivor’s Eastern Roman perspective. No casualty total used.",
+        "zh": "已读劫掠、杀人及教堂受损，是东罗马幸存者视角，不采用伤亡总数。"
+      }
+    },
+    {
+      "id": "S300",
+      "text": {
+        "en": "D. O. Morgan, “Mongols”, Encyclopaedia of Islam, second edition, vol. VII (1993), pp. 231–232.",
+        "zh": "戴维·摩根《蒙古人》，《伊斯兰百科全书》第二版第七卷（1993），第 231—232 页。"
+      },
+      "url": "https://archive.org/details/mongols-ei",
+      "note": {
+        "en": "Read full OCR: Hülegü claimed more than 200,000 dead at Baghdad; Mustawfi’s 800,000 seems improbably high; no reliable total possible. Same source and figures as Silk Road S68. These are rival claims, not a reliable range.",
+        "zh": "已读全文 OCR：旭烈兀称巴格达死者逾 20 万；穆斯塔菲的 80 万高得不可信，无法获得可靠总数。与丝绸之路 S68 同来源同数字，是竞争说法，并非可靠区间。"
+      }
+    },
+    {
+      "id": "S301",
+      "text": {
+        "en": "Reuven Amitai, “Hulagu Khan”, Encyclopaedia Iranica (2004).",
+        "zh": "鲁文·阿米泰《旭烈兀汗》，《伊朗百科全书》（2004）。"
+      },
+      "url": "https://www.iranicaonline.org/articles/hulagu-khan/",
+      "note": {
+        "en": "Read Alamut 1256, Baghdad massacre February 1258, Syrian campaign and Kitbuqa. Exact Baghdad surrender/sack day varies by account, so event uses month precision.",
+        "zh": "已读 1256 年阿拉穆特、1258 年 2 月巴格达屠杀、叙利亚远征与怯的不花；投降、劫城具体日期依记载不同，事件采用月精度。"
+      }
+    },
+    {
+      "id": "S302",
+      "text": {
+        "en": "Reuven Amitai, “Il-khanids i. Dynastic History”, Encyclopaedia Iranica (2004).",
+        "zh": "鲁文·阿米泰《伊儿汗国一：王朝史》，《伊朗百科全书》（2004）。"
+      },
+      "url": "https://www.iranicaonline.org/articles/il-khanids-i-dynastic-history/",
+      "note": {
+        "en": "Read Ain Jalut 3 September 1260, Syria frontier, religious change and 1335 fragmentation.",
+        "zh": "已读 1260 年 9 月 3 日艾因贾鲁特、叙利亚边界、宗教变化与 1335 年分裂。"
+      }
+    },
+    {
+      "id": "S303",
+      "text": {
+        "en": "Suzan Yalman, “The Art of the Mamluk Period”, Metropolitan Museum of Art (2001).",
+        "zh": "苏珊·亚尔曼《马穆鲁克时期的艺术》，大都会艺术博物馆（2001）。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-art-of-the-mamluk-period-1250-1517",
+      "note": {
+        "en": "Read military enslavement, training, manumission, rule from 1250 to 1517, Hijaz and patronage.",
+        "zh": "已读军事奴役、训练、释放、1250—1517 年统治、汉志与文化赞助。"
+      }
+    },
+    {
+      "id": "S304",
+      "text": {
+        "en": "Angus Stewart, “Reframing the Mongols in 1260: the Armenians, the Mongols and the Magi”, author manuscript.",
+        "zh": "安格斯·斯图尔特《重看 1260 年蒙古人：亚美尼亚人、蒙古人与东方三博士》，作者稿。"
+      },
+      "url": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/9576/RefrMongDRAFT.pdf?sequence=1",
+      "note": {
+        "en": "Read opening sections and note 55: Cilician and Antioch alliances, Mamluk passage and Ain Jalut; Antioch taken amid massacre in 1268. No secure toll used.",
+        "zh": "已读开篇及注 55：奇里乞亚、安条克结盟、马穆鲁克通行与艾因贾鲁特，1268 年安条克屠杀；无可靠总数。"
+      }
+    },
+    {
+      "id": "S305",
+      "text": {
+        "en": "Institute of Ismaili Studies, Isfahan in the Safar-nama, “Massacre in Isfahan by Timur-Lang”.",
+        "zh": "伊斯玛仪研究所《〈旅行记〉中的伊斯法罕》“帖木儿屠杀”一节。"
+      },
+      "url": "https://nasirkhusraw.iis.ac.uk/places/isfahan/",
+      "note": {
+        "en": "Read recovered indexed section: reportedly 70,000 killed in 1387 after tax collectors were killed. Same source and figure as Central Asia S205. A reported historical figure, not a census; this section is modern commentary, not Nasir Khusraw’s eyewitness testimony.",
+        "zh": "已读检索恢复的相关段落：1387 年征税者被杀后，据报 7 万人遇害。同中亚 S205 来源、数字；是历史传述而非统计，此段为现代说明，不是霍斯鲁亲历。"
+      }
+    },
+    {
+      "id": "S306",
+      "text": {
+        "en": "Peter Jackson, “Jalayerids”, Encyclopaedia Iranica (2008).",
+        "zh": "彼得·杰克逊《札剌亦儿王朝》，《伊朗百科全书》（2008）。"
+      },
+      "url": "https://www.iranicaonline.org/articles/jalayerids/",
+      "note": {
+        "en": "Read full generated PDF: Baghdad stormed 9 July 1401, massacre and destruction; Jalayirid and Kara Koyunlu succession. Same source as Central Asia S244. No medieval total adopted.",
+        "zh": "已读生成的完整 PDF：1401 年 7 月 9 日攻破巴格达、屠杀与破坏，以及札剌亦儿与黑羊更替；同中亚 S244，不采用中世纪总数。"
+      }
+    },
+    {
+      "id": "S307",
+      "text": {
+        "en": "İsmail Aka, “Timur”, TDV İslâm Ansiklopedisi (2012).",
+        "zh": "伊斯梅尔·阿卡《帖木儿》，土耳其宗教基金会《伊斯兰百科全书》（2012）。"
+      },
+      "url": "https://islamansiklopedisi.org.tr/timur",
+      "note": {
+        "en": "Read Turkish full account: Aleppo–Hama–Homs–Damascus, and 1402 Kemah–Sivas–Kayseri–Kırşehir–Ankara march; Bayezid captured 28 July 1402. Same source as Central Asia S206.",
+        "zh": "已读土耳其文全文：阿勒颇—哈马—霍姆斯—大马士革，以及 1402 年凯马赫—锡瓦斯—开塞利—克尔谢希尔—安卡拉行程；巴耶济德 1402 年 7 月 28 日被俘，同中亚 S206。"
+      }
+    },
+    {
+      "id": "S308",
+      "text": {
+        "en": "UNESCO/IAU Portal to the Heritage of Astronomy, Maragheh observatory case study.",
+        "zh": "联合国教科文组织／国际天文学联合会天文遗产门户，马拉盖天文台案例。"
+      },
+      "url": "https://web.astronomicalheritage.net/index.php/show-entity?identity=000029&idsubentity=1",
+      "note": {
+        "en": "Read construction from 1259 under Hülegü, Tusi, astronomical tables and excavated site; no reported library volume total adopted.",
+        "zh": "已读 1259 年起旭烈兀资助、图西、星表与考古遗址；不采用藏书总数。"
+      }
+    },
+    {
+      "id": "S309",
+      "text": {
+        "en": "Charles Melville, “Jame al-tawarik”, Encyclopaedia Iranica (2008).",
+        "zh": "查尔斯·梅尔维尔《史集》，《伊朗百科全书》（2008）。"
+      },
+      "url": "https://www.iranicaonline.org/articles/jame-al-tawarik/",
+      "note": {
+        "en": "Read composition 1300–1310, Rashid al-Din, collaborators and peoples included; court position shapes narrative.",
+        "zh": "已读 1300—1310 年编写、拉施特、合作者与记述人群；宫廷身份影响叙述。"
+      }
+    },
+    {
+      "id": "S310",
+      "text": {
+        "en": "Ludolph of Suchem, The Fall of Acre, Fordham Medieval Sourcebook.",
+        "zh": "苏海姆的鲁道夫《阿卡陷落》，福特汉姆中世纪资料库。"
+      },
+      "url": "https://sourcebooks.fordham.edu/source/1291acre.asp",
+      "note": {
+        "en": "Read survivors’ stories of drowning, killing and captives. Author wrote later, gives confused dates and huge totals; none used. Editorial introduction supports 1291.",
+        "zh": "已读幸存者讲述的溺亡、杀戮与俘虏；作者后出，日期混乱、数字巨大，均不采用。1291 年据编者引言。"
+      }
+    },
+    {
+      "id": "S311",
+      "text": {
+        "en": "L. Venegoni, “Hülegü’s Campaign in the West (1256–1260)”, Transoxiana, Eran ud Aneran (2003).",
+        "zh": "韦内戈尼《旭烈兀西征（1256—1260）》，《Transoxiana》纪念文集（2003）。"
+      },
+      "url": "https://www.transoxiana.org/Eran/Articles/venegoni.html",
+      "note": {
+        "en": "Read full text via curl. Route from Qazvin via Hamadan, Kermanshah and Hulwan to Baghdad; later Syrian campaign. Article contains date typos; those dates and evaluative wording not adopted.",
+        "zh": "已用 curl 读全文：加兹温经哈马丹、克尔曼沙赫、胡勒万至巴格达及后来叙利亚远征；文章有日期误字，不采用其误字与评价措辞。"
+      }
+    },
+    {
+      "id": "S313",
+      "text": {
+        "en": "Linda Komaroff and Suzan Yalman, “The Art of the Ilkhanid Period”, Metropolitan Museum of Art (2001).",
+        "zh": "琳达·科马罗夫、苏珊·亚尔曼《伊儿汗国时期的艺术》，大都会艺术博物馆（2001）。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-art-of-the-ilkhanid-period-1256-1353",
+      "note": {
+        "en": "Read Ghazan’s 1295 conversion, northwestern Iranian centre, cultural exchange and fragmentation after 1335.",
+        "zh": "已读合赞 1295 年改宗、伊朗西北中心、文化交流及 1335 年后分裂。"
+      }
+    },
+    {
+      "id": "S312",
+      "text": {
+        "en": "Yaşar Yücel, “Timur Tarihine dair Araştırmalar”, Belleten 42/166 (1978).",
+        "zh": "亚沙尔·于杰尔《帖木儿史研究》，《Belleten》42/166（1978）。"
+      },
+      "url": "https://belleten.gov.tr/eng/full-text/1505/tur",
+      "note": {
+        "en": "Read return march from Damascus via Homs, Hama, Aleppo, Birecik, Urfa and Mardin. This supplies the northern detour, rather than a direct desert road to Baghdad.",
+        "zh": "已读大马士革经霍姆斯、哈马、阿勒颇、比雷吉克、乌尔法至马尔丁的回程；用于北绕路线，不画直接穿沙漠至巴格达。"
+      }
+    },
+    {
+      "id": "S314",
+      "text": {
+        "en": "Ali Aktan, “Timur’un Anadolu Seferleri ve Sonuçları” (2012).",
+        "zh": "阿里·阿克坦《帖木儿的安纳托利亚远征及结果》（2012）。"
+      },
+      "url": "https://isamveri.org/pdfdrg/D261975/2012/2012_AKTAN.pdf",
+      "note": {
+        "en": "Read relevant passage, PDF page 18: Mardin to Mosul, detachment towards Baghdad and Timur following. Dashed schematic route joins recorded towns.",
+        "zh": "已读 PDF 第 18 页相关段落：马尔丁至摩苏尔，分军前往巴格达，帖木儿跟进；虚线示意连接有记录的城镇。"
+      }
+    },
+    {
+      "id": "S315",
+      "text": {
+        "en": "Ursula Nashashibi, “Ajaeb al-maqdur”, Encyclopaedia Iranica: Ibn Arabshah and Timur.",
+        "zh": "纳沙希比《帖木儿传》，《伊朗百科全书》：阿拉伯沙与帖木儿。"
+      },
+      "url": "https://www.iranicaonline.org/articles/ajaeb-al-maqdur/",
+      "note": {
+        "en": "Read deportation from Damascus, plunder of Syrian cities and author’s hostility; scholarly assessment of a survivor’s narrative.",
+        "zh": "已读大马士革被迁者、叙利亚城市被劫及作者对帖木儿的敌意，是对幸存者记载的学术评估。"
+      }
+    },
+    {
+      "id": "S216",
+      "text": {
+        "en": "“Imperial landscapes and client management on the Roman–Fatimid frontier in eleventh-century Syria”, Byzantine and Modern Greek Studies.",
+        "zh": "《十一世纪叙利亚罗马—法蒂玛边界的帝国与附庸》，《拜占庭与现代希腊研究》。"
+      },
+      "url": "https://www.cambridge.org/core/journals/byzantine-and-modern-greek-studies/article/imperial-landscapes-and-client-management-on-the-romanfatimid-frontier-in-eleventhcentury-syria/C599F723B8074CCD4077B6AB00E2385E",
+      "note": {
+        "en": "Read opening historical section: Eastern Roman capture of Antioch in 969 and Hamdanid Aleppo.",
+        "zh": "已读开篇历史部分：969 年东罗马攻占安条克与哈姆丹的阿勒颇。"
+      }
+    },
+    {
+      "id": "S316",
+      "text": {
+        "en": "History Museum of Armenia, The Armenian Kingdom of Cilicia.",
+        "zh": "亚美尼亚历史博物馆《奇里乞亚亚美尼亚王国》。"
+      },
+      "url": "https://historymuseum.am/en/map_content_type/the-armenian-kingdom-of-cilicia-1080-1375/",
+      "note": {
+        "en": "Read Mamluk capture of Sis in 1375.",
+        "zh": "已读马穆鲁克于 1375 年取得西斯。"
+      }
+    },
+    {
+      "id": "S217",
+      "text": {
+        "en": "Febe Armanios, Islam: Sunnis and Shiites, Congressional Research Service (23 February 2004).",
+        "zh": "菲比·阿尔马尼奥斯《伊斯兰：逊尼派与什叶派》，美国国会研究处（2004 年 2 月 23 日）。"
+      },
+      "url": "https://www2.law.umaryland.edu/marshall/crsreports/crsdocuments/RS2174501232004.pdf",
+      "note": {
+        "en": "Read origins and geographical distribution. Used for broad community locations, without population percentages or an exact contemporary census.",
+        "zh": "已读起源与地理分布，仅用于群体大致分布，不采用人口比例或当代精确统计。"
+      }
+    },
+    {
+      "id": "S269",
+      "text": {
+        "en": "Heath W. Lowry and Feridun Emecen, “Trabzon”, TDV İslâm Ansiklopedisi, vol. 41 (2012), historical section.",
+        "zh": "希思·劳里、费里敦·埃梅詹《特拉布宗》，土耳其宗教基金会《伊斯兰百科全书》第 41 卷（2012），历史部分。"
+      },
+      "url": "https://cdn2.islamansiklopedisi.org.tr/dosya/41/C41023177.pdf",
+      "note": {
+        "en": "Read scanned article’s medieval history: Trebizond becomes a Komnenian state’s capital in 1204. No later population figures used.",
+        "zh": "已读扫描条目中世纪部分：1204 年特拉布宗成为科穆宁政权都城；不采用后期人口数字。"
+      }
+    },
+    {
+      "id": "S400",
+      "text": {
+        "en": "Metropolitan Museum of Art, The Art of the Ottomans before 1600 (2002): Constantinople in 1453; Mamluk conquest in 1517.",
+        "zh": "纽约大都会艺术博物馆，《1600 年前的奥斯曼艺术》（2002）：1453 年君士坦丁堡、1517 年征服马穆鲁克。"
+      },
+      "url": "https://www.metmuseum.org/essays/the-art-of-the-ottomans-before-1600",
+      "note": {
+        "en": "Trebizond in 1461 also corroborated by the museum’s collection catalogue: https://www.metmuseum.org/art/collection/search/192693",
+        "zh": "1461 年特拉布宗也由该馆藏品目录佐证：https://www.metmuseum.org/art/collection/search/192693"
+      }
+    },
+    {
+      "id": "S401",
+      "text": {
+        "en": "Osman G. Özgüdenli, Ottoman-Persian Relations i, Encyclopaedia Iranica: Ismail at Tabriz in 1501; Selim’s itinerary via Eskişehir, Konya, Kayseri and Sivas to Chaldiran and Tabriz.",
+        "zh": "奥斯曼·厄兹居登利，《奥斯曼—伊朗关系（一）》，《伊朗百科全书》：1501 年大不里士建国；塞利姆经埃斯基谢希尔、科尼亚、开塞利、锡瓦斯进军恰尔德兰、大不里士。"
+      },
+      "url": "https://www.iranicaonline.org/articles/ottoman-persian-relations-i-under-sultan-selim-i-and-shah-esmail-i/",
+      "note": {
+        "en": "The article prints 3 August for Chaldiran; the dedicated entry S402 establishes 23 August. Only the named stops, not a daily track, are mapped.",
+        "zh": "本条战日误作 8 月 3 日，采用专条 S402 的 8 月 23 日；路线仅连接有记载的城镇，不是逐日轨迹。"
+      }
+    },
+    {
+      "id": "S402",
+      "text": {
+        "en": "Michael J. McCaffrey, Čālderān, Encyclopaedia Iranica (1990): Ottoman victory on 23 August 1514.",
+        "zh": "迈克尔·麦卡弗里，《恰尔德兰》，《伊朗百科全书》（1990）：1514 年 8 月 23 日奥斯曼获胜。"
+      },
+      "url": "https://www.iranicaonline.org/articles/calderan-battle/"
+    },
+    {
+      "id": "S403",
+      "text": {
+        "en": "Encyclopaedia Iranica, Boundaries i. With the Ottoman Empire: Amasya 1555 and Zuhab, 17 May 1639, established the broad frontier later delimited more closely.",
+        "zh": "《伊朗百科全书》，《边界（一）：与奥斯曼帝国》：1555 年阿马西亚、1639 年 5 月 17 日祖哈布条约形成后来进一步划定的大体分界。"
+      },
+      "url": "https://www.iranicaonline.org/articles/boundaries-i/"
+    },
+    {
+      "id": "S404",
+      "text": {
+        "en": "Hamid Algar, Shiʿism in Iran Since the Safavids, Encyclopaedia Iranica: Ismail enforced Shi‘i prayer rituals at Tabriz under threat of death.",
+        "zh": "哈米德·阿尔加，《萨法维以来伊朗的什叶派》，《伊朗百科全书》：伊斯玛仪以死刑威胁强推什叶派礼仪。"
+      },
+      "url": "https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix2-islam-in-iran/iran-ix23-shiism-in-iran-since-the-safavids/"
+    },
+    {
+      "id": "S405",
+      "text": {
+        "en": "Fariba Zarinebaf-Shahr, Qızılbash “Heresy” and Rebellion in Ottoman Anatolia During the Sixteenth Century, Anatolia Moderna 7 (1997): manuscript claims of over 40,000 killed and gaps in records.",
+        "zh": "法丽芭·扎里内巴夫—沙赫尔，《十六世纪奥斯曼安纳托利亚的奇兹尔巴什“异端”与反叛》，Anatolia Moderna 第 7 卷（1997）：编年史流传逾 4 万被杀的说法，档案有缺口。"
+      },
+      "url": "https://www.persee.fr/doc/anatm_1297-8094_1997_num_7_1_946",
+      "note": {
+        "en": "The total is a chronicle tradition, not an established count.",
+        "zh": "总数是编年史传统，不是确证统计。"
+      }
+    },
+    {
+      "id": "S406",
+      "text": {
+        "en": "Hakob Papazian, Armenia and Iran vi, Encyclopaedia Iranica (1986): contemporary testimony of more than 300,000 deportees from the wider region in 1604–1605.",
+        "zh": "哈科布·帕帕江，《亚美尼亚与伊朗（六）》，《伊朗百科全书》（1986）：同时代记述中，1604—1605 年整个地区被迁者超过 30 万。"
+      },
+      "url": "https://www.iranicaonline.org/articles/armenia-vi/",
+      "note": {
+        "en": "Regional estimate, not the population of Julfa.",
+        "zh": "地区性估计，并非朱利法一城人口。"
+      }
+    },
+    {
+      "id": "S407",
+      "text": {
+        "en": "Sebouh David Aslanian, From the Indian Ocean to the Mediterranean (University of California Press, 2011), chapter 1 opening: up to 300,000 Armenians and others deported in 1603–1605.",
+        "zh": "塞布·阿斯拉尼安，《从印度洋到地中海》（加州大学出版社，2011）第一章开头：1603—1605 年至多 30 万亚美尼亚人与其他居民被迁走。"
+      },
+      "url": "https://www.jstor.org/stable/10.1525/j.ctt1pp9cg",
+      "note": {
+        "en": "The chapter opening was readable in JSTOR’s book listing; the full chapter was not accessible.",
+        "zh": "读到 JSTOR 书目页所列章节开头，未读完整章节。"
+      }
+    },
+    {
+      "id": "S408",
+      "text": {
+        "en": "Jaeheon Jeong, Making and Unmaking of the Quarter in Safavid Isfahan: Christian Armenian Residential Spaces and Interreligious Coexistence, 1605–1722, pp. 39–42: Julfa deportees via Tabriz, Qazvin and Kashan to Isfahan.",
+        "zh": "郑在宪，《萨法维伊斯法罕街区的形成与消解：1605—1722 年亚美尼亚基督徒居住空间与跨宗教共处》，第 39—42 页：朱利法被迁居民经大不里士、加兹温、卡尚到伊斯法罕。"
+      },
+      "url": "https://www.academia.edu/165751770/Making_and_Unmaking_of_the_Quarter_in_Safavid_Isfahan_Christian_Armenian_Residential_Spaces_and_Interreligious_Coexistence_1605_1722",
+      "note": {
+        "en": "Read the displayed thesis text and its citations to Armenian chronicles; route joins named towns and is approximate.",
+        "zh": "已读页面呈现的论文及其亚美尼亚编年史引文；路线仅连接有记载城镇，属示意。"
+      }
+    },
+    {
+      "id": "S409",
+      "text": {
+        "en": "Masashi Haneda and Rudi Matthee, Isfahan vii. Safavid Period, Encyclopaedia Iranica (2006): Tenreiro’s report of 5,000 victims of the conquest; the siege and famine ending 23 October 1722 after about six months.",
+        "zh": "羽田正、鲁迪·马修，《伊斯法罕（七）：萨法维时期》，《伊朗百科全书》（2006）：滕雷罗转述征服后 5,000 名死者；1722 年围城、饥荒约六个月，10 月 23 日投降。"
+      },
+      "url": "https://www.iranicaonline.org/articles/isfahan-vii-safavid-period/",
+      "note": {
+        "en": "The 5,000 is a traveller’s attributed report, not a verified count; no dependable total is used for the 1722 famine.",
+        "zh": "5,000 是旅行者转述，非核实统计；1722 年饥荒不采用未经确证的死亡总数。"
+      }
+    },
+    {
+      "id": "S410",
+      "text": {
+        "en": "Encyclopaedia Iranica, Portugal i. Relations with Persia in the Early Modern Age: Portuguese Gulf ports, Hormuz in 1622 and Muscat in 1650.",
+        "zh": "《伊朗百科全书》，《葡萄牙（一）：近代早期与伊朗的关系》：葡萄牙海湾据点、1622 年霍尔木兹与 1650 年马斯喀特。"
+      },
+      "url": "https://www.iranicaonline.org/articles/portugal-i/"
+    },
+    {
+      "id": "S411",
+      "text": {
+        "en": "Ehud R. Toledano, The Ottoman Slave Trade and Its Suppression: 1840–1890 (Princeton University Press, 1982), introduction: earlier Black Sea and East African routes, domestic and military slavery.",
+        "zh": "埃胡德·托莱达诺，《奥斯曼奴隶贸易及其压制：1840—1890》（普林斯顿大学出版社，1982）导论：此前的黑海、东非路线，家庭与军事奴役。"
+      },
+      "url": "https://api.pageplace.de/preview/DT0400.9781400857234_A23704624/preview-9781400857234_A23704624.pdf",
+      "note": {
+        "en": "Read publisher preview introduction; no pre-1800 regional total claimed.",
+        "zh": "已读出版社预览导论；不声称有 1800 年前全地区可靠总数。"
+      }
+    },
+    {
+      "id": "S412",
+      "text": {
+        "en": "British Museum, Life in a Cup: Coffee Culture in the Islamic World (2021), large-print exhibition guide: Yemen, coffeehouses, prohibitions, and enslaved plantation labour supplying Ottoman markets from the 1730s.",
+        "zh": "大英博物馆，《杯中生活：伊斯兰世界的咖啡文化》（2021）展览大字导览：也门、咖啡馆、禁令，以及 1730 年代起向奥斯曼市场供货的奴役种植园劳动。"
+      },
+      "url": "https://www.britishmuseum.org/sites/default/files/2021-10/Life_in_a_cup_coffee_culture_in_the_Islamic_world_large_print_guide_1021.pdf"
+    },
+    {
+      "id": "S413",
+      "text": {
+        "en": "Daniel Goffman, Ottoman Millets in the Early Seventeenth Century, New Perspectives on Turkey 11 (1994), abstract: the millet model was substantially formulated after the Tanzimat.",
+        "zh": "丹尼尔·戈夫曼，《十七世纪初的奥斯曼米勒特》，New Perspectives on Turkey 第 11 卷（1994）摘要：米勒特制度的解释框架很大程度形成于坦志麦特以后。"
+      },
+      "url": "https://www.cambridge.org/core/journals/new-perspectives-on-turkey/article/abs/ottoman-millets-in-the-early-seventeenth-century1/C5385DFE8BCBF8121655F8DA0D459AC9",
+      "note": {
+        "en": "Abstract read; not the full article.",
+        "zh": "已读摘要，未读全文。"
+      }
+    },
+    {
+      "id": "S414",
+      "text": {
+        "en": "Metropolitan Museum of Art, Islamic Art: The Historical Context: recruitment, conversion and training of Janissaries and palace servants.",
+        "zh": "大都会艺术博物馆，《伊斯兰艺术：历史背景》：禁卫军与宫廷人员的征集、改宗及训练。"
+      },
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Islamic_art_in_the_Metropolitan_Museum_the_historical_context.pdf"
+    },
+    {
+      "id": "S415",
+      "text": {
+        "en": "UNESCO, At-Turaif District in ad-Dir’iyah: independent Arabian state and the alliance of the House of Saud with religious reform.",
+        "zh": "联合国教科文组织，《德拉伊耶图赖夫区》：阿拉伯内陆国家及沙特家族与宗教改革的结合。"
+      },
+      "url": "https://whc.unesco.org/en/list/1329"
+    },
+    {
+      "id": "S416",
+      "text": {
+        "en": "Ehsan Yarshater, Chronology of Iranian History Part 1, Encyclopaedia Iranica: Safavid, Afsharid, Zand and Qajar succession.",
+        "zh": "埃赫桑·雅尔沙特尔，《伊朗历史年表（一）》，《伊朗百科全书》：萨法维、阿夫沙尔、赞德、恺加的更替。"
+      },
+      "url": "https://www.iranicaonline.org/articles/chronology-of-iranian-history-part-1/"
+    },
+    {
+      "id": "S417",
+      "text": {
+        "en": "Edward S. Creasy, History of the Ottoman Turks, vol. I, Selim’s campaigns: Aleppo, Damascus, Jerusalem, Gaza, Sinai and Ridaniya.",
+        "zh": "爱德华·克里西，《奥斯曼土耳其人史》第一卷塞利姆战役：阿勒颇、大马士革、耶路撒冷、加沙、西奈、里达尼耶。"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/History_of_the_Ottoman_Turks%3B_from_the_beginning_of_their_Empire_to_the_Present_Time%2C_in_Two_Volumes%2C_Vol._I_%28IA_dli.granth.91463%29.pdf",
+      "note": {
+        "en": "The indexed passage was read, not the full volume. Public-domain nineteenth-century narrative; a corridor between named places, not a daily march record.",
+        "zh": "读到索引呈现的有关段落，未读全卷。公版十九世纪叙事史；路线为记载地点间的通道，不是逐日记录。"
+      }
+    },
+    {
+      "id": "S418",
+      "text": {
+        "en": "Vazken S. Ghougassian, Julfa i. Safavid Period, Encyclopaedia Iranica (2009): demolition, deportation and the foundation and trading networks of New Julfa.",
+        "zh": "瓦兹根·古加相，《朱利法（一）：萨法维时期》，《伊朗百科全书》（2009）：毁城、驱逐、新朱利法建立及贸易网络。"
+      },
+      "url": "https://www.iranicaonline.org/articles/julfa-i-safavid-period/"
+    },
+    {
+      "id": "S430",
+      "text": {
+        "en": "Meir Litvak, Karbala, Encyclopaedia Iranica (2010): about 5,000 killed in the Saudi-Wahhabi sack, dated here to 21 April 1801.",
+        "zh": "梅尔·利特瓦克，《卡尔巴拉》，《伊朗百科全书》（2010）：沙特—瓦哈比劫掠约杀害 5,000 人，本条记为 1801 年 4 月 21 日。"
+      },
+      "url": "https://www.iranicaonline.org/articles/karbala/?generate_pdf=1",
+      "note": {
+        "en": "The spec and Rasheed S431 date the attack to 1802. The disagreement is stated in the chapter and event.",
+        "zh": "spec 与拉希德 S431 记为 1802 年；正文与事件说明此日期分歧。"
+      }
+    },
+    {
+      "id": "S431",
+      "text": {
+        "en": "Adil Rasheed, Political Islam: Parallel Currents in West Asia and South Asia (MP-IDSA / Pentagon Press, 2024), p. 179: Karbala in 1802 and destruction of Diriyah in 1818, including killing of scholars and Abdullah’s execution.",
+        "zh": "阿迪尔·拉希德，《政治伊斯兰：西亚与南亚的平行潮流》（MP-IDSA / Pentagon Press，2024），第 179 页：1802 年卡尔巴拉、1818 年毁德拉伊耶，含杀害学者及处死阿卜杜拉。"
+      },
+      "url": "https://www.idsa.in/system/files/book/political-islam-arasheed.pdf",
+      "note": {
+        "en": "No dependable total for Diriyah deaths established.",
+        "zh": "未核实到德拉伊耶死亡的可靠总数。"
+      }
+    },
+    {
+      "id": "S432",
+      "text": {
+        "en": "Xavier de Planhol, Boundaries ii. With Russia, Encyclopaedia Iranica: Gulistan 1813, Turkmenchay 1828, Yerevan, Nakhichevan and the Aras frontier.",
+        "zh": "泽维尔·德普朗霍尔，《边界（二）：与俄国》，《伊朗百科全书》：1813 年古利斯坦、1828 年土库曼恰伊，埃里温、纳希切万与阿拉斯河边界。"
+      },
+      "url": "https://www.iranicaonline.org/articles/boundaries-ii/?generate_pdf=1",
+      "note": {
+        "en": "Use year precision; the entry prints the Julian treaty date.",
+        "zh": "采用年精度，原文条约日期为儒略历。"
+      }
+    },
+    {
+      "id": "S433",
+      "text": {
+        "en": "Eugene Rogan, The Damascus Events (Basic Books, 2024), publisher description: violence began 9 July 1860, lasted eight days, and killed 5,000 Christians.",
+        "zh": "尤金·罗根，《大马士革事件》（Basic Books，2024）出版社介绍：1860 年 7 月 9 日起暴力持续八天，5,000 名基督徒被杀。"
+      },
+      "url": "https://www.hachettebookgroup.com/titles/eugene-rogan/the-damascus-events/9781541604278/?lens=basic-books",
+      "note": {
+        "en": "Publisher description read, not the full book.",
+        "zh": "只读出版社介绍，未读全书。"
+      }
+    },
+    {
+      "id": "S434",
+      "text": {
+        "en": "Bedross Der Matossian, The Ottoman Massacres of Armenians, 1894–1896 and 1909, Cambridge World History of Genocide (2023), abstract: over 200,000 and over 20,000 killed respectively.",
+        "zh": "贝德罗斯·德尔·马托西安，《奥斯曼对亚美尼亚人的屠杀，1894—1896 与 1909》，《剑桥种族灭绝世界史》（2023）摘要：分别逾 20 万、逾 2 万人被杀。"
+      },
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-world-history-of-genocide/ottoman-massacres-of-armenians-18941896-and-1909/81A9DF0AD37185DBCB8BB02DDC44D10C",
+      "note": {
+        "en": "Abstract only. Upper Hamidian estimate; USHMM S435 supplies the lower estimate.",
+        "zh": "只读摘要；哈米德屠杀估计上限，较低估计见 S435。"
+      }
+    },
+    {
+      "id": "S435",
+      "text": {
+        "en": "US Holocaust Memorial Museum, The Armenian Genocide (1915–16): In Depth: at least 80,000 Hamidian deaths; 664,000–1.2 million Armenian deaths from spring 1915 to autumn 1916.",
+        "zh": "美国大屠杀纪念馆，《亚美尼亚种族灭绝（1915—1916）：深入阅读》：哈米德屠杀至少 8 万死者；1915 年春至 1916 年秋死亡 66.4 万至 120 万。"
+      },
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth",
+      "note": {
+        "en": "Same institutional source as ww1; the 664,000 lower endpoint is not a count for all of 1915–1923.",
+        "zh": "与一战主题同一机构来源；66.4 万下限不代表 1915—1923 年全部死者。"
+      }
+    },
+    {
+      "id": "S436",
+      "text": {
+        "en": "Raymond Kévorkian, The Extermination of Ottoman Armenians by the Young Turk Regime (1915–1916), Sciences Po Online Encyclopedia of Mass Violence (2008): around 1.5 million deaths and documented deportation roads.",
+        "zh": "雷蒙·凯沃尔基安，《青年土耳其党政权对奥斯曼亚美尼亚人的灭绝（1915—1916）》，巴黎政治学院大规模暴力在线百科（2008）：约 150 万死者及有记录的驱逐道路。"
+      },
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/extermination-ottoman-armenians-young-turk-regime-1915-1916.html",
+      "note": {
+        "en": "Same source as ww1 and europe-states; Aleppo–Meskene–Deir ez-Zor is one corridor, not the itinerary of all deportees.",
+        "zh": "与一战、欧洲主题同源；阿勒颇—迈斯凯奈—代尔祖尔只是其中一条通道。"
+      }
+    },
+    {
+      "id": "S437",
+      "text": {
+        "en": "Republic of Türkiye Ministry of Foreign Affairs, The Events of 1915 and the Turkish-Armenian Controversy over History: An Overview: official denial of planned extermination and proposal for a joint historical commission.",
+        "zh": "土耳其外交部，《1915 年事件与土耳其—亚美尼亚历史争议概述》：否认有计划灭绝的官方立场，以及联合历史委员会提议。"
+      },
+      "url": "https://www.mfa.gov.tr/the-events-of-1915-and-the-turkish-armenian-controversy-over-history_-an-overview.en.mfa",
+      "note": {
+        "en": "Cited for the government’s position, not as an independent casualty assessment.",
+        "zh": "仅用于官方立场，不作独立伤亡研究。"
+      }
+    },
+    {
+      "id": "S438",
+      "text": {
+        "en": "International Association of Genocide Scholars, resolution of 13 June 1997 affirming the Armenian genocide.",
+        "zh": "国际种族灭绝学者协会，1997 年 6 月 13 日确认亚美尼亚种族灭绝的决议。"
+      },
+      "url": "https://genocidescholars.org/wp-content/uploads/2019/04/IAGSArmenian-Genocide-Resolution-_0.pdf"
+    },
+    {
+      "id": "S439",
+      "text": {
+        "en": "International Association of Genocide Scholars, December 2007 resolution recognising the Assyrian and Greek genocides alongside the Armenian genocide.",
+        "zh": "国际种族灭绝学者协会，2007 年 12 月决议，把亚述人、希腊人的遭遇与亚美尼亚种族灭绝一并认定。"
+      },
+      "url": "https://www.aga-online.org/wp-content/uploads/IAGS_Resolution.pdf",
+      "note": {
+        "en": "Read the primary resolution in an AGA mirror; attribution is explicit in the chapter.",
+        "zh": "通过 AGA 镜像读取原决议；正文明确注明认定者。"
+      }
+    },
+    {
+      "id": "S440",
+      "text": {
+        "en": "American University of Beirut Archives, First World War exhibit, Famine and Disease: Mount Lebanon lost 20–30 percent of its population; blockade, locusts, drought, hoarding and disease.",
+        "zh": "贝鲁特美国大学档案馆，一战展《饥荒与疾病》：黎巴嫩山人口损失 20%—30%，涉及封锁、蝗灾、干旱、囤积与疾病。"
+      },
+      "url": "https://online-exhibit.aub.edu.lb/exhibits/show/wwi/1915/famine-and-disease"
+    },
+    {
+      "id": "S441",
+      "text": {
+        "en": "National Army Museum, Mesopotamia campaign: about 13,000 prisoners at Kut, one third dying from disease, malnutrition and cruel treatment.",
+        "zh": "英国国家陆军博物馆，《美索不达米亚战役》：库特约 1.3 万战俘，三分之一死于疾病、营养不良及虐待。"
+      },
+      "url": "https://www.nam.ac.uk/explore/mesopotamia-campaign",
+      "note": {
+        "en": "Same source as ww1 S136; deaths during captivity, not all on the march.",
+        "zh": "与一战主题 S136 同源；指整个囚禁期间死亡，并非全在行军途中。"
+      }
+    },
+    {
+      "id": "S442",
+      "text": {
+        "en": "Hassan Abdulrazzak, The Iraq Rebellion of 1920: Empire in Crisis, British Library / Qatar Digital Library (7 January 2026): about 6,000 Iraqi and 500 British and Indian deaths, bombing and crop destruction.",
+        "zh": "哈桑·阿卜杜勒拉扎克，《1920 年伊拉克起义：帝国的危机》，英国图书馆／卡塔尔数字图书馆（2026 年 1 月 7 日）：约 6,000 名伊拉克人、500 名英印人员死亡，及轰炸、毁粮。"
+      },
+      "url": "https://www.qdl.qa/en/iraq-rebellion-1920-empire-crisis"
+    },
+    {
+      "id": "S443",
+      "text": {
+        "en": "Fred Lawson, Iraq’s 1920 Revolution, Ohio State University Origins (July 2020): British indiscriminate aerial bombardment and suppression by late October.",
+        "zh": "弗雷德·劳森，《伊拉克 1920 年革命》，俄亥俄州立大学 Origins（2020 年 7 月）：英国不加区分的空中轰炸及到 10 月下旬的镇压。"
+      },
+      "url": "https://origins.osu.edu/index.php/connecting-history/iraq-1920-revolution-revolt"
+    },
+    {
+      "id": "S444",
+      "text": {
+        "en": "Sykes–Picot Agreement, 1916, primary text at Yale Law School’s Avalon Project.",
+        "zh": "1916 年《赛克斯—皮科协定》，耶鲁法学院 Avalon 收录原文。"
+      },
+      "url": "https://avalon.law.yale.edu/20th_century/sykes.asp"
+    },
+    {
+      "id": "S445",
+      "text": {
+        "en": "Hussein–McMahon Correspondence, 1915–1916, British publication of 1939, University of Exeter Digital Archive of the Middle East.",
+        "zh": "1915—1916 年侯赛因—麦克马洪通信，英国 1939 年公布本，埃克塞特大学中东数字档案。"
+      },
+      "url": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/464",
+      "note": {
+        "en": "Archive catalogue read; the letter texts were also read in the primary-document transcription at https://jewishvirtuallibrary.org/the-hussein-mcmahon-correspondence-july-1915-august-1916 .",
+        "zh": "已读档案目录，书信原文另通过 Jewish Virtual Library 的原始文献转录读取。"
+      }
+    },
+    {
+      "id": "S446",
+      "text": {
+        "en": "Balfour Declaration, 2 November 1917, primary text at Yale Law School’s Avalon Project.",
+        "zh": "1917 年 11 月 2 日《贝尔福宣言》，耶鲁法学院 Avalon 收录原文。"
+      },
+      "url": "https://avalon.law.yale.edu/20th_century/balfour.asp"
+    },
+    {
+      "id": "S447",
+      "text": {
+        "en": "National Library Board Singapore, Opening of the Suez Canal: 17 November 1869.",
+        "zh": "新加坡国家图书馆管理局，《苏伊士运河开通》：1869 年 11 月 17 日。"
+      },
+      "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=15fcae20-2e3d-4eec-b5ab-2384f1aac2b9",
+      "note": {
+        "en": "Same source as industrial-revolution event ev-suez-opening.",
+        "zh": "与工业革命主题 ev-suez-opening 同源。"
+      }
+    },
+    {
+      "id": "S448",
+      "text": {
+        "en": "BP, Our History: oil struck at Masjid-i-Sulaiman on 26 May 1908 under the D’Arcy concession.",
+        "zh": "BP，《我们的历史》：达西特许权之下，1908 年 5 月 26 日马斯吉德苏莱曼出油。"
+      },
+      "url": "https://www.bp.com/en-GB/about-us/who-we-are/our-history",
+      "note": {
+        "en": "Company history used for date and place, not its celebratory interpretation.",
+        "zh": "公司史仅用于日期、地点，不沿用其赞颂性解释。"
+      }
+    },
+    {
+      "id": "S449",
+      "text": {
+        "en": "Robin Mills, Under the Mountains: Kurdish Oil and Regional Politics (Oxford Institute for Energy Studies, 2016), section 2.2: Kirkuk discovery in October 1927.",
+        "zh": "罗宾·米尔斯，《山脉之下：库尔德石油与地区政治》（牛津能源研究所，2016），第 2.2 节：1927 年 10 月基尔库克发现石油。"
+      },
+      "url": "https://www.kurdipedia.org/files/books/2025/625653.PDF?ver=133855578848208118",
+      "note": {
+        "en": "Read scholarly report in a mirror.",
+        "zh": "通过镜像读取研究报告。"
+      }
+    },
+    {
+      "id": "S450",
+      "text": {
+        "en": "Aramco, Our History: commercial oil at Dammam No. 7 in 1938.",
+        "zh": "阿美公司，《我们的历史》：1938 年达曼七号井产出商业石油。"
+      },
+      "url": "https://www.aramco.com/about-us/our-history"
+    },
+    {
+      "id": "S451",
+      "text": {
+        "en": "Kuwait Oil Company, Progress and Prosperity: oil discovered at Burgan in 1938.",
+        "zh": "科威特石油公司，《进步与繁荣》：1938 年布尔甘发现石油。"
+      },
+      "url": "https://www.kockw.com/sites/EN/Other%20Publications/Historical/Progress%20and%20Prosperity.pdf"
+    },
+    {
+      "id": "S452",
+      "text": {
+        "en": "Convention concerning the Exchange of Greek and Turkish Populations, 30 January 1923, text published by Türkiye’s Foreign Ministry.",
+        "zh": "1923 年 1 月 30 日《关于希腊与土耳其人口交换的公约》，土耳其外交部公布文本。"
+      },
+      "url": "https://www.mfa.gov.tr/lausanne-peace-treaty-vi_-convention-concerning-the-exchange-of-greek-and-turkish-populations-signed-at-lausanne_.en.mfa",
+      "note": {
+        "en": "Same source as europe-states S518; compulsory exchange and exemptions.",
+        "zh": "与欧洲主题 S518 同源；强制交换及豁免条款。"
+      }
+    },
+    {
+      "id": "S453",
+      "text": {
+        "en": "Euronews, Israel’s Prime Minister Benjamin Netanyahu recognises Armenian genocide for first time, 27 August 2025: contemporary reporting of recognition by about 34 states.",
+        "zh": "欧洲新闻台，2025 年 8 月 27 日关于内塔尼亚胡首次承认亚美尼亚种族灭绝的报道：当时报道约有 34 国承认。"
+      },
+      "url": "https://www.euronews.com/2025/08/27/israels-prime-minister-benjamin-netanyahu-recognises-armenian-genocide-for-first-time",
+      "note": {
+        "en": "Press count; criteria vary between government and parliamentary recognition. Not a verified count from the Armenian MFA list.",
+        "zh": "媒体统计；政府、议会承认口径不同，不是从亚美尼亚外交部清单独立核出的总数。"
+      }
+    },
+    {
+      "id": "S454",
+      "text": {
+        "en": "National Army Museum, Lawrence of Arabia: the man behind the robes: Aqaba on 6 July 1917, Tafileh in January 1918, Damascus on 1 October 1918.",
+        "zh": "英国国家陆军博物馆，《阿拉伯的劳伦斯：长袍背后的人》：1917 年 7 月 6 日亚喀巴、1918 年 1 月塔菲拉、10 月 1 日大马士革。"
+      },
+      "url": "https://www.nam.ac.uk/explore/lawrence-arabia-man-behind-robes"
+    },
+    {
+      "id": "S455",
+      "text": {
+        "en": "National Army Museum, Egypt and Palestine campaign: Romani, El Arish, Rafah, Gaza and Beersheba, Jerusalem, Megiddo and Damascus.",
+        "zh": "英国国家陆军博物馆，《埃及与巴勒斯坦战役》：罗马尼、阿里什、拉法、加沙与贝尔谢巴、耶路撒冷、米吉多、大马士革。"
+      },
+      "url": "https://www.nam.ac.uk/explore/egypt-and-palestine-campaign",
+      "note": {
+        "en": "Multiple operations simplified to a northbound corridor, not a unit itinerary.",
+        "zh": "多次行动合为北上通道，不代表单一部队逐日行程。"
+      }
+    },
+    {
+      "id": "S456",
+      "text": {
+        "en": "A. S. Rappoport, History of Egypt, vol. XII (1904), public-domain text at Project Gutenberg: Egyptian army through El Arish, Gaza and Jaffa to Acre and Damascus, 1831–1832.",
+        "zh": "A. S. 拉波波特，《埃及史》第十二卷（1904），古腾堡公版全文：1831—1832 年埃及军队经阿里什、加沙、雅法到阿卡、大马士革。"
+      },
+      "url": "https://www.gutenberg.org/cache/epub/17332/pg17332-images.html",
+      "note": {
+        "en": "Old narrative used for named route stops; joins the land force with Ibrahim’s command at Jaffa, not his personal journey by sea.",
+        "zh": "旧叙事史仅用于途经点；表示在雅法与易卜拉欣汇合的陆军，不把他的海路行程画成陆路。"
+      }
+    },
+    {
+      "id": "S457",
+      "text": {
+        "en": "Abbas Amanat, Constitutional Revolution ii. Events, Encyclopaedia Iranica: parliament and constitutional movement of 1906.",
+        "zh": "阿巴斯·阿马纳特，《立宪革命（二）：事件》，《伊朗百科全书》：1906 年议会与立宪运动。"
+      },
+      "url": "https://www.iranicaonline.org/articles/constitutional-revolution-ii/"
+    },
+    {
+      "id": "S458",
+      "text": {
+        "en": "San Remo Conference resolution of 25 April 1920, primary text reproduced from UNISPAL.",
+        "zh": "1920 年 4 月 25 日圣雷莫会议决议，转存的 UNISPAL 原文。"
+      },
+      "url": "https://www.science.co.il/Arab-Israeli-conflict/documents/1920-04-25-San-Remo-Conference-resolution.pdf"
+    },
+    {
+      "id": "S459",
+      "text": {
+        "en": "Convention on the Prevention and Punishment of the Crime of Genocide, 1948, Article II, United Nations.",
+        "zh": "1948 年《防止及惩治灭绝种族罪公约》第二条，联合国。"
+      },
+      "url": "https://www.un.org/en/genocide-prevention/1948-convention"
+    },
+    {
+      "id": "S460",
+      "text": {
+        "en": "Elena Andreeva, Russia i. Russo-Iranian Relations, Encyclopaedia Iranica (2014), PDF p. 7: Ganja in January 1804, 1,500–3,000 inhabitants massacred.",
+        "zh": "叶莲娜·安德烈耶娃，《俄国（一）：俄伊关系》，《伊朗百科全书》（2014），PDF 第 7 页：1804 年 1 月占贾，1,500—3,000 居民遭杀害。"
+      },
+      "url": "https://www.iranicaonline.org/articles/russia-i-relations/?generate_pdf=1",
+      "note": {
+        "en": "Both endpoints reported by this entry; its Turkmenchay year typo is not used.",
+        "zh": "区间两端均见此条；不采用其土库曼恰伊年份笔误。"
+      }
+    },
+    {
+      "id": "S461",
+      "text": {
+        "en": "New Zealand History, Arab Revolt: Mecca, Jeddah, Rabigh, Yanbu, Wejh, Aqaba, Deraa and Damascus.",
+        "zh": "新西兰历史网，《阿拉伯起义》：麦加、吉达、拉比格、延布、沃季、亚喀巴、德拉、大马士革。"
+      },
+      "url": "https://nzhistory.govt.nz/war/ottoman-empire/arab-revolt",
+      "note": {
+        "en": "The page’s June dating of Aqaba conflicts with S454; use the museum’s 6 July 1917.",
+        "zh": "该页亚喀巴记为六月，与 S454 不符；采用博物馆的 1917 年 7 月 6 日。"
+      }
+    },
+    {
+      "id": "S462",
+      "text": {
+        "en": "Türkiye Ministry of Foreign Affairs, statement no. 109, 19 May 2025: rejection of Pontic genocide allegations.",
+        "zh": "土耳其外交部，2025 年 5 月 19 日第 109 号声明：拒绝本都种族灭绝指控。"
+      },
+      "url": "https://www.mfa.gov.tr/no_-109_-yunanistan-da-19-mayis-2025-tarihinde-duzenlenen-bazi-etkinlikler-ve-yapilan-aciklamalar-hk.en.mfa",
+      "note": {
+        "en": "Government position, not independent history.",
+        "zh": "官方立场，并非独立史学研究。"
+      }
+    },
+    {
+      "id": "S480",
+      "text": {
+        "en": "International Bank for Reconstruction and Development, The Economy of Turkey (1951), historical background: republic in October 1923 and abolition of the caliphate in March 1924.",
+        "zh": "国际复兴开发银行，《土耳其经济》（1951）历史背景：1923 年 10 月成立共和国、1924 年 3 月废除哈里发。"
+      },
+      "url": "https://documents1.worldbank.org/curated/en/494931468172170282/pdf/UNN3000Turkey000Preliminary0report.pdf"
+    },
+    {
+      "id": "S481",
+      "text": {
+        "en": "Ehsan Yarshater, Iran ii(2), Islamic Period, page 5, Encyclopaedia Iranica: Reza Shah’s dynasty and reforms.",
+        "zh": "埃赫桑·雅尔沙特尔，《伊朗（二）伊斯兰时期》第五页，《伊朗百科全书》：礼萨沙阿王朝与改革。"
+      },
+      "url": "https://www.iranicaonline.org/articles/iran-ii2-islamic-period-page-5/"
+    },
+    {
+      "id": "S482",
+      "text": {
+        "en": "Saudi Arabia Ministry of Foreign Affairs, KSA History: proclamation of the kingdom from 23 September 1932.",
+        "zh": "沙特阿拉伯外交部，《王国历史》：1932 年 9 月 23 日起采用沙特阿拉伯王国国名。"
+      },
+      "url": "https://www.mofa.gov.sa/en/ksa/Pages/history.aspx",
+      "note": {
+        "en": "Used for proclamation, not the page’s celebratory interpretation.",
+        "zh": "仅用于建国日期，不沿用赞颂性叙述。"
+      }
+    },
+    {
+      "id": "S483",
+      "text": {
+        "en": "Library of Congress, Iraq: A Country Study (1988), World War I and the British Mandate: 1930 treaty, British bases and the end of the mandate in 1932.",
+        "zh": "美国国会图书馆，《伊拉克国别研究》（1988），一战与英国委任统治：1930 年条约、英国基地、1932 年委任统治结束。"
+      },
+      "url": "https://countrystudies.us/iraq/19.htm",
+      "note": {
+        "en": "Text read in Country Studies mirror.",
+        "zh": "通过 Country Studies 镜像读取。"
+      }
+    },
+    {
+      "id": "S484",
+      "text": {
+        "en": "Covenant of the League of Nations, Article 22, primary text at Yale Avalon: provisionally recognised independence and mandatory advice.",
+        "zh": "《国际联盟盟约》第二十二条，耶鲁 Avalon 原文：暂获承认的独立与委任统治指导。"
+      },
+      "url": "https://avalon.law.yale.edu/20th_century/leagcov.asp"
+    },
+    {
+      "id": "S485",
+      "text": {
+        "en": "Mandate for Palestine, League of Nations, 1922, primary text, articles 1–2.",
+        "zh": "国际联盟 1922 年《巴勒斯坦委任统治书》，原文第一、二条。"
+      },
+      "url": "https://content.ecf.org.il/files/M00301%20-%20Text%20of%20the%20British%20Mandate%20for%20Palestine%20%281922%29.pdf"
+    },
+    {
+      "id": "S486",
+      "text": {
+        "en": "UN General Assembly resolution 181 (II), 29 November 1947: recommended partition, economic union and international Jerusalem.",
+        "zh": "联合国大会第 181（II）号决议，1947 年 11 月 29 日：建议分治、经济联盟与耶路撒冷国际化。"
+      },
+      "url": "https://unispal.un.org/pdfs/7F0AF2BD897689B785256C330061D253.pdf"
+    },
+    {
+      "id": "S487",
+      "text": {
+        "en": "UN Conciliation Commission for Palestine report reproducing resolution 194 (III), paragraph 11: return and compensation.",
+        "zh": "联合国巴勒斯坦和解委员会报告，载第 194（III）号决议第十一段：返回与赔偿。"
+      },
+      "url": "https://unispal.un.org/pdfs/88D7FEE435D4B34285256102007764F6.pdf"
+    },
+    {
+      "id": "S488",
+      "text": {
+        "en": "UN Economic Survey Mission for the Middle East (Clapp Mission), 1949: 726,000 refugees who left Israeli-held territory and could not return.",
+        "zh": "联合国近东经济调查团（克拉普调查团），1949：72.6 万人离开以色列控制区而无法返回。"
+      },
+      "url": "https://www.un.org/unispal/document/auto-insert-194924/",
+      "note": {
+        "en": "Contemporary estimate, distinct from modern totals or UNRWA registrations.",
+        "zh": "同时代估计，不同于今天的总数或近东救济工程处登记数。"
+      }
+    },
+    {
+      "id": "S489",
+      "text": {
+        "en": "Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (Cambridge University Press, 2004), Appendix 1: British February 1949 estimate of 810,000.",
+        "zh": "本尼·莫里斯，《巴勒斯坦难民问题的诞生：再探》（剑桥大学出版社，2004），附录一：英国 1949 年 2 月估计 81 万。"
+      },
+      "url": "https://www.cambridge.org/core/books/abs/birth-of-the-palestinian-refugee-problem-revisited/appendix-1/B1F892429AEE9FFDB5B2B7750E02C10B",
+      "note": {
+        "en": "Read displayed appendix text; historical estimates had different methods and coverage.",
+        "zh": "已读页面呈现的附录文字；历史估计的方法、范围不同。"
+      }
+    },
+    {
+      "id": "S490",
+      "text": {
+        "en": "Benny Morris, 1948: A History of the First Arab-Israeli War (Yale University Press, 2008), pp. 289–290: around 50,000 expelled from Lydda and Ramle; order towards Beit Nabala.",
+        "zh": "本尼·莫里斯，《1948：第一次阿拉伯—以色列战争史》（耶鲁大学出版社，2008），第 289—290 页：吕大与拉姆勒约 5 万人被驱逐，命令指向贝特纳巴拉。"
+      },
+      "url": "https://www.rahs-open-lid.com/wp-content/uploads/2024/01/Morris-Benny-1948_-A-History-of-the-First-Arab-Israeli-War-Yale-University-Press-2008.pdf",
+      "note": {
+        "en": "Full book text read in a mirror; route joins recorded places, not each family’s path.",
+        "zh": "通过镜像读取全书有关段落；路线连接记载地点，不代表每个家庭的具体行程。"
+      }
+    },
+    {
+      "id": "S491",
+      "text": {
+        "en": "Walid Khalidi, Palestine and Palestine Studies, One Century after World War I and the Balfour Declaration, SOAS lecture (2014), PDF p. 4: about 60,000 from Lydda and Ramla forced towards Ramallah.",
+        "zh": "瓦利德·哈立迪，《一战与贝尔福宣言百年之后的巴勒斯坦及巴勒斯坦研究》，SOAS 演讲（2014），PDF 第 4 页：吕大、拉姆勒约 6 万人被迫走向拉姆安拉。"
+      },
+      "url": "https://www.soas.ac.uk/sites/default/files/2022-10/Palestine%20and%20Palestine%20Studies,%20One%20Century%20after%20World%20War%20I%20and%20the%20Balfour%20Declaration.pdf"
+    },
+    {
+      "id": "S492",
+      "text": {
+        "en": "Yoav Gelber, Three Case Studies of the War in Palestine in 1948, The Tel Aviv Review of Books: Deir Yassin named lists around 100 dead and differing interpretations.",
+        "zh": "约阿夫·格尔贝，《1948 年巴勒斯坦战争的三个案例》，《特拉维夫书评》：代尔亚辛约百名死者的名单及不同解释。"
+      },
+      "url": "https://www.tarb.co.il/three-case-studies-of-the-war-in-palestine-in-1948/",
+      "note": {
+        "en": "Scholarly review; explicitly disputes a planned massacre interpretation, unlike Morris and Palestinian scholarship.",
+        "zh": "学者书评；作者否认预谋屠杀的解释，与莫里斯及巴勒斯坦研究者不同。"
+      }
+    },
+    {
+      "id": "S493",
+      "text": {
+        "en": "Benny Morris, Kfar Etzion, Tablet (2014): 127 defenders killed on 13 May 1948, most murdered during or after surrender.",
+        "zh": "本尼·莫里斯，《卡法尔埃齐翁》，Tablet（2014）：1948 年 5 月 13 日 127 名守卫者死亡，多数在投降期间或之后被杀。"
+      },
+      "url": "https://www.tabletmag.com/sections/israel-middle-east/articles/kfar-etzion",
+      "note": {
+        "en": "127 is the day’s total, not a confirmed count killed after surrender.",
+        "zh": "127 是当天总数，不是全部在投降后遇害的确证人数。"
+      }
+    },
+    {
+      "id": "S494",
+      "text": {
+        "en": "Hadassah, 76 Years after Hadassah Convoy Massacre: Honoring the Victims (2024): 78 killed on 13 April 1948; convoy carried staff, patients and soldiers.",
+        "zh": "哈达萨，《车队屠杀 76 年后：纪念受害者》（2024）：1948 年 4 月 13 日 78 人被杀；车队载医护、病人与军人。"
+      },
+      "url": "https://www.hadassah.org/story/76-years-after-hadassah-convoy-massacre-honoring-the-victims",
+      "note": {
+        "en": "Institutional commemoration by the victims’ organisation.",
+        "zh": "受害者所属机构的纪念文章。"
+      }
+    },
+    {
+      "id": "S495",
+      "text": {
+        "en": "Adam Raz, A Buried War Crime Is Unearthed, Haaretz, 21 January 2022, Akevot archive: Israeli veterans’ testimony of killing unarmed men at Tantura.",
+        "zh": "亚当·拉兹，《被掩埋的战争罪被揭开》，《国土报》2022 年 1 月 21 日，Akevot 存档：以军老兵关于坦图拉杀害未武装男子的证言。"
+      },
+      "url": "https://www.akevot.org.il/wp-content/uploads/2022/01/2022-01-21-Haaretz-Eng-Adam-Raz-A-buried-war-crime-is-unearthed.pdf",
+      "note": {
+        "en": "No settled toll; the article says a claim above 200 is uncorroborated.",
+        "zh": "没有定论总数；文章明确说超过 200 的说法未获佐证。"
+      }
+    },
+    {
+      "id": "S496",
+      "text": {
+        "en": "Esther Meir-Glitzenstein, The Farhud, US Holocaust Memorial Museum: 150–180 Jews murdered, while the official Iraqi inquiry counted 128.",
+        "zh": "埃斯特·梅尔—格利岑施泰因，《法胡德》，美国大屠杀纪念馆：150—180 名犹太人被杀，伊拉克官方调查则记 128 人。"
+      },
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-farhud",
+      "note": {
+        "en": "Both the scholarly estimate and official inquiry count are reported in this article.",
+        "zh": "学者估计与官方调查数均由本条转述。"
+      }
+    },
+    {
+      "id": "S497",
+      "text": {
+        "en": "Arieh L. Avneri, The Claim of Dispossession (English edition, 1984), p. 276: 820,000 Jews left Arab countries in 1948–1972, 586,000 settled in Israel.",
+        "zh": "阿里耶·阿夫内里，《被剥夺的主张》（英文版，1984），第 276 页：1948—1972 年 82 万犹太人离开阿拉伯国家，其中 58.6 万到以色列。"
+      },
+      "url": "https://www.rahs-open-lid.com/wp-content/uploads/2024/01/Avneri-Arieh-L.-The-Claim-of-Dispossession_-Jewish-Land-Settlement-and-the-Arabs-1878-1948-Routledge-1982.pdf",
+      "note": {
+        "en": "Read the book’s relevant pages in a mirror. Author’s interpretation is contested; aggregate has a longer period than 1948. Sources giving 850,000 often include non-Arab countries and are not combined into a false range.",
+        "zh": "通过镜像读取有关页；作者解释有争议，统计时段长于 1948。85 万的来源常包含非阿拉伯国家，不拼成虚假区间。"
+      }
+    },
+    {
+      "id": "S498",
+      "text": {
+        "en": "UNRWA, Frequently Asked Questions: Palestine refugee eligibility, loss of home and livelihood, and eligible descendants.",
+        "zh": "近东救济工程处，《常见问题》：巴勒斯坦难民资格、失去家园及生计、符合条件的后代。"
+      },
+      "url": "https://www.unrwa.org/faq"
+    },
+    {
+      "id": "S499",
+      "text": {
+        "en": "Riccardo Bogliolo, Damascus, October 1925, Leibniz Institute of European History, Human Rights History Atlas: French bombardment killed hundreds and destroyed neighbourhoods.",
+        "zh": "里卡尔多·博廖洛，《1925 年 10 月的大马士革》，莱布尼茨欧洲历史研究所人权史地图集：法国轰炸毁掉街区，数百人死亡。"
+      },
+      "url": "https://hhr-atlas.ieg-mainz.de/articles/bogliolo-damascus"
+    },
+    {
+      "id": "S500",
+      "text": {
+        "en": "Martin van Bruinessen, The Abolition of the Caliphate, Secularization and Kurdish Nationalism, Routledge (2024), PDF p. 14: Sheikh Said and 46 associates executed on 29 June 1925.",
+        "zh": "马丁·范布鲁伊内森，《废除哈里发、世俗化与库尔德民族主义》，Routledge（2024），PDF 第 14 页：谢赫·赛义德及 46 名同伴于 1925 年 6 月 29 日被处死。"
+      },
+      "url": "https://kurdlib.online/sites/55/files/Bruinessen-The-abolition-of-the-caliphate-seculariz_1.pdf"
+    },
+    {
+      "id": "S501",
+      "text": {
+        "en": "Hans-Lukas Kieser, Dersim Massacre, 1937–1938, Sciences Po Online Encyclopedia of Mass Violence: official report of 13,160 civilian deaths and 11,818 deportees; 40,000 considered implausible.",
+        "zh": "汉斯—卢卡斯·基泽，《德西姆屠杀，1937—1938》，巴黎政治学院大规模暴力在线百科：官方报告 13,160 名平民死亡、11,818 人迁走，认为 4 万死亡不可信。"
+      },
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/dersim-massacre-1937-1938.html"
+    },
+    {
+      "id": "S502",
+      "text": {
+        "en": "Tijmen C. Baarda, Missionary involvement with the Simele massacre in 1933: the end of American sympathy for the Assyrians, British Journal of Middle Eastern Studies 52/1 (2025), pp. 120–138 (online 2023): more than 600 Assyrian Christians killed.",
+        "zh": "蒂门·巴尔达，《1933 年西梅勒屠杀中的传教士：美国对亚述人同情的结束》，《英国中东研究杂志》52/1（2025），第 120—138 页（2023 年网络发表）：逾 600 名亚述基督徒被杀。"
+      },
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/13530194.2023.2233218",
+      "note": {
+        "en": "Abstract and indexed opening read; full PDF unavailable. Higher totals not used.",
+        "zh": "读到摘要与索引中的开头文字，完整 PDF 无法取得；未用更高总数。"
+      }
+    },
+    {
+      "id": "S503",
+      "text": {
+        "en": "Matthew Hughes, The Banality of Brutality: British Armed Forces and the Repression of the Arab Revolt in Palestine, 1936–39, Journal of Palestine Studies 39/2 (2010): al-Bassa mined-bus killing, at least 20 villagers.",
+        "zh": "马修·休斯，《暴行的平常化：英国武装力量与镇压 1936—1939 年巴勒斯坦阿拉伯起义》，《巴勒斯坦研究杂志》39/2（2010）：巴萨村地雷巴士杀戮，至少 20 名村民。"
+      },
+      "url": "https://ciaotest.cc.columbia.edu/journals/jps/v39i2/f_0025895_21187.pdf",
+      "note": {
+        "en": "Full article read in Columbia’s archive mirror.",
+        "zh": "通过哥伦比亚大学档案镜像读取全文。"
+      }
+    },
+    {
+      "id": "S504",
+      "text": {
+        "en": "Sarah Adamczyk, Driven Out: The Continuing Forced Displacement of Palestinian Residents from Hebron’s Old City, Norwegian Refugee Council (2013), historical background: 67 Jews killed in Hebron on 24 August 1929.",
+        "zh": "萨拉·阿达姆奇克，《被赶走：希伯伦老城巴勒斯坦居民的持续被迫迁徙》，挪威难民委员会（2013）历史背景：1929 年 8 月 24 日希伯伦 67 名犹太人被杀。"
+      },
+      "url": "https://www.nrc.no/globalassets/pdf/reports/driven-out-the-continuing-forced-displacement-of-palestinian-residents-from-hebrons-old-city.pdf",
+      "note": {
+        "en": "A humanitarian NGO report, not an original demographic study.",
+        "zh": "人道机构报告，并非原始人口统计研究。"
+      }
+    },
+    {
+      "id": "S505",
+      "text": {
+        "en": "Republic of Türkiye Ministry of Culture and Tourism, Antakya Historical City Centre, History: French–Turkish agreement of 23 June 1939, Hatay assembly vote and French withdrawal in July.",
+        "zh": "土耳其文化旅游部，安塔基亚历史城区《历史》：1939 年 6 月 23 日法土协议、哈塔伊议会表决、7 月法军撤出。"
+      },
+      "url": "https://antakyatarihikentmerkezi.ktb.gov.tr/EN-348066/history.html",
+      "note": {
+        "en": "One party’s official account; used for dates and transfer, not its legitimacy language.",
+        "zh": "当事一方的官方叙述；只用于日期及移交，不沿用合法性措辞。"
+      }
+    },
+    {
+      "id": "S506",
+      "text": {
+        "en": "Bruce R. Kuniholm, Azarbaijan v. History from 1941 to 1947, Encyclopaedia Iranica: Anglo-Soviet invasion on 25 August 1941 and the autonomous Azerbaijan government.",
+        "zh": "布鲁斯·库尼霍尔姆，《阿塞拜疆（五）：1941—1947 年历史》，《伊朗百科全书》：1941 年 8 月 25 日英苏入侵与阿塞拜疆自治政府。"
+      },
+      "url": "https://www.iranicaonline.org/articles/azerbaijan-v/"
+    },
+    {
+      "id": "S507",
+      "text": {
+        "en": "Library of Congress, Lebanon: A Country Study (1987), World War II and Independence: independence struggle in 1943 and final withdrawal in 1946.",
+        "zh": "美国国会图书馆，《黎巴嫩国别研究》（1987），二战与独立：1943 年独立斗争及 1946 年最后撤军。"
+      },
+      "url": "https://countrystudies.us/lebanon/21.htm"
+    },
+    {
+      "id": "S508",
+      "text": {
+        "en": "British White Paper of 1939, primary text at Yale Avalon: immigration and land-transfer restrictions and constitutional proposals.",
+        "zh": "1939 年英国白皮书，耶鲁 Avalon 原文：移民、土地转让限制及宪政建议。"
+      },
+      "url": "https://avalon.law.yale.edu/20th_century/brwh1939.asp"
+    },
+    {
+      "id": "S509",
+      "text": {
+        "en": "Egyptian–Israeli General Armistice Agreement, 24 February 1949, Article V: demarcation line not a political or territorial boundary.",
+        "zh": "1949 年 2 月 24 日埃及—以色列停战协定第五条：分界线不是政治或领土边界。"
+      },
+      "url": "https://avalon.law.yale.edu/20th_century/arm01.asp"
+    },
+    {
+      "id": "S510",
+      "text": {
+        "en": "Israeli–Syrian General Armistice Agreement, 20 July 1949, primary text at Yale Avalon.",
+        "zh": "1949 年 7 月 20 日以色列—叙利亚停战协定，耶鲁 Avalon 原文。"
+      },
+      "url": "https://avalon.law.yale.edu/20th_century/arm04.asp"
+    },
+    {
+      "id": "S511",
+      "text": {
+        "en": "University of Exeter Special Collections, Iran and the Kurdish collections (January 2020): diplomatic name Iran from 1935 and Mahabad republic in 1946.",
+        "zh": "埃克塞特大学特藏，伊朗与库尔德藏品介绍（2020 年 1 月）：1935 年对外采用伊朗名称、1946 年马哈巴德共和国。"
+      },
+      "url": "https://specialcollections.exeter.ac.uk/2020/01/",
+      "note": {
+        "en": "Used only for these claims; other parts of this page contain errors and are not relied on.",
+        "zh": "仅用于上述事实；该页其他部分有误，不据其叙述。"
+      }
+    },
+    {
+      "id": "S463",
+      "text": {
+        "en": "David Gaunt, Naures Atto and Soner O. Barthoma (eds), Let Them Not Return (Berghahn, 2017), introduction: early Assyrian death claims 180,000–275,000, whose accuracy cannot be checked.",
+        "zh": "冈特、阿托、巴尔托马编，《不让他们回来》（2017）导言：早期亚述死者估计 18 万至 27.5 万，准确性无法核实。"
+      },
+      "url": "https://mail.berghahnbooks.com/downloads/intros/GauntLet_intro.pdf",
+      "note": {
+        "en": "Same source and explicitly uncertain figures as ww1 S114.",
+        "zh": "与一战主题 S114 同源，保留数字不确定性的说明。"
+      }
+    },
+    {
+      "id": "S464",
+      "text": {
+        "en": "Foundation of the Hellenic World, Foreign Policy, 1897–1922: Greek institutional estimate of 250,000 Ottoman Greeks dead in labour battalions by the end of 1918.",
+        "zh": "希腊世界基金会，《对外政策，1897—1922》：估计到 1918 年底，25 万奥斯曼希腊人死于劳工营。"
+      },
+      "url": "https://www.fhw.gr/chronos/13/en/foreign_policy/choros/06.html",
+      "note": {
+        "en": "Same source as ww1 S115; no generally accepted scholarly count for this period.",
+        "zh": "与一战主题 S115 同源；这一时段没有学界公认总数。"
+      }
+    },
+    {
+      "id": "S465",
+      "text": {
+        "en": "Armenian Ministry of Foreign Affairs, Recognition: national, parliamentary, international and subnational recognition documents.",
+        "zh": "亚美尼亚外交部，《承认》：国家、议会、国际与地方层次的承认文件。"
+      },
+      "url": "https://www.mfa.am/en/recognition/",
+      "note": {
+        "en": "Not a clean country total; S453 separately identifies a contemporary press count.",
+        "zh": "本页不是口径统一的国家总表；同时代媒体统计另见 S453。"
+      }
+    },
+    {
+      "id": "S466",
+      "text": {
+        "en": "British Library Partnership Team, Historical Profile: Saudi Arabia, Qatar Digital Library (14 October 2014): the 1744 alliance.",
+        "zh": "英国图书馆合作团队，《沙特阿拉伯历史简介》，卡塔尔数字图书馆（2014）：1744 年结盟。"
+      },
+      "url": "https://qdl.qa/historical-profile-saudi-arabia"
+    },
+    {
+      "id": "S467",
+      "text": {
+        "en": "Türkiye Ministry of Foreign Affairs, Armenian Claims and Historical Facts: Questions and Answers (2007), question 8: official estimate of around 300,000 Armenian losses.",
+        "zh": "土耳其外交部，《亚美尼亚人的主张与历史事实：问答》（2007），第八问：官方估计亚美尼亚人损失约 30 万。"
+      },
+      "url": "https://www.mfa.gov.tr/data/DISPOLITIKA/ErmeniIddialari/ingilizce_Soru_CevapKitapcigi.pdf",
+      "note": {
+        "en": "Government position, not independent demographic research; same source as ww1 S110.",
+        "zh": "官方立场，并非独立人口研究，与一战主题 S110 同源。"
+      }
+    },
+    {
+      "id": "S512",
+      "text": {
+        "en": "United Nations, Origins and Evolution of the Palestine Problem, Part I: Iraq independent on 3 October 1932, mandate framework and Transjordan independence in 1946.",
+        "zh": "联合国，《巴勒斯坦问题的起源与演变》第一部分：1932 年 10 月 3 日伊拉克独立，委任统治及 1946 年外约旦独立。"
+      },
+      "url": "https://www.un.org/unispal/es/history/origins-and-evolution-of-the-palestine-problem/part-i-1917-1947/",
+      "note": {
+        "en": "Read indexed English text on the UNISPAL Spanish-route page.",
+        "zh": "读到 UNISPAL 西班牙语路径页面索引呈现的英文正文。"
+      }
+    },
+    {
+      "id": "S419",
+      "text": {
+        "en": "Rudi Matthee, Iraq iv. Relations in the Safavid Period, Encyclopaedia Iranica (2006): Baghdad in 1534, 1623 and 1638; Ottoman control of Basra and tribal negotiations.",
+        "zh": "鲁迪·马修，《伊拉克（四）：萨法维时期的关系》，《伊朗百科全书》（2006）：1534、1623、1638 年巴格达易手，奥斯曼控制巴士拉及部落协商。"
+      },
+      "url": "https://www.iranicaonline.org/articles/iraq-iv-safavid-period/"
+    },
+    {
+      "id": "S468",
+      "text": {
+        "en": "Kerem Öktem, Turkey since 1989: Angry Nation (Zed Books, 2011), chronology: Tanzimat 1839, constitutional restoration 1908, Lausanne 24 July 1923 and republic 29 October 1923.",
+        "zh": "凯雷姆·厄克泰姆，《愤怒的国家：1989 年以来的土耳其》（Zed Books，2011）年表：1839 年坦志麦特、1908 年恢复宪法、1923 年 7 月 24 日洛桑及 10 月 29 日共和国。"
+      },
+      "url": "https://api.pageplace.de/preview/DT0400.9781848132122_A24197757/preview-9781848132122_A24197757.pdf",
+      "note": {
+        "en": "Publisher preview chronology read, not the full book.",
+        "zh": "已读出版社预览年表，未读全书。"
+      }
+    },
+    {
+      "id": "S513",
+      "text": {
+        "en": "Syrian Premier and Foreign Minister, telegram to the UN Secretary-General, April 1946: withdrawal of foreign troops completed during the first two weeks of April.",
+        "zh": "叙利亚总理兼外长致联合国秘书长电报，1946 年 4 月：外国军队在四月上半月完成撤出。"
+      },
+      "url": "https://www.un.org/unispal/document/auto-insert-210627/",
+      "note": {
+        "en": "Primary telegram read through indexed UNISPAL text.",
+        "zh": "通过 UNISPAL 索引呈现文字读取原始电报。"
+      }
+    },
+    {
+      "id": "S514",
+      "text": {
+        "en": "Saudipedia, Timeline of the Unification of Saudi Arabia (2023): Saudi control over the entire Hejaz by 1925.",
+        "zh": "沙特百科，《沙特阿拉伯统一年表》（2023）：到 1925 年控制整个汉志。"
+      },
+      "url": "https://saudipedia.com/en/timeline-of-the-unification-of-saudi-arabia",
+      "note": {
+        "en": "Official Ministry of Media account used for chronology, not its legitimising language.",
+        "zh": "新闻部官方材料仅用于年代，不沿用其合法性措辞。"
+      }
+    },
+    {
+      "id": "S515",
+      "text": {
+        "en": "Thomas Collelo (ed.), Syria: A Country Study (Library of Congress, 1987), historical background: French mandate and the defeat of Faisal’s forces at Maysalun in July 1920.",
+        "zh": "托马斯·科莱洛编，《叙利亚国别研究》（美国国会图书馆，1987）历史背景：法国委任统治与 1920 年七月迈萨隆击败费萨尔军队。"
+      },
+      "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/sy/syriacountrystud00coll_0/syriacountrystud00coll_0.pdf",
+      "note": {
+        "en": "Relevant indexed passage read; direct full PDF retrieval failed.",
+        "zh": "读到索引呈现的有关段落，完整 PDF 直接获取失败。"
+      }
+    },
+    {
+      "id": "S600",
+      "text": {
+        "en": "National Security Archive, Malcolm Byrne, CIA Confirms Role in 1953 Iran Coup, 19 August 2013; declassified CIA internal history and British records.",
+        "zh": "美国国家安全档案馆，马尔科姆·伯恩，2013 年 8 月 19 日：解密的中情局内部史及英国文件，说明英美参与推翻摩萨台。"
+      },
+      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/"
+    },
+    {
+      "id": "S601",
+      "text": {
+        "en": "UN Treaty Collection, Pact of Mutual Co-operation between Iraq and Turkey, Baghdad, 24 February 1955; accession records.",
+        "zh": "联合国条约集：《伊拉克与土耳其相互合作条约》，1955 年 2 月 24 日巴格达签订及各国加入记录。"
+      },
+      "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002801471cf"
+    },
+    {
+      "id": "S602",
+      "text": {
+        "en": "US Office of the Historian, The Suez Crisis, 1956.",
+        "zh": "美国国务院史家办公室：《1956 年苏伊士危机》。"
+      },
+      "url": "https://history.state.gov/milestones/1953-1960/suez"
+    },
+    {
+      "id": "S603",
+      "text": {
+        "en": "US Office of the Historian, Egypt: formation and dissolution of the United Arab Republic, 1958–1961.",
+        "zh": "美国国务院史家办公室，埃及：阿拉伯联合共和国的成立与解体（1958—1961）。"
+      },
+      "url": "https://history.state.gov/countries/egypt"
+    },
+    {
+      "id": "S604",
+      "text": {
+        "en": "Association for Diplomatic Studies and Training, The Iraqi Revolution of 1958, July 2014: the 14 July revolution ended the Hashemite monarchy and established the Republic of Iraq.",
+        "zh": "美国外交研究与培训协会，《1958 年伊拉克革命》，2014 年 7 月：7 月 14 日革命结束哈希姆王朝，建立伊拉克共和国。"
+      },
+      "url": "https://adst.org/2014/07/the-iraqi-revolution-of-1958/"
+    },
+    {
+      "id": "S605",
+      "text": {
+        "en": "US Office of the Historian, Kuwait: independence on 19 June 1961.",
+        "zh": "美国国务院史家办公室，科威特：1961 年 6 月 19 日独立。"
+      },
+      "url": "https://history.state.gov/countries/kuwait"
+    },
+    {
+      "id": "S606",
+      "text": {
+        "en": "National Army Museum, Aden Emergency: armed opposition to British rule, 1963–1967, and withdrawal.",
+        "zh": "英国国家陆军博物馆：《亚丁紧急状态》，1963—1967 年反对英国统治的武装斗争及英军撤出。"
+      },
+      "url": "https://www.nam.ac.uk/explore/aden-emergency"
+    },
+    {
+      "id": "S607",
+      "text": {
+        "en": "Cédric Cotter, ICRC Archives, The ICRC in Yemen: 60 years of work for the Yemeni people, 6 March 2023; 75 civilians killed at Gahar on 12 May 1967.",
+        "zh": "塞德里克·科泰，红十字国际委员会档案，2023 年 3 月 6 日：也门工作史；1967 年 5 月 12 日加哈尔袭击死亡平民 75 人。"
+      },
+      "url": "https://blogs.icrc.org/cross-files/60-years-in-yemen/"
+    },
+    {
+      "id": "S608",
+      "text": {
+        "en": "Asher Orkaby, Forgotten Gas Attacks in Yemen Haunt Syria Crisis, Weatherhead Center, Harvard; Egyptian chemical warfare and denial.",
+        "zh": "阿舍·奥尔卡比，哈佛韦瑟黑德中心：《被遗忘的也门毒气袭击》，埃及使用化学武器及其否认。"
+      },
+      "url": "https://www.wcfia.harvard.edu/publications/forgotten-gas-attacks-yemen-haunt-syria-crisis",
+      "note": {
+        "en": "Read in full via the archived copy of the same page.",
+        "zh": "通过同一页面的存档副本读完全文。"
+      }
+    },
+    {
+      "id": "S609",
+      "text": {
+        "en": "US Office of the Historian, The 1967 Arab-Israeli War; occupation of Sinai, Gaza, the West Bank, East Jerusalem and the Golan.",
+        "zh": "美国国务院史家办公室：《1967 年阿以战争》，西奈、加沙、西岸、东耶路撒冷和戈兰的占领。"
+      },
+      "url": "https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967"
+    },
+    {
+      "id": "S610",
+      "text": {
+        "en": "UNRWA Commissioner-General report, 1 July 1966–30 June 1967, introduction: over 300,000 homeless or displaced, including some 120,000 registered refugees.",
+        "zh": "近东救济工程处主任专员 1966—1967 年报告导言：逾 30 万人失去住房或离家，含约 12 万已登记难民。"
+      },
+      "url": "https://www.un.org/unispal/document/auto-insert-198325/",
+      "note": {
+        "en": "Report introduction and relevant displacement paragraph read via the indexed UN text; direct UN page remains blocked.",
+        "zh": "已通过联合国页面的索引正文阅读报告导言与流离失所段落；直接访问仍受阻。"
+      }
+    },
+    {
+      "id": "S612",
+      "text": {
+        "en": "Economic Cooperation Foundation, Six Day War (1967): Israel lost around 800 soldiers; Arab casualties some 15,000–20,000 soldiers.",
+        "zh": "经济合作基金会，《1967 年六日战争》：以色列约 800 名军人死亡；阿拉伯军人伤亡约 1.5 万至 2 万。"
+      },
+      "url": "https://www.ecf.org.il/issues/issue/238",
+      "note": {
+        "en": "Read via the archived copy. Arab \"casualties\" are not split into killed and wounded.",
+        "zh": "通过存档副本阅读。阿拉伯方“伤亡”未分列死伤。"
+      }
+    },
+    {
+      "id": "S614",
+      "text": {
+        "en": "Times of Israel, Hundreds march through Kafr Qasim to mark 63rd anniversary of massacre, 29 October 2019: Border Police shot and killed 48 men, women and children who had not learned of a curfew.",
+        "zh": "《以色列时报》，2019 年 10 月 29 日卡夫尔卡塞姆纪念报道：边防警察射杀 48 名不知宵禁的男女老幼。"
+      },
+      "url": "https://www.timesofisrael.com/hundreds-march-through-kafr-qasim-to-mark-63rd-anniversary-of-massacre/",
+      "note": {
+        "en": "Press report; a member of the Knesset quoted in it gives 49.",
+        "zh": "新闻报道；文中引用的议员说法为 49 人。"
+      }
+    },
+    {
+      "id": "S615",
+      "text": {
+        "en": "Bruce Riedel, Remembering a Triumph in Intelligence: Fifty Years after \"Black September\" in Jordan, Studies in Intelligence 64(2), June 2020, pp. 36–39: army attack of 17 September 1970 on fedayeen headquarters in Amman camps; sizable civilian casualties; fedayeen regrouped in Lebanon.",
+        "zh": "布鲁斯·里德尔，《情报研究》64 卷 2 期（2020 年 6 月）第 36—39 页：1970 年 9 月 17 日约旦军队进攻安曼难民营中的武装总部；平民伤亡相当大；武装人员转往黎巴嫩重整。"
+      },
+      "url": "https://www.cia.gov/resources/csi/static/Black-September-Jordan.pdf"
+    },
+    {
+      "id": "S616",
+      "text": {
+        "en": "UAE Ministry of Foreign Affairs, History: federation established by six emirates on 2 December 1971; Ras al-Khaimah joined in 1972.",
+        "zh": "阿联酋外交部，历史：1971 年 12 月 2 日六个酋长国组成联邦，哈伊马角于 1972 年加入。"
+      },
+      "url": "https://www.mofa.gov.ae/en/the-uae/history"
+    },
+    {
+      "id": "S617",
+      "text": {
+        "en": "US Office of the Historian, Bahrain: declared full independence on 15 August 1971.",
+        "zh": "美国国务院史家办公室，巴林：1971 年 8 月 15 日宣布完全独立。"
+      },
+      "url": "https://history.state.gov/countries/bahrain"
+    },
+    {
+      "id": "S618",
+      "text": {
+        "en": "Saskia M. Gieling, Encyclopaedia Iranica, IRAQ vii. Iran–Iraq War (2006, updated 2012): Iranian control of Abu Musa and the Tunbs in November 1971; territorial claims.",
+        "zh": "萨斯基娅·赫林，《伊朗百科全书》“伊拉克：两伊战争”（2006，2012 更新）：1971 年 11 月伊朗控制阿布穆萨和大小通布岛及领土争议。"
+      },
+      "url": "https://www.iranicaonline.org/articles/iraq-vii-iran-iraq-war/",
+      "note": {
+        "en": "Read via the archived copy. The article uses Iranian framing (\"recaptured\"); only the date of the control change is used.",
+        "zh": "通过存档副本阅读。文章采用伊朗方面的说法（“收复”）；这里只取控制变化的日期。"
+      }
+    },
+    {
+      "id": "S619",
+      "text": {
+        "en": "US Office of the Historian, The 1973 Arab-Israeli War; October fighting, ceasefire resolutions and US/Soviet involvement.",
+        "zh": "美国国务院史家办公室：《1973 年阿以战争》，十月战事、停火决议和美苏介入。"
+      },
+      "url": "https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973"
+    },
+    {
+      "id": "S620",
+      "text": {
+        "en": "US Office of the Historian, Oil Embargo, 1973–1974.",
+        "zh": "美国国务院史家办公室：《1973—1974 年石油禁运》。"
+      },
+      "url": "https://history.state.gov/milestones/1969-1976/oil-embargo"
+    },
+    {
+      "id": "S621",
+      "text": {
+        "en": "ILO, Labour migration statistics, 4 July 2024: migrant workers were 41.4% of workers in its Arab States region in 2019.",
+        "zh": "国际劳工组织，2024 年 7 月 4 日劳工迁移统计：2019 年外籍劳工占其阿拉伯国家统计地区就业者的 41.4%。"
+      },
+      "url": "https://www.ilo.org/resource/other/labour-migration-statistics"
+    },
+    {
+      "id": "S622",
+      "text": {
+        "en": "Royal Air Force Museum, The Dhofar War: rebellion in Dhofar from 1962; with British help the Sultan’s Armed Forces defeated it by January 1976.",
+        "zh": "英国皇家空军博物馆：《佐法尔战争》，1962 年佐法尔爆发反叛；苏丹武装部队在英国协助下于 1976 年 1 月平定。"
+      },
+      "url": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/the-dhofar-war/"
+    },
+    {
+      "id": "S623",
+      "text": {
+        "en": "UN Security Council resolution 242, 22 November 1967.",
+        "zh": "联合国安理会第 242 号决议，1967 年 11 月 22 日。"
+      },
+      "url": "https://www.un.org/unispal/document/auto-insert-184858/"
+    },
+    {
+      "id": "S624",
+      "text": {
+        "en": "ICJ, Summary of advisory opinion, 19 July 2024; occupation, annexation, sovereignty and unlawful continued presence.",
+        "zh": "国际法院 2024 年 7 月 19 日咨询意见摘要：占领、兼并、主权和持续存在违法的认定。"
+      },
+      "url": "https://www.un.org/unispal/document/summary-of-the-icj-order-icj-19jul24/"
+    },
+    {
+      "id": "S626",
+      "text": {
+        "en": "US State Department, Kuwait background note (2009): Iraq’s 1963 recognition of Kuwait.",
+        "zh": "美国国务院，科威特背景资料（2009）：伊拉克于 1963 年承认科威特。"
+      },
+      "url": "https://2009-2017.state.gov/outofdate/bgn/kuwait/141517.htm"
+    },
+    {
+      "id": "S630",
+      "text": {
+        "en": "US Office of the Historian, The Iranian Hostage Crisis.",
+        "zh": "美国国务院史家办公室：《伊朗人质危机》。"
+      },
+      "url": "https://history.state.gov/departmenthistory/short-history/iraniancrises"
+    },
+    {
+      "id": "S631",
+      "text": {
+        "en": "The New Cambridge History of Islam, vol. 4 (2010), Culture and politics in Iran since the 1979 revolution, chapter abstract: the revolution’s incompatible coalition, from leftists to Khomeini’s followers.",
+        "zh": "《新编剑桥伊斯兰史》第 4 卷（2010）“1979 年革命以来伊朗的文化与政治”章节摘要：从左翼到霍梅尼追随者的、彼此不相容的革命联盟。"
+      },
+      "url": "https://www.cambridge.org/core/books/abs/new-cambridge-history-of-islam/culture-and-politics-in-iran-since-the-1979-revolution/EA8DBDBFC3C1735B6F9C6F94FC2E5751",
+      "note": {
+        "en": "Chapter abstract read; full chapter not available.",
+        "zh": "只读到章节摘要，未取得全章。"
+      }
+    },
+    {
+      "id": "S632",
+      "text": {
+        "en": "US Office of the Historian, Camp David Accords and the Arab-Israeli Peace Process.",
+        "zh": "美国国务院史家办公室：《戴维营协议与阿以和平进程》。"
+      },
+      "url": "https://history.state.gov/milestones/1977-1980/camp-david"
+    },
+    {
+      "id": "S633",
+      "text": {
+        "en": "ICTJ, Lebanon’s Legacy of Political Violence (September 2013): Karantina, Damour, Tel al-Zaatar, foreign interventions and southern occupation; Damour 150–500 civilian deaths.",
+        "zh": "国际转型正义中心，《黎巴嫩政治暴力的遗产》（2013 年 9 月）：卡兰蒂纳、达穆尔、塔勒扎塔尔、外国介入及南部占领；达穆尔平民死亡估计 150—500 人。"
+      },
+      "url": "https://www.ictj.org/sites/default/files/ICTJ-Report-Lebanon-Mapping-2013-EN_0.pdf",
+      "note": {
+        "en": "Printed pages 6–7, 13–15, 37–38 and 53 read. ICTJ calls Israel’s figure of 700 dead at Sabra and Shatila \"highly unlikely\".",
+        "zh": "核读印刷页 6—7、13—15、37—38、53。国际转型正义中心认为以色列给出的萨布拉—夏蒂拉 700 人死亡数字“极不可能”。"
+      }
+    },
+    {
+      "id": "S634",
+      "text": {
+        "en": "Sciences Po Mass Violence and Resistance, Sabra and Chatila, 14 March 2008: estimates 700–3,500 and the Kahan Commission findings.",
+        "zh": "巴黎政治学院集体暴力研究，2008 年 3 月 14 日《萨布拉与夏蒂拉》：估计 700—3,500 人及卡汉委员会结论。"
+      },
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/sabra-and-chatila.html"
+    },
+    {
+      "id": "S635",
+      "text": {
+        "en": "Human Rights Watch, A Wasted Decade (July 2010), historical table on Hama, February–March 1982: 5,000–10,000 killed.",
+        "zh": "人权观察，《被浪费的十年》（2010 年 7 月），哈马历史表：1982 年 2—3 月死亡 5,000—10,000 人。"
+      },
+      "url": "https://www.hrw.org/reports/syria0710webwcover.pdf"
+    },
+    {
+      "id": "S636",
+      "text": {
+        "en": "Saskia M. Gieling, Encyclopaedia Iranica, IRAQ vii. Iran–Iraq War: invasion, Khorramshahr, offensives, cities and tanker war.",
+        "zh": "萨斯基娅·赫林，《伊朗百科全书》“伊拉克：两伊战争”：入侵、霍拉姆沙赫尔、攻势、城市战与油轮战。"
+      },
+      "url": "https://www.iranicaonline.org/articles/iraq-vii-iran-iraq-war/",
+      "note": {
+        "en": "Used for geography and broad sequence. Apparent July/August and August/September date errors in its final section are not adopted.",
+        "zh": "用于地理与主要经过；文章结尾明显的 7/8 月及 8/9 月日期错误不予采用。"
+      }
+    },
+    {
+      "id": "S637",
+      "text": {
+        "en": "UN specialists’ mission report S/17911, 12 March 1986, para. 58: Iraqi forces used chemical weapons against Iranian forces on many occasions, mainly mustard gas, sometimes nerve gas.",
+        "zh": "联合国专家团报告 S/17911，1986 年 3 月 12 日第 58 段：伊拉克军队多次对伊朗军队使用化学武器，主要为芥子气，有时为神经毒剂。"
+      },
+      "url": "https://documents.un.org/doc/undoc/gen/n86/071/21/pdf/n8607121.pdf"
+    },
+    {
+      "id": "S638",
+      "text": {
+        "en": "Amnesty International, The 20th Anniversary of 1988 prison massacre (2008): 4,500–5,000 prisoners executed.",
+        "zh": "国际特赦组织，1988 年监狱屠杀二十周年（2008）：处决囚犯估计 4,500—5,000 人。"
+      },
+      "url": "https://www.amnesty.org.uk/knowledge-hub/all-resources/iran-20th-anniversary-1988-prison-massacre/",
+      "note": {
+        "en": "The page text is partly corrupted; the affiliations of victims are taken from S746.",
+        "zh": "页面部分文字损坏；遇难者所属派别取自 S746。"
+      }
+    },
+    {
+      "id": "S639",
+      "text": {
+        "en": "Human Rights Watch, Q & A: The Anfal Trial, 22 June 2007: deliberate murder of at least 50,000 and possibly 100,000 Kurds.",
+        "zh": "人权观察，2007 年 6 月 22 日《安法尔审判问答》：至少 5 万、可能 10 万库尔德人被蓄意杀害。"
+      },
+      "url": "https://www.hrw.org/news/2007/06/22/q-anfal-trial"
+    },
+    {
+      "id": "S640",
+      "text": {
+        "en": "Alfred B. Prados, Congressional Research Service 94-423, The Kurds in Iraq: Status, Protection, and Prospects, 12 May 1994: UN Special Rapporteur’s estimate of 3,200–5,000 residents killed at Halabja; Kurdish leadership in control of the northeast after 1991.",
+        "zh": "阿尔弗雷德·普拉多斯，美国国会研究处 94-423 号报告《伊拉克库尔德人》，1994 年 5 月 12 日：引联合国特别报告员估计，哈拉布贾 3,200—5,000 名居民死亡；1991 年后库尔德领导层控制东北部。"
+      },
+      "url": "https://www.everycrsreport.com/files/19940512_94-423_1831e1390d5ea453982eb569d74ab28141e44c00.pdf",
+      "note": {
+        "en": "Relays the UN Special Rapporteur’s estimate; it is not a new count of victims.",
+        "zh": "转述联合国特别报告员的估计，并非新的死者统计。"
+      }
+    },
+    {
+      "id": "S641",
+      "text": {
+        "en": "Radio Free Europe/Radio Liberty, Iraqi Court Sentences \"Chemical Ali\" To Death, 24 June 2007: Ali Hassan al-Majid convicted of genocide, crimes against humanity and war crimes for the Anfal campaign.",
+        "zh": "自由欧洲电台，2007 年 6 月 24 日：伊拉克法庭以种族灭绝、反人类罪和战争罪判处“化学阿里”马吉德死刑。"
+      },
+      "url": "https://www.rferl.org/amp/1077300.html",
+      "note": {
+        "en": "The Iraqi High Tribunal judgment itself could not be downloaded; this press report of the verdict is used instead.",
+        "zh": "伊拉克高等法庭判决书本身无法下载，改用对判决的新闻报道。"
+      }
+    },
+    {
+      "id": "S642",
+      "text": {
+        "en": "Human Rights Watch, Playing the \"Communal Card\": Communal Violence and Human Rights (1995), Caucasus chapter: Sumgait pogroms claimed at least 32 lives, mostly Armenian; Baku pogroms of January 1990 took 48 lives; the Soviet intervention caused over 100 civilian, mostly Azerbaijani, deaths.",
+        "zh": "人权观察，《群体暴力与人权》（1995）高加索章：苏姆盖特迫害至少 32 人死亡，多为亚美尼亚人；1990 年 1 月巴库迫害 48 人死亡；苏军进入造成逾 100 名平民死亡，多为阿塞拜疆人。"
+      },
+      "url": "https://www.hrw.org/reports/1995/communal/"
+    },
+    {
+      "id": "S643",
+      "text": {
+        "en": "United Nations, Yemen membership history: unification on 22 May 1990.",
+        "zh": "联合国也门会员国历史：1990 年 5 月 22 日统一。"
+      },
+      "url": "https://www.un.org/en/about-us/member-states/yemen"
+    },
+    {
+      "id": "S644",
+      "text": {
+        "en": "UN Peacekeeping, UNIKOM background: Iraqi invasion, rejected annexation, Security Council authorisation and restoration of Kuwait.",
+        "zh": "联合国维和，伊科观察团背景：伊拉克入侵、兼并不获承认、安理会授权与科威特恢复。"
+      },
+      "url": "https://peacekeeping.un.org/sites/default/files/past/unikom/background.html"
+    },
+    {
+      "id": "S645",
+      "text": {
+        "en": "RAND, The Continued Evolution of U.S. Law of Armed Conflict Implementation (2015), Amiriyah shelter: over 200 killed; another source gives 408.",
+        "zh": "兰德公司，《美国战争法执行的持续演变》（2015），阿米里耶防空洞：逾 200 人死亡，另一个来源为 408 人。"
+      },
+      "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1100/RR1122/RAND_RR1122.pdf",
+      "note": {
+        "en": "Relevant full passage checked in the RAND PDF, printed page 14; it cites different secondary accounts for the two reported totals.",
+        "zh": "已核读兰德 PDF 印刷页 14 的相关全段；两个数字引用不同二手记录。"
+      }
+    },
+    {
+      "id": "S646",
+      "text": {
+        "en": "Gabriella Blum, The Dispensable Lives of Soldiers, Journal of Legal Analysis 2(1) (2010), p. 158: US aircraft struck a retreating Iraqi convoy on Highway 80 from Kuwait City to Basra on the night of 26–27 February 1991.",
+        "zh": "加布里埃拉·布卢姆，《士兵可被牺牲的生命》，《法律分析杂志》2(1)（2010）第 158 页：1991 年 2 月 26—27 日夜，美机袭击科威特城至巴士拉第 80 号公路上撤退的伊军车队。"
+      },
+      "url": "https://academic.oup.com/jla/article-pdf/2/1/115/23562579/2-1-115.pdf",
+      "note": {
+        "en": "Read via the archived copy of the same PDF.",
+        "zh": "通过同一 PDF 的存档副本阅读。"
+      }
+    },
+    {
+      "id": "S647",
+      "text": {
+        "en": "Human Rights Watch, Endless Torment: The 1991 Uprising in Iraq and Its Aftermath, 1 June 1992.",
+        "zh": "人权观察，《无尽折磨：1991 年伊拉克起义及其后果》，1992 年 6 月 1 日。"
+      },
+      "url": "https://www.hrw.org/report/1992/06/01/endless-torment/1991-uprising-iraq-and-its-aftermath"
+    },
+    {
+      "id": "S648",
+      "text": {
+        "en": "United Nations, Growth in United Nations membership: Armenia, Azerbaijan and Georgia admitted in 1992.",
+        "zh": "联合国，会员国增长记录：亚美尼亚、阿塞拜疆、格鲁吉亚于 1992 年加入。"
+      },
+      "url": "https://www.un.org/en/about-us/growth-in-un-membership"
+    },
+    {
+      "id": "S650",
+      "text": {
+        "en": "Human Rights Watch, Human Rights in Iraq (1990), p. 22: Tehran’s official figure of 194,931 Iranians killed or missing; conservative estimates of 160,000–240,000 Iraqi dead; Iraq never made its total known.",
+        "zh": "人权观察，《伊拉克人权》（1990）第 22 页：德黑兰官方公布伊朗死亡或失踪 194,931 人；保守估计伊拉克死亡 16 万至 24 万人；伊拉克从未公布总数。"
+      },
+      "url": "https://www.hrw.org/reports/pdfs/i/iraq/iraq.90n/iraq90nfull.pdf"
+    },
+    {
+      "id": "S651",
+      "text": {
+        "en": "US Embassy Jidda telegram, 21 November 1979, FRUS 1977–1980 vol. XVIII, doc. 201: about 300 armed men seized the Grand Mosque in Mecca, with pilgrims still inside; their leader claimed to be the Mahdi.",
+        "zh": "美国驻吉达使馆电报，1979 年 11 月 21 日，《美国对外关系》1977—1980 第 18 卷第 201 号：约 300 名武装人员占据麦加大清真寺，朝觐者仍在寺内；其首领自称马赫迪。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1977-80v18/d201"
+    },
+    {
+      "id": "S652",
+      "text": {
+        "en": "CIA current intelligence memorandum, Background on 8 February Revolt in Iraq, 8 February 1963.",
+        "zh": "中情局 1963 年 2 月 8 日情报备忘录：《伊拉克 2 月 8 日政变背景》。"
+      },
+      "url": "https://web.archive.org/web/20250718011609/https://www.cia.gov/readingroom/document/cia-rdp79t00429a001100020007-6",
+      "note": {
+        "en": "Read via the archived reading-room page and its OCR text.",
+        "zh": "通过存档的阅览室页面及其文字识别稿阅读。"
+      }
+    },
+    {
+      "id": "S653",
+      "text": {
+        "en": "US Office of the Historian, FRUS 1961–1963 volume XVIII, document 182, 8 March 1963: Syrian coup and Iraqi support.",
+        "zh": "美国国务院史家办公室，《美国对外关系》1961—1963 年第 18 卷文件 182：1963 年 3 月 8 日叙利亚政变及伊方支持。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v18/d182",
+      "note": {
+        "en": "Reports the Syrian coup and Iraqi support; the Baʿthist identity of the Syrian regime is taken from S748.",
+        "zh": "报道叙利亚政变与伊拉克支持；叙利亚政权的复兴党属性取自 S748。"
+      }
+    },
+    {
+      "id": "S654",
+      "text": {
+        "en": "Republic of Cyprus Press and Information Office, Cyprus: Still Occupied, Still Divided, 1974–2025; same source used by Europe chapter.",
+        "zh": "塞浦路斯共和国新闻和信息办公室，《塞浦路斯：仍被占领，仍被分裂，1974—2025》；与欧洲章节同一来源。"
+      },
+      "url": "https://publications.gov.cy/assets/user/publications/2025/2025_120/HTML/",
+      "note": {
+        "en": "Official account of a party to the dispute; used for the date of 20 July 1974 only.",
+        "zh": "争端一方的官方叙述；只取 1974 年 7 月 20 日这一日期。"
+      }
+    },
+    {
+      "id": "S660",
+      "text": {
+        "en": "Human Rights Watch, Azerbaijan: Seven Years of Conflict in Nagorno-Karabakh (December 1994): at Khojaly in February 1992 more than 200 civilians killed by Karabakh Armenian forces, reportedly backed by the Russian 366th regiment; displacement on both sides; May 1994 ceasefire.",
+        "zh": "人权观察，《阿塞拜疆：纳戈尔诺—卡拉巴赫七年冲突》（1994 年 12 月）：1992 年 2 月霍贾利逾 200 名平民被卡拉巴赫亚美尼亚族武装杀害，据报有俄军第 366 团支援；双方流离失所；1994 年 5 月停火。"
+      },
+      "url": "https://www.hrw.org/sites/default/files/reports/AZER%20Conflict%20in%20N-K%20Dec94.pdf",
+      "note": {
+        "en": "A footnote gives other estimates of 500–1,000 deaths.",
+        "zh": "脚注列有 500—1,000 人死亡的其他估计。"
+      }
+    },
+    {
+      "id": "S661",
+      "text": {
+        "en": "President of the Republic of Azerbaijan, Blood memory: official Khojaly toll of 613 civilians killed on 25–26 February 1992.",
+        "zh": "阿塞拜疆总统府，“血的记忆”：1992 年 2 月 25—26 日霍贾利官方死亡人数为 613 名平民。"
+      },
+      "url": "https://president.az/en/pages/view/azerbaijan/memories",
+      "note": {
+        "en": "One party’s official count; the narrator does not adopt its genocide label.",
+        "zh": "冲突一方的官方统计；叙述者不采用该页“种族灭绝”的定性。"
+      }
+    },
+    {
+      "id": "S662",
+      "text": {
+        "en": "UNHCR Armenia, Refugee Response and Coordination: over 100,000 arrivals from Karabakh in September 2023.",
+        "zh": "联合国难民署亚美尼亚办公室，难民应对与协调：2023 年 9 月卡拉巴赫逾 10 万人抵达。"
+      },
+      "url": "https://web.archive.org/web/20261111195256/https://www.unhcr.org/am/en/refugee-response-and-coordination-0",
+      "note": {
+        "en": "Read via the archived copy.",
+        "zh": "通过存档副本阅读。"
+      }
+    },
+    {
+      "id": "S663",
+      "text": {
+        "en": "Government of Armenia, Humanitarian Center briefing, 6 October 2023: 100,632 displaced arrivals.",
+        "zh": "亚美尼亚政府，2023 年 10 月 6 日人道中心通报：流离失所者抵达 100,632 人。"
+      },
+      "url": "https://web.archive.org/web/20251119072252/https://www.gov.am/en/news/item/10388/",
+      "note": {
+        "en": "The live page no longer exists; read via the archived copy.",
+        "zh": "原页面已失效，通过存档副本阅读。"
+      }
+    },
+    {
+      "id": "S664",
+      "text": {
+        "en": "WFP Armenia, Context analysis and the possible implications of the refugee influx to Armenia in September 2023 (November 2023), p. 2: 100,632 refugees entered Armenia through the Lachin corridor by 6 October 2023.",
+        "zh": "世界粮食计划署亚美尼亚办公室，《2023 年 9 月难民涌入亚美尼亚的背景与影响分析》（2023 年 11 月）第 2 页：截至 10 月 6 日，100,632 名难民经拉钦走廊进入亚美尼亚。"
+      },
+      "url": "https://data.unhcr.org/en/documents/download/104582"
+    },
+    {
+      "id": "S665",
+      "text": {
+        "en": "Armenian Red Cross, response 24–30 September 2023: reception posts at Kornidzor and Goris.",
+        "zh": "亚美尼亚红十字会，2023 年 9 月 24—30 日应对：科尔尼佐尔和戈里斯接待站。"
+      },
+      "url": "https://www.redcross.am/en/news/the-armenian-red-cross-society-supports-the-operations-ofreception-posts-established-for-displaced-people.html"
+    },
+    {
+      "id": "S666",
+      "text": {
+        "en": "UN Human Rights Council fact-finding mission on settlements, 2013: Oslo Areas A 18%, B 22%, C 60%; respective administrative arrangements.",
+        "zh": "联合国人权理事会定居点实情调查团报告（2013）：奥斯陆 A 区 18%、B 区 22%、C 区 60% 及其管治安排。"
+      },
+      "url": "https://www.un.org/unispal/document/auto-insert-180328/",
+      "note": {
+        "en": "A+B=40% is arithmetic using these approximate shares; East Jerusalem is treated separately.",
+        "zh": "A+B 约为 40%，由报告所列近似比例相加；东耶路撒冷另列。"
+      }
+    },
+    {
+      "id": "S667",
+      "text": {
+        "en": "US Office of the Historian, The Oslo Accords and the Arab-Israeli Peace Process; Madrid, Oslo, Jordan treaty and second intifada.",
+        "zh": "美国国务院史家办公室，《奥斯陆协议与阿以和平进程》：马德里、奥斯陆、以约和约和第二次因提法达。"
+      },
+      "url": "https://history.state.gov/milestones/1993-2000/oslo",
+      "note": {
+        "en": "Retired Milestones page; used for Oslo 1993, the Israel–Jordan treaty of October 1994 and the outbreak of the second intifada.",
+        "zh": "已停更的“里程碑”页面；用于 1993 年奥斯陆协议、1994 年 10 月以约和约及第二次因提法达爆发。"
+      }
+    },
+    {
+      "id": "S668",
+      "text": {
+        "en": "UK Iraq Inquiry, volume VII, The Invasion: US/UK aims and military chronology.",
+        "zh": "英国伊拉克调查报告第 7 卷《入侵》：美英目标与军事经过。"
+      },
+      "url": "https://assets.publishing.service.gov.uk/media/5a7f968fe5274a2e8ab4d16a/The_Report_of_the_Iraq_Inquiry_-_Volume_VII.pdf"
+    },
+    {
+      "id": "S669",
+      "text": {
+        "en": "UN Secretary-General, noon briefing 16 September 2004: Annan’s statement that invasion was not in conformity with the Charter.",
+        "zh": "联合国秘书长，2004 年 9 月 16 日午间通报：安南说入侵不符合宪章。"
+      },
+      "url": "https://web.archive.org/web/20260224064727/https://www.un.org/sg/en/content/highlight/2004-09-16.html",
+      "note": {
+        "en": "Read via the archived copy.",
+        "zh": "通过存档副本阅读。"
+      }
+    },
+    {
+      "id": "S670",
+      "text": {
+        "en": "Iraq Body Count, Civilian deaths from violence in 2003–2011: documented total exceeded 114,000 by end 2011.",
+        "zh": "伊拉克死亡统计，《2003—2011 年死于暴力的平民》：截至 2011 年底记录总数逾 11.4 万。"
+      },
+      "url": "https://www.iraqbodycount.org/analysis/numbers/2011/"
+    },
+    {
+      "id": "S671",
+      "text": {
+        "en": "Amy Hagopian et al., PLOS Medicine (2013), Mortality in Iraq Associated with the 2003–2011 War and Occupation: 405,000 excess deaths, 95% uncertainty interval 48,000–751,000, before migration adjustment.",
+        "zh": "艾米·哈戈皮安等，《公共科学图书馆·医学》（2013），2003—2011 年伊拉克战争与占领相关死亡：移民调整前超额死亡 40.5 万，95% 不确定区间 4.8 万至 75.1 万。"
+      },
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001533"
+    },
+    {
+      "id": "S672",
+      "text": {
+        "en": "Human Rights Watch, The New Iraq? (24 January 2005): US abuses at Abu Ghraib, Iraqi custody and insurgent attacks on civilians.",
+        "zh": "人权观察，《新的伊拉克？》（2005 年 1 月 24 日）：美军阿布格莱布虐囚、伊方拘押及反抗武装对平民的攻击。"
+      },
+      "url": "https://www.hrw.org/report/2005/01/24/new-iraq/torture-and-ill-treatment-detainees-iraqi-custody"
+    },
+    {
+      "id": "S673",
+      "text": {
+        "en": "Amnesty International and Airwars, Raqqa investigation, 25 April 2019: more than 1,600 civilians reportedly killed by coalition attacks, June–October 2017.",
+        "zh": "国际特赦组织、Airwars，2019 年 4 月 25 日拉卡调查：2017 年 6—10 月联军攻击据报造成逾 1,600 名平民死亡。"
+      },
+      "url": "https://www.amnesty.org/en/latest/press-release/2019/04/syria-unprecedented-investigation-reveals-us-led-coalition-killed-more-than-1600-civilians-in-raqqa-death-trap/"
+    },
+    {
+      "id": "S674",
+      "text": {
+        "en": "OHCHR, A/HRC/50/68 (2022): 306,887 direct civilian deaths in Syria, March 2011–March 2021; 95 per cent credible interval 281,443–337,971.",
+        "zh": "联合国人权高专办，A/HRC/50/68（2022）：2011 年 3 月至 2021 年 3 月叙利亚平民直接死亡估计 306,887 人，95% 可信区间 281,443—337,971。"
+      },
+      "url": "https://digitallibrary.un.org/record/4038903/files/A_HRC_50_68-EN.pdf",
+      "note": {
+        "en": "Full report passage checked: direct civilian deaths estimated by a statistical model, with its credible interval; excludes combatants and indirect deaths.",
+        "zh": "已核对报告完整相关段落：以统计模型估计直接平民死亡及可信区间，不含战斗人员和间接死亡。"
+      }
+    },
+    {
+      "id": "S675",
+      "text": {
+        "en": "UN Human Rights Council, They Came to Destroy: ISIS Crimes Against the Yazidis, A/HRC/32/CRP.2, 2016.",
+        "zh": "联合国人权理事会，《他们来毁灭：伊斯兰国对雅兹迪人的罪行》，A/HRC/32/CRP.2（2016）。"
+      },
+      "url": "https://web.archive.org/web/20261114113118id_/https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoISyria/A_HRC_32_CRP.2_en.pdf",
+      "note": {
+        "en": "Read via the archived OHCHR PDF.",
+        "zh": "通过存档的人权高专办 PDF 阅读。"
+      }
+    },
+    {
+      "id": "S676",
+      "text": {
+        "en": "Human Rights Watch, Ruinous Aftermath (September 2015), Camp Speicher investigation: at least 560–770 killed at identified sites in June 2014.",
+        "zh": "人权观察，2015 年 9 月《毁灭性的后果》，斯派克营调查：2014 年 6 月在确认地点至少 560—770 人被杀。"
+      },
+      "url": "https://www.hrw.org/sites/default/files/report_pdf/iraq0915_4up_0.pdf"
+    },
+    {
+      "id": "S677",
+      "text": {
+        "en": "UNDP, Hanna, Bohl and Moyer, Assessing the Impact of War in Yemen: Pathways for Recovery (November 2021): projected 377,000 deaths by end 2021, 154,000 direct and 223,000 indirect.",
+        "zh": "联合国开发计划署，《也门战争影响评估：复苏之路》（2021 年 11 月）：预计到 2021 年底死亡 37.7 万，其中直接 15.4 万、间接 22.3 万。"
+      },
+      "url": "https://www.undp.org/sites/g/files/zskgke326/files/2022-09/Impact%20of%20War%20Report%203%20-%20QR_0.pdf",
+      "note": {
+        "en": "A model projection, not a count of named victims.",
+        "zh": "模型推算，并非逐一记名的死者统计。"
+      }
+    },
+    {
+      "id": "S678",
+      "text": {
+        "en": "Human Rights Watch, Yemen: Coalition Bus Bombing Apparent War Crime, 2 September 2018: at least 26 children killed at Dhahyan on 9 August.",
+        "zh": "人权观察，2018 年 9 月 2 日达赫扬校车轰炸调查：8 月 9 日至少 26 名儿童遇难。"
+      },
+      "url": "https://www.hrw.org/news/2018/09/02/yemen-coalition-bus-bombing-apparent-war-crime"
+    },
+    {
+      "id": "S679",
+      "text": {
+        "en": "Human Rights Watch, Yemen: Houthis Block Vital Goods into Taizz, 31 January 2016.",
+        "zh": "人权观察，2016 年 1 月 31 日《胡塞武装阻止生活物资进入塔伊兹》。"
+      },
+      "url": "https://www.hrw.org/news/2016/01/31/yemen-houthis-block-vital-goods-taizz"
+    },
+    {
+      "id": "S680",
+      "text": {
+        "en": "UN chemical-weapons mission, final report A/68/663–S/2013/735: sarin use in Ghouta, August 2013; mission did not attribute responsibility.",
+        "zh": "联合国化学武器调查团最终报告 A/68/663–S/2013/735：2013 年 8 月古塔使用沙林；调查团未判定责任方。"
+      },
+      "url": "https://documents.un.org/doc/undoc/gen/n13/617/84/pdf/n1361784.pdf"
+    },
+    {
+      "id": "S681",
+      "text": {
+        "en": "UN–OPCW Joint Investigative Mechanism, S/2017/904: Syrian government responsible for sarin release at Khan Shaykhun on 4 April 2017.",
+        "zh": "联合国—禁化武组织联合调查机制 S/2017/904：叙利亚政府须为 2017 年 4 月 4 日汗谢洪沙林释放负责。"
+      },
+      "url": "https://digitallibrary.un.org/record/1311808/files/S_2017_904-EN.pdf"
+    },
+    {
+      "id": "S682",
+      "text": {
+        "en": "Amnesty International, Human Slaughterhouse: Saydnaya prison (2017): 5,000–13,000 secretly hanged, 2011–2015.",
+        "zh": "国际特赦组织，《赛德纳亚监狱》（2017）：2011—2015 年估计秘密绞死 5,000—13,000 人。"
+      },
+      "url": "https://www.amnesty.org/en/wp-content/uploads/2021/05/MDE2454152017ENGLISH.pdf"
+    },
+    {
+      "id": "S683",
+      "text": {
+        "en": "Human Rights Watch, Targeting Life in Idlib, 15 October 2020: Syrian–Russian attacks on civilian infrastructure.",
+        "zh": "人权观察，2020 年 10 月 15 日《伊德利卜的生活受到攻击》：叙俄对民用设施的攻击。"
+      },
+      "url": "https://www.hrw.org/report/2020/10/15/targeting-life-idlib/syrian-and-russian-strikes-civilian-infrastructure"
+    },
+    {
+      "id": "S684",
+      "text": {
+        "en": "Israel Defense Forces, October 7 Inquiries: 1,200 killed and 251 hostages taken into Gaza; official Israeli account.",
+        "zh": "以色列国防军，10 月 7 日调查：以方官方记录 1,200 人被杀，251 人被掳入加沙。"
+      },
+      "url": "https://web.archive.org/web/20261207065606/https://www.idf.il/en/mini-sites/710-the-inquiries/",
+      "note": {
+        "en": "Official account of a party to the conflict; read via the archived copy.",
+        "zh": "冲突一方的官方数字；通过存档副本阅读。"
+      }
+    },
+    {
+      "id": "S685",
+      "text": {
+        "en": "OCHA, Gaza Reported Impact Snapshot, 30 December 2025: MoH 71,266 reported fatalities through 29 December; UNOSAT 81% of structures damaged/destroyed by 11 October.",
+        "zh": "人道协调厅，2025 年 12 月 30 日加沙影响快照：卫生部截至 29 日报告死亡 71,266 人；卫星评估截至 10 月 11 日 81% 建筑物受损或被毁。"
+      },
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_30_December_2025.pdf"
+    },
+    {
+      "id": "S686",
+      "text": {
+        "en": "LSHTM, 10 January 2025, explanation of Lancet capture–recapture study: 64,260 traumatic-injury deaths by 30 June 2024 versus 37,877 reported.",
+        "zh": "伦敦卫生与热带医学院，2025 年 1 月 10 日《柳叶刀》捕获再捕获研究说明：截至 2024 年 6 月 30 日创伤死亡估计 64,260 人，同期报告 37,877 人。"
+      },
+      "url": "https://web.archive.org/web/20261108080904/https://www.lshtm.ac.uk/newsevents/news/2025/gaza-64000-deaths-due-violence-between-october-2023-and-june-2024-analysis",
+      "note": {
+        "en": "Explains Jamaluddine et al., The Lancet (2025); read via the archived copy.",
+        "zh": "介绍《柳叶刀》2025 年 Jamaluddine 等人的研究；通过存档副本阅读。"
+      }
+    },
+    {
+      "id": "S687",
+      "text": {
+        "en": "FAO, UNICEF, WHO and WFP, joint release, 22 August 2025: IPC famine determination in Gaza Governorate.",
+        "zh": "粮农组织、儿基会、世卫、粮食计划署 2025 年 8 月 22 日联合声明：IPC 确认加沙省饥荒。"
+      },
+      "url": "https://www.un.org/unispal/document/joint-press-release-by-fao-unicef-who-and-wfp-22aug25/"
+    },
+    {
+      "id": "S688",
+      "text": {
+        "en": "UN News, Gaza famine pushed back, but millions still face hunger and malnutrition, UN says, 19 December 2025: no areas classified in famine after improved access following the 10 October ceasefire.",
+        "zh": "联合国新闻，2025 年 12 月 19 日：10 月 10 日停火后通行改善，加沙已无地区被列为饥荒，但数百万人仍面临饥饿与营养不良。"
+      },
+      "url": "https://news.un.org/en/story/2025/12/1166638",
+      "note": {
+        "en": "The IPC site itself could not be read; this UN report of the IPC analysis is used.",
+        "zh": "无法读取 IPC 网站本身，改用联合国对该分析的报道。"
+      }
+    },
+    {
+      "id": "S689",
+      "text": {
+        "en": "UN Commission of Inquiry, press release and report, 16 September 2025, conclusion of genocide in Gaza.",
+        "zh": "联合国调查委员会，2025 年 9 月 16 日新闻稿与报告：认定加沙发生种族灭绝。"
+      },
+      "url": "https://www.un.org/unispal/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25/",
+      "note": {
+        "en": "Press release read; the full report was not read.",
+        "zh": "读了新闻稿，未读报告全文。"
+      }
+    },
+    {
+      "id": "S690",
+      "text": {
+        "en": "ICJ, Order of 26 January 2024, South Africa v. Israel: provisional measures, not a merits judgment.",
+        "zh": "国际法院，南非诉以色列案 2024 年 1 月 26 日命令：临时措施，非实体判决。"
+      },
+      "url": "https://www.justice.gov.za/m_statements/2024/20240126-Hague-ICJ-Order-192-20240126-ord-01-00-en.pdf",
+      "note": {
+        "en": "Full order and operative provisional measures checked. This is not a judgment on the merits.",
+        "zh": "已核对命令全文及临时措施主文；并非实体判决。"
+      }
+    },
+    {
+      "id": "S691",
+      "text": {
+        "en": "ICC, ICC-ASP/24/3, Report on activities and programme performance of the International Criminal Court for the year 2024 (23 April 2025), para. 17: warrants of 21 November 2024 for Netanyahu, Gallant and Deif.",
+        "zh": "国际刑事法院，ICC-ASP/24/3《2024 年活动与工作绩效报告》（2025 年 4 月 23 日）第 17 段：2024 年 11 月 21 日对内塔尼亚胡、加兰特、戴夫发出逮捕令。"
+      },
+      "url": "https://asp.icc-cpi.int/sites/default/files/asp_docs/ICC-ASP24-3-ENG.pdf"
+    },
+    {
+      "id": "S692",
+      "text": {
+        "en": "UN Security Council meeting coverage, 18 September 2025: US rejection of Commission of Inquiry report.",
+        "zh": "联合国安理会 2025 年 9 月 18 日会议报道：美国否定调查委员会报告。"
+      },
+      "url": "https://www.un.org/unispal/document/security-council-press-release-18sep25/"
+    },
+    {
+      "id": "S694",
+      "text": {
+        "en": "UN News, Palestine’s status at the UN explained (2024): non-member observer state since 29 November 2012.",
+        "zh": "联合国新闻，2024 年巴勒斯坦联合国地位说明：2012 年 11 月 29 日起为非会员观察员国。"
+      },
+      "url": "https://www.un.org/unispal/document/palestines-status-at-the-un-explained-news-item/"
+    },
+    {
+      "id": "S695",
+      "text": {
+        "en": "Irish Seanad official debate, 25 September 2025: 157 of 193 UN member states had recognised Palestine.",
+        "zh": "爱尔兰参议院官方辩论记录，2025 年 9 月 25 日：193 个联合国会员国中 157 个已承认巴勒斯坦。"
+      },
+      "url": "https://data.oireachtas.ie/ie/oireachtas/debateRecord/seanad/2025-09-25/debate/mul%40/main.pdf",
+      "note": {
+        "en": "A senator’s statement in the official debate record, not a UN register; the count depends on the date.",
+        "zh": "官方辩论记录中一位参议员的发言，并非联合国登记；数字随日期变化。"
+      }
+    },
+    {
+      "id": "S698",
+      "text": {
+        "en": "UNICEF Lebanon, Humanitarian Situation Report No. 9, 23 September–28 November 2024, p. 2: Ministry of Public Health figure of 3,961 killed by 27 November 2024; ceasefire from 27 November.",
+        "zh": "联合国儿童基金会黎巴嫩办事处，第 9 号人道局势报告（2024 年 9 月 23 日至 11 月 28 日）第 2 页：据黎巴嫩卫生部，截至 2024 年 11 月 27 日 3,961 人死亡；11 月 27 日起停火。"
+      },
+      "url": "https://www.unicef.org/lebanon/media/12501/file/Lebanon%20Humanitarian%20Situation%20Report%20%239%20EN.pdf",
+      "note": {
+        "en": "Lebanese government figure relayed by UNICEF; it does not separate civilians and combatants.",
+        "zh": "联合国儿基会转述的黎巴嫩政府数字，未区分平民与战斗人员。"
+      }
+    },
+    {
+      "id": "S699",
+      "text": {
+        "en": "UN Under-Secretary-General DiCarlo, Security Council briefing, 20 June 2025: Iran’s health ministry reported 224 killed and Israel’s prime minister’s office 24 killed as of 19 June, most of them civilians.",
+        "zh": "联合国副秘书长迪卡洛，2025 年 6 月 20 日安理会通报：截至 6 月 19 日，伊朗卫生部报告 224 人死亡，以色列总理办公室报告 24 人死亡，多数为平民。"
+      },
+      "url": "https://dppa.un.org/en/speeches-and-statements/dicarlo-warns-security-council-of-rising-civilian-toll-in-israel-iran",
+      "note": {
+        "en": "Interim figures reported by each government, not final totals.",
+        "zh": "两国政府各自公布的阶段数字，并非最终总数。"
+      }
+    },
+    {
+      "id": "S700",
+      "text": {
+        "en": "Azerbaijan Ministry of Foreign Affairs, press release No. 335/25, 9 August 2025: during the 7–8 August Washington visit the two foreign ministers initialled the draft peace agreement; signing and ratification still required.",
+        "zh": "阿塞拜疆外交部第 335/25 号新闻稿，2025 年 8 月 9 日：8 月 7—8 日访问华盛顿期间，两国外长草签和平协议草案；签署和批准仍待完成。"
+      },
+      "url": "https://www.mfa.gov.az/index.php/en/news/no33525"
+    },
+    {
+      "id": "S701",
+      "text": {
+        "en": "UN Secretary-General, press encounter on Yemen, 17 December 2025: STC advance on Hadramawt and al-Mahra.",
+        "zh": "联合国秘书长，2025 年 12 月 17 日也门记者会：南方过渡委员会向哈德拉毛、马赫拉推进。"
+      },
+      "url": "https://web.archive.org/web/20260401180918/https://www.un.org/sg/en/content/sg/press-events/2025-12-17/secretary-generals-press-encounter-yemen",
+      "note": {
+        "en": "Read via the archived copy.",
+        "zh": "通过存档副本阅读。"
+      }
+    },
+    {
+      "id": "S703",
+      "text": {
+        "en": "European Court of Human Rights, Georgia v. Russia (II), 21 January 2021: August 2008 war, ceasefire and recognition.",
+        "zh": "欧洲人权法院，《格鲁吉亚诉俄罗斯（二）》，2021 年 1 月 21 日：2008 年 8 月战争、停火与承认。"
+      },
+      "url": "https://hudoc.echr.coe.int/eng?i=001-207757",
+      "note": {
+        "en": "Read the full judgment text.",
+        "zh": "读了判决全文。"
+      }
+    },
+    {
+      "id": "S704",
+      "text": {
+        "en": "Constitute, Iraq Constitution of 2005, article 117: recognition of the Kurdistan Region as a federal region.",
+        "zh": "Constitute 托管伊拉克 2005 年宪法第 117 条：承认库尔德斯坦地区为联邦地区。"
+      },
+      "url": "https://www.constituteproject.org/constitution/Iraq_2005?lang=en"
+    },
+    {
+      "id": "S705",
+      "text": {
+        "en": "White House archives, Abraham Accords signing remarks, 15 September 2020: Israel, UAE and Bahrain.",
+        "zh": "白宫档案，2020 年 9 月 15 日《亚伯拉罕协议》签字讲话：以色列、阿联酋和巴林。"
+      },
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-prime-minister-netanyahu-minister-bin-zayed-minister-al-zayani-abraham-accords-signing-ceremony/"
+    },
+    {
+      "id": "S706",
+      "text": {
+        "en": "UN Fact-Finding Mission on Iran, A/HRC/55/67 (2024): protests beginning 16 September 2022 and state repression.",
+        "zh": "联合国伊朗实情调查团，A/HRC/55/67（2024）：2022 年 9 月 16 日开始的抗议及国家镇压。"
+      },
+      "url": "https://documents.un.org/api/symbol/access?l=en&s=a%2Fhrc%2F55%2F67&t=pdf"
+    },
+    {
+      "id": "S709",
+      "text": {
+        "en": "WHO Yemen Annual Report 2017: more than one million suspected cholera cases between late April and December 2017.",
+        "zh": "世卫组织《也门 2017 年报告》：2017 年 4 月下旬至 12 月疑似霍乱病例逾 100 万。"
+      },
+      "url": "https://applications.emro.who.int/docs/YEM/WHO_Annual_rep_yemen_2018_16944_EN.pdf"
+    },
+    {
+      "id": "S712",
+      "text": {
+        "en": "Kevin M. Woods, Deception in the Desert, Army University Press: XVIII Airborne Corps moved west near Rafha and struck towards the Euphrates and An Nasiriyah from 24 February 1991.",
+        "zh": "凯文·伍兹，《沙漠中的欺骗》，美国陆军大学出版社：第十八空降军西移至拉夫哈附近，1991 年 2 月 24 日起向幼发拉底河与纳西里耶方向突进。"
+      },
+      "url": "https://web.archive.org/web/20241202195510/https://www.armyupress.army.mil/Books/Browse-Books/iBooks-and-EPUBs/Deception-in-the-Desert/",
+      "note": {
+        "en": "Read via the archived copy.",
+        "zh": "通过存档副本阅读。"
+      }
+    },
+    {
+      "id": "S713",
+      "text": {
+        "en": "Paul W. Westermeyer, Liberating Kuwait: U.S. Marines in the Gulf War, 1990–1991 (USMC History Division, 2014), pp. 23–24: Iraqi invasion from shortly after midnight on 2 August 1990, through the Mutla pass to Kuwait City.",
+        "zh": "保罗·韦斯特迈尔，《解放科威特：海湾战争中的美国海军陆战队》（2014）第 23—24 页：伊军于 1990 年 8 月 2 日凌晨入侵，经穆特拉山口直下科威特城。"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D214-PURL-gpo52758/pdf/GOVPUB-D214-PURL-gpo52758.pdf"
+    },
+    {
+      "id": "S714",
+      "text": {
+        "en": "Israel Defense Forces, Six-Day-War Timeline (5 June 2023): Rafah, al-Arish, Sinai and Golan fighting; belligerent’s military chronology.",
+        "zh": "以色列国防军，2023 年 6 月 5 日《六日战争时间线》：拉法、阿里什、西奈与戈兰战事，交战方军事记录。"
+      },
+      "url": "https://web.archive.org/web/20250825075944/https://www.idf.il/en/articles/2023/six-day-war-timeline-1/",
+      "note": {
+        "en": "A belligerent’s military chronology; read via the archived copy.",
+        "zh": "交战一方的军事记录；通过存档副本阅读。"
+      }
+    },
+    {
+      "id": "S715",
+      "text": {
+        "en": "UN Secretary-General report S/2025/807: October Gaza ceasefire, hostages and Israeli withdrawal to a line leaving 53–58% under military control.",
+        "zh": "联合国秘书长报告 S/2025/807：10 月加沙停火、人质及以军撤至仍控制约 53%—58% 土地的界线。"
+      },
+      "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2025%2F807&t=pdf",
+      "note": {
+        "en": "Full relevant Secretary-General report passage checked: October withdrawal left an estimated 53–58% of Gaza under Israeli forces’ control. No ceasefire-line geometry is drawn here.",
+        "zh": "已核对秘书长报告完整相关段落：10 月撤军后估计加沙 53–58% 土地仍由以军控制；本主题不绘停火线几何。"
+      }
+    },
+    {
+      "id": "S717",
+      "text": {
+        "en": "Eurojust, Investigations and prosecutions of core international crimes (2022), p. 10: in November 2021 a German court convicted an ISIL member of genocide over the death of a Yazidi girl.",
+        "zh": "欧洲司法合作署，《核心国际罪行的调查与起诉》（2022）第 10 页：2021 年 11 月德国法院以种族灭绝罪判处一名“伊斯兰国”成员有罪，涉及一名雅兹迪女孩之死。"
+      },
+      "url": "https://www.eurojust.europa.eu/sites/default/files/assets/investigations-and-prosecutions-of-core-international-crimes.pdf"
+    },
+    {
+      "id": "S718",
+      "text": {
+        "en": "Cédric Cotter, From Operation Iraqi Freedom to the Battle of Mosul: Fifteen years of displacement in Iraq, International Review of the Red Cross 912 (2019): Fallujah 2004 displacement; the 2016–2017 operation to retake Mosul.",
+        "zh": "塞德里克·科泰，《从“伊拉克自由行动”到摩苏尔之战：伊拉克十五年的流离失所》，《红十字国际评论》912 期（2019）：2004 年费卢杰的流离失所；2016—2017 年收复摩苏尔的行动。"
+      },
+      "url": "https://web.archive.org/web/20250425030713/https://international-review.icrc.org/articles/operation-iraqi-freedom-battle-mosul-fifteen-years-displacement-iraq-ir912",
+      "note": {
+        "en": "Read via the archived copy.",
+        "zh": "通过存档副本阅读。"
+      }
+    },
+    {
+      "id": "S719",
+      "text": {
+        "en": "Human Rights Watch, Attacks on Ghouta, 10 September 2013: evidence strongly suggests Syrian government responsibility.",
+        "zh": "人权观察，2013 年 9 月 10 日《古塔袭击》：证据强烈指向叙利亚政府责任。"
+      },
+      "url": "https://www.hrw.org/report/2013/09/10/attacks-ghouta/analysis-alleged-use-chemical-weapons-syria"
+    },
+    {
+      "id": "S720",
+      "text": {
+        "en": "JusticeInfo.net (AFP), ICC nixes arrest warrant for slain Hamas leader Deif, 26 February 2025.",
+        "zh": "JusticeInfo.net（法新社），2025 年 2 月 26 日：国际刑事法院终止对已死亡的哈马斯领导人戴夫的程序。"
+      },
+      "url": "https://www.justiceinfo.net/en?p=142083"
+    },
+    {
+      "id": "S721",
+      "text": {
+        "en": "OCHA, Humanitarian Monitor, occupied Palestinian territory, No. 14, June 2007: Hamas assumed full control over the Gaza Strip by 15 June; Rafah and Erez crossings closed.",
+        "zh": "联合国人道协调厅，《人道监测》被占领巴勒斯坦领土第 14 期（2007 年 6 月）：6 月 15 日前哈马斯完全控制加沙地带；拉法、埃雷兹口岸关闭。"
+      },
+      "url": "https://unispal.un.org/pdfs/HM0607.pdf"
+    },
+    {
+      "id": "S722",
+      "text": {
+        "en": "Le Monde, 23 August 2025: Israeli government rejection of IPC famine finding.",
+        "zh": "《世界报》，2025 年 8 月 23 日：以色列政府拒绝 IPC 饥荒评估。"
+      },
+      "url": "https://www.lemonde.fr/en/international/article/2025/08/23/for-israel-un-recognition-of-gaza-famine-is-a-diplomatic-and-legal-setback_6744653_4.html",
+      "note": {
+        "en": "Archived teaser read: Netanyahu called the famine finding an \"outright lie\". No figures are taken from it.",
+        "zh": "读了存档的摘要：内塔尼亚胡称饥荒认定是“彻头彻尾的谎言”。不取其中数字。"
+      }
+    },
+    {
+      "id": "S724",
+      "text": {
+        "en": "Human Rights Watch, Yemen: Artillery Attacks Kill Civilians in Taizz, 9 August 2017.",
+        "zh": "人权观察，2017 年 8 月 9 日《也门：炮击杀害塔伊兹平民》。"
+      },
+      "url": "https://www.hrw.org/news/2017/08/09/yemen-artillery-attacks-kill-civilians-taizz"
+    },
+    {
+      "id": "S725",
+      "text": {
+        "en": "Human Rights Watch, Iraq: Fighting in Disputed Territories Kills Civilians, 20 October 2017: Iraqi forces asserted control over Kirkuk and other disputed areas from 16 October.",
+        "zh": "人权观察，2017 年 10 月 20 日：10 月 16 日起伊拉克军队控制基尔库克及其他有争议地区，战斗造成平民死亡。"
+      },
+      "url": "https://www.hrw.org/news/2017/10/20/iraq-fighting-disputed-territories-kills-civilians"
+    },
+    {
+      "id": "S726",
+      "text": {
+        "en": "Armenia, Azerbaijan and Russia, joint ceasefire statement of 10 November 2020, Armenia prime minister’s office.",
+        "zh": "亚美尼亚总理府托管亚美尼亚、阿塞拜疆、俄罗斯 2020 年 11 月 10 日联合停火声明。"
+      },
+      "url": "https://www.primeminister.am/en/press-release/item/2020/11/10/Announcement/"
+    },
+    {
+      "id": "S727",
+      "text": {
+        "en": "UN Commission of Inquiry, A/HRC/56/26, 27 May 2024: 7 October attacks on civilian targets and military outposts, hostage-taking, and Israeli operations in Gaza.",
+        "zh": "联合国调查委员会，A/HRC/56/26，2024 年 5 月 27 日：10 月 7 日对平民目标和军事据点的袭击、劫持人质及以色列在加沙的军事行动。"
+      },
+      "url": "https://www.un.org/unispal/wp-content/uploads/2024/06/a-hrc-56-26-auv.pdf"
+    },
+    {
+      "id": "S728",
+      "text": {
+        "en": "Syrian Network for Human Rights, annual detention report for 2024: fall of Assad on 8 December 2024.",
+        "zh": "叙利亚人权网络，2024 年拘押年报：阿萨德于 2024 年 12 月 8 日倒台。"
+      },
+      "url": "https://snhr.org/wp-content/uploads/2025/01/M251202E-1.pdf"
+    },
+    {
+      "id": "S729",
+      "text": {
+        "en": "UN News, US strikes on Iran’s nuclear sites \"marks perilous turn\", 22 June 2025.",
+        "zh": "联合国新闻，2025 年 6 月 22 日：美国空袭伊朗核设施“标志着危险转折”。"
+      },
+      "url": "https://news.un.org/en/story/2025/06/1164756"
+    },
+    {
+      "id": "S730",
+      "text": {
+        "en": "Anthony H. Cordesman, CSIS, Trends in the Military Balance and Arms Sales in the Southern Gulf States after the Gulf War: 1990–1993 (draft, January 1998), p. 99: invasion axis Safwan–Abdali–al-Jahra pass, then Kuwait City.",
+        "zh": "安东尼·科德斯曼，美国战略与国际研究中心（1998 年草稿）第 99 页：入侵轴线为萨夫万—阿卜杜利—贾赫拉山口，再到科威特城。"
+      },
+      "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/gulfarms.pdf"
+    },
+    {
+      "id": "S731",
+      "text": {
+        "en": "SIPRI Yearbook 1985, Table 6A.1, p. 206: chronology of the Iran–Iraq war, including the 22 September 1980 invasion, Shalamcheh and Khorramshahr.",
+        "zh": "斯德哥尔摩国际和平研究所 1985 年鉴表 6A.1 第 206 页：两伊战争大事，含 1980 年 9 月 22 日入侵、沙拉姆切、霍拉姆沙赫尔。"
+      },
+      "url": "https://www.sipri.org/sites/default/files/SIPRI%20Yearbook%201985.pdf"
+    },
+    {
+      "id": "S732",
+      "text": {
+        "en": "Associated Press, Jamey Keaten, UN commission of inquiry accuses Israel of genocide in Gaza and urges global action, 16 September 2025: Israel rejected a \"distorted and false\" report.",
+        "zh": "美联社，2025 年 9 月 16 日：联合国调查委员会指以色列在加沙实施种族灭绝；以色列称报告“歪曲、虚假”。"
+      },
+      "url": "https://web.archive.org/web/20250928225646/https://apnews.com/article/c9d40ab3714b46957c5716132f9eb2a6",
+      "note": {
+        "en": "Read via the archived copy.",
+        "zh": "通过存档副本阅读。"
+      }
+    },
+    {
+      "id": "S733",
+      "text": {
+        "en": "Al Jazeera, ICJ says Israel’s presence in Palestinian territory is unlawful, 19 July 2024: Israel’s foreign ministry rejected the opinion as \"fundamentally wrong\".",
+        "zh": "半岛电视台，2024 年 7 月 19 日：国际法院认定以色列在巴勒斯坦领土的存在违法；以色列外交部称该意见“根本错误”。"
+      },
+      "url": "https://www.aljazeera.com/news/2024/7/19/world-court-says-israels-settlement-policies-breach-international-law"
+    },
+    {
+      "id": "S734",
+      "text": {
+        "en": "TRT World, ICJ grants Israel another extension to respond in genocide case brought by South Africa (October 2025): counter-memorial deadline extended to 12 March 2026.",
+        "zh": "土耳其广播电视台国际频道，2025 年 10 月：国际法院再次延长以色列在南非所诉种族灭绝案中的答辩期限至 2026 年 3 月 12 日。"
+      },
+      "url": "https://www.trtworld.com/article/135f8325c667",
+      "note": {
+        "en": "Press report of the ICJ order of 20 October 2025; the ICJ site could not be read.",
+        "zh": "对国际法院 2025 年 10 月 20 日命令的新闻报道；无法读取国际法院网站。"
+      }
+    },
+    {
+      "id": "S735",
+      "text": {
+        "en": "UN Yearbook 1970: Jordanian government and fedayeen confrontation, heaviest in Amman, involving tanks and artillery; civil aviation hijackings.",
+        "zh": "联合国《1970 年年鉴》：约旦政府与巴勒斯坦游击队对抗，安曼战事最激烈，有坦克与炮兵参战；民航劫机事件。"
+      },
+      "url": "https://www.un.org/unispal/document/auto-insert-199486/",
+      "note": {
+        "en": "Read via the UN text excerpts.",
+        "zh": "通过联合国文本摘录阅读。"
+      }
+    },
+    {
+      "id": "S736",
+      "text": {
+        "en": "Mohammed H. Malek, Kurdistan in the Middle East Conflict, New Left Review I/175 (1989): Kurdish revolt beginning in autumn 1961.",
+        "zh": "穆罕默·马莱克，《库尔德斯坦与地区冲突》，《新左评论》I/175（1989）：1961 年秋开始的库尔德起义。"
+      },
+      "url": "https://newleftreview.org/issues/i175/articles/mohammed-h-malek-kurdistan-in-the-middle-east-conflict.pdf",
+      "note": {
+        "en": "Only the open preview was readable.",
+        "zh": "只能读到公开的预览部分。"
+      }
+    },
+    {
+      "id": "S737",
+      "text": {
+        "en": "UNHCR, Global Trends: Forced Displacement in 2024 (June 2025), p. 14: 6.1 million Syrian refugees and asylum-seekers and 7.4 million internally displaced at end-2024.",
+        "zh": "联合国难民署，《全球趋势：2024 年被迫流离失所》（2025 年 6 月）第 14 页：2024 年底叙利亚难民和寻求庇护者 610 万，国内流离失所者 740 万。"
+      },
+      "url": "https://data.unhcr.org/en/documents/download/117061"
+    },
+    {
+      "id": "S738",
+      "text": {
+        "en": "UNRWA, Commissioner-General report A/8413, 1 July 1970–30 June 1971, paragraphs 15–17: fighting in Amman, severe damage at Wahdat camp and thirteen staff killed between September and November 1970.",
+        "zh": "近东救济工程处主任专员报告 A/8413（1970 年 7 月至 1971 年 6 月），第 15–17 段：安曼战斗、瓦赫达特营严重毁损；1970 年 9–11 月有 13 名机构雇员遇难。"
+      },
+      "url": "https://www.un.org/unispal/document/auto-insert-177252/",
+      "note": {
+        "en": "Relevant report paragraphs read through the indexed UN text. The staff count is not a total casualty estimate for Black September.",
+        "zh": "已通过联合国索引正文阅读相关段落；雇员死亡数并非“黑九月”总死亡估计。"
+      }
+    },
+    {
+      "id": "S739",
+      "text": {
+        "en": "OCHA, Israeli-Palestinian Fatalities Since 2000: Key Trends, August 2007, pages 1–2: September 2000–July 2007 counts, including civilians and combatants.",
+        "zh": "人道协调厅，2007 年 8 月《2000 年以来以巴死亡人数主要趋势》，第 1–2 页：统计 2000 年 9 月至 2007 年 7 月，含平民与战斗人员。"
+      },
+      "url": "https://container.ochaopt.org/sites/default/files/CAS_Aug07.pdf",
+      "note": {
+        "en": "Full PDF read. OCHA records 4,228 Palestinians killed by Israeli forces or individuals and 1,024 Israelis killed by Palestinian armed groups or individuals; this period extends beyond the 2005 truce. Internal Palestinian violence and foreign nationals are additional categories, not included in those two figures.",
+        "zh": "已读 PDF 全文；以方军队或个人造成巴勒斯坦人死亡 4,228 人，巴方武装或个人造成以色列人死亡 1,024 人。时段延续至 2005 年停火之后；巴勒斯坦内部暴力与外国人另列，不包含在这两个数字中。"
+      }
+    },
+    {
+      "id": "S740",
+      "text": {
+        "en": "UN Peacekeeping, Middle East – UNEF I Background: Anglo-French withdrawal completed on 22 December 1956; Israeli compliance reported on 8 March 1957.",
+        "zh": "联合国维和，第一期联合国紧急部队背景：英法撤军于 1956 年 12 月 22 日完成；1957 年 3 月 8 日报告以色列已遵守撤军决议。"
+      },
+      "url": "https://peacekeeping.un.org/sites/default/files/past/unef1backgr2.html"
+    },
+    {
+      "id": "S742",
+      "text": {
+        "en": "Jewish Telegraphic Agency, Eight Israeli Policemen Convicted for Killing of Kafr Kassem Arabs, 13 October 1958: villagers returning from their fields, unaware a curfew had been imposed.",
+        "zh": "犹太电讯社，1958 年 10 月 13 日：八名以色列警察因卡夫尔卡塞姆杀害村民被定罪；村民从田间返回，不知已实行宵禁。"
+      },
+      "url": "https://www.jta.org/archive/eight-israeli-policemen-convicted-for-killing-of-kafr-kassem-arabs",
+      "note": {
+        "en": "Contemporary report; it gives 47 killed, against 48 in later reporting.",
+        "zh": "当年报道，记死亡 47 人，后来报道为 48 人。"
+      }
+    },
+    {
+      "id": "S743",
+      "text": {
+        "en": "US Office of the Historian, Qatar: declared independence on 3 September 1971 after its treaties with Britain ended.",
+        "zh": "美国国务院史家办公室，卡塔尔：与英国的条约终止后，于 1971 年 9 月 3 日宣布独立。"
+      },
+      "url": "https://history.state.gov/countries/qatar"
+    },
+    {
+      "id": "S744",
+      "text": {
+        "en": "Multinational Force and Observers, Mission Begins: Israel returned the Sinai to Egyptian sovereignty on 25 April 1982.",
+        "zh": "多国部队和观察员组织，《使命开始》：以色列于 1982 年 4 月 25 日把西奈归还埃及主权。"
+      },
+      "url": "https://mfo.org/mission-begins"
+    },
+    {
+      "id": "S745",
+      "text": {
+        "en": "Human Rights Watch, Genocide in Iraq: The Anfal Campaign Against the Kurds (1993), introduction: Iranian, Israeli and US support for the 1974 Kurdish revolt; the Shah withdrew support in 1975.",
+        "zh": "人权观察，《伊拉克的种族灭绝：针对库尔德人的安法尔行动》（1993）导言：伊朗、以色列、美国支持 1974 年库尔德起义；1975 年沙阿撤回支持。"
+      },
+      "url": "https://www.hrw.org/reports/1993/iraqanfal/ANFALINT.htm"
+    },
+    {
+      "id": "S746",
+      "text": {
+        "en": "Amnesty International, Blood-soaked secrets: Why Iran’s 1988 prison massacres are ongoing crimes against humanity, MDE 13/9421/2018, December 2018.",
+        "zh": "国际特赦组织，《血染的秘密：伊朗 1988 年监狱屠杀为何是持续的反人类罪》，2018 年 12 月。"
+      },
+      "url": "https://www.amnesty.org/en/wp-content/uploads/2021/12/MDE1394212018ENGLISH.pdf",
+      "note": {
+        "en": "Used for the victims’ affiliations (PMOI and leftist groups) and for the decade of repression after 1979.",
+        "zh": "用于遇难者所属派别（人民圣战者组织、左翼团体）以及 1979 年后十年的镇压。"
+      }
+    },
+    {
+      "id": "S747",
+      "text": {
+        "en": "UN Security Council resolution 662, 9 August 1990: Iraq’s declared merger with Kuwait has no legal validity and is null and void.",
+        "zh": "联合国安理会第 662 号决议，1990 年 8 月 9 日：伊拉克宣布与科威特“合并”无法律效力，属无效。"
+      },
+      "url": "https://documents.un.org/doc/RESOLUTION/GEN/NR0/575/12/PDF/NR057512.PDF"
+    },
+    {
+      "id": "S748",
+      "text": {
+        "en": "US Office of the Historian, FRUS 1961–1963 vol. XVIII, doc. 363, DIA memorandum, 18 November 1963: military take-over in Iraq ousting the civilian Baʿthist leadership; Baʿthist control in Syria.",
+        "zh": "美国国务院史家办公室，《美国对外关系》1961—1963 第 18 卷第 363 号，1963 年 11 月 18 日：伊拉克军人接管，赶走复兴党文职领导层；复兴党控制叙利亚。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v18/d363"
+    },
+    {
+      "id": "S749",
+      "text": {
+        "en": "US Office of the Historian, FRUS 1969–1976 vol. XXX, doc. 148, INR memorandum, 10 September 1974: the coup of 15 July 1974 in Cyprus used the National Guard led by officers seconded from the Greek army.",
+        "zh": "美国国务院史家办公室，《美国对外关系》1969—1976 第 30 卷第 148 号，1974 年 9 月 10 日：1974 年 7 月 15 日塞浦路斯政变由希腊军队派来的军官所领导的国民警卫队发动。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v30/d148"
+    },
+    {
+      "id": "S750",
+      "text": {
+        "en": "US Office of the Historian, Cyprus: Turkey is the only country to recognise the \"Turkish Republic of Northern Cyprus\".",
+        "zh": "美国国务院史家办公室，塞浦路斯：土耳其是唯一承认“北塞浦路斯土耳其共和国”的国家。"
+      },
+      "url": "https://history.state.gov/countries/cyprus"
+    },
+    {
+      "id": "S751",
+      "text": {
+        "en": "BBC News, Iraq war illegal, says Annan, 16 September 2004.",
+        "zh": "英国广播公司，2004 年 9 月 16 日：《安南说伊拉克战争非法》。"
+      },
+      "url": "http://news.bbc.co.uk/2/hi/middle_east/3661134.stm"
+    },
+    {
+      "id": "S752",
+      "text": {
+        "en": "Human Rights Watch, The Road to Abu Ghraib, 8 June 2004: photographs from late April 2004 of US personnel humiliating and torturing detainees.",
+        "zh": "人权观察，《通往阿布格莱布之路》，2004 年 6 月 8 日：2004 年 4 月下旬起公开的照片显示美军人员羞辱、虐待被拘押者。"
+      },
+      "url": "https://www.hrw.org/report/2004/06/08/road-abu-ghraib"
+    },
+    {
+      "id": "S753",
+      "text": {
+        "en": "Human Rights Watch, Yemen: Houthis Shell Civilians in Southern City, 20 October 2015: Houthi and allied forces repeatedly fired mortars and rockets into populated neighbourhoods of Taizz.",
+        "zh": "人权观察，2015 年 10 月 20 日：胡塞武装及其盟军多次向塔伊兹居民区发射迫击炮弹和火箭弹。"
+      },
+      "url": "https://www.hrw.org/news/2015/10/20/yemen-houthis-shell-civilians-southern-city"
+    },
+    {
+      "id": "S755",
+      "text": {
+        "en": "Akevot Institute for Israeli-Palestinian Conflict Research, Kibbutz meeting (June 2022): about 8,000 residents of Imwas, Beit Nuba and Yalu expelled towards Ramallah in 1967 and the village homes razed.",
+        "zh": "阿凯沃特研究所（以色列档案研究机构），2022 年 6 月：1967 年伊姆瓦斯、拜特努巴、亚卢约 8,000 名居民被逐往拉姆安拉，村舍被推平。"
+      },
+      "url": "https://www.akevot.org.il/en/article/kibbutz-meeting/?full"
+    },
+    {
+      "id": "S757",
+      "text": {
+        "en": "US Office of the Historian, The Madrid Conference, 1991: opened 30 October 1991; first direct negotiations among all parties to the Arab–Israeli conflict.",
+        "zh": "美国国务院史家办公室，《1991 年马德里会议》：1991 年 10 月 30 日开幕，阿以冲突各方首次直接谈判。"
+      },
+      "url": "https://history.state.gov/milestones/1989-1992/madrid-conference"
+    },
+    {
+      "id": "S758",
+      "text": {
+        "en": "US Office of the Historian, FRUS 1952–1954, Iran, 1951–1954 (retrospective volume), preface: Iran’s decision to nationalise the Anglo-Iranian Oil Company in March 1951.",
+        "zh": "美国国务院史家办公室，《美国对外关系》1952—1954 伊朗卷（1951—1954，补编）前言：伊朗于 1951 年 3 月决定将英伊石油公司国有化。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1951-54Iran/preface"
+    },
+    {
+      "id": "S759",
+      "text": {
+        "en": "United Nations, The Origins and Evolution of the Palestine Problem, Part II (1947–1977): the PLO, formed in 1964.",
+        "zh": "联合国，《巴勒斯坦问题的起源与演变》第二部分（1947—1977）：1964 年成立的巴勒斯坦解放组织。"
+      },
+      "url": "https://www.un.org/unispal/history2/origins-and-evolution-of-the-palestine-problem/part-ii-1947-1977/"
+    },
+    {
+      "id": "S760",
+      "text": {
+        "en": "UN Peacekeeping, UN Yemen Observation Mission (UNYOM) background: civil war from September 1962; UAR forces sent to Yemen; Saudi Arabia to end all support and aid to the royalists under the 1963 disengagement terms.",
+        "zh": "联合国维和，联合国也门观察团背景：1962 年 9 月起内战；阿联（埃及）部队派往也门；按 1963 年脱离接触条件，沙特停止对保王派的一切支持与援助。"
+      },
+      "url": "https://peacekeeping.un.org/sites/default/files/past/unyombackgr.html"
+    },
+    {
+      "id": "S761",
+      "text": {
+        "en": "United Nations, The Origins and Evolution of the Palestine Problem, Part IV (1984–1988): the intifada from early December 1987; the Palestine National Council’s declaration of 15 November 1988.",
+        "zh": "联合国，《巴勒斯坦问题的起源与演变》第四部分（1984—1988）：1987 年 12 月初开始的因提法达；巴勒斯坦民族委员会 1988 年 11 月 15 日的宣言。"
+      },
+      "url": "https://www.un.org/unispal/history2/origins-and-evolution-of-the-palestine-problem/part-iv-1984-1988/"
+    },
+    {
+      "id": "S762",
+      "text": {
+        "en": "UN Assistance Mission for Iraq, Security Council press statement on the planned referendum in the Kurdistan Region, 21 September 2017.",
+        "zh": "联合国伊拉克援助团，安理会关于库尔德斯坦地区拟举行公投的新闻声明，2017 年 9 月 21 日。"
+      },
+      "url": "https://iraq.un.org/en/node/211100"
+    },
+    {
+      "id": "S763",
+      "text": {
+        "en": "UN News, United Arab Emirates, at UN, demands restoration of sovereignty over Persian Gulf islands, 28 September 2013: UAE position and Iran’s reply.",
+        "zh": "联合国新闻，2013 年 9 月：阿联酋在联合国要求恢复对波斯湾三岛的主权；伊朗重申主权并予以拒绝。"
+      },
+      "url": "https://news.un.org/en/story/2013/09/451712"
+    }
+  ]
 }

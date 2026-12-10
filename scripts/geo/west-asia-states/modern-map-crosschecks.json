@@ -1,0 +1,111 @@
+{
+  "topic": "west-asia-states",
+  "checkedOn": "2026-12-11",
+  "purpose": "Public-domain published-map second-source checks only; no scan was traced into control geometry. These references do not independently verify every area of a frame.",
+  "rightsEvidence": [
+    {
+      "url": "https://2021-2025.state.gov/copyright-information/",
+      "read": true,
+      "finding": "State Department copyright page explicitly states that most country and regional maps were created by CIA and are in the public domain."
+    },
+    {
+      "url": "https://lib.utexas.edu/material-usage-statement?maps=yes",
+      "read": true,
+      "finding": "University of Texas Libraries identifies most PCL map scans as public domain and permits downloading and reuse; individual authorship and any copyright mark must still be checked."
+    },
+    {
+      "url": "https://www.loc.gov/resource/g7120.ct000478/?st=pdf",
+      "read": true,
+      "finding": "LoC identifies The Caucasus Region as a June 1994 US Department of State, Office of the Geographer map; Rights & Access states free use and reuse absent an individual restriction."
+    }
+  ],
+  "maps": [
+    {
+      "id": "cia-israel-historical-1973",
+      "title": "Israel historical maps, Issues in the Middle East atlas",
+      "author": "U.S. Central Intelligence Agency",
+      "publicationDate": "1973",
+      "licence": "Public domain — work of the U.S. Government",
+      "catalogueUrl": "https://maps-prod.lib.utexas.edu/maps/historical/history_middle_east.html",
+      "downloadUrl": "https://maps-prod.lib.utexas.edu/maps/historical/israel_hist_1973.jpg",
+      "localPath": "raw/modern-checks/israel-historical-1973.jpg",
+      "bytes": 215669,
+      "dimensions": [1010, 1221],
+      "inspected": true,
+      "finding": "Bottom centre panel is explicitly Israel (1949–1967): Gaza is labelled Egyptian administration; West Bank remains outside Israel on the Jordan side. Bottom right is explicitly Israel and Occupied Territory (since June 10, 1967): Sinai, Gaza Strip, West Bank and Golan Heights are distinctly coloured from Israel proper.",
+      "limitations": "Small generalized sheet without a graticule or fine Jerusalem/armistice enclaves; 1973 publication retrospectively depicts 1949–1967 and June 1967 rather than a day-specific survey. No quantitative positional residual computed because no georeferencing or tracing was performed."
+    },
+    {
+      "id": "cia-israel-neighbours-1990",
+      "title": "Israel and Neighboring States",
+      "author": "U.S. Central Intelligence Agency",
+      "publicationDate": "1990-01",
+      "licence": "Public domain — work of the U.S. Government",
+      "catalogueUrl": "https://maps-prod.lib.utexas.edu/maps/israel.html",
+      "downloadUrl": "https://maps-prod.lib.utexas.edu/maps/middle_east_and_asia/israel_nbr90.jpg",
+      "localPath": "raw/modern-checks/israel-neighboring-1990.jpg",
+      "bytes": 170827,
+      "dimensions": [1004, 972],
+      "inspected": true,
+      "imprint": "801449 (A00593) 1-90; scale 1:15,000,000; Lambert Conformal Conic",
+      "finding": "Sinai is back in Egypt. Golan Heights is labelled Israeli occupied; West Bank and Gaza Strip carry a status-undetermined note, with 1967 ceasefire line and armistice line drawn. Kuwait is separately labelled. This coarse regional sheet still depicts the Iraq–Saudi Arabia Neutral Zone.",
+      "limitations": "January publication precedes the May 1990 frame and the August invasion of Kuwait. Does not cover Yemen, Caucasus, or most Gulf states. Northern Cyprus and south-Lebanon control are not separately resolved; the neutral-zone depiction is obsolete as a control check. No georeferencing residual computed."
+    },
+    {
+      "id": "state-caucasus-1994",
+      "title": "The Caucasus Region",
+      "author": "U.S. Department of State, Office of the Geographer and Global Issues, Bureau of Intelligence and Research",
+      "publicationDate": "1994-06",
+      "licence": "Public domain — work of the U.S. Government",
+      "catalogueUrl": "https://www.loc.gov/item/94686405/",
+      "mirrorPage": "https://commons.wikimedia.org/wiki/File:Caucasus_region_1994.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Caucasus_region_1994.jpg",
+      "originalDownloadUrl": "https://maps-prod.lib.utexas.edu/maps/commonwealth/caucasus_region_1994.jpg",
+      "localPath": "raw/modern-checks/caucasus-1994-commons.jpg",
+      "bytes": 1233434,
+      "dimensions": [3119, 2392],
+      "inspected": true,
+      "imprint": "2762 6-94 State (INR/GGI)",
+      "finding": "Readable graticule and international boundaries for Georgia, Armenia, Azerbaijan and Nakhichevan. Abkhazia is labelled. South Ossetia is explicitly the boundary of former South Ossetian Autonomous Oblast (status undetermined). Nagorno-Karabakh is explicitly the boundary of former Nagorno-Karabakh Autonomous Oblast.",
+      "limitations": "June 1994 publication is shortly after the May 12 frame but does not depict the 1994 ceasefire control perimeter or occupied surrounding districts. Former autonomous-unit borders cannot validate Artsakh actual control geometry. For 2025 it is only a stable geographic/national-boundary orientation reference, not evidence for control or recognition. No georeferencing residual computed. The Commons caption misattributes the map to CIA; the visible imprint and LoC catalogue establish State Department authorship."
+    }
+  ],
+  "frames": [
+    {
+      "frame": "K16",
+      "date": "1949-07-20",
+      "mapIds": ["cia-israel-historical-1973"],
+      "checkScope": "Israel armistice outline; Gaza on Egyptian-administered side; West Bank on Jordanian-administered side.",
+      "residual": "Qualitative only; coarse retrospective panel. Jerusalem enclaves and exact armistice segments remain dataset-dependent."
+    },
+    {
+      "frame": "K17",
+      "date": "1967-06-11",
+      "mapIds": ["cia-israel-historical-1973"],
+      "checkScope": "June 10, 1967 occupied territory includes Sinai, Gaza, West Bank and Golan; occupied areas distinguished from Israel proper.",
+      "residual": "One-day date offset; coarse panel cannot verify East Jerusalem boundary or local ceasefire lines."
+    },
+    {
+      "frame": "K18",
+      "date": "1990-05-22",
+      "mapIds": ["cia-israel-neighbours-1990"],
+      "checkScope": "Sinai under Egypt; Golan labelled Israeli occupied; West Bank/Gaza distinct; regional country arrangement in Levant/Iraq.",
+      "residual": "January versus May date; Yemen unification, northern Cyprus, south-Lebanon strip and Gulf protectorate transitions are outside map coverage or unresolved. Iraq–Saudi neutral zone on this source is outdated and must not override dated vector evidence."
+    },
+    {
+      "frame": "K19",
+      "date": "1994-05-12",
+      "mapIds": ["state-caucasus-1994", "cia-israel-neighbours-1990"],
+      "checkScope": "Caucasus country arrangement, Nakhichevan, and former autonomous-unit locations; stable Levant arrangement only.",
+      "residual": "No scan located here verifies 1994 Artsakh ceasefire actual-control perimeter or Iraqi Kurdistan control. Abkhazia/South Ossetia modern vectors remain approximate historical substitutions."
+    },
+    {
+      "frame": "K20",
+      "date": "2025-12-31",
+      "mapIds": ["cia-israel-neighbours-1990", "state-caucasus-1994"],
+      "checkScope": "Geographic orientation and stable national-boundary segments only.",
+      "residual": "These dated scans cannot verify contemporary actual control, 2023 Karabakh change, Syria/Yemen fronts, Gaza ceasefire lines, or current recognition. Contemporary vector and primary textual checks are required separately; no claim of day-specific scan verification is made."
+    }
+  ],
+  "downloadMethod": "PCL original JPEGs were obtained with complete 8192-byte HTTP Range requests after ordinary transfers stalled. The Caucasus original was obtained from the Wikimedia mirror after PCL stalled and LoC downloads returned HTTP 403. All three complete images were visually inspected."
+}

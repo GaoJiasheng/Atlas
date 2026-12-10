@@ -1,0 +1,1965 @@
+[
+  {
+    "id": "K0",
+    "t": "-0671",
+    "holders": [
+      "elam",
+      "hadhramaut",
+      "lydia",
+      "neo-assyria",
+      "sabaeans"
+    ],
+    "records": [
+      {
+        "frame": "K0",
+        "holder": "elam",
+        "Name": "Elam",
+        "FromYear": -700,
+        "ToYear": -651,
+        "Area": 46303.55475136825,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -671,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K0",
+        "holder": "hadhramaut",
+        "Name": "Hadhramaut",
+        "FromYear": -700,
+        "ToYear": -351,
+        "Area": 85892.7729172675,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -671,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K0",
+        "holder": "sabaeans",
+        "Name": "Sabaeans",
+        "FromYear": -675,
+        "ToYear": -551,
+        "Area": 55243.10785888432,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -671,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K0",
+        "holder": "lydia",
+        "Name": "Lydia",
+        "FromYear": -675,
+        "ToYear": -651,
+        "Area": 24750.61263767421,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -671,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K0",
+        "holder": "neo-assyria",
+        "Name": "Neo-Assyrian Empire",
+        "FromYear": -675,
+        "ToYear": -651,
+        "Area": 1400889.0174994816,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -671,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K1",
+    "t": "-0500",
+    "holders": [
+      "achaemenid",
+      "hadhramaut",
+      "sabaeans"
+    ],
+    "records": [
+      {
+        "frame": "K1",
+        "holder": "hadhramaut",
+        "Name": "Hadhramaut",
+        "FromYear": -700,
+        "ToYear": -351,
+        "Area": 85892.7729172675,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -500,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K1",
+        "holder": "sabaeans",
+        "Name": "Sabaeans",
+        "FromYear": -550,
+        "ToYear": -451,
+        "Area": 64648.25992337239,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -500,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K1",
+        "holder": "achaemenid",
+        "Name": "Achaemenid Empire",
+        "FromYear": -500,
+        "ToYear": -481,
+        "Area": 5552963.897692935,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -500,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K2",
+    "t": "-0200",
+    "holders": [
+      "atropatene",
+      "bithynia",
+      "cappadocia",
+      "galatia",
+      "hadhramaut",
+      "minaeans-wa",
+      "paphlagonia-wa",
+      "parthia",
+      "pergamon",
+      "pontus",
+      "ptolemaic",
+      "qataban-wa",
+      "sabaeans",
+      "seleucid",
+      "sophene-wa"
+    ],
+    "records": [
+      {
+        "frame": "K2",
+        "holder": "minaeans-wa",
+        "Name": "Minaeans",
+        "FromYear": -383,
+        "ToYear": -189,
+        "Area": 28427.831996534504,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "sabaeans",
+        "Name": "Sabaeans",
+        "FromYear": -350,
+        "ToYear": -111,
+        "Area": 35523.12520440273,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "hadhramaut",
+        "Name": "Hadhramaut",
+        "FromYear": -350,
+        "ToYear": -67,
+        "Area": 85837.378053983,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "qataban-wa",
+        "Name": "Qataban",
+        "FromYear": -350,
+        "ToYear": -111,
+        "Area": 12172.647548303608,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "paphlagonia-wa",
+        "Name": "Paphlagonia",
+        "FromYear": -279,
+        "ToYear": -127,
+        "Area": 22729.929275145045,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "parthia",
+        "Name": "Parthian Empire",
+        "FromYear": -239,
+        "ToYear": -165,
+        "Area": 253236.2777267012,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "sophene-wa",
+        "Name": "Kingdom of Sophene",
+        "FromYear": -239,
+        "ToYear": -189,
+        "Area": 17020.429246556443,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "galatia",
+        "Name": "Galatia",
+        "FromYear": -239,
+        "ToYear": -127,
+        "Area": 50600.44274938006,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "pergamon",
+        "Name": "Kingdom of Pergamon",
+        "FromYear": -225,
+        "ToYear": -189,
+        "Area": 38299.73868962005,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "cappadocia",
+        "Name": "Kingdom of Cappadocia",
+        "FromYear": -212,
+        "ToYear": -189,
+        "Area": 67566.13679113724,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "pontus",
+        "Name": "Kingdom of Pontus",
+        "FromYear": -210,
+        "ToYear": -189,
+        "Area": 92431.41868944553,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "atropatene",
+        "Name": "Atropatene",
+        "FromYear": -206,
+        "ToYear": -198,
+        "Area": 146426.53458671054,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "bithynia",
+        "Name": "Kingdom of Bithynia",
+        "FromYear": -203,
+        "ToYear": -127,
+        "Area": 30048.308275836745,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "ptolemaic",
+        "Name": "Ptolemaic Kingdom",
+        "FromYear": -202,
+        "ToYear": -198,
+        "Area": 779418.3150455912,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K2",
+        "holder": "seleucid",
+        "Name": "Seleucid Empire",
+        "FromYear": -202,
+        "ToYear": -198,
+        "Area": 2276067.670968061,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": -200,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K3",
+    "t": "0117",
+    "holders": [
+      "aksum",
+      "caucasian-albania",
+      "caucasian-iberia",
+      "colchis-lazica",
+      "hadhramaut",
+      "himyar",
+      "parthia",
+      "roman-empire"
+    ],
+    "records": [
+      {
+        "frame": "K3",
+        "holder": "caucasian-iberia",
+        "Name": "Caucasian Iberia",
+        "FromYear": -63,
+        "ToYear": 259,
+        "Area": 35702.22086297716,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 117,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K3",
+        "holder": "caucasian-albania",
+        "Name": "Caucasian Albania",
+        "FromYear": -63,
+        "ToYear": 259,
+        "Area": 50255.47302388971,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 117,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K3",
+        "holder": "aksum",
+        "Name": "Kingdom of Axum",
+        "FromYear": -50,
+        "ToYear": 237,
+        "Area": 96835.2880770454,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 117,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K3",
+        "holder": "hadhramaut",
+        "Name": "Hadhramaut",
+        "FromYear": -19,
+        "ToYear": 153,
+        "Area": 85921.62009603663,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 117,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K3",
+        "holder": "himyar",
+        "Name": "Himyarite Kingdom",
+        "FromYear": 106,
+        "ToYear": 153,
+        "Area": 148822.0579039767,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 117,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K3",
+        "holder": "colchis-lazica",
+        "Name": "Lazica",
+        "FromYear": 114,
+        "ToYear": 126,
+        "Area": 17880.84612611858,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 117,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K3",
+        "holder": "roman-empire",
+        "Name": "Roman Empire",
+        "FromYear": 117,
+        "ToYear": 126,
+        "Area": 5263421.912691014,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 117,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K3",
+        "holder": "parthia",
+        "Name": "Parthian Empire",
+        "FromYear": 117,
+        "ToYear": 126,
+        "Area": 2354162.1900882055,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 117,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K4",
+    "t": "0600",
+    "holders": [
+      "aksum",
+      "eastern-roman-empire",
+      "ghassanids",
+      "lakhmids",
+      "sasanian"
+    ],
+    "records": [
+      {
+        "frame": "K4",
+        "holder": "lakhmids",
+        "Name": "Lakhmid Kingdom",
+        "FromYear": 510,
+        "ToYear": 601,
+        "Area": 258393.4173536122,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 600,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K4",
+        "holder": "ghassanids",
+        "Name": "Ghassanids",
+        "FromYear": 546,
+        "ToYear": 601,
+        "Area": 264760.2444698708,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 600,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K4",
+        "holder": "aksum",
+        "Name": "Kingdom of Axum",
+        "FromYear": 577,
+        "ToYear": 601,
+        "Area": 96835.2880770454,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 600,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K4",
+        "holder": "sasanian",
+        "Name": "Sasanian Empire",
+        "FromYear": 592,
+        "ToYear": 601,
+        "Area": 3344206.2794476366,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 600,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K4",
+        "holder": "eastern-roman-empire",
+        "Name": "Eastern Roman Empire",
+        "FromYear": 592,
+        "ToYear": 601,
+        "Area": 2534454.773950138,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 600,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K5",
+    "t": "0800",
+    "holders": [
+      "abbasid",
+      "aksum",
+      "cyprus-lusignan",
+      "eastern-roman-empire",
+      "georgian-states",
+      "khazars"
+    ],
+    "records": [
+      {
+        "frame": "K5",
+        "holder": "aksum",
+        "Name": "Kingdom of Axum",
+        "FromYear": 602,
+        "ToYear": 805,
+        "Area": 96835.2880770454,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K5",
+        "holder": "cyprus-lusignan",
+        "Name": "Cyprus Condominium",
+        "FromYear": 692,
+        "ToYear": 874,
+        "Area": 11438.112692242308,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K5",
+        "holder": "khazars",
+        "Name": "Khazaria",
+        "FromYear": 778,
+        "ToYear": 813,
+        "Area": 748461.9639229225,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K5",
+        "holder": "georgian-states",
+        "Name": "Georgia",
+        "FromYear": 783,
+        "ToYear": 813,
+        "Area": 24467.56075569536,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K5",
+        "holder": "eastern-roman-empire",
+        "Name": "Byzantine Empire",
+        "FromYear": 788,
+        "ToYear": 813,
+        "Area": 703518.2713551731,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K5",
+        "holder": "abbasid",
+        "Name": "Abbasid Caliphate",
+        "FromYear": 800,
+        "ToYear": 813,
+        "Area": 7890307.941799604,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 800,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K6",
+    "t": "1000",
+    "holders": [
+      "armenia-kingdom",
+      "bagratid-armenia",
+      "buyids",
+      "caucasian-iberia",
+      "eastern-roman-empire",
+      "fatimids",
+      "ghaznavids-wa",
+      "great-seljuk",
+      "hamdanids",
+      "qarmatians",
+      "shirvan",
+      "ziyadids"
+    ],
+    "records": [
+      {
+        "frame": "K6",
+        "holder": "ziyadids",
+        "Name": "Ziyadid Dynasty",
+        "FromYear": 899,
+        "ToYear": 1039,
+        "Area": 215385.53373585688,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "qarmatians",
+        "Name": "Qarmatians",
+        "FromYear": 980,
+        "ToYear": 1071,
+        "Area": 6672.61274367489,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "shirvan",
+        "Name": "Shirvan",
+        "FromYear": 980,
+        "ToYear": 1009,
+        "Area": 41891.48506183742,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "fatimids",
+        "Name": "Fatimid Caliphate",
+        "FromYear": 990,
+        "ToYear": 1014,
+        "Area": 1946474.643580573,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "buyids",
+        "Name": "Buyid Dynasty",
+        "FromYear": 990,
+        "ToYear": 1027,
+        "Area": 1133644.221592725,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "hamdanids",
+        "Name": "Hamdanid Emirates",
+        "FromYear": 990,
+        "ToYear": 1009,
+        "Area": 399744.9229198675,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "armenia-kingdom",
+        "Name": "Kingdom of Vaspurakan",
+        "FromYear": 990,
+        "ToYear": 1027,
+        "Area": 40951.500275022794,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "caucasian-iberia",
+        "Name": "Kingdom of the Iberians",
+        "FromYear": 1000,
+        "ToYear": 1009,
+        "Area": 61887.01934484961,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "great-seljuk",
+        "Name": "Seljuk Dynasty",
+        "FromYear": 1000,
+        "ToYear": 1033,
+        "Area": 292184.7976899745,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "bagratid-armenia",
+        "Name": "Bagratid Armenia",
+        "FromYear": 1000,
+        "ToYear": 1009,
+        "Area": 52914.97307383771,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "ghaznavids-wa",
+        "Name": "Ghaznavid Empire",
+        "FromYear": 1000,
+        "ToYear": 1014,
+        "Area": 2127832.245486173,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K6",
+        "holder": "eastern-roman-empire",
+        "Name": "Byzantine Empire",
+        "FromYear": 1000,
+        "ToYear": 1002,
+        "Area": 865544.7340111914,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1000,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K7",
+    "t": "1100",
+    "holders": [
+      "antioch",
+      "cilician-armenia",
+      "danishmendids",
+      "eastern-roman-empire",
+      "edessa-county",
+      "fatimids",
+      "ghaznavids-wa",
+      "great-seljuk",
+      "khwarazm",
+      "kingdom-of-georgia",
+      "kingdom-of-jerusalem",
+      "najahids-wa",
+      "sultanate-of-rum",
+      "uyunids-wa",
+      "ziyadids",
+      "zurayids-wa"
+    ],
+    "records": [
+      {
+        "frame": "K7",
+        "holder": "ghaznavids-wa",
+        "Name": "Ghaznavid Empire",
+        "FromYear": 1066,
+        "ToYear": 1146,
+        "Area": 1240161.8657640112,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "uyunids-wa",
+        "Name": "Uyunid Emirate",
+        "FromYear": 1072,
+        "ToYear": 1168,
+        "Area": 73988.90572421662,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "ziyadids",
+        "Name": "Ziyadid Dynasty",
+        "FromYear": 1085,
+        "ToYear": 1138,
+        "Area": 8187.987683792041,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "zurayids-wa",
+        "Name": "Zurayid Dynasty",
+        "FromYear": 1085,
+        "ToYear": 1176,
+        "Area": 3338.4475901658775,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "khwarazm",
+        "Name": "Khwarezmid Dynasty",
+        "FromYear": 1094,
+        "ToYear": 1146,
+        "Area": 614125.1136427596,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "edessa-county",
+        "Name": "County of Edessa",
+        "FromYear": 1099,
+        "ToYear": 1110,
+        "Area": 17151.12825913006,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "sultanate-of-rum",
+        "Name": "Sultanate of Rum",
+        "FromYear": 1099,
+        "ToYear": 1138,
+        "Area": 128968.58682740008,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "danishmendids",
+        "Name": "Danishmendids",
+        "FromYear": 1099,
+        "ToYear": 1110,
+        "Area": 71000.94489081587,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "great-seljuk",
+        "Name": "Great Seljuk Empire",
+        "FromYear": 1099,
+        "ToYear": 1110,
+        "Area": 3044923.659281188,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "cilician-armenia",
+        "Name": "Armenian Kingdom of Cilicia",
+        "FromYear": 1099,
+        "ToYear": 1110,
+        "Area": 20521.27203767559,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "fatimids",
+        "Name": "Fatimid Caliphate",
+        "FromYear": 1099,
+        "ToYear": 1110,
+        "Area": 806468.0774668516,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "kingdom-of-jerusalem",
+        "Name": "Kingdom of Jerusalem",
+        "FromYear": 1099,
+        "ToYear": 1110,
+        "Area": 14319.737647638003,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "kingdom-of-georgia",
+        "Name": "Kingdom of Georgia",
+        "FromYear": 1099,
+        "ToYear": 1110,
+        "Area": 61555.7621706024,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "eastern-roman-empire",
+        "Name": "Byzantine Empire",
+        "FromYear": 1099,
+        "ToYear": 1110,
+        "Area": 703233.5456399911,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "najahids-wa",
+        "Name": "Najahid Dynasty",
+        "FromYear": 1099,
+        "ToYear": 1138,
+        "Area": 204645.98707786057,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K7",
+        "holder": "antioch",
+        "Name": "Principality of Antioch",
+        "FromYear": 1099,
+        "ToYear": 1110,
+        "Area": 7612.3873253553575,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1100,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K8",
+    "t": "1190",
+    "holders": [
+      "antioch",
+      "ayyubids",
+      "cilician-armenia",
+      "eastern-roman-empire",
+      "great-seljuk",
+      "khwarazm",
+      "kingdom-of-georgia",
+      "kingdom-of-jerusalem",
+      "nabhanis",
+      "shirvan",
+      "sultanate-of-rum",
+      "tripoli-county",
+      "uyunids-wa",
+      "zengids"
+    ],
+    "records": [
+      {
+        "frame": "K8",
+        "holder": "shirvan",
+        "Name": "Shirvan",
+        "FromYear": 1139,
+        "ToYear": 1226,
+        "Area": 42084.781615740394,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "kingdom-of-georgia",
+        "Name": "Kingdom of Georgia",
+        "FromYear": 1147,
+        "ToYear": 1191,
+        "Area": 144921.07291159657,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "uyunids-wa",
+        "Name": "Uyunid Emirate",
+        "FromYear": 1169,
+        "ToYear": 1235,
+        "Area": 73666.07928202643,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "nabhanis",
+        "Name": "Nabhani Dynasty",
+        "FromYear": 1169,
+        "ToYear": 1235,
+        "Area": 84595.70762241764,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "sultanate-of-rum",
+        "Name": "Sultanate of Rum",
+        "FromYear": 1188,
+        "ToYear": 1191,
+        "Area": 252320.76470037436,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "cilician-armenia",
+        "Name": "Armenian Kingdom of Cilicia",
+        "FromYear": 1188,
+        "ToYear": 1191,
+        "Area": 34190.52241131021,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "great-seljuk",
+        "Name": "Great Seljuk Empire",
+        "FromYear": 1188,
+        "ToYear": 1191,
+        "Area": 1078883.3410236118,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "tripoli-county",
+        "Name": "County of Tripoli",
+        "FromYear": 1188,
+        "ToYear": 1271,
+        "Area": 2925.234414299357,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "eastern-roman-empire",
+        "Name": "Byzantine Empire",
+        "FromYear": 1188,
+        "ToYear": 1191,
+        "Area": 494757.15769202093,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "zengids",
+        "Name": "Zengid Dynasty",
+        "FromYear": 1188,
+        "ToYear": 1191,
+        "Area": 208669.6265103887,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "ayyubids",
+        "Name": "Ayyubid Sultanate",
+        "FromYear": 1188,
+        "ToYear": 1191,
+        "Area": 1830304.1077115228,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "antioch",
+        "Name": "Principality of Antioch",
+        "FromYear": 1188,
+        "ToYear": 1259,
+        "Area": 5484.529463674718,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "khwarazm",
+        "Name": "Khwarezmid Dynasty",
+        "FromYear": 1188,
+        "ToYear": 1201,
+        "Area": 492467.8583023716,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K8",
+        "holder": "kingdom-of-jerusalem",
+        "Name": "Kingdom of Jerusalem",
+        "FromYear": 1188,
+        "ToYear": 1191,
+        "Area": 2646.0156827045344,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1190,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K9",
+    "t": "1300",
+    "holders": [
+      "cilician-armenia",
+      "cyprus-lusignan",
+      "eastern-roman-empire",
+      "genoa-wa",
+      "golden-horde",
+      "ilkhanate",
+      "mamluks",
+      "nabhanis",
+      "rasulids",
+      "trebizond",
+      "usfurids-wa",
+      "venice-wa"
+    ],
+    "records": [
+      {
+        "frame": "K9",
+        "holder": "cyprus-lusignan",
+        "Name": "Kingdom of Cyprus",
+        "FromYear": 1192,
+        "ToYear": 1362,
+        "Area": 11438.112692242308,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "rasulids",
+        "Name": "Rasulid Dynasty",
+        "FromYear": 1236,
+        "ToYear": 1458,
+        "Area": 377695.5990926123,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "trebizond",
+        "Name": "Empire of Trebizond",
+        "FromYear": 1250,
+        "ToYear": 1304,
+        "Area": 14326.54209700873,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "usfurids-wa",
+        "Name": "Usfurids",
+        "FromYear": 1260,
+        "ToYear": 1313,
+        "Area": 73692.34223298315,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "nabhanis",
+        "Name": "Nabhani Dynasty",
+        "FromYear": 1260,
+        "ToYear": 1313,
+        "Area": 84595.70762241764,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "cilician-armenia",
+        "Name": "Armenian Kingdom of Cilicia",
+        "FromYear": 1272,
+        "ToYear": 1304,
+        "Area": 43714.00888296358,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "genoa-wa",
+        "Name": "Republic of Genoa",
+        "FromYear": 1285,
+        "ToYear": 1304,
+        "Area": 25587.10950987355,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "venice-wa",
+        "Name": "Republic of Venice",
+        "FromYear": 1285,
+        "ToYear": 1304,
+        "Area": 19125.332496386196,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "eastern-roman-empire",
+        "Name": "Byzantine Empire",
+        "FromYear": 1294,
+        "ToYear": 1304,
+        "Area": 251691.381237391,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "ilkhanate",
+        "Name": "Ilkhanate",
+        "FromYear": 1294,
+        "ToYear": 1304,
+        "Area": 3942097.477826709,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "golden-horde",
+        "Name": "Golden Horde",
+        "FromYear": 1294,
+        "ToYear": 1304,
+        "Area": 4933878.416051484,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K9",
+        "holder": "mamluks",
+        "Name": "Mamluk Sultanate",
+        "FromYear": 1294,
+        "ToYear": 1343,
+        "Area": 1467991.2723200799,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1300,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K10",
+    "t": "1405",
+    "holders": [
+      "anatolian-beyliks",
+      "cyprus-lusignan",
+      "eastern-roman-empire",
+      "genoa-wa",
+      "golden-horde",
+      "jarwanids",
+      "karaman",
+      "kingdom-of-georgia",
+      "mamluks",
+      "nabhanis",
+      "ottoman-empire",
+      "rasulids",
+      "timurids",
+      "trebizond",
+      "venice-wa"
+    ],
+    "records": [
+      {
+        "frame": "K10",
+        "holder": "rasulids",
+        "Name": "Rasulid Dynasty",
+        "FromYear": 1236,
+        "ToYear": 1458,
+        "Area": 377695.5990926123,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "anatolian-beyliks",
+        "Name": "Beylik of Menteshe",
+        "FromYear": 1305,
+        "ToYear": 1414,
+        "Area": 5984.334009907887,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "jarwanids",
+        "Name": "Jarwanid Dynasty",
+        "FromYear": 1314,
+        "ToYear": 1421,
+        "Area": 73692.34223298315,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "nabhanis",
+        "Name": "Nabhani Dynasty",
+        "FromYear": 1314,
+        "ToYear": 1474,
+        "Area": 84868.80354666019,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "anatolian-beyliks",
+        "Name": "Beylik of Aydin",
+        "FromYear": 1326,
+        "ToYear": 1428,
+        "Area": 7835.000584568819,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "anatolian-beyliks",
+        "Name": "Beylik of Saruhan",
+        "FromYear": 1344,
+        "ToYear": 1414,
+        "Area": 14578.661773827933,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "cyprus-lusignan",
+        "Name": "Kingdom of Cyprus",
+        "FromYear": 1375,
+        "ToYear": 1449,
+        "Area": 11786.03180705122,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "anatolian-beyliks",
+        "Name": "Beylik of Teke",
+        "FromYear": 1375,
+        "ToYear": 1428,
+        "Area": 30475.93984869152,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "golden-horde",
+        "Name": "Golden Horde",
+        "FromYear": 1402,
+        "ToYear": 1430,
+        "Area": 1528527.7029302474,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "mamluks",
+        "Name": "Mamluk Sultanate",
+        "FromYear": 1402,
+        "ToYear": 1406,
+        "Area": 1454254.7605567155,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "anatolian-beyliks",
+        "Name": "Beylik of Isfendiyar",
+        "FromYear": 1402,
+        "ToYear": 1406,
+        "Area": 49106.49877688517,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "genoa-wa",
+        "Name": "Republic of Genoa",
+        "FromYear": 1402,
+        "ToYear": 1414,
+        "Area": 19792.25161748349,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "ottoman-empire",
+        "Name": "Ottoman Empire",
+        "FromYear": 1402,
+        "ToYear": 1406,
+        "Area": 380294.215493412,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "anatolian-beyliks",
+        "Name": "Ramadanid Emirate",
+        "FromYear": 1402,
+        "ToYear": 1449,
+        "Area": 23905.46345214794,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "karaman",
+        "Name": "Beylik of Karaman",
+        "FromYear": 1402,
+        "ToYear": 1406,
+        "Area": 99947.92546178607,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "venice-wa",
+        "Name": "Republic of Venice",
+        "FromYear": 1402,
+        "ToYear": 1406,
+        "Area": 25605.940507680738,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "kingdom-of-georgia",
+        "Name": "Kingdom of Georgia",
+        "FromYear": 1402,
+        "ToYear": 1414,
+        "Area": 44639.22983261669,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "trebizond",
+        "Name": "Empire of Trebizond",
+        "FromYear": 1402,
+        "ToYear": 1406,
+        "Area": 26486.676747087695,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "timurids",
+        "Name": "Timurid Empire",
+        "FromYear": 1402,
+        "ToYear": 1406,
+        "Area": 5139451.750754445,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "anatolian-beyliks",
+        "Name": "Beylik of Dulkadir",
+        "FromYear": 1402,
+        "ToYear": 1406,
+        "Area": 30857.906413587,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "anatolian-beyliks",
+        "Name": "Germiyanids",
+        "FromYear": 1402,
+        "ToYear": 1406,
+        "Area": 53440.21432922801,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K10",
+        "holder": "eastern-roman-empire",
+        "Name": "Byzantine Empire",
+        "FromYear": 1402,
+        "ToYear": 1406,
+        "Area": 6655.527529962421,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1405,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K11",
+    "t": "1520",
+    "holders": [
+      "genoa-wa",
+      "georgian-states",
+      "jabrids",
+      "ottoman-empire",
+      "portuguese-empire",
+      "safavid",
+      "shirvan",
+      "venice-wa"
+    ],
+    "records": [
+      {
+        "frame": "K11",
+        "holder": "georgian-states",
+        "Name": "Kingdom of Imereti",
+        "FromYear": 1468,
+        "ToYear": 1578,
+        "Area": 11513.331546910002,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "georgian-states",
+        "Name": "Principality of Abkhazia",
+        "FromYear": 1468,
+        "ToYear": 1571,
+        "Area": 6089.582667087619,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "georgian-states",
+        "Name": "Principality of Mingrelia",
+        "FromYear": 1468,
+        "ToYear": 1571,
+        "Area": 13274.390553052708,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "shirvan",
+        "Name": "Shirvan",
+        "FromYear": 1468,
+        "ToYear": 1539,
+        "Area": 47519.71693092091,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "jabrids",
+        "Name": "Jabrids",
+        "FromYear": 1475,
+        "ToYear": 1520,
+        "Area": 70213.17579197716,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "genoa-wa",
+        "Name": "Republic of Genoa",
+        "FromYear": 1492,
+        "ToYear": 1525,
+        "Area": 12283.715746687412,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "georgian-states",
+        "Name": "Kingdom of Kakheti",
+        "FromYear": 1507,
+        "ToYear": 1578,
+        "Area": 23491.14400527685,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "venice-wa",
+        "Name": "Republic of Venice",
+        "FromYear": 1512,
+        "ToYear": 1525,
+        "Area": 63869.075341896634,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "georgian-states",
+        "Name": "Kingdom of Kartli",
+        "FromYear": 1516,
+        "ToYear": 1539,
+        "Area": 27759.084826457914,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "georgian-states",
+        "Name": "Principality of Guria",
+        "FromYear": 1516,
+        "ToYear": 1546,
+        "Area": 4515.890013050944,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "portuguese-empire",
+        "Name": "Kingdom of Portugal",
+        "FromYear": 1519,
+        "ToYear": 1520,
+        "Area": 103596.4834372889,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "ottoman-empire",
+        "Name": "Ottoman Empire",
+        "FromYear": 1519,
+        "ToYear": 1520,
+        "Area": 2690775.2569712973,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K11",
+        "holder": "safavid",
+        "Name": "Safavid Dynasty",
+        "FromYear": 1519,
+        "ToYear": 1520,
+        "Area": 2768630.074021754,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1520,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  },
+  {
+    "id": "K12",
+    "t": "1639",
+    "holders": [
+      "georgian-states",
+      "kalmyk-khanate",
+      "oman",
+      "ottoman-empire",
+      "qasimids",
+      "safavid",
+      "venice-wa"
+    ],
+    "records": [
+      {
+        "frame": "K12",
+        "holder": "venice-wa",
+        "Name": "Republic of Venice",
+        "FromYear": 1600,
+        "ToYear": 1644,
+        "Area": 49719.79789668685,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1639,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K12",
+        "holder": "georgian-states",
+        "Name": "Principality of Guria",
+        "FromYear": 1612,
+        "ToYear": 1726,
+        "Area": 4515.890013050944,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1639,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K12",
+        "holder": "georgian-states",
+        "Name": "Kingdom of Kartli",
+        "FromYear": 1612,
+        "ToYear": 1705,
+        "Area": 14931.866943561923,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1639,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K12",
+        "holder": "georgian-states",
+        "Name": "Principality of Mingrelia",
+        "FromYear": 1612,
+        "ToYear": 1699,
+        "Area": 13321.742645728576,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1639,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K12",
+        "holder": "georgian-states",
+        "Name": "Principality of Abkhazia",
+        "FromYear": 1612,
+        "ToYear": 1699,
+        "Area": 5899.650247021974,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1639,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K12",
+        "holder": "georgian-states",
+        "Name": "Kingdom of Imereti",
+        "FromYear": 1612,
+        "ToYear": 1720,
+        "Area": 11561.184950525007,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1639,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K12",
+        "holder": "oman",
+        "Name": "Yarubid Dynasty",
+        "FromYear": 1626,
+        "ToYear": 1652,
+        "Area": 87580.95380152251,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1639,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K12",
+        "holder": "qasimids",
+        "Name": "Qasimids",
+        "FromYear": 1636,
+        "ToYear": 1639,
+        "Area": 207465.27476863645,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1639,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K12",
+        "holder": "kalmyk-khanate",
+        "Name": "Kalmyk Khanate",
+        "FromYear": 1636,
+        "ToYear": 1737,
+        "Area": 163106.6824008091,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1639,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K12",
+        "holder": "safavid",
+        "Name": "Safavid Dynasty",
+        "FromYear": 1640,
+        "ToYear": 1647,
+        "Area": 2594475.92611514,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1640,
+        "selectionNote": "1640 records correct the dataset lag after Ottoman conquest of Baghdad in 1638"
+      },
+      {
+        "frame": "K12",
+        "holder": "ottoman-empire",
+        "Name": "Ottoman Empire",
+        "FromYear": 1640,
+        "ToYear": 1644,
+        "Area": 3524661.238376432,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1640,
+        "selectionNote": "1640 records correct the dataset lag after Ottoman conquest of Baghdad in 1638"
+      }
+    ]
+  },
+  {
+    "id": "K13",
+    "t": "1800",
+    "holders": [
+      "afghanistan",
+      "diriyah",
+      "georgian-states",
+      "kuwait",
+      "oman",
+      "ottoman-empire",
+      "qajar",
+      "qasimids",
+      "russian-empire"
+    ],
+    "records": [
+      {
+        "frame": "K13",
+        "holder": "georgian-states",
+        "Name": "Principality of Guria",
+        "FromYear": 1727,
+        "ToYear": 1810,
+        "Area": 3727.9036154708024,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "kuwait",
+        "Name": "Emirate of Kuwait",
+        "FromYear": 1757,
+        "ToYear": 1804,
+        "Area": 5342.553473568884,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "georgian-states",
+        "Name": "Principality of Svaneti",
+        "FromYear": 1775,
+        "ToYear": 1810,
+        "Area": 2507.4930058856744,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "georgian-states",
+        "Name": "Kingdom of Imereti",
+        "FromYear": 1775,
+        "ToYear": 1802,
+        "Area": 11277.082452573433,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "georgian-states",
+        "Name": "Principality of Abkhazia",
+        "FromYear": 1788,
+        "ToYear": 1810,
+        "Area": 10396.00498879412,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "georgian-states",
+        "Name": "Principality of Mingrelia",
+        "FromYear": 1788,
+        "ToYear": 1810,
+        "Area": 5082.825197255282,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "qasimids",
+        "Name": "Qasimids",
+        "FromYear": 1796,
+        "ToYear": 1802,
+        "Area": 153154.5947527228,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "georgian-states",
+        "Name": "Kingdom of Kartli-Kakheti",
+        "FromYear": 1797,
+        "ToYear": 1802,
+        "Area": 54826.28908240587,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "russian-empire",
+        "Name": "Russian Empire",
+        "FromYear": 1799,
+        "ToYear": 1802,
+        "Area": 16789699.42323964,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "diriyah",
+        "Name": "Emirate of Diriyah",
+        "FromYear": 1800,
+        "ToYear": 1802,
+        "Area": 830629.9317517363,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "qajar",
+        "Name": "Qajar Dynasty",
+        "FromYear": 1800,
+        "ToYear": 1804,
+        "Area": 1743335.9542808617,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "oman",
+        "Name": "Sultanate of Oman",
+        "FromYear": 1800,
+        "ToYear": 1802,
+        "Area": 105885.00627872163,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "afghanistan",
+        "Name": "Durrani Empire",
+        "FromYear": 1800,
+        "ToYear": 1806,
+        "Area": 1575938.89346687,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      },
+      {
+        "frame": "K13",
+        "holder": "ottoman-empire",
+        "Name": "Ottoman Empire",
+        "FromYear": 1800,
+        "ToYear": 1802,
+        "Area": 2661915.7983942837,
+        "source": "Cliopatria v0.2.2",
+        "selectedYear": 1800,
+        "selectionNote": "Record covers frame year"
+      }
+    ]
+  }
+]

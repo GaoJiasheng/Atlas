@@ -1,1 +1,6466 @@
-[]
+[
+  {
+    "id": "site-rivers-wa",
+    "t": "-0900",
+    "at": [
+      43.6,
+      33.7
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Tigris and Euphrates",
+      "zh": "底格里斯河与幼发拉底河"
+    },
+    "summary": {
+      "en": "Mesopotamia’s river plains support irrigation; channels have shifted since antiquity.",
+      "zh": "两河平原依靠灌溉，古今河道曾有迁移。"
+    },
+    "sources": [
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "site-syrian-desert-wa",
+    "t": "-0900",
+    "at": [
+      39,
+      32.5
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Syrian Desert",
+      "zh": "叙利亚沙漠"
+    },
+    "summary": {
+      "en": "Pastures, wells and routes connect communities between the Levant and Mesopotamia.",
+      "zh": "牧场、水井和道路连接黎凡特与两河之间的人群。"
+    },
+    "sources": [
+      "S2",
+      "S6",
+      "S46"
+    ]
+  },
+  {
+    "id": "site-nafud-wa",
+    "t": "-0900",
+    "at": [
+      41.2,
+      28.2
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Nafud",
+      "zh": "内夫得沙漠"
+    },
+    "summary": {
+      "en": "Northern Arabian desert; blank colour does not indicate an absence of people.",
+      "zh": "阿拉伯半岛北部沙漠；留白不表示无人居住。"
+    },
+    "sources": [
+      "S2",
+      "S6",
+      "S46"
+    ]
+  },
+  {
+    "id": "site-rub-al-khali-wa",
+    "t": "-0900",
+    "at": [
+      49,
+      20.5
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Rub al-Khali",
+      "zh": "鲁卜哈利沙漠"
+    },
+    "summary": {
+      "en": "The desert lies between southern Arabian coasts, highlands and oasis routes.",
+      "zh": "沙漠位于南阿拉伯海岸、高地和绿洲通道之间。"
+    },
+    "sources": [
+      "S7",
+      "S46"
+    ]
+  },
+  {
+    "id": "site-zagros-wa",
+    "t": "-0900",
+    "at": [
+      47.8,
+      33.5
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Zagros uplands",
+      "zh": "扎格罗斯山地"
+    },
+    "summary": {
+      "en": "Highland communities include Kurdish and Lur peoples in later periods; imperial outlines cannot represent every local authority.",
+      "zh": "后世山地人群包括库尔德人、卢尔人；帝国色块不能呈现每处地方权威。"
+    },
+    "sources": [
+      "S46",
+      "S48"
+    ]
+  },
+  {
+    "id": "site-bedouin-wa",
+    "t": "-0900",
+    "at": [
+      35.45,
+      29.6
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Pastoral communities near Wadi Rum",
+      "zh": "瓦迪拉姆附近的牧业人群"
+    },
+    "summary": {
+      "en": "Bedu communities combine mobile and settled life; this is a regional reference point, not a fixed tribal border.",
+      "zh": "贝都因人群兼有流动与定居生活；这是地区定位点，并非固定部落边界。"
+    },
+    "sources": [
+      "S6"
+    ]
+  },
+  {
+    "id": "samaria-722",
+    "t": "-0722",
+    "at": [
+      35.19,
+      32.28
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Samaria falls to Assyria",
+      "zh": "撒玛利亚被亚述攻取"
+    },
+    "summary": {
+      "en": "The kingdom of Israel loses its capital; inhabitants are deported.",
+      "zh": "以色列王国失去都城，居民被迁走。"
+    },
+    "sources": [
+      "S8",
+      "S9",
+      "S10"
+    ],
+    "detail": {
+      "en": "Sargon claims 27,290 deportees; copies vary and scholars distinguish operations in 722 and 720 BCE. Other inhabitants remained.",
+      "zh": "萨尔贡自称迁走 27,290 人；副本数字有异，学者也区分前 722、前 720 年的行动。仍有居民留下。"
+    }
+  },
+  {
+    "id": "assyria-egypt-671-wa",
+    "t": "-0671",
+    "at": [
+      31.25,
+      29.85
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Assyrian capture of Memphis",
+      "zh": "亚述攻取孟斐斯"
+    },
+    "summary": {
+      "en": "Esarhaddon’s army briefly extends Assyrian power into Egypt.",
+      "zh": "阿萨尔哈东军队一度把亚述统治伸入埃及。"
+    },
+    "sources": [
+      "S42",
+      "S43"
+    ]
+  },
+  {
+    "id": "nineveh-612",
+    "t": "-0612",
+    "at": [
+      43.15,
+      36.36
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Nineveh falls",
+      "zh": "尼尼微陷落"
+    },
+    "summary": {
+      "en": "Babylonian and Median armies destroy the Assyrian capital.",
+      "zh": "巴比伦与米底军队摧毁亚述都城。"
+    },
+    "sources": [
+      "S8",
+      "S39",
+      "S41"
+    ]
+  },
+  {
+    "id": "jerusalem-587",
+    "t": "-0587",
+    "at": [
+      35.235,
+      31.776
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Jerusalem destroyed and inhabitants deported",
+      "zh": "耶路撒冷被毁、居民被迁走"
+    },
+    "summary": {
+      "en": "Babylonian forces burn the Temple and deport inhabitants of Judah.",
+      "zh": "巴比伦军队焚毁圣殿，迁走犹大居民。"
+    },
+    "sources": [
+      "S8",
+      "S15"
+    ],
+    "detail": {
+      "en": "Jeremiah lists 4,600 people over several deportations, not all war victims. This topic follows the 587 BCE chronology; 586 also occurs in scholarly works. The exile remains central to Jewish memory.",
+      "zh": "《耶利米书》列数次迁徙共 4,600 人，非所有战争受害者。本主题采用前 587 年，学术著作也有前 586 年。流放至今是犹太记忆的重要部分。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "babylon-539",
+    "t": "-0539",
+    "at": [
+      44.42,
+      32.54
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Cyrus’s army takes Babylon",
+      "zh": "居鲁士军队攻取巴比伦"
+    },
+    "summary": {
+      "en": "Persian victory ends the Neo-Babylonian monarchy.",
+      "zh": "波斯获胜，新巴比伦王朝结束。"
+    },
+    "sources": [
+      "S11",
+      "S12",
+      "S38",
+      "S39"
+    ],
+    "detail": {
+      "en": "The Nabonidus Chronicle distinguishes the army’s entry from Cyrus’s later arrival. The Cylinder describes restoration and returns, without naming Jerusalem.",
+      "zh": "《那波尼德编年史》区分军队入城与居鲁士后来到达。圆柱铭文讲修复和回乡，未点名耶路撒冷。"
+    }
+  },
+  {
+    "id": "gaugamela-331",
+    "t": "-0331",
+    "at": [
+      43.45,
+      36.56
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Gaugamela",
+      "zh": "高加米拉"
+    },
+    "summary": {
+      "en": "Alexander defeats Darius III and advances towards Babylon.",
+      "zh": "亚历山大击败大流士三世，进向巴比伦。"
+    },
+    "sources": [
+      "S16",
+      "S53"
+    ],
+    "sides": {
+      "attacker": "macedon-alexander",
+      "defender": "achaemenid"
+    },
+    "result": "attacker",
+    "detail": {
+      "en": "The marker denotes the western Navkur Plain near Tell Gomel, the research team’s proposed area. Older studies propose sites farther south; this is not an exact troop position.",
+      "zh": "地名点表示研究团队提出的泰勒戈梅勒附近纳夫库尔平原西部区域；旧研究也提出更南的地点，并非准确军队位置。"
+    }
+  },
+  {
+    "id": "site-assur-wa",
+    "t": "-0900",
+    "at": [
+      43.26,
+      35.46
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Assur",
+      "zh": "亚述城"
+    },
+    "summary": {
+      "en": "An early Assyrian royal and religious centre on the Tigris.",
+      "zh": "底格里斯河畔亚述早期的王权、宗教中心。"
+    },
+    "sources": [
+      "S2",
+      "S41"
+    ]
+  },
+  {
+    "id": "site-nimrud-wa",
+    "t": "-0900",
+    "at": [
+      43.33,
+      36.1
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Kalhu (Nimrud)",
+      "zh": "卡尔胡（今尼姆鲁德）"
+    },
+    "summary": {
+      "en": "An Assyrian capital whose palaces were built with labour and skills drawn from across the empire.",
+      "zh": "亚述都城，其宫殿建设汇集帝国各地劳力、技术。"
+    },
+    "sources": [
+      "S9",
+      "S41",
+      "S54"
+    ],
+    "detail": {
+      "en": "Royal inscriptions and palace images publicised violent punishment as a warning to opponents. Such court presentations must be read critically, alongside administrative records and evidence from those ruled.",
+      "zh": "王室铭文、宫殿图像公开展示暴力刑罚，警告反对者。这类宫廷呈现须与行政记录、被统治者的证据对读。"
+    }
+  },
+  {
+    "id": "site-persepolis",
+    "t": "-0518",
+    "at": [
+      52.89,
+      29.935
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Persepolis",
+      "zh": "波斯波利斯"
+    },
+    "summary": {
+      "en": "Darius’s royal centre displayed imperial tribute; Alexander burned the palace in 330 BCE.",
+      "zh": "大流士的王朝中心以纳贡浮雕展示帝国；前 330 年亚历山大焚毁宫殿。"
+    },
+    "sources": [
+      "S12",
+      "S16"
+    ]
+  },
+  {
+    "id": "site-behistun",
+    "t": "-0520",
+    "at": [
+      47.44,
+      34.39
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Behistun inscription",
+      "zh": "贝希斯敦铭文"
+    },
+    "summary": {
+      "en": "Darius’s inscription presents his accession and the defeat of rebels from the king’s viewpoint.",
+      "zh": "大流士铭文从国王立场叙述继位、平定起义。"
+    },
+    "sources": [
+      "S12",
+      "S26",
+      "S50"
+    ]
+  },
+  {
+    "id": "site-arab-queens-wa",
+    "t": "-0900",
+    "at": [
+      37.9,
+      29.8
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Northern Arabian queens",
+      "zh": "北阿拉伯女王"
+    },
+    "summary": {
+      "en": "Zabibi and Samsi occur in Assyrian inscriptions. This point marks a broad northern Arabian context, not an identified palace.",
+      "zh": "亚述铭文记有扎比比、沙姆西；此点表示北阿拉伯背景，并非已确认的宫殿。"
+    },
+    "sources": [
+      "S13"
+    ]
+  },
+  {
+    "id": "site-marib-wa",
+    "t": "-0900",
+    "at": [
+      45.33,
+      15.43
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Marib and Saba",
+      "zh": "马里卜与赛伯伊"
+    },
+    "summary": {
+      "en": "Temples, farming and irrigation supported a kingdom connected with incense trade.",
+      "zh": "神庙、农业和灌溉支撑参与乳香贸易的王国。"
+    },
+    "sources": [
+      "S7",
+      "S45"
+    ]
+  },
+  {
+    "id": "issus-333",
+    "t": "-0333",
+    "at": [
+      36.18,
+      36.84
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Issus",
+      "zh": "伊苏斯"
+    },
+    "summary": {
+      "en": "Alexander defeats Darius III near the Cilician–Syrian passage.",
+      "zh": "亚历山大在奇里乞亚通往叙利亚的要道附近击败大流士三世。"
+    },
+    "sources": [
+      "S16"
+    ],
+    "sides": {
+      "attacker": "macedon-alexander",
+      "defender": "achaemenid"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "tyre-332",
+    "t": "-0332",
+    "at": [
+      35.196,
+      33.27
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "title": {
+      "en": "Siege and capture of Tyre",
+      "zh": "推罗之围与陷落"
+    },
+    "summary": {
+      "en": "Alexander’s army takes the island city, kills inhabitants and sells captives.",
+      "zh": "亚历山大军队攻取岛城，杀害居民、掳卖俘虏。"
+    },
+    "sources": [
+      "S16",
+      "S17"
+    ],
+    "detail": {
+      "en": "Arrian reports about 8,000 killed and 30,000 sold; Diodorus gives different categories: over 7,000 killed fighting, at least 2,000 executed, over 13,000 remaining captives. These are later literary claims, not compatible censuses. The victims are remembered alongside the military engineering.",
+      "zh": "阿里安称约 8,000 人被杀、3 万人被卖；狄奥多罗斯分类不同：战死逾 7,000、处决至少 2,000、剩余被俘逾 1.3 万。这些是较晚文献说法，非可合并统计。军事工程之外，也应记住受害者。"
+    },
+    "until": "-0332-07"
+  },
+  {
+    "id": "ipsus-301",
+    "t": "-0301",
+    "at": [
+      30.75,
+      38.8
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Ipsus and the successor kingdoms",
+      "zh": "伊普苏斯与继业者诸国"
+    },
+    "summary": {
+      "en": "War among Alexander’s successors reshapes rule across Anatolia and Syria.",
+      "zh": "亚历山大继业者的战争改变安纳托利亚、叙利亚的统治格局。"
+    },
+    "sources": [
+      "S18",
+      "S26",
+      "S16"
+    ],
+    "detail": {
+      "en": "The battlefield’s exact location is uncertain; the marker is in the conventional Phrygian area.",
+      "zh": "战场确址不明，标记置于惯用的弗里吉亚区域。"
+    }
+  },
+  {
+    "id": "pompey-syria-63",
+    "t": "-0064",
+    "at": [
+      36.16,
+      36.2
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Pompey makes Syria a Roman province",
+      "zh": "庞培把叙利亚改为罗马行省"
+    },
+    "summary": {
+      "en": "The remaining Seleucid kingdom is annexed in 64–63 BCE.",
+      "zh": "前 64—前 63 年，塞琉古残余王国被吞并。"
+    },
+    "sources": [
+      "S18"
+    ],
+    "detail": {
+      "en": "The id follows the topic outline; the event starts in 64 BCE, the museum essay’s date for Pompey at Antioch.",
+      "zh": "编号沿用提纲；事件起于前 64 年，依博物馆文章所定庞培抵安条克的年代。"
+    },
+    "until": "-0063"
+  },
+  {
+    "id": "carrhae-53",
+    "t": "-0053",
+    "at": [
+      39.03,
+      36.86
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Carrhae",
+      "zh": "卡莱"
+    },
+    "summary": {
+      "en": "Parthian mounted forces defeat the Roman army of Crassus.",
+      "zh": "帕提亚骑兵击败克拉苏的罗马军队。"
+    },
+    "sources": [
+      "S19",
+      "S26",
+      "S56"
+    ],
+    "sides": {
+      "attacker": "parthia",
+      "defender": "roman-empire"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "jerusalem-70-wa",
+    "t": "0070",
+    "at": [
+      35.235,
+      31.776
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Jerusalem and the Temple destroyed",
+      "zh": "耶路撒冷与圣殿被毁"
+    },
+    "summary": {
+      "en": "Roman forces suppress the revolt, kill inhabitants and enslave captives.",
+      "zh": "罗马军队镇压起义，杀害居民、奴役俘虏。"
+    },
+    "sources": [
+      "S20"
+    ],
+    "detail": {
+      "en": "Josephus claims 1.1 million deaths during the siege and 97,000 captives over the whole war. These are ancient claims, shared with europe-states, not modern counts. The destruction remains central to Jewish memory.",
+      "zh": "约瑟夫斯声称围城死者 110 万、整场战争被俘 9.7 万。与 europe-states 同一古代说法，非现代统计。毁城至今是犹太记忆的重要部分。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "bar-kokhba-135-wa",
+    "t": "0132",
+    "at": [
+      35.13,
+      31.72
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Bar Kokhba war and its aftermath",
+      "zh": "巴尔·科赫巴战争及后果"
+    },
+    "summary": {
+      "en": "Roman suppression brings killing, captivity and a ban on Jews entering Jerusalem.",
+      "zh": "罗马镇压带来杀戮、被掳，并禁止犹太人进入耶路撒冷。"
+    },
+    "sources": [
+      "S21",
+      "S22",
+      "S37"
+    ],
+    "detail": {
+      "en": "Dio claims 580,000 killed in fighting and raids, excluding other deaths; later texts describe sales of captives. No independently verified total survives. The losses are remembered without assuming that all Jewish residents left the region.",
+      "zh": "狄奥称战斗、袭击死者 58 万，不含其他死因；较晚记载述及贩卖俘虏。没有独立核实总数。记住损失，不等于认为全体犹太居民都离开本区。"
+    },
+    "until": "0135",
+    "sensitive": true
+  },
+  {
+    "id": "trajan-ctesiphon-116",
+    "t": "0116",
+    "at": [
+      44.58,
+      33.09
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Trajan takes Ctesiphon",
+      "zh": "图拉真攻取泰西封"
+    },
+    "summary": {
+      "en": "Rome occupies the Parthian capital and reaches the Persian Gulf.",
+      "zh": "罗马占领帕提亚都城，并抵波斯湾。"
+    },
+    "sources": [
+      "S23",
+      "S24"
+    ],
+    "detail": {
+      "en": "Revolts and Roman reprisals followed. Hadrian abandoned the conquests after Trajan’s death in 117; occupation did not become stable annexation.",
+      "zh": "随后发生起义和罗马报复。图拉真 117 年死后，哈德良撤出新占土地，未形成稳定统治。"
+    }
+  },
+  {
+    "id": "alexander-babylon-wa",
+    "t": "-0323",
+    "at": [
+      44.42,
+      32.54
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Alexander dies at Babylon",
+      "zh": "亚历山大死于巴比伦"
+    },
+    "summary": {
+      "en": "His death leads to struggles among the generals for rule over his conquests.",
+      "zh": "死后将领争夺其征服的土地。"
+    },
+    "sources": [
+      "S16",
+      "S36"
+    ],
+    "detail": {
+      "en": "Same event as ancient-civilisations alexander-dies-323. Plutarch’s final-days account is directly read; no exact day is asserted.",
+      "zh": "与 ancient-civilisations 的 alexander-dies-323 同一事件；直接阅读普鲁塔克末日记载，不断言具体日期。"
+    }
+  },
+  {
+    "id": "nabataea-106-wa",
+    "t": "0106",
+    "at": [
+      35.445,
+      30.328
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Rome annexes Nabataea",
+      "zh": "罗马吞并纳巴泰"
+    },
+    "summary": {
+      "en": "Petra and the Nabataean kingdom enter the Roman provincial system.",
+      "zh": "佩特拉与纳巴泰王国纳入罗马行省体系。"
+    },
+    "sources": [
+      "S40",
+      "S23",
+      "S47"
+    ]
+  },
+  {
+    "id": "site-antioch-wa",
+    "t": "-0300",
+    "at": [
+      36.16,
+      36.2
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Antioch (Antakya)",
+      "zh": "安条克（今安塔基亚）"
+    },
+    "summary": {
+      "en": "Seleucid royal centre and later a major Roman city near the eastern Mediterranean.",
+      "zh": "塞琉古王朝重镇，后来成为地中海东部的罗马大城。"
+    },
+    "sources": [
+      "S18"
+    ]
+  },
+  {
+    "id": "site-seleucia-wa",
+    "t": "-0300",
+    "at": [
+      44.52,
+      33.1
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Seleucia on the Tigris",
+      "zh": "底格里斯河畔塞琉西亚"
+    },
+    "summary": {
+      "en": "A Seleucid capital captured by the Parthians in 141 BCE; Ctesiphon grew nearby.",
+      "zh": "塞琉古都城，前 141 年被帕提亚攻取，泰西封在附近兴起。"
+    },
+    "sources": [
+      "S18",
+      "S19"
+    ]
+  },
+  {
+    "id": "site-petra-wa",
+    "t": "-0900",
+    "at": [
+      35.445,
+      30.328
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Petra",
+      "zh": "佩特拉"
+    },
+    "summary": {
+      "en": "Nabataean city connected with desert trade and managed water supplies.",
+      "zh": "连接沙漠商路、经营水源的纳巴泰城市。"
+    },
+    "sources": [
+      "S40"
+    ]
+  },
+  {
+    "id": "ardashir-224",
+    "t": "0224",
+    "at": [
+      48.5,
+      31.2
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Ardashir defeats Parthian rule",
+      "zh": "阿尔达希尔推翻帕提亚统治"
+    },
+    "summary": {
+      "en": "Victory establishes the Sasanian dynasty in Iran.",
+      "zh": "获胜后在伊朗建立萨珊王朝。"
+    },
+    "sources": [
+      "S25"
+    ],
+    "detail": {
+      "en": "The battle of Hormozdgan is not securely located; this point marks the conventional Khuzestan area.",
+      "zh": "霍尔莫兹德甘战场确址不明；此点表示惯用的胡齐斯坦区域。"
+    }
+  },
+  {
+    "id": "edessa-260",
+    "t": "0260",
+    "at": [
+      38.79,
+      37.16
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Valerian captured near Edessa",
+      "zh": "瓦勒良在埃德萨附近被俘"
+    },
+    "summary": {
+      "en": "Shapur I defeats the Roman emperor and takes him prisoner.",
+      "zh": "沙普尔一世击败、俘虏罗马皇帝。"
+    },
+    "sources": [
+      "S25"
+    ],
+    "sides": {
+      "attacker": "sasanian",
+      "defender": "roman-empire"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "palmyra-272-wa",
+    "t": "0272",
+    "at": [
+      38.27,
+      34.55
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Rome defeats Zenobia’s Palmyra",
+      "zh": "罗马击败芝诺比娅的巴尔米拉"
+    },
+    "summary": {
+      "en": "Aurelian ends Palmyrene imperial expansion.",
+      "zh": "奥勒良结束巴尔米拉的帝国扩张。"
+    },
+    "sources": [
+      "S25"
+    ]
+  },
+  {
+    "id": "armenia-christian-301",
+    "t": "0301",
+    "at": [
+      44.29,
+      40.16
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Armenia adopts Christianity",
+      "zh": "亚美尼亚采用基督教"
+    },
+    "summary": {
+      "en": "The monarchy’s conversion is traditionally dated 301; its exact chronology is debated.",
+      "zh": "王室改宗传统定于 301 年，具体年代仍有争论。"
+    },
+    "sources": [
+      "S26"
+    ]
+  },
+  {
+    "id": "iberia-christian-wa",
+    "t": "0330",
+    "at": [
+      44.72,
+      41.84
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Christian monarchy in Iberia",
+      "zh": "伊比利亚王室改信基督教"
+    },
+    "summary": {
+      "en": "Christianity takes royal root in eastern Georgia during the fourth century.",
+      "zh": "4 世纪，基督教在东格鲁吉亚王室扎根。"
+    },
+    "sources": [
+      "S44"
+    ],
+    "detail": {
+      "en": "Around 330 is a conventional approximation, not a securely established single year.",
+      "zh": "约 330 年是惯用近似日期，并非确证的单一年份。"
+    }
+  },
+  {
+    "id": "avarayr-451",
+    "t": "0451",
+    "at": [
+      44.95,
+      38.9
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Avarayr and Armenian resistance",
+      "zh": "阿瓦拉伊尔与亚美尼亚人的反抗"
+    },
+    "summary": {
+      "en": "Sasanian forces defeat resistance to imposed Zoroastrian practices.",
+      "zh": "萨珊军队击败反抗强推琐罗亚斯德教仪式的人群。"
+    },
+    "sources": [
+      "S26"
+    ],
+    "detail": {
+      "en": "Vardan and other leaders died; clergy were later imprisoned, deported or executed. Rebels also killed Zoroastrian priests. The site marks an approximate Artaz plain location. The struggle is remembered for the pressure on faith and local authority.",
+      "zh": "瓦尔丹等领袖被杀，教士后来遭监禁、迁走或处决；反抗者也杀害琐罗亚斯德教祭司。地点为阿尔塔兹平原近似位置。信仰和地方权威受到的压力，使这场斗争延续于记忆。"
+    }
+  },
+  {
+    "id": "najran-523",
+    "t": "0523",
+    "at": [
+      44.13,
+      17.49
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Christians killed at Najran",
+      "zh": "奈季兰基督徒被杀"
+    },
+    "summary": {
+      "en": "Himyar’s ruler Yusuf, who professed Judaism, persecutes the Christian community.",
+      "zh": "信奉犹太教的希木叶尔统治者优素福迫害基督教社区。"
+    },
+    "sources": [
+      "S30"
+    ],
+    "detail": {
+      "en": "Simeon’s letter gives 2,000 martyrs; Nebes treats the figure cautiously. Harith / Arethas is among the named victims. Their deaths are remembered as the human cost of religious and political coercion.",
+      "zh": "西缅信称 2,000 名殉教者，内贝斯谨慎对待该数字。哈里斯／阿雷塔斯是有名可考的受害者之一。他们的死亡提醒后世宗教、政治强制的代价。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "aksum-yemen-525-wa",
+    "t": "0525",
+    "at": [
+      44.4,
+      14.22
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Aksum intervenes in Yemen",
+      "zh": "阿克苏姆出兵也门"
+    },
+    "summary": {
+      "en": "Aksumite conquest ends Yusuf’s rule and establishes Christian-backed government.",
+      "zh": "阿克苏姆征服结束优素福统治，建立受基督教势力支持的政府。"
+    },
+    "sources": [
+      "S30"
+    ]
+  },
+  {
+    "id": "sasanian-yemen-wa",
+    "t": "0570",
+    "at": [
+      44.4,
+      14.22
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Sasanian intervention in Yemen",
+      "zh": "萨珊介入也门"
+    },
+    "summary": {
+      "en": "Iranian forces enter South Arabian politics after Aksumite rule.",
+      "zh": "阿克苏姆统治之后，伊朗军队进入南阿拉伯政治。"
+    },
+    "sources": [
+      "S30"
+    ],
+    "detail": {
+      "en": "Around 570 is an approximate conventional date; the sources do not provide a secure single year.",
+      "zh": "约 570 年为惯用近似日期，史料不能确定单一年份。"
+    }
+  },
+  {
+    "id": "jerusalem-614",
+    "t": "0614",
+    "at": [
+      35.235,
+      31.776
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Sasanian capture of Jerusalem",
+      "zh": "萨珊攻取耶路撒冷"
+    },
+    "summary": {
+      "en": "Conquest brings killing, captivity and removal of the True Cross.",
+      "zh": "征服带来杀戮、被掳及真十字架被带走。"
+    },
+    "sources": [
+      "S28",
+      "S29"
+    ],
+    "detail": {
+      "en": "A Strategios tradition gives 66,509 dead; Sivan argues for a smaller scale without a new total. Christian and Jewish texts differ. Responsibility belongs to participants, not entire religious communities. The loss remains part of conflicting memories of the war.",
+      "zh": "一种斯特拉泰吉奥斯文本列 66,509 名死者；西万认为规模较小，未给新总数。基督徒、犹太人文本不同。责任属于参与者，非整个宗教群体。损失延续于不同的战争记忆中。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "constantinople-626-wa",
+    "t": "0626",
+    "at": [
+      28.98,
+      41.01
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "title": {
+      "en": "Siege of Constantinople",
+      "zh": "君士坦丁堡之围"
+    },
+    "summary": {
+      "en": "Avar attacks and Sasanian pressure across the Bosporus fail to take the city.",
+      "zh": "阿瓦尔进攻与博斯普鲁斯对岸萨珊的压力未能攻下该城。"
+    },
+    "sources": [
+      "S27"
+    ],
+    "until": "0626-08"
+  },
+  {
+    "id": "nineveh-627-wa",
+    "t": "0627",
+    "at": [
+      43.3,
+      36.3
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Heraclius wins near Nineveh",
+      "zh": "希拉克略在尼尼微附近获胜"
+    },
+    "summary": {
+      "en": "Eastern Roman counterattack opens the way deeper into Sasanian Mesopotamia.",
+      "zh": "东罗马反攻打开深入萨珊两河腹地的道路。"
+    },
+    "sources": [
+      "S27"
+    ],
+    "sides": {
+      "attacker": "eastern-roman-empire",
+      "defender": "sasanian"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "hijra-622-wa",
+    "t": "0622",
+    "at": [
+      39.61,
+      24.47
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Migration to Medina",
+      "zh": "迁往麦地那"
+    },
+    "summary": {
+      "en": "Muhammad and his followers migrate from Mecca; this becomes the Islamic calendar’s starting year.",
+      "zh": "穆罕默德和追随者从麦加迁走，此年成为伊斯兰历起点。"
+    },
+    "sources": [
+      "S35"
+    ]
+  },
+  {
+    "id": "site-naqsh-rustam-wa",
+    "t": "0260",
+    "at": [
+      52.87,
+      29.99
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Naqsh-e Rustam",
+      "zh": "纳克歇—鲁斯塔姆"
+    },
+    "summary": {
+      "en": "Royal reliefs display Sasanian kingship and victories over Rome.",
+      "zh": "王室浮雕展示萨珊王权及对罗马的胜利。"
+    },
+    "sources": [
+      "S25"
+    ]
+  },
+  {
+    "id": "site-hagia-sophia",
+    "t": "0537",
+    "at": [
+      28.98,
+      41.008
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Hagia Sophia",
+      "zh": "圣索菲亚"
+    },
+    "summary": {
+      "en": "The imperial church in Constantinople reflects the political importance of Christian institutions under the Eastern Romans.",
+      "zh": "君士坦丁堡的帝国教堂，反映基督教机构在东罗马政治中的重要性。"
+    },
+    "sources": [
+      "S27",
+      "S49"
+    ]
+  },
+  {
+    "id": "site-palmyra",
+    "t": "-0900",
+    "at": [
+      38.27,
+      34.55
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Palmyra (Tadmur)",
+      "zh": "巴尔米拉（今泰德穆尔）"
+    },
+    "summary": {
+      "en": "A caravan city between the Roman and Iranian worlds, associated with Zenobia’s rule.",
+      "zh": "罗马、伊朗世界之间的商队城市，与芝诺比娅统治有关。"
+    },
+    "sources": [
+      "S25"
+    ]
+  },
+  {
+    "id": "site-mecca-wa",
+    "t": "0600",
+    "at": [
+      39.826,
+      21.422
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Mecca",
+      "zh": "麦加"
+    },
+    "summary": {
+      "en": "Sanctuary, pilgrimage and commerce brought communities together in western Arabia.",
+      "zh": "圣所、朝觐与交易把阿拉伯半岛西部人群联系起来。"
+    },
+    "sources": [
+      "S35"
+    ]
+  },
+  {
+    "id": "site-hira-wa",
+    "t": "0600",
+    "at": [
+      44.32,
+      31.88
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Al-Hira and the Lakhmids",
+      "zh": "希拉与莱赫米王朝"
+    },
+    "summary": {
+      "en": "Lakhmid rulers managed relations with Arab communities on the Sasanian frontier.",
+      "zh": "莱赫米统治者协调萨珊边疆的阿拉伯人群关系。"
+    },
+    "sources": [
+      "S27"
+    ]
+  },
+  {
+    "id": "site-anatolia-wa",
+    "t": "-0900",
+    "at": [
+      34,
+      39
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Anatolia",
+      "zh": "安纳托利亚"
+    },
+    "summary": {
+      "en": "Plateau and coastal lands between the Aegean and upper Mesopotamia.",
+      "zh": "爱琴海与两河上游之间的高原、沿海地带。"
+    },
+    "sources": [
+      "S1",
+      "S46"
+    ]
+  },
+  {
+    "id": "site-levant-wa",
+    "t": "-0900",
+    "at": [
+      36,
+      34
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "The Levant",
+      "zh": "黎凡特"
+    },
+    "summary": {
+      "en": "The eastern Mediterranean coast and neighbouring inland lands.",
+      "zh": "地中海东岸及相邻内陆。"
+    },
+    "sources": [
+      "S2"
+    ]
+  },
+  {
+    "id": "site-iranian-plateau-wa",
+    "t": "-0900",
+    "at": [
+      54,
+      32
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Iranian plateau",
+      "zh": "伊朗高原"
+    },
+    "summary": {
+      "en": "Mountains, basins and deserts link cities with pastoral communities.",
+      "zh": "山地、盆地和沙漠把城市与牧业人群联系起来。"
+    },
+    "sources": [
+      "S48",
+      "S52"
+    ]
+  },
+  {
+    "id": "site-caucasus-wa",
+    "t": "-0900",
+    "at": [
+      45,
+      41
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "South Caucasus",
+      "zh": "南高加索"
+    },
+    "summary": {
+      "en": "Armenia, Georgia and Azerbaijan belong to this topic’s region; ancient kingdoms had different frontiers.",
+      "zh": "本主题包括亚美尼亚、格鲁吉亚、阿塞拜疆；古代王国的边疆不同。"
+    },
+    "sources": [
+      "S1",
+      "S26",
+      "S44"
+    ]
+  },
+  {
+    "id": "site-arabia-wa",
+    "t": "-0900",
+    "at": [
+      45,
+      25
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Arabian peninsula",
+      "zh": "阿拉伯半岛"
+    },
+    "summary": {
+      "en": "Desert pastures, oases, highlands and ports connect mobile and settled communities; inland Oman and Yemen also have tribal histories.",
+      "zh": "沙漠牧场、绿洲、高原和港口连接流动、定居人群；阿曼内陆、也门也有部落历史。"
+    },
+    "sources": [
+      "S6",
+      "S7",
+      "S46"
+    ]
+  },
+  {
+    "id": "site-persian-gulf-wa",
+    "t": "-0900",
+    "at": [
+      51.5,
+      26.5
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Persian Gulf / Arabian Gulf",
+      "zh": "波斯湾／阿拉伯湾"
+    },
+    "summary": {
+      "en": "Persian Gulf is UN Secretariat usage; Arab states also use Arabian Gulf. Shatt al-Arab / Arvand Rud enters at the northern end.",
+      "zh": "联合国秘书处用波斯湾，阿拉伯国家也称阿拉伯湾；阿拉伯河／阿尔万德河流入北端。"
+    },
+    "sources": [
+      "S5"
+    ]
+  },
+  {
+    "id": "site-yemen-highlands-wa",
+    "t": "-0900",
+    "at": [
+      44.2,
+      15.3
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Yemeni highlands",
+      "zh": "也门高原"
+    },
+    "summary": {
+      "en": "Farming, irrigation and tribal alliances connect the highlands with the incense trade.",
+      "zh": "农业、灌溉与部落联盟，把高地与乳香贸易联系起来。"
+    },
+    "sources": [
+      "S7",
+      "S30"
+    ]
+  },
+  {
+    "id": "site-sinai-wa",
+    "t": "-0900",
+    "at": [
+      33.5,
+      29.9
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Sinai and the Red Sea passage",
+      "zh": "西奈与红海通道"
+    },
+    "summary": {
+      "en": "A land bridge between Africa and Asia beside maritime routes through the Red Sea.",
+      "zh": "非洲与亚洲间的陆桥，旁边是红海航路。"
+    },
+    "sources": [
+      "S1",
+      "S42",
+      "S46"
+    ]
+  },
+  {
+    "id": "site-cyprus-wa",
+    "t": "-0900",
+    "at": [
+      33.2,
+      35.1
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Cyprus",
+      "zh": "塞浦路斯"
+    },
+    "summary": {
+      "en": "An island in the eastern Mediterranean, included in the UN statistical region of Western Asia.",
+      "zh": "地中海东部岛屿，联合国统计分区列入西亚。"
+    },
+    "sources": [
+      "S1"
+    ]
+  },
+  {
+    "id": "site-urartu-wa",
+    "t": "-0900",
+    "at": [
+      43.35,
+      38.5
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Urartu and the Armenian highlands",
+      "zh": "乌拉尔图与亚美尼亚高原"
+    },
+    "summary": {
+      "en": "Urartu was a kingdom around Lake Van and neighbouring highlands. A point locates it where the earliest map does not supply a territorial outline.",
+      "zh": "乌拉尔图位于凡湖周边高地；最早版图未提供范围，以点定位。"
+    },
+    "sources": [
+      "S8",
+      "S26"
+    ]
+  },
+  {
+    "id": "site-elam-wa",
+    "t": "-0900",
+    "at": [
+      48.25,
+      32.19
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Elam and Susa",
+      "zh": "埃兰与苏萨"
+    },
+    "summary": {
+      "en": "Elamite rule centred on southwestern Iran; Susa later served Achaemenid rulers.",
+      "zh": "埃兰统治以伊朗西南为中心；苏萨后来也为阿契美尼德君主服务。"
+    },
+    "sources": [
+      "S8",
+      "S12"
+    ]
+  },
+  {
+    "id": "site-phoenician-cities-wa",
+    "t": "-0900",
+    "at": [
+      35.65,
+      34.1
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Phoenician coastal cities",
+      "zh": "腓尼基沿海诸城"
+    },
+    "summary": {
+      "en": "Cities including Tyre and Sidon traded and negotiated under changing imperial pressures; they were not a single unified state.",
+      "zh": "推罗、西顿等城在帝国压力下贸易、谈判，并非统一国家。"
+    },
+    "sources": [
+      "S8",
+      "S16"
+    ]
+  },
+  {
+    "id": "site-neo-hittite-wa",
+    "t": "-0900",
+    "at": [
+      37.99,
+      36.83
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Neo-Hittite states",
+      "zh": "新赫梯诸国"
+    },
+    "summary": {
+      "en": "Small kingdoms in southern Anatolia and northern Syria encountered expanding Assyrian power.",
+      "zh": "安纳托利亚南部、叙利亚北部的小王国面对亚述扩张。"
+    },
+    "sources": [
+      "S8",
+      "S41"
+    ]
+  },
+  {
+    "id": "site-lydia-wa",
+    "t": "-0900",
+    "at": [
+      28.04,
+      38.49
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Lydia and Sardis",
+      "zh": "吕底亚与萨迪斯"
+    },
+    "summary": {
+      "en": "A western Anatolian kingdom conquered by Cyrus.",
+      "zh": "安纳托利亚西部王国，被居鲁士征服。"
+    },
+    "sources": [
+      "S8",
+      "S12"
+    ]
+  },
+  {
+    "id": "site-phrygia-wa",
+    "t": "-0900",
+    "at": [
+      31.99,
+      39.65
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Phrygia",
+      "zh": "弗里吉亚"
+    },
+    "summary": {
+      "en": "An Anatolian kingdom and cultural region; its history cannot be reduced to the later empires’ outlines.",
+      "zh": "安纳托利亚的王国、文化地区；历史不限于后来帝国色块。"
+    },
+    "sources": [
+      "S8"
+    ]
+  },
+  {
+    "id": "site-hadhramaut-wa",
+    "t": "-0900",
+    "at": [
+      47.03,
+      15.33
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Hadhramaut",
+      "zh": "哈德拉毛"
+    },
+    "summary": {
+      "en": "Ancient South Arabian kingdom and incense-trade region; the point locates the Shabwa area.",
+      "zh": "南阿拉伯古国与乳香贸易地区；地名点取沙卜瓦区域。"
+    },
+    "sources": [
+      "S7"
+    ]
+  },
+  {
+    "id": "site-armenia-kingdom-wa",
+    "t": "-0900",
+    "at": [
+      44.58,
+      39.88
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Kingdoms of Armenia",
+      "zh": "亚美尼亚诸王国"
+    },
+    "summary": {
+      "en": "Armenian rulers including Tigranes expanded and negotiated between larger neighbours.",
+      "zh": "提格兰等亚美尼亚统治者曾向外扩张，也在强邻间谈判。"
+    },
+    "sources": [
+      "S18",
+      "S26"
+    ]
+  },
+  {
+    "id": "site-himyar-wa",
+    "t": "-0900",
+    "at": [
+      44.4,
+      14.22
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Himyar and Zafar",
+      "zh": "希木叶尔与宰法尔"
+    },
+    "summary": {
+      "en": "Himyar grew in the south Arabian highlands and united Yemen later than the Roman–Parthian chapter’s starting centuries.",
+      "zh": "希木叶尔兴起于南阿拉伯高地，统一也门晚于罗马—帕提亚章的早期年代。"
+    },
+    "sources": [
+      "S30"
+    ]
+  },
+  {
+    "id": "site-ghassanids-wa",
+    "t": "0500",
+    "at": [
+      36.11,
+      32.99
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Ghassanid rulers on the Roman frontier",
+      "zh": "罗马边疆的加萨尼统治者"
+    },
+    "summary": {
+      "en": "Arab allies of the Eastern Romans negotiated with pastoral communities. The point marks the Jabiya region, not a fixed capital for every ruler.",
+      "zh": "东罗马的阿拉伯盟友与游牧人群交涉；点取加比耶地区，不代表所有君主的固定都城。"
+    },
+    "sources": [
+      "S27",
+      "S30"
+    ]
+  },
+  {
+    "id": "site-balochistan-wa",
+    "t": "-0900",
+    "at": [
+      61,
+      28
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Baluch communities and eastern Iranian uplands",
+      "zh": "俾路支人群与伊朗东部高地"
+    },
+    "summary": {
+      "en": "Communities of the eastern uplands combine farming, herding and movement; their histories extend beyond this plate.",
+      "zh": "东部高地人群兼有耕作、放牧和迁移，其历史也伸向图版以外。"
+    },
+    "sources": [
+      "S48",
+      "S51"
+    ]
+  },
+  {
+    "id": "tyre-sack-332-wa",
+    "t": "-0332-07",
+    "at": [
+      35.196,
+      33.27
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Killing and enslavement at Tyre",
+      "zh": "推罗的杀戮与掳卖"
+    },
+    "summary": {
+      "en": "After the siege, Alexander’s soldiers kill inhabitants and sell captives.",
+      "zh": "围城之后，亚历山大的士兵杀害居民、掳卖俘虏。"
+    },
+    "detail": {
+      "en": "Arrian and Diodorus give different retrospective figures. Arrian says about 8,000 killed and 30,000 sold; Diodorus distinguishes fighting deaths, executions and remaining captives. The totals cannot be combined. The victims are remembered alongside the siege’s engineering.",
+      "zh": "阿里安、狄奥多罗斯给出不同的追述数字。前者称约 8,000 人被杀、3 万人被卖；后者区分战死、处决和剩余俘虏，不能合并统计。围城工程之外，也应记住受害者。"
+    },
+    "sources": [
+      "S16",
+      "S17"
+    ]
+  },
+  {
+    "id": "granicus-334-wa",
+    "t": "-0334",
+    "at": [
+      27.3,
+      40.32
+    ],
+    "kind": "battle",
+    "importance": 2,
+    "title": {
+      "en": "Granicus",
+      "zh": "格拉尼库斯"
+    },
+    "summary": {
+      "en": "Alexander defeats Persian forces near the Granicus river in northwestern Anatolia.",
+      "zh": "亚历山大在安纳托利亚西北部格拉尼库斯河附近击败波斯军队。"
+    },
+    "detail": {
+      "en": "The point marks the river area; the precise crossing and battlefield remain debated.",
+      "zh": "定位点表示河流一带，确切渡口与战场仍有争议。"
+    },
+    "sources": [
+      "S16"
+    ],
+    "sides": {
+      "attacker": "macedon-alexander",
+      "defender": "achaemenid"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "yarmuk-636",
+    "t": "0636-08-20",
+    "at": [
+      35.95,
+      32.81
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Yarmuk",
+      "zh": "雅尔穆克之战"
+    },
+    "summary": {
+      "en": "Arab forces defeat an Eastern Roman army near the Yarmuk; Syria passes under Arab rule.",
+      "zh": "阿拉伯军在雅尔穆克附近击败东罗马军，叙利亚转入阿拉伯统治。"
+    },
+    "sources": [
+      "S212"
+    ],
+    "sides": {
+      "attacker": "rashidun",
+      "defender": "eastern-roman-empire"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "qadisiyya-636",
+    "t": "0636",
+    "at": [
+      44.15,
+      31.6
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Qadisiyya, around 636–637",
+      "zh": "卡迪西亚之战（约 636—637）"
+    },
+    "summary": {
+      "en": "Arab forces defeat the Sasanian army, opening the approach to Ctesiphon. The exact year is disputed.",
+      "zh": "阿拉伯军击败萨珊军，打开通往泰西封的道路，具体年份有争议。"
+    },
+    "sources": [
+      "S200",
+      "S201"
+    ],
+    "sides": {
+      "attacker": "rashidun",
+      "defender": "sasanian"
+    },
+    "result": "attacker",
+    "detail": {
+      "en": "Most scholars place the battle in 636 or 637; some date it earlier. This marker uses 636 as a chronological locator, not a precise finding.",
+      "zh": "多数学者定于 636 或 637 年，也有更早说法。此点用 636 年定位，不表示年代已确定。"
+    }
+  },
+  {
+    "id": "nahavand-642",
+    "t": "0642",
+    "at": [
+      48.37,
+      34.19
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Nahavand",
+      "zh": "纳哈万德之战"
+    },
+    "summary": {
+      "en": "A further Sasanian defeat permits Arab expansion into the Iranian plateau; local resistance and agreements continue.",
+      "zh": "萨珊再败，阿拉伯军向伊朗高原扩张；地方抵抗与议和仍在继续。"
+    },
+    "sources": [
+      "S200"
+    ],
+    "sides": {
+      "attacker": "rashidun",
+      "defender": "sasanian"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "khanaqin-conquest-wa",
+    "t": "0637",
+    "at": [
+      45.38,
+      34.35
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Killing and captivity at Khanaqin",
+      "zh": "哈奈金的杀戮与掳掠"
+    },
+    "summary": {
+      "en": "Pursuing Arab troops kill fleeing fighting men and capture women, children and property.",
+      "zh": "追击的阿拉伯军杀死逃走的战士，掳走妇女、儿童与财物。"
+    },
+    "sources": [
+      "S200"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "Morony describes this in the pursuit after Jalula; chronology varies between conquest accounts. The victims are remembered because war broke families as well as states.",
+      "zh": "莫罗尼记此事发生于贾卢拉战后追击，征服史的年代各异。记住受害者，是因为战争也使家庭破碎。"
+    }
+  },
+  {
+    "id": "karbala-680",
+    "t": "0680-10-10",
+    "at": [
+      44.03,
+      32.62
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Husayn killed at Karbala",
+      "zh": "侯赛因在卡尔巴拉遇害"
+    },
+    "summary": {
+      "en": "Umayyad troops kill Husayn and his followers; women and children are taken captive.",
+      "zh": "倭马亚军杀死侯赛因与追随者，妇女、儿童被俘。"
+    },
+    "sources": [
+      "S204"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "His armed companions are traditionally numbered at 72. Ashura mourning and pilgrimage keep the deaths central to Shiʿi remembrance.",
+      "zh": "武装同伴传统上说有 72 人；阿舒拉哀悼与朝觐使这些死者成为什叶派纪念的中心。"
+    }
+  },
+  {
+    "id": "abbasid-revolution-750",
+    "t": "0750",
+    "at": [
+      43.4,
+      36.6
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Abbasid revolution",
+      "zh": "阿拔斯革命"
+    },
+    "summary": {
+      "en": "The Abbasids overthrow the Umayyad caliphate; the political centre shifts towards Iraq.",
+      "zh": "阿拔斯推翻倭马亚哈里发国，政治中心转向伊拉克。"
+    },
+    "sources": [
+      "S211"
+    ]
+  },
+  {
+    "id": "baghdad-founded-wa",
+    "t": "0762",
+    "at": [
+      44.366,
+      33.315
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Baghdad founded",
+      "zh": "建立巴格达"
+    },
+    "summary": {
+      "en": "Caliph al-Mansur establishes a capital on the Tigris.",
+      "zh": "哈里发曼苏尔在底格里斯河畔建立都城。"
+    },
+    "sources": [
+      "S211"
+    ]
+  },
+  {
+    "id": "site-dome-of-rock",
+    "t": "0691",
+    "at": [
+      35.235,
+      31.778
+    ],
+    "kind": "site",
+    "importance": 3,
+    "title": {
+      "en": "Dome of the Rock",
+      "zh": "圆顶清真寺"
+    },
+    "summary": {
+      "en": "The Umayyad caliph Abd al-Malik sponsors this monument in Jerusalem.",
+      "zh": "倭马亚哈里发阿卜杜勒·马利克在耶路撒冷兴建此建筑。"
+    },
+    "sources": [
+      "S210"
+    ]
+  },
+  {
+    "id": "zanj-revolt-wa",
+    "t": "0869",
+    "at": [
+      47.78,
+      30.5
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Zanj revolt and suppression",
+      "zh": "赞吉起义与镇压"
+    },
+    "summary": {
+      "en": "Enslaved East Africans and other participants rebel near Basra; rebels and government armies kill civilians and captives.",
+      "zh": "被奴役的东非人及其他人在巴士拉附近起义；叛军、政府军都杀害平民与俘虏。"
+    },
+    "sources": [
+      "S205"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "Al-Tabari records the burning and massacre at Basra in 871 and government executions of prisoners in 880. Enslaved people’s resistance and civilians’ suffering on both sides are remembered together.",
+      "zh": "塔巴里记 871 年巴士拉焚城、屠杀与 880 年政府军处决俘虏；被奴役者的反抗与双方平民的苦难都应记住。"
+    },
+    "until": "0883"
+  },
+  {
+    "id": "qarmatians-mecca-930",
+    "t": "0930",
+    "at": [
+      39.826,
+      21.422
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Qarmatians attack Mecca",
+      "zh": "卡尔马特派进攻麦加"
+    },
+    "summary": {
+      "en": "Qarmatian forces massacre pilgrims and residents and carry away the Black Stone.",
+      "zh": "卡尔马特军屠杀朝觐者与居民，带走黑石。"
+    },
+    "sources": [
+      "S206"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "The Black Stone was taken to al-Ahsa. No secure death total is used. The attack is remembered because pilgrimage did not protect its participants from war.",
+      "zh": "黑石被带往哈萨；不采用不可靠的死亡总数。记住此事，是因为朝觐也未能使参与者免于战争。"
+    }
+  },
+  {
+    "id": "buyids-baghdad-945",
+    "t": "0945",
+    "at": [
+      44.366,
+      33.315
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Buyids take control of Baghdad",
+      "zh": "白益控制巴格达"
+    },
+    "summary": {
+      "en": "Buyid military rulers retain the Abbasid caliph but hold effective power in Iraq.",
+      "zh": "白益军事统治者保留阿拔斯哈里发，但掌握伊拉克实权。"
+    },
+    "sources": [
+      "S211"
+    ],
+    "detail": {
+      "en": "By 1000 Abbasid caliphs shared Baghdad with Buyid military rulers. Fatimids, Hamdanid Aleppo and local dynasties ruled other lands. Earlier Umayyad and Abbasid imperial unity had ended.",
+      "zh": "到 1000 年，阿拔斯哈里发与掌军的白益在巴格达并存；法蒂玛、阿勒颇哈姆丹与本地王朝分治其他土地，早先倭马亚、阿拔斯的帝国一统已结束。"
+    }
+  },
+  {
+    "id": "fatimids-syria-970",
+    "t": "0970",
+    "at": [
+      36.3,
+      33.51
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Fatimid expansion into Syria",
+      "zh": "法蒂玛向叙利亚扩张"
+    },
+    "summary": {
+      "en": "After taking Egypt, Fatimid rulers extend into Palestine and Syria; their northern dominions keep changing.",
+      "zh": "取得埃及后，法蒂玛扩张至巴勒斯坦、叙利亚，北方领地不断变化。"
+    },
+    "sources": [
+      "S207"
+    ]
+  },
+  {
+    "id": "antioch-969-wa",
+    "t": "0969",
+    "at": [
+      36.16,
+      36.2
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Eastern Romans take Antioch",
+      "zh": "东罗马攻占安条克"
+    },
+    "summary": {
+      "en": "The Eastern Romans take Antioch, today Antakya, on the northern Syrian frontier.",
+      "zh": "东罗马取得叙利亚北缘的安条克，即今安塔基亚。"
+    },
+    "sources": [
+      "S216"
+    ]
+  },
+  {
+    "id": "bagratids-caucasus-wa",
+    "t": "0884",
+    "at": [
+      43.63,
+      40.5
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Bagratid kingship restored",
+      "zh": "巴格拉季昂王权恢复"
+    },
+    "summary": {
+      "en": "Armenian Bagratids gain recognition as kings; related Georgian dynasts later consolidate their own realm.",
+      "zh": "亚美尼亚巴格拉季昂王权获承认，相关的格鲁吉亚王族后来整合自己的领地。"
+    },
+    "sources": [
+      "S208"
+    ],
+    "detail": {
+      "en": "The Armenian kingdom and Georgian principalities maintained churches, writing and local rulers between larger powers. Georgian consolidation culminated in 1008.",
+      "zh": "亚美尼亚王国与格鲁吉亚诸公国在大国之间保有教会、文字、本地君主；格鲁吉亚的整合至 1008 年形成王国。"
+    }
+  },
+  {
+    "id": "seljuks-baghdad-1055",
+    "t": "1055",
+    "at": [
+      44.366,
+      33.315
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Seljuks enter Baghdad",
+      "zh": "塞尔柱进入巴格达"
+    },
+    "summary": {
+      "en": "Tughril displaces Buyid power; sultan and Abbasid caliph coexist.",
+      "zh": "图格里勒取代白益权力，苏丹与阿拔斯哈里发并立。"
+    },
+    "sources": [
+      "S256"
+    ]
+  },
+  {
+    "id": "manzikert-wa",
+    "t": "1071-08-26",
+    "at": [
+      42.52,
+      39.14
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Manzikert",
+      "zh": "曼齐刻尔特之战"
+    },
+    "summary": {
+      "en": "Alp Arslan defeats and captures emperor Romanos IV; Anatolia changes through subsequent settlement and civil war.",
+      "zh": "阿尔普·阿尔斯兰击败、俘虏皇帝罗曼努斯四世；随后的移民与内战改变安纳托利亚。"
+    },
+    "sources": [
+      "S256",
+      "S266"
+    ],
+    "sides": {
+      "attacker": "great-seljuk",
+      "defender": "eastern-roman-empire"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "jerusalem-1099-wa",
+    "t": "1099-07-15",
+    "at": [
+      35.23,
+      31.78
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Crusaders take Jerusalem",
+      "zh": "十字军攻占耶路撒冷"
+    },
+    "summary": {
+      "en": "Crusaders take Fatimid-held Jerusalem and massacre Muslim and Jewish inhabitants.",
+      "zh": "十字军攻占法蒂玛控制的耶路撒冷，屠杀穆斯林与犹太居民。"
+    },
+    "sources": [
+      "S251",
+      "S252"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "Fulcher claimed almost 10,000 killed in the Temple area; Ibn al-Athir later claimed over 70,000 at al-Aqsa. Neither is a reliable count. The victims are remembered because faith and community made them targets in their homes and places of worship.",
+      "zh": "富歇称圣殿区近 1 万人遇害，后来的阿西尔称阿克萨逾 7 万；都不是可靠统计。记住受害者，是因为他们因信仰、群体身份在家园和礼拜处遭杀害。"
+    }
+  },
+  {
+    "id": "didgori-1121",
+    "t": "1121-08-12",
+    "at": [
+      44.51,
+      41.76
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Didgori",
+      "zh": "迪德戈里之战"
+    },
+    "summary": {
+      "en": "David IV defeats Ilghazi’s coalition, strengthening Georgia; Tamar later extends Georgian influence.",
+      "zh": "大卫四世击败伊尔加齐联军，巩固格鲁吉亚；后来塔玛尔扩大其影响。"
+    },
+    "sources": [
+      "S259",
+      "S260"
+    ]
+  },
+  {
+    "id": "edessa-1144",
+    "t": "1144-12-24",
+    "at": [
+      38.79,
+      37.15
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Zengi takes Edessa",
+      "zh": "赞吉攻占埃德萨"
+    },
+    "summary": {
+      "en": "Zengi’s troops take Edessa, today Şanlıurfa, and kill inhabitants; people also die in the rush towards its citadel.",
+      "zh": "赞吉军攻占埃德萨，即今尚勒乌尔法，杀害居民；人们逃向城堡时也被挤死。"
+    },
+    "sources": [
+      "S253",
+      "S267"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "Syriac accounts discussed by Tarzi estimate about 6,000 killed on the first day. This is a medieval estimate. Armenian and Syriac Christians bore the collapse of Frankish rule.",
+      "zh": "塔尔齐讨论的叙利亚语史料估计首日约 6,000 人被杀，是中世纪估数；亚美尼亚与叙利亚基督徒承担了法兰克统治崩溃的代价。"
+    }
+  },
+  {
+    "id": "hattin-1187",
+    "t": "1187-07-04",
+    "at": [
+      35.45,
+      32.8
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Hattin",
+      "zh": "哈丁之战"
+    },
+    "summary": {
+      "en": "Saladin defeats the Jerusalem kingdom; captured Templars and Hospitallers are subsequently executed.",
+      "zh": "萨拉丁击败耶路撒冷王国，随后处决被俘圣殿与医院骑士。"
+    },
+    "sources": [
+      "S257"
+    ],
+    "sides": {
+      "attacker": "ayyubids",
+      "defender": "kingdom-of-jerusalem"
+    },
+    "result": "attacker",
+    "detail": {
+      "en": "Surrender did not protect these prisoners. Their deaths are remembered alongside the civilians and other captives harmed by campaigns on both sides.",
+      "zh": "投降未能保护这些俘虏；他们与双方远征伤害的平民、其他俘虏都应被记住。"
+    }
+  },
+  {
+    "id": "jerusalem-1187-wa",
+    "t": "1187-10-02",
+    "at": [
+      35.23,
+      31.78
+    ],
+    "kind": "surrender",
+    "importance": 3,
+    "title": {
+      "en": "Jerusalem surrenders to Saladin",
+      "zh": "耶路撒冷向萨拉丁投降"
+    },
+    "summary": {
+      "en": "The city surrenders on ransom terms; releases occur, but those left unable to pay are enslaved.",
+      "zh": "城市按赎身条件投降；有人获释，仍无力支付者被奴役。"
+    },
+    "sources": [
+      "S255"
+    ]
+  },
+  {
+    "id": "acre-1191-wa",
+    "t": "1191-08-20",
+    "at": [
+      35.07,
+      32.92
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Richard orders Acre prisoners killed",
+      "zh": "理查下令杀害阿卡俘虏"
+    },
+    "summary": {
+      "en": "Richard I orders Muslim hostages from Acre killed; the Itinerarium records 2,700.",
+      "zh": "理查一世下令杀死阿卡穆斯林人质；《行程记》记为 2,700 人。"
+    },
+    "sources": [
+      "S254"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "The chronicle defends Richard; its figure is the same one used in the Europe topic. The prisoners are remembered because capture did not lead to safety.",
+      "zh": "编年史为理查辩护；数字与欧洲主题相同。记住俘虏，是因为被俘没有带来安全。"
+    }
+  },
+  {
+    "id": "jaffa-1192",
+    "t": "1192-09-02",
+    "at": [
+      34.75,
+      32.05
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Agreement at Jaffa",
+      "zh": "雅法和约"
+    },
+    "summary": {
+      "en": "Jerusalem remains with Saladin; the Franks retain a coastal foothold and Christian pilgrims obtain access.",
+      "zh": "耶路撒冷归萨拉丁，法兰克人保有沿海据点，基督徒朝觐者获准通行。"
+    },
+    "sources": [
+      "S258"
+    ]
+  },
+  {
+    "id": "constantinople-1204-wa",
+    "t": "1204-04-13",
+    "at": [
+      28.98,
+      41.01
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Sack of Constantinople",
+      "zh": "君士坦丁堡被劫"
+    },
+    "summary": {
+      "en": "Crusaders take a Christian imperial capital, killing, plundering and damaging churches.",
+      "zh": "十字军攻占基督教帝国都城，杀人、劫掠、损毁教堂。"
+    },
+    "sources": [
+      "S268",
+      "S250"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "The Eastern Roman historian Niketas Choniates describes the violence. These victims are remembered because shared faith did not protect the city.",
+      "zh": "东罗马史家霍尼亚提斯记述暴力；记住受害者，是因为相同信仰也未能保护城市。"
+    }
+  },
+  {
+    "id": "cilicia-1198-wa",
+    "t": "1198",
+    "at": [
+      35.82,
+      37.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Cilician Armenian kingdom",
+      "zh": "奇里乞亚亚美尼亚王国"
+    },
+    "summary": {
+      "en": "Levon’s coronation establishes a kingdom centred on Sis, today Kozan, linked to Mediterranean powers.",
+      "zh": "莱翁加冕建立以西斯、今科赞为中心的王国，与地中海各国相连。"
+    },
+    "sources": [
+      "S261"
+    ]
+  },
+  {
+    "id": "jerusalem-1229-wa",
+    "t": "1229",
+    "at": [
+      35.23,
+      31.78
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaty over Jerusalem",
+      "zh": "耶路撒冷条约"
+    },
+    "summary": {
+      "en": "Frederick II and al-Kamil negotiate Jerusalem’s transfer while Muslim sanctuaries remain under Muslim control.",
+      "zh": "腓特烈二世与卡米勒议定耶路撒冷移交，伊斯兰宗教场所仍由穆斯林控制。"
+    },
+    "sources": [
+      "S262"
+    ]
+  },
+  {
+    "id": "jerusalem-1244-wa",
+    "t": "1244",
+    "at": [
+      35.23,
+      31.78
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Khwarazmian capture of Jerusalem",
+      "zh": "花剌子模军攻占耶路撒冷"
+    },
+    "summary": {
+      "en": "Khwarazmian forces take Jerusalem, ending the arrangement negotiated in 1229.",
+      "zh": "花剌子模军取得耶路撒冷，结束 1229 年议定的安排。"
+    },
+    "sources": [
+      "S263"
+    ]
+  },
+  {
+    "id": "mamluks-1250",
+    "t": "1250",
+    "at": [
+      31.26,
+      30.04
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Mamluks take power",
+      "zh": "马穆鲁克掌权"
+    },
+    "summary": {
+      "en": "Military commanders overthrow their Ayyubid ruler in Cairo; the new sultanate later rules Syria and the Hijaz.",
+      "zh": "军事将领在开罗推翻阿尤布君主，新苏丹国后来统治叙利亚与汉志。"
+    },
+    "sources": [
+      "S303"
+    ]
+  },
+  {
+    "id": "alamut-1256-wa",
+    "t": "1256-11-19",
+    "at": [
+      50.59,
+      36.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Fall of Alamut",
+      "zh": "阿拉穆特陷落"
+    },
+    "summary": {
+      "en": "Hülegü’s forces take the Nizari Ismaili fortress; other strongholds are also reduced.",
+      "zh": "旭烈兀军取得尼扎里伊斯玛仪派堡垒，其他据点也相继陷落。"
+    },
+    "sources": [
+      "S301"
+    ]
+  },
+  {
+    "id": "baghdad-1258-wa",
+    "t": "1258-02",
+    "at": [
+      44.366,
+      33.315
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Mongols take Baghdad",
+      "zh": "蒙古攻占巴格达"
+    },
+    "summary": {
+      "en": "Hülegü’s forces massacre inhabitants and execute the Abbasid caliph after taking Baghdad.",
+      "zh": "旭烈兀军取得巴格达后屠杀居民，处决阿拔斯哈里发。"
+    },
+    "sources": [
+      "S300",
+      "S301"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "Hülegü claimed more than 200,000 dead; Mustawfi later gave 800,000, which Morgan finds improbably high. No secure total survives. Baghdad is remembered as a home to families as well as scholars.",
+      "zh": "旭烈兀自称死者逾 20 万，穆斯塔菲后来称 80 万，摩根认为高得不可信。没有可靠总数；巴格达既是学者的城市，也是家庭的家园。"
+    }
+  },
+  {
+    "id": "ain-jalut-1260",
+    "t": "1260-09-03",
+    "at": [
+      35.36,
+      32.55
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Ain Jalut",
+      "zh": "艾因贾鲁特之战"
+    },
+    "summary": {
+      "en": "Qutuz’s Mamluk army defeats Kitbuqa’s reduced Mongol force; Syria opens to Mamluk rule.",
+      "zh": "忽都思的马穆鲁克军击败怯的不花兵力缩减的蒙古军，叙利亚转入马穆鲁克统治。"
+    },
+    "sources": [
+      "S302",
+      "S304"
+    ],
+    "sides": {
+      "attacker": "mamluks",
+      "defender": "mongol-empire"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "antioch-1268-wa",
+    "t": "1268",
+    "at": [
+      36.16,
+      36.2
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Mamluks take Antioch",
+      "zh": "马穆鲁克攻占安条克"
+    },
+    "summary": {
+      "en": "Baybars takes Antioch amid massacre, ending its Frankish principality.",
+      "zh": "拜巴尔斯取得安条克并发生屠杀，法兰克公国结束。"
+    },
+    "sources": [
+      "S304"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "No secure toll is used. The city is remembered because the end of a principality meant killing and captivity for inhabitants.",
+      "zh": "不采用不可靠的死亡总数；记住城市，是因为公国结束也意味着居民遇害、被俘。"
+    }
+  },
+  {
+    "id": "acre-1291-wa",
+    "t": "1291",
+    "at": [
+      35.07,
+      32.92
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Mamluks take Acre",
+      "zh": "马穆鲁克攻占阿卡"
+    },
+    "summary": {
+      "en": "Al-Ashraf Khalil takes Acre; residents are killed, captured or flee towards ships.",
+      "zh": "阿什拉夫·哈利勒取得阿卡，居民遇害、被俘或逃向船只。"
+    },
+    "sources": [
+      "S310",
+      "S250"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "Ludolph of Suchem records deaths, drowning and captives from survivors’ stories, but his large numbers and confused dates are unreliable. The city is remembered through the people displaced by its fall.",
+      "zh": "鲁道夫据幸存者故事记杀人、溺亡与俘虏，但巨大数字和混乱日期不可靠；记住城市，也记住陷落中离乡的人。"
+    }
+  },
+  {
+    "id": "ghazan-1295-wa",
+    "t": "1295",
+    "at": [
+      46.29,
+      38.08
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Ghazan adopts Islam",
+      "zh": "合赞改信伊斯兰"
+    },
+    "summary": {
+      "en": "The Ilkhan’s conversion helps reshape the religious and cultural policy of Mongol Iran.",
+      "zh": "伊儿汗改宗，改变蒙古治下伊朗的宗教与文化政策。"
+    },
+    "sources": [
+      "S313"
+    ]
+  },
+  {
+    "id": "cilicia-1375-wa",
+    "t": "1375",
+    "at": [
+      35.82,
+      37.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "End of Cilician Armenia",
+      "zh": "奇里乞亚亚美尼亚结束"
+    },
+    "summary": {
+      "en": "The Mamluks capture Sis, ending the Armenian kingdom in Cilicia.",
+      "zh": "马穆鲁克取得西斯，奇里乞亚亚美尼亚王国结束。"
+    },
+    "sources": [
+      "S316"
+    ]
+  },
+  {
+    "id": "timur-isfahan-wa",
+    "t": "1387",
+    "at": [
+      51.68,
+      32.65
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Timur’s massacre at Isfahan",
+      "zh": "帖木儿在伊斯法罕的屠杀"
+    },
+    "summary": {
+      "en": "After tax collectors are killed, Timur orders reprisals; the reported 70,000 deaths are not a verified count.",
+      "zh": "征税者被杀后，帖木儿下令报复；据报 7 万死者并非核实人数。"
+    },
+    "sources": [
+      "S305",
+      "S315"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "The figure matches the Central Asia topic and is a historical report. The victims are remembered because punishment was inflicted on a whole city.",
+      "zh": "数字与中亚主题相同，是历史传述；记住受害者，是因为整座城市受到惩罚。"
+    }
+  },
+  {
+    "id": "timur-aleppo-wa",
+    "t": "1400",
+    "at": [
+      37.16,
+      36.2
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Timur takes Aleppo",
+      "zh": "帖木儿攻占阿勒颇"
+    },
+    "summary": {
+      "en": "Timur’s forces defeat the Mamluks and plunder Aleppo during the Syrian campaign.",
+      "zh": "帖木儿军在叙利亚远征中击败马穆鲁克，劫掠阿勒颇。"
+    },
+    "sources": [
+      "S305",
+      "S307"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "timur-damascus-wa",
+    "t": "1401",
+    "at": [
+      36.3,
+      33.51
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Timur takes Damascus",
+      "zh": "帖木儿攻占大马士革"
+    },
+    "summary": {
+      "en": "The city is plundered and skilled inhabitants deported to Samarkand, including the future historian Ibn Arabshah.",
+      "zh": "城市被劫，有技艺的居民被迁往撒马尔罕，包括后来的史家伊本·阿拉伯沙。"
+    },
+    "sources": [
+      "S315"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "The sack belongs to 1401, following the campaign begun in 1400. These people are remembered because forced migration enriched another capital at their expense.",
+      "zh": "劫城在 1401 年，属 1400 年开始的远征；记住他们，是因为另一座都城的繁盛以他们被迫迁徙为代价。"
+    }
+  },
+  {
+    "id": "timur-baghdad-wa",
+    "t": "1401-07-09",
+    "at": [
+      44.366,
+      33.315
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Timur’s massacre at Baghdad",
+      "zh": "帖木儿在巴格达的屠杀"
+    },
+    "summary": {
+      "en": "Timur storms Baghdad; inhabitants are massacred and public buildings destroyed.",
+      "zh": "帖木儿攻破巴格达，屠杀居民，摧毁公共建筑。"
+    },
+    "sources": [
+      "S306"
+    ],
+    "sensitive": true,
+    "detail": {
+      "en": "No secure numerical total is adopted. The city is remembered because conquest devastated lives and the institutions supporting them.",
+      "zh": "不采用不可靠的总数；记住城市，是因为征服摧毁生命与维持生活的机构。"
+    }
+  },
+  {
+    "id": "ankara-1402-wa",
+    "t": "1402-07-28",
+    "at": [
+      32.85,
+      40.1
+    ],
+    "kind": "battle",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Ankara",
+      "zh": "安卡拉之战"
+    },
+    "summary": {
+      "en": "Timur defeats Bayezid I and captures the Ottoman sultan, triggering a succession crisis.",
+      "zh": "帖木儿击败、俘虏奥斯曼苏丹巴耶济德一世，引发继承危机。"
+    },
+    "sources": [
+      "S307"
+    ],
+    "sides": {
+      "attacker": "timurids",
+      "defender": "ottoman-empire"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "site-maragha-wa",
+    "t": "1259",
+    "at": [
+      46.209,
+      37.396
+    ],
+    "kind": "site",
+    "importance": 3,
+    "title": {
+      "en": "Maragha observatory",
+      "zh": "马拉盖天文台"
+    },
+    "summary": {
+      "en": "Hülegü sponsors Tusi’s observatory, where scholars develop instruments and astronomical tables.",
+      "zh": "旭烈兀资助图西的天文台，学者在此研制仪器与星表。"
+    },
+    "sources": [
+      "S308"
+    ]
+  },
+  {
+    "id": "rashid-history-wa",
+    "t": "1310",
+    "at": [
+      46.29,
+      38.08
+    ],
+    "kind": "site",
+    "importance": 3,
+    "title": {
+      "en": "Rashid al-Din’s Compendium",
+      "zh": "拉施特的《史集》"
+    },
+    "summary": {
+      "en": "Written in the early 1300s with collaborators and informants, this court history covers peoples across Eurasia.",
+      "zh": "14 世纪初借助合作者、知情者写成的宫廷史，记述欧亚各地人群。"
+    },
+    "sources": [
+      "S309"
+    ]
+  },
+  {
+    "id": "ilkhanate-fragments-wa",
+    "t": "1335",
+    "at": [
+      46.29,
+      38.08
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Ilkhanate fragments",
+      "zh": "伊儿汗国分裂"
+    },
+    "summary": {
+      "en": "The united dynasty ends; successor rulers compete across Iran and Iraq.",
+      "zh": "统一王朝结束，后继统治者在伊朗、伊拉克竞争。"
+    },
+    "sources": [
+      "S313",
+      "S306"
+    ],
+    "detail": {
+      "en": "Jalayirid rulers held Iraq and parts of Iran; Kara Koyunlu and Ak Koyunlu Turkmens competed in the west. Ottoman and other Anatolian principalities also grew.",
+      "zh": "札剌亦儿据伊拉克与部分伊朗，黑羊、白羊突厥人在西方竞争；奥斯曼与其他安纳托利亚公国也成长。"
+    }
+  },
+  {
+    "id": "site-shahnameh-wa",
+    "t": "1010",
+    "at": [
+      59.51,
+      36.48
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Ferdowsi and the Shahnameh",
+      "zh": "菲尔多西与《列王纪》"
+    },
+    "summary": {
+      "en": "Near Tus, Ferdowsi completes a Persian epic of Iran’s legendary and royal past around 1010.",
+      "zh": "约 1010 年，菲尔多西在图斯附近完成波斯语史诗，讲述伊朗的传说与王朝往事。"
+    },
+    "sources": [
+      "S214",
+      "S209"
+    ]
+  },
+  {
+    "id": "site-rum-konya-wa",
+    "t": "1100",
+    "at": [
+      32.49,
+      37.87
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Konya and the Sultanate of Rum",
+      "zh": "科尼亚与鲁姆苏丹国"
+    },
+    "summary": {
+      "en": "Konya becomes a Seljuk capital in Anatolia; Rum refers to the Roman lands its rulers entered.",
+      "zh": "科尼亚成为安纳托利亚的塞尔柱都城，鲁姆一名来自君主进入的罗马土地。"
+    },
+    "sources": [
+      "S256",
+      "S266"
+    ]
+  },
+  {
+    "id": "trebizond-1204-wa",
+    "t": "1204",
+    "at": [
+      39.72,
+      41.01
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Empire of Trebizond",
+      "zh": "特拉布宗帝国"
+    },
+    "summary": {
+      "en": "An Eastern Roman successor state forms on the Black Sea as imperial power fragments in 1204.",
+      "zh": "1204 年帝国权力分裂，黑海沿岸出现东罗马后继国家。"
+    },
+    "sources": [
+      "S269"
+    ]
+  },
+  {
+    "id": "constantinople-1453-wa",
+    "t": "1453-05-29",
+    "at": [
+      28.98,
+      41.01
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ottomans capture Constantinople",
+      "zh": "奥斯曼攻占君士坦丁堡"
+    },
+    "summary": {
+      "en": "Mehmed’s army captures the Eastern Roman capital, today Istanbul.",
+      "zh": "穆罕默德的军队攻占东罗马首都，即今伊斯坦布尔。"
+    },
+    "sources": [
+      "S400"
+    ]
+  },
+  {
+    "id": "safavids-tabriz-1501",
+    "t": "1501",
+    "at": [
+      46.29,
+      38.08
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Safavid rule begins at Tabriz",
+      "zh": "萨法维在大不里士建国"
+    },
+    "summary": {
+      "en": "Ismail proclaims himself shah and makes Twelver Shi‘ism the official faith.",
+      "zh": "伊斯玛仪称沙阿，以十二伊玛目什叶派为国教。"
+    },
+    "sources": [
+      "S401",
+      "S404"
+    ]
+  },
+  {
+    "id": "qizilbash-persecution-wa",
+    "t": "1511",
+    "at": [
+      37.02,
+      39.75
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Ottoman persecution of the Qizilbash",
+      "zh": "奥斯曼迫害奇兹尔巴什"
+    },
+    "summary": {
+      "en": "Repression includes execution, imprisonment and forced migration after revolts.",
+      "zh": "起义后镇压包括处死、监禁与强迫迁徙。"
+    },
+    "sources": [
+      "S405"
+    ],
+    "until": "1514",
+    "detail": {
+      "en": "Chronicle claims above 40,000 killed are not a verified count. Sivas marks the Anatolian region of repression, not a single killing site.",
+      "zh": "编年史所称逾 4 万死者并非确证统计；锡瓦斯为安纳托利亚迫害地区的代表点，不表示单一屠杀现场。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "safavid-coercion-wa",
+    "t": "1501",
+    "at": [
+      46.29,
+      38.08
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Safavid religious coercion",
+      "zh": "萨法维的宗教强制"
+    },
+    "summary": {
+      "en": "At Tabriz, resistance to the new Shi‘i ritual is threatened with death.",
+      "zh": "大不里士不肯接受新什叶派礼仪者受到死刑威胁。"
+    },
+    "sources": [
+      "S404",
+      "S409"
+    ],
+    "sensitive": true
+  },
+  {
+    "id": "chaldiran-1514",
+    "t": "1514-08-23",
+    "at": [
+      44.33,
+      39.09
+    ],
+    "kind": "battle",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Chaldiran",
+      "zh": "恰尔德兰之战"
+    },
+    "summary": {
+      "en": "Selim’s Ottoman army defeats Ismail’s Safavid army using artillery and firearms.",
+      "zh": "塞利姆的奥斯曼军队使用火炮、火器，击败伊斯玛仪的萨法维军队。"
+    },
+    "sources": [
+      "S402"
+    ],
+    "sides": {
+      "attacker": "ottoman-empire",
+      "defender": "safavid"
+    },
+    "result": "attacker"
+  },
+  {
+    "id": "mamluks-end-1517",
+    "t": "1517-01-22",
+    "at": [
+      31.3,
+      30.08
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ottoman conquest of the Mamluk state",
+      "zh": "奥斯曼征服马穆鲁克国家"
+    },
+    "summary": {
+      "en": "Victory near Cairo follows the conquest of Syria; Ottoman authority reaches the Hejaz.",
+      "zh": "开罗附近的胜利继征服叙利亚而来，奥斯曼宗主权伸向汉志。"
+    },
+    "sources": [
+      "S400",
+      "S417"
+    ]
+  },
+  {
+    "id": "baghdad-1534",
+    "t": "1534",
+    "at": [
+      44.37,
+      33.32
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Ottomans take Baghdad",
+      "zh": "奥斯曼攻占巴格达"
+    },
+    "summary": {
+      "en": "Baghdad passes from Safavid to Ottoman rule, but later changes hands again.",
+      "zh": "巴格达由萨法维转入奥斯曼统治，后来仍再次易手。"
+    },
+    "sources": [
+      "S403",
+      "S414",
+      "S419"
+    ]
+  },
+  {
+    "id": "amasya-1555",
+    "t": "1555",
+    "at": [
+      35.83,
+      40.65
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Peace of Amasya",
+      "zh": "阿马西亚和约"
+    },
+    "summary": {
+      "en": "Ottoman and Safavid rulers agree a frontier settlement after repeated wars.",
+      "zh": "多次战争后，奥斯曼与萨法维议定边界安排。"
+    },
+    "sources": [
+      "S403"
+    ]
+  },
+  {
+    "id": "julfa-1604",
+    "t": "1604-10",
+    "at": [
+      45.58,
+      38.97
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Destruction and deportation at Julfa",
+      "zh": "朱利法毁城与驱逐"
+    },
+    "summary": {
+      "en": "Abbas orders scorched earth and forced migration across the Aras into Iran.",
+      "zh": "阿巴斯下令焦土，把居民强迫迁过阿拉斯河进入伊朗。"
+    },
+    "sources": [
+      "S406",
+      "S407",
+      "S418"
+    ],
+    "until": "1605",
+    "detail": {
+      "en": "Estimates near or above 300,000 concern the wider deportations, not Julfa alone. These communities remember the destruction of their homes.",
+      "zh": "接近或超过 30 万的估计说的是更广地区的迁徙，不是朱利法一城。社群至今记得家园被毁。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "site-new-julfa",
+    "t": "1605",
+    "at": [
+      51.65,
+      32.63
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "New Julfa, Isfahan",
+      "zh": "伊斯法罕新朱利法"
+    },
+    "summary": {
+      "en": "Armenian deportees establish a community south of the Zayandeh River.",
+      "zh": "被迁来的亚美尼亚人在扎因代河以南建立社区。"
+    },
+    "sources": [
+      "S408",
+      "S418"
+    ]
+  },
+  {
+    "id": "hormuz-1622",
+    "t": "1622",
+    "at": [
+      56.45,
+      27.07
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Safavid and English capture of Hormuz",
+      "zh": "萨法维与英国夺取霍尔木兹"
+    },
+    "summary": {
+      "en": "Safavid troops and English East India Company ships end Portuguese control of Hormuz.",
+      "zh": "萨法维军队与英国东印度公司舰船结束葡萄牙对霍尔木兹的控制。"
+    },
+    "sources": [
+      "S410"
+    ]
+  },
+  {
+    "id": "zuhab-1639",
+    "t": "1639-05-17",
+    "at": [
+      45.86,
+      34.46
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Zuhab",
+      "zh": "祖哈布条约"
+    },
+    "summary": {
+      "en": "The broad Ottoman–Iranian division leaves Baghdad Ottoman and Isfahan Safavid.",
+      "zh": "奥斯曼—伊朗大体分界确定，巴格达属奥斯曼，伊斯法罕属萨法维。"
+    },
+    "sources": [
+      "S403"
+    ]
+  },
+  {
+    "id": "isfahan-1722",
+    "t": "1722-03",
+    "at": [
+      51.68,
+      32.65
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Siege and famine at Isfahan",
+      "zh": "伊斯法罕围城与饥荒"
+    },
+    "summary": {
+      "en": "Mahmud’s Afghan army cuts off supplies; the shah surrenders in October.",
+      "zh": "马哈茂德的阿富汗军队切断补给，沙阿于十月投降。"
+    },
+    "sources": [
+      "S409"
+    ],
+    "until": "1722-10-23",
+    "detail": {
+      "en": "The city’s food system collapsed during a siege of about six months. No dependable death total is established here.",
+      "zh": "约六个月围城使城市供粮崩溃，此处不采用未经确证的死亡总数。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "diriyah-1744",
+    "t": "1744",
+    "at": [
+      46.57,
+      24.73
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Alliance at Diriyah",
+      "zh": "德拉伊耶结盟"
+    },
+    "summary": {
+      "en": "Muhammad ibn Saud and Muhammad ibn Abd al-Wahhab join political and religious projects.",
+      "zh": "穆罕默德·伊本·沙特与伊本·阿卜杜·瓦哈卜结合政治与宗教事业。"
+    },
+    "sources": [
+      "S415",
+      "S431",
+      "S466"
+    ]
+  },
+  {
+    "id": "site-mocha-wa",
+    "t": "1500",
+    "at": [
+      43.25,
+      13.32
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Mocha coffee port",
+      "zh": "摩卡咖啡港"
+    },
+    "summary": {
+      "en": "Yemen’s coffee reaches Red Sea and wider trading networks through ports including Mocha.",
+      "zh": "也门咖啡经摩卡等港口进入红海及更广商网。"
+    },
+    "sources": [
+      "S412"
+    ]
+  },
+  {
+    "id": "ottoman-slave-trade-wa",
+    "t": "1500",
+    "at": [
+      28.98,
+      41.01
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Slave markets and coerced service",
+      "zh": "奴隶市场与强迫服役"
+    },
+    "summary": {
+      "en": "Enslaved people from the Black Sea, Caucasus and Africa are sold into households and service.",
+      "zh": "来自黑海、高加索、非洲的被奴役者被卖进家庭或服役。"
+    },
+    "sources": [
+      "S411",
+      "S414"
+    ],
+    "until": "1800",
+    "detail": {
+      "en": "The point marks the Ottoman capital, not the full extent of the trade, which also reached Iran and Arabia. Victims often left no written account of their own.",
+      "zh": "点位表示奥斯曼首都，不是贸易全部范围，路线也通向伊朗与阿拉伯半岛。受害者往往未能留下自己的文字。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "karbala-1802",
+    "t": "1802",
+    "at": [
+      44.03,
+      32.62
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Saudi-Wahhabi sack of Karbala",
+      "zh": "沙特—瓦哈比军队劫掠卡尔巴拉"
+    },
+    "summary": {
+      "en": "Attackers kill residents and loot and damage Husayn’s shrine.",
+      "zh": "袭击者杀害居民，劫掠并毁坏侯赛因陵。"
+    },
+    "sources": [
+      "S430",
+      "S431"
+    ],
+    "detail": {
+      "en": "Rasheed dates the attack to 1802; Litvak dates it to 21 April 1801 and estimates about 5,000 killed. The shrine’s destruction remains part of communal memory.",
+      "zh": "拉希德记为 1802 年；利特瓦克记为 1801 年 4 月 21 日，估计约 5,000 人被杀。陵墓的破坏仍留在社群记忆中。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "diriyah-1818",
+    "t": "1818",
+    "at": [
+      46.57,
+      24.73
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Destruction of Diriyah",
+      "zh": "德拉伊耶被毁"
+    },
+    "summary": {
+      "en": "Ottoman-Egyptian forces destroy the Saudi capital after its surrender.",
+      "zh": "奥斯曼—埃及军队在沙特首都投降后加以破坏。"
+    },
+    "sources": [
+      "S431"
+    ],
+    "detail": {
+      "en": "Religious scholars were killed and Abdullah was sent to Constantinople and executed. A total death count is not established. The destroyed capital remains a place of memory.",
+      "zh": "宗教学者被杀，阿卜杜拉被押到君士坦丁堡处死，死亡总数未确证。毁坏的首都仍是记忆之地。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "ganja-1804-wa",
+    "t": "1804-01",
+    "at": [
+      46.36,
+      40.68
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Russian capture of Ganja",
+      "zh": "俄军攻占占贾"
+    },
+    "summary": {
+      "en": "Russian troops storm the khanate’s capital and massacre inhabitants.",
+      "zh": "俄军攻破汗国首都，屠杀居民。"
+    },
+    "sources": [
+      "S460"
+    ],
+    "detail": {
+      "en": "Andreeva reports 1,500–3,000 inhabitants killed. Ganja was renamed Elizavetpol. It is remembered because conquest ended both a polity and many civilian lives.",
+      "zh": "安德烈耶娃记载 1,500—3,000 名居民被杀，占贾被改名伊丽莎白波尔。今天仍记得它，因为征服结束了政权，也夺走平民生命。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "turkmenchay-1828",
+    "t": "1828",
+    "at": [
+      47.38,
+      37.58
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Turkmenchay",
+      "zh": "土库曼恰伊条约"
+    },
+    "summary": {
+      "en": "Qajar Iran cedes Yerevan and Nakhichevan to Russia.",
+      "zh": "恺加伊朗割让埃里温、纳希切万给俄国。"
+    },
+    "sources": [
+      "S432"
+    ]
+  },
+  {
+    "id": "egypt-syria-1831",
+    "t": "1831-11",
+    "at": [
+      35.07,
+      32.92
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Egyptian occupation of Syria",
+      "zh": "埃及军队占领叙利亚"
+    },
+    "summary": {
+      "en": "Ibrahim’s campaign takes Acre and Damascus; Egyptian rule lasts until 1840.",
+      "zh": "易卜拉欣的战役攻取阿卡、大马士革，埃及统治延续到 1840 年。"
+    },
+    "sources": [
+      "S456"
+    ],
+    "until": "1840"
+  },
+  {
+    "id": "mount-lebanon-1860",
+    "t": "1860",
+    "at": [
+      35.72,
+      33.7
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Massacres in Mount Lebanon and Damascus",
+      "zh": "黎巴嫩山与大马士革屠杀"
+    },
+    "summary": {
+      "en": "Christian communities are attacked amid local conflict and the failure of Ottoman protection.",
+      "zh": "地方冲突及奥斯曼保护失效之中，基督徒社群遭到袭击。"
+    },
+    "sources": [
+      "S433"
+    ],
+    "detail": {
+      "en": "Rogan’s publisher description gives 5,000 Christian deaths in Damascus, where violence began on 9 July. This is not a total for all Mount Lebanon. Survivors remember destroyed neighbourhoods and displacement.",
+      "zh": "罗根的出版社介绍给出 7 月 9 日起大马士革 5,000 名基督徒死者，不是整个黎巴嫩山的总数。幸存者记得毁坏的街区与离散。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "suez-1869-wa",
+    "t": "1869-11-17",
+    "at": [
+      32.55,
+      30.0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Suez Canal opens",
+      "zh": "苏伊士运河开通"
+    },
+    "summary": {
+      "en": "A navigable canal links the Mediterranean and Red seas.",
+      "zh": "可通航运河连通地中海与红海。"
+    },
+    "sources": [
+      "S447"
+    ]
+  },
+  {
+    "id": "hamidian-1894",
+    "t": "1894",
+    "at": [
+      40.22,
+      37.91
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Hamidian massacres",
+      "zh": "哈米德屠杀"
+    },
+    "summary": {
+      "en": "Ottoman forces and armed groups kill Armenians across the empire.",
+      "zh": "奥斯曼军队及武装团体在帝国各地杀害亚美尼亚人。"
+    },
+    "sources": [
+      "S434",
+      "S435"
+    ],
+    "until": "1896",
+    "detail": {
+      "en": "Published estimates range from at least 80,000 to over 200,000. The point at Diyarbekir represents a wider campaign. These killings are remembered as failures of promised protection.",
+      "zh": "发表估计从至少 8 万至逾 20 万。迪亚巴克尔点位代表更广行动。今天仍记得这些杀戮，因为承诺的保护未能实现。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "adana-1909-wa",
+    "t": "1909-04",
+    "at": [
+      35.32,
+      37.0
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Adana massacres",
+      "zh": "阿达纳屠杀"
+    },
+    "summary": {
+      "en": "Armenians are killed in Adana and surrounding districts.",
+      "zh": "亚美尼亚人在阿达纳及周边地区被杀害。"
+    },
+    "sources": [
+      "S434",
+      "S435"
+    ],
+    "detail": {
+      "en": "Der Matossian estimates over 20,000 dead in Adana and Aleppo provinces. Local authorities participated. These communities remember that constitutional reform did not secure their safety.",
+      "zh": "德尔·马托西安估计阿达纳、阿勒颇两省逾 2 万死者，地方官员参与。社群记得宪政改革并未保障安全。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "iran-constitution-1906",
+    "t": "1906",
+    "at": [
+      51.39,
+      35.69
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Iran’s constitutional parliament",
+      "zh": "伊朗立宪议会"
+    },
+    "summary": {
+      "en": "A constitutional movement establishes a parliament and seeks limits on royal power.",
+      "zh": "立宪运动建立议会，要求限制王权。"
+    },
+    "sources": [
+      "S457"
+    ]
+  },
+  {
+    "id": "oil-iran-1908",
+    "t": "1908-05-26",
+    "at": [
+      49.3,
+      31.94
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Oil at Masjid-i-Sulaiman",
+      "zh": "马斯吉德苏莱曼发现石油"
+    },
+    "summary": {
+      "en": "Oil is struck under the D’Arcy concession in Iran.",
+      "zh": "伊朗达西特许权区域钻出石油。"
+    },
+    "sources": [
+      "S448"
+    ]
+  },
+  {
+    "id": "armenian-genocide-wa",
+    "t": "1915-04-24",
+    "at": [
+      40.15,
+      35.33
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Armenian genocide",
+      "zh": "亚美尼亚种族灭绝"
+    },
+    "summary": {
+      "en": "Ottoman leaders’ deportation programme brings mass killing and destruction of communities.",
+      "zh": "奥斯曼领导人的驱逐计划导致大规模杀戮与社群毁灭。"
+    },
+    "sources": [
+      "S435",
+      "S436",
+      "S437",
+      "S438",
+      "S465",
+      "S467"
+    ],
+    "until": "1923",
+    "detail": {
+      "en": "Arrests began in Constantinople; this point marks the Deir ez-Zor deportation region. The sources use differing periods and estimates, from 664,000 to about 1.5 million. Türkiye’s government denies a planned extermination and proposes a joint historical commission. Survivors’ descendants remember destroyed homes and communities.",
+      "zh": "逮捕始于君士坦丁堡，点位表示代尔祖尔驱逐地区。来源时段、估计不同，从 66.4 万至约 150 万；土耳其政府否认有计划的灭绝，主张设联合历史委员会。幸存者后代仍记得毁掉的家园与社群。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "sayfo-1915",
+    "t": "1915",
+    "at": [
+      41.09,
+      37.31
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Sayfo: Assyrian communities attacked",
+      "zh": "Sayfo：亚述社群遇袭"
+    },
+    "summary": {
+      "en": "Assyrian Christians face killing and deportation in southeastern Anatolia and neighbouring regions.",
+      "zh": "安纳托利亚东南及邻近地区的亚述基督徒遭杀害、驱逐。"
+    },
+    "sources": [
+      "S439",
+      "S463"
+    ],
+    "until": "1918",
+    "detail": {
+      "en": "IAGS recognised these campaigns as genocide in 2007. The Mardin point represents a wider region. Communities remember the loss of old homes.",
+      "zh": "国际种族灭绝学者协会于 2007 年认定这些行动为种族灭绝；马尔丁点位代表更广地区。社群记得失去的旧居。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "pontic-greeks-wa",
+    "t": "1914",
+    "at": [
+      36.34,
+      41.28
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Pontic and Anatolian Greeks persecuted",
+      "zh": "本都与安纳托利亚希腊人遭迫害"
+    },
+    "summary": {
+      "en": "Deportation, forced labour and killing destroy Greek communities.",
+      "zh": "驱逐、强迫劳动与杀戮摧毁希腊社群。"
+    },
+    "sources": [
+      "S439",
+      "S462",
+      "S464"
+    ],
+    "until": "1923",
+    "detail": {
+      "en": "IAGS recognised genocide in 2007; Türkiye rejects Pontic genocide allegations. Samsun marks the Black Sea region, not the full geography. These events remain part of diaspora memory.",
+      "zh": "学者协会于 2007 年认定种族灭绝，土耳其拒绝本都种族灭绝指控。萨姆松代表黑海地区，并非全部范围。离散社群仍记得这些事件。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "mount-lebanon-famine",
+    "t": "1915",
+    "at": [
+      35.62,
+      33.85
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Mount Lebanon famine",
+      "zh": "黎巴嫩山饥荒"
+    },
+    "summary": {
+      "en": "Blockades, wartime restrictions, requisitions and crop losses cut food supplies.",
+      "zh": "封锁、战时限制、征粮与歉收切断粮源。"
+    },
+    "sources": [
+      "S440"
+    ],
+    "until": "1918",
+    "detail": {
+      "en": "AUB’s archive exhibit estimates 20–30 percent of the population died. Hunger and disease away from the front remain central to family memory.",
+      "zh": "贝鲁特美国大学档案展估计人口有 20%—30% 死亡。远离前线的饥饿、疾病仍是家庭记忆的核心。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "kut-prisoners-wa",
+    "t": "1916-04-29",
+    "at": [
+      45.82,
+      32.51
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Kut prisoners and forced marches",
+      "zh": "库特战俘与强迫行军"
+    },
+    "summary": {
+      "en": "British and Indian prisoners face disease, hunger and mistreatment after surrender.",
+      "zh": "英印战俘投降后遭受疾病、饥饿与虐待。"
+    },
+    "sources": [
+      "S441"
+    ],
+    "until": "1918",
+    "detail": {
+      "en": "About 13,000 became prisoners; roughly a third died during captivity, not all on the marches. They are remembered because surrender did not bring safety.",
+      "zh": "约 1.3 万人成为战俘，约三分之一在整个囚禁期间死亡，并非全死在行军中。今天仍记得他们，因为投降并未带来安全。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "sykes-picot-1916",
+    "t": "1916-05-16",
+    "at": [
+      44.37,
+      33.32
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Sykes–Picot plans for former Ottoman lands",
+      "zh": "赛克斯—皮科规划奥斯曼领土"
+    },
+    "summary": {
+      "en": "Britain and France agree proposed zones of control and influence.",
+      "zh": "英法议定拟议的直接统治区与势力范围。"
+    },
+    "sources": [
+      "S444"
+    ],
+    "detail": {
+      "en": "The marker is Baghdad, a proposed British-controlled area; negotiations took place in Europe. The plan envisaged international administration for Palestine.",
+      "zh": "点位是拟属英国统治区的巴格达，并非欧洲的谈判地点；方案拟让巴勒斯坦接受国际管理。"
+    }
+  },
+  {
+    "id": "arab-revolt-wa",
+    "t": "1916-06",
+    "at": [
+      39.86,
+      21.42
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Arab revolt against Ottoman rule",
+      "zh": "反奥斯曼的阿拉伯起义"
+    },
+    "summary": {
+      "en": "Hussein’s revolt begins in the Hejaz and expands with British support.",
+      "zh": "侯赛因在汉志发动起义，并获英国支持扩大行动。"
+    },
+    "sources": [
+      "S454",
+      "S461"
+    ],
+    "until": "1918-10-01"
+  },
+  {
+    "id": "balfour-1917",
+    "t": "1917-11-02",
+    "at": [
+      35.22,
+      31.78
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Balfour Declaration concerning Palestine",
+      "zh": "关于巴勒斯坦的贝尔福宣言"
+    },
+    "summary": {
+      "en": "Britain supports a Jewish national home while promising civil and religious rights to existing non-Jewish communities.",
+      "zh": "英国支持犹太民族家园，同时承诺保护当地非犹太社群的公民与宗教权利。"
+    },
+    "sources": [
+      "S446"
+    ],
+    "detail": {
+      "en": "Jerusalem marks the land affected; the letter was issued in London.",
+      "zh": "耶路撒冷点位表示受影响土地，信函在伦敦发出。"
+    }
+  },
+  {
+    "id": "san-remo-1920",
+    "t": "1920-04-25",
+    "at": [
+      36.29,
+      33.51
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "San Remo mandate allocation",
+      "zh": "圣雷莫分配委任统治地"
+    },
+    "summary": {
+      "en": "Allied leaders allocate Syria to France and Mesopotamia and Palestine to Britain.",
+      "zh": "协约国领导人把叙利亚委任统治交法国，两河与巴勒斯坦交英国。"
+    },
+    "sources": [
+      "S458",
+      "S515"
+    ],
+    "detail": {
+      "en": "Damascus marks the affected Syrian territory; the conference was in San Remo, Italy. French forces defeated Faisal’s kingdom at Maysalun in July.",
+      "zh": "大马士革点位代表受影响的叙利亚，会议在意大利圣雷莫；七月法军在迈萨隆击败费萨尔王国。"
+    }
+  },
+  {
+    "id": "iraq-revolt-1920",
+    "t": "1920-06",
+    "at": [
+      44.37,
+      33.32
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Iraqi revolt and British suppression",
+      "zh": "伊拉克起义与英国镇压"
+    },
+    "summary": {
+      "en": "Revolt against British rule meets ground attacks, punitive raids and aerial bombardment.",
+      "zh": "反英国统治的起义遭地面进攻、惩罚性袭击与空中轰炸。"
+    },
+    "sources": [
+      "S442",
+      "S443"
+    ],
+    "until": "1920-10",
+    "detail": {
+      "en": "About 6,000 Iraqis and 500 British and Indian personnel died according to the British Library. The revolt remains a shared memory of resistance and colonial force.",
+      "zh": "英国图书馆给出约 6,000 名伊拉克人、500 名英印人员死亡。起义仍承载反抗与殖民暴力的共同记忆。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "lausanne-wa",
+    "t": "1923-07-24",
+    "at": [
+      32.85,
+      39.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Lausanne settlement: Turkey",
+      "zh": "洛桑安排：土耳其"
+    },
+    "summary": {
+      "en": "The treaty recognises the postwar settlement after the Turkish nationalist victory.",
+      "zh": "土耳其民族运动获胜后，条约确认战后安排。"
+    },
+    "sources": [
+      "S452",
+      "S480",
+      "S468"
+    ],
+    "detail": {
+      "en": "Ankara marks the state affected; the treaty was signed in Lausanne, Switzerland. Population exchange was governed by a separate convention signed in January.",
+      "zh": "安卡拉表示受影响国家；条约在瑞士洛桑签署。人口交换由一月另签的公约规定。"
+    }
+  },
+  {
+    "id": "turkish-republic-1923",
+    "t": "1923-10-29",
+    "at": [
+      32.85,
+      39.93
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Republic of Turkey proclaimed",
+      "zh": "土耳其共和国成立"
+    },
+    "summary": {
+      "en": "Mustafa Kemal becomes president; abolition of the caliphate follows in 1924.",
+      "zh": "穆斯塔法·凯末尔任总统，1924 年继而废除哈里发。"
+    },
+    "sources": [
+      "S480",
+      "S468"
+    ]
+  },
+  {
+    "id": "sheikh-said-1925-wa",
+    "t": "1925-06-29",
+    "at": [
+      40.22,
+      37.91
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Sheikh Said revolt suppressed",
+      "zh": "谢赫·赛义德起义被镇压"
+    },
+    "summary": {
+      "en": "The Turkish state suppresses the revolt and executes Sheikh Said and associates.",
+      "zh": "土耳其政府镇压起义，处死谢赫·赛义德等人。"
+    },
+    "sources": [
+      "S500"
+    ],
+    "detail": {
+      "en": "Sheikh Said was executed with 46 associates. Kurdish communities remember repression alongside the state’s reforms.",
+      "zh": "谢赫·赛义德与 46 名同伴被处死。库尔德社群在国家改革之外，也记得镇压。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "damascus-1925-wa",
+    "t": "1925-10-18",
+    "at": [
+      36.29,
+      33.51
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "French bombardment of Damascus",
+      "zh": "法国炮击大马士革"
+    },
+    "summary": {
+      "en": "French forces bombard districts during the Syrian revolt.",
+      "zh": "叙利亚起义期间法军轰炸街区。"
+    },
+    "sources": [
+      "S499"
+    ],
+    "until": "1925-10-21",
+    "detail": {
+      "en": "Neighbourhoods were destroyed and hundreds killed. The city remembers the violence behind the mandate’s promises.",
+      "zh": "街区被毁，数百人死亡；城市仍记得委任统治承诺背后的暴力。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "saudi-kingdom-1932",
+    "t": "1932-09-23",
+    "at": [
+      46.72,
+      24.69
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kingdom of Saudi Arabia proclaimed",
+      "zh": "沙特阿拉伯王国成立"
+    },
+    "summary": {
+      "en": "Ibn Saud’s domains take the name Kingdom of Saudi Arabia.",
+      "zh": "伊本·沙特统治区采用沙特阿拉伯王国国名。"
+    },
+    "sources": [
+      "S482",
+      "S514"
+    ]
+  },
+  {
+    "id": "iraq-independence-1932",
+    "t": "1932-10-03",
+    "at": [
+      44.37,
+      33.32
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Iraqi independence",
+      "zh": "伊拉克独立"
+    },
+    "summary": {
+      "en": "The mandate ends, while Britain retains military and strategic rights under treaty.",
+      "zh": "委任统治结束，英国依条约保留军事与战略权利。"
+    },
+    "sources": [
+      "S483",
+      "S512"
+    ]
+  },
+  {
+    "id": "simele-1933",
+    "t": "1933-08-11",
+    "at": [
+      42.85,
+      36.86
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Simele massacre",
+      "zh": "西梅勒屠杀"
+    },
+    "summary": {
+      "en": "Iraqi soldiers and irregulars kill Assyrian Christians in northern settlements.",
+      "zh": "伊拉克军人与非正规武装在北部聚落杀害亚述基督徒。"
+    },
+    "sources": [
+      "S502"
+    ],
+    "detail": {
+      "en": "Baarda gives more than 600 killed. Assyrians remember the failure of protection within the new state.",
+      "zh": "巴尔达给出逾 600 人被杀。亚述人记得新国家内保护的落空。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "hebron-1929-wa",
+    "t": "1929-08-24",
+    "at": [
+      35.1,
+      31.53
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Hebron massacre",
+      "zh": "希伯伦屠杀"
+    },
+    "summary": {
+      "en": "Arab attackers kill Jews in Hebron; some Arab neighbours shelter Jews.",
+      "zh": "阿拉伯袭击者在希伯伦杀害犹太人，也有阿拉伯邻居庇护犹太人。"
+    },
+    "sources": [
+      "S504"
+    ],
+    "detail": {
+      "en": "The NRC report gives 67 Jews killed. The old community’s destruction and neighbours’ acts of protection are both remembered.",
+      "zh": "挪威难民委员会报告记 67 名犹太人被杀。古老社群被毁与邻人的保护行为，都被记住。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "palestine-revolt-1936",
+    "t": "1936-04",
+    "at": [
+      35.06,
+      32.2
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Arab revolt in Palestine",
+      "zh": "巴勒斯坦阿拉伯起义"
+    },
+    "summary": {
+      "en": "Rebels oppose British rule and immigration; British forces use collective punishment and torture.",
+      "zh": "起义反对英国统治与移民；英军实行集体惩罚与酷刑。"
+    },
+    "sources": [
+      "S503",
+      "S508"
+    ],
+    "until": "1939",
+    "detail": {
+      "en": "Rebels also attacked Jewish civilians and Arab opponents. At al-Bassa at least 20 villagers were forced onto a mined bus. These actions deepened civilian fear.",
+      "zh": "起义者也袭击犹太平民与阿拉伯反对者。巴萨村至少 20 名村民被迫登上地雷巴士。这些行为加深平民恐惧。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "dersim-1937-wa",
+    "t": "1937-03",
+    "at": [
+      39.55,
+      39.11
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Dersim killings and deportations",
+      "zh": "德西姆杀戮与驱逐"
+    },
+    "summary": {
+      "en": "Turkish forces attack the largely Alevi Kurdish region and deport inhabitants.",
+      "zh": "土耳其军队进攻以阿列维派库尔德人为主的地区，驱逐居民。"
+    },
+    "sources": [
+      "S501"
+    ],
+    "until": "1938-09",
+    "detail": {
+      "en": "Kieser cites an official report of 13,160 civilian deaths and 11,818 deportees, and rejects 40,000 as implausibly high. The campaign remains central to local memory.",
+      "zh": "基泽引官方报告，13,160 名平民死亡，11,818 人被迁走，认为死亡 4 万不可信。当地至今记得这次行动。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "hatay-1939",
+    "t": "1939-06-23",
+    "at": [
+      36.16,
+      36.2
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Hatay transferred to Turkey",
+      "zh": "哈塔伊交给土耳其"
+    },
+    "summary": {
+      "en": "France and Turkey agree the transfer of the Alexandretta district; French forces withdraw in July.",
+      "zh": "法国与土耳其议定移交亚历山大勒塔地区，法军七月撤离。"
+    },
+    "sources": [
+      "S505"
+    ]
+  },
+  {
+    "id": "iran-occupation-1941",
+    "t": "1941-08-25",
+    "at": [
+      51.39,
+      35.69
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Anglo-Soviet invasion of Iran",
+      "zh": "英苏入侵伊朗"
+    },
+    "summary": {
+      "en": "British and Soviet forces invade neutral Iran to secure supply routes and their interests.",
+      "zh": "英国与苏联军队侵入中立的伊朗，控制补给线并维护各自利益。"
+    },
+    "sources": [
+      "S506"
+    ],
+    "until": "1946",
+    "detail": {
+      "en": "The Tehran point represents an occupation extending across northern and southern Iran. Temporary zones are not drawn as new states.",
+      "zh": "德黑兰点位代表遍及伊朗南北的占领；临时占领区未画作新国家。"
+    }
+  },
+  {
+    "id": "farhud-1941-wa",
+    "t": "1941-06-01",
+    "at": [
+      44.37,
+      33.32
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Farhud in Baghdad",
+      "zh": "巴格达法胡德屠杀"
+    },
+    "summary": {
+      "en": "Attackers murder and injure Jews during the political crisis in Iraq.",
+      "zh": "伊拉克政治危机期间，袭击者杀害、伤害犹太人。"
+    },
+    "sources": [
+      "S496"
+    ],
+    "until": "1941-06-02",
+    "detail": {
+      "en": "USHMM reports an estimate of 150–180 murdered, against the official Iraqi inquiry’s 128. It is remembered as a collapse of protection for a longstanding community.",
+      "zh": "纪念馆转述估计为 150—180 人被杀，伊拉克官方调查为 128。古老社群失去保护的经历仍被记得。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "lebanon-syria-1946",
+    "t": "1946",
+    "at": [
+      35.5,
+      33.89
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "French withdrawal from Lebanon and Syria",
+      "zh": "法国撤出黎巴嫩与叙利亚"
+    },
+    "summary": {
+      "en": "French troop withdrawal completes the end of mandate rule after independence declarations.",
+      "zh": "独立宣告之后，法军撤离使委任统治最终结束。"
+    },
+    "sources": [
+      "S507",
+      "S513"
+    ]
+  },
+  {
+    "id": "partition-plan-1947",
+    "t": "1947-11-29",
+    "at": [
+      35.22,
+      31.78
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "UN partition recommendation",
+      "zh": "联合国分治建议"
+    },
+    "summary": {
+      "en": "Resolution 181 recommends Arab and Jewish states and international administration for Jerusalem.",
+      "zh": "第 181 号决议建议阿拉伯、犹太国家及耶路撒冷国际管理。"
+    },
+    "sources": [
+      "S486"
+    ]
+  },
+  {
+    "id": "israel-1948",
+    "t": "1948-05-14",
+    "at": [
+      34.77,
+      32.06
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Israel declares independence",
+      "zh": "以色列宣布独立"
+    },
+    "summary": {
+      "en": "Israel is proclaimed as British rule ends; neighbouring Arab armies enter the war.",
+      "zh": "英国统治结束时以色列宣布成立，邻近阿拉伯军队参战。"
+    },
+    "sources": [
+      "S490"
+    ]
+  },
+  {
+    "id": "deir-yassin-1948",
+    "t": "1948-04-09",
+    "at": [
+      35.18,
+      31.79
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Deir Yassin killings",
+      "zh": "代尔亚辛杀戮"
+    },
+    "summary": {
+      "en": "Irgun and Lehi fighters kill Palestinian villagers, including women and children.",
+      "zh": "伊尔贡与莱希武装杀害巴勒斯坦村民，包括妇女和儿童。"
+    },
+    "sources": [
+      "S492",
+      "S490"
+    ],
+    "detail": {
+      "en": "About 100 died. Historians dispute the division between battle deaths and deliberate killing; news of the event spread fear.",
+      "zh": "约百人死亡。历史学家争论战斗与蓄意杀戮的比例，消息扩大了恐惧。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "hadassah-convoy-1948-wa",
+    "t": "1948-04-13",
+    "at": [
+      35.24,
+      31.8
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Hadassah convoy attack",
+      "zh": "哈达萨车队遇袭"
+    },
+    "summary": {
+      "en": "Arab attackers strike a convoy carrying medical staff, patients and soldiers to Mount Scopus.",
+      "zh": "阿拉伯袭击者攻击载有医护、病人及军人、前往斯科普斯山的车队。"
+    },
+    "sources": [
+      "S494"
+    ],
+    "detail": {
+      "en": "Hadassah gives 78 dead. The attack is remembered because medical work and civilian movement were caught in the war.",
+      "zh": "哈达萨记录 78 人死亡。医疗工作与平民出行卷入战争，至今被记得。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "kfar-etzion-1948",
+    "t": "1948-05-13",
+    "at": [
+      35.12,
+      31.65
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Kfar Etzion surrender killings",
+      "zh": "卡法尔埃齐翁投降杀戮"
+    },
+    "summary": {
+      "en": "Many Jewish defenders are murdered during or after surrender.",
+      "zh": "许多犹太守卫者在投降期间或之后被杀。"
+    },
+    "sources": [
+      "S493"
+    ],
+    "detail": {
+      "en": "127 defenders died on 13 May; Morris says most, not all, were murdered during or after surrender by militiamen and Arab Legion soldiers. The event is remembered because surrender failed to protect them.",
+      "zh": "5 月 13 日共 127 名守卫者死亡；莫里斯说其中多数、并非全部，在投降期间或之后被民兵与阿拉伯军团士兵杀害。投降未能保护他们，至今被记得。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "tantura-1948-wa",
+    "t": "1948-05-23",
+    "at": [
+      34.92,
+      32.61
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Tantura: testimony of killings",
+      "zh": "坦图拉：杀戮证言"
+    },
+    "summary": {
+      "en": "Palestinian accounts and later Israeli veterans’ testimony describe killing unarmed men after the village fell.",
+      "zh": "巴勒斯坦人记述及以军老兵后来的证言提到村庄陷落后杀害未武装男子。"
+    },
+    "sources": [
+      "S495"
+    ],
+    "detail": {
+      "en": "No settled death count. Testimonies and disputes remain important to survivors’ families and public memory.",
+      "zh": "死亡总数无定论。证言与争议仍影响幸存者家庭及公共记忆。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "lydda-ramle-1948-wa",
+    "t": "1948-07-12",
+    "at": [
+      34.88,
+      31.95
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Expulsions from Lydda and Ramle",
+      "zh": "吕大与拉姆勒驱逐"
+    },
+    "summary": {
+      "en": "Israeli forces expel residents towards the Ramallah hills.",
+      "zh": "以军把居民赶向拉姆安拉山地。"
+    },
+    "sources": [
+      "S490",
+      "S491"
+    ],
+    "until": "1948-07-14",
+    "detail": {
+      "en": "Morris estimates about 50,000; Khalidi about 60,000. Some died in the summer heat. Families remember homes they were prevented from returning to.",
+      "zh": "莫里斯估计约 5 万，哈立迪约 6 万，有人在夏日高温中死亡。家庭记得失去且无法返回的家园。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "nakba-1948",
+    "t": "1948",
+    "at": [
+      35.21,
+      31.9
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Nakba: Palestinian displacement",
+      "zh": "纳克巴：巴勒斯坦人的离散"
+    },
+    "summary": {
+      "en": "Palestinians flee or are expelled from towns and villages during the war and are largely prevented from returning.",
+      "zh": "战争期间巴勒斯坦人逃离或被逐出城镇、村庄，多数未能返乡。"
+    },
+    "sources": [
+      "S488",
+      "S489",
+      "S490"
+    ],
+    "until": "1949",
+    "detail": {
+      "en": "The Clapp Mission estimated 726,000 refugees; a contemporary British estimate was 810,000. The event is remembered across generations of displaced families.",
+      "zh": "克拉普调查团估计 72.6 万难民，同时代英国估计为 81 万。离散家庭世代记得这一事件。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "armistice-1949",
+    "t": "1949-07-20",
+    "at": [
+      35.22,
+      31.78
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "1949 armistice lines",
+      "zh": "1949 年停火线"
+    },
+    "summary": {
+      "en": "Israel, the Jordan-held West Bank and Egyptian-administered Gaza are separated by armistice lines.",
+      "zh": "停火线分隔以色列、约旦控制的西岸与埃及管辖的加沙。"
+    },
+    "sources": [
+      "S509",
+      "S510"
+    ],
+    "detail": {
+      "en": "The point represents divided Jerusalem, not the signing place of every agreement. These were military lines without a final political boundary settlement.",
+      "zh": "点位代表被分割的耶路撒冷，不表示各份协定都在此签署；这些是军事线，并非最终政治边界安排。"
+    }
+  },
+  {
+    "id": "jewish-departures-wa",
+    "t": "1948",
+    "at": [
+      44.37,
+      33.32
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Jewish departures from Arab countries",
+      "zh": "阿拉伯国家犹太人的离散"
+    },
+    "summary": {
+      "en": "Persecution, expulsions, restrictions, organised migration and hopes for a new future drive different departures.",
+      "zh": "迫害、驱逐、限制、组织移民及寻找新生活等因素造成不同的离乡经历。"
+    },
+    "sources": [
+      "S496",
+      "S497"
+    ],
+    "until": "1972",
+    "detail": {
+      "en": "Avneri gives 820,000 departures in 1948–1972, including 586,000 to Israel. Baghdad represents one community, not a single expulsion of everyone. Ancient communities largely disappeared; the period differs from the Palestinian exodus of 1948.",
+      "zh": "阿夫内里统计 1948—1972 年 82 万人离开，其中 58.6 万到以色列。巴格达代表其中一处社群，不表示人人遭同一次驱逐。古老社群大多消失，这一时段也不同于 1948 年巴勒斯坦人的出走。"
+    },
+    "sensitive": true
+  },
+  {
+    "id": "jerusalem-1917-wa",
+    "t": "1917-12-09",
+    "at": [
+      35.22,
+      31.78
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "British-led forces enter Jerusalem",
+      "zh": "英国领导的军队进入耶路撒冷"
+    },
+    "summary": {
+      "en": "The British-led advance from Sinai reaches Jerusalem; Damascus follows in 1918.",
+      "zh": "英国领导的军队从西奈推进耶路撒冷，1918 年继而进入大马士革。"
+    },
+    "sources": [
+      "S455"
+    ]
+  },
+  {
+    "id": "tehran-1953",
+    "t": "1953-08-19",
+    "at": [
+      51.389,
+      35.689
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Coup against Mosaddeq",
+      "zh": "推翻摩萨台的政变"
+    },
+    "summary": {
+      "en": "After Mosaddeq's government nationalised the Anglo-Iranian Oil Company, a coup backed by the CIA and Britain's MI6 overthrew him; the CIA acknowledged its role in 2013.",
+      "zh": "摩萨台政府将英伊石油公司国有化后，美国中情局和英国军情六处支持的政变推翻了他；中情局于 2013 年承认参与。"
+    },
+    "detail": {
+      "en": "After Mosaddeq's government nationalised the Anglo-Iranian Oil Company, a coup backed by the CIA and Britain's MI6 overthrew him; the CIA acknowledged its role in 2013.",
+      "zh": "摩萨台政府将英伊石油公司国有化后，美国中情局和英国军情六处支持的政变推翻了他；中情局于 2013 年承认参与。"
+    },
+    "sources": [
+      "S600",
+      "S758"
+    ]
+  },
+  {
+    "id": "baghdad-pact-1955",
+    "t": "1955-02-24",
+    "at": [
+      44.367,
+      33.315
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Baghdad Pact",
+      "zh": "巴格达条约"
+    },
+    "summary": {
+      "en": "Iraq and Turkey signed a pact of mutual co-operation in Baghdad; Britain, Pakistan and Iran joined later in 1955.",
+      "zh": "伊拉克与土耳其在巴格达签订相互合作条约；英国、巴基斯坦、伊朗于同年加入。"
+    },
+    "detail": {
+      "en": "Iraq and Turkey signed a pact of mutual co-operation in Baghdad; Britain, Pakistan and Iran joined later in 1955.",
+      "zh": "伊拉克与土耳其在巴格达签订相互合作条约；英国、巴基斯坦、伊朗于同年加入。"
+    },
+    "sources": [
+      "S601"
+    ]
+  },
+  {
+    "id": "suez-crisis-1956",
+    "t": "1956-10-29",
+    "at": [
+      32.55,
+      30.59
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Suez crisis",
+      "zh": "苏伊士危机"
+    },
+    "summary": {
+      "en": "Israeli forces attacked across Sinai; Britain and France landed troops after Egypt nationalised the Suez Canal Company. Under US and UN pressure they withdrew by December 1956 and March 1957.",
+      "zh": "以军攻入西奈；埃及将苏伊士运河公司国有化后，英法出兵登陆。在美国和联合国压力下，英法于 1956 年 12 月、以色列于 1957 年 3 月撤军。"
+    },
+    "detail": {
+      "en": "Israeli forces attacked across Sinai; Britain and France landed troops after Egypt nationalised the Suez Canal Company. Under US and UN pressure they withdrew by December 1956 and March 1957.",
+      "zh": "以军攻入西奈；埃及将苏伊士运河公司国有化后，英法出兵登陆。在美国和联合国压力下，英法于 1956 年 12 月、以色列于 1957 年 3 月撤军。"
+    },
+    "sources": [
+      "S602",
+      "S740"
+    ],
+    "until": "1957-03"
+  },
+  {
+    "id": "kafr-qasim-1956",
+    "t": "1956-10-29",
+    "at": [
+      34.976,
+      32.115
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Kafr Qasim killings",
+      "zh": "卡夫尔卡塞姆杀戮"
+    },
+    "summary": {
+      "en": "Israeli Border Police shot dead 48 Arab citizens of Kafr Qasim, men, women and children returning from their fields who had not heard of a curfew imposed that day. Eight policemen were convicted in 1958.",
+      "zh": "以色列边防警察射杀 48 名卡夫尔卡塞姆阿拉伯公民，男女老幼都有，他们从田间返回，不知当天已实行宵禁。1958 年八名警察被定罪。"
+    },
+    "detail": {
+      "en": "Israeli Border Police shot dead 48 Arab citizens of Kafr Qasim, men, women and children returning from their fields who had not heard of a curfew imposed that day. Eight policemen were convicted in 1958.",
+      "zh": "以色列边防警察射杀 48 名卡夫尔卡塞姆阿拉伯公民，男女老幼都有，他们从田间返回，不知当天已实行宵禁。1958 年八名警察被定罪。"
+    },
+    "sources": [
+      "S614",
+      "S742"
+    ]
+  },
+  {
+    "id": "uar-1958",
+    "t": "1958-02-22",
+    "at": [
+      36.292,
+      33.513
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Egypt and Syria unite",
+      "zh": "埃及与叙利亚合并"
+    },
+    "summary": {
+      "en": "Egypt and Syria formed the United Arab Republic; Syria left in 1961.",
+      "zh": "埃及与叙利亚合组阿拉伯联合共和国，叙利亚于 1961 年退出。"
+    },
+    "detail": {
+      "en": "Egypt and Syria formed the United Arab Republic; Syria left in 1961.",
+      "zh": "埃及与叙利亚合组阿拉伯联合共和国，叙利亚于 1961 年退出。"
+    },
+    "sources": [
+      "S603"
+    ]
+  },
+  {
+    "id": "iraq-1958",
+    "t": "1958-07-14",
+    "at": [
+      44.36,
+      33.34
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Iraqi monarchy overthrown",
+      "zh": "伊拉克王室被推翻"
+    },
+    "summary": {
+      "en": "The Free Officers led by Abd al-Karim Qasim overthrew Iraq's Hashemite monarchy and proclaimed a republic.",
+      "zh": "卡塞姆领导的“自由军官”推翻伊拉克哈希姆王朝，建立共和国。"
+    },
+    "detail": {
+      "en": "The Free Officers led by Abd al-Karim Qasim overthrew Iraq's Hashemite monarchy and proclaimed a republic.",
+      "zh": "卡塞姆领导的“自由军官”推翻伊拉克哈希姆王朝，建立共和国。"
+    },
+    "sources": [
+      "S604"
+    ]
+  },
+  {
+    "id": "kuwait-1961",
+    "t": "1961-06-19",
+    "at": [
+      47.978,
+      29.375
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kuwaiti independence",
+      "zh": "科威特独立"
+    },
+    "summary": {
+      "en": "Kuwait ended its British protection treaty; Iraq contested its independence before recognising it in 1963.",
+      "zh": "科威特结束与英国的保护条约；伊拉克曾反对，1963 年承认其独立。"
+    },
+    "detail": {
+      "en": "Kuwait ended its British protection treaty; Iraq contested its independence before recognising it in 1963.",
+      "zh": "科威特结束与英国的保护条约；伊拉克曾反对，1963 年承认其独立。"
+    },
+    "sources": [
+      "S605",
+      "S626"
+    ]
+  },
+  {
+    "id": "kurdish-revolt-1961",
+    "t": "1961-09",
+    "at": [
+      44.009,
+      36.191
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kurdish struggle for autonomy",
+      "zh": "库尔德人争取自治"
+    },
+    "summary": {
+      "en": "A Kurdish revolt for autonomy began in northern Iraq in autumn 1961. Iran, Israel and the United States backed the 1974 revolt; it collapsed when the Shah withdrew support in 1975.",
+      "zh": "1961 年秋，伊拉克北部爆发库尔德人争取自治的起义。伊朗、以色列、美国支持 1974 年的起义；1975 年沙阿撤回支持，起义随即瓦解。"
+    },
+    "detail": {
+      "en": "A Kurdish revolt for autonomy began in northern Iraq in autumn 1961. Iran, Israel and the United States backed the 1974 revolt; it collapsed when the Shah withdrew support in 1975.",
+      "zh": "1961 年秋，伊拉克北部爆发库尔德人争取自治的起义。伊朗、以色列、美国支持 1974 年的起义；1975 年沙阿撤回支持，起义随即瓦解。"
+    },
+    "sources": [
+      "S736",
+      "S745"
+    ]
+  },
+  {
+    "id": "yemen-war-1962",
+    "t": "1962-09",
+    "at": [
+      44.207,
+      15.369
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "North Yemen civil war",
+      "zh": "北也门内战"
+    },
+    "summary": {
+      "en": "Army officers proclaimed a republic in North Yemen and the imam's supporters fought on from the mountains. Egypt sent troops for the republic; Saudi Arabia aided the royalists. Civilians were bombed, including with chemical weapons.",
+      "zh": "北也门军官宣布成立共和国，伊玛目支持者退入山区继续作战。埃及派兵支持共和派，沙特援助保王派。平民遭到轰炸，包括化学武器。"
+    },
+    "detail": {
+      "en": "Army officers proclaimed a republic in North Yemen and the imam's supporters fought on from the mountains. Egypt sent troops for the republic; Saudi Arabia aided the royalists. Civilians were bombed, including with chemical weapons.",
+      "zh": "北也门军官宣布成立共和国，伊玛目支持者退入山区继续作战。埃及派兵支持共和派，沙特援助保王派。平民遭到轰炸，包括化学武器。"
+    },
+    "sources": [
+      "S760",
+      "S607",
+      "S608"
+    ],
+    "until": "1970"
+  },
+  {
+    "id": "baath-coups-1963",
+    "t": "1963-03-08",
+    "at": [
+      36.277,
+      33.51
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Baʿthist coups",
+      "zh": "复兴党政变"
+    },
+    "summary": {
+      "en": "Baʿthist officers seized power in Iraq in February and army officers in Syria in March; a military take-over ousted Iraq's civilian Baʿthist leadership in November.",
+      "zh": "2 月复兴党军官在伊拉克夺权，3 月叙利亚军官夺权；11 月伊拉克军人接管，赶走复兴党文职领导层。"
+    },
+    "detail": {
+      "en": "Baʿthist officers seized power in Iraq in February and army officers in Syria in March; a military take-over ousted Iraq's civilian Baʿthist leadership in November.",
+      "zh": "2 月复兴党军官在伊拉克夺权，3 月叙利亚军官夺权；11 月伊拉克军人接管，赶走复兴党文职领导层。"
+    },
+    "sources": [
+      "S652",
+      "S653",
+      "S748"
+    ]
+  },
+  {
+    "id": "plo-founded-1964",
+    "t": "1964",
+    "at": [
+      35.235,
+      31.777
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "PLO established",
+      "zh": "巴解组织成立"
+    },
+    "summary": {
+      "en": "The Palestine Liberation Organization was formed in 1964; after 1967 its groups pressed for Palestinian national rights, also by armed struggle.",
+      "zh": "巴勒斯坦解放组织于 1964 年成立；1967 年后其各派以包括武装斗争在内的方式争取巴勒斯坦民族权利。"
+    },
+    "detail": {
+      "en": "The Palestine Liberation Organization was formed in 1964; after 1967 its groups pressed for Palestinian national rights, also by armed struggle.",
+      "zh": "巴勒斯坦解放组织于 1964 年成立；1967 年后其各派以包括武装斗争在内的方式争取巴勒斯坦民族权利。"
+    },
+    "sources": [
+      "S759"
+    ]
+  },
+  {
+    "id": "june-war-1967",
+    "t": "1967-06-05",
+    "at": [
+      35.215,
+      31.78
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "June 1967 war",
+      "zh": "1967 年六月战争"
+    },
+    "summary": {
+      "en": "In six days Israel defeated Egypt, Jordan and Syria and occupied Sinai, Gaza, the West Bank including East Jerusalem, and the Golan. More than 300,000 people lost or left their homes.",
+      "zh": "以色列在六天内击败埃及、约旦和叙利亚，占领西奈、加沙、西岸（含东耶路撒冷）和戈兰。超过 30 万人失去家园或离家。"
+    },
+    "detail": {
+      "en": "In six days Israel defeated Egypt, Jordan and Syria and occupied Sinai, Gaza, the West Bank including East Jerusalem, and the Golan. More than 300,000 people lost or left their homes.",
+      "zh": "以色列在六天内击败埃及、约旦和叙利亚，占领西奈、加沙、西岸（含东耶路撒冷）和戈兰。超过 30 万人失去家园或离家。"
+    },
+    "sources": [
+      "S609",
+      "S610",
+      "S612",
+      "S623",
+      "S624",
+      "S755"
+    ],
+    "until": "1967-06-10"
+  },
+  {
+    "id": "aden-independence-1967",
+    "t": "1967-11-30",
+    "at": [
+      45.018,
+      12.785
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "South Yemen becomes independent",
+      "zh": "南也门独立"
+    },
+    "summary": {
+      "en": "British withdrawal followed armed anti-colonial struggle around Aden and the surrounding protectorates.",
+      "zh": "亚丁及周边保护地的反殖民武装斗争之后，英国撤出，南也门独立。"
+    },
+    "detail": {
+      "en": "British withdrawal followed armed anti-colonial struggle around Aden and the surrounding protectorates.",
+      "zh": "亚丁及周边保护地的反殖民武装斗争之后，英国撤出，南也门独立。"
+    },
+    "sources": [
+      "S606"
+    ]
+  },
+  {
+    "id": "black-september-1970",
+    "t": "1970-09",
+    "at": [
+      35.93,
+      31.95
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Black September in Jordan",
+      "zh": "约旦黑九月"
+    },
+    "summary": {
+      "en": "In September 1970 Jordan's army attacked Palestinian armed groups in Amman with tanks and artillery after a series of aircraft hijackings; civilian casualties were heavy and the fedayeen regrouped in Lebanon.",
+      "zh": "1970 年 9 月一连串劫机之后，约旦军队以坦克和火炮在安曼进攻巴勒斯坦武装；平民伤亡惨重，武装人员转往黎巴嫩重整。"
+    },
+    "detail": {
+      "en": "In September 1970 Jordan's army attacked Palestinian armed groups in Amman with tanks and artillery after a series of aircraft hijackings; civilian casualties were heavy and the fedayeen regrouped in Lebanon.",
+      "zh": "1970 年 9 月一连串劫机之后，约旦军队以坦克和火炮在安曼进攻巴勒斯坦武装；平民伤亡惨重，武装人员转往黎巴嫩重整。"
+    },
+    "sources": [
+      "S615",
+      "S735",
+      "S738"
+    ],
+    "until": "1971-07"
+  },
+  {
+    "id": "gulf-states-1971",
+    "t": "1971-12-02",
+    "at": [
+      54.37,
+      24.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "New independent Gulf states",
+      "zh": "海湾新独立国家"
+    },
+    "summary": {
+      "en": "Bahrain (August) and Qatar (September) declared independence; six emirates formed the UAE on 2 December, and Ras al-Khaimah joined in 1972.",
+      "zh": "巴林（8 月）、卡塔尔（9 月）宣布独立；12 月 2 日六个酋长国组成阿联酋，哈伊马角于 1972 年加入。"
+    },
+    "detail": {
+      "en": "Bahrain (August) and Qatar (September) declared independence; six emirates formed the UAE on 2 December, and Ras al-Khaimah joined in 1972.",
+      "zh": "巴林（8 月）、卡塔尔（9 月）宣布独立；12 月 2 日六个酋长国组成阿联酋，哈伊马角于 1972 年加入。"
+    },
+    "sources": [
+      "S616",
+      "S617",
+      "S743"
+    ]
+  },
+  {
+    "id": "abu-musa-1971",
+    "t": "1971-11-30",
+    "at": [
+      55.03,
+      25.88
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Iran controls the Gulf islands",
+      "zh": "伊朗控制海湾岛屿"
+    },
+    "summary": {
+      "en": "Iran took control of Abu Musa and the Greater and Lesser Tunbs on 30 November 1971. The UAE calls this an occupation and claims the islands; Iran says they are Iranian.",
+      "zh": "1971 年 11 月 30 日，伊朗控制阿布穆萨岛和大小通布岛。阿联酋称之为占领并主张主权；伊朗坚持这些岛屿属于伊朗。"
+    },
+    "detail": {
+      "en": "Iran took control of Abu Musa and the Greater and Lesser Tunbs on 30 November 1971. The UAE calls this an occupation and claims the islands; Iran says they are Iranian.",
+      "zh": "1971 年 11 月 30 日，伊朗控制阿布穆萨岛和大小通布岛。阿联酋称之为占领并主张主权；伊朗坚持这些岛屿属于伊朗。"
+    },
+    "sources": [
+      "S618",
+      "S763"
+    ]
+  },
+  {
+    "id": "dhofar-war-wa",
+    "t": "1962",
+    "at": [
+      54.09,
+      17.02
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Dhofar war",
+      "zh": "佐法尔战争"
+    },
+    "summary": {
+      "en": "A rebellion broke out in Oman's Dhofar region in 1962; with British help the sultan's forces defeated it by January 1976.",
+      "zh": "1962 年阿曼佐法尔地区爆发反叛；苏丹的军队在英国协助下于 1976 年 1 月平定。"
+    },
+    "detail": {
+      "en": "A rebellion broke out in Oman's Dhofar region in 1962; with British help the sultan's forces defeated it by January 1976.",
+      "zh": "1962 年阿曼佐法尔地区爆发反叛；苏丹的军队在英国协助下于 1976 年 1 月平定。"
+    },
+    "sources": [
+      "S622"
+    ],
+    "until": "1976-01"
+  },
+  {
+    "id": "october-war-1973",
+    "t": "1973-10-06",
+    "at": [
+      32.35,
+      30.6
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "October 1973 war",
+      "zh": "1973 年十月战争"
+    },
+    "summary": {
+      "en": "Egypt and Syria attacked Israeli forces in Sinai and the Golan on 6 October. Security Council resolution 338, a US–Soviet proposal, called for a ceasefire; Arab oil exporters imposed an embargo.",
+      "zh": "10 月 6 日埃及、叙利亚进攻西奈和戈兰的以军。美苏提出的安理会第 338 号决议要求停火；阿拉伯产油国实行石油禁运。"
+    },
+    "detail": {
+      "en": "Egypt and Syria attacked Israeli forces in Sinai and the Golan on 6 October. Security Council resolution 338, a US–Soviet proposal, called for a ceasefire; Arab oil exporters imposed an embargo.",
+      "zh": "10 月 6 日埃及、叙利亚进攻西奈和戈兰的以军。美苏提出的安理会第 338 号决议要求停火；阿拉伯产油国实行石油禁运。"
+    },
+    "sources": [
+      "S619",
+      "S620"
+    ],
+    "until": "1973-10-25"
+  },
+  {
+    "id": "cyprus-1974-wa",
+    "t": "1974-07-20",
+    "at": [
+      33.31,
+      35.34
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Cyprus divided",
+      "zh": "塞浦路斯分裂"
+    },
+    "summary": {
+      "en": "A coup backed by Greece's military government was followed by Turkish military intervention on 20 July. Cyprus remained divided; only Turkey recognises the northern administration.",
+      "zh": "希腊军政府支持的政变之后，土耳其于 7 月 20 日出兵。塞浦路斯从此分裂；只有土耳其承认北部政权。"
+    },
+    "detail": {
+      "en": "A coup backed by Greece's military government was followed by Turkish military intervention on 20 July. Cyprus remained divided; only Turkey recognises the northern administration.",
+      "zh": "希腊军政府支持的政变之后，土耳其于 7 月 20 日出兵。塞浦路斯从此分裂；只有土耳其承认北部政权。"
+    },
+    "sources": [
+      "S749",
+      "S654",
+      "S750"
+    ]
+  },
+  {
+    "id": "lebanon-war-1975",
+    "t": "1975-04-13",
+    "at": [
+      35.53,
+      33.87
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Lebanese civil war",
+      "zh": "黎巴嫩内战"
+    },
+    "summary": {
+      "en": "After the Ain al-Remmaneh shooting of 13 April 1975, Lebanese militias, Palestinian organisations and later Syrian and Israeli forces fought; civilians suffered sieges, bombardment, displacement and massacres.",
+      "zh": "1975 年 4 月 13 日艾因雷马奈枪击事件后，黎巴嫩各民兵、巴勒斯坦组织，以及后来的叙利亚和以色列军队相继交战；平民遭受围困、轰炸、流离与屠杀。"
+    },
+    "detail": {
+      "en": "After the Ain al-Remmaneh shooting of 13 April 1975, Lebanese militias, Palestinian organisations and later Syrian and Israeli forces fought; civilians suffered sieges, bombardment, displacement and massacres.",
+      "zh": "1975 年 4 月 13 日艾因雷马奈枪击事件后，黎巴嫩各民兵、巴勒斯坦组织，以及后来的叙利亚和以色列军队相继交战；平民遭受围困、轰炸、流离与屠杀。"
+    },
+    "sources": [
+      "S633"
+    ],
+    "until": "1990"
+  },
+  {
+    "id": "egypt-israel-1979",
+    "t": "1979-03-26",
+    "at": [
+      34.8,
+      30.2
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Egypt–Israel peace treaty",
+      "zh": "埃以和约"
+    },
+    "summary": {
+      "en": "The 1978 Camp David accords led to the peace treaty of 26 March 1979; Israel returned Sinai to Egypt on 25 April 1982.",
+      "zh": "1978 年戴维营协议促成 1979 年 3 月 26 日的和约；以色列于 1982 年 4 月 25 日把西奈归还埃及。"
+    },
+    "detail": {
+      "en": "The 1978 Camp David accords led to the peace treaty of 26 March 1979; Israel returned Sinai to Egypt on 25 April 1982.",
+      "zh": "1978 年戴维营协议促成 1979 年 3 月 26 日的和约；以色列于 1982 年 4 月 25 日把西奈归还埃及。"
+    },
+    "sources": [
+      "S632",
+      "S744"
+    ]
+  },
+  {
+    "id": "iran-revolution-1979",
+    "t": "1979-02-11",
+    "at": [
+      51.389,
+      35.689
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Iranian revolution",
+      "zh": "伊朗革命"
+    },
+    "summary": {
+      "en": "A broad coalition, from leftists to followers of Ayatollah Khomeini, overthrew the shah. The Islamic Republic that followed imprisoned and executed many former allies during the 1980s.",
+      "zh": "从左翼到霍梅尼追随者的广泛联盟推翻了沙阿。随后建立的伊斯兰共和国在 1980 年代关押、处决了许多昔日盟友。"
+    },
+    "detail": {
+      "en": "A broad coalition, from leftists to followers of Ayatollah Khomeini, overthrew the shah. The Islamic Republic that followed imprisoned and executed many former allies during the 1980s.",
+      "zh": "从左翼到霍梅尼追随者的广泛联盟推翻了沙阿。随后建立的伊斯兰共和国在 1980 年代关押、处决了许多昔日盟友。"
+    },
+    "sources": [
+      "S630",
+      "S631",
+      "S746"
+    ]
+  },
+  {
+    "id": "mecca-siege-1979",
+    "t": "1979-11-20",
+    "at": [
+      39.826,
+      21.422
+    ],
+    "kind": "siege",
+    "importance": 2,
+    "title": {
+      "en": "Grand Mosque seized",
+      "zh": "麦加大清真寺被占"
+    },
+    "summary": {
+      "en": "About 300 armed men, whose leader claimed to be the Mahdi, seized the Grand Mosque in Mecca with pilgrims still inside.",
+      "zh": "约 300 名武装人员占据麦加大清真寺，寺内仍有朝觐者；其首领自称马赫迪。"
+    },
+    "detail": {
+      "en": "About 300 armed men, whose leader claimed to be the Mahdi, seized the Grand Mosque in Mecca with pilgrims still inside.",
+      "zh": "约 300 名武装人员占据麦加大清真寺，寺内仍有朝觐者；其首领自称马赫迪。"
+    },
+    "sources": [
+      "S651"
+    ]
+  },
+  {
+    "id": "iran-iraq-war",
+    "t": "1980-09-22",
+    "at": [
+      48.18,
+      30.44
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Iraq invades Iran",
+      "zh": "伊拉克入侵伊朗"
+    },
+    "summary": {
+      "en": "Iraq invaded Iran on 22 September 1980, aiming mainly at Khorramshahr and Abadan; Khorramshahr fell on 24 October. Iran later drove Iraqi forces back and attacked towards Basra.",
+      "zh": "1980 年 9 月 22 日伊拉克入侵伊朗，主攻霍拉姆沙赫尔和阿巴丹；霍拉姆沙赫尔于 10 月 24 日失守。伊朗后来击退伊军，并向巴士拉进攻。"
+    },
+    "detail": {
+      "en": "Iraq invaded Iran on 22 September 1980, aiming mainly at Khorramshahr and Abadan; Khorramshahr fell on 24 October. Iran later drove Iraqi forces back and attacked towards Basra.",
+      "zh": "1980 年 9 月 22 日伊拉克入侵伊朗，主攻霍拉姆沙赫尔和阿巴丹；霍拉姆沙赫尔于 10 月 24 日失守。伊朗后来击退伊军，并向巴士拉进攻。"
+    },
+    "sources": [
+      "S636",
+      "S637",
+      "S731"
+    ],
+    "until": "1988"
+  },
+  {
+    "id": "hama-1982",
+    "t": "1982-02-02",
+    "at": [
+      36.75,
+      35.13
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Hama suppression and killings",
+      "zh": "哈马镇压与杀戮"
+    },
+    "summary": {
+      "en": "After government commandos entered Hama, Islamist fighters killed about 100 officials; government forces then bombarded the city and executed civilians. Between 5,000 and 10,000 people were killed.",
+      "zh": "政府突击队进入哈马后，伊斯兰主义武装杀死约 100 名官员；政府军随即轰击城市、处决平民，5,000 至 1 万人被杀。"
+    },
+    "detail": {
+      "en": "After government commandos entered Hama, Islamist fighters killed about 100 officials; government forces then bombarded the city and executed civilians. Between 5,000 and 10,000 people were killed.",
+      "zh": "政府突击队进入哈马后，伊斯兰主义武装杀死约 100 名官员；政府军随即轰击城市、处决平民，5,000 至 1 万人被杀。"
+    },
+    "sources": [
+      "S635"
+    ],
+    "until": "1982-03-05"
+  },
+  {
+    "id": "sabra-shatila-1982",
+    "t": "1982-09-16",
+    "at": [
+      35.499,
+      33.857
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Sabra and Shatila massacre",
+      "zh": "萨布拉—夏蒂拉屠杀"
+    },
+    "summary": {
+      "en": "Lebanese Forces (Phalangist) militiamen, allowed in by Israeli troops who surrounded the camps, killed Palestinian and Lebanese civilians. Israel's Kahan Commission found Israel indirectly responsible and Ariel Sharon personally responsible.",
+      "zh": "包围难民营的以军放黎巴嫩力量（长枪党）民兵进入，民兵杀害巴勒斯坦和黎巴嫩平民。以色列卡汉委员会认定以色列负间接责任、沙龙负个人责任。"
+    },
+    "detail": {
+      "en": "Lebanese Forces (Phalangist) militiamen, allowed in by Israeli troops who surrounded the camps, killed Palestinian and Lebanese civilians. Israel's Kahan Commission found Israel indirectly responsible and Ariel Sharon personally responsible.",
+      "zh": "包围难民营的以军放黎巴嫩力量（长枪党）民兵进入，民兵杀害巴勒斯坦和黎巴嫩平民。以色列卡汉委员会认定以色列负间接责任、沙龙负个人责任。"
+    },
+    "sources": [
+      "S633",
+      "S634"
+    ],
+    "until": "1982-09-18"
+  },
+  {
+    "id": "beirut-barracks-1983",
+    "t": "1983-10-23",
+    "at": [
+      35.49,
+      33.83
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Beirut barracks bombings",
+      "zh": "贝鲁特兵营爆炸"
+    },
+    "summary": {
+      "en": "Suicide bombers attacked the US and French barracks in Beirut, killing 241 US Marines and 58 French paratroopers.",
+      "zh": "自杀式炸弹袭击贝鲁特的美法兵营，炸死 241 名美国海军陆战队员和 58 名法国伞兵。"
+    },
+    "detail": {
+      "en": "Suicide bombers attacked the US and French barracks in Beirut, killing 241 US Marines and 58 French paratroopers.",
+      "zh": "自杀式炸弹袭击贝鲁特的美法兵营，炸死 241 名美国海军陆战队员和 58 名法国伞兵。"
+    },
+    "sources": [
+      "S633"
+    ]
+  },
+  {
+    "id": "intifada-1987",
+    "t": "1987-12-09",
+    "at": [
+      34.48,
+      31.53
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "First Palestinian intifada",
+      "zh": "巴勒斯坦首次大起义"
+    },
+    "summary": {
+      "en": "A mass uprising against Israeli occupation began in Gaza in early December 1987 and spread to the West Bank; on 15 November 1988 the Palestine National Council declared a State of Palestine.",
+      "zh": "1987 年 12 月初，反抗以色列占领的大规模起义从加沙开始，扩展到西岸；1988 年 11 月 15 日巴勒斯坦民族委员会宣布建立巴勒斯坦国。"
+    },
+    "detail": {
+      "en": "A mass uprising against Israeli occupation began in Gaza in early December 1987 and spread to the West Bank; on 15 November 1988 the Palestine National Council declared a State of Palestine.",
+      "zh": "1987 年 12 月初，反抗以色列占领的大规模起义从加沙开始，扩展到西岸；1988 年 11 月 15 日巴勒斯坦民族委员会宣布建立巴勒斯坦国。"
+    },
+    "sources": [
+      "S761"
+    ]
+  },
+  {
+    "id": "anfal-1988",
+    "t": "1988-02",
+    "at": [
+      44.7,
+      35.8
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Anfal campaign",
+      "zh": "安法尔行动"
+    },
+    "summary": {
+      "en": "Iraqi forces destroyed some 2,000 Kurdish villages and murdered at least 50,000 and possibly 100,000 people. In 2007 the Iraqi High Tribunal convicted the campaign's commander, Ali Hassan al-Majid, of genocide.",
+      "zh": "伊军毁掉约 2,000 个库尔德村庄，蓄意杀害至少 5 万、可能多达 10 万人。2007 年伊拉克高等法庭以种族灭绝罪判处行动指挥官马吉德有罪。"
+    },
+    "detail": {
+      "en": "Iraqi forces destroyed some 2,000 Kurdish villages and murdered at least 50,000 and possibly 100,000 people. In 2007 the Iraqi High Tribunal convicted the campaign's commander, Ali Hassan al-Majid, of genocide.",
+      "zh": "伊军毁掉约 2,000 个库尔德村庄，蓄意杀害至少 5 万、可能多达 10 万人。2007 年伊拉克高等法庭以种族灭绝罪判处行动指挥官马吉德有罪。"
+    },
+    "sources": [
+      "S639",
+      "S641"
+    ],
+    "until": "1988-09"
+  },
+  {
+    "id": "halabja-1988",
+    "t": "1988-03-16",
+    "at": [
+      45.986,
+      35.177
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Chemical attack on Halabja",
+      "zh": "哈拉布贾化学武器袭击"
+    },
+    "summary": {
+      "en": "Iraqi forces attacked the Kurdish town with chemical weapons on 16 March 1988; the UN Special Rapporteur estimated 3,200–5,000 residents killed.",
+      "zh": "1988 年 3 月 16 日伊军以化学武器袭击这座库尔德城镇；联合国特别报告员估计 3,200 至 5,000 名居民死亡。"
+    },
+    "detail": {
+      "en": "Iraqi forces attacked the Kurdish town with chemical weapons on 16 March 1988; the UN Special Rapporteur estimated 3,200–5,000 residents killed.",
+      "zh": "1988 年 3 月 16 日伊军以化学武器袭击这座库尔德城镇；联合国特别报告员估计 3,200 至 5,000 名居民死亡。"
+    },
+    "sources": [
+      "S640"
+    ]
+  },
+  {
+    "id": "iran-executions-1988",
+    "t": "1988",
+    "at": [
+      51.39,
+      35.75
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Iranian political prisoners executed",
+      "zh": "伊朗处决政治犯"
+    },
+    "summary": {
+      "en": "Iranian authorities secretly executed thousands of political prisoners, many from the People's Mojahedin and leftist groups, and buried them in unmarked graves.",
+      "zh": "伊朗当局秘密处决数千名政治犯，许多人来自人民圣战者组织和左翼团体，并埋入无标记的墓地。"
+    },
+    "detail": {
+      "en": "Iranian authorities secretly executed thousands of political prisoners, many from the People's Mojahedin and leftist groups, and buried them in unmarked graves.",
+      "zh": "伊朗当局秘密处决数千名政治犯，许多人来自人民圣战者组织和左翼团体，并埋入无标记的墓地。"
+    },
+    "sources": [
+      "S638",
+      "S746"
+    ]
+  },
+  {
+    "id": "sumgait-1988",
+    "t": "1988-02",
+    "at": [
+      49.67,
+      40.59
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Anti-Armenian attacks in Sumgait",
+      "zh": "苏姆盖特反亚美尼亚人袭击"
+    },
+    "summary": {
+      "en": "Mobs attacked Armenian residents as the Karabakh dispute escalated; at least 32 people were killed, mostly Armenians.",
+      "zh": "卡拉巴赫争端升级之际，暴民攻击亚美尼亚居民，至少 32 人遇难，多为亚美尼亚人。"
+    },
+    "detail": {
+      "en": "Mobs attacked Armenian residents as the Karabakh dispute escalated; at least 32 people were killed, mostly Armenians.",
+      "zh": "卡拉巴赫争端升级之际，暴民攻击亚美尼亚居民，至少 32 人遇难，多为亚美尼亚人。"
+    },
+    "sources": [
+      "S642"
+    ]
+  },
+  {
+    "id": "baku-1990",
+    "t": "1990-01",
+    "at": [
+      49.87,
+      40.41
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Baku pogrom and Soviet intervention",
+      "zh": "巴库迫害与苏军进入"
+    },
+    "summary": {
+      "en": "Anti-Armenian pogroms in Baku killed 48 people in January 1990; the Soviet army's entry into the city then killed more than 100 civilians, mostly Azerbaijanis.",
+      "zh": "1990 年 1 月巴库发生反亚美尼亚人的迫害，48 人遇难；随后苏军进城，造成逾 100 名平民死亡，多为阿塞拜疆人。"
+    },
+    "detail": {
+      "en": "Anti-Armenian pogroms in Baku killed 48 people in January 1990; the Soviet army's entry into the city then killed more than 100 civilians, mostly Azerbaijanis.",
+      "zh": "1990 年 1 月巴库发生反亚美尼亚人的迫害，48 人遇难；随后苏军进城，造成逾 100 名平民死亡，多为阿塞拜疆人。"
+    },
+    "sources": [
+      "S642"
+    ]
+  },
+  {
+    "id": "yemen-unity-1990",
+    "t": "1990-05-22",
+    "at": [
+      44.207,
+      15.369
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Yemeni unification",
+      "zh": "也门统一"
+    },
+    "summary": {
+      "en": "North and South Yemen merged into the Republic of Yemen, represented by a single UN membership.",
+      "zh": "南北也门合并为也门共和国，在联合国成为同一会员国。"
+    },
+    "detail": {
+      "en": "North and South Yemen merged into the Republic of Yemen, represented by a single UN membership.",
+      "zh": "南北也门合并为也门共和国，在联合国成为同一会员国。"
+    },
+    "sources": [
+      "S643"
+    ]
+  },
+  {
+    "id": "kuwait-1990",
+    "t": "1990-08-02",
+    "at": [
+      47.978,
+      29.375
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Iraq occupies Kuwait",
+      "zh": "伊拉克占领科威特"
+    },
+    "summary": {
+      "en": "Iraqi forces invaded Kuwait on 2 August 1990 and Baghdad declared a merger; Security Council resolution 662 declared the annexation null and void.",
+      "zh": "1990 年 8 月 2 日伊军入侵科威特，巴格达宣布“合并”；安理会第 662 号决议宣布兼并无效。"
+    },
+    "detail": {
+      "en": "Iraqi forces invaded Kuwait on 2 August 1990 and Baghdad declared a merger; Security Council resolution 662 declared the annexation null and void.",
+      "zh": "1990 年 8 月 2 日伊军入侵科威特，巴格达宣布“合并”；安理会第 662 号决议宣布兼并无效。"
+    },
+    "sources": [
+      "S644",
+      "S747"
+    ],
+    "until": "1991-02-28"
+  },
+  {
+    "id": "gulf-war-1991",
+    "t": "1991-01-17",
+    "at": [
+      47.98,
+      29.38
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Coalition war and Kuwaiti restoration",
+      "zh": "联军战争与科威特恢复"
+    },
+    "summary": {
+      "en": "Acting under Security Council resolution 678, a US-led coalition bombed Iraq from mid-January 1991 and attacked on the ground from 24 February; Iraqi forces left Kuwait.",
+      "zh": "依据安理会第 678 号决议，美国领导的联军从 1991 年 1 月中旬轰炸伊拉克，2 月 24 日发动地面进攻；伊军撤出科威特。"
+    },
+    "detail": {
+      "en": "Acting under Security Council resolution 678, a US-led coalition bombed Iraq from mid-January 1991 and attacked on the ground from 24 February; Iraqi forces left Kuwait.",
+      "zh": "依据安理会第 678 号决议，美国领导的联军从 1991 年 1 月中旬轰炸伊拉克，2 月 24 日发动地面进攻；伊军撤出科威特。"
+    },
+    "sources": [
+      "S644",
+      "S712"
+    ],
+    "until": "1991-02-28"
+  },
+  {
+    "id": "amiriyah-1991",
+    "t": "1991-02-13",
+    "at": [
+      44.28,
+      33.3
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Amiriyah shelter bombed",
+      "zh": "阿米里耶防空洞遭轰炸"
+    },
+    "summary": {
+      "en": "US aircraft bombed the Amiriyah shelter in Baghdad, believing it a command centre; more than 200, and by another account 408, civilians sheltering inside were killed.",
+      "zh": "美机误认巴格达阿米里耶防空洞为指挥中心而投弹，躲在里面的平民超过 200 人死亡，另一说为 408 人。"
+    },
+    "detail": {
+      "en": "US aircraft bombed the Amiriyah shelter in Baghdad, believing it a command centre; more than 200, and by another account 408, civilians sheltering inside were killed.",
+      "zh": "美机误认巴格达阿米里耶防空洞为指挥中心而投弹，躲在里面的平民超过 200 人死亡，另一说为 408 人。"
+    },
+    "sources": [
+      "S645"
+    ]
+  },
+  {
+    "id": "iraq-uprisings-1991",
+    "t": "1991-03",
+    "at": [
+      47.78,
+      30.51
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Iraqi uprisings suppressed",
+      "zh": "伊拉克起义被镇压"
+    },
+    "summary": {
+      "en": "Government forces crushed Shiʿa and Kurdish uprisings, firing into residential areas, executing young men and attacking fleeing civilians; a Kurdish leadership then took control of the northeast.",
+      "zh": "政府军镇压什叶派和库尔德人起义，向居民区开火、处决年轻男子、攻击逃难平民；此后库尔德领导层控制了东北部。"
+    },
+    "detail": {
+      "en": "Government forces crushed Shiʿa and Kurdish uprisings, firing into residential areas, executing young men and attacking fleeing civilians; a Kurdish leadership then took control of the northeast.",
+      "zh": "政府军镇压什叶派和库尔德人起义，向居民区开火、处决年轻男子、攻击逃难平民；此后库尔德领导层控制了东北部。"
+    },
+    "sources": [
+      "S647",
+      "S640"
+    ]
+  },
+  {
+    "id": "caucasus-independence-1991",
+    "t": "1991",
+    "at": [
+      44.8,
+      41.72
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Independent South Caucasus states",
+      "zh": "南高加索各国独立"
+    },
+    "summary": {
+      "en": "After the Soviet Union broke up, Georgia, Armenia and Azerbaijan became independent and joined the UN in 1992; wars over territory continued.",
+      "zh": "苏联解体后，格鲁吉亚、亚美尼亚、阿塞拜疆独立，并于 1992 年加入联合国；领土战争仍在继续。"
+    },
+    "detail": {
+      "en": "After the Soviet Union broke up, Georgia, Armenia and Azerbaijan became independent and joined the UN in 1992; wars over territory continued.",
+      "zh": "苏联解体后，格鲁吉亚、亚美尼亚、阿塞拜疆独立，并于 1992 年加入联合国；领土战争仍在继续。"
+    },
+    "sources": [
+      "S648",
+      "S660"
+    ]
+  },
+  {
+    "id": "madrid-1991",
+    "t": "1991-10-30",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Madrid peace process",
+      "zh": "马德里和平进程"
+    },
+    "summary": {
+      "en": "The Madrid conference of 30 October 1991 brought Israel, Syria, Lebanon and a Jordanian–Palestinian delegation into direct negotiations for the first time.",
+      "zh": "1991 年 10 月 30 日的马德里会议，首次让以色列、叙利亚、黎巴嫩和约旦—巴勒斯坦联合代表团直接谈判。"
+    },
+    "detail": {
+      "en": "The Madrid conference of 30 October 1991 brought Israel, Syria, Lebanon and a Jordanian–Palestinian delegation into direct negotiations for the first time.",
+      "zh": "1991 年 10 月 30 日的马德里会议，首次让以色列、叙利亚、黎巴嫩和约旦—巴勒斯坦联合代表团直接谈判。"
+    },
+    "sources": [
+      "S757"
+    ],
+    "mapVisibility": "timeline-only"
+  },
+  {
+    "id": "khojaly-1992",
+    "t": "1992-02-26",
+    "at": [
+      46.79,
+      39.91
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Khojaly massacre",
+      "zh": "霍贾利屠杀"
+    },
+    "summary": {
+      "en": "Karabakh Armenian forces, reportedly backed by a Russian regiment, attacked Khojaly; Human Rights Watch reported more than 200 civilians killed, Azerbaijan's official count is 613.",
+      "zh": "据报在俄军一个团支援下，卡拉巴赫亚美尼亚族武装进攻霍贾利；人权观察报告逾 200 名平民被杀，阿塞拜疆官方统计为 613 人。"
+    },
+    "detail": {
+      "en": "Karabakh Armenian forces, reportedly backed by a Russian regiment, attacked Khojaly; Human Rights Watch reported more than 200 civilians killed, Azerbaijan's official count is 613.",
+      "zh": "据报在俄军一个团支援下，卡拉巴赫亚美尼亚族武装进攻霍贾利；人权观察报告逾 200 名平民被杀，阿塞拜疆官方统计为 613 人。"
+    },
+    "sources": [
+      "S660",
+      "S661"
+    ]
+  },
+  {
+    "id": "oslo-1993",
+    "t": "1993-09-13",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Oslo agreements and limited autonomy",
+      "zh": "奥斯陆协议与有限自治"
+    },
+    "summary": {
+      "en": "Israel and the PLO signed a declaration on interim Palestinian self-government. Later agreements divided the West Bank into Areas A, B and C.",
+      "zh": "以色列与巴解组织签署巴勒斯坦临时自治原则宣言。此后的协议把西岸分为 A、B、C 三区。"
+    },
+    "detail": {
+      "en": "Israel and the PLO signed a declaration on interim Palestinian self-government. Later agreements divided the West Bank into Areas A, B and C.",
+      "zh": "以色列与巴解组织签署巴勒斯坦临时自治原则宣言。此后的协议把西岸分为 A、B、C 三区。"
+    },
+    "sources": [
+      "S667",
+      "S666"
+    ],
+    "mapVisibility": "timeline-only"
+  },
+  {
+    "id": "karabakh-1994",
+    "t": "1994-05-12",
+    "at": [
+      46.75,
+      39.82
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Karabakh ceasefire",
+      "zh": "卡拉巴赫停火"
+    },
+    "summary": {
+      "en": "A ceasefire in May 1994 left Karabakh Armenian forces holding Karabakh and surrounding districts, a fifth to a quarter of Azerbaijan; no state recognised the Karabakh republic.",
+      "zh": "1994 年 5 月停火时，卡拉巴赫亚美尼亚族武装控制卡拉巴赫及周边地区，约占阿塞拜疆的五分之一到四分之一；没有国家承认该“共和国”。"
+    },
+    "detail": {
+      "en": "A ceasefire in May 1994 left Karabakh Armenian forces holding Karabakh and surrounding districts, a fifth to a quarter of Azerbaijan; no state recognised the Karabakh republic.",
+      "zh": "1994 年 5 月停火时，卡拉巴赫亚美尼亚族武装控制卡拉巴赫及周边地区，约占阿塞拜疆的五分之一到四分之一；没有国家承认该“共和国”。"
+    },
+    "sources": [
+      "S660"
+    ]
+  },
+  {
+    "id": "jordan-israel-1994",
+    "t": "1994-10-26",
+    "at": [
+      35.08,
+      29.6
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Israel–Jordan peace",
+      "zh": "以约和约"
+    },
+    "summary": {
+      "en": "Jordan and Israel signed a peace treaty in October 1994.",
+      "zh": "约旦与以色列于 1994 年 10 月签订和约。"
+    },
+    "detail": {
+      "en": "Jordan and Israel signed a peace treaty in October 1994.",
+      "zh": "约旦与以色列于 1994 年 10 月签订和约。"
+    },
+    "sources": [
+      "S667"
+    ]
+  },
+  {
+    "id": "second-intifada-2000",
+    "t": "2000-09",
+    "at": [
+      35.23,
+      31.78
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Second intifada",
+      "zh": "第二次因提法达"
+    },
+    "summary": {
+      "en": "Palestinian attacks including suicide bombings killed Israeli civilians; Israeli military operations killed Palestinian civilians. OCHA counted 1,024 Israelis and 4,228 Palestinians killed, civilians and combatants, from September 2000 to July 2007.",
+      "zh": "包括自杀式爆炸在内的巴勒斯坦袭击杀害以色列平民；以色列军事行动杀害巴勒斯坦平民。人道协调厅统计，2000 年 9 月至 2007 年 7 月共有 1,024 名以色列人、4,228 名巴勒斯坦人死亡，含平民与战斗人员。"
+    },
+    "detail": {
+      "en": "Palestinian attacks including suicide bombings killed Israeli civilians; Israeli military operations killed Palestinian civilians. OCHA counted 1,024 Israelis and 4,228 Palestinians killed, civilians and combatants, from September 2000 to July 2007.",
+      "zh": "包括自杀式爆炸在内的巴勒斯坦袭击杀害以色列平民；以色列军事行动杀害巴勒斯坦平民。人道协调厅统计，2000 年 9 月至 2007 年 7 月共有 1,024 名以色列人、4,228 名巴勒斯坦人死亡，含平民与战斗人员。"
+    },
+    "sources": [
+      "S667",
+      "S739"
+    ],
+    "until": "2005"
+  },
+  {
+    "id": "iraq-2003",
+    "t": "2003-03-20",
+    "at": [
+      44.37,
+      33.31
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "US-led invasion of Iraq",
+      "zh": "美国领导的伊拉克入侵"
+    },
+    "summary": {
+      "en": "US- and British-led forces invaded on 20 March and entered Baghdad on 9 April, overthrowing Saddam Hussein. They said they were disarming Iraq; UN Secretary-General Annan called the war illegal under the UN Charter.",
+      "zh": "美英领导的部队于 3 月 20 日入侵，4 月 9 日进入巴格达，推翻萨达姆。美英称目的是解除伊拉克武装；联合国秘书长安南称这场战争违反《联合国宪章》、属于非法。"
+    },
+    "detail": {
+      "en": "US- and British-led forces invaded on 20 March and entered Baghdad on 9 April, overthrowing Saddam Hussein. They said they were disarming Iraq; UN Secretary-General Annan called the war illegal under the UN Charter.",
+      "zh": "美英领导的部队于 3 月 20 日入侵，4 月 9 日进入巴格达，推翻萨达姆。美英称目的是解除伊拉克武装；联合国秘书长安南称这场战争违反《联合国宪章》、属于非法。"
+    },
+    "sources": [
+      "S668",
+      "S669",
+      "S751"
+    ]
+  },
+  {
+    "id": "abu-ghraib-2004",
+    "t": "2004-04",
+    "at": [
+      44.06,
+      33.29
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Abu Ghraib abuse exposed",
+      "zh": "阿布格莱布虐囚曝光"
+    },
+    "summary": {
+      "en": "Photographs published from late April 2004 showed US personnel humiliating and torturing detainees at Abu Ghraib; detainees were also abused in Iraqi custody.",
+      "zh": "2004 年 4 月下旬起公开的照片显示，美军人员在阿布格莱布羞辱、虐待被拘押者；伊拉克方面的羁押场所也有虐待。"
+    },
+    "detail": {
+      "en": "Photographs published from late April 2004 showed US personnel humiliating and torturing detainees at Abu Ghraib; detainees were also abused in Iraqi custody.",
+      "zh": "2004 年 4 月下旬起公开的照片显示，美军人员在阿布格莱布羞辱、虐待被拘押者；伊拉克方面的羁押场所也有虐待。"
+    },
+    "sources": [
+      "S752",
+      "S672"
+    ]
+  },
+  {
+    "id": "fallujah-2004",
+    "t": "2004-11",
+    "at": [
+      43.79,
+      33.35
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Fallujah battles and displacement",
+      "zh": "费卢杰战斗与流离失所"
+    },
+    "summary": {
+      "en": "The second battle of Fallujah in November 2004 forced 150,000 to 200,000 people to leave the city in about ten days.",
+      "zh": "2004 年 11 月第二次费卢杰战役，约十天内迫使 15 万至 20 万人离城。"
+    },
+    "detail": {
+      "en": "The second battle of Fallujah in November 2004 forced 150,000 to 200,000 people to leave the city in about ten days.",
+      "zh": "2004 年 11 月第二次费卢杰战役，约十天内迫使 15 万至 20 万人离城。"
+    },
+    "sources": [
+      "S718"
+    ]
+  },
+  {
+    "id": "iraq-constitution-2005",
+    "t": "2005",
+    "at": [
+      44.37,
+      33.31
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Iraq’s federal constitution",
+      "zh": "伊拉克联邦宪法"
+    },
+    "summary": {
+      "en": "The constitution recognised the Kurdistan Region and its existing authorities within a federal Iraq.",
+      "zh": "宪法承认库尔德斯坦地区及其现有当局为联邦伊拉克的一部分。"
+    },
+    "detail": {
+      "en": "The constitution recognised the Kurdistan Region and its existing authorities within a federal Iraq.",
+      "zh": "宪法承认库尔德斯坦地区及其现有当局为联邦伊拉克的一部分。"
+    },
+    "sources": [
+      "S704"
+    ]
+  },
+  {
+    "id": "hamas-gaza-2007",
+    "t": "2007-06-15",
+    "at": [
+      34.46,
+      31.5
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Hamas takes control in Gaza",
+      "zh": "哈马斯控制加沙"
+    },
+    "summary": {
+      "en": "After fighting with Fatah, Hamas took full control of Gaza by 15 June 2007; the Rafah and Erez crossings were closed. The ICJ later held that Israel kept occupation duties in Gaza in proportion to its control.",
+      "zh": "与法塔赫交战后，哈马斯于 2007 年 6 月 15 日前完全控制加沙，拉法、埃雷兹口岸关闭。国际法院后来认定，以色列在加沙仍按其控制程度承担占领方义务。"
+    },
+    "detail": {
+      "en": "After fighting with Fatah, Hamas took full control of Gaza by 15 June 2007; the Rafah and Erez crossings were closed. The ICJ later held that Israel kept occupation duties in Gaza in proportion to its control.",
+      "zh": "与法塔赫交战后，哈马斯于 2007 年 6 月 15 日前完全控制加沙，拉法、埃雷兹口岸关闭。国际法院后来认定，以色列在加沙仍按其控制程度承担占领方义务。"
+    },
+    "sources": [
+      "S721",
+      "S624"
+    ]
+  },
+  {
+    "id": "georgia-2008",
+    "t": "2008-08-07",
+    "at": [
+      43.97,
+      42.23
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Russia–Georgia war",
+      "zh": "俄格战争"
+    },
+    "summary": {
+      "en": "Heavy fighting broke out around South Ossetia on 7–8 August 2008; after a ceasefire, Russia recognised South Ossetia and Abkhazia, a step not followed by the international community.",
+      "zh": "2008 年 8 月 7—8 日南奥塞梯一带爆发激战；停火后俄罗斯承认南奥塞梯和阿布哈兹，国际社会没有跟进。"
+    },
+    "detail": {
+      "en": "Heavy fighting broke out around South Ossetia on 7–8 August 2008; after a ceasefire, Russia recognised South Ossetia and Abkhazia, a step not followed by the international community.",
+      "zh": "2008 年 8 月 7—8 日南奥塞梯一带爆发激战；停火后俄罗斯承认南奥塞梯和阿布哈兹，国际社会没有跟进。"
+    },
+    "sources": [
+      "S703"
+    ]
+  },
+  {
+    "id": "syria-war-2011",
+    "t": "2011-03",
+    "at": [
+      36.1,
+      32.62
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Syrian uprising and war",
+      "zh": "叙利亚起义与战争"
+    },
+    "summary": {
+      "en": "Government repression of protests from March 2011 grew into war involving opposition groups, Islamic State, Kurdish-led forces and foreign powers. The UN estimates 306,887 civilians killed directly by March 2021.",
+      "zh": "2011 年 3 月起政府镇压抗议，演变为反对派、“伊斯兰国”、库尔德主导的武装和外国力量卷入的战争。联合国估计到 2021 年 3 月平民直接死亡 306,887 人。"
+    },
+    "detail": {
+      "en": "Government repression of protests from March 2011 grew into war involving opposition groups, Islamic State, Kurdish-led forces and foreign powers. The UN estimates 306,887 civilians killed directly by March 2021.",
+      "zh": "2011 年 3 月起政府镇压抗议，演变为反对派、“伊斯兰国”、库尔德主导的武装和外国力量卷入的战争。联合国估计到 2021 年 3 月平民直接死亡 306,887 人。"
+    },
+    "sources": [
+      "S728",
+      "S674",
+      "S683"
+    ]
+  },
+  {
+    "id": "ghouta-2013",
+    "t": "2013-08-21",
+    "at": [
+      36.36,
+      33.52
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Ghouta sarin attack",
+      "zh": "古塔沙林袭击"
+    },
+    "summary": {
+      "en": "UN investigators confirmed that rockets carrying sarin hit Ghouta on 21 August 2013; Human Rights Watch found Syrian government forces almost certainly responsible.",
+      "zh": "联合国调查人员确认，2013 年 8 月 21 日载有沙林的火箭弹击中古塔；人权观察认为叙利亚政府军几乎肯定是责任方。"
+    },
+    "detail": {
+      "en": "UN investigators confirmed that rockets carrying sarin hit Ghouta on 21 August 2013; Human Rights Watch found Syrian government forces almost certainly responsible.",
+      "zh": "联合国调查人员确认，2013 年 8 月 21 日载有沙林的火箭弹击中古塔；人权观察认为叙利亚政府军几乎肯定是责任方。"
+    },
+    "sources": [
+      "S680",
+      "S719"
+    ]
+  },
+  {
+    "id": "mosul-2014",
+    "t": "2014-06-10",
+    "at": [
+      43.12,
+      36.34
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Islamic State takes Mosul",
+      "zh": "“伊斯兰国”占领摩苏尔"
+    },
+    "summary": {
+      "en": "Islamic State took Mosul on 10 June 2014. An Iraqi military operation to retake the city began in late 2016.",
+      "zh": "“伊斯兰国”于 2014 年 6 月 10 日攻占摩苏尔。伊拉克收复该城的军事行动于 2016 年底开始。"
+    },
+    "detail": {
+      "en": "Islamic State took Mosul on 10 June 2014. An Iraqi military operation to retake the city began in late 2016.",
+      "zh": "“伊斯兰国”于 2014 年 6 月 10 日攻占摩苏尔。伊拉克收复该城的军事行动于 2016 年底开始。"
+    },
+    "sources": [
+      "S676",
+      "S718"
+    ]
+  },
+  {
+    "id": "camp-speicher-2014",
+    "t": "2014-06-12",
+    "at": [
+      43.67,
+      34.6
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Camp Speicher killings",
+      "zh": "斯派克营杀戮"
+    },
+    "summary": {
+      "en": "Islamic State executed captured Shiʿa army recruits from Camp Speicher near Tikrit; at least 560 to 770 were killed at three identified sites.",
+      "zh": "“伊斯兰国”处决斯派克营被俘的什叶派新兵；在三处已确认地点至少 560 至 770 人被杀。"
+    },
+    "detail": {
+      "en": "Islamic State executed captured Shiʿa army recruits from Camp Speicher near Tikrit; at least 560 to 770 were killed at three identified sites.",
+      "zh": "“伊斯兰国”处决斯派克营被俘的什叶派新兵；在三处已确认地点至少 560 至 770 人被杀。"
+    },
+    "sources": [
+      "S676"
+    ]
+  },
+  {
+    "id": "sinjar-2014",
+    "t": "2014-08-03",
+    "at": [
+      41.87,
+      36.32
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Genocide of Yazidis",
+      "zh": "对雅兹迪人的种族灭绝"
+    },
+    "summary": {
+      "en": "From 3 August 2014 Islamic State killed Yazidi men, enslaved women and children and forcibly transferred them. A UN commission found genocide in 2016; a German court convicted an IS member of genocide in 2021.",
+      "zh": "2014 年 8 月 3 日起，“伊斯兰国”杀害雅兹迪男子，奴役、强行转移妇女儿童。联合国调查委员会 2016 年认定为种族灭绝；德国法院 2021 年以种族灭绝罪判处一名该组织成员。"
+    },
+    "detail": {
+      "en": "From 3 August 2014 Islamic State killed Yazidi men, enslaved women and children and forcibly transferred them. A UN commission found genocide in 2016; a German court convicted an IS member of genocide in 2021.",
+      "zh": "2014 年 8 月 3 日起，“伊斯兰国”杀害雅兹迪男子，奴役、强行转移妇女儿童。联合国调查委员会 2016 年认定为种族灭绝；德国法院 2021 年以种族灭绝罪判处一名该组织成员。"
+    },
+    "sources": [
+      "S675",
+      "S717"
+    ]
+  },
+  {
+    "id": "yemen-war-2015",
+    "t": "2015-03-26",
+    "at": [
+      44.207,
+      15.369
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Yemen war expands",
+      "zh": "也门战争扩大"
+    },
+    "summary": {
+      "en": "A Saudi-led coalition intervened for the internationally recognised government against Houthi forces; the war's projected death toll by end 2021 was 377,000, most from hunger and disease.",
+      "zh": "沙特领导的联军为国际承认的也门政府出兵，打击胡塞武装；据推算到 2021 年底战争造成 37.7 万人死亡，多数死于饥饿和疾病。"
+    },
+    "detail": {
+      "en": "A Saudi-led coalition intervened for the internationally recognised government against Houthi forces; the war's projected death toll by end 2021 was 377,000, most from hunger and disease.",
+      "zh": "沙特领导的联军为国际承认的也门政府出兵，打击胡塞武装；据推算到 2021 年底战争造成 37.7 万人死亡，多数死于饥饿和疾病。"
+    },
+    "sources": [
+      "S677",
+      "S701"
+    ]
+  },
+  {
+    "id": "taizz-siege-2015",
+    "t": "2015",
+    "at": [
+      44.02,
+      13.58
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Taizz supply restrictions",
+      "zh": "塔伊兹物资封锁"
+    },
+    "summary": {
+      "en": "Houthi forces restricted food and medical supplies into Taizz for months and repeatedly shelled populated neighbourhoods.",
+      "zh": "胡塞武装数月限制粮食、药品进入塔伊兹，并多次炮击居民区。"
+    },
+    "detail": {
+      "en": "Houthi forces restricted food and medical supplies into Taizz for months and repeatedly shelled populated neighbourhoods.",
+      "zh": "胡塞武装数月限制粮食、药品进入塔伊兹，并多次炮击居民区。"
+    },
+    "sources": [
+      "S679",
+      "S753",
+      "S724"
+    ]
+  },
+  {
+    "id": "khan-shaykhun-2017",
+    "t": "2017-04-04",
+    "at": [
+      36.65,
+      35.44
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Khan Shaykhun sarin attack",
+      "zh": "汗谢洪沙林袭击"
+    },
+    "summary": {
+      "en": "The UN–OPCW mechanism found Syria’s government responsible for the release of sarin.",
+      "zh": "联合国—禁化武组织机制认定叙利亚政府须为释放沙林负责。"
+    },
+    "detail": {
+      "en": "The UN–OPCW mechanism found Syria’s government responsible for the release of sarin.",
+      "zh": "联合国—禁化武组织机制认定叙利亚政府须为释放沙林负责。"
+    },
+    "sources": [
+      "S681"
+    ]
+  },
+  {
+    "id": "saydnaya-wa",
+    "t": "2011-09",
+    "at": [
+      36.33,
+      33.66
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Saydnaya prison killings",
+      "zh": "赛德纳亚监狱杀戮"
+    },
+    "summary": {
+      "en": "Amnesty International estimates that 5,000 to 13,000 people were secretly hanged at Saydnaya between September 2011 and December 2015.",
+      "zh": "国际特赦组织估计，2011 年 9 月至 2015 年 12 月，赛德纳亚监狱有 5,000 至 1.3 万人被秘密绞死。"
+    },
+    "detail": {
+      "en": "Amnesty International estimates that 5,000 to 13,000 people were secretly hanged at Saydnaya between September 2011 and December 2015.",
+      "zh": "国际特赦组织估计，2011 年 9 月至 2015 年 12 月，赛德纳亚监狱有 5,000 至 1.3 万人被秘密绞死。"
+    },
+    "sources": [
+      "S682"
+    ],
+    "until": "2015"
+  },
+  {
+    "id": "raqqa-2017",
+    "t": "2017-06",
+    "at": [
+      39.01,
+      35.95
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Raqqa battle’s civilian toll",
+      "zh": "拉卡战斗的平民损失"
+    },
+    "summary": {
+      "en": "In the battle to drive Islamic State from Raqqa, more than 1,600 civilians were reportedly killed by US, British and French air strikes and US artillery.",
+      "zh": "在把“伊斯兰国”逐出拉卡的战斗中，据报逾 1,600 名平民死于美英法空袭和美军炮击。"
+    },
+    "detail": {
+      "en": "In the battle to drive Islamic State from Raqqa, more than 1,600 civilians were reportedly killed by US, British and French air strikes and US artillery.",
+      "zh": "在把“伊斯兰国”逐出拉卡的战斗中，据报逾 1,600 名平民死于美英法空袭和美军炮击。"
+    },
+    "sources": [
+      "S673"
+    ],
+    "until": "2017-10"
+  },
+  {
+    "id": "kurdish-referendum-2017",
+    "t": "2017-09-25",
+    "at": [
+      44.009,
+      36.191
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kurdish independence referendum",
+      "zh": "库尔德独立公投"
+    },
+    "summary": {
+      "en": "The Kurdistan Region held an independence referendum despite Security Council concern; from 16 October Iraqi forces took control of Kirkuk and other disputed areas.",
+      "zh": "库尔德斯坦地区不顾安理会的关切举行独立公投；10 月 16 日起伊拉克军队控制基尔库克等争议地区。"
+    },
+    "detail": {
+      "en": "The Kurdistan Region held an independence referendum despite Security Council concern; from 16 October Iraqi forces took control of Kirkuk and other disputed areas.",
+      "zh": "库尔德斯坦地区不顾安理会的关切举行独立公投；10 月 16 日起伊拉克军队控制基尔库克等争议地区。"
+    },
+    "sources": [
+      "S762",
+      "S725"
+    ]
+  },
+  {
+    "id": "dahyan-2018",
+    "t": "2018-08-09",
+    "at": [
+      43.6,
+      17.0
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Dhahyan school-bus strike",
+      "zh": "达赫扬校车空袭"
+    },
+    "summary": {
+      "en": "A Saudi-led coalition air strike in Dhahyan market killed at least 26 children in or near a school bus.",
+      "zh": "沙特领导的联军空袭达赫扬集市，至少 26 名儿童死于校车内或附近。"
+    },
+    "detail": {
+      "en": "A Saudi-led coalition air strike in Dhahyan market killed at least 26 children in or near a school bus.",
+      "zh": "沙特领导的联军空袭达赫扬集市，至少 26 名儿童死于校车内或附近。"
+    },
+    "sources": [
+      "S678"
+    ]
+  },
+  {
+    "id": "abraham-accords-2020",
+    "t": "2020-09-15",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Abraham Accords",
+      "zh": "亚伯拉罕协议"
+    },
+    "summary": {
+      "en": "Israel, the UAE and Bahrain signed the Abraham Accords in Washington, agreeing to establish diplomatic relations.",
+      "zh": "以色列、阿联酋、巴林在华盛顿签署《亚伯拉罕协议》，同意建立外交关系。"
+    },
+    "detail": {
+      "en": "Israel, the UAE and Bahrain signed the Abraham Accords in Washington, agreeing to establish diplomatic relations.",
+      "zh": "以色列、阿联酋、巴林在华盛顿签署《亚伯拉罕协议》，同意建立外交关系。"
+    },
+    "sources": [
+      "S705"
+    ],
+    "mapVisibility": "timeline-only"
+  },
+  {
+    "id": "karabakh-war-2020-wa",
+    "t": "2020-09-27",
+    "at": [
+      46.75,
+      39.82
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Karabakh war of 2020",
+      "zh": "2020 年卡拉巴赫战争"
+    },
+    "summary": {
+      "en": "Six weeks of war ended with a ceasefire on 10 November 2020: Azerbaijan regained Aghdam, Kelbajar and Lachin districts and part of Karabakh, and Russian peacekeepers deployed.",
+      "zh": "六周战争于 2020 年 11 月 10 日停火：阿塞拜疆收回阿格达姆、克尔巴贾尔、拉钦等地区和卡拉巴赫一部分，俄罗斯维和部队进驻。"
+    },
+    "detail": {
+      "en": "Six weeks of war ended with a ceasefire on 10 November 2020: Azerbaijan regained Aghdam, Kelbajar and Lachin districts and part of Karabakh, and Russian peacekeepers deployed.",
+      "zh": "六周战争于 2020 年 11 月 10 日停火：阿塞拜疆收回阿格达姆、克尔巴贾尔、拉钦等地区和卡拉巴赫一部分，俄罗斯维和部队进驻。"
+    },
+    "sources": [
+      "S726"
+    ],
+    "until": "2020-11-10"
+  },
+  {
+    "id": "iran-protests-2022",
+    "t": "2022-09-16",
+    "at": [
+      51.39,
+      35.7
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Woman, Life, Freedom protests",
+      "zh": "“女性、生命、自由”抗议"
+    },
+    "summary": {
+      "en": "Protests began on 16 September 2022 after Jina Mahsa Amini died in custody; a UN fact-finding mission found that some violations in their suppression amount to crimes against humanity.",
+      "zh": "2022 年 9 月 16 日，吉娜·玛莎·阿米尼在羁押中死亡后抗议爆发；联合国实况调查团认定镇压中的部分侵权行为构成反人类罪。"
+    },
+    "detail": {
+      "en": "Protests began on 16 September 2022 after Jina Mahsa Amini died in custody; a UN fact-finding mission found that some violations in their suppression amount to crimes against humanity.",
+      "zh": "2022 年 9 月 16 日，吉娜·玛莎·阿米尼在羁押中死亡后抗议爆发；联合国实况调查团认定镇压中的部分侵权行为构成反人类罪。"
+    },
+    "sources": [
+      "S706"
+    ]
+  },
+  {
+    "id": "karabakh-2023",
+    "t": "2023-09-19",
+    "at": [
+      46.75,
+      39.82
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Azerbaijan takes control of Karabakh",
+      "zh": "阿塞拜疆控制卡拉巴赫"
+    },
+    "summary": {
+      "en": "Azerbaijan attacked on 19 September 2023 and took control of Karabakh; by 6 October 100,632 Armenian residents had fled to Armenia through the Lachin corridor.",
+      "zh": "2023 年 9 月 19 日阿塞拜疆发起进攻，控制卡拉巴赫；截至 10 月 6 日，100,632 名亚美尼亚族居民经拉钦走廊逃往亚美尼亚。"
+    },
+    "detail": {
+      "en": "Azerbaijan attacked on 19 September 2023 and took control of Karabakh; by 6 October 100,632 Armenian residents had fled to Armenia through the Lachin corridor.",
+      "zh": "2023 年 9 月 19 日阿塞拜疆发起进攻，控制卡拉巴赫；截至 10 月 6 日，100,632 名亚美尼亚族居民经拉钦走廊逃往亚美尼亚。"
+    },
+    "sources": [
+      "S664",
+      "S662",
+      "S663"
+    ]
+  },
+  {
+    "id": "october-7-2023",
+    "t": "2023-10-07",
+    "at": [
+      34.47,
+      31.4
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "title": {
+      "en": "Hamas-led attacks of 7 October",
+      "zh": "哈马斯领导的 10 月 7 日袭击"
+    },
+    "summary": {
+      "en": "Hamas-led armed groups attacked civilian communities, military posts and the Nova festival. Israel's official count is 1,200 killed and 251 taken hostage.",
+      "zh": "哈马斯领导的武装袭击平民社区、军事据点和诺瓦音乐节。以色列官方统计 1,200 人被杀、251 人被掳为人质。"
+    },
+    "detail": {
+      "en": "Hamas-led armed groups attacked civilian communities, military posts and the Nova festival. Israel's official count is 1,200 killed and 251 taken hostage.",
+      "zh": "哈马斯领导的武装袭击平民社区、军事据点和诺瓦音乐节。以色列官方统计 1,200 人被杀、251 人被掳为人质。"
+    },
+    "sources": [
+      "S684",
+      "S727"
+    ]
+  },
+  {
+    "id": "gaza-war-2023",
+    "t": "2023-10-07",
+    "at": [
+      34.46,
+      31.51
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "War in Gaza",
+      "zh": "加沙战争"
+    },
+    "summary": {
+      "en": "Israel's offensive destroyed most buildings and repeatedly displaced Gaza's population. By 29 December 2025 Gaza's health ministry reported 71,266 deaths; the UN has not verified the figure case by case.",
+      "zh": "以色列的进攻摧毁了加沙大部分建筑，居民一再流离。截至 2025 年 12 月 29 日，加沙卫生部报告 71,266 人死亡；联合国未逐案核实。"
+    },
+    "detail": {
+      "en": "Israel's offensive destroyed most buildings and repeatedly displaced Gaza's population. By 29 December 2025 Gaza's health ministry reported 71,266 deaths; the UN has not verified the figure case by case.",
+      "zh": "以色列的进攻摧毁了加沙大部分建筑，居民一再流离。截至 2025 年 12 月 29 日，加沙卫生部报告 71,266 人死亡；联合国未逐案核实。"
+    },
+    "sources": [
+      "S685",
+      "S686",
+      "S727",
+      "S689",
+      "S732",
+      "S692",
+      "S690",
+      "S734",
+      "S691",
+      "S720"
+    ],
+    "until": "2025-10-10"
+  },
+  {
+    "id": "lebanon-war-2024",
+    "t": "2024",
+    "at": [
+      35.5,
+      33.86
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Israel–Hezbollah war escalates",
+      "zh": "以色列与真主党战争扩大"
+    },
+    "summary": {
+      "en": "Israeli attacks in Lebanon and Hezbollah attacks on Israel killed and displaced civilians; Lebanon's health ministry reported 3,961 killed by 27 November, when a ceasefire began.",
+      "zh": "以色列对黎巴嫩的攻击和真主党对以色列的袭击造成平民伤亡、流离；黎巴嫩卫生部报告，截至 11 月 27 日停火时 3,961 人死亡。"
+    },
+    "detail": {
+      "en": "Israeli attacks in Lebanon and Hezbollah attacks on Israel killed and displaced civilians; Lebanon's health ministry reported 3,961 killed by 27 November, when a ceasefire began.",
+      "zh": "以色列对黎巴嫩的攻击和真主党对以色列的袭击造成平民伤亡、流离；黎巴嫩卫生部报告，截至 11 月 27 日停火时 3,961 人死亡。"
+    },
+    "sources": [
+      "S698"
+    ]
+  },
+  {
+    "id": "assad-falls-2024",
+    "t": "2024-12-08",
+    "at": [
+      36.29,
+      33.51
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Assad’s government falls",
+      "zh": "阿萨德政府倒台"
+    },
+    "summary": {
+      "en": "Opposition forces reached Damascus on 8 December 2024 and Bashar al-Assad fled to Russia.",
+      "zh": "2024 年 12 月 8 日反对派武装进入大马士革，巴沙尔·阿萨德逃往俄罗斯。"
+    },
+    "detail": {
+      "en": "Opposition forces reached Damascus on 8 December 2024 and Bashar al-Assad fled to Russia.",
+      "zh": "2024 年 12 月 8 日反对派武装进入大马士革，巴沙尔·阿萨德逃往俄罗斯。"
+    },
+    "sources": [
+      "S728"
+    ]
+  },
+  {
+    "id": "iran-israel-2025",
+    "t": "2025-06-13",
+    "at": [
+      51.39,
+      35.69
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "Israel–Iran war",
+      "zh": "以伊战争"
+    },
+    "summary": {
+      "en": "Israel began air strikes on Iran on 13 June and Iran fired missiles at Israel; the United States struck Iranian nuclear sites on 22 June. Both governments reported mostly civilian deaths.",
+      "zh": "6 月 13 日以色列开始空袭伊朗，伊朗向以色列发射导弹；6 月 22 日美国空袭伊朗核设施。两国政府报告的死者多为平民。"
+    },
+    "detail": {
+      "en": "Israel began air strikes on Iran on 13 June and Iran fired missiles at Israel; the United States struck Iranian nuclear sites on 22 June. Both governments reported mostly civilian deaths.",
+      "zh": "6 月 13 日以色列开始空袭伊朗，伊朗向以色列发射导弹；6 月 22 日美国空袭伊朗核设施。两国政府报告的死者多为平民。"
+    },
+    "sources": [
+      "S699",
+      "S729"
+    ],
+    "until": "2025-06-24"
+  },
+  {
+    "id": "washington-initialling-2025",
+    "t": "2025-08-08",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Armenia–Azerbaijan peace text initialled",
+      "zh": "亚美尼亚与阿塞拜疆草签和平文本"
+    },
+    "summary": {
+      "en": "Armenia's and Azerbaijan's foreign ministers initialled a draft peace agreement in Washington; signing and ratification were still to come.",
+      "zh": "亚美尼亚与阿塞拜疆外长在华盛顿草签和平协议草案；签署和批准仍待完成。"
+    },
+    "detail": {
+      "en": "Armenia's and Azerbaijan's foreign ministers initialled a draft peace agreement in Washington; signing and ratification were still to come.",
+      "zh": "亚美尼亚与阿塞拜疆外长在华盛顿草签和平协议草案；签署和批准仍待完成。"
+    },
+    "sources": [
+      "S700"
+    ],
+    "mapVisibility": "timeline-only"
+  },
+  {
+    "id": "gaza-famine-2025",
+    "t": "2025-08-22",
+    "at": [
+      34.46,
+      31.52
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "IPC confirms famine in Gaza Governorate",
+      "zh": "IPC 确认加沙省饥荒"
+    },
+    "summary": {
+      "en": "The IPC confirmed famine in Gaza Governorate; Israel's prime minister called the finding a lie. After the October ceasefire no area was classified in famine, but hunger remained severe.",
+      "zh": "IPC 确认加沙省发生饥荒；以色列总理称这一认定是谎言。10 月停火后已无地区被列为饥荒，但饥饿仍很严重。"
+    },
+    "detail": {
+      "en": "The IPC confirmed famine in Gaza Governorate; Israel's prime minister called the finding a lie. After the October ceasefire no area was classified in famine, but hunger remained severe.",
+      "zh": "IPC 确认加沙省发生饥荒；以色列总理称这一认定是谎言。10 月停火后已无地区被列为饥荒，但饥饿仍很严重。"
+    },
+    "sources": [
+      "S687",
+      "S722",
+      "S688"
+    ]
+  },
+  {
+    "id": "gaza-ceasefire-2025",
+    "t": "2025-10-10",
+    "at": [
+      34.35,
+      31.42
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Gaza ceasefire",
+      "zh": "加沙停火"
+    },
+    "summary": {
+      "en": "A ceasefire began on 10 October with hostage and prisoner exchanges; Israeli forces withdrew to a line leaving an estimated 53–58% of Gaza under their control.",
+      "zh": "10 月 10 日停火开始，双方交换人质和被拘押者；以军撤至一条界线，仍控制加沙约 53%—58% 的土地。"
+    },
+    "detail": {
+      "en": "A ceasefire began on 10 October with hostage and prisoner exchanges; Israeli forces withdrew to a line leaving an estimated 53–58% of Gaza under their control.",
+      "zh": "10 月 10 日停火开始，双方交换人质和被拘押者；以军撤至一条界线，仍控制加沙约 53%—58% 的土地。"
+    },
+    "sources": [
+      "S715",
+      "S688"
+    ]
+  },
+  {
+    "id": "karantina-1976-wa",
+    "t": "1976-01-18",
+    "at": [
+      35.54,
+      33.9
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Karantina massacre",
+      "zh": "卡兰蒂纳屠杀"
+    },
+    "summary": {
+      "en": "Kataeb and National Liberal Party militias attacked the Maslakh–Karantina district, home to Lebanese Shiʿa, Palestinian, Armenian and Kurdish families; at least 20,000 civilians were driven out.",
+      "zh": "长枪党和国家自由党民兵进攻马斯拉赫—卡兰蒂纳区，那里住着黎巴嫩什叶派以及巴勒斯坦、亚美尼亚、库尔德家庭；至少 2 万平民被赶走。"
+    },
+    "detail": {
+      "en": "Kataeb and National Liberal Party militias attacked the Maslakh–Karantina district, home to Lebanese Shiʿa, Palestinian, Armenian and Kurdish families; at least 20,000 civilians were driven out.",
+      "zh": "长枪党和国家自由党民兵进攻马斯拉赫—卡兰蒂纳区，那里住着黎巴嫩什叶派以及巴勒斯坦、亚美尼亚、库尔德家庭；至少 2 万平民被赶走。"
+    },
+    "sources": [
+      "S633"
+    ]
+  },
+  {
+    "id": "damour-1976-wa",
+    "t": "1976-01-20",
+    "at": [
+      35.455,
+      33.73
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Damour massacre",
+      "zh": "达穆尔屠杀"
+    },
+    "summary": {
+      "en": "Palestinian militias and their Lebanese allies took the Christian town of Damour; 150 to 500 civilians were killed on 20 January.",
+      "zh": "巴勒斯坦民兵及其黎巴嫩盟友攻占基督徒城镇达穆尔，1 月 20 日有 150 至 500 名平民被杀。"
+    },
+    "detail": {
+      "en": "Palestinian militias and their Lebanese allies took the Christian town of Damour; 150 to 500 civilians were killed on 20 January.",
+      "zh": "巴勒斯坦民兵及其黎巴嫩盟友攻占基督徒城镇达穆尔，1 月 20 日有 150 至 500 名平民被杀。"
+    },
+    "sources": [
+      "S633"
+    ]
+  },
+  {
+    "id": "tel-zaatar-1976-wa",
+    "t": "1976-08-12",
+    "at": [
+      35.563,
+      33.872
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Tel al-Zaatar camp overrun",
+      "zh": "塔勒扎塔尔难民营被攻占"
+    },
+    "summary": {
+      "en": "Christian militias besieged the Palestinian camp, cutting off water, medicine and electricity, and overran it on 12 August; 1,000 to 1,500 Palestinians were killed.",
+      "zh": "基督教民兵围困巴勒斯坦难民营，切断水、药品和电力，8 月 12 日攻陷营地；1,000 至 1,500 名巴勒斯坦人被杀。"
+    },
+    "detail": {
+      "en": "Christian militias besieged the Palestinian camp, cutting off water, medicine and electricity, and overran it on 12 August; 1,000 to 1,500 Palestinians were killed.",
+      "zh": "基督教民兵围困巴勒斯坦难民营，切断水、药品和电力，8 月 12 日攻陷营地；1,000 至 1,500 名巴勒斯坦人被杀。"
+    },
+    "sources": [
+      "S633"
+    ]
+  },
+  {
+    "id": "highway-death-1991-wa",
+    "t": "1991-02-26",
+    "at": [
+      47.68,
+      29.46
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Retreating columns attacked",
+      "zh": "撤退车队遭攻击"
+    },
+    "summary": {
+      "en": "On 26–27 February 1991 US aircraft attacked Iraqi columns retreating from Kuwait City towards Basra, killing hundreds of soldiers; reporters called it the 'Highway of Death'.",
+      "zh": "1991 年 2 月 26—27 日，美机袭击从科威特城向巴士拉撤退的伊军车队，数百名士兵死亡；记者称这条路为“死亡公路”。"
+    },
+    "detail": {
+      "en": "On 26–27 February 1991 US aircraft attacked Iraqi columns retreating from Kuwait City towards Basra, killing hundreds of soldiers; reporters called it the 'Highway of Death'.",
+      "zh": "1991 年 2 月 26—27 日，美机袭击从科威特城向巴士拉撤退的伊军车队，数百名士兵死亡；记者称这条路为“死亡公路”。"
+    },
+    "sources": [
+      "S645",
+      "S646"
+    ]
+  },
+  {
+    "id": "gahar-gas-1967-wa",
+    "t": "1967-05-12",
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Gas attack at Gahar",
+      "zh": "加哈尔毒气袭击"
+    },
+    "summary": {
+      "en": "A bombing with chemical weapons killed 75 civilians in Gahar on 12 May 1967; the ICRC denounced chemical weapons in June. Historians attribute the gas attacks to Egyptian forces, which denied them.",
+      "zh": "1967 年 5 月 12 日，化学武器轰炸造成加哈尔 75 名平民死亡；6 月红十字国际委员会公开谴责使用化学武器。史学研究认定毒气袭击出自埃及军队，埃及予以否认。"
+    },
+    "detail": {
+      "en": "A bombing with chemical weapons killed 75 civilians in Gahar on 12 May 1967; the ICRC denounced chemical weapons in June. Historians attribute the gas attacks to Egyptian forces, which denied them.",
+      "zh": "1967 年 5 月 12 日，化学武器轰炸造成加哈尔 75 名平民死亡；6 月红十字国际委员会公开谴责使用化学武器。史学研究认定毒气袭击出自埃及军队，埃及予以否认。"
+    },
+    "sources": [
+      "S607",
+      "S608"
+    ],
+    "mapVisibility": "timeline-only"
+  },
+  {
+    "id": "iran-hostages-1979-wa",
+    "t": "1979-11-04",
+    "at": [
+      51.425,
+      35.708
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "US embassy hostages",
+      "zh": "美国使馆人质"
+    },
+    "summary": {
+      "en": "Students seized the US embassy in Tehran on 4 November 1979 and held more than 50 Americans for 444 days.",
+      "zh": "1979 年 11 月 4 日学生占领德黑兰美国使馆，扣押 50 多名美国人长达 444 天。"
+    },
+    "detail": {
+      "en": "Students seized the US embassy in Tehran on 4 November 1979 and held more than 50 Americans for 444 days.",
+      "zh": "1979 年 11 月 4 日学生占领德黑兰美国使馆，扣押 50 多名美国人长达 444 天。"
+    },
+    "sources": [
+      "S630"
+    ]
+  },
+  {
+    "id": "palestine-observer-2012-wa",
+    "t": "2012-11-29",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Palestine becomes a UN observer state",
+      "zh": "巴勒斯坦成为联合国观察员国"
+    },
+    "summary": {
+      "en": "The UN General Assembly granted Palestine the status of non-member observer state. By September 2025, 157 of the 193 UN member states recognised the State of Palestine.",
+      "zh": "联合国大会给予巴勒斯坦非会员观察员国地位。到 2025 年 9 月，193 个联合国会员国中有 157 个承认巴勒斯坦国。"
+    },
+    "detail": {
+      "en": "The UN General Assembly granted Palestine the status of non-member observer state. By September 2025, 157 of the 193 UN member states recognised the State of Palestine.",
+      "zh": "联合国大会给予巴勒斯坦非会员观察员国地位。到 2025 年 9 月，193 个联合国会员国中有 157 个承认巴勒斯坦国。"
+    },
+    "sources": [
+      "S694",
+      "S695"
+    ],
+    "at": [
+      35.204,
+      31.904
+    ]
+  },
+  {
+    "id": "icj-opinion-2024-wa",
+    "t": "2024-07-19",
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "ICJ opinion on the occupation",
+      "zh": "国际法院关于占领的咨询意见"
+    },
+    "summary": {
+      "en": "The International Court of Justice advised that Israel's continued presence in the occupied Palestinian territory, including Gaza after 2005 to the degree of its control, is unlawful. Israel's foreign ministry rejected the opinion as 'fundamentally wrong'.",
+      "zh": "国际法院在咨询意见中认定，以色列继续留在被占领的巴勒斯坦领土是非法的，2005 年后的加沙也按其控制程度适用。以色列外交部称该意见“根本错误”。"
+    },
+    "detail": {
+      "en": "The International Court of Justice advised that Israel's continued presence in the occupied Palestinian territory, including Gaza after 2005 to the degree of its control, is unlawful. Israel's foreign ministry rejected the opinion as 'fundamentally wrong'.",
+      "zh": "国际法院在咨询意见中认定，以色列继续留在被占领的巴勒斯坦领土是非法的，2005 年后的加沙也按其控制程度适用。以色列外交部称该意见“根本错误”。"
+    },
+    "sources": [
+      "S624",
+      "S733"
+    ],
+    "at": [
+      35.25,
+      32.0
+    ]
+  }
+]

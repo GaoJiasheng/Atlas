@@ -1,1 +1,1488 @@
-[]
+[
+  {
+    "id": "assyria-egypt-671",
+    "holder": "neo-assyria",
+    "from": "-0671",
+    "to": "-0671",
+    "linger": "-0650",
+    "label": {
+      "en": "Esarhaddon’s army into Egypt (approximate)",
+      "zh": "阿萨尔哈东军队进入埃及（示意）"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          34.929,
+          32.103
+        ],
+        [
+          34.65,
+          31.8
+        ],
+        [
+          34.47,
+          31.5
+        ],
+        [
+          34.25,
+          31.28
+        ],
+        [
+          33.8,
+          31.13
+        ],
+        [
+          32.55,
+          31.04
+        ],
+        [
+          31.505,
+          30.57
+        ],
+        [
+          31.305179,
+          30.129369
+        ],
+        [
+          31.25,
+          29.85
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cyrus-babylon-539",
+    "holder": "achaemenid",
+    "from": "-0539",
+    "to": "-0539-11",
+    "linger": "-0500",
+    "label": {
+      "en": "Cyrus’s army to Babylon (approximate)",
+      "zh": "居鲁士军队进巴比伦（示意）"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          45.13,
+          33.75
+        ],
+        [
+          44.9,
+          33.5
+        ],
+        [
+          44.7,
+          33.18
+        ],
+        [
+          44.48,
+          33.1
+        ],
+        [
+          44.25,
+          33.058
+        ],
+        [
+          44.18,
+          32.92
+        ],
+        [
+          44.3,
+          32.73
+        ],
+        [
+          44.42,
+          32.54
+        ]
+      ]
+    }
+  },
+  {
+    "id": "alexander-east-wa",
+    "holder": "macedon-alexander",
+    "from": "-0334",
+    "to": "-0329",
+    "linger": "-0300",
+    "label": {
+      "en": "Alexander’s campaigns (approximate)",
+      "zh": "亚历山大东征（示意）"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          26.41,
+          40.2
+        ],
+        [
+          27.3,
+          40.32
+        ],
+        [
+          27.99,
+          38.48
+        ],
+        [
+          27.339722,
+          37.941944
+        ],
+        [
+          27.278,
+          37.53
+        ],
+        [
+          27.42,
+          37.03
+        ],
+        [
+          30.7,
+          36.9
+        ],
+        [
+          32.51,
+          37.91
+        ],
+        [
+          34.89,
+          36.92
+        ],
+        [
+          36.18,
+          36.84
+        ],
+        [
+          35.87,
+          34.45
+        ],
+        [
+          35.37,
+          33.56
+        ],
+        [
+          35.196,
+          33.27
+        ],
+        [
+          34.47,
+          31.5
+        ],
+        [
+          32.55,
+          31.04
+        ],
+        [
+          31.25,
+          29.85
+        ],
+        [
+          29.92,
+          31.2
+        ],
+        [
+          31.25,
+          29.85
+        ],
+        [
+          32.55,
+          31.04
+        ],
+        [
+          34.47,
+          31.5
+        ],
+        [
+          35.196,
+          33.27
+        ],
+        [
+          38.1,
+          35.85
+        ],
+        [
+          41.3,
+          36.05
+        ],
+        [
+          43.45,
+          36.56
+        ],
+        [
+          44.42,
+          32.54
+        ],
+        [
+          48.25,
+          32.19
+        ],
+        [
+          49.6,
+          31.28
+        ],
+        [
+          50.24,
+          30.59
+        ],
+        [
+          51.6,
+          30.7
+        ],
+        [
+          52.89,
+          29.935
+        ],
+        [
+          53.18,
+          30.2
+        ],
+        [
+          48.52,
+          34.8
+        ],
+        [
+          51.43,
+          35.59
+        ],
+        [
+          54.08,
+          35.96
+        ],
+        [
+          57.67,
+          36.21
+        ],
+        [
+          62.2,
+          34.35
+        ],
+        [
+          64,
+          35.5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "trajan-gulf-116",
+    "holder": "roman-empire",
+    "from": "0116",
+    "to": "0116-12",
+    "linger": "0117-12",
+    "label": {
+      "en": "Trajan to the Persian Gulf (approximate)",
+      "zh": "图拉真进向波斯湾（示意）"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          36.16,
+          36.2
+        ],
+        [
+          37.87,
+          37.06
+        ],
+        [
+          38.999,
+          35.95
+        ],
+        [
+          40.43,
+          35.14
+        ],
+        [
+          40.73059,
+          34.74792
+        ],
+        [
+          41.96,
+          34.37
+        ],
+        [
+          42.82,
+          33.64
+        ],
+        [
+          43.68,
+          33.36
+        ],
+        [
+          44.42,
+          32.54
+        ],
+        [
+          44.52,
+          33.1
+        ],
+        [
+          44.58,
+          33.09
+        ],
+        [
+          45.82,
+          32.51
+        ],
+        [
+          47.17,
+          31.83
+        ],
+        [
+          47.43,
+          31.01
+        ],
+        [
+          47.39,
+          30.95
+        ]
+      ]
+    }
+  },
+  {
+    "id": "heraclius-nineveh-627",
+    "holder": "eastern-roman-empire",
+    "from": "0624",
+    "to": "0627-12",
+    "linger": "0630",
+    "label": {
+      "en": "Heraclius through Armenia to Nineveh (approximate)",
+      "zh": "希拉克略经亚美尼亚至尼尼微（示意）"
+    },
+    "kind": "land",
+    "certainty": "approximate",
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          35.49,
+          38.72
+        ],
+        [
+          38.32,
+          38.35
+        ],
+        [
+          41.27,
+          39.9
+        ],
+        [
+          44.58,
+          40.01
+        ],
+        [
+          45.41,
+          39.21
+        ],
+        [
+          47.23,
+          36.6
+        ],
+        [
+          47.13,
+          40.38
+        ],
+        [
+          44.8,
+          41.69
+        ],
+        [
+          45.41,
+          39.21
+        ],
+        [
+          45.08,
+          37.55
+        ],
+        [
+          44.52,
+          36.62
+        ],
+        [
+          43.3,
+          36.3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "arab-syria-wa",
+    "from": "0634",
+    "to": "0636",
+    "linger": "0800",
+    "holder": "rashidun",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Arab advance in Syria (approximate)",
+      "zh": "阿拉伯军在叙利亚推进（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          36.3,
+          33.51
+        ],
+        [
+          36.74,
+          34.15
+        ],
+        [
+          36.71,
+          34.73
+        ]
+      ]
+    }
+  },
+  {
+    "id": "arab-iraq-wa",
+    "from": "0636",
+    "to": "0642",
+    "linger": "0800",
+    "holder": "rashidun",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Arab conquest in Iraq and western Iran (approximate)",
+      "zh": "阿拉伯军入伊拉克与伊朗西部（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          44.15,
+          31.6
+        ],
+        [
+          44.42,
+          32.54
+        ],
+        [
+          44.6,
+          32.74
+        ],
+        [
+          44.58,
+          33.09
+        ],
+        [
+          45.13,
+          34.28
+        ],
+        [
+          45.38,
+          34.35
+        ],
+        [
+          45.59,
+          34.52
+        ],
+        [
+          45.86,
+          34.45
+        ]
+      ]
+    }
+  },
+  {
+    "id": "first-crusade-wa",
+    "from": "1097",
+    "to": "1099-07-15",
+    "linger": "1192",
+    "holder": "crusader-states",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "First Crusade main army (approximate)",
+      "zh": "第一次十字军主力（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          29.72,
+          40.43
+        ],
+        [
+          30.52,
+          39.78
+        ],
+        [
+          31.18,
+          38.31
+        ],
+        [
+          32.49,
+          37.87
+        ],
+        [
+          34.05,
+          37.51
+        ],
+        [
+          35.49,
+          38.72
+        ],
+        [
+          36.5,
+          38.02
+        ],
+        [
+          36.93,
+          37.58
+        ],
+        [
+          36.16,
+          36.2
+        ],
+        [
+          35.78,
+          35.52
+        ],
+        [
+          35.85,
+          34.88
+        ],
+        [
+          35.84,
+          34.44
+        ],
+        [
+          35.66,
+          34.26
+        ],
+        [
+          35.65,
+          34.12
+        ],
+        [
+          35.5,
+          33.9
+        ],
+        [
+          35.37,
+          33.56
+        ],
+        [
+          35.2,
+          33.27
+        ],
+        [
+          35.07,
+          32.92
+        ],
+        [
+          34.99,
+          32.82
+        ],
+        [
+          34.9,
+          32.5
+        ],
+        [
+          34.87,
+          31.93
+        ],
+        [
+          35.23,
+          31.78
+        ]
+      ]
+    }
+  },
+  {
+    "id": "saladin-1187-wa",
+    "from": "1187-07-04",
+    "to": "1187-10-02",
+    "linger": "1192",
+    "holder": "ayyubids",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Saladin’s campaign (approximate)",
+      "zh": "萨拉丁的远征（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          35.45,
+          32.8
+        ],
+        [
+          35.53,
+          32.79
+        ],
+        [
+          35.07,
+          32.92
+        ],
+        [
+          35.41,
+          33.19
+        ],
+        [
+          35.37,
+          33.56
+        ],
+        [
+          35.5,
+          33.9
+        ],
+        [
+          35.37,
+          33.56
+        ],
+        [
+          35.2,
+          33.27
+        ],
+        [
+          35.07,
+          32.92
+        ],
+        [
+          34.99,
+          32.82
+        ],
+        [
+          34.9,
+          32.5
+        ],
+        [
+          34.75,
+          32.05
+        ],
+        [
+          34.55,
+          31.67
+        ],
+        [
+          34.74,
+          31.82
+        ],
+        [
+          34.87,
+          31.93
+        ],
+        [
+          35.23,
+          31.78
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hulagu-baghdad-wa",
+    "from": "1256",
+    "to": "1258-02",
+    "linger": "1300",
+    "holder": "mongol-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Hülegü towards Baghdad (approximate)",
+      "zh": "旭烈兀向巴格达推进（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          50.59,
+          36.45
+        ],
+        [
+          50,
+          36.27
+        ],
+        [
+          48.52,
+          34.8
+        ],
+        [
+          47.06,
+          34.32
+        ],
+        [
+          45.86,
+          34.45
+        ],
+        [
+          44.366,
+          33.315
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mongols-syria-wa",
+    "from": "1259",
+    "to": "1260-09-03",
+    "linger": "1300",
+    "holder": "mongol-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Mongol campaign into Syria (approximate)",
+      "zh": "蒙古军入叙利亚（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          38.79,
+          37.15
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          36.75,
+          35.13
+        ],
+        [
+          36.71,
+          34.73
+        ],
+        [
+          36.3,
+          33.51
+        ],
+        [
+          35.84,
+          32.98
+        ],
+        [
+          35.62,
+          32.7
+        ],
+        [
+          35.36,
+          32.55
+        ]
+      ]
+    }
+  },
+  {
+    "id": "timur-syria-wa",
+    "from": "1400",
+    "to": "1401-03",
+    "linger": "1405",
+    "holder": "timurids",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Timur in Syria (approximate)",
+      "zh": "帖木儿在叙利亚（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          37.16,
+          36.2
+        ],
+        [
+          36.75,
+          35.13
+        ],
+        [
+          36.71,
+          34.73
+        ],
+        [
+          36.21,
+          34.01
+        ],
+        [
+          36.3,
+          33.51
+        ]
+      ]
+    }
+  },
+  {
+    "id": "timur-iraq-wa",
+    "from": "1401-03",
+    "to": "1401-07-09",
+    "linger": "1405",
+    "holder": "timurids",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Timur’s northern route to Baghdad (approximate)",
+      "zh": "帖木儿北绕至巴格达（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          36.3,
+          33.51
+        ],
+        [
+          36.71,
+          34.73
+        ],
+        [
+          36.75,
+          35.13
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          37.98,
+          37.03
+        ],
+        [
+          38.79,
+          37.15
+        ],
+        [
+          40.74,
+          37.31
+        ],
+        [
+          43.13,
+          36.34
+        ],
+        [
+          44.366,
+          33.315
+        ]
+      ]
+    }
+  },
+  {
+    "id": "timur-anatolia-wa",
+    "from": "1402-05-10",
+    "to": "1402-07-28",
+    "linger": "1405",
+    "holder": "timurids",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Timur towards Ankara (approximate)",
+      "zh": "帖木儿向安卡拉推进（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          39.04,
+          39.6
+        ],
+        [
+          37.02,
+          39.75
+        ],
+        [
+          35.49,
+          38.72
+        ],
+        [
+          34.16,
+          39.15
+        ],
+        [
+          32.85,
+          39.93
+        ],
+        [
+          32.85,
+          40.1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "selim-chaldiran-route-wa",
+    "from": "1514-04-20",
+    "to": "1514-09-06",
+    "linger": "1520",
+    "holder": "ottoman-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Selim’s army to Chaldiran and Tabriz (approximate)",
+      "zh": "塞利姆军队到恰尔德兰、大不里士（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          28.98,
+          41.01
+        ],
+        [
+          30.52,
+          39.77
+        ],
+        [
+          32.49,
+          37.87
+        ],
+        [
+          35.49,
+          38.72
+        ],
+        [
+          37.02,
+          39.75
+        ],
+        [
+          44.33,
+          39.09
+        ],
+        [
+          46.29,
+          38.08
+        ]
+      ]
+    }
+  },
+  {
+    "id": "selim-mamluks-route-wa",
+    "from": "1516-08",
+    "to": "1517-01-22",
+    "linger": "1520",
+    "holder": "ottoman-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Selim’s conquest of Mamluk lands (approximate)",
+      "zh": "塞利姆征服马穆鲁克领土（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          37.16,
+          36.2
+        ],
+        [
+          36.29,
+          33.51
+        ],
+        [
+          35.22,
+          31.78
+        ],
+        [
+          34.47,
+          31.5
+        ],
+        [
+          31.3,
+          30.08
+        ]
+      ]
+    }
+  },
+  {
+    "id": "julfa-isfahan-route-wa",
+    "from": "1604-10",
+    "to": "1605-10",
+    "linger": "1639-12-31",
+    "holder": "safavid",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Safavid forced migration from Julfa (approximate)",
+      "zh": "萨法维强迁朱利法居民（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          45.58,
+          38.97
+        ],
+        [
+          45.63,
+          38.93
+        ],
+        [
+          46.29,
+          38.08
+        ],
+        [
+          50.0,
+          36.27
+        ],
+        [
+          51.43,
+          33.98
+        ],
+        [
+          51.65,
+          32.63
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ibrahim-syria-route-wa",
+    "from": "1831-11",
+    "to": "1832-06",
+    "linger": "1840",
+    "holder": "egypt-muhammad-ali",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Egyptian army into Syria (approximate)",
+      "zh": "埃及军队进入叙利亚（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          33.8,
+          31.13
+        ],
+        [
+          34.47,
+          31.5
+        ],
+        [
+          34.75,
+          32.05
+        ],
+        [
+          34.99,
+          32.82
+        ],
+        [
+          35.07,
+          32.92
+        ],
+        [
+          36.29,
+          33.51
+        ]
+      ]
+    }
+  },
+  {
+    "id": "armenian-deportations-route-wa",
+    "from": "1915-07",
+    "to": "1916-10",
+    "linger": "1918",
+    "holder": "ottoman-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Ottoman deportations of Armenians towards Deir ez-Zor (approximate)",
+      "zh": "奥斯曼驱逐亚美尼亚人往代尔祖尔（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          37.16,
+          36.2
+        ],
+        [
+          38.04,
+          35.96
+        ],
+        [
+          39.01,
+          35.95
+        ],
+        [
+          39.56,
+          35.8
+        ],
+        [
+          40.15,
+          35.33
+        ]
+      ]
+    }
+  },
+  {
+    "id": "arab-revolt-route-wa",
+    "from": "1916-06",
+    "to": "1918-10-01",
+    "linger": "1920",
+    "holder": "hejaz",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Arab revolt forces from the Hejaz to Syria (approximate)",
+      "zh": "阿拉伯起义军从汉志到叙利亚（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          39.86,
+          21.42
+        ],
+        [
+          39.17,
+          21.49
+        ],
+        [
+          39.03,
+          22.8
+        ],
+        [
+          38.06,
+          24.09
+        ],
+        [
+          36.45,
+          26.25
+        ],
+        [
+          35.01,
+          29.53
+        ],
+        [
+          35.61,
+          30.84
+        ],
+        [
+          36.1,
+          32.62
+        ],
+        [
+          36.29,
+          33.51
+        ]
+      ]
+    }
+  },
+  {
+    "id": "british-palestine-route-wa",
+    "from": "1916-08",
+    "to": "1918-10-01",
+    "linger": "1920",
+    "holder": "british-empire",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "British-led advance from Sinai to Damascus (approximate)",
+      "zh": "英国领导军队从西奈推进大马士革（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          32.63,
+          31.03
+        ],
+        [
+          33.8,
+          31.13
+        ],
+        [
+          34.25,
+          31.29
+        ],
+        [
+          34.47,
+          31.5
+        ],
+        [
+          34.79,
+          31.25
+        ],
+        [
+          35.22,
+          31.78
+        ],
+        [
+          35.18,
+          32.58
+        ],
+        [
+          36.29,
+          33.51
+        ]
+      ]
+    }
+  },
+  {
+    "id": "lydda-ramallah-route-wa",
+    "from": "1948-07-12",
+    "to": "1948-07-14",
+    "linger": "1949-07-20",
+    "holder": "israel",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Israeli expulsion of Palestinians from Lydda and Ramle (approximate)",
+      "zh": "以军驱逐吕大、拉姆勒的巴勒斯坦人（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          34.87,
+          31.93
+        ],
+        [
+          34.89,
+          31.95
+        ],
+        [
+          34.95,
+          32.0
+        ],
+        [
+          35.2,
+          31.9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "israel-sinai-1967-route",
+    "from": "1967-06-05",
+    "to": "1967-06-08",
+    "linger": "1967-12-31",
+    "holder": "israel",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Israeli advance across northern Sinai (approximate)",
+      "zh": "以军穿越西奈北部（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          34.32,
+          31.28
+        ],
+        [
+          34.24,
+          31.22
+        ],
+        [
+          34.11,
+          31.21
+        ],
+        [
+          33.8,
+          31.13
+        ],
+        [
+          33.46,
+          31.1
+        ],
+        [
+          33.01,
+          31.02
+        ],
+        [
+          32.7,
+          30.94
+        ],
+        [
+          32.31,
+          30.85
+        ]
+      ]
+    }
+  },
+  {
+    "id": "israel-golan-1967-route",
+    "from": "1967-06-09",
+    "to": "1967-06-10",
+    "linger": "1967-12-31",
+    "holder": "israel",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Israeli advance towards Tel Faher (approximate)",
+      "zh": "以军向泰勒法赫尔推进（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          35.64,
+          33.23
+        ],
+        [
+          35.66,
+          33.235
+        ],
+        [
+          35.68,
+          33.239
+        ],
+        [
+          35.696,
+          33.244
+        ],
+        [
+          35.711,
+          33.245
+        ],
+        [
+          35.722,
+          33.24
+        ],
+        [
+          35.735,
+          33.234
+        ]
+      ]
+    }
+  },
+  {
+    "id": "iraq-khorramshahr-1980-route",
+    "from": "1980-09-22",
+    "to": "1980-10-24",
+    "linger": "1981-03-01",
+    "holder": "iraq",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Iraqi advance towards Khorramshahr (approximate)",
+      "zh": "伊军向霍拉姆沙赫尔推进（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          47.81,
+          30.51
+        ],
+        [
+          47.88,
+          30.51
+        ],
+        [
+          47.97,
+          30.51
+        ],
+        [
+          48.04,
+          30.51
+        ],
+        [
+          48.09,
+          30.5
+        ],
+        [
+          48.13,
+          30.47
+        ],
+        [
+          48.18,
+          30.44
+        ]
+      ]
+    }
+  },
+  {
+    "id": "iraq-kuwait-1990-route",
+    "from": "1990-08-02",
+    "to": "1990-08-03",
+    "linger": "1991-02-28",
+    "holder": "iraq",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Iraqi invasion of Kuwait (approximate)",
+      "zh": "伊军入侵科威特（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          47.72,
+          30.13
+        ],
+        [
+          47.72,
+          30.05
+        ],
+        [
+          47.73,
+          29.94
+        ],
+        [
+          47.72,
+          29.73
+        ],
+        [
+          47.66,
+          29.56
+        ],
+        [
+          47.66,
+          29.34
+        ],
+        [
+          47.82,
+          29.32
+        ],
+        [
+          47.98,
+          29.37
+        ]
+      ]
+    }
+  },
+  {
+    "id": "karabakh-exodus-2023-route",
+    "from": "2023-09-24",
+    "to": "2023-09-30",
+    "linger": "2023-12-31",
+    "holder": "artsakh",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Karabakh Armenians leave through the Lachin corridor (approximate)",
+      "zh": "卡拉巴赫亚美尼亚族居民经拉钦走廊离开（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.752,
+          39.815
+        ],
+        [
+          46.66,
+          39.73
+        ],
+        [
+          46.546,
+          39.64
+        ],
+        [
+          46.43,
+          39.53
+        ],
+        [
+          46.311,
+          39.457
+        ],
+        [
+          46.339,
+          39.511
+        ]
+      ]
+    }
+  }
+]

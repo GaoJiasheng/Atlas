@@ -1,3 +1,186 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": "west-asia",
+      "label": {
+        "en": "West Asia",
+        "zh": "西亚"
+      },
+      "camera": {
+        "center": [
+          43,
+          28
+        ],
+        "zoom": 3.4
+      }
+    },
+    {
+      "id": "anatolia",
+      "label": {
+        "en": "Anatolia",
+        "zh": "安纳托利亚"
+      },
+      "camera": {
+        "center": [
+          34,
+          39
+        ],
+        "zoom": 5.1
+      }
+    },
+    {
+      "id": "straits-wa",
+      "label": {
+        "en": "Straits",
+        "zh": "海峡"
+      },
+      "camera": {
+        "center": [
+          28,
+          40.6
+        ],
+        "zoom": 6.7
+      }
+    },
+    {
+      "id": "levant",
+      "label": {
+        "en": "Levant",
+        "zh": "黎凡特"
+      },
+      "camera": {
+        "center": [
+          35.5,
+          32.8
+        ],
+        "zoom": 5.9
+      }
+    },
+    {
+      "id": "jerusalem-region",
+      "label": {
+        "en": "Jerusalem region",
+        "zh": "耶路撒冷地区"
+      },
+      "camera": {
+        "center": [
+          35.03,
+          31.75
+        ],
+        "zoom": 8.5
+      }
+    },
+    {
+      "id": "mesopotamia-wa",
+      "label": {
+        "en": "Mesopotamia",
+        "zh": "两河流域"
+      },
+      "camera": {
+        "center": [
+          44,
+          33.5
+        ],
+        "zoom": 5.3
+      }
+    },
+    {
+      "id": "iranian-plateau",
+      "label": {
+        "en": "Iranian plateau",
+        "zh": "伊朗高原"
+      },
+      "camera": {
+        "center": [
+          53.5,
+          32
+        ],
+        "zoom": 4.7
+      }
+    },
+    {
+      "id": "caucasus",
+      "label": {
+        "en": "South Caucasus",
+        "zh": "南高加索"
+      },
+      "camera": {
+        "center": [
+          45,
+          41
+        ],
+        "zoom": 5.6
+      }
+    },
+    {
+      "id": "arabia",
+      "label": {
+        "en": "Arabia",
+        "zh": "阿拉伯半岛"
+      },
+      "camera": {
+        "center": [
+          46,
+          23
+        ],
+        "zoom": 4.4
+      }
+    },
+    {
+      "id": "persian-gulf",
+      "label": {
+        "en": "Persian Gulf",
+        "zh": "波斯湾"
+      },
+      "camera": {
+        "center": [
+          51.5,
+          26.5
+        ],
+        "zoom": 5.8
+      }
+    },
+    {
+      "id": "yemen-aden",
+      "label": {
+        "en": "Yemen and Aden",
+        "zh": "也门与亚丁"
+      },
+      "camera": {
+        "center": [
+          46,
+          15.5
+        ],
+        "zoom": 5.8
+      }
+    },
+    {
+      "id": "sinai-suez",
+      "label": {
+        "en": "Sinai and Suez",
+        "zh": "西奈与苏伊士"
+      },
+      "camera": {
+        "center": [
+          33.5,
+          29.7
+        ],
+        "zoom": 6.4
+      }
+    },
+    {
+      "id": "cyprus-wa",
+      "label": {
+        "en": "Cyprus",
+        "zh": "塞浦路斯"
+      },
+      "camera": {
+        "center": [
+          33.2,
+          35
+        ],
+        "zoom": 7.3
+      }
+    }
+  ]
 }

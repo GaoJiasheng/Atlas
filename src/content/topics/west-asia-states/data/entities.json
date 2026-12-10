@@ -1,1 +1,1655 @@
-[]
+[
+  {
+    "id": "neo-assyria",
+    "name": {
+      "en": "Assyria",
+      "zh": "亚述"
+    },
+    "bloc": "neutral",
+    "joined": "-0671",
+    "color": "token:holder-8",
+    "left": "-0500"
+  },
+  {
+    "id": "babylonia",
+    "name": {
+      "en": "Babylonia",
+      "zh": "巴比伦尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "-0900"
+  },
+  {
+    "id": "neo-babylonia",
+    "name": {
+      "en": "Neo-Babylonian Empire",
+      "zh": "新巴比伦王国"
+    },
+    "bloc": "neutral",
+    "joined": "-0600"
+  },
+  {
+    "id": "media",
+    "name": {
+      "en": "Media",
+      "zh": "米底"
+    },
+    "bloc": "neutral",
+    "joined": "-0615"
+  },
+  {
+    "id": "urartu",
+    "name": {
+      "en": "Urartu",
+      "zh": "乌拉尔图"
+    },
+    "bloc": "neutral",
+    "joined": "-0800"
+  },
+  {
+    "id": "elam",
+    "name": {
+      "en": "Elam",
+      "zh": "埃兰"
+    },
+    "bloc": "neutral",
+    "joined": "-0671",
+    "color": "token:holder-7",
+    "left": "-0500"
+  },
+  {
+    "id": "israel-kingdom",
+    "name": {
+      "en": "Kingdom of Israel",
+      "zh": "以色列王国"
+    },
+    "bloc": "neutral",
+    "joined": "-0900"
+  },
+  {
+    "id": "judah",
+    "name": {
+      "en": "Kingdom of Judah",
+      "zh": "犹大王国"
+    },
+    "bloc": "neutral",
+    "joined": "-0900"
+  },
+  {
+    "id": "phoenician-cities",
+    "name": {
+      "en": "Phoenician cities",
+      "zh": "腓尼基诸城"
+    },
+    "bloc": "neutral",
+    "joined": "-0900"
+  },
+  {
+    "id": "neo-hittite-states",
+    "name": {
+      "en": "Neo-Hittite states",
+      "zh": "新赫梯诸国"
+    },
+    "bloc": "neutral",
+    "joined": "-0900"
+  },
+  {
+    "id": "lydia",
+    "name": {
+      "en": "Lydia",
+      "zh": "吕底亚"
+    },
+    "bloc": "neutral",
+    "joined": "-0671",
+    "color": "token:holder-4",
+    "left": "-0500"
+  },
+  {
+    "id": "phrygia",
+    "name": {
+      "en": "Phrygia",
+      "zh": "弗里吉亚"
+    },
+    "bloc": "neutral",
+    "joined": "-0900"
+  },
+  {
+    "id": "sabaeans",
+    "name": {
+      "en": "Sabaeans",
+      "zh": "赛伯伊人"
+    },
+    "bloc": "neutral",
+    "joined": "-0671",
+    "color": "token:holder-8",
+    "left": "0117"
+  },
+  {
+    "id": "hadhramaut",
+    "name": {
+      "en": "Hadhramaut",
+      "zh": "哈德拉毛"
+    },
+    "bloc": "neutral",
+    "joined": "-0671",
+    "color": "token:holder-7",
+    "left": "0600"
+  },
+  {
+    "id": "egypt",
+    "name": {
+      "en": "Egypt",
+      "zh": "埃及"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "achaemenid",
+    "name": {
+      "en": "Achaemenid Empire",
+      "zh": "阿契美尼德帝国"
+    },
+    "bloc": "neutral",
+    "joined": "-0500",
+    "color": "token:holder-1",
+    "left": "-0200"
+  },
+  {
+    "id": "macedon-alexander",
+    "name": {
+      "en": "Alexander's empire",
+      "zh": "亚历山大帝国"
+    },
+    "bloc": "neutral",
+    "joined": "-0333"
+  },
+  {
+    "id": "seleucid",
+    "name": {
+      "en": "Seleucid Empire",
+      "zh": "塞琉古帝国"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-1",
+    "left": "0117"
+  },
+  {
+    "id": "ptolemaic",
+    "name": {
+      "en": "Ptolemaic Kingdom",
+      "zh": "托勒密王国"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-3",
+    "left": "0117"
+  },
+  {
+    "id": "parthia",
+    "name": {
+      "en": "Parthia",
+      "zh": "帕提亚（安息）"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-8",
+    "left": "0600"
+  },
+  {
+    "id": "armenia-kingdom",
+    "name": {
+      "en": "Kingdom of Armenia",
+      "zh": "亚美尼亚王国"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-7",
+    "left": "1100"
+  },
+  {
+    "id": "atropatene",
+    "name": {
+      "en": "Atropatene",
+      "zh": "阿特罗帕特内"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-2",
+    "left": "0117"
+  },
+  {
+    "id": "pontus",
+    "name": {
+      "en": "Pontus",
+      "zh": "本都"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-2",
+    "left": "0117"
+  },
+  {
+    "id": "cappadocia",
+    "name": {
+      "en": "Cappadocia",
+      "zh": "卡帕多西亚"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-5",
+    "left": "0117"
+  },
+  {
+    "id": "galatia",
+    "name": {
+      "en": "Galatia",
+      "zh": "加拉太"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-3",
+    "left": "0117"
+  },
+  {
+    "id": "pergamon",
+    "name": {
+      "en": "Pergamon",
+      "zh": "帕加马"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-2",
+    "left": "0117"
+  },
+  {
+    "id": "bithynia",
+    "name": {
+      "en": "Bithynia",
+      "zh": "比提尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-4",
+    "left": "0117"
+  },
+  {
+    "id": "nabataeans",
+    "name": {
+      "en": "Nabataean Kingdom",
+      "zh": "纳巴泰王国"
+    },
+    "bloc": "neutral",
+    "joined": "-0164"
+  },
+  {
+    "id": "judea",
+    "name": {
+      "en": "Judea",
+      "zh": "犹地亚"
+    },
+    "bloc": "neutral",
+    "joined": "-0144"
+  },
+  {
+    "id": "osroene",
+    "name": {
+      "en": "Osroene",
+      "zh": "奥斯若恩"
+    },
+    "bloc": "neutral",
+    "joined": "-0063"
+  },
+  {
+    "id": "caucasian-iberia",
+    "name": {
+      "en": "Iberia (Caucasus)",
+      "zh": "高加索伊比利亚"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "color": "token:holder-6",
+    "left": "1100"
+  },
+  {
+    "id": "caucasian-albania",
+    "name": {
+      "en": "Albania (Caucasus)",
+      "zh": "高加索阿尔巴尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "color": "token:holder-7",
+    "left": "0600"
+  },
+  {
+    "id": "colchis-lazica",
+    "name": {
+      "en": "Colchis and Lazica",
+      "zh": "科尔基斯与拉齐卡"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "color": "token:holder-8",
+    "left": "0600"
+  },
+  {
+    "id": "himyar",
+    "name": {
+      "en": "Himyar",
+      "zh": "希木叶尔"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "color": "token:holder-2",
+    "left": "0600"
+  },
+  {
+    "id": "roman-empire",
+    "name": {
+      "en": "Roman Empire",
+      "zh": "罗马帝国"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "color": "token:holder-5",
+    "left": "0600"
+  },
+  {
+    "id": "sasanian",
+    "name": {
+      "en": "Sasanian Empire",
+      "zh": "萨珊帝国"
+    },
+    "bloc": "neutral",
+    "joined": "0600",
+    "color": "token:holder-3",
+    "left": "0800"
+  },
+  {
+    "id": "eastern-roman-empire",
+    "name": {
+      "en": "Eastern Roman Empire",
+      "zh": "东罗马帝国"
+    },
+    "bloc": "neutral",
+    "joined": "0600",
+    "color": "token:holder-1",
+    "left": "1520"
+  },
+  {
+    "id": "palmyra",
+    "name": {
+      "en": "Palmyrene Empire",
+      "zh": "帕尔米拉帝国"
+    },
+    "bloc": "neutral",
+    "joined": "0261"
+  },
+  {
+    "id": "ghassanids",
+    "name": {
+      "en": "Ghassanids",
+      "zh": "加萨尼王国"
+    },
+    "bloc": "neutral",
+    "joined": "0600",
+    "color": "token:holder-2",
+    "left": "0800"
+  },
+  {
+    "id": "lakhmids",
+    "name": {
+      "en": "Lakhmids",
+      "zh": "莱赫米王国"
+    },
+    "bloc": "neutral",
+    "joined": "0600",
+    "color": "token:holder-1",
+    "left": "0800"
+  },
+  {
+    "id": "aksum",
+    "name": {
+      "en": "Aksum",
+      "zh": "阿克苏姆"
+    },
+    "bloc": "neutral",
+    "joined": "0117",
+    "color": "token:holder-2",
+    "left": "1000"
+  },
+  {
+    "id": "rashidun",
+    "name": {
+      "en": "Rashidun Caliphate",
+      "zh": "正统哈里发国"
+    },
+    "bloc": "neutral",
+    "joined": "0633"
+  },
+  {
+    "id": "umayyad",
+    "name": {
+      "en": "Umayyad Caliphate",
+      "zh": "倭马亚哈里发国"
+    },
+    "bloc": "neutral",
+    "joined": "0656"
+  },
+  {
+    "id": "abbasid",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "zh": "阿拔斯哈里发国"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-6",
+    "left": "1000"
+  },
+  {
+    "id": "samanids",
+    "name": {
+      "en": "Samanids",
+      "zh": "萨曼王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0886"
+  },
+  {
+    "id": "tulunids",
+    "name": {
+      "en": "Tulunids",
+      "zh": "图伦王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0875"
+  },
+  {
+    "id": "hamdanids",
+    "name": {
+      "en": "Hamdanids",
+      "zh": "哈姆丹王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-4",
+    "left": "1100"
+  },
+  {
+    "id": "buyids",
+    "name": {
+      "en": "Buyids",
+      "zh": "白益王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-1",
+    "left": "1100"
+  },
+  {
+    "id": "fatimids",
+    "name": {
+      "en": "Fatimid Caliphate",
+      "zh": "法蒂玛哈里发国"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-2",
+    "left": "1190"
+  },
+  {
+    "id": "qarmatians",
+    "name": {
+      "en": "Qarmatians",
+      "zh": "卡尔马特派"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-5",
+    "left": "1100"
+  },
+  {
+    "id": "ziyadids",
+    "name": {
+      "en": "Ziyadids",
+      "zh": "齐亚德王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-8",
+    "left": "1190"
+  },
+  {
+    "id": "bagratid-armenia",
+    "name": {
+      "en": "Bagratid Armenia",
+      "zh": "巴格拉季昂亚美尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-5",
+    "left": "1100"
+  },
+  {
+    "id": "kingdom-of-georgia",
+    "name": {
+      "en": "Kingdom of Georgia",
+      "zh": "格鲁吉亚王国"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-3",
+    "left": "1520"
+  },
+  {
+    "id": "georgian-states",
+    "name": {
+      "en": "Georgian kingdoms and principalities",
+      "zh": "格鲁吉亚诸王国与公国"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-3",
+    "left": "1914-06-28"
+  },
+  {
+    "id": "shirvan",
+    "name": {
+      "en": "Shirvan",
+      "zh": "希尔万"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-8",
+    "left": "1639"
+  },
+  {
+    "id": "khazars",
+    "name": {
+      "en": "Khazars",
+      "zh": "哈扎尔汗国"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-7",
+    "left": "1000"
+  },
+  {
+    "id": "great-seljuk",
+    "name": {
+      "en": "Great Seljuk Empire",
+      "zh": "大塞尔柱帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-2",
+    "left": "1300"
+  },
+  {
+    "id": "sultanate-of-rum",
+    "name": {
+      "en": "Sultanate of Rum",
+      "zh": "鲁姆苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-7",
+    "left": "1300"
+  },
+  {
+    "id": "danishmendids",
+    "name": {
+      "en": "Danishmendids",
+      "zh": "达尼什曼德王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-8",
+    "left": "1190"
+  },
+  {
+    "id": "crusader-states",
+    "name": {
+      "en": "Crusader states",
+      "zh": "十字军诸国"
+    },
+    "bloc": "neutral",
+    "joined": "1099"
+  },
+  {
+    "id": "kingdom-of-jerusalem",
+    "name": {
+      "en": "Kingdom of Jerusalem",
+      "zh": "耶路撒冷王国"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-8",
+    "left": "1300"
+  },
+  {
+    "id": "antioch",
+    "name": {
+      "en": "Principality of Antioch",
+      "zh": "安条克公国"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-3",
+    "left": "1300"
+  },
+  {
+    "id": "tripoli-county",
+    "name": {
+      "en": "County of Tripoli",
+      "zh": "的黎波里伯国"
+    },
+    "bloc": "neutral",
+    "joined": "1190",
+    "color": "token:holder-5",
+    "left": "1300"
+  },
+  {
+    "id": "edessa-county",
+    "name": {
+      "en": "County of Edessa",
+      "zh": "埃德萨伯国"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-4",
+    "left": "1190"
+  },
+  {
+    "id": "zengids",
+    "name": {
+      "en": "Zengids",
+      "zh": "赞吉王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1190",
+    "color": "token:holder-5",
+    "left": "1300"
+  },
+  {
+    "id": "ayyubids",
+    "name": {
+      "en": "Ayyubids",
+      "zh": "阿尤布王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1190",
+    "color": "token:holder-1",
+    "left": "1300"
+  },
+  {
+    "id": "cilician-armenia",
+    "name": {
+      "en": "Cilician Armenia",
+      "zh": "奇里乞亚亚美尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-6",
+    "left": "1405"
+  },
+  {
+    "id": "trebizond",
+    "name": {
+      "en": "Empire of Trebizond",
+      "zh": "特拉布宗帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "color": "token:holder-8",
+    "left": "1520"
+  },
+  {
+    "id": "khwarazm",
+    "name": {
+      "en": "Khwarazm",
+      "zh": "花剌子模"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-8",
+    "left": "1300"
+  },
+  {
+    "id": "nicaea",
+    "name": {
+      "en": "Empire of Nicaea",
+      "zh": "尼西亚帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1206"
+  },
+  {
+    "id": "latin-empire",
+    "name": {
+      "en": "Latin Empire",
+      "zh": "拉丁帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1206"
+  },
+  {
+    "id": "rasulids",
+    "name": {
+      "en": "Rasulids",
+      "zh": "拉苏勒王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "color": "token:holder-4",
+    "left": "1520"
+  },
+  {
+    "id": "nabhanis",
+    "name": {
+      "en": "Nabhanis",
+      "zh": "纳卜哈尼王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1190",
+    "color": "token:holder-5",
+    "left": "1520"
+  },
+  {
+    "id": "mamluks",
+    "name": {
+      "en": "Mamluk Sultanate",
+      "zh": "马穆鲁克苏丹国"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "color": "token:holder-5",
+    "left": "1520"
+  },
+  {
+    "id": "mongol-empire",
+    "name": {
+      "en": "Mongol Empire",
+      "zh": "蒙古帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1206"
+  },
+  {
+    "id": "ilkhanate",
+    "name": {
+      "en": "Ilkhanate",
+      "zh": "伊儿汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "color": "token:holder-2",
+    "left": "1405"
+  },
+  {
+    "id": "jalayirids",
+    "name": {
+      "en": "Jalayirids",
+      "zh": "札剌亦儿王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1344"
+  },
+  {
+    "id": "kara-koyunlu",
+    "name": {
+      "en": "Kara Koyunlu",
+      "zh": "黑羊王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1375"
+  },
+  {
+    "id": "ak-koyunlu",
+    "name": {
+      "en": "Ak Koyunlu",
+      "zh": "白羊王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1407"
+  },
+  {
+    "id": "anatolian-beyliks",
+    "name": {
+      "en": "Anatolian beyliks",
+      "zh": "安纳托利亚诸贝伊国"
+    },
+    "bloc": "neutral",
+    "joined": "1405",
+    "color": "token:holder-3",
+    "left": "1520"
+  },
+  {
+    "id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "zh": "奥斯曼帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1405",
+    "color": "token:holder-2",
+    "left": "1923-07-24"
+  },
+  {
+    "id": "karaman",
+    "name": {
+      "en": "Karaman",
+      "zh": "卡拉曼"
+    },
+    "bloc": "neutral",
+    "joined": "1405",
+    "color": "token:holder-4",
+    "left": "1520"
+  },
+  {
+    "id": "cyprus-lusignan",
+    "name": {
+      "en": "Kingdom of Cyprus",
+      "zh": "塞浦路斯王国"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "color": "token:holder-4",
+    "left": "1520"
+  },
+  {
+    "id": "timurids",
+    "name": {
+      "en": "Timurid Empire",
+      "zh": "帖木儿帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1405",
+    "color": "token:holder-1",
+    "left": "1520"
+  },
+  {
+    "id": "golden-horde",
+    "name": {
+      "en": "Golden Horde",
+      "zh": "金帐汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "color": "token:holder-1",
+    "left": "1520"
+  },
+  {
+    "id": "jarwanids",
+    "name": {
+      "en": "Jarwanids",
+      "zh": "贾尔万王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1405",
+    "color": "token:holder-4",
+    "left": "1520"
+  },
+  {
+    "id": "safavid",
+    "name": {
+      "en": "Safavid Iran",
+      "zh": "萨法维王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1520",
+    "color": "token:holder-7",
+    "left": "1800"
+  },
+  {
+    "id": "afsharid",
+    "name": {
+      "en": "Afsharid Iran",
+      "zh": "阿夫沙尔王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1734"
+  },
+  {
+    "id": "zand",
+    "name": {
+      "en": "Zand Iran",
+      "zh": "赞德王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1748"
+  },
+  {
+    "id": "qajar",
+    "name": {
+      "en": "Qajar Iran",
+      "zh": "恺加王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1800",
+    "color": "token:holder-4",
+    "left": "1923-07-24"
+  },
+  {
+    "id": "portuguese-empire",
+    "name": {
+      "en": "Portuguese Empire",
+      "zh": "葡萄牙帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1520",
+    "color": "token:holder-1",
+    "left": "1639"
+  },
+  {
+    "id": "oman",
+    "name": {
+      "en": "Oman",
+      "zh": "阿曼"
+    },
+    "bloc": "neutral",
+    "joined": "1639",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "qasimids",
+    "name": {
+      "en": "Qasimids",
+      "zh": "卡西姆王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1639",
+    "color": "token:holder-8",
+    "left": "1914-06-28"
+  },
+  {
+    "id": "jabrids",
+    "name": {
+      "en": "Jabrids",
+      "zh": "贾布尔王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1520",
+    "color": "token:holder-6",
+    "left": "1639"
+  },
+  {
+    "id": "bani-khalid",
+    "name": {
+      "en": "Bani Khalid",
+      "zh": "巴尼哈立德"
+    },
+    "bloc": "neutral",
+    "joined": "1640"
+  },
+  {
+    "id": "diriyah",
+    "name": {
+      "en": "Emirate of Diriyah",
+      "zh": "德拉伊耶酋长国"
+    },
+    "bloc": "neutral",
+    "joined": "1800",
+    "color": "token:holder-3",
+    "left": "1914-06-28"
+  },
+  {
+    "id": "kuwait",
+    "name": {
+      "en": "Kuwait",
+      "zh": "科威特"
+    },
+    "bloc": "neutral",
+    "joined": "1800",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "hotaki",
+    "name": {
+      "en": "Hotak dynasty",
+      "zh": "霍塔克王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1709"
+  },
+  {
+    "id": "caucasian-khanates",
+    "name": {
+      "en": "Khanates of the Caucasus",
+      "zh": "高加索诸汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1748"
+  },
+  {
+    "id": "kalmyk-khanate",
+    "name": {
+      "en": "Kalmyk Khanate",
+      "zh": "卡尔梅克汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1639",
+    "color": "token:holder-3",
+    "left": "1800"
+  },
+  {
+    "id": "russian-empire",
+    "name": {
+      "en": "Russian Empire",
+      "zh": "俄罗斯帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1800",
+    "color": "token:holder-5",
+    "left": "1923-07-24"
+  },
+  {
+    "id": "egypt-muhammad-ali",
+    "name": {
+      "en": "Muhammad Ali's Egypt",
+      "zh": "穆罕默德·阿里治下的埃及"
+    },
+    "bloc": "neutral",
+    "joined": "1805"
+  },
+  {
+    "id": "nejd",
+    "name": {
+      "en": "Nejd",
+      "zh": "内志"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-6",
+    "left": "1949-07-20"
+  },
+  {
+    "id": "jabal-shammar",
+    "name": {
+      "en": "Jabal Shammar",
+      "zh": "沙马尔山酋长国"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-7",
+    "left": "1923-07-24"
+  },
+  {
+    "id": "hejaz",
+    "name": {
+      "en": "Hejaz",
+      "zh": "汉志"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-8",
+    "left": "1949-07-20"
+  },
+  {
+    "id": "asir",
+    "name": {
+      "en": "Asir",
+      "zh": "阿西尔"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-7",
+    "left": "1949-07-20"
+  },
+  {
+    "id": "yemen-imamate",
+    "name": {
+      "en": "Imamate of Yemen",
+      "zh": "也门伊玛目国"
+    },
+    "bloc": "neutral",
+    "joined": "1814"
+  },
+  {
+    "id": "aden",
+    "name": {
+      "en": "Aden",
+      "zh": "亚丁"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-3",
+    "left": "1990-05-22"
+  },
+  {
+    "id": "trucial-states",
+    "name": {
+      "en": "Trucial States",
+      "zh": "休战诸国"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-4",
+    "left": "1990-05-22"
+  },
+  {
+    "id": "qatar",
+    "name": {
+      "en": "Qatar",
+      "zh": "卡塔尔"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "bahrain",
+    "name": {
+      "en": "Bahrain",
+      "zh": "巴林"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "muscat-oman",
+    "name": {
+      "en": "Muscat and Oman",
+      "zh": "马斯喀特与阿曼"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-2",
+    "left": "1990-05-22"
+  },
+  {
+    "id": "imamate-of-oman",
+    "name": {
+      "en": "Imamate of Oman",
+      "zh": "阿曼伊玛目国"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-5",
+    "left": "1923-07-24"
+  },
+  {
+    "id": "british-empire",
+    "name": {
+      "en": "British Empire",
+      "zh": "大英帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "georgia",
+    "name": {
+      "en": "Georgia",
+      "zh": "格鲁吉亚"
+    },
+    "bloc": "neutral",
+    "joined": "1949-07-20",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "armenia",
+    "name": {
+      "en": "Armenia",
+      "zh": "亚美尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1949-07-20",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "azerbaijan",
+    "name": {
+      "en": "Azerbaijan",
+      "zh": "阿塞拜疆"
+    },
+    "bloc": "neutral",
+    "joined": "1949-07-20",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "transcaucasian-sfsr",
+    "name": {
+      "en": "Transcaucasian SFSR",
+      "zh": "外高加索苏维埃联邦"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-7",
+    "left": "1949-07-20"
+  },
+  {
+    "id": "greece",
+    "name": {
+      "en": "Greece",
+      "zh": "希腊"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "turkey",
+    "name": {
+      "en": "Turkey",
+      "zh": "土耳其"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "persia",
+    "name": {
+      "en": "Iran (Persia)",
+      "zh": "伊朗（波斯）"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "saudi-arabia",
+    "name": {
+      "en": "Saudi Arabia",
+      "zh": "沙特阿拉伯"
+    },
+    "bloc": "neutral",
+    "joined": "1949-07-20",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "yemen-kingdom",
+    "name": {
+      "en": "Kingdom of Yemen",
+      "zh": "也门王国"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-5",
+    "left": "1967-06-11"
+  },
+  {
+    "id": "north-yemen",
+    "name": {
+      "en": "North Yemen",
+      "zh": "北也门"
+    },
+    "bloc": "neutral",
+    "joined": "1967-06-11",
+    "color": "token:holder-1",
+    "left": "1990-05-22"
+  },
+  {
+    "id": "south-yemen",
+    "name": {
+      "en": "South Yemen",
+      "zh": "南也门"
+    },
+    "bloc": "neutral",
+    "joined": "1969"
+  },
+  {
+    "id": "aden-protectorate",
+    "name": {
+      "en": "Aden Protectorate",
+      "zh": "亚丁保护国"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-7",
+    "left": "1967-06-11"
+  },
+  {
+    "id": "uae",
+    "name": {
+      "en": "United Arab Emirates",
+      "zh": "阿拉伯联合酋长国"
+    },
+    "bloc": "neutral",
+    "joined": "1990-05-22",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "iraq",
+    "name": {
+      "en": "Iraq",
+      "zh": "伊拉克"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "syria",
+    "name": {
+      "en": "Syria",
+      "zh": "叙利亚"
+    },
+    "bloc": "neutral",
+    "joined": "1949-07-20",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "lebanon",
+    "name": {
+      "en": "Lebanon",
+      "zh": "黎巴嫩"
+    },
+    "bloc": "neutral",
+    "joined": "1949-07-20",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "transjordan",
+    "name": {
+      "en": "Transjordan",
+      "zh": "外约旦"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-3",
+    "left": "1949-07-20"
+  },
+  {
+    "id": "jordan",
+    "name": {
+      "en": "Jordan",
+      "zh": "约旦"
+    },
+    "bloc": "neutral",
+    "joined": "1949-07-20",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "mandatory-palestine",
+    "name": {
+      "en": "Mandatory Palestine",
+      "zh": "委任统治巴勒斯坦"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-2",
+    "left": "1949-07-20"
+  },
+  {
+    "id": "french-mandate",
+    "name": {
+      "en": "French mandate",
+      "zh": "法国委任统治区"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-4",
+    "left": "1949-07-20"
+  },
+  {
+    "id": "israel",
+    "name": {
+      "en": "Israel",
+      "zh": "以色列"
+    },
+    "bloc": "neutral",
+    "joined": "1949-07-20",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "palestinian-territory",
+    "name": {
+      "en": "Palestinian territory",
+      "zh": "巴勒斯坦领土"
+    },
+    "bloc": "neutral",
+    "joined": "1967-06-11",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "uar",
+    "name": {
+      "en": "United Arab Republic",
+      "zh": "阿拉伯联合共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1958"
+  },
+  {
+    "id": "cyprus",
+    "name": {
+      "en": "Cyprus",
+      "zh": "塞浦路斯"
+    },
+    "bloc": "neutral",
+    "joined": "1967-06-11",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "northern-cyprus",
+    "name": {
+      "en": "Northern Cyprus",
+      "zh": "北塞浦路斯"
+    },
+    "bloc": "neutral",
+    "joined": "1990-05-22",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "soviet-union",
+    "name": {
+      "en": "Soviet Union",
+      "zh": "苏联"
+    },
+    "bloc": "neutral",
+    "joined": "1923-07-24",
+    "color": "token:holder-3",
+    "left": "1994-05-12"
+  },
+  {
+    "id": "kurdistan-region",
+    "name": {
+      "en": "Kurdistan Region (Iraq)",
+      "zh": "库尔德斯坦地区（伊拉克）"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-12",
+    "color": "token:holder-1",
+    "left": "2025-12-31"
+  },
+  {
+    "id": "yemen",
+    "name": {
+      "en": "Yemen",
+      "zh": "也门"
+    },
+    "bloc": "neutral",
+    "joined": "1990-05-22",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "abkhazia",
+    "name": {
+      "en": "Abkhazia",
+      "zh": "阿布哈兹"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-12",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "south-ossetia",
+    "name": {
+      "en": "South Ossetia",
+      "zh": "南奥塞梯"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-12",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "artsakh",
+    "name": {
+      "en": "Nagorno-Karabakh (Artsakh)",
+      "zh": "纳戈尔诺—卡拉巴赫（阿尔察赫）"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-12",
+    "color": "token:holder-6",
+    "left": "2025-12-31"
+  },
+  {
+    "id": "russia",
+    "name": {
+      "en": "Russia",
+      "zh": "俄罗斯"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-12",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "turkmenistan",
+    "name": {
+      "en": "Turkmenistan",
+      "zh": "土库曼斯坦"
+    },
+    "bloc": "neutral",
+    "joined": "1994-05-12",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "afghanistan",
+    "name": {
+      "en": "Afghanistan",
+      "zh": "阿富汗"
+    },
+    "bloc": "neutral",
+    "joined": "1800",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "minaeans-wa",
+    "name": {
+      "en": "Minaeans",
+      "zh": "米奈人"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-3",
+    "left": "0117"
+  },
+  {
+    "id": "qataban-wa",
+    "name": {
+      "en": "Qataban",
+      "zh": "卡塔班"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-1",
+    "left": "0117"
+  },
+  {
+    "id": "paphlagonia-wa",
+    "name": {
+      "en": "Paphlagonia",
+      "zh": "帕夫拉戈尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-6",
+    "left": "0117"
+  },
+  {
+    "id": "sophene-wa",
+    "name": {
+      "en": "Sophene",
+      "zh": "索菲尼"
+    },
+    "bloc": "neutral",
+    "joined": "-0200",
+    "color": "token:holder-7",
+    "left": "0117"
+  },
+  {
+    "id": "ghaznavids-wa",
+    "name": {
+      "en": "Ghaznavids",
+      "zh": "伽色尼王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-4",
+    "left": "1190"
+  },
+  {
+    "id": "uyunids-wa",
+    "name": {
+      "en": "Uyunids",
+      "zh": "乌尤尼王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-7",
+    "left": "1300"
+  },
+  {
+    "id": "zurayids-wa",
+    "name": {
+      "en": "Zurayids",
+      "zh": "祖赖王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-6",
+    "left": "1190"
+  },
+  {
+    "id": "najahids-wa",
+    "name": {
+      "en": "Najahids",
+      "zh": "奈贾赫王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1100",
+    "color": "token:holder-1",
+    "left": "1190"
+  },
+  {
+    "id": "usfurids-wa",
+    "name": {
+      "en": "Usfurids",
+      "zh": "乌斯富尔王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "color": "token:holder-6",
+    "left": "1405"
+  },
+  {
+    "id": "genoa-wa",
+    "name": {
+      "en": "Genoese coastal possessions",
+      "zh": "热那亚沿海领地"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "color": "token:holder-3",
+    "left": "1639"
+  },
+  {
+    "id": "venice-wa",
+    "name": {
+      "en": "Venetian coastal possessions",
+      "zh": "威尼斯沿海领地"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "color": "token:holder-5",
+    "left": "1800"
+  }
+]

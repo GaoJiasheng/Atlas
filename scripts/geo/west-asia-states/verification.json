@@ -1,0 +1,566 @@
+{
+  "counts": [
+    {
+      "id": "K0",
+      "holders": 5,
+      "features": 5
+    },
+    {
+      "id": "K1",
+      "holders": 3,
+      "features": 3
+    },
+    {
+      "id": "K2",
+      "holders": 15,
+      "features": 15
+    },
+    {
+      "id": "K3",
+      "holders": 8,
+      "features": 8
+    },
+    {
+      "id": "K4",
+      "holders": 5,
+      "features": 5
+    },
+    {
+      "id": "K5",
+      "holders": 6,
+      "features": 6
+    },
+    {
+      "id": "K6",
+      "holders": 12,
+      "features": 12
+    },
+    {
+      "id": "K7",
+      "holders": 16,
+      "features": 16
+    },
+    {
+      "id": "K8",
+      "holders": 14,
+      "features": 14
+    },
+    {
+      "id": "K9",
+      "holders": 12,
+      "features": 12
+    },
+    {
+      "id": "K10",
+      "holders": 15,
+      "features": 15
+    },
+    {
+      "id": "K11",
+      "holders": 8,
+      "features": 8
+    },
+    {
+      "id": "K12",
+      "holders": 7,
+      "features": 7
+    },
+    {
+      "id": "K13",
+      "holders": 9,
+      "features": 9
+    },
+    {
+      "id": "K14",
+      "holders": 18,
+      "features": 19
+    },
+    {
+      "id": "K15",
+      "holders": 23,
+      "features": 28
+    },
+    {
+      "id": "K16",
+      "holders": 24,
+      "features": 26
+    },
+    {
+      "id": "K17",
+      "holders": 25,
+      "features": 29
+    },
+    {
+      "id": "K18",
+      "holders": 25,
+      "features": 29
+    },
+    {
+      "id": "K19",
+      "holders": 30,
+      "features": 34
+    },
+    {
+      "id": "K20",
+      "holders": 28,
+      "features": 34
+    }
+  ],
+  "checks": [
+    {
+      "frame": "K0",
+      "place": "Nineveh",
+      "at": [
+        43.15,
+        36.36
+      ],
+      "expected": "neo-assyria",
+      "actual": [
+        "neo-assyria"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K0",
+      "place": "Susa",
+      "at": [
+        48.26,
+        32.19
+      ],
+      "expected": "elam",
+      "actual": [
+        "elam"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K1",
+      "place": "Persepolis",
+      "at": [
+        52.89,
+        29.94
+      ],
+      "expected": "achaemenid",
+      "actual": [
+        "achaemenid"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K2",
+      "place": "Antioch",
+      "at": [
+        36.16,
+        36.2
+      ],
+      "expected": "seleucid",
+      "actual": [
+        "seleucid"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K3",
+      "place": "Babylon",
+      "at": [
+        44.42,
+        32.54
+      ],
+      "expected": "roman-empire",
+      "actual": [
+        "roman-empire"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K3",
+      "place": "Basra",
+      "at": [
+        47.78,
+        30.51
+      ],
+      "expected": "roman-empire",
+      "actual": [
+        "roman-empire"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K4",
+      "place": "Ctesiphon",
+      "at": [
+        44.58,
+        33.09
+      ],
+      "expected": "sasanian",
+      "actual": [
+        "sasanian"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K5",
+      "place": "Baghdad",
+      "at": [
+        44.37,
+        33.32
+      ],
+      "expected": "abbasid",
+      "actual": [
+        "abbasid"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K7",
+      "place": "Jerusalem",
+      "at": [
+        35.23,
+        31.78
+      ],
+      "expected": "kingdom-of-jerusalem",
+      "actual": [
+        "kingdom-of-jerusalem"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K8",
+      "place": "Jerusalem",
+      "at": [
+        35.23,
+        31.78
+      ],
+      "expected": "ayyubids",
+      "actual": [
+        "ayyubids"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K9",
+      "place": "Baghdad",
+      "at": [
+        44.37,
+        33.32
+      ],
+      "expected": "ilkhanate",
+      "actual": [
+        "ilkhanate"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K10",
+      "place": "Isfahan",
+      "at": [
+        51.67,
+        32.65
+      ],
+      "expected": "timurids",
+      "actual": [
+        "timurids"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K11",
+      "place": "Istanbul",
+      "at": [
+        28.98,
+        41.01
+      ],
+      "expected": "ottoman-empire",
+      "actual": [
+        "ottoman-empire"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K11",
+      "place": "Tabriz",
+      "at": [
+        46.29,
+        38.08
+      ],
+      "expected": "safavid",
+      "actual": [
+        "safavid"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K12",
+      "place": "Baghdad",
+      "at": [
+        44.37,
+        33.32
+      ],
+      "expected": "ottoman-empire",
+      "actual": [
+        "ottoman-empire"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K13",
+      "place": "Riyadh",
+      "at": [
+        46.68,
+        24.71
+      ],
+      "expected": "diriyah",
+      "actual": [
+        "diriyah"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K14",
+      "place": "Kuwait",
+      "at": [
+        47.98,
+        29.37
+      ],
+      "expected": "kuwait",
+      "actual": [
+        "kuwait"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K14",
+      "place": "Riyadh",
+      "at": [
+        46.68,
+        24.71
+      ],
+      "expected": "nejd",
+      "actual": [
+        "nejd"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K14",
+      "place": "Hail",
+      "at": [
+        41.69,
+        27.52
+      ],
+      "expected": "jabal-shammar",
+      "actual": [
+        "jabal-shammar"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K15",
+      "place": "Alexandretta",
+      "at": [
+        36.17,
+        36.58
+      ],
+      "expected": "french-mandate",
+      "actual": [
+        "french-mandate"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K16",
+      "place": "Ramallah",
+      "at": [
+        35.2,
+        31.9
+      ],
+      "expected": "jordan",
+      "actual": [
+        "jordan"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K16",
+      "place": "Gaza",
+      "at": [
+        34.45,
+        31.5
+      ],
+      "expected": "egypt",
+      "actual": [
+        "egypt"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K17",
+      "place": "Ramallah",
+      "at": [
+        35.2,
+        31.9
+      ],
+      "expected": "palestinian-territory",
+      "actual": [
+        "palestinian-territory"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K17",
+      "place": "Gaza",
+      "at": [
+        34.45,
+        31.5
+      ],
+      "expected": "palestinian-territory",
+      "actual": [
+        "palestinian-territory"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K17",
+      "place": "Sinai",
+      "at": [
+        33.8,
+        29.5
+      ],
+      "expected": "israel",
+      "actual": [
+        "israel"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K18",
+      "place": "Sinai",
+      "at": [
+        33.8,
+        29.5
+      ],
+      "expected": "egypt",
+      "actual": [
+        "egypt"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K18",
+      "place": "Kyrenia",
+      "at": [
+        33.31,
+        35.33
+      ],
+      "expected": "northern-cyprus",
+      "actual": [
+        "northern-cyprus"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K19",
+      "place": "Stepanakert",
+      "at": [
+        46.75,
+        39.82
+      ],
+      "expected": "artsakh",
+      "actual": [
+        "artsakh"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K19",
+      "place": "Erbil",
+      "at": [
+        44.01,
+        36.19
+      ],
+      "expected": "kurdistan-region",
+      "actual": [
+        "kurdistan-region"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K20",
+      "place": "Stepanakert",
+      "at": [
+        46.75,
+        39.82
+      ],
+      "expected": "azerbaijan",
+      "actual": [
+        "azerbaijan"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K20",
+      "place": "Erbil",
+      "at": [
+        44.01,
+        36.19
+      ],
+      "expected": "iraq",
+      "actual": [
+        "iraq"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K20",
+      "place": "Ramallah",
+      "at": [
+        35.2,
+        31.9
+      ],
+      "expected": "palestinian-territory",
+      "actual": [
+        "palestinian-territory"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K20",
+      "place": "Gaza",
+      "at": [
+        34.45,
+        31.5
+      ],
+      "expected": "palestinian-territory",
+      "actual": [
+        "palestinian-territory"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K20",
+      "place": "East Jerusalem",
+      "at": [
+        35.24,
+        31.78
+      ],
+      "expected": "israel",
+      "actual": [
+        "israel"
+      ],
+      "pass": true
+    },
+    {
+      "frame": "K20",
+      "place": "Quneitra",
+      "at": [
+        35.82,
+        33.13
+      ],
+      "expected": "syria",
+      "actual": [
+        "syria"
+      ],
+      "pass": true
+    }
+  ]
+}

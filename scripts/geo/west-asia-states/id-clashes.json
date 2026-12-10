@@ -1,0 +1,164 @@
+{
+  "policy": "Spec \u00a74.1 explicitly reuses historical holder IDs; no suffixes applied.",
+  "shared": {
+    "caucasian-iberia": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "caucasian-albania": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "roman-empire": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "eastern-roman-empire": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "lakhmids": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "hamdanids": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "buyids": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "fatimids": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "georgian-states": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "khazars": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "cilician-armenia": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "trebizond": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "mamluks": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "anatolian-beyliks": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "ottoman-empire": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "timurids": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/central-asia-states/data/entities.json"
+    ],
+    "golden-horde": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/central-asia-states/data/entities.json",
+      "src/content/topics/silk-road/data/entities.json"
+    ],
+    "safavid": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/central-asia-states/data/entities.json"
+    ],
+    "kalmyk-khanate": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/central-asia-states/data/entities.json"
+    ],
+    "georgia": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/ww1/data/entities.json"
+    ],
+    "armenia": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/ww1/data/entities.json"
+    ],
+    "azerbaijan": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/ww1/data/entities.json"
+    ],
+    "greece": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/ww2/data/entities.json",
+      "src/content/topics/ww1/data/entities.json"
+    ],
+    "turkey": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/ww2/data/entities.json"
+    ],
+    "persia": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/ww1/data/entities.json"
+    ],
+    "cyprus": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "northern-cyprus": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "soviet-union": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/central-asia-states/data/entities.json",
+      "src/content/topics/china-1911-1949/data/entities.json"
+    ],
+    "abkhazia": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "south-ossetia": [
+      "src/content/topics/europe-states/data/entities.json"
+    ],
+    "russia": [
+      "src/content/topics/europe-states/data/entities.json",
+      "src/content/topics/central-asia-states/data/entities.json",
+      "src/content/topics/ww1/data/entities.json"
+    ],
+    "achaemenid": [
+      "src/content/topics/south-asia-states/data/entities.json",
+      "src/content/topics/central-asia-states/data/entities.json",
+      "src/content/topics/ancient-civilisations/data/entities.json"
+    ],
+    "seleucid": [
+      "src/content/topics/south-asia-states/data/entities.json"
+    ],
+    "afghanistan": [
+      "src/content/topics/south-asia-states/data/entities.json",
+      "src/content/topics/central-asia-states/data/entities.json"
+    ],
+    "parthia": [
+      "src/content/topics/central-asia-states/data/entities.json",
+      "src/content/topics/silk-road/data/entities.json"
+    ],
+    "sasanian": [
+      "src/content/topics/central-asia-states/data/entities.json",
+      "src/content/topics/silk-road/data/entities.json"
+    ],
+    "abbasid": [
+      "src/content/topics/central-asia-states/data/entities.json",
+      "src/content/topics/silk-road/data/entities.json"
+    ],
+    "samanids": [
+      "src/content/topics/central-asia-states/data/entities.json"
+    ],
+    "khwarazm": [
+      "src/content/topics/central-asia-states/data/entities.json",
+      "src/content/topics/silk-road/data/entities.json"
+    ],
+    "mongol-empire": [
+      "src/content/topics/central-asia-states/data/entities.json"
+    ],
+    "ilkhanate": [
+      "src/content/topics/central-asia-states/data/entities.json",
+      "src/content/topics/silk-road/data/entities.json"
+    ],
+    "russian-empire": [
+      "src/content/topics/central-asia-states/data/entities.json"
+    ],
+    "turkmenistan": [
+      "src/content/topics/central-asia-states/data/entities.json"
+    ],
+    "egypt": [
+      "src/content/topics/ancient-civilisations/data/entities.json"
+    ],
+    "hejaz": [
+      "src/content/topics/ww1/data/entities.json"
+    ]
+  }
+}

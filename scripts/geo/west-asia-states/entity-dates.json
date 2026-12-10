@@ -1,0 +1,1520 @@
+[
+  {
+    "id": "neo-assyria",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0671",
+    "left": "-0500",
+    "frames": [
+      "K0"
+    ]
+  },
+  {
+    "id": "babylonia",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Babylonia",
+    "joined": "-0900",
+    "frames": []
+  },
+  {
+    "id": "neo-babylonia",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Neo-Babylonian Empire",
+    "joined": "-0600",
+    "frames": []
+  },
+  {
+    "id": "media",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Median Kingdom",
+    "joined": "-0615",
+    "frames": []
+  },
+  {
+    "id": "urartu",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Kingdom of Urartu",
+    "joined": "-0800",
+    "frames": []
+  },
+  {
+    "id": "elam",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0671",
+    "left": "-0500",
+    "frames": [
+      "K0"
+    ]
+  },
+  {
+    "id": "israel-kingdom",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Kingdom of Israel",
+    "joined": "-0900",
+    "frames": []
+  },
+  {
+    "id": "judah",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Kingdom of Judah",
+    "joined": "-0900",
+    "frames": []
+  },
+  {
+    "id": "phoenician-cities",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Phoenicia",
+    "joined": "-0900",
+    "frames": []
+  },
+  {
+    "id": "neo-hittite-states",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Neo-Hittite states",
+    "joined": "-0900",
+    "frames": []
+  },
+  {
+    "id": "lydia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0671",
+    "left": "-0500",
+    "frames": [
+      "K0"
+    ]
+  },
+  {
+    "id": "phrygia",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Phrygia",
+    "joined": "-0900",
+    "frames": []
+  },
+  {
+    "id": "sabaeans",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0671",
+    "left": "0117",
+    "frames": [
+      "K0",
+      "K1",
+      "K2"
+    ]
+  },
+  {
+    "id": "hadhramaut",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0671",
+    "left": "0600",
+    "frames": [
+      "K0",
+      "K1",
+      "K2",
+      "K3"
+    ]
+  },
+  {
+    "id": "egypt",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "frames": [
+      "K14",
+      "K15",
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "achaemenid",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0500",
+    "left": "-0200",
+    "frames": [
+      "K1"
+    ]
+  },
+  {
+    "id": "macedon-alexander",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Macedonian Empire",
+    "joined": "-0333",
+    "frames": []
+  },
+  {
+    "id": "seleucid",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "ptolemaic",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "parthia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0600",
+    "frames": [
+      "K2",
+      "K3"
+    ]
+  },
+  {
+    "id": "armenia-kingdom",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1000",
+    "left": "1100",
+    "frames": [
+      "K6"
+    ]
+  },
+  {
+    "id": "atropatene",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "pontus",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "cappadocia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "galatia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "pergamon",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "bithynia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "nabataeans",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Nabataeans",
+    "joined": "-0164",
+    "frames": []
+  },
+  {
+    "id": "judea",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Judea",
+    "joined": "-0144",
+    "frames": []
+  },
+  {
+    "id": "osroene",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Kingdom of Osroene",
+    "joined": "-0063",
+    "frames": []
+  },
+  {
+    "id": "caucasian-iberia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0117",
+    "left": "1100",
+    "frames": [
+      "K3",
+      "K6"
+    ]
+  },
+  {
+    "id": "caucasian-albania",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0117",
+    "left": "0600",
+    "frames": [
+      "K3"
+    ]
+  },
+  {
+    "id": "colchis-lazica",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0117",
+    "left": "0600",
+    "frames": [
+      "K3"
+    ]
+  },
+  {
+    "id": "himyar",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0117",
+    "left": "0600",
+    "frames": [
+      "K3"
+    ]
+  },
+  {
+    "id": "roman-empire",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0117",
+    "left": "0600",
+    "frames": [
+      "K3"
+    ]
+  },
+  {
+    "id": "sasanian",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0600",
+    "left": "0800",
+    "frames": [
+      "K4"
+    ]
+  },
+  {
+    "id": "eastern-roman-empire",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0600",
+    "left": "1520",
+    "frames": [
+      "K4",
+      "K5",
+      "K6",
+      "K7",
+      "K8",
+      "K9",
+      "K10"
+    ]
+  },
+  {
+    "id": "palmyra",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Palmyrene Empire",
+    "joined": "0261",
+    "frames": []
+  },
+  {
+    "id": "ghassanids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0600",
+    "left": "0800",
+    "frames": [
+      "K4"
+    ]
+  },
+  {
+    "id": "lakhmids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0600",
+    "left": "0800",
+    "frames": [
+      "K4"
+    ]
+  },
+  {
+    "id": "aksum",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0117",
+    "left": "1000",
+    "frames": [
+      "K3",
+      "K4",
+      "K5"
+    ]
+  },
+  {
+    "id": "rashidun",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Rashidun Caliphate",
+    "joined": "0633",
+    "frames": []
+  },
+  {
+    "id": "umayyad",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Umayyad Caliphate",
+    "joined": "0656",
+    "frames": []
+  },
+  {
+    "id": "abbasid",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0800",
+    "left": "1000",
+    "frames": [
+      "K5"
+    ]
+  },
+  {
+    "id": "samanids",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Samanid Empire",
+    "joined": "0886",
+    "frames": []
+  },
+  {
+    "id": "tulunids",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Tulunids",
+    "joined": "0875",
+    "frames": []
+  },
+  {
+    "id": "hamdanids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1000",
+    "left": "1100",
+    "frames": [
+      "K6"
+    ]
+  },
+  {
+    "id": "buyids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1000",
+    "left": "1100",
+    "frames": [
+      "K6"
+    ]
+  },
+  {
+    "id": "fatimids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1000",
+    "left": "1190",
+    "frames": [
+      "K6",
+      "K7"
+    ]
+  },
+  {
+    "id": "qarmatians",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1000",
+    "left": "1100",
+    "frames": [
+      "K6"
+    ]
+  },
+  {
+    "id": "ziyadids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1000",
+    "left": "1190",
+    "frames": [
+      "K6",
+      "K7"
+    ]
+  },
+  {
+    "id": "bagratid-armenia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1000",
+    "left": "1100",
+    "frames": [
+      "K6"
+    ]
+  },
+  {
+    "id": "kingdom-of-georgia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1520",
+    "frames": [
+      "K7",
+      "K8",
+      "K10"
+    ]
+  },
+  {
+    "id": "georgian-states",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0800",
+    "left": "1914-06-28",
+    "frames": [
+      "K5",
+      "K11",
+      "K12",
+      "K13"
+    ]
+  },
+  {
+    "id": "shirvan",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1000",
+    "left": "1639",
+    "frames": [
+      "K6",
+      "K8",
+      "K11"
+    ]
+  },
+  {
+    "id": "khazars",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0800",
+    "left": "1000",
+    "frames": [
+      "K5"
+    ]
+  },
+  {
+    "id": "great-seljuk",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1000",
+    "left": "1300",
+    "frames": [
+      "K6",
+      "K7",
+      "K8"
+    ]
+  },
+  {
+    "id": "sultanate-of-rum",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1300",
+    "frames": [
+      "K7",
+      "K8"
+    ]
+  },
+  {
+    "id": "danishmendids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1190",
+    "frames": [
+      "K7"
+    ]
+  },
+  {
+    "id": "crusader-states",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Kingdom of Jerusalem",
+    "joined": "1099",
+    "frames": []
+  },
+  {
+    "id": "kingdom-of-jerusalem",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1300",
+    "frames": [
+      "K7",
+      "K8"
+    ]
+  },
+  {
+    "id": "antioch",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1300",
+    "frames": [
+      "K7",
+      "K8"
+    ]
+  },
+  {
+    "id": "tripoli-county",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1190",
+    "left": "1300",
+    "frames": [
+      "K8"
+    ]
+  },
+  {
+    "id": "edessa-county",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1190",
+    "frames": [
+      "K7"
+    ]
+  },
+  {
+    "id": "zengids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1190",
+    "left": "1300",
+    "frames": [
+      "K8"
+    ]
+  },
+  {
+    "id": "ayyubids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1190",
+    "left": "1300",
+    "frames": [
+      "K8"
+    ]
+  },
+  {
+    "id": "cilician-armenia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1405",
+    "frames": [
+      "K7",
+      "K8",
+      "K9"
+    ]
+  },
+  {
+    "id": "trebizond",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1300",
+    "left": "1520",
+    "frames": [
+      "K9",
+      "K10"
+    ]
+  },
+  {
+    "id": "khwarazm",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1300",
+    "frames": [
+      "K7",
+      "K8"
+    ]
+  },
+  {
+    "id": "nicaea",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Nicaean Empire",
+    "joined": "1206",
+    "frames": []
+  },
+  {
+    "id": "latin-empire",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Latin Empire",
+    "joined": "1206",
+    "frames": []
+  },
+  {
+    "id": "rasulids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1300",
+    "left": "1520",
+    "frames": [
+      "K9",
+      "K10"
+    ]
+  },
+  {
+    "id": "nabhanis",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1190",
+    "left": "1520",
+    "frames": [
+      "K8",
+      "K9",
+      "K10"
+    ]
+  },
+  {
+    "id": "mamluks",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1300",
+    "left": "1520",
+    "frames": [
+      "K9",
+      "K10"
+    ]
+  },
+  {
+    "id": "mongol-empire",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Mongol Empire",
+    "joined": "1206",
+    "frames": []
+  },
+  {
+    "id": "ilkhanate",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1300",
+    "left": "1405",
+    "frames": [
+      "K9"
+    ]
+  },
+  {
+    "id": "jalayirids",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Jalayirid Sultanate",
+    "joined": "1344",
+    "frames": []
+  },
+  {
+    "id": "kara-koyunlu",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Qara Qoyunlu",
+    "joined": "1375",
+    "frames": []
+  },
+  {
+    "id": "ak-koyunlu",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Aq Qoyunlu",
+    "joined": "1407",
+    "frames": []
+  },
+  {
+    "id": "anatolian-beyliks",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1405",
+    "left": "1520",
+    "frames": [
+      "K10"
+    ]
+  },
+  {
+    "id": "ottoman-empire",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1405",
+    "left": "1923-07-24",
+    "frames": [
+      "K10",
+      "K11",
+      "K12",
+      "K13",
+      "K14"
+    ]
+  },
+  {
+    "id": "karaman",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1405",
+    "left": "1520",
+    "frames": [
+      "K10"
+    ]
+  },
+  {
+    "id": "cyprus-lusignan",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "0800",
+    "left": "1520",
+    "frames": [
+      "K5",
+      "K9",
+      "K10"
+    ]
+  },
+  {
+    "id": "timurids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1405",
+    "left": "1520",
+    "frames": [
+      "K10"
+    ]
+  },
+  {
+    "id": "golden-horde",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1300",
+    "left": "1520",
+    "frames": [
+      "K9",
+      "K10"
+    ]
+  },
+  {
+    "id": "jarwanids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1405",
+    "left": "1520",
+    "frames": [
+      "K10"
+    ]
+  },
+  {
+    "id": "safavid",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1520",
+    "left": "1800",
+    "frames": [
+      "K11",
+      "K12"
+    ]
+  },
+  {
+    "id": "afsharid",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Afsharid Iran",
+    "joined": "1734",
+    "frames": []
+  },
+  {
+    "id": "zand",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Zand Dynasty",
+    "joined": "1748",
+    "frames": []
+  },
+  {
+    "id": "qajar",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1800",
+    "left": "1923-07-24",
+    "frames": [
+      "K13",
+      "K14"
+    ]
+  },
+  {
+    "id": "portuguese-empire",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1520",
+    "left": "1639",
+    "frames": [
+      "K11"
+    ]
+  },
+  {
+    "id": "oman",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1639",
+    "frames": [
+      "K12",
+      "K13",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "qasimids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1639",
+    "left": "1914-06-28",
+    "frames": [
+      "K12",
+      "K13"
+    ]
+  },
+  {
+    "id": "jabrids",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1520",
+    "left": "1639",
+    "frames": [
+      "K11"
+    ]
+  },
+  {
+    "id": "bani-khalid",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Bani Khalid Emirate",
+    "joined": "1640",
+    "frames": []
+  },
+  {
+    "id": "diriyah",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1800",
+    "left": "1914-06-28",
+    "frames": [
+      "K13"
+    ]
+  },
+  {
+    "id": "kuwait",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1800",
+    "frames": [
+      "K13",
+      "K14",
+      "K15",
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "hotaki",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Hotaki Dynasty",
+    "joined": "1709",
+    "frames": []
+  },
+  {
+    "id": "caucasian-khanates",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Khanates of the Caucasus",
+    "joined": "1748",
+    "frames": []
+  },
+  {
+    "id": "kalmyk-khanate",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1639",
+    "left": "1800",
+    "frames": [
+      "K12"
+    ]
+  },
+  {
+    "id": "russian-empire",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1800",
+    "left": "1923-07-24",
+    "frames": [
+      "K13",
+      "K14"
+    ]
+  },
+  {
+    "id": "egypt-muhammad-ali",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Muhammad Ali Dynasty",
+    "joined": "1805",
+    "frames": []
+  },
+  {
+    "id": "nejd",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "left": "1949-07-20",
+    "frames": [
+      "K14",
+      "K15"
+    ]
+  },
+  {
+    "id": "jabal-shammar",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "left": "1923-07-24",
+    "frames": [
+      "K14"
+    ]
+  },
+  {
+    "id": "hejaz",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1923-07-24",
+    "left": "1949-07-20",
+    "frames": [
+      "K15"
+    ]
+  },
+  {
+    "id": "asir",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "left": "1949-07-20",
+    "frames": [
+      "K14",
+      "K15"
+    ]
+  },
+  {
+    "id": "yemen-imamate",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "Imamate of Yemen",
+    "joined": "1814",
+    "frames": []
+  },
+  {
+    "id": "aden",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "left": "1990-05-22",
+    "frames": [
+      "K14",
+      "K15",
+      "K16",
+      "K17"
+    ]
+  },
+  {
+    "id": "trucial-states",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "left": "1990-05-22",
+    "frames": [
+      "K14",
+      "K15",
+      "K16",
+      "K17"
+    ]
+  },
+  {
+    "id": "qatar",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "frames": [
+      "K14",
+      "K15",
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "bahrain",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "frames": [
+      "K14",
+      "K15",
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "muscat-oman",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "left": "1990-05-22",
+    "frames": [
+      "K14",
+      "K15",
+      "K16",
+      "K17"
+    ]
+  },
+  {
+    "id": "imamate-of-oman",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "left": "1923-07-24",
+    "frames": [
+      "K14"
+    ]
+  },
+  {
+    "id": "british-empire",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "frames": [
+      "K14",
+      "K15",
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "georgia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1949-07-20",
+    "frames": [
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "armenia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1949-07-20",
+    "frames": [
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "azerbaijan",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1949-07-20",
+    "frames": [
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "transcaucasian-sfsr",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1923-07-24",
+    "left": "1949-07-20",
+    "frames": [
+      "K15"
+    ]
+  },
+  {
+    "id": "greece",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "frames": [
+      "K14",
+      "K15",
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "turkey",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1923-07-24",
+    "frames": [
+      "K15",
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "persia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1923-07-24",
+    "frames": [
+      "K15",
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "saudi-arabia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1949-07-20",
+    "frames": [
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "yemen-kingdom",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1923-07-24",
+    "left": "1967-06-11",
+    "frames": [
+      "K15",
+      "K16"
+    ]
+  },
+  {
+    "id": "north-yemen",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1967-06-11",
+    "left": "1990-05-22",
+    "frames": [
+      "K17"
+    ]
+  },
+  {
+    "id": "south-yemen",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "People's Democratic Republic of Yemen",
+    "joined": "1969",
+    "frames": []
+  },
+  {
+    "id": "aden-protectorate",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1914-06-28",
+    "left": "1967-06-11",
+    "frames": [
+      "K14",
+      "K15",
+      "K16"
+    ]
+  },
+  {
+    "id": "uae",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1990-05-22",
+    "frames": [
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "iraq",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1923-07-24",
+    "frames": [
+      "K15",
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "syria",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1949-07-20",
+    "frames": [
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "lebanon",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1949-07-20",
+    "frames": [
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "transjordan",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1923-07-24",
+    "left": "1949-07-20",
+    "frames": [
+      "K15"
+    ]
+  },
+  {
+    "id": "jordan",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1949-07-20",
+    "frames": [
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "mandatory-palestine",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1923-07-24",
+    "left": "1949-07-20",
+    "frames": [
+      "K15"
+    ]
+  },
+  {
+    "id": "french-mandate",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1923-07-24",
+    "left": "1949-07-20",
+    "frames": [
+      "K15"
+    ]
+  },
+  {
+    "id": "israel",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1949-07-20",
+    "frames": [
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "palestinian-territory",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1967-06-11",
+    "frames": [
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "uar",
+    "basis": "geometry-less narrative actor; earliest dated Cliopatria record, clipped to topic start",
+    "sourceName": "United Arab Republic",
+    "joined": "1958",
+    "frames": []
+  },
+  {
+    "id": "cyprus",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1967-06-11",
+    "frames": [
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "northern-cyprus",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1990-05-22",
+    "frames": [
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "soviet-union",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1923-07-24",
+    "left": "1994-05-12",
+    "frames": [
+      "K15",
+      "K16",
+      "K17",
+      "K18"
+    ]
+  },
+  {
+    "id": "kurdistan-region",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1994-05-12",
+    "left": "2025-12-31",
+    "frames": [
+      "K19"
+    ]
+  },
+  {
+    "id": "yemen",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1990-05-22",
+    "frames": [
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "abkhazia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1994-05-12",
+    "frames": [
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "south-ossetia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1994-05-12",
+    "frames": [
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "artsakh",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1994-05-12",
+    "left": "2025-12-31",
+    "frames": [
+      "K19"
+    ]
+  },
+  {
+    "id": "russia",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1994-05-12",
+    "frames": [
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "turkmenistan",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1994-05-12",
+    "frames": [
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "afghanistan",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1800",
+    "frames": [
+      "K13",
+      "K14",
+      "K15",
+      "K16",
+      "K17",
+      "K18",
+      "K19",
+      "K20"
+    ]
+  },
+  {
+    "id": "minaeans-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "qataban-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "paphlagonia-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "sophene-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "-0200",
+    "left": "0117",
+    "frames": [
+      "K2"
+    ]
+  },
+  {
+    "id": "ghaznavids-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1000",
+    "left": "1190",
+    "frames": [
+      "K6",
+      "K7"
+    ]
+  },
+  {
+    "id": "uyunids-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1300",
+    "frames": [
+      "K7",
+      "K8"
+    ]
+  },
+  {
+    "id": "zurayids-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1190",
+    "frames": [
+      "K7"
+    ]
+  },
+  {
+    "id": "najahids-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1100",
+    "left": "1190",
+    "frames": [
+      "K7"
+    ]
+  },
+  {
+    "id": "usfurids-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1300",
+    "left": "1405",
+    "frames": [
+      "K9"
+    ]
+  },
+  {
+    "id": "genoa-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1300",
+    "left": "1639",
+    "frames": [
+      "K9",
+      "K10",
+      "K11"
+    ]
+  },
+  {
+    "id": "venice-wa",
+    "basis": "first/last rendered frame, not founding/dissolution dates",
+    "joined": "1300",
+    "left": "1800",
+    "frames": [
+      "K9",
+      "K10",
+      "K11",
+      "K12"
+    ]
+  }
+]

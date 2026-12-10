@@ -1,32 +1,174 @@
 ---
-# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
-# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
-# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
 id: background
 order: 0
-kind: background
-title: { en: "Background", zh: "背景" }
+title:
+  en: 'Background: rivers, deserts and crossroads'
+  zh: 背景：大河、沙漠与十字路口
 sensitive: false
 state:
-  camera: { center: [20, 25], zoom: 1.6 }
-  layers: [base, control]
+  time: '-0671'
+  camera:
+    center:
+    - 44
+    - 30
+    zoom: 3.7
+  layers:
+  - base
+  - control
+  - movements
+  - battles
+  - sites
+  highlight: []
+  index:
+  - site-rivers-wa
+  - site-anatolia-wa
+  - site-levant-wa
+  - site-iranian-plateau-wa
+  - site-caucasus-wa
+  - site-arabia-wa
+  - site-persian-gulf-wa
+  - site-yemen-highlands-wa
+  - site-sinai-wa
+  - site-cyprus-wa
+  - site-syrian-desert-wa
+  - site-nafud-wa
+  - site-rub-al-khali-wa
+  - site-zagros-wa
+  - site-bedouin-wa
+  - site-assur-wa
+  - site-marib-wa
+  - site-hadhramaut-wa
+  - site-balochistan-wa
   summary:
-    en: "One sentence: what a reader needs to know before chapter 01."
-    zh: "一句话：读第 01 章之前需要知道什么。"
-  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
+    en: In 671 BCE Assyria links the river plains to the Mediterranean. Deserts, mountains and sea passages help
+      explain where states expanded and where their control was limited.
+    zh: 前 671 年，亚述把两河平原和地中海沿岸连在一起。沙漠、山地与海上通道，影响了各国扩张的方向和统治的限度。
+  beats:
+  - t: '-0671'
+    camera:
+      center:
+      - 44
+      - 30
+      zoom: 3.7
+    highlight: []
+    caption:
+      en: '671 BCE: Assyria reaches from Mesopotamia towards Egypt. The Mediterranean and the routes to the Red
+        Sea and Indian Ocean meet around this region.'
+      zh: 前 671 年：亚述从两河流域伸向埃及。地中海以及通往红海、印度洋的道路，在这片地区交会。
+  - t: '-0671'
+    camera:
+      center:
+      - 42
+      - 34
+      zoom: 5
+    highlight:
+    - site-rivers-wa
+    caption:
+      en: '671 BCE: the Tigris and Euphrates run through Assyria and Babylonia. River water supports farms, cities
+        and the armies that compete for them.'
+      zh: 前 671 年：底格里斯河与幼发拉底河流经亚述和巴比伦尼亚。河水养活农田和城市，也供养争夺它们的军队。
+  - t: '-0671'
+    camera:
+      center:
+      - 45
+      - 23
+      zoom: 4.3
+    highlight:
+    - site-nafud-wa
+    - site-rub-al-khali-wa
+    caption:
+      en: '671 BCE: much of inland Arabia is uncoloured, while South Arabian kingdoms appear near the southern edge.
+        Pastoral communities and oasis settlements occupy the spaces between.'
+      zh: 前 671 年：阿拉伯半岛内陆大片留白，南缘可见南阿拉伯诸国。其间生活着游牧人群和绿洲居民。
   note:
-    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
-    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+    en: Colour means actual control, not legitimacy or a territorial claim. Borders before 1800, and those of nomadic
+      or poorly charted interiors, are approximate and dashed; blank land includes peoples and polities the datasets
+      cannot draw. Dates display years; BCE dates count backwards. Place names follow the period, with modern names
+      at first mention. Quantities have sources and disputed figures are attributed, with ranges where comparable.
+      Map geometry comes from Cliopatria, CShapes, OpenHistoricalMap and Natural Earth, explained in Sources. The
+      same rules for control, recognition and violence apply to every side. The account stops on 31 December 2025.
+    zh: 颜色表示实际控制，不表示统治正当性或领土主张。1800 年以前的边界，以及游牧地区和测绘不清的内陆边界，均为近似，以虚线表示；留白包括资料无法画出的居民与政体。日期显示年份，公元前年份倒数。地名采用当时名称，初次出现附今名。数量各有来源；有争议的数字说明出自谁，可比较的估计列出区间。地图几何来自
+      Cliopatria、CShapes、OpenHistoricalMap 与 Natural Earth，详见“来源”。实际控制、国际承认和暴力行为，各方均按同一标准处理。叙述截至 2025 年 12 月 31
+      日。
+kind: background
 ---
 
 <Lang en>
 
-The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+This topic runs from about 900 BCE to 31 December 2025. West Asia here includes <FlyTo preset="anatolia">Anatolia</FlyTo>, the <FlyTo preset="levant">Levant, the eastern Mediterranean coast</FlyTo>, <FlyTo preset="mesopotamia-wa">Mesopotamia</FlyTo>, <FlyTo preset="arabia">Arabia</FlyTo>, the <FlyTo preset="iranian-plateau">Iranian plateau</FlyTo>, the <FlyTo preset="caucasus">South Caucasus</FlyTo> and <FlyTo preset="cyprus-wa">Cyprus</FlyTo>. Unlike the UN's statistical grouping, it includes Iran because of its close historical connections with its neighbours.
+
+The Tigris and Euphrates bring water to the plains. Mesopotamia and the wetter lands curving towards the Mediterranean form the <Term id="fertile-crescent">Fertile Crescent</Term>. The Syrian Desert, Nafud and Rub al-Khali separate farming areas; the Anatolian, Iranian and Yemeni highlands offer different routes and refuges. Asia, Africa and Europe meet around these lands. Sea passages connect the Mediterranean with the Red Sea, and the Persian Gulf with the Indian Ocean. Armies and merchants sought the same crossings; follow the merchants in <TopicLink slug="silk-road" ch="background">The Silk Roads</TopicLink>.
+
+Cities and writing began here long before this story: see <TopicLink slug="ancient-civilisations" ch="sumerian-cities">the Sumerian cities</TopicLink>. We begin when Assyria expanded again. Judaism, Christianity and Islam arose in this region; Zoroastrianism developed in the Iranian and Central Asian world.
+
+Blank areas are inhabited. Across this history they include Bedouin pastoral communities, Kurdish, Lur and Baluch peoples, Caucasian mountain communities, and tribes of inland Oman and the Yemeni highlands. Their authority, trade and alliances often escape a map of imperial tax districts. The changing colours tell how control shifted; they do not trace a necessary path towards today's countries.
+
+<More title={{ en: "A sea, and names seen from different directions", zh: "一片海，从不同方向取的名字" }}>
+
+<FlyTo preset="persian-gulf">Persian Gulf</FlyTo> follows UN Secretariat usage; Arab states also use Arabian Gulf, and English often shortens it to 'the Gulf'. The river flowing into its northern end is Shatt al-Arab in Arabic, Arvand Rud in Persian.
+
+'Middle East' spread in European and American strategic writing in the early twentieth century. 'Near East' also measures distance from Europe. 'Levant' comes from a European word for the rising sun, hence the east. 'West Asia' instead describes a position within Asia. None of these names has always meant the same set of countries. Iran is the local name; foreigners commonly used Persia before the diplomatic change in 1935.
+
+<Term id="international-recognition-wa">International recognition</Term> means that other states accept a state or government; it does not tell us who controls every road. <Term id="occupation-annexation">Occupation and annexation</Term> describe different relationships to territory. Labels distinguish control, claims and recognition by the same rule throughout the topic.
+
+</More>
+
+<More title={{ en: "River water can feed a city and damage its fields", zh: "河水能养活城市，也会损伤农田" }}>
+
+Canals carried river water to fields and made farming possible where rain was insufficient. Maintaining them required labour and agreements about water upstream and downstream. Water also carried dissolved salts. When it evaporated from poorly drained soil, salts accumulated and crops suffered. Farmers could leave fields fallow, improve drainage or grow more salt-tolerant barley. Salinity was a problem to manage, rather than a complete explanation for every city's decline.
+
+The map uses today's river lines and coastline. Southern Mesopotamia's ancient shore lay farther inland, and river courses moved. These lines locate the landscape; they do not reconstruct each ancient channel.
+
+</More>
+
+<More title={{ en: "People in the uncoloured spaces", zh: "留白处的人们" }}>
+
+Desert life connected seasonal pastures, wells and market towns. People exchanged animals, wool, grain and protection; camel caravans carried goods between oases. Some families moved with herds, others farmed, and many combined activities. 'Bedouin' does not mean that everyone lived in the same way, or that nomads had no politics.
+
+The southern kingdoms, including Saba and Hadhramaut, linked irrigated farming with the incense trade. Cities depended on people beyond their walls for transport and supplies, while pastoral communities needed city markets. Empty colour means that a dataset cannot draw their changing jurisdictions, not that nobody lived there.
+
+This topic uses <Term id="genocide-wa">genocide</Term> in the narrator's voice where courts have judged it or a long scholarly consensus exists. Elsewhere it identifies who makes and rejects the finding. The legal definition requires an intention to destroy a protected group, wholly or partly; it is not a synonym for every massacre.
+
+</More>
 
 </Lang>
 
 <Lang zh>
 
-背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+本主题从约公元前 900 年讲到 2025 年 12 月 31 日。这里的“西亚”包括<FlyTo preset="anatolia">安纳托利亚</FlyTo>、<FlyTo preset="levant">黎凡特，也就是地中海东岸</FlyTo>、<FlyTo preset="mesopotamia-wa">美索不达米亚（两河流域）</FlyTo>、<FlyTo preset="arabia">阿拉伯半岛</FlyTo>、<FlyTo preset="iranian-plateau">伊朗高原</FlyTo>、<FlyTo preset="caucasus">南高加索</FlyTo>和<FlyTo preset="cyprus-wa">塞浦路斯</FlyTo>。联合国统计分区把伊朗放在南亚；这里按历史联系，把它放进西亚。
+
+底格里斯河与幼发拉底河为平原送来水源。两河流域和向地中海弯去的湿润地带，合称<Term id="fertile-crescent">新月沃土</Term>。叙利亚沙漠、内夫得和鲁卜哈利隔开农耕地带；安纳托利亚、伊朗和也门高原则有山口、梯田和避难之地。亚、非、欧在此相接，地中海—红海、波斯湾—印度洋又连通海路。军队和商人都要经过这些通道；贸易见<TopicLink slug="silk-road" ch="background">《丝绸之路》背景章</TopicLink>。
+
+城市和文字的故事比本主题早得多，见<TopicLink slug="ancient-civilisations" ch="sumerian-cities">苏美尔城市</TopicLink>。这里从亚述再次扩张讲起。犹太教、基督教、伊斯兰教兴起于本区；琐罗亚斯德教形成于伊朗与中亚世界。
+
+留白处并非无人之地。本主题各时代的空白，涉及贝都因游牧人群、库尔德人、卢尔人、俾路支人、高加索山地各族，以及阿曼内陆和也门高原部落。他们有贸易、联盟和自己的权威，未必受帝国税吏管辖。颜色的更换讲实际控制怎样转移，今天的国家并不是历史预定的终点。
+
+<More title={{ en: "A sea, and names seen from different directions", zh: "一片海，从不同方向取的名字" }}>
+
+地图的<FlyTo preset="persian-gulf">波斯湾</FlyTo>采用联合国秘书处的用法；阿拉伯国家也称“阿拉伯湾”，英语还常简称 the Gulf。流入湾北端的河，阿拉伯语称阿拉伯河，波斯语称阿尔万德河。
+
+“中东”在 20 世纪初欧洲、美国的战略论述中流行起来；“近东”也是从欧洲量远近。“黎凡特”来自欧洲语言中太阳升起、也就是东方的意思。“西亚”则表示亚洲内部的位置。这些名称所指的范围，历来并不固定。“伊朗”是本地名称；1935 年外交名称改变以前，外国多称“波斯”。
+
+<Term id="international-recognition-wa">国际承认</Term>指别国接受一个国家或政府的地位，不代表它实际掌握每条道路。<Term id="occupation-annexation">占领与兼并</Term>也有不同含义。本主题始终用同一套标注，区分实际控制、主张和承认。
+
+</More>
+
+<More title={{ en: "River water can feed a city and damage its fields", zh: "河水能养活城市，也会损伤农田" }}>
+
+雨水不足的地方，可以开渠引水种田。渠道要清淤、修补，上下游也得协商用水。可是河水还带着溶解的盐分。排水不良时，水蒸发了，盐留在土中，作物便难以生长。农民可以休耕、改善排水，或改种较耐盐的大麦。盐碱化需要长期应对，却不能用来解释每座城市的衰落。
+
+底图采用今天的河道与海岸线。古代两河南部的海岸更靠内陆，河道也曾迁移。这些线帮助读者认位置，并未逐年复原古河道。
+
+</More>
+
+<More title={{ en: "People in the uncoloured spaces", zh: "留白处的人们" }}>
+
+沙漠生活把季节性牧场、水井和集市连起来。人们交换牲畜、羊毛、粮食和通行保护，骆驼商队在绿洲间运货。有的家庭随畜群迁移，有的耕作，也有人兼做不同营生。“贝都因”不表示所有人生活相同，更不表示游牧人群没有政治。
+
+南方的赛伯伊（示巴）、哈德拉毛等王国，把灌溉农业与乳香贸易结合起来。城市依靠城外的人运输、供货，游牧人群也需要城市市场。留白表示资料难以画出这些不断变化的管辖范围，并非土地上没有居民。
+
+本主题叙述者使用<Term id="genocide-wa">种族灭绝</Term>一词，限于有法庭判决或长期学术共识的情况；其他情况写清谁认定、谁否认。法律定义要求有意全部或部分毁灭受保护的群体，不能把所有屠杀都叫作种族灭绝。
+
+</More>
 
 </Lang>

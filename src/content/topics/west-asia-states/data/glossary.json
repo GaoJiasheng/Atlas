@@ -1,3 +1,186 @@
 {
-  "terms": []
+  "terms": [
+    {
+      "id": "fertile-crescent",
+      "term": {
+        "en": "Fertile Crescent",
+        "zh": "新月沃土"
+      },
+      "definition": {
+        "en": "A modern name for the arc of farming lands from the eastern Mediterranean through northern Mesopotamia to the irrigated southern river plain; it was never a single ancient state.",
+        "zh": "指从地中海东岸经两河北部到南部灌溉平原的农耕地带，是现代地理名称，并非一个古代国家。"
+      }
+    },
+    {
+      "id": "satrapy",
+      "term": {
+        "en": "Satrapy",
+        "zh": "萨特拉皮（行省）"
+      },
+      "definition": {
+        "en": "A province of an Iranian empire governed by a satrap, responsible to the king. Local communities and institutions could retain their own practices while paying tribute.",
+        "zh": "伊朗帝国由总督治理、向国王负责的行省。地方社区和机构纳贡的同时，可能保留自身惯例。"
+      }
+    },
+    {
+      "id": "international-recognition-wa",
+      "term": {
+        "en": "International recognition",
+        "zh": "国际承认"
+      },
+      "definition": {
+        "en": "An act by which other states accept a state or government. Recognition, UN membership and actual control of territory are different questions.",
+        "zh": "其他国家接受某个国家或政府地位的行为。国际承认、联合国会员资格与领土实际控制，是不同的问题。"
+      },
+      "see": [
+        "occupation-annexation"
+      ]
+    },
+    {
+      "id": "occupation-annexation",
+      "term": {
+        "en": "Occupation and annexation",
+        "zh": "占领与兼并"
+      },
+      "definition": {
+        "en": "In modern international law, occupation is effective authority by foreign armed forces without acquiring sovereignty. Annexation is a claimed incorporation of territory; forcible annexation does not make occupation lawful or remove civilian protections. These modern legal terms should not be applied mechanically to ancient states.",
+        "zh": "现代国际法中的占领，是外国军队实行有效控制，并不取得主权；兼并是宣称把土地并入自身。强行兼并不能使占领合法，也不能取消平民保护。不能把现代法律术语机械套用于古代国家。"
+      },
+      "see": [
+        "international-recognition-wa"
+      ]
+    },
+    {
+      "id": "genocide-wa",
+      "term": {
+        "en": "Genocide",
+        "zh": "种族灭绝"
+      },
+      "definition": {
+        "en": "The 1948 Convention defines acts committed with intent to destroy, wholly or partly, a national, ethnic, racial or religious group. This topic uses the narrator’s term where a court has judged it or long scholarly consensus exists; otherwise it names who makes and disputes the finding.",
+        "zh": "1948 年公约定义：意图全部或部分毁灭民族、族裔、种族或宗教群体而实施的行为。本主题叙述者仅在已有法庭判决或长期学术共识时直接使用；其他情况写明谁认定、谁否认。"
+      }
+    },
+    {
+      "id": "caliphate-wa",
+      "term": {
+        "en": "Caliph / caliphate",
+        "zh": "哈里发／哈里发国"
+      },
+      "definition": {
+        "en": "A caliph claimed leadership of the Muslim community after Muhammad. A caliphate was the realm or institution of that leadership; its title did not always mean direct territorial control.",
+        "zh": "哈里发是穆罕默德之后主张领导穆斯林群体的继任者；哈里发国指其统治或制度，称号并不总等于直接控制领土。"
+      }
+    },
+    {
+      "id": "sunni-shia-wa",
+      "term": {
+        "en": "Sunni and Shiʿi",
+        "zh": "逊尼派与什叶派"
+      },
+      "definition": {
+        "en": "Islamic traditions that developed from disagreements over leadership after Muhammad, especially the position of Ali and his descendants. Each contains different schools and communities.",
+        "zh": "从穆罕默德之后的领导权、尤其阿里及其后裔的地位之争，逐渐发展出的伊斯兰传统；各自包含不同学派与群体。"
+      }
+    },
+    {
+      "id": "dhimmi-wa",
+      "term": {
+        "en": "Dhimmi",
+        "zh": "迪米"
+      },
+      "definition": {
+        "en": "A non-Muslim subject under Muslim rule granted protection for life, property and worship, while owing taxes and facing legal and social restrictions. Practice varied across places and periods.",
+        "zh": "穆斯林统治下获生命、财产与礼拜保护的非穆斯林臣民，同时须纳税并受法律、社会限制；实际安排随时地变化。"
+      }
+    },
+    {
+      "id": "sultan-wa",
+      "term": {
+        "en": "Sultan",
+        "zh": "苏丹"
+      },
+      "definition": {
+        "en": "A title used by Muslim rulers exercising political and military authority. A sultan could acknowledge a caliph while governing independently.",
+        "zh": "穆斯林君主行使政治、军事权力的称号；苏丹可能承认哈里发，同时独立执政。"
+      }
+    },
+    {
+      "id": "crusade-wa",
+      "term": {
+        "en": "Crusade",
+        "zh": "十字军"
+      },
+      "definition": {
+        "en": "A military expedition authorised by the Latin Church with religious privileges for participants. Crusading also targeted Christian rulers and other opponents beyond the eastern Mediterranean.",
+        "zh": "由拉丁教会授权、给予参加者宗教特权的军事远征；目标也包括基督教君主与地中海东部以外的对手。"
+      }
+    },
+    {
+      "id": "mamluk-wa",
+      "term": {
+        "en": "Mamluk",
+        "zh": "马穆鲁克"
+      },
+      "definition": {
+        "en": "An enslaved person recruited for military service, trained and usually freed. Mamluk commanders established the sultanate that ruled Egypt and Syria from the thirteenth century.",
+        "zh": "被买来服军役、接受训练后通常获释的人；马穆鲁克将领在十三世纪建立统治埃及、叙利亚的苏丹国。"
+      }
+    },
+    {
+      "id": "millet-wa",
+      "term": {
+        "en": "Millet",
+        "zh": "米勒特"
+      },
+      "definition": {
+        "en": "An Ottoman term for a religious community. Recognised communal institutions managed some internal affairs, while non-Muslims faced special taxation and unequal legal status. Its organisation changed over time.",
+        "zh": "奥斯曼宗教社群的称呼。获承认的社群机构管理部分内部事务；非穆斯林仍有特别税负与不平等法律地位，组织形式随时代改变。"
+      }
+    },
+    {
+      "id": "protectorate-wa",
+      "term": {
+        "en": "Protectorate",
+        "zh": "保护国"
+      },
+      "definition": {
+        "en": "An arrangement in which an outside power controls or restricts a local ruler’s foreign relations and may exercise other powers, while local rule formally continues. Particular treaties differed.",
+        "zh": "外部强国控制或限制本地统治者的对外关系，有时还掌握其他权力，而本地统治在形式上继续存在；各份条约并不相同。"
+      }
+    },
+    {
+      "id": "mandate-wa",
+      "term": {
+        "en": "League of Nations mandate",
+        "zh": "国际联盟委任统治"
+      },
+      "definition": {
+        "en": "A League arrangement placing a territory under a mandatory power. For former Ottoman lands the Covenant envisaged advice towards independence; British and French governments exercised colonial authority in practice.",
+        "zh": "国际联盟把领土交由委任统治国管理的安排。对原奥斯曼土地，盟约设想指导其走向独立；实际掌权的英法政府实施了殖民统治。"
+      }
+    },
+    {
+      "id": "green-line-wa",
+      "term": {
+        "en": "Armistice line / Green Line",
+        "zh": "停火线／绿线"
+      },
+      "definition": {
+        "en": "A line separating forces under an armistice. The 1949 lines around Israel were drawn in green on maps and did not themselves settle permanent political borders.",
+        "zh": "停战协定划定的军队分界线。1949 年以色列周边停火线在地图上用绿色标记，本身没有确定永久政治国界。"
+      }
+    },
+    {
+      "id": "palestine-refugee-wa",
+      "term": {
+        "en": "Palestine refugee (UNRWA)",
+        "zh": "巴勒斯坦难民（近东救济工程处）"
+      },
+      "definition": {
+        "en": "UNRWA eligibility concerns people normally resident in Palestine from 1 June 1946 to 15 May 1948 who lost home and livelihood through the 1948 conflict. Eligible descendants can register. This is an operational definition, not a decision about every refugee’s legal rights.",
+        "zh": "近东救济工程处资格针对 1946 年 6 月 1 日至 1948 年 5 月 15 日通常居住在巴勒斯坦、因 1948 年冲突失去家园与生计者，符合条件的后代也可登记。这是援助工作的定义，不等于裁定每个人的全部法律权利。"
+      }
+    }
+  ]
 }

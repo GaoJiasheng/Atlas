@@ -1,0 +1,206 @@
+{
+  "topic": "west-asia-states",
+  "readAt": "2026-12-11",
+  "mapCutoff": "2025-12-31",
+  "scope": "Primary/official narrative evidence for disputed-area and divided-control labels; no geometry tracing or measured residuals.",
+  "sources": [
+    {
+      "id": "unsc-478",
+      "title": "UN Security Council resolution 478 (1980)",
+      "url": "https://mandates.un.org/mandate/S/RES/478(1980)",
+      "date": "1980-08-20",
+      "read": "Opened and read official UN Mandate Registry operative paragraphs 2–5.",
+      "facts": [
+        "The Council censured Israel’s Jerusalem Basic Law and regarded legislative/administrative changes to Jerusalem’s character or status as invalid.",
+        "It decided not to recognize the Basic Law and called for withdrawal of diplomatic missions from Jerusalem."
+      ],
+      "quote": "are null and void and must be rescinded forthwith",
+      "limitation": "Legal-status evidence, not a municipal-boundary description. Registry OCR mixes adjacent-resolution material after the operative text; no vote count is taken from that OCR."
+    },
+    {
+      "id": "unsc-497",
+      "title": "UN Security Council resolution 497 (1981)",
+      "url": "https://mandates.un.org/mandate/S/RES/497(1981)",
+      "date": "1981-12-17",
+      "read": "Official Registry HTML fetched with urllib and operative text read; direct UNISPAL requests timed out.",
+      "facts": [
+        "The Council declared Israel’s imposition of its laws, jurisdiction and administration in the occupied Syrian Golan Heights invalid, demanding rescission.",
+        "Fourth Geneva Convention provisions continued to apply to Syrian territory occupied since June 1967."
+      ],
+      "quote": "null and void and without international legal effect",
+      "limitation": "No measured boundary or recognition count follows. The adoption date is also stated in the official UNISPAL resolution extract at https://www.un.org/unispal/document/auto-insert-180751/."
+    },
+    {
+      "id": "us-golan-2019",
+      "title": "US proclamation recognizing Golan Heights as part of Israel",
+      "url": "https://trumpwhitehouse.archives.gov/presidential-actions/proclamation-recognizing-golan-heights-part-state-israel/",
+      "date": "2019-03-25",
+      "read": "Official National Archives-preserved White House proclamation opened and read.",
+      "facts": [
+        "The United States formally recognized the Golan Heights as part of Israel on 25 March 2019."
+      ],
+      "quote": "the United States recognizes that the Golan Heights are part of the State of Israel",
+      "limitation": "Primary evidence of US recognition only. The proclamation’s political justification is not adopted as neutral fact. It does not override UNSC 497 or establish a recognition count."
+    },
+    {
+      "id": "karabakh-2023",
+      "title": "Official UN summary of ICJ Order of 17 November 2023, Armenia v. Azerbaijan",
+      "url": "https://legal.un.org/icjsummaries/documents/english/261.pdf",
+      "date": "2023-11-17",
+      "read": "Official PDF opened; printed page 6 full-control passage read.",
+      "facts": [
+        "The summary records Azerbaijani full control over Nagorno-Karabakh after its operation beginning 19 September 2023.",
+        "It also records displacement of Armenian residents and their continuing vulnerability."
+      ],
+      "quote": "Azerbaijan regained full control over Nagorno-Karabakh",
+      "limitation": "Supports removing a separate Artsakh holder by 2025. This was a provisional-measures proceeding, not a final merits judgment on every alleged violation. It supplies no 1994 ceasefire polygon."
+    },
+    {
+      "id": "karabakh-un-visit",
+      "title": "UN team completes mission to Karabakh",
+      "url": "https://azerbaijan.un.org/en/248051-un-team-completes-mission-karabakh",
+      "date": "2023-10-02",
+      "read": "Official UN Resident Coordinator Office statement opened and read.",
+      "facts": [
+        "The mission visited on 1 October 2023, travelling through Aghdam, Khankendi and the Lachin road.",
+        "It observed Azerbaijani government preparations to restore health services and utilities in Khankendi and few remaining residents."
+      ],
+      "quote": "the Government of the Republic of Azerbaijan was preparing for the resumption of health services",
+      "limitation": "Short visit with limited rural access, not a comprehensive investigation of the preceding conflict. No population or casualty estimate is used for map labels."
+    },
+    {
+      "id": "syria-2025",
+      "title": "USG DiCarlo Security Council briefing on Syria’s transition",
+      "url": "https://dppa.un.org/en/speeches-and-statements/usg-dicarlo-briefs-security-council-on-syrias-transition-security",
+      "date": "2025-12-18",
+      "read": "Official HTML fetched with urllib; complete briefing body read. Web open failed, while official search also returned the briefing.",
+      "facts": [
+        "Assad fled in the events culminating on 8 December 2024; the subsequent government began restoring institutions and integrating armed factions.",
+        "Implementation of the 10 March 2025 government–SDF agreement remained pending near year end; tensions persisted in the north and east.",
+        "The briefing discusses Sweida instability and Israeli incursions in southern Syria."
+      ],
+      "quote": "In the north and east, tensions also persist between the Syrian army and the Syrian Democratic Forces.",
+      "limitation": "Corroborates divided control at the 2025 cutoff without defining faction polygons. January 2026 advances and integration arrangements are excluded."
+    },
+    {
+      "id": "undof-dec-2024",
+      "title": "UNDOF Press Statement",
+      "url": "https://peacekeeping.un.org/en/news/undof-press-statement",
+      "date": "2024-12-13",
+      "read": "Official UN Peacekeeping HTML fetched with urllib; statement body read.",
+      "facts": [
+        "UNDOF observed increased Israeli military movements within the area of separation from 7 December 2024.",
+        "As of 13 December, Israeli military personnel remained at multiple locations in the separation area.",
+        "UNDOF said these deployments violated the 1974 Disengagement Agreement."
+      ],
+      "quote": "the IDF remain in the area of separation in multiple locations",
+      "limitation": "Supports an Israeli-entry label from December 2024, not colouring the whole buffer as Israeli control. It supplies no exact control polygon. Its observed-movement date is 7 December, rather than assuming all incursions began 8 December."
+    },
+    {
+      "id": "yemen-dec-2025",
+      "title": "Secretary-General remarks to media on Yemen",
+      "url": "https://osesgy.unmissions.org/en/node/77743",
+      "date": "2025-12-17",
+      "read": "Official OSESGY HTML fetched with urllib; Secretary-General’s remarks read.",
+      "facts": [
+        "STC-affiliated forces advanced on Hadramawt and al-Mahra earlier in December 2025.",
+        "The remarks separately refer to Houthi-controlled areas and Houthi de facto authorities.",
+        "The UN called for dialogue and preservation of Yemen’s territorial integrity."
+      ],
+      "quote": "forces affiliated with the Southern Transitional Council – or STC – advanced on Hadramawt and al-Mahra",
+      "limitation": "Advances are verified, but no complete 31 December control polygon is supplied. Government reconquest in January 2026 is after the map cutoff and excluded."
+    },
+    {
+      "id": "gaza-oct-2025",
+      "title": "OCHA Humanitarian Situation Update 331, Gaza Strip",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-331-gaza-strip",
+      "date": "2025-10-16",
+      "read": "Official OCHA page opened and read.",
+      "facts": [
+        "The ceasefire took effect at noon on 10 October 2025; Israeli forces redeployed to new operational lines.",
+        "The report distinguishes areas where forces remained from areas where coordination for internal aid movement was no longer required."
+      ],
+      "quote": "Israeli forces redeployed along new operational lines",
+      "limitation": "Corroborates divided control after the ceasefire. No exact 53% label or traced withdrawal line is derived."
+    },
+    {
+      "id": "gaza-dec-2025",
+      "title": "OCHA Humanitarian Situation Update 351, Gaza Strip",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-update-351-gaza-strip",
+      "date": "2025-12-30",
+      "read": "Official OCHA page opened; Context Overview read.",
+      "facts": [
+        "Immediately before cutoff, Israeli military deployment continued beyond the Yellow Line, with restricted or prohibited access there.",
+        "The line remained largely unmarked on the ground; strikes, demolition and displacement continued nearby.",
+        "The report states deployment in over 50% of the Strip, rather than an exact 53%."
+      ],
+      "quote": "the “Yellow Line” which remains largely unmarked on the ground",
+      "limitation": "Use a general divided-control label. This source does not establish that the remainder had a single fully effective authority, or supply a reusable control polygon."
+    },
+    {
+      "id": "west-bank-oslo",
+      "title": "OCHA Humanitarian Impact of Israeli Settlements and Other Infrastructure in the West Bank, printed page 122",
+      "url": "https://www.ochaopt.org/sites/default/files/ocharpt_update30july2007.pdf",
+      "date": "2007-07",
+      "read": "Actual PDF bytes fetched with urllib; pdftotext extracted and read printed page 122 (PDF page 124).",
+      "facts": [
+        "Areas A+B comprise approximately 40% of West Bank land under Palestinian administrative jurisdiction.",
+        "Area C, around 60%, remains under Israeli control.",
+        "The same page distinguishes Area A Palestinian Authority control from Area B Palestinian civil and Israeli security control."
+      ],
+      "quote": "Approximately 40% of the land area of the West Bank",
+      "limitation": "Rounded Oslo administrative shares, not sovereign-control shares or a 2025 tactical-control census. Do not backdate the A/B/C framework before Oslo II (1995). The map separately distinguishes Jerusalem, nature reserves and Hebron H2.",
+      "suggestedLabel": {
+        "en": "West Bank: Areas A+B, about 40%, have Palestinian administration; Area C, about 60%, remains under Israeli control.",
+        "zh": "约旦河西岸：A、B区约占40%，由巴勒斯坦方面行政管理；C区约占60%，由以色列控制。"
+      }
+    },
+    {
+      "id": "tiran-sanafir-2017",
+      "title": "US Department of State Office of the Geographer Guidance Bulletin 34",
+      "url": "https://data.geodata.state.gov/guidance/DoS_Bulletin_34-Tiran-and-Sanafir-2018.pdf",
+      "date": "2018-06-25",
+      "read": "Official two-page PDF opened; first-page guidance and background read.",
+      "facts": [
+        "US government maps were instructed to depict Tiran and Sanafir as Saudi Arabian.",
+        "Egypt recognized Saudi sovereignty during the 2016 maritime delimitation process; the agreement entered into force in July 2017.",
+        "The bulletin describes Egyptian effective control since 1950 and previous Saudi claims."
+      ],
+      "quote": "which entered into force in July 2017",
+      "limitation": "Confirms July 2017 entry into force, not the separate June 24 ratification date. Sovereignty, administration and maritime/security arrangements are distinct. Do not retain the older NE Egypt/Saudi dispute label for 2025."
+    },
+    {
+      "id": "qatar-protection",
+      "title": "Qatar Ministry of Foreign Affairs Historical Overview",
+      "url": "https://mofa.gov.qa/en/state-of-qatar/Key-Facts-and-Information/historical-overview",
+      "date": null,
+      "read": "Official ministry page opened; historical-overview paragraph 6 read.",
+      "facts": [
+        "Qatar concluded a protection treaty with Britain in 1916.",
+        "The page links the end of Ottoman rule to the First World War and its consequences."
+      ],
+      "quote": "In 1916, Qatar concluded a treaty with Britain",
+      "limitation": "Confirms the year only, not an exact signing day. A 1914 frame should not describe Qatar as a British protectorate based on a 1916 treaty. Broad earlier Ottoman-history claims on the page are not used for geometry."
+    },
+    {
+      "id": "kuwait-protection",
+      "title": "Kuwait Government Online: Kuwait history",
+      "url": "https://e.gov.kw/sites/kgoenglish/Pages/Visitors/AboutKuwait/GoverningBodyOverView.aspx",
+      "date": null,
+      "read": "Official text readable in the web search extended extract; direct web open failed and urllib returned HTTP 403. Full page was not fetched.",
+      "facts": [
+        "The official extract dates the British agreement to 23 January 1899.",
+        "Independence and cancellation of the 1899 treaty are dated 19 June 1961."
+      ],
+      "quote": "agreed to conclude the agreement on January 23, 1899",
+      "limitation": "Official search extract only. Useful for status dates, with no boundary geometry or complete diplomatic history verified."
+    }
+  ],
+  "generalLimitations": [
+    "No recognition count is asserted.",
+    "No territorial change after the 2025 cutoff is imported.",
+    "OCHA A+B/C percentages describe rounded administrative jurisdictions, not sovereignty.",
+    "Syria, Yemen and Gaza narrative sources corroborate divided control without defining a complete reusable control polygon.",
+    "Kuwait is an official search extract; each other core source listed as opened or fetched was actually read."
+  ]
+}

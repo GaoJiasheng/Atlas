@@ -1,0 +1,117 @@
+{
+  "release": "v0.2.2",
+  "dropped": [
+    {
+      "id": "K19b",
+      "t": "2021-01-01",
+      "reason": "Optional frame: NE post-2020 Artsakh includes Azerbaijani-held Shusha; no defensible precise correction source."
+    }
+  ],
+  "frames": [
+    {
+      "id": "K0",
+      "t": "-0671",
+      "approximate": true
+    },
+    {
+      "id": "K1",
+      "t": "-0500",
+      "approximate": true
+    },
+    {
+      "id": "K2",
+      "t": "-0200",
+      "approximate": true
+    },
+    {
+      "id": "K3",
+      "t": "0117",
+      "approximate": true
+    },
+    {
+      "id": "K4",
+      "t": "0600",
+      "approximate": true
+    },
+    {
+      "id": "K5",
+      "t": "0800",
+      "approximate": true
+    },
+    {
+      "id": "K6",
+      "t": "1000",
+      "approximate": true
+    },
+    {
+      "id": "K7",
+      "t": "1100",
+      "approximate": true
+    },
+    {
+      "id": "K8",
+      "t": "1190",
+      "approximate": true
+    },
+    {
+      "id": "K9",
+      "t": "1300",
+      "approximate": true
+    },
+    {
+      "id": "K10",
+      "t": "1405",
+      "approximate": true
+    },
+    {
+      "id": "K11",
+      "t": "1520",
+      "approximate": true
+    },
+    {
+      "id": "K12",
+      "t": "1639",
+      "approximate": true
+    },
+    {
+      "id": "K13",
+      "t": "1800",
+      "approximate": true
+    },
+    {
+      "id": "K14",
+      "t": "1914-06-28",
+      "approximate": false
+    },
+    {
+      "id": "K15",
+      "t": "1923-07-24",
+      "approximate": false
+    },
+    {
+      "id": "K16",
+      "t": "1949-07-20",
+      "approximate": false
+    },
+    {
+      "id": "K17",
+      "t": "1967-06-11",
+      "approximate": false
+    },
+    {
+      "id": "K18",
+      "t": "1990-05-22",
+      "approximate": false
+    },
+    {
+      "id": "K19",
+      "t": "1994-05-12",
+      "approximate": false
+    },
+    {
+      "id": "K20",
+      "t": "2025-12-31",
+      "approximate": false
+    }
+  ]
+}

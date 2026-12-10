@@ -12,7 +12,30 @@ tags: [beyond-syllabus, asia, map]
 moe: []
 illustration: west-asia-states
 status: draft
-# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
-# blocLabels:
-#   axis: { en: "Central Powers", zh: "同盟国" }
-#   allied: { en: "Allies (Entente)", zh: "协约国" }
+datePrecision: year
+basemap:
+  region:
+    bounds: [22, 11, 64, 45]
+    maxBounds: [20, 9, 66, 47]
+    land: west-asia-states-region
+    rivers: west-asia-states-rivers
+  maxZoom: 9
+colorBy: entity
+blocLabels:
+  neutral: { en: "Empires, kingdoms and states", zh: "帝国、王国与国家" }
+  out: { en: "No longer on the map", zh: "已不在图上" }
+strings:
+  joined: { en: "On the map from", zh: "地图上始见" }
+  left: { en: "On the map until", zh: "地图上止于" }
+  notYet: { en: "Not yet on the map", zh: "尚未见于地图" }
+
+datedLayers:
+  - {"id":"claim-east-jerusalem-wa","file":"west-asia-states-claim-east-jerusalem-wa","kind":"area","color":"token:ink-2","label":{"en":"East Jerusalem (Israel annexed; UNSC 478 does not recognise annexation)","zh":"东耶路撒冷（以色列兼并；安理会478号决议不承认）"}}
+  - {"id":"claim-golan-wa","file":"west-asia-states-claim-golan-wa","kind":"area","color":"token:ink-2","label":{"en":"Golan Heights (Israeli administration; Syrian claim; UNSC 497; US recognition in 2019)","zh":"戈兰高地（以色列管辖；叙利亚主张；安理会497号决议不承认兼并，美国2019年承认）"}}
+  - {"id":"claim-undof-wa","file":"west-asia-states-claim-undof-wa","kind":"area","color":"token:ink-2","label":{"en":"UNDOF separation zone (Syria; UN patrols; Israeli entry since December 2024)","zh":"联合国脱离接触观察区（叙利亚；联合国巡逻，2024年12月起以军进入）"}}
+  - {"id":"claim-shebaa-wa","file":"west-asia-states-claim-shebaa-wa","kind":"area","color":"token:ink-2","label":{"en":"Shebaa Farms (Israeli administration; Lebanon claims the area)","zh":"谢巴农场（以色列管辖；黎巴嫩主张）"}}
+  - {"id":"claim-abu-musa-wa","file":"west-asia-states-claim-abu-musa-wa","kind":"area","color":"token:ink-2","label":{"en":"Abu Musa (Iranian administration; UAE claim)","zh":"阿布穆萨岛（伊朗管辖；阿联酋主张）"}}
+  - {"id":"claim-northern-cyprus-wa","file":"west-asia-states-claim-northern-cyprus-wa","kind":"area","color":"token:ink-2","label":{"en":"Northern Cyprus (recognised only by Turkey; Republic of Cyprus claims the area)","zh":"北塞浦路斯（仅土耳其承认；塞浦路斯共和国主张）"}}
+  - {"id":"kurdistan-region-outline","file":"west-asia-states-kurdistan-region-outline","kind":"area","color":"token:ink-2","label":{"en":"Kurdistan Region (Iraq, constitutional autonomy since 2005; approximate outline)","zh":"库尔德斯坦地区（伊拉克；2005年宪法承认自治，轮廓近似）"}}
+  - {"id":"neutral-zones","file":"west-asia-states-neutral-zones","kind":"area","color":"token:ink-2","label":{"en":"Saudi–Kuwaiti and Saudi–Iraqi neutral zones (joint zones; historical dates)","zh":"沙特—科威特与沙特—伊拉克中立区（依历史日期显示）"}}
+  - {"id":"green-line-1949","file":"west-asia-states-green-line-1949","kind":"line","color":"token:ink-2","label":{"en":"1949 armistice lines (Green Line; not a sovereignty boundary)","zh":"1949年停火线（绿线；不代表主权边界）"}}
