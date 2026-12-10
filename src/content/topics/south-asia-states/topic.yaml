@@ -1,4 +1,4 @@
-# South Asia: How the Map Changed. Content spec: write it first (skill atlas-history-topic, references/spec-template.md).
+# South Asia: How the Map Changed. Content spec: docs/87 (signed off 2026-12-10).
 id: south-asia-states
 title: { en: "South Asia: How the Map Changed", zh: "南亚版图的变迁" }
 subtitle: { en: "From the Mauryas to today, c. 500 BCE–2025", zh: "从孔雀王朝到今天（约公元前 500—2025 年）" }
@@ -8,6 +8,9 @@ engine: time-scene
 stage: geo
 theme: paper
 sensitivity: open
+tags: [beyond-syllabus, asia, map]
+moe: []
+illustration: south-asia-states
 status: draft
 # TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
 # blocLabels:
