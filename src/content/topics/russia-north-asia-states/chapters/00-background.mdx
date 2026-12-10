@@ -1,32 +1,106 @@
 ---
-# Background chapter (prologue): no timeline node, no number (doc id 00, the rail says "Background").
-# Keep order: 0 and kind: background. The map shows the first control keyframe unless state.time is set;
-# the reading panel opens on first entry; PRESENTATION plays its beats (default: one, the summary) first.
 id: background
 order: 0
 kind: background
-title: { en: "Background", zh: "背景" }
+title: { en: "Background: forest, steppe and tundra", zh: "背景：森林、草原与冻原" }
 sensitive: false
 state:
-  camera: { center: [20, 25], zoom: 1.6 }
-  layers: [base, control]
+  time: "0800"
+  camera: { center: [105, 58], zoom: 1.9 }
+  layers: [base, control, sites]
+  highlight: [site-itil, site-bolghar, site-ordu-baliq]
+  index: [site-itil, site-bolghar, site-ordu-baliq]
   summary:
-    en: "One sentence: what a reader needs to know before chapter 01."
-    zh: "一句话：读第 01 章之前需要知道什么。"
-  # The reading note: a hairline box at the top of this chapter's text ("How this topic is written").
+    en: "Northern Eurasia is made of three great belts: tundra on the Arctic coast, the world's widest forest, and the steppe grasslands. In about 800 the Khazars and Volga Bulgars held the rivers in the west and the Uyghurs the Mongolian plateau; across Siberia lived many peoples who built no states that the map can draw."
+    zh: "欧亚大陆北部由三条大带子组成：北冰洋沿岸的冻原，世界上最宽的森林，以及草原。约 800 年时，西边的河流由哈扎尔人和伏尔加保加尔人控制，蒙古高原上是回鹘人；西伯利亚各地生活着许多民族，他们没有建立地图能画出来的那种国家。"
   note:
-    en: "Whose perspectives the topic follows, how numbers are sourced and rounded, and where the map comes from."
-    zh: "本主题从哪些视角讲述、数字怎样标注来源和取整、地图来自哪里。"
+    en: "This topic follows the peoples of northern Eurasia, in the forest and on the steppe, in Siberia, Mongolia and the Caucasus, not only the rulers in Moscow and St Petersburg. Colours on the map show who actually controlled an area at that date, not who claimed it or who had the right to it; where a place is disputed, its label says who holds it, who claims it and who recognises whom. Borders before 1700, and later borders in Siberia, the Caucasus mountains and Russian America, are known only roughly and are drawn dashed. Blank areas are not empty land: they are where peoples lived who did not build the kind of state the datasets record, and the text names them. Names one side gave to events, such as 'the gathering of the Rus' lands' or 'the opening up of Siberia', are marked as that side's words. Dates are shown as years. Numbers are rounded and each has a source; where sources disagree, a range is given with a source for each end. The topic stops at 31 December 2025."
+    zh: "本主题讲欧亚大陆北部的各族人民：森林和草原上的人，西伯利亚、蒙古和高加索的人，而不只是莫斯科和圣彼得堡的统治者。地图上的颜色表示某一时刻一个地方实际由谁控制，不表示谁宣称拥有、谁有权拥有；有争议的地方，标注写明谁控制、谁主张、谁承认。1700 年以前的边界，以及此后西伯利亚、高加索山地和俄属美洲的边界，都只知道大致走向，画成虚线。没有颜色的地方不是空地：那里的人没有建立这些数据集所记录的那种国家，正文会写出他们的名字。某一方对事件的叫法，例如“聚合罗斯土地”“开发西伯利亚”，注明是谁的说法。日期只显示年份。数字取整，每个数字都有来源；来源不一致时列出区间，两端各注来源。本主题写到 2025 年 12 月 31 日为止。"
+  beats:
+    - t: "0800"
+      camera: { center: [105, 58], zoom: 1.9 }
+      highlight: [khazars, uyghur-khaganate]
+      caption:
+        en: "About 800: northern Eurasia from the Baltic to the Bering Strait. The coloured areas are the states of the time; the great forest and the tundra to their north are blank."
+        zh: "约 800 年：从波罗的海到白令海峡的欧亚大陆北部。着色的是当时的国家，它们以北的大森林和冻原一片空白。"
+    - t: "0800"
+      camera: { center: [44, 51], zoom: 3.6 }
+      highlight: [site-itil, site-bolghar]
+      caption:
+        en: "About 800: on the lower Volga the Khazars rule from Itil, and upstream, where the Kama joins the Volga, the Bulgars trade furs for silver."
+        zh: "约 800 年：哈扎尔人在伏尔加河下游的伊蒂尔统治，上游卡马河汇入伏尔加河的地方，保加尔人用毛皮换取白银。"
+    - t: "0800"
+      camera: { center: [108, 56], zoom: 2.6 }
+      highlight: [site-ordu-baliq, uyghur-khaganate]
+      caption:
+        en: "About 800: the Uyghurs rule the Mongolian plateau from their walled capital on the Orkhon. North of them Siberia is blank, but Khanty, Evenki, Sakha, Chukchi and many other peoples live there."
+        zh: "约 800 年：回鹘人以鄂尔浑河边有城墙的都城统治蒙古高原。他们以北的西伯利亚一片空白，但那里生活着汉特人、埃文基人、萨哈人、楚科奇人和许多别的民族。"
 ---
 
 <Lang en>
 
-The background: the situation before chapter 01, the sides and the places, in 150–250 words. Mark glossary words with Term, numbers with Num.
+Northern Eurasia is made of three great belts. Along the Arctic coast lies the treeless tundra. South of it stretches the world's widest forest, the taiga, from Finland to the Pacific. South again runs the steppe, a belt of grassland from the mouth of the Danube to Manchuria. The Ural Mountains are low and easy to cross. Great rivers run north and south, the Dnieper, Don and Volga in the west, the Ob, Yenisei and Lena in Siberia; with short portages between them a boat could travel from the Baltic to the Black Sea or the Caspian, and from the Urals to the Pacific. In winter the frozen rivers were roads.
+
+People lived differently in each belt. In the western forests East Slavs, Finnic and Baltic peoples farmed small clearings, hunted, and gathered furs, wax and honey. On the steppe, one wave of herders after another, from the Scythians to the Turkic peoples, lived from horses and flocks. In about 800 the Khazar Khaganate on the lower Volga and Volga Bulgaria near the mouth of the Kama controlled the river trade, and the Uyghur Khaganate ruled the Mongolian plateau.
+
+The map leaves Siberia, the Far East and Alaska blank, but they were not empty. In the <FlyTo preset="west-siberia">west Siberian forests</FlyTo> lived the Khanty, Mansi and Selkup; on the tundra the Nenets herded reindeer; the Evenki and Evens hunted across the taiga; the Sakha raised horses and cattle on the <FlyTo preset="lena-yakutia">middle Lena</FlyTo>; the Yukaghirs, Chukchi, Koryaks and Itelmens lived in the far north-east, the Nivkh and Ainu on the Amur and Sakhalin, and the Buryats, Tuvans and Khakas around Lake Baikal and the upper Yenisei. Across the sea in Alaska lived the Unangan (Aleuts), Alutiiq, Tlingit and Athabaskan peoples. Before the Russians came, Siberia probably had no more than about <Num s="S13">300,000</Num> people.
+
+Europe's side of these stories is told in <TopicLink slug="europe-states" ch="background">Europe: how the map changed</TopicLink>, the steppe and oases to the south in <TopicLink slug="central-asia-states" ch="background">Central Asia</TopicLink>, and the trade roads in <TopicLink slug="silk-road" ch="background">The Silk Road</TopicLink>.
+
+<More title={{ en: "Forest, steppe and tundra: three ways of living", zh: "森林、草原、冻原：三种过日子的方式" }}>
+
+In the forest, the most valuable goods were furs, above all sable, marten and squirrel, together with beeswax and honey; grain grew poorly on the thin soils, and farmers cleared new fields every few years. On the steppe, wealth was horses, sheep and cattle, and the herders' mounted armies could move faster than any army of farmers. On the tundra, life depended on reindeer, fish and sea mammals such as seals and walrus.
+
+The three belts needed each other. Forest peoples sold furs and captives to the steppe and to the cities of the south; the steppe sold horses and protection, and took tribute. Much of the history in this topic is about who controlled the places where the belts met: the river crossings and the markets.
+
+</More>
+
+<More title={{ en: "Rivers and portages: the road from the Varangians to the Greeks", zh: "河流与连水陆路：“从瓦良格到希腊之路”" }}>
+
+The Primary Chronicle, written in Kyiv in the early 1100s, describes a route from the Baltic up the Neva and the Volkhov past Novgorod, across Lake Ilmen and up the Lovat, overland to the Dnieper near Smolensk, and down past Kyiv to the Black Sea and Constantinople. At each watershed boats were dragged or carried between rivers. A second route ran down the Volga to the Caspian and the markets of the Islamic world. The chronicle calls the northern men who used these roads Varangians.
+
+</More>
+
+<More title={{ en: "The blank spaces: Siberia before the Russians", zh: "地图上的空白：俄国人到来之前的西伯利亚" }}>
+
+The peoples of Siberia spoke languages of five main groups. Uralic languages include Khanty, Mansi, Nenets and Selkup. Turkic languages include Sakha, Tuvan and Khakas. Mongolic includes Buryat. Tungusic languages include Evenki, Even and Nanai. The so-called Paleo-Siberian languages, such as Chukchi, Koryak, Itelmen, Yukaghir, Ket and Nivkh, are not one family but several small ones.
+
+Most of these peoples lived in clans or small groups that moved with the seasons, and some, like the Yenisei Kyrgyz, had princes and towns. They traded with China, with the steppe and with each other long before Russian traders arrived. The map does not draw them because the datasets it uses record states with borders, not because no one was there.
+
+</More>
 
 </Lang>
 
 <Lang zh>
 
-背景：第 01 章之前的局势、各方和地点，300–450 字。名词用 Term 标出，数字用 Num 标来源。
+欧亚大陆北部由三条大带子组成。北冰洋沿岸是没有树木的冻原。冻原以南，是世界上最宽的森林带，也就是泰加林，从芬兰一直延伸到太平洋。再往南是草原，一条从多瑙河口一直铺到满洲的草地带。乌拉尔山不高，很容易翻越。大河南北流向：西边有第聂伯河、顿河、伏尔加河，西伯利亚有鄂毕河、叶尼塞河、勒拿河。河与河之间只隔着很短的陆路，把船拖过去，就能从波罗的海走到黑海、里海，从乌拉尔走到太平洋。冬天，冻住的河就是路。
+
+每一条带子上，人们过日子的方式都不一样。在西部的森林里，东斯拉夫人、芬兰各族和波罗的各族开出小块田地耕种，也打猎，采集毛皮、蜂蜡和蜂蜜。草原上，从斯基泰人到突厥各族，一波又一波的牧人靠马群和畜群生活。约 800 年时，伏尔加河下游的哈扎尔汗国和卡马河口附近的伏尔加保加尔掌握着河上的贸易，回鹘汗国统治着蒙古高原。
+
+地图上的西伯利亚、远东和阿拉斯加是空白，但那里并不是空地。<FlyTo preset="west-siberia">西西伯利亚的森林</FlyTo>里住着汉特人、曼西人和塞尔库普人；冻原上，涅涅茨人放牧驯鹿；埃文基人和埃文人在泰加林里游猎；萨哈人在<FlyTo preset="lena-yakutia">勒拿河中游</FlyTo>养马养牛；东北角住着尤卡吉尔人、楚科奇人、科里亚克人和伊捷尔缅人，黑龙江下游和库页岛上有尼夫赫人和阿伊努人，贝加尔湖和叶尼塞河上游一带有布里亚特人、图瓦人和哈卡斯人。海峡对面的阿拉斯加，住着乌南加克斯人（阿留申人）、阿卢提克人、特林吉特人和阿萨巴斯卡各族。俄国人到来以前，西伯利亚的人口大概不超过 <Num s="S13">30 万</Num>。
+
+这些故事里欧洲的一面，见<TopicLink slug="europe-states" ch="background">欧洲版图的变迁</TopicLink>；南边的草原与绿洲，见<TopicLink slug="central-asia-states" ch="background">中亚</TopicLink>；贸易之路，见<TopicLink slug="silk-road" ch="background">丝绸之路</TopicLink>。
+
+<More title={{ en: "Forest, steppe and tundra: three ways of living", zh: "森林、草原、冻原：三种过日子的方式" }}>
+
+在森林里，最值钱的是毛皮，尤其是紫貂、貂鼠和松鼠的皮，还有蜂蜡和蜂蜜；土层薄，粮食长得不好，农夫每隔几年就要开新的田。在草原上，财富是马、羊和牛，牧人的骑兵比任何农耕民族的军队都走得快。在冻原上，人们靠驯鹿、鱼和海豹、海象这些海兽生活。
+
+三条带子彼此需要。森林里的人把毛皮和俘虏卖给草原和南方的城市；草原出售马匹和保护，也收取贡赋。本主题的许多故事，讲的就是谁控制了这些带子交汇的地方：河流渡口和市场。
+
+</More>
+
+<More title={{ en: "Rivers and portages: the road from the Varangians to the Greeks", zh: "河流与连水陆路：“从瓦良格到希腊之路”" }}>
+
+12 世纪初在基辅写成的《往年纪事》记下了一条路线：从波罗的海沿涅瓦河、沃尔霍夫河上行，经过诺夫哥罗德，穿过伊尔门湖，沿洛瓦季河上溯，在斯摩棱斯克附近走陆路到第聂伯河，再顺流而下经过基辅，到黑海和君士坦丁堡。每到分水岭，船只就要在河与河之间拖过去或扛过去。另一条路线顺伏尔加河而下，通往里海和伊斯兰世界的市场。编年史把走这些路的北方人称为瓦良格人。
+
+</More>
+
+<More title={{ en: "The blank spaces: Siberia before the Russians", zh: "地图上的空白：俄国人到来之前的西伯利亚" }}>
+
+西伯利亚各民族的语言分属五大类。乌拉尔语系有汉特语、曼西语、涅涅茨语和塞尔库普语；突厥语族有萨哈语、图瓦语和哈卡斯语；蒙古语族有布里亚特语；通古斯语族有埃文基语、埃文语和那乃语。所谓“古西伯利亚诸语”，如楚科奇语、科里亚克语、伊捷尔缅语、尤卡吉尔语、凯特语和尼夫赫语，并不是一个语系，而是几个小语系。
+
+这些民族多数以氏族或小群体为单位，随季节迁徙；也有像叶尼塞吉尔吉斯人那样有王公、有城镇的。早在俄国商人到来之前，他们就与中国、与草原、也彼此之间做生意。地图上没有画出他们，是因为所用的数据集只记录有边界的国家，而不是因为那里没有人。
+
+</More>
 
 </Lang>

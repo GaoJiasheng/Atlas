@@ -1,3 +1,214 @@
 {
-  "presets": []
+  "presets": [
+    {
+      "id": "north-eurasia",
+      "label": {
+        "en": "North Eurasia",
+        "zh": "北欧亚"
+      },
+      "camera": {
+        "center": [
+          110,
+          60
+        ],
+        "zoom": 1.9
+      }
+    },
+    {
+      "id": "rus-rivers",
+      "label": {
+        "en": "Dnieper and Volga",
+        "zh": "第聂伯河与伏尔加河"
+      },
+      "camera": {
+        "center": [
+          36,
+          54
+        ],
+        "zoom": 4.2
+      }
+    },
+    {
+      "id": "pontic-steppe",
+      "label": {
+        "en": "Black Sea steppe",
+        "zh": "黑海北岸草原"
+      },
+      "camera": {
+        "center": [
+          36,
+          47
+        ],
+        "zoom": 4.8
+      }
+    },
+    {
+      "id": "volga-urals",
+      "label": {
+        "en": "Volga and Urals",
+        "zh": "伏尔加河与乌拉尔"
+      },
+      "camera": {
+        "center": [
+          52,
+          54
+        ],
+        "zoom": 4.2
+      }
+    },
+    {
+      "id": "west-siberia",
+      "label": {
+        "en": "West Siberia",
+        "zh": "西西伯利亚"
+      },
+      "camera": {
+        "center": [
+          72,
+          60
+        ],
+        "zoom": 3.4
+      }
+    },
+    {
+      "id": "lena-yakutia",
+      "label": {
+        "en": "Lena and Yakutia",
+        "zh": "勒拿河与雅库特"
+      },
+      "camera": {
+        "center": [
+          125,
+          63
+        ],
+        "zoom": 3.2
+      }
+    },
+    {
+      "id": "amur-ussuri",
+      "label": {
+        "en": "Amur and Ussuri",
+        "zh": "黑龙江与乌苏里江"
+      },
+      "camera": {
+        "center": [
+          132,
+          48
+        ],
+        "zoom": 4.2
+      }
+    },
+    {
+      "id": "kamchatka-chukotka",
+      "label": {
+        "en": "Kamchatka and Chukotka",
+        "zh": "堪察加与楚科奇"
+      },
+      "camera": {
+        "center": [
+          168,
+          62
+        ],
+        "zoom": 3.2
+      }
+    },
+    {
+      "id": "russian-america",
+      "label": {
+        "en": "Russian America",
+        "zh": "俄属美洲"
+      },
+      "camera": {
+        "center": [
+          -160,
+          58
+        ],
+        "zoom": 3.4
+      }
+    },
+    {
+      "id": "caucasus",
+      "label": {
+        "en": "Caucasus",
+        "zh": "高加索"
+      },
+      "camera": {
+        "center": [
+          43,
+          42.5
+        ],
+        "zoom": 5.4
+      }
+    },
+    {
+      "id": "mongolia-rna",
+      "label": {
+        "en": "Mongolia",
+        "zh": "蒙古"
+      },
+      "camera": {
+        "center": [
+          103,
+          47
+        ],
+        "zoom": 4.2
+      }
+    },
+    {
+      "id": "tuva-baikal",
+      "label": {
+        "en": "Tuva and Baikal",
+        "zh": "图瓦与贝加尔湖"
+      },
+      "camera": {
+        "center": [
+          100,
+          52
+        ],
+        "zoom": 4.6
+      }
+    },
+    {
+      "id": "sakhalin-kurils",
+      "label": {
+        "en": "Sakhalin and Kurils",
+        "zh": "库页岛与千岛群岛"
+      },
+      "camera": {
+        "center": [
+          145,
+          47
+        ],
+        "zoom": 4.4
+      }
+    },
+    {
+      "id": "baltic-rna",
+      "label": {
+        "en": "Baltic",
+        "zh": "波罗的海"
+      },
+      "camera": {
+        "center": [
+          25,
+          58
+        ],
+        "zoom": 4.6
+      }
+    },
+    {
+      "id": "ukraine-rna",
+      "label": {
+        "en": "Ukraine",
+        "zh": "乌克兰"
+      },
+      "camera": {
+        "center": [
+          32,
+          48.5
+        ],
+        "zoom": 5.0
+      }
+    }
+  ]
 }

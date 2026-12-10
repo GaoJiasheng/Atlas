@@ -12,7 +12,17 @@ tags: [beyond-syllabus, asia, europe, map]
 moe: []
 illustration: russia-north-asia-states
 status: draft
-# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
-# blocLabels:
-#   axis: { en: "Central Powers", zh: "同盟国" }
-#   allied: { en: "Allies (Entente)", zh: "协约国" }
+datePrecision: year                 # dates are years (readout, bar labels, URL t=); docs/92 decision 15
+# World basemap (docs/92 decision 4): the topic crosses the antimeridian (Chukotka, Alaska), which a regional plate cannot.
+basemap: { maxZoom: 8 }
+colorBy: entity
+blocLabels:
+  neutral: { en: "Peoples, khanates and states", zh: "部族、汗国与国家" }
+  out: { en: "No longer on the map", zh: "已不在图上" }
+strings:
+  joined: { en: "On the map from", zh: "地图上始见" }
+  left: { en: "On the map until", zh: "地图上止于" }
+  notYet: { en: "Not yet on the map", zh: "尚未见于地图" }
+datedLayers:
+  - { id: claim-southern-kurils-rna, file: russia-north-asia-states-claim-southern-kurils-rna, kind: area, color: token:ink-2, label: { en: "Southern Kurils (Russian-administered; claimed by Japan as the Northern Territories)", zh: "南千岛群岛（俄罗斯管辖；日本主张，称“北方领土”）" } }
+  - { id: ukraine-border-rna, file: russia-north-asia-states-ukraine-border-rna, kind: line, color: token:ink-2, label: { en: "Ukraine's internationally recognised border (since 1991)", zh: "乌克兰的国际公认边界（1991 年起）" } }

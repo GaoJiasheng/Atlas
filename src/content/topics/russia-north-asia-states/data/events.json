@@ -1,1 +1,4132 @@
-[]
+[
+  {
+    "id": "site-itil",
+    "t": "0800",
+    "at": [
+      47.62,
+      46.0
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Itil, the Khazar capital",
+      "zh": "伊蒂尔：哈扎尔汗国的都城"
+    },
+    "summary": {
+      "en": "Itil stood on the lower Volga, near today's Astrakhan; its exact site has not been found. It was the seat of the Khazar khagan and a market where the river trade met the steppe.",
+      "zh": "伊蒂尔位于伏尔加河下游，在今天的阿斯特拉罕附近，确切地点至今没有找到。这里是哈扎尔可汗的驻地，也是河上贸易与草原交汇的市场。"
+    },
+    "detail": {
+      "en": "The Khazar ruling family converted to Judaism, while Muslims, Christians and followers of the old steppe religion lived in the city, each group with its own judges. The point on the map marks the area, not a known ruin.",
+      "zh": "哈扎尔的统治家族皈依了犹太教，城里同时住着穆斯林、基督徒和信奉草原旧宗教的人，各有自己的法官。地图上的点只标出大致区域，不是已知的遗址。"
+    },
+    "sources": [
+      "S2"
+    ]
+  },
+  {
+    "id": "site-bolghar",
+    "t": "0800",
+    "at": [
+      49.06,
+      54.98
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Bolghar on the Volga",
+      "zh": "伏尔加河上的保加尔城"
+    },
+    "summary": {
+      "en": "The chief town of the Volga Bulgars, near where the Kama meets the Volga. Furs from the northern forests were traded here for silver from the Islamic world.",
+      "zh": "伏尔加保加尔人的主要城市，靠近卡马河汇入伏尔加河的地方。北方森林的毛皮在这里换取伊斯兰世界的白银。"
+    },
+    "detail": {
+      "en": "The Volga Bulgar ruler accepted Islam and in 922 received an embassy from the caliph in Baghdad. The ruins of the later town of Bolgar are a UNESCO World Heritage site.",
+      "zh": "伏尔加保加尔的君主皈依伊斯兰教，922 年接待了巴格达哈里发派来的使团。后来的保加尔城遗址今天是联合国教科文组织世界遗产。"
+    },
+    "sources": [
+      "S21"
+    ]
+  },
+  {
+    "id": "site-ordu-baliq",
+    "t": "0800",
+    "at": [
+      102.66,
+      47.43
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Ordu-Baliq, the Uyghur capital",
+      "zh": "斡耳朵八里：回鹘汗国的都城"
+    },
+    "summary": {
+      "en": "The walled capital of the Uyghur Khaganate in the Orkhon valley of today's Mongolia, a city of traders, farmers and Manichaean temples in the middle of the steppe.",
+      "zh": "回鹘汗国在今天蒙古国鄂尔浑河谷的都城，有城墙，草原中间住着商人、农夫，还有摩尼教的寺庙。"
+    }
+  },
+  {
+    "id": "constantinople-860",
+    "t": "0860-06-18",
+    "at": [
+      28.98,
+      41.01
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kyivan-rus",
+      "defender": "eastern-roman-empire"
+    },
+    "result": "inconclusive",
+    "importance": 2,
+    "title": {
+      "en": "Rus' attack on Constantinople",
+      "zh": "罗斯人进攻君士坦丁堡"
+    },
+    "summary": {
+      "en": "A fleet of Rus' boats comes down the Dnieper and across the Black Sea and plunders the suburbs of Constantinople while the emperor's army is away, then withdraws.",
+      "zh": "一支罗斯船队顺第聂伯河南下、渡过黑海，趁东罗马皇帝的军队在外，劫掠君士坦丁堡的郊区，然后撤走。"
+    },
+    "detail": {
+      "en": "It is the first time Greek writers name the Rus'. The Patriarch Photios described the shock in two sermons. Over the next century the Rus' raided Constantinople several times and also signed trade treaties with it.",
+      "zh": "这是希腊作者第一次写到罗斯人。牧首佛提乌在两篇布道词里描写了城中的惊恐。此后一个世纪里，罗斯人多次袭击君士坦丁堡，也与它签订了贸易条约。"
+    }
+  },
+  {
+    "id": "kyiv-882-rna",
+    "t": "0882",
+    "at": [
+      30.52,
+      50.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Oleg takes Kyiv",
+      "zh": "奥列格夺取基辅"
+    },
+    "summary": {
+      "en": "According to the Rus' Primary Chronicle, Oleg, a ruler of Scandinavian origin from Novgorod, takes Kyiv on the Dnieper and makes it the chief city of the Rus'.",
+      "zh": "据罗斯的《往年纪事》，来自诺夫哥罗德、出身斯堪的纳维亚的统治者奥列格夺取第聂伯河上的基辅，把它定为罗斯人的首城。"
+    },
+    "detail": {
+      "en": "The chronicle was written in Kyiv about 230 years later and its early dates are traditional. The river route 'from the Varangians to the Greeks' linked the Baltic with Constantinople; along it, Scandinavian traders and warriors mixed with Slavic, Finnic and Baltic peoples, and the rulers' families soon took Slavic names.",
+      "zh": "这部编年史约 230 年后才在基辅写成，早期的年份是传统说法。“从瓦良格到希腊之路”沿河流把波罗的海与君士坦丁堡连起来；沿途的斯堪的纳维亚商人和武士与斯拉夫、芬兰、波罗的各族人混居，统治家族很快也起了斯拉夫名字。"
+    },
+    "sources": [
+      "S1"
+    ]
+  },
+  {
+    "id": "ibn-fadlan-922",
+    "t": "0922-05-12",
+    "at": [
+      49.06,
+      54.98
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Ibn Fadlan reaches the Volga Bulgars",
+      "zh": "伊本·法德兰到达伏尔加保加尔"
+    },
+    "summary": {
+      "en": "An embassy from the caliph in Baghdad reaches the Volga Bulgars after a journey of about 4,000 km. Its secretary, Ibn Fadlan, writes the earliest eyewitness account of the Rus' on the Volga.",
+      "zh": "巴格达哈里发的使团走了约 4,000 公里，到达伏尔加保加尔。使团的书记官伊本·法德兰写下了关于伏尔加河上罗斯人的最早的目击记录。"
+    },
+    "detail": {
+      "en": "The Bulgar king had asked the caliph for help against the Khazars, to whom he paid tribute. Ibn Fadlan described Rus' traders camped by the river with their goods, and the funeral of a Rus' chief at which an enslaved young woman was killed to accompany him.",
+      "zh": "保加尔国王向哈扎尔人纳贡，于是请求哈里发援助。伊本·法德兰描写了在河边扎营、带着货物的罗斯商人，还有一位罗斯首领的葬礼：一名被奴役的年轻女子在葬礼上被杀，为他陪葬。"
+    },
+    "sources": [
+      "S21"
+    ]
+  },
+  {
+    "id": "itil-965",
+    "t": "0965",
+    "at": [
+      47.62,
+      46.0
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "kyivan-rus",
+      "defender": "khazars"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "The Rus' destroy Itil",
+      "zh": "罗斯人攻毁伊蒂尔"
+    },
+    "summary": {
+      "en": "Sviatoslav, prince of Kyiv, attacks the Khazars, destroys their fortress of Sarkel on the Don and their capital Itil on the Volga. The Khazar Khaganate never recovers.",
+      "zh": "基辅大公斯维亚托斯拉夫进攻哈扎尔人，攻毁顿河上的萨克尔要塞和伏尔加河上的都城伊蒂尔。哈扎尔汗国从此一蹶不振。"
+    },
+    "detail": {
+      "en": "The order of the campaign and its exact year are disputed. The geographer Ibn Hawqal, writing soon after, says the Rus' also sacked the Volga Bulgars and the Khazar town of Samandar, and that the vineyards and gardens around them were left bare. The steppe east of the Dnieper passed to the Pechenegs and later the Polovtsians.",
+      "zh": "这次远征的先后顺序和确切年份都有争论。稍后的地理学家伊本·豪盖勒说，罗斯人还洗劫了伏尔加保加尔和哈扎尔的萨曼达尔城，城外的葡萄园和果园被扫荡一空。第聂伯河以东的草原后来归了佩切涅格人，再后来是波洛伏齐人。"
+    },
+    "sources": [
+      "S2"
+    ]
+  },
+  {
+    "id": "baptism-of-rus-988-rna",
+    "t": "0988",
+    "at": [
+      30.52,
+      50.45
+    ],
+    "kind": "political",
+    "displayOffset": [
+      0,
+      22
+    ],
+    "importance": 3,
+    "title": {
+      "en": "Baptism of the Rus'",
+      "zh": "罗斯受洗"
+    },
+    "summary": {
+      "en": "Volodymyr (Vladimir), prince of Kyiv, accepts Christianity from Constantinople and marries the emperor's sister; the people of Kyiv are baptised in the Dnieper.",
+      "zh": "基辅大公弗拉基米尔（乌克兰语沃洛季米尔）从君士坦丁堡接受基督教，娶了东罗马皇帝的妹妹；基辅的百姓在第聂伯河里受洗。"
+    },
+    "detail": {
+      "en": "The Rus' took their church, its Slavonic liturgy and its art from Constantinople, not Rome. Russia, Ukraine and Belarus all trace their Christianity to this event.",
+      "zh": "罗斯人的教会、斯拉夫语礼仪和宗教艺术都来自君士坦丁堡，而不是罗马。俄罗斯、乌克兰和白俄罗斯都把自己的基督教追溯到这一事件。"
+    }
+  },
+  {
+    "id": "lyubech-1097",
+    "t": "1097",
+    "at": [
+      30.65,
+      51.7
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The princes meet at Liubech",
+      "zh": "柳别奇王公会议"
+    },
+    "summary": {
+      "en": "The grandsons of Yaroslav the Wise meet at Liubech on the Dnieper and agree that 'each shall keep his father's land'. Kyivan Rus' becomes a family of principalities rather than one realm.",
+      "zh": "智者雅罗斯拉夫的孙子们在第聂伯河边的柳别奇开会，议定“各守其父的领地”。基辅罗斯从一个国家变成了一个家族的许多公国。"
+    },
+    "detail": {
+      "en": "The agreement was meant to stop the princes fighting each other while the Polovtsians raided from the steppe. It did not hold for long, but the principle of hereditary lands stayed: Chernihiv, Galicia-Volhynia, Polotsk, Vladimir-Suzdal and others went their own ways, and Novgorod chose and dismissed its own princes.",
+      "zh": "这份协议本想在波洛伏齐人从草原袭来的时候，让王公们不再自相残杀。它没有维持多久，但“世袭领地”的原则留了下来：切尔尼戈夫、加利奇—沃伦、波洛茨克、弗拉基米尔—苏兹达尔等各走各的路，诺夫哥罗德则由城里人自己挑选和罢免王公。"
+    }
+  },
+  {
+    "id": "site-novgorod",
+    "t": "1000",
+    "at": [
+      31.27,
+      58.52
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Novgorod",
+      "zh": "诺夫哥罗德"
+    },
+    "summary": {
+      "en": "A trading city on the Volkhov, governed by its own assembly (veche), whose archbishop and elected officials chose and dismissed princes. Archaeologists have found more than a thousand letters on birch bark in its soil.",
+      "zh": "沃尔霍夫河上的商业城市，由市民大会（维彻）治理，大主教和选出来的官员挑选、罢免王公。考古学家在这里的地层中找到了一千多封写在桦树皮上的信。"
+    },
+    "sources": [
+      "S4"
+    ]
+  },
+  {
+    "id": "kalka-1223",
+    "t": "1223-05-31",
+    "at": [
+      37.45,
+      47.25
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "mongol-empire",
+      "defender": "kyivan-rus"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Battle on the Kalka",
+      "zh": "卡尔卡河之战"
+    },
+    "summary": {
+      "en": "A Mongol force on a long reconnaissance raid defeats the armies of several Rus' princes and their Polovtsian allies by the Kalka, a small river north of the Sea of Azov.",
+      "zh": "一支远程侦察的蒙古军队，在亚速海以北的小河卡尔卡河边击败了几位罗斯王公和他们的波洛伏齐盟军。"
+    },
+    "detail": {
+      "en": "The Mongols then turned back east, and the Rus' chronicles say no one knew where they had come from or where they went. They returned thirteen years later.",
+      "zh": "蒙古军随后东返，罗斯的编年史说，没有人知道他们从哪里来、又到哪里去了。十三年后，他们又回来了。"
+    },
+    "sources": [
+      "S5"
+    ]
+  },
+  {
+    "id": "ryazan-1237",
+    "t": "1237-12-21",
+    "at": [
+      40.67,
+      54.5
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "mongol-empire",
+      "defender": "ryazan"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Fall of Ryazan",
+      "zh": "梁赞陷落"
+    },
+    "summary": {
+      "en": "After a siege of three days, Batu's army storms Ryazan, the first Rus' city taken in the great campaign of 1237–1240. The city is burned and its people killed or carried off.",
+      "zh": "围城三天之后，拔都的军队攻破梁赞，这是 1237—1240 年大远征中第一座被攻下的罗斯城市。城被焚毁，居民被杀或被掳走。"
+    },
+    "detail": {
+      "en": "The old city was never rebuilt on the same site; the town now called Ryazan grew up further down the Oka at Pereiaslavl-Riazansky.",
+      "zh": "旧城再也没有在原址重建；今天叫梁赞的城市，是在奥卡河下游的佩列亚斯拉夫尔—梁赞斯基发展起来的。"
+    },
+    "sources": [
+      "S5"
+    ]
+  },
+  {
+    "id": "vladimir-1238",
+    "t": "1238-02-07",
+    "at": [
+      40.4,
+      56.13
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "mongol-empire",
+      "defender": "vladimir-suzdal"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Fall of Vladimir",
+      "zh": "弗拉基米尔陷落"
+    },
+    "summary": {
+      "en": "Batu's army takes Vladimir, the capital of the grand prince of Vladimir-Suzdal, three days after the siege begins. The grand prince's family dies in the burning cathedral.",
+      "zh": "围城三天后，拔都的军队攻下弗拉基米尔—苏兹达尔大公的都城弗拉基米尔。大公的家人死在燃烧的大教堂里。"
+    },
+    "detail": {
+      "en": "In the following weeks the Mongols took and burned towns across the north-east, and on 4 March 1238 defeated and killed the grand prince Yuri at the Sit River.",
+      "zh": "此后几周里，蒙古军攻下并焚毁了东北部的许多城镇，1238 年 3 月 4 日又在锡季河边击败并杀死了尤里大公。"
+    },
+    "sources": [
+      "S5"
+    ]
+  },
+  {
+    "id": "kyiv-1240",
+    "t": "1240-11",
+    "at": [
+      30.52,
+      50.45
+    ],
+    "kind": "siege",
+    "until": "1240-12-06",
+    "importance": 3,
+    "title": {
+      "en": "Siege and fall of Kyiv",
+      "zh": "基辅之围与陷落"
+    },
+    "summary": {
+      "en": "Batu's army besieges Kyiv and storms it in December 1240. The last defenders take refuge in the Church of the Tithes, which collapses under them.",
+      "zh": "拔都的军队包围基辅，1240 年 12 月攻破。最后的守军躲进什一教堂，教堂在他们身下倒塌。"
+    },
+    "detail": {
+      "en": "Around 1200 Kyiv had perhaps 50,000 people. The papal envoy Carpini, passing through in 1246, said he saw many skulls and bones in the fields and that the city was reduced to about two hundred houses; historians treat his figures as an impression rather than a count.",
+      "zh": "1200 年前后，基辅大约有 5 万人。1246 年路过这里的教宗使节柏朗嘉宾说，他在田野里看到许多头骨和尸骨，城里只剩下约 200 所房屋；史学家把这些数字看作印象，而不是统计。"
+    },
+    "sources": [
+      "S3",
+      "S5"
+    ]
+  },
+  {
+    "id": "site-sarai",
+    "t": "1242",
+    "at": [
+      47.05,
+      47.05
+    ],
+    "kind": "site",
+    "importance": 3,
+    "title": {
+      "en": "Sarai, capital of the Golden Horde",
+      "zh": "萨莱：金帐汗国的都城"
+    },
+    "summary": {
+      "en": "Batu founded Sarai on a channel of the lower Volga, near today's Astrakhan. Rus' princes travelled here, and sometimes on to Mongolia, to receive the khan's patent to rule.",
+      "zh": "拔都在伏尔加河下游的一条支流边建起萨莱城，在今天的阿斯特拉罕附近。罗斯王公们要到这里（有时还要远赴蒙古）领取大汗册封他们统治的诏书。"
+    },
+    "detail": {
+      "en": "In the 1300s the khans moved their court to a second Sarai further up the river. Both were cities of brick houses, mosques, churches and workshops, with merchants from Genoa, Egypt and Central Asia.",
+      "zh": "14 世纪，大汗把汗廷迁到上游的第二座萨莱。两座城里都有砖房、清真寺、教堂和作坊，还有来自热那亚、埃及和中亚的商人。"
+    },
+    "sources": [
+      "S7"
+    ]
+  },
+  {
+    "id": "lake-peipus-1242",
+    "t": "1242-04-05",
+    "at": [
+      27.6,
+      58.5
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "teutonic-order",
+      "defender": "novgorod"
+    },
+    "result": "defender",
+    "importance": 1,
+    "title": {
+      "en": "Battle on the ice of Lake Peipus",
+      "zh": "楚德湖冰上之战"
+    },
+    "summary": {
+      "en": "Novgorod's army under Prince Alexander Nevsky defeats knights of the Livonian branch of the Teutonic Order and their Estonian levies on the frozen lake.",
+      "zh": "亚历山大·涅夫斯基率领的诺夫哥罗德军队，在结冰的楚德湖上击败条顿骑士团立沃尼亚分团的骑士和他们征召的爱沙尼亚人。"
+    },
+    "detail": {
+      "en": "The same Alexander later travelled to the Golden Horde and to Mongolia, accepted the khan's rule and helped the Mongols take a census of Novgorod. Russian tradition later made him a saint and a national hero.",
+      "zh": "同一个亚历山大后来去了金帐汗国和蒙古，接受大汗的统治，还帮助蒙古人在诺夫哥罗德进行人口普查。后来的俄国传统把他尊为圣徒和民族英雄。"
+    }
+  },
+  {
+    "id": "blue-waters-1362",
+    "t": "1362",
+    "at": [
+      30.75,
+      48.55
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "lithuania",
+      "defender": "golden-horde"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Blue Waters",
+      "zh": "蓝水河之战"
+    },
+    "summary": {
+      "en": "Algirdas, grand duke of Lithuania, defeats three Golden Horde commanders at the Syniukha river. Kyiv and most of today's Ukraine pass from the Horde's tribute lands to Lithuania.",
+      "zh": "立陶宛大公阿尔吉尔达斯在锡纽哈河边击败金帐汗国的三位将领。基辅和今天乌克兰的大部分地方，从向汗国纳贡的土地变成了立陶宛的领土。"
+    },
+    "detail": {
+      "en": "Most of the people of the Grand Duchy of Lithuania were Orthodox East Slavs, and its official language was a form of Ruthenian, the ancestor of Belarusian and Ukrainian. For the next three centuries the lands of today's Belarus and Ukraine developed inside Lithuania and later Poland-Lithuania, apart from Moscow.",
+      "zh": "立陶宛大公国的居民多数是信东正教的东斯拉夫人，官方语言是鲁塞尼亚语，也就是白俄罗斯语和乌克兰语的前身。此后三个世纪，今天白俄罗斯和乌克兰的土地在立陶宛、后来在波兰—立陶宛之内发展，与莫斯科分途。"
+    }
+  },
+  {
+    "id": "kulikovo-1380",
+    "t": "1380-09-08",
+    "at": [
+      38.66,
+      53.65
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "golden-horde",
+      "defender": "muscovy"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Kulikovo",
+      "zh": "库利科沃之战"
+    },
+    "summary": {
+      "en": "Dmitry, grand prince of Moscow, defeats the army of Mamai, the Horde's most powerful commander, on the Kulikovo field near the upper Don.",
+      "zh": "莫斯科大公德米特里在顿河上游附近的库利科沃原野，击败金帐汗国最有权势的将领马麦的军队。"
+    },
+    "detail": {
+      "en": "Mamai was not of Chinggis Khan's line and was fighting a rival, Tokhtamysh, for control of the Horde. The victory did not end the tribute: two years later Tokhtamysh burned Moscow, and Dmitry paid again.",
+      "zh": "马麦不是成吉思汗的后裔，当时正与对手脱脱迷失争夺汗国的控制权。这场胜利并没有结束纳贡：两年后脱脱迷失焚毁莫斯科，德米特里又恢复了纳贡。"
+    }
+  },
+  {
+    "id": "moscow-1382",
+    "t": "1382-08-23",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "siege",
+    "until": "1382-08-26",
+    "importance": 2,
+    "title": {
+      "en": "Tokhtamysh burns Moscow",
+      "zh": "脱脱迷失焚毁莫斯科"
+    },
+    "summary": {
+      "en": "Khan Tokhtamysh's army besieges Moscow and on 26 August is let in through the gates after promising to spare the city. It burns Moscow and kills or carries off much of its population.",
+      "zh": "脱脱迷失汗的军队包围莫斯科，许诺不伤城中百姓，8 月 26 日守军打开城门，军队入城后焚毁莫斯科，杀死或掳走大批居民。"
+    },
+    "detail": {
+      "en": "Princes of Nizhny Novgorod helped persuade the defenders to open the gates. A later chronicle figure gives about 24,000 dead.",
+      "zh": "下诺夫哥罗德的王公帮着劝说守军开门。后来编年史给出的死者约 2.4 万人。"
+    },
+    "sources": [
+      "S6"
+    ]
+  },
+  {
+    "id": "sarai-1395",
+    "t": "1395",
+    "at": [
+      45.2,
+      48.7
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "title": {
+      "en": "Timur sacks the Horde's cities",
+      "zh": "帖木儿攻毁金帐汗国诸城"
+    },
+    "summary": {
+      "en": "Timur, ruler of Samarkand, defeats Tokhtamysh on the Terek river and then sacks the Golden Horde's cities on the Volga, among them New Sarai, and the trading town of Tana on the Don.",
+      "zh": "撒马尔罕的统治者帖木儿在捷列克河边击败脱脱迷失，随后攻毁金帐汗国在伏尔加河上的城市（包括新萨莱）以及顿河口的商城塔纳。"
+    },
+    "detail": {
+      "en": "The Horde's trade towns never fully recovered. Within decades it was breaking into separate khanates: Kazan, Crimea, Astrakhan, Sibir and the Great Horde, with the Nogais on the steppe.",
+      "zh": "汗国的商业城市再也没有完全恢复。几十年内，它分裂成几个汗国：喀山、克里米亚、阿斯特拉罕、西伯利亚和大帐，草原上还有诺盖人。"
+    },
+    "sources": [
+      "S7"
+    ]
+  },
+  {
+    "id": "novgorod-1478",
+    "t": "1478-01-15",
+    "at": [
+      31.27,
+      58.52
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Moscow annexes Novgorod",
+      "zh": "莫斯科吞并诺夫哥罗德"
+    },
+    "summary": {
+      "en": "Ivan III of Moscow ends the independence of Novgorod. Its assembly bell is taken down and carried to Moscow, and many leading families are deported.",
+      "zh": "莫斯科大公伊凡三世结束了诺夫哥罗德的独立。市民大会的钟被摘下运往莫斯科，许多望族被强行迁走。"
+    },
+    "detail": {
+      "en": "Moscow had defeated Novgorod's army in 1471, accusing the city of seeking the protection of Lithuania. With Novgorod came its vast northern lands reaching to the White Sea and the Urals, the source of its furs. Tver followed in 1485.",
+      "zh": "1471 年，莫斯科指控诺夫哥罗德想投靠立陶宛，击败了它的军队。随着诺夫哥罗德一起归入莫斯科的，还有它一直延伸到白海和乌拉尔山的广大北方土地，那里是毛皮的产地。1485 年特维尔也被吞并。"
+    }
+  },
+  {
+    "id": "ugra-1480-rna",
+    "t": "1480-11-11",
+    "at": [
+      35.9,
+      54.55
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Stand on the Ugra River",
+      "zh": "乌格拉河对峙"
+    },
+    "summary": {
+      "en": "The armies of Ivan III of Moscow and Khan Akhmat of the Great Horde face each other across the Ugra river for weeks; the khan withdraws without a battle, and Moscow stops paying tribute to the Horde.",
+      "zh": "莫斯科大公伊凡三世的军队与大帐汗国阿合马汗的军队隔着乌格拉河对峙数周；大汗不战而退，莫斯科从此不再向汗国纳贡。"
+    },
+    "detail": {
+      "en": "Russian historians later treated the stand as the end of the 'Tatar yoke'. Ivan III had married Sophia Palaiologina, niece of the last Eastern Roman emperor, and his court began to use Roman and Byzantine symbols such as the double-headed eagle.",
+      "zh": "后来的俄国史学把这次对峙当作“鞑靼桎梏”的终结。伊凡三世娶了末代东罗马皇帝的侄女索菲娅·帕列奥罗格，他的宫廷开始使用双头鹰等罗马和拜占庭的象征。"
+    }
+  },
+  {
+    "id": "ivan-iv-tsar-1547",
+    "t": "1547-01-16",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "political",
+    "displayOffset": [
+      0,
+      22
+    ],
+    "importance": 2,
+    "title": {
+      "en": "Ivan IV crowned tsar",
+      "zh": "伊凡四世加冕为沙皇"
+    },
+    "summary": {
+      "en": "Ivan IV, grand prince of Moscow, is crowned 'tsar', from the Roman title caesar, which Rus' writers had used for the emperor in Constantinople and for the khans of the Horde.",
+      "zh": "莫斯科大公伊凡四世加冕为“沙皇”。这个称号源自罗马的“恺撒”，罗斯的作者曾用它称呼君士坦丁堡的皇帝和金帐汗国的大汗。"
+    }
+  },
+  {
+    "id": "kazan-1552",
+    "t": "1552-08-23",
+    "at": [
+      49.11,
+      55.79
+    ],
+    "kind": "siege",
+    "until": "1552-10-02",
+    "sides": {
+      "attacker": "russia",
+      "defender": "kazan"
+    },
+    "importance": 3,
+    "title": {
+      "en": "Siege of Kazan",
+      "zh": "喀山之围"
+    },
+    "summary": {
+      "en": "Ivan IV's army besieges Kazan, capital of the khanate on the middle Volga, from late August. On 2 October sappers blow a breach in the walls and the city is stormed.",
+      "zh": "伊凡四世的军队从 8 月下旬起包围伏尔加河中游的汗国都城喀山。10 月 2 日，工兵炸开城墙，城被攻破。"
+    },
+    "detail": {
+      "en": "Moscow had built the fortress of Sviyazhsk nearby the year before. The army was put at 150,000 men by one modern study. The conquest put Moscow in charge of a large Muslim and non-Slavic population for the first time.",
+      "zh": "前一年，莫斯科已在附近修起斯维亚日斯克要塞。一项现代研究说围城军队有 15 万人。这次征服使莫斯科第一次统治大量穆斯林和非斯拉夫人口。"
+    },
+    "sources": [
+      "S11"
+    ]
+  },
+  {
+    "id": "kazan-1552-killings",
+    "t": "1552-10-02",
+    "at": [
+      49.11,
+      55.79
+    ],
+    "kind": "massacre",
+    "displayOffset": [
+      0,
+      22
+    ],
+    "importance": 2,
+    "title": {
+      "en": "Killings in Kazan",
+      "zh": "喀山城破后的杀戮"
+    },
+    "summary": {
+      "en": "After the storm the victorious troops kill large numbers of Kazan Tatars, and nearly all Tatar buildings, the mosques included, are destroyed. Russian captives held in the khanate are freed.",
+      "zh": "城破之后，得胜的军队杀害了大批喀山鞑靼人，几乎所有鞑靼人的建筑，包括清真寺，都被毁掉。被汗国扣押的俄罗斯俘虏获释。"
+    },
+    "detail": {
+      "en": "In Tatarstan a day of remembrance for the defenders is held each October; Moscow's St Basil's Cathedral was built to celebrate the conquest.",
+      "zh": "鞑靼斯坦每年 10 月有纪念守城者的日子；莫斯科的圣瓦西里大教堂则是为庆祝这次征服而建的。"
+    },
+    "sources": [
+      "S11"
+    ]
+  },
+  {
+    "id": "astrakhan-1556",
+    "t": "1556",
+    "at": [
+      48.03,
+      46.35
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Moscow takes Astrakhan",
+      "zh": "莫斯科夺取阿斯特拉罕"
+    },
+    "summary": {
+      "en": "Muscovite forces take the khanate of Astrakhan at the mouth of the Volga. The whole course of the river, from its source to the Caspian Sea, is now under the tsar.",
+      "zh": "莫斯科军队夺取伏尔加河口的阿斯特拉罕汗国。从源头到里海，整条伏尔加河都归了沙皇。"
+    },
+    "detail": {
+      "en": "Control of the Volga opened the river trade to Persia and Central Asia, and later the route to the Caucasus.",
+      "zh": "控制伏尔加河，打开了通往波斯和中亚的河上贸易，后来也打开了通往高加索的道路。"
+    }
+  },
+  {
+    "id": "lublin-1569",
+    "t": "1569-07-01",
+    "at": [
+      22.57,
+      51.25
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Union of Lublin",
+      "zh": "卢布林联合"
+    },
+    "summary": {
+      "en": "The Kingdom of Poland and the Grand Duchy of Lithuania unite into one Commonwealth with a single king and parliament. The Ukrainian lands, including Kyiv, pass from Lithuania to the Polish crown.",
+      "zh": "波兰王国与立陶宛大公国合并为一个联邦，共用一位国王和一个议会。包括基辅在内的乌克兰土地从立陶宛划归波兰王室。"
+    }
+  },
+  {
+    "id": "novgorod-massacre-1570",
+    "t": "1570-01-02",
+    "at": [
+      31.27,
+      58.52
+    ],
+    "kind": "massacre",
+    "until": "1570-02-12",
+    "importance": 3,
+    "title": {
+      "en": "Massacre of Novgorod",
+      "zh": "诺夫哥罗德屠城"
+    },
+    "summary": {
+      "en": "Ivan IV, believing the city was plotting to go over to Lithuania, leads his oprichniki into Novgorod. For six weeks they kill, torture and plunder its people, churches and monasteries.",
+      "zh": "伊凡四世认定诺夫哥罗德图谋投靠立陶宛，率领特辖军进入城中。六个星期里，他们杀戮、拷打，洗劫市民、教堂和修道院。"
+    },
+    "detail": {
+      "en": "The memorial lists the tsar later sent to monasteries name 1,505 victims; the historian Ruslan Skrynnikov estimated 2,000 to 3,000 dead. A chronicle from Pskov gave 60,000, which historians do not accept.",
+      "zh": "沙皇后来送到各修道院的追思名册上有 1,505 个名字；史学家斯克伦尼科夫估计死者 2,000 到 3,000 人。普斯科夫的一部编年史说 6 万人，史学家不采信。"
+    },
+    "sources": [
+      "S8"
+    ]
+  },
+  {
+    "id": "moscow-1571",
+    "t": "1571-05",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "title": {
+      "en": "The Crimean army burns Moscow",
+      "zh": "克里米亚军队焚毁莫斯科"
+    },
+    "summary": {
+      "en": "Devlet Giray, khan of Crimea, with Ottoman support, bypasses the tsar's army and sets fire to Moscow. Most of the city outside the Kremlin burns and many thousands are carried off to be sold.",
+      "zh": "克里米亚汗杰夫莱特·格莱在奥斯曼帝国支持下绕过沙皇的军队，放火焚烧莫斯科。克里姆林宫以外的城区大多被烧毁，成千上万的人被掳走贩卖。"
+    },
+    "detail": {
+      "en": "Contemporaries spoke of up to 80,000 dead and 150,000 captives; these are impressions, not counts. The next year the Crimean army was defeated at Molodi, south of Moscow.",
+      "zh": "当时的人说死者多达 8 万、被掳者 15 万；这些是印象，不是统计。第二年，克里米亚军在莫斯科以南的莫洛季被击败。"
+    },
+    "sources": [
+      "S10"
+    ]
+  },
+  {
+    "id": "crimean-slave-raids",
+    "t": "1453",
+    "at": [
+      35.38,
+      45.03
+    ],
+    "kind": "atrocity",
+    "until": "1774",
+    "importance": 3,
+    "title": {
+      "en": "Slave raids from the Crimea",
+      "zh": "来自克里米亚的掠奴袭击"
+    },
+    "summary": {
+      "en": "For more than three centuries Crimean Tatar and Nogai horsemen raid the Ukrainian, Polish, Lithuanian and Russian lands for captives, who are sold at Kaffa and other Black Sea ports to the Ottoman Empire and beyond.",
+      "zh": "三百多年间，克里米亚鞑靼人和诺盖人的骑兵不断袭击乌克兰、波兰、立陶宛和俄罗斯的土地掳人，被掳者在卡法等黑海港口卖给奥斯曼帝国和更远的地方。"
+    },
+    "detail": {
+      "en": "A 2026 study counts more than 2,500 raids between 1453 and 1774 and at least 3.64 million people seized, and estimates the real number at about 5 million. Half the recorded raids fell on today's Ukraine.",
+      "zh": "2026 年的一项研究统计出 1453 到 1774 年间 2,500 多次袭击，被掳者至少 364 万人，估计实际约 500 万。有记录的袭击一半落在今天的乌克兰。"
+    },
+    "sources": [
+      "S9"
+    ]
+  },
+  {
+    "id": "ivan-iv-dies-1584",
+    "t": "1584-03-28",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "political",
+    "displayOffset": [
+      0,
+      22
+    ],
+    "importance": 1,
+    "title": {
+      "en": "Death of Ivan IV",
+      "zh": "伊凡四世去世"
+    },
+    "summary": {
+      "en": "Ivan IV dies in Moscow. He leaves a tsardom that reaches from the Baltic coast near Narva to the Caspian, after a lost war in Livonia and years of terror at home.",
+      "zh": "伊凡四世在莫斯科去世。他留下的沙皇国从纳尔瓦附近的波罗的海岸一直延伸到里海，但立沃尼亚战争打输了，国内也经历了多年的恐怖统治。"
+    },
+    "detail": {
+      "en": "In 1581 he had killed his eldest son and heir in a fit of anger. His surviving son Fyodor was the last tsar of the Rurikid line.",
+      "zh": "1581 年，他在盛怒之下打死了自己的长子和继承人。活下来的儿子费奥多尔是留里克王朝的最后一位沙皇。"
+    }
+  },
+  {
+    "id": "yermak-1582",
+    "t": "1582-10-26",
+    "at": [
+      68.38,
+      58.05
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "russia",
+      "defender": "sibir"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Yermak takes Qashliq",
+      "zh": "叶尔马克攻入卡什雷克"
+    },
+    "summary": {
+      "en": "Cossacks under Yermak, hired by the Stroganov merchant family, defeat the army of Kuchum, khan of Sibir, and enter his capital Qashliq (Isker) on the Irtysh.",
+      "zh": "斯特罗加诺夫商人家族雇来的哥萨克，在叶尔马克率领下击败西伯利亚汗国库楚姆汗的军队，进入额尔齐斯河畔的汗国都城卡什雷克（伊斯克尔）。"
+    },
+    "detail": {
+      "en": "Sources give Yermak between about 540 and 850 men. Kuchum went on fighting from the steppe; Yermak drowned in the Irtysh in an attack in 1585, and Moscow sent troops to hold the region.",
+      "zh": "关于叶尔马克的人数，来源说法在约 540 到 850 人之间。库楚姆退到草原继续作战；1585 年叶尔马克在一次袭击中淹死在额尔齐斯河里，莫斯科随后派兵占据这一地区。"
+    },
+    "sources": [
+      "S12",
+      "S13"
+    ]
+  },
+  {
+    "id": "tobolsk-1587",
+    "t": "1587",
+    "at": [
+      68.25,
+      58.2
+    ],
+    "kind": "political",
+    "displayOffset": [
+      0,
+      22
+    ],
+    "importance": 2,
+    "title": {
+      "en": "Tobolsk founded",
+      "zh": "托博尔斯克建城"
+    },
+    "summary": {
+      "en": "Muscovite troops build Tobolsk near the ruins of Qashliq. It becomes the capital of Russian Siberia.",
+      "zh": "莫斯科军队在卡什雷克废墟附近修建托博尔斯克。它成为俄国统治西伯利亚的首府。"
+    },
+    "sources": [
+      "S12"
+    ]
+  },
+  {
+    "id": "romanov-1613",
+    "t": "1613-02-21",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Michael Romanov elected tsar",
+      "zh": "米哈伊尔·罗曼诺夫当选沙皇"
+    },
+    "summary": {
+      "en": "An assembly of the land in Moscow chooses the young Michael Romanov as tsar, ending the Time of Troubles, during which Polish-Lithuanian troops had held the Kremlin.",
+      "zh": "莫斯科的全国缙绅会议推举年轻的米哈伊尔·罗曼诺夫为沙皇，结束了“混乱时期”；在那段时间里，波兰—立陶宛军队曾占据克里姆林宫。"
+    }
+  },
+  {
+    "id": "yasak-hostages",
+    "t": "1600",
+    "at": [
+      92.17,
+      58.45
+    ],
+    "kind": "atrocity",
+    "until": "1700",
+    "importance": 2,
+    "title": {
+      "en": "Hostages and fur tribute",
+      "zh": "人质与毛皮实物税"
+    },
+    "summary": {
+      "en": "Along the rivers of Siberia, Russian garrisons in wooden forts take hostages from Indigenous clans and keep them until the clan delivers its yearly tribute in furs.",
+      "zh": "在西伯利亚的河流沿岸，驻守木堡的俄国军人从原住民族的氏族里扣押人质，等氏族交齐每年的毛皮贡赋才放人。"
+    },
+    "detail": {
+      "en": "The tribute, yasak, was paid in sables, foxes, beavers and martens. More than 1,700 tribute books survive from the 1600s, listing each payer by name. Disease brought by the newcomers killed far more than fighting did: in the 1650s smallpox may have killed up to 80 percent of the Evenki and Sakha east of the Yenisei.",
+      "zh": "这种贡赋叫雅萨克，用貂皮、狐皮、河狸皮和貂鼠皮缴纳。17 世纪的实物税册留存下来的就有 1,700 多册，逐个记下纳税人的名字。外来者带来的疾病比战斗夺去的生命多得多：1650 年代，天花可能夺去了叶尼塞河以东埃文基人和萨哈人多达八成的人口。"
+    },
+    "sources": [
+      "S20",
+      "S13"
+    ]
+  },
+  {
+    "id": "yakutsk-1632",
+    "t": "1632",
+    "at": [
+      129.73,
+      62.03
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Yakutsk founded",
+      "zh": "雅库茨克建城"
+    },
+    "summary": {
+      "en": "Cossacks under Pyotr Beketov build a fort on the Lena in the land of the Sakha (Yakuts). Yakutsk becomes the base for Russian expeditions to the Pacific and the Arctic coast.",
+      "zh": "别克托夫率领的哥萨克在萨哈人（雅库特人）居住的勒拿河边修建木堡。雅库茨克成为俄国人向太平洋和北冰洋沿岸探险的基地。"
+    },
+    "detail": {
+      "en": "The Sakha, cattle and horse herders, resisted the tribute collectors in the 1630s and 1640s; some of their leaders later worked with the Russian administration.",
+      "zh": "以养牛养马为生的萨哈人在 1630、1640 年代反抗收税人；他们的一些首领后来与俄国官府合作。"
+    },
+    "sources": [
+      "S12"
+    ]
+  },
+  {
+    "id": "okhotsk-1639",
+    "t": "1639",
+    "at": [
+      141.9,
+      59.15
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Moskvitin reaches the Pacific",
+      "zh": "莫斯克文到达太平洋"
+    },
+    "summary": {
+      "en": "Ivan Moskvitin and thirty Cossacks from Yakutsk cross the Dzhugdzhur mountains and reach the Sea of Okhotsk, the first Russians to stand on the Pacific coast.",
+      "zh": "伊万·莫斯克文带着 30 名哥萨克从雅库茨克出发，翻越朱格朱尔山，到达鄂霍次克海，成为最早站在太平洋岸边的俄国人。"
+    },
+    "detail": {
+      "en": "The Evens and Evenki who lived on that coast had known it for centuries. Within a decade a fort stood at Okhotsk.",
+      "zh": "那片海岸上的埃文人和埃文基人早已在那里生活了几百年。不到十年，鄂霍次克就建起了木堡。"
+    },
+    "sources": [
+      "S12"
+    ]
+  },
+  {
+    "id": "khmelnytsky-1648",
+    "t": "1648-05-26",
+    "at": [
+      31.26,
+      49.42
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "zaporozhian-sich",
+      "defender": "poland-lithuania"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Khmelnytsky's uprising",
+      "zh": "赫梅利尼茨基起义"
+    },
+    "summary": {
+      "en": "Cossacks under Bohdan Khmelnytsky, with Crimean Tatar allies, destroy two Polish armies at Zhovti Vody and Korsun. Peasants rise across the Ukrainian lands of Poland-Lithuania.",
+      "zh": "博赫丹·赫梅利尼茨基率领的哥萨克在克里米亚鞑靼盟军配合下，在若夫季沃季和科尔松消灭了两支波兰军队。波兰—立陶宛治下的乌克兰各地农民纷纷起事。"
+    },
+    "sources": [
+      "S16"
+    ]
+  },
+  {
+    "id": "khmelnytsky-1648-massacres",
+    "t": "1648-06",
+    "at": [
+      28.84,
+      48.97
+    ],
+    "kind": "massacre",
+    "until": "1649",
+    "importance": 3,
+    "title": {
+      "en": "Killings of 1648–1649",
+      "zh": "1648—1649 年的杀戮"
+    },
+    "summary": {
+      "en": "As the uprising spreads, Cossack and peasant forces kill Jews, Polish nobles and Catholic clergy in towns such as Nemyriv, and Polish forces kill Cossacks and peasants, women and children among them.",
+      "zh": "起义蔓延时，哥萨克和农民武装在内米里夫等城镇杀害犹太人、波兰贵族和天主教神职人员；波兰军队也杀害哥萨克和农民，其中有妇女和儿童。"
+    },
+    "detail": {
+      "en": "Modern estimates of the Jews killed in 1648–1654 run from about 18,000 to 20,000, out of about 40,000 in Ukraine; a broader estimate for 1648–1677, all causes, is 40,000 to 50,000. Chronicles of the time gave much higher numbers. No total exists for the Ukrainian and Polish dead.",
+      "zh": "现代学者估计，1648 到 1654 年间被杀的犹太人约 1.8 万到 2 万，当时乌克兰约有 4 万名犹太人；涵盖 1648 到 1677 年、各种原因的更宽泛估计是 4 万到 5 万。当时的编年史给出的数字高得多。乌克兰人和波兰人的死者没有总数。"
+    },
+    "sources": [
+      "S16",
+      "S17",
+      "S18"
+    ]
+  },
+  {
+    "id": "dezhnev-1648",
+    "t": "1648-09",
+    "at": [
+      -169.7,
+      66.08
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Dezhnev rounds the north-east tip of Asia",
+      "zh": "杰日尼奥夫绕过亚洲东北角"
+    },
+    "summary": {
+      "en": "A party of traders and Cossacks that set out from the Kolyma in June sails round the north-eastern tip of Asia, through the strait later named after Vitus Bering.",
+      "zh": "一队商人和哥萨克 6 月从科雷马河出发，绕过亚洲的东北角，穿过后来以白令命名的海峡。"
+    },
+    "detail": {
+      "en": "Of about ninety men who set out, only thirteen, among them Semyon Dezhnev, survived to reach the Anadyr river. The strait was later named after Vitus Bering, who sailed through it in 1728.",
+      "zh": "出发的约 90 人中，只有 13 人活着到达阿纳德尔河，杰日尼奥夫是其中之一。海峡后来以 1728 年驶过这里的白令命名。"
+    },
+    "sources": [
+      "S12"
+    ]
+  },
+  {
+    "id": "daur-towns-1651",
+    "t": "1651",
+    "at": [
+      126.6,
+      51.6
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "title": {
+      "en": "Khabarov's men kill Daurs on the Amur",
+      "zh": "哈巴罗夫的部下在黑龙江杀害达斡尔人"
+    },
+    "summary": {
+      "en": "Storming the fortified town of the Daur leader Guigudar on the Amur, Yerofey Khabarov's Cossacks kill hundreds of Daurs and carry off women and children. The Daurs appeal to the Qing.",
+      "zh": "叶罗费·哈巴罗夫的哥萨克攻破黑龙江边达斡尔首领桂古达尔的城寨，杀死数百名达斡尔人，掳走妇女和儿童。达斡尔人向清朝求援。"
+    },
+    "detail": {
+      "en": "Khabarov's own report counted 661 Daurs killed, 427 of them in the assault, and 243 women and 118 children taken. The site of the town is not known exactly. The killings turned the Amur peoples against the newcomers, and in 1652 Qing troops came north from Ningguta.",
+      "zh": "哈巴罗夫自己的报告说，杀死达斡尔人 661 名，其中 427 人死于攻城，掳走妇女 243 名、儿童 118 名。城寨的确切位置不详。这场杀戮使黑龙江各族与外来者为敌；1652 年，清军从宁古塔北上。"
+    },
+    "sources": [
+      "S14",
+      "S15"
+    ]
+  },
+  {
+    "id": "pereiaslav-1654",
+    "t": "1654-01-18",
+    "at": [
+      31.45,
+      50.07
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Pereiaslav agreement",
+      "zh": "佩列亚斯拉夫协议"
+    },
+    "summary": {
+      "en": "At Pereiaslav, Khmelnytsky and the Cossack officers swear allegiance to the tsar of Muscovy, who promises military help and to respect the Hetmanate's autonomy.",
+      "zh": "在佩列亚斯拉夫，赫梅利尼茨基和哥萨克军官向莫斯科沙皇宣誓效忠；沙皇许诺给予军事援助，并尊重盖特曼国的自治。"
+    },
+    "detail": {
+      "en": "Russian and Soviet historians long called it the 'reunion' of Ukraine with Russia; Ukrainian historians read it as a military alliance or a protectorate that Moscow later turned into rule. The war that followed drew Muscovy, Poland-Lithuania, Sweden and the Crimea into Ukraine for decades.",
+      "zh": "俄国和苏联史学长期称之为乌克兰与俄罗斯的“重新合并”；乌克兰史学则把它看作军事同盟或保护关系，后来被莫斯科变成了统治。随之而来的战争，使莫斯科、波兰—立陶宛、瑞典和克里米亚在乌克兰缠斗了几十年。"
+    },
+    "sources": [
+      "S16"
+    ]
+  },
+  {
+    "id": "andrusovo-1667",
+    "t": "1667-02-09",
+    "at": [
+      32.2,
+      54.6
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Truce of Andrusovo",
+      "zh": "安德鲁索沃停战协定"
+    },
+    "summary": {
+      "en": "Muscovy and Poland-Lithuania divide Ukraine along the Dnieper: the Left Bank and Kyiv go to the tsar, the Right Bank stays with the Commonwealth. Muscovy also takes Smolensk.",
+      "zh": "莫斯科与波兰—立陶宛以第聂伯河为界瓜分乌克兰：左岸和基辅归沙皇，右岸留在联邦。莫斯科还得到了斯摩棱斯克。"
+    },
+    "detail": {
+      "en": "Kyiv was handed over for two years only, but the transfer was made permanent in 1686 for 146,000 roubles.",
+      "zh": "基辅本来只交出两年，但 1686 年莫斯科付了 14.6 万卢布，使之成为永久归属。"
+    },
+    "sources": [
+      "S22"
+    ]
+  },
+  {
+    "id": "albazin-1685",
+    "t": "1685-06",
+    "at": [
+      124.15,
+      53.4
+    ],
+    "kind": "siege",
+    "until": "1686-12",
+    "sides": {
+      "attacker": "qing",
+      "defender": "russia"
+    },
+    "importance": 2,
+    "title": {
+      "en": "Qing sieges of Albazin",
+      "zh": "清军围攻雅克萨"
+    },
+    "summary": {
+      "en": "Qing forces besiege and take the Russian fort of Albazin on the upper Amur. The Russians return and rebuild it, and the Qing besiege it again in 1686.",
+      "zh": "清军包围并攻下黑龙江上游的俄国据点雅克萨。俄国人回来重建，1686 年清军再次围城。"
+    },
+    "detail": {
+      "en": "The Russian fort stood on the site of a Daur town. The sieges pushed both courts to negotiate.",
+      "zh": "这座俄国据点建在一处达斡尔人城寨的旧址上。两次围城促使两国朝廷坐下来谈判。"
+    },
+    "sources": [
+      "S19"
+    ]
+  },
+  {
+    "id": "nerchinsk-1689",
+    "t": "1689-08-27",
+    "at": [
+      116.52,
+      51.97
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaty of Nerchinsk",
+      "zh": "尼布楚条约"
+    },
+    "summary": {
+      "en": "Envoys of the Qing and Russian courts sign the first treaty between the two empires. Russia withdraws from the Amur valley; the border runs along the Argun and the mountains to the north.",
+      "zh": "清朝和俄国朝廷的使臣签订两国之间的第一个条约。俄国退出黑龙江流域；边界沿额尔古纳河和北面的山脉走。"
+    },
+    "detail": {
+      "en": "The authoritative text is in Latin, translated by two Jesuits in the Qing service, with Russian and Manchu versions. Albazin was destroyed, and trade across the border was allowed. The peoples of the Amur, who lived on both sides of the new line, were not party to it.",
+      "zh": "条约以拉丁文本为准，由在清廷任职的两名耶稣会士翻译，另有俄文和满文本。雅克萨被拆毁，准许越界贸易。住在新边界两侧的黑龙江各族人民，并不是条约的一方。"
+    },
+    "sources": [
+      "S19"
+    ]
+  },
+  {
+    "id": "dolon-nor-1691",
+    "t": "1691-05",
+    "at": [
+      116.47,
+      42.18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Khalkha nobles submit to the Qing at Dolon Nor",
+      "zh": "多伦会盟：喀尔喀归附清朝"
+    },
+    "summary": {
+      "en": "At Dolon Nor, north of Beijing, the Kangxi Emperor receives the submission of the Khalkha Mongol nobles, who had fled south after the Dzungar ruler Galdan invaded their homeland in 1688.",
+      "zh": "在北京以北的多伦诺尔，康熙皇帝接受喀尔喀蒙古王公的归附。1688 年准噶尔首领噶尔丹攻入喀尔喀，这些王公逃到了南边。"
+    },
+    "detail": {
+      "en": "Khalkha, today's Mongolia, was organised into banners under Qing rule. Galdan himself was defeated by Qing armies in 1696.",
+      "zh": "喀尔喀，也就是今天的蒙古国，在清朝治下被编为旗。噶尔丹本人 1696 年被清军击败。"
+    }
+  },
+  {
+    "id": "azov-1696",
+    "t": "1696-07",
+    "at": [
+      39.42,
+      47.11
+    ],
+    "kind": "siege",
+    "importance": 1,
+    "title": {
+      "en": "Peter I takes Azov",
+      "zh": "彼得一世攻占亚速"
+    },
+    "summary": {
+      "en": "After a failed attempt the year before, Peter I's army and new river fleet take the Ottoman fortress of Azov at the mouth of the Don.",
+      "zh": "前一年攻城失败之后，彼得一世的陆军和新建的内河舰队攻下了顿河口的奥斯曼要塞亚速。"
+    },
+    "detail": {
+      "en": "Russia had to give Azov back to the Ottomans in 1711, after Peter's defeat on the Pruth.",
+      "zh": "1711 年彼得在普鲁特河战败后，俄国不得不把亚速还给奥斯曼帝国。"
+    }
+  },
+  {
+    "id": "st-petersburg-1703",
+    "t": "1703-05-27",
+    "at": [
+      30.32,
+      59.95
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "St Petersburg founded",
+      "zh": "圣彼得堡建城"
+    },
+    "summary": {
+      "en": "On land just taken from Sweden at the mouth of the Neva, Peter I begins the fortress that grows into St Petersburg, his new capital from 1712.",
+      "zh": "在刚从瑞典手中夺来的涅瓦河口，彼得一世动工修建要塞，后来发展为圣彼得堡；1712 年起它成为新首都。"
+    },
+    "detail": {
+      "en": "The city was built by conscripted peasants, soldiers and prisoners of war; many died of disease, cold and hunger in the marshes.",
+      "zh": "建城的是被征发的农民、士兵和战俘；许多人在沼泽里死于疾病、寒冷和饥饿。"
+    }
+  },
+  {
+    "id": "poltava-rna",
+    "t": "1709-07-08",
+    "at": [
+      34.55,
+      49.59
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "sweden",
+      "defender": "russia"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Battle of Poltava",
+      "zh": "波尔塔瓦战役"
+    },
+    "summary": {
+      "en": "Peter I's army destroys the army of Charles XII of Sweden near Poltava, in today's Ukraine.",
+      "zh": "彼得一世的军队在今乌克兰的波尔塔瓦附近击溃瑞典国王卡尔十二世的军队。"
+    },
+    "detail": {
+      "en": "The Cossack hetman Ivan Mazepa had joined Charles against Peter; Ukrainian and Russian memories of him still differ sharply.",
+      "zh": "哥萨克盖特曼伊凡·马泽帕曾倒向卡尔、反对彼得；乌克兰和俄罗斯对他的记忆至今截然不同。"
+    }
+  },
+  {
+    "id": "nystad-1721",
+    "t": "1721-09-10",
+    "at": [
+      21.41,
+      60.8
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Peace of Nystad",
+      "zh": "《尼斯塔德和约》"
+    },
+    "summary": {
+      "en": "Sweden gives up Livonia, Estonia and Ingria to Russia, ending the Great Northern War; Peter I takes the title of emperor.",
+      "zh": "瑞典把利沃尼亚、爱沙尼亚和英格里亚让给俄国，大北方战争结束；彼得一世随后称帝。"
+    }
+  },
+  {
+    "id": "kiakhta-1727",
+    "t": "1727-08-23",
+    "at": [
+      106.45,
+      50.35
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Kiakhta",
+      "zh": "《恰克图条约》"
+    },
+    "summary": {
+      "en": "Russia and the Qing fix their border along northern Mongolia and open a caravan trade of furs for tea at Kiakhta.",
+      "zh": "俄国与清朝沿蒙古北部划定边界，并在恰克图开放以毛皮换茶叶的商队贸易。"
+    },
+    "sources": [
+      "S204"
+    ]
+  },
+  {
+    "id": "chukchi-war-1744",
+    "t": "1744",
+    "until": "1747-03",
+    "at": [
+      166.0,
+      64.7
+    ],
+    "kind": "atrocity",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "War against the Chukchi",
+      "zh": "对楚科奇人的战争"
+    },
+    "summary": {
+      "en": "Russian forces from the fort at Anadyrsk wage a war of raids against the Chukchi, burning camps, driving off reindeer and taking women and children.",
+      "zh": "俄军从阿纳德尔斯克要塞出发，对楚科奇人发动袭扰战，焚烧营地、赶走驯鹿、掳走妇女儿童。"
+    },
+    "detail": {
+      "en": "The war ended when its commander, Dmitry Pavlutsky, was killed in 1747. The fort cost far more than the tax it raised and was abandoned in 1764; the Chukchi were never conquered by force.",
+      "zh": "这场战争以指挥官帕夫卢茨基 1747 年被杀而告终。要塞的花费远超收到的税，1764 年被放弃；楚科奇人始终没有被武力征服。"
+    },
+    "sources": [
+      "S203"
+    ]
+  },
+  {
+    "id": "pugachev-1773",
+    "t": "1773-09-28",
+    "until": "1775-01-21",
+    "at": [
+      51.37,
+      51.23
+    ],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Pugachev's uprising",
+      "zh": "普加乔夫起义"
+    },
+    "summary": {
+      "en": "The Don Cossack Yemelyan Pugachev, claiming to be the dead tsar Peter III, raises a revolt of Yaik Cossacks, Bashkirs and factory serfs.",
+      "zh": "顿河哥萨克叶梅利扬·普加乔夫自称已故沙皇彼得三世，发动亚伊克哥萨克、巴什基尔人和工厂农奴起义。"
+    },
+    "detail": {
+      "en": "The rebels took towns along the Volga and the Urals and killed landlords and officials; government troops crushed the rising, and Pugachev was beheaded in Moscow in January 1775.",
+      "zh": "起义者攻占伏尔加河和乌拉尔一带的城镇，杀死地主和官员；政府军镇压了起义，普加乔夫于 1775 年 1 月在莫斯科被斩首。"
+    }
+  },
+  {
+    "id": "sich-1775",
+    "t": "1775-06-15",
+    "at": [
+      34.27,
+      47.58
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Zaporozhian Sich destroyed",
+      "zh": "扎波罗热营地被摧毁"
+    },
+    "summary": {
+      "en": "On Catherine II's orders, Russian troops surround and close the Zaporozhian Sich, the self-governing fortress of the Dnipro Cossacks.",
+      "zh": "奉叶卡捷琳娜二世之命，俄军包围并取缔了扎波罗热营地，那是第聂伯河哥萨克的自治要塞。"
+    }
+  },
+  {
+    "id": "crimea-1783",
+    "t": "1783-04-19",
+    "at": [
+      33.88,
+      44.75
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Russia annexes the Crimean Khanate",
+      "zh": "俄国吞并克里米亚汗国"
+    },
+    "summary": {
+      "en": "Catherine II declares the Crimean Khanate part of the Russian Empire, ending the Giray dynasty's rule.",
+      "zh": "叶卡捷琳娜二世宣布把克里米亚汗国并入俄罗斯帝国，格来王朝的统治结束。"
+    },
+    "detail": {
+      "en": "Tatar land was given to Russian nobles and settlers, and many Crimean Tatars left for the Ottoman Empire; one estimate is that their number fell from about 300,000 to 170,000–180,000 by the 1790s.",
+      "zh": "鞑靼人的土地被分给俄国贵族和移民，许多克里米亚鞑靼人迁往奥斯曼帝国；有估计说，到 1790 年代他们的人数从约 30 万降到 17 万到 18 万。"
+    },
+    "sources": [
+      "S202"
+    ]
+  },
+  {
+    "id": "georgievsk-1783",
+    "t": "1783-08-04",
+    "at": [
+      43.47,
+      44.15
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Treaty of Georgievsk",
+      "zh": "《格奥尔基耶夫斯克条约》"
+    },
+    "summary": {
+      "en": "King Erekle II of Kartli-Kakheti places eastern Georgia under Russian protection.",
+      "zh": "卡特利—卡赫季国王埃雷克莱二世把东格鲁吉亚置于俄国保护之下。"
+    }
+  },
+  {
+    "id": "kodiak-1784",
+    "t": "1784-08-03",
+    "at": [
+      -153.5,
+      57.13
+    ],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Russian post on Kodiak",
+      "zh": "俄国在科迪亚克岛建点"
+    },
+    "summary": {
+      "en": "Grigory Shelikhov's company lands at Three Saints Bay on Kodiak and sets up the first permanent Russian settlement in America.",
+      "zh": "格里戈里·舍利霍夫的公司在科迪亚克岛的三圣湾登陆，建立俄国在美洲的第一个永久定居点。"
+    },
+    "detail": {
+      "en": "His men attacked Alutiiq people who resisted, and took hostages to force the islanders to hunt for the company.",
+      "zh": "他的手下攻击了抵抗的阿卢提克人，并扣押人质，逼岛民为公司狩猎。"
+    }
+  },
+  {
+    "id": "partitions-rna",
+    "t": "1772-08-05",
+    "until": "1795-10-24",
+    "at": [
+      25.28,
+      54.69
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Partitions of Poland–Lithuania",
+      "zh": "瓜分波兰—立陶宛"
+    },
+    "summary": {
+      "en": "Russia, Prussia and Austria divide Poland–Lithuania in three steps, in 1772, 1793 and 1795; Russia takes most of today's Belarus, Lithuania and western Ukraine.",
+      "zh": "俄国、普鲁士和奥地利在 1772、1793、1795 年分三次瓜分波兰—立陶宛；俄国得到今天白俄罗斯、立陶宛和乌克兰西部的大部分。"
+    }
+  },
+  {
+    "id": "georgia-1801",
+    "t": "1801-09-12",
+    "at": [
+      44.79,
+      41.72
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Russia annexes eastern Georgia",
+      "zh": "俄国吞并东格鲁吉亚"
+    },
+    "summary": {
+      "en": "Tsar Alexander I proclaims the kingdom of Kartli-Kakheti part of the Russian Empire and removes its royal family.",
+      "zh": "沙皇亚历山大一世宣布把卡特利—卡赫季王国并入俄罗斯帝国，废黜其王室。"
+    }
+  },
+  {
+    "id": "turkmenchay-1828",
+    "t": "1828-02-22",
+    "at": [
+      47.38,
+      37.6
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Treaty of Turkmenchay",
+      "zh": "《土库曼恰伊条约》"
+    },
+    "summary": {
+      "en": "After two wars with Iran, Russia gains the khanates of Erivan and Nakhchivan; the Aras river becomes the border.",
+      "zh": "两次对伊朗战争之后，俄国取得埃里温和纳希切万两个汗国，阿拉斯河成为边界。"
+    }
+  },
+  {
+    "id": "shamil-1859",
+    "t": "1859-08-25",
+    "at": [
+      46.96,
+      42.39
+    ],
+    "kind": "surrender",
+    "importance": 2,
+    "title": {
+      "en": "Shamil surrenders at Gunib",
+      "zh": "沙米勒在古尼布投降"
+    },
+    "summary": {
+      "en": "Imam Shamil, who had led the resistance of Dagestan and Chechnya since 1834, surrenders to the Russian army at the mountain village of Gunib.",
+      "zh": "自 1834 年起领导达吉斯坦和车臣抵抗的伊玛目沙米勒，在山村古尼布向俄军投降。"
+    }
+  },
+  {
+    "id": "circassian-expulsion-rna",
+    "t": "1864-05-21",
+    "at": [
+      40.2,
+      43.68
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Circassians driven from the Caucasus",
+      "zh": "切尔克斯人被逐出高加索"
+    },
+    "summary": {
+      "en": "Russia's conquest of the north-west Caucasus ends; most Circassians are driven out to the Ottoman Empire, and many die on the way or on the Black Sea shore.",
+      "zh": "俄国对西北高加索的征服结束；大多数切尔克斯人被赶往奥斯曼帝国，许多人死在路上或黑海岸边。"
+    },
+    "detail": {
+      "en": "About half a million were expelled or pushed to emigrate in 1864 alone; older estimates of all those forced out run as high as 1.5 million. Russia officially calls the events a mass migration and denies they were genocide; Georgia's parliament recognised them as genocide in 2011. Circassians mark 21 May as a day of mourning.",
+      "zh": "仅 1864 年就有约 50 万人被驱逐或被迫迁走；较早的估计认为被迫离开的总数高达 150 万。俄罗斯官方称之为大规模迁徙，否认是种族灭绝；格鲁吉亚议会于 2011 年承认其为种族灭绝。切尔克斯人把 5 月 21 日定为哀悼日。"
+    },
+    "sources": [
+      "S211",
+      "S212"
+    ]
+  },
+  {
+    "id": "aigun-1858",
+    "t": "1858-05-28",
+    "at": [
+      127.47,
+      50.25
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Aigun",
+      "zh": "《瑷珲条约》"
+    },
+    "summary": {
+      "en": "Under pressure from Governor Nikolay Muravyov, the Qing accept that the left bank of the Amur belongs to Russia.",
+      "zh": "在东西伯利亚总督穆拉维约夫的压力下，清朝承认黑龙江左岸归俄国。"
+    },
+    "detail": {
+      "en": "Chinese historians count it among the unequal treaties; Russian historians present it as fixing a border left open at Nerchinsk in 1689.",
+      "zh": "中国史学把它列为不平等条约；俄国史学把它说成是为 1689 年尼布楚没有划清的边界定界。"
+    }
+  },
+  {
+    "id": "vladivostok-1860",
+    "t": "1860-07-02",
+    "at": [
+      131.89,
+      43.12
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Vladivostok founded",
+      "zh": "符拉迪沃斯托克建城"
+    },
+    "summary": {
+      "en": "Russian soldiers set up a post on the Golden Horn Bay and name it Vladivostok, 'ruler of the East'; Chinese sources call the place Haishenwai.",
+      "zh": "俄国士兵在金角湾设立哨所，命名为符拉迪沃斯托克，意为“统治东方”；中国称此地为海参崴。"
+    }
+  },
+  {
+    "id": "peking-1860",
+    "t": "1860-11-14",
+    "at": [
+      116.39,
+      39.9
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaty of Peking (Russia)",
+      "zh": "中俄《北京条约》"
+    },
+    "summary": {
+      "en": "The Qing accept that the land between the Ussuri and the sea belongs to Russia. Together with Aigun, about 910,000 square kilometres pass to Russia.",
+      "zh": "清朝承认乌苏里江以东至海的土地归俄国。连同《瑷珲条约》，约 91 万平方公里的土地归了俄国。"
+    },
+    "sources": [
+      "S206"
+    ]
+  },
+  {
+    "id": "emancipation-1861",
+    "t": "1861-03-03",
+    "at": [
+      30.31,
+      59.94
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Serfs freed",
+      "zh": "废除农奴制"
+    },
+    "summary": {
+      "en": "Alexander II signs the manifesto freeing the serfs; more than 23 million people receive personal freedom, but must pay for the land they farm.",
+      "zh": "亚历山大二世签署解放农奴的宣言；2,300 多万人获得人身自由，但耕种的土地要付钱赎买。"
+    },
+    "sources": [
+      "S205"
+    ]
+  },
+  {
+    "id": "alaska-sale-1867",
+    "t": "1867-10-18",
+    "at": [
+      -135.34,
+      57.05
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Alaska sold to the United States",
+      "zh": "阿拉斯加卖给美国"
+    },
+    "summary": {
+      "en": "At Sitka the Russian flag is lowered: Russia has sold its claim to Alaska to the United States for 7.2 million dollars.",
+      "zh": "锡特卡降下俄国国旗：俄国以 720 万美元把对阿拉斯加的主张卖给了美国。"
+    },
+    "detail": {
+      "en": "Russian posts had covered only the islands and parts of the coast. The Tlingit, Aleuts, Yupik, Athabascan peoples and others who lived there were not consulted.",
+      "zh": "俄国的据点只覆盖岛屿和部分海岸。住在那里的特林吉特人、阿留申人、尤皮克人、阿萨巴斯卡各族等都没有被征求意见。"
+    },
+    "sources": [
+      "S207"
+    ]
+  },
+  {
+    "id": "sakhalin-kurils-1875",
+    "t": "1875-05-07",
+    "at": [
+      142.73,
+      46.96
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Treaty of St Petersburg (Sakhalin and the Kurils)",
+      "zh": "《圣彼得堡条约》（库页岛与千岛）"
+    },
+    "summary": {
+      "en": "Japan gives up its share of Sakhalin, and Russia gives up the Kuril Islands north of Iturup: all of Sakhalin becomes Russian, all the Kurils Japanese.",
+      "zh": "日本放弃在库页岛的部分，俄国放弃择捉岛以北的千岛群岛：整个库页岛归俄国，整个千岛群岛归日本。"
+    }
+  },
+  {
+    "id": "pogroms-1881-rna",
+    "t": "1881-04",
+    "until": "1884",
+    "at": [
+      32.26,
+      48.51
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Pogroms in the Russian Empire",
+      "zh": "俄罗斯帝国的反犹暴乱"
+    },
+    "summary": {
+      "en": "After the assassination of Alexander II, crowds attack Jewish homes and shops in Elisavetgrad, and a wave of violence spreads through the south-west of the empire.",
+      "zh": "亚历山大二世遇刺后，伊丽莎白格勒的人群冲击犹太人的住宅和商店，暴力浪潮蔓延到帝国西南部。"
+    },
+    "detail": {
+      "en": "More than 250 pogroms broke out in 1881–1884; a further wave began with Kishinev in 1903.",
+      "zh": "1881 到 1884 年间发生了 250 多起暴乱；1903 年的基希讷乌暴乱又开启了新一波。"
+    },
+    "sources": [
+      "S213"
+    ]
+  },
+  {
+    "id": "famine-1891",
+    "t": "1891",
+    "until": "1892",
+    "at": [
+      50.1,
+      53.2
+    ],
+    "kind": "disaster",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Famine on the Volga",
+      "zh": "伏尔加饥荒"
+    },
+    "summary": {
+      "en": "Drought and crop failure bring famine to the Volga and central Russia; between 375,000 and 400,000 people die, mostly of the diseases that follow.",
+      "zh": "干旱和歉收使伏尔加河流域和俄国中部发生饥荒；37.5 万到 40 万人死亡，大多死于随之而来的疫病。"
+    },
+    "sources": [
+      "S210"
+    ]
+  },
+  {
+    "id": "trans-siberian-1891",
+    "t": "1891-05-31",
+    "at": [
+      131.89,
+      43.12
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Trans-Siberian Railway begun",
+      "zh": "西伯利亚大铁路动工"
+    },
+    "summary": {
+      "en": "Tsarevich Nicholas lays the first stone of the Trans-Siberian Railway at Vladivostok; the line is built from both ends.",
+      "zh": "皇储尼古拉在符拉迪沃斯托克为西伯利亚大铁路奠基；铁路从两端同时修建。"
+    },
+    "detail": {
+      "en": "Between 1906 and 1914 about four million peasants arrived in Siberia, many along the railway.",
+      "zh": "1906 到 1914 年间，约 400 万农民来到西伯利亚，许多人沿铁路定居。"
+    },
+    "sources": [
+      "S208"
+    ]
+  },
+  {
+    "id": "port-arthur-1898",
+    "t": "1898-03-27",
+    "at": [
+      121.26,
+      38.81
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Russia leases Port Arthur",
+      "zh": "俄国租借旅顺"
+    },
+    "summary": {
+      "en": "Russia leases Port Arthur (Lüshun) and Dalian from the Qing and links them by rail to the Chinese Eastern Railway.",
+      "zh": "俄国向清朝租借旅顺和大连，并修铁路与中东铁路相连。"
+    }
+  },
+  {
+    "id": "blagoveshchensk-1900",
+    "t": "1900-07-17",
+    "until": "1900-07-21",
+    "at": [
+      127.53,
+      50.27
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Amur killings at Blagoveshchensk",
+      "zh": "海兰泡惨案与江东六十四屯"
+    },
+    "summary": {
+      "en": "During the Boxer war, Russian police, Cossacks and volunteers drive the Chinese of Blagoveshchensk into the Amur, and Cossacks burn the Sixty-Four Villages East of the River.",
+      "zh": "义和团战争期间，俄国警察、哥萨克和志愿者把布拉戈维申斯克的华人逼进黑龙江，哥萨克又焚毁江东六十四屯。"
+    },
+    "detail": {
+      "en": "Chinese sources put the dead at about 5,000. Qing troops and Boxers had shelled the town across the river and attacked Russian railway workers in Manchuria; Russian troops then occupied Manchuria.",
+      "zh": "中方资料说死者约 5,000 人。此前清军和义和团隔江炮击该城，并在东北袭击俄国铁路人员；随后俄军占领东北。"
+    },
+    "sources": [
+      "S209"
+    ]
+  },
+  {
+    "id": "bloody-sunday-1905",
+    "t": "1905-01-22",
+    "at": [
+      30.31,
+      59.94
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Bloody Sunday and the 1905 revolution",
+      "zh": "“流血星期日”与 1905 年革命"
+    },
+    "summary": {
+      "en": "Troops fire on workers marching peacefully to the Winter Palace with a petition to the tsar; strikes, mutinies and peasant risings follow across the empire.",
+      "zh": "军队向和平前往冬宫向沙皇请愿的工人开枪；随后帝国各地爆发罢工、兵变和农民起义。"
+    },
+    "detail": {
+      "en": "In October Nicholas II promised civil rights and an elected parliament, the Duma.",
+      "zh": "10 月，尼古拉二世许诺公民权利和民选议会杜马。"
+    }
+  },
+  {
+    "id": "tsushima-1905",
+    "t": "1905-05-27",
+    "at": [
+      129.85,
+      34.5
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "russia",
+      "defender": "japan"
+    },
+    "result": "defender",
+    "importance": 2,
+    "title": {
+      "en": "Battle of Tsushima",
+      "zh": "对马海战"
+    },
+    "summary": {
+      "en": "The Japanese navy destroys the Russian fleet that had sailed from the Baltic, deciding the Russo-Japanese War.",
+      "zh": "日本海军歼灭了从波罗的海远航而来的俄国舰队，决定了日俄战争的胜负。"
+    }
+  },
+  {
+    "id": "south-sakhalin-1905",
+    "t": "1905-09-05",
+    "at": [
+      142.9,
+      50.0
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Southern Sakhalin to Japan",
+      "zh": "南库页岛归日本"
+    },
+    "summary": {
+      "en": "By the Treaty of Portsmouth Russia gives Japan the southern half of Sakhalin, below the 50th parallel, and its lease of Port Arthur.",
+      "zh": "根据《朴次茅斯条约》，俄国把北纬 50 度以南的库页岛南半部和旅顺的租借权让给日本。"
+    }
+  },
+  {
+    "id": "mongolia-1911-rna",
+    "t": "1911-12-01",
+    "at": [
+      106.92,
+      47.92
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Mongolia declares independence",
+      "zh": "蒙古宣布独立"
+    },
+    "summary": {
+      "en": "As the Qing dynasty collapses, Mongol princes and lamas at Urga declare independence; the Jebtsundamba Khutughtu becomes the Bogd Khan.",
+      "zh": "清朝崩溃之际，库伦的蒙古王公和喇嘛宣布独立；哲布尊丹巴呼图克图成为博格达汗。"
+    },
+    "detail": {
+      "en": "Russia supported the new state; agreements in 1913–1915 reduced it to autonomy under nominal Chinese suzerainty.",
+      "zh": "俄国支持这个新国家；1913 至 1915 年的协议把它降为在名义上受中国宗主权管辖的自治。"
+    }
+  },
+  {
+    "id": "tuva-1914",
+    "t": "1914-04-17",
+    "at": [
+      94.45,
+      51.72
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Tuva a Russian protectorate",
+      "zh": "图瓦成为俄国保护地"
+    },
+    "summary": {
+      "en": "Russia declares the Uriankhai region, Tuva, its protectorate.",
+      "zh": "俄国宣布乌梁海地区，即图瓦，为其保护地。"
+    }
+  },
+  {
+    "id": "october-revolution-rna",
+    "t": "1917-11-07",
+    "at": [
+      30.31,
+      59.94
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Bolsheviks seize power",
+      "zh": "布尔什维克夺取政权"
+    },
+    "summary": {
+      "en": "In Petrograd the Bolsheviks under Lenin overthrow the Provisional Government that had ruled since the tsar's abdication in March.",
+      "zh": "在彼得格勒，列宁领导的布尔什维克推翻了自 3 月沙皇退位以来执政的临时政府。"
+    }
+  },
+  {
+    "id": "unr-1918",
+    "t": "1918-01-22",
+    "at": [
+      30.52,
+      50.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Ukrainian People's Republic independent",
+      "zh": "乌克兰人民共和国宣布独立"
+    },
+    "summary": {
+      "en": "The Central Rada in Kyiv declares the Ukrainian People's Republic independent.",
+      "zh": "基辅的中央拉达宣布乌克兰人民共和国独立。"
+    },
+    "detail": {
+      "en": "Belarus (March 1918), Georgia, Armenia and Azerbaijan (May 1918) and other peoples of the empire also declared their own states.",
+      "zh": "白俄罗斯（1918 年 3 月）、格鲁吉亚、亚美尼亚和阿塞拜疆（1918 年 5 月）以及帝国的其他民族也纷纷宣布建国。"
+    }
+  },
+  {
+    "id": "brest-litovsk-rna",
+    "t": "1918-03-03",
+    "at": [
+      23.69,
+      52.1
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Treaty of Brest-Litovsk",
+      "zh": "《布列斯特—立托夫斯克和约》"
+    },
+    "summary": {
+      "en": "Soviet Russia makes peace with Germany and its allies, giving up Finland, the Baltic lands, Poland and Ukraine.",
+      "zh": "苏俄与德国及其盟国媾和，放弃芬兰、波罗的海地区、波兰和乌克兰。"
+    }
+  },
+  {
+    "id": "czechoslovak-legion-1918",
+    "t": "1918-05-25",
+    "at": [
+      61.4,
+      55.16
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Czechoslovak Legion rises",
+      "zh": "捷克斯洛伐克军团起事"
+    },
+    "summary": {
+      "en": "Czech and Slovak former prisoners of war travelling east to leave Russia rise against the Bolsheviks and take over towns along the Trans-Siberian Railway.",
+      "zh": "准备东行离开俄国的捷克和斯洛伐克前战俘起兵反对布尔什维克，占领了西伯利亚大铁路沿线的城镇。"
+    }
+  },
+  {
+    "id": "red-terror-1918",
+    "t": "1918-09-05",
+    "until": "1922",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Red Terror declared",
+      "zh": "宣布“红色恐怖”"
+    },
+    "summary": {
+      "en": "After an attempt on Lenin's life, the Soviet government orders the secret police, the Cheka, to shoot hostages and 'class enemies'.",
+      "zh": "列宁遇刺未遂之后，苏维埃政府命令秘密警察“契卡”枪决人质和“阶级敌人”。"
+    },
+    "detail": {
+      "en": "White forces also carried out mass executions and reprisals in the regions they held.",
+      "zh": "白军在其控制地区也进行了大规模处决和报复。"
+    }
+  },
+  {
+    "id": "kolchak-1918",
+    "t": "1918-11-18",
+    "at": [
+      73.37,
+      54.99
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Kolchak takes power in Omsk",
+      "zh": "高尔察克在鄂木斯克掌权"
+    },
+    "summary": {
+      "en": "Admiral Alexander Kolchak seizes power in the White government at Omsk and is named Supreme Ruler of Russia.",
+      "zh": "亚历山大·高尔察克海军上将在鄂木斯克的白军政府中夺权，被称为“俄国最高执政”。"
+    },
+    "detail": {
+      "en": "His armies advanced towards the Volga in 1919 and then retreated across Siberia; he was handed over and shot at Irkutsk in February 1920.",
+      "zh": "他的军队 1919 年向伏尔加河推进，随后横穿西伯利亚败退；1920 年 2 月他被移交并在伊尔库茨克被枪决。"
+    }
+  },
+  {
+    "id": "pogroms-1918-1921",
+    "t": "1918-12",
+    "until": "1921",
+    "at": [
+      26.99,
+      49.42
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Pogroms in Ukraine",
+      "zh": "乌克兰的屠犹"
+    },
+    "summary": {
+      "en": "In the civil war, armies and armed bands carry out about 1,200 pogroms in Ukraine and Belarus; the worst, at Proskuriv in February 1919, kills about 1,650 Jews.",
+      "zh": "内战中，各路军队和武装在乌克兰和白俄罗斯制造了约 1,200 起屠犹事件；最惨的是 1919 年 2 月的普罗斯库罗夫，约 1,650 名犹太人被杀。"
+    },
+    "detail": {
+      "en": "Estimates of the dead run to about 100,000. Ukrainian nationalist forces and local bands, the Whites, the Polish army and the Red Army were all responsible for some.",
+      "zh": "估计死者约有 10 万人。乌克兰民族主义武装和地方匪帮、白军、波兰军队和红军都制造过屠犹。"
+    },
+    "sources": [
+      "S214",
+      "S247"
+    ]
+  },
+  {
+    "id": "far-eastern-republic-1920",
+    "t": "1920-04-06",
+    "at": [
+      107.6,
+      51.83
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Far Eastern Republic",
+      "zh": "远东共和国"
+    },
+    "summary": {
+      "en": "A Far Eastern Republic is proclaimed at Verkhneudinsk as a buffer between Soviet Russia and the Japanese-occupied Pacific coast; it joins Soviet Russia in November 1922.",
+      "zh": "远东共和国在上乌金斯克宣告成立，作为苏俄与日本占领的太平洋沿岸之间的缓冲；1922 年 11 月并入苏俄。"
+    },
+    "sources": [
+      "S221"
+    ]
+  },
+  {
+    "id": "tbilisi-1921",
+    "t": "1921-02-25",
+    "at": [
+      44.79,
+      41.72
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "rsfsr",
+      "defender": "georgia-1918"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Red Army takes Tbilisi",
+      "zh": "红军攻占第比利斯"
+    },
+    "summary": {
+      "en": "The Red Army invades the Democratic Republic of Georgia and takes its capital; the Georgian government goes into exile.",
+      "zh": "红军入侵格鲁吉亚民主共和国，攻占首都；格鲁吉亚政府流亡国外。"
+    }
+  },
+  {
+    "id": "riga-1921",
+    "t": "1921-03-18",
+    "at": [
+      24.11,
+      56.95
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Treaty of Riga",
+      "zh": "《里加条约》"
+    },
+    "summary": {
+      "en": "Poland and Soviet Russia and Ukraine end their war and divide Belarus and Ukraine between them.",
+      "zh": "波兰与苏俄、苏维埃乌克兰结束战争，在两国之间分割白俄罗斯和乌克兰。"
+    }
+  },
+  {
+    "id": "ungern-urga-1921",
+    "t": "1921-02-04",
+    "at": [
+      106.92,
+      47.92
+    ],
+    "kind": "massacre",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Ungern takes Urga",
+      "zh": "恩琴攻占库伦"
+    },
+    "summary": {
+      "en": "The White general Roman von Ungern-Sternberg drives Chinese troops out of Urga and restores the Bogd Khan; his troops loot and kill, among them Russian Jews of the town.",
+      "zh": "白军将领恩琴—施特恩贝格把中国军队赶出库伦，扶博格达汗复位；他的部队抢劫杀人，受害者中有城里的俄国犹太人。"
+    },
+    "sources": [
+      "S219"
+    ]
+  },
+  {
+    "id": "urga-1921",
+    "t": "1921-07-06",
+    "at": [
+      106.92,
+      47.92
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Mongolian revolutionaries enter Urga",
+      "zh": "蒙古革命者进入库伦"
+    },
+    "summary": {
+      "en": "Mongolian revolutionaries led by Sükhbaatar and Red Army units enter Urga; the Bogd Khan stays on as a limited monarch.",
+      "zh": "苏赫巴托尔领导的蒙古革命者和红军部队进入库伦；博格达汗继续作为有限君主在位。"
+    },
+    "sources": [
+      "S246"
+    ]
+  },
+  {
+    "id": "tambov-1921",
+    "t": "1921-06-12",
+    "at": [
+      41.45,
+      52.72
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Tambov uprising crushed",
+      "zh": "坦波夫起义被镇压"
+    },
+    "summary": {
+      "en": "The Red Army is ordered to use poison gas against peasant rebels hiding in the forests of Tambov province.",
+      "zh": "红军奉命对藏在坦波夫省森林里的农民起义者使用毒气。"
+    },
+    "detail": {
+      "en": "About 100,000 people were arrested and about 15,000 killed in the suppression.",
+      "zh": "镇压中约 10 万人被捕，约 1.5 万人被杀。"
+    },
+    "sources": [
+      "S218"
+    ]
+  },
+  {
+    "id": "volga-famine-1921",
+    "t": "1921",
+    "until": "1922",
+    "at": [
+      50.1,
+      53.2
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Famine on the Volga",
+      "zh": "伏尔加大饥荒"
+    },
+    "summary": {
+      "en": "After drought and years of grain requisitioning, famine strikes the Volga and the Urals; about five million people die.",
+      "zh": "在干旱和多年征粮之后，饥荒席卷伏尔加河流域和乌拉尔；约 500 万人死亡。"
+    },
+    "detail": {
+      "en": "Foreign relief, above all the American Relief Administration, fed nearly 11 million people a day by the summer of 1922.",
+      "zh": "以美国救济署为主的外国援助，到 1922 年夏每天为将近 1,100 万人供应饭食。"
+    },
+    "sources": [
+      "S216",
+      "S217"
+    ]
+  },
+  {
+    "id": "tuva-1921",
+    "t": "1921-08-14",
+    "at": [
+      94.45,
+      51.72
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Tuvan People's Republic",
+      "zh": "图瓦人民共和国成立"
+    },
+    "summary": {
+      "en": "A Tuvan People's Republic is proclaimed; it is recognised only by the Soviet Union and Mongolia.",
+      "zh": "图瓦人民共和国宣告成立；只有苏联和蒙古承认它。"
+    },
+    "sources": [
+      "S220"
+    ]
+  },
+  {
+    "id": "ussr-1922-rna",
+    "t": "1922-12-30",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Soviet Union founded",
+      "zh": "苏联成立"
+    },
+    "summary": {
+      "en": "Russia, Ukraine, Belarus and the Transcaucasian republic, all under Bolshevik rule after the civil war, form the Union of Soviet Socialist Republics.",
+      "zh": "内战之后都处于布尔什维克统治下的俄罗斯、乌克兰、白俄罗斯和外高加索共和国，组成苏维埃社会主义共和国联盟。"
+    }
+  },
+  {
+    "id": "mpr-1924",
+    "t": "1924-11-26",
+    "at": [
+      106.92,
+      47.92
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Mongolian People's Republic",
+      "zh": "蒙古人民共和国成立"
+    },
+    "summary": {
+      "en": "After the death of the Bogd Khan, Mongolia is proclaimed a people's republic, and Urga is renamed Ulaanbaatar, 'red hero'.",
+      "zh": "博格达汗去世后，蒙古宣布为人民共和国，库伦改名乌兰巴托，意为“红色英雄”。"
+    }
+  },
+  {
+    "id": "dekulakisation-1930",
+    "t": "1930-01-30",
+    "until": "1933",
+    "at": [
+      40.54,
+      64.54
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Deportation of the 'kulaks'",
+      "zh": "流放“富农”"
+    },
+    "summary": {
+      "en": "The Politburo orders the 'liquidation of the kulaks as a class': peasant families are shot, sent to camps or deported to special settlements in the north and Siberia.",
+      "zh": "政治局下令“作为一个阶级消灭富农”：农民家庭被枪决、送进劳改营，或流放到北方和西伯利亚的特殊移民区。"
+    },
+    "detail": {
+      "en": "Between 2.1 and 2.3 million people were deported in 1930–1933; one historian estimates 530,000 to 600,000 deaths.",
+      "zh": "1930 至 1933 年有 210 万到 230 万人被流放；有历史学家估计死亡 53 万到 60 万人。"
+    },
+    "sources": [
+      "S225"
+    ]
+  },
+  {
+    "id": "holodomor-rna",
+    "t": "1932",
+    "until": "1933",
+    "at": [
+      36.23,
+      49.99
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Famine in Ukraine (Holodomor)",
+      "zh": "乌克兰大饥荒（霍洛多莫尔）"
+    },
+    "summary": {
+      "en": "Forced collectivisation of farms and the seizure of grain bring famine to the Soviet Union; between 2.6 and 3.9 million people die in Ukraine.",
+      "zh": "强制农业集体化和征粮在苏联造成饥荒；乌克兰有 260 万到 390 万人死亡。"
+    },
+    "detail": {
+      "en": "Across the Soviet Union 5 to 10.8 million people starved, Kazakhs and Russians among them. Thirty-four countries recognise the famine in Ukraine as a genocide; Russia says it was not, and treats it as part of a famine that struck many Soviet peoples.",
+      "zh": "全苏联有 500 万到 1,080 万人饿死，其中也有哈萨克人和俄罗斯人。34 个国家承认乌克兰大饥荒是种族灭绝；俄罗斯则认为不是，把它看作降临在苏联许多民族身上的一场饥荒的一部分。"
+    },
+    "sources": [
+      "S222",
+      "S223",
+      "S224"
+    ]
+  },
+  {
+    "id": "white-sea-canal-1933",
+    "t": "1931-11",
+    "until": "1933-08",
+    "at": [
+      34.45,
+      62.91
+    ],
+    "kind": "atrocity",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "The White Sea–Baltic Canal",
+      "zh": "白海—波罗的海运河"
+    },
+    "summary": {
+      "en": "Gulag prisoners dig a canal from Lake Onega to the White Sea by hand in under two years.",
+      "zh": "古拉格囚犯在不到两年里用手工挖出一条从奥涅加湖通往白海的运河。"
+    },
+    "detail": {
+      "en": "12,300 died by official records; Anne Applebaum estimates 25,000.",
+      "zh": "按官方记录有 12,300 人死亡；安妮·阿普尔鲍姆估计 2.5 万人。"
+    },
+    "sources": [
+      "S227"
+    ]
+  },
+  {
+    "id": "gulag-rna",
+    "t": "1930",
+    "until": "1956",
+    "at": [
+      150.8,
+      59.57
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "The Gulag",
+      "zh": "古拉格"
+    },
+    "summary": {
+      "en": "The Main Administration of Camps, the Gulag, runs a network of forced-labour camps across the Soviet north and Siberia, including the gold mines of Kolyma.",
+      "zh": "劳改营管理总局“古拉格”在苏联北方和西伯利亚经营着一个强迫劳动营地网络，包括科雷马的金矿。"
+    },
+    "detail": {
+      "en": "From 1930 to 1953 about 14 million people passed through the camps and 4 million through labour colonies; 1.5 to 1.7 million died.",
+      "zh": "1930 到 1953 年，约 1,400 万人进过劳改营，400 万人进过劳动教养营；150 万到 170 万人死亡。"
+    },
+    "sources": [
+      "S226"
+    ]
+  },
+  {
+    "id": "great-terror-rna",
+    "t": "1937-07-30",
+    "until": "1938-11",
+    "at": [
+      37.57,
+      55.53
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "The Great Terror",
+      "zh": "大清洗"
+    },
+    "summary": {
+      "en": "Stalin's secret police, the NKVD, begin mass operations against supposed enemies of the state; by their own count they shoot 681,692 people in 1937 and 1938.",
+      "zh": "斯大林的秘密警察内务人民委员部开始针对所谓“国家敌人”的大规模行动；据他们自己统计，1937 和 1938 两年共枪决 681,692 人。"
+    },
+    "detail": {
+      "en": "Scholars put the dead at 700,000 to 1.2 million. 'National operations' targeted Poles, Germans and other minorities: 111,091 people were shot in the Polish operation alone. Butovo, outside Moscow, was one of the shooting grounds.",
+      "zh": "学者估计死者在 70 万到 120 万之间。“民族行动”针对波兰人、德意志人等少数民族，仅“波兰行动”就枪决了 111,091 人。莫斯科郊外的布托沃是刑场之一。"
+    },
+    "sources": [
+      "S228",
+      "S229",
+      "S230",
+      "S231"
+    ]
+  },
+  {
+    "id": "koreans-1937",
+    "t": "1937-09-09",
+    "until": "1937-10-25",
+    "at": [
+      131.89,
+      43.12
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Koreans deported from the Far East",
+      "zh": "远东朝鲜人被迁走"
+    },
+    "summary": {
+      "en": "The NKVD moves nearly 172,000 Koreans from the Soviet Far East to Kazakhstan and Uzbekistan in 124 trains.",
+      "zh": "内务人民委员部用 124 列火车把将近 17.2 万朝鲜人从苏联远东迁往哈萨克斯坦和乌兹别克斯坦。"
+    },
+    "detail": {
+      "en": "Between 16,500 and 50,000 died in the first years of exile.",
+      "zh": "流放最初几年里死了 1.65 万到 5 万人。"
+    },
+    "sources": [
+      "S232"
+    ]
+  },
+  {
+    "id": "mongolia-purges-1937",
+    "t": "1937-09-10",
+    "until": "1939",
+    "at": [
+      106.92,
+      47.92
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Purges in Mongolia",
+      "zh": "蒙古的大清洗"
+    },
+    "summary": {
+      "en": "With Soviet secret-police advisers, Choibalsan's government begins mass arrests of monks, nobles and officials accused of spying for Japan.",
+      "zh": "在苏联秘密警察顾问的参与下，乔巴山政府开始大规模逮捕被控为日本间谍的僧人、王公和官员。"
+    },
+    "detail": {
+      "en": "Between 20,000 and 35,000 people were executed, more than 18,000 of them lamas, and most monasteries were destroyed.",
+      "zh": "2 万到 3.5 万人被处决，其中 1.8 万多人是喇嘛，大多数寺院被毁。"
+    },
+    "sources": [
+      "S233"
+    ]
+  },
+  {
+    "id": "khalkhin-gol-1939",
+    "t": "1939-05-11",
+    "until": "1939-09-16",
+    "at": [
+      118.3,
+      47.7
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "japan",
+      "defender": "soviet-union"
+    },
+    "result": "defender",
+    "importance": 2,
+    "title": {
+      "en": "Khalkhin Gol (Nomonhan)",
+      "zh": "哈拉哈河战役（诺门罕战役）"
+    },
+    "summary": {
+      "en": "On the border between Mongolia and Manchukuo, Soviet and Mongolian troops under Georgy Zhukov defeat the Japanese Kwantung Army.",
+      "zh": "在蒙古与“满洲国”的边界上，朱可夫指挥的苏蒙军队击败日本关东军。"
+    }
+  },
+  {
+    "id": "molotov-ribbentrop-rna",
+    "t": "1939-08-23",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Nazi–Soviet pact",
+      "zh": "《苏德互不侵犯条约》"
+    },
+    "summary": {
+      "en": "Germany and the Soviet Union sign a non-aggression pact whose secret protocol divides eastern Europe between them.",
+      "zh": "德国与苏联签订互不侵犯条约，其秘密议定书在两国之间瓜分东欧。"
+    }
+  },
+  {
+    "id": "soviet-invasion-poland-rna",
+    "t": "1939-09-17",
+    "at": [
+      25.33,
+      50.75
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Soviet invasion of Poland",
+      "zh": "苏联入侵波兰"
+    },
+    "summary": {
+      "en": "The Red Army crosses into eastern Poland, which Germany had invaded from the west on 1 September; the Soviet Union annexes today's western Ukraine and western Belarus.",
+      "zh": "红军开进波兰东部，德国已于 9 月 1 日从西面入侵波兰；苏联随后吞并了今天的乌克兰西部和白俄罗斯西部。"
+    },
+    "detail": {
+      "en": "Soviet histories called this the liberation of western Ukraine and Belarus; in 1940–1941 the Soviet police deported large numbers of Poles and others to Siberia and Kazakhstan.",
+      "zh": "苏联史书称之为“解放西乌克兰和西白俄罗斯”；1940 至 1941 年，苏联警察把大批波兰人和其他居民押往西伯利亚和哈萨克斯坦。"
+    }
+  },
+  {
+    "id": "winter-war-rna",
+    "t": "1939-11-30",
+    "until": "1940-03-13",
+    "at": [
+      28.73,
+      60.71
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "soviet-union",
+      "defender": "finland"
+    },
+    "result": "attacker",
+    "importance": 2,
+    "title": {
+      "en": "Winter War",
+      "zh": "苏芬冬季战争"
+    },
+    "summary": {
+      "en": "The Soviet Union attacks Finland. In March 1940 Finland keeps its independence but gives up Vyborg and much of Karelia.",
+      "zh": "苏联进攻芬兰。1940 年 3 月，芬兰保住了独立，但割让了维堡和卡累利阿的大片土地。"
+    }
+  },
+  {
+    "id": "bessarabia-1940",
+    "t": "1940-06-28",
+    "at": [
+      28.86,
+      47.01
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Soviet Union takes Bessarabia",
+      "zh": "苏联取得比萨拉比亚"
+    },
+    "summary": {
+      "en": "Under a Soviet ultimatum, Romania gives up Bessarabia and northern Bukovina.",
+      "zh": "在苏联最后通牒下，罗马尼亚交出比萨拉比亚和北布科维纳。"
+    }
+  },
+  {
+    "id": "baltic-annexation-1940-rna",
+    "t": "1940-08-03",
+    "until": "1940-08-06",
+    "at": [
+      24.11,
+      56.95
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Baltic states annexed",
+      "zh": "波罗的海三国被吞并"
+    },
+    "summary": {
+      "en": "After occupying them in June, the Soviet Union annexes Lithuania, Latvia and Estonia; the Soviets call it voluntary entry into the Union.",
+      "zh": "6 月占领之后，苏联吞并立陶宛、拉脱维亚和爱沙尼亚；苏联称之为“自愿加入联盟”。"
+    }
+  },
+  {
+    "id": "barbarossa-rna",
+    "t": "1941-06-22",
+    "until": "1945-05-09",
+    "at": [
+      23.69,
+      52.1
+    ],
+    "kind": "battle",
+    "sides": {
+      "attacker": "germany",
+      "defender": "soviet-union"
+    },
+    "result": "defender",
+    "importance": 3,
+    "title": {
+      "en": "Germany invades the Soviet Union",
+      "zh": "德国入侵苏联"
+    },
+    "summary": {
+      "en": "Germany and its allies invade the Soviet Union along a front from the Baltic to the Black Sea.",
+      "zh": "德国及其盟国沿着从波罗的海到黑海的战线入侵苏联。"
+    }
+  },
+  {
+    "id": "nkvd-prison-killings-1941",
+    "t": "1941-06-22",
+    "until": "1941-07",
+    "at": [
+      24.03,
+      49.84
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "NKVD kills prisoners",
+      "zh": "内务人民委员部屠杀囚犯"
+    },
+    "summary": {
+      "en": "As the Red Army retreats, the NKVD shoots prisoners in the jails of western Ukraine, western Belarus and the Baltic states rather than let them fall into German hands.",
+      "zh": "红军撤退时，内务人民委员部在乌克兰西部、白俄罗斯西部和波罗的海国家的监狱里枪杀囚犯，以免他们落入德军手中。"
+    },
+    "detail": {
+      "en": "By the NKVD's own count more than 9,800 were shot in the prisons; historians estimate 20,000 to 30,000 dead in former eastern Poland. Lviv was among the worst.",
+      "zh": "按内务人民委员部自己的统计，在监狱里枪杀了 9,800 多人；历史学家估计原波兰东部死者有 2 万到 3 万人。利沃夫是最惨的地方之一。"
+    },
+    "sources": [
+      "S234"
+    ]
+  },
+  {
+    "id": "babyn-yar-1941",
+    "t": "1941-09-29",
+    "until": "1941-09-30",
+    "at": [
+      30.45,
+      50.47
+    ],
+    "kind": "massacre",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Babyn Yar",
+      "zh": "巴比谷大屠杀"
+    },
+    "summary": {
+      "en": "In a ravine outside Kyiv, German units with local auxiliaries shoot 33,771 Jews in two days, by their own report.",
+      "zh": "在基辅郊外的一条山沟里，德国部队和当地帮手在两天内枪杀了 33,771 名犹太人（据他们自己的报告）。"
+    },
+    "detail": {
+      "en": "Soviet prisoners of war, Roma, Ukrainian nationalists and others were also shot there; the dead up to 1943 are estimated at about 65,000.",
+      "zh": "苏军战俘、罗姆人、乌克兰民族主义者等也在那里被枪杀；到 1943 年遇难者估计约 6.5 万人。"
+    },
+    "sources": [
+      "S235"
+    ]
+  },
+  {
+    "id": "volhynia-1943",
+    "t": "1943-07-11",
+    "until": "1944",
+    "at": [
+      25.33,
+      50.75
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Massacres in Volhynia",
+      "zh": "沃伦屠杀"
+    },
+    "summary": {
+      "en": "The Ukrainian Insurgent Army attacks Polish villages across Volhynia, killing tens of thousands of Polish civilians; Polish units kill Ukrainians in reprisal.",
+      "zh": "乌克兰起义军袭击沃伦各地的波兰村庄，杀害数万名波兰平民；波兰武装报复杀害乌克兰人。"
+    },
+    "detail": {
+      "en": "About 50,000 to 60,000 Poles died in Volhynia and 2,000 to 3,000 Ukrainians in Polish reprisals. The memory still divides Poland and Ukraine.",
+      "zh": "沃伦约有 5 万到 6 万波兰人死亡，波兰的报复中有 2,000 到 3,000 名乌克兰人死亡。这段记忆至今仍在波兰和乌克兰之间造成分歧。"
+    },
+    "sources": [
+      "S237"
+    ]
+  },
+  {
+    "id": "kalmyk-deportation-1943",
+    "t": "1943-12-28",
+    "until": "1943-12-31",
+    "at": [
+      44.27,
+      46.31
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Kalmyks deported",
+      "zh": "卡尔梅克人被驱逐"
+    },
+    "summary": {
+      "en": "Accusing the whole people of collaboration with Germany, the NKVD deports more than 93,000 Kalmyks to Siberia in four days.",
+      "zh": "内务人民委员部指控整个民族与德国合作，在四天内把 9.3 万多卡尔梅克人驱逐到西伯利亚。"
+    },
+    "detail": {
+      "en": "More than 16,000 died, 17 per cent of the deportees.",
+      "zh": "1.6 万多人死去，占被驱逐者的 17%。"
+    },
+    "sources": [
+      "S241"
+    ]
+  },
+  {
+    "id": "deportations-1944-rna",
+    "t": "1944-02-23",
+    "at": [
+      45.69,
+      43.32
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Chechens and Ingush deported",
+      "zh": "车臣人和印古什人被驱逐"
+    },
+    "summary": {
+      "en": "Soviet troops load the Chechen and Ingush peoples onto trains bound for Kazakhstan and Kyrgyzstan.",
+      "zh": "苏军把车臣人和印古什人装上开往哈萨克斯坦和吉尔吉斯斯坦的火车。"
+    },
+    "detail": {
+      "en": "350,000 to 400,000 Chechens and 91,250 Ingush were deported; at Khaibakh about 700 people were burned alive. Soviet officials counted 14.6 to 23.7 per cent of the deportees dead by 1948. Karachays and Balkars were deported the same winter. The Chechens were allowed home in 1957.",
+      "zh": "被驱逐的有 35 万到 40 万车臣人和 91,250 名印古什人；在海巴赫，约 700 人被活活烧死。苏联官员统计，到 1948 年被驱逐者中有 14.6% 到 23.7% 死去。卡拉恰伊人和巴尔卡尔人也在同一个冬天被驱逐。车臣人 1957 年获准回乡。"
+    },
+    "sources": [
+      "S238"
+    ]
+  },
+  {
+    "id": "crimean-tatars-1944-rna",
+    "t": "1944-05-18",
+    "until": "1944-05-20",
+    "at": [
+      34.1,
+      44.95
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Deportation of the Crimean Tatars",
+      "zh": "克里米亚鞑靼人被驱逐"
+    },
+    "summary": {
+      "en": "Accusing the whole people of collaboration with Germany, the NKVD deports about 191,000 Crimean Tatars from Crimea in three days.",
+      "zh": "内务人民委员部指控整个民族与德国合作，在三天之内把约 19.1 万名克里米亚鞑靼人驱逐出克里米亚。"
+    },
+    "detail": {
+      "en": "About a fifth of the deportees died by Soviet records, nearly half by Crimean Tatar estimates. They were allowed to return only from 1989.",
+      "zh": "按苏联的记录，被驱逐者约五分之一死去，按克里米亚鞑靼人的估计接近一半。他们直到 1989 年起才获准返回。"
+    },
+    "sources": [
+      "S239",
+      "S240"
+    ]
+  },
+  {
+    "id": "tuva-1944",
+    "t": "1944-10-11",
+    "at": [
+      94.45,
+      51.72
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Tuva joins the Soviet Union",
+      "zh": "图瓦并入苏联"
+    },
+    "summary": {
+      "en": "At the request of its parliament, the Tuvan People's Republic is absorbed into the Russian Soviet republic.",
+      "zh": "应图瓦议会的请求，图瓦人民共和国被并入俄罗斯苏维埃共和国。"
+    },
+    "sources": [
+      "S220"
+    ]
+  },
+  {
+    "id": "yalta-rna",
+    "t": "1945-02-04",
+    "until": "1945-02-11",
+    "at": [
+      34.14,
+      44.47
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Yalta conference",
+      "zh": "雅尔塔会议"
+    },
+    "summary": {
+      "en": "Roosevelt, Churchill and Stalin meet in Crimea. Stalin agrees to enter the war against Japan; in return the Soviet Union is to receive southern Sakhalin and the Kuril Islands, and Outer Mongolia is to stay as it is.",
+      "zh": "罗斯福、丘吉尔和斯大林在克里米亚会晤。斯大林同意对日作战；作为交换，苏联将得到南库页岛和千岛群岛，外蒙古维持现状。"
+    }
+  },
+  {
+    "id": "kurils-1945",
+    "t": "1945-08-18",
+    "until": "1945-09-05",
+    "at": [
+      156.3,
+      50.7
+    ],
+    "kind": "landing",
+    "sides": {
+      "attacker": "soviet-union",
+      "defender": "japan"
+    },
+    "result": "attacker",
+    "importance": 3,
+    "title": {
+      "en": "Soviet landings in the Kurils",
+      "zh": "苏军登陆千岛群岛"
+    },
+    "summary": {
+      "en": "Soviet troops land on Shumshu at the northern end of the Kurils and in two weeks occupy the whole chain, including the southern islands that Japan still claims.",
+      "zh": "苏军在千岛群岛北端的占守岛登陆，两周内占领了整个群岛，包括日本至今仍主张主权的南部诸岛。"
+    },
+    "detail": {
+      "en": "Iturup, Kunashir, Shikotan and the Habomai islets were occupied between 28 August and 5 September 1945. Japan and Russia have still not signed a peace treaty.",
+      "zh": "择捉岛、国后岛、色丹岛和齿舞群岛在 1945 年 8 月 28 日至 9 月 5 日之间被占领。日俄两国至今没有签订和约。"
+    }
+  },
+  {
+    "id": "mongolia-referendum-1945",
+    "t": "1945-10-20",
+    "at": [
+      106.92,
+      47.92
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Mongolia votes for independence",
+      "zh": "蒙古独立公投"
+    },
+    "summary": {
+      "en": "In a referendum agreed with the Republic of China, Mongolian voters approve independence; official figures give 100 per cent in favour.",
+      "zh": "在与中华民国商定的公投中，蒙古选民赞成独立；官方数字为 100% 赞成。"
+    },
+    "detail": {
+      "en": "The Republic of China recognised Mongolia's independence in January 1946.",
+      "zh": "中华民国于 1946 年 1 月承认蒙古独立。"
+    },
+    "sources": [
+      "S243"
+    ]
+  },
+  {
+    "id": "japanese-pows-siberia",
+    "t": "1945-08",
+    "until": "1956-12-26",
+    "at": [
+      135.07,
+      48.48
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Japanese prisoners held in Siberia",
+      "zh": "日本战俘被拘押在西伯利亚"
+    },
+    "summary": {
+      "en": "Japanese soldiers and civilians taken in Manchuria, Korea, Sakhalin and the Kurils are sent to labour camps across Siberia, the Soviet Far East and Mongolia; the last large group is released in December 1956.",
+      "zh": "在中国东北、朝鲜半岛北部、库页岛和千岛被俘的日本军人和平民，被送往西伯利亚、苏联远东和蒙古各地的劳动营；最后一大批到 1956 年 12 月才获释。"
+    },
+    "detail": {
+      "en": "Japan's health ministry estimates about 575,000 people were interned and about 55,000 died; the Soviet Union certified about 60,000 deaths. Records handed over by Russia name 57,044 dead.",
+      "zh": "日本厚生劳动省估计约 57.5 万人被拘押、约 5.5 万人死亡；苏联确认的死亡人数约 6 万。俄方移交的资料载有 57,044 名死者的姓名。"
+    },
+    "sources": [
+      "S411",
+      "S412",
+      "S413"
+    ]
+  },
+  {
+    "id": "famine-1946-rna",
+    "t": "1946-07",
+    "until": "1947-12",
+    "at": [
+      28.86,
+      47.01
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Famine of 1946–1947",
+      "zh": "1946—1947 年饥荒"
+    },
+    "summary": {
+      "en": "After drought and a poor harvest, the state keeps taking grain; famine strikes Moldova, Ukraine and southern Russia.",
+      "zh": "旱灾和歉收之后，国家照样征粮；饥荒席卷摩尔达维亚、乌克兰和俄罗斯南部。"
+    },
+    "detail": {
+      "en": "Estimates of the deaths range from about 1 million to about 2 million.",
+      "zh": "死亡人数估计约 100 万到 200 万。"
+    },
+    "sources": [
+      "S414",
+      "S415"
+    ]
+  },
+  {
+    "id": "operation-west-1947",
+    "t": "1947-10-21",
+    "at": [
+      24.03,
+      49.84
+    ],
+    "kind": "atrocity",
+    "importance": 1,
+    "sensitive": true,
+    "title": {
+      "en": "Mass deportation from western Ukraine",
+      "zh": "西乌克兰的大规模流放"
+    },
+    "summary": {
+      "en": "In one night the Soviet security police deport whole families accused of helping the Ukrainian Insurgent Army to Siberia and Kazakhstan; the insurgents in turn kill Soviet officials and villagers they see as collaborators.",
+      "zh": "一夜之间，苏联安全机关把被指控帮助乌克兰起义军的整户人家流放到西伯利亚和哈萨克斯坦；起义军则杀害苏联官员和他们视为合作者的村民。"
+    }
+  },
+  {
+    "id": "crimea-transfer-1954",
+    "t": "1954-02-19",
+    "at": [
+      34.4,
+      45.71
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Crimea transferred to the Ukrainian SSR",
+      "zh": "克里米亚划归乌克兰苏维埃社会主义共和国"
+    },
+    "summary": {
+      "en": "The Soviet leadership moves the Crimean region from the Russian republic to the Ukrainian republic, inside the same Soviet Union.",
+      "zh": "苏联领导层把克里米亚州从俄罗斯联邦划给乌克兰共和国，两者都仍在苏联之内。"
+    },
+    "detail": {
+      "en": "The decree spoke of close economic ties and of the 300th anniversary of the Pereiaslav agreement of 1654. Crimea then had about 1.1 million people, roughly three quarters of them Russian.",
+      "zh": "法令说的理由是经济联系紧密，以及纪念 1654 年佩列亚斯拉夫协议 300 周年。当时克里米亚约有 110 万人，约四分之三是俄罗斯族。"
+    },
+    "sources": [
+      "S416"
+    ]
+  },
+  {
+    "id": "japan-soviet-declaration-1956",
+    "t": "1956-10-19",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "displayOffset": [
+      22,
+      18
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Japan–Soviet Joint Declaration",
+      "zh": "《日苏共同宣言》"
+    },
+    "summary": {
+      "en": "Japan and the Soviet Union end the state of war and restore relations; the Soviet Union agrees to hand over Shikotan and the Habomai islands after a peace treaty, which has never been signed.",
+      "zh": "日本与苏联结束战争状态、恢复外交关系；苏联同意在缔结和约后交还色丹岛和齿舞群岛，但和约至今没有签订。"
+    }
+  },
+  {
+    "id": "kyshtym-1957",
+    "t": "1957-09-29",
+    "at": [
+      60.73,
+      55.76
+    ],
+    "kind": "disaster",
+    "importance": 1,
+    "title": {
+      "en": "Kyshtym nuclear accident",
+      "zh": "克什特姆核事故"
+    },
+    "summary": {
+      "en": "A tank of radioactive waste explodes at the secret Mayak plutonium plant in the Urals; the accident is kept secret for decades.",
+      "zh": "乌拉尔地区秘密的马亚克钚工厂一个放射性废料罐爆炸；这次事故被保密了几十年。"
+    },
+    "detail": {
+      "en": "Some 10,700 people were evacuated over 22 months, and 15,000 to 20,000 square km were contaminated.",
+      "zh": "在 22 个月里约 10,700 人被撤离，1.5 万至 2 万平方公里受到污染。"
+    },
+    "sources": [
+      "S419"
+    ]
+  },
+  {
+    "id": "mongolia-un-1961",
+    "t": "1961-10-27",
+    "at": [
+      106.92,
+      47.92
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Mongolia joins the United Nations",
+      "zh": "蒙古加入联合国"
+    },
+    "summary": {
+      "en": "The Mongolian People's Republic becomes a member of the United Nations.",
+      "zh": "蒙古人民共和国成为联合国会员国。"
+    }
+  },
+  {
+    "id": "novocherkassk-1962",
+    "t": "1962-06-02",
+    "at": [
+      40.1,
+      47.42
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Novocherkassk shooting",
+      "zh": "新切尔卡斯克枪击事件"
+    },
+    "summary": {
+      "en": "Troops fire on striking workers and townspeople protesting against higher food prices and pay cuts; the event is hidden until the late 1980s.",
+      "zh": "军队向抗议食品涨价和降薪的罢工工人和市民开枪；这件事直到 1980 年代末才被公开。"
+    },
+    "detail": {
+      "en": "The army killed 26 people and wounded 87; seven men were later sentenced to death and 105 to prison.",
+      "zh": "军队打死 26 人、打伤 87 人；事后 7 人被判死刑，105 人被判监禁。"
+    },
+    "sources": [
+      "S417"
+    ]
+  },
+  {
+    "id": "damansky-1969",
+    "t": "1969-03-02",
+    "until": "1969-03-17",
+    "at": [
+      133.85,
+      46.49
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Fighting on Zhenbao (Damansky) Island",
+      "zh": "珍宝岛（达曼斯基岛）冲突"
+    },
+    "summary": {
+      "en": "Chinese and Soviet border troops fight over a small island in the Ussuri River; each side says the other attacked first.",
+      "zh": "中苏边防部队在乌苏里江的一个小岛上交火；双方都说是对方先动手。"
+    },
+    "detail": {
+      "en": "Soviet sources give 58 Soviet dead; Chinese sources give 72 Chinese dead. The island was later confirmed as Chinese.",
+      "zh": "苏方资料称苏军死亡 58 人；中方资料称中方死亡 72 人。这个岛后来被确认属于中国。"
+    },
+    "sources": [
+      "S418"
+    ]
+  },
+  {
+    "id": "gorbachev-1985",
+    "t": "1985-03-11",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "displayOffset": [
+      -22,
+      18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Mikhail Gorbachev comes to power",
+      "zh": "戈尔巴乔夫上台"
+    },
+    "summary": {
+      "en": "Mikhail Gorbachev becomes General Secretary of the Soviet Communist Party.",
+      "zh": "米哈伊尔·戈尔巴乔夫出任苏联共产党总书记。"
+    }
+  },
+  {
+    "id": "chernobyl-1986",
+    "t": "1986-04-26",
+    "at": [
+      30.1,
+      51.39
+    ],
+    "kind": "disaster",
+    "importance": 3,
+    "title": {
+      "en": "Chernobyl nuclear accident",
+      "zh": "切尔诺贝利核事故"
+    },
+    "summary": {
+      "en": "A reactor explodes at the Chernobyl power station in the Ukrainian SSR, spreading radioactive material over Ukraine, Belarus, Russia and much of Europe.",
+      "zh": "乌克兰共和国的切尔诺贝利核电站一座反应堆爆炸，放射性物质散落到乌克兰、白俄罗斯、俄罗斯和欧洲大部分地区。"
+    },
+    "detail": {
+      "en": "116,000 people were moved out immediately; fewer than 50 deaths had been directly attributed to radiation by 2005, and UN agencies estimated up to 4,000 eventual deaths.",
+      "zh": "事故后立即迁出 11.6 万人；到 2005 年直接归因于辐射的死亡不到 50 人，联合国机构估计最终可能有多达 4,000 人死亡。"
+    },
+    "sources": [
+      "S420"
+    ]
+  },
+  {
+    "id": "tbilisi-1989",
+    "t": "1989-04-09",
+    "at": [
+      44.79,
+      41.7
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Tbilisi, 9 April 1989",
+      "zh": "1989 年 4 月 9 日第比利斯事件"
+    },
+    "summary": {
+      "en": "Soviet troops break up a demonstration for Georgian independence with clubs, spades and gas.",
+      "zh": "苏联军队用棍棒、工兵铲和毒气驱散要求格鲁吉亚独立的示威。"
+    },
+    "detail": {
+      "en": "21 people were killed.",
+      "zh": "21 人死亡。"
+    },
+    "sources": [
+      "S422"
+    ]
+  },
+  {
+    "id": "baltic-way-1989",
+    "t": "1989-08-23",
+    "at": [
+      24.11,
+      56.95
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "The Baltic Way",
+      "zh": "波罗的海之路"
+    },
+    "summary": {
+      "en": "People in Estonia, Latvia and Lithuania join hands in a human chain from Tallinn through Riga to Vilnius, fifty years after the German–Soviet pact.",
+      "zh": "《苏德互不侵犯条约》签订 50 年后，爱沙尼亚、拉脱维亚、立陶宛的人们手拉手，从塔林经里加到维尔纽斯连成一条人链。"
+    },
+    "sources": [
+      "S421"
+    ]
+  },
+  {
+    "id": "mongolia-1990",
+    "t": "1990-07-29",
+    "at": [
+      106.92,
+      47.92
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Mongolia's first multi-party elections",
+      "zh": "蒙古首次多党选举"
+    },
+    "summary": {
+      "en": "After a winter of peaceful protests, Mongolia's ruling party gives up its monopoly of power and the country holds its first multi-party elections.",
+      "zh": "经过一个冬天的和平抗议，蒙古执政党放弃一党专政，国家举行第一次多党选举。"
+    }
+  },
+  {
+    "id": "vilnius-1991",
+    "t": "1991-01-13",
+    "at": [
+      25.21,
+      54.69
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Vilnius, 13 January 1991",
+      "zh": "1991 年 1 月 13 日维尔纽斯事件"
+    },
+    "summary": {
+      "en": "Soviet troops storm the television tower in Vilnius, which unarmed Lithuanians are guarding.",
+      "zh": "苏联军队强攻维尔纽斯电视塔，守在那里的是手无寸铁的立陶宛民众。"
+    },
+    "detail": {
+      "en": "14 civilians were killed.",
+      "zh": "14 名平民死亡。"
+    },
+    "sources": [
+      "S423"
+    ]
+  },
+  {
+    "id": "august-coup-1991",
+    "t": "1991-08-19",
+    "until": "1991-08-21",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "displayOffset": [
+      22,
+      -18
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The August coup fails",
+      "zh": "八月政变失败"
+    },
+    "summary": {
+      "en": "Hardliners put Gorbachev under arrest and send tanks into Moscow; crowds led by Russia's president Boris Yeltsin resist, and the coup collapses in three days.",
+      "zh": "强硬派软禁戈尔巴乔夫，派坦克进入莫斯科；俄罗斯总统叶利钦带领民众抵抗，政变三天后失败。"
+    },
+    "sources": [
+      "S410"
+    ]
+  },
+  {
+    "id": "ukraine-independence-1991",
+    "t": "1991-08-24",
+    "at": [
+      30.52,
+      50.45
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Ukraine declares independence",
+      "zh": "乌克兰宣布独立"
+    },
+    "summary": {
+      "en": "Ukraine's parliament declares independence; on 1 December voters confirm it in a referendum.",
+      "zh": "乌克兰议会宣布独立；12 月 1 日选民在公投中予以确认。"
+    },
+    "detail": {
+      "en": "92.3 per cent voted yes on a turnout of 84 per cent; in Crimea 54 per cent voted yes.",
+      "zh": "投票率 84%，赞成票 92.3%；克里米亚的赞成票为 54%。"
+    },
+    "sources": [
+      "S424"
+    ]
+  },
+  {
+    "id": "chechnya-independence-1991",
+    "t": "1991-11",
+    "at": [
+      45.69,
+      43.32
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Chechnya declares independence",
+      "zh": "车臣宣布独立"
+    },
+    "summary": {
+      "en": "Chechnya's new president, Dzhokhar Dudayev, declares the republic independent of Russia; no state recognises it.",
+      "zh": "车臣新总统焦哈尔·杜达耶夫宣布车臣脱离俄罗斯独立；没有任何国家承认。"
+    }
+  },
+  {
+    "id": "belovezha-1991",
+    "t": "1991-12-08",
+    "at": [
+      23.94,
+      52.63
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Belovezha Accords",
+      "zh": "《别洛韦日协定》"
+    },
+    "summary": {
+      "en": "The leaders of Russia, Ukraine and Belarus declare that the Soviet Union has ceased to exist and found the Commonwealth of Independent States.",
+      "zh": "俄罗斯、乌克兰、白俄罗斯三国领导人宣布苏联不复存在，成立独立国家联合体。"
+    },
+    "sources": [
+      "S410"
+    ]
+  },
+  {
+    "id": "ussr-ends-rna",
+    "t": "1991-12-25",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "The Soviet Union ends",
+      "zh": "苏联解体"
+    },
+    "summary": {
+      "en": "Gorbachev resigns and the Soviet flag over the Kremlin is lowered; the former union republics are now fifteen separate states.",
+      "zh": "戈尔巴乔夫辞职，克里姆林宫上空的苏联国旗降下；原来的各加盟共和国成为 15 个独立国家。"
+    },
+    "sources": [
+      "S410"
+    ]
+  },
+  {
+    "id": "transnistria-war-1992",
+    "t": "1992-03-02",
+    "until": "1992-07-21",
+    "at": [
+      29.48,
+      46.83
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "War in Transnistria",
+      "zh": "德涅斯特河沿岸战争"
+    },
+    "summary": {
+      "en": "Moldovan forces fight Transnistrian forces east of the Dniester; Russia's 14th Army, stationed there, intervenes on the Transnistrian side in June, and a ceasefire is signed on 21 July.",
+      "zh": "摩尔多瓦军队与德涅斯特河东岸的德涅斯特河沿岸武装交战；驻在当地的俄罗斯第 14 集团军 6 月介入、站在德涅斯特河沿岸一方，7 月 21 日签订停火协议。"
+    }
+  },
+  {
+    "id": "abkhazia-war-1992",
+    "t": "1992-08-14",
+    "until": "1993-09-30",
+    "at": [
+      41.02,
+      43.0
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "War in Abkhazia",
+      "zh": "阿布哈兹战争"
+    },
+    "summary": {
+      "en": "Georgian forces enter Abkhazia; Abkhaz forces, North Caucasian volunteers and Russian arms help push them out, and Sukhumi falls on 27 September 1993.",
+      "zh": "格鲁吉亚军队进入阿布哈兹；阿布哈兹武装在北高加索志愿者和俄制武器的帮助下把他们赶出去，苏呼米于 1993 年 9 月 27 日失守。"
+    },
+    "detail": {
+      "en": "Several thousand people were killed. Human Rights Watch documented killings and looting of Abkhaz civilians by Georgian forces and hostage-taking and looting of Georgians by Abkhaz forces and their allies.",
+      "zh": "数千人被杀。人权观察记录了格鲁吉亚军队对阿布哈兹平民的杀戮和抢劫，以及阿布哈兹武装及其盟友对格鲁吉亚族的扣押人质和抢劫。"
+    },
+    "sources": [
+      "S425"
+    ]
+  },
+  {
+    "id": "abkhazia-expulsions-1993",
+    "t": "1993-09-27",
+    "at": [
+      41.73,
+      42.63
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Georgians driven out of Abkhazia",
+      "zh": "格鲁吉亚族被赶出阿布哈兹"
+    },
+    "summary": {
+      "en": "As Sukhumi falls, ethnic Georgians, about half of Abkhazia's people before the war, flee or are driven out.",
+      "zh": "苏呼米失守前后，战前约占阿布哈兹人口一半的格鲁吉亚族居民逃离或被驱逐。"
+    },
+    "detail": {
+      "en": "About 200,000 people fled the conflict zone.",
+      "zh": "约 20 万人逃离冲突地区。"
+    },
+    "sources": [
+      "S425"
+    ]
+  },
+  {
+    "id": "moscow-1993",
+    "t": "1993-10-04",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "displayOffset": [
+      -22,
+      -18
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Tanks fire on Russia's parliament",
+      "zh": "坦克炮击俄罗斯议会大楼"
+    },
+    "summary": {
+      "en": "After a standoff between President Yeltsin and the parliament, the army shells the parliament building in Moscow; a new constitution gives the president strong powers.",
+      "zh": "叶利钦总统与议会对峙之后，军队炮击莫斯科的议会大楼；新宪法赋予总统强大的权力。"
+    }
+  },
+  {
+    "id": "grozny-1995",
+    "t": "1994-12-31",
+    "until": "1995-03-06",
+    "at": [
+      45.69,
+      43.32
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Battle for Grozny",
+      "zh": "格罗兹尼之战"
+    },
+    "summary": {
+      "en": "Russian forces storm Grozny after weeks of bombing and shelling; much of the city is destroyed before they take it in early 1995.",
+      "zh": "俄军经过数周轰炸和炮击后强攻格罗兹尼；1995 年初攻占时，城市大半已毁。"
+    },
+    "detail": {
+      "en": "Over the whole first war the official Russian figure for Russian military dead is 5,500; estimates of Chechen civilian deaths run from 30,000 to 100,000.",
+      "zh": "整个第一次车臣战争中，俄方公布的俄军死亡人数为 5,500 人；对车臣平民死亡人数的估计从 3 万到 10 万。"
+    },
+    "sources": [
+      "S426"
+    ]
+  },
+  {
+    "id": "samashki-1995",
+    "t": "1995-04-07",
+    "until": "1995-04-08",
+    "at": [
+      45.3,
+      43.29
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Samashki",
+      "zh": "萨马什基"
+    },
+    "summary": {
+      "en": "Russian Interior Ministry troops take the village of Samashki and kill civilians in their homes and streets.",
+      "zh": "俄罗斯内务部部队攻占萨马什基村，在住宅和街道上杀害平民。"
+    },
+    "detail": {
+      "en": "Memorial named 103 civilians killed; other human rights groups put the number at up to 300.",
+      "zh": "“纪念”协会列出 103 名被杀平民的名字；其他人权组织估计多达 300 人。"
+    },
+    "sources": [
+      "S427",
+      "S447"
+    ]
+  },
+  {
+    "id": "budyonnovsk-1995",
+    "t": "1995-06-14",
+    "until": "1995-06-19",
+    "at": [
+      44.16,
+      44.78
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Budyonnovsk hospital",
+      "zh": "布琼诺夫斯克医院人质事件"
+    },
+    "summary": {
+      "en": "Chechen fighters led by Shamil Basayev seize a hospital in southern Russia and hold patients and staff hostage; Russian troops' attempts to storm it fail, and the gunmen leave after talks.",
+      "zh": "沙米尔·巴萨耶夫率领的车臣武装占领俄罗斯南部一家医院，扣押病人和医护人员；俄军强攻失败，经过谈判后武装人员撤走。"
+    },
+    "detail": {
+      "en": "About 1,500 people were held; between 129 and 166 people died.",
+      "zh": "约 1,500 人被扣押；死亡人数在 129 到 166 人之间。"
+    },
+    "sources": [
+      "S428",
+      "S448"
+    ]
+  },
+  {
+    "id": "khasavyurt-1996",
+    "t": "1996-08-31",
+    "at": [
+      46.59,
+      43.25
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Khasavyurt agreement",
+      "zh": "《哈萨维尤尔特协议》"
+    },
+    "summary": {
+      "en": "Russia and the Chechen side agree to stop fighting and to postpone the question of Chechnya's status for five years; Russian troops leave Chechnya.",
+      "zh": "俄罗斯与车臣方面同意停火，把车臣地位问题推迟五年再定；俄军撤出车臣。"
+    }
+  },
+  {
+    "id": "dagestan-1999",
+    "t": "1999-08-07",
+    "until": "2009-04-16",
+    "at": [
+      46.21,
+      42.66
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Second Chechen War begins",
+      "zh": "第二次车臣战争开始"
+    },
+    "summary": {
+      "en": "Fighters led by Basayev and Khattab cross from Chechnya into Dagestan; after bombings of apartment blocks in Russia, Russian forces invade Chechnya again. Russia officially calls it a \"counter-terrorist operation\".",
+      "zh": "巴萨耶夫和哈塔卜率领的武装从车臣进入达吉斯坦；俄罗斯多处公寓楼被炸之后，俄军再次进入车臣。俄方的正式名称是“反恐行动”。"
+    },
+    "detail": {
+      "en": "Amnesty International estimates 25,000 civilians killed and 5,000 missing in Chechnya.",
+      "zh": "国际特赦组织估计车臣有 2.5 万名平民被杀、5,000 人失踪。"
+    },
+    "sources": [
+      "S431"
+    ]
+  },
+  {
+    "id": "apartment-bombings-1999",
+    "t": "1999-09-04",
+    "until": "1999-09-16",
+    "at": [
+      37.72,
+      55.68
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Apartment bombings",
+      "zh": "公寓楼爆炸案"
+    },
+    "summary": {
+      "en": "Bombs destroy apartment blocks in Buynaksk, Moscow and Volgodonsk at night.",
+      "zh": "炸弹在夜间炸毁布伊纳克斯克、莫斯科和伏尔加顿斯克的公寓楼。"
+    },
+    "detail": {
+      "en": "307 people were killed. Russian courts blamed a group of militants from the North Caucasus; some journalists and historians accuse Russia's security services, which Russia denies.",
+      "zh": "307 人死亡。俄罗斯法院认定是北高加索的武装团伙所为；一些记者和历史学者指控是俄罗斯安全部门所为，俄方否认。"
+    },
+    "sources": [
+      "S430"
+    ]
+  },
+  {
+    "id": "grozny-2000",
+    "t": "1999-12-25",
+    "until": "2000-02-06",
+    "at": [
+      45.69,
+      43.32
+    ],
+    "displayOffset": [
+      24,
+      18
+    ],
+    "kind": "siege",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Grozny besieged again",
+      "zh": "格罗兹尼再次被围"
+    },
+    "summary": {
+      "en": "Russian forces besiege and bomb Grozny for six weeks and take the ruined city in February 2000.",
+      "zh": "俄军围困并轰炸格罗兹尼六周，2000 年 2 月占领这座废墟般的城市。"
+    }
+  },
+  {
+    "id": "moscow-theatre-2002",
+    "t": "2002-10-23",
+    "until": "2002-10-26",
+    "at": [
+      37.67,
+      55.73
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Moscow theatre siege",
+      "zh": "莫斯科剧院人质事件"
+    },
+    "summary": {
+      "en": "Chechen gunmen seize a Moscow theatre during a musical; on the third night security forces pump gas into the building and storm it.",
+      "zh": "车臣武装分子在音乐剧演出时占领莫斯科一家剧院；第三天夜里安全部队向楼内灌入气体后强攻。"
+    },
+    "detail": {
+      "en": "About 130 hostages died, most of them from the gas.",
+      "zh": "约 130 名人质死亡，多数死于气体。"
+    },
+    "sources": [
+      "S449"
+    ]
+  },
+  {
+    "id": "beslan-2004",
+    "t": "2004-09-01",
+    "until": "2004-09-03",
+    "at": [
+      44.53,
+      43.19
+    ],
+    "kind": "atrocity",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Beslan School No. 1",
+      "zh": "别斯兰第一中学人质事件"
+    },
+    "summary": {
+      "en": "Gunmen sent by Basayev seize School No. 1 in Beslan on the first day of the school year; on the third day explosions and the storming of the school end the siege.",
+      "zh": "巴萨耶夫派出的武装分子在开学第一天占领别斯兰第一中学；第三天爆炸和强攻结束了围困。"
+    },
+    "detail": {
+      "en": "More than 1,100 children, parents and teachers were held; more than 330 died, 185 of them children. In 2017 the European Court of Human Rights found that Russia had failed to act on warnings and had used lethal force without proper care.",
+      "zh": "1,100 多名儿童、家长和教师被扣押；330 多人死亡，其中儿童 185 名。2017 年欧洲人权法院认定，俄罗斯事先得到警告却没有采取措施，营救时使用致命武器也没有尽到应有的谨慎。"
+    },
+    "sources": [
+      "S428",
+      "S429"
+    ]
+  },
+  {
+    "id": "china-russia-border-2004",
+    "t": "2004-10-14",
+    "at": [
+      134.88,
+      48.37
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "China–Russia border settled",
+      "zh": "中俄边界最终划定"
+    },
+    "summary": {
+      "en": "China and Russia agree on the last disputed sections of their border; the island in the Amur at Khabarovsk is divided between them.",
+      "zh": "中俄就边界最后几段争议达成协议；哈巴罗夫斯克（伯力）附近黑龙江上的黑瞎子岛由两国平分。"
+    },
+    "sources": [
+      "S418"
+    ]
+  },
+  {
+    "id": "georgia-war-2008",
+    "t": "2008-08-07",
+    "until": "2008-08-12",
+    "at": [
+      43.96,
+      42.23
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Russia–Georgia war",
+      "zh": "俄罗斯—格鲁吉亚战争"
+    },
+    "summary": {
+      "en": "Georgian forces shell Tskhinvali and enter South Ossetia; Russian forces enter through the Roki Tunnel and advance into Georgia beyond South Ossetia and Abkhazia. A ceasefire follows on 12 August.",
+      "zh": "格鲁吉亚军队炮击茨欣瓦利并进入南奥塞梯；俄军经罗基隧道进入，并推进到南奥塞梯和阿布哈兹以外的格鲁吉亚领土。8 月 12 日停火。"
+    },
+    "detail": {
+      "en": "About 850 people were killed and more than 100,000 fled their homes. An EU fact-finding mission found that the Georgian shelling began the war after a long period of provocations, and that much of Russia's response went far beyond reasonable self-defence. Russia calls its action \"peace enforcement\".",
+      "zh": "约 850 人丧生，10 万多人逃离家园。欧盟事实调查团认定，在长期的挑衅之后，格鲁吉亚的炮击开启了战争；俄方的大部分回应远远超出合理的自卫。俄方称其行动为“强制和平”。"
+    },
+    "sources": [
+      "S432",
+      "S446"
+    ]
+  },
+  {
+    "id": "south-ossetia-villages-2008",
+    "t": "2008-08-12",
+    "at": [
+      43.95,
+      42.27
+    ],
+    "displayOffset": [
+      0,
+      -34
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Georgian villages in South Ossetia destroyed",
+      "zh": "南奥塞梯的格鲁吉亚族村庄被毁"
+    },
+    "summary": {
+      "en": "South Ossetian forces and irregulars loot and burn ethnic Georgian villages; the EU mission called it ethnic cleansing.",
+      "zh": "南奥塞梯武装和非正规人员抢劫、焚烧格鲁吉亚族村庄；欧盟调查团认定这是族裔清洗。"
+    },
+    "sources": [
+      "S432"
+    ]
+  },
+  {
+    "id": "recognition-2008",
+    "t": "2008-08-26",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "displayOffset": [
+      -22,
+      18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Russia recognises Abkhazia and South Ossetia",
+      "zh": "俄罗斯承认阿布哈兹和南奥塞梯"
+    },
+    "summary": {
+      "en": "Russia recognises Abkhazia and South Ossetia as independent states and keeps troops in both; Georgia and most states regard them as part of Georgia.",
+      "zh": "俄罗斯承认阿布哈兹和南奥塞梯为独立国家，并在两地驻军；格鲁吉亚和大多数国家认为它们是格鲁吉亚的一部分。"
+    },
+    "sources": [
+      "S433",
+      "S446"
+    ]
+  },
+  {
+    "id": "maidan-2014",
+    "t": "2013-11-21",
+    "until": "2014-02-22",
+    "at": [
+      30.52,
+      50.45
+    ],
+    "displayOffset": [
+      -26,
+      -22
+    ],
+    "kind": "political",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Protests on the Maidan",
+      "zh": "独立广场抗议"
+    },
+    "summary": {
+      "en": "Protests in Kyiv's Independence Square (the Maidan) begin when President Yanukovych drops an agreement with the EU; after police and protesters are killed in February 2014, he flees to Russia.",
+      "zh": "亚努科维奇总统放弃与欧盟的协议后，基辅独立广场（迈丹）爆发抗议；2014 年 2 月警察和抗议者相继被杀，亚努科维奇逃往俄罗斯。"
+    }
+  },
+  {
+    "id": "crimea-2014-rna",
+    "t": "2014-03-18",
+    "at": [
+      34.1,
+      44.95
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Russia annexes Crimea",
+      "zh": "俄罗斯吞并克里米亚"
+    },
+    "summary": {
+      "en": "After Russian forces take control of Crimea and a vote is held there under their control on 16 March, Russia annexes the peninsula; the UN General Assembly declares the vote invalid.",
+      "zh": "俄军控制克里米亚，3 月 16 日在其控制下举行投票，随后俄罗斯吞并半岛；联合国大会宣布这次投票无效。"
+    },
+    "detail": {
+      "en": "Resolution 68/262 of 27 March 2014 passed by 100 votes to 11, with 58 abstentions. Russia calls the vote a referendum and the annexation the 'reunification' of Crimea with Russia.",
+      "zh": "2014 年 3 月 27 日的第 68/262 号决议以 100 票赞成、11 票反对、58 票弃权通过。俄罗斯称这次投票为“公投”，称吞并为克里米亚与俄罗斯“重新统一”。"
+    },
+    "sources": [
+      "S400",
+      "S401"
+    ]
+  },
+  {
+    "id": "donbas-2014-rna",
+    "t": "2014-04-14",
+    "until": "2022-02-24",
+    "at": [
+      37.8,
+      48.0
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "War in Donetsk and Luhansk",
+      "zh": "顿涅茨克、卢甘斯克战事"
+    },
+    "summary": {
+      "en": "Russian-backed armed groups seize parts of the Donetsk and Luhansk regions and fight Ukrainian forces; ceasefires reduce but never end the fighting.",
+      "zh": "俄罗斯支持的武装团体占据顿涅茨克州、卢甘斯克州的部分地区，与乌克兰军队交战；几次停火让战事减弱，但从未结束。"
+    },
+    "detail": {
+      "en": "The UN counted at least 3,404 civilians killed from April 2014 to the end of 2021, including the 298 people on flight MH17.",
+      "zh": "联合国统计，2014 年 4 月至 2021 年底至少 3,404 名平民死亡，其中包括 MH17 航班上的 298 人。"
+    },
+    "sources": [
+      "S406"
+    ]
+  },
+  {
+    "id": "mh17-2014",
+    "t": "2014-07-17",
+    "at": [
+      38.65,
+      48.14
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Flight MH17 shot down",
+      "zh": "MH17 航班被击落"
+    },
+    "summary": {
+      "en": "A Malaysia Airlines plane from Amsterdam to Kuala Lumpur is shot down over the area held by Russian-backed forces.",
+      "zh": "一架从阿姆斯特丹飞往吉隆坡的马来西亚航空客机，在俄罗斯支持的武装控制区上空被击落。"
+    },
+    "detail": {
+      "en": "All 298 people on board were killed. In 2022 a Dutch court convicted two Russians and a Ukrainian separatist of murder and found that the missile launcher had come from a Russian army brigade; Russia denies involvement.",
+      "zh": "机上 298 人全部遇难。2022 年荷兰法院判决两名俄罗斯人和一名乌克兰分离武装人员谋杀罪成立，并认定导弹发射车来自俄军一个旅；俄罗斯否认参与。"
+    },
+    "sources": [
+      "S406",
+      "S435"
+    ]
+  },
+  {
+    "id": "minsk-2015",
+    "t": "2015-02-12",
+    "at": [
+      27.56,
+      53.9
+    ],
+    "kind": "political",
+    "importance": 1,
+    "title": {
+      "en": "Minsk agreement",
+      "zh": "明斯克协议"
+    },
+    "summary": {
+      "en": "Russia, Ukraine, France and Germany agree a ceasefire and a plan for Donetsk and Luhansk; the line of contact then stays roughly where it is until 2022.",
+      "zh": "俄罗斯、乌克兰、法国、德国就停火和顿涅茨克、卢甘斯克问题的方案达成协议；此后接触线大致维持到 2022 年。"
+    }
+  },
+  {
+    "id": "invasion-2022-rna",
+    "t": "2022-02-24",
+    "at": [
+      30.52,
+      50.45
+    ],
+    "kind": "milestone",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Russia's full-scale invasion of Ukraine",
+      "zh": "俄罗斯全面入侵乌克兰"
+    },
+    "summary": {
+      "en": "Three days after recognising the self-proclaimed 'people's republics', Russian forces attack Ukraine from Belarus, Russia and Crimea. Russia's government calls it a 'special military operation'; the UN General Assembly deplores it as aggression.",
+      "zh": "承认两个自称的“人民共和国”三天后，俄军从白俄罗斯、俄罗斯和克里米亚三个方向进攻乌克兰。俄罗斯政府称之为“特别军事行动”；联合国大会谴责这是侵略。"
+    },
+    "detail": {
+      "en": "On 2 March 2022 the General Assembly voted 141 to 5, with 35 abstentions. By the end of October 2025 the UN had verified 14,534 civilians killed since the invasion began.",
+      "zh": "2022 年 3 月 2 日，联合国大会以 141 票赞成、5 票反对、35 票弃权通过决议。到 2025 年 10 月底，联合国核实入侵以来平民死亡 14,534 人。"
+    },
+    "sources": [
+      "S402",
+      "S404"
+    ]
+  },
+  {
+    "id": "bucha-2022-rna",
+    "t": "2022-03",
+    "at": [
+      30.21,
+      50.54
+    ],
+    "displayOffset": [
+      -18,
+      -14
+    ],
+    "kind": "massacre",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Killings in Bucha and around Kyiv",
+      "zh": "布恰及基辅周边的杀戮"
+    },
+    "summary": {
+      "en": "During the Russian occupation of Bucha and other towns around Kyiv, civilians are executed, detained and tortured; a UN commission of inquiry found Russian forces responsible for the vast majority of the violations it identified.",
+      "zh": "俄军占领布恰等基辅周边城镇期间，平民遭处决、关押和酷刑；联合国调查委员会认定，已查明的违法行为绝大多数由俄军所为。"
+    },
+    "detail": {
+      "en": "The same commission found that Ukrainian forces had also committed violations, including two incidents that qualify as war crimes.",
+      "zh": "同一调查委员会也认定乌克兰军队有违法行为，其中两起构成战争罪。"
+    },
+    "sources": [
+      "S408"
+    ]
+  },
+  {
+    "id": "mariupol-2022-rna",
+    "t": "2022-02-24",
+    "until": "2022-05-20",
+    "at": [
+      37.55,
+      47.1
+    ],
+    "kind": "siege",
+    "importance": 3,
+    "sensitive": true,
+    "title": {
+      "en": "Siege of Mariupol",
+      "zh": "马里乌波尔之围"
+    },
+    "summary": {
+      "en": "Russian forces besiege and take the port city of Mariupol after nearly three months of shelling and street fighting; on 16 March an air strike hits the drama theatre where civilians are sheltering.",
+      "zh": "俄军经过近三个月的炮击和巷战，围攻并占领港口城市马里乌波尔；3 月 16 日，一次空袭击中平民避难的剧院。"
+    },
+    "detail": {
+      "en": "The UN verified 1,348 civilians killed directly in the fighting, 70 of them children, and said the real toll was likely thousands higher. Amnesty International found that the theatre, marked \"children\" in Russian on the ground outside, was almost certainly hit by Russian aircraft, killing at least a dozen people.",
+      "zh": "联合国核实 1,348 名平民直接死于战斗，其中儿童 70 名，并表示实际死亡人数可能高出数千。国际特赦组织认定，门外地上用俄文写着“儿童”的剧院几乎可以肯定是被俄军飞机击中的，至少十几人死亡。"
+    },
+    "sources": [
+      "S407",
+      "S437"
+    ]
+  },
+  {
+    "id": "kramatorsk-2022",
+    "t": "2022-04-08",
+    "at": [
+      37.56,
+      48.73
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Kramatorsk station",
+      "zh": "克拉马托尔斯克火车站"
+    },
+    "summary": {
+      "en": "A missile carrying cluster bombs hits Kramatorsk railway station, crowded with people waiting to leave the east.",
+      "zh": "一枚携带集束弹药的导弹击中挤满等待撤离东部的民众的克拉马托尔斯克火车站。"
+    },
+    "detail": {
+      "en": "At least 58 civilians were killed. Human Rights Watch found that Russian forces most likely fired it; Russia blames Ukraine.",
+      "zh": "至少 58 名平民死亡。人权观察认定很可能是俄军发射的；俄罗斯归咎于乌克兰。"
+    },
+    "sources": [
+      "S436"
+    ]
+  },
+  {
+    "id": "zaporizhzhia-npp-2022",
+    "t": "2022-03-04",
+    "at": [
+      34.59,
+      47.51
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Zaporizhzhia nuclear plant seized",
+      "zh": "扎波罗热核电站被占"
+    },
+    "summary": {
+      "en": "Russian forces take Europe's largest nuclear power station, at Enerhodar, and hold it with Ukrainian staff still working there.",
+      "zh": "俄军占领位于埃涅尔戈达尔的欧洲最大核电站，乌克兰员工仍在其中工作。"
+    }
+  },
+  {
+    "id": "olenivka-2022",
+    "t": "2022-07-29",
+    "at": [
+      37.7,
+      47.84
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Olenivka prison explosion",
+      "zh": "奥列尼夫卡监狱爆炸"
+    },
+    "summary": {
+      "en": "An explosion kills Ukrainian prisoners of war held in a Russian-run prison at Olenivka; Russia and Ukraine blame each other.",
+      "zh": "俄方控制的奥列尼夫卡监狱发生爆炸，关押在那里的乌克兰战俘死亡；俄乌互相指责。"
+    },
+    "detail": {
+      "en": "Russia counted 53 dead. The UN human rights office later concluded the blast was not caused by a Ukrainian HIMARS rocket, as Russia had said; a UN fact-finding mission was disbanded because it could not reach the site.",
+      "zh": "俄方统计死亡 53 人。联合国人权高专办后来认定，爆炸并非俄方所说的乌克兰“海马斯”火箭弹造成；联合国事实调查团因无法前往现场而解散。"
+    },
+    "sources": [
+      "S438"
+    ]
+  },
+  {
+    "id": "annexation-2022",
+    "t": "2022-09-30",
+    "at": [
+      37.62,
+      55.75
+    ],
+    "displayOffset": [
+      22,
+      18
+    ],
+    "kind": "political",
+    "importance": 2,
+    "title": {
+      "en": "Russia claims four Ukrainian regions",
+      "zh": "俄罗斯宣称吞并乌克兰四州"
+    },
+    "summary": {
+      "en": "After votes held under occupation, Russia declares it has annexed the Donetsk, Luhansk, Zaporizhzhia and Kherson regions, though it does not control all of any of them; the UN General Assembly rejects the claim.",
+      "zh": "在占领下举行投票之后，俄罗斯宣布吞并顿涅茨克、卢甘斯克、扎波罗热、赫尔松四州，尽管它并未完全控制其中任何一个州；联合国大会否认这一吞并。"
+    },
+    "detail": {
+      "en": "The General Assembly voted 143 to 5, with 35 abstentions, on 12 October 2022.",
+      "zh": "2022 年 10 月 12 日，联合国大会以 143 票赞成、5 票反对、35 票弃权通过决议。"
+    },
+    "sources": [
+      "S403"
+    ]
+  },
+  {
+    "id": "kherson-2022",
+    "t": "2022-11-11",
+    "at": [
+      32.62,
+      46.64
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Russian forces leave Kherson",
+      "zh": "俄军撤出赫尔松"
+    },
+    "summary": {
+      "en": "Two months after Ukraine retakes most of the Kharkiv region, Russian forces withdraw across the Dnipro and Ukrainian troops enter Kherson.",
+      "zh": "乌克兰收复哈尔科夫州大部两个月后，俄军撤到第聂伯河东岸，乌军进入赫尔松。"
+    },
+    "sources": [
+      "S445"
+    ]
+  },
+  {
+    "id": "children-deported-rna",
+    "t": "2022-02-24",
+    "until": "2025-12-31",
+    "at": [
+      39.31,
+      48.57
+    ],
+    "kind": "atrocity",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Children taken to Russia",
+      "zh": "儿童被转移到俄罗斯"
+    },
+    "summary": {
+      "en": "Children from occupied areas of Ukraine, many from orphanages and care homes, are moved to Russia or Russian-held territory; in March 2023 the International Criminal Court issues arrest warrants for Vladimir Putin and Russia's commissioner for children over it.",
+      "zh": "乌克兰被占领地区的儿童（很多来自孤儿院和福利机构）被转移到俄罗斯或俄控地区；2023 年 3 月国际刑事法院因此对普京和俄罗斯儿童权利专员发出逮捕令。"
+    },
+    "detail": {
+      "en": "Ukraine's government has identified more than 20,000 children by name and says the real number is higher; Russia says the children were evacuated from danger.",
+      "zh": "乌克兰政府已核实 2 万多名儿童的姓名，并说实际人数更多；俄罗斯说这些儿童是被撤离危险地区。"
+    },
+    "sources": [
+      "S440",
+      "S441"
+    ]
+  },
+  {
+    "id": "kakhovka-dam-2023",
+    "t": "2023-06-06",
+    "at": [
+      33.37,
+      46.78
+    ],
+    "kind": "disaster",
+    "importance": 2,
+    "sensitive": true,
+    "title": {
+      "en": "Kakhovka dam destroyed",
+      "zh": "卡霍夫卡大坝被毁"
+    },
+    "summary": {
+      "en": "The dam on the Dnipro at Nova Kakhovka, held by Russian forces, is blown apart and floods towns and villages downstream on both banks.",
+      "zh": "俄军控制下的新卡霍夫卡第聂伯河大坝被炸毁，下游两岸的城镇和村庄被淹。"
+    },
+    "detail": {
+      "en": "Ukraine reported 31 deaths and Russian occupation authorities 59; about 600 square km were flooded. Ukraine and most investigators say Russian forces blew it up from inside; Russia blames Ukraine.",
+      "zh": "乌克兰报告死亡 31 人，俄方占领当局报告 59 人；约 600 平方公里被淹。乌克兰和多数调查者认为是俄军从内部炸毁的；俄罗斯归咎于乌克兰。"
+    },
+    "sources": [
+      "S442"
+    ]
+  },
+  {
+    "id": "kursk-2024",
+    "t": "2024-08-06",
+    "until": "2025-03",
+    "at": [
+      35.27,
+      51.19
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Ukrainian forces enter the Kursk region",
+      "zh": "乌军进入库尔斯克州"
+    },
+    "summary": {
+      "en": "Ukrainian troops cross into Russia's Kursk region; Russian forces, joined by North Korean troops, push most of them out by March 2025.",
+      "zh": "乌克兰军队进入俄罗斯库尔斯克州；俄军在朝鲜军队参战下，到 2025 年 3 月把乌军大部赶出。"
+    },
+    "detail": {
+      "en": "At its largest Ukraine claimed about 1,250 square km.",
+      "zh": "乌方声称最多时控制约 1,250 平方公里。"
+    },
+    "sources": [
+      "S443"
+    ]
+  }
+]

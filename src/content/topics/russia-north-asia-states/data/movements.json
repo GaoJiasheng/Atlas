@@ -1,1 +1,1329 @@
-[]
+[
+  {
+    "id": "varangian-greek-route",
+    "from": "0850",
+    "to": "0882",
+    "holder": "kyivan-rus",
+    "kind": "sea",
+    "linger": "0990",
+    "label": {
+      "en": "The route 'from the Varangians to the Greeks' (approximate)",
+      "zh": "“从瓦良格到希腊之路”（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          30.2,
+          59.95
+        ],
+        [
+          32.3,
+          60.0
+        ],
+        [
+          31.27,
+          58.52
+        ],
+        [
+          31.3,
+          58.2
+        ],
+        [
+          30.53,
+          56.35
+        ],
+        [
+          32.04,
+          54.78
+        ],
+        [
+          30.52,
+          50.45
+        ],
+        [
+          35.08,
+          47.85
+        ],
+        [
+          31.6,
+          46.6
+        ],
+        [
+          30.6,
+          46.1
+        ],
+        [
+          29.6,
+          45.2
+        ],
+        [
+          28.98,
+          41.01
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "rus-itil-965",
+    "from": "0965-03",
+    "to": "0965-10",
+    "holder": "kyivan-rus",
+    "kind": "land",
+    "linger": "0990",
+    "label": {
+      "en": "Sviatoslav against the Volga Bulgars and the Khazars (approximate)",
+      "zh": "斯维亚托斯拉夫远征伏尔加保加尔与哈扎尔（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          30.52,
+          50.45
+        ],
+        [
+          31.29,
+          51.49
+        ],
+        [
+          35.78,
+          54.03
+        ],
+        [
+          38.78,
+          55.1
+        ],
+        [
+          44.0,
+          56.33
+        ],
+        [
+          49.06,
+          54.98
+        ],
+        [
+          50.1,
+          53.2
+        ],
+        [
+          46.0,
+          51.5
+        ],
+        [
+          44.5,
+          48.7
+        ],
+        [
+          47.62,
+          46.0
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "batu-1237",
+    "from": "1236-10",
+    "to": "1240-12-06",
+    "holder": "mongol-empire",
+    "kind": "land",
+    "linger": "1243",
+    "label": {
+      "en": "Batu's campaign against the Rus' principalities (approximate)",
+      "zh": "拔都进攻罗斯诸公国（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          49.06,
+          54.98
+        ],
+        [
+          44.0,
+          54.2
+        ],
+        [
+          40.67,
+          54.5
+        ],
+        [
+          38.78,
+          55.1
+        ],
+        [
+          37.62,
+          55.75
+        ],
+        [
+          40.4,
+          56.13
+        ],
+        [
+          34.97,
+          57.04
+        ],
+        [
+          35.78,
+          54.03
+        ],
+        [
+          36.2,
+          51.7
+        ],
+        [
+          31.29,
+          51.49
+        ],
+        [
+          31.45,
+          50.07
+        ],
+        [
+          30.52,
+          50.45
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "tokhtamysh-1382",
+    "from": "1382-07",
+    "to": "1382-08-26",
+    "holder": "golden-horde",
+    "kind": "land",
+    "linger": "1395",
+    "label": {
+      "en": "Tokhtamysh's march on Moscow (approximate)",
+      "zh": "脱脱迷失进军莫斯科（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          45.2,
+          48.7
+        ],
+        [
+          44.5,
+          50.5
+        ],
+        [
+          43.0,
+          52.5
+        ],
+        [
+          40.5,
+          54.0
+        ],
+        [
+          38.78,
+          55.1
+        ],
+        [
+          37.41,
+          54.92
+        ],
+        [
+          37.62,
+          55.75
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "ivan-kazan-1552",
+    "from": "1552-06-16",
+    "to": "1552-08-23",
+    "holder": "russia",
+    "kind": "land",
+    "linger": "1556",
+    "label": {
+      "en": "Ivan IV's army to Kazan (approximate)",
+      "zh": "伊凡四世进军喀山（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          37.62,
+          55.75
+        ],
+        [
+          38.78,
+          55.1
+        ],
+        [
+          40.4,
+          56.13
+        ],
+        [
+          42.05,
+          55.57
+        ],
+        [
+          44.0,
+          56.33
+        ],
+        [
+          46.55,
+          54.84
+        ],
+        [
+          48.66,
+          55.77
+        ],
+        [
+          49.11,
+          55.79
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "yermak-1581",
+    "from": "1581-09",
+    "to": "1582-10-26",
+    "holder": "russia",
+    "kind": "land",
+    "linger": "1587",
+    "label": {
+      "en": "Yermak's Cossacks to Qashliq (approximate)",
+      "zh": "叶尔马克的哥萨克进军卡什雷克（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          56.75,
+          58.3
+        ],
+        [
+          57.8,
+          57.95
+        ],
+        [
+          59.4,
+          58.45
+        ],
+        [
+          60.5,
+          58.1
+        ],
+        [
+          62.0,
+          58.1
+        ],
+        [
+          63.7,
+          58.05
+        ],
+        [
+          65.53,
+          57.15
+        ],
+        [
+          67.0,
+          57.7
+        ],
+        [
+          68.38,
+          58.05
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "moskvitin-1639",
+    "from": "1639-05",
+    "to": "1639-10",
+    "holder": "russia",
+    "kind": "land",
+    "strength": 30,
+    "linger": "1645",
+    "label": {
+      "en": "Moskvitin from Yakutsk to the Sea of Okhotsk (approximate)",
+      "zh": "莫斯克文从雅库茨克到鄂霍次克海（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          129.73,
+          62.03
+        ],
+        [
+          129.2,
+          63.3
+        ],
+        [
+          130.6,
+          62.4
+        ],
+        [
+          132.5,
+          61.0
+        ],
+        [
+          134.43,
+          60.42
+        ],
+        [
+          136.5,
+          59.6
+        ],
+        [
+          138.5,
+          59.3
+        ],
+        [
+          140.5,
+          59.2
+        ],
+        [
+          141.9,
+          59.15
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "dezhnev-voyage-1648",
+    "from": "1648-06-20",
+    "to": "1648-10",
+    "holder": "russia",
+    "kind": "sea",
+    "strength": 90,
+    "linger": "1652",
+    "label": {
+      "en": "Dezhnev's voyage round the tip of Asia (approximate)",
+      "zh": "杰日尼奥夫绕过亚洲东北角的航行（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          153.7,
+          67.45
+        ],
+        [
+          158.0,
+          68.5
+        ],
+        [
+          161.0,
+          69.6
+        ],
+        [
+          166.0,
+          69.9
+        ],
+        [
+          170.5,
+          70.0
+        ],
+        [
+          175.0,
+          69.4
+        ],
+        [
+          179.5,
+          68.9
+        ],
+        [
+          -175.0,
+          67.4
+        ],
+        [
+          -170.5,
+          66.6
+        ],
+        [
+          -169.7,
+          66.08
+        ],
+        [
+          -171.5,
+          64.6
+        ],
+        [
+          -176.0,
+          64.5
+        ],
+        [
+          177.5,
+          64.75
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "khabarov-1649",
+    "from": "1649-03",
+    "to": "1651-09-29",
+    "holder": "russia",
+    "kind": "land",
+    "linger": "1654",
+    "label": {
+      "en": "Khabarov from Yakutsk to the Amur (approximate)",
+      "zh": "哈巴罗夫从雅库茨克到黑龙江（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          129.73,
+          62.03
+        ],
+        [
+          125.0,
+          61.2
+        ],
+        [
+          120.42,
+          60.37
+        ],
+        [
+          120.3,
+          58.5
+        ],
+        [
+          120.0,
+          56.7
+        ],
+        [
+          121.5,
+          53.4
+        ],
+        [
+          124.15,
+          53.4
+        ],
+        [
+          126.6,
+          51.6
+        ],
+        [
+          127.5,
+          50.27
+        ],
+        [
+          130.5,
+          48.3
+        ],
+        [
+          132.4,
+          47.7
+        ],
+        [
+          135.07,
+          48.48
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "bering-1741",
+    "from": "1741-06-04",
+    "to": "1741-11-06",
+    "holder": "russia",
+    "kind": "sea",
+    "linger": "1742-08",
+    "label": {
+      "en": "Bering's voyage to America (approximate)",
+      "zh": "白令的美洲航行（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          158.65,
+          53.02
+        ],
+        [
+          163.0,
+          50.5
+        ],
+        [
+          170.0,
+          48.0
+        ],
+        [
+          -178.0,
+          48.5
+        ],
+        [
+          -165.0,
+          52.5
+        ],
+        [
+          -152.0,
+          57.0
+        ],
+        [
+          -144.4,
+          59.9
+        ],
+        [
+          -152.0,
+          57.5
+        ],
+        [
+          -160.0,
+          55.2
+        ],
+        [
+          -170.0,
+          52.6
+        ],
+        [
+          -178.0,
+          51.8
+        ],
+        [
+          172.5,
+          52.9
+        ],
+        [
+          166.2,
+          55.0
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "shelikhov-1784",
+    "from": "1783-08-16",
+    "to": "1784-08-03",
+    "holder": "russia",
+    "kind": "sea",
+    "linger": "1785-06",
+    "label": {
+      "en": "Shelikhov: Okhotsk to Kodiak (approximate)",
+      "zh": "舍利霍夫：鄂霍次克到科迪亚克（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          143.24,
+          59.36
+        ],
+        [
+          150.0,
+          55.0
+        ],
+        [
+          156.3,
+          50.6
+        ],
+        [
+          166.2,
+          55.0
+        ],
+        [
+          178.0,
+          52.0
+        ],
+        [
+          -170.0,
+          52.7
+        ],
+        [
+          -166.54,
+          53.88
+        ],
+        [
+          -160.0,
+          55.3
+        ],
+        [
+          -153.5,
+          57.13
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "circassian-exile-sea",
+    "from": "1864-03",
+    "to": "1864-07",
+    "holder": "circassia",
+    "kind": "sea",
+    "linger": "1864-12",
+    "label": {
+      "en": "Circassians shipped to Ottoman ports (approximate)",
+      "zh": "切尔克斯人被船运往奥斯曼港口（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          39.07,
+          44.1
+        ],
+        [
+          38.6,
+          43.6
+        ],
+        [
+          38.0,
+          43.0
+        ],
+        [
+          37.4,
+          42.3
+        ],
+        [
+          36.33,
+          41.29
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "trans-siberian",
+    "from": "1891-05-31",
+    "to": "1916-10-18",
+    "holder": "russia",
+    "kind": "land",
+    "persist": true,
+    "label": {
+      "en": "Trans-Siberian Railway, 1891–1916",
+      "zh": "西伯利亚大铁路，1891—1916"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          61.4,
+          55.16
+        ],
+        [
+          65.34,
+          55.44
+        ],
+        [
+          73.37,
+          54.99
+        ],
+        [
+          82.92,
+          55.03
+        ],
+        [
+          92.87,
+          56.01
+        ],
+        [
+          104.28,
+          52.29
+        ],
+        [
+          107.58,
+          51.83
+        ],
+        [
+          113.5,
+          52.03
+        ],
+        [
+          119.9,
+          53.15
+        ],
+        [
+          123.94,
+          53.99
+        ],
+        [
+          128.47,
+          50.92
+        ],
+        [
+          135.07,
+          48.48
+        ],
+        [
+          132.0,
+          44.8
+        ],
+        [
+          131.89,
+          43.12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "russian-fleet-1904",
+    "from": "1904-10-15",
+    "to": "1905-05-27",
+    "holder": "russia",
+    "kind": "sea",
+    "linger": "1905-09",
+    "label": {
+      "en": "Russian Baltic fleet to Tsushima (approximate)",
+      "zh": "俄国波罗的海舰队驶向对马（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          21.01,
+          56.51
+        ],
+        [
+          10.6,
+          57.8
+        ],
+        [
+          1.5,
+          51.0
+        ],
+        [
+          -5.6,
+          36.0
+        ],
+        [
+          -17.4,
+          14.7
+        ],
+        [
+          -12.0,
+          -10.0
+        ],
+        [
+          15.0,
+          -34.0
+        ],
+        [
+          20.0,
+          -36.5
+        ],
+        [
+          35.0,
+          -30.0
+        ],
+        [
+          48.3,
+          -13.4
+        ],
+        [
+          80.0,
+          0.0
+        ],
+        [
+          95.5,
+          5.8
+        ],
+        [
+          103.8,
+          1.2
+        ],
+        [
+          109.2,
+          11.9
+        ],
+        [
+          118.0,
+          21.5
+        ],
+        [
+          124.0,
+          29.0
+        ],
+        [
+          129.85,
+          34.5
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "koreans-1937-route",
+    "from": "1937-09-09",
+    "to": "1937-10-25",
+    "holder": "soviet-union",
+    "kind": "land",
+    "linger": "1938-03",
+    "label": {
+      "en": "Koreans deported by rail to Central Asia (approximate)",
+      "zh": "朝鲜人被铁路押往中亚（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          131.89,
+          43.12
+        ],
+        [
+          135.07,
+          48.48
+        ],
+        [
+          128.47,
+          50.92
+        ],
+        [
+          113.5,
+          52.03
+        ],
+        [
+          104.28,
+          52.29
+        ],
+        [
+          92.87,
+          56.01
+        ],
+        [
+          82.92,
+          55.03
+        ],
+        [
+          83.78,
+          53.35
+        ],
+        [
+          80.23,
+          50.41
+        ],
+        [
+          80.43,
+          47.96
+        ],
+        [
+          77.98,
+          45.25
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "chechen-deportation-route",
+    "from": "1944-02-23",
+    "to": "1944-03-20",
+    "holder": "soviet-union",
+    "kind": "land",
+    "linger": "1944-06",
+    "label": {
+      "en": "Chechens and Ingush deported by rail (approximate)",
+      "zh": "车臣人和印古什人被铁路押走（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          45.69,
+          43.32
+        ],
+        [
+          46.11,
+          43.35
+        ],
+        [
+          46.71,
+          43.85
+        ],
+        [
+          48.03,
+          46.35
+        ],
+        [
+          46.03,
+          51.53
+        ],
+        [
+          50.1,
+          53.2
+        ],
+        [
+          55.97,
+          54.73
+        ],
+        [
+          61.4,
+          55.16
+        ],
+        [
+          65.34,
+          55.44
+        ],
+        [
+          69.15,
+          54.87
+        ],
+        [
+          69.39,
+          53.28
+        ],
+        [
+          71.45,
+          51.17
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "crimean-tatar-route",
+    "from": "1944-05-18",
+    "to": "1944-06-08",
+    "holder": "soviet-union",
+    "kind": "land",
+    "linger": "1944-09",
+    "label": {
+      "en": "Crimean Tatars deported by rail (approximate)",
+      "zh": "克里米亚鞑靼人被铁路押走（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          34.1,
+          44.95
+        ],
+        [
+          34.39,
+          45.71
+        ],
+        [
+          35.14,
+          47.84
+        ],
+        [
+          36.23,
+          49.99
+        ],
+        [
+          39.2,
+          51.67
+        ],
+        [
+          46.03,
+          51.53
+        ],
+        [
+          50.1,
+          53.2
+        ],
+        [
+          55.1,
+          51.77
+        ],
+        [
+          57.2,
+          50.28
+        ],
+        [
+          61.67,
+          46.8
+        ],
+        [
+          65.5,
+          44.85
+        ],
+        [
+          68.25,
+          43.3
+        ],
+        [
+          69.28,
+          41.31
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "soviet-kurils-1945",
+    "from": "1945-08-17",
+    "to": "1945-09-05",
+    "holder": "soviet-union",
+    "kind": "sea",
+    "linger": "1945-10",
+    "label": {
+      "en": "Soviet forces down the Kuril chain",
+      "zh": "苏军沿千岛群岛南下"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          158.65,
+          53.02
+        ],
+        [
+          156.3,
+          50.7
+        ],
+        [
+          155.6,
+          50.3
+        ],
+        [
+          153.0,
+          48.4
+        ],
+        [
+          150.0,
+          46.2
+        ],
+        [
+          147.9,
+          45.2
+        ],
+        [
+          145.9,
+          44.0
+        ],
+        [
+          146.7,
+          43.8
+        ]
+      ]
+    },
+    "certainty": "approximate"
+  },
+  {
+    "id": "russia-georgia-2008",
+    "from": "2008-08-08",
+    "to": "2008-08-13",
+    "holder": "russia",
+    "kind": "land",
+    "linger": "2008-08-26",
+    "certainty": "approximate",
+    "label": {
+      "en": "Russian advance through the Roki Tunnel to Gori (approximate)",
+      "zh": "俄军经罗基隧道推进到哥里（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          43.98,
+          42.56
+        ],
+        [
+          43.95,
+          42.47
+        ],
+        [
+          43.93,
+          42.39
+        ],
+        [
+          43.96,
+          42.23
+        ],
+        [
+          44.02,
+          42.12
+        ],
+        [
+          44.11,
+          41.98
+        ]
+      ]
+    }
+  },
+  {
+    "id": "russia-kyiv-2022",
+    "from": "2022-02-24",
+    "to": "2022-03-05",
+    "holder": "russia",
+    "kind": "land",
+    "linger": "2022-03-29",
+    "certainty": "approximate",
+    "label": {
+      "en": "Russian advance from Belarus towards Kyiv (approximate)",
+      "zh": "俄军从白俄罗斯向基辅推进（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          30.47,
+          51.53
+        ],
+        [
+          30.22,
+          51.27
+        ],
+        [
+          29.9,
+          50.94
+        ],
+        [
+          30.01,
+          50.76
+        ],
+        [
+          30.21,
+          50.59
+        ],
+        [
+          30.21,
+          50.54
+        ],
+        [
+          30.25,
+          50.52
+        ]
+      ]
+    }
+  },
+  {
+    "id": "russia-kyiv-withdrawal-2022",
+    "from": "2022-03-29",
+    "to": "2022-04-06",
+    "holder": "russia",
+    "kind": "land",
+    "linger": "2022-05-01",
+    "certainty": "approximate",
+    "label": {
+      "en": "Russian withdrawal from around Kyiv (approximate)",
+      "zh": "俄军从基辅周边撤出（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          30.25,
+          50.52
+        ],
+        [
+          30.21,
+          50.54
+        ],
+        [
+          30.21,
+          50.59
+        ],
+        [
+          30.01,
+          50.76
+        ],
+        [
+          29.9,
+          50.94
+        ],
+        [
+          30.22,
+          51.27
+        ],
+        [
+          30.47,
+          51.53
+        ]
+      ]
+    }
+  },
+  {
+    "id": "russia-kherson-2022",
+    "from": "2022-02-24",
+    "to": "2022-03-02",
+    "holder": "russia",
+    "kind": "land",
+    "linger": "2022-11-11",
+    "certainty": "approximate",
+    "label": {
+      "en": "Russian advance from Crimea to Kherson (approximate)",
+      "zh": "俄军从克里米亚推进到赫尔松（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          33.69,
+          46.11
+        ],
+        [
+          33.62,
+          46.33
+        ],
+        [
+          33.45,
+          46.58
+        ],
+        [
+          33.37,
+          46.75
+        ],
+        [
+          33.0,
+          46.7
+        ],
+        [
+          32.71,
+          46.66
+        ],
+        [
+          32.62,
+          46.64
+        ]
+      ]
+    }
+  },
+  {
+    "id": "russia-mariupol-2022",
+    "from": "2022-02-24",
+    "to": "2022-03-18",
+    "holder": "russia",
+    "kind": "land",
+    "linger": "2022-05-20",
+    "certainty": "approximate",
+    "label": {
+      "en": "Russian advance from Crimea to Mariupol (approximate)",
+      "zh": "俄军从克里米亚推进到马里乌波尔（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          34.82,
+          46.17
+        ],
+        [
+          35.37,
+          46.85
+        ],
+        [
+          35.9,
+          46.8
+        ],
+        [
+          36.35,
+          46.73
+        ],
+        [
+          36.79,
+          46.76
+        ],
+        [
+          37.2,
+          46.95
+        ],
+        [
+          37.55,
+          47.1
+        ]
+      ]
+    }
+  }
+]

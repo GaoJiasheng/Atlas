@@ -1,1 +1,1309 @@
-[]
+[
+  {
+    "id": "khazars",
+    "name": {
+      "en": "Khazar Khaganate",
+      "zh": "哈扎尔汗国"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "left": "1000",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "volga-bulgaria",
+    "name": {
+      "en": "Volga Bulgaria",
+      "zh": "伏尔加保加尔"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "left": "1300",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "kyivan-rus",
+    "name": {
+      "en": "Kyivan Rus'",
+      "zh": "基辅罗斯"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1300",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "chernihiv",
+    "name": {
+      "en": "Principality of Chernihiv",
+      "zh": "切尔尼戈夫公国"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "left": "1300",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "vladimir-suzdal",
+    "name": {
+      "en": "Vladimir-Suzdal",
+      "zh": "弗拉基米尔—苏兹达尔公国"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "left": "1480",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "novgorod",
+    "name": {
+      "en": "Novgorod Republic",
+      "zh": "诺夫哥罗德共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "left": "1480",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "galicia-volhynia",
+    "name": {
+      "en": "Galicia-Volhynia",
+      "zh": "加利奇—沃伦公国"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "left": "1480",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "polotsk",
+    "name": {
+      "en": "Principality of Polotsk",
+      "zh": "波洛茨克公国"
+    },
+    "bloc": "neutral",
+    "joined": "1021",
+    "left": "1307"
+  },
+  {
+    "id": "other-rus-principalities",
+    "name": {
+      "en": "Other Rus' principalities",
+      "zh": "其他罗斯公国"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "left": "1560",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "kipchaks",
+    "name": {
+      "en": "Kipchak-Cuman confederation",
+      "zh": "钦察—库曼各部"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "left": "1300",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "oghuz",
+    "name": {
+      "en": "Oghuz tribes",
+      "zh": "乌古斯各部"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "left": "1200",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "yenisei-kyrgyz",
+    "name": {
+      "en": "Yenisei Kyrgyz",
+      "zh": "叶尼塞吉尔吉斯"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "left": "1300",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "uyghur-khaganate",
+    "name": {
+      "en": "Uyghur Khaganate",
+      "zh": "回鹘汗国"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "left": "1000",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "eastern-roman-empire",
+    "name": {
+      "en": "Eastern Roman Empire",
+      "zh": "东罗马帝国"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "left": "1480",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "bulgarian-empire",
+    "name": {
+      "en": "Bulgaria",
+      "zh": "保加利亚"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "left": "1480",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "georgia-kingdom",
+    "name": {
+      "en": "Kingdom of Georgia",
+      "zh": "格鲁吉亚王国"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "left": "1860",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "liao",
+    "name": {
+      "en": "Liao",
+      "zh": "辽"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1200",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "jin",
+    "name": {
+      "en": "Jin",
+      "zh": "金"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "left": "1300",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "zh": "阿拔斯王朝"
+    },
+    "bloc": "neutral",
+    "joined": "0800",
+    "left": "1000",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "poland",
+    "name": {
+      "en": "Poland",
+      "zh": "波兰"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "hungary",
+    "name": {
+      "en": "Hungary",
+      "zh": "匈牙利"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "mongol-empire",
+    "name": {
+      "en": "Mongol Empire",
+      "zh": "蒙古帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1206",
+    "left": "1260"
+  },
+  {
+    "id": "golden-horde",
+    "name": {
+      "en": "Golden Horde",
+      "zh": "金帐汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "left": "1480",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "yuan",
+    "name": {
+      "en": "Yuan",
+      "zh": "元"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "left": "1480",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "northern-yuan",
+    "name": {
+      "en": "Northern Yuan",
+      "zh": "北元"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1640",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "ilkhanate",
+    "name": {
+      "en": "Ilkhanate",
+      "zh": "伊儿汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "left": "1480",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "lithuania",
+    "name": {
+      "en": "Lithuania",
+      "zh": "立陶宛"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "poland-lithuania",
+    "name": {
+      "en": "Polish–Lithuanian Commonwealth",
+      "zh": "波兰—立陶宛联邦"
+    },
+    "bloc": "neutral",
+    "joined": "1640",
+    "left": "1796",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "muscovy",
+    "name": {
+      "en": "Muscovy",
+      "zh": "莫斯科公国"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "left": "1560",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "tver",
+    "name": {
+      "en": "Principality of Tver",
+      "zh": "特维尔公国"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "left": "1560",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "ryazan",
+    "name": {
+      "en": "Principality of Ryazan",
+      "zh": "梁赞公国"
+    },
+    "bloc": "neutral",
+    "joined": "1200",
+    "left": "1560",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "teutonic-order",
+    "name": {
+      "en": "Teutonic Order",
+      "zh": "条顿骑士团"
+    },
+    "bloc": "neutral",
+    "joined": "1300",
+    "left": "1640",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "kazan",
+    "name": {
+      "en": "Khanate of Kazan",
+      "zh": "喀山汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1560",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "astrakhan",
+    "name": {
+      "en": "Khanate of Astrakhan",
+      "zh": "阿斯特拉罕汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1560",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "crimean-khanate",
+    "name": {
+      "en": "Crimean Khanate",
+      "zh": "克里米亚汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1796",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "nogai-horde",
+    "name": {
+      "en": "Nogai Horde",
+      "zh": "诺盖汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1796",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "great-horde",
+    "name": {
+      "en": "Great Horde",
+      "zh": "大帐汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1560",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "sibir",
+    "name": {
+      "en": "Khanate of Sibir",
+      "zh": "西伯利亚汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1640",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "oirats",
+    "name": {
+      "en": "Oirats",
+      "zh": "卫拉特"
+    },
+    "bloc": "neutral",
+    "joined": "1400",
+    "left": "1634"
+  },
+  {
+    "id": "timurids",
+    "name": {
+      "en": "Timurid Empire",
+      "zh": "帖木儿帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1560",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "ottoman-empire",
+    "name": {
+      "en": "Ottoman Empire",
+      "zh": "奥斯曼帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1924-12-01",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "moldavia",
+    "name": {
+      "en": "Moldavia",
+      "zh": "摩尔达维亚"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1860",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "sweden",
+    "name": {
+      "en": "Sweden",
+      "zh": "瑞典"
+    },
+    "bloc": "neutral",
+    "joined": "1000",
+    "left": "1945-09-02",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "ming",
+    "name": {
+      "en": "Ming",
+      "zh": "明"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1690",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "russia",
+    "name": {
+      "en": "Russia",
+      "zh": "俄罗斯"
+    },
+    "bloc": "neutral",
+    "joined": "1560",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "cossack-hetmanate",
+    "name": {
+      "en": "Cossack Hetmanate",
+      "zh": "哥萨克盖特曼国"
+    },
+    "bloc": "neutral",
+    "joined": "1648",
+    "left": "1764"
+  },
+  {
+    "id": "zaporozhian-sich",
+    "name": {
+      "en": "Zaporozhian Sich",
+      "zh": "扎波罗热营地"
+    },
+    "bloc": "neutral",
+    "joined": "1690",
+    "left": "1796",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "don-cossacks",
+    "name": {
+      "en": "Don Cossacks",
+      "zh": "顿河哥萨克"
+    },
+    "bloc": "neutral",
+    "joined": "1560",
+    "left": "1690",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "kalmyk-khanate",
+    "name": {
+      "en": "Kalmyk Khanate",
+      "zh": "卡尔梅克汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1640",
+    "left": "1796",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "dzungar-khanate",
+    "name": {
+      "en": "Dzungar Khanate",
+      "zh": "准噶尔汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1640",
+    "left": "1796",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "khalkha",
+    "name": {
+      "en": "Khalkha Mongols",
+      "zh": "喀尔喀蒙古"
+    },
+    "bloc": "neutral",
+    "joined": "1640",
+    "left": "1725",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "qing",
+    "name": {
+      "en": "Qing",
+      "zh": "清"
+    },
+    "bloc": "neutral",
+    "joined": "1640",
+    "left": "1914-06-28",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "kazakh-khanate",
+    "name": {
+      "en": "Kazakh Khanate",
+      "zh": "哈萨克汗国"
+    },
+    "bloc": "neutral",
+    "joined": "1480",
+    "left": "1860",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "safavid",
+    "name": {
+      "en": "Safavid Iran",
+      "zh": "萨法维王朝"
+    },
+    "bloc": "neutral",
+    "joined": "1560",
+    "left": "1796",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "persia",
+    "name": {
+      "en": "Iran (Persia)",
+      "zh": "伊朗（波斯）"
+    },
+    "bloc": "neutral",
+    "joined": "1796",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "kartli-kakheti",
+    "name": {
+      "en": "Kingdom of Kartli-Kakheti",
+      "zh": "卡特利—卡赫季王国"
+    },
+    "bloc": "neutral",
+    "joined": "1796",
+    "left": "1860",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "prussia",
+    "name": {
+      "en": "Prussia",
+      "zh": "普鲁士"
+    },
+    "bloc": "neutral",
+    "joined": "1725",
+    "left": "1860",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "habsburg-austria",
+    "name": {
+      "en": "Habsburg Monarchy",
+      "zh": "哈布斯堡君主国"
+    },
+    "bloc": "neutral",
+    "joined": "1690",
+    "left": "1868",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "tokugawa-japan",
+    "name": {
+      "en": "Tokugawa Japan",
+      "zh": "德川日本"
+    },
+    "bloc": "neutral",
+    "joined": "1640",
+    "left": "1868",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "caucasian-imamate",
+    "name": {
+      "en": "Caucasian Imamate",
+      "zh": "高加索伊玛目国"
+    },
+    "bloc": "neutral",
+    "joined": "1828",
+    "left": "1859"
+  },
+  {
+    "id": "circassia",
+    "name": {
+      "en": "Circassia",
+      "zh": "切尔克斯"
+    },
+    "bloc": "neutral",
+    "joined": "1860",
+    "left": "1868",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "austria-hungary",
+    "name": {
+      "en": "Austria-Hungary",
+      "zh": "奥匈帝国"
+    },
+    "bloc": "neutral",
+    "joined": "1868",
+    "left": "1924-12-01",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "germany",
+    "name": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "left": "1945-09-02",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "romania",
+    "name": {
+      "en": "Romania",
+      "zh": "罗马尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1860",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "japan",
+    "name": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "bloc": "neutral",
+    "joined": "1868",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "usa",
+    "name": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "bloc": "neutral",
+    "joined": "1868",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "korea",
+    "name": {
+      "en": "Korea",
+      "zh": "朝鲜"
+    },
+    "bloc": "neutral",
+    "joined": "1640",
+    "left": "1914-06-28",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "mongolia",
+    "name": {
+      "en": "Mongolia",
+      "zh": "蒙古"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "republic-of-china",
+    "name": {
+      "en": "Republic of China",
+      "zh": "中华民国"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "left": "1955-01-01",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "rsfsr",
+    "name": {
+      "en": "Russian SFSR",
+      "zh": "俄罗斯苏维埃联邦社会主义共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "soviet-union",
+    "name": {
+      "en": "Soviet Union",
+      "zh": "苏联"
+    },
+    "bloc": "neutral",
+    "joined": "1924-12-01",
+    "left": "1940-08-06",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "ukrainian-ssr",
+    "name": {
+      "en": "Ukrainian SSR (Soviet Union)",
+      "zh": "乌克兰苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "byelorussian-ssr",
+    "name": {
+      "en": "Byelorussian SSR (Soviet Union)",
+      "zh": "白俄罗斯苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "georgian-ssr",
+    "name": {
+      "en": "Georgian SSR (Soviet Union)",
+      "zh": "格鲁吉亚苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "armenian-ssr",
+    "name": {
+      "en": "Armenian SSR (Soviet Union)",
+      "zh": "亚美尼亚苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "azerbaijan-ssr",
+    "name": {
+      "en": "Azerbaijan SSR (Soviet Union)",
+      "zh": "阿塞拜疆苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "transcaucasian-sfsr",
+    "name": {
+      "en": "Transcaucasian SFSR (Soviet Union)",
+      "zh": "外高加索苏维埃联邦社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1922",
+    "left": "1936",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "karelo-finnish-ssr",
+    "name": {
+      "en": "Karelo-Finnish SSR (Soviet Union)",
+      "zh": "卡累利阿—芬兰苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940",
+    "left": "1956",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "moldavian-ssr",
+    "name": {
+      "en": "Moldavian SSR (Soviet Union)",
+      "zh": "摩尔达维亚苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "estonian-ssr",
+    "name": {
+      "en": "Estonian SSR (Soviet Union)",
+      "zh": "爱沙尼亚苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "latvian-ssr",
+    "name": {
+      "en": "Latvian SSR (Soviet Union)",
+      "zh": "拉脱维亚苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "lithuanian-ssr",
+    "name": {
+      "en": "Lithuanian SSR (Soviet Union)",
+      "zh": "立陶宛苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "kazakh-ssr",
+    "name": {
+      "en": "Kazakh SSR (Soviet Union)",
+      "zh": "哈萨克苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "uzbek-ssr",
+    "name": {
+      "en": "Uzbek SSR (Soviet Union)",
+      "zh": "乌兹别克苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "turkmen-ssr",
+    "name": {
+      "en": "Turkmen SSR (Soviet Union)",
+      "zh": "土库曼苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "tajik-ssr",
+    "name": {
+      "en": "Tajik SSR (Soviet Union)",
+      "zh": "塔吉克苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "kirghiz-ssr",
+    "name": {
+      "en": "Kirghiz SSR (Soviet Union)",
+      "zh": "吉尔吉斯苏维埃社会主义共和国（苏联）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "ukrainian-peoples-republic",
+    "name": {
+      "en": "Ukrainian People's Republic",
+      "zh": "乌克兰人民共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1917-11-20",
+    "left": "1920"
+  },
+  {
+    "id": "belarusian-peoples-republic",
+    "name": {
+      "en": "Belarusian People's Republic",
+      "zh": "白俄罗斯人民共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1918-03-25",
+    "left": "1919"
+  },
+  {
+    "id": "georgia-1918",
+    "name": {
+      "en": "Democratic Republic of Georgia",
+      "zh": "格鲁吉亚民主共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1918-05-26",
+    "left": "1921-03-18"
+  },
+  {
+    "id": "armenia-1918",
+    "name": {
+      "en": "First Republic of Armenia",
+      "zh": "亚美尼亚第一共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1918-05-28",
+    "left": "1920-12-02"
+  },
+  {
+    "id": "azerbaijan-1918",
+    "name": {
+      "en": "Azerbaijan Democratic Republic",
+      "zh": "阿塞拜疆民主共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1918-05-28",
+    "left": "1920-04-28"
+  },
+  {
+    "id": "far-eastern-republic",
+    "name": {
+      "en": "Far Eastern Republic",
+      "zh": "远东共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1920-04-06",
+    "left": "1922-11-15"
+  },
+  {
+    "id": "south-russia",
+    "name": {
+      "en": "Armed Forces of South Russia",
+      "zh": "南俄武装力量"
+    },
+    "bloc": "neutral",
+    "joined": "1919",
+    "left": "1920-11"
+  },
+  {
+    "id": "tuva",
+    "name": {
+      "en": "Tuvan People's Republic",
+      "zh": "图瓦人民共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1924-12-01",
+    "left": "1945-09-02",
+    "color": "token:holder-4"
+  },
+  {
+    "id": "finland",
+    "name": {
+      "en": "Finland",
+      "zh": "芬兰"
+    },
+    "bloc": "neutral",
+    "joined": "1924-12-01",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "estonia",
+    "name": {
+      "en": "Estonia",
+      "zh": "爱沙尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1924-12-01",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "latvia",
+    "name": {
+      "en": "Latvia",
+      "zh": "拉脱维亚"
+    },
+    "bloc": "neutral",
+    "joined": "1924-12-01",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "czechoslovakia",
+    "name": {
+      "en": "Czechoslovakia",
+      "zh": "捷克斯洛伐克"
+    },
+    "bloc": "neutral",
+    "joined": "1924-12-01",
+    "left": "2008-08-26",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "manchukuo",
+    "name": {
+      "en": "Manchukuo (Japanese-backed)",
+      "zh": "伪满洲国（日本扶植）"
+    },
+    "bloc": "neutral",
+    "joined": "1940-08-06",
+    "left": "1945-09-02",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "prc",
+    "name": {
+      "en": "People's Republic of China",
+      "zh": "中华人民共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1955-01-01",
+    "left": "1991-12-26",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "north-korea",
+    "name": {
+      "en": "North Korea",
+      "zh": "朝鲜民主主义人民共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1945-09-02",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "ukraine",
+    "name": {
+      "en": "Ukraine",
+      "zh": "乌克兰"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "belarus",
+    "name": {
+      "en": "Belarus",
+      "zh": "白俄罗斯"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "moldova",
+    "name": {
+      "en": "Moldova",
+      "zh": "摩尔多瓦"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "georgia",
+    "name": {
+      "en": "Georgia",
+      "zh": "格鲁吉亚"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "armenia",
+    "name": {
+      "en": "Armenia",
+      "zh": "亚美尼亚"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "azerbaijan",
+    "name": {
+      "en": "Azerbaijan",
+      "zh": "阿塞拜疆"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "kazakhstan",
+    "name": {
+      "en": "Kazakhstan",
+      "zh": "哈萨克斯坦"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "uzbekistan",
+    "name": {
+      "en": "Uzbekistan",
+      "zh": "乌兹别克斯坦"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "turkmenistan",
+    "name": {
+      "en": "Turkmenistan",
+      "zh": "土库曼斯坦"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "tajikistan",
+    "name": {
+      "en": "Tajikistan",
+      "zh": "塔吉克斯坦"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-3"
+  },
+  {
+    "id": "kyrgyzstan",
+    "name": {
+      "en": "Kyrgyzstan",
+      "zh": "吉尔吉斯斯坦"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "china",
+    "name": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "bloc": "neutral",
+    "joined": "1991-12-26",
+    "color": "token:holder-7"
+  },
+  {
+    "id": "transnistria",
+    "name": {
+      "en": "Transnistria",
+      "zh": "德涅斯特河沿岸"
+    },
+    "bloc": "neutral",
+    "joined": "2008-08-26",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "abkhazia",
+    "name": {
+      "en": "Abkhazia",
+      "zh": "阿布哈兹"
+    },
+    "bloc": "neutral",
+    "joined": "2008-08-26",
+    "color": "token:holder-2"
+  },
+  {
+    "id": "south-ossetia",
+    "name": {
+      "en": "South Ossetia",
+      "zh": "南奥塞梯"
+    },
+    "bloc": "neutral",
+    "joined": "2008-08-26",
+    "color": "token:holder-8"
+  },
+  {
+    "id": "ichkeria",
+    "name": {
+      "en": "Chechen Republic of Ichkeria",
+      "zh": "车臣伊奇克里亚共和国"
+    },
+    "bloc": "neutral",
+    "joined": "1991-11-01",
+    "left": "2000"
+  },
+  {
+    "id": "russia-occupied-ukraine",
+    "name": {
+      "en": "Ukrainian territory occupied by Russia",
+      "zh": "被俄罗斯占领的乌克兰领土"
+    },
+    "bloc": "neutral",
+    "joined": "2015-02-18",
+    "color": "token:holder-1"
+  },
+  {
+    "id": "turkey",
+    "name": {
+      "en": "Turkey",
+      "zh": "土耳其"
+    },
+    "bloc": "neutral",
+    "joined": "1924-12-01",
+    "color": "token:holder-6"
+  },
+  {
+    "id": "norway",
+    "name": {
+      "en": "Norway",
+      "zh": "挪威"
+    },
+    "bloc": "neutral",
+    "joined": "1914-06-28",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "south-korea",
+    "name": {
+      "en": "South Korea",
+      "zh": "大韩民国"
+    },
+    "bloc": "neutral",
+    "joined": "1945-09-02",
+    "color": "token:holder-5"
+  },
+  {
+    "id": "slovakia",
+    "name": {
+      "en": "Slovakia",
+      "zh": "斯洛伐克"
+    },
+    "bloc": "neutral",
+    "joined": "2008-08-26",
+    "color": "token:holder-8"
+  }
+]

@@ -1,0 +1,1771 @@
+{
+ "_comment": "Frame plan (docs/92 §4.2, docs/92-russia-north-asia-map-sources.md §4). `frames`: the Cliopatria frames K0–K10b, one entry per holder step (Cliopatria record names; `year` reads another year's records; `minus` / `clipBoxes` are boxes that only select parts of the records, never edges). Frames K11–K21 (CShapes, OHM, Natural Earth, Ukraine's official list × COD-AB) are written in build-keyframes.ts. Optional frames K11b (1918), K13b (1942) and K17b (1997) are not built.",
+ "release": "v0.2.2",
+ "planned": [
+  {
+   "id": "K0",
+   "t": "0800"
+  },
+  {
+   "id": "K1",
+   "t": "1000"
+  },
+  {
+   "id": "K2",
+   "t": "1200"
+  },
+  {
+   "id": "K3",
+   "t": "1300"
+  },
+  {
+   "id": "K4",
+   "t": "1480"
+  },
+  {
+   "id": "K5",
+   "t": "1560"
+  },
+  {
+   "id": "K6",
+   "t": "1640"
+  },
+  {
+   "id": "K7",
+   "t": "1690"
+  },
+  {
+   "id": "K8",
+   "t": "1725"
+  },
+  {
+   "id": "K9",
+   "t": "1796"
+  },
+  {
+   "id": "K10",
+   "t": "1860"
+  },
+  {
+   "id": "K10b",
+   "t": "1868"
+  },
+  {
+   "id": "K11",
+   "t": "1914-06-28"
+  },
+  {
+   "id": "K12",
+   "t": "1924-12-01"
+  },
+  {
+   "id": "K13",
+   "t": "1940-08-06"
+  },
+  {
+   "id": "K14",
+   "t": "1945-09-02"
+  },
+  {
+   "id": "K15",
+   "t": "1955-01-01"
+  },
+  {
+   "id": "K16",
+   "t": "1988-12-31"
+  },
+  {
+   "id": "K17",
+   "t": "1991-12-26"
+  },
+  {
+   "id": "K18",
+   "t": "2008-08-26"
+  },
+  {
+   "id": "K19",
+   "t": "2015-02-18"
+  },
+  {
+   "id": "K19b",
+   "t": "2022-03-25"
+  },
+  {
+   "id": "K20",
+   "t": "2022-11-12"
+  },
+  {
+   "id": "K21",
+   "t": "2025-12-31"
+  }
+ ],
+ "frames": [
+  {
+   "id": "K0",
+   "t": "0800",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "abbasid-caliphate",
+     "names": [
+      "Abbasid Caliphate"
+     ]
+    },
+    {
+     "holder": "eastern-roman-empire",
+     "names": [
+      "Byzantine Empire"
+     ]
+    },
+    {
+     "holder": "bulgarian-empire",
+     "names": [
+      "First Bulgarian Empire"
+     ],
+     "label": {
+      "en": "First Bulgarian Empire",
+      "zh": "第一保加利亚帝国"
+     }
+    },
+    {
+     "holder": "georgia-kingdom",
+     "names": [
+      "Georgia"
+     ],
+     "label": {
+      "en": "Georgian principalities (Kartli)",
+      "zh": "格鲁吉亚诸公国（卡特利）"
+     }
+    },
+    {
+     "holder": "uyghur-khaganate",
+     "names": [
+      "Uyghur Khaganate"
+     ]
+    },
+    {
+     "holder": "kipchaks",
+     "names": [
+      "Kimek-Kipchak confederation"
+     ],
+     "label": {
+      "en": "Kimek–Kipchak confederation (approximate)",
+      "zh": "基马克—钦察部落联盟（示意）"
+     }
+    },
+    {
+     "holder": "oghuz",
+     "names": [
+      "Oghuz Turks"
+     ]
+    },
+    {
+     "holder": "yenisei-kyrgyz",
+     "names": [
+      "Yenisei Kyrgyz"
+     ]
+    },
+    {
+     "holder": "khazars",
+     "names": [
+      "Khazaria"
+     ]
+    },
+    {
+     "holder": "volga-bulgaria",
+     "names": [
+      "Volga Bulgaria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K1",
+   "t": "1000",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "liao",
+     "names": [
+      "Liao Dynasty"
+     ]
+    },
+    {
+     "holder": "eastern-roman-empire",
+     "names": [
+      "Byzantine Empire"
+     ]
+    },
+    {
+     "holder": "bulgarian-empire",
+     "names": [
+      "First Bulgarian Empire"
+     ],
+     "label": {
+      "en": "First Bulgarian Empire",
+      "zh": "第一保加利亚帝国"
+     }
+    },
+    {
+     "holder": "hungary",
+     "names": [
+      "Kingdom of Hungary"
+     ]
+    },
+    {
+     "holder": "poland",
+     "names": [
+      "Kingdom of Poland"
+     ],
+     "label": {
+      "en": "Kingdom of Poland",
+      "zh": "波兰王国"
+     }
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "Kingdom of Sweden"
+     ]
+    },
+    {
+     "holder": "georgia-kingdom",
+     "names": [
+      "Kingdom of the Iberians"
+     ],
+     "label": {
+      "en": "Kingdom of the Iberians (Georgia)",
+      "zh": "伊比利亚王国（格鲁吉亚）"
+     }
+    },
+    {
+     "holder": "kipchaks",
+     "names": [
+      "Kimek-Kipchak confederation"
+     ],
+     "label": {
+      "en": "Kimek–Kipchak confederation (approximate)",
+      "zh": "基马克—钦察部落联盟（示意）"
+     }
+    },
+    {
+     "holder": "oghuz",
+     "names": [
+      "Oghuz Turks"
+     ]
+    },
+    {
+     "holder": "yenisei-kyrgyz",
+     "names": [
+      "Yenisei Kyrgyz"
+     ]
+    },
+    {
+     "holder": "kyivan-rus",
+     "names": [
+      "Kievan Rus'"
+     ]
+    },
+    {
+     "holder": "volga-bulgaria",
+     "names": [
+      "Volga Bulgaria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K2",
+   "t": "1200",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "jin",
+     "names": [
+      "Great Jin"
+     ],
+     "label": {
+      "en": "Jin",
+      "zh": "金"
+     }
+    },
+    {
+     "holder": "eastern-roman-empire",
+     "names": [
+      "Byzantine Empire"
+     ]
+    },
+    {
+     "holder": "bulgarian-empire",
+     "names": [
+      "Second Bulgarian Empire"
+     ],
+     "label": {
+      "en": "Second Bulgarian Empire",
+      "zh": "第二保加利亚帝国"
+     }
+    },
+    {
+     "holder": "hungary",
+     "names": [
+      "Kingdom of Hungary"
+     ]
+    },
+    {
+     "holder": "poland",
+     "names": [
+      "(Duchies of Poland)"
+     ],
+     "label": {
+      "en": "Polish duchies",
+      "zh": "波兰诸公国"
+     }
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "Kingdom of Sweden"
+     ]
+    },
+    {
+     "holder": "georgia-kingdom",
+     "names": [
+      "Kingdom of Georgia"
+     ]
+    },
+    {
+     "holder": "kipchaks",
+     "names": [
+      "Kimek-Kipchak confederation"
+     ],
+     "label": {
+      "en": "Kipchaks and Cumans (Polovtsians; approximate)",
+      "zh": "钦察—库曼各部（波洛伏齐人；示意）"
+     }
+    },
+    {
+     "holder": "yenisei-kyrgyz",
+     "names": [
+      "Yenisei Kyrgyz"
+     ]
+    },
+    {
+     "holder": "volga-bulgaria",
+     "names": [
+      "Volga Bulgaria"
+     ]
+    },
+    {
+     "holder": "novgorod",
+     "names": [
+      "Novgorod Republic"
+     ]
+    },
+    {
+     "holder": "vladimir-suzdal",
+     "names": [
+      "Principality of Rostov-Suzdal"
+     ],
+     "label": {
+      "en": "Vladimir-Suzdal (Rostov-Suzdal lands)",
+      "zh": "弗拉基米尔—苏兹达尔（罗斯托夫—苏兹达尔之地）"
+     }
+    },
+    {
+     "holder": "ryazan",
+     "names": [
+      "Principality of Ryazan"
+     ]
+    },
+    {
+     "holder": "chernihiv",
+     "names": [
+      "Principality of Chernigov"
+     ]
+    },
+    {
+     "holder": "other-rus-principalities",
+     "names": [
+      "Principality of Smolensk",
+      "Principality of Pereyaslavl",
+      "Principality of Turov and Pinsk",
+      "Principality of Minsk",
+      "Principality of Drutsk"
+     ],
+     "label": {
+      "en": "Other Rus' principalities (Smolensk, Pereiaslav, Turov-Pinsk, Minsk, Drutsk)",
+      "zh": "其他罗斯公国（斯摩棱斯克、佩列亚斯拉夫、图罗夫—平斯克、明斯克、德鲁茨克）"
+     }
+    },
+    {
+     "holder": "galicia-volhynia",
+     "names": [
+      "Principality of Halych",
+      "Principality of Volhynia"
+     ],
+     "label": {
+      "en": "Halych and Volhynia (united as Galicia-Volhynia in 1199)",
+      "zh": "加利奇与沃伦（1199 年合为加利奇—沃伦）"
+     }
+    },
+    {
+     "holder": "kyivan-rus",
+     "names": [
+      "Principality of Kiev"
+     ],
+     "label": {
+      "en": "Principality of Kyiv",
+      "zh": "基辅公国"
+     }
+    }
+   ]
+  },
+  {
+   "id": "K3",
+   "t": "1300",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "yuan",
+     "names": [
+      "Yuan Dynasty"
+     ]
+    },
+    {
+     "holder": "ilkhanate",
+     "names": [
+      "Ilkhanate"
+     ]
+    },
+    {
+     "holder": "eastern-roman-empire",
+     "names": [
+      "Byzantine Empire"
+     ]
+    },
+    {
+     "holder": "bulgarian-empire",
+     "names": [
+      "Second Bulgarian Empire"
+     ],
+     "label": {
+      "en": "Second Bulgarian Empire",
+      "zh": "第二保加利亚帝国"
+     }
+    },
+    {
+     "holder": "hungary",
+     "names": [
+      "Kingdom of Hungary"
+     ]
+    },
+    {
+     "holder": "poland",
+     "names": [
+      "(Duchies of Poland)"
+     ],
+     "label": {
+      "en": "Polish duchies",
+      "zh": "波兰诸公国"
+     }
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "Kingdom of Sweden"
+     ]
+    },
+    {
+     "holder": "teutonic-order",
+     "names": [
+      "Teutonic Order"
+     ]
+    },
+    {
+     "holder": "golden-horde",
+     "names": [
+      "Golden Horde"
+     ],
+     "label": {
+      "en": "Golden Horde (Ulus of Jochi)",
+      "zh": "金帐汗国（术赤兀鲁思）"
+     }
+    },
+    {
+     "holder": "lithuania",
+     "names": [
+      "Grand Duchy of Lithuania"
+     ],
+     "label": {
+      "en": "Grand Duchy of Lithuania",
+      "zh": "立陶宛大公国"
+     }
+    },
+    {
+     "holder": "galicia-volhynia",
+     "names": [
+      "Kingdom of Galicia-Volhynia"
+     ]
+    },
+    {
+     "holder": "novgorod",
+     "names": [
+      "Novgorod Republic"
+     ]
+    },
+    {
+     "holder": "other-rus-principalities",
+     "names": [
+      "Principality of Smolensk",
+      "Principality of Minsk",
+      "Principality of Pinsk",
+      "Principality of Turov",
+      "Pskov Republic",
+      "Principality of Beloozero",
+      "Nizhny Novgorod"
+     ],
+     "label": {
+      "en": "Other Rus' principalities (Smolensk, Pskov, Turov-Pinsk, Beloozero, Nizhny Novgorod; tributary to the Horde)",
+      "zh": "其他罗斯公国（斯摩棱斯克、普斯科夫、图罗夫—平斯克、白湖、下诺夫哥罗德；向金帐汗国纳贡）"
+     }
+    },
+    {
+     "holder": "vladimir-suzdal",
+     "names": [
+      "Principality of Vladimir-Suzdal"
+     ],
+     "label": {
+      "en": "Grand Principality of Vladimir (tributary to the Horde)",
+      "zh": "弗拉基米尔大公国（向金帐汗国纳贡）"
+     }
+    },
+    {
+     "holder": "tver",
+     "names": [
+      "Principality of Tver"
+     ]
+    },
+    {
+     "holder": "muscovy",
+     "names": [
+      "Grand Principality of Moscow"
+     ],
+     "label": {
+      "en": "Principality of Moscow (tributary to the Horde)",
+      "zh": "莫斯科公国（向金帐汗国纳贡）"
+     }
+    }
+   ]
+  },
+  {
+   "id": "K4",
+   "t": "1480",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "ming",
+     "names": [
+      "Ming Dynasty"
+     ]
+    },
+    {
+     "holder": "timurids",
+     "names": [
+      "Timurid Empire"
+     ]
+    },
+    {
+     "holder": "ottoman-empire",
+     "names": [
+      "Ottoman Empire"
+     ]
+    },
+    {
+     "holder": "hungary",
+     "names": [
+      "Kingdom of Hungary"
+     ]
+    },
+    {
+     "holder": "moldavia",
+     "names": [
+      "Principality of Moldavia"
+     ]
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "Kalmar Union"
+     ],
+     "label": {
+      "en": "Kalmar Union (Sweden, Denmark, Norway)",
+      "zh": "卡尔马联盟（瑞典、丹麦、挪威）"
+     }
+    },
+    {
+     "holder": "teutonic-order",
+     "names": [
+      "Livonian Conference",
+      "Teutonic Order"
+     ],
+     "label": {
+      "en": "Teutonic Order and Livonian Order",
+      "zh": "条顿骑士团与立沃尼亚骑士团"
+     }
+    },
+    {
+     "holder": "lithuania",
+     "names": [
+      "House of Jagiellon"
+     ],
+     "label": {
+      "en": "Lithuania and Poland under the Jagiellonian dynasty",
+      "zh": "雅盖隆王朝治下的立陶宛与波兰"
+     }
+    },
+    {
+     "holder": "georgia-kingdom",
+     "names": [
+      "Kingdom of Kartli"
+     ],
+     "label": {
+      "en": "Kingdom of Kartli (Georgia)",
+      "zh": "卡特利王国（格鲁吉亚）"
+     }
+    },
+    {
+     "holder": "northern-yuan",
+     "names": [
+      "Northern Yuan"
+     ],
+     "label": {
+      "en": "Northern Yuan (Mongols and Oirats)",
+      "zh": "北元（蒙古与卫拉特各部）"
+     }
+    },
+    {
+     "holder": "kazakh-khanate",
+     "names": [
+      "Kazakh Khanate"
+     ]
+    },
+    {
+     "holder": "sibir",
+     "names": [
+      "Khanate of Sibir"
+     ],
+     "label": {
+      "en": "Khanate of Sibir (approximate; actual rule along the Irtysh and Tobol)",
+      "zh": "西伯利亚汗国（示意；实际统治在额尔齐斯河、托博尔河一带）"
+     }
+    },
+    {
+     "holder": "nogai-horde",
+     "names": [
+      "Nogai Horde"
+     ]
+    },
+    {
+     "holder": "great-horde",
+     "names": [
+      "Golden Horde"
+     ],
+     "label": {
+      "en": "Great Horde (last remnant of the Golden Horde)",
+      "zh": "大帐汗国（金帐汗国最后的残部）"
+     }
+    },
+    {
+     "holder": "crimean-khanate",
+     "names": [
+      "Crimean Khanate"
+     ]
+    },
+    {
+     "holder": "astrakhan",
+     "names": [
+      "Astrakhan Khanate"
+     ]
+    },
+    {
+     "holder": "kazan",
+     "names": [
+      "Khanate of Kazan"
+     ]
+    },
+    {
+     "holder": "other-rus-principalities",
+     "names": [
+      "Pskov Republic"
+     ],
+     "label": {
+      "en": "Pskov Republic",
+      "zh": "普斯科夫共和国"
+     }
+    },
+    {
+     "holder": "ryazan",
+     "names": [
+      "Ryazan"
+     ],
+     "label": {
+      "en": "Grand Principality of Ryazan",
+      "zh": "梁赞大公国"
+     }
+    },
+    {
+     "holder": "tver",
+     "names": [
+      "Principality of Tver"
+     ]
+    },
+    {
+     "holder": "muscovy",
+     "names": [
+      "Grand Principality of Moscow",
+      "Novgorod Republic",
+      "Qasim Khanate"
+     ],
+     "label": {
+      "en": "Grand Principality of Moscow (annexed Novgorod in 1478; with the Qasim Khanate)",
+      "zh": "莫斯科大公国（1478 年吞并诺夫哥罗德；含卡西莫夫汗国）"
+     }
+    }
+   ]
+  },
+  {
+   "id": "K5",
+   "t": "1560",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "ming",
+     "names": [
+      "Ming Dynasty"
+     ]
+    },
+    {
+     "holder": "safavid",
+     "names": [
+      "Safavid Dynasty"
+     ]
+    },
+    {
+     "holder": "ottoman-empire",
+     "names": [
+      "Ottoman Empire"
+     ]
+    },
+    {
+     "holder": "moldavia",
+     "names": [
+      "Principality of Moldavia"
+     ]
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "Kingdom of Sweden"
+     ]
+    },
+    {
+     "holder": "teutonic-order",
+     "names": [
+      "Livonian Conference"
+     ],
+     "label": {
+      "en": "Livonian Confederation",
+      "zh": "立沃尼亚联盟"
+     }
+    },
+    {
+     "holder": "lithuania",
+     "names": [
+      "House of Jagiellon"
+     ],
+     "label": {
+      "en": "Lithuania and Poland under the Jagiellonian dynasty (union of 1569 still to come)",
+      "zh": "雅盖隆王朝治下的立陶宛与波兰（1569 年才正式合并）"
+     }
+    },
+    {
+     "holder": "georgia-kingdom",
+     "names": [
+      "Kingdom of Kartli",
+      "Kingdom of Kakheti",
+      "Kingdom of Imereti",
+      "Principality of Mingrelia",
+      "Principality of Guria",
+      "Principality of Abkhazia"
+     ],
+     "label": {
+      "en": "Georgian kingdoms and principalities",
+      "zh": "格鲁吉亚诸王国与公国"
+     }
+    },
+    {
+     "holder": "northern-yuan",
+     "names": [
+      "Northern Yuan",
+      "Tümed"
+     ],
+     "label": {
+      "en": "Mongols (Northern Yuan, incl. the Tümed)",
+      "zh": "蒙古各部（北元，含土默特）"
+     }
+    },
+    {
+     "holder": "kazakh-khanate",
+     "names": [
+      "Kazakh Khanate"
+     ]
+    },
+    {
+     "holder": "sibir",
+     "names": [
+      "Khanate of Sibir"
+     ],
+     "label": {
+      "en": "Khanate of Sibir (approximate)",
+      "zh": "西伯利亚汗国（示意）"
+     }
+    },
+    {
+     "holder": "nogai-horde",
+     "names": [
+      "Nogai Horde"
+     ]
+    },
+    {
+     "holder": "crimean-khanate",
+     "names": [
+      "Crimean Khanate"
+     ]
+    },
+    {
+     "holder": "don-cossacks",
+     "names": [
+      "Don Cossacks"
+     ]
+    },
+    {
+     "holder": "russia",
+     "names": [
+      "Tsardom of Russia"
+     ],
+     "label": {
+      "en": "Tsardom of Russia (with Kazan and Astrakhan)",
+      "zh": "俄罗斯沙皇国（含喀山、阿斯特拉罕）"
+     }
+    }
+   ]
+  },
+  {
+   "id": "K6",
+   "t": "1640",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "ming",
+     "names": [
+      "Ming Dynasty"
+     ]
+    },
+    {
+     "holder": "qing",
+     "names": [
+      "Later Jin Dynasty"
+     ],
+     "label": {
+      "en": "Later Jin (proclaimed Qing in 1636)",
+      "zh": "后金（1636 年改国号为清）"
+     }
+    },
+    {
+     "holder": "korea",
+     "names": [
+      "Joseon"
+     ],
+     "label": {
+      "en": "Joseon Korea",
+      "zh": "朝鲜王朝"
+     }
+    },
+    {
+     "holder": "tokugawa-japan",
+     "names": [
+      "Tokugawa Shogunate"
+     ]
+    },
+    {
+     "holder": "safavid",
+     "names": [
+      "Safavid Dynasty"
+     ]
+    },
+    {
+     "holder": "ottoman-empire",
+     "names": [
+      "Ottoman Empire"
+     ]
+    },
+    {
+     "holder": "moldavia",
+     "names": [
+      "Principality of Moldavia"
+     ]
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "Swedish Empire"
+     ]
+    },
+    {
+     "holder": "poland-lithuania",
+     "names": [
+      "Polish-Lithuanian Commonwealth"
+     ]
+    },
+    {
+     "holder": "georgia-kingdom",
+     "names": [
+      "Kingdom of Kartli"
+     ],
+     "label": {
+      "en": "Kingdom of Kartli (Georgia)",
+      "zh": "卡特利王国（格鲁吉亚）"
+     }
+    },
+    {
+     "holder": "khalkha",
+     "names": [
+      "Khalkha Mongols"
+     ]
+    },
+    {
+     "holder": "dzungar-khanate",
+     "names": [
+      "Dzungar Khanate"
+     ]
+    },
+    {
+     "holder": "kazakh-khanate",
+     "names": [
+      "Kazakh Khanate"
+     ]
+    },
+    {
+     "holder": "kalmyk-khanate",
+     "names": [
+      "Kalmyk Khanate"
+     ]
+    },
+    {
+     "holder": "nogai-horde",
+     "names": [
+      "Nogai Horde"
+     ]
+    },
+    {
+     "holder": "crimean-khanate",
+     "names": [
+      "Crimean Khanate"
+     ]
+    },
+    {
+     "holder": "don-cossacks",
+     "names": [
+      "Don Cossacks"
+     ]
+    },
+    {
+     "holder": "russia",
+     "names": [
+      "Tsardom of Russia"
+     ],
+     "label": {
+      "en": "Tsardom of Russia (Siberia: forts, rivers and fur tribute; approximate)",
+      "zh": "俄罗斯沙皇国（西伯利亚：要塞、河道与毛皮实物税；示意）"
+     }
+    }
+   ]
+  },
+  {
+   "id": "K7",
+   "t": "1690",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "qing",
+     "names": [
+      "Qing Dynasty"
+     ]
+    },
+    {
+     "holder": "korea",
+     "names": [
+      "Joseon"
+     ],
+     "label": {
+      "en": "Joseon Korea",
+      "zh": "朝鲜王朝"
+     }
+    },
+    {
+     "holder": "tokugawa-japan",
+     "names": [
+      "Tokugawa Shogunate"
+     ]
+    },
+    {
+     "holder": "safavid",
+     "names": [
+      "Safavid Dynasty"
+     ]
+    },
+    {
+     "holder": "ottoman-empire",
+     "names": [
+      "Ottoman Empire"
+     ]
+    },
+    {
+     "holder": "habsburg-austria",
+     "names": [
+      "Habsburg Monarchy"
+     ]
+    },
+    {
+     "holder": "moldavia",
+     "names": [
+      "Principality of Moldavia"
+     ]
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "Swedish Empire"
+     ]
+    },
+    {
+     "holder": "poland-lithuania",
+     "names": [
+      "Polish-Lithuanian Commonwealth"
+     ]
+    },
+    {
+     "holder": "georgia-kingdom",
+     "names": [
+      "Kingdom of Kartli",
+      "Kingdom of Imereti"
+     ],
+     "label": {
+      "en": "Georgian kingdoms (Kartli, Imereti)",
+      "zh": "格鲁吉亚诸王国（卡特利、伊梅列季）"
+     }
+    },
+    {
+     "holder": "khalkha",
+     "names": [
+      "Khalkha Mongols"
+     ],
+     "label": {
+      "en": "Khalkha Mongols (submitted to the Qing at Dolon Nor, 1691)",
+      "zh": "喀尔喀蒙古（1691 年多伦会盟归清）"
+     }
+    },
+    {
+     "holder": "dzungar-khanate",
+     "names": [
+      "Dzungar Khanate"
+     ]
+    },
+    {
+     "holder": "kazakh-khanate",
+     "names": [
+      "Kazakh Khanate"
+     ]
+    },
+    {
+     "holder": "kalmyk-khanate",
+     "names": [
+      "Kalmyk Khanate"
+     ]
+    },
+    {
+     "holder": "nogai-horde",
+     "names": [
+      "Nogai Horde"
+     ]
+    },
+    {
+     "holder": "crimean-khanate",
+     "names": [
+      "Crimean Khanate"
+     ]
+    },
+    {
+     "holder": "zaporozhian-sich",
+     "names": [
+      "Zaporozhian Cossacks"
+     ],
+     "label": {
+      "en": "Zaporozhian Cossacks",
+      "zh": "扎波罗热哥萨克"
+     }
+    },
+    {
+     "holder": "russia",
+     "names": [
+      "Tsardom of Russia",
+      "Sloboda Ukraine"
+     ],
+     "label": {
+      "en": "Tsardom of Russia (incl. the Left-bank Hetmanate and Sloboda Ukraine under Russian suzerainty; Siberia approximate)",
+      "zh": "俄罗斯沙皇国（含俄国宗主下的左岸盖特曼国与斯洛博达乌克兰；西伯利亚示意）"
+     }
+    }
+   ]
+  },
+  {
+   "id": "K8",
+   "t": "1725",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "qing",
+     "names": [
+      "Qing Dynasty"
+     ]
+    },
+    {
+     "holder": "korea",
+     "names": [
+      "Joseon"
+     ],
+     "label": {
+      "en": "Joseon Korea",
+      "zh": "朝鲜王朝"
+     }
+    },
+    {
+     "holder": "tokugawa-japan",
+     "names": [
+      "Tokugawa Shogunate"
+     ]
+    },
+    {
+     "holder": "safavid",
+     "names": [
+      "Safavid Dynasty"
+     ]
+    },
+    {
+     "holder": "ottoman-empire",
+     "names": [
+      "Ottoman Empire"
+     ]
+    },
+    {
+     "holder": "habsburg-austria",
+     "names": [
+      "Habsburg Monarchy"
+     ]
+    },
+    {
+     "holder": "prussia",
+     "names": [
+      "Kingdom of Prussia"
+     ]
+    },
+    {
+     "holder": "moldavia",
+     "names": [
+      "Principality of Moldavia"
+     ]
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "Kingdom of Sweden"
+     ]
+    },
+    {
+     "holder": "poland-lithuania",
+     "names": [
+      "Polish-Lithuanian Commonwealth"
+     ]
+    },
+    {
+     "holder": "georgia-kingdom",
+     "names": [
+      "Kingdom of Kartli",
+      "Kingdom of Kakheti",
+      "Kingdom of Imereti"
+     ],
+     "label": {
+      "en": "Georgian kingdoms (Kartli, Kakheti, Imereti)",
+      "zh": "格鲁吉亚诸王国（卡特利、卡赫季、伊梅列季）"
+     }
+    },
+    {
+     "holder": "dzungar-khanate",
+     "names": [
+      "Dzungar Khanate"
+     ]
+    },
+    {
+     "holder": "kazakh-khanate",
+     "names": [
+      "Kazakh Khanate"
+     ]
+    },
+    {
+     "holder": "kalmyk-khanate",
+     "names": [
+      "Kalmyk Khanate"
+     ]
+    },
+    {
+     "holder": "nogai-horde",
+     "names": [
+      "Nogai Horde"
+     ]
+    },
+    {
+     "holder": "crimean-khanate",
+     "names": [
+      "Crimean Khanate"
+     ]
+    },
+    {
+     "holder": "zaporozhian-sich",
+     "names": [
+      "Zaporozhian Cossacks"
+     ],
+     "label": {
+      "en": "Zaporozhian Cossacks",
+      "zh": "扎波罗热哥萨克"
+     }
+    },
+    {
+     "holder": "russia",
+     "names": [
+      "Russian Empire",
+      "Sloboda Ukraine"
+     ],
+     "label": {
+      "en": "Russian Empire (incl. the Hetmanate; Siberia and Chukotka approximate)",
+      "zh": "俄罗斯帝国（含盖特曼国；西伯利亚、楚科奇示意）"
+     }
+    }
+   ]
+  },
+  {
+   "id": "K9",
+   "t": "1796",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "qing",
+     "names": [
+      "Qing Dynasty"
+     ]
+    },
+    {
+     "holder": "korea",
+     "names": [
+      "Joseon"
+     ],
+     "label": {
+      "en": "Joseon Korea",
+      "zh": "朝鲜王朝"
+     }
+    },
+    {
+     "holder": "tokugawa-japan",
+     "names": [
+      "Tokugawa Shogunate"
+     ]
+    },
+    {
+     "holder": "persia",
+     "names": [
+      "Qajar Dynasty"
+     ],
+     "label": {
+      "en": "Iran (Qajar)",
+      "zh": "伊朗（恺加王朝）"
+     }
+    },
+    {
+     "holder": "ottoman-empire",
+     "names": [
+      "Ottoman Empire"
+     ]
+    },
+    {
+     "holder": "habsburg-austria",
+     "names": [
+      "Habsburg Monarchy"
+     ]
+    },
+    {
+     "holder": "prussia",
+     "names": [
+      "Kingdom of Prussia"
+     ]
+    },
+    {
+     "holder": "moldavia",
+     "names": [
+      "Principality of Moldavia"
+     ]
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "Kingdom of Sweden"
+     ]
+    },
+    {
+     "holder": "kartli-kakheti",
+     "names": [
+      "Kingdom of Kartli-Kakheti"
+     ]
+    },
+    {
+     "holder": "georgia-kingdom",
+     "names": [
+      "Kingdom of Imereti"
+     ],
+     "label": {
+      "en": "Kingdom of Imereti (western Georgia)",
+      "zh": "伊梅列季王国（西格鲁吉亚）"
+     }
+    },
+    {
+     "holder": "kazakh-khanate",
+     "names": [
+      "Kazakh Khanate"
+     ],
+     "label": {
+      "en": "Kazakh Khanate (Junior Zhuz under Russian protection from 1731)",
+      "zh": "哈萨克汗国（小玉兹 1731 年起受俄国保护）"
+     }
+    },
+    {
+     "holder": "russia",
+     "names": [
+      "Russian Empire"
+     ],
+     "label": {
+      "en": "Russian Empire (Siberia approximate)",
+      "zh": "俄罗斯帝国（西伯利亚示意）"
+     },
+     "minus": [
+      [
+       -169,
+       50,
+       -125,
+       75
+      ],
+      [
+       -180,
+       50,
+       -169,
+       62
+      ],
+      [
+       -172,
+       62.5,
+       -169,
+       64.5
+      ],
+      [
+       170,
+       50,
+       180,
+       53.6
+      ]
+     ],
+     "minusNote": "Alaska parts drawn in the next step"
+    },
+    {
+     "holder": "russia",
+     "names": [
+      "Russian Empire"
+     ],
+     "label": {
+      "en": "Russian America (coastal posts and islands; the interior was not under Russian control)",
+      "zh": "俄属美洲（沿海据点与岛屿；内陆不在俄国控制下）"
+     },
+     "clipBoxes": [
+      [
+       -169,
+       50,
+       -125,
+       75
+      ],
+      [
+       -180,
+       50,
+       -169,
+       62
+      ],
+      [
+       -172,
+       62.5,
+       -169,
+       64.5
+      ],
+      [
+       170,
+       50,
+       180,
+       53.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K10",
+   "t": "1860",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "qing",
+     "names": [
+      "Qing Dynasty"
+     ]
+    },
+    {
+     "holder": "korea",
+     "names": [
+      "Joseon"
+     ],
+     "label": {
+      "en": "Joseon Korea",
+      "zh": "朝鲜王朝"
+     }
+    },
+    {
+     "holder": "tokugawa-japan",
+     "names": [
+      "Tokugawa Shogunate"
+     ]
+    },
+    {
+     "holder": "persia",
+     "names": [
+      "Qajar Dynasty"
+     ],
+     "label": {
+      "en": "Iran (Qajar)",
+      "zh": "伊朗（恺加王朝）"
+     }
+    },
+    {
+     "holder": "ottoman-empire",
+     "names": [
+      "Ottoman Empire"
+     ]
+    },
+    {
+     "holder": "habsburg-austria",
+     "names": [
+      "Austrian Empire"
+     ],
+     "label": {
+      "en": "Austrian Empire",
+      "zh": "奥地利帝国"
+     }
+    },
+    {
+     "holder": "romania",
+     "names": [
+      "United Principalities of Moldavia and Wallachia"
+     ],
+     "label": {
+      "en": "United Principalities of Moldavia and Wallachia",
+      "zh": "摩尔达维亚与瓦拉几亚联合公国"
+     }
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "United Kingdoms of Sweden and Norway"
+     ],
+     "label": {
+      "en": "Sweden–Norway",
+      "zh": "瑞典—挪威"
+     }
+    },
+    {
+     "holder": "russia",
+     "names": [
+      "Russian Empire"
+     ],
+     "label": {
+      "en": "Russian Empire",
+      "zh": "俄罗斯帝国"
+     },
+     "minus": [
+      [
+       -169,
+       50,
+       -125,
+       75
+      ],
+      [
+       -180,
+       50,
+       -169,
+       62
+      ],
+      [
+       -172,
+       62.5,
+       -169,
+       64.5
+      ],
+      [
+       170,
+       50,
+       180,
+       53.6
+      ]
+     ],
+     "minusNote": "Alaska: the claimed interior is not drawn (decision 9)"
+    },
+    {
+     "holder": "russia",
+     "names": [
+      "Russian Empire"
+     ],
+     "label": {
+      "en": "Russian America (coastal posts and islands, as recorded for 1840–1845; the interior was not under Russian control)",
+      "zh": "俄属美洲（沿海据点与岛屿，按 1840—1845 年的记录；内陆不在俄国控制下）"
+     },
+     "year": 1843,
+     "clipBoxes": [
+      [
+       -169,
+       50,
+       -125,
+       75
+      ],
+      [
+       -180,
+       50,
+       -169,
+       62
+      ],
+      [
+       -172,
+       62.5,
+       -169,
+       64.5
+      ],
+      [
+       170,
+       50,
+       180,
+       53.6
+      ]
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "note": "Circassia: OHM relation 2965979 (1427–1864-05-21), painted over the Russian Empire record; approximate",
+     "holder": "circassia",
+     "label": {
+      "en": "Circassia (not yet conquered; approximate)",
+      "zh": "切尔克斯（尚未被征服；示意）"
+     },
+     "src": [
+      "G5"
+     ],
+     "from": {
+      "ohm": 2965979
+     }
+    }
+   ],
+   "ohm": {
+    "date": "1860-12-01",
+    "relations": {
+     "2965979": "Адыгей"
+    }
+   }
+  },
+  {
+   "id": "K10b",
+   "t": "1868",
+   "approximate": true,
+   "holders": [
+    {
+     "holder": "qing",
+     "names": [
+      "Qing Dynasty"
+     ]
+    },
+    {
+     "holder": "korea",
+     "names": [
+      "Joseon"
+     ],
+     "label": {
+      "en": "Joseon Korea",
+      "zh": "朝鲜王朝"
+     }
+    },
+    {
+     "holder": "japan",
+     "names": [
+      "Tokugawa Shogunate",
+      "Empire of Japan"
+     ],
+     "label": {
+      "en": "Japan (Boshin War between the shogunate and the new imperial government)",
+      "zh": "日本（幕府与新政府之间的戊辰战争）"
+     }
+    },
+    {
+     "holder": "japan",
+     "names": [
+      "Tokugawa Shogunate"
+     ],
+     "label": {
+      "en": "Sakhalin, south (Japanese posts; the Treaty of Shimoda left the island undivided, 1855–1875)",
+      "zh": "库页岛南部（日本据点；1855 年《下田条约》未划分该岛，至 1875 年）"
+     },
+     "clipBoxes": [
+      [
+       141,
+       45.8,
+       145,
+       50.2
+      ]
+     ]
+    },
+    {
+     "holder": "persia",
+     "names": [
+      "Qajar Dynasty"
+     ],
+     "label": {
+      "en": "Iran (Qajar)",
+      "zh": "伊朗（恺加王朝）"
+     }
+    },
+    {
+     "holder": "ottoman-empire",
+     "names": [
+      "Ottoman Empire"
+     ]
+    },
+    {
+     "holder": "austria-hungary",
+     "names": [
+      "Austria-Hungary"
+     ]
+    },
+    {
+     "holder": "romania",
+     "names": [
+      "United Principalities of Moldavia and Wallachia"
+     ],
+     "label": {
+      "en": "United Principalities (Romania)",
+      "zh": "联合公国（罗马尼亚）"
+     }
+    },
+    {
+     "holder": "sweden",
+     "names": [
+      "United Kingdoms of Sweden and Norway"
+     ],
+     "label": {
+      "en": "Sweden–Norway",
+      "zh": "瑞典—挪威"
+     }
+    },
+    {
+     "holder": "usa",
+     "names": [
+      "United States of America"
+     ],
+     "label": {
+      "en": "Alaska (United States from 1867-10-18; bought from Russia)",
+      "zh": "阿拉斯加（1867 年 10 月 18 日起属美国；从俄国购得）"
+     },
+     "clipBoxes": [
+      [
+       -169,
+       50,
+       -125,
+       75
+      ],
+      [
+       -180,
+       50,
+       -169,
+       62
+      ],
+      [
+       -172,
+       62.5,
+       -169,
+       64.5
+      ],
+      [
+       170,
+       50,
+       180,
+       53.6
+      ]
+     ]
+    },
+    {
+     "holder": "russia",
+     "names": [
+      "Russian Empire"
+     ],
+     "label": {
+      "en": "Russian Empire",
+      "zh": "俄罗斯帝国"
+     },
+     "minus": [
+      [
+       -169,
+       50,
+       -125,
+       75
+      ],
+      [
+       -180,
+       50,
+       -169,
+       62
+      ],
+      [
+       -172,
+       62.5,
+       -169,
+       64.5
+      ],
+      [
+       170,
+       50,
+       180,
+       53.6
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

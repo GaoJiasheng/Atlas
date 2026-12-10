@@ -1,3 +1,270 @@
 {
-  "terms": []
+  "terms": [
+    {
+      "id": "rus",
+      "term": {
+        "en": "Rus'",
+        "zh": "罗斯"
+      },
+      "definition": {
+        "en": "The name of the people, and then of the lands, ruled from the 800s by princes of Scandinavian origin based in Kyiv and Novgorod. It is the root of the names Russia, Ruthenia and Belarus; Russia, Ukraine and Belarus all count Kyivan Rus' among their beginnings.",
+        "zh": "九世纪起由出身斯堪的纳维亚、以基辅和诺夫哥罗德为中心的王公们统治的人群，后来也指这片土地。“俄罗斯”“鲁塞尼亚”“白俄罗斯”这些名字都由它而来；俄罗斯、乌克兰和白俄罗斯都把基辅罗斯看作自己的源头之一。"
+      },
+      "see": [
+        "khanate"
+      ]
+    },
+    {
+      "id": "khanate",
+      "term": {
+        "en": "Khan, khanate",
+        "zh": "汗、汗国"
+      },
+      "definition": {
+        "en": "Khan is a title of rulers among Turkic and Mongol peoples; a khanate is the realm a khan rules. After Chinggis Khan, only his descendants were usually accepted as khans, so powerful commanders who were not, such as Mamai or Timur, ruled through puppet khans.",
+        "zh": "“汗”是突厥和蒙古各族统治者的称号，“汗国”是汗统治的国家。成吉思汗以后，一般只有他的后裔才被承认为汗，所以马麦、帖木儿这些不属于黄金家族的强人，要扶立傀儡汗来统治。"
+      },
+      "see": [
+        "yarlyk"
+      ]
+    },
+    {
+      "id": "yarlyk",
+      "term": {
+        "en": "Yarlyk (khan's patent)",
+        "zh": "册封状（札儿里黑）"
+      },
+      "definition": {
+        "en": "A written order or patent issued by a khan. Under the Golden Horde, Rus' princes had to travel to the khan to receive a yarlyk confirming them as rulers; the grand prince's yarlyk also made him responsible for collecting the tribute.",
+        "zh": "汗颁发的诏书或特许状。金帐汗国统治时期，罗斯王公要亲自去汗廷领取册封状，才算正式成为统治者；大公的册封状还让他负责替汗国收缴贡赋。"
+      },
+      "see": [
+        "khanate"
+      ]
+    },
+    {
+      "id": "tsar",
+      "term": {
+        "en": "Tsar",
+        "zh": "沙皇"
+      },
+      "definition": {
+        "en": "From the Roman title caesar. Rus' writers used it for the emperor in Constantinople and for the khans of the Horde; Ivan IV of Moscow was crowned tsar in 1547, and his successors used the title until 1917, alongside 'emperor' from 1721.",
+        "zh": "来自罗马的“恺撒”。罗斯的作者曾用它称呼君士坦丁堡的皇帝和金帐汗国的汗；1547 年莫斯科的伊凡四世加冕为沙皇，此后的君主一直用这个称号到 1917 年，1721 年起同时称“皇帝”。"
+      },
+      "see": [
+        "rus"
+      ]
+    },
+    {
+      "id": "cossack",
+      "term": {
+        "en": "Cossack",
+        "zh": "哥萨克"
+      },
+      "definition": {
+        "en": "Free communities of horsemen and boatmen that grew up from the 1400s on the steppe frontier along the Dnieper, the Don and other rivers: runaway peasants, townspeople, nobles and Tatars among them. They raided, traded, fished and fought for pay, for Poland-Lithuania, for Moscow or for themselves; the Zaporozhian Cossacks on the lower Dnieper elected their leaders.",
+        "zh": "15 世纪起在第聂伯河、顿河等河流沿岸的草原边疆形成的自由骑手和船夫群体，成员有逃亡的农民、市民、贵族，也有鞑靼人。他们劫掠、贸易、捕鱼，也受雇作战，有时替波兰—立陶宛，有时替莫斯科，有时为自己；第聂伯河下游的扎波罗热哥萨克自己选举首领。"
+      },
+      "see": [
+        "hetman"
+      ]
+    },
+    {
+      "id": "hetman",
+      "term": {
+        "en": "Hetman, Hetmanate",
+        "zh": "盖特曼、盖特曼国"
+      },
+      "definition": {
+        "en": "Hetman was the title of a commander in Poland-Lithuania and of the elected leader of the Zaporozhian Cossacks. The Hetmanate was the Cossack state founded by Bohdan Khmelnytsky in 1648 in central Ukraine; after 1654 it was under the protection of the tsar, who gradually took away its self-government until it was abolished in 1764.",
+        "zh": "“盖特曼”原是波兰—立陶宛军队统帅的称号，也是扎波罗热哥萨克选出来的首领的称号。盖特曼国是博赫丹·赫梅利尼茨基 1648 年在乌克兰中部建立的哥萨克国家；1654 年后受沙皇保护，沙皇一步步取消它的自治，1764 年将其废除。"
+      },
+      "see": [
+        "cossack"
+      ]
+    },
+    {
+      "id": "yasak",
+      "term": {
+        "en": "Yasak (fur tribute)",
+        "zh": "雅萨克（毛皮实物税）"
+      },
+      "definition": {
+        "en": "A tribute in furs, mostly sable, that the Russian state demanded each year from the Indigenous peoples of Siberia. To make clans pay, garrisons often held hostages (amanaty). Russian historians later called the conquest the 'opening up' of Siberia and Soviet historians its 'voluntary joining'; both terms are those writers' own.",
+        "zh": "俄国政府每年向西伯利亚原住民族征收的毛皮贡赋，主要是貂皮。为了让各氏族交纳，驻军常扣押人质（amanaty）。俄国史学后来称这场征服为西伯利亚的“开发”，苏联史学称之为“自愿归并”，这两种说法都只代表这些史家自己。"
+      },
+      "see": [
+        "ostrog",
+        "indigenous-peoples"
+      ]
+    },
+    {
+      "id": "ostrog",
+      "term": {
+        "en": "Ostrog (fort)",
+        "zh": "木堡（ostrog）"
+      },
+      "definition": {
+        "en": "A wooden stockaded fort. In the 1500s and 1600s Russian troops built ostrogs at river crossings and portages across Siberia; they controlled the rivers and the people who paid tribute to them, not the land between.",
+        "zh": "用木栅围起来的堡垒。16、17 世纪，俄国军人在西伯利亚各地的河流渡口和连水陆路上修建木堡；他们控制的是河道和向木堡纳贡的人群，而不是其间的大片土地。"
+      },
+      "see": [
+        "yasak"
+      ]
+    },
+    {
+      "id": "indigenous-peoples",
+      "term": {
+        "en": "Indigenous peoples",
+        "zh": "原住民族"
+      },
+      "definition": {
+        "en": "Peoples who lived in a land before it was conquered or settled by a state that came from elsewhere, and who keep their own languages and ways of life. In Siberia and the Russian Far East they include the Khanty, Mansi, Nenets, Evenki, Sakha, Chukchi and many others. Imperial Russian law called them inorodtsy ('people of other birth'); today's Russian law speaks of 'small-numbered Indigenous peoples of the North, Siberia and the Far East'.",
+        "zh": "在外来国家征服或移民之前就生活在那片土地上、保有自己语言和生活方式的人群。在西伯利亚和俄罗斯远东，包括汉特人、曼西人、涅涅茨人、埃文基人、萨哈人、楚科奇人等许多民族。帝俄法律称他们为“异族人（inorodtsy）”；今天的俄罗斯法律称之为“北方、西伯利亚和远东的人数稀少的原住民族”。"
+      },
+      "see": [
+        "yasak"
+      ]
+    },
+    {
+      "id": "serfdom",
+      "term": {
+        "en": "Serfdom",
+        "zh": "农奴制"
+      },
+      "definition": {
+        "en": "A system in which peasants were bound to a landlord's estate or to state land and owed labour or rent; in Russia serfs could be sold and punished by their owners. Russia abolished serfdom in 1861.",
+        "zh": "农民被束缚在地主庄园或国家土地上、要服劳役或交租的制度；在俄国，农奴可以被主人出卖和惩罚。俄国于 1861 年废除农奴制。"
+      },
+      "see": [
+        "annexation"
+      ]
+    },
+    {
+      "id": "annexation",
+      "term": {
+        "en": "Annexation",
+        "zh": "吞并"
+      },
+      "definition": {
+        "en": "One state declaring another state's territory to be part of its own, usually after taking it by force. An annexation that other states do not accept is not recognised under international law.",
+        "zh": "一个国家宣布把别国的领土并入自己，通常发生在武力夺取之后。不被其他国家接受的吞并，在国际法上得不到承认。"
+      },
+      "see": [
+        "union-republic-rna"
+      ]
+    },
+    {
+      "id": "union-republic-rna",
+      "term": {
+        "en": "Union republic",
+        "zh": "加盟共和国"
+      },
+      "definition": {
+        "en": "One of the republics that made up the Soviet Union, such as the Russian, Ukrainian or Belarusian Soviet Socialist Republic. In law they could leave the Union; in practice they were ruled by the Communist Party from Moscow. In 1991 their borders became the borders of fifteen independent states.",
+        "zh": "组成苏联的共和国，如俄罗斯、乌克兰、白俄罗斯苏维埃社会主义共和国。法律上它们可以退出联盟，实际上由莫斯科的共产党统治。1991 年，它们的边界成为十五个独立国家的边界。"
+      },
+      "see": [
+        "annexation"
+      ]
+    },
+    {
+      "id": "collectivisation-rna",
+      "term": {
+        "en": "Collectivisation",
+        "zh": "集体化"
+      },
+      "definition": {
+        "en": "The Soviet policy from 1929 of forcing peasants to give up their own farms, animals and tools and join collective farms run by the state, which took a fixed share of the harvest.",
+        "zh": "苏联 1929 年起的政策：强迫农民交出自家的土地、牲畜和农具，加入由国家管理的集体农庄，国家按定额拿走收成。"
+      },
+      "see": [
+        "special-settlement",
+        "genocide-rna"
+      ]
+    },
+    {
+      "id": "gulag",
+      "term": {
+        "en": "Gulag",
+        "zh": "古拉格"
+      },
+      "definition": {
+        "en": "The Main Administration of Camps, the Soviet agency that ran forced-labour camps from 1930 to 1960; the word is also used for the whole camp system.",
+        "zh": "“劳改营管理总局”的俄文缩写，是 1930 到 1960 年管理强迫劳动营的苏联机构；这个词也指整个劳改营体系。"
+      },
+      "see": [
+        "special-settlement"
+      ]
+    },
+    {
+      "id": "special-settlement",
+      "term": {
+        "en": "Special settlement",
+        "zh": "特殊移民区"
+      },
+      "definition": {
+        "en": "A place of exile in the Soviet Union where deported families, such as 'kulaks' and whole deported peoples, had to live and work under police supervision, without the right to leave.",
+        "zh": "苏联的流放地：被流放的家庭，如“富农”和被整体驱逐的民族，必须在警察监管下在那里生活和劳动，不得离开。"
+      },
+      "see": [
+        "gulag",
+        "collectivisation-rna"
+      ]
+    },
+    {
+      "id": "genocide-rna",
+      "term": {
+        "en": "Genocide",
+        "zh": "种族灭绝"
+      },
+      "definition": {
+        "en": "Under the United Nations convention of 1948, acts committed with intent to destroy, in whole or in part, a national, ethnic, racial or religious group as such. Arguments over whether an event was genocide usually turn on proving that intent.",
+        "zh": "按 1948 年联合国公约的定义，是指蓄意全部或局部消灭某一民族、族裔、种族或宗教团体而实施的行为。关于某一事件是否构成种族灭绝的争论，通常集中在能否证明这种“蓄意”上。"
+      },
+      "see": [
+        "collectivisation-rna"
+      ]
+    },
+    {
+      "id": "cold-war-rna",
+      "term": {
+        "en": "Cold War",
+        "zh": "冷战"
+      },
+      "definition": {
+        "en": "The rivalry from about 1947 to 1991 between the United States and its allies and the Soviet Union and its allies. The two sides never fought each other directly, but competed in weapons, space, influence and wars fought by others.",
+        "zh": "大约 1947 年到 1991 年间，美国及其盟友与苏联及其盟友之间的对抗。双方没有直接交战，而是在军备、太空、势力范围和代理人战争上竞争。"
+      }
+    },
+    {
+      "id": "perestroika",
+      "term": {
+        "en": "Perestroika and glasnost",
+        "zh": "改革与公开性"
+      },
+      "definition": {
+        "en": "Mikhail Gorbachev's policies from 1985: perestroika ('rebuilding') loosened state control of the economy and politics; glasnost ('openness') allowed people to discuss the country's problems and its past more freely.",
+        "zh": "戈尔巴乔夫 1985 年起的政策：“改革”（perestroika，“重建”）放松国家对经济和政治的控制；“公开性”（glasnost）让人们能比较自由地讨论国家的问题和过去。"
+      },
+      "see": [
+        "cold-war-rna"
+      ]
+    },
+    {
+      "id": "de-facto-state",
+      "term": {
+        "en": "De facto state",
+        "zh": "事实上的政权"
+      },
+      "definition": {
+        "en": "A territory with its own government, army and borders that it actually controls, but which few or no other states recognise as a country. Abkhazia, South Ossetia and Transnistria are examples.",
+        "zh": "一块有自己的政府、军队，实际控制着一定边界内领土，但很少或没有其他国家承认它是国家的地方。阿布哈兹、南奥塞梯、德涅斯特河沿岸就是例子。"
+      },
+      "see": [
+        "annexation"
+      ]
+    }
+  ]
 }

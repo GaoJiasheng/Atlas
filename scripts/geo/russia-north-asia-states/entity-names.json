@@ -1,0 +1,705 @@
+{
+ "khazars": [
+  "Khazar Khaganate",
+  "哈扎尔汗国",
+  "0800",
+  "0969"
+ ],
+ "volga-bulgaria": [
+  "Volga Bulgaria",
+  "伏尔加保加尔",
+  "0800",
+  "1240"
+ ],
+ "kyivan-rus": [
+  "Kyivan Rus'",
+  "基辅罗斯",
+  "0882",
+  "1240"
+ ],
+ "chernihiv": [
+  "Principality of Chernihiv",
+  "切尔尼戈夫公国",
+  "1054",
+  "1240"
+ ],
+ "vladimir-suzdal": [
+  "Vladimir-Suzdal",
+  "弗拉基米尔—苏兹达尔公国",
+  "1157",
+  "1240"
+ ],
+ "novgorod": [
+  "Novgorod Republic",
+  "诺夫哥罗德共和国",
+  "1136",
+  "1478"
+ ],
+ "galicia-volhynia": [
+  "Galicia-Volhynia",
+  "加利奇—沃伦公国",
+  "1199",
+  "1392"
+ ],
+ "polotsk": [
+  "Principality of Polotsk",
+  "波洛茨克公国",
+  "1021",
+  "1307"
+ ],
+ "other-rus-principalities": [
+  "Other Rus' principalities",
+  "其他罗斯公国",
+  "1054",
+  "1240"
+ ],
+ "kipchaks": [
+  "Kipchak-Cuman confederation",
+  "钦察—库曼各部",
+  "0800",
+  "1240"
+ ],
+ "oghuz": [
+  "Oghuz tribes",
+  "乌古斯各部",
+  "0800",
+  "1100"
+ ],
+ "yenisei-kyrgyz": [
+  "Yenisei Kyrgyz",
+  "叶尼塞吉尔吉斯",
+  "0800",
+  "1207"
+ ],
+ "uyghur-khaganate": [
+  "Uyghur Khaganate",
+  "回鹘汗国",
+  "0800",
+  "0840"
+ ],
+ "eastern-roman-empire": [
+  "Eastern Roman Empire",
+  "东罗马帝国",
+  "0800",
+  "1453"
+ ],
+ "bulgarian-empire": [
+  "Bulgaria",
+  "保加利亚",
+  "0800",
+  "1396"
+ ],
+ "georgia-kingdom": [
+  "Kingdom of Georgia",
+  "格鲁吉亚王国",
+  "1008",
+  "1490"
+ ],
+ "liao": [
+  "Liao",
+  "辽",
+  "0916",
+  "1125"
+ ],
+ "jin": [
+  "Jin",
+  "金",
+  "1115",
+  "1234"
+ ],
+ "abbasid-caliphate": [
+  "Abbasid Caliphate",
+  "阿拔斯王朝",
+  "0800",
+  "1258"
+ ],
+ "poland": [
+  "Poland",
+  "波兰",
+  "0960"
+ ],
+ "hungary": [
+  "Hungary",
+  "匈牙利",
+  "1000"
+ ],
+ "mongol-empire": [
+  "Mongol Empire",
+  "蒙古帝国",
+  "1206",
+  "1260"
+ ],
+ "golden-horde": [
+  "Golden Horde",
+  "金帐汗国",
+  "1242",
+  "1502"
+ ],
+ "yuan": [
+  "Yuan",
+  "元",
+  "1271",
+  "1368"
+ ],
+ "northern-yuan": [
+  "Northern Yuan",
+  "北元",
+  "1368",
+  "1635"
+ ],
+ "ilkhanate": [
+  "Ilkhanate",
+  "伊儿汗国",
+  "1256",
+  "1335"
+ ],
+ "lithuania": [
+  "Lithuania",
+  "立陶宛",
+  "1236"
+ ],
+ "poland-lithuania": [
+  "Polish–Lithuanian Commonwealth",
+  "波兰—立陶宛联邦",
+  "1569",
+  "1795"
+ ],
+ "muscovy": [
+  "Muscovy",
+  "莫斯科公国",
+  "1263",
+  "1547"
+ ],
+ "tver": [
+  "Principality of Tver",
+  "特维尔公国",
+  "1246",
+  "1485"
+ ],
+ "ryazan": [
+  "Principality of Ryazan",
+  "梁赞公国",
+  "1129",
+  "1521"
+ ],
+ "teutonic-order": [
+  "Teutonic Order",
+  "条顿骑士团",
+  "1226",
+  "1561"
+ ],
+ "kazan": [
+  "Khanate of Kazan",
+  "喀山汗国",
+  "1438",
+  "1552"
+ ],
+ "astrakhan": [
+  "Khanate of Astrakhan",
+  "阿斯特拉罕汗国",
+  "1459",
+  "1556"
+ ],
+ "crimean-khanate": [
+  "Crimean Khanate",
+  "克里米亚汗国",
+  "1441",
+  "1783"
+ ],
+ "nogai-horde": [
+  "Nogai Horde",
+  "诺盖汗国",
+  "1440",
+  "1634"
+ ],
+ "great-horde": [
+  "Great Horde",
+  "大帐汗国",
+  "1459",
+  "1502"
+ ],
+ "sibir": [
+  "Khanate of Sibir",
+  "西伯利亚汗国",
+  "1468",
+  "1598"
+ ],
+ "oirats": [
+  "Oirats",
+  "卫拉特",
+  "1400",
+  "1634"
+ ],
+ "timurids": [
+  "Timurid Empire",
+  "帖木儿帝国",
+  "1370",
+  "1507"
+ ],
+ "ottoman-empire": [
+  "Ottoman Empire",
+  "奥斯曼帝国",
+  "1299",
+  "1922"
+ ],
+ "moldavia": [
+  "Moldavia",
+  "摩尔达维亚",
+  "1346",
+  "1859"
+ ],
+ "sweden": [
+  "Sweden",
+  "瑞典",
+  "1300"
+ ],
+ "ming": [
+  "Ming",
+  "明",
+  "1368",
+  "1644"
+ ],
+ "russia": [
+  "Russia",
+  "俄罗斯",
+  "1547"
+ ],
+ "cossack-hetmanate": [
+  "Cossack Hetmanate",
+  "哥萨克盖特曼国",
+  "1648",
+  "1764"
+ ],
+ "zaporozhian-sich": [
+  "Zaporozhian Sich",
+  "扎波罗热营地",
+  "1552",
+  "1775"
+ ],
+ "don-cossacks": [
+  "Don Cossacks",
+  "顿河哥萨克",
+  "1570",
+  "1786"
+ ],
+ "kalmyk-khanate": [
+  "Kalmyk Khanate",
+  "卡尔梅克汗国",
+  "1630",
+  "1771"
+ ],
+ "dzungar-khanate": [
+  "Dzungar Khanate",
+  "准噶尔汗国",
+  "1634",
+  "1755"
+ ],
+ "khalkha": [
+  "Khalkha Mongols",
+  "喀尔喀蒙古",
+  "1500",
+  "1691"
+ ],
+ "qing": [
+  "Qing",
+  "清",
+  "1636",
+  "1912"
+ ],
+ "kazakh-khanate": [
+  "Kazakh Khanate",
+  "哈萨克汗国",
+  "1465",
+  "1847"
+ ],
+ "safavid": [
+  "Safavid Iran",
+  "萨法维王朝",
+  "1501",
+  "1736"
+ ],
+ "persia": [
+  "Iran (Persia)",
+  "伊朗（波斯）",
+  "1736"
+ ],
+ "kartli-kakheti": [
+  "Kingdom of Kartli-Kakheti",
+  "卡特利—卡赫季王国",
+  "1762",
+  "1801"
+ ],
+ "prussia": [
+  "Prussia",
+  "普鲁士",
+  "1701",
+  "1871"
+ ],
+ "habsburg-austria": [
+  "Habsburg Monarchy",
+  "哈布斯堡君主国",
+  "1526",
+  "1867"
+ ],
+ "tokugawa-japan": [
+  "Tokugawa Japan",
+  "德川日本",
+  "1603",
+  "1868"
+ ],
+ "caucasian-imamate": [
+  "Caucasian Imamate",
+  "高加索伊玛目国",
+  "1828",
+  "1859"
+ ],
+ "circassia": [
+  "Circassia",
+  "切尔克斯",
+  "1427",
+  "1864"
+ ],
+ "austria-hungary": [
+  "Austria-Hungary",
+  "奥匈帝国",
+  "1867",
+  "1918"
+ ],
+ "germany": [
+  "Germany",
+  "德国",
+  "1871"
+ ],
+ "romania": [
+  "Romania",
+  "罗马尼亚",
+  "1859"
+ ],
+ "japan": [
+  "Japan",
+  "日本",
+  "1868"
+ ],
+ "usa": [
+  "United States",
+  "美国",
+  "1867"
+ ],
+ "korea": [
+  "Korea",
+  "朝鲜",
+  "1392",
+  "1910"
+ ],
+ "mongolia": [
+  "Mongolia",
+  "蒙古",
+  "1911"
+ ],
+ "republic-of-china": [
+  "Republic of China",
+  "中华民国",
+  "1912",
+  "1949"
+ ],
+ "rsfsr": [
+  "Russian SFSR",
+  "俄罗斯苏维埃联邦社会主义共和国",
+  "1917-11-07",
+  "1991-12-26"
+ ],
+ "soviet-union": [
+  "Soviet Union",
+  "苏联",
+  "1922-12-30",
+  "1991-12-26"
+ ],
+ "ukrainian-ssr": [
+  "Ukrainian SSR (Soviet Union)",
+  "乌克兰苏维埃社会主义共和国（苏联）",
+  "1919",
+  "1991-12-26"
+ ],
+ "byelorussian-ssr": [
+  "Byelorussian SSR (Soviet Union)",
+  "白俄罗斯苏维埃社会主义共和国（苏联）",
+  "1919",
+  "1991-12-26"
+ ],
+ "georgian-ssr": [
+  "Georgian SSR (Soviet Union)",
+  "格鲁吉亚苏维埃社会主义共和国（苏联）",
+  "1936",
+  "1991-12-26"
+ ],
+ "armenian-ssr": [
+  "Armenian SSR (Soviet Union)",
+  "亚美尼亚苏维埃社会主义共和国（苏联）",
+  "1936",
+  "1991-12-26"
+ ],
+ "azerbaijan-ssr": [
+  "Azerbaijan SSR (Soviet Union)",
+  "阿塞拜疆苏维埃社会主义共和国（苏联）",
+  "1936",
+  "1991-12-26"
+ ],
+ "transcaucasian-sfsr": [
+  "Transcaucasian SFSR (Soviet Union)",
+  "外高加索苏维埃联邦社会主义共和国（苏联）",
+  "1922",
+  "1936"
+ ],
+ "karelo-finnish-ssr": [
+  "Karelo-Finnish SSR (Soviet Union)",
+  "卡累利阿—芬兰苏维埃社会主义共和国（苏联）",
+  "1940",
+  "1956"
+ ],
+ "moldavian-ssr": [
+  "Moldavian SSR (Soviet Union)",
+  "摩尔达维亚苏维埃社会主义共和国（苏联）",
+  "1940",
+  "1991-12-26"
+ ],
+ "estonian-ssr": [
+  "Estonian SSR (Soviet Union)",
+  "爱沙尼亚苏维埃社会主义共和国（苏联）",
+  "1940",
+  "1991-09-06"
+ ],
+ "latvian-ssr": [
+  "Latvian SSR (Soviet Union)",
+  "拉脱维亚苏维埃社会主义共和国（苏联）",
+  "1940",
+  "1991-09-06"
+ ],
+ "lithuanian-ssr": [
+  "Lithuanian SSR (Soviet Union)",
+  "立陶宛苏维埃社会主义共和国（苏联）",
+  "1940",
+  "1991-09-06"
+ ],
+ "kazakh-ssr": [
+  "Kazakh SSR (Soviet Union)",
+  "哈萨克苏维埃社会主义共和国（苏联）",
+  "1936",
+  "1991-12-26"
+ ],
+ "uzbek-ssr": [
+  "Uzbek SSR (Soviet Union)",
+  "乌兹别克苏维埃社会主义共和国（苏联）",
+  "1924",
+  "1991-12-26"
+ ],
+ "turkmen-ssr": [
+  "Turkmen SSR (Soviet Union)",
+  "土库曼苏维埃社会主义共和国（苏联）",
+  "1924",
+  "1991-12-26"
+ ],
+ "tajik-ssr": [
+  "Tajik SSR (Soviet Union)",
+  "塔吉克苏维埃社会主义共和国（苏联）",
+  "1929",
+  "1991-12-26"
+ ],
+ "kirghiz-ssr": [
+  "Kirghiz SSR (Soviet Union)",
+  "吉尔吉斯苏维埃社会主义共和国（苏联）",
+  "1936",
+  "1991-12-26"
+ ],
+ "ukrainian-peoples-republic": [
+  "Ukrainian People's Republic",
+  "乌克兰人民共和国",
+  "1917-11-20",
+  "1920"
+ ],
+ "belarusian-peoples-republic": [
+  "Belarusian People's Republic",
+  "白俄罗斯人民共和国",
+  "1918-03-25",
+  "1919"
+ ],
+ "georgia-1918": [
+  "Democratic Republic of Georgia",
+  "格鲁吉亚民主共和国",
+  "1918-05-26",
+  "1921-03-18"
+ ],
+ "armenia-1918": [
+  "First Republic of Armenia",
+  "亚美尼亚第一共和国",
+  "1918-05-28",
+  "1920-12-02"
+ ],
+ "azerbaijan-1918": [
+  "Azerbaijan Democratic Republic",
+  "阿塞拜疆民主共和国",
+  "1918-05-28",
+  "1920-04-28"
+ ],
+ "far-eastern-republic": [
+  "Far Eastern Republic",
+  "远东共和国",
+  "1920-04-06",
+  "1922-11-15"
+ ],
+ "south-russia": [
+  "Armed Forces of South Russia",
+  "南俄武装力量",
+  "1919",
+  "1920-11"
+ ],
+ "tuva": [
+  "Tuvan People's Republic",
+  "图瓦人民共和国",
+  "1921-08-14",
+  "1944-10-11"
+ ],
+ "finland": [
+  "Finland",
+  "芬兰",
+  "1917-12-06"
+ ],
+ "estonia": [
+  "Estonia",
+  "爱沙尼亚",
+  "1918-02-24"
+ ],
+ "latvia": [
+  "Latvia",
+  "拉脱维亚",
+  "1918-11-18"
+ ],
+ "czechoslovakia": [
+  "Czechoslovakia",
+  "捷克斯洛伐克",
+  "1918-10-28",
+  "1993"
+ ],
+ "manchukuo": [
+  "Manchukuo (Japanese-backed)",
+  "伪满洲国（日本扶植）",
+  "1932-03-01",
+  "1945-08-17"
+ ],
+ "prc": [
+  "People's Republic of China",
+  "中华人民共和国",
+  "1949-10-01",
+  "1991-12-26"
+ ],
+ "north-korea": [
+  "North Korea",
+  "朝鲜民主主义人民共和国",
+  "1948-09-09"
+ ],
+ "ukraine": [
+  "Ukraine",
+  "乌克兰",
+  "1991-08-24"
+ ],
+ "belarus": [
+  "Belarus",
+  "白俄罗斯",
+  "1991-08-25"
+ ],
+ "moldova": [
+  "Moldova",
+  "摩尔多瓦",
+  "1991-08-27"
+ ],
+ "georgia": [
+  "Georgia",
+  "格鲁吉亚",
+  "1991-04-09"
+ ],
+ "armenia": [
+  "Armenia",
+  "亚美尼亚",
+  "1991-09-21"
+ ],
+ "azerbaijan": [
+  "Azerbaijan",
+  "阿塞拜疆",
+  "1991-08-30"
+ ],
+ "kazakhstan": [
+  "Kazakhstan",
+  "哈萨克斯坦",
+  "1991-12-16"
+ ],
+ "uzbekistan": [
+  "Uzbekistan",
+  "乌兹别克斯坦",
+  "1991-08-31"
+ ],
+ "turkmenistan": [
+  "Turkmenistan",
+  "土库曼斯坦",
+  "1991-10-27"
+ ],
+ "tajikistan": [
+  "Tajikistan",
+  "塔吉克斯坦",
+  "1991-09-09"
+ ],
+ "kyrgyzstan": [
+  "Kyrgyzstan",
+  "吉尔吉斯斯坦",
+  "1991-08-31"
+ ],
+ "china": [
+  "China",
+  "中国",
+  "1991-12-26"
+ ],
+ "transnistria": [
+  "Transnistria",
+  "德涅斯特河沿岸",
+  "1992"
+ ],
+ "abkhazia": [
+  "Abkhazia",
+  "阿布哈兹",
+  "1993-09-30"
+ ],
+ "south-ossetia": [
+  "South Ossetia",
+  "南奥塞梯",
+  "1992"
+ ],
+ "ichkeria": [
+  "Chechen Republic of Ichkeria",
+  "车臣伊奇克里亚共和国",
+  "1991-11-01",
+  "2000"
+ ],
+ "russia-occupied-ukraine": [
+  "Ukrainian territory occupied by Russia",
+  "被俄罗斯占领的乌克兰领土",
+  "2014-02-27"
+ ],
+ "turkey": [
+  "Turkey",
+  "土耳其",
+  "1923-10-29"
+ ],
+ "norway": [
+  "Norway",
+  "挪威",
+  "1905"
+ ],
+ "south-korea": [
+  "South Korea",
+  "大韩民国",
+  "1948-08-15"
+ ],
+ "slovakia": [
+  "Slovakia",
+  "斯洛伐克",
+  "1993-01-01"
+ ]
+}
