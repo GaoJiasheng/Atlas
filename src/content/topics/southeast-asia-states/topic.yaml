@@ -1,0 +1,15 @@
+# Southeast Asia: How the Map Changed. Content spec: write it first (skill atlas-history-topic, references/spec-template.md).
+id: southeast-asia-states
+title: { en: "Southeast Asia: How the Map Changed", zh: "东南亚版图的变迁" }
+subtitle: { en: "From early ports to today, c. 100–2025", zh: "从早期港口到今天（约 100—2025 年）" }
+subject: history
+mode: time
+engine: time-scene
+stage: geo
+theme: paper
+sensitivity: open
+status: draft
+# TimeScene blocs are axis / allied / neutral; rename them for this war (docs/06 blocLabels), e.g.
+# blocLabels:
+#   axis: { en: "Central Powers", zh: "同盟国" }
+#   allied: { en: "Allies (Entente)", zh: "协约国" }

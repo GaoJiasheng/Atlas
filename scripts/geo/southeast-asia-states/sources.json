@@ -1,0 +1,34 @@
+{
+  "_comment": "Placeholders to edit: pipeline.plannedKeyframes (how many control keyframes the spec lists) and pipeline.focus (boxes [w,s,e,n] the chapters zoom into; the default is Europe). Datasets, ohm sets, svg/raster maps and keyframes are filled in step by step (skill atlas-history-topic, references/geo-runbook.md).",
+  "datasets": {
+    "cshapes": {
+      "ref": "G1",
+      "title": "CShapes 2.0 (GW version), borders of independent states and dependent territories 1886-2019",
+      "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
+      "file": "cshapes-2.0.geojson",
+      "page": "https://icr.ethz.ch/data/cshapes/",
+      "author": "Schvitz, Rüegger, Girardin, Cederman, Weidmann, Gleditsch (ETH Zürich ICR), 2022",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "sovereign and colonial base borders on each keyframe date"
+    }
+  },
+  "ohm": {},
+  "svg": {},
+  "raster": {},
+  "keyframes": [],
+  "pipeline": {
+    "plannedKeyframes": 8,
+    "focus": [
+      [
+        -12,
+        28,
+        62,
+        72
+      ]
+    ],
+    "coast": {
+      "detailBox": null,
+      "detailLand": null
+    }
+  }
+}
