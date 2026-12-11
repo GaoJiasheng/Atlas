@@ -407,7 +407,7 @@
     },
     "bloc": "neutral",
     "joined": "0600",
-    "color": "token:holder-1",
+    "color": "token:holder-5",
     "left": "0800"
   },
   {
@@ -683,7 +683,7 @@
     },
     "bloc": "neutral",
     "joined": "1190",
-    "color": "token:holder-1",
+    "color": "token:holder-4",
     "left": "1300"
   },
   {
@@ -1005,7 +1005,7 @@
     },
     "bloc": "neutral",
     "joined": "1800",
-    "color": "token:holder-1"
+    "color": "token:holder-5"
   },
   {
     "id": "hotaki",
@@ -1252,7 +1252,7 @@
     },
     "bloc": "neutral",
     "joined": "1923-07-24",
-    "color": "token:holder-8"
+    "color": "token:holder-1"
   },
   {
     "id": "saudi-arabia",
@@ -1365,7 +1365,7 @@
     },
     "bloc": "neutral",
     "joined": "1949-07-20",
-    "color": "token:holder-1"
+    "color": "token:holder-3"
   },
   {
     "id": "mandatory-palestine",
@@ -1457,7 +1457,7 @@
     },
     "bloc": "neutral",
     "joined": "1994-05-12",
-    "color": "token:holder-1",
+    "color": "token:holder-7",
     "left": "2025-12-31"
   },
   {
@@ -1651,5 +1651,23 @@
     "joined": "1300",
     "color": "token:holder-5",
     "left": "1800"
+  },
+  {
+    "id": "coalition-1991-wa",
+    "name": {
+      "en": "US-led coalition (1991)",
+      "zh": "美国领导的联军（1991 年）"
+    },
+    "bloc": "neutral",
+    "joined": "1991-01-17"
+  },
+  {
+    "id": "coalition-2003-wa",
+    "name": {
+      "en": "US- and British-led coalition (2003)",
+      "zh": "美英领导的联军（2003 年）"
+    },
+    "bloc": "neutral",
+    "joined": "2003-03-20"
   }
 ]

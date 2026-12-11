@@ -1484,5 +1484,85 @@
         ]
       ]
     }
+  },
+  {
+    "id": "coalition-left-hook-1991-wa",
+    "from": "1991-02-24",
+    "to": "1991-02-27",
+    "linger": "1991-02-28",
+    "holder": "coalition-1991-wa",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "Coalition 'left hook' from near Rafha towards the Euphrates (approximate)",
+      "zh": "联军从拉夫哈附近向幼发拉底河的“左勾拳”（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          43.49,
+          29.63
+        ],
+        [
+          44.3,
+          30.2
+        ],
+        [
+          45.2,
+          30.7
+        ],
+        [
+          45.9,
+          31.0
+        ],
+        [
+          46.26,
+          31.05
+        ]
+      ]
+    }
+  },
+  {
+    "id": "coalition-baghdad-2003-wa",
+    "from": "2003-03-21",
+    "to": "2003-04-09",
+    "linger": "2003-12-31",
+    "holder": "coalition-2003-wa",
+    "kind": "land",
+    "certainty": "approximate",
+    "label": {
+      "en": "US Army advance west of the Euphrates, March–April 2003 (approximate)",
+      "zh": "美军沿幼发拉底河以西推进，2003 年 3—4 月（示意）"
+    },
+    "path": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          46.12,
+          30.98
+        ],
+        [
+          45.28,
+          31.31
+        ],
+        [
+          44.33,
+          31.99
+        ],
+        [
+          43.9,
+          32.55
+        ],
+        [
+          44.2,
+          33.0
+        ],
+        [
+          44.37,
+          33.31
+        ]
+      ]
+    }
   }
 ]

@@ -1756,8 +1756,8 @@
       },
       "url": "https://www.cambridge.org/core/books/abs/cambridge-world-history-of-genocide/ottoman-massacres-of-armenians-18941896-and-1909/81A9DF0AD37185DBCB8BB02DDC44D10C",
       "note": {
-        "en": "Abstract only. Upper Hamidian estimate; USHMM S435 supplies the lower estimate.",
-        "zh": "只读摘要；哈米德屠杀估计上限，较低估计见 S435。"
+        "en": "The two figures are stated in the chapter abstract on the publisher page; the full chapter was not available. Upper Hamidian estimate; USHMM S435 supplies the lower estimate.",
+        "zh": "两个数字见出版社页面上的本章摘要；未能读到全文。哈米德屠杀的较高估计，较低估计见美国大屠杀纪念馆 S435。"
       }
     },
     {
@@ -2150,10 +2150,10 @@
         "en": "Benny Morris, 1948: A History of the First Arab-Israeli War (Yale University Press, 2008), pp. 289–290: around 50,000 expelled from Lydda and Ramle; order towards Beit Nabala.",
         "zh": "本尼·莫里斯，《1948：第一次阿拉伯—以色列战争史》（耶鲁大学出版社，2008），第 289—290 页：吕大与拉姆勒约 5 万人被驱逐，命令指向贝特纳巴拉。"
       },
-      "url": "https://www.rahs-open-lid.com/wp-content/uploads/2024/01/Morris-Benny-1948_-A-History-of-the-First-Arab-Israeli-War-Yale-University-Press-2008.pdf",
+      "url": "https://yalebooks.yale.edu/book/9780300151121/1948/",
       "note": {
-        "en": "Full book text read in a mirror; route joins recorded places, not each family’s path.",
-        "zh": "通过镜像读取全书有关段落；路线连接记载地点，不代表每个家庭的具体行程。"
+        "en": "Publisher page cited; the relevant pages were read in a full-text copy online. The route joins recorded places, not each family’s path.",
+        "zh": "引用出版社页面；相关页码读自网上全文。路线只连接有记载的地点，并非每个家庭的行程。"
       }
     },
     {
@@ -2230,10 +2230,10 @@
         "en": "Arieh L. Avneri, The Claim of Dispossession (English edition, 1984), p. 276: 820,000 Jews left Arab countries in 1948–1972, 586,000 settled in Israel.",
         "zh": "阿里耶·阿夫内里，《被剥夺的主张》（英文版，1984），第 276 页：1948—1972 年 82 万犹太人离开阿拉伯国家，其中 58.6 万到以色列。"
       },
-      "url": "https://www.rahs-open-lid.com/wp-content/uploads/2024/01/Avneri-Arieh-L.-The-Claim-of-Dispossession_-Jewish-Land-Settlement-and-the-Arabs-1878-1948-Routledge-1982.pdf",
+      "url": "https://www.routledge.com/The-Claim-of-Dispossession/Avneri/p/book/9780878559640",
       "note": {
-        "en": "Read the book’s relevant pages in a mirror. Author’s interpretation is contested; aggregate has a longer period than 1948. Sources giving 850,000 often include non-Arab countries and are not combined into a false range.",
-        "zh": "通过镜像读取有关页；作者解释有争议，统计时段长于 1948。85 万的来源常包含非阿拉伯国家，不拼成虚假区间。"
+        "en": "Publisher page cited; the relevant pages were read in a full-text copy online. The author’s interpretation is contested; the total covers 1948–1972, a longer period than 1948. Totals of 850,000 often include non-Arab countries and are not combined into a range here.",
+        "zh": "引用出版社页面；相关页码读自网上全文。作者观点有争议；数字涵盖 1948—1972 年，比 1948 年一年长得多。常见的 85 万多包括非阿拉伯国家，这里不与之合成区间。"
       }
     },
     {
@@ -2271,13 +2271,13 @@
     {
       "id": "S502",
       "text": {
-        "en": "Tijmen C. Baarda, Missionary involvement with the Simele massacre in 1933: the end of American sympathy for the Assyrians, British Journal of Middle Eastern Studies 52/1 (2025), pp. 120–138 (online 2023): more than 600 Assyrian Christians killed.",
+        "en": "Tijmen C. Baarda, Missionary involvement with the Simele massacre in 1933: the end of American sympathy for the Assyrians, British Journal of Middle Eastern Studies 52:1 (2025, online 2023), doi:10.1080/13530194.2023.2233218: at least 600 Assyrians killed.",
         "zh": "蒂门·巴尔达，《1933 年西梅勒屠杀中的传教士：美国对亚述人同情的结束》，《英国中东研究杂志》52/1（2025），第 120—138 页（2023 年网络发表）：逾 600 名亚述基督徒被杀。"
       },
-      "url": "https://www.tandfonline.com/doi/abs/10.1080/13530194.2023.2233218",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11792212/",
       "note": {
-        "en": "Abstract and indexed opening read; full PDF unavailable. Higher totals not used.",
-        "zh": "读到摘要与索引中的开头文字，完整 PDF 无法取得；未用更高总数。"
+        "en": "Open-access full text (CC BY 4.0) read. The article gives at least 600 dead and discusses no other total.",
+        "zh": "已读开放获取全文（CC BY 4.0）。文章给出至少 600 人遇难，未讨论其他总数。"
       }
     },
     {
@@ -2910,7 +2910,7 @@
         "en": "CIA current intelligence memorandum, Background on 8 February Revolt in Iraq, 8 February 1963.",
         "zh": "中情局 1963 年 2 月 8 日情报备忘录：《伊拉克 2 月 8 日政变背景》。"
       },
-      "url": "https://web.archive.org/web/20250718011609/https://www.cia.gov/readingroom/document/cia-rdp79t00429a001100020007-6",
+      "url": "https://www.cia.gov/readingroom/document/cia-rdp79t00429a001100020007-6",
       "note": {
         "en": "Read via the archived reading-room page and its OCR text.",
         "zh": "通过存档的阅览室页面及其文字识别稿阅读。"
@@ -2970,7 +2970,7 @@
         "en": "UNHCR Armenia, Refugee Response and Coordination: over 100,000 arrivals from Karabakh in September 2023.",
         "zh": "联合国难民署亚美尼亚办公室，难民应对与协调：2023 年 9 月卡拉巴赫逾 10 万人抵达。"
       },
-      "url": "https://web.archive.org/web/20261111195256/https://www.unhcr.org/am/en/refugee-response-and-coordination-0",
+      "url": "https://www.unhcr.org/am/en/refugee-response-and-coordination-0",
       "note": {
         "en": "Read via the archived copy.",
         "zh": "通过存档副本阅读。"
@@ -2982,7 +2982,7 @@
         "en": "Government of Armenia, Humanitarian Center briefing, 6 October 2023: 100,632 displaced arrivals.",
         "zh": "亚美尼亚政府，2023 年 10 月 6 日人道中心通报：流离失所者抵达 100,632 人。"
       },
-      "url": "https://web.archive.org/web/20251119072252/https://www.gov.am/en/news/item/10388/",
+      "url": "https://www.gov.am/en/news/item/10388/",
       "note": {
         "en": "The live page no longer exists; read via the archived copy.",
         "zh": "原页面已失效，通过存档副本阅读。"
@@ -3042,7 +3042,7 @@
         "en": "UN Secretary-General, noon briefing 16 September 2004: Annan’s statement that invasion was not in conformity with the Charter.",
         "zh": "联合国秘书长，2004 年 9 月 16 日午间通报：安南说入侵不符合宪章。"
       },
-      "url": "https://web.archive.org/web/20260224064727/https://www.un.org/sg/en/content/highlight/2004-09-16.html",
+      "url": "https://www.un.org/sg/en/content/highlight/2004-09-16.html",
       "note": {
         "en": "Read via the archived copy.",
         "zh": "通过存档副本阅读。"
@@ -3098,7 +3098,7 @@
         "en": "UN Human Rights Council, They Came to Destroy: ISIS Crimes Against the Yazidis, A/HRC/32/CRP.2, 2016.",
         "zh": "联合国人权理事会，《他们来毁灭：伊斯兰国对雅兹迪人的罪行》，A/HRC/32/CRP.2（2016）。"
       },
-      "url": "https://web.archive.org/web/20261114113118id_/https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoISyria/A_HRC_32_CRP.2_en.pdf",
+      "url": "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoISyria/A_HRC_32_CRP.2_en.pdf",
       "note": {
         "en": "Read via the archived OHCHR PDF.",
         "zh": "通过存档的人权高专办 PDF 阅读。"
@@ -3178,7 +3178,7 @@
         "en": "Israel Defense Forces, October 7 Inquiries: 1,200 killed and 251 hostages taken into Gaza; official Israeli account.",
         "zh": "以色列国防军，10 月 7 日调查：以方官方记录 1,200 人被杀，251 人被掳入加沙。"
       },
-      "url": "https://web.archive.org/web/20261207065606/https://www.idf.il/en/mini-sites/710-the-inquiries/",
+      "url": "https://www.idf.il/en/mini-sites/710-the-inquiries/",
       "note": {
         "en": "Official account of a party to the conflict; read via the archived copy.",
         "zh": "冲突一方的官方数字；通过存档副本阅读。"
@@ -3198,7 +3198,7 @@
         "en": "LSHTM, 10 January 2025, explanation of Lancet capture–recapture study: 64,260 traumatic-injury deaths by 30 June 2024 versus 37,877 reported.",
         "zh": "伦敦卫生与热带医学院，2025 年 1 月 10 日《柳叶刀》捕获再捕获研究说明：截至 2024 年 6 月 30 日创伤死亡估计 64,260 人，同期报告 37,877 人。"
       },
-      "url": "https://web.archive.org/web/20261108080904/https://www.lshtm.ac.uk/newsevents/news/2025/gaza-64000-deaths-due-violence-between-october-2023-and-june-2024-analysis",
+      "url": "https://www.lshtm.ac.uk/newsevents/news/2025/gaza-64000-deaths-due-violence-between-october-2023-and-june-2024-analysis",
       "note": {
         "en": "Explains Jamaluddine et al., The Lancet (2025); read via the archived copy.",
         "zh": "介绍《柳叶刀》2025 年 Jamaluddine 等人的研究；通过存档副本阅读。"
@@ -3322,7 +3322,7 @@
         "en": "UN Secretary-General, press encounter on Yemen, 17 December 2025: STC advance on Hadramawt and al-Mahra.",
         "zh": "联合国秘书长，2025 年 12 月 17 日也门记者会：南方过渡委员会向哈德拉毛、马赫拉推进。"
       },
-      "url": "https://web.archive.org/web/20260401180918/https://www.un.org/sg/en/content/sg/press-events/2025-12-17/secretary-generals-press-encounter-yemen",
+      "url": "https://www.un.org/sg/en/content/sg/press-events/2025-12-17/secretary-generals-press-encounter-yemen",
       "note": {
         "en": "Read via the archived copy.",
         "zh": "通过存档副本阅读。"
@@ -3378,7 +3378,7 @@
         "en": "Kevin M. Woods, Deception in the Desert, Army University Press: XVIII Airborne Corps moved west near Rafha and struck towards the Euphrates and An Nasiriyah from 24 February 1991.",
         "zh": "凯文·伍兹，《沙漠中的欺骗》，美国陆军大学出版社：第十八空降军西移至拉夫哈附近，1991 年 2 月 24 日起向幼发拉底河与纳西里耶方向突进。"
       },
-      "url": "https://web.archive.org/web/20241202195510/https://www.armyupress.army.mil/Books/Browse-Books/iBooks-and-EPUBs/Deception-in-the-Desert/",
+      "url": "https://www.armyupress.army.mil/Books/Browse-Books/iBooks-and-EPUBs/Deception-in-the-Desert/",
       "note": {
         "en": "Read via the archived copy.",
         "zh": "通过存档副本阅读。"
@@ -3398,7 +3398,7 @@
         "en": "Israel Defense Forces, Six-Day-War Timeline (5 June 2023): Rafah, al-Arish, Sinai and Golan fighting; belligerent’s military chronology.",
         "zh": "以色列国防军，2023 年 6 月 5 日《六日战争时间线》：拉法、阿里什、西奈与戈兰战事，交战方军事记录。"
       },
-      "url": "https://web.archive.org/web/20250825075944/https://www.idf.il/en/articles/2023/six-day-war-timeline-1/",
+      "url": "https://www.idf.il/en/articles/2023/six-day-war-timeline-1/",
       "note": {
         "en": "A belligerent’s military chronology; read via the archived copy.",
         "zh": "交战一方的军事记录；通过存档副本阅读。"
@@ -3430,7 +3430,7 @@
         "en": "Cédric Cotter, From Operation Iraqi Freedom to the Battle of Mosul: Fifteen years of displacement in Iraq, International Review of the Red Cross 912 (2019): Fallujah 2004 displacement; the 2016–2017 operation to retake Mosul.",
         "zh": "塞德里克·科泰，《从“伊拉克自由行动”到摩苏尔之战：伊拉克十五年的流离失所》，《红十字国际评论》912 期（2019）：2004 年费卢杰的流离失所；2016—2017 年收复摩苏尔的行动。"
       },
-      "url": "https://web.archive.org/web/20250425030713/https://international-review.icrc.org/articles/operation-iraqi-freedom-battle-mosul-fifteen-years-displacement-iraq-ir912",
+      "url": "https://international-review.icrc.org/articles/operation-iraqi-freedom-battle-mosul-fifteen-years-displacement-iraq-ir912",
       "note": {
         "en": "Read via the archived copy.",
         "zh": "通过存档副本阅读。"
@@ -3542,7 +3542,7 @@
         "en": "Associated Press, Jamey Keaten, UN commission of inquiry accuses Israel of genocide in Gaza and urges global action, 16 September 2025: Israel rejected a \"distorted and false\" report.",
         "zh": "美联社，2025 年 9 月 16 日：联合国调查委员会指以色列在加沙实施种族灭绝；以色列称报告“歪曲、虚假”。"
       },
-      "url": "https://web.archive.org/web/20250928225646/https://apnews.com/article/c9d40ab3714b46957c5716132f9eb2a6",
+      "url": "https://apnews.com/article/c9d40ab3714b46957c5716132f9eb2a6",
       "note": {
         "en": "Read via the archived copy.",
         "zh": "通过存档副本阅读。"
@@ -3799,6 +3799,70 @@
         "zh": "联合国新闻，2013 年 9 月：阿联酋在联合国要求恢复对波斯湾三岛的主权；伊朗重申主权并予以拒绝。"
       },
       "url": "https://news.un.org/en/story/2013/09/451712"
+    },
+    {
+      "id": "S764",
+      "text": {
+        "en": "UN Security Council resolution 478 (1980), 20 August 1980: the Israeli 'basic law' on Jerusalem is a violation of international law, null and void; the Council will not recognise it.",
+        "zh": "联合国安理会第 478 号决议（1980 年 8 月 20 日）：以色列关于耶路撒冷的“基本法”违反国际法、无效，安理会不予承认。"
+      },
+      "url": "https://documents.un.org/api/symbol/access?l=en&s=S/RES/478(1980)&t=pdf"
+    },
+    {
+      "id": "S765",
+      "text": {
+        "en": "UN Security Council resolution 497 (1981), 17 December 1981, adopted unanimously: Israel's decision to impose its laws, jurisdiction and administration in the occupied Syrian Golan Heights is null and void.",
+        "zh": "联合国安理会第 497 号决议（1981 年 12 月 17 日，一致通过）：以色列在被占领的叙利亚戈兰高地施行其法律、管辖和行政的决定无效。"
+      },
+      "url": "https://documents.un.org/api/symbol/access?l=en&s=S/RES/497(1981)&t=pdf"
+    },
+    {
+      "id": "S766",
+      "text": {
+        "en": "Proclamation on Recognizing the Golan Heights as Part of the State of Israel, signed by President Donald Trump, 25 March 2019 (White House archive).",
+        "zh": "美国总统特朗普签署的《承认戈兰高地为以色列国一部分的公告》，2019 年 3 月 25 日（白宫档案网站）。"
+      },
+      "url": "https://trumpwhitehouse.archives.gov/presidential-actions/proclamation-recognizing-golan-heights-part-state-israel/"
+    },
+    {
+      "id": "S767",
+      "text": {
+        "en": "PBS / WGBH, Global Connections: The Middle East, glossary entry 'intifada': translation of the Arabic for 'shaking off'; protests beginning in 1987 in the occupied territories.",
+        "zh": "美国公共电视网 / WGBH《全球联系：中东》术语表“因提法达”：阿拉伯语原意为“抖落、摆脱”，指 1987 年起被占领土上的抗议。"
+      },
+      "url": "https://www.pbs.org/wgbh/globalconnections/mideast/glossary/term/intifada.html"
+    },
+    {
+      "id": "S768",
+      "text": {
+        "en": "US Office of the Historian, Foreign Relations of the United States 1969–1976, vol. XXVII (Iran; Iraq, 1973–1976), preface: the Nixon administration let the shah buy whatever non-nuclear weapons he desired.",
+        "zh": "美国国务院历史文献办公室《美国对外关系文件集 1969—1976》第 27 卷（伊朗；伊拉克，1973—1976）前言：尼克松政府允许沙阿购买他想要的任何非核武器。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v27/preface"
+    },
+    {
+      "id": "S769",
+      "text": {
+        "en": "UN News, Fresh Armenia-Azerbaijan clashes over Nagorno-Karabakh, as UN chief urges an end to fighting, 27 September 2020: hostilities erupted on Sunday 27 September.",
+        "zh": "联合国新闻，2020 年 9 月 27 日：亚美尼亚与阿塞拜疆在纳戈尔诺—卡拉巴赫再次交火，秘书长呼吁停火；战事于当天（星期日）爆发。"
+      },
+      "url": "https://news.un.org/en/story/2020/09/1073992"
+    },
+    {
+      "id": "S770",
+      "text": {
+        "en": "Al Jazeera, UN's Guterres urges Kurds in Iraq to scrap referendum, 17 September 2017: the Kurdistan Region plans to hold the independence referendum on 25 September.",
+        "zh": "半岛电视台，2017 年 9 月 17 日：联合国秘书长古特雷斯敦促伊拉克库尔德人取消公投；库尔德斯坦地区计划于 9 月 25 日举行独立公投。"
+      },
+      "url": "https://www.aljazeera.com/news/2017/09/guterres-urges-iraqi-kurds-scrap-referendum-170917223002535.html"
+    },
+    {
+      "id": "S771",
+      "text": {
+        "en": "US Military Academy, Department of History, Operation Iraqi Freedom atlas text (2003 campaign): V Corps west of the Euphrates; 3rd Infantry Division near An Nasiriyah 21–22 March, As Samawah and An Najaf, the Karbala Gap and Baghdad by early April.",
+        "zh": "美国西点军校历史系《伊拉克自由行动》地图集说明：第五军在幼发拉底河以西推进；第三步兵师 3 月 21—22 日在纳西里耶附近，经萨马沃、纳杰夫、卡尔巴拉缺口，4 月初抵巴格达。"
+      },
+      "url": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/01/IraqiFreedomText.pdf"
     }
   ]
 }

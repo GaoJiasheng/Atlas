@@ -1483,5 +1483,25 @@
     "bloc": "neutral",
     "joined": "-1000",
     "left": "0500"
+  },
+  {
+    "id": "voortrekkers",
+    "name": {
+      "en": "Voortrekkers (Boer emigrants from the Cape)",
+      "zh": "迁徙的布尔人（从开普出走的移民）"
+    },
+    "bloc": "neutral",
+    "joined": "1835",
+    "left": "1854"
+  },
+  {
+    "id": "afdl",
+    "name": {
+      "en": "AFDL rebels with Rwandan and Ugandan troops",
+      "zh": "刚果解放民主力量联盟及卢旺达、乌干达军队"
+    },
+    "bloc": "neutral",
+    "joined": "1996",
+    "left": "1999-06-30"
   }
 ]

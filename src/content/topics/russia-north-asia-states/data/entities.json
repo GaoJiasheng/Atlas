@@ -485,7 +485,8 @@
     },
     "bloc": "neutral",
     "joined": "1560",
-    "color": "token:holder-1"
+    "color": "token:holder-1",
+    "colourGroup": "russia"
   },
   {
     "id": "cossack-hetmanate",
@@ -753,7 +754,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "soviet-union",
@@ -764,7 +766,8 @@
     "bloc": "neutral",
     "joined": "1924-12-01",
     "left": "1940-08-06",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "ukrainian-ssr",
@@ -775,7 +778,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "byelorussian-ssr",
@@ -786,7 +790,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "georgian-ssr",
@@ -797,7 +802,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "armenian-ssr",
@@ -808,7 +814,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "azerbaijan-ssr",
@@ -819,7 +826,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "transcaucasian-sfsr",
@@ -830,7 +838,8 @@
     "bloc": "neutral",
     "joined": "1922",
     "left": "1936",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "karelo-finnish-ssr",
@@ -841,7 +850,8 @@
     "bloc": "neutral",
     "joined": "1940",
     "left": "1956",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "moldavian-ssr",
@@ -852,7 +862,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "estonian-ssr",
@@ -863,7 +874,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "latvian-ssr",
@@ -874,7 +886,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "lithuanian-ssr",
@@ -885,7 +898,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "kazakh-ssr",
@@ -896,7 +910,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "uzbek-ssr",
@@ -907,7 +922,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "turkmen-ssr",
@@ -918,7 +934,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "tajik-ssr",
@@ -929,7 +946,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "kirghiz-ssr",
@@ -940,7 +958,8 @@
     "bloc": "neutral",
     "joined": "1940-08-06",
     "left": "1991-12-26",
-    "color": "token:holder-7"
+    "color": "token:holder-7",
+    "colourGroup": "soviet-union"
   },
   {
     "id": "ukrainian-peoples-republic",
@@ -1264,7 +1283,8 @@
     },
     "bloc": "neutral",
     "joined": "2015-02-18",
-    "color": "token:holder-1"
+    "color": "token:holder-1",
+    "colourGroup": "russia"
   },
   {
     "id": "turkey",

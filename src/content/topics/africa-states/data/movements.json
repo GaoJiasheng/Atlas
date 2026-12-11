@@ -544,7 +544,7 @@
     "id": "great-trek-natal",
     "from": "1835",
     "to": "1838-12-16",
-    "holder": "transvaal",
+    "holder": "voortrekkers",
     "kind": "land",
     "label": {
       "en": "Voortrekkers: the Cape to Natal (approximate)",
@@ -933,7 +933,7 @@
     "id": "afdl-kinshasa-1996",
     "from": "1996-10-18",
     "to": "1997-05-17",
-    "holder": "rwanda",
+    "holder": "afdl",
     "kind": "land",
     "linger": "1999-06-30",
     "label": {

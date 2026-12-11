@@ -123,13 +123,13 @@
     {
       "id": "S910",
       "text": {
-        "en": "Bogd Khanate of Mongolia, Wikipedia (English), used as an index",
-        "zh": "蒙古博格达汗国，英文维基百科（仅作索引）"
+        "en": "Robert L. Worden and Andrea Matles Savada (eds), Mongolia: A Country Study (Washington: GPO for the Library of Congress, 1989), 'Period of Autonomy, 1911–21': Outer Mongolia in effect proclaimed its independence on 1 December 1911; the Treaty of Kiakhta of 25 May 1915 formalised its autonomy; a Chinese army occupied the capital in October 1919.",
+        "zh": "罗伯特·沃登、安德烈娅·萨瓦达主编《蒙古国别研究》（美国国会图书馆，1989），“自治时期（1911—1921）”一节：外蒙古 1911 年 12 月 1 日实际上宣布独立；1915 年 5 月 25 日的《恰克图协定》确认其自治；1919 年 10 月中国军队占领首都。"
       },
-      "url": "https://en.wikipedia.org/wiki/Bogd_Khanate_of_Mongolia",
+      "url": "http://countrystudies.us/mongolia/26.htm",
       "note": {
-        "en": "Independence proclaimed 1 December 1911; under the Kyakhta agreement of 1915 Outer Mongolia had autonomous status under Chinese suzerainty; the autonomy was abolished by China in 1919. Only Wikipedia was read. Used for the label of Mongolia on the map for 1914. Read 11 December 2026.",
-        "zh": "1911 年 12 月 1 日宣布独立；按 1915 年《恰克图协定》，外蒙古在中国宗主权下自治；1919 年中国取消其自治。只读了维基百科。用于 1914 年地图上蒙古的标注。2026 年 12 月 11 日阅读。"
+        "en": "Used for the label of Mongolia on the map for 1914. The same section as [S255]. Read 11 December 2026 (countrystudies.us mirror).",
+        "zh": "用于 1914 年地图上蒙古的标注。与 [S255] 是同一节。2026 年 12 月 11 日阅读（countrystudies.us 转载）。"
       }
     },
     {
@@ -147,13 +147,13 @@
     {
       "id": "S912",
       "text": {
-        "en": "Alaska Purchase, Wikipedia (English), used as an index",
-        "zh": "阿拉斯加购买，英文维基百科（仅作索引）"
+        "en": "US Department of State, Office of the Historian, Milestones, 'Purchase of Alaska, 1867': on 30 March 1867 Secretary of State William Seward agreed to buy Alaska from Russia for $7.2 million; Alaska was formally transferred on 18 October 1867.",
+        "zh": "美国国务院历史学家办公室，“里程碑”系列，《购买阿拉斯加，1867》：1867 年 3 月 30 日国务卿西华德同意以 720 万美元从俄国购买阿拉斯加；1867 年 10 月 18 日正式移交。"
       },
-      "url": "https://en.wikipedia.org/wiki/Alaska_Purchase",
+      "url": "https://history.state.gov/milestones/1866-1898/alaska-purchase",
       "note": {
-        "en": "Treaty signed 30 March 1867; transfer ceremony at Sitka on 18 October 1867. Only Wikipedia was read. Used for the label of Alaska on the map for 1868. Read 11 December 2026.",
-        "zh": "条约 1867 年 3 月 30 日签订；1867 年 10 月 18 日在锡特卡举行交接仪式。只读了维基百科。用于 1868 年地图上阿拉斯加的标注。2026 年 12 月 11 日阅读。"
+        "en": "Used for the label of Alaska on the map for 1868. The same page as [S207]. Read 11 December 2026.",
+        "zh": "用于 1868 年地图上阿拉斯加的标注。与 [S207] 是同一页面。2026 年 12 月 11 日阅读。"
       }
     },
     {
@@ -413,18 +413,6 @@
       }
     },
     {
-      "id": "S200",
-      "text": {
-        "en": "Larry Gedney, 'Aleut and otter', Alaska Science Forum, Geophysical Institute, University of Alaska Fairbanks, 6 May 1983: Russian fur hunters made the Aleuts hunt sea otters, holding women and children hostage until a quota was filled; by the Russians' own estimate the Aleut population fell from about 20,000 to less than 2,000.",
-        "zh": "拉里·格德尼，《阿留申人与海獭》，阿拉斯加科学论坛，阿拉斯加大学费尔班克斯分校地球物理研究所，1983 年 5 月 6 日：俄国毛皮猎人逼阿留申人捕海獭，扣押妇女儿童直到交够定额；按俄国人自己的估计，阿留申人口从约 2 万降到不足 2,000。"
-      },
-      "url": "https://gi.alaska.edu/alaska-science-forum/aleut-and-otter",
-      "note": {
-        "en": "A short popular-science column; the 'Russians' own estimate' is not further identified.",
-        "zh": "一篇简短的科普专栏；“俄国人自己的估计”出处没有进一步说明。"
-      }
-    },
-    {
       "id": "S201",
       "text": {
         "en": "Wikipedia, 'Aleuts' (read December 2026): an estimated population of around 25,000 lived in the Aleutian Islands and the western Alaska Peninsula before European contact; foreign diseases, harsh treatment and the disruption of their society reduced it to less than one-tenth of this number.",
@@ -432,8 +420,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Aleuts",
       "note": {
-        "en": "The 25,000 as summarised by Wikipedia (citing Britannica, which was not read); higher than the Russian estimate in [S200].",
-        "zh": "2.5 万据维基百科转述（引自不列颠百科，未读原文）；高于 [S200] 的俄方估计。"
+        "en": "The 25,000 as summarised by Wikipedia (citing Britannica, which was not read); the upper end of the range, higher than the National Park Service's estimate in [S265].",
+        "zh": "2.5 万据维基百科转述（引自不列颠百科，未读原文）；作为区间上限，高于 [S265] 美国国家公园管理局的估计。"
       }
     },
     {
@@ -467,18 +455,6 @@
         "zh": "维基百科《恰克图条约（1727）》（2026 年 12 月阅读）：1727 年 8 月 23 日由图理琛与萨瓦·拉古津斯基伯爵在恰克图签订；条约划定了清朝与俄国之间蒙古北部的边界，开放了以俄国毛皮换中国茶叶的商队贸易。"
       },
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Kyakhta_(1727)",
-      "note": {
-        "en": "Wikipedia only: no better source was readable during this build.",
-        "zh": "仅维基百科：施工时读不到更好的来源。"
-      }
-    },
-    {
-      "id": "S205",
-      "text": {
-        "en": "Wikipedia, 'Emancipation reform of 1861' (read December 2026): by the edict of 1861 more than 23 million people received their liberty.",
-        "zh": "维基百科《1861 年解放改革》（2026 年 12 月阅读）：1861 年的诏令使 2,300 多万人获得自由。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Emancipation_reform_of_1861",
       "note": {
         "en": "Wikipedia only: no better source was readable during this build.",
         "zh": "仅维基百科：施工时读不到更好的来源。"
@@ -837,18 +813,6 @@
       }
     },
     {
-      "id": "S236",
-      "text": {
-        "en": "Wikipedia, 'German atrocities committed against Soviet prisoners of war' (read December 2026): of nearly six million Soviet soldiers captured, around three million died in captivity; by the end of 1941 over three million had been captured.",
-        "zh": "维基百科《德国对苏联战俘的暴行》（2026 年 12 月阅读）：被俘的将近 600 万苏军士兵中，约 300 万人死于关押期间；到 1941 年底已有 300 多万人被俘。"
-      },
-      "url": "https://en.wikipedia.org/wiki/German_atrocities_committed_against_Soviet_prisoners_of_war",
-      "note": {
-        "en": "The USHMM encyclopedia (5.7 million captured, 3.3 million dead), used in the WW2 topic, could not be loaded during this build.",
-        "zh": "施工时打不开美国大屠杀纪念馆百科（二战主题引用其 570 万被俘、330 万死亡）。"
-      }
-    },
-    {
       "id": "S237",
       "text": {
         "en": "Wikipedia, 'Massacres of Poles in Volhynia and Eastern Galicia' (read December 2026): approximately 50,000–60,000 Poles died in the massacres in Volhynia, while up to 2,000–3,000 Ukrainians died in Polish retaliatory actions; in Eastern Galicia in 1943–1946 the OUN-B and UPA killed 20,000–25,000 Poles; the UPA's actions resulted in up to 100,000 Polish deaths.",
@@ -871,10 +835,14 @@
     {
       "id": "S239",
       "text": {
-        "en": "J. Otto Pohl, 'Stalin's genocide against the \"Repressed Peoples\"', Journal of Genocide Research 2, no. 2 (2000), pp. 267–293: the NKVD and NKGB deported the Crimean Tatars between 18 and 20 May 1944; 183,155 were deported, or 194,155 counting 11,000 mobilised men; 19.6 percent of the Crimeans died in exile.",
-        "zh": "J. 奥托·波尔，《斯大林对“被镇压民族”的种族灭绝》，《种族灭绝研究》第 2 卷第 2 期（2000），第 267—293 页：内务人民委员部和国家安全人民委员部于 1944 年 5 月 18 日至 20 日驱逐克里米亚鞑靼人；被驱逐 183,155 人，连同被征召的 1.1 万名男子共 194,155 人；19.6% 的克里米亚被逐者死于流放地。"
+        "en": "J. Otto Pohl, 'Stalin's genocide against the \"Repressed Peoples\"', Journal of Genocide Research 2, no. 2 (2000), pp. 267–293, doi:10.1080/713677598: by 25 October 1937 the NKVD had deported 171,781 Soviet Koreans from the Far East to Kazakhstan and Uzbekistan; on 28–29 December 1943 it deported 93,139 Kalmyks, of whom 16,594 (17.4 per cent) had died in the special settlements by 1 July 1948; on 23–29 February 1944 it deported 387,229 Chechens and 91,250 Ingush; on 18–20 May 1944 it deported 183,155 Crimean Tatars (194,155 counting 11,000 mobilised men), and 19.6 per cent of the Crimean deportees died in exile.",
+        "zh": "J. 奥托·波尔《斯大林对“被镇压民族”的种族灭绝》，《种族灭绝研究》第 2 卷第 2 期（2000），第 267—293 页：到 1937 年 10 月 25 日，内务人民委员部把 171,781 名苏联朝鲜人从远东迁往哈萨克斯坦和乌兹别克斯坦；1943 年 12 月 28 日至 29 日驱逐 93,139 名卡尔梅克人，到 1948 年 7 月 1 日其中 16,594 人（17.4%）死在特别移民区；1944 年 2 月 23 日至 29 日驱逐车臣人 387,229 名、印古什人 91,250 名；1944 年 5 月 18 日至 20 日驱逐克里米亚鞑靼人 183,155 名（连同被征召的 1.1 万名男子共 194,155 名），克里米亚被逐者中 19.6% 死于流放地。"
       },
-      "url": "https://www.Gwern.net/doc/history/2000-pohl.pdf"
+      "url": "https://www.Gwern.net/doc/history/2000-pohl.pdf",
+      "note": {
+        "en": "Read 11 December 2026 in a PDF copy of the article.",
+        "zh": "2026 年 12 月 11 日阅读论文的 PDF 副本。"
+      }
     },
     {
       "id": "S240",
@@ -886,30 +854,6 @@
       "note": {
         "en": "A news report; both ends of the death range appear here, the lower one also in [S239].",
         "zh": "新闻报道；死亡区间两端都见于此，下限另见 [S239]。"
-      }
-    },
-    {
-      "id": "S241",
-      "text": {
-        "en": "Wikipedia, 'Kalmyk deportations of 1943' (read December 2026): the Soviets deported more than 93,000 Kalmyks in Operation Ulusy from 28 to 31 December 1943; the deportation contributed to more than 16,000 deaths, a mortality rate of 17 per cent.",
-        "zh": "维基百科《1943 年卡尔梅克人被驱逐》（2026 年 12 月阅读）：1943 年 12 月 28 日至 31 日，苏联在“乌卢瑟行动”中驱逐了 9.3 万多名卡尔梅克人；驱逐造成 1.6 万多人死亡，死亡率 17%。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Kalmyk_deportations_of_1943",
-      "note": {
-        "en": "Wikipedia only: no better source was readable during this build.",
-        "zh": "仅维基百科：施工时读不到更好的来源。"
-      }
-    },
-    {
-      "id": "S242",
-      "text": {
-        "en": "Wikipedia, 'World War II casualties of the Soviet Union' (read December 2026): the Soviet Union suffered about 27 million losses in the Second World War, civilian and military, from all war-related causes; the post-Soviet Russian government puts the losses at 26.6 million, from a 1993 study by the Russian Academy of Sciences; 20 million was the official figure in the Soviet era.",
-        "zh": "维基百科《苏联在第二次世界大战中的伤亡》（2026 年 12 月阅读）：苏联在二战中损失约 2,700 万人，包括平民和军人、各种与战争有关的死因；后苏联时期的俄罗斯政府依据俄罗斯科学院 1993 年的研究，定为 2,660 万；苏联时期的官方数字是 2,000 万。"
-      },
-      "url": "https://en.wikipedia.org/wiki/World_War_II_casualties_of_the_Soviet_Union",
-      "note": {
-        "en": "Wikipedia only: no better source was readable during this build.",
-        "zh": "仅维基百科：施工时读不到更好的来源。"
       }
     },
     {
@@ -955,18 +899,6 @@
         "zh": "维基百科《1921 年蒙古革命》（2026 年 12 月阅读）：1921 年 6 月 28 日，苏联远征军主力进入蒙古；7 月 6 日，第一批蒙古和俄国部队进入库伦；7 月 11 日，博格达汗被隆重地重新扶上汗位，成为有限君主。"
       },
       "url": "https://en.wikipedia.org/wiki/Mongolian_Revolution_of_1921",
-      "note": {
-        "en": "Wikipedia only: no better source was readable during this build.",
-        "zh": "仅维基百科：施工时读不到更好的来源。"
-      }
-    },
-    {
-      "id": "S247",
-      "text": {
-        "en": "Wikipedia, 'Pogroms during the Russian Civil War' (read December 2026): during the civil war period Bolsheviks are estimated to have been responsible for 9% of pogroms, White forces for 17%, Ukrainian nationalists for 50% and unaffiliated groups for the remainder; analyses after the opening of the Russian archives suggest the share of killings by the White Volunteer Army may reach 50%.",
-        "zh": "维基百科《俄国内战中的屠犹》（2026 年 12 月阅读）：据估计，内战期间的屠犹 9% 由布尔什维克所为，17% 由白军所为，50% 由乌克兰民族主义者所为，其余为无所属的团伙；俄国档案开放后的分析认为，白军志愿军造成的杀戮可能多达一半。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Pogroms_during_the_Russian_Civil_War",
       "note": {
         "en": "Wikipedia only: no better source was readable during this build.",
         "zh": "仅维基百科：施工时读不到更好的来源。"
@@ -1093,30 +1025,6 @@
       "url": "https://www.mhlw.go.jp/stf/newpage_58519.html"
     },
     {
-      "id": "S413",
-      "text": {
-        "en": "Wikipedia, 'Japanese prisoners of war in the Soviet Union': deaths certified by the USSR number about 60,000; the last large group of 1,025 prisoners was released on 23 December 1956.",
-        "zh": "维基百科“苏联的日本战俘”条目：苏联确认的死亡人数约 6 万；最后一大批 1,025 名战俘于 1956 年 12 月 23 日获释。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Japanese_prisoners_of_war_in_the_Soviet_Union",
-      "note": {
-        "en": "Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
-        "zh": "本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
-      }
-    },
-    {
-      "id": "S414",
-      "text": {
-        "en": "Timothy Snyder, Bloodlands: Europe Between Hitler and Stalin (2010), p. 336, as cited in Wikipedia, 'Soviet famine of 1946–1947': about 1 million deaths.",
-        "zh": "蒂莫西·斯奈德《血色大地》（2010），第 336 页，据维基百科“1946—1947 年苏联饥荒”条目转引：约 100 万人死亡。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Soviet_famine_of_1946%E2%80%931947",
-      "note": {
-        "en": "Lower end of the range. Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
-        "zh": "区间的下限。本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
-      }
-    },
-    {
       "id": "S415",
       "text": {
         "en": "V. F. Zima, Golod v SSSR 1946–1947 godov (1996), p. 11, as cited in Wikipedia, 'Soviet famine of 1946–1947': about 2 million deaths.",
@@ -1213,18 +1121,6 @@
       }
     },
     {
-      "id": "S424",
-      "text": {
-        "en": "Wikipedia, '1991 Ukrainian independence referendum' (results from The Ukrainian Weekly, 8 December 1991, and Pål Kolstø, Russians in the Former Soviet Republics, 1995): on 1 December 1991, 92.3 per cent of valid votes were for independence on a turnout of 84 per cent; in Crimea 54 per cent voted yes.",
-        "zh": "维基百科“1991 年乌克兰独立公投”条目（结果引自 1991 年 12 月 8 日《乌克兰周报》和科尔斯托《前苏联各共和国的俄罗斯人》，1995）：1991 年 12 月 1 日，有效票中 92.3% 赞成独立，投票率 84%；克里米亚赞成票为 54%。"
-      },
-      "url": "https://en.wikipedia.org/wiki/1991_Ukrainian_independence_referendum",
-      "note": {
-        "en": "The Ukrainian Weekly archive page refused automated reading. Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
-        "zh": "《乌克兰周报》档案页拒绝自动读取。本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
-      }
-    },
-    {
       "id": "S425",
       "text": {
         "en": "Human Rights Watch, 'Georgia/Abkhazia: Violations of the Laws of War and Russia's Role in the Conflict' (March 1995): several thousand people were killed on both sides; roughly 200,000 displaced persons fled the conflict zone, mostly at the end of 1993; Georgian forces looted, assaulted and killed Abkhaz civilians after August 1992; Abkhaz forces and their allies looted Georgian homes and took whole villages hostage, including about 800 Georgian civilians at Kutol in January 1993; Russia was in various ways responsible for escalating abuses.",
@@ -1252,8 +1148,8 @@
       },
       "url": "https://www.hrw.org/reports/1996/WR96/Helsinki-16.htm",
       "note": {
-        "en": "Lower end; Human Rights Watch and Amnesty International elsewhere give up to 300 (see [S447]).",
-        "zh": "区间下限；人权观察和国际特赦组织在其他报告中给出的数字最高达 300 人（见 [S447]）。"
+        "en": "Lower end; Amnesty International reported more than 250 [S454].",
+        "zh": "区间下限；国际特赦组织报告的人数是 250 多人 [S454]。"
       }
     },
     {
@@ -1265,32 +1161,12 @@
       "url": "https://www.rferl.org/a/1070937.html"
     },
     {
-      "id": "S429",
-      "text": {
-        "en": "Kharkiv Human Rights Protection Group, 'Russia found in violation of the right to life over Beslan School attack', 14 April 2017, on the European Court of Human Rights judgment Tagayeva and Others v. Russia: over 1,100 children, family members and teachers were held in the school; over 330 people died, 185 of them children; the Court found that Russia failed to act on warnings, failed to investigate effectively and, by five votes to two, that the planning and the use of lethal force in the rescue operation violated the right to life.",
-        "zh": "哈尔科夫人权保护组织《别斯兰学校袭击案：俄罗斯被判侵犯生命权》，2017 年 4 月 14 日，报道欧洲人权法院“塔加耶娃等人诉俄罗斯案”判决：1,100 多名儿童、家长和教师被扣押在学校里；330 多人死亡，其中儿童 185 名；法院认定俄罗斯在事先得到警告时没有采取预防措施、没有进行有效调查，并以 5 票对 2 票认定营救行动的计划与致命武器的使用侵犯了生命权。"
-      },
-      "url": "https://khpg.org/1492086973"
-    },
-    {
       "id": "S430",
       "text": {
         "en": "Wikipedia, '1999 Russian apartment bombings': bombs in Buynaksk (4 September), Moscow (9 and 13 September) and Volgodonsk (16 September) killed 307 people; Russian courts attributed them to a group led by Achemez Gochiyayev; journalists and historians including David Satter and Yuri Felshtinsky have accused Russia's security services, and an attempted independent inquiry was obstructed.",
         "zh": "维基百科“1999 年俄罗斯公寓楼爆炸案”条目：布伊纳克斯克（9 月 4 日）、莫斯科（9 月 9 日、13 日）和伏尔加顿斯克（9 月 16 日）的爆炸共造成 307 人死亡；俄罗斯法院认定为阿切梅兹·戈奇亚耶夫领导的团伙所为；萨特、费尔什京斯基等记者和历史学者指控是俄罗斯安全部门所为，独立调查的尝试受到阻挠。"
       },
       "url": "https://en.wikipedia.org/wiki/1999_Russian_apartment_bombings",
-      "note": {
-        "en": "Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
-        "zh": "本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
-      }
-    },
-    {
-      "id": "S431",
-      "text": {
-        "en": "Wikipedia, 'Second Chechen War': Amnesty International estimates 25,000 civilians killed and 5,000 missing in Chechnya; the operation officially ended in April 2009.",
-        "zh": "维基百科“第二次车臣战争”条目：国际特赦组织估计车臣有 2.5 万名平民被杀、5,000 人失踪；这次行动于 2009 年 4 月正式结束。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Second_Chechen_War",
       "note": {
         "en": "Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
         "zh": "本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
@@ -1318,18 +1194,6 @@
       "note": {
         "en": "Status at 31 December 2025. The article does not say whether Syria's government after December 2024 kept the recognition. Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
         "zh": "按 2025 年 12 月 31 日的状况。该条目没有说明 2024 年 12 月以后的叙利亚政府是否维持承认。本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
-      }
-    },
-    {
-      "id": "S435",
-      "text": {
-        "en": "Wikipedia, 'Malaysia Airlines Flight 17': all 298 people aboard died on 17 July 2014; the joint investigation team found that the Buk missile launcher came from Russia's 53rd Anti-Aircraft Missile Brigade; on 17 November 2022 the District Court of The Hague convicted two Russians and a Ukrainian separatist in absentia of murder and found that Russia had overall control of the separatist forces.",
-        "zh": "维基百科“马来西亚航空 17 号班机”条目：2014 年 7 月 17 日机上 298 人全部遇难；联合调查组认定发射导弹的“山毛榉”发射车来自俄罗斯第 53 防空导弹旅；2022 年 11 月 17 日海牙地区法院缺席判决两名俄罗斯人和一名乌克兰分离武装人员谋杀罪成立，并认定俄罗斯对分离武装拥有全面控制。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_17",
-      "note": {
-        "en": "The court's own site refused a secure connection. Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
-        "zh": "法院官网无法建立安全连接。本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
       }
     },
     {
@@ -1361,18 +1225,6 @@
       }
     },
     {
-      "id": "S439",
-      "text": {
-        "en": "Wikipedia, 'Treatment of prisoners of war in the Russian invasion of Ukraine': the UN Human Rights Monitoring Mission interviewed 159 prisoners held by Russia and 175 held by Ukraine and reported abuse on both sides (November 2022); in March 2023 the UN High Commissioner said more than 90 per cent of interviewed Ukrainian prisoners reported torture or ill-treatment; the UN also found that Ukrainian forces had shot captured Russian soldiers, and by December 2025 it had verified 96 executions of Ukrainian prisoners.",
-        "zh": "维基百科“俄罗斯入侵乌克兰中的战俘待遇”条目：联合国人权监察团访谈了被俄方关押的 159 名战俘和被乌方关押的 175 名战俘，报告双方都有虐待（2022 年 11 月）；2023 年 3 月联合国人权事务高级专员说，受访的乌克兰战俘中 90% 以上报告遭受酷刑或虐待；联合国也查明乌克兰军队曾向被俘俄军士兵开枪；到 2025 年 12 月，联合国已核实乌克兰战俘被处决 96 起。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Treatment_of_prisoners_of_war_in_the_Russian_invasion_of_Ukraine",
-      "note": {
-        "en": "The OHCHR pages refused automated reading. Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
-        "zh": "人权高专办网页拒绝自动读取。本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
-      }
-    },
-    {
       "id": "S440",
       "text": {
         "en": "Government of Ukraine, 'Children of War' portal (childrenofwar.gov.ua), read on 11 December 2026: 20,775 children deported or forcibly displaced and 2,953 returned (figures of Bring Kids Back UA), counted since 24 February 2022.",
@@ -1380,20 +1232,8 @@
       },
       "url": "https://childrenofwar.gov.ua/en/",
       "note": {
-        "en": "A running count read after the end of 2025, so it includes cases recorded in 2026; Ukraine says the real number is higher, Russia says the children were evacuated.",
-        "zh": "这是持续更新的数字，读取时间在 2025 年之后，含 2026 年登记的个案；乌克兰说实际人数更多，俄罗斯说这些儿童是被疏散。"
-      }
-    },
-    {
-      "id": "S441",
-      "text": {
-        "en": "Wikipedia, 'Child abductions in the Russian invasion of Ukraine': on 17 March 2023 the International Criminal Court issued arrest warrants for Vladimir Putin and Russia's commissioner for children's rights, Maria Lvova-Belova, for the unlawful deportation and transfer of children from occupied areas of Ukraine to Russia; Russia describes the transfers as evacuation.",
-        "zh": "维基百科“俄罗斯入侵乌克兰中的儿童劫持”条目：2023 年 3 月 17 日，国际刑事法院以从乌克兰被占领地区非法驱逐和转移儿童到俄罗斯为由，对弗拉基米尔·普京和俄罗斯儿童权利专员玛丽亚·利沃娃-别洛娃发出逮捕令；俄罗斯称这些转移是疏散。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Child_abductions_in_the_Russian_invasion_of_Ukraine",
-      "note": {
-        "en": "The ICC's own press release refused automated reading. Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
-        "zh": "国际刑事法院新闻稿拒绝自动读取。本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
+        "en": "A running count read in December 2026, so it includes cases recorded in 2026; the text therefore rounds it to 'about 20,000'. No end-2025 figure could be read. Ukraine says the real number is higher; Russia says the children were evacuated.",
+        "zh": "这是持续更新的数字，2026 年 12 月读取，含 2026 年登记的个案，所以正文取整写作“约 2 万”。读不到 2025 年底的数字。乌克兰说实际人数更多，俄罗斯说这些儿童是被疏散的。"
       }
     },
     {
@@ -1403,18 +1243,6 @@
         "zh": "维基百科“卡霍夫卡大坝被毁”条目：大坝于 2023 年 6 月 6 日被毁；乌克兰内务部长报告死亡 31 人，俄方占领当局报告 59 人，当地医护人员告诉美联社，仅被占领的奥列什基一地死亡就有数百人；赫尔松州约 600 平方公里被淹。"
       },
       "url": "https://en.wikipedia.org/wiki/Destruction_of_the_Kakhovka_Dam",
-      "note": {
-        "en": "Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
-        "zh": "本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
-      }
-    },
-    {
-      "id": "S443",
-      "text": {
-        "en": "Wikipedia, 'Kursk campaign': Ukrainian forces crossed into Russia's Kursk region on 6 August 2024 and at most claimed about 1,250 square km; North Korean troops fought on the Russian side from November 2024; most Ukrainian forces had withdrawn by March 2025.",
-        "zh": "维基百科“库尔斯克战役”条目：乌克兰军队于 2024 年 8 月 6 日进入俄罗斯库尔斯克州，最多时声称控制约 1,250 平方公里；2024 年 11 月起朝鲜军队在俄方一边作战；到 2025 年 3 月，乌军大部已撤出。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Kursk_campaign",
       "note": {
         "en": "Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
         "zh": "本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
@@ -1457,18 +1285,6 @@
       }
     },
     {
-      "id": "S447",
-      "text": {
-        "en": "Wikipedia, 'Samashki massacre': Human Rights Watch, Amnesty International and village elders put the number of people executed or killed by Russian Interior Ministry forces at Samashki on 7–8 April 1995 at up to 300; the ICRC spoke of about 250 civilians.",
-        "zh": "维基百科“萨马什基屠杀”条目：人权观察、国际特赦组织和村中长老认为，1995 年 4 月 7 日至 8 日俄罗斯内务部部队在萨马什基处决或杀害的人多达 300 人；红十字国际委员会说约 250 名平民。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Samashki_massacre",
-      "note": {
-        "en": "Upper end; lower end [S427]. Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
-        "zh": "区间上限；下限见 [S427]。本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
-      }
-    },
-    {
       "id": "S448",
       "text": {
         "en": "Wikipedia, 'Budyonnovsk hospital hostage crisis': the official total was at least 129 killed and 415 injured.",
@@ -1481,15 +1297,627 @@
       }
     },
     {
-      "id": "S449",
+      "id": "S250",
       "text": {
-        "en": "Wikipedia, 'Moscow theater hostage crisis': on 23–26 October 2002 gunmen held about 850 to 900 people in the Dubrovka theatre; about 130 hostages died, most from the gas the security forces pumped into the building before storming it.",
-        "zh": "维基百科“莫斯科剧院人质事件”条目：2002 年 10 月 23 日至 26 日，武装分子在杜布罗夫卡剧院扣押约 850 至 900 人；约 130 名人质死亡，多数死于安全部队强攻前灌入楼内的气体。"
+        "en": "Glenn E. Curtis (ed.), Russia: A Country Study (Washington: GPO for the Library of Congress, 1996), 'Early History': in 1223 an army of Kyivan Rus' was defeated by the Mongols at the Kalka River; a Russian army defeated the Golden Horde at Kulikovo in 1380; tribute to the Horde continued until about 1480.",
+        "zh": "格伦·柯蒂斯主编《俄罗斯国别研究》（美国国会图书馆，1996），“早期历史”一节：1223 年基辅罗斯的军队在卡尔卡河被蒙古人击败；1380 年俄罗斯军队在库利科沃击败金帐汗国；向汗国纳贡一直持续到约 1480 年。"
       },
-      "url": "https://en.wikipedia.org/wiki/Moscow_theater_hostage_crisis",
+      "url": "http://countrystudies.us/russia/2.htm",
       "note": {
-        "en": "Atlas could read only the Wikipedia article for this figure; it is cited here as an index, not checked against the original.",
-        "zh": "本书只读到维基百科条目中的这一数字，这里作为索引引用，未与原始出处核对。"
+        "en": "Read 11 December 2026 in the public-domain text mirrored at countrystudies.us.",
+        "zh": "2026 年 12 月 11 日阅读，读的是 countrystudies.us 转载的公有领域文本。"
+      }
+    },
+    {
+      "id": "S251",
+      "text": {
+        "en": "Glenn E. Curtis (ed.), Russia: A Country Study (Washington: GPO for the Library of Congress, 1996), 'Muscovy': in 1565 Ivan IV divided Muscovy into two parts, creating the oprichnina, which he abandoned in 1572; the Truce of Andrusovo (1667) split Ukraine along the Dnieper; by the Treaty of Nerchinsk (1689) Muscovy gave up its claims to the Amur valley.",
+        "zh": "格伦·柯蒂斯主编《俄罗斯国别研究》（美国国会图书馆，1996），“莫斯科公国”一节：1565 年伊凡四世把莫斯科公国一分为二，设立特辖区，1572 年废止；1667 年《安德鲁索沃停战协定》以第聂伯河分割乌克兰；1689 年《尼布楚条约》中莫斯科放弃对黑龙江流域的要求。"
+      },
+      "url": "http://countrystudies.us/russia/3.htm",
+      "note": {
+        "en": "Read 11 December 2026 in the public-domain text mirrored at countrystudies.us.",
+        "zh": "2026 年 12 月 11 日阅读，读的是 countrystudies.us 转载的公有领域文本。"
+      }
+    },
+    {
+      "id": "S252",
+      "text": {
+        "en": "Glenn E. Curtis (ed.), Russia: A Country Study (Washington: GPO for the Library of Congress, 1996), 'Chronology of Important Events': 1242 Aleksandr Nevskiy defends Novgorod against the Teutonic Knights; 1380 Kulikovo; 1565 oprichnina; 1654 Pereyaslavl; 1667 Andrusovo; 1689 Nerchinsk; 1858 Treaty of Aigun, northern bank of the Amur ceded; 1860 Treaty of Beijing, Ussuri region awarded to Russia; 1861 emancipation of the serfs; 1875 Kuril Islands yielded to Japan in exchange for Sakhalin.",
+        "zh": "格伦·柯蒂斯主编《俄罗斯国别研究》（美国国会图书馆，1996），“大事年表”：1242 年亚历山大·涅夫斯基保卫诺夫哥罗德，抵御条顿骑士团；1380 年库利科沃之战；1565 年特辖制；1654 年佩列亚斯拉夫；1667 年安德鲁索沃；1689 年尼布楚；1858 年《瑷珲条约》，黑龙江北岸割让；1860 年《北京条约》，乌苏里地区归俄；1861 年解放农奴；1875 年以千岛群岛换取库页岛。"
+      },
+      "url": "http://countrystudies.us/russia/92.htm",
+      "note": {
+        "en": "Read 11 December 2026 (countrystudies.us mirror). It gives years only; days come from the other sources cited with each event.",
+        "zh": "2026 年 12 月 11 日阅读（countrystudies.us 转载）。只给年份，具体日期见各事件所注的其他来源。"
+      }
+    },
+    {
+      "id": "S253",
+      "text": {
+        "en": "Glenn E. Curtis (ed.), Russia: A Country Study (Washington: GPO for the Library of Congress, 1996), 'Transformation of Russia in the Nineteenth Century': in 1861 Alexander II proclaimed the emancipation of about 20 million privately held serfs; the Trans-Siberian Railway was completed from Moscow to Vladivostok in 1904.",
+        "zh": "格伦·柯蒂斯主编《俄罗斯国别研究》（美国国会图书馆，1996），“19 世纪俄国的转变”一节：1861 年亚历山大二世宣布解放约 2,000 万私有农奴；西伯利亚大铁路 1904 年从莫斯科修通到符拉迪沃斯托克。"
+      },
+      "url": "http://countrystudies.us/russia/6.htm",
+      "note": {
+        "en": "Read 11 December 2026 in the public-domain text mirrored at countrystudies.us.",
+        "zh": "2026 年 12 月 11 日阅读，读的是 countrystudies.us 转载的公有领域文本。"
+      }
+    },
+    {
+      "id": "S254",
+      "text": {
+        "en": "Robert L. Worden and Andrea Matles Savada (eds), Mongolia: A Country Study (Washington: GPO for the Library of Congress, 1989), 'Caught Between the Russians and the Manchus' and 'The End of Independence': by the Treaty of Nerchinsk (1689) the Russians agreed to abandon Albazin and the area north of the Amur; in May 1691 the Kangxi emperor called a kuriltai of the principal Khalkha chiefs at Dolonnur, where they acknowledged Manchu overlordship in return for protection against the Dzungars; the Treaty of Kiakhta (1727) fixed the border between the parts of Mongolia under China and under Russia.",
+        "zh": "罗伯特·沃登、安德烈娅·萨瓦达主编《蒙古国别研究》（美国国会图书馆，1989），“夹在俄国人与满洲人之间”“独立的终结”两节：1689 年《尼布楚条约》中俄国人同意放弃雅克萨和黑龙江以北地区；1691 年 5 月康熙皇帝在多伦诺尔召集喀尔喀主要首领会盟，他们承认满洲的宗主地位，换取对准噶尔的保护；1727 年《恰克图条约》划定中国治下与俄国治下蒙古地区的边界。"
+      },
+      "url": "http://countrystudies.us/mongolia/24.htm",
+      "note": {
+        "en": "Read 11 December 2026 (countrystudies.us mirror; the Dolon Nor passage is on the next page, mongolia/25.htm).",
+        "zh": "2026 年 12 月 11 日阅读（countrystudies.us 转载；多伦会盟一段在下一页 mongolia/25.htm）。"
+      }
+    },
+    {
+      "id": "S255",
+      "text": {
+        "en": "Robert L. Worden and Andrea Matles Savada (eds), Mongolia: A Country Study (Washington: GPO for the Library of Congress, 1989), 'Period of Autonomy, 1911–21': on 1 December 1911 Outer Mongolia in effect proclaimed its independence, and on 28 December the Jebtsundamba Khutuktu became Bogdo Khan; the Treaty of Kiakhta of 25 May 1915 formalised Mongolian autonomy; in October 1919 a Chinese warlord army occupied the capital; in October 1920 Baron von Ungern-Sternberg invaded from Siberia and in February 1921 drove the Chinese out of the capital; by early July 1921 Mongolian and Soviet forces had driven his troops out, and on 11 July a new government was formed under a limited monarchy.",
+        "zh": "罗伯特·沃登、安德烈娅·萨瓦达主编《蒙古国别研究》（美国国会图书馆，1989），“自治时期（1911—1921）”一节：1911 年 12 月 1 日外蒙古实际上宣布独立，12 月 28 日哲布尊丹巴呼图克图成为博格达汗；1915 年 5 月 25 日的《恰克图协定》确认蒙古自治；1919 年 10 月一支中国军阀部队占领首都；1920 年 10 月恩琴男爵从西伯利亚攻入，1921 年 2 月把中国军队赶出首都；到 1921 年 7 月初，蒙古和苏俄军队赶走了他的部队，7 月 11 日成立了实行有限君主制的新政府。"
+      },
+      "url": "http://countrystudies.us/mongolia/26.htm",
+      "note": {
+        "en": "Read 11 December 2026 in the public-domain text mirrored at countrystudies.us.",
+        "zh": "2026 年 12 月 11 日阅读，读的是 countrystudies.us 转载的公有领域文本。"
+      }
+    },
+    {
+      "id": "S256",
+      "text": {
+        "en": "Robert L. Worden and Andrea Matles Savada (eds), Mongolia: A Country Study (Washington: GPO for the Library of Congress, 1989), 'Revolutionary Transformation, 1921–24': von Ungern-Sternberg was captured in August 1921; the Jebtsundamba Khutuktu died on 20 May 1924; on 25 November 1924 the Mongolian People's Republic was formally established; Tannu Tuva had been a Russian protectorate between 1914 and 1917.",
+        "zh": "罗伯特·沃登、安德烈娅·萨瓦达主编《蒙古国别研究》（美国国会图书馆，1989），“革命转变（1921—1924）”一节：恩琴 1921 年 8 月被俘；哲布尊丹巴呼图克图 1924 年 5 月 20 日去世；1924 年 11 月 25 日蒙古人民共和国正式成立；唐努图瓦 1914 至 1917 年是俄国的保护地。"
+      },
+      "url": "http://countrystudies.us/mongolia/27.htm",
+      "note": {
+        "en": "Read 11 December 2026 (countrystudies.us mirror). Other sources give 26 November 1924 for the proclamation, so the event is dated to the month.",
+        "zh": "2026 年 12 月 11 日阅读（countrystudies.us 转载）。别的来源把宣布成立的日期写作 1924 年 11 月 26 日，所以事件只标到月份。"
+      }
+    },
+    {
+      "id": "S257",
+      "text": {
+        "en": "'Ems Ukase', Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies): a secret decree of 30 May 1876 aimed at stopping the printing and import of Ukrainian books; it continued the circular of Interior Minister Petr Valuev of 1863.",
+        "zh": "“埃姆斯敕令”条，《乌克兰百科全书》网络版（加拿大乌克兰研究所）：1876 年 5 月 30 日的秘密敕令，目的是禁止印刷和输入乌克兰语书籍；它延续了内务大臣彼得·瓦卢耶夫 1863 年的通令。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CE%5CM%5CEmsUkase.htm",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S258",
+      "text": {
+        "en": "'Valuev, Petr', Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies): his secret instruction of 1863 banned religious, educational and other publications in Ukrainian, except belles lettres.",
+        "zh": "“瓦卢耶夫，彼得”条，《乌克兰百科全书》网络版（加拿大乌克兰研究所）：他 1863 年的秘密指令禁止出版乌克兰语的宗教、教育等书籍，文学作品除外。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CV%5CA%5CValuevPetr.htm",
+      "note": {
+        "en": "Read 11 December 2026. The two entries give different days in 1863 (20 June and 30 July), probably Old and New Style; the text gives only the year.",
+        "zh": "2026 年 12 月 11 日阅读。两个条目给出的 1863 年日期不同（6 月 20 日和 7 月 30 日），可能是新旧历之差；正文只写年份。"
+      }
+    },
+    {
+      "id": "S259",
+      "text": {
+        "en": "'Andrusovo, Treaty of', Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies) (from the Encyclopedia of Ukraine, vol. 1, 1984): signed in January 1667 in the village of Andrusovo near Smolensk; it divided Ukraine along the Dnieper, the Right Bank to Poland and the Left Bank to Muscovy; Kyiv was to stay in Muscovite hands for two years but was kept permanently, confirmed by the Eternal Peace of 1686.",
+        "zh": "“安德鲁索沃条约”条，《乌克兰百科全书》网络版（加拿大乌克兰研究所）（原载《乌克兰百科全书》第 1 卷，1984）：1667 年 1 月在斯摩棱斯克附近的安德鲁索沃村签订；以第聂伯河分割乌克兰，右岸归波兰，左岸归莫斯科；基辅原定由莫斯科管两年，结果被永久保留，1686 年的《永久和约》予以确认。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CA%5CN%5CAndrusovoTreatyof.htm",
+      "note": {
+        "en": "Read 11 December 2026. The entry dates the signing 13 January 1667; [S22] gives 30 January (Old Style).",
+        "zh": "2026 年 12 月 11 日阅读。该条目把签订日期写作 1667 年 1 月 13 日；[S22] 写作 1 月 30 日（旧历）。"
+      }
+    },
+    {
+      "id": "S260",
+      "text": {
+        "en": "'Algirdas', Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies): in 1363 Algirdas defeated the Tatar army at Syni Vody (Blue Waters) and annexed the Kyiv land.",
+        "zh": "“阿尔吉尔达斯”条，《乌克兰百科全书》网络版（加拿大乌克兰研究所）：1363 年阿尔吉尔达斯在蓝水河击败鞑靼军队，吞并基辅地区。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CA%5CL%5CAlgirdas.htm",
+      "note": {
+        "en": "Read 11 December 2026. Other accounts date the battle to 1362, so the text says 1362 or 1363.",
+        "zh": "2026 年 12 月 11 日阅读。另有记载把这场战役定在 1362 年，所以正文写“1362 或 1363 年”。"
+      }
+    },
+    {
+      "id": "S261",
+      "text": {
+        "en": "'Crimean Tatars', Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies): religious and economic repression after the Russian annexation of 1783 caused the mass migration of Crimean Tatars to Turkey; in 1775 there were estimated to be about 200,000 Tatars in Crimea.",
+        "zh": "“克里米亚鞑靼人”条，《乌克兰百科全书》网络版（加拿大乌克兰研究所）：1783 年俄国吞并之后的宗教和经济压迫，使克里米亚鞑靼人大批迁往土耳其；1775 年克里米亚估计约有 20 万鞑靼人。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CC%5CR%5CCrimeanTatars.htm",
+      "note": {
+        "en": "Read 11 December 2026. Its estimate of the Tatar population is lower than Markevich's in [S202].",
+        "zh": "2026 年 12 月 11 日阅读。它对鞑靼人口的估计低于 [S202] 中马尔克维奇的数字。"
+      }
+    },
+    {
+      "id": "S262",
+      "text": {
+        "en": "US National Park Service, Sitka National Historical Park, 'The Battle of 1804': after the Battle of Old Sitka in 1802, in which the Tlingit destroyed the Russian post, the Russians landed in front of the Tlingit fort on 1 October 1804; the Tlingit repulsed the first assault, then withdrew on the 'Survival March', and the Russians built Novoarkhangelsk (New Archangel) on the site.",
+        "zh": "美国国家公园管理局，锡特卡国家历史公园，《1804 年之战》：1802 年“老锡特卡之战”中特林吉特人摧毁了俄国据点；1804 年 10 月 1 日俄国人在特林吉特人的堡垒前登陆，特林吉特人击退了第一次进攻，随后经“求生之行”撤走，俄国人在原地建起新阿尔汉格尔斯克。"
+      },
+      "url": "https://www.nps.gov/sitk/learn/historyculture/battle1804.htm",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S263",
+      "text": {
+        "en": "US National Park Service, National Historic Landmark 'Three Saints Bay Site': founded in August 1784 by Grigorii Shelikhov, the first Russian colony in America; it moved to the site of today's Kodiak town in 1792.",
+        "zh": "美国国家公园管理局，国家历史地标“三圣湾遗址”：1784 年 8 月格里戈里·舍利霍夫建立，是俄国在美洲的第一个殖民点；1792 年迁到今天的科迪亚克镇所在地。"
+      },
+      "url": "https://www.nps.gov/places/three-saints-bay-site.htm",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S264",
+      "text": {
+        "en": "Alutiiq Museum (Kodiak), 'Awa'uq – Refuge Rock: Conquest of Kodiak', Alutiiq Traditions, p. 67, drawing on Lydia Black, 'The Russian Conquest of Kodiak' (1992): in 1784 about 2,000 Alutiiq people retreated to the sea stack Awa'uq; 71 Russians surrounded it for five days and attacked; about 300 Alutiiq were killed or drowned trying to escape and about 1,000 were taken hostage; by 1824 the Alutiiq population had fallen from about 8,000 to under 2,900.",
+        "zh": "阿留提克博物馆（科迪亚克）《Awa'uq——避难岩：科迪亚克的征服》，《阿留提克传统》第 67 页，依据莉迪亚·布莱克《俄国对科迪亚克的征服》（1992）：1784 年约 2,000 名阿卢提克人退守海中岩柱 Awa'uq；71 名俄国人包围五天后发起进攻；约 300 名阿卢提克人被杀或在逃跑时淹死，约 1,000 人被扣为人质；到 1824 年，阿卢提克人口从约 8,000 降到不足 2,900。"
+      },
+      "url": "https://alutiiqmuseum.org/wp-content/uploads/2025/09/Refuge-Rock-25.pdf",
+      "note": {
+        "en": "Read 11 December 2026. The museum notes that some accounts give much higher death tolls.",
+        "zh": "2026 年 12 月 11 日阅读。博物馆指出，有的记载给出的死亡人数高得多。"
+      }
+    },
+    {
+      "id": "S265",
+      "text": {
+        "en": "US National Park Service, Aleutian Islands World War II National Historic Area, 'Unangax̂ History and Culture': before contact with Russians the Unangax̂ (Aleut) population is estimated at 15,000–18,000; by the end of the Russian presence only 2,500 remained; Russians forced many Unangax̂ to hunt for them, often with violence.",
+        "zh": "美国国家公园管理局，阿留申群岛二战国家历史区《乌南加克斯人的历史与文化》：与俄国人接触之前，乌南加克斯人（阿留申人）估计有 1.5 万至 1.8 万；俄国人离开时只剩 2,500 人；俄国人常用暴力逼许多乌南加克斯人替他们狩猎。"
+      },
+      "url": "https://www.nps.gov/aleu/learn/historyculture/unangax-history-and-culture.htm",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S266",
+      "text": {
+        "en": "Arnulf Scriba, 'Kriegsgefangenschaft', LeMO – Lebendiges Museum Online, Deutsches Historisches Museum, 18 September 2015: about 5.7 million Red Army soldiers fell into German captivity, of whom 3.3 million did not survive; about two million had died by February 1942.",
+        "zh": "阿诺尔夫·斯克里巴《战俘》，德国历史博物馆“LeMO 在线活历史博物馆”，2015 年 9 月 18 日：约 570 万红军士兵落入德军之手，其中 330 万人没能活下来；到 1942 年 2 月已有约 200 万人死去。"
+      },
+      "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/kriegsgefangenschaft",
+      "note": {
+        "en": "Read in German 11 December 2026; the same figures as the USHMM encyclopedia used in the Second World War topic.",
+        "zh": "2026 年 12 月 11 日读德文原文；与二战主题所用美国大屠杀纪念馆百科的数字一致。"
+      }
+    },
+    {
+      "id": "S267",
+      "text": {
+        "en": "Ministry of Foreign Affairs of Ukraine, statement on the Day of Remembrance of the Victims of the Holodomors, 22 November 2025 (Government of Ukraine portal): to date 28 countries, the European Parliament, the Parliamentary Assembly of the Council of Europe and the Baltic Assembly have recognised the Holodomor as genocide of the Ukrainian people.",
+        "zh": "乌克兰外交部大饥荒受难者纪念日声明，2025 年 11 月 22 日（乌克兰政府门户网站）：迄今已有 28 个国家以及欧洲议会、欧洲委员会议会大会和波罗的海议会承认霍洛多莫尔是对乌克兰人民的种族灭绝。"
+      },
+      "url": "https://www.kmu.gov.ua/en/news/zaiava-mzs-do-dnia-pamiati-zhertv-holodomoriv",
+      "note": {
+        "en": "Read 11 December 2026. Ukraine's official count; Wikipedia's higher count [S222] also includes government statements.",
+        "zh": "2026 年 12 月 11 日阅读。乌克兰官方统计；维基百科的数字 [S222] 较高，因为把政府声明也算在内。"
+      }
+    },
+    {
+      "id": "S268",
+      "text": {
+        "en": "Aurélie Campana, 'Sürgün: The Crimean Tatars' deportation and exile', Mass Violence & Resistance, Sciences Po, 16 June 2008: from 18 May 1944 about 180,014 Crimean Tatars were deported in three days; an official document gives 44,887 deaths among special settlers from Crimea in 1944–1945 (19.6 per cent); a Crimean Tatar survey of the 1960s gives 109,956 dead out of 238,500 (46.2 per cent) by 1 January 1947.",
+        "zh": "奥蕾莉·康帕纳《流放：克里米亚鞑靼人的驱逐与流亡》，巴黎政治学院“大规模暴力与抵抗”网站，2008 年 6 月 16 日：1944 年 5 月 18 日起，三天内约 180,014 名克里米亚鞑靼人被驱逐；官方文件记载 1944—1945 年来自克里米亚的特别移民死亡 44,887 人（19.6%）；1960 年代克里米亚鞑靼人自己的调查称，到 1947 年 1 月 1 日，238,500 名被逐者中死亡 109,956 人（46.2%）。"
+      },
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/suerguen-crimean-tatars-deportation-and-exile.html",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S269",
+      "text": {
+        "en": "Viktor Dyatlov (Irkutsk State University), 'The Blagoveshchensk Drowning – Story of How Phobias Become a Reality', Sensus Historiae 8, no. 3 (2012), pp. 71–90, doi:10.14746/sh.2012.08.3.005: in 1900, over a few days, approximately five thousand Chinese were killed, drowned in the Amur.",
+        "zh": "维克多·佳特洛夫（伊尔库茨克国立大学）《布拉戈维申斯克溺杀：恐惧如何变成现实》，《历史感》第 8 卷第 3 期（2012），第 71—90 页：1900 年，几天之内约 5,000 名中国人被杀，被淹死在黑龙江里。"
+      },
+      "url": "https://pressto.amu.edu.pl/index.php/sh/article/view/58492",
+      "note": {
+        "en": "Abstract read 11 December 2026; the full text would not open.",
+        "zh": "2026 年 12 月 11 日读摘要；全文无法打开。"
+      }
+    },
+    {
+      "id": "S270",
+      "text": {
+        "en": "Peter J. Potichnyj, 'Pogrom', Encyclopedia of Ukraine, vol. 4 (1993), Internet Encyclopedia of Ukraine: following the statistician Nahum Gergel, 887 major and 349 lesser pogroms in Ukraine in 1918–1920 killed 31,071 people, and other estimates run as high as 60,000; troops of the Directory (the Ukrainian People's Republic) were responsible for 40 per cent of the pogroms and nearly 54 per cent of the deaths, independent otamans for 28.8 per cent and 26 per cent, and Denikin's Volunteer Army for 20.6 per cent of the pogroms and nearly 17 per cent of the deaths.",
+        "zh": "彼得·波蒂赫尼《屠犹》，《乌克兰百科全书》第 4 卷（1993），网络版：据统计学家纳胡姆·格格尔的数字，1918—1920 年乌克兰发生大规模屠犹 887 起、较小的袭击 349 起，死亡 31,071 人，另有估计高达 6 万；督政府（乌克兰人民共和国）军队造成的屠犹占 40%、死亡近 54%，各路独立首领占 28.8% 和 26%，邓尼金的志愿军占屠犹的 20.6%、死亡的近 17%。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CO%5CPogrom.htm",
+      "note": {
+        "en": "Read 11 December 2026. Gergel's count covers 1918–1920 and is lower than Veidlinger's later estimate [S214].",
+        "zh": "2026 年 12 月 11 日阅读。格格尔的统计只到 1920 年，低于维德林格后来的估计 [S214]。"
+      }
+    },
+    {
+      "id": "S271",
+      "text": {
+        "en": "Jennifer Popowycz, 'The 1941 NKVD Prison Massacres in Western Ukraine', The National WWII Museum, 7 June 2021: from 23 June 1941, over about eight days, the NKVD killed between 10,000 and 40,000 people in dozens of prisons; exact numbers cannot be determined.",
+        "zh": "珍妮弗·波波维奇《1941 年西乌克兰的内务人民委员部监狱屠杀》，美国国家二战博物馆，2021 年 6 月 7 日：1941 年 6 月 23 日起约八天里，内务人民委员部在几十所监狱里杀害了 1 万到 4 万人；确切人数无法确定。"
+      },
+      "url": "https://www.nationalww2museum.org/war/articles/1941-nkvd-prison-massacres-western-ukraine",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S272",
+      "text": {
+        "en": "Mikhail Nakonechnyi, '\"Factory of invalids\": Mortality, disability and early release on medical grounds in GULAG, 1930–1955', DPhil thesis, University of Oxford (2020), doi:10.5287/ora-4rnpkd5j4: about one million prisoners were released as invalids, an estimated 800,000–850,000 of whom died soon after, which raises the death toll caused by Gulag imprisonment to about 2.5 million (prisoners only).",
+        "zh": "米哈伊尔·纳科涅奇内《“残废工厂”：古拉格中的死亡、致残与因病提前释放，1930—1955》，牛津大学博士论文（2020）：约 100 万犯人因病残被释放，估计其中 80 万至 85 万人很快死去，使古拉格关押造成的死亡增至约 250 万（仅指犯人）。"
+      },
+      "url": "https://ora.ox.ac.uk/objects/uuid:f81e082c-a3b1-46a8-993c-4a134c199d89",
+      "note": {
+        "en": "Abstract read 11 December 2026; the thesis itself was not read.",
+        "zh": "2026 年 12 月 11 日读摘要；论文正文未读。"
+      }
+    },
+    {
+      "id": "S273",
+      "text": {
+        "en": "Michael Ellman, 'The 1947 Soviet famine and the entitlement approach to famines', Cambridge Journal of Economics 24, no. 5 (2000), pp. 603–630, doi:10.1093/cje/24.5.603: using declassified archives, the best current estimate of excess deaths in the famine is 1.0–1.5 million; the state held enough grain to have fed all who starved.",
+        "zh": "迈克尔·埃尔曼《1947 年苏联饥荒与饥荒的“权利”分析》，《剑桥经济学杂志》第 24 卷第 5 期（2000），第 603—630 页：根据解密档案，目前对这次饥荒超额死亡的最佳估计是 100 万至 150 万；国家手里的粮食本可以养活所有饿死的人。"
+      },
+      "url": "https://doi.org/10.1093/cje/24.5.603",
+      "note": {
+        "en": "Abstract read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日读摘要。"
+      }
+    },
+    {
+      "id": "S274",
+      "text": {
+        "en": "The National WWII Museum (New Orleans), 'Research Starters: Worldwide Deaths in World War II': Soviet Union 8.8–10.7 million military dead and 24 million dead in total, military and civilian.",
+        "zh": "美国国家二战博物馆（新奥尔良）《二战全球死亡人数》：苏联军人死亡 880 万至 1,070 万，军民合计 2,400 万。"
+      },
+      "url": "https://www.nationalww2museum.org/students-teachers/student-resources/research-starters/research-starters-worldwide-deaths-world-war",
+      "note": {
+        "en": "Read 11 December 2026; the same source as the Second World War topic.",
+        "zh": "2026 年 12 月 11 日阅读；与二战主题所用来源相同。"
+      }
+    },
+    {
+      "id": "S275",
+      "text": {
+        "en": "TASS, 23 January 2025, citing the Russian Ministry of Defence: irretrievable Soviet losses in the war totalled 26.6 million people, about 8.7 million of them military personnel.",
+        "zh": "塔斯社 2025 年 1 月 23 日援引俄罗斯国防部：苏联在战争中的不可挽回损失共 2,660 万人，其中军人约 870 万。"
+      },
+      "url": "https://tass.com/politics/1903231/amp",
+      "note": {
+        "en": "Read 11 December 2026; the same source as the Second World War topic. The figure is the Russian government's.",
+        "zh": "2026 年 12 月 11 日阅读；与二战主题所用来源相同。这是俄罗斯政府的数字。"
+      }
+    },
+    {
+      "id": "S276",
+      "text": {
+        "en": "Robert L. Worden and Andrea Matles Savada (eds), Mongolia: A Country Study (Washington: GPO for the Library of Congress, 1989), 'Relations with the Soviet Union': in July 1986 Gorbachev announced a plan to withdraw Soviet troops from Mongolia; in February 1989 a Soviet deputy foreign minister spoke of withdrawing 75 per cent of Soviet land forces, and the plans were announced as finalised on 7 March 1989.",
+        "zh": "罗伯特·沃登、安德烈娅·萨瓦达主编《蒙古国别研究》（美国国会图书馆，1989），“与苏联的关系”一节：1986 年 7 月戈尔巴乔夫宣布从蒙古撤军的计划；1989 年 2 月苏联一位副外长谈到撤出 75% 的苏联陆军，1989 年 3 月 7 日宣布撤军计划已经确定。"
+      },
+      "url": "http://countrystudies.us/mongolia/64.htm",
+      "note": {
+        "en": "Read 11 December 2026 in the public-domain text mirrored at countrystudies.us.",
+        "zh": "2026 年 12 月 11 日阅读，读的是 countrystudies.us 转载的公有领域文本。"
+      }
+    },
+    {
+      "id": "S450",
+      "text": {
+        "en": "European Court of Human Rights, factsheet 'Terrorism and the European Convention on Human Rights' (February 2024), on Tagayeva and Others v. Russia (judgment of 13 April 2017): the terrorists held over 1,000 people, most of them children, in School No. 1 in Beslan; over 330 people died, including over 180 children; Russia violated the right to life by failing to act on warnings, failing to investigate effectively, and through deficient planning and an indiscriminate and disproportionate use of force.",
+        "zh": "欧洲人权法院《恐怖主义与〈欧洲人权公约〉》情况说明（2024 年 2 月），关于“塔加耶娃等诉俄罗斯案”（2017 年 4 月 13 日判决）：恐怖分子在别斯兰第一中学扣押 1,000 多人，多数是儿童；330 多人死亡，其中儿童 180 多名；法院认定俄罗斯事先得到警告却未采取措施、未进行有效调查，营救行动规划有缺陷、使用武力不加区分且不成比例，违反了生命权。"
+      },
+      "url": "https://www.echr.coe.int/documents/d/echr/fs_terrorism_eng",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S451",
+      "text": {
+        "en": "European Court of Human Rights, judgment in Tagayeva and Others v. Russia (13 April 2017), §§ 25 and 100: 1,128 people were taken hostage, about 800 of them children; about 330 bodies were found, including those of over 180 children.",
+        "zh": "欧洲人权法院“塔加耶娃等诉俄罗斯案”判决（2017 年 4 月 13 日）第 25、100 段：1,128 人被扣为人质，其中约 800 名儿童；找到约 330 具遗体，其中儿童 180 多名。"
+      },
+      "url": "https://www.questionegiustizia.it/data/doc/1396/case_of_tagayeva_and_others_v_russia.pdf",
+      "note": {
+        "en": "Read 11 December 2026 in a copy of the judgment; the Court's own database returned no content.",
+        "zh": "2026 年 12 月 11 日阅读判决副本；法院自己的判例库没有返回内容。"
+      }
+    },
+    {
+      "id": "S452",
+      "text": {
+        "en": "European Court of Human Rights, judgment in Finogenov and Others v. Russia (20 December 2011): more than 900 people were held at gunpoint for three days in the Dubrovka theatre in Moscow; according to the investigators, 129 hostages died; the Court found that the rescue operation was inadequately planned and carried out, but that the decision to use force and gas did not in itself violate the right to life.",
+        "zh": "欧洲人权法院“菲诺格诺夫等诉俄罗斯案”判决（2011 年 12 月 20 日）：莫斯科杜布罗夫卡剧院里 900 多人被持枪扣押三天；据调查机关统计，129 名人质死亡；法院认定救援行动规划和实施不当，但使用武力和气体的决定本身不违反生命权。"
+      },
+      "url": "https://www.hr-dp.org/files/2013/09/05/CASE_OF_FINOGENOV_AND_OTHERS_v._RUSSIA_.pdf",
+      "note": {
+        "en": "Read 11 December 2026 in a copy of the judgment hosted by a human rights organisation.",
+        "zh": "2026 年 12 月 11 日阅读一家人权组织网站上的判决副本。"
+      }
+    },
+    {
+      "id": "S453",
+      "text": {
+        "en": "Amnesty International, 'Russian Federation: What justice for Chechnya's disappeared?' (EUR 46/020/2007), 23 May 2007: estimates put the number of people killed in Chechnya since 1999 at up to 25,000; the human rights group Memorial estimated that 3,000 to 5,000 people had gone missing since 1999, in most cases allegedly at the hands of state agents.",
+        "zh": "国际特赦组织《俄罗斯联邦：车臣“失踪者”的正义何在？》（EUR 46/020/2007），2007 年 5 月 23 日：据估计，1999 年以来车臣死亡人数多达 2.5 万；人权组织“纪念”估计 1999 年以来有 3,000 到 5,000 人失踪，多数据称是国家人员所为。"
+      },
+      "url": "https://www.amnesty.org/en/wp-content/uploads/2021/07/eur460202007en.pdf",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S454",
+      "text": {
+        "en": "Amnesty International, 'Russian Federation: Brief summary of concerns about human rights violations in the Chechen Republic' (EUR 46/020/1996), 31 March 1996: since December 1994 between 20,000 and 30,000 civilians had been killed, many in indiscriminate attacks by federal forces; in April 1995 more than 250 civilians were reportedly killed by Russian forces in Samashki; in June 1995 armed Chechens took some 1,000 people hostage in Budyonnovsk and killed more than 100 civilians.",
+        "zh": "国际特赦组织《俄罗斯联邦：车臣共和国人权问题简要说明》（EUR 46/020/1996），1996 年 3 月 31 日：1994 年 12 月以来已有 2 万到 3 万平民被杀，许多死于联邦军队不加区分的攻击；1995 年 4 月俄军据报在萨马什基杀害 250 多名平民；1995 年 6 月车臣武装在布琼诺夫斯克扣押约 1,000 名人质，杀害 100 多名平民。"
+      },
+      "url": "https://www.amnesty.org/ar/wp-content/uploads/2021/06/eur460201996en.pdf",
+      "note": {
+        "en": "Read 11 December 2026. Written in March 1996, before the war ended in August.",
+        "zh": "2026 年 12 月 11 日阅读。写于 1996 年 3 月，当时战争尚未在 8 月结束。"
+      }
+    },
+    {
+      "id": "S455",
+      "text": {
+        "en": "District Court of The Hague, judgment in the MH17 criminal case (ECLI:NL:RBDHA:2022:14037), 17 November 2022: flight MH17 crashed on 17 July 2014, killing all 298 people on board; the court sentenced three men in their absence to life imprisonment and acquitted a fourth; it found that the Russian Federation had overall control over the 'DPR' from mid-May 2014 at least until the crash, and that the Buk launcher came from and was returned to Russia.",
+        "zh": "海牙地区法院 MH17 刑事案判决（ECLI:NL:RBDHA:2022:14037），2022 年 11 月 17 日：MH17 航班 2014 年 7 月 17 日坠毁，机上 298 人全部遇难；法院缺席判处三人无期徒刑，宣告一人无罪；认定俄罗斯联邦至少从 2014 年 5 月中旬到坠机时对“顿涅茨克人民共和国”实行全面控制，“山毛榉”导弹发射车从俄罗斯运来、事后运回俄罗斯。"
+      },
+      "url": "https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBDHA:2022:14037",
+      "note": {
+        "en": "Read 11 December 2026 through the Dutch judiciary's open-data service; the court's own site refused a secure connection.",
+        "zh": "2026 年 12 月 11 日经荷兰司法机构开放数据服务阅读；法院网站拒绝安全连接。"
+      }
+    },
+    {
+      "id": "S456",
+      "text": {
+        "en": "Office of the UN High Commissioner for Human Rights, 'Treatment of prisoners of war and persons hors de combat in the context of the armed attack by the Russian Federation against Ukraine, 24 February 2022 – 23 February 2023', 24 March 2023: on the night of 28–29 July 2022 at least 50 Ukrainian prisoners of war were killed and many more injured in a barrack holding 193 prisoners at penal colony No. 120 near Olenivka; the mission also documented summary executions of Ukrainian prisoners by Russian forces and of at least 25 Russian prisoners by Ukrainian forces.",
+        "zh": "联合国人权事务高级专员办事处《俄罗斯联邦对乌克兰武装攻击中战俘和失去战斗力人员的待遇（2022 年 2 月 24 日—2023 年 2 月 23 日）》，2023 年 3 月 24 日：2022 年 7 月 28 日至 29 日夜，奥列尼夫卡附近第 120 号劳改营一座关押 193 名战俘的营房里，至少 50 名乌克兰战俘死亡、多人受伤；监察团还记录了俄军即决处决乌克兰战俘、乌军即决处决至少 25 名俄军战俘的事件。"
+      },
+      "url": "https://ukraine.un.org/sites/default/files/2023-03/23-03-24-Ukraine-thematic-report-POWs-ENG.pdf",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S457",
+      "text": {
+        "en": "United Nations in Ukraine, press release 'Olenivka: two years since the deadly strike', 25 July 2024: at least 50 Ukrainian prisoners of war were killed and 151 injured; the UN Human Rights Office concluded that the explosions were not caused by a HIMARS rocket but could not determine the weapon or where it came from; UN monitors were denied access.",
+        "zh": "联合国驻乌克兰机构新闻稿《奥列尼夫卡：致命袭击两周年》，2024 年 7 月 25 日：至少 50 名乌克兰战俘死亡、151 人受伤；联合国人权办事处认定爆炸不是“海马斯”火箭弹造成的，但无法确定是什么武器、从哪里来；联合国监察人员未获准进入现场。"
+      },
+      "url": "https://ukraine.un.org/en/node/274954",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S458",
+      "text": {
+        "en": "UN News, 'Ukrainian and Russian POWs tortured and ill-treated: OHCHR', 15 November 2022: the UN human rights monitoring mission interviewed 159 prisoners of war held by Russia and 175 held by Ukraine; the vast majority of the Ukrainian prisoners reported torture or ill-treatment, and Russian prisoners described summary executions and torture by Ukrainian forces.",
+        "zh": "联合国新闻《人权高专办：乌克兰和俄罗斯战俘均遭酷刑和虐待》，2022 年 11 月 15 日：联合国人权监察团访谈了俄方关押的 159 名战俘和乌方关押的 175 名战俘；绝大多数乌克兰战俘说遭受过酷刑或虐待，俄军战俘则讲述了乌军的即决处决和酷刑。"
+      },
+      "url": "https://news.un.org/en/story/2022/11/1130657",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S459",
+      "text": {
+        "en": "UN News, 'Russia: International Criminal Court issues arrest warrant for Putin', 17 March 2023: the ICC's Pre-Trial Chamber II issued arrest warrants for Vladimir Putin and Maria Lvova-Belova, Russia's commissioner for children's rights, allegedly responsible for the war crime of unlawful deportation of children from occupied areas of Ukraine to Russia.",
+        "zh": "联合国新闻《俄罗斯：国际刑事法院对普京发出逮捕令》，2023 年 3 月 17 日：国际刑事法院第二预审分庭对弗拉基米尔·普京和俄罗斯儿童权利专员玛丽亚·利沃娃-别洛娃发出逮捕令，二人涉嫌对把儿童从乌克兰被占领地区非法驱逐到俄罗斯的战争罪负责。"
+      },
+      "url": "https://news.un.org/en/story/2023/03/1134732",
+      "note": {
+        "en": "Read 11 December 2026; the ICC's own page refused automated reading.",
+        "zh": "2026 年 12 月 11 日阅读；国际刑事法院的网页拒绝自动读取。"
+      }
+    },
+    {
+      "id": "S460",
+      "text": {
+        "en": "United Nations in Ukraine, 'Kakhovka Dam destruction, one year on', 6 June 2024: the destruction of the dam a year earlier claimed lives and left over 620 square kilometres of Ukrainian territory under water.",
+        "zh": "联合国驻乌克兰机构《卡霍夫卡大坝被毁一周年》，2024 年 6 月 6 日：一年前大坝被毁，造成人员死亡，乌克兰 620 多平方公里土地被淹。"
+      },
+      "url": "https://ukraine.un.org/en/270890-kakhovka-dam-destruction-one-year",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S461",
+      "text": {
+        "en": "Radio Free Europe/Radio Liberty, 'Ukraine Marks 6 Months Since Launch Of Kursk Operation', 7 February 2025: Ukrainian forces launched their incursion into Russia's Kursk region on 6 August 2024.",
+        "zh": "自由欧洲电台／自由电台《乌克兰纪念库尔斯克行动发起六个月》，2025 年 2 月 7 日：乌克兰军队 2024 年 8 月 6 日越境进入俄罗斯库尔斯克州。"
+      },
+      "url": "https://www.rferl.org/a/ukraine-russia-war-zelenkiy-zelenskyy-kursk/33306365.html",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S462",
+      "text": {
+        "en": "Kyiv Independent, 'Ukraine confirms withdrawal from Sudzha in Russia's Kursk Oblast', 16 March 2025.",
+        "zh": "《基辅独立报》《乌克兰确认撤出库尔斯克州苏贾》，2025 年 3 月 16 日。"
+      },
+      "url": "https://kyivindependent.com/general-staff-confirms-withdrawal-from-sudzha-kursk-oblast/",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S463",
+      "text": {
+        "en": "Al Jazeera, 'Russia says it has fully retaken Kursk, but Ukraine says fighting continues', 26 April 2025: Russia's chief of staff told Putin that the last village held by Ukraine had been retaken and, for the first time officially, praised North Korean soldiers; Ukraine called this propaganda and said its troops were still operating there.",
+        "zh": "半岛电视台《俄罗斯称已完全收复库尔斯克，乌克兰称战斗仍在继续》，2025 年 4 月 26 日：俄军总参谋长向普京报告，乌军控制的最后一个村庄已被收复，并首次正式称赞朝鲜士兵；乌克兰称这是宣传，说其部队仍在当地作战。"
+      },
+      "url": "https://www.aljazeera.com/news/2025/4/26/russia-says-it-has-fully-retaken-kursk-but-ukraine-says-fighting-continues",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S464",
+      "text": {
+        "en": "UN News, 'Security Council debates Russian strike on Ukraine nuclear power plant', 4 March 2022: the IAEA Director General told the Council that a projectile had hit a building near the reactors at Zaporizhzhia and started a fire, since put out, and that military forces were in charge of the site.",
+        "zh": "联合国新闻《安理会辩论俄罗斯袭击乌克兰核电站》，2022 年 3 月 4 日：国际原子能机构总干事向安理会表示，一枚炮弹击中扎波罗热核电站反应堆附近的建筑并引起火灾，火已扑灭，并说军队已掌控该场址。"
+      },
+      "url": "https://news.un.org/en/node/1113302",
+      "note": {
+        "en": "Read 11 December 2026; the IAEA's own pages refused automated reading.",
+        "zh": "2026 年 12 月 11 日阅读；国际原子能机构的网页拒绝自动读取。"
+      }
+    },
+    {
+      "id": "S465",
+      "text": {
+        "en": "Giorgi Menabde, 'Abkhazia Works to Deepen Ties with Syria', Eurasia Daily Monitor (Jamestown Foundation), 7 August 2025: Abkhazia is recognised by Russia, Venezuela, Nicaragua, Nauru and Syria; the approach of the government in Damascus after the fall of Assad has so far remained unchanged.",
+        "zh": "吉奥尔吉·梅纳布德《阿布哈兹努力加深与叙利亚的关系》，詹姆斯敦基金会《欧亚每日观察》，2025 年 8 月 7 日：承认阿布哈兹的有俄罗斯、委内瑞拉、尼加拉瓜、瑙鲁和叙利亚；阿萨德政权垮台后，大马士革新政府的立场迄今未变。"
+      },
+      "url": "https://jamestown.org/abkhazia-works-to-deepen-ties-with-syria/",
+      "note": {
+        "en": "Read 11 December 2026. It covers Abkhazia only and runs to August 2025.",
+        "zh": "2026 年 12 月 11 日阅读。只谈阿布哈兹，写到 2025 年 8 月为止。"
+      }
+    },
+    {
+      "id": "S466",
+      "text": {
+        "en": "Yalta (Crimea) Conference, 'Agreement Regarding Japan', 11 February 1945 (Avalon Project, Yale Law School): the status quo in Outer Mongolia shall be preserved; the southern part of Sakhalin shall be returned to the Soviet Union and the Kurile Islands handed over to it.",
+        "zh": "雅尔塔（克里米亚）会议《关于日本的协定》，1945 年 2 月 11 日（耶鲁大学法学院阿瓦隆项目）：外蒙古的现状应予维持；库页岛南部归还苏联，千岛群岛交予苏联。"
+      },
+      "url": "https://avalon.law.yale.edu/wwii/yalta.asp",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S467",
+      "text": {
+        "en": "Cabinet Office of Japan, Headquarters for Northern Territories Affairs, '北方領土問題' (The Northern Territories issue): Soviet troops landed on Shumshu on 18 August 1945 and occupied the Kurils south to Urup by 31 August; they occupied Iturup on 28 August and Kunashir, Shikotan and the Habomai islands between 1 and 5 September; about 17,000 Japanese lived on the four islands.",
+        "zh": "日本内阁府北方对策本部《北方领土问题》：苏军 1945 年 8 月 18 日登陆占守岛，8 月 31 日前占领至得抚岛的千岛诸岛；8 月 28 日占领择捉岛，9 月 1 日至 5 日占领国后岛、色丹岛和齿舞群岛；四岛当时约有 1.7 万日本居民。"
+      },
+      "url": "https://www8.cao.go.jp/hoppo/mondai/02.html",
+      "note": {
+        "en": "Read in Japanese 11 December 2026. This is the Japanese government's account, which calls the occupation illegal; it is used here for dates.",
+        "zh": "2026 年 12 月 11 日读日文原文。这是日本政府的说法，称这次占领为非法；这里只用其中的日期。"
+      }
+    },
+    {
+      "id": "S468",
+      "text": {
+        "en": "US Commission on Security and Cooperation in Europe (Helsinki Commission), 'Ukraine's Referendum on Independence and Presidential Election, December 1, 1991': 84.1 per cent of eligible voters took part, and 90.32 per cent of them supported independence; every region, including Crimea, voted yes, from over 95 per cent in the west to 54 per cent in Crimea.",
+        "zh": "美国欧洲安全与合作委员会（赫尔辛基委员会）《乌克兰独立公投与总统选举（1991 年 12 月 1 日）》：84.1% 的选民参加投票，其中 90.32% 支持独立；包括克里米亚在内的每个州都投了赞成票，西部超过 95%，克里米亚为 54%。"
+      },
+      "url": "https://www.csce.gov/sites/evo-subsites/csce.house.gov/files/migrated/uploads/2016/06/120191UkraineReferendum.pdf",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S469",
+      "text": {
+        "en": "Civil.ge, 'Georgia Commemorates Victims of April 9 Massacre', 9 April 2026: on 9 April 1989 Soviet troops dispersing a demonstration in Tbilisi killed 21 people, most of them women.",
+        "zh": "Civil.ge《格鲁吉亚纪念 4 月 9 日屠杀遇难者》，2026 年 4 月 9 日：1989 年 4 月 9 日，苏军驱散第比利斯的示威，打死 21 人，多数是妇女。"
+      },
+      "url": "https://civil.ge/archives/730023",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S470",
+      "text": {
+        "en": "LRT (Lithuanian National Radio and Television), '25th anniversary of the January 1991 events', 13 January 2016: fourteen people died when Soviet troops stormed the Vilnius television tower, thirteen killed by troops and tanks and one of a heart attack at the scene.",
+        "zh": "立陶宛国家广播电视台《1991 年一月事件 25 周年》，2016 年 1 月 13 日：苏军强攻维尔纽斯电视塔，14 人遇难，其中 13 人被军队和坦克打死，1 人在现场死于心脏病发作。"
+      },
+      "url": "https://www.lrt.lt/en/news-in-english/19/124924/25th-anniversary-of-the-january-1991-events",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S471",
+      "text": {
+        "en": "European Court of Human Rights, factsheet 'Armed conflicts' (January 2023): the Court has delivered more than 290 judgments finding violations in connection with the conflict in Chechnya, about 60 per cent of them concerning enforced disappearances; in Aslakhanova and Others v. Russia (2012) it found the failure to investigate disappearances in the North Caucasus a systemic problem.",
+        "zh": "欧洲人权法院《武装冲突》情况说明（2023 年 1 月）：法院已就车臣冲突作出 290 多项认定违约的判决，约 60% 涉及强迫失踪；在“阿斯拉哈诺娃等诉俄罗斯案”（2012）中，法院认定北高加索失踪案得不到调查是系统性问题。"
+      },
+      "url": "https://www.echr.coe.int/documents/d/echr/fs_armed_conflicts_eng",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S472",
+      "text": {
+        "en": "Ministry of Foreign Affairs of the People's Republic of China, 'Supplementary Agreement between the People's Republic of China and the Russian Federation on the Eastern Section of the China–Russia Boundary', signed 14 October 2004, in force 2 June 2005: it fixes the boundary in the last two undefined sections, including a line across Heixiazi (Bolshoy Ussuriysky) Island.",
+        "zh": "中华人民共和国外交部《中华人民共和国和俄罗斯联邦关于中俄国界东段的补充协定》，2004 年 10 月 14 日签字，2005 年 6 月 2 日生效：确定最后两段未定国界的走向，包括横穿黑瞎子岛（俄方称大乌苏里岛）的界线。"
+      },
+      "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/bjhysws_674671/bhgjty/ldbjty/202303/P020230320538049906247.pdf",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S473",
+      "text": {
+        "en": "Amnesty International, 'Russia: Closure of International Memorial is an insult to victims of the Russian Gulag', 28 December 2021: Russia's Supreme Court ordered the closure of International Memorial that day.",
+        "zh": "国际特赦组织《俄罗斯：关闭国际“纪念”组织是对古拉格受害者的侮辱》，2021 年 12 月 28 日：俄罗斯最高法院当天下令关闭国际“纪念”组织。"
+      },
+      "url": "https://www.amnesty.org/en/latest/news/2021/12/russia-closure-of-international-memorial-is-an-insult-to-victims-of-the-russian-gulag/",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S474",
+      "text": {
+        "en": "Constitution of Mongolia (1992, with amendments), Constitute Project: Article 1 'Mongolia is an independent and sovereign Republic'; Article 70 states that the Constitution entered into force on 12 February 1992.",
+        "zh": "《蒙古国宪法》（1992，含修正案），Constitute Project 文本：第 1 条“蒙古国是独立、主权的共和国”；第 70 条规定宪法自 1992 年 2 月 12 日起生效。"
+      },
+      "url": "https://www.constituteproject.org/constitution/Mongolia_2001",
+      "note": {
+        "en": "Read 11 December 2026.",
+        "zh": "2026 年 12 月 11 日阅读。"
       }
     }
   ]

@@ -270,7 +270,8 @@
       "zh": "蒙古军随后东返，罗斯的编年史说，没有人知道他们从哪里来、又到哪里去了。十三年后，他们又回来了。"
     },
     "sources": [
-      "S5"
+      "S5",
+      "S250"
     ]
   },
   {
@@ -364,8 +365,8 @@
     "id": "site-sarai",
     "t": "1242",
     "at": [
-      47.05,
-      47.05
+      47.45,
+      47.17
     ],
     "kind": "site",
     "importance": 3,
@@ -410,7 +411,10 @@
     "detail": {
       "en": "The same Alexander later travelled to the Golden Horde and to Mongolia, accepted the khan's rule and helped the Mongols take a census of Novgorod. Russian tradition later made him a saint and a national hero.",
       "zh": "同一个亚历山大后来去了金帐汗国和蒙古，接受大汗的统治，还帮助蒙古人在诺夫哥罗德进行人口普查。后来的俄国传统把他尊为圣徒和民族英雄。"
-    }
+    },
+    "sources": [
+      "S252"
+    ]
   },
   {
     "id": "blue-waters-1362",
@@ -431,13 +435,16 @@
       "zh": "蓝水河之战"
     },
     "summary": {
-      "en": "Algirdas, grand duke of Lithuania, defeats three Golden Horde commanders at the Syniukha river. Kyiv and most of today's Ukraine pass from the Horde's tribute lands to Lithuania.",
-      "zh": "立陶宛大公阿尔吉尔达斯在锡纽哈河边击败金帐汗国的三位将领。基辅和今天乌克兰的大部分地方，从向汗国纳贡的土地变成了立陶宛的领土。"
+      "en": "In 1362 or 1363 Algirdas, grand duke of Lithuania, defeats three Golden Horde commanders at the Syniukha river. Kyiv and most of today's Ukraine pass from the Horde's tribute lands to Lithuania.",
+      "zh": "1362 或 1363 年，立陶宛大公阿尔吉尔达斯在锡纽哈河边击败金帐汗国的三位将领。基辅和今天乌克兰的大部分地方，从向汗国纳贡的土地变成了立陶宛的领土。"
     },
     "detail": {
       "en": "Most of the people of the Grand Duchy of Lithuania were Orthodox East Slavs, and its official language was a form of Ruthenian, the ancestor of Belarusian and Ukrainian. For the next three centuries the lands of today's Belarus and Ukraine developed inside Lithuania and later Poland-Lithuania, apart from Moscow.",
       "zh": "立陶宛大公国的居民多数是信东正教的东斯拉夫人，官方语言是鲁塞尼亚语，也就是白俄罗斯语和乌克兰语的前身。此后三个世纪，今天白俄罗斯和乌克兰的土地在立陶宛、后来在波兰—立陶宛之内发展，与莫斯科分途。"
-    }
+    },
+    "sources": [
+      "S260"
+    ]
   },
   {
     "id": "kulikovo-1380",
@@ -464,7 +471,11 @@
     "detail": {
       "en": "Mamai was not of Chinggis Khan's line and was fighting a rival, Tokhtamysh, for control of the Horde. The victory did not end the tribute: two years later Tokhtamysh burned Moscow, and Dmitry paid again.",
       "zh": "马麦不是成吉思汗的后裔，当时正与对手脱脱迷失争夺汗国的控制权。这场胜利并没有结束纳贡：两年后脱脱迷失焚毁莫斯科，德米特里又恢复了纳贡。"
-    }
+    },
+    "sources": [
+      "S250",
+      "S252"
+    ]
   },
   {
     "id": "moscow-1382",
@@ -705,7 +716,8 @@
       "zh": "沙皇后来送到各修道院的追思名册上有 1,505 个名字；史学家斯克伦尼科夫估计死者 2,000 到 3,000 人。普斯科夫的一部编年史说 6 万人，史学家不采信。"
     },
     "sources": [
-      "S8"
+      "S8",
+      "S251"
     ]
   },
   {
@@ -779,10 +791,6 @@
     "summary": {
       "en": "Ivan IV dies in Moscow. He leaves a tsardom that reaches from the Baltic coast near Narva to the Caspian, after a lost war in Livonia and years of terror at home.",
       "zh": "伊凡四世在莫斯科去世。他留下的沙皇国从纳尔瓦附近的波罗的海岸一直延伸到里海，但立沃尼亚战争打输了，国内也经历了多年的恐怖统治。"
-    },
-    "detail": {
-      "en": "In 1581 he had killed his eldest son and heir in a fit of anger. His surviving son Fyodor was the last tsar of the Rurikid line.",
-      "zh": "1581 年，他在盛怒之下打死了自己的长子和继承人。活下来的儿子费奥多尔是留里克王朝的最后一位沙皇。"
     }
   },
   {
@@ -915,8 +923,8 @@
     "id": "okhotsk-1639",
     "t": "1639",
     "at": [
-      141.9,
-      59.15
+      141.87,
+      58.86
     ],
     "kind": "milestone",
     "importance": 2,
@@ -1070,8 +1078,8 @@
     "id": "andrusovo-1667",
     "t": "1667-02-09",
     "at": [
-      32.2,
-      54.6
+      31.51,
+      54.3
     ],
     "kind": "political",
     "importance": 2,
@@ -1088,7 +1096,9 @@
       "zh": "基辅本来只交出两年，但 1686 年莫斯科付了 14.6 万卢布，使之成为永久归属。"
     },
     "sources": [
-      "S22"
+      "S22",
+      "S259",
+      "S251"
     ]
   },
   {
@@ -1143,7 +1153,9 @@
       "zh": "条约以拉丁文本为准，由在清廷任职的两名耶稣会士翻译，另有俄文和满文本。雅克萨被拆毁，准许越界贸易。住在新边界两侧的黑龙江各族人民，并不是条约的一方。"
     },
     "sources": [
-      "S19"
+      "S19",
+      "S251",
+      "S254"
     ]
   },
   {
@@ -1166,7 +1178,10 @@
     "detail": {
       "en": "Khalkha, today's Mongolia, was organised into banners under Qing rule. Galdan himself was defeated by Qing armies in 1696.",
       "zh": "喀尔喀，也就是今天的蒙古国，在清朝治下被编为旗。噶尔丹本人 1696 年被清军击败。"
-    }
+    },
+    "sources": [
+      "S254"
+    ]
   },
   {
     "id": "azov-1696",
@@ -1275,7 +1290,8 @@
       "zh": "俄国与清朝沿蒙古北部划定边界，并在恰克图开放以毛皮换茶叶的商队贸易。"
     },
     "sources": [
-      "S204"
+      "S204",
+      "S254"
     ]
   },
   {
@@ -1369,7 +1385,8 @@
       "zh": "鞑靼人的土地被分给俄国贵族和移民，许多克里米亚鞑靼人迁往奥斯曼帝国；有估计说，到 1790 年代他们的人数从约 30 万降到 17 万到 18 万。"
     },
     "sources": [
-      "S202"
+      "S202",
+      "S261"
     ]
   },
   {
@@ -1409,9 +1426,13 @@
       "zh": "格里戈里·舍利霍夫的公司在科迪亚克岛的三圣湾登陆，建立俄国在美洲的第一个永久定居点。"
     },
     "detail": {
-      "en": "His men attacked Alutiiq people who resisted, and took hostages to force the islanders to hunt for the company.",
-      "zh": "他的手下攻击了抵抗的阿卢提克人，并扣押人质，逼岛民为公司狩猎。"
-    }
+      "en": "Alutiiq families who resisted took refuge on the sea stack Awa'uq (Refuge Rock). Shelikhov's men attacked it: about 300 Alutiiq were killed or drowned and about 1,000 taken hostage to force the islanders to hunt for the company.",
+      "zh": "抵抗的阿卢提克人退守海中岩柱 Awa'uq（避难岩）。舍利霍夫的人攻上岩柱，约 300 名阿卢提克人被杀或淹死，约 1,000 人被扣为人质，用来逼岛民替公司狩猎。"
+    },
+    "sources": [
+      "S263",
+      "S264"
+    ]
   },
   {
     "id": "partitions-rna",
@@ -1533,7 +1554,10 @@
     "detail": {
       "en": "Chinese historians count it among the unequal treaties; Russian historians present it as fixing a border left open at Nerchinsk in 1689.",
       "zh": "中国史学把它列为不平等条约；俄国史学把它说成是为 1689 年尼布楚没有划清的边界定界。"
-    }
+    },
+    "sources": [
+      "S252"
+    ]
   },
   {
     "id": "vladivostok-1860",
@@ -1571,7 +1595,8 @@
       "zh": "清朝承认乌苏里江以东至海的土地归俄国。连同《瑷珲条约》，约 91 万平方公里的土地归了俄国。"
     },
     "sources": [
-      "S206"
+      "S206",
+      "S252"
     ]
   },
   {
@@ -1588,11 +1613,11 @@
       "zh": "废除农奴制"
     },
     "summary": {
-      "en": "Alexander II signs the manifesto freeing the serfs; more than 23 million people receive personal freedom, but must pay for the land they farm.",
-      "zh": "亚历山大二世签署解放农奴的宣言；2,300 多万人获得人身自由，但耕种的土地要付钱赎买。"
+      "en": "Alexander II signs the manifesto freeing the serfs; about 20 million privately owned serfs receive personal freedom, but must pay for the land they farm.",
+      "zh": "亚历山大二世签署解放农奴的宣言；约 2,000 万私有农奴获得人身自由，但耕种的土地要付钱赎买。"
     },
     "sources": [
-      "S205"
+      "S253"
     ]
   },
   {
@@ -1617,7 +1642,8 @@
       "zh": "俄国的据点只覆盖岛屿和部分海岸。住在那里的特林吉特人、阿留申人、尤皮克人、阿萨巴斯卡各族等都没有被征求意见。"
     },
     "sources": [
-      "S207"
+      "S207",
+      "S262"
     ]
   },
   {
@@ -1636,7 +1662,11 @@
     "summary": {
       "en": "Japan gives up its share of Sakhalin, and Russia gives up the Kuril Islands north of Iturup: all of Sakhalin becomes Russian, all the Kurils Japanese.",
       "zh": "日本放弃在库页岛的部分，俄国放弃择捉岛以北的千岛群岛：整个库页岛归俄国，整个千岛群岛归日本。"
-    }
+    },
+    "sources": [
+      "S911",
+      "S252"
+    ]
   },
   {
     "id": "pogroms-1881-rna",
@@ -1751,11 +1781,12 @@
       "zh": "义和团战争期间，俄国警察、哥萨克和志愿者把布拉戈维申斯克的华人逼进黑龙江，哥萨克又焚毁江东六十四屯。"
     },
     "detail": {
-      "en": "Chinese sources put the dead at about 5,000. Qing troops and Boxers had shelled the town across the river and attacked Russian railway workers in Manchuria; Russian troops then occupied Manchuria.",
-      "zh": "中方资料说死者约 5,000 人。此前清军和义和团隔江炮击该城，并在东北袭击俄国铁路人员；随后俄军占领东北。"
+      "en": "Chinese sources and the Russian historian Viktor Dyatlov put the dead at about 5,000. Qing troops and Boxers had shelled the town across the river and attacked Russian railway workers in Manchuria; Russian troops then occupied Manchuria.",
+      "zh": "中方资料和俄罗斯历史学家佳特洛夫都说死者约 5,000 人。此前清军和义和团隔江炮击该城，并在东北袭击俄国铁路人员；随后俄军占领东北。"
     },
     "sources": [
-      "S209"
+      "S209",
+      "S269"
     ]
   },
   {
@@ -1860,7 +1891,10 @@
     "summary": {
       "en": "Russia declares the Uriankhai region, Tuva, its protectorate.",
       "zh": "俄国宣布乌梁海地区，即图瓦，为其保护地。"
-    }
+    },
+    "sources": [
+      "S256"
+    ]
   },
   {
     "id": "october-revolution-rna",
@@ -2004,12 +2038,12 @@
       "zh": "内战中，各路军队和武装在乌克兰和白俄罗斯制造了约 1,200 起屠犹事件；最惨的是 1919 年 2 月的普罗斯库罗夫，约 1,650 名犹太人被杀。"
     },
     "detail": {
-      "en": "Estimates of the dead run to about 100,000. Ukrainian nationalist forces and local bands, the Whites, the Polish army and the Red Army were all responsible for some.",
-      "zh": "估计死者约有 10 万人。乌克兰民族主义武装和地方匪帮、白军、波兰军队和红军都制造过屠犹。"
+      "en": "Estimates of the dead run to about 100,000. Troops of the Ukrainian People's Republic, independent warlords' bands, Denikin's Whites, the Polish army and the Red Army were all responsible for some.",
+      "zh": "估计死者约有 10 万人。乌克兰人民共和国的军队、各路独立首领的匪帮、邓尼金的白军、波兰军队和红军都制造过屠犹。"
     },
     "sources": [
       "S214",
-      "S247"
+      "S270"
     ]
   },
   {
@@ -2093,7 +2127,8 @@
       "zh": "白军将领恩琴—施特恩贝格把中国军队赶出库伦，扶博格达汗复位；他的部队抢劫杀人，受害者中有城里的俄国犹太人。"
     },
     "sources": [
-      "S219"
+      "S219",
+      "S255"
     ]
   },
   {
@@ -2114,7 +2149,8 @@
       "zh": "苏赫巴托尔领导的蒙古革命者和红军部队进入库伦；博格达汗继续作为有限君主在位。"
     },
     "sources": [
-      "S246"
+      "S246",
+      "S255"
     ]
   },
   {
@@ -2212,7 +2248,7 @@
   },
   {
     "id": "mpr-1924",
-    "t": "1924-11-26",
+    "t": "1924-11",
     "at": [
       106.92,
       47.92
@@ -2226,7 +2262,10 @@
     "summary": {
       "en": "After the death of the Bogd Khan, Mongolia is proclaimed a people's republic, and Urga is renamed Ulaanbaatar, 'red hero'.",
       "zh": "博格达汗去世后，蒙古宣布为人民共和国，库伦改名乌兰巴托，意为“红色英雄”。"
-    }
+    },
+    "sources": [
+      "S256"
+    ]
   },
   {
     "id": "dekulakisation-1930",
@@ -2275,13 +2314,15 @@
       "zh": "强制农业集体化和征粮在苏联造成饥荒；乌克兰有 260 万到 390 万人死亡。"
     },
     "detail": {
-      "en": "Across the Soviet Union 5 to 10.8 million people starved, Kazakhs and Russians among them. Thirty-four countries recognise the famine in Ukraine as a genocide; Russia says it was not, and treats it as part of a famine that struck many Soviet peoples.",
-      "zh": "全苏联有 500 万到 1,080 万人饿死，其中也有哈萨克人和俄罗斯人。34 个国家承认乌克兰大饥荒是种族灭绝；俄罗斯则认为不是，把它看作降临在苏联许多民族身上的一场饥荒的一部分。"
+      "en": "Across the Soviet Union 5 to 10.8 million people starved, Kazakhs and Russians among them. Ukraine counts 28 countries, together with the European Parliament, that recognise the famine in Ukraine as a genocide; Russia says it was not, and treats it as part of a famine that struck many Soviet peoples.",
+      "zh": "全苏联有 500 万到 1,080 万人饿死，其中也有哈萨克人和俄罗斯人。据乌克兰统计，已有 28 个国家和欧洲议会等机构承认乌克兰大饥荒是种族灭绝；俄罗斯则认为不是，把它看作降临在苏联许多民族身上的一场饥荒的一部分。"
     },
     "sources": [
       "S222",
       "S223",
-      "S224"
+      "S224",
+      "S267",
+      "S244"
     ]
   },
   {
@@ -2331,11 +2372,13 @@
       "zh": "劳改营管理总局“古拉格”在苏联北方和西伯利亚经营着一个强迫劳动营地网络，包括科雷马的金矿。"
     },
     "detail": {
-      "en": "From 1930 to 1953 about 14 million people passed through the camps and 4 million through labour colonies; 1.5 to 1.7 million died.",
-      "zh": "1930 到 1953 年，约 1,400 万人进过劳改营，400 万人进过劳动教养营；150 万到 170 万人死亡。"
+      "en": "From 1930 to 1953 about 14 million people passed through the camps and 4 million through labour colonies; 1.5 to 1.7 million died in the camps; counting prisoners released as invalids who died soon after raises the toll to about 2.5 million.",
+      "zh": "1930 到 1953 年，约 1,400 万人进过劳改营，400 万人进过劳动教养营；150 万到 170 万人死在营中；把因病残获释后很快死去的犯人算进去，死者约有 250 万。"
     },
     "sources": [
-      "S226"
+      "S226",
+      "S272",
+      "S473"
     ]
   },
   {
@@ -2392,7 +2435,8 @@
       "zh": "流放最初几年里死了 1.65 万到 5 万人。"
     },
     "sources": [
-      "S232"
+      "S232",
+      "S239"
     ]
   },
   {
@@ -2591,11 +2635,12 @@
       "zh": "红军撤退时，内务人民委员部在乌克兰西部、白俄罗斯西部和波罗的海国家的监狱里枪杀囚犯，以免他们落入德军手中。"
     },
     "detail": {
-      "en": "By the NKVD's own count more than 9,800 were shot in the prisons; historians estimate 20,000 to 30,000 dead in former eastern Poland. Lviv was among the worst.",
-      "zh": "按内务人民委员部自己的统计，在监狱里枪杀了 9,800 多人；历史学家估计原波兰东部死者有 2 万到 3 万人。利沃夫是最惨的地方之一。"
+      "en": "By the NKVD's own count more than 9,800 were shot in the prisons; historians estimate 10,000 to 40,000 dead. Lviv was among the worst.",
+      "zh": "按内务人民委员部自己的统计，在监狱里枪杀了 9,800 多人；历史学家估计死者在 1 万到 4 万人之间。利沃夫是最惨的地方之一。"
     },
     "sources": [
-      "S234"
+      "S234",
+      "S271"
     ]
   },
   {
@@ -2672,11 +2717,11 @@
       "zh": "内务人民委员部指控整个民族与德国合作，在四天内把 9.3 万多卡尔梅克人驱逐到西伯利亚。"
     },
     "detail": {
-      "en": "More than 16,000 died, 17 per cent of the deportees.",
-      "zh": "1.6 万多人死去，占被驱逐者的 17%。"
+      "en": "By July 1948, 16,594 had died in exile, 17 per cent of the deportees.",
+      "zh": "到 1948 年 7 月，已有 16,594 人死于流放地，占被驱逐者的 17%。"
     },
     "sources": [
-      "S241"
+      "S239"
     ]
   },
   {
@@ -2721,8 +2766,8 @@
       "zh": "克里米亚鞑靼人被驱逐"
     },
     "summary": {
-      "en": "Accusing the whole people of collaboration with Germany, the NKVD deports about 191,000 Crimean Tatars from Crimea in three days.",
-      "zh": "内务人民委员部指控整个民族与德国合作，在三天之内把约 19.1 万名克里米亚鞑靼人驱逐出克里米亚。"
+      "en": "Accusing the whole people of collaboration with Germany, the NKVD deports more than 180,000 Crimean Tatars from Crimea in three days.",
+      "zh": "内务人民委员部指控整个民族与德国合作，在三天之内把18 万多名克里米亚鞑靼人驱逐出克里米亚。"
     },
     "detail": {
       "en": "About a fifth of the deportees died by Soviet records, nearly half by Crimean Tatar estimates. They were allowed to return only from 1989.",
@@ -2730,7 +2775,8 @@
     },
     "sources": [
       "S239",
-      "S240"
+      "S240",
+      "S268"
     ]
   },
   {
@@ -2771,7 +2817,10 @@
     "summary": {
       "en": "Roosevelt, Churchill and Stalin meet in Crimea. Stalin agrees to enter the war against Japan; in return the Soviet Union is to receive southern Sakhalin and the Kuril Islands, and Outer Mongolia is to stay as it is.",
       "zh": "罗斯福、丘吉尔和斯大林在克里米亚会晤。斯大林同意对日作战；作为交换，苏联将得到南库页岛和千岛群岛，外蒙古维持现状。"
-    }
+    },
+    "sources": [
+      "S466"
+    ]
   },
   {
     "id": "kurils-1945",
@@ -2793,13 +2842,16 @@
       "zh": "苏军登陆千岛群岛"
     },
     "summary": {
-      "en": "Soviet troops land on Shumshu at the northern end of the Kurils and in two weeks occupy the whole chain, including the southern islands that Japan still claims.",
-      "zh": "苏军在千岛群岛北端的占守岛登陆，两周内占领了整个群岛，包括日本至今仍主张主权的南部诸岛。"
+      "en": "Soviet troops land on Shumshu at the northern end of the Kurils and in less than three weeks occupy the whole chain, including the southern islands that Japan still claims.",
+      "zh": "苏军在千岛群岛北端的占守岛登陆，不到三周就占领了整个群岛，包括日本至今仍主张主权的南部诸岛。"
     },
     "detail": {
       "en": "Iturup, Kunashir, Shikotan and the Habomai islets were occupied between 28 August and 5 September 1945. Japan and Russia have still not signed a peace treaty.",
       "zh": "择捉岛、国后岛、色丹岛和齿舞群岛在 1945 年 8 月 28 日至 9 月 5 日之间被占领。日俄两国至今没有签订和约。"
-    }
+    },
+    "sources": [
+      "S467"
+    ]
   },
   {
     "id": "mongolia-referendum-1945",
@@ -2846,13 +2898,12 @@
       "zh": "在中国东北、朝鲜半岛北部、库页岛和千岛被俘的日本军人和平民，被送往西伯利亚、苏联远东和蒙古各地的劳动营；最后一大批到 1956 年 12 月才获释。"
     },
     "detail": {
-      "en": "Japan's health ministry estimates about 575,000 people were interned and about 55,000 died; the Soviet Union certified about 60,000 deaths. Records handed over by Russia name 57,044 dead.",
-      "zh": "日本厚生劳动省估计约 57.5 万人被拘押、约 5.5 万人死亡；苏联确认的死亡人数约 6 万。俄方移交的资料载有 57,044 名死者的姓名。"
+      "en": "Japan's health ministry estimates about 575,000 people were interned and about 55,000 died; Records handed over by Russia name 57,044 dead.",
+      "zh": "日本厚生劳动省估计约 57.5 万人被拘押、约 5.5 万人死亡。俄方移交的资料载有 57,044 名死者的姓名。"
     },
     "sources": [
       "S411",
-      "S412",
-      "S413"
+      "S412"
     ]
   },
   {
@@ -2879,8 +2930,8 @@
       "zh": "死亡人数估计约 100 万到 200 万。"
     },
     "sources": [
-      "S414",
-      "S415"
+      "S415",
+      "S273"
     ]
   },
   {
@@ -3114,7 +3165,8 @@
       "zh": "21 人死亡。"
     },
     "sources": [
-      "S422"
+      "S422",
+      "S469"
     ]
   },
   {
@@ -3154,7 +3206,11 @@
     "summary": {
       "en": "After a winter of peaceful protests, Mongolia's ruling party gives up its monopoly of power and the country holds its first multi-party elections.",
       "zh": "经过一个冬天的和平抗议，蒙古执政党放弃一党专政，国家举行第一次多党选举。"
-    }
+    },
+    "sources": [
+      "S276",
+      "S474"
+    ]
   },
   {
     "id": "vilnius-1991",
@@ -3175,11 +3231,12 @@
       "zh": "苏联军队强攻维尔纽斯电视塔，守在那里的是手无寸铁的立陶宛民众。"
     },
     "detail": {
-      "en": "14 civilians were killed.",
-      "zh": "14 名平民死亡。"
+      "en": "Fourteen civilians died, thirteen of them killed by troops and tanks.",
+      "zh": "14 名平民遇难，其中 13 人被军队和坦克打死。"
     },
     "sources": [
-      "S423"
+      "S423",
+      "S470"
     ]
   },
   {
@@ -3226,11 +3283,11 @@
       "zh": "乌克兰议会宣布独立；12 月 1 日选民在公投中予以确认。"
     },
     "detail": {
-      "en": "92.3 per cent voted yes on a turnout of 84 per cent; in Crimea 54 per cent voted yes.",
-      "zh": "投票率 84%，赞成票 92.3%；克里米亚的赞成票为 54%。"
+      "en": "90.3 per cent voted yes on a turnout of 84 per cent; in Crimea 54 per cent voted yes.",
+      "zh": "投票率 84%，赞成票 90.3%；克里米亚的赞成票为 54%。"
     },
     "sources": [
-      "S424"
+      "S468"
     ]
   },
   {
@@ -3407,11 +3464,12 @@
       "zh": "俄军经过数周轰炸和炮击后强攻格罗兹尼；1995 年初攻占时，城市大半已毁。"
     },
     "detail": {
-      "en": "Over the whole first war the official Russian figure for Russian military dead is 5,500; estimates of Chechen civilian deaths run from 30,000 to 100,000.",
-      "zh": "整个第一次车臣战争中，俄方公布的俄军死亡人数为 5,500 人；对车臣平民死亡人数的估计从 3 万到 10 万。"
+      "en": "Over the whole first war the official Russian figure for Russian military dead is 5,500; Amnesty International counted 20,000 to 30,000 civilians killed by March 1996, and later estimates run as high as 100,000.",
+      "zh": "整个第一次车臣战争中，俄方公布的俄军死亡人数为 5,500 人；国际特赦组织统计，到 1996 年 3 月已有 2 万到 3 万平民被杀，后来的估计最高到 10 万。"
     },
     "sources": [
-      "S426"
+      "S426",
+      "S454"
     ]
   },
   {
@@ -3434,12 +3492,12 @@
       "zh": "俄罗斯内务部部队攻占萨马什基村，在住宅和街道上杀害平民。"
     },
     "detail": {
-      "en": "Memorial named 103 civilians killed; other human rights groups put the number at up to 300.",
-      "zh": "“纪念”协会列出 103 名被杀平民的名字；其他人权组织估计多达 300 人。"
+      "en": "Memorial named 103 civilians killed; Amnesty International reported more than 250.",
+      "zh": "“纪念”协会列出 103 名被杀平民的名字；国际特赦组织报告的人数是 250 多人。"
     },
     "sources": [
       "S427",
-      "S447"
+      "S454"
     ]
   },
   {
@@ -3508,11 +3566,11 @@
       "zh": "巴萨耶夫和哈塔卜率领的武装从车臣进入达吉斯坦；俄罗斯多处公寓楼被炸之后，俄军再次进入车臣。俄方的正式名称是“反恐行动”。"
     },
     "detail": {
-      "en": "Amnesty International estimates 25,000 civilians killed and 5,000 missing in Chechnya.",
-      "zh": "国际特赦组织估计车臣有 2.5 万名平民被杀、5,000 人失踪。"
+      "en": "Amnesty International gives estimates of up to 25,000 people killed in Chechnya after 1999, and Memorial 3,000 to 5,000 missing.",
+      "zh": "国际特赦组织援引的估计是，1999 年以后车臣死亡多达 2.5 万人；“纪念”组织估计失踪 3,000 到 5,000 人。"
     },
     "sources": [
-      "S431"
+      "S453"
     ]
   },
   {
@@ -3586,11 +3644,11 @@
       "zh": "车臣武装分子在音乐剧演出时占领莫斯科一家剧院；第三天夜里安全部队向楼内灌入气体后强攻。"
     },
     "detail": {
-      "en": "About 130 hostages died, most of them from the gas.",
-      "zh": "约 130 名人质死亡，多数死于气体。"
+      "en": "More than 900 people were held; 129 hostages died, most of them from the gas.",
+      "zh": "900 多人被扣押；129 名人质死亡，多数死于气体。"
     },
     "sources": [
-      "S449"
+      "S452"
     ]
   },
   {
@@ -3613,12 +3671,13 @@
       "zh": "巴萨耶夫派出的武装分子在开学第一天占领别斯兰第一中学；第三天爆炸和强攻结束了围困。"
     },
     "detail": {
-      "en": "More than 1,100 children, parents and teachers were held; more than 330 died, 185 of them children. In 2017 the European Court of Human Rights found that Russia had failed to act on warnings and had used lethal force without proper care.",
-      "zh": "1,100 多名儿童、家长和教师被扣押；330 多人死亡，其中儿童 185 名。2017 年欧洲人权法院认定，俄罗斯事先得到警告却没有采取措施，营救时使用致命武器也没有尽到应有的谨慎。"
+      "en": "More than 1,100 children, parents and teachers were held; more than 330 died, more than 180 of them children. In 2017 the European Court of Human Rights found that Russia had failed to act on warnings and had used lethal force without proper care.",
+      "zh": "1,100 多名儿童、家长和教师被扣押；330 多人死亡，其中儿童 180 多名。2017 年欧洲人权法院认定，俄罗斯事先得到警告却没有采取措施，营救时使用致命武器也没有尽到应有的谨慎。"
     },
     "sources": [
       "S428",
-      "S429"
+      "S450",
+      "S451"
     ]
   },
   {
@@ -3639,7 +3698,8 @@
       "zh": "中俄就边界最后几段争议达成协议；哈巴罗夫斯克（伯力）附近黑龙江上的黑瞎子岛由两国平分。"
     },
     "sources": [
-      "S418"
+      "S418",
+      "S472"
     ]
   },
   {
@@ -3719,7 +3779,8 @@
     },
     "sources": [
       "S433",
-      "S446"
+      "S446",
+      "S465"
     ]
   },
   {
@@ -3818,12 +3879,12 @@
       "zh": "一架从阿姆斯特丹飞往吉隆坡的马来西亚航空客机，在俄罗斯支持的武装控制区上空被击落。"
     },
     "detail": {
-      "en": "All 298 people on board were killed. In 2022 a Dutch court convicted two Russians and a Ukrainian separatist of murder and found that the missile launcher had come from a Russian army brigade; Russia denies involvement.",
-      "zh": "机上 298 人全部遇难。2022 年荷兰法院判决两名俄罗斯人和一名乌克兰分离武装人员谋杀罪成立，并认定导弹发射车来自俄军一个旅；俄罗斯否认参与。"
+      "en": "All 298 people on board were killed. In 2022 a Dutch court convicted two Russians and a Ukrainian separatist of murder in their absence, and found that the missile launcher had come from Russia and that Russia had overall control of the armed group holding the area; Russia denies involvement.",
+      "zh": "机上 298 人全部遇难。2022 年荷兰法院缺席判决两名俄罗斯人和一名乌克兰分离武装人员谋杀罪成立，并认定导弹发射车来自俄罗斯、俄罗斯对控制该地区的武装实行全面控制；俄罗斯否认参与。"
     },
     "sources": [
       "S406",
-      "S435"
+      "S455"
     ]
   },
   {
@@ -3868,7 +3929,8 @@
     },
     "sources": [
       "S402",
-      "S404"
+      "S404",
+      "S444"
     ]
   },
   {
@@ -3971,7 +4033,10 @@
     "summary": {
       "en": "Russian forces take Europe's largest nuclear power station, at Enerhodar, and hold it with Ukrainian staff still working there.",
       "zh": "俄军占领位于埃涅尔戈达尔的欧洲最大核电站，乌克兰员工仍在其中工作。"
-    }
+    },
+    "sources": [
+      "S464"
+    ]
   },
   {
     "id": "olenivka-2022",
@@ -3992,11 +4057,13 @@
       "zh": "俄方控制的奥列尼夫卡监狱发生爆炸，关押在那里的乌克兰战俘死亡；俄乌互相指责。"
     },
     "detail": {
-      "en": "Russia counted 53 dead. The UN human rights office later concluded the blast was not caused by a Ukrainian HIMARS rocket, as Russia had said; a UN fact-finding mission was disbanded because it could not reach the site.",
-      "zh": "俄方统计死亡 53 人。联合国人权高专办后来认定，爆炸并非俄方所说的乌克兰“海马斯”火箭弹造成；联合国事实调查团因无法前往现场而解散。"
+      "en": "The UN counted at least 50 dead and 151 injured; Russia gave 53 dead. The UN human rights office concluded the blast was not caused by a HIMARS rocket, as Russia had said, but could not determine what caused it; UN monitors were not allowed to reach the site.",
+      "zh": "联合国统计至少 50 人死亡、151 人受伤；俄方说死亡 53 人。联合国人权办事处认定爆炸不是俄方所说的“海马斯”火箭弹造成的，但无法确定原因；联合国监察人员未获准进入现场。"
     },
     "sources": [
-      "S438"
+      "S438",
+      "S456",
+      "S457"
     ]
   },
   {
@@ -4069,12 +4136,12 @@
       "zh": "乌克兰被占领地区的儿童（很多来自孤儿院和福利机构）被转移到俄罗斯或俄控地区；2023 年 3 月国际刑事法院因此对普京和俄罗斯儿童权利专员发出逮捕令。"
     },
     "detail": {
-      "en": "Ukraine's government has identified more than 20,000 children by name and says the real number is higher; Russia says the children were evacuated from danger.",
-      "zh": "乌克兰政府已核实 2 万多名儿童的姓名，并说实际人数更多；俄罗斯说这些儿童是被撤离危险地区。"
+      "en": "Ukraine's government has identified about 20,000 children by name and says the real number is higher; Russia says the children were evacuated from danger.",
+      "zh": "乌克兰政府已核实约 2 万名儿童的姓名，并说实际人数更多；俄罗斯说这些儿童是被撤离危险地区。"
     },
     "sources": [
       "S440",
-      "S441"
+      "S459"
     ]
   },
   {
@@ -4096,11 +4163,12 @@
       "zh": "俄军控制下的新卡霍夫卡第聂伯河大坝被炸毁，下游两岸的城镇和村庄被淹。"
     },
     "detail": {
-      "en": "Ukraine reported 31 deaths and Russian occupation authorities 59; about 600 square km were flooded. Ukraine and most investigators say Russian forces blew it up from inside; Russia blames Ukraine.",
-      "zh": "乌克兰报告死亡 31 人，俄方占领当局报告 59 人；约 600 平方公里被淹。乌克兰和多数调查者认为是俄军从内部炸毁的；俄罗斯归咎于乌克兰。"
+      "en": "Ukraine reported 31 deaths and Russian occupation authorities 59; more than 620 square km were flooded. Ukraine and most investigators say Russian forces blew it up from inside; Russia blames Ukraine.",
+      "zh": "乌克兰报告死亡 31 人，俄方占领当局报告 59 人；620 多平方公里被淹。乌克兰和多数调查者认为是俄军从内部炸毁的；俄罗斯归咎于乌克兰。"
     },
     "sources": [
-      "S442"
+      "S442",
+      "S460"
     ]
   },
   {
@@ -4118,15 +4186,13 @@
       "zh": "乌军进入库尔斯克州"
     },
     "summary": {
-      "en": "Ukrainian troops cross into Russia's Kursk region; Russian forces, joined by North Korean troops, push most of them out by March 2025.",
-      "zh": "乌克兰军队进入俄罗斯库尔斯克州；俄军在朝鲜军队参战下，到 2025 年 3 月把乌军大部赶出。"
-    },
-    "detail": {
-      "en": "At its largest Ukraine claimed about 1,250 square km.",
-      "zh": "乌方声称最多时控制约 1,250 平方公里。"
+      "en": "Ukrainian troops cross into Russia's Kursk region. Russian forces, joined by North Korean troops, retake most of it; Ukraine withdraws from the town of Sudzha in March 2025, and in April Russia says the whole region is back under its control, which Ukraine disputes.",
+      "zh": "乌克兰军队越境进入俄罗斯库尔斯克州。俄军在朝鲜军队参与下夺回大部分地区；2025 年 3 月乌军撤出苏贾镇，4 月俄方宣布已收复全州，乌克兰对此有异议。"
     },
     "sources": [
-      "S443"
+      "S461",
+      "S462",
+      "S463"
     ]
   }
 ]

@@ -404,7 +404,8 @@
       "zh": "关于她的记载几乎都出自几百年后的阿拉伯作者。今天在阿尔及利亚等地，她被当作阿马齐格人抵抗的象征。"
     },
     "sources": [
-      "S16"
+      "S16",
+      "S1600"
     ],
     "sensitive": true
   },
@@ -422,11 +423,12 @@
       "zh": "伊德里斯王朝建立非斯"
     },
     "summary": {
-      "en": "Idris I, a descendant of the Prophet who fled from the east, is accepted by Berber tribes and founds the settlement that becomes Fez; his son makes it the capital in 809.",
-      "zh": "从东方出逃的先知后裔伊德里斯一世，得到柏柏尔部落拥戴，建立了后来的非斯城；809 年他的儿子定都于此。"
+      "en": "Idris I, a descendant of the Prophet who fled from the east, is accepted by Berber leaders and founds the settlement that becomes Fez; his son makes it the capital in 809.",
+      "zh": "从东方出逃的先知后裔伊德里斯一世，得到柏柏尔首领拥戴，建立了后来的非斯城；809 年他的儿子定都于此。"
     },
     "sources": [
-      "S20"
+      "S20",
+      "S1601"
     ]
   },
   {
@@ -464,7 +466,7 @@
       "zh": "希拉勒部落进入伊弗里奇亚"
     },
     "summary": {
-      "en": "In the mid-1000s the Fatimids send the Banu Hilal and other Arab tribes west against their former governors in Ifriqiya, the Zirids.",
+      "en": "In the mid-1000s the Fatimids send the Banu Hilal and other Arab nomads west against their former governors in Ifriqiya, the Zirids.",
       "zh": "11 世纪中叶，法蒂玛王朝把希拉勒等阿拉伯部落派往西方，去对付自立的伊弗里奇亚总督齐里王朝。"
     },
     "detail": {
@@ -541,12 +543,15 @@
       "zh": "马穆鲁克在埃及掌权"
     },
     "summary": {
-      "en": "Mamluk soldiers, bought as boys and trained for war, overthrow the last Ayyubid ruler of Egypt and found a state that lasts until 1517.",
-      "zh": "从小被买来、受训打仗的马穆鲁克军人推翻埃及最后一位阿尤布统治者，建立了延续到 1517 年的国家。"
+      "en": "Mamluk soldiers, bought in slave markets and trained for war, overthrow the last Ayyubid ruler of Egypt and found a state that lasts until 1517.",
+      "zh": "被买作奴隶、受训打仗的马穆鲁克军人推翻埃及最后一位阿尤布统治者，建立了延续到 1517 年的国家。"
     },
     "displayOffset": [
       14,
       12
+    ],
+    "sources": [
+      "S1602"
     ]
   },
   {
@@ -596,6 +601,7 @@
       "zh": "曼丁哥各族世代相传的口述史家“格里奥”，至今仍在以他命名的史诗里讲述松迪亚塔的故事。"
     },
     "sources": [
+      "S1603",
       "S26"
     ],
     "sides": {
@@ -1571,7 +1577,7 @@
       "zh": "埃及征服苏丹"
     },
     "summary": {
-      "en": "Muhammad Ali's army invades the Sudan for gold and slaves; Khartoum, founded as its camp, becomes a centre of the slave trade.",
+      "en": "Muhammad Ali's army invades the Sudan to take gold and captives; Khartoum, founded as its camp, becomes a centre of the slave trade.",
       "zh": "穆罕默德·阿里的军队为夺取黄金和奴隶进攻苏丹；作为军营建立的喀土穆成了奴隶贸易的中心。"
     },
     "sources": [
@@ -1999,7 +2005,8 @@
     },
     "sources": [
       "S304",
-      "S305"
+      "S305",
+      "S1550"
     ],
     "until": "1908-11-15",
     "sensitive": true
@@ -2284,7 +2291,8 @@
     },
     "sources": [
       "S306",
-      "S307"
+      "S307",
+      "S1555"
     ],
     "until": "1908",
     "sensitive": true
@@ -2307,7 +2315,8 @@
       "zh": "在德属东非，南部各民族起来反抗被迫种植棉花；德军焚烧庄稼和村庄，随后发生饥荒。"
     },
     "sources": [
-      "S321"
+      "S321",
+      "S1551"
     ],
     "until": "1907-08",
     "sensitive": true
@@ -2433,11 +2442,12 @@
       "zh": "里夫战争：阿努瓦勒之战"
     },
     "summary": {
-      "en": "Rif fighters led by Abd el-Krim rout a Spanish army at Annual; he founds a Rif Republic, which Spain and France defeat in 1926, Spain using poison gas from 1924.",
-      "zh": "阿卜杜·克里姆率领的里夫武装在阿努瓦勒击溃西班牙军队，随后建立里夫共和国；1926 年西班牙和法国联手将其击败，西班牙自 1924 年起使用毒气。"
+      "en": "Rif fighters led by Abd el-Krim rout a Spanish army at Annual; he founds a Rif Republic, which Spain and France defeat in 1926 after Spain has dropped poison gas on the Rif.",
+      "zh": "阿卜杜·克里姆率领的里夫武装在阿努瓦勒击溃西班牙军队，随后建立里夫共和国；西班牙向里夫投放毒气，1926 年西班牙和法国联手将其击败。"
     },
     "sources": [
-      "S402"
+      "S402",
+      "S1557"
     ]
   },
   {
@@ -2529,7 +2539,7 @@
   },
   {
     "id": "debre-libanos-1937",
-    "t": "1937-05",
+    "t": "1937-05-21",
     "at": [
       38.85,
       9.71
@@ -2542,15 +2552,16 @@
       "zh": "德布雷·利巴诺斯屠杀"
     },
     "summary": {
-      "en": "On Graziani's orders, Italian troops shoot the monks and many pilgrims of Ethiopia's most important monastery, suspected of links to the attack on him.",
-      "zh": "按格拉齐亚尼的命令，意大利军队枪杀埃塞俄比亚最重要的修道院的修士和许多朝圣者，理由是怀疑他们与刺杀事件有关。"
+      "en": "On Graziani's orders, Italian troops shoot the monks, priests and pilgrims of Ethiopia's most important monastery, suspected of links to the attack on him; Ian Campbell counts about 1,700 to 2,200 dead in May 1937.",
+      "zh": "按格拉齐亚尼的命令，意大利军队枪杀埃塞俄比亚最重要的修道院的修士、神父和朝圣者，理由是怀疑他们与刺杀事件有关；据伊恩·坎贝尔统计，1937 年 5 月约有 1,700 到 2,200 人遇害。"
     },
     "detail": {
       "en": "Italian records give 297 monks and 23 laymen shot; Ian Campbell's research put the dead at about 1,200.",
       "zh": "意大利的记录是枪杀修士 297 人、俗人 23 人；坎贝尔的研究认为死者约 1,200 人。"
     },
     "sources": [
-      "S405"
+      "S405",
+      "S1552"
     ]
   },
   {
@@ -2664,7 +2675,8 @@
       "zh": "马达加斯加民族主义者起来反抗法国统治；法军的镇压，加上逃进森林的人们遭受的饥饿和疾病，造成数万人死亡。"
     },
     "sources": [
-      "S409"
+      "S409",
+      "S1556"
     ]
   },
   {
@@ -3036,6 +3048,7 @@
       "zh": "32 个独立非洲国家的政府在亚的斯亚贝巴成立非洲统一组织；1964 年成员国议定维持独立时的边界。"
     },
     "sources": [
+      "S1558",
       "S419"
     ]
   },
@@ -3059,6 +3072,7 @@
       "zh": "法国军队，以及 1960 年后独立的喀麦隆政府，与以巴米累克地区为中心的喀麦隆人民联盟武装作战。"
     },
     "sources": [
+      "S1559",
       "S422"
     ]
   },
@@ -3143,6 +3157,7 @@
       "zh": "尼日利亚的封锁加上比夫拉控制区不断缩小，造成饥荒；死亡的平民在 50 万到 200 万之间，大多是儿童。"
     },
     "sources": [
+      "S317",
       "S420"
     ]
   },
@@ -3272,6 +3287,10 @@
       "zh": "1973 年起就与西班牙作战的波利萨里奥阵线于 1976 年 2 月 27 日宣布成立阿拉伯撒哈拉民主共和国，与摩洛哥和毛里塔尼亚作战；毛里塔尼亚于 1979 年退出。许多撒哈拉威人逃到阿尔及利亚廷杜夫附近的难民营。"
     },
     "sources": [
+      "S1500",
+      "S1501",
+      "S1510",
+      "S1511",
       "S425"
     ]
   },
@@ -3408,6 +3427,7 @@
       "zh": "津巴布韦军队第五旅被派去打击武装异见者，在马塔贝莱兰和中部省杀害了数以千计的恩德贝莱平民。"
     },
     "sources": [
+      "S1509",
       "S434"
     ]
   },
@@ -3784,7 +3804,8 @@
       "zh": "苏丹政府和它武装的金戈威德民兵回击达尔富尔的叛乱，焚烧村庄，杀害、驱赶非阿拉伯裔居民。"
     },
     "sources": [
-      "S449"
+      "S449",
+      "S1503"
     ]
   },
   {
@@ -3824,7 +3845,8 @@
       "zh": "在 98% 的投票者选择脱离苏丹的公投之后，南苏丹成为非洲最年轻的国家；2013 年 12 月那里爆发内战。"
     },
     "sources": [
-      "S450"
+      "S450",
+      "S1508"
     ]
   },
   {
@@ -3869,7 +3891,8 @@
       "zh": "埃塞俄比亚联邦政府（与厄立特里亚军队和阿姆哈拉武装一起）同提格雷人民解放阵线开战；各方都犯下暴行，随后发生饥荒。"
     },
     "sources": [
-      "S452"
+      "S452",
+      "S1506"
     ]
   },
   {
@@ -3910,8 +3933,8 @@
       "zh": "穆拉屠杀"
     },
     "summary": {
-      "en": "Malian soldiers and Russian Wagner Group fighters kill more than 300 people, most of them civilians, over five days in the town of Moura.",
-      "zh": "马里士兵和俄罗斯瓦格纳集团人员在穆拉镇五天之内杀害 300 多人，多数是平民。"
+      "en": "Over five days in the town of Moura, Malian soldiers and foreign fighters identified as Russian Wagner Group men kill civilians: about 300 by Human Rights Watch's first count, more than 500 by a later UN investigation.",
+      "zh": "在穆拉镇的五天里，马里士兵和被指认为俄罗斯瓦格纳集团人员的外国武装杀害平民：人权观察最初统计约 300 人，联合国后来的调查认为超过 500 人。"
     },
     "sources": [
       "S453"
@@ -3941,7 +3964,7 @@
   },
   {
     "id": "goma-2025",
-    "t": "2025-01-30",
+    "t": "2025-01-28",
     "at": [
       29.22,
       -1.68
@@ -3953,11 +3976,12 @@
       "zh": "M23 攻占戈马"
     },
     "summary": {
-      "en": "The M23 rebel group, said to be backed by Rwanda, captures Goma and then Bukavu in eastern DR Congo.",
-      "zh": "据称得到卢旺达支持的 M23 叛军攻占刚果（金）东部的戈马，随后又攻占布卡武。"
+      "en": "The M23 rebel group takes Goma and then, on 14 February, Bukavu in eastern DR Congo; the UN Security Council says Rwanda's army directly supports and takes part in its offensive.",
+      "zh": "M23 叛军攻占刚果（金）东部的戈马，2 月 14 日又攻占布卡武；联合国安理会说，卢旺达军队直接支持并参与了这次进攻。"
     },
     "sources": [
-      "S457"
+      "S457",
+      "S1507"
     ]
   },
   {
@@ -3975,11 +3999,12 @@
       "zh": "法希尔失守"
     },
     "summary": {
-      "en": "After a siege of more than two years the Rapid Support Forces take El Fasher, the last army-held city in Darfur, and kill thousands of its people; many reports put the dead in the tens of thousands.",
-      "zh": "经过两年多的围困，快速支援部队攻占达尔富尔最后一座由军队控制的城市法希尔，杀害了数以千计的居民，许多报道说死者数以万计。"
+      "en": "After a siege of more than two years the Rapid Support Forces take El Fasher, the last army-held city in Darfur; the UN documented more than 6,000 killings in the first three days alone.",
+      "zh": "经过两年多的围困，快速支援部队攻占达尔富尔最后一座由军队控制的城市法希尔；仅头三天，联合国就记录到 6,000 多起杀戮。"
     },
     "sources": [
-      "S454"
+      "S454",
+      "S1502"
     ]
   },
   {
@@ -3996,10 +4021,12 @@
       "zh": "以色列承认索马里兰"
     },
     "summary": {
-      "en": "Israel becomes the first UN member to recognise Somaliland as a state; no other UN member had done so by the end of 2025.",
-      "zh": "以色列成为第一个承认索马里兰为国家的联合国会员国；到 2025 年底，还没有别的联合国会员国这样做。"
+      "en": "Israel becomes the first UN member to recognise Somaliland as a state; Somalia's government calls this an attack on its sovereignty.",
+      "zh": "以色列成为第一个承认索马里兰为国家的联合国会员国；索马里政府称此举是对其主权的攻击。"
     },
     "sources": [
+      "S1504",
+      "S1505",
       "S456"
     ]
   }
