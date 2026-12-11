@@ -15,25 +15,25 @@
     {
       "id": "S2",
       "text": {
-        "en": "Matthew R. Bennett and others, 'Evidence of humans in North America during the Last Glacial Maximum', Science 373 (2021), abstract (Europe PMC): human footprints at White Sands National Park, New Mexico, bracketed by seed layers with calibrated radiocarbon ages between about 23,000 and 21,000 years ago.",
-        "zh": "马修·贝内特等《末次冰盛期北美已有人类的证据》，《科学》第 373 卷（2021），摘要（Europe PMC）：新墨西哥州白沙国家公园的人类脚印，上下的种子层经校正的放射性碳年代约为距今 23,000 至 21,000 年。"
+        "en": "Matthew R. Bennett et al., “Evidence of humans in North America during the Last Glacial Maximum”, Science 373(6562) (2021), 1528–1531, doi:10.1126/science.abg7586; accepted manuscript, Bournemouth University repository.",
+        "zh": "马修·贝内特等《末次冰盛期北美洲有人类的证据》，《科学》373 卷 6562 期（2021），1528—1531 页，doi:10.1126/science.abg7586；伯恩茅斯大学资料库所藏录用稿。"
       },
-      "url": "https://europepmc.org/search?query=DOI%3A10.1126%2Fscience.abg7586",
+      "url": "https://eprints.bournemouth.ac.uk/36202/7/science_manuscript_WHSA_rev3_17Aug21.pdf",
       "note": {
-        "en": "Abstract only. The text calls the footprints the oldest claimed evidence and says the date is still tested.",
-        "zh": "只读到摘要。正文把这批脚印写成目前声称最早的证据，并说明年代仍在检验。"
+        "en": "Read the accepted manuscript’s excavation, dating and modelling discussion, through a plain-text rendering. The authors dated seed layers around the footprints, considered aquatic-reservoir effects, and modelled a roughly 23,000–21,000-year span. This supports the chapter’s qualified date; it is the 2021 study, not a claim that later testing was unnecessary.",
+        "zh": "通过纯文本转录读过录用稿中的发掘、测年与建模讨论。作者测定脚印地层周围种子的年代，考虑水生植物的碳库效应，模型显示约 23,000—21,000 年前的跨度。支持正文有保留的年代说法；这是 2021 年的研究，不表示不需后续检验。"
       }
     },
     {
       "id": "S3",
       "text": {
-        "en": "Yoshihiro Matsuoka and others, 'A single domestication for maize shown by multilocus microsatellite genotyping', PNAS 99 (2002), abstract (Europe PMC): 264 plants genotyped at 99 microsatellites indicate that 'all maize arose from a single domestication in southern Mexico about 9,000 years ago', then spread from the Mexican highlands over the Americas.",
-        "zh": "松冈由浩等《多位点微卫星分型显示玉米只驯化过一次》，《美国国家科学院院刊》第 99 卷（2002），摘要（Europe PMC）：对 264 株植物、99 个微卫星位点的分析表明，“所有玉米都来自约 9,000 年前在墨西哥南部的一次驯化”，之后从墨西哥高原传遍美洲。"
+        "en": "Yoshihiro Matsuoka, Yves Vigouroux, Major M. Goodman, Jesus Sanchez G., Edward Buckler and John Doebley, ‘A single domestication for maize shown by multilocus microsatellite genotyping’, Proceedings of the National Academy of Sciences 99, no. 9 (2002), 6080–6084, doi:10.1073/pnas.052125199.",
+        "zh": "松冈由浩、伊夫·维古鲁、梅杰·古德曼、赫苏斯·桑切斯、爱德华·巴克勒、约翰·杜布利《多位点微卫星分型显示玉米只驯化过一次》，《美国国家科学院院刊》99 卷 9 期（2002），6080—6084 页，doi:10.1073/pnas.052125199。"
       },
-      "url": "https://europepmc.org/search?query=DOI%3A10.1073%2Fpnas.052125199",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC122905/",
       "note": {
-        "en": "Abstract only (the journal site refused automated reading).",
-        "zh": "只读到摘要（期刊网站拒绝自动读取）。"
+        "en": "Read the full-text Results and Discussion, including ‘Single Domestication for Maize’ and the molecular dating discussion, through PMC’s report=xml URL. The roughly 9,000-year date is a model-based inference, not an exact date for an excavated domestication event.",
+        "zh": "经 PMC 的 report=xml 页面读过全文的结果与讨论，包括“玉米的一次驯化”和分子年代讨论。约 9,000 年是模型推断，不是考古发掘得出的某次驯化的精确年份。"
       }
     },
     {
@@ -99,13 +99,13 @@
     {
       "id": "S10",
       "text": {
-        "en": "Wikipedia, 'Olmec colossal heads' (read December 2026), citing Richard Diehl, The Olmecs (2004) and Christopher Pool, Olmec Archaeology (2007): 17 confirmed colossal heads, 10 of them at San Lorenzo; 1.47 to 3.4 metres tall; the San Lorenzo heads were buried by 900 BCE.",
-        "zh": "维基百科《奥尔梅克巨石头像》（2026 年 12 月阅读），引理查德·迪尔《奥尔梅克人》（2004）和克里斯托弗·普尔《奥尔梅克考古》（2007）：已确认的巨石头像 17 个，其中 10 个在圣洛伦索；高 1.47 到 3.4 米；圣洛伦索的头像在公元前 900 年以前已被掩埋。"
+        "en": "Los Angeles County Museum of Art, Olmec: Masterworks of Ancient Mexico, Evenings for Educators resource (12 October 2010), “Royal Portraits” / “Colossal Head 5”.",
+        "zh": "洛杉矶郡艺术博物馆《奥尔梅克：古代墨西哥杰作》，教师资源（2010 年 10 月 12 日），“王者肖像”与“巨石头像 5”部分。"
       },
-      "url": "https://en.wikipedia.org/wiki/Olmec_colossal_heads",
+      "url": "https://www.lacma.org/sites/default/files/module-uploads/E4E_Olmec.pdf",
       "note": {
-        "en": "Wikipedia only; Diehl and Pool were not readable online.",
-        "zh": "只读到维基百科；迪尔和普尔的书未能在线读到。"
+        "en": "Read the museum resource’s royal-portrait discussion and object entry: ten of the seventeen known colossal heads come from San Lorenzo Tenochtitlán. The resource explains the heads as individual portraits of rulers. Unused height and burial-date claims from the old citation are omitted.",
+        "zh": "读过博物馆资料中有关王者肖像的讨论及藏品条目：已知十七尊巨石头像中，十尊来自圣洛伦索特诺奇蒂特兰。资料将其解释为不同统治者的肖像。旧引文中未使用的高度和埋藏日期不再列入。"
       }
     },
     {
@@ -135,13 +135,13 @@
     {
       "id": "S14",
       "text": {
-        "en": "Wikipedia, 'Tzompantli' (read December 2026), citing Reuters (3 July 2017) and Science (20 June 2018): excavations by Mexico's National Institute of Anthropology and History near the Templo Mayor since 2015 found more than 650 skulls of the Huey Tzompantli, the great skull rack of Tenochtitlan; men made up about 75% of the victims, and women and children were also killed.",
-        "zh": "维基百科《头骨架》（2026 年 12 月阅读），引路透社（2017 年 7 月 3 日）和《科学》（2018 年 6 月 20 日）：墨西哥国家人类学与历史研究所自 2015 年起在大神庙附近发掘特诺奇蒂特兰的大头骨架，找到 650 多个头骨；被献祭者约 75% 是男性，也有妇女和儿童。"
+        "en": "Reuters, ‘Tower of skulls unearthed under Mexico City sparks questions over Aztec human sacrifice’, ABC News, 3 July 2017; Kiona N. Smith, ‘Mexico City’s “tower of skulls” could tell us about pre-Columbian life’, Ars Technica, 11 January 2021.",
+        "zh": "路透社《墨西哥城地下出土头骨塔，引发对阿兹特克人祭的新问题》，ABC 新闻，2017 年 7 月 3 日；基奥娜·史密斯《墨西哥城“头骨塔”能告诉我们什么》，Ars Technica，2021 年 1 月 11 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/Tzompantli",
+      "url": "https://www.abc.net.au/news/2017-07-03/ancient-tower-of-skulls-unearthed-under-mexico-city/8672458",
       "note": {
-        "en": "Wikipedia only; the Reuters and Science pages refused automated reading.",
-        "zh": "只读到维基百科；路透社和《科学》网页拒绝自动读取。"
+        "en": "Read both news articles. Reuters reports more than 650 skulls and women and children among them; Smith’s article reports approximately 75% adult men. The latter also gives 603 skulls for specified tower excavations, a different published scope/count; the chapter retains the dated 2017 report rather than presenting it as a current inventory.",
+        "zh": "读过两篇新闻正文。路透社报道头骨超过 650 个，其中有妇女和儿童；史密斯报道约 75% 为成年男性。后者对特定塔体发掘给出 603 个这一另有范围的统计；正文保留有明确日期的 2017 年报道，不写成今天的清点总数。"
       }
     },
     {
@@ -167,13 +167,13 @@
     {
       "id": "S17",
       "text": {
-        "en": "Wikipedia, 'Inca road system' (read December 2026): estimates of the network's total length range from about 23,000 km (John Hyslop) to about 40,000 km (Terence D'Altroy, 2002) and up to 60,000 km (Mattos, 2015); relay runners (chasquis) and way stations (tambos) about a day's walk apart; a UNESCO World Heritage Site since 2014.",
-        "zh": "维基百科《印加道路系统》（2026 年 12 月阅读）：路网总长的估计从约 2.3 万公里（约翰·海斯洛普）到约 4 万公里（特伦斯·达尔特罗伊，2002），最高到 6 万公里（马托斯，2015）；有接力信使（查斯基）和大约相隔一天路程的驿站（坦博）；2014 年列入世界遗产。"
+        "en": "UNESCO World Heritage Centre, “Qhapaq Ñan, Andean Road System”, World Heritage List 1459, statement of outstanding universal value and description.",
+        "zh": "联合国教科文组织世界遗产中心《卡帕克南：安第斯道路系统》，世界遗产名录第 1459 号，突出普遍价值声明与遗产说明。"
       },
-      "url": "https://en.wikipedia.org/wiki/Inca_road_system",
+      "url": "https://whc.unesco.org/en/list/1459",
       "note": {
-        "en": "Wikipedia only; the UNESCO page refused automated reading.",
-        "zh": "只读到维基百科；联合国教科文组织网页拒绝自动读取。"
+        "en": "Read the description and statement through a plain-text rendering of the UNESCO page: an Inca communication, trade and defence network of more than 30,000 km, based on four principal routes from Cusco and reaching its greatest extent in the fifteenth century. The inscription is dated 2014. The chapter uses UNESCO’s extent instead of the earlier Wikipedia-derived range.",
+        "zh": "通过联合国教科文组织页面的纯文本转录读过遗产说明与价值声明：印加通讯、贸易和防御道路网超过三万公里，以库斯科为起点的四条干线为骨架，十五世纪达到最大范围；2014 年列入遗产名录。正文改用此范围，不再沿用维基百科的长度区间。"
       }
     },
     {
@@ -211,25 +211,25 @@
     {
       "id": "S21",
       "text": {
-        "en": "Wikipedia, 'Pedro Álvares Cabral' (read December 2026): the fleet of 13 ships and about 1,500 men reached the coast of Brazil on 22 April 1500 near Monte Pascoal and anchored at Porto Seguro; the people they met were Tupiniquim.",
-        "zh": "维基百科《佩德罗·阿尔瓦雷斯·卡布拉尔》（2026 年 12 月阅读）：船队 13 艘船、约 1,500 人，1500 年 4 月 22 日在帕斯科亚尔山附近到达巴西海岸，在塞古罗港下锚；遇到的是图皮尼金人。"
+        "en": "Assembleia da República (Portugal), “Pedro Álvares Cabral”, parliamentary historical biography.",
+        "zh": "葡萄牙共和国议会《佩德罗·阿尔瓦雷斯·卡布拉尔》，议会历史人物介绍。"
       },
-      "url": "https://en.wikipedia.org/wiki/Pedro_Álvares_Cabral",
+      "url": "https://www.parlamento.pt/VisitaParlamento/Paginas/BiogPedroAlvaresCabral.aspx",
       "note": {
-        "en": "Wikipedia only.",
-        "zh": "只读到维基百科。"
+        "en": "Read the actual biography: Manuel I commissioned thirteen ships for India; Cabral reached the Brazilian coast on 22 April 1500 after passing Cape Verde. The unused approximately 1,500 crew claim in the old citation is omitted.",
+        "zh": "读过人物介绍正文：曼努埃尔一世委派十三艘船前往印度；卡布拉尔经过佛得角后，于 1500 年 4 月 22 日到达巴西海岸。旧引文中未使用的约 1,500 名船员不再列入。"
       }
     },
     {
       "id": "S22",
       "text": {
-        "en": "Wikipedia, 'Fall of Tenochtitlan' (read December 2026), citing Ross Hassig and others: siege from late May to 13 August 1521; about 900 to 1,300 Spanish foot soldiers and 86 horsemen with 13 brigantines, and between 50,000 and 200,000 Indigenous allies (Hassig), above all from Tlaxcala, Huexotzinco, Cholula, Chalco and Texcoco.",
-        "zh": "维基百科《特诺奇蒂特兰的陷落》（2026 年 12 月阅读），引罗斯·哈西格等：围城从 1521 年 5 月下旬到 8 月 13 日；西班牙步兵约 900 到 1,300 人、骑兵 86 人、湖上双桅船 13 艘，原住民盟军 5 万到 20 万人（哈西格），主要来自特拉斯卡拉、韦霍钦戈、乔卢拉、查尔科和特斯科科。"
+        "en": "Hernán Cortés, third letter to Charles V, 15 May 1522, in Francis Augustus MacNutt (trans. and ed.), Letters of Cortes to Emperor Charles V, vol. II (New York: G. P. Putnam’s Sons, 1908), troop review and deployment before the siege of Tenochtitlan.",
+        "zh": "埃尔南·科尔特斯致查理五世第三封信（1522 年 5 月 15 日），弗朗西斯·奥古斯都·麦克纳特译编《科尔特斯致查理五世书信》第二卷（纽约：普特南，1908），围攻特诺奇蒂特兰前的检阅与部署部分。"
       },
-      "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+      "url": "https://en.wikisource.org/wiki/Letters_of_Cortes_to_Emperor_Charles_V_-_Vol_2/Third_letter,_May_15,_1522",
       "note": {
-        "en": "Wikipedia only; casualty figures there vary too widely to use.",
-        "zh": "只读到维基百科；那里的死亡人数说法相差太大，不采用。"
+        "en": "Read the troop-review and deployment passages of the primary letter. Cortés reports 86 horsemen, 118 archers and musketeers, and 700-odd other infantry: about 900 Spaniards in all. He reports more than 50,000 Tlaxcalan warriors, plus other allied contingents; this is his account, not an independently verified total. The former 50,000–200,000 and 900–1,300 ranges are replaced by these attributed figures.",
+        "zh": "读过原信的兵力检阅与部署段落。科尔特斯称有 86 名骑兵、118 名弓弩手和火枪手、700 多名其他步兵，西班牙人合计约 900 名；特拉斯卡拉战士超过 5 万，另有其他盟军。这是他的记述，并非独立核实的总数；正文原有的两组区间改为有明确归属的数字。"
       }
     },
     {
@@ -259,25 +259,25 @@
     {
       "id": "S25",
       "text": {
-        "en": "Wikipedia, 'Potosí' (read December 2026), citing Burkholder and Johnson (2019), Bakewell, Noble David Cook and Flynn and Giráldez (1995): silver found at the Cerro Rico in 1545; under the mita about 13,000 men a year, about one in seven Indigenous adult men of the region, were sent to the mines; a 1603 description counts at least 120,000 Andean people in the city; Potosí produced an estimated 60% of the world's silver in the second half of the 1500s; silver crossed the Pacific on the Manila galleons.",
-        "zh": "维基百科《波托西》（2026 年 12 月阅读），引伯克霍尔德与约翰逊（2019）、贝克韦尔、诺布尔·戴维·库克、弗林与希拉尔德斯（1995）：1545 年在里科山发现银矿；按“米塔”制度，每年约 13,000 人被派到矿上，约为当地原住民成年男子的七分之一；1603 年的一份记述说城里至少有 12 万安第斯人；16 世纪下半叶波托西估计出产全世界 60% 的白银；白银经马尼拉大帆船运过太平洋。"
+        "en": "Miguel Angel Carpio and María Eugenia Guerrero, ‘Did the Colonial mita Cause a Population Collapse? What Current Surnames Reveal in Peru’, The Journal of Economic History 81, no. 4 (2021), 1015–1051, historical background, pp. 1022–1024, doi:10.1017/S0022050721000498.",
+        "zh": "米格尔·安赫尔·卡尔皮奥、玛丽亚·欧亨尼娅·格雷罗《殖民米塔制是否造成人口崩溃？今日秘鲁姓氏所揭示的历史》，《经济史杂志》81 卷 4 期（2021），1015—1051 页，历史背景部分 1022—1024 页，doi:10.1017/S0022050721000498。"
       },
-      "url": "https://en.wikipedia.org/wiki/Potosí",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D8267DF8063B918E488753BDD24C37B7/S0022050721000498a.pdf/did_the_colonial_mita_cause_a_population_collapse_what_current_surnames_reveal_in_peru.pdf",
       "note": {
-        "en": "Wikipedia only.",
-        "zh": "只读到维基百科。"
+        "en": "Read the open-access historical-background section, beyond the abstract. Sixteen provinces supplied one-seventh of their male labour force annually; the initial Potosí quota was 13,400. The article also discusses deaths and permanent migration. The text now specifies the initial quota rather than treating it as an unchanging annual count.",
+        "zh": "读过开放获取全文的历史背景部分，不只是摘要。16 个省每年征调男性劳力的七分之一，波托西初期征工额为 13,400 人；文章也讨论死亡和永久迁出。正文现说明这是初期定额，不把它写成历年不变的人数。"
       }
     },
     {
       "id": "S26",
       "text": {
-        "en": "Wikipedia, 'New Laws' (read December 2026): issued by Charles V on 20 November 1542 after protests by Bartolomé de las Casas and others; Indigenous people were to be free and could not be enslaved; encomiendas were to end at the holder's death; the inheritance rule was revoked in 1545 after resistance, including Gonzalo Pizarro's revolt in Peru, where the viceroy Blasco Núñez Vela was killed in 1546.",
-        "zh": "维基百科《新法》（2026 年 12 月阅读）：查理五世在拉斯·卡萨斯等人的抗议下于 1542 年 11 月 20 日颁布；规定原住民是自由人，不得奴役；委托监护权在持有人死后终止；因殖民者反抗（包括秘鲁贡萨洛·皮萨罗的叛乱，1546 年总督努涅斯·贝拉被杀），1545 年撤销了不得继承的规定。"
+        "en": "Charles V, The New Laws of the Indies (1542), ed. Henry Stevens (London: Chiswick Press, 1893), selections transcribed in Fordham’s Internet Modern History Sourcebook; Fernando Murillo Rubiera, “The defence of human dignity in the New World”, International Review of the Red Cross 32(290) (1992), 452–463.",
+        "zh": "查理五世《西印度新法》（1542），亨利·史蒂文斯编（伦敦：Chiswick Press，1893），福特汉姆大学“近代史史料集”所录节选；费尔南多·穆里略·鲁维耶拉《在新世界捍卫人的尊严》，《红十字国际评论》32 卷 290 期（1992），452—463 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/New_Laws",
+      "url": "https://sourcebooks.fordham.edu/mod/1542newlawsindies.asp",
       "note": {
-        "en": "Wikipedia only.",
-        "zh": "只读到维基百科。"
+        "en": "Read the legal text’s prohibitions on new Indigenous enslavement and new/inherited encomiendas, including reversion to the Crown at the holder’s death. Read Murillo Rubiera’s historical discussion of promulgation on 20 November 1542, colonial resistance and revocation in 1545 (https://tile.loc.gov/storage-services/service/ll/llmlp/65002328_RC_Sep-Oct-1992/65002328_RC_Sep-Oct-1992.pdf). This distinguishes the law’s commands from its enforcement.",
+        "zh": "读过法条：禁止新近奴役原住民，禁止新授或继承委托监护权，持有人死亡后归还王室。另读穆里略·鲁维耶拉有关 1542 年 11 月 20 日颁布、殖民者抵制及 1545 年撤销相关规定的历史讨论（https://tile.loc.gov/storage-services/service/ll/llmlp/65002328_RC_Sep-Oct-1992/65002328_RC_Sep-Oct-1992.pdf）。将法令规定与实际执行区分开来。"
       }
     },
     {
@@ -339,13 +339,13 @@
     {
       "id": "S32",
       "text": {
-        "en": "Wikipedia, 'Codex Mendoza' (read December 2026): made about 1541 under the viceroy Antonio de Mendoza for the Spanish crown; in the Bodleian Library, Oxford, since 1659; three parts: the history of the Mexica rulers and their conquests from 1325 to 1521, the towns conquered by the Triple Alliance and the tribute each paid, and pictures of daily life.",
-        "zh": "维基百科《门多萨手抄本》（2026 年 12 月阅读）：约 1541 年在总督安东尼奥·德·门多萨主持下为西班牙王室绘制；1659 年起藏于牛津大学博德利图书馆；分三部分：1325 至 1521 年墨西加历代统治者及其征服、三方同盟征服的城镇及各自缴纳的贡赋、日常生活图画。"
+        "en": "Daniela Bleichmar, ‘Codex Mendoza’, in Mark Thurner and Juan Pimentel (eds), New World Objects of Knowledge (London: University of London Press, 2021).",
+        "zh": "丹妮埃拉·布莱希马尔《门多萨手抄本》，收入马克·瑟纳、胡安·皮门特尔编《新世界的知识之物》（伦敦：伦敦大学出版社，2021）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Codex_Mendoza",
+      "url": "https://read.uolpress.co.uk/read/new-world-objects-of-knowledge/section/b08990f1-f1d9-4efc-aecd-c6739902aada",
       "note": {
-        "en": "Wikipedia only.",
-        "zh": "只读到维基百科。"
+        "en": "Read the publisher-hosted chapter through a plain-text rendering proxy. It describes the three sections (rulers and conquests, tribute, and life-cycle/social customs), dates the manuscript to about 1541, and records its presence in the Bodleian since 1659.",
+        "zh": "通过纯文本转读服务读过出版社托管的本章：说明手抄本分为统治者与征服、贡赋、人生阶段与社会习俗三部分，年代约为 1541 年，自 1659 年起藏于博德利图书馆。"
       }
     },
     {
@@ -375,13 +375,13 @@
     {
       "id": "S35",
       "text": {
-        "en": "Wikipedia, 'Cholula massacre' (read December 2026): on 18 October 1519 Spanish forces and Tlaxcalan allies killed many Cholulan nobles and set the city on fire; Cortés claimed he pre-empted an ambush; his letters speak of about 3,000 killed, López de Gómara of about 6,000; Sahagún's informants said those killed were unarmed.",
-        "zh": "维基百科《乔卢拉屠杀》（2026 年 12 月阅读）：1519 年 10 月 18 日，西班牙军队和特拉斯卡拉盟军杀死许多乔卢拉贵族并放火烧城；科尔特斯称是先发制人阻止伏击；他的书信说约 3,000 人被杀，洛佩斯·德·戈马拉说约 6,000 人；萨阿贡的原住民讲述者说被杀的人没有武器。"
+        "en": "Hernán Cortés, second letter to Charles V, 30 October 1520, Cholula passage, reproduced by the American Historical Association as ‘Cortés Meets Cholulans’ (2004).",
+        "zh": "埃尔南·科尔特斯致查理五世第二封信（1520 年 10 月 30 日）乔卢拉段落，美国历史学会以《科尔特斯与乔卢拉人相遇》为题刊载（2004）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Cholula_massacre",
+      "url": "https://www.historians.org/resource/cortes-meets-cholulans/",
       "note": {
-        "en": "Wikipedia only; both figures are from Spanish writers of the time and are not counts.",
-        "zh": "只读到维基百科；两个数字都出自当时的西班牙作者，不是统计。"
+        "en": "Read the primary-source excerpt, including Cortés’s claim that he detained the nobles, ordered the signal gun and killed more than 3,000 people in two hours. His allegation of a plot is presented as his justification, not an established fact. No modern verified casualty count is claimed.",
+        "zh": "读过原始文献节选，包括科尔特斯自述扣押贵族、命令鸣枪为号，并称两小时内杀死 3,000 多人。他所说的伏击阴谋是其辩解，不作为已证实的事实；此处不声称存在现代核实的死者总数。"
       }
     },
     {
@@ -435,13 +435,13 @@
     {
       "id": "S40",
       "text": {
-        "en": "Andrew S. Wilson and others, 'Archaeological, radiological, and biological evidence offer insight into Inca child sacrifice', Proceedings of the National Academy of Sciences 110 (2013), 13322–13327: three frozen bodies, a girl of about 13 and a girl and boy aged 4 to 5, buried near the summit of Volcán Llullaillaco, Argentina, as part of the Inca capacocha rite.",
-        "zh": "安德鲁·威尔逊等《考古、放射与生物学证据揭示印加儿童献祭》，《美国国家科学院院刊》第 110 卷（2013），第 13322—13327 页：阿根廷尤耶亚科火山顶附近埋有三具冰冻遗体，一个约 13 岁的女孩和一对 4 到 5 岁的女孩与男孩，是印加“卡帕科查”仪式的一部分。"
+        "en": "Andrew S. Wilson and others, ‘Archaeological, radiological, and biological evidence offer insight into Inca child sacrifice’, Proceedings of the National Academy of Sciences 110, no. 33 (2013), 13322–13327, doi:10.1073/pnas.1305117110.",
+        "zh": "安德鲁·威尔逊等《考古、放射学与生物学证据揭示印加儿童献祭》，《美国国家科学院院刊》110 卷 33 期（2013），13322—13327 页，doi:10.1073/pnas.1305117110。"
       },
-      "url": "https://europepmc.org/article/PMC/PMC3746857",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3746857/",
       "note": {
-        "en": "Abstract read.",
-        "zh": "读过摘要。"
+        "en": "Read the full-text Results and Discussion via PMC’s report=xml page, beyond the abstract. The study examines the Llullaillaco children: a girl aged about 13 and a girl and boy aged 4–5. CT scans, hair chemistry and burial context inform the interpretation of the sacrifice; the paper discusses coercion and the limits of inferring consent.",
+        "zh": "经 PMC 的 report=xml 页面读过全文结果与讨论，不只是摘要。研究对象为尤耶亚科的儿童：约 13 岁的女孩，以及 4—5 岁的一女一男。CT、头发化学分析与埋葬环境用于理解献祭，论文也讨论强迫及推断同意与否的局限。"
       }
     },
     {
@@ -507,13 +507,13 @@
     {
       "id": "S47",
       "text": {
-        "en": "Robin DeLugan, review of Jeffrey L. Gould and Aldo Lauria-Santiago, To Rise in Darkness: Revolution, Repression, and Memory in El Salvador, 1920–1932 (Duke University Press, 2008), Estudios Interdisciplinarios de América Latina y el Caribe: the book documents the 1932 'massacre of at least 10,000 mostly indigenous Nahuat-Pipil individuals'.",
-        "zh": "罗宾·德卢甘对杰弗里·古尔德与阿尔多·劳里亚-圣地亚哥《在黑暗中起来：萨尔瓦多的革命、镇压与记忆，1920—1932》（杜克大学出版社，2008）的书评，《拉丁美洲与加勒比跨学科研究》：书中记录了 1932 年“至少 1 万名、大多是纳瓦—皮皮尔原住民”的屠杀。"
+        "en": "Robin Maria DeLugan, ‘Commemorating from the Margins of the Nation: El Salvador 1932, Indigeneity, and Transnational Belonging’, Anthropological Quarterly 86, no. 4 (2013), 965–994, especially p. 966.",
+        "zh": "罗宾·玛丽亚·德卢甘《从国家边缘纪念：1932 年萨尔瓦多、原住民身份与跨国归属》，《人类学季刊》86 卷 4 期（2013），965—994 页，尤其 966 页。"
       },
-      "url": "https://eialonline.org/index.php/eial/article/download/36/20/7193",
+      "url": "https://www.academia.edu/5015060/commemorating_from_the_Margins_of_the_nation_el_Salvador_1932_indigeneity_and_transnational_belonging",
       "note": {
-        "en": "The book itself was not readable; the figure is from this review (a second review on the publisher's page also gives ten thousand). The higher end of the range is from [S415].",
-        "zh": "原书读不到；数字来自这篇书评（出版社页面上的另一篇书评也说 1 万人）。区间的上端来自 [S415]。"
+        "en": "Read the author-uploaded article’s opening discussion, not a book review. It identifies Gould and Lauria-Santiago’s conservative estimate of 10,000 and Anderson’s surveyed estimates extending to 40,000; it stresses that no final total has been established. S47 supports the conservative figure and S415 the higher endpoint.",
+        "zh": "读过作者上传论文的开篇讨论，不是书评。文中列出古尔德与劳里亚—圣地亚哥的保守估计 1 万人，以及安德森整理的最高 4 万人，并强调总数尚无定论。S47 支持保守数值，S415 支持区间上限。"
       }
     },
     {
@@ -743,13 +743,13 @@
     {
       "id": "S215",
       "text": {
-        "en": "Wikipedia, 'First Maroon War' (read December 2026), citing Campbell (1988) and Carey (1997): in 1739 the governor's representative John Guthrie signed a treaty with the Leeward Maroon leader Cudjoe, and a year later the Windward Maroons of Nanny Town, led by Queen Nanny and Quao, signed one too; the Maroons kept land free of tax and promised to return runaways.",
-        "zh": "维基百科《第一次马龙战争》（2026 年 12 月阅读），引坎贝尔（1988）和凯里（1997）：1739 年，总督代表约翰·格思里与背风马龙人首领卡乔签订条约；一年后，南妮女王和夸奥领导的南妮镇向风马龙人也签了条约；马龙人保有免税土地，并答应交还逃亡者。"
+        "en": "Jamaica Information Service, “Jamaican History”, section on the Maroons; Jamaica National Heritage Trust, “Accompong”.",
+        "zh": "牙买加新闻局《牙买加历史》马龙人部分；牙买加国家遗产信托《阿康蓬》。"
       },
-      "url": "https://en.wikipedia.org/wiki/First_Maroon_War",
+      "url": "https://jis.gov.jm/information/jamaican-history/",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the government history’s Maroon paragraph: treaties in 1739 and 1740 gave Maroons land and freedom, with an obligation to recapture runaways; the JNHT Accompong account also dates the western treaty to 1739 (https://www.jnht.com/site_accompong.php). These institutional accounts replace Wikipedia; they are not the original treaty texts.",
+        "zh": "读过政府历史页面的马龙人段落：1739、1740 年条约给予土地与自由，并要求他们捉回逃奴；遗产信托的阿康蓬页面也把西部条约定在 1739 年（https://www.jnht.com/site_accompong.php）。用这两篇机构叙述替代维基百科；它们不是条约原文。"
       }
     },
     {
@@ -859,13 +859,13 @@
     {
       "id": "S233",
       "text": {
-        "en": "Wikipedia, '1804 Haiti massacre' (read December 2026), citing Philippe Girard, The Slaves Who Defeated Napoleon (2011), p. 322: by the end of April 1804 some 3,000 to 5,000 people had been killed.",
-        "zh": "维基百科《1804 年海地屠杀》（2026 年 12 月阅读），引菲利普·吉拉尔《打败拿破仑的奴隶》（2011）第 322 页：到 1804 年 4 月底，约有 3,000 到 5,000 人被杀。"
+        "en": "Jérôme Gautheret, ‘The grim legacy of Haiti’s “double debt”’, Le Monde, 17 April 2025.",
+        "zh": "热罗姆·戈特雷《海地“双重债务”的沉重遗产》，《世界报》，2025 年 4 月 17 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/1804_Haiti_massacre",
+      "url": "https://www.lemonde.fr/en/history/article/2025/04/17/the-grim-legacy-of-haiti-s-double-debt_6740352_157.html",
       "note": {
-        "en": "Wikipedia only for Girard's figure; the BnF [S230] gives 'at least 2,000'. The range in the text runs from S230 to S233.",
-        "zh": "吉拉尔的数字仅据维基百科转引；法国国家图书馆 [S230] 写“至少 2,000 人”。正文区间两端分别出自 S230 和 S233。"
+        "en": "Read the article’s massacre paragraph: it reports historians’ estimate of 3,000–5,000 killed on Dessalines’s orders in 1804, including women and children. This is a newspaper account of historical estimates; Girard’s book has not been read. S230 supplies the separate lower estimate.",
+        "zh": "读过文章有关屠杀的段落：报道历史学家估计，1804 年奉德萨林之命被杀者有 3,000—5,000 人，包括妇女和儿童。这是报纸对历史估计的报道，并未读过吉拉尔的书；另一较低估计仍由 S230 支持。"
       }
     },
     {
@@ -891,13 +891,13 @@
     {
       "id": "S236",
       "text": {
-        "en": "Wikipedia, 'Haitian Revolution' (read December 2026): within weeks of the August 1791 rising the rebels in the north numbered about 100,000 and had killed about 4,000 whites and destroyed 180 sugar plantations; on 4 February 1794 the National Convention abolished slavery in all French colonies.",
-        "zh": "维基百科《海地革命》（2026 年 12 月阅读）：1791 年 8 月起义后几周内，北部起义者约达 10 万人，杀死约 4,000 名白人，毁掉 180 座甘蔗种植园；1794 年 2 月 4 日，国民公会宣布在法国所有殖民地废除奴隶制。"
+        "en": "Nicola Miller, “Reading Rousseau in Spanish America during the wars of independence (1808–1826)”, in Avi Lifschitz (ed.), Engaging with Rousseau (Cambridge University Press, 2016), 114–135, accepted manuscript p. 9; Wikipedia, “Haitian Revolution”, for the still-unverified plantation count and early rebel strength.",
+        "zh": "尼古拉·米勒《独立战争时期西属美洲如何阅读卢梭（1808—1826）》，收于阿维·利夫希茨编《与卢梭对话》（剑桥大学出版社，2016），114—135 页，录用稿第 9 页；维基百科《海地革命》提供仍未核实的种植园数和起义初期兵力。"
       },
-      "url": "https://en.wikipedia.org/wiki/Haitian_Revolution",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1503779/1/Miller_Reading%20Rousseau%20in%20Spanish.book.chapter.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "PARTIAL UPGRADE. Read the accepted chapter’s discussion of the 1791 uprising on manuscript p. 9: some 4,000 whites killed. The 180 sugar plantations and approximately 100,000 early rebels remain Wikipedia-only (https://en.wikipedia.org/wiki/Haitian_Revolution); Miller does not verify those quantities or the precise within-weeks timing. The cited works behind those remaining claims were not read.",
+        "zh": "部分升级。读过录用稿第 9 页有关 1791 年起义的讨论，记载约 4,000 名白人被杀。180 座甘蔗种植园、初期约十万起义者仍仅据维基百科（https://en.wikipedia.org/wiki/Haitian_Revolution）；米勒没有核实这些数量或“几周之内”的具体时段。未读这些残余说法背后的原著。"
       }
     },
     {
@@ -915,13 +915,13 @@
     {
       "id": "S238",
       "text": {
-        "en": "Wikipedia (Spanish), 'Decreto de Guerra a Muerte' (read December 2026), citing Guevara Baro (2007): Bolívar's decree of 15 June 1813 at Trujillo promised death to Spaniards and Canary Islanders who did not join the cause; in February 1814 Juan Bautista Arismendi had 886 Spanish prisoners shot in Caracas and La Guaira, and royalist forces under José Tomás Boves likewise carried out summary executions.",
-        "zh": "西班牙语维基百科《以死相战法令》（2026 年 12 月阅读），引格瓦拉·巴罗（2007）：1813 年 6 月 15 日玻利瓦尔在特鲁希略颁布法令，凡不参加独立事业的西班牙人和加那利群岛人一律处死；1814 年 2 月，胡安·包蒂斯塔·阿里斯门迪在加拉加斯和拉瓜伊拉枪决了 886 名西班牙俘虏；何塞·托马斯·博韦斯率领的保王派同样大批处决俘虏和平民。"
+        "en": "Daniel Emilio Rojas Castro, ‘Bolivar’s Total War: War, Politics, and Revolution in the Age of Independence’, Revista Científica General José María Córdova 19, no. 35 (2021), 643–676, pp. 657–658, doi:10.21830/19006586.794.",
+        "zh": "丹尼尔·埃米利奥·罗哈斯·卡斯特罗《玻利瓦尔的总体战：独立时代的战争、政治与革命》，《何塞·玛丽亚·科尔多瓦将军科学杂志》19 卷 35 期（2021），643—676 页，657—658 页，doi:10.21830/19006586.794。"
       },
-      "url": "https://es.wikipedia.org/wiki/Decreto_de_Guerra_a_Muerte",
+      "url": "https://revistacientificaesmic.com/index.php/esmic/article/download/794/784/4684",
       "note": {
-        "en": "Wikipedia only. The article misdates the Caracas executions to February 1813; the decree was issued in June 1813, so they belong to February 1814.",
-        "zh": "仅据维基百科。该条目把加拉加斯处决误写为 1813 年 2 月；法令颁布于 1813 年 6 月，处决应在 1814 年 2 月。"
+        "en": "Read the open-access article’s ‘War to the Death’ section. It dates the decree to 15 June 1813 and the shooting of 886 prisoners in Caracas to February 1814, and discusses Boves’s royalist reprisals. It treats the killing of Spanish hospital patients at La Guaira separately; the text now does so too.",
+        "zh": "读过开放获取论文“以死相战”部分：法令为 1813 年 6 月 15 日，加拉加斯枪决 886 名俘虏为 1814 年 2 月，并讨论博韦斯的保王派报复。论文把拉瓜伊拉医院的西班牙伤病员被杀另作一事；正文现也区分两者。"
       }
     },
     {
@@ -1055,13 +1055,13 @@
     {
       "id": "S259",
       "text": {
-        "en": "Wikipedia, 'Mexican–American War' (read December 2026): US deaths reached 13,283, of whom 11,562 died of illness, disease and accidents (US Department of Defense figures); Mexican deaths may have reached 25,000 (Clodfelter 2017); Scott's army landed at Veracruz on 9 March 1847, won at Cerro Gordo, occupied Puebla and took Mexico City in September 1847.",
-        "zh": "维基百科《美墨战争》（2026 年 12 月阅读）：美军死亡 13,283 人，其中 11,562 人死于疾病和事故（美国国防部数字）；墨西哥一方死亡可能达 2.5 万人（克洛德费尔特，2017）；斯科特的军队 1847 年 3 月 9 日在韦拉克鲁斯登陆，在塞罗戈多获胜，占领普埃布拉，9 月攻下墨西哥城。"
+        "en": "US Department of Veterans Affairs, “America’s Wars”, Mexican War (1846–1848), statistical table.",
+        "zh": "美国退伍军人事务部《美国的战争》，美墨战争（1846—1848）统计表。"
       },
-      "url": "https://en.wikipedia.org/wiki/Mexican%E2%80%93American_War",
+      "url": "https://department.va.gov/americas-wars/",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the Mexican War narrative and table: 1,733 battle deaths and 11,550 other deaths in theatre, totalling 13,283. The second category is not labelled exclusively disease and accidents. The Mexican estimate is separately attributed to S901.",
+        "zh": "读过美墨战争叙述与统计表：战斗死亡 1,733 人，战区内其他死亡 11,550 人，合计 13,283 人。后一类并非专门标为疾病和事故；墨西哥一方的估计另引 S901。"
       }
     },
     {
@@ -1103,13 +1103,13 @@
     {
       "id": "S264",
       "text": {
-        "en": "Binghamton University press release, republished by ScienceDaily (22 September 2011), on J. David Hacker, 'A Census-Based Count of the Civil War Dead', Civil War History 57, no. 4 (2011): the new estimate runs from 650,000 to 850,000 with 750,000 as the central figure; the long-cited 620,000 is widely understood to be flawed.",
-        "zh": "宾汉姆顿大学新闻稿（《科学日报》2011 年 9 月 22 日转载），介绍 J. 戴维·哈克《以人口普查推算内战死亡人数》，《内战史》第 57 卷第 4 期（2011）：新的估计在 65 万到 85 万之间，中心值 75 万；长期沿用的 62 万被普遍认为有缺陷。"
+        "en": "Joan Barceló, Jeffrey L. Jensen, Leonid Peisakhin and Haoyu Zhai, “New Estimates of US Civil War mortality from full-census records”, Proceedings of the National Academy of Sciences 121(48) (2024), e2414919121, doi:10.1073/pnas.2414919121, main text and Table 1.",
+        "zh": "若安·巴塞洛、杰弗里·詹森、列昂尼德·佩萨欣、翟浩宇《利用完整人口普查记录重新估计美国内战死亡人数》，《美国国家科学院院刊》121 卷 48 期（2024），e2414919121，doi:10.1073/pnas.2414919121，正文与表 1。"
       },
-      "url": "https://www.sciencedaily.com/releases/2011/09/110921120124.htm",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11621511/",
       "note": {
-        "en": "Hacker's article itself was not readable; figures from the university's summary.",
-        "zh": "哈克原文未能读到；数字据大学发布的摘要。"
+        "en": "Read the full open-access text, methods and Table 1, not just the abstract. Full-census estimate 698,000; bounding estimates 647,439–748,561, rounded in the chapter to 647,000–749,000. These are alternative peacetime-baseline bounds, not confidence intervals. The method estimates excess mortality, mainly military deaths but also postwar veterans and some civilians. The paper discusses the older approximately 620,000 and 2011 approximately 750,000 counts.",
+        "zh": "读过开放获取全文、方法与表 1，不只读摘要。完整普查估计为 698,000 人，上下界 647,439—748,561，正文取约 647,000—749,000。上下界来自不同和平时期基准，不是置信区间。方法估计超额死亡，主要是军人，也包括战后退伍者及部分平民。论文讨论了旧说约 62 万和 2011 年约 75 万的估计。"
       }
     },
     {
@@ -1171,13 +1171,13 @@
     {
       "id": "S272",
       "text": {
-        "en": "Wikipedia, 'Second French intervention in Mexico' (read December 2026): Maximilian was executed with Generals Miramón and Mejía on the Cerro de las Campanas outside Querétaro on 19 June 1867.",
-        "zh": "维基百科《法国第二次干涉墨西哥》（2026 年 12 月阅读）：1867 年 6 月 19 日，马克西米利安与米拉蒙、梅希亚两位将军在克雷塔罗城外的钟山被处决。"
+        "en": "Archivo General de la Nación (Mexico), “#AGNRecuerda el Juicio de Maximiliano de Habsburgo, de emperador al paredón”, historical account based on La Sombra de Arteaga, no. 6 (16 June 1867).",
+        "zh": "墨西哥国家档案馆《回顾马克西米连·哈布斯堡的审判：从皇帝到刑场》，据《阿特亚加之影》第 6 号（1867 年 6 月 16 日）的历史叙述。"
       },
-      "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico",
+      "url": "https://www.gob.mx/agn/articulos/agnrecuerda-el-juicio-de-maximiliano-de-habsburgo-de-emperador-al-paredon?idiom=es",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the archive’s account of the military trial and sentence: Maximilian, Miguel Miramón and Tomás Mejía were executed at Querétaro on 19 June 1867. The page reproduces and discusses the contemporary newspaper record. Its celebratory political language is not adopted in the topic.",
+        "zh": "读过档案馆关于军事审判与判决的叙述：马克西米连、米格尔·米拉蒙、托马斯·梅希亚于 1867 年 6 月 19 日在克雷塔罗被处决。页面展示并讨论同期报纸记录；正文不采用页面歌颂胜利的政治措辞。"
       }
     },
     {
@@ -1215,13 +1215,13 @@
     {
       "id": "S282",
       "text": {
-        "en": "Mário Lemos Flores do Prado, 'Revisão, e algumas contribuições, ao debate da demografia paraguaia da segunda metade do século XIX' (NEPO, Universidade Estadual de Campinas): a review of the debate; according to Reber (1988) Paraguay lost 8.7 per cent of its population, according to Whigham and Potthast between 60 and 69 per cent; the author's own estimate is a loss of about 40 per cent. Also Vera Blinn Reber's comment in Latin American Research Review 37, no. 3 (2002), arguing that the 1870 census left out districts that had held about 60 per cent of the 1864 population.",
-        "zh": "马里奥·莱莫斯·弗洛雷斯·多普拉多《对 19 世纪下半叶巴拉圭人口争论的回顾与补充》（坎皮纳斯州立大学人口研究中心）：回顾这场争论；据里伯（1988），巴拉圭损失人口 8.7%，据惠格姆与波塔斯特为 60% 到 69%；作者本人估计损失约 40%。另见薇拉·布林·里伯在《拉丁美洲研究评论》第 37 卷第 3 期（2002）的评论，认为 1870 年的普查漏掉了 1864 年约占六成人口的地区。"
+        "en": "Vera Blinn Reber, “Comment on ‘The Paraguayan Rosetta Stone’”, Latin American Research Review 37(3) (2002), 129–136, doi:10.1017/S0023879100024493; Mário Lemos Flores do Prado, “Revisão, e algumas contribuições, ao debate da demografia paraguaia da segunda metade do século XIX”, NEPO, Universidade Estadual de Campinas (undated).",
+        "zh": "薇拉·布林·里伯《评论“巴拉圭罗塞塔石碑”》，《拉丁美洲研究评论》37 卷 3 期（2002），129—136 页，doi:10.1017/S0023879100024493；马里奥·莱莫斯·弗洛雷斯·多普拉多《对十九世纪下半叶巴拉圭人口争论的回顾与补充》，坎皮纳斯州立大学人口研究中心（未注明年份）。"
       },
-      "url": "https://www.nepo.unicamp.br/sessoes/revisao-e-algumas-contribuicoes-ao-debate-da-demografia-paraguaia-da-segunda-metade-do-seculo-xix1-2",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2BE4EDCF6996FA76FFD06B77DCECC503/S0023879100024493a.pdf/comment-on-the-paraguayan-rosetta-stone.pdf",
       "note": {
-        "en": "Prado's review read in full; Reber's 1988 article itself was not readable.",
-        "zh": "多普拉多的综述读过全文；里伯 1988 年的论文本身读不到。"
+        "en": "PARTIAL UPGRADE. Read Reber’s eight-page article, including her argument that the missing districts contained 60% of the 1864 population and that refugees and enumeration problems undermine the 1870 count. Her earlier approximately 9% loss estimate remains indirect, from the previously cited Prado review (https://www.nepo.unicamp.br/sessoes/revisao-e-algumas-contribuicoes-ao-debate-da-demografia-paraguaia-da-segunda-metade-do-seculo-xix1-2). Reber’s 1988 article itself was not readable; this 2002 article does not restate that estimate.",
+        "zh": "部分升级。读过里伯的八页论文，包括遗漏地区占 1864 年人口六成，以及难民迁移、统计困难削弱 1870 年人口数可信度的论证。她早先约 9% 的人口损失估计仍间接来自原引多普拉多综述（https://www.nepo.unicamp.br/sessoes/revisao-e-algumas-contribuicoes-ao-debate-da-demografia-paraguaia-da-segunda-metade-do-seculo-xix1-2）。里伯 1988 年原文仍读不到，2002 年论文没有重述该估计。"
       }
     },
     {
@@ -1327,13 +1327,13 @@
     {
       "id": "S295",
       "text": {
-        "en": "Wikipedia, 'Obligation to Negotiate Access to the Pacific Ocean (Bolivia v. Chile)' (read December 2026): on 1 October 2018 the International Court of Justice found that Chile had no legal obligation to negotiate sovereign access to the sea with Bolivia.",
-        "zh": "维基百科《谈判太平洋出海口的义务（玻利维亚诉智利）》（2026 年 12 月阅读）：2018 年 10 月 1 日国际法院判定，智利没有与玻利维亚谈判主权出海通道的法律义务。"
+        "en": "International Court of Justice, Obligation to Negotiate Access to the Pacific Ocean (Bolivia v. Chile), judgment of 1 October 2018, paras. 175–177; full-text transcription at Lagen.nu.",
+        "zh": "国际法院《谈判太平洋出海通道义务案（玻利维亚诉智利）》，2018 年 10 月 1 日判决，第 175—177 段；Lagen.nu 全文转录。"
       },
-      "url": "https://en.wikipedia.org/wiki/Obligation_to_Negotiate_Access_to_the_Pacific_Ocean",
+      "url": "https://lagen.nu/icj/153-20181001-JUD-01-00",
       "note": {
-        "en": "Wikipedia only: the Court's own site was blocked to automated reading.",
-        "zh": "仅据维基百科：国际法院网站拒绝自动读取。"
+        "en": "Read the judgment’s historical background, general conclusion and operative paragraph 177, not merely its headnote: by twelve votes to three, Chile had not undertaken a legal obligation to negotiate sovereign access. Paragraph 176 explicitly leaves continued dialogue open. The Court’s original PDF was blocked, so the URL points to the judgment text actually read.",
+        "zh": "读过判决的历史背景、总论及第 177 段主文，而非仅看提要：法院以十二票对三票认定智利没有承担就主权出海通道谈判的法律义务。第 176 段明确不排除继续对话。法院原始 PDF 受阻，故链接指向实际读过的判决全文。"
       }
     },
     {
@@ -1359,13 +1359,13 @@
     {
       "id": "S298",
       "text": {
-        "en": "Walter Delrio, Diana Lenton, Marcelo Musante, Mariano Nagy and others, 'Discussing Indigenous Genocide in Argentina', Genocide Studies and Prevention 5, no. 2 (2010), abstract: the Argentine state's campaigns involved killing, concentration, deportation, forced labour and the removal of children's identities; the authors argue these were genocidal practices.",
-        "zh": "瓦尔特·德尔里奥、迪亚娜·伦顿、马塞洛·穆桑特、马里亚诺·纳吉等《讨论阿根廷的原住民种族灭绝》，《种族灭绝研究与预防》第 5 卷第 2 期（2010），摘要：阿根廷国家的军事行动包括杀戮、集中关押、驱逐、强迫劳动和抹去儿童身份，作者认为这些属于种族灭绝的做法。"
+        "en": "Walter Delrio, Diana Lenton, Marcelo Musante, Mariano Nagy, Alexis Papazian and Pilar Pérez, “Discussing Indigenous Genocide in Argentina: Past, Present, and Consequences of Argentinean State Policies toward Native Peoples”, Genocide Studies and Prevention 5(2) (2010), 138–159; CONICET repository full text.",
+        "zh": "瓦尔特·德尔里奥、戴安娜·伦顿、马塞洛·穆桑特、马里亚诺·纳吉、阿莱克西斯·帕帕西安、皮拉尔·佩雷斯《讨论阿根廷原住民种族灭绝：国家政策的过去、现在与后果》，《种族灭绝研究与预防》5 卷 2 期（2010），138—159 页；阿根廷国家科研委员会资料库全文。"
       },
-      "url": "https://digitalcommons.usf.edu/gsp/vol5/iss2/3/",
+      "url": "https://ri.conicet.gov.ar/server/api/core/bitstreams/910eae20-0082-45bf-a039-a86f0893e216/content",
       "note": {
-        "en": "Abstract only; the full text was not readable.",
-        "zh": "只读到摘要，全文未能读到。"
+        "en": "Read the full article’s introduction and Part 1, including the discussion of Martín García, prisoners distributed for labour, deportation, child separation and the authors’ genocide argument. Readable OCR is imperfect; this is the actual scholarly text, not its abstract. The camp’s 1871–1886 dates are supported separately by S44.",
+        "zh": "读过论文导言及第一部分，包括马丁加西亚岛、分配俘虏劳作、驱逐、拆散儿童及作者将其认定为种族灭绝的论证。OCR 有错字，但实际读到的是学术正文，不是摘要。营地的 1871—1886 年代另由 S44 支持。"
       }
     },
     {
@@ -1519,25 +1519,25 @@
     {
       "id": "S415",
       "text": {
-        "en": "Wikipedia, 'La Matanza' (El Salvador, 1932): estimates of the death toll vary greatly, most commonly between 10,000 and 40,000 (citing Tulchin and Bland 1992).",
-        "zh": "维基百科《大屠杀（萨尔瓦多，1932）》：死亡人数的估计差别很大，最常见的是 1 万到 4 万人（引图尔钦与布兰德 1992）。"
+        "en": "Robin Maria DeLugan, ‘Commemorating from the Margins of the Nation: El Salvador 1932, Indigeneity, and Transnational Belonging’, Anthropological Quarterly 86, no. 4 (2013), 965–994, especially p. 966.",
+        "zh": "罗宾·玛丽亚·德卢甘《从国家边缘纪念：1932 年萨尔瓦多、原住民身份与跨国归属》，《人类学季刊》86 卷 4 期（2013），965—994 页，尤其 966 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/La_Matanza",
+      "url": "https://www.academia.edu/5015060/commemorating_from_the_Margins_of_the_nation_el_Salvador_1932_indigeneity_and_transnational_belonging",
       "note": {
-        "en": "Wikipedia only; used only for the upper end of the range. The lower end is [S47].",
-        "zh": "仅据维基百科；只用作区间的上端。下端见 [S47]。"
+        "en": "Read the author-uploaded article’s opening discussion, not a book review. It identifies Gould and Lauria-Santiago’s conservative estimate of 10,000 and Anderson’s surveyed estimates extending to 40,000; it stresses that no final total has been established. S47 supports the conservative figure and S415 the higher endpoint.",
+        "zh": "读过作者上传论文的开篇讨论，不是书评。文中列出古尔德与劳里亚—圣地亚哥的保守估计 1 万人，以及安德森整理的最高 4 万人，并强调总数尚无定论。S47 支持保守数值，S415 支持区间上限。"
       }
     },
     {
       "id": "S416",
       "text": {
-        "en": "Wikipedia, 'Chaco War': Bolivia lost between 56,000 and 65,000 people and Paraguay about 36,000 (citing Hughes 2005); ceasefire 12 June 1935, peace treaty signed in Buenos Aires in July 1938.",
-        "zh": "维基百科《查科战争》：玻利维亚损失 5.6 万到 6.5 万人，巴拉圭约 3.6 万人（引休斯 2005）；1935 年 6 月 12 日停火，1938 年 7 月在布宜诺斯艾利斯签订和约。"
+        "en": "Penelope Anthias, ‘The Pluri-Extractivist State: Regional Autonomy and the Limits of Indigenous Representation in Bolivia’s Gran Chaco Province’, Journal of Latin American Studies 54 (2022), 125–154, p. 132, note 27, doi:10.1017/S0022216X21000997.",
+        "zh": "佩内洛普·安西娅斯《多元采掘国家：玻利维亚大查科省的区域自治与原住民代表权的界限》，《拉丁美洲研究杂志》54 卷（2022），125—154 页，132 页注 27，doi:10.1017/S0022216X21000997。"
       },
-      "url": "https://en.wikipedia.org/wiki/Chaco_War",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4439E57D62566B8A951AAB597CFC3DC9/S0022216X21000997a.pdf/div-class-title-the-pluri-extractivist-state-regional-autonomy-and-the-limits-of-indigenous-representation-in-bolivia-s-gran-chaco-province-div.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the open-access historical section and note 27. It explicitly gives Bolivia’s 56,000–65,000 deaths and Paraguay’s approximately 36,000, citing Hughes (2005). Hughes’s own full article was not accessible; these figures were read in Anthias’s scholarly article, not a search extract.",
+        "zh": "读过开放获取全文的历史部分与注 27，明确记载玻利维亚死亡 5.6 万—6.5 万、巴拉圭约 3.6 万，引自休斯（2005）。未能取得休斯原文；这里实际读到的是安西娅斯论文中的数字，不是搜索摘要。"
       }
     },
     {
@@ -1575,25 +1575,25 @@
     {
       "id": "S420",
       "text": {
-        "en": "Wikipedia, 'Rio Protocol': the Protocol of Peace, Friendship and Boundaries between Peru and Ecuador was signed in Rio de Janeiro on 29 January 1942, with Argentina, Brazil, Chile and the United States as guarantors.",
-        "zh": "维基百科《里约议定书》：秘鲁与厄瓜多尔的《和平、友好与边界议定书》1942 年 1 月 29 日在里约热内卢签订，阿根廷、巴西、智利和美国为保证国。"
+        "en": "Peru and Ecuador, Protocol of Peace, Friendship and Boundaries (Rio Protocol), signed 29 January 1942, articles I–IX; English translation hosted by UN Peacemaker. Also Graciela I. Rodriguez-Ferrand, 1942 Protocol of Rio de Janeiro (Law Library of Congress, November 1994), historical background.",
+        "zh": "秘鲁与厄瓜多尔《和平、友好与边界议定书》（《里约议定书》），1942 年 1 月 29 日签署，第 1—9 条；联合国“和平缔造者”网站所藏英译本。另见格拉谢拉·罗德里格斯—费兰德《1942 年里约热内卢议定书》（美国国会法律图书馆，1994 年 11 月），历史背景。"
       },
-      "url": "https://en.wikipedia.org/wiki/Rio_Protocol",
+      "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/rio20protocol20english201942.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read all three pages: signature on 29 January 1942; Peru’s withdrawal to the line in article VIII; guarantors United States, Argentina, Brazil and Chile; the river-by-river boundary description and demarcation provisions. The legal instrument establishes the settlement; it is not a casualty study of the preceding war. Also read the Law Library’s full historical account of July 1941 fighting, Peru’s occupation of El Oro and eastern advances, and the 1942 settlement (https://tile.loc.gov/storage-services/service/ll/llglrd/2019670611/2019670611.pdf). Its 1994 discussion is not used for later dispute status.",
+        "zh": "读过全部三页：1942 年 1 月 29 日签署，秘鲁撤到第 8 条规定的界线，美国、阿根廷、巴西、智利担保，以及逐条河流的划界和勘界规定。这份法律文书支持边界安排，并非此前战争的伤亡研究。另读国会法律图书馆完整历史叙述，包括 1941 年 7 月战斗、秘鲁占领埃尔奥罗并向东推进及 1942 年安排（https://tile.loc.gov/storage-services/service/ll/llglrd/2019670611/2019670611.pdf）。1994 年的讨论不用于断言后来的争议状态。"
       }
     },
     {
       "id": "S421",
       "text": {
-        "en": "Wikipedia, 'Putumayo genocide' and 'Peruvian Amazon Company': the company was registered in London in 1907; the British government published Roger Casement's reports in the Putumayo Blue Book on 13 July 1912; deaths are estimated at 32,000 (Tully 2011) to more than 40,000; the Indigenous population of the area fell from about 50,000 in 1906 to 8,000 by 1911.",
-        "zh": "维基百科《普图马约种族灭绝》与《秘鲁亚马孙公司》：公司 1907 年在伦敦注册；英国政府 1912 年 7 月 13 日以《普图马约蓝皮书》公布罗杰·凯斯门特的报告；死亡人数估计从 3.2 万（塔利 2011）到 4 万以上；当地原住民从 1906 年的约 5 万人减少到 1911 年的 8,000 人。"
+        "en": "W. E. Hardenburg, The Putumayo: The Devil’s Paradise, edited with an introduction by C. Reginald Enock (London: T. Fisher Unwin, 1912), introduction p. 47 and extracts from Roger Casement’s reports; Project Gutenberg transcription.",
+        "zh": "W. E. 哈登堡《普图马约：魔鬼的天堂》，C. 雷金纳德·伊诺克编并作序（伦敦：T. Fisher Unwin，1912），导言第 47 页及罗杰·凯斯门特报告节录；古登堡计划转录本。"
       },
-      "url": "https://en.wikipedia.org/wiki/Putumayo_genocide",
+      "url": "https://www.gutenberg.org/files/45204/45204-h/45204-h.htm",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the introduction and the Casement-report extracts. Enock attributes 30,000 deaths in 1900–1911 to the report. This contemporary publication is the lower estimate; S902 gives a later, higher account. Neither account is a complete register of deaths, and population decline also included flight.",
+        "zh": "读过导言与凯斯门特报告节录。伊诺克援引报告，称 1900—1911 年有 30,000 人死亡。这一同期出版物支持较低估计；较高的后世说法另引 S902。两者都不是完整死亡名册，人口减少也包括逃亡。"
       }
     },
     {
@@ -1607,13 +1607,13 @@
     {
       "id": "S423",
       "text": {
-        "en": "Wikipedia, 'Internment of Japanese Canadians': by November 1942, 22,000 people of Japanese descent had been removed from coastal British Columbia.",
-        "zh": "维基百科《加拿大日裔被拘禁》：到 1942 年 11 月，有 2.2 万名日裔被迫离开不列颠哥伦比亚省沿海地区。"
+        "en": "Canadian War Museum, ‘Canada at War Against Japan, 1941–1945’, section ‘Forced Relocation of Japanese Canadians’.",
+        "zh": "加拿大战争博物馆《加拿大对日战争，1941—1945》，“日裔加拿大人被强制迁移”部分。"
       },
-      "url": "https://en.wikipedia.org/wiki/Internment_of_Japanese_Canadians",
+      "url": "https://www.warmuseum.ca/war-against-japan/",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the museum’s account: in 1942 the federal government forcibly relocated some 22,000 Japanese Canadians from the British Columbia coast; their remaining property was confiscated and sold. The page dates this to 1942, without a November cutoff.",
+        "zh": "读过博物馆的叙述：1942 年联邦政府从不列颠哥伦比亚海岸强制迁走约 22,000 名日裔加拿大人，没收并出售其留下的财产。页面只给出 1942 年，没有注明截至 11 月。"
       }
     },
     {
@@ -1639,25 +1639,25 @@
     {
       "id": "S426",
       "text": {
-        "en": "Wikipedia, 'Constitution of Mexico': written in Querétaro by a constituent congress during the Mexican Revolution and approved on 5 February 1917.",
-        "zh": "维基百科《墨西哥宪法》：墨西哥革命期间由制宪会议在克雷塔罗起草，1917 年 2 月 5 日通过。"
+        "en": "Museo de las Constituciones, Universidad Nacional Autónoma de México, “Constitución de 1917”, historical exhibition text and constitutional data panel.",
+        "zh": "墨西哥国立自治大学宪法博物馆《1917 年宪法》，历史展览说明及宪法资料栏。"
       },
-      "url": "https://en.wikipedia.org/wiki/Constitution_of_Mexico",
+      "url": "https://museodelasconstituciones.unam.mx/tema-constitucion/",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the exhibition’s revolutionary context, drafting history and data panel: constituent congress at Querétaro, 1 December 1916–5 February 1917; publication 5 February and entry into force 1 May 1917. The text discusses the new constitution’s social rights and national control of land and resources.",
+        "zh": "读过展览的革命背景、起草过程和资料栏：制宪会议于 1916 年 12 月 1 日至 1917 年 2 月 5 日在克雷塔罗举行，2 月 5 日公布，5 月 1 日生效。说明还讨论了社会权利及国家对土地资源的控制。"
       }
     },
     {
       "id": "S427",
       "text": {
-        "en": "Wikipedia, 'Military Government of Santo Domingo': Admiral Caperton's forces occupied Santo Domingo on 15 May 1916; the US occupation lasted until 18 September 1924.",
-        "zh": "维基百科《圣多明各军政府》：卡珀顿海军上将的部队 1916 年 5 月 15 日占领圣多明各；美国的占领延续到 1924 年 9 月 18 日。"
+        "en": "US Department of State, Foreign Relations of the United States, 1916, document 223 (Admiral Caperton to the Secretary of the Navy, 13 May 1916), and 1924, volume I, document 595 (Minister Russell to the Secretary of State, 18 September 1924).",
+        "zh": "美国国务院《美国对外关系文件》，1916 年卷第 223 号（卡珀顿海军上将致海军部长，1916 年 5 月 13 日），及 1924 年第 1 卷第 595 号（公使拉塞尔致国务卿，1924 年 9 月 18 日）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Military_Government_of_Santo_Domingo",
+      "url": "https://history.state.gov/historicaldocuments/frus1916/d223",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read Caperton’s report and attached ultimatum announcing force at Santo Domingo from 6 a.m. on 15 May 1916. Read Russell’s telegram confirming all occupation forces had left by 18 September 1924 (https://history.state.gov/historicaldocuments/frus1924v01/d595). The June 1924 convention’s preamble also acknowledges occupation and the substituted military government (https://history.state.gov/historicaldocuments/frus1924v01/d593). These are the occupying government’s own documents, not neutral evaluations of its justifications.",
+        "zh": "读过卡珀顿报告及所附最后通牒，宣布 1916 年 5 月 15 日早晨六时起在圣多明各使用武力。另读拉塞尔 1924 年 9 月 18 日电报，确认占领军已全部离境（https://history.state.gov/historicaldocuments/frus1924v01/d595）。1924 年 6 月公约序言也承认占领及取代当地政府的军政府（https://history.state.gov/historicaldocuments/frus1924v01/d593）。这些是占领国自己的文件，不将其理由视为中立判断。"
       }
     },
     {
@@ -1699,13 +1699,13 @@
     {
       "id": "S434",
       "text": {
-        "en": "Wikipedia, 'Bay of Pigs Invasion': over 1,400 men in the brigade, which sailed from Puerto Cabezas, Nicaragua, on 14 April 1961; 114 killed and 1,202 captured; Cuban armed forces 176 killed (citing Quesada 2009).",
-        "zh": "维基百科《猪湾入侵》：突击旅 1,400 多人，1961 年 4 月 14 日从尼加拉瓜卡贝萨斯港出发；114 人被打死，1,202 人被俘；古巴武装力量 176 人死亡（引克萨达 2009）。"
+        "en": "John F. Kennedy Presidential Library and Museum, ‘The Bay of Pigs’, sections ‘The Plan’, ‘The Invasion’ and ‘The Counterattack’.",
+        "zh": "约翰·肯尼迪总统图书馆与博物馆《猪湾》，“计划”“登陆”“反击”部分。"
       },
-      "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion",
+      "url": "https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/the-bay-of-pigs",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the museum article. It gives a planned 1,400-man invasion force, landing on 17 April 1961, almost 1,200 surrendering and more than 100 killed. The text uses the approximate force size; unused exact casualty claims from the old citation are not retained.",
+        "zh": "读过博物馆文章：计划登陆兵力 1,400 人，1961 年 4 月 17 日登陆，近 1,200 人投降，100 多人被杀。正文采用约数兵力；旧引文中未使用的精确伤亡数字不再列入。"
       }
     },
     {
@@ -1743,13 +1743,13 @@
     {
       "id": "S438",
       "text": {
-        "en": "Wikipedia, 'National Truth Commission (Brazil)', citing Folha de S.Paulo, December 2014: the commission found that 434 people were killed or disappeared by the military regime.",
-        "zh": "维基百科《巴西国家真相委员会》（引《圣保罗页报》2014 年 12 月）：委员会认定军政府造成 434 人被杀或失踪。"
+        "en": "Arquivo Nacional (Brazil), Memórias Reveladas, ‘CNV – Comissão Nacional da Verdade’, archival fonds description (first published 2 October 2024).",
+        "zh": "巴西国家档案馆“揭开的记忆”网站《国家真相委员会》，档案全宗说明（初刊 2024 年 10 月 2 日）。"
       },
-      "url": "https://en.wikipedia.org/wiki/National_Truth_Commission_(Brazil)",
+      "url": "https://www.gov.br/memoriasreveladas/pt-br/centrais-de-conteudo/fundos-mais-acessados/cnv-comissao-nacional-da-verdade",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the national archive’s description of the commission’s records: 434 recognised victims, with research reports and the final report in the fonds. This verifies the commission’s named-victim count; it does not claim that all victims of state violence were identified.",
+        "zh": "读过国家档案馆对委员会档案的说明：认定的受害者 434 人，档案包括研究报告与最终报告。它支持委员会确认的具名人数，不表示所有国家暴力受害者都已查明。"
       }
     },
     {
@@ -1819,13 +1819,13 @@
     {
       "id": "S445",
       "text": {
-        "en": "Wikipedia, 'Nicaraguan Revolution': the Contra war of 1981–1990 killed 32,000 to 43,000 people.",
-        "zh": "维基百科《尼加拉瓜革命》：1981—1990 年的反政府军战争造成 3.2 万到 4.3 万人死亡。"
+        "en": "Mitchell A. Seligson and Vincent McElhinny, ‘Low-Intensity Warfare, High-Intensity Death: The Demographic Impact of the Wars in El Salvador and Nicaragua’, Canadian Journal of Latin American and Caribbean Studies 21, no. 42 (1996), 211–241, Table 2 and notes, p. 218.",
+        "zh": "米切尔·塞利格森、文森特·麦克尔希尼《低强度战争，高强度死亡：萨尔瓦多与尼加拉瓜战争的人口影响》，《加拿大拉丁美洲与加勒比研究杂志》21 卷 42 期（1996），211—241 页，218 页表 2 及注释。"
       },
-      "url": "https://en.wikipedia.org/wiki/Nicaraguan_Revolution",
+      "url": "https://cdn.vanderbilt.edu/vu-my/wp-content/uploads/sites/1209/2019/04/14113622/Low-Intensity-Warfare-High-Intensity-Death-The-Demographic-Impact-of-the-Wars-in-El-Salvador-and-Nicaragua.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the scanned Table 2 and its source notes visually. It compiles a cumulative minimum of 23,935 and maximum of 33,935 for the Contra war (1980–1990), including 3,935 civilian deaths. These are incomplete published estimates assembled by the authors, not a final census; source notes explain different reporting periods and uncertain combatant classifications.",
+        "zh": "直接查看扫描件表 2 及其来源注释。作者整理的反政府军战争（1980—1990）累计死亡估计为最低 23,935、最高 33,935 人，包括 3,935 名平民。这些是所汇集的不完整估计，并非最终清点；注释说明各来源统计时段不同，战斗人员与平民的划分也不确定。"
       }
     },
     {
@@ -1879,13 +1879,13 @@
     {
       "id": "S451",
       "text": {
-        "en": "Wikipedia, 'Falklands War': 649 Argentine and 255 British military personnel and 3 Falkland Islanders were killed.",
-        "zh": "维基百科《福克兰战争》：阿根廷军人 649 人、英国军人 255 人和福克兰岛民 3 人死亡。"
+        "en": "Archivo Nacional de la Memoria, La guerra de Malvinas en Campo de Mayo, Investigar Campo de Mayo 2 (Buenos Aires: Ministerio de Justicia y Derechos Humanos, 2023), presentation, p. 5.",
+        "zh": "阿根廷国家记忆档案馆《马约营与马尔维纳斯战争》，《调查马约营》第 2 辑（布宜诺斯艾利斯：司法与人权部，2023），前言第 5 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Falklands_War",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2023-05-09-icm02-malvinas_0.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the official memorial institution’s presentation: it records 649 Argentine soldiers dead in the 1982 war. Used for the Argentine toll only; the British and islander totals retain S49.",
+        "zh": "读过官方纪念机构出版物的前言，记载 1982 年战争中阿根廷军人死亡 649 人。这里只支持阿根廷一方人数；英国及岛民死亡数仍引 S49。"
       }
     },
     {
@@ -1899,25 +1899,25 @@
     {
       "id": "S453",
       "text": {
-        "en": "Wikipedia, 'United States invasion of Grenada': about 7,300 US troops and 353 from Caribbean states; 19 US soldiers, 45 Grenadian soldiers, 24 Cubans and 24 civilians killed; UN General Assembly resolution 38/7 deplored the intervention by 108 votes to 9 with 27 abstentions.",
-        "zh": "维基百科《美国出兵格林纳达》：美军约 7,300 人，加勒比国家 353 人；美军 19 人、格林纳达军人 45 人、古巴人 24 人、平民 24 人死亡；联合国大会第 38/7 号决议以 108 票对 9 票、27 票弃权表示“深为遗憾”。"
+        "en": "Mike Markowitz, ‘Urgent Fury: U.S. Special Operations Forces in Grenada, 1983’, Defense Media Network, 3 June 2013, first published in The Year in Special Operations: 2013–2014 Edition.",
+        "zh": "迈克·马科维茨《紧急狂暴行动：1983 年美军特种部队在格林纳达》，Defense Media Network，2013 年 6 月 3 日，初刊于《特种作战年鉴：2013—2014》。"
       },
-      "url": "https://en.wikipedia.org/wiki/United_States_invasion_of_Grenada",
+      "url": "https://www.defensemedianetwork.com/stories/urgent-fury-u-s-special-operations-forces-in-grenada-1983/",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the article, including ‘Aftermath’: approximately 7,300 US personnel served. It also records civilian and military deaths, including at least 24 Grenadian civilians, and describes the operation ending on 2 November. The chapter and event use the deployment total; UN voting figures retain S52.",
+        "zh": "读过正文及“事后”部分：约 7,300 名美军参加。文中也记录军民死亡，包括至少 24 名格林纳达平民，并说明行动于 11 月 2 日结束。正文和事件采用参战总数；联合国表决数仍引 S52。"
       }
     },
     {
       "id": "S454",
       "text": {
-        "en": "Wikipedia, 'United States invasion of Panama' (citing the New York Times, 1 April 1990, and others): about 27,000 US troops; Panamanian civilians killed 202 by the US military's count, 300 by Americas Watch, 500 by the United Nations and 2,000–3,000 by Panamanian and Central American human rights groups; on 29 December 1989 the UN General Assembly condemned the intervention by 75 votes to 20 with 40 abstentions (resolution 44/240).",
-        "zh": "维基百科《美国出兵巴拿马》（引《纽约时报》1990 年 4 月 1 日等）：美军约 2.7 万人；巴拿马平民死亡人数，美军统计 202 人，美洲观察 300 人，联合国 500 人，巴拿马和中美洲人权组织 2,000 到 3,000 人；1989 年 12 月 29 日，联合国大会以 75 票对 20 票、40 票弃权谴责这次出兵（第 44/240 号决议）。"
+        "en": "Todd C. Helmus and Russell W. Glenn, Steeling the Mind: Combat Stress Reactions and Their Implications for Urban Warfare (Santa Monica: RAND Corporation, 2005), MG-191, ‘More Limited-Duration Urban Conflicts: Panama’, pp. 55–56; Americas Watch, Human Rights in Post-Invasion Panama: Justice Delayed Is Justice Denied, 7 April 1991, casualty appendix.",
+        "zh": "托德·赫尔默斯、拉塞尔·格伦《坚韧心志：战斗应激及其对城市战的影响》（圣莫尼卡：兰德公司，2005），MG-191，55—56 页“较短的城市冲突：巴拿马”；美洲观察《入侵后的巴拿马：迟来的正义就是被否定的正义》，1991 年 4 月 7 日，平民死亡附录。"
       },
-      "url": "https://en.wikipedia.org/wiki/United_States_invasion_of_Panama",
+      "url": "https://www.rand.org/content/dam/rand/pubs/monographs/2005/RAND_MG191.pdf",
       "note": {
-        "en": "Wikipedia only. Each figure is kept with its own counter because they differ tenfold.",
-        "zh": "仅据维基百科。各个数字相差十倍，所以分别注明是谁统计的。"
+        "en": "Read RAND’s Panama section via a plain-text rendering proxy: approximately 27,000 US troops attacked on 20 December 1989. Also read the Americas Watch appendix on hrw.org: it reports Southern Command’s 202 civilian deaths and its own estimate around 300, while explaining incomplete identification and rejecting unsupported larger claims. The unused 500 and 2,000–3,000 claims from the former citation are not carried forward.",
+        "zh": "通过纯文本转读服务读过兰德报告的巴拿马部分：约 27,000 名美军于 1989 年 12 月 20 日进攻。另在 hrw.org 读过美洲观察附录：记载美军南方司令部的 202 名平民死亡数及自身约 300 人的估计，解释身份核实不全，并反对缺乏证据的更高数字。旧引文中未使用的 500 和 2,000—3,000 人说法不再保留。"
       }
     },
     {
@@ -1951,25 +1951,25 @@
     {
       "id": "S458",
       "text": {
-        "en": "Wikipedia, 'Newfoundland and Labrador': Newfoundland officially joined Canada at midnight on 31 March 1949, the tenth province.",
-        "zh": "维基百科《纽芬兰与拉布拉多》：纽芬兰于 1949 年 3 月 31 日午夜正式加入加拿大，成为第十个省。"
+        "en": "Canadian Heritage, Government of Canada, “Newfoundland and Labrador’s provincial symbols”, History section.",
+        "zh": "加拿大遗产部《纽芬兰与拉布拉多省象征》，“历史”部分。"
       },
-      "url": "https://en.wikipedia.org/wiki/Newfoundland_and_Labrador",
+      "url": "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/newfoundland-and-labrador.html",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the government’s historical account: two referendums preceded Confederation; Newfoundland became Canada’s tenth province on 31 March 1949. The page does not specify the minute of union, and the unused midnight wording from the old citation is omitted.",
+        "zh": "读过政府页面的历史叙述：加入联邦前举行了两次公投；纽芬兰于 1949 年 3 月 31 日成为加拿大第十个省。页面没有具体时刻，旧引文中未使用的午夜说法不再列入。"
       }
     },
     {
       "id": "S459",
       "text": {
-        "en": "Wikipedia, '1990–1991 Haitian general election': Jean-Bertrand Aristide won the presidential vote of 16 December 1990 with 67.48%, in what is widely reckoned the first honest election in Haiti since 1804; Wikipedia, '1991 Haitian coup d'état': he was overthrown on 29–30 September 1991.",
-        "zh": "维基百科《1990—1991 年海地大选》：让—贝特朗·阿里斯蒂德在 1990 年 12 月 16 日的总统选举中以 67.48% 获胜，这被普遍认为是海地 1804 年以来第一次诚实的选举；维基百科《1991 年海地政变》：他在 1991 年 9 月 29—30 日被推翻。"
+        "en": "Congressional Research Service, Haiti: Background to the 1991 Overthrow of President Aristide, report 93-931 (22 October 1993); Georgetown University, Political Database of the Americas, “Haiti: 1990 Presidential Election Results” (updated 15 February 2000), citing the OAS report of 29 April 1991, p. 13.",
+        "zh": "美国国会研究处《海地：阿里斯蒂德总统 1991 年被推翻的背景》，报告 93-931（1993 年 10 月 22 日）；乔治敦大学“美洲政治资料库”《海地：1990 年总统选举结果》（2000 年 2 月 15 日更新），引美洲国家组织 1991 年 4 月 29 日报告第 13 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/1990%E2%80%931991_Haitian_general_election",
+      "url": "https://www.everycrsreport.com/reports/93-931.html",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the CRS report’s actual text: election 16 December 1990, inauguration 7 February 1991, overthrow 30 September 1991. Also read Georgetown’s complete results table: Aristide 1,107,125 votes, 67.48% (https://pdba.georgetown.edu/Elecdata/Haiti/90pres.html). The original OAS report was not separately read.",
+        "zh": "读过国会研究处报告正文：1990 年 12 月 16 日选举，1991 年 2 月 7 日就职，9 月 30 日被推翻。另读过乔治敦大学完整结果表：阿里斯蒂德得票 1,107,125，67.48%（https://pdba.georgetown.edu/Elecdata/Haiti/90pres.html）。未另读美洲国家组织原报告。"
       }
     },
     {
@@ -2075,37 +2075,37 @@
     {
       "id": "S481",
       "text": {
-        "en": "Wikipedia, '2016 Colombian peace agreement referendum' and 'Colombian peace process': on 2 October 2016 50.2% voted No; a revised agreement was signed on 24 November 2016 and ratified by Congress on 29–30 November.",
-        "zh": "维基百科《2016 年哥伦比亚和平协议公投》《哥伦比亚和平进程》：2016 年 10 月 2 日 50.2% 的投票者反对；修订后的协议 11 月 24 日签署，国会 11 月 29—30 日批准。"
+        "en": "UN High Commissioner for Human Rights, Annual report on the situation of human rights in Colombia, A/HRC/34/3/Add.3 (2017), paras. 1–2; Roddy Brett, Colombia Case Study, Elite Bargains and Political Deals Project, UK Stabilisation Unit (February 2018), p. 17.",
+        "zh": "联合国人权事务高级专员《哥伦比亚人权状况年度报告》，A/HRC/34/3/Add.3（2017），第 1—2 段；罗迪·布雷特《哥伦比亚案例研究》，英国稳定支援机构“精英交易与政治协议”项目（2018 年 2 月），第 17 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/2016_Colombian_peace_agreement_referendum",
+      "url": "https://digitallibrary.un.org/record/1307642/files/A_HRC_34_3_Add-3-EN.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the UN report’s opening paragraphs: referendum 2 October 2016, revised agreement signed 24 November, approved by Congress 30 November. Read Brett’s historical discussion on p. 17, beyond the executive summary: No 50.2%, Yes 49.8% (https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/766016/Colombia_case_study.pdf). Brett’s summary gives a different ratification date; the UN date is used.",
+        "zh": "读过联合国报告开头各段：2016 年 10 月 2 日公投，11 月 24 日签署修订协议，11 月 30 日获国会通过。另读布雷特第 17 页历史讨论，而非只读执行摘要：反对 50.2%，赞成 49.8%（https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/766016/Colombia_case_study.pdf）。布雷特摘要的批准日期不同，这里采用联合国日期。"
       }
     },
     {
       "id": "S482",
       "text": {
-        "en": "Wikipedia, 'Constitution of Bolivia': approved in a referendum on 25 January 2009 by 61.43% and adopted on 7 February 2009; it names the country the Plurinational State of Bolivia. Wikipedia, 'Evo Morales': he took office as president on 22 January 2006.",
-        "zh": "维基百科《玻利维亚宪法》：2009 年 1 月 25 日公投以 61.43% 通过，2 月 7 日颁布；国名改为“玻利维亚多民族国”。维基百科《埃沃·莫拉莱斯》：他于 2006 年 1 月 22 日就任总统。"
+        "en": "Plurinational State of Bolivia, seventeenth to twentieth periodic report to the Committee on the Elimination of Racial Discrimination, CERD/C/BOL/17-20 (10 August 2010), paragraphs 8 and 18–19.",
+        "zh": "多民族玻利维亚国提交消除种族歧视委员会的第十七至第二十次定期报告，CERD/C/BOL/17-20（2010 年 8 月 10 日），第 8、18—19 段。"
       },
-      "url": "https://en.wikipedia.org/wiki/Constitution_of_Bolivia",
+      "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=522RXB61KnVzDtujhhhM6ybK34Eh1KOhdlqQvV2oZuh%2BSqjlVBa0AeQCeyzy08fIeozxU4mRqGB9q74rBSz32w%3D%3D",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the state report’s constitutional history: Morales took office on 22 January 2006; the constitution won 61.43% in the 25 January 2009 referendum and was enacted on 7 February 2009. This is Bolivia’s own report deposited with the UN, not an independent UN endorsement of its political evaluations.",
+        "zh": "读过国家报告的宪政历史部分：莫拉莱斯于 2006 年 1 月 22 日就职；宪法在 2009 年 1 月 25 日公投获 61.43% 支持，2 月 7 日颁布。这是玻利维亚向联合国提交的自身报告，不表示联合国独立认可其中的政治评价。"
       }
     },
     {
       "id": "S483",
       "text": {
-        "en": "Wikipedia, 'Venezuelan refugee crisis': according to the UN refugee agency, more than 7.9 million people have emigrated from Venezuela.",
-        "zh": "维基百科《委内瑞拉难民危机》：据联合国难民署，已有 790 多万人从委内瑞拉移居国外。"
+        "en": "UNHCR, Global Report 2024, ‘Venezuela situation’, situation overview (published 2025), p. 2.",
+        "zh": "联合国难民署《2024 年全球报告·委内瑞拉局势》（2025 年出版），局势概述第 2 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Venezuelan_refugee_crisis",
+      "url": "https://www.unhcr.org/sites/default/files/2025-06/Venezuela%20GR2024%20Situation%20Summary%20FINAL%20v3.pdf",
       "note": {
-        "en": "Wikipedia only. The R4V platform's own page (read December 2026) gives 6,978,009 in Latin America and the Caribbean alone, updated after the end of this topic.",
-        "zh": "仅据维基百科。R4V 平台本身（2026 年 12 月读）只给出拉丁美洲和加勒比地区的 6,978,009 人，且更新于本主题截止日之后。"
+        "en": "Read the dated situation overview: as of December 2024 R4V counted over 7.9 million Venezuelan refugees and migrants worldwide, including 6.7 million in Latin America and the Caribbean. The worldwide total is used; it is not confused with a later regional-only count.",
+        "zh": "读过有明确日期的局势概述：截至 2024 年 12 月，R4V 统计全球委内瑞拉难民与移民超过 790 万，其中 670 万在拉丁美洲和加勒比地区。正文采用全球数，不与后来仅覆盖区域的统计混淆。"
       }
     },
     {
@@ -2179,13 +2179,13 @@
     {
       "id": "S492",
       "text": {
-        "en": "Government of Belize Press Office (26 November 2025): the International Court of Justice has been seised of Guatemala's claim since 7 June 2019; referendum results from Wikipedia, 'Belizean–Guatemalan territorial dispute': Guatemala 2018, 95.88% yes; Belize 2019, 55.4% yes.",
-        "zh": "伯利兹政府新闻办公室（2025 年 11 月 26 日）：国际法院自 2019 年 6 月 7 日起受理危地马拉的主张；公投结果据维基百科《伯利兹—危地马拉领土争端》：危地马拉 2018 年 95.88% 赞成，伯利兹 2019 年 55.4% 赞成。"
+        "en": "Belize Elections and Boundaries Department, “2019 Referendum Results”, constituency results table (8 May 2019); IFES Election Guide, “Guatemalan Referendum 2018”; Government of Belize Press Office, “Guatemala’s Application for Permission to Intervene … Sapodilla Cayes” (26 November 2025).",
+        "zh": "伯利兹选举与边界部《2019 年公投结果》，选区结果表（2019 年 5 月 8 日）；国际选举制度基金会“选举指南”《危地马拉 2018 年公投》；伯利兹政府新闻处《危地马拉申请介入萨波迪拉群岛案》（2025 年 11 月 26 日）。"
       },
-      "url": "https://www.pressoffice.gov.bz/?p=16907",
+      "url": "https://elections.gov.bz/wp-content/uploads/2023/12/2019-Referendum-Results.pdf",
       "note": {
-        "en": "Referendum percentages from Wikipedia only.",
-        "zh": "公投百分比仅据维基百科。"
+        "en": "Read all constituency rows: summed Yes 53,388, No 43,029; Yes / valid votes = 55.372%, rounded to 55.4%. Read IFES’s actual Guatemala results table, 95.88% Yes (https://www.electionguide.org/elections/id/3052/). Read Belize’s November 2025 statement, which says the separate Guatemala–Belize case had been before the ICJ since 7 June 2019 (https://www.pressoffice.gov.bz/?p=16907). Percentages refer to valid votes, not all ballots or the electorate.",
+        "zh": "读过全部选区行，合计赞成 53,388、反对 43,029；赞成票占有效票 55.372%，取一位小数为 55.4%。另读 IFES 危地马拉实际结果表，赞成 95.88%（https://www.electionguide.org/elections/id/3052/）。读过伯利兹政府 2025 年 11 月声明，说明另一宗危地马拉—伯利兹案件自 2019 年 6 月 7 日在国际法院审理（https://www.pressoffice.gov.bz/?p=16907）。百分比以有效票为分母，不是全部选票或全体选民。"
       }
     },
     {
@@ -2227,25 +2227,25 @@
     {
       "id": "S497",
       "text": {
-        "en": "Wikipedia, 'Member states of the Organization of American States': 35 sovereign states in the Americas, 33 of them OAS members.",
-        "zh": "维基百科《美洲国家组织成员国》：美洲有 35 个主权国家，其中 33 个是美洲国家组织成员。"
+        "en": "US Government Publishing Office and Office of the Federal Register, The United States Government Manual, “Organization of American States”, institutional profile, “Member States” section (undated web edition).",
+        "zh": "美国政府出版局、联邦公报办公室《美国政府手册》，《美洲国家组织》机构介绍，“成员国”部分（未注明年份的网络版）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Member_states_of_the_Organization_of_American_States",
+      "url": "https://usgovernmentmanual.gov/Agency?EType=jY3M4CTKVHY%3D&EntityId=xPmW1u4II1k%3D&ParentEId=+klubNxgV0o%3D",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the government profile’s geographic count of 35 independent states in North, Central and South America and the Caribbean. This supports the topic’s country count only. The page has dated officeholder and participation information, which is not used to describe OAS membership in 2025; the unused 33-member claim from Wikipedia is removed.",
+        "zh": "读过政府手册的地理计数：北美、中美、南美与加勒比海共 35 个独立国家。这里只用于国家数。页面中的任职者与参与情况已有过时信息，不据此判断 2025 年美洲国家组织成员资格；删除旧引文中未使用的维基百科“33 个成员国”说法。"
       }
     },
     {
       "id": "S498",
       "text": {
-        "en": "Wikipedia, 'United States strikes on alleged drug traffickers during Operation Southern Spear' (citing AP, CNN, Reuters, NYT): from early September 2025 the US military struck boats in the Caribbean and the eastern Pacific that the US government said were carrying drugs, killing those on board; a blockade of sanctioned oil tankers to and from Venezuela was announced in December 2025.",
-        "zh": "维基百科《“南方之矛”行动中美国对涉嫌贩毒者的打击》（引美联社、有线电视新闻网、路透社、《纽约时报》）：2025 年 9 月初起，美军在加勒比海和东太平洋打击美国政府称载有毒品的船只，船上人员被打死；2025 年 12 月宣布封锁进出委内瑞拉的受制裁油轮。"
+        "en": "Michelle L. Price, Associated Press, ‘Trump orders blockade of “sanctioned oil tankers” into Venezuela, ramping up pressure on Maduro’, Boston.com, 16 December 2025.",
+        "zh": "米歇尔·普赖斯，美联社《特朗普下令封锁驶往委内瑞拉的“受制裁油轮”，加大对马杜罗的压力》，Boston.com，2025 年 12 月 16 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear",
+      "url": "https://www.boston.com/news/politics/2025/12/16/trump-orders-blockade-of-sanctioned-oil-tankers-into-venezuela-ramping-up-pressure-on-maduro/",
       "note": {
-        "en": "Wikipedia only: no better source could be read.",
-        "zh": "仅据维基百科：读不到更好的来源。"
+        "en": "Read the AP report’s body: Trump announced the blockade on 16 December, following a military build-up and lethal strikes on boats in the Caribbean and eastern Pacific. The administration said the campaign targeted drug trafficking. The September start is separately covered by S57.",
+        "zh": "读过美联社报道正文：特朗普 12 月 16 日宣布封锁，此前已有军事集结和加勒比海、东太平洋的致命船只打击。美国政府称行动针对毒品走私；9 月开始的时间另由 S57 支持。"
       }
     },
     {
@@ -2311,6 +2311,102 @@
         "zh": "帕特里夏·萨布加《是什么毁了委内瑞拉的经济？》，半岛电视台（2019 年 2 月 1 日）：油价 2014 年开始暴跌；恶性通胀，药品、电力和水短缺；马杜罗指责美国对他的政府发动经济战；许多经济学家认为是马杜罗及其前任乌戈·查韦斯的政策所致。"
       },
       "url": "https://www.aljazeera.com/economy/2019/2/1/what-brought-venezuelas-economy-to-ruin"
+    },
+    {
+      "id": "S900",
+      "text": {
+        "en": "Permanent Court of International Justice, Legal Status of Eastern Greenland (Denmark v. Norway), judgment of 5 April 1933, Series A/B no. 53, 1921 decree and operative decision; English transcription hosted by Simon Fraser University.",
+        "zh": "常设国际法院《东格陵兰法律地位案（丹麦诉挪威）》，1933 年 4 月 5 日判决，A/B 系列第 53 号，1921 年法令与判决主文；西蒙弗雷泽大学所藏英文转录本。"
+      },
+      "url": "https://www.sfu.ca/~palys/IntlCourt1933-LegalStatusOfGreenland.pdf",
+      "note": {
+        "en": "Read the 10 May 1921 decree quoted in the judgment and the operative decision declaring Norway’s 1931 occupation unlawful and invalid. Supports the map-label dates 1921 and 1933; the ruling concerns legal title, not uniform settlement or occupation of the whole island.",
+        "zh": "读过判决所引 1921 年 5 月 10 日法令，以及认定挪威 1931 年占领违法无效的主文。支持地图标注的 1921、1933 年；判决讨论法律权利，不表示全岛都有定居或实际驻守。"
+      }
+    },
+    {
+      "id": "S903",
+      "text": {
+        "en": "Office of the Historian, US Department of State, ‘The Panama Canal and the Torrijos-Carter Treaties’, Milestones: 1977–1980.",
+        "zh": "美国国务院历史办公室《巴拿马运河与托里霍斯—卡特条约》，《外交史里程碑：1977—1980》。"
+      },
+      "url": "https://history.state.gov/milestones/1977-1980/panama-canal",
+      "note": {
+        "en": "Read the treaty provisions in the article: the Canal Zone ceased to exist on 1 October 1979; the canal was to transfer on 31 December 1999. Added specifically for the map label’s 1979 change; these are separate events.",
+        "zh": "读过文章中的条约规定：运河区于 1979 年 10 月 1 日终止存在，运河本身于 1999 年 12 月 31 日移交。专为地图标注的 1979 年变化补入；两者不是同一事件。"
+      }
+    },
+    {
+      "id": "S904",
+      "text": {
+        "en": "Chile and Peru, Treaty of Lima, signed 3 June 1929, promulgated by Chile as Decreto 1110 (28 July 1929; published 16 August 1929), articles 2 and 4; Biblioteca del Congreso Nacional de Chile, Ley Chile.",
+        "zh": "智利与秘鲁《利马条约》，1929 年 6 月 3 日签订，智利以第 1110 号法令公布（1929 年 7 月 28 日；8 月 16 日刊载），第 2、4 条；智利国会图书馆“智利法律”库。"
+      },
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=220134",
+      "note": {
+        "en": "Read the treaty text. Article 2 assigns Tacna to Peru and Arica to Chile; article 4 requires delivery of the Peruvian territory thirty days after exchange of ratifications. Supports the map label’s 1929 change, without changing map data.",
+        "zh": "读过条约原文：第 2 条规定塔克纳归秘鲁、阿里卡归智利；第 4 条规定交换批准书后 30 天移交应归秘鲁的领土。支持地图标注的 1929 年变化，不改地图数据。"
+      }
+    },
+    {
+      "id": "S905",
+      "text": {
+        "en": "Purcell Miller Tritton LLP, Inspection of the Disused Shore-Based Whaling Stations, report for the Government of South Georgia and the South Sandwich Islands (July 2011), section 2.1, p. 16.",
+        "zh": "珀塞尔·米勒·特里顿事务所《废弃岸上捕鲸站考察》，南乔治亚和南桑威奇群岛政府委托报告（2011 年 7 月），第 2.1 节，16 页。"
+      },
+      "url": "https://www.gov.gs/wp-content/uploads/2022/10/Main-Report-July-2011.pdf",
+      "note": {
+        "en": "Read the historical ownership section through a plain-text rendering proxy. It dates Argentina’s claims to South Georgia to 1927 and to the South Sandwich Islands to 1938. Added for these map-label dates; a claim is distinct from administration.",
+        "zh": "通过纯文本转读服务读过历史归属部分，明确写出阿根廷对南乔治亚的主张始于 1927 年，对南桑威奇的主张始于 1938 年。补入以支持地图标注年代；主张不等于管辖。"
+      }
+    },
+    {
+      "id": "S906",
+      "text": {
+        "en": "Dansk Institut for Internationale Studier, Afvikling af Grønlands kolonistatus 1945–54: En historisk udredning (Copenhagen: DIIS, 2007), discussion of the constitutional amendment and UN General Assembly resolution 849 (IX).",
+        "zh": "丹麦国际问题研究所《格陵兰殖民地地位的终结，1945—1954：历史调查》（哥本哈根：DIIS，2007），宪法修正及联合国大会第 849（IX）号决议讨论。"
+      },
+      "url": "https://stm.dk/media/j0eh3wat/diis.pdf",
+      "note": {
+        "en": "Read the report’s account of the amendment of 5 June 1953 through a plain-text rendering proxy: Greenland became an integral part of the Danish realm with equal constitutional status. The report distinguishes that change from the UN’s resolution of 22 November 1954 ending Article 73(e) reporting. Added for the 1953 map label.",
+        "zh": "通过纯文本转读服务读过报告对 1953 年 6 月 5 日修宪的叙述：格陵兰成为丹麦王国不可分割的一部分，取得同等宪法地位。报告区分这一变化与联合国 1954 年 11 月 22 日终止按《宪章》第 73（e）条报送资料的决议。补入以支持 1953 年地图标注。"
+      }
+    },
+    {
+      "id": "S901",
+      "text": {
+        "en": "Evan Andrews, “10 Things You May Not Know About the Mexican-American War”, HISTORY, 22 April 2016, updated 28 May 2025, section 10.",
+        "zh": "埃文·安德鲁斯《你可能不知道的美墨战争十件事》，HISTORY，2016 年 4 月 22 日，2025 年 5 月 28 日更新，第 10 节。"
+      },
+      "url": "https://www.history.com/articles/10-things-you-may-not-know-about-the-mexican-american-war",
+      "note": {
+        "en": "Read the full article through its plain-text rendering, especially section 10: most historians estimate as many as 25,000 Mexican troops and civilians dead; disease caused most US deaths. This is a retrospective history article, not an official Mexican casualty census.",
+        "zh": "通过纯文本转录读过全文，重点读第 10 节：多数历史学家估计墨西哥军民死亡可达 25,000 人，美军死者大多死于疾病。这是回顾历史的文章，不是墨西哥官方死亡普查。"
+      }
+    },
+    {
+      "id": "S902",
+      "text": {
+        "en": "Alfredo Duplat and Andrés Molina-Ochoa, “La vorágine: Impunity, Memory and Human Rights”, Revista de Estudios Colombianos 56 (July–December 2020), 19–28, p. 23, quoting Wade Davis, One River (1996), p. 239.",
+        "zh": "阿尔弗雷多·杜普拉特、安德烈斯·莫利纳—奥乔亚《〈漩涡〉：有罪不罚、记忆与人权》，《哥伦比亚研究杂志》56 期（2020 年 7—12 月），19—28 页，第 23 页转引韦德·戴维斯《一条河》（1996）第 239 页。"
+      },
+      "url": "https://colombianistas.org/ojs/index.php/rec/issue/download/13/REC%2056",
+      "note": {
+        "en": "Read the article’s historical discussion, including its extended quotation from Davis: over 4,000 tons of rubber during Arana’s twelve years, ten Indigenous people killed per ton, and population falling from over 50,000 to under 8,000. Multiplying the quoted output and rate implies over 40,000 killed; that total is an explicit calculation, not a separate census. The quoted passage does not date the population endpoints to 1906 and 1911. Davis’s whole book was not read.",
+        "zh": "读过论文的历史讨论及其大段戴维斯引文：阿拉纳经营的十二年中出口橡胶超过 4,000 吨，每吨有十名原住民被杀，人口从五万以上降至八千以下。按引文的产量和比率相乘，意味着被杀者超过四万；这是明确的计算，不是另一项人口普查。引文没有把人口两端定为 1906 和 1911 年。未读戴维斯全书。"
+      }
+    },
+    {
+      "id": "S907",
+      "text": {
+        "en": "Francisco López de Gómara, La conquista de México (first published 1552), chapter 60, “Castigo que se hizo en los de Chololla por su traición”; modernised Spanish transcription, Biblioteca Antológica PDF.",
+        "zh": "弗朗西斯科·洛佩斯·德·戈马拉《征服墨西哥》（初刊 1552），第 60 章《因背叛而惩罚乔卢拉人》；“选集图书馆”现代拼写西文 PDF 转录本。"
+      },
+      "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/L%C3%93PEZ-DE-G%C3%93MARA-La-conquista-de-Mexico.pdf",
+      "note": {
+        "en": "Read chapter 60 in full through its plain-text rendering. It claims more than 6,000 killed in two hours, compared with Cortés’s more than 3,000 in S35. Gómara wrote later and was not an eyewitness; his justification of the massacre is not adopted. The two claims are attributed separately, not treated as independently established totals.",
+        "zh": "通过纯文本转录读过第 60 章全文，称两小时杀死六千多人；S35 中科尔特斯自称三千多人。戈马拉成书较晚，并非目击者；正文不采用他为屠杀辩护的立场。两种说法分别归属各自作者，不当作独立核实的总数。"
+      }
     }
   ]
 }

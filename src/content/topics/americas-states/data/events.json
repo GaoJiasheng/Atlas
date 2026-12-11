@@ -466,8 +466,8 @@
       "zh": "特诺奇蒂特兰的大头骨架"
     },
     "summary": {
-      "en": "Beside the Templo Mayor, archaeologists digging since 2015 have found more than 650 skulls from the Huey Tzompantli, where the heads of people sacrificed were displayed. Today in Mexico City.",
-      "zh": "在大神庙旁，考古学家自 2015 年起在“大头骨架”遗址发掘出 650 多个头骨，这里曾陈列被献祭者的头颅。今天在墨西哥城。"
+      "en": "Beside the Templo Mayor, by 2017 archaeologists digging since 2015 had found more than 650 skulls from the Huey Tzompantli, where the heads of people sacrificed were displayed. Today in Mexico City.",
+      "zh": "在大神庙旁，据 2017 年报道，考古学家自 2015 年起在“大头骨架”遗址已发掘出 650 多个头骨，这里曾陈列被献祭者的头颅。今天在墨西哥城。"
     },
     "detail": {
       "en": "About three in four of the dead were men, many of them probably war captives; women and children were also killed.",
@@ -590,11 +590,12 @@
     },
     "sources": [
       "S35",
-      "S30"
+      "S30",
+      "S907"
     ],
     "detail": {
-      "en": "Cortés wrote of about 3,000 dead, the chronicler López de Gómara of about 6,000.",
-      "zh": "科尔特斯写的是约 3,000 人死亡，编年史家洛佩斯·德·戈马拉写的是约 6,000 人。"
+      "en": "Cortés claimed more than 3,000 dead in two hours; the later chronicler López de Gómara gave more than 6,000. These are their accounts, not independently verified totals.",
+      "zh": "科尔特斯自称两小时内死者超过 3,000 人；后来的编年史家洛佩斯·德·戈马拉记作 6,000 多人。这是两位作者各自的说法，不是独立核实的总数。"
     }
   },
   {
@@ -663,8 +664,8 @@
       "zh": "科尔特斯的西班牙人和人数多得多的原住民大军（以特拉斯卡拉人为主）从陆上和湖上围困特诺奇蒂特兰。经过 11 周的战斗、饥饿和疫病，城市在 1521 年 8 月 13 日陷落，统治者夸乌特莫克被俘。"
     },
     "detail": {
-      "en": "About 900 to 1,300 Spanish soldiers fought alongside between 50,000 and 200,000 Indigenous allies. Many in the city died of hunger and disease as well as in the fighting. Mexico City was built on the ruins.",
-      "zh": "约 900 到 1,300 名西班牙士兵与 5 万到 20 万原住民盟军并肩作战。城中许多人死于战斗，也有许多人死于饥饿和疫病。墨西哥城就建在这座城的废墟上。"
+      "en": "Cortés reported about 900 Spaniards and more than 50,000 warriors from Tlaxcala alone, alongside other Indigenous allies. These are his figures. Many in the city died of hunger and disease as well as in the fighting. Mexico City was built on the ruins.",
+      "zh": "科尔特斯称，西班牙人约 900 名，仅特拉斯卡拉战士就超过 5 万，另有其他原住民盟军。这是他本人的数字。城中许多人死于战斗，也有许多人死于饥饿和疫病。墨西哥城就建在这座城的废墟上。"
     },
     "sources": [
       "S22"
@@ -757,8 +758,8 @@
       "zh": "在安第斯高原波托西的里科山（“富山”）发现银矿。几十年里，这座矿城成为美洲最大的城市之一，矿工是按“米塔”征来的安第斯男子。"
     },
     "detail": {
-      "en": "From the 1570s the viceroy Toledo made the mita a draft for the mines: sixteen provinces sent men aged 18 to 50, about 13,000 a year. Potosí gave about 90 percent of the silver of the viceroyalty of Peru; much of it crossed the Pacific to Manila and China.",
-      "zh": "1570 年代起，总督托莱多把“米塔”改为矿井征工：16 个省派出 18 到 50 岁的男子，每年约 13,000 人。秘鲁总督区的白银约 90% 出自波托西，其中许多经太平洋运到马尼拉和中国。"
+      "en": "From the 1570s the viceroy Toledo made the mita a draft for the mines: sixteen provinces sent men aged 18 to 50, with an initial annual quota of about 13,400. Potosí gave about 90 percent of the silver of the viceroyalty of Peru; much of it crossed the Pacific to Manila and China.",
+      "zh": "1570 年代起，总督托莱多把“米塔”改为矿井征工：16 个省派出 18 到 50 岁的男子，初期每年定额约 13,400 人。秘鲁总督区的白银约 90% 出自波托西，其中许多经太平洋运到马尼拉和中国。"
     },
     "sources": [
       "S37",
@@ -1489,8 +1490,8 @@
       "zh": "在特鲁希略，西蒙·玻利瓦尔颁布法令：不参加独立事业的西班牙人和加那利群岛人一律处死，美洲人则“即便有罪也饶命”。"
     },
     "detail": {
-      "en": "Both sides killed prisoners and civilians. In February 1814 republican officers had several hundred Spanish prisoners shot at Caracas and La Guaira; the royalist commander José Tomás Boves led a largely llanero army that executed republicans and their supporters wherever it went.",
-      "zh": "双方都杀害俘虏和平民。1814 年 2 月，共和派军官在加拉加斯和拉瓜伊拉枪决了数百名西班牙俘虏；保王派指挥官何塞·托马斯·博韦斯率领以平原牧民为主的军队，所到之处处决共和派及其支持者。"
+      "en": "Both sides killed prisoners and civilians. In February 1814 republican officers had 886 Spanish prisoners shot at Caracas, and killed prisoners at La Guaira too; the royalist commander José Tomás Boves led a largely llanero army that executed republicans and their supporters wherever it went.",
+      "zh": "双方都杀害俘虏和平民。1814 年 2 月，共和派军官在加拉加斯枪决了 886 名西班牙俘虏，也在拉瓜伊拉杀害俘虏；保王派指挥官何塞·托马斯·博韦斯率领以平原牧民为主的军队，所到之处处决共和派及其支持者。"
     },
     "sources": [
       "S238"
@@ -1854,7 +1855,8 @@
     },
     "sources": [
       "S259",
-      "S43"
+      "S43",
+      "S901"
     ]
   },
   {
@@ -1958,8 +1960,8 @@
       "zh": "十一个蓄奴州脱离联邦，组成美利坚联盟国（邦联）；邦联炮轰查尔斯顿的萨姆特堡，战争开始，1865 年 4 月以阿波马托克斯投降告终。"
     },
     "detail": {
-      "en": "In 1860 about 3.5 million enslaved people lived in the Confederate states and 500,000 in the border states that stayed in the Union. Deaths were long put at 620,000; a census-based study estimates about 750,000 (650,000 to 850,000).",
-      "zh": "1860 年，邦联各州约有 350 万被奴役者，留在联邦一方的边境州约有 50 万。死亡人数长期按 62 万计；一项依据人口普查的研究估计约 75 万（65 万到 85 万）。"
+      "en": "In 1860 about 3.5 million enslaved people lived in the Confederate states and 500,000 in the border states that stayed in the Union. Deaths were long put at 620,000; a 2024 study of full census records estimates about 698,000 (roughly 647,000 to 749,000).",
+      "zh": "1860 年，邦联各州约有 350 万被奴役者，留在联邦一方的边境州约有 50 万。死亡人数长期按 62 万计；2024 年一项采用完整人口普查记录的研究估计约 69.8 万（约 64.7 万到 74.9 万）。"
     },
     "sources": [
       "S264",
@@ -2859,11 +2861,12 @@
       "zh": "在普图马约河流域，在伦敦注册的秘鲁亚马孙公司用扣押人质、鞭打和杀戮强迫原住民采集橡胶。"
     },
     "detail": {
-      "en": "Roger Casement's reports for the British government, published in 1912, made the abuses known. Estimates of the dead run from about 32,000 to more than 40,000; the Huitoto, Bora, Andoke and other peoples of the area were among the victims.",
-      "zh": "罗杰·凯斯门特为英国政府写的报告在 1912 年公布，使这些暴行为世人所知。死亡人数的估计从约 3.2 万到 4 万以上；受害者包括当地的维托托人、博拉人、安多克人等。"
+      "en": "Roger Casement's reports for the British government were published in 1912. A contemporary account estimated 30,000 deaths in 1900–1911; Wade Davis’s later account implies over 40,000 from its production and mortality figures. The Huitoto, Bora, Andoke and other peoples were among the victims.",
+      "zh": "罗杰·凯斯门特为英国政府写的报告在 1912 年公布。一部同期著作估计 1900—1911 年有 3 万人死亡；按韦德·戴维斯后来记载的产量与死亡比率计算，被杀者超过 4 万。受害者包括维托托人、博拉人、安多克人等。"
     },
     "sources": [
-      "S421"
+      "S421",
+      "S902"
     ]
   },
   {

@@ -133,8 +133,8 @@
       "zh": "伊本·法德兰到达伏尔加保加尔"
     },
     "summary": {
-      "en": "An embassy from the caliph in Baghdad reaches the Volga Bulgars after a journey of about 4,000 km. Its secretary, Ibn Fadlan, writes the earliest eyewitness account of the Rus' on the Volga.",
-      "zh": "巴格达哈里发的使团走了约 4,000 公里，到达伏尔加保加尔。使团的书记官伊本·法德兰写下了关于伏尔加河上罗斯人的最早的目击记录。"
+      "en": "An embassy from the caliph in Baghdad reaches the Volga Bulgars after a journey of about 4,800 km. Its secretary, Ibn Fadlan, writes the earliest eyewitness account of the Rus' on the Volga.",
+      "zh": "巴格达哈里发的使团走了约 4,800 公里，到达伏尔加保加尔。使团的书记官伊本·法德兰写下了关于伏尔加河上罗斯人的最早的目击记录。"
     },
     "detail": {
       "en": "The Bulgar king had asked the caliph for help against the Khazars, to whom he paid tribute. Ibn Fadlan described Rus' traders camped by the river with their goods, and the funeral of a Rus' chief at which an enslaved young woman was killed to accompany him.",
@@ -163,16 +163,17 @@
       "zh": "罗斯人攻毁伊蒂尔"
     },
     "summary": {
-      "en": "Sviatoslav, prince of Kyiv, attacks the Khazars, destroys their fortress of Sarkel on the Don and their capital Itil on the Volga. The Khazar Khaganate never recovers.",
-      "zh": "基辅大公斯维亚托斯拉夫进攻哈扎尔人，攻毁顿河上的萨克尔要塞和伏尔加河上的都城伊蒂尔。哈扎尔汗国从此一蹶不振。"
+      "en": "Rus’ attacks destroy the Khazar centres. The Rus’ chronicle places Sviatoslav’s campaign in 965; Ibn Hawqal dates the destruction of Itil and other towns to 968–969.",
+      "zh": "罗斯人的攻击摧毁了哈扎尔的中心。《往年纪事》把斯维亚托斯拉夫的远征记在 965 年；伊本·豪卡勒则把伊蒂尔等城被毁记在 968—969 年。"
     },
     "detail": {
       "en": "The order of the campaign and its exact year are disputed. The geographer Ibn Hawqal, writing soon after, says the Rus' also sacked the Volga Bulgars and the Khazar town of Samandar, and that the vineyards and gardens around them were left bare. The steppe east of the Dnieper passed to the Pechenegs and later the Polovtsians.",
-      "zh": "这次远征的先后顺序和确切年份都有争论。稍后的地理学家伊本·豪盖勒说，罗斯人还洗劫了伏尔加保加尔和哈扎尔的萨曼达尔城，城外的葡萄园和果园被扫荡一空。第聂伯河以东的草原后来归了佩切涅格人，再后来是波洛伏齐人。"
+      "zh": "这次远征的先后顺序和确切年份都有争论。稍后的地理学家伊本·豪卡勒说，罗斯人还洗劫了伏尔加保加尔和哈扎尔的萨曼达尔城，城外的葡萄园和果园被扫荡一空。第聂伯河以东的草原后来归了佩切涅格人，再后来是波洛伏齐人。"
     },
     "sources": [
       "S2"
-    ]
+    ],
+    "until": "0969"
   },
   {
     "id": "baptism-of-rus-988-rna",
@@ -617,8 +618,8 @@
       "zh": "伊凡四世的军队从 8 月下旬起包围伏尔加河中游的汗国都城喀山。10 月 2 日，工兵炸开城墙，城被攻破。"
     },
     "detail": {
-      "en": "Moscow had built the fortress of Sviyazhsk nearby the year before. The army was put at 150,000 men by one modern study. The conquest put Moscow in charge of a large Muslim and non-Slavic population for the first time.",
-      "zh": "前一年，莫斯科已在附近修起斯维亚日斯克要塞。一项现代研究说围城军队有 15 万人。这次征服使莫斯科第一次统治大量穆斯林和非斯拉夫人口。"
+      "en": "Moscow had built the fortress of Sviyazhsk nearby the year before. The often repeated claim of 150,000 men is rejected by a modern study of the chronicle texts. The conquest put Moscow in charge of a large Muslim and non-Slavic population for the first time.",
+      "zh": "前一年，莫斯科已在附近修起斯维亚日斯克要塞。后世常说围城军队有 15 万人，但一项现代编年史研究否定了这个数字。这次征服使莫斯科第一次统治大量穆斯林和非斯拉夫人口。"
     },
     "sources": [
       "S11"
@@ -712,8 +713,8 @@
       "zh": "伊凡四世认定诺夫哥罗德图谋投靠立陶宛，率领特辖军进入城中。六个星期里，他们杀戮、拷打，洗劫市民、教堂和修道院。"
     },
     "detail": {
-      "en": "The memorial lists the tsar later sent to monasteries name 1,505 victims; the historian Ruslan Skrynnikov estimated 2,000 to 3,000 dead. A chronicle from Pskov gave 60,000, which historians do not accept.",
-      "zh": "沙皇后来送到各修道院的追思名册上有 1,505 个名字；史学家斯克伦尼科夫估计死者 2,000 到 3,000 人。普斯科夫的一部编年史说 6 万人，史学家不采信。"
+      "en": "The memorial lists the tsar later sent to monasteries record 1,505 unnamed victims; modern historians estimate 2,000 to 3,000 dead. A chronicle from Pskov gave 60,000, which historians do not accept.",
+      "zh": "沙皇后来送到各修道院的追思名册上记有 1,505 名未记名的受害者；现代史学家估计死者 2,000 到 3,000 人。普斯科夫的一部编年史说 6 万人，史学家不采信。"
     },
     "sources": [
       "S8",
@@ -989,8 +990,8 @@
       "zh": "起义蔓延时，哥萨克和农民武装在内米里夫等城镇杀害犹太人、波兰贵族和天主教神职人员；波兰军队也杀害哥萨克和农民，其中有妇女和儿童。"
     },
     "detail": {
-      "en": "Modern estimates of the Jews killed in 1648–1654 run from about 18,000 to 20,000, out of about 40,000 in Ukraine; a broader estimate for 1648–1677, all causes, is 40,000 to 50,000. Chronicles of the time gave much higher numbers. No total exists for the Ukrainian and Polish dead.",
-      "zh": "现代学者估计，1648 到 1654 年间被杀的犹太人约 1.8 万到 2 万，当时乌克兰约有 4 万名犹太人；涵盖 1648 到 1677 年、各种原因的更宽泛估计是 4 万到 5 万。当时的编年史给出的数字高得多。乌克兰人和波兰人的死者没有总数。"
+      "en": "Shaul Stampfer estimates no more than 18,000–20,000 Jewish deaths during the uprising from violence, disease, hunger and flight, from about 40,000 Jews in the Ukrainian lands excluding Red Ruthenia. His article quotes Weinryb’s older estimate of 40,000–50,000; the two estimates have different geographic assumptions. No total exists for the Ukrainian and Polish dead.",
+      "zh": "斯坦普弗估计，起义期间因暴力、疾病、饥饿和逃难死亡的犹太人不超过 1.8 万至 2 万；当时不含红罗斯的乌克兰地区约有 4 万名犹太人。他的论文另引魏因里布较早的 4 万至 5 万估计；两者的地域假设不同。乌克兰人和波兰人的死者没有总数。"
     },
     "sources": [
       "S16",
@@ -1671,7 +1672,7 @@
   {
     "id": "pogroms-1881-rna",
     "t": "1881-04",
-    "until": "1884",
+    "until": "1882",
     "at": [
       32.26,
       48.51
@@ -1688,8 +1689,8 @@
       "zh": "亚历山大二世遇刺后，伊丽莎白格勒的人群冲击犹太人的住宅和商店，暴力浪潮蔓延到帝国西南部。"
     },
     "detail": {
-      "en": "More than 250 pogroms broke out in 1881–1884; a further wave began with Kishinev in 1903.",
-      "zh": "1881 到 1884 年间发生了 250 多起暴乱；1903 年的基希讷乌暴乱又开启了新一波。"
+      "en": "Approximately 250 pogroms broke out in 1881–1882; a further wave began with Kishinev in 1903.",
+      "zh": "1881 到 1882 年间发生了约 250 起暴乱；1903 年的基希讷乌暴乱又开启了新一波。"
     },
     "sources": [
       "S213"
@@ -1736,8 +1737,8 @@
       "zh": "皇储尼古拉在符拉迪沃斯托克为西伯利亚大铁路奠基；铁路从两端同时修建。"
     },
     "detail": {
-      "en": "Between 1906 and 1914 about four million peasants arrived in Siberia, many along the railway.",
-      "zh": "1906 到 1914 年间，约 400 万农民来到西伯利亚，许多人沿铁路定居。"
+      "en": "Under the Stolypin reforms, about four million people migrated to Siberia. The railway helped open the region to settlement.",
+      "zh": "斯托雷平改革期间，约 400 万人迁往西伯利亚；铁路为移民进入这一地区提供了交通。"
     },
     "sources": [
       "S208"
@@ -1781,8 +1782,8 @@
       "zh": "义和团战争期间，俄国警察、哥萨克和志愿者把布拉戈维申斯克的华人逼进黑龙江，哥萨克又焚毁江东六十四屯。"
     },
     "detail": {
-      "en": "Chinese sources and the Russian historian Viktor Dyatlov put the dead at about 5,000. Qing troops and Boxers had shelled the town across the river and attacked Russian railway workers in Manchuria; Russian troops then occupied Manchuria.",
-      "zh": "中方资料和俄罗斯历史学家佳特洛夫都说死者约 5,000 人。此前清军和义和团隔江炮击该城，并在东北袭击俄国铁路人员；随后俄军占领东北。"
+      "en": "The Russian historian Viktor Dyatlov estimates that about 5,000 people were drowned. Qing troops and Boxers had shelled the town across the river and attacked Russian railway workers in Manchuria; Russian troops then occupied Manchuria.",
+      "zh": "俄罗斯历史学家佳特洛夫估计约 5,000 人被淹死。此前清军和义和团隔江炮击该城，并在东北袭击俄国铁路人员；随后俄军占领东北。"
     },
     "sources": [
       "S209",
@@ -2172,8 +2173,8 @@
       "zh": "红军奉命对藏在坦波夫省森林里的农民起义者使用毒气。"
     },
     "detail": {
-      "en": "About 100,000 people were arrested and about 15,000 killed in the suppression.",
-      "zh": "镇压中约 10 万人被捕，约 1.5 万人被杀。"
+      "en": "About 100,000 people were arrested and about 15,000 shot in the suppression.",
+      "zh": "镇压中约 10 万人被捕，约 1.5 万人被枪决。"
     },
     "sources": [
       "S218"
@@ -2287,8 +2288,8 @@
       "zh": "政治局下令“作为一个阶级消灭富农”：农民家庭被枪决、送进劳改营，或流放到北方和西伯利亚的特殊移民区。"
     },
     "detail": {
-      "en": "Between 2.1 and 2.3 million people were deported in 1930–1933; one historian estimates 530,000 to 600,000 deaths.",
-      "zh": "1930 至 1933 年有 210 万到 230 万人被流放；有历史学家估计死亡 53 万到 60 万人。"
+      "en": "Nicolas Werth estimates about 2.3 million people deported in 1930–1933 and more than half a million deportees dead in those years.",
+      "zh": "尼古拉·韦尔特估计，1930—1933 年约 230 万人被流放，其中超过 50 万人在这些年死亡。"
     },
     "sources": [
       "S225"
@@ -2345,8 +2346,8 @@
       "zh": "古拉格囚犯在不到两年里用手工挖出一条从奥涅加湖通往白海的运河。"
     },
     "detail": {
-      "en": "12,300 died by official records; Anne Applebaum estimates 25,000.",
-      "zh": "按官方记录有 12,300 人死亡；安妮·阿普尔鲍姆估计 2.5 万人。"
+      "en": "Official annual records total 12,318 deaths, about 12,300; a National Park Service and Harvard teaching guide gives at least 25,000, excluding deaths soon after release.",
+      "zh": "官方逐年记录合计死亡 12,318 人，约为 12,300 人；美国国家公园管理局与哈佛大学的教学资料认为至少死亡 2.5 万人，未包括获释后不久死亡者。"
     },
     "sources": [
       "S227"
@@ -2372,8 +2373,8 @@
       "zh": "劳改营管理总局“古拉格”在苏联北方和西伯利亚经营着一个强迫劳动营地网络，包括科雷马的金矿。"
     },
     "detail": {
-      "en": "From 1930 to 1953 about 14 million people passed through the camps and 4 million through labour colonies; 1.5 to 1.7 million died in the camps; counting prisoners released as invalids who died soon after raises the toll to about 2.5 million.",
-      "zh": "1930 到 1953 年，约 1,400 万人进过劳改营，400 万人进过劳动教养营；150 万到 170 万人死在营中；把因病残获释后很快死去的犯人算进去，死者约有 250 万。"
+      "en": "Under Stalin about 18 million people passed through camps and labour colonies combined; records count about 1.6 million deaths. A 2020 study estimating deaths after medical release provisionally raises the toll to about 2.5 million.",
+      "zh": "斯大林时期约 1,800 万人进过劳改营和劳动教养营，档案记录约 160 万人死亡。2020 年一项研究估算因病获释后的死亡，把死者总数暂定为约 250 万。"
     },
     "sources": [
       "S226",
@@ -2397,12 +2398,12 @@
       "zh": "大清洗"
     },
     "summary": {
-      "en": "Stalin's secret police, the NKVD, begin mass operations against supposed enemies of the state; by their own count they shoot 681,692 people in 1937 and 1938.",
-      "zh": "斯大林的秘密警察内务人民委员部开始针对所谓“国家敌人”的大规模行动；据他们自己统计，1937 和 1938 两年共枪决 681,692 人。"
+      "en": "Stalin’s secret police, the NKVD, begin mass operations against supposed enemies of the state; official records list 681,692 death sentences in 1937 and 1938.",
+      "zh": "斯大林的秘密警察内务人民委员部开始针对所谓“国家敌人”的大规模行动；官方档案记有 1937 和 1938 两年共 681,692 项死刑判决。"
     },
     "detail": {
-      "en": "Scholars put the dead at 700,000 to 1.2 million. 'National operations' targeted Poles, Germans and other minorities: 111,091 people were shot in the Polish operation alone. Butovo, outside Moscow, was one of the shooting grounds.",
-      "zh": "学者估计死者在 70 万到 120 万之间。“民族行动”针对波兰人、德意志人等少数民族，仅“波兰行动”就枪决了 111,091 人。莫斯科郊外的布托沃是刑场之一。"
+      "en": "Michael Ellman estimates 950,000–1.2 million deaths from repression, including deaths in detention and after release. ‘National operations’ targeted Poles, Germans and other minorities: at least 111,091 people were killed in the Polish operation alone. Butovo, outside Moscow, was one of the shooting grounds.",
+      "zh": "埃尔曼估计镇压共造成 95 万至 120 万人死亡，包括拘押中与获释后的死亡。“民族行动”针对波兰人、德意志人等少数民族，仅“波兰行动”就杀害了至少 111,091 人。莫斯科郊外的布托沃是刑场之一。"
     },
     "sources": [
       "S228",
@@ -2459,8 +2460,8 @@
       "zh": "在苏联秘密警察顾问的参与下，乔巴山政府开始大规模逮捕被控为日本间谍的僧人、王公和官员。"
     },
     "detail": {
-      "en": "Between 20,000 and 35,000 people were executed, more than 18,000 of them lamas, and most monasteries were destroyed.",
-      "zh": "2 万到 3.5 万人被处决，其中 1.8 万多人是喇嘛，大多数寺院被毁。"
+      "en": "Christopher Kaplonski counts at least 22,000 people killed from late 1937 to early 1939, including at least 18,000 Buddhist lamas; most monasteries were destroyed.",
+      "zh": "卡普隆斯基记载，1937 年底至 1939 年初至少 2.2 万人被杀，其中至少 1.8 万人为佛教喇嘛；大多数寺院被毁。"
     },
     "sources": [
       "S233"
@@ -2673,7 +2674,7 @@
   {
     "id": "volhynia-1943",
     "t": "1943-07-11",
-    "until": "1944",
+    "until": "1945",
     "at": [
       25.33,
       50.75
@@ -2690,8 +2691,8 @@
       "zh": "乌克兰起义军袭击沃伦各地的波兰村庄，杀害数万名波兰平民；波兰武装报复杀害乌克兰人。"
     },
     "detail": {
-      "en": "About 50,000 to 60,000 Poles died in Volhynia and 2,000 to 3,000 Ukrainians in Polish reprisals. The memory still divides Poland and Ukraine.",
-      "zh": "沃伦约有 5 万到 6 万波兰人死亡，波兰的报复中有 2,000 到 3,000 名乌克兰人死亡。这段记忆至今仍在波兰和乌克兰之间造成分歧。"
+      "en": "Jared McBride estimates 50,000–60,000 Poles killed in Volhynia in 1943. The Institute of National Remembrance estimates 2,000–3,000 Ukrainians killed in Polish wartime reprisals in Volhynia, continuing through spring 1945. The memory still divides Poland and Ukraine.",
+      "zh": "麦克布赖德估计 1943 年沃伦有 5 万至 6 万波兰人被杀。波兰国家记忆研究院估计，波兰武装在沃伦战时的报复行动中杀害了 2,000 至 3,000 名乌克兰人，这些行动持续到 1945 年春。这段记忆至今仍在波兰和乌克兰之间造成分歧。"
     },
     "sources": [
       "S237"
@@ -2926,8 +2927,8 @@
       "zh": "旱灾和歉收之后，国家照样征粮；饥荒席卷摩尔达维亚、乌克兰和俄罗斯南部。"
     },
     "detail": {
-      "en": "Estimates of the deaths range from about 1 million to about 2 million.",
-      "zh": "死亡人数估计约 100 万到 200 万。"
+      "en": "Michael Ellman estimates 1–1.5 million excess deaths; the higher estimate of about 2 million attributed to V. F. Zima covers 1946–1948.",
+      "zh": "埃尔曼估计超额死亡 100 万至 150 万；归于济马的较高估计约 200 万，统计时段为 1946—1948 年。"
     },
     "sources": [
       "S415",
@@ -3072,7 +3073,7 @@
   {
     "id": "damansky-1969",
     "t": "1969-03-02",
-    "until": "1969-03-17",
+    "until": "1969-03-22",
     "at": [
       133.85,
       46.49
@@ -3088,8 +3089,8 @@
       "zh": "中苏边防部队在乌苏里江的一个小岛上交火；双方都说是对方先动手。"
     },
     "detail": {
-      "en": "Soviet sources give 58 Soviet dead; Chinese sources give 72 Chinese dead. The island was later confirmed as Chinese.",
-      "zh": "苏方资料称苏军死亡 58 人；中方资料称中方死亡 72 人。这个岛后来被确认属于中国。"
+      "en": "Soviet records list 58 Soviet dead from 2 to 22 March; Baoqing cemetery holds 68 Chinese dead from the fighting. The total Chinese toll remains disputed. The island was later confirmed as Chinese.",
+      "zh": "苏方档案列出 3 月 2—22 日苏军死亡 58 人；宝清的陵园安葬了战斗中牺牲的 68 名中国军人。中方死亡总数仍有争议。这个岛后来被确认属于中国。"
     },
     "sources": [
       "S418"
@@ -3464,8 +3465,8 @@
       "zh": "俄军经过数周轰炸和炮击后强攻格罗兹尼；1995 年初攻占时，城市大半已毁。"
     },
     "detail": {
-      "en": "Over the whole first war the official Russian figure for Russian military dead is 5,500; Amnesty International counted 20,000 to 30,000 civilians killed by March 1996, and later estimates run as high as 100,000.",
-      "zh": "整个第一次车臣战争中，俄方公布的俄军死亡人数为 5,500 人；国际特赦组织统计，到 1996 年 3 月已有 2 万到 3 万平民被杀，后来的估计最高到 10 万。"
+      "en": "Over the whole first war the official Russian figure for Russian military dead is 5,500; Amnesty International counted 20,000 to 30,000 civilians killed by March 1996, while a scholarly estimate cited by Ian Jeffries puts whole-war civilian deaths at roughly 35,000.",
+      "zh": "整个第一次车臣战争中，俄方公布的俄军死亡人数为 5,500 人；国际特赦组织统计，到 1996 年 3 月已有 2 万到 3 万平民被杀，伊恩·杰弗里斯援引的学术估计则认为整个战争约有 3.5 万平民死亡。"
     },
     "sources": [
       "S426",
@@ -3593,8 +3594,8 @@
       "zh": "炸弹在夜间炸毁布伊纳克斯克、莫斯科和伏尔加顿斯克的公寓楼。"
     },
     "detail": {
-      "en": "307 people were killed. Russian courts blamed a group of militants from the North Caucasus; some journalists and historians accuse Russia's security services, which Russia denies.",
-      "zh": "307 人死亡。俄罗斯法院认定是北高加索的武装团伙所为；一些记者和历史学者指控是俄罗斯安全部门所为，俄方否认。"
+      "en": "307 people were killed. Russian courts convicted men from southern Russia; some journalists and historians accuse Russia's security services, which Russia denies.",
+      "zh": "307 人死亡。俄罗斯法院判处了来自俄国南部的涉案男子；一些记者和历史学者指控是俄罗斯安全部门所为，俄方否认。"
     },
     "sources": [
       "S430"
@@ -4057,8 +4058,8 @@
       "zh": "俄方控制的奥列尼夫卡监狱发生爆炸，关押在那里的乌克兰战俘死亡；俄乌互相指责。"
     },
     "detail": {
-      "en": "The UN counted at least 50 dead and 151 injured; Russia gave 53 dead. The UN human rights office concluded the blast was not caused by a HIMARS rocket, as Russia had said, but could not determine what caused it; UN monitors were not allowed to reach the site.",
-      "zh": "联合国统计至少 50 人死亡、151 人受伤；俄方说死亡 53 人。联合国人权办事处认定爆炸不是俄方所说的“海马斯”火箭弹造成的，但无法确定原因；联合国监察人员未获准进入现场。"
+      "en": "In October 2023 OHCHR revised its toll to at least 51 prisoners killed and at least 139 injured. It excluded HIMARS rockets but could not determine the precise weapon or point of origin; UN monitors were denied access to the site.",
+      "zh": "2023 年 10 月，人权高专办把伤亡数更新为至少 51 名战俘死亡、至少 139 人受伤。它排除了“海马斯”火箭弹，但仍无法确定具体武器与发射点；联合国监察人员未获准进入现场。"
     },
     "sources": [
       "S438",
@@ -4136,8 +4137,8 @@
       "zh": "乌克兰被占领地区的儿童（很多来自孤儿院和福利机构）被转移到俄罗斯或俄控地区；2023 年 3 月国际刑事法院因此对普京和俄罗斯儿童权利专员发出逮捕令。"
     },
     "detail": {
-      "en": "Ukraine's government has identified about 20,000 children by name and says the real number is higher; Russia says the children were evacuated from danger.",
-      "zh": "乌克兰政府已核实约 2 万名儿童的姓名，并说实际人数更多；俄罗斯说这些儿童是被撤离危险地区。"
+      "en": "At the UN on 3 December 2025, Ukraine’s deputy foreign minister reported at least 20,000 children deported to Russia. This is Ukraine’s figure, not a UN-verified individual count. Russia says the children were evacuated from danger.",
+      "zh": "2025 年 12 月 3 日，乌克兰外交部副部长在联合国表示，至少 2 万名儿童被驱逐到俄罗斯。这是乌方公布的数字，并非联合国逐一核实的个案数。俄罗斯说这些儿童是被撤离危险地区。"
     },
     "sources": [
       "S440",
@@ -4163,8 +4164,8 @@
       "zh": "俄军控制下的新卡霍夫卡第聂伯河大坝被炸毁，下游两岸的城镇和村庄被淹。"
     },
     "detail": {
-      "en": "Ukraine reported 31 deaths and Russian occupation authorities 59; more than 620 square km were flooded. Ukraine and most investigators say Russian forces blew it up from inside; Russia blames Ukraine.",
-      "zh": "乌克兰报告死亡 31 人，俄方占领当局报告 59 人；620 多平方公里被淹。乌克兰和多数调查者认为是俄军从内部炸毁的；俄罗斯归咎于乌克兰。"
+      "en": "Ukraine reported 31 deaths in government-controlled areas; Russian occupation authorities reported 59 in occupied areas, while AP found evidence of hundreds in Oleshky alone. More than 620 square km were flooded, according to the UN. Ukraine blames Russian forces, while Russia blames Ukraine.",
+      "zh": "乌克兰报告政府控制区有 31 人死亡；俄方占领当局报告被占领区死亡 59 人，美联社调查则认为仅奥列什基一地已有数百人。联合国称 620 多平方公里被淹。乌克兰归咎于俄军，俄罗斯则归咎于乌克兰。"
     },
     "sources": [
       "S442",

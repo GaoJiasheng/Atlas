@@ -79,37 +79,37 @@
     {
       "id": "S3",
       "text": {
-        "en": "'Africa', Wikipedia (English), read 11 December 2026: area 30,370,000 km²; about 20% of Earth's land area.",
-        "zh": "“非洲”词条，维基百科（英文），2026 年 12 月 11 日阅读：面积 3037 万平方公里，约占地球陆地面积的 20%。"
+        "en": "Marvellous Ngundu and Jakkie Cilliers, Africa Development Futures, “Africa: Introduction,” Institute for Security Studies, African Futures and Innovation Programme, updated 12 June 2026, read 11 December 2026.",
+        "zh": "马弗勒斯·恩贡杜、雅基·西利尔斯《非洲发展前景》“非洲简介”，安全研究所非洲未来与创新项目，2026 年 6 月 12 日更新，2026 年 12 月 11 日阅读。"
       },
-      "url": "https://en.wikipedia.org/wiki/Africa",
+      "url": "https://futures.issafrica.org/geographic/regions/africa/",
       "note": {
-        "en": "Wikipedia only; Britannica (30,365,000 km²) blocked automated reading and was seen only in a search summary. 'More than three times China' and 'about 14 times Greenland' are divisions of this figure by [S4] and [S5].",
-        "zh": "只读到维基百科；大英百科全书（3036.5 万平方公里）拒绝自动读取，只在搜索摘要里看到。“中国的三倍多”“格陵兰的 14 倍左右”是用本数字除以 [S4]、[S5] 得出。"
+        "en": "Read the introduction and author/citation metadata: Africa is the second-largest continent, about 30.37 million km² and 20% of Earth’s land. The chapter rounds the area to 30 million; dividing by FAO’s 9.6 million for China (S4) and Statistics Greenland’s 2,166,086 km² (S5) gives more than three times China and about fourteen times Greenland.",
+        "zh": "已读简介及作者、引用资料：非洲为第二大洲，约 3037 万平方公里，占地球陆地约 20%。正文面积取整为 3000 万；除以粮农组织中国 960 万平方公里（S4）和格陵兰统计局 2,166,086 平方公里（S5），得中国三倍多、格陵兰约十四倍。"
       }
     },
     {
       "id": "S4",
       "text": {
-        "en": "'China', Wikipedia (English), read 11 December 2026: area 9,596,961 km².",
-        "zh": "“中国”词条，维基百科（英文），2026 年 12 月 11 日阅读：面积 9,596,961 平方公里。"
+        "en": "Food and Agriculture Organization of the United Nations, “China at a Glance,” Geography section, read 11 December 2026.",
+        "zh": "联合国粮食及农业组织《中国概况》“地理”节，2026 年 12 月 11 日阅读。"
       },
-      "url": "https://en.wikipedia.org/wiki/China",
+      "url": "https://www.fao.org/china/our-office/china-at-a-glance/en",
       "note": {
-        "en": "Only Wikipedia could be read for this; it is used as an index to the works it cites, which were not read.",
-        "zh": "此处只读到维基百科；它只作为所引著作的索引，原著未读。"
+        "en": "Read the geography section, which states China’s land area as 9.6 million km². Only this rounded area is used for the Africa/China comparison; the former unsupported exact number 9,596,961 is not retained.",
+        "zh": "已读地理节，明确列中国陆地面积为 960 万平方公里。仅用此约数计算非洲与中国面积比；不再保留原引用的精确数 9,596,961。"
       }
     },
     {
       "id": "S5",
       "text": {
-        "en": "'Greenland', Wikipedia (English), read 11 December 2026: area 2,166,086 km², including minor offshore islands.",
-        "zh": "“格陵兰”词条，维基百科（英文），2026 年 12 月 11 日阅读：面积 2,166,086 平方公里（含近岸小岛）。"
+        "en": "Statistics Greenland, Greenland in Figures 2026, p. 34, “Key figures: Geography”.",
+        "zh": "格陵兰统计局《格陵兰数据 2026》，第 34 页，“关键数据：地理”。"
       },
-      "url": "https://en.wikipedia.org/wiki/Greenland",
+      "url": "https://www.stat.gl/en/gif/Greenland%20in%20Figures%202026.pdf",
       "note": {
-        "en": "Only Wikipedia could be read for this; it is used as an index to the works it cites, which were not read.",
-        "zh": "此处只读到维基百科；它只作为所引著作的索引，原著未读。"
+        "en": "Read the official booklet’s geography table on p. 34: total area 2,166,086 km². The chapter rounds to 2.2 million; dividing Africa’s area in S3 by this figure supports about fourteen Greenlands. Only the geographic area is used, not the booklet’s 2026 demographic data.",
+        "zh": "已读官方统计册第 34 页地理表：总面积 2,166,086 平方公里，正文取整为 220 万；用 S3 的非洲面积相除，约为十四个格陵兰。这里只采用地理面积，没有使用书中 2026 年人口数据。"
       }
     },
     {
@@ -187,13 +187,13 @@
     {
       "id": "S14",
       "text": {
-        "en": "'Obelisk of Axum', Wikipedia (English), read 11 December 2026: 24 m tall, about 160 tonnes, 4th century CE; taken to Rome as war spoil and unveiled there on 28 October 1937; shipped back in April 2005; re-erected and unveiled on 4 September 2008; the Great Stele, 33 m, lies broken.",
-        "zh": "“阿克苏姆方尖碑”词条，维基百科（英文），2026 年 12 月 11 日阅读：高 24 米，重约 160 吨，公元 4 世纪；作为战利品运到罗马，1937 年 10 月 28 日揭幕；2005 年 4 月运回；2008 年 9 月 4 日重新立起揭幕；“大石碑”高 33 米，已断裂倒地。"
+        "en": "UNESCO World Heritage Centre, “Aksum” (World Heritage List, Outstanding Universal Value); “Aksum obelisk returns to Ethiopia” (17 March 2005); “Inauguration Ceremony for the Aksum Obelisk” (5 September 2008), read 11 December 2026.",
+        "zh": "联合国教科文组织世界遗产中心《阿克苏姆》（世界遗产名录、突出普遍价值）、《阿克苏姆方尖碑重返埃塞俄比亚》（2005 年 3 月 17 日）、《阿克苏姆方尖碑揭幕仪式》（2008 年 9 月 5 日），2026 年 12 月 11 日阅读。"
       },
-      "url": "https://en.wikipedia.org/wiki/Obelisk_of_Axum",
+      "url": "https://whc.unesco.org/en/list/15",
       "note": {
-        "en": "Only Wikipedia could be read for this; it is used as an index to the works it cites, which were not read.",
-        "zh": "此处只读到维基百科；它只作为所引著作的索引，原著未读。"
+        "en": "Read all three pages. The listing confirms the fallen 33 m stele and return/re-erection in 2005/2008; the March 2005 notice gives 24 m and about 160 tonnes and removal by the Italian army in 1937. The September notice confirms the 4 September ceremony; its rounded weight is 150 tons, so UNESCO’s notices vary in weight. No 1937 unveiling date is used.",
+        "zh": "三页均已读。名录确认倒地的 33 米石碑，以及 2005 年归还、2008 年重新立起；2005 年 3 月公告作高 24 米、约重 160 吨，并记载 1937 年被意军运走。9 月公告确认 9 月 4 日的仪式，其取整重量作 150 吨，故 UNESCO 公告间的重量有差异；未采用 1937 年揭幕日期。"
       }
     },
     {
@@ -235,13 +235,13 @@
     {
       "id": "S18",
       "text": {
-        "en": "'Baqt', Wikipedia (English), read 11 December 2026: 360 slaves a year were to be sent to Egypt, with an extra forty in some reports, for wheat and lentils; the treaty is said to have lasted almost seven hundred years; there is no extant copy, it may have been an oral agreement, and the earliest copies date to several centuries later and vary; Ibn Abd al-Hakam gives two versions.",
-        "zh": "“巴克特”词条，维基百科（英文），2026 年 12 月 11 日阅读：每年送往埃及 360 名奴隶，有的记载另加 40 名，换取小麦和扁豆；据说维持了将近七百年；原件不存，可能只是口头协议，最早的抄本晚了几百年且彼此不同；伊本·阿卜杜·哈卡姆记有两个版本。"
+        "en": "William Y. Adams, “Baqt Treaty,” The Coptic Encyclopedia, ed. Aziz S. Atiya (New York: Macmillan, 1991), pp. 343b–344b; full entry in the Claremont Coptic Encyclopedia, read 11 December 2026.",
+        "zh": "威廉·Y. 亚当斯《巴克特和约》，阿齐兹·S. 阿提亚主编《科普特百科全书》（纽约：麦克米伦，1991），第 343b—344b 页；克莱蒙特科普特百科全书所存全文，2026 年 12 月 11 日阅读。"
       },
-      "url": "https://en.wikipedia.org/wiki/Baqt",
+      "url": "https://ccdl.claremont.edu/digital/collection/cce/id/317/",
       "note": {
-        "en": "Only Wikipedia could be read for this; it is used as an index to the works it cites, which were not read.",
-        "zh": "此处只读到维基百科；它只作为所引著作的索引，原著未读。"
+        "en": "Read the four-page entry PDF via the library’s file endpoint. It gives al-Maqrizi’s 360 captives annually, different late versions, doubts over their authenticity, a confirming letter dated 758, and nominal duration exceeding 600 years. Its initial 632 date is an apparent error and is not used; chronology is supported separately by S17.",
+        "zh": "已从图书馆文件接口读完四页词条。记载马格里齐版本的每年 360 名俘虏、后世版本的差异及真实性争议、758 年信件的佐证，以及名义上延续 600 多年。开头所列 632 年显属误记，未采用；年代另由 S17 支持。"
       }
     },
     {
@@ -271,13 +271,13 @@
     {
       "id": "S21",
       "text": {
-        "en": "'Fatimid Caliphate', Wikipedia (English), read 11 December 2026: the Fatimid cause took Raqqada in Ifriqiya on 25 March 909; in 969 the Fatimids conquered Egypt and founded al-Qahira (Cairo); al-Azhar built 970–972; the Zirids became de facto independent in Ifriqiya; Saladin abolished the dynasty in 1171.",
-        "zh": "“法蒂玛王朝”词条，维基百科（英文），2026 年 12 月 11 日阅读：909 年 3 月 25 日占领伊弗里奇亚的拉卡达；969 年征服埃及，建立开罗；爱资哈尔清真寺建于 970—972 年；齐里王朝在伊弗里奇亚事实上独立；1171 年萨拉丁废除该王朝。"
+        "en": "Farhad Daftary, “Fatimids,” Encyclopaedia Iranica IX/4 (1999), pp. 423–426, updated 28 May 2013; Suzan Yalman, “The Art of the Fatimid Period (909–1171),” Metropolitan Museum of Art (October 2001), read 11 December 2026.",
+        "zh": "法哈德·达夫塔里《法蒂玛王朝》，《伊朗百科全书》第 IX 卷第 4 辑（1999），第 423—426 页，2013 年 5 月 28 日更新；苏珊·亚尔曼《法蒂玛时代的艺术（909—1171）》，纽约大都会艺术博物馆（2001 年 10 月），2026 年 12 月 11 日阅读。"
       },
-      "url": "https://en.wikipedia.org/wiki/Fatimid_Caliphate",
+      "url": "https://www.iranicaonline.org/articles/fatimids/",
       "note": {
-        "en": "Only Wikipedia could be read for this; it is used as an index to the works it cites, which were not read.",
-        "zh": "此处只读到维基百科；它只作为所引著作的索引，原著未读。"
+        "en": "Read the full Iranica article for foundation in Ifriqiya in 909, conquest of Egypt in 969, Cairo, and Saladin’s abolition in 1171; read the Met essay (https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) for Cairo and al-Azhar. Unused precise Raqqada and mosque-building dates are omitted.",
+        "zh": "已读 Iranica 全文，核对 909 年在伊弗里奇亚建国、969 年征服埃及、开罗和 1171 年萨拉丁废除王朝；也读了大都会博物馆文章，核对开罗与爱资哈尔。没有采用正文未使用的拉卡达和清真寺精确日期。"
       }
     },
     {
@@ -403,13 +403,13 @@
     {
       "id": "S32",
       "text": {
-        "en": "'Timbuktu manuscripts', Wikipedia (English), read 11 December 2026: manuscripts from the late 13th to the early 20th century on law, astronomy, medicine, history and poetry, mostly in Arabic, some in Ajami (Fula, Songhay, Tamasheq, Bambara, Soninke); 4,203 burned or stolen in 2012–2013 by Ansar Dine; some 350,000 transported to safety in Bamako, organised by Abdel Kader Haidara with SAVAMA-DCI and local families.",
-        "zh": "“廷巴克图手稿”词条，维基百科（英文），2026 年 12 月 11 日阅读：手稿年代从 13 世纪末到 20 世纪初，内容有法学、天文、医学、历史和诗歌，多用阿拉伯语，部分用阿贾米文（富拉、桑海、塔马舍克、班巴拉、索宁克语）；2012—2013 年“伊斯兰卫士”烧毁或盗走 4,203 份；在阿卜杜勒·卡迪尔·海达拉、“萨瓦马”协会和当地家庭组织下，约 35 万份被运到巴马科保存。"
+        "en": "UNESCO, “Damage to Timbuktu’s cultural heritage worse than first estimated reports UNESCO mission” (7 June 2013); Joshua Hammer, “The Brave Sage of Timbuktu: Abdel Kader Haidara,” National Geographic (21 April 2014), read 11 December 2026.",
+        "zh": "联合国教科文组织《UNESCO 考察团报告：廷巴克图文化遗产的损毁比最初估计更严重》（2013 年 6 月 7 日）；约书亚·哈默《廷巴克图的勇敢学者：阿卜杜勒·卡迪尔·海达拉》，《国家地理》（2014 年 4 月 21 日），2026 年 12 月 11 日阅读。"
       },
-      "url": "https://en.wikipedia.org/wiki/Timbuktu_manuscripts",
+      "url": "https://www.unesco.org/en/articles/damage-timbuktus-cultural-heritage-worse-first-estimated-reports-unesco-mission",
       "note": {
-        "en": "Only Wikipedia could be read for this; it is used as an index to the works it cites, which were not read.",
-        "zh": "此处只读到维基百科；它只作为所引著作的索引，原著未读。"
+        "en": "Read both full articles. UNESCO’s post-occupation mission estimated 4,203 Ahmed Baba manuscripts lost. Hammer’s field reporting describes Haidara, local families and SAVAMA-DCI rescuing 350,000 to Bamako (https://www.nationalgeographic.com/culture/article/140421-haidara-timbuktu-manuscripts-mali-library-conservation). UNESCO’s immediate evacuation estimate was 300,000, so rescue totals vary by report.",
+        "zh": "两篇全文均已读。UNESCO 占领结束后的考察团估计艾哈迈德·巴巴中心损失 4,203 份手稿。哈默实地报道记载海达拉、当地家庭与萨瓦马协会把 35 万份手稿救到巴马科。UNESCO 当时初估转移 30 万份；不同报告的抢救总量不一。"
       }
     },
     {
@@ -439,13 +439,13 @@
     {
       "id": "S200",
       "text": {
-        "en": "UNESCO World Heritage Centre, 'Ruins of Kilwa Kisiwani and Ruins of Songo Mnara': the Great Mosque was built in the 11th century and greatly enlarged in the 13th, roofed with domes and vaults, some set with Chinese porcelain; it is the oldest standing mosque on the East African coast; the palace of Husuni Kubwa was built about 1310–1333; from the 13th to the 16th century Kilwa's merchants dealt in gold, silver, pearls and Chinese porcelain.",
-        "zh": "联合国教科文组织世界遗产中心《基尔瓦基西瓦尼遗址和松戈姆纳拉遗址》：大清真寺建于 11 世纪，13 世纪大规模扩建，屋顶全是穹顶和拱顶，有的镶着中国瓷器，是东非海岸现存最古老的清真寺；胡苏尼库布瓦宫约建于 1310—1333 年；13 到 16 世纪，基尔瓦商人经营黄金、白银、珍珠和中国瓷器。"
+        "en": "UNESCO World Heritage Centre, 'Ruins of Kilwa Kisiwani and Ruins of Songo Mnara': the Great Mosque was built in the 11th century and greatly enlarged in the 13th, roofed with domes and vaults, some set with Chinese porcelain; it is the oldest standing mosque on the East African coast; the palace of Husuni Kubwa was built about 1310–1333; from the 13th to the 16th century Kilwa's merchants dealt in gold, silver, pearls and Chinese porcelain. Listing and Outstanding Universal Value, read 11 December 2026.",
+        "zh": "联合国教科文组织世界遗产中心《基尔瓦基西瓦尼遗址和松戈姆纳拉遗址》：大清真寺建于 11 世纪，13 世纪大规模扩建，屋顶全是穹顶和拱顶，有的镶着中国瓷器，是东非海岸现存最古老的清真寺；胡苏尼库布瓦宫约建于 1310—1333 年；13 到 16 世纪，基尔瓦商人经营黄金、白银、珍珠和中国瓷器。 名录及突出普遍价值，2026 年 12 月 11 日阅读。"
       },
       "url": "https://whc.unesco.org/en/list/144",
       "note": {
-        "en": "The UNESCO page refused automated reading; cited from the search-engine summary of the page.",
-        "zh": "联合国教科文组织网页拒绝自动读取；据搜索引擎对该页的摘要引用。"
+        "en": "Read the listing description, Outstanding Universal Value and criterion (iii): the mosque chronology, vaults and embedded porcelain, Husuni Kubwa dates and Indian Ocean trade goods.",
+        "zh": "已读名录简介、突出普遍价值和标准（三）：核对清真寺年代、穹顶和嵌入的瓷器、胡苏尼·库布瓦宫的年代及印度洋贸易货物。"
       }
     },
     {
@@ -475,61 +475,61 @@
     {
       "id": "S203",
       "text": {
-        "en": "UNESCO World Heritage Centre, 'Great Zimbabwe National Monument': the city was the capital of a Bantu (Shona) civilisation between the 11th and 15th centuries; the protected property covers 722 hectares; inscribed 1986.",
-        "zh": "联合国教科文组织世界遗产中心《大津巴布韦国家纪念地》：这座城市是 11 至 15 世纪班图（绍纳）文明的都城；保护区面积 722 公顷；1986 年列入名录。"
+        "en": "UNESCO World Heritage Centre, 'Great Zimbabwe National Monument': the city was the capital of a Bantu (Shona) civilisation between the 11th and 15th centuries; the protected property covers 722 hectares; inscribed 1986. Listing and Outstanding Universal Value, read 11 December 2026.",
+        "zh": "联合国教科文组织世界遗产中心《大津巴布韦国家纪念地》：这座城市是 11 至 15 世纪班图（绍纳）文明的都城；保护区面积 722 公顷；1986 年列入名录。 名录及突出普遍价值，2026 年 12 月 11 日阅读。"
       },
       "url": "https://whc.unesco.org/en/list/364",
       "note": {
-        "en": "The UNESCO page refused automated reading; cited from the search-engine summary of the page.",
-        "zh": "联合国教科文组织网页拒绝自动读取；据搜索引擎对该页的摘要引用。"
+        "en": "Read the description, Outstanding Universal Value and property metadata: Shona builders and medieval dates; the listed protected property is 722 ha (the prose also uses other, rounded areas).",
+        "zh": "已读简介、突出普遍价值及遗产资料栏：绍纳建造者和中世纪年代；登记保护区为 722 公顷（页面正文另有不同的约数）。"
       }
     },
     {
       "id": "S204",
       "text": {
-        "en": "Wikipedia, 'Great Zimbabwe' (read December 2026): the Hill Complex dates from the 11th–13th centuries, the Great Enclosure from the 13th–15th; the walls of the Great Enclosure, built of dry stone without mortar, reach 11 metres high and run about 250 metres; population at its height has traditionally been put at up to 18,000, while a 2017 survey led by Shadreck Chirikure argues it probably never exceeded 10,000; Rhodesian governments in the 1960s–1970s pressed archaeologists not to say that Africans built it.",
-        "zh": "维基百科《大津巴布韦》（2026 年 12 月阅读）：山丘建筑群属 11 至 13 世纪，大围场属 13 至 15 世纪；大围场的石墙不用灰浆干砌，最高 11 米，长约 250 米；全盛时的人口，传统估计最多 1.8 万，沙德里克·奇里库雷 2017 年主持的调查认为大概从未超过 1 万；1960—1970 年代罗得西亚政府向考古学家施压，不许说它是非洲人建的。"
+        "en": "Department of Arts of Africa, Oceania, and the Americas, “Great Zimbabwe (11th–15th Century),” Metropolitan Museum of Art (October 2001); Shadreck Chirikure et al., “What was the population of Great Zimbabwe (CE1000–1800)?,” PLOS ONE 12(6) (14 June 2017), e0178335, DOI 10.1371/journal.pone.0178335; Martin Hall and Rebecca Stefoff, Great Zimbabwe (Oxford University Press, 2006), pp. 16–23, 39.",
+        "zh": "纽约大都会艺术博物馆非洲、大洋洲与美洲艺术部《大津巴布韦（11—15 世纪）》（2001 年 10 月）；沙德雷克·奇里库雷等《大津巴布韦的人口有多少（1000—1800）？》，PLOS ONE 12(6)（2017 年 6 月 14 日），e0178335，DOI 10.1371/journal.pone.0178335；马丁·霍尔、丽贝卡·斯特福《大津巴布韦》（牛津大学出版社，2006），第 16—23、39 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178335",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the full PLOS article through its manuscript XML, the Met essay, and relevant OUP book pages hosted by South African History Online. Met gives 36-foot/820-foot walls (about 11 m/250 m); OUP covers chronology and Rhodesian censorship. PLOS reviews Huffman’s 18,000 peak estimate but proposes at most 10,000 across centuries after generational succession, not a comparable peak estimate. Chapter wording is corrected accordingly.",
+        "zh": "已通过稿件 XML 阅读 PLOS 全文，并阅读大都会博物馆文章及南非历史在线所存牛津大学出版社书中相关页。博物馆作墙高 36 英尺、长 820 英尺（约 11 米、250 米）；该书说明建筑年代及罗得西亚的审查。PLOS 回顾霍夫曼全盛时 1.8 万人的估计，但其不超过 1 万人指计入代际更替的几个世纪总数，不是可直接比较的峰值；正文据此修正。"
       }
     },
     {
       "id": "S205",
       "text": {
-        "en": "Wikipedia, 'David Randall-MacIver' (read December 2026): after excavating in 1905–1906 he published Mediaeval Rhodesia (1906) and concluded that the builders of Great Zimbabwe were Africans, since no object of foreign origin older than the medieval trade was found.",
-        "zh": "维基百科《戴维·兰德尔—麦基弗》（2026 年 12 月阅读）：他 1905—1906 年发掘后出版《中世纪的罗得西亚》（1906），结论是大津巴布韦的建造者是非洲人，因为没有发现早于中世纪贸易的外来器物。"
+        "en": "Martin Hall and Rebecca Stefoff, Great Zimbabwe, Digging for the Past series (Oxford University Press, 2006), pp. 16–17, 39–41; read in the full book PDF hosted by South African History Online, 11 December 2026.",
+        "zh": "马丁·霍尔、丽贝卡·斯特福《大津巴布韦》，“发掘过去”丛书（牛津大学出版社，2006），第 16—17、39—41 页；2026 年 12 月 11 日阅读南非历史在线所存完整 PDF。"
       },
-      "url": "https://en.wikipedia.org/wiki/David_Randall-MacIver",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files3/martin_hall_rebecca_stefoff_great_zimbabwe_digbook4you.pdf",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the discussion of Randall-MacIver’s investigation, African attribution and rejection by the colonial establishment. The chapter’s overly specific claim about the age of every foreign object is replaced by the book’s supported conclusion that the city was African and medieval. The full original 1906 excavation report was not read.",
+        "zh": "已读兰德尔—麦基弗的调查、判定为非洲人建造及殖民当局拒绝接受的部分。正文关于外来物件年代的过细说法，改为本书所支持的结论：这是非洲人建造的中世纪城市。1906 年原始发掘报告未读。"
       }
     },
     {
       "id": "S206",
       "text": {
-        "en": "Wikipedia, 'Gertrude Caton-Thompson' (read December 2026): invited by the British Association in 1928, she excavated at Great Zimbabwe and in The Zimbabwe Culture (1931) concluded that it was built by Africans; the finding was received with hostility by settler opinion.",
-        "zh": "维基百科《格特鲁德·卡顿—汤普森》（2026 年 12 月阅读）：她 1928 年受邀到大津巴布韦发掘，在《津巴布韦文化》（1931）中得出它是非洲人所建的结论；这一结论遭到白人移民舆论的敌视。"
+        "en": "Martin Hall and Rebecca Stefoff, Great Zimbabwe (Oxford University Press, 2006), pp. 17, 21, 39–41, full book PDF hosted by South African History Online, read 11 December 2026.",
+        "zh": "马丁·霍尔、丽贝卡·斯特福《大津巴布韦》（牛津大学出版社，2006），第 17、21、39—41 页；2026 年 12 月 11 日阅读南非历史在线所存完整 PDF。"
       },
-      "url": "https://en.wikipedia.org/wiki/Gertrude_Caton-Thompson",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files3/martin_hall_rebecca_stefoff_great_zimbabwe_digbook4you.pdf",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the account of the British Association’s 1929 expedition, Caton-Thompson’s stratigraphic evidence and conclusion of African construction, and colonial resistance to that conclusion. The chapter now states the excavations occurred in 1929 rather than an invitation in 1928; the book’s chronology gives the publication in 1931.",
+        "zh": "已读英国协会 1929 年考察、凯顿—汤普森的地层证据与非洲建造者结论，以及殖民社会对此的抵制。正文现写 1929 年发掘，取代 1928 年受邀；书中年表将出版定在 1931 年。"
       }
     },
     {
       "id": "S207",
       "text": {
-        "en": "UNESCO World Heritage Centre, 'Rock-Hewn Churches, Lalibela': eleven medieval cave-churches of a 13th-century 'New Jerusalem', carved out of the rock in a mountainous region of Ethiopia; inscribed 1978.",
-        "zh": "联合国教科文组织世界遗产中心《拉利贝拉岩石教堂》：埃塞俄比亚山区里一座 13 世纪“新耶路撒冷”的 11 座中世纪岩凿教堂；1978 年列入名录。"
+        "en": "UNESCO World Heritage Centre, 'Rock-Hewn Churches, Lalibela': eleven medieval cave-churches of a 13th-century 'New Jerusalem', carved out of the rock in a mountainous region of Ethiopia; inscribed 1978. Listing and Outstanding Universal Value, read 11 December 2026.",
+        "zh": "联合国教科文组织世界遗产中心《拉利贝拉岩石教堂》：埃塞俄比亚山区里一座 13 世纪“新耶路撒冷”的 11 座中世纪岩凿教堂；1978 年列入名录。 名录及突出普遍价值，2026 年 12 月 11 日阅读。"
       },
       "url": "https://whc.unesco.org/en/list/18",
       "note": {
-        "en": "The UNESCO page refused automated reading; cited from the search-engine summary of the page.",
-        "zh": "联合国教科文组织网页拒绝自动读取；据搜索引擎对该页的摘要引用。"
+        "en": "Read the description, Outstanding Universal Value and inscription metadata: eleven rock-hewn churches attributed to King Lalibela, and inscription in 1978.",
+        "zh": "已读简介、突出普遍价值和列名资料：11 座岩石教堂归于拉利贝拉国王，1978 年列入名录。"
       }
     },
     {
@@ -547,49 +547,49 @@
     {
       "id": "S209",
       "text": {
-        "en": "Wikipedia, 'Yekuno Amlak' (read December 2026): he overthrew the last Zagwe king in 1270 and reigned until 1285; the dynasty's descent from Solomon and the Queen of Sheba was a later claim used to justify its rule.",
-        "zh": "维基百科《耶库诺·阿姆拉克》（2026 年 12 月阅读）：他 1270 年推翻扎格维王朝最后一位国王，在位到 1285 年；这个王朝是所罗门王与示巴女王后代的说法，是后来为证明统治合法而提出的。"
+        "en": "LaVerle Berry, “Historical Setting,” sections “The ‘Restoration’ of the ‘Solomonic’ Line” and “The Establishment of the Derg,” in Thomas P. Ofcansky and LaVerle Berry, eds., Ethiopia: A Country Study (Washington, DC: Federal Research Division, Library of Congress, 1991), readable transcription at CountryStudies.us, https://countrystudies.us/ethiopia/8.htm and https://countrystudies.us/ethiopia/28.htm.",
+        "zh": "LaVerle Berry：《历史背景》之《“所罗门”王统的“恢复”》与《德格的建立》，收入 Thomas P. Ofcansky、LaVerle Berry 编《埃塞俄比亚：国别研究》（华盛顿：美国国会图书馆联邦研究部，1991），CountryStudies.us 可读转录本：https://countrystudies.us/ethiopia/8.htm、https://countrystudies.us/ethiopia/28.htm。"
       },
-      "url": "https://en.wikipedia.org/wiki/Yekuno_Amlak",
+      "url": "https://countrystudies.us/ethiopia/8.htm",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read both complete historical sections in the Library of Congress book transcription: Yekuno Amlak displaced the last Zagwe ruler about 1270, died in 1285, and founded the line whose claim to Solomon and Sheba legitimized succession. The Derg section records Haile Selassie’s deposition in September 1974. Read the book’s contents and attribution; the original scanned volume was inaccessible.",
+        "zh": "通读国会图书馆原书转录本的两个历史小节：耶库诺·阿姆拉克约 1270 年推翻扎格维最后的统治者，1285 年去世；新王统以所罗门和示巴女王的后裔之说证明继承合法。《德格的建立》记载海尔·塞拉西 1974 年 9 月被废黜。已读目录与原书署名；原书扫描本未能打开。"
       }
     },
     {
       "id": "S210",
       "text": {
-        "en": "Wikipedia, 'Francisco de Almeida' (read December 2026): his fleet of 22 ships carrying about 1,500 soldiers left Lisbon on 25 March 1505; it took Kilwa in July 1505 and built a fort there, and then plundered and burned Mombasa, a city of about 10,000 people.",
-        "zh": "维基百科《弗朗西斯科·德·阿尔梅达》（2026 年 12 月阅读）：他的舰队 22 艘船、约 1,500 名士兵，1505 年 3 月 25 日从里斯本出发；同年 7 月攻占基尔瓦并在那里筑堡，随后洗劫并焚烧了约有 1 万人口的蒙巴萨。"
+        "en": "Sanjay Subrahmanyam and Muzaffar Alam, “A Handful of Swahili Coast Letters, 1500–1520,” The International Journal of African Historical Studies 52(2) (2019), pp. 255–281, especially pp. 260, 262; author-uploaded full text on Academia.edu, read 11 December 2026.",
+        "zh": "桑贾伊·苏布拉马尼亚姆、穆扎法尔·阿拉姆《几封斯瓦希里海岸书信，1500—1520》，《国际非洲史研究杂志》52(2)（2019），第 255—281 页，尤其第 260、262 页；2026 年 12 月 11 日阅读作者上传到 Academia.edu 的全文。"
       },
-      "url": "https://en.wikipedia.org/wiki/Francisco_de_Almeida",
+      "url": "https://www.academia.edu/40551352/A_Handful_of_Swahili_Coast_Letters_1500_1520",
       "note": {
-        "en": "Wikipedia only; these passages have no inline citations.",
-        "zh": "只读到维基百科；这几段没有逐句注出处。"
+        "en": "Read the article’s historical discussion, including the 1505 Kilwa fort built by Almeida and its abandonment in 1512, and the quoted Portuguese account of Almeida’s men plundering, destroying and burning Mombasa in 1505. Unused fleet sizes, departure date and city population from the former citation are omitted.",
+        "zh": "已读文章的历史讨论，包括阿尔梅达于 1505 年在基尔瓦筑堡、1512 年弃堡，以及作者引用的葡萄牙记载：1505 年阿尔梅达部队洗劫、毁坏、焚烧蒙巴萨。原引用中正文未用的舰队规模、出发日期和城市人口不再保留。"
       }
     },
     {
       "id": "S211",
       "text": {
-        "en": "Wikipedia, 'Siege of Mombasa (1696–1698)' (read December 2026): Omani forces under Saif bin Sultan besieged Fort Jesus from 13 March 1696 to 13 December 1698, about 33 months; the garrison began with 50 to 70 Portuguese soldiers and several hundred African allies, and at the end the captain, nine men and a priest were left.",
-        "zh": "维基百科《蒙巴萨之围（1696—1698）》（2026 年 12 月阅读）：赛义夫·本·苏尔坦统率的阿曼军队从 1696 年 3 月 13 日围攻耶稣堡，到 1698 年 12 月 13 日攻下，约 33 个月；守军起初有 50 到 70 名葡萄牙士兵和几百名非洲盟友，到最后只剩堡长、9 个人和一名神父。"
+        "en": "Tiago Miguel Fraga, Santo Antonio de Tanná: Story and Reconstruction (MA thesis, Texas A&M University, December 2007), pp. 48–50, 74–77; and “Santo António de Tanná: Story, Excavation and Reconstruction,” in Filipe Vieira de Castro and Katie Custer, eds., Edge of Empire (Caleidoscópio, 2008), pp. 201–214; full texts read 11 December 2026.",
+        "zh": "蒂亚戈·米格尔·弗拉加《圣安东尼奥·德·塔纳号：历史与复原》（得克萨斯农工大学硕士论文，2007 年 12 月），第 48—50、74—77 页；及《圣安东尼奥·德·塔纳号：历史、发掘与复原》，载卡斯特罗、卡斯特主编《帝国边缘》（Caleidoscópio，2008），第 201—214 页；2026 年 12 月 11 日阅读全文。"
       },
-      "url": "https://en.wikipedia.org/wiki/Siege_of_Mombasa_(1696%E2%80%931698)",
+      "url": "https://www.academia.edu/899449/Santo_Antonio_de_Tann%C3%A1_story_and_reconstruction_M_A_Thesis_",
       "note": {
-        "en": "Wikipedia only, resting on weak sources (Boxer 1984 and travel writing); the UNESCO Fort Jesus page refused automated reading.",
-        "zh": "只读到维基百科，且其依据较弱（博克瑟 1984 年著作和游记类文字）；联合国教科文组织耶稣堡页面拒绝自动读取。"
+        "en": "Read the thesis’s historical chapters and the published archaeological paper on Academia.edu. Thesis p. 74 explicitly dates the siege 13 March 1696–13 December 1698, two years nine months (33 months); the published paper confirms surrender on 13 December 1698 and its effects on Portuguese power. Unused old garrison counts are omitted. The thesis cites Boxer and Azevedo (1960), which was not directly read.",
+        "zh": "已读 Academia.edu 上论文的历史章节及正式出版的考古文章。硕士论文第 74 页明确将围城定为 1696 年 3 月 13 日至 1698 年 12 月 13 日，历时两年九个月（33 个月）；正式文章确认 12 月 13 日投降及其对葡萄牙势力的影响。旧引用中未用的守军人数不再保留。硕士论文引博克瑟、阿泽维多（1960），该原著未直接读到。"
       }
     },
     {
       "id": "S212",
       "text": {
-        "en": "Wikipedia, 'Fort Jesus' (read December 2026): built by the Portuguese in 1593–1596 to a design by Giovanni Battista Cairati; inscribed as a UNESCO World Heritage Site in 2011.",
-        "zh": "维基百科《耶稣堡》（2026 年 12 月阅读）：葡萄牙人 1593—1596 年按乔瓦尼·巴蒂斯塔·凯拉蒂的设计修建；2011 年列入联合国教科文组织世界遗产名录。"
+        "en": "Wikipedia, 'Fort Jesus' (read December 2026): built by the Portuguese in 1593–1596 to a design by Giovanni Battista Cairati; inscribed as a UNESCO World Heritage Site in 2011. Listing and Outstanding Universal Value, read 11 December 2026.",
+        "zh": "维基百科《耶稣堡》（2026 年 12 月阅读）：葡萄牙人 1593—1596 年按乔瓦尼·巴蒂斯塔·凯拉蒂的设计修建；2011 年列入联合国教科文组织世界遗产名录。 名录及突出普遍价值，2026 年 12 月 11 日阅读。"
       },
-      "url": "https://en.wikipedia.org/wiki/Fort_Jesus",
+      "url": "https://whc.unesco.org/en/list/1295",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the description, Outstanding Universal Value and inscription metadata: Portuguese construction in 1593–1596, Cairati’s design and World Heritage inscription in 2011.",
+        "zh": "已读简介、突出普遍价值和列名资料：葡萄牙人于 1593—1596 年兴建、凯拉迪设计、2011 年列入世界遗产。"
       }
     },
     {
@@ -631,13 +631,13 @@
     {
       "id": "S216",
       "text": {
-        "en": "Wikipedia, 'Nzinga of Ndongo and Matamba' (read December 2026): born about 1583; led Ndongo's embassy to the Portuguese at Luanda in 1621–1622 and was baptised Ana de Sousa; ruled Ndongo from 1624, took Matamba in 1631–1635, allied with the Dutch, who held Luanda from 1641 to 1648, made peace with Portugal in 1656 and died on 17 December 1663.",
-        "zh": "维基百科《恩东戈与马坦巴的恩津加》（2026 年 12 月阅读）：约生于 1583 年；1621—1622 年率恩东戈使团到罗安达与葡萄牙人谈判，受洗名安娜·德·索萨；1624 年起统治恩东戈，1631—1635 年取得马坦巴，与 1641—1648 年占据罗安达的荷兰人结盟，1656 年与葡萄牙议和，1663 年 12 月 17 日去世。"
+        "en": "Linda M. Heywood, “Njinga,” Dictionary of African Christian Biography (2020), adapted from “Queen Njinga and Her Faiths: Religion and Politics in Seventeenth-Century Angola,” in Dana L. Robert, ed., African Christian Biography (Cluster Publications, 2018), also Journal of African Christian Biography 5(1) (January 2020), pp. 31–47; South African History Online, “Njinga Ana de Sousa” (24 May 2017, updated 20 July 2026), https://sahistory.org.za/people/njinga-ana-de-sousa.",
+        "zh": "Linda M. Heywood：《恩津加》，《非洲基督徒传记辞典》（2020），改编自《恩津加女王与她的信仰：17 世纪安哥拉的宗教与政治》，收入 Dana L. Robert 编《非洲基督徒传记》（Cluster Publications，2018），亦刊于《非洲基督徒传记杂志》5 卷 1 期（2020 年 1 月），第 31—47 页；南非历史在线：《恩津加·安娜·德·索萨》（2017 年 5 月 24 日，2026 年 7 月 20 日更新），https://sahistory.org.za/people/njinga-ana-de-sousa。"
       },
-      "url": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba",
+      "url": "https://dacb.org/stories/angola/njinga/",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read Heywood’s complete signed biography and SAHO’s complete referenced biography. Together they support the 1622 embassy and baptism, rule from 1624, conquest of Matamba in the early 1630s, Dutch alliance during 1641–1648, peace in 1656, death in 1663, participation in captive trading and later Angolan remembrance. Heywood and SAHO’s body text date birth to 1582; SAHO’s metadata instead says 1583. The chapter gives the approximate range 1582–1583, with its lower end from Heywood and upper end from SAHO’s metadata. The older works listed in their footnotes were not read separately.",
+        "zh": "通读海伍德署名传记及南非历史在线附参考文献的完整传记。两文支持 1622 年出使与受洗、1624 年起执政、17 世纪 30 年代初征服马坦巴、1641—1648 年间的荷兰同盟、1656 年议和、1663 年去世、参与贩卖俘虏及后来安哥拉对她的纪念。海伍德与南非历史在线的正文均记生年为 1582 年；南非历史在线的元数据另记为 1583 年。本章改写为约 1582 至 1583 年，前端据海伍德，后端据南非历史在线元数据。两文脚注所列早期著作未另行阅读。"
       }
     },
     {
@@ -667,13 +667,13 @@
     {
       "id": "S219",
       "text": {
-        "en": "UNESCO World Heritage Centre, 'Fasil Ghebbi, Gondar Region': the fortress-city was the residence of the Ethiopian emperor Fasilides and his successors in the 16th and 17th centuries; UNESCO material dates Gondar's becoming the permanent capital to 1636.",
-        "zh": "联合国教科文组织世界遗产中心《贡德尔地区的法西尔城堡》：这座城堡城是埃塞俄比亚皇帝法西利达斯及其继承者在 16、17 世纪的居所；教科文组织的材料把贡德尔成为固定首都定在 1636 年。"
+        "en": "UNESCO World Heritage Centre, 'Fasil Ghebbi, Gondar Region': the fortress-city was the residence of the Ethiopian emperor Fasilides and his successors in the 16th and 17th centuries; UNESCO material dates Gondar's becoming the permanent capital to 1636. Listing and Outstanding Universal Value, read 11 December 2026.",
+        "zh": "联合国教科文组织世界遗产中心《贡德尔地区的法西尔城堡》：这座城堡城是埃塞俄比亚皇帝法西利达斯及其继承者在 16、17 世纪的居所；教科文组织的材料把贡德尔成为固定首都定在 1636 年。 名录及突出普遍价值，2026 年 12 月 11 日阅读。"
       },
       "url": "https://whc.unesco.org/en/list/19",
       "note": {
-        "en": "The UNESCO page refused automated reading; cited from the search-engine summary of the page.",
-        "zh": "联合国教科文组织网页拒绝自动读取；据搜索引擎对该页的摘要引用。"
+        "en": "Read the Outstanding Universal Value: Fasilides established a permanent capital at Gondar in 1636, with the subsequent royal compound and buildings; also read the bilingual listing description.",
+        "zh": "已读法文“突出普遍价值”：法西利达斯于 1636 年在贡德尔建立固定都城，后来形成王家建筑群；也读了双语名录简介。"
       }
     },
     {
@@ -815,49 +815,49 @@
     {
       "id": "S242",
       "text": {
-        "en": "Wikipedia, 'Olaudah Equiano' (read December 2026): his Interesting Narrative (1789) says he was born about 1745 at Essaka in Igbo country and kidnapped as a child; Vincent Carretta found a 1759 baptism record in Westminster and a 1773 naval muster roll that give his birthplace as Carolina; other scholars point out how much of the narrative is confirmed by other evidence, and Paul Lovejoy has argued for an Igbo birthplace; Equiano died on 31 March 1797.",
-        "zh": "维基百科《奥拉达·艾奎亚诺》（2026 年 12 月阅读）：他的《趣味自述》（1789）说自己约 1745 年生于伊博人地区的埃萨卡，幼年被拐卖；文森特·卡雷塔找到 1759 年威斯敏斯特的洗礼记录和 1773 年的海军花名册，上面写他生于卡罗来纳；另一些学者指出自述的大量细节有其他证据印证，保罗·洛夫乔伊主张他生于伊博人地区；艾奎亚诺 1797 年 3 月 31 日去世。"
+        "en": "James H. Sweet, “Mistaken Identities? Olaudah Equiano, Domingos Álvares, and the Methodological Challenges of Studying the African Diaspora”, American Historical Review 114(2) (April 2009), pp. 279–306.",
+        "zh": "詹姆斯·H. 斯威特：《身份误认？奥劳达·埃奎亚诺、多明戈斯·阿尔瓦雷斯与非洲离散史研究的方法难题》，《美国历史评论》114 卷 2 期（2009 年 4 月），第 279—306 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Olaudah_Equiano",
+      "url": "https://jameshsweet.com/wp-content/uploads/2019/03/sweet-mistaken-identities.pdf",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the article’s opening discussion and pp. 301–303 in the author-hosted full PDF. It describes the 1789 Narrative, Carretta’s baptismal and naval records naming South Carolina, and Lovejoy’s objections to treating those records as decisive. The disputed birthplace is left open; the original archival records were not independently read.",
+        "zh": "阅读作者网站所存全文 PDF 的开篇及第 301—303 页。文章讨论 1789 年《自述》、卡雷塔发现的南卡罗来纳出生地记录，以及洛夫乔伊对这些记录解释的异议。出生地仍按争论处理；未独立查阅原始档案。"
       }
     },
     {
       "id": "S243",
       "text": {
-        "en": "Wikipedia, 'Ayuba Suleiman Diallo' (read December 2026): a Muslim Fulbe scholar from Bundu, captured in 1730 while trading and sold to a British ship; enslaved in Maryland from 1731, he wrote a letter in Arabic to his father that reached James Oglethorpe, who bought his freedom; he was in England in 1733, where William Hoare painted his portrait, and returned to the Gambia in 1734.",
-        "zh": "维基百科《阿尤巴·苏莱曼·迪亚洛》（2026 年 12 月阅读）：来自本杜的富尔贝族穆斯林学者，1730 年外出经商时被俘，卖给英国船只；1731 年起在马里兰为奴，他用阿拉伯文给父亲写信，信辗转到了詹姆斯·奥格尔索普手中，奥格尔索普为他赎身；1733 年他在英国，画家威廉·霍尔为他画了像；1734 年回到冈比亚。"
+        "en": "Thomas Bluett, Some Memoirs of the Life of Job, the Son of Solomon (London, 1734), extract in the University of Houston’s Digital History; National Portrait Gallery / Heritage Lottery Fund, “Appeal to secure portrait of black African muslim and freed slave”, 7 July 2010.",
+        "zh": "托马斯·布卢埃特：《所罗门之子约伯生平回忆录》（伦敦，1734），休斯敦大学 Digital History 收录节选；英国国家肖像馆／遗产彩票基金：《为黑人非洲穆斯林获释者肖像发起募款》，2010 年 7 月 7 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/Ayuba_Suleiman_Diallo",
+      "url": "https://www.digitalhistory.uh.edu/disp_textbook.cfm?psid=466&smtID=3",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the primary-document extract and its editorial introduction on capture in February 1730, the Arabic letter, Maryland and Oglethorpe; read the portrait acquisition notice (https://www.heritagefund.org.uk/print/pdf/node/80616) on Hoare’s 1733 portrait and Diallo’s 1734 return. The NPG’s current schools page instead dates capture to 1731; the chapter retains the date in the contemporary account, rather than silently harmonising them.",
+        "zh": "阅读当事人生平的早期文献节选及编辑导言，核对 1730 年 2 月被捕、阿拉伯文家书、马里兰和奥格尔索普；另读肖像募款公告（https://www.heritagefund.org.uk/print/pdf/node/80616），核对 1733 年霍尔画像和 1734 年返乡。国家肖像馆现行教学网页把被捕记为 1731 年；正文保留早期文献的日期，并未暗中把两者合一。"
       }
     },
     {
       "id": "S244",
       "text": {
-        "en": "Wikipedia, 'Slave Trade Act 1807' (read December 2026): the British act abolishing the slave trade received royal assent on 25 March 1807 and took effect on 1 May; the House of Commons passed its second reading by 283 votes to 16; from 1808 the Royal Navy's West Africa Squadron patrolled against slave ships.",
-        "zh": "维基百科《1807 年奴隶贸易法》（2026 年 12 月阅读）：英国废除奴隶贸易的法案 1807 年 3 月 25 日获御准，5 月 1 日生效；下议院二读以 283 票对 16 票通过；1808 年起英国皇家海军西非分舰队巡查贩奴船。"
+        "en": "UK Parliament, Living Heritage, “Parliament abolishes the slave trade” (read 11 December 2026).",
+        "zh": "英国议会“活的遗产”：《议会废除奴隶贸易》（2026 年 12 月 11 日阅读）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Slave_Trade_Act_1807",
+      "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/overview/parliament-abolishes-the-slave-trade/",
       "note": {
-        "en": "Wikipedia only; the UK Parliament's own page refused automated reading.",
-        "zh": "只读到维基百科；英国议会网站的页面拒绝自动读取。"
+        "en": "Read the full institutional account: Commons debate and second-reading vote, 283–16, on 23 February 1807; royal assent on 25 March. Royal assent is enactment, not the later commencement of the prohibition. Unused details about naval patrols are not claimed from this page.",
+        "zh": "阅读议会的完整历史说明：1807 年 2 月 23 日下院辩论并以 283 票对 16 票通过二读；3 月 25 日获御准。御准指成为法律，不等同于随后禁令开始施行；未用本页证明正文没有引用的海军巡逻细节。"
       }
     },
     {
       "id": "S245",
       "text": {
-        "en": "Wikipedia, 'Act Prohibiting Importation of Slaves' (read December 2026): signed by President Jefferson on 2 March 1807, it banned the import of enslaved people into the United States from 1 January 1808.",
-        "zh": "维基百科《禁止输入奴隶法》（2026 年 12 月阅读）：杰斐逊总统 1807 年 3 月 2 日签署，自 1808 年 1 月 1 日起禁止向美国输入被奴役的人。"
+        "en": "U.S. National Archives, “Slave Ship Manifests filed at New Orleans, 1807–1860”, research guide, reviewed 15 August 2016, “Background” and “Records Description”.",
+        "zh": "美国国家档案馆：《新奥尔良备案的运奴船舶清单，1807—1860》，研究指南，2016 年 8 月 15 日复核，“背景”与“档案说明”。"
       },
-      "url": "https://en.wikipedia.org/wiki/Act_Prohibiting_Importation_of_Slaves",
+      "url": "https://www.archives.gov/research/african-americans/slave-ship-manifests.html",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the guide’s substantive text, including its account of the Act of 2 March 1807 (2 Stat. 426), effective 1 January 1808, and its quotations of sections 9–10. The ban concerned international imports; domestic buying, selling and coastwise transport continued.",
+        "zh": "阅读指南正文，包括 1807 年 3 月 2 日法律（2 Stat. 426）于 1808 年 1 月 1 日施行的说明，以及第 9—10 条原文节录。禁令针对跨国输入，国内买卖和沿海运输仍继续。"
       }
     },
     {
@@ -875,25 +875,25 @@
     {
       "id": "S247",
       "text": {
-        "en": "Wikipedia, 'São Tomé and Príncipe' (read December 2026): the Portuguese settled São Tomé from 1493; by the early 1500s it was a depot for captives bought on the mainland, and its sugar plantations worked by enslaved Africans made it the leading sugar exporter of Africa by the mid-16th century; in 1595 a revolt led by Amador involved about 5,000 enslaved people.",
-        "zh": "维基百科《圣多美和普林西比》（2026 年 12 月阅读）：葡萄牙人从 1493 年起在圣多美定居；16 世纪初，这里已是从大陆买来的俘虏的中转站，用被奴役的非洲人耕作的甘蔗种植园，使它到 16 世纪中叶成为非洲最大的食糖出口地；1595 年阿马多尔领导的起义约有 5,000 名被奴役者参加。"
+        "en": "M. Dores Cruz, Larissa Thomas and M. Nazaré Ceita, “Bitter legacy: archaeology of early sugar plantation and slavery in São Tomé”, Antiquity 97(395) (2023), e30, doi:10.15184/aqy.2023.113, “Historical note”.",
+        "zh": "M. 多雷斯·克鲁斯、拉里莎·托马斯、M. 纳扎雷·塞塔：《苦涩的遗产：圣多美早期甘蔗种植园与奴隶制考古》，《古物》97 卷 395 期（2023），e30，doi:10.15184/aqy.2023.113，“历史说明”。"
       },
-      "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/bitter-legacy-archaeology-of-early-sugar-plantation-and-slavery-in-sao-tome/D924CD6992FEF2504FD543330CB2A23D",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the full article’s historical section in publisher HTML, not its abstract. It records sugarcane fields in 1506 and two operating mills by 1517, enslaved workers brought from mainland Africa, and the export of this plantation model to the Americas. The event marker is corrected from the unsupported 1516 to the documented 1517.",
+        "zh": "阅读出版商提供的全文中“历史说明”一节，并非摘要：1506 年已有甘蔗田记载，1517 年已有两座糖厂；劳工从非洲大陆被奴役运来，这套种植园制度后来移植美洲。事件时间由未获本源证实的 1516 年改为有记载的 1517 年。"
       }
     },
     {
       "id": "S248",
       "text": {
-        "en": "Wikipedia, 'Kingdom of Benin' (read December 2026): a kingdom in the forest of what is now southern Nigeria, ruled by the Oba from Benin City; Portuguese visitors arrived about 1485; its craftsmen cast the brass plaques and heads now known as the Benin Bronzes.",
-        "zh": "维基百科《贝宁王国》（2026 年 12 月阅读）：位于今尼日利亚南部森林中的王国，由奥巴在贝宁城统治；约 1485 年葡萄牙人来访；王国的工匠铸造了今天称为“贝宁青铜器”的黄铜饰板和头像。"
+        "en": "Minneapolis Institute of Art, “Around the World at the Time of Columbus”, “Idea Three: Kings and Cats”; Emma George Ross, “Benin Chronology”, Metropolitan Museum of Art, 1 October 2002.",
+        "zh": "明尼阿波利斯艺术馆：《哥伦布时代的世界》，“第三节：国王与豹”；艾玛·乔治·罗斯：《贝宁年表》，大都会艺术博物馆，2002 年 10 月 1 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Benin",
+      "url": "https://new.artsmia.org/programs/teachers-and-students/teaching-the-arts/art-in-context/time-of-columbus",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the museum’s Benin section: Portuguese arrival in 1485, southern Nigeria, Benin City as capital and the oba’s court art. Also read the Met’s full chronology (https://www.metmuseum.org/essays/benin-chronology) on brass heads and Portuguese trade. These are museum accounts; their earlier underlying documents were not independently checked.",
+        "zh": "阅读明尼阿波利斯艺术馆的贝宁一节，核对葡萄牙人 1485 年抵达、尼日利亚南部、都城贝宁城及奥巴王廷艺术；另读大都会博物馆年表全文（https://www.metmuseum.org/essays/benin-chronology），核对黄铜头像和对葡贸易。所读为博物馆研究说明，未独立核查其引用的更早文献。"
       }
     },
     {
@@ -911,13 +911,13 @@
     {
       "id": "S261",
       "text": {
-        "en": "Wikipedia, 'Massina Empire' (read December 2026): founded by Seku Amadu in 1818 in the inland Niger delta, with its capital at Hamdullahi from 1820; al-Hajj Umar Tall's forces took Hamdullahi on 16 May 1862.",
-        "zh": "维基百科《马西纳帝国》（2026 年 12 月阅读）：1818 年由塞库·阿马杜在尼日尔河内陆三角洲建立，1820 年起都城哈姆杜拉希；1862 年 5 月 16 日，哈吉·乌马尔·塔勒的军队攻占哈姆杜拉希。"
+        "en": "Alain Gallay and Eric Huysecom, Enquêtes ethnoarchéologiques au Mali: rapport des deux premières missions (1988–89, 1989–90), Université de Genève, Département d’anthropologie et d’écologie, document 19 (1991), section 3.2, pp. 87–88 and historical chronology.",
+        "zh": "阿兰·加莱、埃里克·于瑟孔《马里民族考古调查：前两次考察报告（1988—89、1989—90）》，日内瓦大学人类学与生态学系，第 19 号文献（1991），第 3.2 节，第 87—88 页及历史年表。"
       },
-      "url": "https://en.wikipedia.org/wiki/Massina_Empire",
+      "url": "https://access.archive-ouverte.unige.ch/access/metadata/9d60b8dc-4dc4-4cca-a1c2-2026f9f3301b/download",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the Hamdallahi excavation introduction and historical section, with its chronology: Seku Amadu founded the Massina state, the Dina dates from 1818, occupation of Hamdallahi from 1820/21, and Umar Tall took it on 16 May 1862. The report describes Islamic government, settlement, pastoral regulation and slavery.",
+        "zh": "已读哈姆杜拉希发掘引言、历史章节及年表：塞库·阿马杜建立马西纳国家，迪纳始于 1818 年，哈姆杜拉希的使用始于 1820／21 年，乌马尔·塔勒于 1862 年 5 月 16 日攻占该城。报告也讨论伊斯兰政制、定居、牧场管理和奴隶制度。"
       }
     },
     {
@@ -947,13 +947,13 @@
     {
       "id": "S264",
       "text": {
-        "en": "Wikipedia, 'Suez Canal' (read December 2026): work began on 25 April 1859 and the canal opened on 17 November 1869; Egyptian peasants were made to dig it by forced labour until 1864; estimates of the workers who died range from the 120,000 given by President Nasser in 1956 to fewer than 3,000 in modern research; in 1875 Britain bought Egypt's 44 percent share for about £4 million.",
-        "zh": "维基百科《苏伊士运河》（2026 年 12 月阅读）：1859 年 4 月 25 日开工，1869 年 11 月 17 日通航；到 1864 年为止，埃及农民被强征服劳役开挖运河；对死亡工人的估计，从纳赛尔总统 1956 年说的 12 万人到现代研究的不足 3,000 人不等；1875 年英国以约 400 万英镑买下埃及所持的 44% 股份。"
+        "en": "Irène Delage, ‘Inauguration Ceremony of the Suez Canal at Port-Said, 17 November, 1869’, Fondation Napoléon, November 2013.",
+        "zh": "伊雷娜·德拉日《1869 年 11 月 17 日塞得港苏伊士运河开通典礼》，拿破仑基金会，2013 年 11 月。"
       },
-      "url": "https://en.wikipedia.org/wiki/Suez_Canal",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/inauguration-ceremony-of-the-suez-canal-at-port-said-17-november-1869/",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the full signed museum-artwork essay. It dates the start of work to 25 April 1859 and the inaugural voyage to 17 November 1869, explaining the connection of the Red and Mediterranean Seas. The former entry's unused labour-death and share-purchase figures are omitted.",
+        "zh": "已读署名的博物馆画作介绍全文：记载 1859 年 4 月 25 日动工、1869 年 11 月 17 日首航，并说明红海与地中海相连。原条目中正文未用的劳工死亡与股份购买数字不再列入。"
       }
     },
     {
@@ -971,13 +971,13 @@
     {
       "id": "S266",
       "text": {
-        "en": "Wikipedia, 'Anglo-Egyptian War' (read December 2026): after the rise of Colonel Ahmed 'Urabi, British ships bombarded Alexandria on 11–13 July 1882 and a British army defeated the Egyptian army at Tel el-Kebir on 13 September 1882; British troops stayed in Egypt from then on.",
-        "zh": "维基百科《英埃战争》（2026 年 12 月阅读）：艾哈迈德·奥拉比上校崛起后，英国军舰 1882 年 7 月 11—13 日炮击亚历山大港，9 月 13 日英军在泰勒凯比尔击败埃及军队；此后英军一直驻在埃及。"
+        "en": "National Army Museum, ‘Egypt and Sudan’, undated, sections ‘Urabi Revolt’ and ‘Battle of Tel-el-Kebir’ (read December 2026).",
+        "zh": "英国国家陆军博物馆《埃及与苏丹》，无日期，“奥拉比起事”及“泰勒凯比尔之战”两节（2026 年 12 月阅读）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Anglo-Egyptian_War",
+      "url": "https://www.nam.ac.uk/explore/egypt-and-sudan",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the museum's full campaign account. It dates the bombardment of Alexandria to July 1882, the battle to 13 September, and describes the surrender and continuing British occupation. The former source entry's unused exact bombardment dates are omitted.",
+        "zh": "已读博物馆战役介绍全文：记载 1882 年 7 月炮击亚历山大港、9 月 13 日泰勒凯比尔之战，以及投降和英国继续占领埃及。原来源条目中正文未用的炮击具体日期不再列入。"
       }
     },
     {
@@ -1019,13 +1019,13 @@
     {
       "id": "S271",
       "text": {
-        "en": "Wikipedia, 'Great Trek' (read December 2026): from 1835 about 12,000 Dutch-speaking settlers, about a fifth of the Cape Colony's Dutch-speaking white population, left with their servants and herds for the interior; about 6,000 left in 1835–1840.",
-        "zh": "维基百科《大迁徙》（2026 年 12 月阅读）：1835 年起，约 1.2 万讲荷兰语的移民带着仆人和牲畜迁往内陆，约占开普殖民地讲荷兰语白人的五分之一；1835—1840 年间约有 6,000 人离开。"
+        "en": "South African History Online, ‘Gert Maritz, 41, Voortrekker leader, dies’, dated event, updated 30 September 2019.",
+        "zh": "南非历史在线《41 岁的先民迁徙领袖赫特·马里茨去世》，历史日期条目，2019 年 9 月 30 日更新。"
       },
-      "url": "https://en.wikipedia.org/wiki/Great_Trek",
+      "url": "https://sahistory.org.za/dated-event/gert-maritz-41-voortrekker-leader-dies",
       "note": {
-        "en": "Wikipedia only; SAHO's page on the trek confirms the 1852 and 1854 conventions but gives no number.",
-        "zh": "只读到维基百科；南非历史在线的大迁徙页面证实了 1852 年和 1854 年的两项协定，但没有给人数。"
+        "en": "Read the complete dated-event page. It dates the Great Trek from 1835 and states that more than 12,000 Boers left the Cape during three years. It supports the chapter’s rounded 12,000; unused Wikipedia claims about one fifth and 6,000 are not retained.",
+        "zh": "已读历史日期条目全文。该页称大迁徙始于 1835 年，三年间超过 1.2 万布尔人离开开普，可支持正文取整后的约 1.2 万；没有保留正文未用的维基百科“五分之一”和 6,000 人说法。"
       }
     },
     {
@@ -1051,37 +1051,37 @@
     {
       "id": "S274",
       "text": {
-        "en": "Wikipedia, 'Battle of Isandlwana' (read December 2026): more than 1,300 died on the British side, including 343 men of the African Natal Native Contingent; estimates of Zulu dead run from about 1,000 to 3,000.",
-        "zh": "维基百科《伊散德尔瓦纳之战》（2026 年 12 月阅读）：英方 1,300 多人死亡，其中有纳塔尔土著分遣队的 343 名非洲士兵；对祖鲁方死者的估计从约 1,000 到 3,000 人不等。"
+        "en": "National Army Museum, ‘Zulu War’, undated, campaign chronology and sections ‘Victory at Ulundi’ and ‘Annexation’ (read December 2026).",
+        "zh": "英国国家陆军博物馆《祖鲁战争》，无日期，战役年表及“乌伦迪之胜”“吞并”两节（2026 年 12 月阅读）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Isandlwana",
+      "url": "https://www.nam.ac.uk/explore/zulu-war",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the museum account: Isandlwana on 22 January 1879, Ulundi on 4 July, suppression of the monarchy and division of Zululand afterwards. It is used for those dates and outcomes; the former entry's unused 343-person contingent count and Zulu casualty range are omitted.",
+        "zh": "已读博物馆介绍：1879 年 1 月 22 日伊散德尔瓦纳之战、7 月 4 日乌伦迪之战，此后君主制被废、祖鲁地区被分割。本条用于这些日期和结果；原条目中正文未用的分遣队 343 人及祖鲁伤亡区间不再列入。"
       }
     },
     {
       "id": "S275",
       "text": {
-        "en": "Wikipedia, 'Xhosa Wars' (read December 2026): nine wars were fought between the Xhosa and European settlers and the Cape colonial government from 1779 to 1879.",
-        "zh": "维基百科《科萨战争》（2026 年 12 月阅读）：1779 到 1879 年，科萨人与欧洲移民和开普殖民政府之间打了九次战争。"
+        "en": "South African History Online, ‘Eastern Cape Wars of Dispossession 1779–1878’, 21 March 2011, updated 29 June 2018.",
+        "zh": "南非历史在线《东开普剥夺土地的战争，1779—1878》，2011 年 3 月 21 日，2018 年 6 月 29 日更新。"
       },
-      "url": "https://en.wikipedia.org/wiki/Xhosa_Wars",
+      "url": "https://sahistory.org.za/article/eastern-cape-wars-dispossession-1779-1878",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the full nine-war chronology. It begins in 1779 and dates the ninth and final war 1877–1878, distinguishing its end from territorial annexations in 1879. This supports nine wars but corrects the chapter’s endpoint from 1879 to 1878.",
+        "zh": "已读九次战争的完整年表。第一场始于 1779 年，最后一场列为 1877—1878 年，并将战争结束与 1879 年的领土兼并区分开来。九次战争的数量可保留，正文终年应从 1879 年改为 1878 年。"
       }
     },
     {
       "id": "S276",
       "text": {
-        "en": "Wikipedia, 'Xhosa cattle-killing movement' (read December 2026): in 1856–1857, following the prophecy of the girl Nongqawuse, the Xhosa killed more than 400,000 cattle and stopped planting; about 40,000 people starved to death (Richard Price, 2008), and many of the survivors went into the Cape Colony to work.",
-        "zh": "维基百科《科萨人杀牛运动》（2026 年 12 月阅读）：1856—1857 年，科萨人听信少女农卡乌塞的预言，宰杀了 40 多万头牛并停止耕种；约 4 万人饿死（理查德·普赖斯，2008），许多幸存者进入开普殖民地做工。"
+        "en": "Leonard Thompson, A History of South Africa, 3rd edition (Yale University Press, 2001), pp. 77–80; full PDF hosted by South African History Online.",
+        "zh": "伦纳德·汤普森《南非史》第 3 版，耶鲁大学出版社，2001 年，第 77—80 页；南非历史在线所藏全文 PDF。"
       },
-      "url": "https://en.wikipedia.org/wiki/Xhosa_cattle-killing_movement",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files3/leonard_monteath_thompson_a_history_of_south_afrbook4me.org_.pdf",
       "note": {
-        "en": "Wikipedia only; Jeff Peires's The Dead Will Arise was not read. Higher totals circulate but no readable source for them was found.",
-        "zh": "只读到维基百科；杰夫·皮尔斯《死者将复活》未读。也有更高的死亡数字流传，但没有找到可读的出处。"
+        "en": "Read the book's cattle-killing discussion, especially p. 79. It estimates 400,000 cattle destroyed and at least 40,000 Xhosa deaths by starvation; discusses Nongqawuse, the February 1857 failed prophecy and labour migration afterwards. The chapter's rounded ‘about 40,000’ remains consistent with that estimate.",
+        "zh": "已读书中关于杀牛运动的论述，重点核对第 79 页：估计毁掉四十万头牛、至少四万名科萨人饿死，并叙述农卡乌塞、1857 年 2 月未实现的预言及随后的劳工迁移。正文取整写“约四万”，与该估计相符。"
       }
     },
     {
@@ -1095,13 +1095,13 @@
     {
       "id": "S278",
       "text": {
-        "en": "Hérodote.net, '18–19 juin 1845: enfumades du Dahra' (read December 2026): troops under Colonel Pélissier lit fires at the mouths of caves in the Dahra mountains where the Ouled Riah had taken refuge; about 700 men, women and children died; other such killings took place in 1844 and 1845.",
-        "zh": "Hérodote.net《1845 年 6 月 18—19 日：达赫拉烟熏洞穴》（2026 年 12 月阅读）：佩利西耶上校的部队在达赫拉山区乌莱德·里亚赫人藏身的洞口点火；约 700 名男女老少死去；1844、1845 年还有其他同样的屠杀。"
+        "en": "Jean-Claude Dubos, ‘Victor Considerant et les enfumades du Dahra (1845)’, Cahiers Charles Fourier 20 (2009), pp. 41–50; online 23 February 2010.",
+        "zh": "让—克洛德·迪博《维克托·孔西德朗与达赫拉烟熏洞穴事件（1845）》，《夏尔·傅立叶学刊》第 20 期（2009 年），第 41—50 页；2010 年 2 月 23 日上线。"
       },
-      "url": "https://www.herodote.net/18_19_juin_1845-evenement-18450619.php",
+      "url": "https://www.charlesfourier.fr/spip.php?article715&lang=fr",
       "note": {
-        "en": "A French popular-history site. Other estimates of the Dahra dead run from about 500 to more than 1,000.",
-        "zh": "法国通俗历史网站。对达赫拉死者的其他估计从约 500 人到 1,000 多人不等。"
+        "en": "Read the full scholarly article. It describes the burning of brushwood at the Ouled Riah caves on 18 June 1845 and says nearly a thousand victims, including women and children. It reproduces the contemporary Akbar report, which counted 500 bodies at entry and survivors who later died. The chapter now uses nearly 1,000 rather than about 700.",
+        "zh": "已读学术文章全文。文章叙述 1845 年 6 月 18 日在乌莱德·里亚赫人的洞口燃烧柴草，称近一千人遇害，包括妇女和儿童；又刊出当时《阿克巴尔报》的报道，称进入洞内时见五百具遗体，还有幸存者后来死亡。正文已把“约七百”改为“近一千”。"
       }
     },
     {
@@ -1143,13 +1143,13 @@
     {
       "id": "S282",
       "text": {
-        "en": "Wikipedia, 'British Expedition to Abyssinia' and 'Tewodros II' (read December 2026): Tewodros was crowned emperor on 11 February 1855; a force of 13,000 British and Indian soldiers, with 26,000 camp followers, marched to his fortress at Magdala, and he took his own life on 13 April 1868 as it fell.",
-        "zh": "维基百科《英国远征阿比西尼亚》《特沃德罗斯二世》（2026 年 12 月阅读）：特沃德罗斯 1855 年 2 月 11 日加冕为皇帝；1.3 万名英国和印度士兵连同 2.6 万名随军人员进军他的要塞马格达拉，1868 年 4 月 13 日要塞陷落时他自杀身亡。"
+        "en": "National Army Museum, “Abyssinia Expedition”, sections “Origins”, “Magdala”, “Suicide” and “Withdrawal” (read 11 December 2026).",
+        "zh": "英国国家陆军博物馆《阿比西尼亚远征》，“起因”“马格达拉”“自杀”“撤军”各节（2026 年 12 月 11 日阅读）。"
       },
-      "url": "https://en.wikipedia.org/wiki/British_Expedition_to_Abyssinia",
+      "url": "https://www.nam.ac.uk/explore/abyssinia",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the full museum account: Tewodros’s rule from 1855, the hostage crisis, Anglo-Indian advance and the storming of Magdala on 13 April 1868, Tewodros’s suicide and British withdrawal. The page does not give the exact February coronation day; the existing event date remains dependent on the earlier chronology.",
+        "zh": "已读博物馆全文，核对特沃德罗斯自 1855 年掌权、人质危机、英印军队进军、1868 年 4 月 13 日攻入马格达拉、皇帝自杀及英军撤退。本页没有给出二月加冕的具体日；该事件的具体日期仍依赖原先的年表。"
       }
     },
     {
@@ -1199,13 +1199,13 @@
     {
       "id": "S300",
       "text": {
-        "en": "Wikipedia, 'Berlin Conference' (read December 2026): fourteen countries met in Berlin from 15 November 1884 to 26 February 1885; no African countries were invited, and Zanzibar's request to attend was refused; most borders took their final form through bilateral agreements over the following decades; by 1914, 90 percent of the land of Africa was under European control.",
-        "zh": "维基百科《柏林会议》（2026 年 12 月阅读）：14 个国家 1884 年 11 月 15 日至 1885 年 2 月 26 日在柏林开会；没有邀请任何非洲国家，桑给巴尔要求出席也被拒绝；大多数边界是此后几十年里通过双边协定定下的；到 1914 年，非洲 90% 的土地处于欧洲控制之下。"
+        "en": "Political Archive of the German Federal Foreign Office, ‘General Act of the Berlin West Africa Conference, 26 February 1885’, official archival introduction.",
+        "zh": "德国外交部政治档案馆《1885 年 2 月 26 日柏林西非会议总议定书》，官方档案导读。"
       },
-      "url": "https://en.wikipedia.org/wiki/Berlin_Conference",
+      "url": "https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414",
       "note": {
-        "en": "The europe-states topic cites the same page; the count of fourteen is confirmed by [S301].",
-        "zh": "欧洲主题引用的是同一页面；14 国由 [S301] 证实。"
+        "en": "Read the full archival introduction: conference dates 15 November 1884–26 February 1885; fourteen participating states; no African representatives consulted; Articles 34–35 and effective occupation; the conference established a legal framework rather than specific borders. The old unused Wikipedia claim about 90 percent in 1914 is not retained.",
+        "zh": "已读档案导读全文：会议从 1884 年 11 月 15 日至 1885 年 2 月 26 日举行，14 国参加，没有征询非洲代表；第 34、35 条规定有效占领。会议建立法律框架，并未划定具体边界。不再保留正文未用的维基百科“1914 年占九成”说法。"
       }
     },
     {
@@ -1235,13 +1235,13 @@
     {
       "id": "S304",
       "text": {
-        "en": "Wikipedia, 'Atrocities in the Congo Free State' (read December 2026): under King Leopold II, 1885–1908, forced labour for rubber and ivory was enforced by hostage-taking, mutilation and killing; modern estimates of the fall in population range from 1.2 million to 10 million, among them 1 to 5 million (Jean-Paul Sanderson, 2020) and about 10 million (Adam Hochschild, 1998); disease was the main direct cause, made worse by the violence; Belgium annexed the territory on 15 November 1908.",
-        "zh": "维基百科《刚果自由邦暴行》（2026 年 12 月阅读）：在利奥波德二世统治下（1885—1908），当局用扣押人质、断肢和杀戮强迫人们采集橡胶和象牙；现代对人口减少的估计从 120 万到 1,000 万不等，其中桑德森（2020）为 100 万到 500 万，霍克希尔德（1998）约 1,000 万；疾病是直接的主要死因，暴力使它更加严重；1908 年 11 月 15 日比利时吞并了这片领土。"
+        "en": "Adam Hochschild, ‘In the Heart of Darkness’, The New York Review of Books, 6 October 2005.",
+        "zh": "亚当·霍克希尔德《在黑暗的心脏》，《纽约书评》，2005 年 10 月 6 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
+      "url": "https://www.nybooks.com/articles/2005/10/06/in-the-heart-of-darkness/?pagination=false",
       "note": {
-        "en": "The europe-states topic cites the same page; Wikipedia only. Both the size of the decline and whether it should be called genocide are debated.",
-        "zh": "欧洲主题引用的是同一页面；只读到维基百科。人口下降的幅度、是否称为种族灭绝都有争论。"
+        "en": "Read the author's full essay, including his calculation of an approximately ten-million population loss from an estimated early-1920s population of ten million and a halving since 1879. He distinguishes killing, disease, hunger and falling births, and describes hostage-taking and forced rubber collection. This is population decline, not a direct count of killings.",
+        "zh": "已读作者全文，包括以 1920 年代初约一千万人口及 1879 年以来人口减半推算出减少约一千万人的论述；文中区分杀戮、疾病、饥饿与出生减少，并叙述扣押人质、强采橡胶。这里说的是人口减少，不是直接被杀人数。"
       }
     },
     {
@@ -1283,13 +1283,13 @@
     {
       "id": "S308",
       "text": {
-        "en": "Wikipedia, 'Samori Ture' (read December 2026): ruler of the Wassoulou empire from 1878, he fought the French from 1882; he was captured on 29 September 1898 and died in exile in Gabon on 2 June 1900.",
-        "zh": "维基百科《萨摩里·杜尔》（2026 年 12 月阅读）：1878 年起统治瓦苏卢帝国，1882 年起与法国作战；1898 年 9 月 29 日被俘，1900 年 6 月 2 日死于加蓬的流放地。"
+        "en": "Ahmet Kavas, ‘Samori Ture’, TDV İslâm Ansiklopedisi (Türkiye Diyanet Foundation Centre for Islamic Studies, 2009).",
+        "zh": "艾哈迈德·卡瓦斯《萨莫里·图雷》，《土耳其宗教基金会伊斯兰百科全书》（伊斯兰研究中心，2009）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Samori_Ture",
+      "url": "https://islamansiklopedisi.org.tr/samori-ture",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the complete signed encyclopaedia article in Turkish. It describes state-building, the 1878 Upper Niger conquest, resistance to France in 1881–1882, scorched-earth retreat, capture on 29 September 1898 and death in exile at Ndjole, Gabon on 2 June 1900.",
+        "zh": "已读土耳其语署名百科全书条目全文。文中叙述建国、1878 年征服上尼日尔地区、1881—1882 年抵抗法国、焦土撤退、1898 年 9 月 29 日被俘，以及 1900 年 6 月 2 日在加蓬恩乔莱流放期间去世。"
       }
     },
     {
@@ -1371,13 +1371,13 @@
     {
       "id": "S316",
       "text": {
-        "en": "Wikipedia, 'Battle of Omdurman' (read December 2026): on 2 September 1898 an Anglo-Egyptian army of 25,800 (8,200 British, 17,600 Egyptian and Sudanese) under Kitchener defeated the Mahdist army; around 12,000 Mahdist soldiers were killed, 13,000 wounded and 5,000 captured; the Anglo-Egyptian force lost 47 or 48 killed.",
-        "zh": "维基百科《恩图曼之战》（2026 年 12 月阅读）：1898 年 9 月 2 日，基奇纳率领的 2.58 万英埃联军（英军 8,200 人，埃及和苏丹士兵 1.76 万人）击败马赫迪军；马赫迪方约 1.2 万人被杀、1.3 万人受伤、5,000 人被俘；英埃联军死亡 47 或 48 人。"
+        "en": "National Army Museum, ‘Egypt and Sudan’, undated, section ‘Battle of Omdurman’ (read December 2026).",
+        "zh": "英国国家陆军博物馆《埃及与苏丹》，无日期，“恩图曼之战”一节（2026 年 12 月阅读）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Omdurman",
+      "url": "https://www.nam.ac.uk/explore/egypt-and-sudan",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the full museum account, which dates Kitchener's defeat of the Mahdist army at Omdurman to 2 September 1898 and explains the role of rifles and Maxim machine guns. Unused army-strength and death figures from the Wikipedia entry are omitted.",
+        "zh": "已读博物馆全文：记载基奇纳于 1898 年 9 月 2 日在恩图曼击败马赫迪军，并说明步枪和马克沁机枪的作用。原维基来源条目中正文未用的兵力与死亡数字不再列入。"
       }
     },
     {
@@ -1419,13 +1419,13 @@
     {
       "id": "S321",
       "text": {
-        "en": "Wikipedia, 'Maji Maji Rebellion' (read December 2026): the rising against German rule in German East Africa lasted from July 1905 to August 1907; the German scorched-earth policy deliberately caused famine, and 75,000 to 300,000 people died, overwhelmingly from famine (estimates from John Iliffe and later historians); German-side losses were 15 Germans and several hundred African soldiers and auxiliaries.",
-        "zh": "维基百科《马及马及起义》（2026 年 12 月阅读）：德属东非反抗德国统治的起义从 1905 年 7 月持续到 1907 年 8 月；德军的焦土政策有意制造饥荒，7.5 万到 30 万人死亡，绝大多数死于饥荒（据约翰·伊利夫和后来历史学家的估计）；德方死亡 15 名德国人和几百名非洲士兵与辅助人员。"
+        "en": "Klaus Bachmann, Genocidal Empires: German Colonialism in Africa and the Third Reich (Peter Lang, 2018), chapter 4.1, pp. 163–175, especially pp. 172–173; open-access PDF, Library of Congress.",
+        "zh": "克劳斯·巴赫曼《种族灭绝的帝国：德国在非洲的殖民统治与第三帝国》，彼得·朗出版社，2018 年，第 4.1 节，第 163—175 页，重点第 172—173 页；美国国会图书馆开放全文 PDF。"
       },
-      "url": "https://en.wikipedia.org/wiki/Maji_Maji_Rebellion",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/87/33/2021758733/2021758733.pdf",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the book's Maji Maji analysis and casualty discussion. It attributes 75,000 to German official records and 250,000–300,000 to Gwassa; Bührer's 250,000 estimate was mostly hunger and disease deaths. The chapter also documents scorched-earth destruction of villages, harvests and stocks. These are differing retrospective estimates, not a counted total.",
+        "zh": "已读书中马及马及分析与伤亡讨论：七万五千归于德国官方记录，二十五万至三十万归于格瓦萨；比勒的二十五万估计多数死于饥饿和疾病。该节也记述焚毁村庄、庄稼与存粮的焦土战术。这些是不同的事后估计，不是逐人清点的总数。"
       }
     },
     {
@@ -1463,13 +1463,13 @@
     {
       "id": "S325",
       "text": {
-        "en": "Wikipedia, 'Second Boer War' and 'Union of South Africa' (read December 2026): the war between Britain and the South African Republic and Orange Free State lasted from 11 October 1899 to 31 May 1902; the Union of South Africa was formed on 31 May 1910.",
-        "zh": "维基百科《第二次布尔战争》《南非联邦》（2026 年 12 月阅读）：英国与南非共和国（德兰士瓦）和奥兰治自由邦之间的战争从 1899 年 10 月 11 日打到 1902 年 5 月 31 日；南非联邦 1910 年 5 月 31 日成立。"
+        "en": "National Army Museum, “Boer War”, chronology and “Outcome” (read 11 December 2026).",
+        "zh": "英国国家陆军博物馆《布尔战争》，年表及“结果”一节（2026 年 12 月 11 日阅读）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Second_Boer_War",
+      "url": "https://www.nam.ac.uk/explore/boer-war",
       "note": {
-        "en": "Wikipedia only; the works it cites were not read. Cited as summarised by Wikipedia.",
-        "zh": "只读到维基百科；所引原著未读，按维基百科的概括引用。"
+        "en": "Read the full campaign account and chronology: the Boer ultimatum expired on 11 October 1899; the Treaty of Vereeniging was signed on 31 May 1902; the former republics joined the Union in 1910. The precise Union formation day is not supplied by this page and remains unverified here.",
+        "zh": "已读战役全文与年表：布尔最后通牒于 1899 年 10 月 11 日期满，1902 年 5 月 31 日签署《弗里尼欣和约》，原共和国于 1910 年并入南非联邦。本页没有给出联邦成立的具体日，此处未独立核实。"
       }
     },
     {
@@ -1499,13 +1499,13 @@
     {
       "id": "S401",
       "text": {
-        "en": "Ali Abdullatif Ahmida, 'Eurocentrism, Silence and Memory of Genocide in Colonial Libya, 1929–1934', The Cambridge World History of Genocide, vol. III (Cambridge University Press, 2023), chapter summary: some 110,000 civilians were forced to march from their homes to the desert and interned in concentration camps; between 60,000 and 70,000, mostly rural people, died, and their 600,000 animals starved or died of disease; the population of eastern Libya fell from 225,000 to 142,000.",
-        "zh": "阿里·阿卜杜拉提夫·艾哈迈达《欧洲中心主义、沉默与殖民时期利比亚种族灭绝的记忆（1929—1934）》，《剑桥世界种族灭绝史》第三卷（剑桥大学出版社，2023），章节提要：约 11 万平民被迫离家徒步走进沙漠，关进集中营；6 万到 7 万人死亡，多是农村居民，他们的 60 万头牲畜饿死或病死；利比亚东部人口从 22.5 万降到 14.2 万。"
+        "en": "Ali Abdullatif Ahmida, Genocide in Libya: Shar, a Hidden Colonial History (Routledge, 2020), introduction excerpt and author interview, Jadaliyya, 5 August 2020.",
+        "zh": "阿里·阿卜杜拉提夫·阿赫米达《利比亚种族灭绝：沙尔，一段隐藏的殖民史》，劳特利奇，2020 年，导言节选及作者访谈，Jadaliyya，2020 年 8 月 5 日。"
       },
-      "url": "https://www.cambridge.org/core/books/cambridge-world-history-of-genocide/eurocentrism-silence-and-memory-of-genocide-in-colonial-libya-19291934/2F6A0A6F7010B944D4C13A4A6425A0A1",
+      "url": "https://www.jadaliyya.com/Details/41260",
       "note": {
-        "en": "Read the publisher's chapter summary only, not the full chapter.",
-        "zh": "只读到出版社的章节提要，未读全文。"
+        "en": "Read the full author interview and reproduced book introduction, not just a publisher summary. The excerpt explicitly gives 110,000 internees, 60,000–70,000 deaths from hunger and disease, and eastern Libya's population decline from 225,000 to 142,000. These remain Ahmida's estimates.",
+        "zh": "已读作者访谈全文及所刊原书导言节选，非仅出版社概要。节选明确列出十一万人被关押、六万至七万人死于饥饿和疾病，及利比亚东部人口从二十二万五千降至十四万二千。这些数字仍注明是阿赫米达的估计。"
       }
     },
     {
@@ -1535,13 +1535,13 @@
     {
       "id": "S404",
       "text": {
-        "en": "Martin Hall, review of Ian Campbell, The Addis Ababa Massacre: Italy's National Shame (Hurst, 2017), Counterfire, 15 March 2018: Campbell arrives at a range of 17,840 to 20,538 people killed in Addis Ababa in February 1937, a mean of 19,200 (p. 327), about 19,000 men, women and children.",
-        "zh": "马丁·霍尔评伊恩·坎贝尔《亚的斯亚贝巴大屠杀：意大利的国耻》（赫斯特出版社，2017），Counterfire 网站，2018 年 3 月 15 日：坎贝尔估计 1937 年 2 月亚的斯亚贝巴被杀者在 17,840 到 20,538 人之间，平均 19,200 人（原书第 327 页），约 1.9 万名男女老少。"
+        "en": "Richard Pankhurst, “Foreword”, in Ian Campbell, The Addis Ababa Massacre: Italy’s National Shame (Oxford University Press, 2017), pp. xli–xliv, especially p. xlii; publisher-supplied preview.",
+        "zh": "理查德·潘克赫斯特《序言》，载伊恩·坎贝尔《亚的斯亚贝巴屠杀：意大利的国家耻辱》，牛津大学出版社，2017 年，第 xli—xliv 页，重点第 xlii 页；出版社试读。"
       },
-      "url": "https://www.counterfire.org/article/the-addis-ababa-massacre-book-review/",
+      "url": "https://api.pageplace.de/preview/DT0400.9780190874292_A35478101/preview-9780190874292_A35478101.pdf",
       "note": {
-        "en": "A review of Campbell's book; the book itself was not read. Campbell drew on Ethiopian testimony checked against British, French and American diplomatic reports.",
-        "zh": "这是对坎贝尔著作的书评，原书未读。坎贝尔依据埃塞俄比亚人的证言，并用英、法、美外交报告核对。"
+        "en": "Read the complete foreword in the publisher preview, not a review or catalogue abstract. Pankhurst gives Campbell’s estimate as approximately 19,000 killed in and around Addis Ababa and explains the sources and research; the chapter now uses that rounded number rather than 19,200. The later detailed calculation chapter (pp. 308–329) was not available in this preview and was not read.",
+        "zh": "已读出版社试读中的完整序言，并非书评或目录摘要。潘克赫斯特将坎贝尔估计写为亚的斯亚贝巴及周边约 1.9 万人被杀，并说明研究与史料；正文改用这一取整数，取代 19,200。试读没有包含后面的具体计算章节（第 308—329 页），未读该章。"
       }
     },
     {
@@ -1587,13 +1587,13 @@
     {
       "id": "S409",
       "text": {
-        "en": "Wikipedia, 'Malagasy Uprising' (read December 2026): the uprising began on 29 March 1947; the nationalists killed about 550 French nationals and 1,900 Malagasy auxiliaries of the French army; French troops rose to about 30,000 in 1948; the French government's first official estimate of Malagasy dead was 89,000; the historian Jean Fremigacci estimates 30,000 to 40,000 Malagasy deaths, about 30,000 of them violent.",
-        "zh": "维基百科《马达加斯加起义》（2026 年 12 月阅读）：起义始于 1947 年 3 月 29 日；起义者杀死约 550 名法国人和 1,900 名替法军做事的马达加斯加人；1948 年法军增至约 3 万人；法国政府最早的官方估计是马达加斯加人死亡 8.9 万；历史学家弗雷米加奇估计死亡 3 万到 4 万人，其中约 3 万人死于暴力。"
+        "en": "Yves Beigbeder, Judging War Crimes and Torture: French Justice and International Criminal Tribunals and Commissions (1940–2005) (Martinus Nijhoff, 2006), pp. 82–84; Jean Fremigacci, ‘Madagascar 1947: mythes persistants et non-dits d’une insurrection’, Tsingy 23 (2020), pp. 7–20, especially 19–20.",
+        "zh": "伊夫·贝格贝德《审判战争罪与酷刑：法国司法与国际刑事法庭、委员会（1940—2005）》（马丁努斯·尼霍夫，2006），第 82—84 页；让·弗雷米加奇《马达加斯加 1947：起义的顽固神话与未言之事》，《Tsingy》第 23 期（2020），第 7—20 页，尤见第 19—20 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Malagasy_Uprising",
+      "url": "https://tsingy.univ-reunion.fr/474?file=1",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read Beigbeder’s Madagascar section (https://ndl.ethernet.edu.et/bitstream/123456789/56840/1/2.pdf), including 550 killed on the French side (350 soldiers from France and Senegal), 1,600–1,900 Malagasy killed in MDRM–PADESM civil conflict, and the contemporary official 89,000 estimate. Also read Fremigacci’s original article and its final assessment of 30,000–40,000 deaths, no more than 10,000 violent, roughly three quarters from disease and malnutrition. This corrects the old source entry’s mistaken claim of 30,000 violent deaths.",
+        "zh": "已读贝格贝德书中马达加斯加一节（https://ndl.ethernet.edu.et/bitstream/123456789/56840/1/2.pdf）：法方约 550 人死亡，包括来自法国与塞内加尔的 350 名军人；MDRM 与 PADESM 的内部冲突造成 1,600 至 1,900 名马达加斯加人死亡；当时官方估计为 8.9 万。也已读弗雷米加奇原文及结论：死亡 3 万至 4 万人，暴力死亡不超过 1 万，约四分之三死于疾病与营养不良。原条目误称 3 万人死于暴力，现予纠正。"
       }
     },
     {
@@ -1607,13 +1607,13 @@
     {
       "id": "S411",
       "text": {
-        "en": "Bernard Porter, 'How did they get away with it?', review of David Anderson, Histories of the Hanged (2005), London Review of Books 27, no. 5 (2005): the number of Kenyans hanged was 1,090; official figures put those killed in combat at around 12,000, Anderson thinks the real figure likely more than 20,000; Mau Mau supporters killed at least 2,000 African civilians; 32 white settlers died; beatings at Hola camp in 1959 left 11 dead.",
-        "zh": "伯纳德·波特《他们是怎么逃脱的？》，评戴维·安德森《绞刑者的历史》（2005），《伦敦书评》第 27 卷第 5 期（2005）：被处绞刑的肯尼亚人共 1,090 名；官方数字是在战斗中打死约 1.2 万人，安德森认为实际很可能超过 2 万；茅茅支持者至少杀害了 2,000 名非洲平民；白人移民死亡 32 人；1959 年霍拉营地的殴打致 11 人死亡。"
+        "en": "David Anderson, Histories of the Hanged: Britain’s Dirty War in Kenya and the End of Empire (Weidenfeld & Nicolson, 2005), chapter 7, pp. 289–327; H. Muoki Mbunga, ‘Who Deserves to Die?’, The Journal of African History 65 (2024), pp. 436–437; National Army Museum, ‘Kenya Emergency’.",
+        "zh": "戴维·安德森《绞刑者的历史：英国在肯尼亚的肮脏战争与帝国终结》（魏登费尔德与尼科尔森，2005），第 7 章，第 289—327 页；H. 穆奥基·姆本加《谁应当死去？》，《非洲历史杂志》第 65 卷（2024），第 436—437 页；英国国家陆军博物馆《肯尼亚紧急状态》。"
       },
-      "url": "https://www.lrb.co.uk/the-paper/v27/n05/bernard-porter/how-did-they-get-away-with-it",
+      "url": "https://whslearningcommons.com/wp-content/uploads/2016/03/histories-of-the-hanged-britains-dirty-war-in-kenya-and-the-end-of-empire.pdf",
       "note": {
-        "en": "A review summarising Anderson's book; the letters printed after it note that Caroline Elkins put the number of detainees at two to four times the official 80,000.",
-        "zh": "这是概述安德森著作的书评；文后刊登的读者来信提到，卡罗琳·埃尔金斯估计被拘押者是官方数字 8 万的两到四倍。"
+        "en": "Read Anderson’s original chapter 7 excerpt: 1,090 executions, detention and torture, eleven beaten to death at Hola in 1959. Read Mbunga’s research article (doi:10.1017/S002185372400046X), pp. 436–437: official 11,503 Mau Mau suspects killed, Anderson/Elkins revisions to at least 20,000. Read the full National Army Museum page (https://www.nam.ac.uk/explore/kenya-emergency): over 1,800 African civilians killed by Mau Mau and 32 European civilians. These replace the review and require the associated numerical wording corrections.",
+        "zh": "已读安德森原著第 7 章节选：处绞刑 1,090 人、拘押与酷刑、1959 年霍拉营地 11 人被殴打致死。已读姆本加研究论文（doi:10.1017/S002185372400046X）第 436—437 页：官方统计 11,503 名茅茅嫌疑人被杀，安德森、埃尔金斯将估计提高至至少 2 万。已读国家陆军博物馆页面全文（https://www.nam.ac.uk/explore/kenya-emergency）：茅茅杀害超过 1,800 名非洲平民与 32 名欧洲平民。以此替代书评，须同时修正相关数字措辞。"
       }
     },
     {
@@ -1627,13 +1627,13 @@
     {
       "id": "S413",
       "text": {
-        "en": "Wikipedia, 'Lari massacre' (read December 2026): on the night of 26 March 1953 Mau Mau fighters killed about 74 people at Lari, among them members of the loyalist Home Guard but mostly their families: women, children and elderly relatives.",
-        "zh": "维基百科《拉里屠杀》（2026 年 12 月阅读）：1953 年 3 月 26 日夜，茅茅武装在拉里杀害约 74 人，其中有效忠殖民政府的“家园卫队”成员，但大多是他们的家人：妇女、儿童和老人。"
+        "en": "H. Muoki Mbunga, ‘Who Deserves to Die? The Moral Logic of Mau Mau Killings in Colonial Kenya, 1952–56’, The Journal of African History 65 (2024), pp. 432–451, especially 442 and 451, doi:10.1017/S002185372400046X.",
+        "zh": "H. 穆奥基·姆本加《谁应当死去？殖民地肯尼亚茅茅杀戮的道德逻辑，1952—56》，《非洲历史杂志》第 65 卷（2024），第 432—451 页，尤见第 442、451 页，doi:10.1017/S002185372400046X。"
       },
-      "url": "https://en.wikipedia.org/wiki/Lari_massacre",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2F0F9B4AE40B77115365760EE1F526A6/S002185372400046Xa.pdf/who-deserves-to-die-the-moral-logic-of-mau-mau-killings-in-colonial-kenya-1952-56.pdf",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the research article’s historical framing and sections on civilian targeting and Lari. Page 442 gives seventy-four people killed in one night at Lari, many women and children; the conclusion discusses targeting families to prevent inheritance of disputed land. It specifies March 1953, not the exact day, and does not substantiate elderly victims as a separate category.",
+        "zh": "已读研究论文的历史背景、平民目标及拉里部分。第 442 页记载拉里一夜被杀 74 人，许多是妇女儿童；结论讨论袭击家人以阻断争议土地继承的动机。文章写 1953 年 3 月，未给具体日，也未单独证实老人这一类别。"
       }
     },
     {
@@ -1651,25 +1651,25 @@
     {
       "id": "S415",
       "text": {
-        "en": "Wikipedia, 'Year of Africa' (read December 2026): in 1960, 17 African colonies became independent, 14 of them from France, two from the United Kingdom and Italy (Nigeria; Somalia, formed from British Somaliland and the Italian-administered trust territory) and one from Belgium (the Congo).",
-        "zh": "维基百科《非洲年》（2026 年 12 月阅读）：1960 年有 17 个非洲殖民地独立，其中 14 个来自法国，2 个来自英国和意大利（尼日利亚；由英属索马里兰与意大利托管地合并而成的索马里），1 个来自比利时（刚果）。"
+        "en": "Ernest Harsch, ‘Weighing a half century of independence’, Africa Renewal (United Nations), 15 August 2010.",
+        "zh": "欧内斯特·哈什《衡量半个世纪的独立历程》，联合国《非洲振兴》，2010 年 8 月 15 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/Year_of_Africa",
+      "url": "https://africarenewal.un.org/en/magazine/weighing-half-century-independence",
       "note": {
-        "en": "The same page europe-states cites for 1960 ([S354] there).",
-        "zh": "与 europe-states 引用的是同一页面（该主题的 [S354]）。"
+        "en": "Read the full UN magazine article. It identifies 17 African countries achieving independence in 1960, 14 formerly under French rule, and also names Nigeria, Somalia and the Democratic Republic of the Congo.",
+        "zh": "已读联合国刊物文章全文。文章说明 1960 年十七个非洲国家独立，其中十四个此前受法国统治，并列出尼日利亚、索马里及刚果民主共和国。"
       }
     },
     {
       "id": "S416",
       "text": {
-        "en": "Wikipedia, 'Algerian War' (read December 2026): the war caused the deaths of between 400,000 and 1.5 million Algerians, 25,600 French soldiers and 6,000 Europeans; French historians estimate about 400,000 to 700,000 Algerian deaths and Algerian historians about 1.5 million; by 1956 more than 400,000 French troops were in Algeria; in 1962 French figures counted 236,000 Algerian Muslims serving in the French army, as regulars or as harkis, and after independence many harkis were murdered by the FLN or by lynch mobs; in a few months of 1962, 900,000 European Algerians left for France.",
-        "zh": "维基百科《阿尔及利亚战争》（2026 年 12 月阅读）：战争造成 40 万到 150 万阿尔及利亚人、25,600 名法国士兵和 6,000 名欧洲裔平民死亡；法国历史学家估计阿尔及利亚人死亡约 40 万到 70 万，阿尔及利亚历史学家估计约 150 万；1956 年驻阿法军超过 40 万；按法国政府数字，1962 年有 23.6 万名阿尔及利亚穆斯林在法军中服役，有正规军，也有“哈基”等辅助部队，独立后许多“哈基”被民族解放阵线或暴民杀害；1962 年几个月内，90 万欧洲裔居民离开阿尔及利亚去了法国。"
+        "en": "Marie-Hélène Aubert, Rapport no. 3527 on a national day of remembrance for victims of the Algerian War, French National Assembly, 9 January 2002, p. 6.",
+        "zh": "玛丽—埃莱娜·奥贝尔《阿尔及利亚战争受害者全国纪念日议案报告》第 3527 号，法国国民议会，2002 年 1 月 9 日，第 6 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Algerian_War",
+      "url": "https://www.assemblee-nationale.fr/11/pdf/rapports/r3527.pdf",
       "note": {
-        "en": "As summarised by Wikipedia; the same page europe-states cites ([S351] there). Both ends of the range are reported there with their authors.",
-        "zh": "据维基百科转述；与 europe-states 引用的是同一页面（该主题的 [S351]），区间两端在该页均注明出处。"
+        "en": "Read the official report PDF, especially p. 6: Pervillé's estimate is 300,000–400,000 Algerian deaths; Algerian authorities claim one to one-and-a-half million. Defence archives count 24,267 military deaths in Algeria in 1952–1962. Before the ceasefire officials recorded 2,788 French civilians killed and 875 missing; afterwards 3,018 European civilians disappeared. These categories must not be merged into a count of confirmed deaths.",
+        "zh": "已读官方报告 PDF，重点核对第 6 页：佩尔维耶估计阿尔及利亚人死亡三十万至四十万，阿尔及利亚当局主张一百万至一百五十万；国防档案列 1952—1962 年在阿尔及利亚死亡军人 24,267 人；停火前法国平民被杀 2,788 人、失踪 875 人，停火后欧洲裔平民失踪 3,018 人。失踪者不能直接并入已确认的死亡人数。"
       }
     },
     {
@@ -1691,25 +1691,25 @@
     {
       "id": "S419",
       "text": {
-        "en": "Wikipedia, 'African Union' (read December 2026): the Organisation of African Unity was established on 25 May 1963 in Addis Ababa by 32 signatory governments; it was disbanded on 9 July 2002, when the African Union was launched in Durban; the AU has 55 member states.",
-        "zh": "维基百科《非洲联盟》（2026 年 12 月阅读）：非洲统一组织于 1963 年 5 月 25 日在亚的斯亚贝巴成立，签字国政府 32 个；2002 年 7 月 9 日非洲联盟在德班成立，非统同日解散；非盟有 55 个成员国。"
+        "en": "African Union, ‘About the African Union’, official institutional history, undated (read December 2026).",
+        "zh": "非洲联盟《非洲联盟简介》，官方机构史，无日期（2026 年 12 月阅读）。"
       },
-      "url": "https://en.wikipedia.org/wiki/African_Union",
+      "url": "https://au.int/en/overview",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the official overview and history. It gives 32 founding heads of state in Addis Ababa in May 1963, the AU's launch in Durban in July 2002, and 55 AU member states. The map's 54 states excludes the Sahrawi Arab Democratic Republic from the AU's 55-member count; the latter is not a count of universally recognized states.",
+        "zh": "已读官方简介和历史部分：1963 年 5 月三十二位独立国家元首在亚的斯亚贝巴成立非统，非盟于 2002 年 7 月在德班启动，现有五十五个成员国。地图列五十四国，是未把阿拉伯撒哈拉民主共和国计入非盟的五十五个成员；非盟成员数不等于普遍获承认的国家数。"
       }
     },
     {
       "id": "S420",
       "text": {
-        "en": "Wikipedia, 'Nigerian Civil War' (read December 2026): Biafra declared independence on 30 May 1967 and the war ran from 6 July 1967 to 15 January 1970; there were about 100,000 military casualties, and between 500,000 and 2 million Biafran civilians died of starvation during the blockade; pogroms in the north from June to October 1966 killed an estimated 10,000 to 30,000 Igbo and caused more than a million people to flee to the Eastern Region.",
-        "zh": "维基百科《尼日利亚内战》（2026 年 12 月阅读）：比夫拉于 1967 年 5 月 30 日宣布独立，战争从 1967 年 7 月 6 日打到 1970 年 1 月 15 日；军人伤亡约 10 万，封锁期间饿死的比夫拉平民在 50 万到 200 万之间；1966 年 6 月到 10 月北方的屠杀估计杀害了 1 万到 3 万名伊博人，一百多万人逃往东区。"
+        "en": "Miriam Bradley, ‘Nigerian Civil War, 1967–1970’, in The Politics and Everyday Practice of International Humanitarianism (Oxford University Press, 2023), pp. 27–44, especially pp. 27, 29–30; German Federal Foreign Office, ‘Fifty years after the Biafra War, a turning point for humanitarian assistance’, 14 January 2020.",
+        "zh": "米里亚姆·布拉德利《尼日利亚内战，1967—1970》，载《国际人道主义的政治与日常实践》，牛津大学出版社，2023 年，第 27—44 页，重点第 27、29—30 页；德国联邦外交部《比夫拉战争五十年后：人道救援的转折点》，2020 年 1 月 14 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/Nigerian_Civil_War",
+      "url": "https://academic.oup.com/book/46670/chapter/410143605",
       "note": {
-        "en": "As summarised by Wikipedia; its own figures differ between the lead (500,000 to 2 million) and the infobox (up to 3 million). Britannica, not readable, gives 500,000 to 3 million in search summaries.",
-        "zh": "据维基百科转述；该页导言（50 万到 200 万）与信息框（最高 300 万）的数字不一致。据搜索摘要，大英百科（无法打开）给出的是 50 万到 300 万。"
+        "en": "Read the full open-access publisher PDF, including the chapter's narrative beyond its abstract: pp. 27 and 29 give up to two million total war deaths, mostly Biafran civilians and mostly famine-related; 5,000–50,000 killed in the September 1966 massacres and up to two million fleeing east. The German government's full article dates the war's end to 15 January 1970 (https://www.auswaertiges-amt.de/en/aussenpolitik/themen/humanitarianassistance/biafra-humanitarian-assistance-2292640).",
+        "zh": "已读出版社开放全文 PDF，核对摘要之外的章节正文：第 27、29 页列全战争死亡最高二百万人，多数是比夫拉平民、主要死于饥荒相关原因；1966 年 9 月屠杀死亡五千至五万人，最高二百万人向东逃亡。德国政府文章全文记战争于 1970 年 1 月 15 日结束（https://www.auswaertiges-amt.de/en/aussenpolitik/themen/humanitarianassistance/biafra-humanitarian-assistance-2292640）。"
       }
     },
     {
@@ -1723,25 +1723,25 @@
     {
       "id": "S422",
       "text": {
-        "en": "Wikipedia, 'Bamileke War' (read December 2026): in 1964 the British embassy in Cameroon estimated 61,300 to 76,300 civilian deaths in the conflict, 80% of them in the Bamileke region; the French commander reported 20,000 people killed in 1960 alone.",
-        "zh": "维基百科《巴米累克战争》（2026 年 12 月阅读）：1964 年英国驻喀麦隆使馆估计这场冲突中平民死亡 61,300 到 76,300 人，80% 在巴米累克地区；法国驻军司令报告说仅 1960 年就有 2 万人被杀。"
+        "en": "Meredith Terretta, Nation of Outlaws, State of Violence: Nationalism, Grassfields Tradition, and State-Building in Cameroon (Ohio University Press, 2014), pp. 1, 177–179.",
+        "zh": "梅雷迪思·泰雷塔《亡命者的民族、暴力的国家：喀麦隆的民族主义、草原传统与国家建设》（俄亥俄大学出版社，2014），第 1、177—179 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Bamileke_War",
+      "url": "https://dokumen.pub/nation-of-outlaws-state-of-violence-nationalism-grassfields-tradition-and-state-building-in-cameroon-9780821420690-9780821444726-2013030968.html",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the original book text in this full-text mirror, including the introduction and chapter 5 opening. Terretta gives the British embassy’s 1964 estimate of 61,300–76,300 civilian deaths during December 1956–June 1964, nearly 80 percent in the Bamileke region. She also quotes the embassy’s warning that distinguishing civilians from combatants was difficult and that total casualties remain unknown; page 178 records General Max Briand’s 20,000 estimate for 1960. Independently checked the range in Ketzmerick-Calandrino and Heise’s 2025 peer-reviewed article, doi:10.1080/09557571.2025.2526212, p. 578 n. 1.",
+        "zh": "已读这个全文镜像中的原著，包括引言和第 5 章开头。泰雷塔记载英国使馆 1964 年估计：1956 年 12 月至 1964 年 6 月平民死亡 61,300 至 76,300 人，近八成在巴米累克地区。她也引使馆的警告：平民与战斗人员难以区分，总伤亡仍不明；第 178 页另载马克斯·布里昂将军对 1960 年死亡 2 万人的估计。另以凯茨梅里克—卡兰德里诺、海泽 2025 年同行评审论文第 578 页注 1 独立复核该区间，doi:10.1080/09557571.2025.2526212。"
       }
     },
     {
       "id": "S423",
       "text": {
-        "en": "Wikipedia, 'Idi Amin' (read December 2026): international observers and human rights groups estimate that between 100,000 and 500,000 people were killed under his rule; the International Commission of Jurists estimated no fewer than 80,000 and more likely around 300,000, and an estimate by exile organisations with the help of Amnesty International put it at 500,000; in 1972 Amin expelled Uganda's Asians.",
-        "zh": "维基百科《伊迪·阿明》（2026 年 12 月阅读）：国际观察者和人权组织估计，阿明统治期间被杀者在 10 万到 50 万之间；国际法学家委员会估计不少于 8 万，更可能是 30 万左右；流亡组织在国际特赦组织协助下得出的估计是 50 万；1972 年阿明驱逐乌干达的亚裔居民。"
+        "en": "Human Rights Watch, ‘Uganda: Idi Amin Dies Without Facing Justice’, 18 August 2003.",
+        "zh": "人权观察《乌干达：伊迪·阿明未受审判即死去》，2003 年 8 月 18 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/Idi_Amin",
+      "url": "https://www.hrw.org/news/2003/08/18/uganda-idi-amin-dies-without-facing-justice",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the full news release and its background section. It attributes the estimate of 100,000–500,000 victims to the New York City Bar Association's Committee on International Human Rights; it also describes Amin's 1972 expulsion of Uganda's Asian community. It does not substantiate the old 80,000 ICJ lower bound.",
+        "zh": "已读新闻稿及背景全文。文中将十万至五十万受害者的估计归于纽约市律师协会国际人权委员会，并叙述阿明 1972 年驱逐乌干达亚裔居民；不能据此支持原来国际法学家委员会八万人的下限。"
       }
     },
     {
@@ -1759,37 +1759,37 @@
     {
       "id": "S425",
       "text": {
-        "en": "Wikipedia, 'Green March' (read December 2026): on 6 November 1975 about 350,000 unarmed Moroccan civilians, selected from more than 524,000 volunteers, crossed into Spanish Sahara and advanced several kilometres.",
-        "zh": "维基百科《绿色进军》（2026 年 12 月阅读）：1975 年 11 月 6 日，从 52.4 万多名报名者中选出的约 35 万名手无寸铁的摩洛哥平民越界进入西属撒哈拉，向前推进了几公里。"
+        "en": "Nkosazana Dlamini-Zuma, First Progress Report of the Chairperson of the African Union Commission on the Situation in Western Sahara, annex to UN Security Council document S/2013/754, 24 December 2013, paragraph 8; UN Special Committee report A/31/23/Rev.1, vol. II (1976), Western Sahara section, paragraphs 12–13.",
+        "zh": "恩科萨扎娜·德拉米尼—祖马《非洲联盟委员会主席关于西撒哈拉局势的第一次进展报告》，联合国安理会文件 S/2013/754 附件，2013 年 12 月 24 日，第 8 段；联合国非殖民化特别委员会报告 A/31/23/Rev.1 第 2 卷（1976）西撒哈拉部分第 12—13 段。"
       },
-      "url": "https://en.wikipedia.org/wiki/Green_March",
+      "url": "https://digitallibrary.un.org/record/763632/files/S_2013_754-EN.pdf",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the AU report's background in the full UN-hosted PDF: 350,000 Moroccans crossed on 6 November 1975; the Madrid Accord followed on 14 November and Mauritania withdrew in 1979. Also read the 1976 UN report's Green March paragraphs, recording Hassan II's announcement of 350,000 unarmed marchers (https://digitallibrary.un.org/record/704793/files/A_31_23_Rev-1%5EVol-II%5E-EN.pdf).",
+        "zh": "已读联合国所藏完整 PDF 中的非盟报告背景：三十五万摩洛哥人于 1975 年 11 月 6 日越界，11 月 14 日签署马德里协定，毛里塔尼亚于 1979 年撤出；另读 1976 年联合国报告“绿色进军”各段，记载哈桑二世宣布组织三十五万名不带武器的进军者（https://digitallibrary.un.org/record/704793/files/A_31_23_Rev-1%5EVol-II%5E-EN.pdf）。"
       }
     },
     {
       "id": "S426",
       "text": {
-        "en": "Wikipedia, 'Moroccan Western Sahara Wall' (read December 2026): the berm, built by Morocco in the 1980s, runs for about 2,700 km through Western Sahara and south-western Morocco.",
-        "zh": "维基百科《摩洛哥西撒哈拉墙》（2026 年 12 月阅读）：摩洛哥 1980 年代修筑的护堤长约 2,700 公里，穿过西撒哈拉和摩洛哥西南部。"
+        "en": "United Nations Mine Action Service, Annual Report 2022, ‘Territory of Western Sahara’, overview (2023).",
+        "zh": "联合国地雷行动处《2022 年度报告》，“西撒哈拉领土”概述，第 110—111 页，2023 年。"
       },
-      "url": "https://en.wikipedia.org/wiki/Moroccan_Western_Sahara_Wall",
+      "url": "https://unmas.org/sites/default/files/unmas_annual_report_2022.pdf",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the Western Sahara section of the full report PDF. It gives the sand berm's total length as 2,700 kilometres, stretching from southern Morocco to Guerguerat; 1,465 kilometres divide Western Sahara itself. It also describes mine contamination and the 1991 ceasefire's breakdown in November 2020.",
+        "zh": "已读报告 PDF 中西撒哈拉一节。报告列沙堤全长二千七百公里，从摩洛哥南部延伸至盖尔盖拉特，其中一千四百六十五公里分隔西撒哈拉领土本身；并叙述地雷污染及 1991 年停火在 2020 年 11 月破裂。"
       }
     },
     {
       "id": "S427",
       "text": {
-        "en": "Wikipedia, 'Western Sahara conflict' (read December 2026): the ceasefire was signed in 1991 and held until 13 November 2020, when the Moroccan army entered the buffer zone at Guerguerat and Polisario declared the ceasefire over; in October 2025 the UN Security Council referred to Morocco's autonomy proposal as a basis for negotiations, saying that genuine autonomy could be a most feasible outcome.",
-        "zh": "维基百科《西撒哈拉冲突》（2026 年 12 月阅读）：停火协议于 1991 年签署，维持到 2020 年 11 月 13 日摩洛哥军队进入盖尔盖拉特缓冲区，随后波利萨里奥阵线宣布停火结束；2025 年 10 月，联合国安理会把摩洛哥的自治方案作为谈判基础，称真正的自治可能是最可行的结果。"
+        "en": "United Nations Security Council, Resolution 2797 (2025), S/RES/2797 (2025), adopted 31 October 2025, especially operative paragraphs 2–3.",
+        "zh": "联合国安理会第 2797（2025）号决议，S/RES/2797（2025），2025 年 10 月 31 日通过，重点执行部分第 2—3 段。"
       },
-      "url": "https://en.wikipedia.org/wiki/Western_Sahara_conflict",
+      "url": "https://digitallibrary.un.org/record/4093660/files/S_RES_2797_%282025%29-EN.pdf",
       "note": {
-        "en": "As summarised by Wikipedia; the text of Security Council resolution 2797 (2025) and the UN press release could not be opened, so its vote count is not given here.",
-        "zh": "据维基百科转述；安理会第 2797（2025）号决议原文和联合国新闻稿均无法打开，所以本书不写其表决票数。"
+        "en": "Read both pages of the official resolution PDF with pdftotext. It supports negotiations based on Morocco's Autonomy Proposal, a mutually acceptable settlement providing self-determination, and the statement that genuine autonomy could be a most feasible outcome. The earlier entry's unused chronology is omitted.",
+        "zh": "已用 pdftotext 阅读官方决议 PDF 两页全文。决议支持以摩洛哥自治方案为谈判基础、达成包含自决的双方可接受方案，并称真正的自治可能是最可行的结果之一。原条目中正文未用的早期事件年表不再列入。"
       }
     },
     {
@@ -1803,25 +1803,25 @@
     {
       "id": "S429",
       "text": {
-        "en": "Wikipedia, 'Soweto uprising' (read December 2026): the uprising sparked unrest throughout South Africa, with 575 deaths from violence by the end of February 1977.",
-        "zh": "维基百科《索韦托起义》（2026 年 12 月阅读）：起义引发全国动荡，到 1977 年 2 月底已有 575 人死于暴力。"
+        "en": "South African History Online, “Chapter 2 – The Soweto Uprising of June 1976: A Turning Points Event”, opening narrative, updated 16 September 2026.",
+        "zh": "南非历史在线《第二章：1976 年 6 月索韦托起义——一个转折点》，开篇叙述，2026 年 9 月 16 日更新。"
       },
-      "url": "https://en.wikipedia.org/wiki/Soweto_uprising",
+      "url": "https://sahistory.org.za/archive/chapter-2-soweto-uprising-june-1976-turning-points-event",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the full opening historical narrative, which gives an official nationwide death toll of 575 by the end of February 1977 and distinguishes that period from the first day’s shootings. This is an official tally reported in the history account, not an independently complete victim list.",
+        "zh": "已读开篇历史叙述全文：到 1977 年 2 月底，全国官方死亡统计为 575 人，并与起义首日的开枪事件作了时间区分。这是历史著作转述的官方数字，不是独立、完整的遇难者名单。"
       }
     },
     {
       "id": "S430",
       "text": {
-        "en": "Wikipedia, 'Church Street bombing' (read December 2026): the car bomb set by the ANC's armed wing outside an air force building in Pretoria on 20 May 1983 killed 19 people, including the two bombers, and wounded 217; the Truth and Reconciliation Commission granted amnesty in 2000.",
-        "zh": "维基百科《教堂街爆炸案》（2026 年 12 月阅读）：1983 年 5 月 20 日，非国大武装组织在比勒陀利亚空军大楼外引爆汽车炸弹，炸死 19 人（含两名实施者），炸伤 217 人；真相与和解委员会于 2000 年给予大赦。"
+        "en": "Truth and Reconciliation Commission, Amnesty Committee, decision AC/2001/003, Aboobaker Ismail and six others, section 3, “The attack on SAAF Headquarters” (2001).",
+        "zh": "南非真相与和解委员会特赦委员会，AC/2001/003 号决定，阿布巴克尔·伊斯梅尔等七人，第 3 节“袭击南非空军总部”（2001 年）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Church_Street_bombing",
+      "url": "https://www.justice.gov.za/TrC/decisions/2001/ac21003.htm",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the original decision, especially section 3: the Church Street car bomb exploded on 20 May 1983, killing 19 including the two operatives and injuring 217. The committee says the civilian/military division was not established. The decision is from 2001, correcting the old source entry’s unused 2000 amnesty date.",
+        "zh": "已读原始决定，重点第 3 节：1983 年 5 月 20 日教堂街汽车炸弹造成 19 人死亡，包括两名实施者，217 人受伤。委员会说明平民与军人的确切比例无法证实。决定属于 2001 年，纠正原来源条目中正文未使用的“2000 年特赦”日期。"
       }
     },
     {
@@ -1847,37 +1847,37 @@
     {
       "id": "S433",
       "text": {
-        "en": "Wikipedia, 'Qey Shibir' (Red Terror) (read December 2026): Amnesty International estimates that the death toll could be as high as 500,000.",
-        "zh": "维基百科《红色恐怖》（2026 年 12 月阅读）：国际特赦组织估计死亡人数可能高达 50 万。"
+        "en": "Girmachew Alemu Aneme, 'Apology and trials: The case of the Red Terror trials in Ethiopia', African Human Rights Law Journal 6(1) (2006), pp. 64–84, introduction.",
+        "zh": "吉尔马丘·阿莱穆·阿内梅《道歉与审判：埃塞俄比亚红色恐怖审判》，《非洲人权法学期刊》6(1)（2006），第 64—84 页，导言。"
       },
-      "url": "https://en.wikipedia.org/wiki/Qey_Shibir",
+      "url": "https://www.ahrlj.up.ac.za/aneme-g-a",
       "note": {
-        "en": "As summarised by Wikipedia; the Amnesty report was not read. Compare the minimum of 10,000 in [S432].",
-        "zh": "据维基百科转述，未读国际特赦组织原报告；可对照 [S432] 的“至少 1 万”。"
+        "en": "Read the article's introduction in publisher HTML. Its introduction reports Amnesty International's estimate of 150,000–200,000 killed by the end of the Red Terror campaign; the underlying Amnesty report was not read. This replaces the unsupported 500,000 attribution; compare Africa Watch's minimum of 10,000 in S432.",
+        "zh": "阅读了出版商 HTML 的导言。导言转述国际特赦组织对红色恐怖结束时死亡 15 万至 20 万人的估计；未读其所引特赦组织报告。以此替换原先无法核实的 50 万说法；可与 S432 非洲观察的至少 1 万人对照。"
       }
     },
     {
       "id": "S434",
       "text": {
-        "en": "Wikipedia, 'Gukurahundi' (read December 2026): the Catholic Commission for Justice and Peace report of 1997 records a minimum of roughly 2,000 to 2,750 deaths and says the true toll was likely far higher; a wide range of scholars cite more than 20,000; dissident groups killed an estimated 700 to 800 civilians; in 2000 Robert Mugabe called the episode 'a moment of madness'.",
-        "zh": "维基百科《古库拉洪迪》（2026 年 12 月阅读）：天主教正义与和平委员会 1997 年的报告记录了至少约 2,000 到 2,750 人死亡，并说实际人数可能高得多；许多学者引用的数字是 2 万以上；反政府武装估计杀害了 700 到 800 名平民；2000 年穆加贝称这段时期是“一时疯狂”。"
+        "en": "Catholic Commission for Justice and Peace in Zimbabwe and Legal Resources Foundation, Breaking the Silence, Building True Peace: A Report on the Disturbances in Matabeleland and the Midlands, 1980–1988 (1997), 'The Dissidents' and 'Dead and Missing', readable transcription hosted by Zimbabwe Human Rights Organisation; Collium Banda, 'Unjust forgetting? Vosloo’s just memory and Mnangagwa’s forgetting in violently ruled Zimbabwe', HTS Theological Studies 79(2) (2023), doi:10.4102/hts.v79i2.8551.",
+        "zh": "津巴布韦天主教正义与和平委员会、法律资源基金会《打破沉默，建立真正的和平：马塔贝莱兰及中部省 1980—1988 年动乱报告》（1997），“异见武装”及“死者与失踪者”，津巴布韦人权组织提供文字版；科利厄姆·班达《不公正的遗忘？沃斯卢的公正记忆与暴力统治下津巴布韦姆南加古瓦的遗忘》，《HTS 神学研究》79(2)（2023），doi:10.4102/hts.v79i2.8551。"
       },
-      "url": "https://en.wikipedia.org/wiki/Gukurahundi",
+      "url": "https://www.zhro.org.uk/human-rights-uk/gukurahundi/23-catholic-commission-for-justice-and-peace-in-zimbabwe-march-1997",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the actual 1997 report's historical and casualty sections in transcription: 2,052 confirmed dead/missing, a final minimum of 3,000 dead/missing, and a cautious estimate of 3,750, possibly higher. These are not all proven executions by the Fifth Brigade. Its 700–800 killed by dissidents is explicitly a government figure questioned by the report's local research. Also read Banda's full article (https://www.scielo.org.za/scielo.php?pid=S0259-94222023000200040&script=sci_arttext), which uses an estimated 20,000 civilians, and records Mugabe's 'moment of madness' response. Replace 'more than 20,000' with 'about 20,000' and identify the disputed government count.",
+        "zh": "阅读 1997 年原报告文字版的历史及伤亡章节：确认死亡或失踪 2,052 人，最终最低估计为 3,000 人，谨慎推算为 3,750 人，并可能更高。这不能全部写成第五旅未经审判杀害者。异见武装杀害 700 至 800 人明确是政府数字，报告依据地方调查提出质疑。另读班达论文全文（网址见英文注），该文使用约 2 万平民死亡的估计，并记述穆加贝“一时疯狂”的说法。“2 万以上”应改为“约 2 万”，700 至 800 必须标明为有争议的政府估计。"
       }
     },
     {
       "id": "S435",
       "text": {
-        "en": "Wikipedia, 'Isaaq genocide' (read December 2026): civilian deaths in the Somali government's campaign of 1987–89 are estimated at between 50,000 and 200,000; Hargeisa was 90 percent destroyed; up to 500,000 people fled to Ethiopia.",
-        "zh": "维基百科《伊萨克人种族灭绝》（2026 年 12 月阅读）：1987—1989 年索马里政府的军事行动造成的平民死亡估计在 5 万到 20 万之间；哈尔格萨 90% 被毁；多达 50 万人逃往埃塞俄比亚。"
+        "en": "Africa Watch, Somalia: A Government at War with Its Own People: Testimonies About the Killings and the Conflict in the North (January 1990), introduction, summary and chapter 8; readable copy hosted by the Center for Justice and Accountability.",
+        "zh": "非洲观察《索马里：向本国人民开战的政府——北方杀戮与冲突的证言》（1990 年 1 月），导言、摘要及第八章；正义与问责中心提供可读副本。"
       },
-      "url": "https://en.wikipedia.org/wiki/Isaaq_genocide",
+      "url": "https://cja.org/wp-content/uploads/2019/07/Africa-Watch-Somalia-A-Government-at-War-with-its-Own-People-Jan-1990.pdf",
       "note": {
-        "en": "As summarised by Wikipedia; Africa Watch's 1990 report 'A Government at War with Its Own People' is a scanned PDF that could not be read.",
-        "zh": "据维基百科转述；非洲观察 1990 年的报告《向本国人民开战的政府》是扫描件，未能读取。"
+        "en": "Read the actual report's introduction, summary and account of Hargeisa's bombardment. For the nineteen months from May 1988 it estimates 50,000–60,000 killed and nearly half a million who fled the country, mainly to Ethiopia. It quotes the US Embassy/GAO estimate that 70 percent of Hargeisa was damaged or destroyed; it does not support the former 90 percent, 200,000 upper death toll, or placing all 500,000 refugees in Ethiopia.",
+        "zh": "阅读原报告导言、摘要及哈尔格萨轰炸的记述。报告估计，从 1988 年 5 月起十九个月内有 5 万至 6 万人被杀，近 50 万人逃离索马里，大多前往埃塞俄比亚；引述美国使馆及政府问责机构认为哈尔格萨 70% 受损或被毁。原先 90%、死亡上限 20 万及全部 50 万难民前往埃塞俄比亚的说法均不能由本报告支持。"
       }
     },
     {
@@ -1895,25 +1895,25 @@
     {
       "id": "S437",
       "text": {
-        "en": "Wikipedia, 'Mozambican Civil War' (read December 2026): over one million Mozambicans were killed in the fighting or starved because food supplies were cut, and five million more were displaced; the Rome General Peace Accords of 1992 ended the war.",
-        "zh": "维基百科《莫桑比克内战》（2026 年 12 月阅读）：100 多万莫桑比克人死于战斗或因粮食供应被切断而饿死，另有 500 万人流离失所；1992 年《罗马全面和平协定》结束了战争。"
+        "en": "Human Rights Watch, Arms Project and Africa Watch, Landmines in Mozambique (February 1994), 'Background', p. 4.",
+        "zh": "人权观察武器项目与非洲观察《莫桑比克的地雷》（1994 年 2 月），“背景”，第 4 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Mozambican_Civil_War",
+      "url": "https://www.hrw.org/reports/MOZAMB943.pdf",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the report's background section in the PDF: the October 1992 ceasefire ended seventeen years of war; an estimated one million lives were lost and some five million people displaced. Use 'about one million', rather than 'over one million'.",
+        "zh": "阅读 PDF 的背景部分：1992 年 10 月停火结束了十七年的战争；估计约 100 万人死亡，约 500 万人流离失所。应写“约 100 万”，替换“100 多万”。"
       }
     },
     {
       "id": "S438",
       "text": {
-        "en": "Wikipedia, 'Bantustan' (read December 2026): four homelands, Transkei, Bophuthatswana, Venda and Ciskei, were declared independent between 1976 and 1981, which no government outside South Africa recognised; an estimated 3.5 million people were forced from their homes from the 1960s to the 1980s, many resettled in the homelands.",
-        "zh": "维基百科《班图斯坦》（2026 年 12 月阅读）：特兰斯凯、博普塔茨瓦纳、文达、西斯凯四个“黑人家园”在 1976 到 1981 年间被宣布独立，南非以外没有任何政府承认；1960 到 1980 年代估计有 350 万人被迫离开家园，许多人被迁进“黑人家园”。"
+        "en": "South African History Online, “The Homelands”, 17 April 2011; “Supreme Court changes ruling on forced removals, traditionally”, 16 March 2011 (updated 30 September 2019).",
+        "zh": "南非历史在线《黑人家园》，2011 年 4 月 17 日；《最高法院改变传统土地强制迁移裁定》，2011 年 3 月 16 日（2019 年 9 月 30 日更新）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Bantustan",
+      "url": "https://sahistory.org.za/article/homelands",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read both full accounts. “The Homelands” identifies ten homelands and dates the four nominal independences to 1976, 1977, 1979 and 1981; the forced-removals account gives 3.5 million forcibly moved in 1960–1983 (https://sahistory.org.za/dated-event/supreme-court-changes-ruling-forced-removals-traditionally). Their underlying research and legislation were not separately read.",
+        "zh": "已读两篇全文。《黑人家园》列出十个家园，四个名义独立分别在 1976、1977、1979、1981 年；强制迁移文章记 1960—1983 年约 350 万人被迫迁居（https://sahistory.org.za/dated-event/supreme-court-changes-ruling-forced-removals-traditionally）。未另外查阅这些文章所引的研究与法律原件。"
       }
     },
     {
@@ -1931,25 +1931,25 @@
     {
       "id": "S440",
       "text": {
-        "en": "Wikipedia, '1994 South African general election' (read December 2026): 19,726,579 votes were counted; the ANC won 62 percent and the National Party just over 20 percent; the 400 members of the National Assembly were chosen by proportional representation.",
-        "zh": "维基百科《1994 年南非大选》（2026 年 12 月阅读）：共计票 19,726,579 张；非国大得票 62%，国民党略高于 20%；国民议会 400 名议员按比例代表制产生。"
+        "en": "Electoral Commission of South Africa, 1994 National and Provincial Elections, “National Results”, p. 1.",
+        "zh": "南非选举委员会《1994 年全国及省级选举》，“全国结果”，第 1 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/1994_South_African_general_election",
+      "url": "https://www.elections.org.za/content/uploadedfiles/NPE%201994.pdf",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the official results PDF: 19,533,498 valid national votes, of which ANC 12,237,655 (62.65% by division), and 400 seats. The chapter now says about 19.5 million valid votes and about 63%, rather than conflating 19.7 million ballots including rejected papers with valid votes or rounding 62.65 down to 62. The commission notes that a temporary predecessor ran the election.",
+        "zh": "已读官方结果 PDF：全国有效票 19,533,498 张，非国大 12,237,655 张，相除为 62.65%，共分配 400 席。正文改为约 1,950 万张有效票和约 63%，不再把含废票的 1,970 万张选票与有效票混在一起，也不再把 62.65 向下取为 62。现行选举委员会说明，1994 年选举由临时的前身机构承办。"
       }
     },
     {
       "id": "S441",
       "text": {
-        "en": "Wikipedia, 'First Liberian Civil War' and 'Sierra Leone Civil War' (read December 2026): the first Liberian war of 1989–1996 killed more than 200,000 people; by most estimates over 50,000 people died in Sierra Leone's war of 1991–2002.",
-        "zh": "维基百科《第一次利比里亚内战》《塞拉利昂内战》（2026 年 12 月阅读）：1989—1996 年利比里亚第一次内战造成 20 多万人死亡；按多数估计，1991—2002 年塞拉利昂内战中死亡 5 万多人。"
+        "en": "International Center for Transitional Justice, “Liberia”, “Background: A Violent History, a Fragile Peace”; German Federal Ministry for Economic Cooperation and Development, “Sierra Leone”, historical overview (read 11 December 2026).",
+        "zh": "国际转型正义中心《利比里亚》之“背景：暴力的历史，脆弱的和平”；德国联邦经济合作与发展部《塞拉利昂》历史概述（2026 年 12 月 11 日阅读）。"
       },
-      "url": "https://en.wikipedia.org/wiki/First_Liberian_Civil_War",
+      "url": "https://www.ictj.org/where-we-work/liberia",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read ICTJ’s full historical background, which places more than 200,000 deaths across Liberia’s 1989–2003 conflict, not solely its first war. Read the German ministry’s full country profile (https://www.bmz.de/en/countries/sierra-leone), which gives around 50,000 deaths in Sierra Leone in 1991–2002; the chapter’s “over 50,000” is therefore changed to “about 50,000”.",
+        "zh": "已读国际转型正义中心的完整历史背景：二十多万人死亡指利比里亚 1989—2003 年的战争，并非仅第一场内战。另读德国部委国家介绍全文（https://www.bmz.de/en/countries/sierra-leone），记塞拉利昂 1991—2002 年约五万人死亡；正文“超过五万”改为“约五万”。"
       }
     },
     {
@@ -1963,13 +1963,13 @@
     {
       "id": "S443",
       "text": {
-        "en": "Wikipedia, 'Rwandan genocide' (read December 2026): the government that followed the genocide puts the dead at 1,074,017, 94% of them Tutsi; most scholarly estimates are 500,000 to 662,000 Tutsi; between 250,000 and 500,000 women were raped.",
-        "zh": "维基百科《卢旺达种族灭绝》（2026 年 12 月阅读）：种族灭绝之后的卢旺达政府公布的死亡人数是 1,074,017 人，94% 是图西人；多数学术估计为图西人死亡 50 万到 66.2 万；被强奸的妇女有 25 万到 50 万人。"
+        "en": "Kigali Genocide Memorial, 'Media Brief on Kwibuka23 at Kigali Genocide Memorial' (2017); Binaifer Nowrojee, Shattered Lives: Sexual Violence during the Rwandan Genocide and its Aftermath (Human Rights Watch/FIDH, September 1996), 'Sexual Violence during the Genocide'.",
+        "zh": "基加利种族灭绝纪念馆《第 23 次纪念活动媒体简报》（2017）；比奈费尔·诺罗吉《破碎的生命：卢旺达种族灭绝期间及其后的性暴力》（人权观察及国际人权联盟，1996 年 9 月），“种族灭绝期间的性暴力”。"
       },
-      "url": "https://en.wikipedia.org/wiki/Rwandan_genocide",
+      "url": "https://kgm.rw/kwibuka23-media-brief/",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the memorial's media brief, which attributes 1,074,017 victims to a Ministry of Local Government study commissioned in 2000 and updated in 2004. Also read the relevant full-text section of https://www.hrw.org/reports/1996/Rwanda.htm: UN rapporteur René Degni-Segui extrapolated 250,000–500,000 rape cases from estimated pregnancies, while calling the upper figure possibly excessive. These are estimates, not a count; the former generic claim about a scholarly Tutsi-death range is omitted because it is unused.",
+        "zh": "阅读纪念馆简报，其中把 1,074,017 人归于地方政府部 2000 年委托、2004 年更新的调查。另阅读人权观察原报告有关章节全文（网址见英文注）：联合国报告员勒内·德尼—塞居根据怀孕估计推算强奸案件为 25 万至 50 万起，同时提醒上限可能过高。这是估计，不能写成逐案统计；原有未在正文使用的图西人死亡学术区间不再保留。"
       }
     },
     {
@@ -1983,13 +1983,13 @@
     {
       "id": "S445",
       "text": {
-        "en": "Wikipedia, 'International Criminal Tribunal for Rwanda' (read December 2026): the tribunal, or its successor mechanism, convicted 61 individuals and acquitted 14.",
-        "zh": "维基百科《卢旺达问题国际刑事法庭》（2026 年 12 月阅读）：法庭及其后续机制共判决 61 人有罪，14 人无罪。"
+        "en": "Hassan Bubacar Jallow, “Statement by Justice Hassan B. Jallow, Prosecutor UN-ICTR & UN-MICT to the United Nations Security Council”, 5 June 2014, full statement on the Tribunal’s official legacy website.",
+        "zh": "哈桑·布巴卡尔·贾洛《卢旺达刑庭及余留机制检察官向联合国安理会的声明》，2014 年 6 月 5 日，法庭官方遗产网站所载声明全文。"
       },
-      "url": "https://en.wikipedia.org/wiki/International_Criminal_Tribunal_for_Rwanda",
+      "url": "https://unictr.irmct.org/en/news/statement-justice-hassan-b-jallow-prosecutor-un-ictr-un-mict-united-nations-security-council",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the full original statement on the Tribunal’s website: by June 2014 it had indicted 93 leading figures, convicted 61 and acquitted 14 at trial or appeal. The statement also distinguishes withdrawn indictments, deaths and referrals to national jurisdictions.",
+        "zh": "已读法庭网站刊载的原声明全文：到 2014 年 6 月已起诉 93 名主要人物，61 人被定罪，14 人在一审或上诉中获判无罪；声明还分别列出撤诉、被告死亡及移交各国审判的案件。"
       }
     },
     {
@@ -2003,13 +2003,13 @@
     {
       "id": "S447",
       "text": {
-        "en": "Wikipedia, 'Second Congo War' (read December 2026): from July 1994, 1.5 million Hutu refugees from Rwanda crossed into the Kivus, among them the perpetrators of the genocide; the war drew in nine African countries and about 25 armed groups; the Human Security Report Project of Simon Fraser University has challenged the International Rescue Committee's toll of 5.4 million.",
-        "zh": "维基百科《第二次刚果战争》（2026 年 12 月阅读）：1994 年 7 月起，150 万卢旺达胡图难民进入基伍，种族灭绝的凶手也混在其中；这场战争卷入了 9 个非洲国家和约 25 个武装团体；西蒙·弗雷泽大学的“人类安全报告项目”质疑国际救援委员会 540 万的数字。"
+        "en": "Coralie Pierret, 'In eastern DRC, the wounds of the genocide in Rwanda are still raw', Le Monde, 11 April 2024; U.S. Committee for Refugees, World Refugee Survey 1999 – Democratic Republic of the Congo; Human Security Report Project, The Shrinking Costs of War (2009 pre-publication text), chapter 3.",
+        "zh": "科拉莉·皮埃雷《在刚果（金）东部，卢旺达种族灭绝的伤口依然未愈》，《世界报》，2024 年 4 月 11 日；美国难民委员会《1999 年世界难民调查——刚果民主共和国》；人类安全报告项目《战争代价的缩小》（2009 年预出版稿），第三章。"
       },
-      "url": "https://en.wikipedia.org/wiki/Second_Congo_War",
+      "url": "https://www.gisf.ngo/wp-content/uploads/2014/09/0286-Mack-et-al-2009-The-shrinking-cost-of-war.pdf",
       "note": {
-        "en": "As summarised by Wikipedia; the Human Security Report 2009/2010 itself was not read, so its lower figure is not given here.",
-        "zh": "据维基百科转述；《人类安全报告 2009/2010》原文未读，所以本书不写它给出的较低数字。"
+        "en": "Read the relevant Le Monde paragraphs (https://www.lemonde.fr/en/le-monde-africa/article/2024/04/11/in-eastern-drc-the-wounds-of-the-genocide-in-rwanda-are-still-raw_6668067_124.html) on 1.5 million mainly Hutu refugees entering Zaire; the survey's 'Renewed War' section (https://www.refworld.org/reference/annualreport/uscri/1999/en/15902) describes at least nine African states and opposing alliances; and the HSRP report's Congo chapter directly challenges the IRC baseline and early survey selection. The unused 25-armed-groups claim is omitted. HSRP's 863,000 estimate applies to May 2001–April 2007 and cannot be presented as a direct alternative for the IRC's 1998–2007 period.",
+        "zh": "阅读《世界报》有关 150 万、以胡图人为主的难民进入扎伊尔的段落，以及难民调查“战争再起”一节（网址见英文注），后者明确记载至少九个非洲国家及双方联盟；阅读人类安全报告的刚果章节，核对其对 IRC 基线和早期调查选点的批评。未使用的“25 个武装团体”不再保留。HSRP 的 86.3 万估计仅涵盖 2001 年 5 月至 2007 年 4 月，不能直接与 IRC 1998—2007 年数字并列为相同期间的区间。"
       }
     },
     {
@@ -2027,25 +2027,25 @@
     {
       "id": "S449",
       "text": {
-        "en": "Wikipedia, 'War in Darfur' (read December 2026): the war that began in 2003 caused the deaths of hundreds of thousands of civilians; in 2004 US Secretary of State Colin Powell described it as genocide; the International Criminal Court indicted President Omar al-Bashir for genocide, war crimes and crimes against humanity; the Janjaweed leader Ali Kushayb was convicted by the ICC of war crimes and crimes against humanity in 2025.",
-        "zh": "维基百科《达尔富尔战争》（2026 年 12 月阅读）：2003 年开始的战争造成数十万平民死亡；2004 年美国国务卿鲍威尔称之为种族灭绝；国际刑事法院以种族灭绝罪、战争罪和危害人类罪起诉总统巴希尔；金戈威德头目阿里·库沙卜 2025 年被国际刑事法院判定犯有战争罪和危害人类罪。"
+        "en": "UN News, 'Darfur: ICC convicts Janjaweed leader of war crimes and crimes against humanity', 6 October 2025, republished by Global Issues.; International Criminal Court, Al Bashir case information sheet (July 2021); United States, Comprehensive Peace in Sudan Act of 2004, Pub. L. 108-497, §3(15).",
+        "zh": "联合国新闻《达尔富尔：国际刑事法院判定金戈威德头目犯有战争罪和危害人类罪》，2025 年 10 月 6 日，全球议题网站转载。；国际刑事法院《巴希尔案资料表》（2021 年 7 月）；美国《2004 年苏丹全面和平法》公法 108-497，第 3(15) 条。"
       },
-      "url": "https://en.wikipedia.org/wiki/War_in_Darfur",
+      "url": "https://www.globalissues.org/news/2025/10/06/41250",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the full republished UN News report, the ICC case sheet (https://www.icc-cpi.int/sites/default/files/CaseInformationSheets/AlBashirEng.pdf) listing the 2009 and 2010 warrants including genocide allegations, and the full US law's findings (https://www.govinfo.gov/content/pkg/PLAW-108publ497/html/PLAW-108publ497.htm) recording Powell's 9 September 2004 determination. The death toll remains 'hundreds of thousands', as in UN News, rather than an invented precise count.",
+        "zh": "阅读联合国新闻转载全文、国际刑事法院案件资料表及美国法律相关条文全文（两项网址见英文注）。资料表列出 2009、2010 年逮捕令及种族灭绝指控；法律记载鲍威尔 2004 年 9 月 9 日的认定。死亡人数保留联合国新闻所说的“数十万”，不添加虚假精确数。"
       }
     },
     {
       "id": "S450",
       "text": {
-        "en": "Wikipedia, 'South Sudanese Civil War' (read December 2026): in the 2011 referendum 98% voted for independence and South Sudan became independent on 9 July 2011; by April 2018 the civil war that began in December 2013 had caused an estimated 400,000 deaths.",
-        "zh": "维基百科《南苏丹内战》（2026 年 12 月阅读）：2011 年公投中 98% 支持独立，南苏丹于 2011 年 7 月 9 日独立；2013 年 12 月开始的内战到 2018 年 4 月估计造成约 40 万人死亡。"
+        "en": "Francesco Checchi, Adrienne Testa, Abdihamid Warsame, Le Quach and Rachel Burns, Estimates of crisis-attributable mortality in South Sudan, December 2013–April 2018: A statistical analysis (London School of Hygiene & Tropical Medicine, September 2018), executive summary and results; UN Security Council, S/PRST/2011/3, 9 February 2011.",
+        "zh": "弗朗切斯科·凯基、阿德里安娜·泰斯塔、阿卜迪哈米德·瓦尔萨梅、勒·夸奇、雷切尔·伯恩斯《南苏丹 2013 年 12 月至 2018 年 4 月危机所致死亡估计：统计分析》（伦敦卫生与热带医学院，2018 年 9 月），执行摘要及结果。；联合国安理会主席声明 S/PRST/2011/3，2011 年 2 月 9 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/South_Sudanese_Civil_War",
+      "url": "https://www.lshtm.ac.uk/south-sudan-full-report",
       "note": {
-        "en": "The 400,000 figure is an estimate of deaths above the normal rate, made for 2013–2018 by researchers at the London School of Hygiene and Tropical Medicine, as cited by Wikipedia; their own page could not be opened.",
-        "zh": "40 万是伦敦卫生与热带医学院研究人员对 2013—2018 年“超额死亡”的估计，据维基百科转述；其原页面无法打开。"
+        "en": "Read the original report's executive summary, methods overview and mortality results: 383,000 excess deaths (about 400,000), including about 190,000 violent deaths, with uncertainty and likely child under-reporting; refugees abroad excluded. Also read the full Security Council presidential statement (https://documents.un.org/api/symbol/access?l=en&s=S%2FPRST%2F2011%2F3&t=pdf), which records 98.83 percent voting for independence, so the chapter's 98 percent is corrected to about 99 percent.",
+        "zh": "阅读原报告执行摘要、方法概述及死亡结果：超额死亡 38.3 万人（约 40 万），包括约 19 万暴力死亡；结果存在不确定性，儿童死亡可能漏报，且不包括境外难民。另读安理会主席声明全文（网址见英文注）：公投支持独立者为 98.83%，因此正文的 98% 应改为约 99%。"
       }
     },
     {
@@ -2059,13 +2059,13 @@
     {
       "id": "S452",
       "text": {
-        "en": "Wikipedia, 'Tigray war' (read December 2026): as of May 2023 the combined effect of violence, famine and lack of medical care had killed an estimated 162,000 to 378,000 people according to researchers at Ghent University, while the African Union mediator Olusegun Obasanjo said the war likely killed around 600,000; the Ethiopian Human Rights Commission and the UN human rights office carried out a joint investigation; Eritrean forces carried out the Axum massacre of about 720 to 800 civilians in November 2020, and in Mai Kadra about 600 civilians, mostly Amhara, were killed by militias and police loyal to the TPLF according to preliminary investigations by Amnesty International and the Ethiopian Human Rights Commission, though other refugees said Amhara militias were the perpetrators; peace was agreed in Pretoria in November 2022.",
-        "zh": "维基百科《提格雷战争》（2026 年 12 月阅读）：据根特大学研究人员估计，到 2023 年 5 月，暴力、饥荒和缺医少药共造成 16.2 万到 37.8 万人死亡；非盟调停人奥巴桑乔则说战争很可能造成约 60 万人死亡；埃塞俄比亚人权委员会与联合国人权高专办进行了联合调查；2020 年 11 月厄立特里亚军队在阿克苏姆屠杀约 720 到 800 名平民；据国际特赦组织和埃塞俄比亚人权委员会的初步调查，迈卡德拉约 600 名平民（多为阿姆哈拉人）被效忠提格雷人民解放阵线的民兵和警察杀害，但另一些难民说凶手是阿姆哈拉民兵；2022 年 11 月在比勒陀利亚达成和平协议。"
+        "en": "Emnet Negash, 'Updated assessment of civilian starvation deaths during the Tigray war', 24 May 2023, reproduced by Martin Plaut; Ethiopian Human Rights Commission/OHCHR, 'Tigray conflict: Report calls for accountability for violations and abuses by all parties', 3 November 2021; Amnesty International, Ethiopia: The Massacre in Axum, AFR 25/3730/2021, 26 February 2021.",
+        "zh": "埃姆内特·内加什《提格雷战争平民饥饿死亡人数的更新估计》，2023 年 5 月 24 日，马丁·普劳特转载；埃塞俄比亚人权委员会与联合国人权高专办《提格雷冲突：报告呼吁追究各方违法行为》，2021 年 11 月 3 日；国际特赦组织《埃塞俄比亚：阿克苏姆大屠杀》，AFR 25/3730/2021，2021 年 2 月 26 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/Tigray_war",
+      "url": "https://martinplaut.com/2023/05/24/updated-assessment-of-civilian-starvation-deaths-during-the-tigray-war/",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the researcher's full updated calculation: 162,000–378,000 civilian deaths in Tigray from direct killings, famine and loss of healthcare, revising an earlier model. Read the joint investigators' published findings (https://ehrc.org/tigray-conflict-report-calls-for-accountability-for-violations-and-abuses-by-all-parties/) on violations by all sides, the Mai Kadra killings and reprisals against Tigrayans. Also read Amnesty's original report, pp. 4–5, 10–18 and 23 (https://www.amnesty.org/en/wp-content/uploads/2021/05/AFR2537302021ENGLISH.pdf), which estimates hundreds killed in Axum on 28–29 November 2020; it says a precise total could not be calculated.",
+        "zh": "阅读研究者更新估算全文：提格雷平民死于直接杀害、饥荒及医疗中断的共 16.2 万至 37.8 万人，修正了此前模型。阅读联合调查机构发布的结论（网址见英文注），核对各方违法及迈卡德拉屠杀、针对提格雷人的报复。另读国际特赦组织原报告第 4—5、10—18、23 页（网址见英文注）：2020 年 11 月 28—29 日阿克苏姆有数百人被杀，无法计算精确总数。"
       }
     },
     {
@@ -2083,61 +2083,61 @@
     {
       "id": "S454",
       "text": {
-        "en": "Wikipedia, 'Siege of El Fasher' and 'Sudanese civil war (2023–present)' (read December 2026): the war between the Sudanese Armed Forces and the Rapid Support Forces began on 15 April 2023; after a siege of more than two years the RSF took full control of El Fasher on 26 October 2025 and killed tens of thousands in the massacre that followed; the war has become one of the largest displacement crises in recent history.",
-        "zh": "维基百科《法希尔围城》《苏丹内战（2023— ）》（2026 年 12 月阅读）：苏丹武装部队与快速支援部队的战争于 2023 年 4 月 15 日爆发；经过两年多的围困，快速支援部队于 2025 年 10 月 26 日完全控制法希尔，随后的屠杀杀害了数以万计的人；这场战争成为近年来最大的流离失所危机之一。"
+        "en": "Office of the UN High Commissioner for Human Rights, 'They were shooting us like animals': RSF final offensive and capture of besieged El Fasher (24–30 October 2025), 13 February 2026, §§19, 27–30 and 40.",
+        "zh": "联合国人权高专办《“他们像猎杀动物一样向我们开枪”：快速支援部队的最后进攻及攻占被围困的法希尔（2025 年 10 月 24—30 日）》，2026 年 2 月 13 日，第 19、27—30、40 段。"
       },
-      "url": "https://en.wikipedia.org/wiki/Siege_of_El_Fasher",
+      "url": "https://sudan.un.org/sites/default/files/2026-02/2026-02-13-rsf-offensive-fasher-capture-1-en.pdf",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the original OHCHR report. It dates the siege to May 2024 (18 months), the final offensive to 24 October 2025, the RSF capture announcement to 26 October, and full control to 28 October. It documents over 6,000 people killed from 25 to 27 October, including at least 4,400 inside the city and 1,600 on escape routes. 'More than two years' of siege is incorrect. The report notes civilians and persons hors de combat among the victims; its documented total is a minimum, not an estimate of the entire toll.",
+        "zh": "阅读联合国人权高专办原报告：围城自 2024 年 5 月开始，历时约 18 个月；最后进攻从 2025 年 10 月 24 日开始，快速支援部队 26 日宣布攻城，28 日完全控制。报告记录 25 至 27 日超过 6,000 人被杀，其中至少 4,400 人在城内，1,600 人在逃离途中。原先“两年多”围城不准确。受害者包括平民及失去战斗能力者；这是已记录的最低数，并非总死亡估计。"
       }
     },
     {
       "id": "S455",
       "text": {
-        "en": "Wikipedia, 'African Continental Free Trade Area' (read December 2026): the agreement establishing the area has 43 parties and another 11 signatories; trading under it officially began on 1 January 2021; it spans 1.3 billion people.",
-        "zh": "维基百科《非洲大陆自由贸易区》（2026 年 12 月阅读）：建立自贸区的协定有 43 个缔约方，另有 11 个签署方；自贸区的贸易于 2021 年 1 月 1 日正式启动；覆盖 13 亿人口。"
+        "en": "World Bank and AfCFTA Secretariat, 'Free Trade Pact Could Help Lift Up to 50 Million Africans from Extreme Poverty', 30 June 2022.",
+        "zh": "世界银行与非洲大陆自由贸易区秘书处《自由贸易协定可帮助最多 5,000 万非洲人摆脱极端贫困》，2022 年 6 月 30 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/African_Continental_Free_Trade_Area",
+      "url": "https://www.worldbank.org/en/news/press-release/2022/06/30/free-trade-pact-could-help-lift-up-to-50-million-africans-from-extreme-poverty",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the full release accompanying their joint report: the AfCFTA's first phase took effect in January 2021 and its market includes more than 1.3 billion people. The chapter uses a rounded population and no forecasts. Unused, time-sensitive counts of parties and signatories have been removed from the old citation.",
+        "zh": "阅读联合研究发布稿全文：自贸区第一阶段于 2021 年 1 月生效，市场人口超过 13 亿。正文只用取整人口，没有引用预测；旧条目中未被正文使用、且随时间变化的缔约方和签署方数量不再保留。"
       }
     },
     {
       "id": "S456",
       "text": {
-        "en": "Wikipedia, 'Somaliland' (read December 2026): on 26 December 2025 Israel became the first UN member state to formally recognise Somaliland as an independent state; after the Las Anod conflict that began in 2022, Somaliland lost a large part of its eastern territory to pro-union forces who set up the SSC-Khatumo administration.",
-        "zh": "维基百科《索马里兰》（2026 年 12 月阅读）：2025 年 12 月 26 日，以色列成为第一个正式承认索马里兰为独立国家的联合国会员国；2022 年拉斯阿诺德冲突之后，索马里兰东部大片地区被主张统一的武装夺取，当地成立了 SSC—卡图莫政权。"
+        "en": "Faisal Ali, 'Israel becomes first country to recognise Somaliland', Al Jazeera, 26 December 2025; European Union Agency for Asylum, Somalia – Security situation, §2.7, June 2026.",
+        "zh": "费萨尔·阿里《以色列成为第一个承认索马里兰的国家》，半岛电视台，2025 年 12 月 26 日；欧盟庇护机构《索马里——安全局势》第 2.7 节，2026 年 6 月。"
       },
-      "url": "https://en.wikipedia.org/wiki/Somaliland",
+      "url": "https://www.euaa.europa.eu/somalia-security-situation/27-sool-sanaag-cayn-and-north-eastern-state-nes",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the full Al Jazeera article (https://www.aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland) and EUAA section. Israel recognised Somaliland on 26 December 2025; Somalia rejected this. EUAA dates armed conflict at Las Anod to February 2023, following protests in late 2022, and SSC-Khaatumo control of Las Anod to August 2023. Thus 'conflict began in 2022' needs qualification as protests rather than armed conflict.",
+        "zh": "阅读半岛电视台全文（网址见英文注）及欧盟庇护机构本节。以色列于 2025 年 12 月 26 日承认索马里兰，索马里反对。欧盟报告区分 2022 年底的抗议与 2023 年 2 月开始的武装冲突，SSC-Khaatumo 于 2023 年 8 月控制拉斯阿诺德；不能把 2022 年直接写成武装冲突起点。"
       }
     },
     {
       "id": "S457",
       "text": {
-        "en": "Wikipedia, 'M23 campaign (2022–present)' (read December 2026): M23, with alleged Rwandan backing, captured all of Goma by 30 January 2025 and took Bukavu by 16 February 2025.",
-        "zh": "维基百科《M23 攻势（2022— ）》（2026 年 12 月阅读）：据称得到卢旺达支持的 M23 到 2025 年 1 月 30 日占领整个戈马，2 月 16 日前攻占布卡武。"
+        "en": "UN Security Council, resolution 2773 (2025), S/RES/2773 (2025), adopted 21 February 2025.",
+        "zh": "联合国安理会第 2773（2025）号决议，S/RES/2773 (2025)，2025 年 2 月 21 日通过。"
       },
-      "url": "https://en.wikipedia.org/wiki/M23_campaign_(2022%E2%80%93present)",
+      "url": "https://mandates.un.org/mandate/S/RES/2773%282025%29",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the resolution’s operative paragraphs in the United Nations Mandate Registry, especially paragraphs 1–4. Paragraph 1 dates M23 control of Goma to 28 January and Bukavu to 14 February 2025 and condemns Rwanda Defence Forces support; paragraph 4 demands their withdrawal. These dates match the chapter and event data, replacing the old entry’s 30 January and 16 February. The document-PDF endpoints were access-blocked on rechecking; the citation links the readable official text.",
+        "zh": "已读联合国授权任务登记库中决议的执行条款，重点第 1—4 段。第 1 段把 M23 控制戈马、布卡武分别记为 2025 年 1 月 28 日、2 月 14 日，并谴责卢旺达国防军支持；第 4 段要求其撤军。日期与正文及事件数据一致，取代原条目中的 1 月 30 日、2 月 16 日。复查时文件 PDF 端点被阻挡，所引网址为可读官方文本。"
       }
     },
     {
       "id": "S458",
       "text": {
-        "en": "Wikipedia, 'Alliance of Sahel States' (read December 2026): Mali, Burkina Faso and Niger, all under military governments, formed the alliance and left the Economic Community of West African States (ECOWAS) in 2025; Burkina Faso ended its military agreement with France in January 2023 and Niger's military government demanded the withdrawal of 1,500 French troops in July 2023.",
-        "zh": "维基百科《萨赫勒国家联盟》（2026 年 12 月阅读）：马里、布基纳法索和尼日尔三个军政府组成联盟，并于 2025 年退出西非国家经济共同体；布基纳法索于 2023 年 1 月终止与法国的军事协定，尼日尔军政府于 2023 年 7 月要求 1,500 名法军撤离。"
+        "en": "ECOWAS Commission, Press Statement on the withdrawal of Burkina Faso, the Republic of Mali and the Republic of Niger, 29 January 2025.",
+        "zh": "西非国家经济共同体委员会《关于布基纳法索、马里共和国及尼日尔共和国退出的新闻声明》，2025 年 1 月 29 日。"
       },
-      "url": "https://en.wikipedia.org/wiki/Alliance_of_Sahel_States",
+      "url": "https://www.ecowas.int/wp-content/uploads/2025/01/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the one-page official statement: withdrawal of all three states became effective on 29 January 2025. It also temporarily preserves passport, trade and movement arrangements. The old citation's unused French troop and military-agreement claims are omitted.",
+        "zh": "阅读官方一页声明全文：三国退出于 2025 年 1 月 29 日生效，同时暂时保留护照、贸易和人员流动安排。旧条目中未被正文使用的法军及军事协定说法不再保留。"
       }
     },
     {
@@ -2155,13 +2155,13 @@
     {
       "id": "S460",
       "text": {
-        "en": "Wikipedia, 'First Congo War' (read December 2026): the AFDL rebellion, with Rwandan and Ugandan troops, began in the Kivus in 1996; its northern column took Kisangani, Boende and Mbandaka, the southern Bakwanga and Kikwit, and it reached Kinshasa in mid-May 1997; the AFDL massacred tens of thousands of Hutu refugees, as at Tingi-Tingi near Kisangani.",
-        "zh": "维基百科《第一次刚果战争》（2026 年 12 月阅读）：在卢旺达和乌干达军队参与下，刚果解放民主力量联盟 1996 年在基伍起事；北路攻取基桑加尼、博恩德和姆班达卡，南路攻取巴夸加和基奎特，1997 年 5 月中旬到达金沙萨；联盟武装屠杀了数以万计的胡图难民，基桑加尼附近的廷吉—廷吉就是一例。"
+        "en": "Human Rights Watch, Lasting Wounds: Consequences of Genocide and War for Rwanda’s Children, vol. 15, no. 6(A), March 2003, background, pp. 6–7; OHCHR, Democratic Republic of the Congo, 1993–2003: Report of the Mapping Exercise, August 2010, §§178–180, 234–237, 244 and 258–263 (English translation).",
+        "zh": "人权观察《持久的创伤：种族灭绝与战争对卢旺达儿童的后果》，第 15 卷第 6(A) 号，2003 年 3 月，背景部分第 6—7 页；联合国人权高专办《刚果民主共和国 1993—2003 年：人权侵害测绘报告》，2010 年 8 月，第 178—180、234—237、244、258—263 段（英译本）。"
       },
-      "url": "https://en.wikipedia.org/wiki/First_Congo_War",
+      "url": "https://www.hrw.org/reports/pdfs/r/rwanda/rwanda0403.pdf",
       "note": {
-        "en": "As summarised by Wikipedia (read December 2026); the works it cites were not read.",
-        "zh": "据维基百科转述（2026 年 12 月阅读）；未读其所引原著。"
+        "en": "Read the report’s original background text, which attributes tens of thousands of civilian killings to Rwandan forces during the destruction of the camps and subsequent pursuit; this is a countrywide estimate, not a Tingi-Tingi death count. Also read the Mapping Report’s original sections on the 1996 intervention, the western advance and Tingi-Tingi: the remaining camp occupants were killed on 1 March 1997; the text confirms AFDL/APR presence at Walikale, Kisangani, Boende and Mbandaka and entry into Kinshasa on 17 May. The movement line remains a schematic sequence of those places, not a documented single marching itinerary. Readable UN-report PDF mirror: https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/DRC_MAPPING_REPORT_FINAL_Aug%202010.pdf .",
+        "zh": "已读人权观察报告的背景原文：卢旺达军队摧毁难民营并随后追剿，杀害数以万计平民；这是全国范围的估计，不是廷吉—廷吉一地的死亡人数。另已读联合国测绘报告中 1996 年干预、西进及廷吉—廷吉的原文段落：1997 年 3 月 1 日营中未及离开者遭杀害；报告确认联盟与卢旺达军队在瓦利卡莱、基桑加尼、博恩德、姆班达卡的活动，以及 5 月 17 日进入金沙萨。地图箭头仍是这些地点的示意串联，不是有据可查的单支部队行军轨迹。所读联合国报告 PDF 镜像：https://www.securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/DRC_MAPPING_REPORT_FINAL_Aug%202010.pdf 。"
       }
     },
     {
@@ -2267,13 +2267,13 @@
     {
       "id": "S1556",
       "text": {
-        "en": "Abdoulaye Bah, 'In Madagascar, people remember one of the deadliest French colonial wars in history', Global Voices, 9 April 2017 (read December 2026): the historian Jean Fremigacci holds that those killed in the uprising did not exceed 10,000 (including 140 white people) and that, with deaths from hunger and disease in the insurgent zones, the total was probably around 20,000 to 30,000; the High Commissioner had claimed over 100,000 dead and figures quoted in the National Assembly were around 80,000.",
-        "zh": "阿卜杜拉耶·巴《马达加斯加人纪念法国最惨烈的殖民战争之一》，全球之声，2017 年 4 月 9 日（2026 年 12 月阅读）：历史学家让·弗雷米加奇认为起义中被杀者不超过 1 万人（含 140 名白人），加上起义区死于饥饿和疾病的人，总数大约 2 万到 3 万；当时的高级专员称死亡超过 10 万，国民议会引用的数字约 8 万。"
+        "en": "Jean Fremigacci, “Madagascar 1947 : mythes persistants et non-dits d’une insurrection”, Tsingy 23 (2020), pp. 7–20, especially p. 20; online 21 August 2025, doi:10.61736/tsingy.474.",
+        "zh": "让·弗雷米加奇《马达加斯加 1947：起义的顽固神话与未言之事》，《Tsingy》第 23 期（2020 年），第 7—20 页，重点第 20 页；2025 年 8 月 21 日上线，doi:10.61736/tsingy.474。"
       },
-      "url": "https://globalvoices.org/2017/04/09/in-madagascar-people-remember-one-of-the-deadliest-french-colonial-wars-in-history/",
+      "url": "https://tsingy.univ-reunion.fr/474?file=1",
       "note": {
-        "en": "A translated blog article summarising Fremigacci; his own work was not read.",
-        "zh": "转述弗雷米加奇的翻译博客文章，原著未读。"
+        "en": "Read the original research article’s casualty analysis on pp. 19–20, beyond its abstract. From provincial archives and fieldwork, Fremigacci estimates 30,000–40,000 deaths, no more than 10,000 violent, with malnutrition and disease accounting for roughly three quarters. His treatment also explains how an early official 80,000 estimate arose from treating absent people as dead. The chapter’s blog-derived lower bound of 20,000 is replaced by 30,000.",
+        "zh": "已读原研究文章第 19—20 页的死亡分析，而非摘要。作者依据省级档案与田野调查，估计死亡三万至四万，暴力致死不超过一万，营养不良与疾病约占四分之三；并说明早期官方八万估计如何把下落未明者当作死者。正文由博客转述而来的两万下限改为三万。"
       }
     },
     {
@@ -2319,10 +2319,14 @@
     {
       "id": "S1502",
       "text": {
-        "en": "UN News, ''Like a scene out of a horror movie': UN report warns of war crimes in Sudan's El Fasher', 13 February 2026 (read December 2026): the UN human rights office documented more than 6,000 killings in the first three days of the Rapid Support Forces' offensive on El Fasher in October 2025, and says the overall toll is undoubtedly significantly higher; about 500 people were reportedly killed at the Al-Rashid dormitory on 26 October; the report describes possible war crimes and crimes against humanity.",
-        "zh": "联合国新闻《“就像恐怖电影里的场景”：联合国报告警告苏丹法希尔发生战争罪》，2026 年 2 月 13 日（2026 年 12 月阅读）：联合国人权办公室记录到，2025 年 10 月快速支援部队进攻法希尔的头三天里有 6,000 多人被杀，并说总死亡人数无疑要高得多；据报 10 月 26 日拉希德宿舍一处就约有 500 人被杀；报告描述了可能构成战争罪和危害人类罪的行为。"
+        "en": "Office of the UN High Commissioner for Human Rights, 'They were shooting us like animals': RSF final offensive and capture of besieged El Fasher (24–30 October 2025), 13 February 2026, §§19, 27–30 and 40.",
+        "zh": "联合国人权高专办《“他们像猎杀动物一样向我们开枪”：快速支援部队的最后进攻及攻占被围困的法希尔（2025 年 10 月 24—30 日）》，2026 年 2 月 13 日，第 19、27—30、40 段。"
       },
-      "url": "https://news.un.org/en/story/2026/02/1166960"
+      "url": "https://sudan.un.org/sites/default/files/2026-02/2026-02-13-rsf-offensive-fasher-capture-1-en.pdf",
+      "note": {
+        "en": "Read the original OHCHR report. It dates the siege to May 2024 (18 months), the final offensive to 24 October 2025, the RSF capture announcement to 26 October, and full control to 28 October. It documents over 6,000 people killed from 25 to 27 October, including at least 4,400 inside the city and 1,600 on escape routes. 'More than two years' of siege is incorrect. The report notes civilians and persons hors de combat among the victims; its documented total is a minimum, not an estimate of the entire toll.",
+        "zh": "阅读联合国人权高专办原报告：围城自 2024 年 5 月开始，历时约 18 个月；最后进攻从 2025 年 10 月 24 日开始，快速支援部队 26 日宣布攻城，28 日完全控制。报告记录 25 至 27 日超过 6,000 人被杀，其中至少 4,400 人在城内，1,600 人在逃离途中。原先“两年多”围城不准确。受害者包括平民及失去战斗能力者；这是已记录的最低数，并非总死亡估计。"
+      }
     },
     {
       "id": "S1503",
@@ -2379,13 +2383,13 @@
     {
       "id": "S1509",
       "text": {
-        "en": "Amnesty International, 'Open letter from Amnesty International to His Excellency the President Robert Mugabe', news service 92/97, AI index AFR 46/03/97, 23 May 1997 (read December 2026): quoting press excerpts of 'Breaking the Silence, Building True Peace', the report on Matabeleland and the Midlands 1980–1988 by the Catholic Commission for Justice and Peace and the Legal Resources Foundation, it says the report estimates more than 3,000 extrajudicial executions, hundreds of 'disappearances', more than 7,000 beatings or cases of torture and more than 10,000 arbitrary detentions; most killings and 'disappearances' were committed by government forces, most notably the army's Fifth Brigade.",
-        "zh": "国际特赦组织《致罗伯特·穆加贝总统阁下的公开信》，新闻稿 92/97，文件号 AFR 46/03/97，1997 年 5 月 23 日（2026 年 12 月阅读）：信中引用天主教正义与和平委员会和法律资源基金会关于 1980—1988 年马塔贝莱兰和中部省动乱的报告《打破沉默，建立真正的和平》的媒体摘录，说报告估计有 3,000 多人遭法外处决，数百人“失踪”，7,000 多人遭殴打或酷刑，1 万多人被任意拘押；多数杀害和“失踪”是政府部队所为，尤其是陆军第五旅。"
+        "en": "Catholic Commission for Justice and Peace in Zimbabwe and Legal Resources Foundation, Breaking the Silence, Building True Peace: A Report on the Disturbances in Matabeleland and the Midlands, 1980–1988 (1997), 'The Dissidents' and 'Dead and Missing', readable transcription hosted by Zimbabwe Human Rights Organisation; Collium Banda, 'Unjust forgetting? Vosloo’s just memory and Mnangagwa’s forgetting in violently ruled Zimbabwe', HTS Theological Studies 79(2) (2023), doi:10.4102/hts.v79i2.8551.",
+        "zh": "津巴布韦天主教正义与和平委员会、法律资源基金会《打破沉默，建立真正的和平：马塔贝莱兰及中部省 1980—1988 年动乱报告》（1997），“异见武装”及“死者与失踪者”，津巴布韦人权组织提供文字版；科利厄姆·班达《不公正的遗忘？沃斯卢的公正记忆与暴力统治下津巴布韦姆南加古瓦的遗忘》，《HTS 神学研究》79(2)（2023），doi:10.4102/hts.v79i2.8551。"
       },
-      "url": "https://www.amnesty.org/es/wp-content/uploads/2021/06/afr460031997en.pdf",
+      "url": "https://www.zhro.org.uk/human-rights-uk/gukurahundi/23-catholic-commission-for-justice-and-peace-in-zimbabwe-march-1997",
       "note": {
-        "en": "The church report itself was not read; Amnesty quotes it from press excerpts.",
-        "zh": "教会报告原文未读；国际特赦组织依据的是媒体摘录。"
+        "en": "Read the actual 1997 report's historical and casualty sections in transcription: 2,052 confirmed dead/missing, a final minimum of 3,000 dead/missing, and a cautious estimate of 3,750, possibly higher. These are not all proven executions by the Fifth Brigade. Its 700–800 killed by dissidents is explicitly a government figure questioned by the report's local research. Also read Banda's full article (https://www.scielo.org.za/scielo.php?pid=S0259-94222023000200040&script=sci_arttext), which uses an estimated 20,000 civilians, and records Mugabe's 'moment of madness' response. Replace 'more than 20,000' with 'about 20,000' and identify the disputed government count.",
+        "zh": "阅读 1997 年原报告文字版的历史及伤亡章节：确认死亡或失踪 2,052 人，最终最低估计为 3,000 人，谨慎推算为 3,750 人，并可能更高。这不能全部写成第五旅未经审判杀害者。异见武装杀害 700 至 800 人明确是政府数字，报告依据地方调查提出质疑。另读班达论文全文（网址见英文注），该文使用约 2 万平民死亡的估计，并记述穆加贝“一时疯狂”的说法。“2 万以上”应改为“约 2 万”，700 至 800 必须标明为有争议的政府估计。"
       }
     },
     {
@@ -2399,13 +2403,13 @@
     {
       "id": "S1511",
       "text": {
-        "en": "Wikipedia (English), 'Advisory opinion on Western Sahara' (read 11 December 2026): delivered on 16 October 1975; the Court found unanimously that the territory was not terra nullius when Spain colonised it, found by 14 votes to 2 legal ties of allegiance between the Sultan of Morocco and some of its tribes and by 15 to 1 legal ties with the 'Mauritanian entity', but no tie of territorial sovereignty that would affect self-determination through the free and genuine expression of the will of the peoples of the territory.",
-        "zh": "英文维基百科《西撒哈拉咨询意见》（2026 年 12 月 11 日阅读）：1975 年 10 月 16 日发表；法院一致认为该领土被西班牙殖民时并非无主地，以 14 票对 2 票认定摩洛哥苏丹与当地部分部落之间有效忠的法律联系，以 15 票对 1 票认定与“毛里塔尼亚实体”有法律联系，但没有足以影响该领土人民通过自由真实意愿实行自决的领土主权联系。"
+        "en": "International Court of Justice, Western Sahara, Advisory Opinion of 16 October 1975, I.C.J. Reports 1975, p. 12, paragraphs 162-163 (English text reproduced by Justia).",
+        "zh": "国际法院：《西撒哈拉》，1975 年 10 月 16 日咨询意见，《国际法院判例汇编》1975 年，第 12 页，第 162—163 段（Justia 收录的英文全文）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Advisory_opinion_on_Western_Sahara",
+      "url": "https://law.justia.com/cases/foreign/international/1975-icj-rep-12.html",
       "note": {
-        "en": "Wikipedia only; the Court's own website refused automated reading.",
-        "zh": "仅维基百科；国际法院网站拒绝自动读取。"
+        "en": "Read the concluding reasoning and operative paragraph in the full judgment transcription, especially paragraphs 150-163. Paragraph 163 unanimously rejects terra nullius; the legal-ties findings are 14-2 for Morocco and 15-1 for the Mauritanian entity. Paragraph 162 distinguishes allegiance and land-use ties from territorial sovereignty and preserves self-determination. The Court-hosted PDF was access-blocked; this citation is to the readable primary-text reproduction.",
+        "zh": "阅读了判决全文转录中的结论论证及主文，重点为第 150—163 段。第 163 段一致否定“无主地”，认定法律联系的表决为摩洛哥 14 比 2、毛里塔尼亚实体 15 比 1；第 162 段区分效忠、土地使用联系与领土主权，保留人民自决原则。法院网站的 PDF 被阻挡；所引为可读的原文转载。"
       }
     },
     {
