@@ -11,7 +11,7 @@ sensitivity: open
 tags: [beyond-syllabus, americas, map]
 moe: []
 illustration: americas-states
-status: draft
+status: published
 datePrecision: year
 # World basemap like europe-states (decision 4, §0.1-3); maps from scripts/geo/americas-states/ (SOURCES-GEO.md).
 basemap: { maxZoom: 8 }

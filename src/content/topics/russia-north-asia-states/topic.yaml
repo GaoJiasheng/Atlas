@@ -11,7 +11,7 @@ sensitivity: open
 tags: [beyond-syllabus, asia, europe, map]
 moe: []
 illustration: russia-north-asia-states
-status: draft
+status: published
 datePrecision: year                 # dates are years (readout, bar labels, URL t=); docs/92 decision 15
 # World basemap (docs/92 decision 4): the topic crosses the antimeridian (Chukotka, Alaska), which a regional plate cannot.
 basemap: { maxZoom: 8 }

@@ -11,7 +11,7 @@ sensitivity: open
 tags: [beyond-syllabus, africa, map]
 moe: []
 illustration: africa-states
-status: draft
+status: published
 datePrecision: year                 # dates are years (readout, bar labels, URL t=)
 # World basemap like ww1 / ww2 / europe-states (spec decision 5); maps from scripts/geo/africa-states/ (SOURCES-GEO.md).
 basemap: { maxZoom: 8 }

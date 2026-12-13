@@ -11,7 +11,7 @@ sensitivity: open
 tags: [beyond-syllabus, oceania, map]
 moe: []
 illustration: oceania-states
-status: draft
+status: published
 datePrecision: year                 # dates are years (readout, bar labels, URL t=)
 basemap: { maxZoom: 8 }             # world basemap: a regional plate cannot cross 180° (docs/93 decision 4)
 colorBy: entity
