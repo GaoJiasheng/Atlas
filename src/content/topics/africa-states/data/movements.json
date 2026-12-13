@@ -287,7 +287,6 @@
       "en": "Moroccan army across the Sahara, 1590–1591 (approximate)",
       "zh": "摩洛哥军队穿越撒哈拉，1590—1591（示意）"
     },
-    "strength": 4000,
     "path": {
       "type": "LineString",
       "coordinates": [
@@ -681,7 +680,6 @@
     "to": "1936-05-05",
     "holder": "italy",
     "kind": "land",
-    "strength": 200000,
     "linger": "1936-12-31",
     "label": {
       "en": "Italian northern army: Eritrea to Addis Ababa (approximate)",

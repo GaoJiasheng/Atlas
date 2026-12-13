@@ -399,25 +399,25 @@
     {
       "id": "S26",
       "text": {
-        "en": "Wikipedia, 'Pā': pā sites occur mainly in the North Island of New Zealand, north of Lake Taupō; over 5,000 sites have been located; they are known from around 500 years ago.",
-        "zh": "维基百科《帕》：帕（筑垒村寨）遗址主要分布在新西兰北岛陶波湖以北，已找到 5000 多处；最早的约在 500 年前。"
+        "en": "Te Ruapekapeka Trust and New Zealand Department of Conservation, “Pre-musket Māori Pā (Fortifications)”, Te Ruapekapeka heritage-site interpretation.",
+        "zh": "Te Ruapekapeka 信托与新西兰保护部《火枪出现以前的毛利帕（防御工事）》，特鲁阿佩卡佩卡历史遗址解说。"
       },
-      "url": "https://en.wikipedia.org/wiki/P%C4%81",
+      "url": "https://www.ruapekapeka.co.nz/maori-warfare/pre-musket-maori-pa/",
       "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
+        "en": "Read the account of traditional fortifications, settlement and food storage. It gives at least 5,000 pā in New Zealand, most built from about 1500 over roughly three centuries. The chapter now says “at least”, matching the source rather than “more than”.",
+        "zh": "已读传统防御工事、聚落及储粮的记述。正文称新西兰至少有 5000 处帕，大多数建于约 1500 年起的约三个世纪内。章节改为“至少”，与来源一致，不再写“多处”。"
       }
     },
     {
       "id": "S27",
       "text": {
-        "en": "Wikipedia, 'Rai stones': large stone discs quarried mainly on Palau and carried to Yap; around 6,000 large rai stones are on Yap today; the largest weighs about 4,000 kg.",
-        "zh": "维基百科《石币》：大石盘主要在帕劳开采后运回雅浦；今天雅浦岛上约有 6000 块大石币，最大的约重 4000 公斤。"
+        "en": "Thomas Lautz, “The world’s most curious money? Huge stone discs used on the Micronesian island of Yap”, in Reiner Cunz (ed.), Money and Identity: Lectures about History, Design and Museology of Money, ICOMON Seoul 2004 proceedings (Hannover, 2007), pp. 105–127, especially pp. 107, 119–120.",
+        "zh": "Thomas Lautz《世界上最奇特的钱？密克罗尼西亚雅浦岛使用的巨大石盘》，载 Reiner Cunz 编《钱币与认同：历史、设计与钱币博物馆学讲演》，ICOMON 2004 年首尔会议论文集（汉诺威，2007），第 105—127 页，重点为第 107、119—120 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Rai_stones",
+      "url": "https://icomon.mini.icom.museum/wp-content/uploads/sites/20/2018/12/The_world_s_most_curious_money___Huge_stone_discs_used_on_the_Micronesian_island_of_Yap.pdf",
       "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
+        "en": "Read the museum curator’s field-study paper, including the surviving-stone estimate and Palau quarrying and raft transport. Page 107 gives about 6,000 or 7,000 stones. The chapter now attributes 6,000–7,000 to this 2007 account; it does not present an old estimate as a present-day census. The unused Wikipedia claim about a 4,000 kg largest stone is not retained.",
+        "zh": "已读这位博物馆馆长的田野研究论文，包括现存石币估计、帕劳采石与木筏运输。第 107 页称约有 6000 或 7000 块石币。章节改为注明出处年份的 6000—7000 块，不把旧估计当作今日普查。不再保留未用于正文的维基百科“最大石币重 4000 公斤”说法。"
       }
     },
     {
@@ -455,13 +455,13 @@
     {
       "id": "S31",
       "text": {
-        "en": "Wikipedia, 'Abel Tasman': Tasman sighted the west coast of Tasmania on 24 November 1642 and the north-west coast of New Zealand on 13 December; in December 1642 the expedition anchored off today's Golden Bay; Māori in a waka attacked sailors rowing between the ships and four sailors were killed; on the way back to Batavia he reached the Tongan islands on 20 January 1643 and passed through Fiji.",
-        "zh": "维基百科《阿贝尔·塔斯曼》：1642 年 11 月 24 日塔斯曼望见塔斯马尼亚西岸，12 月 13 日望见新西兰西北岸；1642 年 12 月船队在今天的金湾外下锚；毛利人驾独木舟袭击了在两船之间划艇的水手，4 名水手被杀；返航巴达维亚途中，他于 1643 年 1 月 20 日到达汤加群岛，又经过斐济。"
+        "en": "Charles Andrew Sharp, “Tasman, Abel Janszoon”, An Encyclopaedia of New Zealand (1966), Te Ara online edition; Australian National Maritime Museum, “Abel Tasman – Where did they go?”.",
+        "zh": "Charles Andrew Sharp《阿贝尔·扬松·塔斯曼》，《新西兰百科全书》（1966），Te Ara 在线版；澳大利亚国家海事博物馆《阿贝尔·塔斯曼去了哪里？》。"
       },
-      "url": "https://en.wikipedia.org/wiki/Abel_Tasman",
+      "url": "https://teara.govt.nz/en/1966/26280/print",
       "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
+        "en": "Read Sharp’s voyage account: New Zealand sighted on 13 December 1642, four boat occupants killed on 19 December, no New Zealand landing, then Tonga and Fiji. Also read the maritime museum’s route and encounter sections: https://www.sea.museum/en/learn/resource/navigators/abel-tasman/where-did-they-go . The citation is used for the Mohua event; the former entry’s unused exact Tasmania and Tonga landfall dates are not repeated.",
+        "zh": "已读 Sharp 的航行记述：1642 年 12 月 13 日望见新西兰，19 日小艇上四人被杀，未在新西兰登陆，之后驶往汤加与斐济。另读海事博物馆的航线及接触章节：https://www.sea.museum/en/learn/resource/navigators/abel-tasman/where-did-they-go 。本条用于莫华事件，不再复述旧条目中未用于正文的塔斯马尼亚、汤加精确抵达日。"
       }
     },
     {
@@ -487,13 +487,13 @@
     {
       "id": "S34",
       "text": {
-        "en": "Wikipedia, 'Jacob Roggeveen': reached Easter Island (Rapa Nui) on Easter Sunday, 5 April 1722, and reported 2,000–3,000 inhabitants; at Makatea he opened fire on a crowded beach after a violent encounter, and the Makateans ambushed a shore party and killed ten of his crew.",
-        "zh": "维基百科《雅各布·罗赫芬》：1722 年 4 月 5 日复活节到达复活节岛（拉帕努伊），报告岛上有 2000 至 3000 名居民；在马卡特阿岛，一次冲突后他向挤满人的海滩开火，马卡特阿人随后伏击登岸人员，杀死他的 10 名船员。"
+        "en": "Jan J. Boersema, “Revisiting the Collapse of Rapa Nui (Easter Island) through a Voyage of 18th-Century Journals”, in N. Cauwe and M. De Dapper (eds), Easter Island: Collapse or Transformation? A State of the Art (Royal Academy for Overseas Sciences and Royal Museums of Art and History, Brussels, 2015), pp. 153–175, table 1, p. 163; Nationaal Archief, “Pasen 1722”.",
+        "zh": "Jan J. Boersema《重读十八世纪航海日志，重新考察拉帕努伊（复活节岛）的崩溃》，载 N. Cauwe、M. De Dapper 编《复活节岛：崩溃还是转变？研究现状》（布鲁塞尔，比利时皇家海外科学院与皇家艺术及历史博物馆，2015），第 153—175 页，第 163 页表一；荷兰国家档案馆《1722 年复活节》。"
       },
-      "url": "https://en.wikipedia.org/wiki/Jacob_Roggeveen",
+      "url": "https://www.kaowarsom.be/documents/PUBLICATIONS/EASTER%20ISLAND_COLLAPSE_TRANSFORMATION.pdf",
       "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
+        "en": "Read Boersema’s comparison of voyage accounts and population table: Roggeveen and Bouman mention no population total; the “never exceed 3,000” estimate belongs to the Spanish expedition of 1770. Removed the event’s attribution of 2,000–3,000 inhabitants to Roggeveen. Read the Dutch national archive’s quotation of the Tienhoven log confirming the sighting and Easter Island name on 5 April 1722: https://www.nationaalarchief.nl/beleven/nieuws/pasen-1722 . The former entry’s unused Makatea claims are not retained.",
+        "zh": "已读 Boersema 对航海记述的比较及人口表：罗赫芬与 Bouman 没有给出人口总数；“不超过 3000 人”的估计属于 1770 年的西班牙考察队。删除事件中“罗赫芬报告 2000—3000 名居民”的归属。已读荷兰国家档案馆所引 Tienhoven 号日志，确认 1722 年 4 月 5 日望见岛屿并取名复活节岛：https://www.nationaalarchief.nl/beleven/nieuws/pasen-1722 。不再保留旧条目中未用于正文的马卡泰阿说法。"
       }
     },
     {
@@ -571,13 +571,13 @@
     {
       "id": "S42",
       "text": {
-        "en": "Wikipedia, 'Black War', section 'Deaths': Lyndall Ryan (2012) counts 878 Aboriginal people and 201 colonists killed in Tasmania between 1823 and 1834; Nicholas Clements estimates about 600 Aboriginal deaths from frontier violence in the east, 'as low as 400 or as high as 1,000', and 219 recorded colonist deaths from 1824 to 1831; martial law was declared in 1828; the 'Black Line' of October–November 1830 consisted of 2,200 men and captured two Aboriginal people and killed two.",
-        "zh": "维基百科《黑色战争》“死亡”一节：林德尔·瑞安（2012）统计 1823 到 1834 年塔斯马尼亚有 878 名原住民和 201 名殖民者被杀；尼古拉斯·克莱门茨估计东部边疆暴力造成约 600 名原住民死亡，“少则 400，多则 1000”，1824 到 1831 年有记录的殖民者死亡为 219 人；1828 年宣布戒严；1830 年 10—11 月的“黑线”行动出动 2200 人，只抓到两名原住民、打死两人。"
+        "en": "Roger Byard and Hamish Maxwell-Stewart, “Estimating early contact-era populations for lutruwita (Tasmania)”, Asia-Pacific Economic History Review 64 (2024), pp. 72–93, especially p. 89, doi:10.1111/aehr.12282; University of New England repository copy.",
+        "zh": "Roger Byard、Hamish Maxwell-Stewart《估算接触初期卢特鲁维塔（塔斯马尼亚）的人口》，《亚太经济史评论》64（2024），第 72—93 页，重点为第 89 页，doi:10.1111/aehr.12282；新英格兰大学馆藏本。"
       },
-      "url": "https://en.wikipedia.org/wiki/Black_War",
+      "url": "https://rune.une.edu.au/server/api/core/bitstreams/622bf66d-648a-40d4-8bd1-16d6a3841261/content",
       "note": {
-        "en": "Wikipedia, used as an index to Ryan (2012) and Clements (2014), which could not be read here. Range of Aboriginal deaths: about 600 (400–1,000, Clements) to 878 (Ryan).",
-        "zh": "维基百科，作为瑞安（2012）与克莱门茨（2014）的索引，两书本次未能读到。原住民死亡区间：约 600 人（克莱门茨，400—1000）到 878 人（瑞安）。"
+        "en": "Read the article’s discussion of violent deaths, demographic models and resource loss, especially p. 89, which explicitly reports Ryan’s estimate of 878 and cites her 2012 book p. 143. Ryan’s book itself was not read. The chapter retains the attributed estimate alongside Clements’s differently scoped estimate, but removes the precise 1823–1834 dating, which this article does not reproduce. Unused Wikipedia casualty and Black Line details are not carried over.",
+        "zh": "已读暴力死亡、人口模型与资源流失的讨论，重点为第 89 页，该页明确转述瑞安估计的 878 人，并注明其 2012 年书第 143 页。本次没有读到瑞安原书。章节保留这一有归属的估计，与范围不同的克莱门茨估计并列；删去本文未复述的精确统计时段 1823—1834 年。不再沿用未用于正文的维基百科伤亡与“黑线”细节。"
       }
     },
     {
@@ -627,13 +627,13 @@
     {
       "id": "S47",
       "text": {
-        "en": "Wikipedia, 'Kamehameha I': after the conquest of Oʻahu at the Battle of Nuʻuanu in 1795, Kamehameha I negotiated the peaceful union of the islands with Kaumualiʻi of Kauaʻi in April 1810, leaving him as a tributary king.",
-        "zh": "维基百科《卡美哈梅哈一世》：1795 年在努乌阿努之战中征服瓦胡岛后，卡美哈梅哈一世于 1810 年 4 月与考爱岛的考穆阿利伊谈判，和平统一各岛，让后者以附属国王的身份留任。"
+        "en": "US National Park Service, Puʻukoholā Heiau National Historic Site, “Kamehameha Begins His Bid for Power”; Aletha G. Kaohi and Stanley H. L. Lum, “Historic Timeline of the King”, Friends of King Kaumualiʻi and Department of Education – Kauaʻi (22 July 2013).",
+        "zh": "美国国家公园管理局，普乌科霍拉神庙国家历史遗址《卡美哈梅哈开始争取权力》；Aletha G. Kaohi、Stanley H. L. Lum《国王历史年表》，考穆阿利伊国王之友及考爱岛教育部门（2013 年 7 月 22 日）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Kamehameha_I",
+      "url": "https://www.nps.gov/puhe/learn/historyculture/stories.htm",
       "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
+        "en": "Read the NPS account of the 1795 Oʻahu conquest and the Kauaʻi chief’s acknowledgement of supremacy in 1810. Read the memorial institution’s compiled history for the April 1810 meeting and tributary agreement aboard OʻCain: https://kauaikingkaumualii.org/historic-timeline-of-the-king/ .",
+        "zh": "已读国家公园管理局关于 1795 年征服瓦胡岛、1810 年考爱岛酋长承认宗主权的记述。另读纪念机构编纂的历史，核对 1810 年 4 月在 OʻCain 号上会面并缔结附属协议：https://kauaikingkaumualii.org/historic-timeline-of-the-king/ 。"
       }
     },
     {
@@ -691,25 +691,25 @@
     {
       "id": "S54",
       "text": {
-        "en": "Wikipedia, 'Pōmare II': driven from Tahiti to Moʻorea in 1808, he defeated his rivals at the Battle of Te Feipī on 11 November 1815 and was recognised as king of Tahiti, Moʻorea and their dependencies.",
-        "zh": "维基百科《波马雷二世》：1808 年被逐出塔希提、退到莫雷阿岛，1815 年 11 月 11 日在特费皮之战击败对手，被承认为塔希提、莫雷阿及其附属岛屿的国王。"
+        "en": "French Polynesia education service, Manuel d’histoire CM1, lesson 9, “De la chefferie au royaume”, printed p. 22 (digital viewer p. 24), including the account adapted from Mémoires de la Reine Marau (1922).",
+        "zh": "法属波利尼西亚教育部门《小学 CM1 历史课本》，第九课《从酋邦到王国》，印刷本第 22 页（在线阅读器第 24 页），含改编自《玛劳王后回忆录》（1922）的记述。"
       },
-      "url": "https://en.wikipedia.org/wiki/P%C5%8Dmare_II",
+      "url": "https://www.ebooks.education.pf/wp-content/ebooks/outils/Manuel-Histoire-CM1/24/",
       "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
+        "en": "Read the lesson and the Marau memoir extract: Pōmare’s force included Europeans, Tuamotu islanders and Leeward allies; Opuhara was killed by musket fire on 11 November 1815 and his army broke up. This supports the event’s date and outcome. It does not establish the former citation’s unused 1808 exile date.",
+        "zh": "已读课文及玛劳回忆录节选：波马雷一方有欧洲人、土阿莫土岛民及背风群岛盟友；奥普哈拉于 1815 年 11 月 11 日被火枪击中身亡，其军队瓦解。用于核定事件日期与结果；不据此断言旧引文中未用于正文的 1808 年流亡日期。"
       }
     },
     {
       "id": "S55",
       "text": {
-        "en": "Wikipedia, 'George Tupou I': civil wars had fractured Tonga; Tāufaʻāhau took Haʻapai, gained Vavaʻu in 1833 and became king of all Tonga as George Tupou I in 1845.",
-        "zh": "维基百科《乔治·图普一世》：连年内战使汤加四分五裂；陶法阿豪先取哈派，1833 年得瓦瓦乌，1845 年以乔治·图普一世之名成为全汤加的国王。"
+        "en": "ʻEseta Fulivai Fusituʻa, King George Tupou II and the Government of Tonga (MA thesis, Australian National University, March 1976), historical background, pp. 11–14.",
+        "zh": "ʻEseta Fulivai Fusituʻa《乔治·图普二世与汤加政府》（澳大利亚国立大学硕士论文，1976 年 3 月），历史背景第 11—14 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/George_Tupou_I",
+      "url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/5e3f735a-5cc1-4181-bd08-98dc339e2609/content",
       "note": {
-        "en": "Wikipedia, used as an index because the scholarly sources it cites could not be read here",
-        "zh": "维基百科，仅作索引：其引用的学术来源本次未能读到"
+        "en": "Read the historical background beyond the abstract: Tāufaʻāhau inherited Haʻapai, was elected Tuʻi Vavaʻu after Finau’s death in 1833, and became Tuʻi Kanokupolu in 1845, adopting the name Siaosi Tupou. The thesis distinguishes formal titles from the process of establishing effective rule.",
+        "zh": "已读摘要以外的历史背景：陶法阿豪继承哈派，1833 年菲瑙去世后被选为图伊瓦瓦乌，1845 年成为图伊卡诺库波卢，采用 Siaosi Tupou 之名。论文区分正式头衔与逐步确立实际统治的过程。"
       }
     },
     {
@@ -903,13 +903,13 @@
     {
       "id": "S214",
       "text": {
-        "en": "Wikipedia, 'Franco-Tahitian War': 1844–1847, between France and the Kingdom of Tahiti and its allies; armed resistance began on 13 March 1844; Tahitians fought a guerrilla war from the mountainous interior.",
-        "zh": "维基百科《法国—塔希提战争》：1844—1847 年，法国与塔希提王国及其盟友之间的战争；武装抵抗始于 1844 年 3 月 13 日；塔希提人在山区内陆打游击。"
+        "en": "French Polynesia education service, Histoire, cycle 3, livre du maître, “Tahiti et la France au XIXe siècle”, printed pp. 168–169 (digital viewer pp. 170–171).",
+        "zh": "法属波利尼西亚教育部门《第三学段历史教师用书》，《十九世纪的塔希提与法国》，印刷本第 168—169 页（在线阅读器第 170—171 页）。"
       },
-      "url": "https://en.wikipedia.org/wiki/Franco-Tahitian_War",
+      "url": "https://www.ebooks.education.pf/wp-content/ebooks/outils/Histoire_Cycle3_Livre_Maitre/171/",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "Read the commentary and Bruat campaign material: war began on 21 March 1844; Tahitian forces held entrenched valley positions, the French blockaded valley mouths, and Fautaua fell on 17 December 1846. The preceding page records Pōmare IV’s return in 1847: https://www.ebooks.education.pf/wp-content/ebooks/outils/Histoire_Cycle3_Livre_Maitre/170/ . Corrected the event start from 13 to 21 March 1844; the wider 1844–1847 period remains.",
+        "zh": "已读解说及布吕阿战事材料：1844 年 3 月 21 日开战；塔希提军守卫谷地工事，法军封锁谷口，法乌陶阿于 1846 年 12 月 17 日失守。前一页记载波马雷四世 1847 年返回：https://www.ebooks.education.pf/wp-content/ebooks/outils/Histoire_Cycle3_Livre_Maitre/170/ 。事件起始日期由 1844 年 3 月 13 日改为 21 日，整体时段仍为 1844—1847 年。"
       }
     },
     {
@@ -959,13 +959,13 @@
     {
       "id": "S219",
       "text": {
-        "en": "Wikipedia, 'Kingdom of Fiji' (Kingdom of Viti): the kingdom under Seru Epenisa Cakobau was proclaimed on 5 June 1871 and lasted until 1874.",
-        "zh": "维基百科《斐济王国》：卡科鲍领导的斐济王国于 1871 年 6 月 5 日宣告成立，存续到 1874 年。"
+        "en": "Aisea Ledua Butukoro, Bureaucratic Bungling: The Development of the Fiji Public Service (1858–1995) (Master of Public Administration dissertation, University of Canberra, 1995), chapter 1, p. 9.",
+        "zh": "Aisea Ledua Butukoro《官僚失误：斐济公共服务的发展（1858—1995）》（堪培拉大学公共行政硕士论文，1995），第一章第 9 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Viti",
+      "url": "https://researchprofiles.canberra.edu.au/files/61703926/Butukoro_Aisea.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "Read the early-government discussion: Cakobau was proclaimed king at Levuka on 5 June 1871; the chiefs, including Maʻafu, acknowledged him, but the government failed and renewed cession negotiations followed. Used for the Kingdom of Fiji event; not just the repository description.",
+        "zh": "已读早期政府的讨论：卡科鲍于 1871 年 6 月 5 日在莱武卡被宣布为国王，包括马阿富在内的酋长承认他，但政府失败，随后重新商谈割让。用于斐济王国事件，所读并非仅馆藏简介。"
       }
     },
     {
@@ -1059,13 +1059,13 @@
     {
       "id": "S228",
       "text": {
-        "en": "Wikipedia, 'German–Spanish Treaty (1899)': signed 12 February 1899; Spain sold the Caroline Islands (with Palau) and the Northern Mariana Islands to Germany.",
-        "zh": "维基百科《1899 年德西条约》：1899 年 2 月 12 日签署；西班牙把加罗林群岛（含帕劳）和北马里亚纳群岛卖给德国。"
+        "en": "Dirk H. R. Spennemann, An Annotated Bibliography of German Language Sources on the Mariana Islands, “Introduction”, Charles Sturt University online edition.",
+        "zh": "Dirk H. R. Spennemann《马里亚纳群岛德语文献注释书目》导言，查尔斯·斯特大学在线版。"
       },
-      "url": "https://en.wikipedia.org/wiki/German%E2%80%93Spanish_Treaty_(1899)",
+      "url": "https://marshall.csu.edu.au/CNMI/CNMIBIB/Introduction.html",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "Read the introduction’s account of the Spanish-German purchase dated 12 February 1899: Marianas except Guam, Palau and the Carolines, for 25 million pesetas. This is the readable scholarly account also used by S462, independently read for this entry; no claim to having read the treaty original.",
+        "zh": "已读导言对德西交易的记述：1899 年 2 月 12 日，德国以 2500 万比塞塔购入除关岛外的马里亚纳群岛、帕劳与加罗林群岛。这是 S462 也采用的可读学术记述，本次为本条重新阅读；没有声称读过条约原件。"
       }
     },
     {
@@ -1119,13 +1119,13 @@
     {
       "id": "S233",
       "text": {
-        "en": "Wikipedia, 'German New Guinea' and 'British New Guinea': German colony in north-east New Guinea from 1884; British New Guinea in the south-east, legally subordinate to Queensland, was placed under the Commonwealth of Australia in 1902.",
-        "zh": "维基百科《德属新几内亚》《英属新几内亚》：1884 年起德国在新几内亚东北部建立殖民地；东南部的英属新几内亚在法律上从属于昆士兰，1902 年交澳大利亚联邦管辖。"
+        "en": "Alan Kerr, A Federation in These Seas: An Account of the Acquisition by Australia of Its External Territories, with Selected Documents (Commonwealth of Australia, Attorney-General’s Department, 2009), chapter 3, “Papua”, especially the Letters Patent of 18 March 1902, pp. 46–47.",
+        "zh": "Alan Kerr《这些海域中的联邦：澳大利亚取得海外领地的经过及文献选编》（澳大利亚联邦律政部，2009），第三章《巴布亚》，重点为第 46—47 页的 1902 年 3 月 18 日制诰。"
       },
-      "url": "https://en.wikipedia.org/wiki/British_New_Guinea",
+      "url": "https://www.infrastructure.gov.au/sites/default/files/migrated/territories/publications/files/A_Federation_in_These_Seas_Part_1.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "Read the Papua acquisition history and the reproduced 1902 Letters Patent. Clause I places British New Guinea under Commonwealth authority; clause III substitutes the Governor-General for the Governor of Queensland pending formal acceptance. Also read the 1884 protectorate background and 1906 proclamation. Used for the eastern New Guinea partition and transfer, not a Wikipedia summary.",
+        "zh": "已读巴布亚取得经过及所收 1902 年制诰。第一条将英属新几内亚置于澳大利亚联邦管辖；第三条在正式接收前，以联邦总督替代昆士兰总督。另读 1884 年保护地背景与 1906 年公告。用于新几内亚东部瓜分与移交，不再据维基百科摘要。"
       }
     },
     {
@@ -1199,13 +1199,13 @@
     {
       "id": "S240",
       "text": {
-        "en": "Wikipedia, 'Territory of Papua': formally constituted on 1 September 1906, when the Papua Act 1905 came into effect.",
-        "zh": "维基百科《巴布亚领地》：1906 年 9 月 1 日《1905 年巴布亚法》生效，领地正式成立。"
+        "en": "Alan Kerr, A Federation in These Seas (Commonwealth of Australia, Attorney-General’s Department, 2009), chapter 3, p. 40 and reproduced “Papua Act 1906 Proclamation, 1 September 1906”, pp. 62–63, National Archives of Australia A1573, 1906/1.",
+        "zh": "Alan Kerr《这些海域中的联邦》（澳大利亚联邦律政部，2009），第三章第 40 页及第 62—63 页所收《巴布亚法生效公告，1906 年 9 月 1 日》，澳大利亚国家档案馆 A1573, 1906/1。"
       },
-      "url": "https://en.wikipedia.org/wiki/Territory_of_Papua",
+      "url": "https://www.infrastructure.gov.au/sites/default/files/migrated/territories/publications/files/A_Federation_in_These_Seas_Part_1.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "Read both the explanatory history and the proclamation text. It expressly declares that the Papua Act 1905 commences on Saturday, 1 September 1906 and names the Territory of Papua. The original instrument is reproduced in this official publication.",
+        "zh": "已读历史解说及公告正文。公告明确宣布《1905 年巴布亚法》于 1906 年 9 月 1 日星期六生效，并使用“巴布亚领地”之名。这份官方出版物收录了原始法律文书。"
       }
     },
     {
@@ -1227,13 +1227,13 @@
     {
       "id": "S252",
       "text": {
-        "en": "Wikipedia, 'Australian occupation of German New Guinea' and 'Japanese occupation of German colonial possessions': Australia fully occupied Nauru by 6 November 1914; Japanese ships occupied the German islands north of the equator between 29 September and 21 October 1914.",
-        "zh": "维基百科《澳大利亚占领德属新几内亚》《日本占领德国殖民地》：1914 年 11 月 6 日前澳大利亚完全占领瑙鲁；1914 年 9 月 29 日至 10 月 21 日，日本舰船占领赤道以北的德属岛屿。"
+        "en": "Tim Gellel, “From Cooperation to Conflict: How Australia Lost Control of its Northern Approaches, 1901–1941”, Australian Army Journal 15(2), Spring 2019, Australian Army Research Centre online edition.",
+        "zh": "Tim Gellel《从合作到冲突：澳大利亚如何失去北方门户的控制，1901—1941》，《澳大利亚陆军杂志》15(2)，2019 年春，澳大利亚陆军研究中心在线版。"
       },
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_German_colonial_possessions",
+      "url": "https://researchcentre.army.gov.au/library/australian-army-journal-aaj/volume-15-number-2-spring-edition/cooperation-conflict-how-australia-lost-control-its-northern-approaches-1901-1941",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "Read the 1914 operations discussion: Australia occupied Nauru on 6 November; Japanese landing parties took the Mariana, Caroline and Marshall islands in October. This supports the event’s November endpoint and October narrative. The former citation’s unused 29 September–21 October interval is not repeated.",
+        "zh": "已读 1914 年行动的讨论：澳大利亚于 11 月 6 日占领瑙鲁；日本登陆部队于 10 月夺取马里亚纳、加罗林与马绍尔群岛。用于事件的十一月终点与十月行动叙述；不再复述旧引文中未用于正文的 9 月 29 日至 10 月 21 日时段。"
       }
     },
     {
@@ -1435,13 +1435,13 @@
     {
       "id": "S274",
       "text": {
-        "en": "Wikipedia, 'Battle of Kwajalein' and 'Battle of Eniwetok': 31 January – 3 February and 17–23 February 1944.",
-        "zh": "维基百科《夸贾林战役》《埃尼威托克战役》：1944 年 1 月 31 日至 2 月 3 日、2 月 17—23 日。"
+        "en": "Douglas E. Nash Sr., Battle of Okinawa: III MEF Staff Ride Battle Book (History Division, U.S. Marine Corps, Quantico, 2015), “Chronology of the War in the Pacific”, p. 19.",
+        "zh": "Douglas E. Nash Sr.《冲绳战役：第三海军陆战远征军战场考察手册》（美国海军陆战队历史部，匡蒂科，2015），《太平洋战争大事记》第 19 页。"
       },
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Kwajalein",
+      "url": "https://www.usmcu.edu/Portals/218/Okinawa%20Staff%20Ride%20Pub%20Proof%205%20for%20Web.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "Read the official chronology on printed p. 19: Kwajalein 31 January–3 February 1944; Eniwetok 17–23 February 1944. Both dates agree with the existing citation.",
+        "zh": "已读官方大事记印刷本第 19 页：夸贾林为 1944 年 1 月 31 日至 2 月 3 日，埃尼威托克为 2 月 17—23 日。两组日期均与原引文一致。"
       }
     },
     {
@@ -1527,25 +1527,25 @@
     {
       "id": "S308",
       "text": {
-        "en": "Wikipedia country histories (Samoa, Cook Islands, Nauru, Tonga, Fiji, Papua New Guinea, Solomon Islands, Tuvalu, Kiribati, Vanuatu, Niue): independence or self-government dates; Bougainville's leaders declared the 'Republic of the North Solomons' on 1 September 1975; Niue has been self-governing in free association with New Zealand since 1974.",
-        "zh": "维基百科各国历史条目（萨摩亚、库克群岛、瑙鲁、汤加、斐济、巴布亚新几内亚、所罗门群岛、图瓦卢、基里巴斯、瓦努阿图、纽埃）：独立或自治日期；布干维尔领导人于 1975 年 9 月 1 日宣布成立“北所罗门共和国”；纽埃自 1974 年起实行自治，与新西兰自由联系。"
+        "en": "United Nations, Decolonization, no. 39, tables 3–5; Manatū Taonga, “Towards independence” (Samoa) and “Cook Islands achieves self-government”, NZHistory; Jon Fraenkel, “Pacific Islands and New Zealand”, Te Ara; Australian DFAT, Fiji and Solomon Islands country briefs; U.S. Department of State, Office of the Historian, “Tonga”; Jennifer Corrin, “Adjectival Pluralism: Procedure and Proof in the Courts of Vanuatu”, CLJP/JDCP 30 (2024), p. 63; R. J. May, “Decentralisation: Two Steps Forward, One Step Back”, State and Society in Papua New Guinea (ANU E Press, 2004), chapter 8.",
+        "zh": "联合国《非殖民化》第 39 期表三至五；新西兰文化与遗产部 NZHistory《通往独立》（萨摩亚）、《库克群岛实现自治》；Jon Fraenkel《太平洋岛屿与新西兰》，Te Ara；澳大利亚外交贸易部斐济、所罗门群岛国别简介；美国国务院历史办公室《汤加》；Jennifer Corrin《程序法多元：瓦努阿图法院的程序与证明》，CLJP/JDCP 30（2024），第 63 页；R. J. May《分权：前进两步，后退一步》，《巴布亚新几内亚的国家与社会》（ANU E Press，2004），第八章。"
       },
-      "url": "https://en.wikipedia.org/wiki/Samoa",
+      "url": "https://www.un.org/dppa/decolonization/sites/www.un.org.dppa.decolonization/files/decon_num_39-2.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "Read UN tables: Nauru 31 January 1968, New Guinea 16 September 1975; table 4 note c gives Kiribati 12 July 1979 and Tuvalu 1 October 1978. UN-admission dates are not substituted for independence. Read Samoa’s 1 January 1962 date at https://nzhistory.govt.nz/page/towards-independence and Cook Islands’ 4 August 1965 date at https://nzhistory.govt.nz/cook-islands-achieves-self-government . Read Niue’s 1974 free association in https://teara.govt.nz/en/pacific-islands-and-new-zealand/print . Read historical sections of https://www.dfat.gov.au/geo/fiji/fiji-country-brief (10 October 1970) and https://www.dfat.gov.au/geo/solomon-islands/solomon-islands-country-brief (7 July 1978). Read Tonga’s withdrawal from British protection in 1970 at https://history.state.gov/countries/tonga . Read Corrin p. 63 for Vanuatu’s 30 July 1980 independence: https://www.wgtn.ac.nz/law/media/files/2024/june/10-corrin-pdf . Read May’s discussion of Bougainville’s 1 September 1975 declaration: https://press-files.anu.edu.au/downloads/press/p66801/mobile/ch08.html . The nine-state count includes Tonga, whose protection ended rather than a colonial administration.",
+        "zh": "已读联合国表：瑙鲁 1968 年 1 月 31 日、新几内亚 1975 年 9 月 16 日；表四注 c 记基里巴斯 1979 年 7 月 12 日、图瓦卢 1978 年 10 月 1 日。没有把加入联合国的日期当作独立日。已读萨摩亚 1962 年 1 月 1 日：https://nzhistory.govt.nz/page/towards-independence ；库克群岛 1965 年 8 月 4 日：https://nzhistory.govt.nz/cook-islands-achieves-self-government 。已读纽埃自 1974 年自由联系：https://teara.govt.nz/en/pacific-islands-and-new-zealand/print 。已读澳外交贸易部历史部分，斐济为 1970 年 10 月 10 日：https://www.dfat.gov.au/geo/fiji/fiji-country-brief ，所罗门群岛为 1978 年 7 月 7 日：https://www.dfat.gov.au/geo/solomon-islands/solomon-islands-country-brief 。已读汤加于 1970 年退出英国保护协议：https://history.state.gov/countries/tonga 。Corrin 第 63 页记瓦努阿图 1980 年 7 月 30 日独立：https://www.wgtn.ac.nz/law/media/files/2024/june/10-corrin-pdf 。已读 May 记布干维尔 1975 年 9 月 1 日宣布独立：https://press-files.anu.edu.au/downloads/press/p66801/mobile/ch08.html 。九国计数包括汤加，汤加结束的是保护关系。"
       }
     },
     {
       "id": "S309",
       "text": {
-        "en": "Wikipedia, 'Coconut War': beginning in June 1980 Jimmy Stevens led an uprising on Espiritu Santo; it ended in late August 1980 after Papua New Guinea sent troops at the request of Prime Minister Walter Lini.",
-        "zh": "维基百科《椰子战争》：1980 年 6 月起，吉米·史蒂文斯在圣埃斯皮里图岛发动起义；巴布亚新几内亚应总理沃尔特·利尼请求出兵后，起义于 8 月下旬结束。"
+        "en": "Jennifer Corrin, “Adjectival Pluralism: Procedure and Proof in the Courts of Vanuatu”, CLJP/JDCP 30 (2024), p. 63 and note 26, Victoria University of Wellington law-journal PDF.",
+        "zh": "Jennifer Corrin《程序法多元：瓦努阿图法院的程序与证明》，CLJP/JDCP 30（2024），第 63 页及注 26，惠灵顿维多利亚大学法学期刊 PDF。"
       },
-      "url": "https://en.wikipedia.org/wiki/Coconut_War",
+      "url": "https://www.wgtn.ac.nz/law/media/files/2024/june/10-corrin-pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "Read the political and legal background: Stevens’s uprising and independence declaration in June 1980; Papua New Guinean military assistance; his surrender in late August after his son was shot at a roadblock. This is the article body and footnote, not its abstract.",
+        "zh": "已读政治法律背景：史蒂文斯于 1980 年 6 月起事并宣布独立，巴布亚新几内亚出兵协助，八月下旬其子在路障处被射杀后投降。所读为论文正文与脚注，并非摘要。"
       }
     },
     {
@@ -1783,13 +1783,13 @@
     {
       "id": "S360",
       "text": {
-        "en": "Wikipedia, '1987 Fijian coups d'état', '2000 Fijian coup d'état' and '2006 Fijian coup d'état': Lieutenant-Colonel Sitiveni Rabuka overthrew the recently elected government of Timoci Bavadra on 14 May 1987 and staged a second coup on 25 September 1987, after which Fiji became a republic; indigenous Fijians and Indo-Fijians were about 46% and 49% of the 1987 population; on 19 May 2000 George Speight's group took Prime Minister Mahendra Chaudhry and his ministers hostage, releasing the last on 13 July; Commodore Frank Bainimarama seized power on 5 December 2006.",
-        "zh": "维基百科《1987 年斐济政变》《2000 年斐济政变》《2006 年斐济政变》：西蒂维尼·兰布卡中校于 1987 年 5 月 14 日推翻蒂莫西·巴瓦德拉刚当选的政府，9 月 25 日再次政变，此后斐济改为共和国；1987 年斐济族和印度裔分别约占人口的 46% 和 49%；2000 年 5 月 19 日，乔治·斯佩特一伙扣押总理马亨德拉·乔杜里及其部长，最后一批人质于 7 月 13 日获释；2006 年 12 月 5 日，弗兰克·姆拜尼马拉马准将夺权。"
+        "en": "Fiji Bureau of Statistics, Key Statistics: June 2012, table 1.2A, “Census population of Fiji by ethnicity”; Robbie Robertson, The General’s Goose: Fiji’s Tale of Contemporary Misadventure (ANU Press, 2017), chapter 2; UK Foreign and Commonwealth Office, second memorandum on the attempted coup in Fiji (28 July 2000), House of Commons Foreign Affairs Committee; Jon Fraenkel, “Fiji’s December 2006 coup: Who, what, where and why?”, The 2006 Military Takeover in Fiji (ANU E Press, 2009), chapter 3.",
+        "zh": "斐济统计局《主要统计：2012 年 6 月》，表 1.2A《按族群划分的斐济人口普查》；Robbie Robertson《将军的鹅：斐济当代困局》（ANU Press，2017），第二章；英国外交与联邦事务部关于斐济未遂政变的第二份备忘录（2000 年 7 月 28 日），英国下议院外交委员会；Jon Fraenkel《斐济 2006 年十二月政变：人物、经过、地点与原因》，《斐济 2006 年军事夺权》（ANU E Press，2009），第三章。"
       },
-      "url": "https://en.wikipedia.org/wiki/1987_Fijian_coups_d%27%C3%A9tat",
+      "url": "https://prdrse4all.spc.int/system/files/1.2a_census_pop_by_ethnicity_0.pdf",
       "note": {
-        "en": "Wikipedia only: no better source could be read on the day of writing.",
-        "zh": "仅维基百科：写作当天读不到更好的来源。"
+        "en": "Read the 31 August 1986 census row: indigenous Fijians 46.0%, Indians 48.7%, rounded in the event to 46% and 49%; corrected its year from 1987 to 1986. Read Robertson’s account of Rabuka’s 14 May and 25 September 1987 coups and the republic: https://press-files.anu.edu.au/downloads/press/n2550/html/ch02.xhtml?page=10 . Read the FCO memorandum for the 19 May–13 July 2000 hostage period: https://publications.parliament.uk/pa/cm200001/cmselect/cmfaff/78/7825.htm . Read Fraenkel’s opening takeover account for 5 December 2006: https://press-files.anu.edu.au/downloads/press/p7451/mobile/ch03.html . Also read DFAT’s Fiji political history for the September 2014 return to elections: https://www.dfat.gov.au/geo/fiji/fiji-country-brief .",
+        "zh": "已读 1986 年 8 月 31 日普查一行：斐济族 46.0%、印度裔 48.7%，事件仍取整为 46% 与 49%，年份由 1987 改为 1986。已读 Robertson 对 1987 年 5 月 14 日及 9 月 25 日政变、改共和国的记述：https://press-files.anu.edu.au/downloads/press/n2550/html/ch02.xhtml?page=10 。已读英国外交部备忘录，核对 2000 年 5 月 19 日至 7 月 13 日的人质事件：https://publications.parliament.uk/pa/cm200001/cmselect/cmfaff/78/7825.htm 。已读 Fraenkel 开头对 2006 年 12 月 5 日夺权的记述：https://press-files.anu.edu.au/downloads/press/p7451/mobile/ch03.html 。另读澳外交贸易部斐济政治史，核对 2014 年 9 月恢复选举：https://www.dfat.gov.au/geo/fiji/fiji-country-brief 。"
       }
     },
     {

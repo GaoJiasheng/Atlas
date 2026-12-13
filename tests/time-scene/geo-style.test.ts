@@ -8,13 +8,46 @@ import { describe, expect, it } from 'vitest';
 import type { FeatureCollection } from 'geojson';
 import { createExpression, validateStyleMin } from '@maplibre/maplibre-gl-style-spec';
 import { BASE_LAYER_IDS } from '../../src/theme/map-style';
-import { buildGeoStyle, graticule, GROUPS, HI, LAYER, LOCAL, REGION, riverFilter, SRC } from '../../src/engines/time-scene/stages/geo/style';
+import { buildGeoStyle, DASH_SEQUENCE, graticule, GROUPS, HI, LAYER, LOCAL, REGION, riverFilter, SRC } from '../../src/engines/time-scene/stages/geo/style';
 import type { ThemeTokens } from '../../src/theme/theme';
 
 const tokens = { land: '#e1dbcc', water: '#dde2df', paper: '#e9e4d8', ink: '#2a2824', line: 'rgba(0,0,0,.6)', rivers: '#86a3a8' } as ThemeTokens;
 const base = { tokens, landUrl: '/geo/land-50m.json', graticule: graticule() };
 
 describe('GeoStage style', () => {
+  it.each([
+    ['paper', tokens],
+    ['cinema', { ...tokens, paper: '#1f2124', ink: '#e7e5df' }],
+  ])('%s: cases movements below both coloured layers with the same opacity and width + 2 px', (_theme, themeTokens) => {
+    const style = buildGeoStyle({ ...base, tokens: themeTokens });
+    expect(validateStyleMin({ version: 8, sources: style.sources, layers: style.layers }).map((issue) => issue.message)).toEqual([]);
+    const movements = style.layers.filter((l) => 'source' in l && l.source === SRC.movements);
+    expect(movements.map((l) => l.id)).toEqual([LAYER.moveCasing, LAYER.moveTrail, LAYER.moveLine]);
+    expect(GROUPS.movements).toEqual(movements.map((l) => l.id));
+    const [casing, trail, line] = movements;
+    if (casing?.type !== 'line' || trail?.type !== 'line' || line?.type !== 'line') throw new Error('Movement layers must be lines');
+    expect(casing.paint!['line-color']).toBe(themeTokens.paper);
+    expect(casing.paint!['line-opacity']).toEqual(line.paint!['line-opacity']);
+    expect(casing.layout).toEqual({ 'line-cap': 'round', 'line-join': 'round' });
+    expect(line.paint!['line-color']).toEqual(['get', 'color']);
+    expect(trail.paint!['line-color']).toEqual(['get', 'color']);
+    expect(line.paint!['line-dasharray']).toEqual(DASH_SEQUENCE[0]);
+    const casingWidth = createExpression(casing.paint!['line-width'], 'line-width');
+    const lineWidth = createExpression(line.paint!['line-width'], 'line-width');
+    const opacity = createExpression(casing.paint!['line-opacity'], 'line-opacity');
+    if (casingWidth.result !== 'success' || lineWidth.result !== 'success' || opacity.result !== 'success') throw new Error('Invalid casing expressions');
+    for (const zoom of [1, 10, 11.5, 13, 15]) {
+      for (const width of [1, 1.8, 3]) for (const persist of [false, true]) for (const approx of [false, true]) {
+        // Active, completed, lingering, fading and fully transparent routes share `op`.
+        for (const op of [1, 0.9, 0.4, 0.1, 0]) {
+          const feature = { type: 2 as const, properties: { width, persist, approx, op } };
+          expect(casingWidth.value.evaluate({ zoom }, feature)).toBeCloseTo(lineWidth.value.evaluate({ zoom }, feature) + 2);
+          expect(opacity.value.evaluate({ zoom }, feature)).toBe(op);
+        }
+      }
+    }
+  });
+
   it('scales only completed persist routes and keeps their solid trail at 90% opacity', () => {
     const style = buildGeoStyle(base);
     expect(validateStyleMin({ version: 8, sources: style.sources, layers: style.layers }).map((issue) => issue.message)).toEqual([]);

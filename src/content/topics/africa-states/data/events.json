@@ -470,8 +470,8 @@
       "zh": "11 世纪中叶，法蒂玛王朝把希拉勒等阿拉伯部落派往西方，去对付自立的伊弗里奇亚总督齐里王朝。"
     },
     "detail": {
-      "en": "Ibn Khaldun later blamed them for ruining the land; modern estimates of their numbers run from a few tens of thousands of fighters to about a million people. They were a major factor in the spread of Arabic in the countryside.",
-      "zh": "伊本·赫勒敦后来把土地荒废归罪于他们；现代对其人数的估计，从几万名战士到约 100 万人不等。他们是阿拉伯语传入乡村的重要原因。"
+      "en": "Ibn Khaldun later blamed them for ruining the land. Gabriel Camps estimated a few tens of thousands of Banu Hilal people and no more than 100,000 eleventh-century migrants including the Banu Sulaym and Banu Maqil. They were a major factor in the spread of Arabic in the countryside.",
+      "zh": "伊本·赫勒敦后来把土地荒废归罪于他们。加布里埃尔·康普斯估计希拉勒部落只有几万人，连同苏莱姆和马基勒部落，11 世纪迁入者合计不超过 10 万人。他们是阿拉伯语传入乡村的重要原因。"
     },
     "sources": [
       "S22"
@@ -628,12 +628,11 @@
       "zh": "马里国王曼萨·穆萨前往麦加朝觐，途经开罗，据乌马里记载，他花掉的黄金多得让金价下跌。"
     },
     "detail": {
-      "en": "Al-Umari says the mithqal of gold fell from 25 to under 22 silver dirhams. Later writers' figures for his caravan, such as 12,000 enslaved servants and 80 camels of gold, are literary, not counts.",
-      "zh": "乌马里说一米斯卡勒黄金从 25 个银迪尔汗跌到不足 22 个。后来作者关于他商队的数字，如 1.2 万名被奴役的仆人、80 头驮金骆驼，是文学说法，不是统计。"
+      "en": "Al-Umari says the mithqal of gold fell from 25 to 22 silver dirhams or less. Later writers describe 12,000 enslaved women and 80 loads of gold dust in his caravan; these are literary accounts, not audited counts.",
+      "zh": "乌马里说一米斯卡勒黄金从25个银迪尔汗跌到22个或更低。后来作者记其商队有1.2万名被奴役的妇女、80驮金粉；这些是文学记述，并非经过核实的统计。"
     },
     "sources": [
-      "S27",
-      "S26"
+      "S27"
     ],
     "displayOffset": [
       -14,
@@ -759,8 +758,7 @@
       "zh": "索尼·阿里（1464—1492 年在位）以加奥为根据地，把桑海变成帝国，1468 年从图阿雷格人手中夺取廷巴克图，随后又取杰内。"
     },
     "sources": [
-      "S28",
-      "S26"
+      "S28"
     ]
   },
   {
@@ -781,8 +779,8 @@
       "zh": "约 1380 年被逐出乍得湖以东加涅姆的赛法瓦国王，在湖西的博尔努建立新都恩加扎尔加穆。"
     },
     "detail": {
-      "en": "A century later Idris Alooma made Bornu the strongest state of the central Sahel, with muskets and instructors obtained through an alliance with the Ottomans.",
-      "zh": "一百年后，伊德里斯·阿卢马通过与奥斯曼结盟获得火枪和教官，使博尔努成为萨赫勒中部最强的国家。"
+      "en": "A century later Idris Alooma strengthened Bornu with musketeers led by a Turkish officer who had migrated from North Africa.",
+      "zh": "一百年后，伊德里斯·阿卢马加强博尔努军力；火枪兵由一位从北非迁来的土耳其军官指挥。"
     },
     "sources": [
       "S29"
@@ -827,8 +825,8 @@
       "zh": "汤迪比之战"
     },
     "summary": {
-      "en": "A Moroccan army of about 4,000, many with firearms, which has crossed the Sahara, defeats the much larger Songhai army near Gao in about two hours.",
-      "zh": "一支穿越撒哈拉而来、约 4,000 人、许多人持火器的摩洛哥军队，在加奥附近只用大约两个小时就击败了人数多得多的桑海军队。"
+      "en": "A Moroccan force estimated at 3,000–4,000 soldiers, many with firearms, plus auxiliaries crosses the Sahara and defeats the much larger Songhai army near Gao. A contemporary Spanish account says the battle lasted two hours.",
+      "zh": "一支估计有 3,000 至 4,000 名士兵、另有辅助人员的摩洛哥军队，许多人持火器，穿越撒哈拉后在加奥附近击败人数多得多的桑海军队。当时一名西班牙人的记载说，战斗持续了约两个小时。"
     },
     "detail": {
       "en": "The Tarikh al-fattash gives the Songhai army as 18,000 cavalry and 9,700 foot. After the battle the Moroccans looted Gao, Timbuktu and Djenné; Songhai broke apart, and pashas appointed from Morocco ruled Timbuktu.",
@@ -843,10 +841,6 @@
       "defender": "songhai"
     },
     "result": "attacker",
-    "forces": {
-      "saadis": 4000,
-      "songhai": 27700
-    },
     "sensitive": true
   },
   {
@@ -1029,7 +1023,7 @@
   },
   {
     "id": "wayna-daga-1543",
-    "t": "1543-02-21",
+    "t": "1543",
     "at": [
       37.6,
       12.05
@@ -1051,7 +1045,11 @@
       "attacker": "ethiopia",
       "defender": "adal"
     },
-    "result": "attacker"
+    "result": "attacker",
+    "detail": {
+      "en": "Chekroun and Hirsch place the battle in February or March 1543 and explain that the sources disagree about its precise date.",
+      "zh": "谢克鲁恩与赫希将战役定于 1543 年 2 月或 3 月，并指出各来源所记的具体日期不同。"
+    }
   },
   {
     "id": "luanda-1576",
@@ -1174,7 +1172,7 @@
   },
   {
     "id": "elmina",
-    "t": "1482-01-19",
+    "t": "1482",
     "at": [
       -1.35,
       5.08
@@ -1318,8 +1316,8 @@
       "zh": "奥约压服达荷美"
     },
     "summary": {
-      "en": "After eleven campaigns, the cavalry of the Oyo empire force Dahomey to pay tribute, as Oyo dominates the trade routes inland of the Bight of Benin.",
-      "zh": "奥约帝国的骑兵出兵十一次，迫使达荷美纳贡；奥约控制着贝宁湾内陆的商路。"
+      "en": "Oyo reimposes the tribute terms first agreed with Dahomey in 1730 after renewed fighting, strengthening its position on the trade routes inland of the Bight of Benin.",
+      "zh": "再度交战后，奥约重新落实 1730 年与达荷美达成的纳贡条件，巩固其在贝宁湾内陆商路上的地位。"
     },
     "sources": [
       "S239"
@@ -1523,7 +1521,7 @@
   },
   {
     "id": "muhammad-ali",
-    "t": "1805-05-17",
+    "t": "1805",
     "at": [
       31.24,
       30.04
@@ -1577,8 +1575,8 @@
       "zh": "埃及征服苏丹"
     },
     "summary": {
-      "en": "Muhammad Ali's army invades the Sudan to take gold and captives; Khartoum, founded as its camp, becomes a centre of the slave trade.",
-      "zh": "穆罕默德·阿里的军队为夺取黄金和奴隶进攻苏丹；作为军营建立的喀土穆成了奴隶贸易的中心。"
+      "en": "Muhammad Ali's army invades the Sudan, chiefly to seize captives for his army; Khartoum becomes a centre of the slave trade.",
+      "zh": "穆罕默德·阿里的军队进攻苏丹，首要目的是抓捕人群编入军队；喀土穆成为奴隶贸易中心。"
     },
     "sources": [
       "S262",
@@ -2013,7 +2011,7 @@
   },
   {
     "id": "khartoum-1885",
-    "t": "1884-03-18",
+    "t": "1884-03-13",
     "at": [
       32.53,
       15.6
@@ -2025,8 +2023,8 @@
       "zh": "喀土穆之围"
     },
     "summary": {
-      "en": "Mahdist forces besiege Khartoum for 313 days; they take it on 26 January 1885 and kill General Gordon and the garrison.",
-      "zh": "马赫迪军围攻喀土穆 313 天，1885 年 1 月 26 日破城，杀死戈登将军和守军。"
+      "en": "After months of siege, Mahdist forces take Khartoum on 26 January 1885 and kill General Gordon and the garrison.",
+      "zh": "马赫迪军围攻喀土穆数月，于 1885 年 1 月 26 日破城，杀死戈登将军和守军。"
     },
     "sources": [
       "S267"
@@ -2041,7 +2039,7 @@
   },
   {
     "id": "dahomey-1894",
-    "t": "1894-01-15",
+    "t": "1894-01",
     "at": [
       1.98,
       7.18
@@ -2062,7 +2060,7 @@
   },
   {
     "id": "madagascar-1896",
-    "t": "1896-01-01",
+    "t": "1896-08-06",
     "at": [
       47.52,
       -18.91
@@ -2074,8 +2072,8 @@
       "zh": "法国吞并马达加斯加"
     },
     "summary": {
-      "en": "French troops having taken Antananarivo, France annexes the Merina kingdom and exiles Queen Ranavalona III a year later.",
-      "zh": "法军攻下塔那那利佛后，法国吞并伊默里纳王国，一年后流放女王拉纳瓦洛娜三世。"
+      "en": "French troops having taken Antananarivo, France annexes the Merina kingdom and exiles Queen Ranavalona III the following year.",
+      "zh": "法军攻下塔那那利佛后，法国吞并伊默里纳王国，次年流放女王拉纳瓦洛娜三世。"
     },
     "sources": [
       "S322"
@@ -2529,8 +2527,8 @@
       "zh": "两名厄立特里亚青年向意大利总督格拉齐亚尼投掷手榴弹后，意大利士兵、官员和平民在首都连续三天杀戮埃塞俄比亚人。"
     },
     "detail": {
-      "en": "Estimates range from 1,400 to 6,000 in newspapers of the time and 3,000 by the historians Del Boca and Mockler to about 19,000 in Ian Campbell’s study, as reported in Richard Pankhurst’s foreword; Ethiopian sources give 30,000. In the following months Italian forces also killed the monks of Debre Libanos.",
-      "zh": "当时报纸的估计是 1,400 到 6,000 人，历史学家德尔博卡和莫克勒估计 3,000 人，潘克赫斯特在坎贝尔著作序言中所述的估计约为 1.9 万人；埃塞俄比亚方面的数字是 3 万人。此后几个月，意大利军队还杀害了德布雷·利巴诺斯修道院的修士。"
+      "en": "Estimates range from 1,400 to 6,000 in newspapers of the time and at least 3,000 in Giulia Barrera’s account to about 19,000 in Ian Campbell’s study, as reported in Richard Pankhurst’s foreword; Ethiopian sources give 30,000. In the following months Italian forces also killed the monks of Debre Libanos.",
+      "zh": "当时报纸的估计是 1,400 到 6,000 人，朱莉娅·巴雷拉记载至少 3,000 人，潘克赫斯特在坎贝尔著作序言中所述的估计约为 1.9 万人；埃塞俄比亚方面的数字是 3 万人。此后几个月，意大利军队还杀害了德布雷·利巴诺斯修道院的修士。"
     },
     "sources": [
       "S404",
@@ -2552,12 +2550,12 @@
       "zh": "德布雷·利巴诺斯屠杀"
     },
     "summary": {
-      "en": "On Graziani's orders, Italian troops shoot the monks, priests and pilgrims of Ethiopia's most important monastery, suspected of links to the attack on him; Ian Campbell counts about 1,700 to 2,200 dead in May 1937.",
-      "zh": "按格拉齐亚尼的命令，意大利军队枪杀埃塞俄比亚最重要的修道院的修士、神父和朝圣者，理由是怀疑他们与刺杀事件有关；据伊恩·坎贝尔统计，1937 年 5 月约有 1,700 到 2,200 人遇害。"
+      "en": "On Graziani's orders, Italian troops shoot monks, priests and pilgrims suspected of links to the attack on him; Ian Campbell estimates about 1,800 to 2,200 dead in the massacre and related killings.",
+      "zh": "格拉齐亚尼以怀疑与刺杀事件有关为由，下令意大利军队枪杀修士、神父和朝圣者；伊恩·坎贝尔估计，这场屠杀及相关杀戮造成约 1,800 至 2,200 人死亡。"
     },
     "detail": {
-      "en": "Italian records give 297 monks and 23 laymen shot; Ian Campbell's research put the dead at about 1,200.",
-      "zh": "意大利的记录是枪杀修士 297 人、俗人 23 人；坎贝尔的研究认为死者约 1,200 人。"
+      "en": "Italian records report 297 monks and 23 others shot. Campbell estimates 1,200–1,600 killed at Laga Welde on 21 May and around 500 at Borale on 26 May, plus other killings in the following weeks.",
+      "zh": "意大利记录称枪杀修士 297 人、其他人 23 人。坎贝尔估计，5 月 21 日拉加韦尔德有 1,200 至 1,600 人遇害，26 日博拉莱约 500 人遇害，随后数周还发生其他杀戮。"
     },
     "sources": [
       "S405",

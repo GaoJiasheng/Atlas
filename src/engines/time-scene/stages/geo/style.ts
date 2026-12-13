@@ -66,6 +66,7 @@ export const LAYER = {
   partLine: 'ts-participation-line',
   borders: 'ts-borders',
   reference: 'ts-reference-line',
+  moveCasing: 'ts-movements-casing',
   moveTrail: 'ts-movements-trail',
   moveLine: 'ts-movements-line',
   eventRing: 'ts-events-ring',
@@ -79,7 +80,7 @@ export const GROUPS: Record<string, string[]> = {
   control: [LAYER.prevFill, LAYER.prevHatch, LAYER.prevLine, LAYER.prevDash, LAYER.nextFill, LAYER.nextHatch, LAYER.nextLine, LAYER.nextDash],
   participation: [LAYER.partFill, LAYER.partLine],
   borders: [LAYER.borders],
-  movements: [LAYER.moveTrail, LAYER.moveLine],
+  movements: [LAYER.moveCasing, LAYER.moveTrail, LAYER.moveLine],
   battles: [LAYER.eventRing, LAYER.eventDot],
   sites: [LAYER.siteHit],
 };
@@ -277,6 +278,23 @@ export function dataLayers(tk: ThemeTokens): LayerSpecification[] {
         'line-dasharray': [4, 3],
         'line-opacity': 0,
         'line-opacity-transition': { duration: REFERENCE_MS, delay: 0 },
+      },
+    },
+    {
+      // Clear the holder's territory tint/hatch under the route in either theme.
+      // A neutral underlay keeps the coloured stepped dash and approximate gaps legible.
+      id: LAYER.moveCasing,
+      type: 'line',
+      source: SRC.movements,
+      layout: { 'line-cap': 'round', 'line-join': 'round' },
+      paint: {
+        'line-color': tk.paper,
+        // Zoom expressions must remain top-level, including for persist widths.
+        'line-width': ['interpolate', ['linear'], ['zoom'],
+          10, ['+', ['number', ['get', 'width']], 2],
+          13, ['+', ['*', ['get', 'width'], ['case', ['boolean', ['get', 'persist'], false], 2.5, 1]], 2],
+        ],
+        'line-opacity': ['get', 'op'],
       },
     },
     {
