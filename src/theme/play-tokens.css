@@ -1,0 +1,66 @@
+/*
+ * Colours of the iPad app's entry page (docs/94), and only of that page: eight full-screen worlds, each one flat
+ * ground colour with its own ink, plus the paints its scenery is made of. The website never loads this file.
+ * The page looks the same in both themes (paper and dark plate).
+ */
+:root {
+  --world-space: #1d1670;
+  --world-earth: #ff7426;
+  --world-wild: #12a150;
+  --world-body: #e0244e;
+  --world-machine: #00a3bf;
+  --world-math: #ffc400;
+  --world-sg: #2f8bff;
+  --world-time: #6a2fd0;
+
+  --play-ink: #1b1640;
+  --play-white: #ffffff;
+  --play-earth-ink: #3a0d00;
+  --play-machine-ink: #04222b;
+  --play-math-ink: #2b1a00;
+  --play-book: #ffd21f;
+  --play-paper: #e9e4d8;
+
+  --play-yellow: #ffd23f;
+  --play-sun: #ffe14a;
+  --play-amber: #ff9a1f;
+  --play-gold: #ffb020;
+  --play-red: #ff5a3c;
+  --play-coral: #ff6b4a;
+  --play-lime: #7be36f;
+  --play-moon: #fff3c4;
+  --play-lilac: #c9c3ff;
+  --play-blush: #ffb3c4;
+
+  --play-planet: #ff5d8f;
+  --play-planet-band: #ff9dbb;
+  --play-ground: #4b3bc4;
+  --play-crater: #392b9f;
+  --play-strata-1: #e0521a;
+  --play-strata-2: #b93a12;
+  --play-strata-3: #8c260d;
+  --play-strata-4: #651807;
+  --play-fossil: #ffcf9a;
+  --play-grass-far: #2dbd69;
+  --play-grass-near: #0b7f3d;
+  --play-soil: #075c2c;
+  --play-cell: #ff5a78;
+  --play-cell-dip: #ee3a5e;
+  --play-tissue-1: #b3103a;
+  --play-tissue-2: #8d0a2e;
+  --play-gear: #1fbcd6;
+  --play-floor: #007a92;
+  --play-teal: #22b8a6;
+  --play-straw: #ffe27a;
+  --play-cloth: #d9480f;
+  --play-night: #151b62;
+  --play-house-1: #ff8f6b;
+  --play-house-2: #ffd36b;
+  --play-house-3: #7ad0c0;
+  --play-sea-1: #1467d8;
+  --play-sea-2: #0d4fb0;
+  --play-sea-3: #0a3b88;
+  --play-ring-1: #8a52ec;
+  --play-ring-2: #7a3fe0;
+  --play-tick: #4a1a9e;
+}

@@ -1,0 +1,34 @@
+---
+/**
+ * What the iPad app does differently on the website's own pages (docs/94): the index gives way to the play page, a
+ * topic's "back to all topics" goes there too, and an opened topic gets its colour. Inline and inert outside the app
+ * (`capacitor:`), so the website loads no script for it.
+ */
+import { localeHref, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  /** The topic this page shows; none on the index. */
+  topic?: string;
+}
+const { locale, topic = null } = Astro.props;
+const home = localeHref(locale, '/');
+---
+<script is:inline define:vars={{ home, topic }}>
+  if (location.protocol === 'capacitor:') {
+    if (!topic) location.replace(home + 'play/');
+    else {
+      // Same list as src/play/stickers.ts, which copies it into the app's own file.
+      try {
+        var opened = JSON.parse(localStorage.getItem('atlas:opened') || '[]');
+        if (opened.indexOf(topic) < 0) localStorage.setItem('atlas:opened', JSON.stringify(opened.concat(topic)));
+      } catch (e) {}
+      document.addEventListener('click', function (event) {
+        var link = event.target.closest && event.target.closest('a');
+        if (!link || link.origin !== location.origin || link.pathname !== home) return;
+        event.preventDefault();
+        location.assign(home + 'play/');
+      }, true);
+    }
+  }
+</script>

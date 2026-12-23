@@ -1,0 +1,10 @@
+WHAT'S NEW (version 1.2)
+EN: A new way in. Atlas now opens on eight full-screen worlds, each with something to play with: launch a rocket, poke a dinosaur's teeth, make a heart race, take a slice of pizza. Swipe to change worlds, tap to go inside. Every topic is a sticker in the sticker book: it starts as a pencil drawing and turns to colour once you have opened it. The topics themselves are unchanged.
+ZH: 全新的入口。打开 Atlas 就是八个铺满屏幕的世界，每个世界都有一样能玩的东西：给火箭点火，戳恐龙的牙，让心脏越跳越快，拿走一块披萨。左右划换世界，点一下就进去。每个主题在贴纸册里都是一张贴纸：没打开过是铅笔画，打开过就变成彩色。主题内容没有改动。
+
+NOTES FOR APP REVIEW (App Review Information > Notes)
+No sign-in, account or setup is needed.
+What changed since 1.1 (17): the first screen. It now shows eight worlds; swipe left or right or use the round buttons at the bottom, touch the large object to play with it, and tap "Go inside" or a sticker to open a topic. The button at the top right opens the sticker book with all 79 topics. "Atlas" at the top left of a topic returns to this screen.
+Which topics have been opened is saved only on the device; nothing is uploaded. The new screen makes no network request. The sounds are synthesised on the device and can be turned off at the top right.
+Recorded narration works as in 1.1: turning on Voice in a topic downloads that topic's narration (MP3 files and a small JSON list) over HTTPS from https://atlas.gavin.pub, the developer's own website. Plain GET requests: no account, cookie, identifier or query string.
+Privacy answers are unchanged (Data Not Collected).

@@ -181,6 +181,8 @@
 
 ## 9. 首页：扉页与图版目录
 
+> 这一节只管**网站**。iPad App 的入口是另一套设计（八个彩色世界，docs/94），不受本文件的纸色、单一 signal 橙和字体约束；两边互不借用样式。App 里的主题页仍按本文件。
+
 首页是一本**插图图集的扉页和目录**，同一套技术图版语法：纸、石墨、hairline、唯一的 signal 橙、IBM Plex Condensed 小号大写 + 衬线标题。实现：`src/pages/[locale]/index.astro`、`src/components/home/`、`src/lib/home.ts`（纯函数，有单测），样式在 `src/styles/global.css` 的 Home 段；数据字段与插图管线见 docs/06「年级、索引页与偏好」。
 
 **插图**：每个主题一幅透明底石墨铅笔素描（19 世纪科学 / 工程图版：轮廓线 + 排线 + 点描，只有灰，没有纸、底、框、字、投影），`scripts/illustrate.ts` 处理成 800 / 1600 px webp。paper 上 `mix-blend-mode: multiply`，白色填充吃进纸色，像直接画在纸上；dark plate 上 `invert(1) hue-rotate(180deg)` + `screen` + 不透明度 .86，读作石板上的粉笔。图片盒子用 `width/height` + `aspect-ratio: 1` 预留，不产生布局位移；alt = 主题标题。历史主题的插图画器物（罗盘与地图、飞机），不画任何一方的旗帜、国徽、机徽。

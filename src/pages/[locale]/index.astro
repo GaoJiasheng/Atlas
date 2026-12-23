@@ -14,6 +14,7 @@ import Frontispiece from '../../components/home/Frontispiece.astro';
 import PlateCard from '../../components/home/PlateCard.astro';
 import SubjectIcon from '../../components/home/SubjectIcon.astro';
 import ExLibris from '../../components/home/ExLibris.astro';
+import InApp from '../../play/InApp.astro';
 import { LOCALES, localeHref, t, tx, type Locale, type UiKey } from '../../i18n';
 import { getChapterCounts, getTopics, rawTopicData } from '../../lib/content';
 import { catalogueLayout, illustrationMeta, pickFeatured, topicStats, type FrontEntry } from '../../lib/home';
@@ -209,6 +210,7 @@ const platesLabel = t(locale, plates.length === 1 ? 'index.plates.one' : 'index.
     </footer>
   </main>
 </BaseLayout>
+<InApp locale={locale} />
 
 <script>
   import { initTopicFilters } from '../../scripts/topic-filters';

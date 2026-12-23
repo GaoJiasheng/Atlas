@@ -18,7 +18,7 @@ const OUT = join(ROOT, 'docs/app-store/screenshots');
 
 interface Shot {
   name: string;
-  /** Path after /<locale>/ ('' = home page). */
+  /** Path after /<locale>/ (`play/` = the app's entry page). */
   path: string;
   /** Extra settle time after the stage is ready (ms). */
   wait?: number;
@@ -31,7 +31,7 @@ interface Shot {
 }
 
 const SHOTS: Shot[] = [
-  { name: 'home', path: '' },
+  { name: 'home', path: 'play/#earth' },
   { name: 'aircon-cutaway', path: 'topics/aircon/?ch=open-it-up', wait: 3500, preset: 'cutaway-side', modes: ['cutaway'], reader: false },
   { name: 'eyes-and-ears', path: 'topics/eyes-and-ears/?ch=three-moving-bones', wait: 3500, preset: 'ear', reader: false },
   { name: 'ww2-map', path: 'topics/ww2/?ch=fall-of-singapore', wait: 4000 },
@@ -60,6 +60,8 @@ async function shoot(browser: Browser, locale: string, size: (typeof SIZES)[numb
       try {
         localStorage.setItem('atlas:guide-seen', '1');
         localStorage.setItem('atlas:theme', 'paper');
+        localStorage.setItem('atlas:opened', JSON.stringify(['fossils-and-skeletons', 'inside-the-earth', 'plates-and-hazards']));
+        sessionStorage.setItem('atlas:play:started', '1');
       } catch { /* blocked storage */ }
       (window as unknown as { __name: <T>(fn: T) => T }).__name = (fn) => fn;
     });
@@ -67,7 +69,7 @@ async function shoot(browser: Browser, locale: string, size: (typeof SIZES)[numb
     const external: string[] = [];
     page.on('request', (r) => { if (!r.url().startsWith(origin) && !/^(data|blob|about):/.test(r.url())) external.push(r.url()); });
     await page.goto(`${origin}/${locale}/${shot.path}`);
-    if (shot.path) {
+    if (shot.path.startsWith('topics/')) {
       await page.waitForFunction(() => window.__atlas !== undefined, null, { timeout: 60_000 });
       const ready = await page.evaluate(() => window.__atlas!.ready);
       if (!ready) throw new Error(`${shot.name}: stage never became ready`);

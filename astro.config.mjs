@@ -76,7 +76,8 @@ export default defineConfig({
         // Recorded narration (/narration, added at deploy time) is never precached nor cached by the
         // worker: the HTTP cache keeps clips (immutable names), the index always revalidates.
         globPatterns: ['**/*.{html,js,css,svg,png,webmanifest}'],
-        globIgnores: ['geo/**', 'models/**', 'topics/**/data.json', 'narration/**'],
+        // The app's entry page (/play, docs/94) is not on the website at all.
+        globIgnores: ['geo/**', 'models/**', 'topics/**/data.json', 'narration/**', 'play/**', '*/play/**'],
         // Deep links carry scene state in the query string (?ch=...&t=...).
         ignoreURLParametersMatching: [/.*/],
         navigateFallback: null,

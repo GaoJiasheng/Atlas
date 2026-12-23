@@ -76,6 +76,33 @@ final class AtlasOfflineHTTP: CAPPlugin, CAPBridgedPlugin {
     @objc func delete(_ call: CAPPluginCall) { request(call) }
 }
 
+/// Topics whose stickers are in colour (docs/94), in a file of the app's own: iPadOS may clear web storage.
+@objc(AtlasStickers)
+final class AtlasStickers: CAPPlugin, CAPBridgedPlugin {
+    let identifier = "AtlasStickers"
+    let jsName = "AtlasStickers"
+    let pluginMethods: [CAPPluginMethod] = ["load", "save"].compactMap {
+        CAPPluginMethod(name: $0, returnType: CAPPluginReturnPromise)
+    }
+    private let file = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("stickers.json")
+
+    @objc func load(_ call: CAPPluginCall) {
+        let topics = (try? Data(contentsOf: file)).flatMap { try? JSONDecoder().decode([String].self, from: $0) }
+        call.resolve(["topics": topics ?? []])
+    }
+
+    @objc func save(_ call: CAPPluginCall) {
+        guard let topics = call.getArray("topics", String.self) else { call.reject("topics missing"); return }
+        do {
+            try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try JSONEncoder().encode(topics).write(to: file, options: .atomic)
+            call.resolve()
+        } catch {
+            call.reject("stickers not saved", nil, error)
+        }
+    }
+}
+
 final class AtlasViewController: CAPBridgeViewController, WKScriptMessageHandler, WKUIDelegate {
     override func router() -> Router { AtlasDirectoryRouter() }
 
@@ -96,6 +123,7 @@ final class AtlasViewController: CAPBridgeViewController, WKScriptMessageHandler
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(AtlasOfflineNavigation())
         bridge?.registerPluginInstance(AtlasOfflineHTTP())
+        bridge?.registerPluginInstance(AtlasStickers())
         webView?.uiDelegate = self
         statusBarStyle = .darkContent
         webView?.scrollView.bounces = false

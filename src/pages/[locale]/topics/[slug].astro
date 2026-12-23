@@ -23,6 +23,7 @@ import TopicLink from '../../../components/mdx/TopicLink.astro';
 import Time from '../../../components/mdx/Time.astro';
 import Dur from '../../../components/mdx/Dur.astro';
 import Qty from '../../../components/mdx/Qty.astro';
+import InApp from '../../../play/InApp.astro';
 import { LOCALES, localeHref, tx, withBase, type Locale } from '../../../i18n';
 import { chapterThemeMap, getTopicChapters, getTopics, topicEngineData, type TopicEntry } from '../../../lib/content';
 
@@ -80,3 +81,4 @@ const components = { Lang: locale === 'zh' ? LangZh : LangEn, More, Num, FlyTo, 
     }
   </SceneHost>
 </BaseLayout>
+<InApp locale={locale} topic={topic.id} />

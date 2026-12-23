@@ -1,0 +1,140 @@
+---
+/**
+ * The iPad app's front door (docs/94): eight full-screen worlds, each with one thing to play with, and a sticker
+ * book of every topic. Only the app opens it (src/play/InApp.astro, src/pages/index.astro); the website keeps its
+ * catalogue and `scripts/audio/stage.ts` leaves this page and its art out of the upload.
+ */
+import '../../../theme/play-tokens.css';
+import '../../../play/play.css';
+import { HTML_LANG, LOCALES, t, withBase, type Locale } from '../../../i18n';
+import { getTopics } from '../../../lib/content';
+import { dialSvg, sceneSvg, SLICES } from '../../../play/scenes';
+import { fill, leadTopic, SAY, SHORT_NAMES, WORLDS, type Words } from '../../../play/worlds';
+
+export function getStaticPaths() {
+  return LOCALES.map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+const other: Locale = locale === 'en' ? 'zh' : 'en';
+const L = (words: Words) => words[locale];
+const art = (name: string) => withBase(`/play/${name}.webp`);
+const names = new Map(
+  (await getTopics()).map(({ id, data }) => [id, L(SHORT_NAMES[id] ?? { ...data.title, ...data.shortTitle })] as const),
+);
+const lead = (id: string) => art(`hero-${leadTopic(WORLDS.find((w) => w.id === id)!)}`);
+const total = WORLDS.reduce((n, w) => n + w.topics.length, 0);
+const ground = (w: (typeof WORLDS)[number]) => `--ground:var(--world-${w.id});--ink:var(${w.ink})`;
+---
+<!doctype html>
+<html lang={HTML_LANG[locale]} data-theme="paper">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <title>{`${L(SAY.pageTitle)} · Atlas`}</title>
+  </head>
+  <body>
+    <main id="play" data-locale={locale} data-topics={withBase(`/${locale}/topics/`)} data-art={withBase('/play/')}>
+      <div class="track">
+        {WORLDS.map((w) => (
+          <section class="world" data-world={w.id} aria-label={L(w.name)} style={ground(w)}>
+            <Fragment set:html={sceneSvg(w.id)} />
+            <div class="copy">
+              <h1>{L(w.title)}</h1>
+              <p class="say" aria-live="polite">{L(w.say)}</p>
+              <button class="go" type="button">{L(SAY.go)}</button>
+            </div>
+            <div class="hero" role="button" tabindex="0" aria-label={L(w.say)}>
+              {w.id === 'space' && <div class="layer" id="rocket"><img class="upright" src={lead('space')} alt="" /></div>}
+              {w.id === 'earth' && (
+                <div class="layer" id="skull">
+                  <img id="strut" src={lead('earth')} alt="" />
+                  <img id="jaw" src={lead('earth')} alt="" />
+                  <img id="cranium" src={lead('earth')} alt="" />
+                </div>
+              )}
+              {w.id === 'wild' && <img id="hopper" src={lead('wild')} alt="" />}
+              {w.id === 'body' && (
+                <Fragment>
+                  <img id="lungs" src={lead('body')} alt="" />
+                  <img id="heart" src={lead('body')} alt="" />
+                </Fragment>
+              )}
+              {w.id === 'machine' && (
+                <Fragment>
+                  <img src={lead('machine')} alt="" />
+                  <div class="layer grille"><img id="fan" src={lead('machine')} alt="" /></div>
+                </Fragment>
+              )}
+              {w.id === 'math' && (
+                <Fragment>
+                  <div class="plate" />
+                  {SLICES.map((path) => <img class="slice" src={lead('math')} alt="" style={`clip-path:${path}`} />)}
+                </Fragment>
+              )}
+              {w.id === 'sg' && <img id="port" src={lead('sg')} alt="" />}
+              {w.id === 'time' && <img id="era" src={lead('time')} alt="" />}
+              <div class="hint" style={`left:${w.touch[0]}%;top:${w.touch[1]}%`} />
+            </div>
+            {w.id === 'time' && <div class="dial" aria-hidden="true" set:html={dialSvg()} />}
+            <div class="shelf">
+              {w.topics.map((slug) => (
+                <button class="sticker" type="button" data-topic={slug}>
+                  <i><img src={art(`s-${slug}`)} alt="" /></i>
+                  <span>{names.get(slug)}</span>
+                </button>
+              ))}
+            </div>
+          </section>
+        ))}
+      </div>
+      <canvas class="fx" aria-hidden="true"></canvas>
+      <header class="top">
+        <b>Atlas</b>
+        <button class="book-button" type="button">{fill(L(SAY.book), { n: 0, all: total })}</button>
+        <a class="lang" href={withBase(`/${other}/play/`)} hreflang={HTML_LANG[other]}>{t(other, 'lang.short')}</a>
+        <button class="sound" type="button" aria-label={L(SAY.sound)} aria-pressed="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3 9v6h4l5 4V5L7 9z" />
+            <path class="waves" d="M15 8.5a5 5 0 0 1 0 7M17.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </header>
+      <nav class="dock" aria-label={L(SAY.worlds)}>
+        {WORLDS.map((w) => (
+          <button type="button" aria-label={L(w.name)} style={ground(w)}><img src={art(`c-${leadTopic(w)}`)} alt="" /></button>
+        ))}
+      </nav>
+      <section class="book" aria-hidden="true">
+        <header>
+          <div>
+            <h2></h2>
+            <p class="book-left"></p>
+          </div>
+          <button class="book-close" type="button">{L(SAY.close)}</button>
+        </header>
+        <div class="grid">
+          {WORLDS.flatMap((w) =>
+            w.topics.map((slug) => (
+              <button class="sticker" type="button" data-topic={slug} style={ground(w)}>
+                <i><img src={art(`s-${slug}`)} alt="" loading="lazy" /></i>
+                <span>{names.get(slug)}</span>
+              </button>
+            )),
+          )}
+        </div>
+        <p class="note">{t(locale, 'index.footer.note')}</p>
+      </section>
+      <div class="dive" aria-hidden="true">
+        <img alt="" />
+        <p></p>
+      </div>
+      <div class="wash" aria-hidden="true"><img src={withBase('/illustrations/fossils-and-skeletons.webp')} alt="" /></div>
+    </main>
+    <script>
+      import { initPlay } from '../../../play/play';
+      initPlay(document.getElementById('play')!);
+    </script>
+  </body>
+</html>

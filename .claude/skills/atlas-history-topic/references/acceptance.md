@@ -38,4 +38,4 @@
 - [ ] 顶栏：芯片左、VIEW 组居中、橙色 PRESENT、LOOK / 语言在右；阅读面板、右上卡、控制面板可收起并粘住；手机只剩章节芯片条
 - [ ] 演示：每拍飞完后能自由拖动 / 缩放地图，点地图不翻页，下一拍重新接管；字幕卡 ⌄ 收起；从头到尾翻一遍；自动播放跑一遍；语音（Voice）在中英各听两拍：先读章号、章名，再读字幕，换拍立即停
 - [ ] `<Term>` 点开名词卡，相关词可跳，TOOLS"名词"列全部，ESC 关闭
-- [ ] `topic.yaml` 改 `status: published`；docs 实现记录表补齐；提交（push 等 Gavin）
+- [ ] `topic.yaml` 改 `status: published`；App 入口（docs/94）加进 `src/play/worlds.json` 并出彩色图；docs 实现记录表补齐；提交（push 等 Gavin）

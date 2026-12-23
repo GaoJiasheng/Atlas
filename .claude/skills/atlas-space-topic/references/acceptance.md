@@ -44,4 +44,4 @@
 - [ ] 章节芯片、← →、Back / Next 都能换章；每章镜头落定后标注齐全
 - [ ] 演示（P）：从头到尾翻一遍；自动播放跑一遍；语音（Voice）中英各听两拍：先读章号、章名，再读字幕，换拍立即停
 - [ ] `<FlyTo>` 飞到预设；`<Term>` 点开名词卡，相关词可跳，TOOLS"名词"列全部，ESC 关闭
-- [ ] `topic.yaml` 改 `status: published`；spec 补 §15（提交、节拍、验收数据、模式组合、手机、已知差距）；docs/04 大纲同步；提交（push 等 Gavin）
+- [ ] `topic.yaml` 改 `status: published`；App 入口（docs/94）加进 `src/play/worlds.json` 并出彩色图；spec 补 §15（提交、节拍、验收数据、模式组合、手机、已知差距）；docs/04 大纲同步；提交（push 等 Gavin）

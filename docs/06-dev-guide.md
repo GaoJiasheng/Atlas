@@ -122,7 +122,7 @@ pnpm tsx scripts/new-topic.ts <slug> --engine space-scene --subject science|biol
 
      `id` 是 `S` + 数字、全主题唯一；`url`（http/https）和 `note` 可选。`data/SOURCES.md` 的编号来源段由脚本生成：`pnpm tsx scripts/sources-md.ts <slug>`——只替换 `<!-- sources:begin … -->` 与 `<!-- sources:end -->` 之间的块（没有就追加到文末），SOURCES.md 里手写的地图来源、许可、配准说明保留。
 5. `pnpm validate`，按报错改到 0 error。缺中文是 warning，缺英文是 error。
-6. 索引页**只列 `status: published`**；`draft` / `ready` 照常构建，输入 URL（`/en/topics/<slug>/`）可进入，但不出现在索引页，也没有草稿标记。发布前改 `published`（见「年级、索引页与偏好」）。
+6. 索引页**只列 `status: published`**；`draft` / `ready` 照常构建，输入 URL（`/en/topics/<slug>/`）可进入，但不出现在索引页，也没有草稿标记。发布前改 `published`（见「年级、索引页与偏好」）；published 主题还要进 App 入口（docs/94）：`src/play/worlds.json` 归一个世界，`scripts/play/repaint-notes.tsv` 加一行后跑 `scripts/play/repaint.sh` 和 `art.py`。
 
 ### 校验规则（`pnpm validate`，`pnpm build` 前自动跑）
 

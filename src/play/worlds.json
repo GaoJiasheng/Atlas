@@ -1,0 +1,22 @@
+{
+  "worlds": [
+    { "id": "space", "topics": ["saturn-v", "solar-system", "sun-earth-moon", "how-planes-fly", "space-race"] },
+    { "id": "earth", "topics": ["fossils-and-skeletons", "dinosaur-earth", "inside-the-earth", "plates-and-hazards", "continental-drift", "monsoon-and-weather"] },
+    { "id": "wild", "topics": ["grasshopper", "mosquito", "frog-and-chicken", "plant", "flower-and-seed", "mangrove-food-web", "coral-reef", "living-things", "cells"] },
+    { "id": "body", "topics": ["heart-and-lungs", "brain-and-nerves", "eyes-and-ears", "digestive-system", "bones-and-joints", "muscles-arms", "muscles-chest", "muscles-shoulders", "muscles-back", "muscles-core", "muscles-legs"] },
+    { "id": "machine", "topics": ["aircon", "refrigerator", "b200-server", "steam-engine", "circuits", "magnets", "forces", "energy-conversion", "heat", "sound", "light-and-shadows", "states-of-matter", "materials"] },
+    { "id": "math", "topics": ["fractions", "decimals", "multiplication-division", "average", "graphs", "angles", "symmetry", "nets-and-solids", "area-perimeter", "measuring", "telling-time"] },
+    { "id": "sg", "topics": ["container-port", "singapore-1819-1965", "singapore-after-1965", "singapore-land-use", "four-taps", "water", "southeast-asia"] },
+    { "id": "time", "topics": ["ancient-civilisations", "warring-states", "silk-road", "zheng-he", "industrial-revolution", "ww1", "china-1911-1949", "ww2", "southeast-asia-states", "south-asia-states", "central-asia-states", "west-asia-states", "europe-states", "africa-states", "americas-states", "russia-north-asia-states", "oceania-states"] }
+  ],
+  "eras": [
+    { "topic": "ancient-civilisations", "when": { "en": "About 3200 BCE", "zh": "约公元前 3200 年" } },
+    { "topic": "warring-states", "when": { "en": "770 BCE", "zh": "公元前 770 年" } },
+    { "topic": "silk-road", "when": { "en": "2nd century BCE", "zh": "公元前 2 世纪" } },
+    { "topic": "zheng-he", "when": { "en": "1405", "zh": "1405 年" } },
+    { "topic": "industrial-revolution", "when": { "en": "About 1760", "zh": "约 1760 年" } },
+    { "topic": "singapore-1819-1965", "when": { "en": "1819", "zh": "1819 年" } },
+    { "topic": "space-race", "when": { "en": "1957", "zh": "1957 年" } },
+    { "topic": "singapore-after-1965", "when": { "en": "1965", "zh": "1965 年" } }
+  ]
+}

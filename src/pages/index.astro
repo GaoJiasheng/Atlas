@@ -18,7 +18,9 @@ const target = `${base}/en/`;
       try {
         var saved = localStorage.getItem('atlas:locale');
         var locale = saved === 'zh' || saved === 'en' ? saved : 'en';
-        location.replace(base + '/' + locale + '/' + location.search + location.hash);
+        // The iPad app opens on its own page (docs/94); the website on the catalogue.
+        var page = location.protocol === 'capacitor:' ? '/play/' : '/';
+        location.replace(base + '/' + locale + page + location.search + location.hash);
       } catch (e) {
         location.replace(base + '/en/');
       }

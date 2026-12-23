@@ -30,7 +30,7 @@ description: Atlas 项目"课"主题（MathScene：讲解节拍 + 章末一道�
 4. **正文**：按拍的顺序写（EN 250–350 词 / ZH 400–550 字），`<Beat n>` 链到拍，最后一句引出小测。英文可让 Codex 起草，中文 Claude 独立写。
 5. **题库**：每步 8–10 道。手写 1–2 道样板，其余用 Codex 按 `data-cookbook.md` 的 brief 起草，每份草稿 `pnpm tsx scripts/math/check-pool.ts <draft>` 0 错后合并；Claude 审题意、改中文、删不合课纲的题。
 6. **练习**：6–10 道固定题（分数是 8 道），每题一次检查，`revisit` 指向步。
-7. **验收**：`references/acceptance.md` 全部打勾，门槛全绿，截图看过，再改 `status: published`。
+7. **验收**：`references/acceptance.md` 全部打勾，门槛全绿，截图看过，再改 `status: published`，并把主题加进 App 入口（docs/94：`src/play/worlds.json` 和彩色图）。
 
 ## 不可违反
 

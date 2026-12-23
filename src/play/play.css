@@ -1,0 +1,165 @@
+/* The iPad app's entry page (docs/94). System faces only: SF Rounded for Latin, PingFang for Chinese. */
+:root {
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-l: env(safe-area-inset-left, 0px);
+  --dock-h: 76px;
+  --sticker: clamp(84px, 11vh, 116px);
+  --spring: cubic-bezier(0.3, 1.7, 0.5, 1);
+}
+*,
+*::before,
+*::after { box-sizing: border-box; min-width: 0; margin: 0; }
+html,
+body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+body {
+  background: var(--play-paper);
+  color: var(--play-white);
+  font: 500 16px/1.4 ui-rounded, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+button { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; touch-action: manipulation; }
+:is(button, a):focus-visible { outline: 4px solid var(--play-white); outline-offset: 3px; }
+img { display: block; max-width: 100%; pointer-events: none; -webkit-user-drag: none; }
+
+/* The closed sticker book waits below the screen: `clip` keeps focus from ever scrolling to it. */
+#play { position: absolute; inset: 0; overflow: clip; }
+
+/* Worlds */
+.track { position: absolute; inset: 0; display: flex; overflow: auto hidden; scroll-snap-type: x mandatory; scrollbar-width: none; }
+:is(.track, .shelf)::-webkit-scrollbar { display: none; }
+.world { position: relative; flex: 0 0 100%; height: 100%; overflow: hidden; scroll-snap-align: start; scroll-snap-stop: always; background: var(--ground); color: var(--ink); }
+.scene { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.far { will-change: transform; }
+:is(.day, .dark) { transition: opacity 0.8s; }
+.dark { opacity: 0; }
+.night .day { opacity: 0; }
+.night .dark { opacity: var(--dark, 1); }
+
+.copy { position: absolute; z-index: 3; left: calc(5vw + var(--safe-l)); top: calc(max(13vh, 92px) + var(--safe-t)); width: min(39vw, 560px); }
+h1 { white-space: pre-line; font-size: clamp(34px, 4.9vw, 76px); font-weight: 800; line-height: 1.14; text-wrap: balance; }
+/* PingFang stops at semibold; a hairline stroke brings Chinese titles up to the weight of the Latin. */
+:lang(zh) :is(h1, .go, h2, .dive p) { -webkit-text-stroke: 0.022em currentColor; }
+.say { min-height: 1.5em; margin-top: 0.7em; font-size: clamp(17px, 1.65vw, 24px); font-weight: 600; }
+.go {
+  min-height: 64px;
+  margin-top: 1.4em;
+  padding: 0 30px;
+  border-radius: 32px;
+  background: var(--ink);
+  color: var(--ground);
+  font-size: clamp(18px, 1.6vw, 23px);
+  font-weight: 800;
+  box-shadow: 0 6px 0 rgb(0 0 0 / 0.22);
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.go:active { transform: translateY(5px); box-shadow: 0 1px 0 rgb(0 0 0 / 0.22); }
+
+/* The big object */
+.hero { --size: min(64vh, 51vw); position: absolute; z-index: 2; right: 5vw; top: calc(44vh - var(--size) / 2 + var(--safe-t) / 2); width: var(--size); height: var(--size); touch-action: pan-x; cursor: pointer; }
+.hero:focus-visible { outline: 4px dashed var(--play-white); outline-offset: -4px; border-radius: 40px; }
+.hero :is(img, .layer) { position: absolute; inset: 0; width: 100%; height: 100%; }
+.upright { transform: rotate(-31.3deg); }
+#jaw { clip-path: polygon(0 63%, 24% 61.6%, 40% 60.2%, 50% 59%, 54% 57%, 57% 55%, 60% 53.6%, 63% 57.2%, 67% 55.4%, 65.8% 53.1%, 70% 52.9%, 80% 52.7%, 85% 53%, 92% 53.1%, 100% 52.9%, 100% 100%, 0 100%); transform-origin: 91% 53%; }
+/* Behind the jaw: the skull with the strut that reaches down inside it. In front: the skull without the strut. */
+#strut { clip-path: polygon(0 0, 100% 0, 100% 52.9%, 92% 53.1%, 85% 53%, 80% 52.7%, 70% 52.9%, 65.8% 53.1%, 67% 55.4%, 63% 57.2%, 60% 53.6%, 57% 55%, 54% 57%, 50% 59%, 40% 60.2%, 24% 61.6%, 0 63%); }
+#cranium { clip-path: polygon(0 0, 100% 0, 100% 52.9%, 92% 53.1%, 85% 53%, 80% 52.7%, 70% 52.9%, 66% 52.9%, 65.2% 51%, 55.5% 49.5%, 52% 55%, 50% 59%, 40% 60.2%, 24% 61.6%, 0 63%); }
+#heart { clip-path: polygon(47% 36%, 53% 22%, 71% 22%, 72.6% 50%, 74% 66%, 71% 78%, 58% 74%, 47.4% 60%); transform-origin: 60% 56%; }
+.grille { clip-path: ellipse(25.2% 28.2% at 35.6% 48.8%); touch-action: none; }
+#fan { transform-origin: 35.6% 48.8%; }
+.plate { position: absolute; inset: 1% 4% 3% 0; border: min(1.6vh, 16px) solid var(--play-moon); border-radius: 50%; background: var(--play-white); box-shadow: 0 10px 0 rgb(0 0 0 / 0.12); }
+/* The ship sits in the water. */
+[data-world="sg"] .hero { margin-top: 6vh; }
+.hint { position: absolute; z-index: 4; width: 86px; height: 86px; margin: -43px; border: 6px solid var(--play-white); border-radius: 50%; pointer-events: none; animation: ping 1.7s ease-out infinite; }
+.touched .hint { display: none; }
+@keyframes ping {
+  0% { transform: scale(0.35); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: scale(1.25); opacity: 0; }
+}
+.dial { --d: min(120vh, 96vw); position: absolute; z-index: 3; right: calc(5vw + min(64vh, 51vw) / 2 - var(--d) / 2); top: 67vh; width: var(--d); height: var(--d); touch-action: none; cursor: grab; }
+.dial svg { display: block; width: 100%; height: 100%; }
+
+/* Stickers: picture and name on one white card, so the name reads over any scenery */
+.shelf { position: absolute; z-index: 3; inset: auto 0 calc(var(--dock-h) + var(--safe-b) + 10px); display: flex; gap: 10px; padding: 10px calc(5vw + var(--safe-r)) 8px calc(5vw + var(--safe-l)); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+.sticker { position: relative; flex: none; width: var(--sticker); padding: 7px 6px 8px; border-radius: 20px; background: rgb(255 255 255 / 0.88); color: var(--play-ink); font-size: 13px; font-weight: 600; line-height: 1.2; text-align: center; transition: transform 0.15s; }
+.shelf .sticker { box-shadow: 0 5px 0 rgb(0 0 0 / 0.16); }
+.sticker:active { transform: scale(0.93); }
+.sticker.on { background: var(--play-white); }
+.sticker i { display: block; width: 100%; aspect-ratio: 1.12; }
+.sticker img { width: 100%; height: 100%; object-fit: contain; }
+.sticker span { display: -webkit-box; margin-top: 4px; overflow: hidden; overflow-wrap: anywhere; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+
+/* Over every world */
+.top { position: absolute; z-index: 10; inset: 0 0 auto; display: flex; align-items: center; gap: 10px; padding: calc(14px + var(--safe-t)) calc(18px + var(--safe-r)) 0 calc(5vw + var(--safe-l)); pointer-events: none; }
+.top b { margin-right: auto; font-size: 24px; font-weight: 800; }
+.top :is(button, a) { display: grid; place-items: center; min-width: 52px; height: 52px; padding: 0 18px; border-radius: 26px; background: var(--play-white); color: var(--play-ink); font-weight: 800; text-decoration: none; pointer-events: auto; }
+.top .sound { padding: 0 14px; }
+.top svg { width: 24px; height: 24px; }
+.sound[aria-pressed="false"] .waves { display: none; }
+.dock { position: absolute; z-index: 10; inset: auto 0 0; display: flex; align-items: center; justify-content: center; gap: clamp(2px, 1vw, 14px); height: calc(var(--dock-h) + var(--safe-b)); padding: 0 max(8px, var(--safe-r)) var(--safe-b) max(8px, var(--safe-l)); pointer-events: none; }
+.dock button { display: grid; place-items: center; width: clamp(44px, 6vw, 60px); height: clamp(44px, 6vw, 60px); border: 3px solid var(--play-white); border-radius: 50%; background: var(--ground); transition: transform 0.3s var(--spring); pointer-events: auto; }
+.dock img { width: 80%; height: 80%; object-fit: contain; }
+.dock [aria-current="true"] { z-index: 1; transform: translateY(-7px) scale(1.2); }
+.fx { position: absolute; z-index: 5; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+/* Sticker book: every topic on one screen */
+.book {
+  position: absolute;
+  z-index: 20;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: calc(16px + var(--safe-t)) calc(20px + var(--safe-r)) calc(8px + var(--safe-b)) calc(20px + var(--safe-l));
+  background: var(--play-book);
+  color: var(--play-ink);
+  transform: translateY(102%);
+  visibility: hidden;
+  transition: transform 0.45s cubic-bezier(0.2, 0.9, 0.3, 1), visibility 0s 0.45s;
+}
+.book.open { transform: none; visibility: visible; transition: transform 0.45s cubic-bezier(0.2, 0.9, 0.3, 1); }
+.book header { display: flex; align-items: center; gap: 16px; margin-bottom: 10px; }
+.book h2 { font-size: clamp(24px, 3vw, 38px); font-weight: 800; line-height: 1.1; }
+.book-left { font-weight: 600; }
+.book-close { flex: none; height: 52px; margin-left: auto; padding: 0 24px; border-radius: 26px; background: var(--play-ink); color: var(--play-white); font-weight: 800; }
+.book :focus-visible { outline-color: var(--play-ink); }
+.grid { --cols: 12; flex: 1; display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-auto-rows: minmax(84px, 1fr); gap: 6px; overflow-y: auto; }
+.grid .sticker { display: flex; flex-direction: column; width: auto; height: 100%; padding: 5px; border-radius: 14px; background: color-mix(in srgb, var(--ground) 34%, var(--play-white)); font-size: 12.5px; }
+.grid .sticker.on { background: var(--ground); color: var(--ink); }
+.grid .sticker i { flex: 1; min-height: 0; aspect-ratio: auto; }
+.grid .sticker span { flex: none; margin-top: 2px; line-height: 1.12; }
+.note { margin-top: 6px; font-size: 12px; text-align: center; }
+
+/* Into a topic: the world's colour opens from the finger */
+.dive { position: absolute; z-index: 30; inset: 0; display: grid; place-items: center; align-content: center; gap: 18px; padding: 24px; background: var(--ground); color: var(--ink); clip-path: circle(0 at var(--x) var(--y)); visibility: hidden; }
+.dive.open { clip-path: circle(150% at var(--x) var(--y)); visibility: visible; transition: clip-path 0.6s cubic-bezier(0.5, 0, 0.2, 1); }
+.dive img { width: min(46vh, 60vw); }
+.dive.open img { animation: pop 0.6s cubic-bezier(0.2, 1.5, 0.4, 1) both; }
+.dive p { font-size: clamp(30px, 5vw, 60px); font-weight: 800; line-height: 1.1; text-align: center; }
+@keyframes pop { from { transform: scale(0.2); } }
+
+/* Launch: a sheet of the atlas's paper shrinks away and colour comes in */
+.wash { position: absolute; z-index: 40; inset: 0; display: grid; place-items: center; background: var(--play-paper); clip-path: circle(150% at 70% 45%); pointer-events: none; }
+.wash img { width: min(52vh, 60vw); }
+.wash.off { clip-path: circle(0 at 70% 45%); transition: clip-path 1s 0.55s cubic-bezier(0.6, 0, 0.3, 1); }
+
+@media (max-aspect-ratio: 6 / 5) { .grid { --cols: 10; } }
+@media (max-aspect-ratio: 9 / 10) { .grid { --cols: 8; } }
+@media (max-width: 560px) { .grid { --cols: 5; } }
+@media (orientation: portrait) {
+  .copy { right: 5vw; top: calc(82px + var(--safe-t)); width: auto; }
+  h1 { font-size: clamp(32px, 7.4vw, 66px); }
+  .say { font-size: clamp(17px, 2.6vw, 24px); }
+  .go { margin-top: 0.8em; }
+  .hero { --size: min(46vh, 88vw); right: calc(50vw - var(--size) / 2); top: calc(35vh + var(--safe-t) / 2); }
+  .dial { --d: 150vw; right: -25vw; top: 73vh; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after { animation: none !important; transition-duration: 0.01s !important; transition-delay: 0s !important; }
+}

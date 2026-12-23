@@ -6,6 +6,7 @@
  *
  *   pnpm build && pnpm tsx scripts/audio/stage.ts && pnpm dlx wrangler@4.148.0 pages deploy dist-pages --project-name atlas --branch main
  *
+ * The app's entry page (`/<locale>/play/`, `/play/*.webp`) is left out.
  * Files are hard-linked where the file system allows (copied otherwise).
  * Every topic with a presentation gets `narration/<slug>.json` listing the
  * clips present for its current text (empty lists without an audio folder),
@@ -57,7 +58,8 @@ if (existsSync(join(DIST, NARRATION_DIR))) {
 }
 
 rmSync(OUT, { recursive: true, force: true });
-const site = walk(DIST);
+// The iPad app's entry page and its art stay in the app (docs/94): the website keeps its catalogue.
+const site = walk(DIST).filter((file) => !/^(?:(?:en|zh)\/)?play\//.test(relative(DIST, file)));
 for (const file of site) place(file, join(OUT, relative(DIST, file)));
 
 // Every topic, drafts included (they are built and reachable): their indexes are simply empty until clips exist.
