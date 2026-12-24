@@ -7,7 +7,7 @@ Decided 2026-11-13: the support and privacy pages are live with Gavin's contact 
 
 Wording rule used throughout: Guideline 2.3.8 reserves "For Kids" and "For Children" for the Kids Category, so the copy says "upper-primary pupils" and the app is not placed in that category.
 
-The topic count is **61**, as the home page shows (Science 19, Biology 17, History 9, Geography 8, Maths 7, Computing 1). The 94 folders in `src/content/topics` include 33 `sample-*` engine fixtures that readers never see.
+The topic count is **79** since version 1.2 (it was 61 at 1.0; the age-rating notes below were written then). The folders in `src/content/topics` include 33 `sample-*` engine fixtures that readers never see.
 
 ---
 
@@ -30,7 +30,7 @@ Atlas: Visual Textbook
 ### Promotional text
 
 ```
-Take a machine apart in 3D, follow history across a map and work through maths step by step. 61 topics in English and Chinese, all on your iPad. No ads, no sign-in.
+Take a machine apart in 3D, follow history across a map and work through maths step by step. 79 topics in English and Chinese, all on your iPad. No ads, no sign-in.
 ```
 
 ### Description
@@ -38,10 +38,10 @@ Take a machine apart in 3D, follow history across a map and work through maths s
 ```
 Atlas is a visual textbook you can turn, scrub through and take apart. It is written in English and Chinese for upper-primary pupils in Singapore, and for anyone who wants to see how things work.
 
-61 TOPICS ACROSS SIX SUBJECTS
+79 TOPICS ACROSS SIX SUBJECTS
 • Science: forces, magnets, circuits, light, heat, sound, states of matter, food webs, the solar system, how planes fly, the Saturn V
 • Biology: cells, plants, the heart and lungs, digestion, bones and muscles, eyes and ears, insects, coral reefs
-• History: World War I, World War II, the Warring States, Zheng He's voyages, the Industrial Revolution, the Space Race, Singapore from 1819 to today
+• History: World War I, World War II, the Warring States, Zheng He's voyages, the Industrial Revolution, the Space Race, Singapore from 1819 to today, and how the map changed in nine regions of the world, from Europe and Africa to the Americas and Oceania
 • Geography: inside the Earth, plates and hazards, monsoons, Southeast Asia, Singapore's land and water
 • Maths: fractions, decimals, multiplication and division, area and perimeter, measuring, telling the time, nets and solids
 • Computing: inside an AI server
@@ -110,7 +110,7 @@ Atlas：图解课本
 ### 推广文本
 
 ```
-把机器拆开看，在地图上看历史展开，一步步学数学。61 个主题，中英双语，内容全部在 iPad 上，无广告，无需登录。
+把机器拆开看，在地图上看历史展开，一步步学数学。79 个主题，中英双语，内容全部在 iPad 上，无广告，无需登录。
 ```
 
 ### 描述
@@ -118,10 +118,10 @@ Atlas：图解课本
 ```
 Atlas 是一本可以转动、拖动、拆开来看的图解课本。全书中英双语，面向新加坡小学高年级学生，也适合所有想弄明白事物原理的读者。
 
-六大学科，61 个主题
+六大学科，79 个主题
 • 科学：力、磁铁、电路、光、热、声音、物质三态、食物网、太阳系、飞机为什么能飞、土星五号
 • 生物：细胞、植物、心肺、消化、骨骼与肌肉、眼睛与耳朵、昆虫、珊瑚礁
-• 历史：第一次世界大战、第二次世界大战、战国、郑和下西洋、工业革命、太空竞赛、1819 年至今的新加坡
+• 历史：第一次世界大战、第二次世界大战、战国、郑和下西洋、工业革命、太空竞赛、1819 年至今的新加坡，以及欧洲、非洲、美洲、大洋洲等九个地区的版图变迁
 • 地理：地球内部、板块与灾害、季风、东南亚、新加坡的土地与水
 • 数学：分数、小数、乘除法、面积与周长、测量、认识时间、展开图与立体图形
 • 计算机：AI 服务器的内部
