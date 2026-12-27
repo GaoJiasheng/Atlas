@@ -12,6 +12,7 @@ sensitivity: open
 status: draft
 levels: [P3]
 tags: [singapore, geography, map]
+illustration: singapore-reclamation
 basemap: { local: land-sg-reclaim, maxZoom: 14 }
 colorBy: entity
 note:
