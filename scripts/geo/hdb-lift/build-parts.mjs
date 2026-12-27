@@ -77,14 +77,15 @@ part('pit', 'shaft', bevel(box(-1.63, 1.23, PIT - 0.12, PIT, SHAFT.z0 - 0.18, 1.
   ],
   connects: ['car-buffer', 'cw-buffer', 'tension-pulley'], castShadow: false,
 });
-const door = (y) => [[-0.45, y], [0.45, y], [0.45, y + 2.1], [-0.45, y + 2.1]];
+/** The opening in the wall: 3 mm larger than the steel frame's inside, so the two never share a plane. */
+const door = (y) => [[-0.453, y], [0.453, y], [0.453, y + 2.103], [-0.453, y + 2.103]];
 part('front-wall', 'shaft', plate(lowerWall(-1.63, 1.23), 0.18, [0, 0, 0.97], null, 'enamel', CONCRETE, [door(FLOORS[1]), door(FLOORS[2])]), {
   extra: [
     plate(upperWall(-1.63, 1.23), 0.18, [0, 0, 0.97], null, 'enamel', CONCRETE, [door(FLOORS[12])]),
     // steel frame round each doorway
     ...[1, 2, 12].map((f) => FLOORS[f]).flatMap((y) => [bevel(box(-0.5, -0.45, y, y + 2.15, 0.87, 1.075), 0.004, 'stainless'), bevel(box(0.45, 0.5, y, y + 2.15, 0.87, 1.075), 0.004, 'stainless'), bevel(box(-0.45, 0.45, y + 2.1, y + 2.15, 0.87, 1.075), 0.004, 'stainless')]),
   ],
-  explode: { dir: [0, 0, 1], dist: 1.6 }, connects: ['landing-doors-1', 'landing-doors-2', 'landing-doors-12'], shell: true, castShadow: true,
+  explode: { dir: [-1, 0, 0], dist: 5 }, connects: ['landing-doors-1', 'landing-doors-2', 'landing-doors-12'], shell: true, castShadow: true,
 });
 const LEAF = [0.812, 0.84]; // landing door leaf, z
 const leaf = (side, y) => bevel(box(side < 0 ? -0.49 : 0.002, side < 0 ? -0.002 : 0.49, y + 0.006, y + 2.12, ...LEAF), 0.004, 'stainless');
@@ -154,7 +155,7 @@ part('car-cabin', 'car', bevel(box(-0.82, 0.82, -0.085, 0, -0.72, 0.70), 0.004, 
 });
 const CARLEAF = [0.735, 0.76];
 part('car-doors', 'car', bevel(box(-0.48, -0.002, 0.006, 2.12, ...CARLEAF), 0.004, 'stainless'), { bilateral: { axis: 'x' }, explode: { dir: [0, 0, 1], dist: 0.35 }, connects: ['door-operator', 'door-vane'], castShadow: false });
-part('door-operator', 'car', bevel(box(-0.92, 0.92, 2.14, 2.26, 0.715, 0.745), 0.004, 'casing'), {
+part('door-operator', 'car', bevel(box(-0.92, 0.92, 2.14, 2.26, 0.715, 0.745), 0.004, 'casing'), { labelPoint: [-0.42, 0.265, 0.01],
   extra: [
     bevel(box(-0.62, 0.62, 2.30, 2.335, 0.60, 0.74), 0.004, 'casing'),
     cyl('z', 0.075, 0.14, [-0.42, 2.415, 0.66], 'casing'), cyl('z', 0.05, 0.02, [-0.42, 2.415, 0.742], 'casing'), cyl('z', 0.05, 0.02, [0.5, 2.415, 0.742], 'casing'),
@@ -382,7 +383,8 @@ for (const p of P) {
   Object.assign(p, { name: t.name, summary: t.summary, detail: t.detail }, t.chain ? { chainName: t.chain } : {});
   if (p.group === undefined) delete p.group;
 }
-const order = ['id', 'name', 'chainName', 'group', 'summary', 'detail', 'primitive', 'extra', 'repeat', 'bilateral', 'explode', 'connects', 'shell', 'context', 'castShadow'];
+const order = ['id', 'name', 'chainName', 'group', 'summary', 'detail', 'primitive', 'extra', 'repeat', 'bilateral', 'explode', 'connects', 'shell', 'context', 'castShadow', 'labelPoint'];
+for (const p of P) for (const k of Object.keys(p)) if (!order.includes(k)) throw new Error(`${p.id}: field "${k}" is not written out`);
 const parts = P.map((p) => Object.fromEntries(order.filter((k) => p[k] !== undefined && !(k === 'explode' && p[k].dist === 0)).map((k) => [k, p[k]])));
 
 // ---------- moving the car: three resting places, a trip up and a trip down ----------
@@ -468,7 +470,7 @@ const rows = STUDY.loads.flatMap((load) => ['with', 'without'].flatMap((cw) => [
 
 // ---------- the rest ----------
 const cam = (position, target, fov) => ({ position, target, fov });
-const hero = cam([17.5, 10.0, 27.5], [0, 5.9, 0], 30);
+const hero = cam([20.04, 9.29, 31.49], [0, 4.6, 0], 30);
 const C = text.controls, O = text.outputs;
 const tripIds = (dir) => animations.filter((a) => a.id.startsWith(`trip-${dir}-`)).map((a) => a.id);
 const data = {
@@ -485,7 +487,7 @@ const data = {
   views: {
     assembled: { camera: hero },
     xray: { camera: hero },
-    exploded: { camera: cam([19, 10, 29], [0, 5.9, 0.4], 30) },
+    exploded: { camera: cam([19.2, 9.3, 31.5], [-0.8, 4.6, 0.4], 30) },
     cutaway: { normal: [-1, 0, 0], offset: 0.02 },
     cuts: { doorway: { normal: [-1, 0, 0], offset: 0.02, label: { en: 'Doorway section', zh: '门口剖面' } }, rail: { normal: [-1, 0, 0], offset: 0.9595, label: { en: 'Section through the rail', zh: '导轨处的剖面' } } },
     section: { plane: 'xy' },
@@ -501,10 +503,10 @@ const data = {
   presets: [
     { id: 'hero', label: { en: 'Hero', zh: '全景' }, camera: hero },
     { id: 'landing', label: { en: 'Landing', zh: '候梯厅' }, camera: cam([2.6, 1.9, 7.2], [0.1, 1.25, 0.95], 32) },
-    { id: 'whole-shaft', label: { en: 'Shaft', zh: '井道' }, camera: cam([14, 8, 22], [-0.2, 5.6, 0], 30), view: 'xray' },
+    { id: 'whole-shaft', label: { en: 'Shaft', zh: '井道' }, camera: cam([19.25, 7.9, 30.14], [-0.2, 4.61, 0], 30), view: 'xray' },
     { id: 'machine-view', label: { en: 'Machine', zh: '机房' }, camera: cam([2.4, 13.3, 4.6], [-0.35, 11.85, -0.2], 32), view: 'xray' },
     { id: 'safety', label: { en: 'Safety gear', zh: '安全钳' }, camera: cam([2.25, 0.0, 0.75], [0.9, -0.24, 0.04], 26), view: 'xray' },
-    { id: 'doorway-view', label: { en: 'Doorway', zh: '门口' }, camera: cam([-1.5, 2.45, 2.5], [-0.15, 1.95, 0.78], 30) },
+    { id: 'doorway-view', label: { en: 'Doorway', zh: '门口' }, camera: cam([-1.5, 2.45, 2.5], [-0.15, 1.95, 0.78], 30), view: 'xray' },
   ],
   poses,
   sim: {

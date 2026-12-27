@@ -40,17 +40,21 @@ test('hdb-lift: the doors beat runs the doors, and the safety test beat holds it
 });
 
 test('hdb-lift: on a trip the car label rides with the car, and the sheave label stays', async ({ page }) => {
+  test.setTimeout(240_000);
   await open(page, 'ropes-and-sheave', '&b=1');
   const at = (id: string) => page.evaluate((p) => (window.__atlas?.engine as unknown as { anchor(id: string): { y: number } | null } | undefined)?.anchor?.(p)?.y ?? null, id);
   await expect.poll(() => at('car-cabin'), { timeout: 60_000 }).not.toBeNull();
-  await page.waitForTimeout(2500);
   const seen = { car: [] as number[], sheave: [] as number[] };
-  for (let i = 0; i < 20; i++) {
+  const range = (v: number[]) => Math.max(...v) - Math.min(...v);
+  // The camera settles first (the sheave stands still on the page), then the car has to leave it behind.
+  await expect.poll(async () => {
+    seen.sheave = [...seen.sheave.slice(-2), (await at('traction-sheave'))!];
+    return seen.sheave.length === 3 && range(seen.sheave) < 0.5;
+  }, { timeout: 60_000 }).toBe(true);
+  await expect.poll(async () => {
     seen.car.push((await at('car-cabin'))!);
     seen.sheave.push((await at('traction-sheave'))!);
-    await page.waitForTimeout(400);
-  }
-  const range = (v: number[]) => Math.max(...v) - Math.min(...v);
-  expect(range(seen.car)).toBeGreaterThan(80);
+    return range(seen.car);
+  }, { timeout: 90_000 }).toBeGreaterThan(80);
   expect(range(seen.sheave)).toBeLessThan(3);
 });
