@@ -11,7 +11,7 @@ state:
   cutaway: none
   layers: [shaft, car]
   hide: [front-wall]
-  labels: [landing-doors-1, car-doors, door-vane]
+  labels: [door-vane, door-operator, landing-locks]
   camera: { position: [-1.5, 2.45, 2.5], target: [-0.15, 1.95, 0.78], fov: 30 }
   sim: { set: { car: doors, load: 0, counterweight: with, direction: up } }
   summary: { en: "The landing door on each floor stays locked until the car is there, and the lift cannot move until every door is closed and locked.", zh: "每层的层门一直锁着，轿厢到了才打开；所有的门都关好、锁好，电梯才能走。" }
@@ -24,7 +24,7 @@ state:
       hide: [front-wall, landing-doors-1]
       labels: [door-vane, landing-locks, door-operator]
       caption: { en: "The landing door is hidden here to show the lock. The yellow vane on the car door pushes a roller, the hook lifts out of its catch, and then the landing door slides along with the car door.", zh: "为了看清门锁，这里藏起了层门。轿门上的黄色门刀推动滚轮，钩子抬起来，离开卡口，层门便跟着轿门一起滑开。" }
-    - camera: { position: [8.6, 6.4, 16.5], target: [0, 4.55, 0.8], fov: 34 }
+    - camera: { position: [10.75, 6.17, 20.43], target: [0, 3.86, 0.8], fov: 34 }
       sim: { set: { car: stopped } }
       part: landing-locks
       labels: [landing-doors-1, landing-doors-2, landing-doors-12, landing-locks]
@@ -33,7 +33,7 @@ state:
       hide: [front-wall, landing-doors-1]
       part: light-curtain
       labels: [light-curtain, light-beams, car-doors, car-apron]
-      caption: { en: "Infrared beams cross the doorway. We cannot see them, so the model draws them in red. If something blocks a beam while the doors close, they open again.", zh: "红外光束横过门口。眼睛看不见，所以模型画成红色。关门时有东西挡住光束，门就重新打开。" }
+      caption: { en: "Infrared beams cross the doorway. We cannot see them, so the model draws them in orange. If something blocks a beam while the doors close, they open again.", zh: "红外光束横过门口。眼睛看不见，所以模型画成橙色。关门时有东西挡住光束，门就重新打开。" }
   index:
     parts: [landing-doors-1, landing-doors-2, landing-doors-12, car-doors, door-operator, door-vane, landing-locks, light-curtain, light-beams, car-apron, car-panel]
 ---
@@ -64,7 +64,7 @@ The inspection form also has a line for the force of the closing doors. It must 
 
 <More title={{ en: "What is drawn differently", zh: "哪里画得不一样" }}>
 
-The model draws <Num s="S1">16</Num> beams as red lines; real beams cannot be seen. The lock and the vane are drawn larger than real ones and are coloured, and a real vane has more moving parts. The doors move on their own here so that you can watch the lock.
+The model draws <Num s="S1">16</Num> beams as orange lines; real beams cannot be seen. The lock and the vane are drawn larger than real ones and are coloured, and a real vane has more moving parts. The doors move on their own here so that you can watch the lock.
 
 </More>
 
@@ -96,7 +96,7 @@ The model draws <Num s="S1">16</Num> beams as red lines; real beams cannot be se
 
 <More title={{ en: "What is drawn differently", zh: "哪里画得不一样" }}>
 
-模型用红线画出 <Num s="S1">16</Num> 束光，真正的光束是看不见的。门锁和门刀画得比真的大，还涂了颜色；真的门刀活动零件更多。这里让门自己一开一关，是为了看清门锁怎样动。
+模型用橙色的线画出 <Num s="S1">16</Num> 束光，真正的光束是看不见的。门锁和门刀画得比真的大，还涂了颜色；真的门刀活动零件更多。这里让门自己一开一关，是为了看清门锁怎样动。
 
 </More>
 
