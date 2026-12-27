@@ -359,3 +359,17 @@ This file stays independent of the Atlas topic bundle. Original constellation
 recognition links reference catalogue identifiers at runtime; they are not
 added to the share-alike catalogue. No third-party constellation chart or
 photograph is distributed.
+
+## Singapore reclamation — coasts, new land and mangroves
+
+- **Global Mangrove Watch v3.0**, Bunting, P. et al. (2022),
+  doi:10.5281/zenodo.6894273, **CC BY 4.0**. `public/geo/sg-rc-mangroves-2020.json`:
+  2020 pixels turned into shapes, clipped to Singapore, small patches dropped.
+- **data.gov.sg**: `public/geo/land-sg-reclaim.json`, `sg-rc-added-*.json` and the
+  yearly land area contain information from Land Area and Master Plan 2025
+  Planning Area Boundary (No Sea), accessed on 27 December 2026, and Master Plan
+  2019 Planning Area Boundary (No Sea), accessed on 14 October 2026, from
+  data.gov.sg which is made available under the terms of the Singapore Open Data
+  Licence version 1.0, https://data.gov.sg/open-data-licence.
+- **Landsat** images courtesy of the U.S. Geological Survey; public domain.
+- **Wikidata** place coordinates; CC0.

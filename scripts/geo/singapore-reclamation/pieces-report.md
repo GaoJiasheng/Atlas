@@ -3,7 +3,7 @@
 Written by `pieces.py`. Areas are measured on the map (approximate), not project figures.
 
 - Matched area: **67.7 %** of all difference between neighbouring coasts, **82.8 %** from 1973 on. The spec aimed at 85 %; the rule was not loosened to reach it.
-- Drawn, by layer: `added-1822-1964` 2.26 km² (5 KB), `added-1965-1989` 55.65 km² (15 KB), `added-1990-2009` 81.5 km² (12 KB), `added-2010-2025` 17.18 km² (4 KB).
+- Drawn, by layer: `added-1822-1964` 1.8 km² (5 KB), `added-1965-1989` 50.85 km² (15 KB), `added-1990-2009` 72.54 km² (12 KB), `added-2010-2025` 21.88 km² (4 KB).
 - For comparison, S10 gives about 3 km² for all colonial reclamation and 138 km² for 1965–2015.
 
 | Coast | From | Pieces | km² | Matched pieces | Matched km² |
@@ -28,15 +28,15 @@ Written by `pieces.py`. Areas are measured on the map (approximate), not project
 | L1 | 103.8506, 1.2838 | 0.091 | 0.113 | South bank of the Singapore River (Boat Quay) |
 | L2 | 103.8481, 1.2788 | 0.144 | 0.196 | First Telok Ayer reclamation |
 | L2 | 103.864, 1.3019 | 0.043 | 0.081 | Beach Road, two early reclamations |
-| L2 | 103.8595, 1.2992 | 0.014 | 0.033 | Beach Road, two early reclamations |
-| L3 | 103.8502, 1.2789 | 0.178 | 0.245 | Second Telok Ayer reclamation and tidal basin |
-| L3 | 103.8564, 1.2953 | 0.055 | 0.097 | Beach Road, two early reclamations |
-| L4 | 103.9477, 1.3152 | 8.64 | 0.644 | Kallang Basin, for the airport |
-| L4 | 103.848, 1.2718 | 0.57 | 0.304 | Second Telok Ayer reclamation and tidal basin |
-| L4 | 103.861, 1.298 | 0.179 | 0.254 | Beach Road foreshore |
-| L4 | 103.8554, 1.291 | 0.175 | 0.225 | Beach Road foreshore |
-| L4 | 103.867, 1.3064 | 0.041 | 0.068 | Kallang Basin, for the airport |
-| L6 | 103.6514, 1.3105 | 0.585 | 0.705 | Jurong and Tuas industrial land |
+| L2 | 103.8595, 1.2992 | 0.014 | 0.032 | Beach Road, two early reclamations |
+| L3 | 103.8502, 1.2789 | 0.178 | 0.238 | Second Telok Ayer reclamation and tidal basin |
+| L3 | 103.8564, 1.2953 | 0.055 | 0.096 | Beach Road, two early reclamations |
+| L4 | 103.9477, 1.3152 | 8.64 | 0.593 | Kallang Basin, for the airport |
+| L4 | 103.848, 1.2718 | 0.57 | 0.177 | Second Telok Ayer reclamation and tidal basin |
+| L4 | 103.861, 1.298 | 0.179 | 0.104 | Beach Road foreshore |
+| L4 | 103.8554, 1.291 | 0.175 | 0.109 | Beach Road foreshore |
+| L4 | 103.867, 1.3064 | 0.041 | 0.063 | Kallang Basin, for the airport |
+| L6 | 103.6514, 1.3105 | 0.585 | 0.693 | Jurong and Tuas industrial land |
 | L6 | 103.8758, 1.2938 | 0.503 | 0.962 | East Coast, phases I to IV |
 | L6 | 103.7335, 1.3035 | 0.407 | 0.671 | Jurong and Tuas industrial land |
 | L6 | 103.6862, 1.3014 | 0.338 | 0.534 | Jurong and Tuas industrial land |
@@ -46,48 +46,48 @@ Written by `pieces.py`. Areas are measured on the map (approximate), not project
 | L6 | 103.9694, 1.326 | 0.156 | 0.379 | East Coast, phases I to IV |
 | L6 | 103.9517, 1.3114 | 0.125 | 0.306 | East Coast, phases I to IV |
 | L6 | 103.9601, 1.3187 | 0.113 | 0.428 | East Coast, phases I to IV |
-| L7 | 103.9889, 1.345 | 11.106 | 11.107 | Changi Airport |
-| L7 | 103.8604, 1.2811 | 3.109 | 3.11 | East Coast phases V to VII (Marina Centre, Marina East, Marina South) |
+| L7 | 103.9889, 1.345 | 11.106 | 10.917 | Changi Airport |
+| L7 | 103.8604, 1.2811 | 3.109 | 2.702 | East Coast phases V to VII (Marina Centre, Marina East, Marina South) |
 | L7 | 103.7188, 1.208 | 1.848 | 1.849 | Pulau Sudong |
-| L7 | 103.6335, 1.3241 | 1.707 | 1.707 | Jurong and Tuas industrial land |
+| L7 | 103.6335, 1.3241 | 1.707 | 1.629 | Jurong and Tuas industrial land |
 | L7 | 103.8831, 1.2892 | 0.732 | 0.733 | East Coast phases V to VII (Marina Centre, Marina East, Marina South) |
-| L7 | 103.7638, 1.2917 | 0.496 | 0.496 | West Coast, for Clementi New Town |
-| L7 | 103.7591, 1.2827 | 0.379 | 0.379 | West Coast, for Clementi New Town |
+| L7 | 103.7638, 1.2917 | 0.496 | 0.237 | West Coast, for Clementi New Town |
+| L7 | 103.7591, 1.2827 | 0.379 | 0.258 | West Coast, for Clementi New Town |
 | L7 | 103.6784, 1.3002 | 0.376 | 0.376 | Jurong and Tuas industrial land |
-| L7 | 103.782, 1.2771 | 0.335 | 0.335 | Pasir Panjang wharves |
-| L8 | 103.6301, 1.3068 | 8.043 | 8.043 | Tuas extension |
-| L8 | 104.0544, 1.388 | 3.191 | 3.191 | Pulau Tekong, first reclamation |
-| L8 | 103.8902, 1.4204 | 3.182 | 6.365 | Punggol |
+| L7 | 103.782, 1.2771 | 0.335 | 0.264 | Pasir Panjang wharves |
+| L8 | 103.6301, 1.3068 | 8.043 | 7.562 | Tuas extension |
+| L8 | 104.0544, 1.388 | 3.191 | 3.189 | Pulau Tekong, first reclamation |
+| L8 | 103.8902, 1.4204 | 3.182 | 3.183 | Punggol |
 | L8 | 104.0004, 1.3383 | 2.237 | 2.237 | Changi Airport |
-| L8 | 103.9297, 1.3977 | 1.854 | 1.855 | North-east coast, Pasir Ris to Seletar |
+| L8 | 103.9297, 1.3977 | 1.854 | 1.854 | North-east coast, Pasir Ris to Seletar |
 | L8 | 103.8746, 1.2868 | 1.245 | 1.245 | East Coast phases V to VII (Marina Centre, Marina East, Marina South) |
 | L8 | 103.7091, 1.2593 | 1.205 | 1.206 | Bukom, Busing and the islets off Jurong |
 | L8 | 104.077, 1.4002 | 1.169 | 1.17 | Pulau Tekong, first reclamation |
 | L8 | 103.8677, 1.2776 | 1.044 | 1.044 | East Coast phases V to VII (Marina Centre, Marina East, Marina South) |
-| L8 | 103.7459, 1.2344 | 0.635 | 0.635 | Bukom, Busing and the islets off Jurong |
+| L8 | 103.7459, 1.2344 | 0.635 | 0.634 | Bukom, Busing and the islets off Jurong |
 | L8 | 103.7642, 1.228 | 0.573 | 0.573 | Bukom, Busing and the islets off Jurong |
 | L8 | 103.6802, 1.2774 | 0.505 | 0.505 | Bukom, Busing and the islets off Jurong |
 | L8 | 104.0034, 1.376 | 0.495 | 0.495 | Changi Airport |
 | L8 | 103.9833, 1.3205 | 0.49 | 0.49 | Changi Airport |
-| L8 | 103.7019, 1.277 | 0.472 | 0.473 | Bukom, Busing and the islets off Jurong |
+| L8 | 103.7019, 1.277 | 0.472 | 0.472 | Bukom, Busing and the islets off Jurong |
 | L8 | 103.9925, 1.3256 | 0.357 | 0.357 | Changi Airport |
-| L8 | 103.7238, 1.2745 | 0.227 | 0.228 | Bukom, Busing and the islets off Jurong |
+| L8 | 103.7238, 1.2745 | 0.227 | 0.227 | Bukom, Busing and the islets off Jurong |
 | L9 | 104.0147, 1.3371 | 18.727 | 18.728 | Changi East |
-| L9 | 103.6687, 1.266 | 12.512 | 12.513 | Jurong Island |
-| L9 | 103.6272, 1.2751 | 7.017 | 7.017 | Tuas, later stages |
-| L9 | 103.6115, 1.2393 | 5.823 | 5.824 | Tuas, later stages |
+| L9 | 103.6687, 1.266 | 12.512 | 11.555 | Jurong Island |
+| L9 | 103.6272, 1.2751 | 7.017 | 7.013 | Tuas, later stages |
+| L9 | 103.6115, 1.2393 | 5.823 | 2.534 | Tuas, later stages |
 | L9 | 103.7556, 1.2809 | 2.942 | 2.943 | Pasir Panjang container terminal |
 | L9 | 104.066, 1.3843 | 2.933 | 2.934 | Pulau Tekong and Pulau Tekong Kechil |
 | L9 | 103.7751, 1.1991 | 2.617 | 2.617 | Semakau Landfill |
 | L9 | 103.7225, 1.286 | 2.261 | 2.263 | Jurong Island |
 | L9 | 103.6804, 1.2393 | 2.147 | 2.148 | Jurong Island |
 | L9 | 104.0134, 1.4208 | 1.39 | 1.391 | Pulau Tekong and Pulau Tekong Kechil |
-| L9 | 103.6392, 1.3004 | 1.031 | 1.031 | Tuas, later stages |
+| L9 | 103.6392, 1.3004 | 1.031 | 1.024 | Tuas, later stages |
 | L9 | 104.0273, 1.4193 | 0.329 | 0.329 | Pulau Tekong and Pulau Tekong Kechil |
 | L9 | 103.9359, 1.3979 | 0.245 | 0.245 | North-east coast, Pasir Ris to Seletar |
 | L9 | 103.6953, 1.2543 | 0.169 | 0.169 | Jurong Island |
 | L10 | 104.0531, 1.373 | 5.267 | 5.268 | Pulau Tekong and Pulau Tekong Kechil |
-| L10 | 104.0294, 1.4311 | 4.698 | 4.698 | Pulau Tekong and Pulau Tekong Kechil |
+| L10 | 104.0294, 1.4311 | 4.698 | 4.698 | Polder at Pulau Tekong |
 | L10 | 104.0224, 1.3942 | 1.965 | 1.966 | Pulau Tekong and Pulau Tekong Kechil |
 | L10 | 104.0777, 1.3777 | 1.827 | 1.828 | Pulau Tekong and Pulau Tekong Kechil |
 | L10 | 103.6671, 1.2438 | 1.789 | 1.789 | Jurong Island |
@@ -97,7 +97,7 @@ Written by `pieces.py`. Areas are measured on the map (approximate), not project
 | L10 | 103.6297, 1.2141 | 0.522 | 0.522 | Tuas, later stages |
 | L10 | 104.0358, 1.3962 | 0.504 | 0.504 | Pulau Tekong and Pulau Tekong Kechil |
 | L10 | 103.6886, 1.2408 | 0.461 | 0.461 | Jurong Island |
-| L10 | 103.7722, 1.1955 | 0.442 | 0.443 | Semakau Landfill |
+| L10 | 103.7722, 1.1955 | 0.442 | 0.442 | Semakau Landfill |
 | L10 | 103.6336, 1.2655 | 0.269 | 0.269 | Tuas, later stages |
 | L11 | 103.6343, 1.2345 | 3.338 | 3.338 | Tuas, later stages |
 | L11 | 103.6306, 1.2511 | 2.83 | 2.83 | Tuas, later stages |

@@ -32,7 +32,8 @@ PROJECTS = [
     p('changi-airport', 'Changi Airport', '樟宜机场', [1975, 1990], 'PSA', 745, 'Changi coast, fill from the adjoining seabed'),
     p('changi-east', 'Changi East', '樟宜东', [1990, 2004], 'PSA / MPA', 2000, 'Changi East: airport land, naval base, industry'),
     p('tekong-1', 'Pulau Tekong, first reclamation', '德光岛第一次填海', [1981, 1985], 'PSA', 540, 'foreshore of Pulau Tekong'),
-    p('tekong-2', 'Pulau Tekong and Pulau Tekong Kechil', '德光岛与小德光岛', [2000, 2025], 'HDB', 3310, 'joining Pulau Tekong Kechil to Pulau Tekong; includes the polder of 2016-2025'),
+    p('tekong-2', 'Pulau Tekong and Pulau Tekong Kechil', '德光岛与小德光岛', [2000, 2025], 'HDB', 3310, 'joining Pulau Tekong Kechil to Pulau Tekong; the polder of 2016-2025 is listed on its own'),
+    p('tekong-polder', 'Polder at Pulau Tekong', '德光岛圩田', [2016, 2025], 'HDB / PUB', 800, 'north-western tip of Pulau Tekong; announced in 2016, main works complete in 2025', 'https://www.pub.gov.sg/-/media/PUB/Resources/Press-Releases/2025/08-Sep-2025/Media-Factsheet---Constructing-Singapores-first-Polder.pdf'),
     p('punggol', 'Punggol', '榜鹅', [1983, 1986], 'HDB', 277, 'swampland off Punggol'),
     p('north-east', 'North-east coast, Pasir Ris to Seletar', '东北海岸（白沙至实里达）', [1979, 2001], 'HDB', 44 + 685, 'foreshore and swamp from Pasir Ris to Seletar, with Coney Island and Punggol'),
     p('sudong', 'Pulau Sudong', '苏东岛', [1977, 1979], 'government', None, 'reef of Pulau Sudong', 'https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/through-time-and-tide/'),
@@ -41,7 +42,8 @@ PROJECTS = [
     p('semakau', 'Semakau Landfill', '实马高垃圾埋置场', [1995, 2025], 'Ministry of the Environment / NEA', None, 'sea between Pulau Semakau and Pulau Sakeng, inside a 7 km rock bund; filled with ash since 1999', 'https://www.nea.gov.sg/our-services/waste-management/waste-management-infrastructure/semakau-landfill'),
 ]
 
-# era, [lon, lat] inside the piece, project; `open`: detach narrow necks (metres); `clip`: URA planning area the project's place names lie in
+# era, [lon, lat] inside the piece, project; `open`: detach narrow necks (metres); `shown`: colour it only from this
+# later coast, because cloud hid the place in the image and today's land was filled in; `clip`: URA planning area the project's place names lie in
 MATCHES = [
     ['L1', [103.851, 1.284], 'boat-quay'],
     ['L2', [103.848, 1.279], 'telok-ayer-1'], ['L2', [103.864, 1.302], 'beach-road-early'], ['L2', [103.859, 1.299], 'beach-road-early'],
@@ -67,7 +69,7 @@ MATCHES = [
     ['L9', [103.627, 1.275], 'tuas-later'], ['L9', [103.612, 1.239], 'tuas-later'], ['L9', [103.640, 1.300], 'tuas-later'],
     ['L9', [104.066, 1.384], 'tekong-2'], ['L9', [104.013, 1.421], 'tekong-2'], ['L9', [104.027, 1.420], 'tekong-2'],
     ['L9', [103.775, 1.199], 'semakau'], ['L9', [103.755, 1.281], 'pasir-panjang-2'], ['L9', [103.936, 1.398], 'north-east'],
-    ['L10', [104.053, 1.373], 'tekong-2'], ['L10', [104.029, 1.431], 'tekong-2'], ['L10', [104.022, 1.394], 'tekong-2'], ['L10', [104.078, 1.378], 'tekong-2'],
+    ['L10', [104.053, 1.373], 'tekong-2'], ['L10', [104.029, 1.431], 'tekong-polder', {'shown': 'L11'}], ['L10', [104.022, 1.394], 'tekong-2'], ['L10', [104.078, 1.378], 'tekong-2'],
     ['L10', [104.013, 1.413], 'tekong-2'], ['L10', [104.036, 1.396], 'tekong-2'], ['L10', [103.613, 1.269], 'tuas-later'], ['L10', [103.631, 1.214], 'tuas-later'], ['L10', [103.634, 1.266], 'tuas-later'],
     ['L10', [103.667, 1.244], 'jurong-island'], ['L10', [103.689, 1.241], 'jurong-island'], ['L10', [103.785, 1.265], 'pasir-panjang-2'], ['L10', [103.772, 1.195], 'semakau'],
     ['L11', [104.033, 1.390], 'tekong-2'], ['L11', [103.639, 1.218], 'tuas-later'], ['L11', [103.635, 1.234], 'tuas-later'],

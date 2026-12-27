@@ -98,16 +98,16 @@
   }
  ],
  "layersKm2": {
-  "added-1822-1964": 2.26,
-  "added-1965-1989": 55.65,
-  "added-1990-2009": 81.5,
-  "added-2010-2025": 17.18
+  "added-1822-1964": 1.8,
+  "added-1965-1989": 50.85,
+  "added-1990-2009": 72.54,
+  "added-2010-2025": 21.88
  },
  "layerBytes": {
-  "added-1822-1964": 4833,
-  "added-1965-1989": 15250,
-  "added-1990-2009": 12395,
-  "added-2010-2025": 3713
+  "added-1822-1964": 5022,
+  "added-1965-1989": 15723,
+  "added-1990-2009": 12689,
+  "added-2010-2025": 4422
  },
  "matchedShare": 67.7,
  "matchedShareFrom1973": 82.8,
@@ -187,7 +187,7 @@
     1.2992
    ],
    "project": "beach-road-early",
-   "drawnKm2": 0.033
+   "drawnKm2": 0.032
   },
   {
    "era": "L3",
@@ -198,7 +198,7 @@
     1.2789
    ],
    "project": "telok-ayer-basin",
-   "drawnKm2": 0.245
+   "drawnKm2": 0.238
   },
   {
    "era": "L3",
@@ -209,7 +209,7 @@
     1.2953
    ],
    "project": "beach-road-early",
-   "drawnKm2": 0.097
+   "drawnKm2": 0.096
   },
   {
    "era": "L3",
@@ -264,7 +264,7 @@
     1.3152
    ],
    "project": "kallang-basin-1932",
-   "drawnKm2": 0.644
+   "drawnKm2": 0.593
   },
   {
    "era": "L4",
@@ -385,7 +385,7 @@
     1.2718
    ],
    "project": "telok-ayer-basin",
-   "drawnKm2": 0.304
+   "drawnKm2": 0.177
   },
   {
    "era": "L4",
@@ -495,7 +495,7 @@
     1.298
    ],
    "project": "beach-road-1932",
-   "drawnKm2": 0.254
+   "drawnKm2": 0.104
   },
   {
    "era": "L4",
@@ -506,7 +506,7 @@
     1.291
    ],
    "project": "beach-road-1932",
-   "drawnKm2": 0.225
+   "drawnKm2": 0.109
   },
   {
    "era": "L4",
@@ -583,7 +583,7 @@
     1.3064
    ],
    "project": "kallang-basin-1932",
-   "drawnKm2": 0.068
+   "drawnKm2": 0.063
   },
   {
    "era": "L4",
@@ -748,7 +748,7 @@
     1.3105
    ],
    "project": "jurong-tuas-1970s",
-   "drawnKm2": 0.705
+   "drawnKm2": 0.693
   },
   {
    "era": "L6",
@@ -924,7 +924,7 @@
     1.345
    ],
    "project": "changi-airport",
-   "drawnKm2": 11.107
+   "drawnKm2": 10.917
   },
   {
    "era": "L7",
@@ -935,7 +935,7 @@
     1.2811
    ],
    "project": "marina-5-7",
-   "drawnKm2": 3.11
+   "drawnKm2": 2.702
   },
   {
    "era": "L7",
@@ -957,7 +957,7 @@
     1.3241
    ],
    "project": "jurong-tuas-1970s",
-   "drawnKm2": 1.707
+   "drawnKm2": 1.629
   },
   {
    "era": "L7",
@@ -1067,7 +1067,7 @@
     1.2917
    ],
    "project": "west-coast",
-   "drawnKm2": 0.496
+   "drawnKm2": 0.237
   },
   {
    "era": "L7",
@@ -1100,7 +1100,7 @@
     1.2827
    ],
    "project": "west-coast",
-   "drawnKm2": 0.379
+   "drawnKm2": 0.258
   },
   {
    "era": "L7",
@@ -1133,7 +1133,7 @@
     1.2771
    ],
    "project": "pasir-panjang-1",
-   "drawnKm2": 0.335
+   "drawnKm2": 0.264
   },
   {
    "era": "L7",
@@ -1375,7 +1375,7 @@
     1.3068
    ],
    "project": "tuas-late-1980s",
-   "drawnKm2": 8.043
+   "drawnKm2": 7.562
   },
   {
    "era": "L8",
@@ -1386,7 +1386,7 @@
     1.388
    ],
    "project": "tekong-1",
-   "drawnKm2": 3.191
+   "drawnKm2": 3.189
   },
   {
    "era": "L8",
@@ -1397,7 +1397,7 @@
     1.4204
    ],
    "project": "punggol",
-   "drawnKm2": 6.365
+   "drawnKm2": 3.183
   },
   {
    "era": "L8",
@@ -1419,7 +1419,7 @@
     1.3977
    ],
    "project": "north-east",
-   "drawnKm2": 1.855
+   "drawnKm2": 1.854
   },
   {
    "era": "L8",
@@ -1474,7 +1474,7 @@
     1.2344
    ],
    "project": "western-islands",
-   "drawnKm2": 0.635
+   "drawnKm2": 0.634
   },
   {
    "era": "L8",
@@ -1529,7 +1529,7 @@
     1.277
    ],
    "project": "western-islands",
-   "drawnKm2": 0.473
+   "drawnKm2": 0.472
   },
   {
    "era": "L8",
@@ -1573,7 +1573,7 @@
     1.2745
    ],
    "project": "western-islands",
-   "drawnKm2": 0.228
+   "drawnKm2": 0.227
   },
   {
    "era": "L8",
@@ -1650,7 +1650,7 @@
     1.266
    ],
    "project": "jurong-island",
-   "drawnKm2": 12.513
+   "drawnKm2": 11.555
   },
   {
    "era": "L9",
@@ -1661,7 +1661,7 @@
     1.2751
    ],
    "project": "tuas-later",
-   "drawnKm2": 7.017
+   "drawnKm2": 7.013
   },
   {
    "era": "L9",
@@ -1672,7 +1672,7 @@
     1.2393
    ],
    "project": "tuas-later",
-   "drawnKm2": 5.824
+   "drawnKm2": 2.534
   },
   {
    "era": "L9",
@@ -1749,7 +1749,7 @@
     1.3004
    ],
    "project": "tuas-later",
-   "drawnKm2": 1.031
+   "drawnKm2": 1.024
   },
   {
    "era": "L9",
@@ -1858,7 +1858,7 @@
     104.0294,
     1.4311
    ],
-   "project": "tekong-2",
+   "project": "tekong-polder",
    "drawnKm2": 4.698
   },
   {
@@ -1991,7 +1991,7 @@
     1.1955
    ],
    "project": "semakau",
-   "drawnKm2": 0.443
+   "drawnKm2": 0.442
   },
   {
    "era": "L10",

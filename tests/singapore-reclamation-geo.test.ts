@@ -65,7 +65,7 @@ describe('new land by period', () => {
   const starts = [...ours.values()].slice(1).map((f) => {
     const [y = 0, m = 1, d = 1] = String(f.properties!.from).split('-').map(Number);
     const day = (Date.UTC(y, m - 1, d) - Date.UTC(y, 0, 1)) / 86400000;
-    return Math.round((y + day / ((Date.UTC(y + 1, 0, 1) - Date.UTC(y, 0, 1)) / 86400000)) * 1e4) / 1e4;
+    return Math.floor((y + day / ((Date.UTC(y + 1, 0, 1) - Date.UTC(y, 0, 1)) / 86400000)) * 1e4) / 1e4;
   });
   const layers = ['1822-1964', '1965-1989', '1990-2009', '2010-2025'].map((n) => `sg-rc-added-${n}`);
 

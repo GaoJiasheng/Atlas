@@ -62,7 +62,7 @@
   {"era": "L9", "at": [103.755, 1.281], "project": "pasir-panjang-2"},
   {"era": "L9", "at": [103.936, 1.398], "project": "north-east"},
   {"era": "L10", "at": [104.053, 1.373], "project": "tekong-2"},
-  {"era": "L10", "at": [104.029, 1.431], "project": "tekong-2"},
+  {"era": "L10", "at": [104.029, 1.431], "project": "tekong-polder", "shown": "L11"},
   {"era": "L10", "at": [104.022, 1.394], "project": "tekong-2"},
   {"era": "L10", "at": [104.078, 1.378], "project": "tekong-2"},
   {"era": "L10", "at": [104.013, 1.413], "project": "tekong-2"},

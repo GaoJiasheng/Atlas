@@ -71,8 +71,8 @@ test('a topic opened from the page has a coloured sticker on the way back', asyn
   await open(page, '/en/play/#machine');
   const book = page.locator('.book-button');
   const tray = page.locator('.tray');
-  await expect(book).toHaveText('Stickers 0/79');
-  await expect(tray.locator('.sticker')).toHaveCount(79);
+  await expect(book).toHaveText('Stickers 0/80');
+  await expect(tray.locator('.sticker')).toHaveCount(80);
   await book.click();
   await expect(tray).toHaveClass(/open/);
   await expect(tray.locator('h2')).toHaveText('Machines');
@@ -83,7 +83,7 @@ test('a topic opened from the page has a coloured sticker on the way back', asyn
   await tray.locator('[data-topic="fractions"]').click();
   await page.waitForURL('**/en/topics/fractions/');
   await page.goto('/en/play/');
-  await expect(book).toHaveText('Stickers 1/79');
+  await expect(book).toHaveText('Stickers 1/80');
   await expect(tray.locator('[data-topic="fractions"]')).toHaveClass(/on/);
   await expect(tray.locator('[data-topic="fractions"] img')).toHaveAttribute('src', '/play/c-fractions.webp');
 });

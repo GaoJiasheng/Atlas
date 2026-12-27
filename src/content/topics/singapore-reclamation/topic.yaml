@@ -9,7 +9,7 @@ engine: time-scene
 stage: geo
 theme: paper
 sensitivity: open
-status: draft
+status: published
 levels: [P3]
 tags: [singapore, geography, map]
 illustration: singapore-reclamation
@@ -43,7 +43,7 @@ datedLayers:
   - id: added-2010-2025
     file: sg-rc-added-2010-2025
     kind: area
-    color: "token:holder-5"
+    color: "token:holder-1"
     sum: { prop: a, unit: { en: "km²", zh: "平方公里" } }
     countLabel: { en: "2010–2025", zh: "2010–2025 " }
     label: { en: "New land, 2010–2025", zh: "2010–2025 年填出的地" }
@@ -55,7 +55,7 @@ datedLayers:
   - id: mangroves-2020
     file: sg-rc-mangroves-2020
     kind: area
-    color: "token:holder-6"
+    color: "token:holder-8"
     label: { en: "Mangroves, 2020 (from satellite images)", zh: "2020 年的红树林（取自卫星影像）" }
 readouts:
   - id: official-land-area

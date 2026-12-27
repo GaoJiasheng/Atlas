@@ -301,9 +301,27 @@
     ],
     "agency": "HDB",
     "hectares": 3310,
-    "where": "joining Pulau Tekong Kechil to Pulau Tekong; includes the polder of 2016-2025",
+    "where": "joining Pulau Tekong Kechil to Pulau Tekong; the polder of 2016-2025 is listed on its own",
     "sources": [
       "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "tekong-polder",
+    "name": {
+      "en": "Polder at Pulau Tekong",
+      "zh": "德光岛圩田"
+    },
+    "years": [
+      2016,
+      2025
+    ],
+    "agency": "HDB / PUB",
+    "hectares": 800,
+    "where": "north-western tip of Pulau Tekong; announced in 2016, main works complete in 2025",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/",
+      "https://www.pub.gov.sg/-/media/PUB/Resources/Press-Releases/2025/08-Sep-2025/Media-Factsheet---Constructing-Singapores-first-Polder.pdf"
     ]
   },
   {

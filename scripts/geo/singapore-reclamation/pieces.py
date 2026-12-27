@@ -5,7 +5,8 @@ pieces.json and pieces-report.md, and side-by-side pictures in docs/screenshots/
 Finding a piece: L(n) minus L(n-1) grown by a tolerance (old maps 40 m; L6, whose neighbours come from a chart and from a 60 m
 satellite pixel, 120 m; later eras 0 m, because their unchanged shore is the same line), slivers under 20 m wide dropped, pieces
 under 0.1 km² dropped (0.01 km² inside the old town). Drawing a piece: the same patch grown back over the tolerance strip, so
-the colour reaches the old shore. Land planned on the 2019 map but still sea in 2025 is left out. A match with `clip` keeps only the part inside the URA planning area named; `open` cuts necks.
+the colour reaches the old shore. Land planned on the 2019 map but still sea in 2025 is left out. A match with `clip` keeps only the part inside the URA planning area named; `open` cuts necks;
+`shown` holds the colour back to a later coast.
 Run after coast_chain.py: .venv/bin/python pieces.py
 """
 import json
@@ -29,9 +30,15 @@ tolerance = lambda n: 40 if n < 6 else 120 if n == 6 else 0
 def year(iso):
     y, m, d = (int(v) for v in iso.split('-'))
     from datetime import date
-    return round(y + (date(y, m, d) - date(y, 1, 1)).days / (date(y + 1, 1, 1) - date(y, 1, 1)).days, 4)
+    # Rounded down, so that a patch is there on the very day its coast begins.
+    return int((y + (date(y, m, d) - date(y, 1, 1)).days / (date(y + 1, 1, 1) - date(y, 1, 1)).days) * 1e4) / 1e4
 
 
+# Land that a later coast shows as sea again (a wall round water, a sandbank) is coloured only from the coast on which it stays.
+stays, rest = {}, None
+for n in range(len(eras) - 1, 0, -1):
+    stays[n] = rest
+    rest = eras[n][1] if rest is None else shapely.make_valid(rest.intersection(eras[n][1].buffer(1)))
 table, layers, used = [], {k: [] for k in LAYERS}, set()
 for n in range(1, len(eras)):
     props, now = eras[n]
@@ -48,7 +55,8 @@ for n in range(1, len(eras)):
         kept = []
         for i, m in hits:
             project = projects[m['project']]
-            if not (project['years'][0] <= start and project['years'][1] >= previous - 5):
+            shown = next(e for e, _ in eras if e['id'] == m.get('shown', props['id']))
+            if not (project['years'][0] <= year(shown['from']) and project['years'][1] >= previous - 5):
                 raise SystemExit(f"{m}: project years {project['years']} do not fit {previous}-{start}")
             part = q
             if 'clip' in m:
@@ -56,16 +64,19 @@ for n in range(1, len(eras)):
             if 'open' in m:
                 part = min(polygons(part.buffer(-m['open']).buffer(m['open'])), key=lambda c: c.distance(metric(shapely.Point(m['at']))))
             drawn = polygons(part.buffer(tol * 1.5 + 12, join_style='mitre').intersection(raw).buffer(-6).buffer(6).intersection(raw)) if tol else polygons(part.buffer(12).intersection(raw))
+            if stays[n] is not None:
+                drawn = polygons(shapely.make_valid(union(drawn).intersection(stays[n])).buffer(-3).buffer(3)) if drawn else []
             drawn = [d for d in drawn if d.area >= 5000 and d.distance(part) < 1]
+            drawn = [d for d in drawn if not any(d.intersection(k).area > d.area / 2 for k in kept)]  # two matches, one patch
             kept += drawn
+            layer = next(k for k, v in LAYERS.items() if int(shown['id'][1:]) in v)
+            layers[layer] += [(year(shown['from']), k) for k in drawn]
             used.add(i)
         c = lonlat(q.representative_point())
         area = sum(k.area for k in kept) / 1e6
         row = {'era': props['id'], 'from': props['from'], 'km2': round(q.area / 1e6, 3), 'at': [round(c.x, 4), round(c.y, 4)],
                'project': ', '.join(sorted({m['project'] for _, m in hits})) or None, 'drawnKm2': round(area, 3)}
         table.append(row)
-        layer = next(k for k, v in LAYERS.items() if n in v)
-        layers[layer] += [(start, k) for k in kept]
 missing = [m for i, m in enumerate(matches) if i not in used]
 if missing:
     raise SystemExit(f'matches that hit no piece: {missing}')

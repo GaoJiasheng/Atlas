@@ -2,7 +2,7 @@
 
 MP    URA's 1998, 2008 and 2014 Master Plan boundaries against the coasts L8 (1991), L9 (2002) and L10 (2011): area, and every
       patch over 0.5 km² found in only one of the two. A plan boundary can include sea that is planned but not yet filled.
-Zhang global 30 m map of reclaimed land by five-year class (Zhang 2024, CC BY 4.0): for each coloured patch from L8 on, the
+Zhang global 30 m map of reclaimed land by five-year class (Zhang 2024): for each coloured patch from L8 on, the
       class that covers most of it should fall inside the years between the two coasts (one class of slack).
 """
 import json
