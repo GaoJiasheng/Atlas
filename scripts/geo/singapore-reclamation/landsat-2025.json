@@ -1,0 +1,15 @@
+{
+  "scenes": [
+    {
+      "scene": "LC08_L2SP_125059_20251205_02_T1",
+      "threshold": 0.2305,
+      "cloud_in_belt_pct": 5.28
+    },
+    {
+      "scene": "LC09_L2SP_125059_20250706_02_T1",
+      "threshold": 0.0273,
+      "cloud_in_belt_pct": 8.53
+    }
+  ],
+  "unknown_in_belt_pct_after_fill": 0.58
+}

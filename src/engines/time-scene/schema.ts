@@ -37,7 +37,7 @@ import { colourConflicts, holderAdjacency } from './lib/holders';
 import { MAX_EVENT_DISPLAY_OFFSET } from './lib/event-display';
 import { riverFeatures } from './lib/rivers';
 import { datedWindow, eraSequenceIssues, hasDate } from './lib/dated';
-import { BUILTIN_TIME_LAYER_IDS, type DatedLayerDef } from '../../content/schema/topic';
+import { BUILTIN_TIME_LAYER_IDS, type DatedLayerDef, type ReadoutDef } from '../../content/schema/topic';
 
 /* ------------------------------------------------------------------ */
 /* entities.json                                                       */
@@ -785,6 +785,7 @@ type TopicLike = {
   colorBy?: 'bloc' | 'entity';
   basemap?: { local?: string; region?: { land: string; rivers?: string } };
   datedLayers?: DatedLayerDef[];
+  readouts?: ReadoutDef[];
 };
 
 /** Properties shared by every feature of a dated overlay (`h` is optional floor-count metadata). */
@@ -802,7 +803,7 @@ const datedPointGeometry = z.discriminatedUnion('type', [
 const datedLineGeometry = z.discriminatedUnion('type', [lineString, multiLineString]);
 
 /** Validate the one named TopoJSON object and its decoded dated geometries. */
-export function datedLayerIssues(raw: unknown, layer: Pick<DatedLayerDef, 'file' | 'kind' | 'temporal' | 'catalogue' | 'encoding'>): string[] {
+export function datedLayerIssues(raw: unknown, layer: Pick<DatedLayerDef, 'file' | 'kind' | 'temporal' | 'catalogue' | 'encoding' | 'sum'>): string[] {
   const parsed = topologySchema.safeParse(raw);
   if (!parsed.success) return parsed.error.issues.slice(0, 10).map((issue) => `${issue.path.join('.')}: ${issue.message}`);
   if (!Object.hasOwn(parsed.data.objects, layer.file)) return [`dated layer: expected a TopoJSON object "${layer.file}"`];
@@ -814,6 +815,11 @@ export function datedLayerIssues(raw: unknown, layer: Pick<DatedLayerDef, 'file'
     if (object.type === 'GeometryCollection' && Array.isArray(object.geometries) && decoded.features.length !== object.geometries.length)
       return ['dated layer: every feature must have a non-null geometry'];
     const result = featureCollection(feature(geometry, layer.temporal?.mode === 'reference' ? z.object({ f: z.never().optional(), u: z.never().optional() }).passthrough() : datedLayerProperties)).safeParse(decoded);
+    const sumProp = layer.sum?.prop;
+    if (result.success && sumProp !== undefined) {
+      const bad = decoded.features.findIndex((f) => !Number.isFinite(f.properties?.[sumProp]) || typeof f.properties?.[sumProp] !== 'number');
+      if (bad >= 0) return [`dated layer: feature ${bad} has no finite number "${sumProp}" to sum`];
+    }
     if (result.success) return catalogueGeometryIssues(decoded, layer);
     return result.error.issues.slice(0, 10).map((issue) => `${issue.path.join('.')}: ${issue.message}`);
   } catch (error) {
@@ -842,6 +848,10 @@ export function timeSceneTopicIssues(topic: TopicLike, data: TimeSceneGeoData, r
     if (raw === undefined) issues.push({ level: 'error', file: geo(layer.file), message: `dated layer "${layer.id}": file not found` });
     else for (const message of datedLayerIssues(raw, layer)) issues.push({ level: 'error', file: geo(layer.file), message });
   }
+  const known = sourceIds(data.sources);
+  for (const readout of topic.readouts ?? [])
+    for (const id of readout.sources)
+      if (!known.has(id)) issues.push({ level: 'error', file: 'topic.yaml', message: `readout "${readout.id}": unknown source "${id}"` });
   issues.push(...catalogueTopicIssues(topic.datedLayers ?? [], data, timeSceneIds(data, topic).map((entry) => entry.id), readGeo));
   const local = topic.basemap?.local;
   if (local) {

@@ -33,6 +33,26 @@ describe('dated layer definitions', () => {
     expect(datedLayerDef.safeParse({ ...layer, countLabel: { zh: '楼宇' } }).success).toBe(false);
   });
 
+  it('takes `sum` on dated areas only, never beside `count`, and then a short name', () => {
+    const sum = { prop: 'a', unit: { en: 'km²', zh: '平方公里' } };
+    const area = { ...layer, kind: 'area', count: undefined, sum };
+    expect(datedLayerDef.parse({ ...area, countLabel: label }).sum).toEqual({ ...sum, decimals: 1 });
+    for (const bad of [{ ...area, count: true }, { ...area, kind: 'line' }, { ...area, sum: { ...sum, unit: { zh: '平方公里' } } }, { ...area, sum: { ...sum, prop: 'a b' } }])
+      expect(datedLayerDef.safeParse(bad).success).toBe(false);
+  });
+
+  it('takes yearly readouts with ascending dates and known sources', () => {
+    const readout = { id: 'land-area', label, unit: { en: 'km²', zh: '平方公里' }, sources: ['S1'], series: [{ t: '1960-06', v: 581.5 }, { t: '1961-06', v: 581.5 }] };
+    const topic = { id: 'sample-topic', title: label, subtitle: label, subject: 'geography', mode: 'time', engine: 'time-scene', stage: 'geo', readouts: [readout] };
+    expect(topicSchema.safeParse(topic).success).toBe(true);
+    expect(topicSchema.safeParse({ ...topic, stage: 'diagram' }).success).toBe(false);
+    expect(topicSchema.safeParse({ ...topic, readouts: [readout, readout] }).success).toBe(false);
+    for (const series of [[], [...readout.series].reverse(), [{ t: '1960-06', v: '581.5' }]]) expect(topicSchema.safeParse({ ...topic, readouts: [{ ...readout, series }] }).success).toBe(false);
+    const parsed = topicSchema.parse(topic).readouts!;
+    expect(timeSceneTopicIssues({ readouts: parsed }, data, () => undefined)).toEqual([]);
+    expect(timeSceneTopicIssues({ readouts: [{ ...parsed[0]!, sources: ['S999'] }] }, data, () => undefined).map((i) => i.message)).toEqual(['readout "land-area": unknown source "S999"']);
+  });
+
   it('accepts a quantized point topology (the pipeline writes a transform)', () => {
     const quantized = { ...topology([{ type: 'Point', coordinates: [52000, 54000], properties: { f: 1960 } }]), transform: { scale: [0.0000055, 0.0000035], translate: [103.55, 1.15] } };
     expect(datedLayerIssues(quantized, layer)).toEqual([]);
@@ -81,6 +101,15 @@ describe('dated overlay file validation', () => {
     expect(datedLayerIssues({ ...topology(), objects: { wrong: { type: 'GeometryCollection', geometries: [] } } }, layer).join()).toContain('expected a TopoJSON object "sample-blocks-data"');
     expect(datedLayerIssues({ ...topology(), objects: { ...topology().objects, extra: { type: 'GeometryCollection', geometries: [] } } }, layer).join()).toContain('expected only');
     expect(datedLayerIssues(topology([{ type: null, properties: { f: 1960 } }]), layer)).toEqual(['dated layer: every feature must have a non-null geometry']);
+  });
+
+  it('every area of a summed layer carries the finite number', () => {
+    const file = 'sample-areas';
+    const area = (properties: Record<string, unknown>) => ({ type: 'Polygon', arcs: [[0]], properties: { f: 1960, ...properties } });
+    const topo = (...geometries: unknown[]) => ({ type: 'Topology', arcs: [[[0, 0], [1, 0], [1, 1], [0, 0]]], objects: { [file]: { type: 'GeometryCollection', geometries } } });
+    const summed = { file, kind: 'area' as const, sum: { prop: 'a', unit: label, decimals: 1 } };
+    expect(datedLayerIssues(topo(area({ a: 1.5 }), area({ a: 0 })), summed)).toEqual([]);
+    for (const bad of [{}, { a: '1.5' }, { a: null }]) expect(datedLayerIssues(topo(area({ a: 1.5 }), area(bad)), summed)).toEqual(['dated layer: feature 1 has no finite number "a" to sum']);
   });
 
   it('requires finite numeric f/u and a nonempty [f, u) interval', () => {

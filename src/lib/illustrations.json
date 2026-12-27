@@ -1159,6 +1159,26 @@
       "0000000000000000"
     ]
   },
+  "singapore-reclamation": {
+    "mask": [
+      "0000000000000000",
+      "0000210000000000",
+      "0004eb4200000000",
+      "008a8df500000000",
+      "007cd99159464000",
+      "005effffffffeb82",
+      "05fffffffffffff6",
+      "3efffffffffffff6",
+      "6ffffffffffffff6",
+      "6ffffffffffffff6",
+      "6ffffffffffffff5",
+      "5ffffffffffffe50",
+      "28beffffffffd300",
+      "0000258adffc2000",
+      "0000000001410000",
+      "0000000000000000"
+    ]
+  },
   "solar-system": {
     "mask": [
       "0000000000000000",

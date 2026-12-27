@@ -1,0 +1,431 @@
+[
+  {
+    "id": "boat-quay",
+    "name": {
+      "en": "South bank of the Singapore River (Boat Quay)",
+      "zh": "新加坡河南岸（驳船码头）"
+    },
+    "years": [
+      1822,
+      1823
+    ],
+    "agency": "East India Company settlement",
+    "hectares": null,
+    "where": "south bank of the Singapore River; a hillock near Battery Road levelled",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "beach-road-early",
+    "name": {
+      "en": "Beach Road, two early reclamations",
+      "zh": "美芝路早期两次填海"
+    },
+    "years": [
+      1840,
+      1899
+    ],
+    "agency": "colonial government",
+    "hectares": null,
+    "where": "Beach Road (Raffles Reclamation Ground), 1840s and 1890s",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "telok-ayer-1",
+    "name": {
+      "en": "First Telok Ayer reclamation",
+      "zh": "直落亚逸第一次填海"
+    },
+    "years": [
+      1879,
+      1897
+    ],
+    "agency": "Public Works Department",
+    "hectares": 17,
+    "where": "Telok Ayer Bay, seaward of Telok Ayer Street",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "telok-ayer-basin",
+    "name": {
+      "en": "Second Telok Ayer reclamation and tidal basin",
+      "zh": "直落亚逸第二次填海与内港"
+    },
+    "years": [
+      1904,
+      1932
+    ],
+    "agency": "colonial government",
+    "hectares": 36,
+    "where": "from Johnston's Pier to Tanjong Malang (Palmer Road)",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "kallang-basin-1932",
+    "name": {
+      "en": "Kallang Basin, for the airport",
+      "zh": "加冷盆地（建机场）"
+    },
+    "years": [
+      1932,
+      1936
+    ],
+    "agency": "Public Works Department",
+    "hectares": 137,
+    "where": "Kallang Basin mangrove swamp",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "beach-road-1932",
+    "name": {
+      "en": "Beach Road foreshore",
+      "zh": "美芝路前滩"
+    },
+    "years": [
+      1932,
+      1939
+    ],
+    "agency": "colonial government",
+    "hectares": 19,
+    "where": "from Stamford Road to the Rochor River",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "east-coast-1-4",
+    "name": {
+      "en": "East Coast, phases I to IV",
+      "zh": "东海岸第一至四期"
+    },
+    "years": [
+      1966,
+      1975
+    ],
+    "agency": "HDB",
+    "hectares": 1011,
+    "where": "Tanjong Rhu and Queen Elizabeth Walk to Bedok and Tanah Merah Besar",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "marina-5-7",
+    "name": {
+      "en": "East Coast phases V to VII (Marina Centre, Marina East, Marina South)",
+      "zh": "东海岸第五至七期（滨海中心、滨海东、滨海南）"
+    },
+    "years": [
+      1974,
+      1992
+    ],
+    "agency": "HDB",
+    "hectares": 660,
+    "where": "Telok Ayer Basin, Tanjong Rhu, Marina Bay",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "jurong-tuas-1970s",
+    "name": {
+      "en": "Jurong and Tuas industrial land",
+      "zh": "裕廊与大士工业用地"
+    },
+    "years": [
+      1963,
+      1979
+    ],
+    "agency": "JTC",
+    "hectares": 2046,
+    "where": "Jurong Industrial Site and Tuas",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "tuas-late-1980s",
+    "name": {
+      "en": "Tuas extension",
+      "zh": "大士扩展"
+    },
+    "years": [
+      1985,
+      1999
+    ],
+    "agency": "JTC",
+    "hectares": 650,
+    "where": "Tuas",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "tuas-later",
+    "name": {
+      "en": "Tuas, later stages",
+      "zh": "大士后期工程"
+    },
+    "years": [
+      2000,
+      2025
+    ],
+    "agency": "JTC and MPA",
+    "hectares": null,
+    "where": "Tuas and the Tuas Port terminal",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/",
+      "same as singapore-land-use event tuas-reclamation; MPA Tuas Port"
+    ]
+  },
+  {
+    "id": "west-coast",
+    "name": {
+      "en": "West Coast, for Clementi New Town",
+      "zh": "西海岸（金文泰新镇）"
+    },
+    "years": [
+      1976,
+      1978
+    ],
+    "agency": "HDB",
+    "hectares": 89,
+    "where": "west coast at Clementi",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "pasir-panjang-1",
+    "name": {
+      "en": "Pasir Panjang wharves",
+      "zh": "巴西班让码头"
+    },
+    "years": [
+      1972,
+      1979
+    ],
+    "agency": "PSA",
+    "hectares": 25,
+    "where": "Pasir Panjang foreshore",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "pasir-panjang-2",
+    "name": {
+      "en": "Pasir Panjang container terminal",
+      "zh": "巴西班让集装箱码头"
+    },
+    "years": [
+      1993,
+      2017
+    ],
+    "agency": "PSA",
+    "hectares": null,
+    "where": "Pasir Panjang, phases one and two 1993-1999, final two phases to 2017",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "changi-airport",
+    "name": {
+      "en": "Changi Airport",
+      "zh": "樟宜机场"
+    },
+    "years": [
+      1975,
+      1990
+    ],
+    "agency": "PSA",
+    "hectares": 745,
+    "where": "Changi coast, fill from the adjoining seabed",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "changi-east",
+    "name": {
+      "en": "Changi East",
+      "zh": "樟宜东"
+    },
+    "years": [
+      1990,
+      2004
+    ],
+    "agency": "PSA / MPA",
+    "hectares": 2000,
+    "where": "Changi East: airport land, naval base, industry",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "tekong-1",
+    "name": {
+      "en": "Pulau Tekong, first reclamation",
+      "zh": "德光岛第一次填海"
+    },
+    "years": [
+      1981,
+      1985
+    ],
+    "agency": "PSA",
+    "hectares": 540,
+    "where": "foreshore of Pulau Tekong",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "tekong-2",
+    "name": {
+      "en": "Pulau Tekong and Pulau Tekong Kechil",
+      "zh": "德光岛与小德光岛"
+    },
+    "years": [
+      2000,
+      2025
+    ],
+    "agency": "HDB",
+    "hectares": 3310,
+    "where": "joining Pulau Tekong Kechil to Pulau Tekong; the polder of 2016-2025 is listed on its own",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "tekong-polder",
+    "name": {
+      "en": "Polder at Pulau Tekong",
+      "zh": "德光岛圩田"
+    },
+    "years": [
+      2016,
+      2025
+    ],
+    "agency": "HDB / PUB",
+    "hectares": 800,
+    "where": "north-western tip of Pulau Tekong; announced in 2016, main works complete in 2025",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/",
+      "https://www.pub.gov.sg/-/media/PUB/Resources/Press-Releases/2025/08-Sep-2025/Media-Factsheet---Constructing-Singapores-first-Polder.pdf"
+    ]
+  },
+  {
+    "id": "punggol",
+    "name": {
+      "en": "Punggol",
+      "zh": "榜鹅"
+    },
+    "years": [
+      1983,
+      1986
+    ],
+    "agency": "HDB",
+    "hectares": 277,
+    "where": "swampland off Punggol",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "north-east",
+    "name": {
+      "en": "North-east coast, Pasir Ris to Seletar",
+      "zh": "东北海岸（白沙至实里达）"
+    },
+    "years": [
+      1979,
+      2001
+    ],
+    "agency": "HDB",
+    "hectares": 729,
+    "where": "foreshore and swamp from Pasir Ris to Seletar, with Coney Island and Punggol",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "sudong",
+    "name": {
+      "en": "Pulau Sudong",
+      "zh": "苏东岛"
+    },
+    "years": [
+      1977,
+      1979
+    ],
+    "agency": "government",
+    "hectares": null,
+    "where": "reef of Pulau Sudong",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/",
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/through-time-and-tide/"
+    ]
+  },
+  {
+    "id": "western-islands",
+    "name": {
+      "en": "Bukom, Busing and the islets off Jurong",
+      "zh": "布康岛、布星岛与裕廊外海小岛"
+    },
+    "years": [
+      1986,
+      1993
+    ],
+    "agency": "JTC",
+    "hectares": null,
+    "where": "Pulau Bukom and Pulau Busing enlarged; Ayer Merbau, Seraya and Sakra merged with nearby islets",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "jurong-island",
+    "name": {
+      "en": "Jurong Island",
+      "zh": "裕廊岛"
+    },
+    "years": [
+      1993,
+      2010
+    ],
+    "agency": "JTC",
+    "hectares": 3000,
+    "where": "seven islands joined off Jurong; the main work ended in 2003",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/"
+    ]
+  },
+  {
+    "id": "semakau",
+    "name": {
+      "en": "Semakau Landfill",
+      "zh": "实马高垃圾埋置场"
+    },
+    "years": [
+      1995,
+      2025
+    ],
+    "agency": "Ministry of the Environment / NEA",
+    "hectares": null,
+    "where": "sea between Pulau Semakau and Pulau Sakeng, inside a 7 km rock bund; filled with ash since 1999",
+    "sources": [
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/land-from-sand/",
+      "https://www.nea.gov.sg/our-services/waste-management/waste-management-infrastructure/semakau-landfill"
+    ]
+  }
+]

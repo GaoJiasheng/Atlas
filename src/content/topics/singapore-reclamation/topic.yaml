@@ -1,0 +1,131 @@
+# Authoring contract: docs/83-singapore-reclamation-content-spec.md.
+id: singapore-reclamation
+title: { en: "Singapore's Moving Coastline", zh: "新加坡的海岸线：填海两百年" }
+subtitle: { en: "How and why the island grew into the sea, 1819–today", zh: "这座岛怎样、为什么向海里长大（1819 年至今）" }
+shortTitle: { en: "Reclamation", zh: "填海" }
+subject: geography
+mode: time
+engine: time-scene
+stage: geo
+theme: paper
+sensitivity: open
+status: published
+levels: [P3]
+tags: [singapore, geography, map]
+illustration: singapore-reclamation
+basemap: { local: land-sg-reclaim, maxZoom: 14 }
+colorBy: entity
+note:
+  en: "Coasts to 1961 traced from old public-domain maps · 1973–2011 from Landsat satellite images · 2019 and 2025 from URA land boundaries · islands before 1973 drawn as in 1973 · coloured patches: new land matched to a recorded project (approximate)"
+  zh: "1961 年以前的海岸描自公有领域旧地图 · 1973–2011 年取自 Landsat 卫星影像 · 2019 与 2025 年取自市区重建局的陆地边界 · 1973 年以前的离岛按 1973 年画 · 彩色块：对得上有记载工程的新地（近似）"
+datedLayers:
+  - id: added-1822-1964
+    file: sg-rc-added-1822-1964
+    kind: area
+    color: "token:holder-2"
+    sum: { prop: a, unit: { en: "km²", zh: "平方公里" } }
+    countLabel: { en: "1822–1964", zh: "1822–1964 " }
+    label: { en: "New land, 1822–1964", zh: "1822–1964 年填出的地" }
+  - id: added-1965-1989
+    file: sg-rc-added-1965-1989
+    kind: area
+    color: "token:holder-3"
+    sum: { prop: a, unit: { en: "km²", zh: "平方公里" } }
+    countLabel: { en: "1965–1989", zh: "1965–1989 " }
+    label: { en: "New land, 1965–1989", zh: "1965–1989 年填出的地" }
+  - id: added-1990-2009
+    file: sg-rc-added-1990-2009
+    kind: area
+    color: "token:holder-4"
+    sum: { prop: a, unit: { en: "km²", zh: "平方公里" } }
+    countLabel: { en: "1990–2009", zh: "1990–2009 " }
+    label: { en: "New land, 1990–2009", zh: "1990–2009 年填出的地" }
+  - id: added-2010-2025
+    file: sg-rc-added-2010-2025
+    kind: area
+    color: "token:holder-1"
+    sum: { prop: a, unit: { en: "km²", zh: "平方公里" } }
+    countLabel: { en: "2010–2025", zh: "2010–2025 " }
+    label: { en: "New land, 2010–2025", zh: "2010–2025 年填出的地" }
+  - id: shore-1819
+    file: sg-rc-shore-1819
+    kind: line
+    color: "token:ink-2"
+    label: { en: "Shore of about 1819 (approximate)", zh: "约 1819 年的海岸（近似）" }
+  - id: mangroves-2020
+    file: sg-rc-mangroves-2020
+    kind: area
+    color: "token:holder-8"
+    label: { en: "Mangroves, 2020 (from satellite images)", zh: "2020 年的红树林（取自卫星影像）" }
+readouts:
+  - id: official-land-area
+    label: { en: "Official land area", zh: "官方陆地面积" }
+    unit: { en: "km²", zh: "平方公里" }
+    sources: [S1]
+    series:
+      - { t: "1960-12-31", v: 581.5 }
+      - { t: "1961-12-31", v: 581.5 }
+      - { t: "1962-12-31", v: 581.5 }
+      - { t: "1963-12-31", v: 581.5 }
+      - { t: "1964-12-31", v: 581.5 }
+      - { t: "1965-12-31", v: 581.5 }
+      - { t: "1966-12-31", v: 581.5 }
+      - { t: "1967-12-31", v: 583.0 }
+      - { t: "1968-12-31", v: 584.3 }
+      - { t: "1969-12-31", v: 585.3 }
+      - { t: "1970-12-31", v: 586.4 }
+      - { t: "1971-12-31", v: 586.4 }
+      - { t: "1972-12-31", v: 586.4 }
+      - { t: "1973-12-31", v: 586.4 }
+      - { t: "1974-12-31", v: 587.6 }
+      - { t: "1975-12-31", v: 596.8 }
+      - { t: "1976-12-31", v: 602.0 }
+      - { t: "1977-12-31", v: 616.3 }
+      - { t: "1978-12-31", v: 616.3 }
+      - { t: "1979-12-31", v: 617.8 }
+      - { t: "1980-12-31", v: 617.8 }
+      - { t: "1981-12-31", v: 617.9 }
+      - { t: "1982-12-31", v: 618.1 }
+      - { t: "1983-12-31", v: 618.1 }
+      - { t: "1984-12-31", v: 620.2 }
+      - { t: "1985-12-31", v: 620.5 }
+      - { t: "1986-12-31", v: 621.7 }
+      - { t: "1987-12-31", v: 622.6 }
+      - { t: "1988-12-31", v: 625.6 }
+      - { t: "1989-12-31", v: 626.4 }
+      - { t: "1990-12-31", v: 633.0 }
+      - { t: "1991-12-31", v: 639.1 }
+      - { t: "1992-12-31", v: 641.0 }
+      - { t: "1993-12-31", v: 641.4 }
+      - { t: "1994-12-31", v: 646.1 }
+      - { t: "1995-12-31", v: 647.5 }
+      - { t: "1996-12-31", v: 647.5 }
+      - { t: "1997-12-31", v: 647.8 }
+      - { t: "1998-12-31", v: 648.1 }
+      - { t: "1999-12-31", v: 659.9 }
+      - { t: "2000-12-31", v: 682.7 }
+      - { t: "2001-12-31", v: 682.3 }
+      - { t: "2002-12-31", v: 687.1 }
+      - { t: "2003-12-31", v: 693.4 }
+      - { t: "2004-12-31", v: 696.2 }
+      - { t: "2005-12-31", v: 697.9 }
+      - { t: "2006-12-31", v: 699.5 }
+      - { t: "2007-12-31", v: 705.1 }
+      - { t: "2008-12-31", v: 710.2 }
+      - { t: "2009-12-31", v: 710.3 }
+      - { t: "2010-12-31", v: 712.4 }
+      - { t: "2011-12-31", v: 714.3 }
+      - { t: "2012-12-31", v: 715.8 }
+      - { t: "2013-12-31", v: 716.5 }
+      - { t: "2014-12-31", v: 718.9 }
+      - { t: "2015-12-31", v: 719.1 }
+      - { t: "2016-12-31", v: 719.7 }
+      - { t: "2017-12-31", v: 721.5 }
+      - { t: "2018-12-31", v: 724.2 }
+      - { t: "2019-12-31", v: 725.7 }
+      - { t: "2020-12-31", v: 728.3 }
+      - { t: "2021-12-31", v: 733.1 }
+      - { t: "2022-12-31", v: 734.3 }
+      - { t: "2023-12-31", v: 735.2 }
+      - { t: "2024-12-31", v: 735.7 }
+      - { t: "2025-12-31", v: 744.3 }

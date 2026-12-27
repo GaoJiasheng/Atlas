@@ -37,3 +37,14 @@ datedLayers:
     kind: area
     holder: green
     label: { en: "Sample green areas", zh: "示例绿地" }
+    sum: { prop: a, unit: { en: "km²", zh: "平方公里" }, decimals: 1 }
+    countLabel: { en: "Green area", zh: "绿地" }
+readouts:
+  - id: sample-yearly-figure
+    label: { en: "Yearly figure (synthetic)", zh: "年度读数（合成）" }
+    unit: { en: "km²", zh: "平方公里" }
+    sources: [S1]
+    series:
+      - { t: "1960-06", v: 100.5 }
+      - { t: "1980-06", v: 120.0 }
+      - { t: "2019-06", v: 140.2 }

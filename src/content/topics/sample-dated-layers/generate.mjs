@@ -81,9 +81,9 @@ save('sample-dated-rail', topology('sample-dated-rail', [
   [[103.842, 1.328], [103.847, 1.335], [103.850, 1.343], [103.849, 1.351]],
 ]));
 save('sample-dated-gardens', topology('sample-dated-gardens', [
-  { type: 'Polygon', arcs: [[0]], properties: { f: 1959, u: 1980, certainty: 'approximate' } },
-  { type: 'Polygon', arcs: [[1]], properties: { f: 1980, certainty: 'approximate' } },
-  { type: 'Polygon', arcs: [[2]], properties: { f: 2019 } },
+  { type: 'Polygon', arcs: [[0]], properties: { f: 1959, u: 1980, certainty: 'approximate', a: 1.2 } },
+  { type: 'Polygon', arcs: [[1]], properties: { f: 1980, certainty: 'approximate', a: 1.4 } },
+  { type: 'Polygon', arcs: [[2]], properties: { f: 2019, a: 0.6 } },
 ], [
   [[103.811, 1.301], [103.819, 1.300], [103.823, 1.305], [103.817, 1.309], [103.810, 1.306], [103.811, 1.301]],
   [[103.813, 1.302], [103.821, 1.301], [103.825, 1.307], [103.819, 1.312], [103.811, 1.308], [103.813, 1.302]],

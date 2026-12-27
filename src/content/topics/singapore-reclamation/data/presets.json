@@ -1,0 +1,88 @@
+{
+  "presets": [
+    {
+      "id": "island",
+      "label": {
+        "en": "Island",
+        "zh": "全岛"
+      },
+      "camera": {
+        "center": [
+          103.82,
+          1.35
+        ],
+        "zoom": 10.2
+      }
+    },
+    {
+      "id": "town",
+      "label": {
+        "en": "Old town",
+        "zh": "老城区"
+      },
+      "camera": {
+        "center": [
+          103.852,
+          1.285
+        ],
+        "zoom": 13.6
+      }
+    },
+    {
+      "id": "east",
+      "label": {
+        "en": "East Coast",
+        "zh": "东海岸"
+      },
+      "camera": {
+        "center": [
+          103.93,
+          1.31
+        ],
+        "zoom": 11.6
+      }
+    },
+    {
+      "id": "west",
+      "label": {
+        "en": "West",
+        "zh": "西部"
+      },
+      "camera": {
+        "center": [
+          103.66,
+          1.29
+        ],
+        "zoom": 11.2
+      }
+    },
+    {
+      "id": "north-east",
+      "label": {
+        "en": "Pulau Tekong",
+        "zh": "德光岛"
+      },
+      "camera": {
+        "center": [
+          104.04,
+          1.4
+        ],
+        "zoom": 11.6
+      }
+    },
+    {
+      "id": "south-islands",
+      "label": {
+        "en": "Southern islands",
+        "zh": "南部诸岛"
+      },
+      "camera": {
+        "center": [
+          103.76,
+          1.215
+        ],
+        "zoom": 11.8
+      }
+    }
+  ]
+}
