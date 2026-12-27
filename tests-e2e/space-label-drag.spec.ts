@@ -99,32 +99,42 @@ for (const theme of ['paper', 'cinema'] as const) {
       }, { capture: true, once: true });
       return seen;
     });
-    // Every move during a drag turns the camera and carries the placards along, so
-    // holding the pointer still lets the damped orbit stop before the last move.
-    let last = '';
-    await poll(async () => {
-      await browserFrames(page, 3);
-      const now = await page.evaluate(() => [...document.querySelectorAll('.space-co__hit')]
-        .map((el) => { const b = el.getBoundingClientRect(); return `${Math.round(b.x)},${Math.round(b.y)}`; }).join(' '));
-      const still = now === last;
-      last = now;
-      return still;
-    }, { intervals: [0] }).toBe(true);
-    // Rotation can hide the original part: use the nearest reachable placard.
-    const release = await page.evaluate((near) => {
-      return [...document.querySelectorAll<SVGRectElement>('.space-co:not([data-group]) .space-co__hit')]
-        .filter((el) => getComputedStyle(el).pointerEvents === 'all')
-        .map((el) => {
-          const b = el.getBoundingClientRect();
-          return { x: b.x + b.width / 2, y: b.y + b.height / 2 };
-        })
-        // Only placards the pointer can reach there (one gliding under a HUD column is not interactive at that point).
-        .filter((p) => document.elementFromPoint(p.x, p.y)?.closest('.space-co:not([data-group])'))
-        .sort((a, b) => Math.hypot(a.x - near.x, a.y - near.y) - Math.hypot(b.x - near.x, b.y - near.y))[0] ?? null;
-    }, to);
-    expect(release).not.toBeNull();
-    await page.mouse.move(release!.x, release!.y);
-    expect(await page.evaluate(p => Boolean(document.elementFromPoint(p.x, p.y)?.closest('.space-co:not([data-group])')), release!)).toBe(true);
+    // Every move during a drag turns the camera and carries the placards along, so holding the pointer still lets the damped
+    // orbit stop before the last move, and that move turns it once more: go to the nearest reachable placard until the scene
+    // stands still with the pointer on one.
+    const still = async () => {
+      let last = '';
+      await poll(async () => {
+        await browserFrames(page, 3);
+        const now = await page.evaluate(() => [...document.querySelectorAll('.space-co__hit')]
+          .map((el) => { const b = el.getBoundingClientRect(); return `${Math.round(b.x)},${Math.round(b.y)}`; }).join(' '));
+        const same = now === last;
+        last = now;
+        return same;
+      }, { intervals: [0] }).toBe(true);
+    };
+    const onLabel = (p: Point) => page.evaluate((at) => Boolean(document.elementFromPoint(at.x, at.y)?.closest('.space-co:not([data-group])')), p);
+    let at = to;
+    await still();
+    for (let move = 0; move < 12 && !(await onLabel(at)); move++) {
+      // Rotation can hide the original part: use the nearest reachable placard.
+      const next = await page.evaluate((near) => {
+        return [...document.querySelectorAll<SVGRectElement>('.space-co:not([data-group]) .space-co__hit')]
+          .filter((el) => getComputedStyle(el).pointerEvents === 'all')
+          .map((el) => {
+            const b = el.getBoundingClientRect();
+            return { x: b.x + b.width / 2, y: b.y + b.height / 2 };
+          })
+          // Only placards the pointer can reach there (one gliding under a HUD column is not interactive at that point).
+          .filter((p) => document.elementFromPoint(p.x, p.y)?.closest('.space-co:not([data-group])'))
+          .sort((a, b) => Math.hypot(a.x - near.x, a.y - near.y) - Math.hypot(b.x - near.x, b.y - near.y))[0] ?? null;
+      }, at);
+      expect(next).not.toBeNull();
+      at = next!;
+      await page.mouse.move(at.x, at.y);
+      await still();
+    }
+    expect(await onLabel(at)).toBe(true);
     await page.mouse.up();
     expect(await released.evaluate((seen) => seen.onLabel)).toBe(true);
     await freed(page, before);
