@@ -1,0 +1,53 @@
+[
+  {
+    "id": "cover",
+    "figureId": "volume",
+    "chapterId": "cover",
+    "chapterIds": [
+      "cover"
+    ],
+    "alt": {
+      "en": "Twelve wooden cubes form a cuboid three long, two wide and two high.",
+      "zh": "12 个木制单位立方体拼成长 3、宽 2、高 2 的长方体。"
+    },
+    "caption": {
+      "en": "Twelve unit cubes make a cuboid 3 long, 2 wide and 2 high.",
+      "zh": "12 个单位立方体拼成长 3、宽 2、高 2 的长方体。"
+    },
+    "noInvert": false
+  },
+  {
+    "id": "cube-layers",
+    "figureId": "volume-cube-layers",
+    "chapterId": "cuboid-volume",
+    "chapterIds": [
+      "cuboid-volume"
+    ],
+    "alt": {
+      "en": "Three aligned layers are separated vertically. Each layer has a fully visible grid four cubes long and three cubes wide, with its front and right faces unobscured.",
+      "zh": "三层方块上下拉开并对齐，每层长 4 块、宽 3 块，12 个顶面及完整的前面和右面均清晰可见。"
+    },
+    "caption": {
+      "en": "Three equal layers of 12 cubes each.",
+      "zh": "三层，每层 12 块。"
+    },
+    "noInvert": false
+  },
+  {
+    "id": "half-full-tank",
+    "figureId": "volume-half-full-tank",
+    "chapterId": "water-in-a-tank",
+    "chapterIds": [
+      "water-in-a-tank"
+    ],
+    "alt": {
+      "en": "An open glass tank is exactly half full; its flat water surface is parallel to the tank base.",
+      "zh": "开口玻璃水箱正好装了一半水，平坦水面与箱底平行。"
+    },
+    "caption": {
+      "en": "The water in the tank is itself a cuboid.",
+      "zh": "水箱里的水本身就是一个长方体。"
+    },
+    "noInvert": false
+  }
+]

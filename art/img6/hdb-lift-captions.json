@@ -1,0 +1,53 @@
+[
+  {
+    "id": "cover",
+    "figureId": "hdb-lift",
+    "chapterId": "whole-lift",
+    "chapterIds": [
+      "whole-lift"
+    ],
+    "alt": {
+      "en": "A continuous lift shaft has three landings, an open cabin below, and a higher counterweight suspended from five ropes over two wheels.",
+      "zh": "连续电梯井道中有三处层站、下方开门的轿厢，以及由五根绳绕过两只轮悬挂的高处对重。"
+    },
+    "caption": {
+      "en": "The car and counterweight hang from the same steel ropes over a grooved wheel in the machine room.",
+      "zh": "轿厢和对重挂在同一组钢丝绳两端，绳绕过机房里带槽的轮子。"
+    },
+    "noInvert": false
+  },
+  {
+    "id": "otis-1854",
+    "figureId": "hdb-lift-otis-1854",
+    "chapterId": "otis-to-every-floor",
+    "chapterIds": [
+      "otis-to-every-floor"
+    ],
+    "alt": {
+      "en": "A wooden lifting platform hangs under an intact rope. A bowed spring joins catches beside two toothed posts; an inset shows one catch engaging.",
+      "zh": "木制平台由完好的吊绳悬挂。弓形板簧连接两侧齿条旁的卡爪，圆形局部图显示卡爪咬入齿间。"
+    },
+    "caption": {
+      "en": "A schematic of the safety idea Otis demonstrated in 1854: a spring can push catches into teeth on the guide posts.",
+      "zh": "奥的斯 1854 年演示的安全原理示意：弹簧可将卡爪推进导柱的齿间。"
+    },
+    "noInvert": false
+  },
+  {
+    "id": "safety-gear",
+    "figureId": "hdb-lift-safety-gear",
+    "chapterId": "stopping-safely",
+    "chapterIds": [
+      "stopping-safely"
+    ],
+    "alt": {
+      "en": "Matching cutaways of safety gear show lowered wedges clear of the T rail on the left and raised wedges gripping it on the right.",
+      "zh": "两幅相同安全钳剖面：左侧楔块较低，与 T 形导轨留有间隙；右侧楔块上提后贴紧导轨。"
+    },
+    "caption": {
+      "en": "Safety gear on its guide rail: free (left) and gripping (right) after the wedges are pulled up.",
+      "zh": "导轨上的安全钳：左边是松开的，右边是楔块被提起后夹紧导轨。"
+    },
+    "noInvert": false
+  }
+]
