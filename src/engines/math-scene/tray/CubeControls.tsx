@@ -57,34 +57,36 @@ function Plan({ task, state, ctl, locale, locked }: ControlProps & { task: TaskO
   };
   return (
     <div className="ms-plan" data-keys="own">
-      <div className="ms-plan__grid" role="group" aria-label={T('math.cube.plan')} style={{ gridTemplateColumns: `repeat(${cols}, minmax(44px, 60px))` }} onKeyDown={keys}>
-        {Array.from({ length: rows }, (_, i) => rows - 1 - i).flatMap((y) =>
-          Array.from({ length: cols }, (_, x) => {
-            const n = state.cheights[y * cols + x]!;
-            return (
-              <button
-                key={`${x},${y}`}
-                ref={(el) => {
-                  cells.current[`${x},${y}`] = el;
-                }}
-                type="button"
-                className="ms-plan__cell"
-                data-cell={`${x},${y}`}
-                data-on={n > 0 || undefined}
-                tabIndex={at[0] === x && at[1] === y ? 0 : -1}
-                aria-label={T('math.cube.pile', { x: x + 1, y: y + 1, n })}
-                disabled={locked}
-                onFocus={() => setAt([x, y])}
-                onClick={() => ctl.act({ do: 'cube', x, y })}
-              >
-                {n > 0 ? n : ''}
-              </button>
-            );
-          }),
-        )}
+      <div>
+        <div className="ms-plan__grid" role="group" aria-label={T('math.cube.plan')} style={{ gridTemplateColumns: `repeat(${cols}, minmax(44px, 60px))` }} onKeyDown={keys}>
+          {Array.from({ length: rows }, (_, i) => rows - 1 - i).flatMap((y) =>
+            Array.from({ length: cols }, (_, x) => {
+              const n = state.cheights[y * cols + x]!;
+              return (
+                <button
+                  key={`${x},${y}`}
+                  ref={(el) => {
+                    cells.current[`${x},${y}`] = el;
+                  }}
+                  type="button"
+                  className="ms-plan__cell"
+                  data-cell={`${x},${y}`}
+                  data-on={n > 0 || undefined}
+                  tabIndex={at[0] === x && at[1] === y ? 0 : -1}
+                  aria-label={T('math.cube.pile', { x: x + 1, y: y + 1, n })}
+                  disabled={locked}
+                  onFocus={() => setAt([x, y])}
+                  onClick={() => ctl.act({ do: 'cube', x, y })}
+                >
+                  {n > 0 ? n : ''}
+                </button>
+              );
+            }),
+          )}
+        </div>
+        <p className="ms-plan__front">{T('math.cube.front')}</p>
       </div>
-      <p className="ms-plan__front">{T('math.cube.front')}</p>
-      <div className="ms-tray__row ms-tray__row--wrap">
+      <div className="ms-plan__side">
         <span className="ms-tray__count" aria-live="polite">
           {T('math.cube.used', { n: total })}
         </span>

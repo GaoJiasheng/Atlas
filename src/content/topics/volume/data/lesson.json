@@ -4263,8 +4263,8 @@
                 },
                 "unit": "cm",
                 "label": {
-                  "en": "height 1 cm",
-                  "zh": "高 1 cm"
+                  "en": "10 × 10 × 1",
+                  "zh": "10 × 10 × 1"
                 }
               },
               "misconception": "unit-factor-wrong"
@@ -4283,8 +4283,8 @@
                 },
                 "unit": "cm",
                 "label": {
-                  "en": "height 10 cm",
-                  "zh": "高 10 cm"
+                  "en": "10 × 10 × 10",
+                  "zh": "10 × 10 × 10"
                 }
               }
             },
@@ -4302,15 +4302,15 @@
                 },
                 "unit": "cm",
                 "label": {
-                  "en": "height 5 cm",
-                  "zh": "高 5 cm"
+                  "en": "10 × 10 × 5",
+                  "zh": "10 × 10 × 5"
                 }
               }
             }
           ],
           "prompt": {
-            "en": "Which box holds exactly {u:1 l} of water?",
-            "zh": "哪个盒子正好装 {u:1 l} 水？"
+            "en": "Which box holds exactly {u:1 l} of water? The edges are in cm.",
+            "zh": "哪个盒子正好装 {u:1 l} 水？棱长的单位都是 cm。"
           },
           "guide": {
             "en": "{u:1 l} is {u:1000 cm3}. Multiply the three edges.",
@@ -4363,7 +4363,11 @@
                 10
               ]
             },
-            "unit": "cm"
+            "unit": "cm",
+            "label": {
+              "en": "This box holds 1 ℓ.",
+              "zh": "这个盒子装 1 ℓ。"
+            }
           },
           "options": [
             {

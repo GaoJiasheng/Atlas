@@ -4903,7 +4903,8 @@ path.ms-glyph--cord {
 .ms-iso__pick:focus-visible .ms-iso__cursor { stroke: var(--signal); }
 
 /* The base plan in the tray: a square for each pile, the front row at the bottom. */
-.ms-plan { display: grid; gap: 6px; justify-items: start; }
+.ms-plan { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: flex-start; }
+.ms-plan__side { display: grid; gap: 6px; justify-items: stretch; }
 .ms-plan__grid { display: grid; border: 1px solid var(--ink-muted); width: max-content; }
 .ms-plan__cell {
   aspect-ratio: 1;
@@ -4918,7 +4919,7 @@ path.ms-glyph--cord {
 .ms-plan__cell[data-on] { background: color-mix(in srgb, var(--signal) 22%, transparent); }
 .ms-plan__cell:focus-visible { outline: 2px solid var(--signal); outline-offset: -2px; }
 .ms-plan__cell:disabled { cursor: default; }
-.ms-plan__front { margin: 0; color: var(--ink-muted); font-size: 14px; }
+.ms-plan__front { margin: 4px 0 0; color: var(--ink-muted); font-size: 14px; }
 
 /* These moves are drawn frame by frame (stage/CubesModel.tsx): no fade over them. */
 .ms-beat[data-model="cubes"][data-move="split"],
