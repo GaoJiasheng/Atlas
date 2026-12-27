@@ -1,0 +1,88 @@
+[
+  {
+    "id": "cover",
+    "figureId": "singapore-reclamation",
+    "chapterId": "background",
+    "chapterIds": [
+      "background"
+    ],
+    "alt": {
+      "en": "A cutaway shore has mangroves on the left, a rock bund in the centre and a bulldozer placing sand on the raised fill to the right; waves wash the front.",
+      "zh": "海岸剖面：左侧红树林，中间块石海堤，右侧推土机正在高于海面的填沙地上铺沙，前方海浪拍岸。"
+    },
+    "caption": {
+      "en": "A schematic drawn for this topic, based on the reclamation account in NLB BiblioAsia (S10).",
+      "zh": "为本主题画的示意图，依据国家图书馆 BiblioAsia 的填海史述（S10）。"
+    },
+    "noInvert": false
+  },
+  {
+    "id": "reclamation-fill",
+    "figureId": "singapore-reclamation-reclamation-fill",
+    "chapterId": "homes-by-the-sea",
+    "chapterIds": [
+      "homes-by-the-sea"
+    ],
+    "alt": {
+      "en": "A small truck stands above layered sand fill behind an armour-rock bund; the sea on the right lies below the fill surface.",
+      "zh": "小卡车停在分层填沙上，沙层位于块石海堤后方；右侧海面低于填土地面。"
+    },
+    "caption": {
+      "en": "A schematic drawn for this topic, based on NLB BiblioAsia’s account of filling and reclamation (S10).",
+      "zh": "为本主题画的示意图，依据国家图书馆 BiblioAsia 对填海方法的叙述（S10）。"
+    },
+    "noInvert": false
+  },
+  {
+    "id": "hill-to-shore",
+    "figureId": "singapore-reclamation-hill-to-shore",
+    "chapterId": "first-fills",
+    "chapterIds": [
+      "first-fills",
+      "homes-by-the-sea"
+    ],
+    "alt": {
+      "en": "A dashed old outline rises above a grassy terraced hill. Carts carry earth to the neighbouring shore, where equal fill is held behind rocks.",
+      "zh": "草地台阶状削山上方以虚线标出旧轮廓；小车将土运至旁边海岸，等量填土由块石护边。"
+    },
+    "caption": {
+      "en": "A schematic drawn for this topic, based on NLB BiblioAsia’s history of cutting hills to reclaim land (S10).",
+      "zh": "为本主题画的示意图，依据国家图书馆 BiblioAsia 关于削山填海的记载（S10）。"
+    },
+    "noInvert": false
+  },
+  {
+    "id": "polder-section",
+    "figureId": "singapore-reclamation-polder-section",
+    "chapterId": "the-polder",
+    "chapterIds": [
+      "the-polder"
+    ],
+    "alt": {
+      "en": "Land and a drainage pond lie below the outside sea, protected by a broad dike; a pump pipe crosses over the dike to the sea.",
+      "zh": "圩田地面和蓄洪池均低于外海水面，宽阔海堤挡水，抽水管越过堤顶伸向海侧。"
+    },
+    "caption": {
+      "en": "A schematic drawn for this topic, based on HDB’s Pulau Tekong polder factsheet (S30); the section is conceptual, not a site survey.",
+      "zh": "为本主题画的示意图，依据建屋局德光岛圩田资料（S30）；本图为原理剖面。"
+    },
+    "noInvert": false
+  },
+  {
+    "id": "natural-and-reclaimed-shore",
+    "figureId": "singapore-reclamation-natural-and-reclaimed-shore",
+    "chapterId": "costs-and-the-rising-sea",
+    "chapterIds": [
+      "costs-and-the-rising-sea"
+    ],
+    "alt": {
+      "en": "At the same sea level, a natural shore has mangroves, mudflat, seagrass and coral; the reclaimed shore has a high bare rock wall.",
+      "zh": "同一海面下，自然岸从红树林、泥滩延伸至海草和珊瑚；填海岸是高而光秃的块石海堤。"
+    },
+    "caption": {
+      "en": "A schematic drawn for this topic, based on the coastal-habitat sources S50–S52; the sequence is schematic.",
+      "zh": "为本主题画的示意图，依据海岸生境资料 S50–S52；生境顺序为概括示意。"
+    },
+    "noInvert": false
+  }
+]
