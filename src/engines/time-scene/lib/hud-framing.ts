@@ -234,7 +234,12 @@ export function createMapHudFraming(map: MlMap, container: HTMLElement, options:
     timer = null;
     if (!alive) return;
     const { width, height } = measure();
-    if (framed && samePadding(framed.padding, padding) && Math.abs(framed.shift - shift) < 0.01) return;
+    if (framed && samePadding(framed.padding, padding) && Math.abs(framed.shift - shift) < 0.01) {
+      // The scene's camera is in the host's rect with nothing left to move: say so (a check waits for it rather than for a time).
+      // A running flight's `moveend` asks again.
+      if (authored && options.hud?.getState().freeStage && !map.isMoving()) container.dataset.hudSettled = container.dataset.hudFrame ?? '';
+      return;
+    }
     framed = { padding: { ...padding }, shift };
     if (authored && !userMoved) {
       // Ease the authored view into the new free rect (a running flight is retargeted, not stacked).
@@ -250,12 +255,14 @@ export function createMapHudFraming(map: MlMap, container: HTMLElement, options:
   };
 
   function schedule() {
-    if (!alive || timer) return;
+    if (!alive) return;
+    delete container.dataset.hudSettled;
+    if (timer) return;
     // Settle a CSS transition (reader / card folding) before easing: one re-fit, not one per frame.
     timer = setTimeout(refit, 120);
   }
 
-  const onMoveStart = (e: { originalEvent?: Event }) => { if (e.originalEvent) { userMoved = true; } };
+  const onMoveStart = (e: { originalEvent?: Event }) => { delete container.dataset.hudSettled; if (e.originalEvent) { userMoved = true; } };
   const onWheel = () => { userMoved = true; };
   const onMoveEnd = () => {
     if (authored && !userMoved) settledZoom = map.getZoom();
@@ -276,6 +283,7 @@ export function createMapHudFraming(map: MlMap, container: HTMLElement, options:
       freeCamera = targetOptions?.free ?? false;
       userMoved = false;
       settledZoom = null;
+      delete container.dataset.hudSettled;
       framed = { padding: { ...padding }, shift };
       return goal(camera);
     },

@@ -85,10 +85,33 @@ test.describe('390x844 presentation', () => {
       )
       .toBe(true);
   });
+  test('a link to a late chapter opens with its chip in view', async ({ page }) => {
+    // The fold panels beside the row take their room after its first layout: the row centres its chip again then.
+    await page.goto('/en/topics/fossils-and-skeletons/?ch=singapore-skeletons');
+    await page.waitForFunction(() => window.__atlas?.ready);
+    await expect
+      .poll(() =>
+        page.evaluate(() => {
+          const list = document.querySelector('.atlas-rail__list')!.getBoundingClientRect();
+          const chip = document.querySelector('.atlas-rail__list [aria-current="step"]')!.getBoundingClientRect();
+          return list.width > 0 && chip.left >= list.left - 1 && chip.right <= list.right + 1;
+        }),
+      )
+      .toBe(true);
+  });
 });
 
 test.describe('tick targets', () => {
   test.use({ viewport: { width: 1024, height: 768 }, hasTouch: true, isMobile: true });
+  test('a sourced phrase wraps inside the reader', async ({ page }) => {
+    // Before: a phrase with a source stayed on one line, up to 420 px, and was cut off by the reader's edge.
+    await page.goto('/en/topics/fossils-and-skeletons/?ch=singapore-skeletons');
+    await page.waitForFunction(() => window.__atlas?.ready);
+    const phrases = page.locator('[data-chapter-body="singapore-skeletons"] .atlas-num--phrase');
+    await expect(phrases.first()).toBeVisible();
+    const over = await phrases.evaluateAll((els) => els.filter((e) => e.getBoundingClientRect().right > e.closest('[data-chapter-body]')!.getBoundingClientRect().right + 1).length);
+    expect(over).toBe(0);
+  });
   test('axis ticks are 44 px tall, and a tap below the track still lands on the tick', async ({ page }) => {
     await open(page, 'aircon');
     const box = (await page.locator('.atlas-axis__tick').first().boundingBox())!;

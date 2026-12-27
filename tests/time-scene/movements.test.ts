@@ -140,7 +140,7 @@ describe('linger', () => {
     expect(frameAt(model, t('2000-03-02')).movements).toEqual([]);
   });
 
-  it('keeps the finished line at 40% until `linger`, then fades it out', () => {
+  it('keeps the finished line at 60% until `linger`, then fades it out', () => {
     const model = modelWith({ linger: '2000-05-01' });
     const during = frameAt(model, t('2000-02-15')).movements[0]!;
     expect(during.opacity).toBe(1);

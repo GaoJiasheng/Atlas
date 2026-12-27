@@ -52,9 +52,10 @@ import { foldOf, lessonSolids, netItems } from './lib/net-view';
 import { solidName } from './lib/net-description';
 import { isDecimalModel } from './lib/decimal-tasks';
 import { beatCounts, beatFraction, beatPair, beatShape, beatTime } from './stage/beat-info';
-import { spanAt, useStageLayout, type LayoutMode, type Rect } from './stage/layout';
+import { PHONE_GAP, spanAt, useStageLayout, type LayoutMode, type Rect } from './stage/layout';
 import { fitTransform, paintedBox } from './stage/fit';
 import { partsAreNarrow } from './tray/parts';
+import { KeypadFoldContext } from './tray/keypad-fold';
 import { Card, CARD_TITLE, cardKindOf, type CardKind } from './hud/cards';
 import { anglePlateRows, cubePlateRows, decimalPlateRows, measurePlateRows, netPlateRows, valuePlateRows } from './hud/plate';
 import { dataPlateRows } from './hud/data-plate';
@@ -114,7 +115,10 @@ const BEAT_SETTLE_MS = 650;
 const NARROW_STAGE = 860;
 /** Height of the number-sentence line under the model. */
 const EQUATION_H = 58;
-/** A phone's free stage above the docked tray shorter than this keeps no number sentence under the model (its 44 px fold is the model's). */
+/**
+ * A phone's least stage above the docked tray: shorter than this, the check opens with its keypad folded (tray/keypad-fold.ts) and
+ * no number sentence stands under the model (its 44 px fold is the model's).
+ */
 const SHORT_STAGE = 180;
 /**
  * Checks whose drawing may be shrunk to fit a phone's stage (stage/fit.ts): nothing on it is placed by the pointer's position
@@ -348,6 +352,20 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
     };
   }, []);
 
+  /* ---------- the docked tray's keypad on a phone: folded while the check opens, where it would leave the model under SHORT_STAGE ---------- */
+  const keysAt = `${task?.id ?? ''}|${Math.round(L.w)}`;
+  const [keys, setKeys] = useState<{ at: string; open: boolean } | null>(null);
+  const keysFold = checkOpen && keys?.at === keysAt ? keys : null;
+  useLayoutEffect(() => {
+    const dock = trayRef.current;
+    const root = rootRef.current;
+    if (!checkOpen || keysFold || !dock || !root || L.w >= 760 || L.free.h <= 0 || L.free.h >= SHORT_STAGE || !dock.querySelector('.ms-keypad')) return;
+    // The stage as measured for this very tray, not for the one before it.
+    if (Math.abs(dock.getBoundingClientRect().top - root.getBoundingClientRect().top - PHONE_GAP - L.floor) > 1) return;
+    setKeys({ at: keysAt, open: false });
+  });
+  const keypadFold = useMemo(() => (keysFold ? { open: keysFold.open, set: (open: boolean) => setKeys({ at: keysAt, open }) } : null), [keysFold, keysAt]);
+
   /* ---------- what the stage draws ---------- */
   const practiceLocked = practice && !!task && !!u.practice[task.id];
   const modes = {
@@ -360,7 +378,7 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
   // the height for the instrument instead of repeating that quantity below it.
   const phoneReading = sheet && L.w < 760 && task?.kind === 'read-scale';
   // A short phone with the check tray docked (its keypad up): the stage left above the tray is the model's alone.
-  const phoneShort = docked && L.w < 760 && L.free.h > 0 && L.free.h < SHORT_STAGE;
+  const phoneShort = docked && L.w < 760 && L.free.h > 0 && (!!keysFold || L.free.h < SHORT_STAGE);
   // A phone's check whose drawing outgrows the stage above the docked tray (a model at its least size) is shrunk to fit, or not
   // drawn when that would leave it too small to read; the number sentence under it gives way first (`crowded`, for this check on
   // this stage). Only drawings the child does not point into: a model dragged or tapped by position keeps its own layout.
@@ -710,7 +728,9 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
       )}
       {docked && task && run && (
         <div ref={trayRef} className="ms-tray-dock" style={{ bottom: L.dock }}>
-          <Tray ctl={ctl} task={task} run={run} where={where} practice={practice} pool={step?.pool.length} last={practice && cur.beat === count - 1} revisit={revisit} narrow={narrow} locale={locale} onLayout={syncTaskBand} />
+          <KeypadFoldContext.Provider value={keypadFold}>
+            <Tray ctl={ctl} task={task} run={run} where={where} practice={practice} pool={step?.pool.length} last={practice && cur.beat === count - 1} revisit={revisit} narrow={narrow} locale={locale} onLayout={syncTaskBand} />
+          </KeypadFoldContext.Provider>
         </div>
       )}
       {showSummary && <PracticeSummary lesson={lesson} results={u.practice} numbers={numbers} ctl={ctl} locale={locale} style={{ left: L.free.x, top: L.free.y, width: L.free.w, maxHeight: L.free.h }} />}

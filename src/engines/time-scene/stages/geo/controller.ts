@@ -53,6 +53,7 @@ import { catalogueHitDistance, catalogueVisible, nearestCatalogue, type Catalogu
 import type { CatalogueEntry, CatalogueIndex } from '../../catalogueSchema';
 import { createCatalogueLoader } from '../../lib/catalogueLoader';
 import { prepareDatedLayer, type DatedLayerLoaded } from '../../lib/datedLayers';
+import { routeColor } from '../../lib/route-color';
 import { createLeaders, intersects, type LeaderItem } from './leaders';
 import { markerFocus, type MarkerFocus } from '../../lib/markers';
 import { createTerritoryLabels, nameKey } from './territory';
@@ -147,6 +148,8 @@ const FRONTIER_PX = 0.8;
 /** An approximate area (`certainty: approximate`): its tint and hatch this much lighter. */
 const APPROX_TINT = 0.7;
 const APPROX_HATCH = 0.55;
+/** A route is never thinner than this (px): a movement of unknown strength is a stepped dash that has to read over a hatched tint. */
+const MOVE_MIN_WIDTH = 1.5;
 /** Close in, one holder's area fills the frame: its tint and hatch ease to CLOSE_UP_FADE between these zooms. */
 const CLOSE_UP_ZOOM: readonly [number, number] = [9, 12];
 const CLOSE_UP_FADE = 0.3;
@@ -314,6 +317,8 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
     if (en.color) return resolveColorRef(en.color, tokens) || tokens['accent-neutral'];
     return tokens[`accent-${sideAt(en, t)}` as 'accent-axis'] || tokens['accent-neutral'] || '#888';
   };
+  /** A route in its side's colour, readable on the paper casing under it. */
+  const movementColor = (id: string, t: number) => routeColor(sideColor(id, t), tokens.paper, tokens.ink);
   /** Hatch images are shared per colour: one per bloc, one per entity with its own colour. */
   const hatchId = (entityId: string, t: number) => {
     const en = model.entities.get(entityId)?.entity;
@@ -547,16 +552,16 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
       .join(',')}|${hlSig}|${themeSig}`;
     setIfChanged(SRC.participation, partSig, () => ({ type: 'FeatureCollection', features: partFeatures }));
 
-    /* movements: thin flow lines, width 1–3 px by strength */
+    /* movements: thin flow lines, width 1.5–3 px by strength */
     const moveFeatures: Feature[] = frame.movements
       .filter((mv) => mv.coords.length >= 2)
       .map((mv) => {
         const id = mv.m.movement.id;
-        const base = 1 + 2 * Math.sqrt((mv.m.movement.strength ?? 0) / model.maxStrength);
+        const base = Math.max(MOVE_MIN_WIDTH, 1 + 2 * Math.sqrt((mv.m.movement.strength ?? 0) / model.maxStrength));
         return {
           type: 'Feature',
           geometry: { type: 'LineString', coordinates: mv.coords },
-          properties: { id, color: sideColor(mv.m.movement.holder, mv.m.start), width: hl.has(id) ? base + 0.8 : base, op: mv.opacity, persist: mv.persisting, approx: mv.m.movement.certainty === 'approximate' },
+          properties: { id, color: movementColor(mv.m.movement.holder, mv.m.start), width: hl.has(id) ? base + 0.8 : base, op: mv.opacity, persist: mv.persisting, approx: mv.m.movement.certainty === 'approximate' },
         };
       });
     setIfChanged(
@@ -648,7 +653,7 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
           marker.setLngLat(mv.head).addTo(map);
           arrows.set(id, marker);
         }
-        marker.getElement().style.setProperty('--ts-color', sideColor(mv.m.movement.holder, mv.m.start));
+        marker.getElement().style.setProperty('--ts-color', movementColor(mv.m.movement.holder, mv.m.start));
         marker.setLngLat(mv.head);
         marker.getElement().style.opacity = mv.opacity < 1 ? String(mv.opacity) : '';
         orientArrow(marker, mv.tail, mv.head);

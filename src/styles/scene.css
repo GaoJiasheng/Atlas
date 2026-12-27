@@ -2257,7 +2257,11 @@
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
+.atlas-num--phrase {
+  white-space: normal;
+}
 .atlas-src-refs {
+  white-space: nowrap;
   margin-left: 0.15em;
   font-size: 0;
   line-height: 0;

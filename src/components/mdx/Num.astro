@@ -13,5 +13,8 @@ interface Props {
 }
 const ids = Astro.props.s.split(/[\s,]+/).filter(Boolean);
 const locale = pageLocale(Astro.url, Astro.currentLocale);
+/** A figure stays on one line; a whole phrase with a source (longer than this) wraps like the text around it. */
+const FIGURE_MAX = 24;
+const text = ((await Astro.slots.render('default')) ?? '').replace(/<[^>]*>/g, '').trim();
 ---
-<span class="atlas-num"><slot /><sup class="atlas-src-refs">{ids.map((id) => <button type="button" class="atlas-src" data-source={id} aria-label={t(locale, 'source.open', { id })}>{id}</button>)}</sup></span>
+<span class:list={['atlas-num', { 'atlas-num--phrase': text.length > FIGURE_MAX }]}><slot /><sup class="atlas-src-refs">{ids.map((id) => <button type="button" class="atlas-src" data-source={id} aria-label={t(locale, 'source.open', { id })}>{id}</button>)}</sup></span>

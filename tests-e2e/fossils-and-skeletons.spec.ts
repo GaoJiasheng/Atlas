@@ -149,17 +149,26 @@ test.describe('fossils-and-skeletons', () => {
     await expect.poll(() => shown(page, 'sk-tail-tip')).toBe(true);
   });
 
-  test('an index can select a hidden tail; its explicit model link reveals and selects it', async ({ page }) => {
+  test('the index reveals and selects a hidden tail; the explicit model link does the same after it is hidden again', async ({ page }) => {
+    const tail = () => anchor(page, 'sk-tail-tip');
     await open(page, 'ch=rebuilding-evidence&b=4');
-    await expect.poll(() => shown(page, 'sk-tail-tip')).toBe(false);
+    // Drawn stage, tail filtered out (an anchor that is still null proves nothing).
+    await expect.poll(tail).toMatchObject({ shown: false, onScreen: true });
+    expect(await snapshot(page)).toMatchObject({ part: null, beat: 3 });
     await expect(page.locator('.space-index [data-part]')).toHaveCount(12);
+    // The index of a table topic selects at once, then goes to a beat that shows the part (lib/table-index.ts).
     await page.locator('.space-index [data-part="sk-tail-tip"]').click();
     await expect(page.locator('.space-inspector')).toBeVisible();
+    await expect.poll(() => snapshot(page)).toMatchObject({ part: 'sk-tail-tip', beat: 0 });
+    await expect.poll(async () => (await sim(page)).values['evidence-view']).toBe('whole');
+    await expect.poll(tail).toMatchObject({ shown: true, onScreen: true });
+    // Filtering it out again keeps the selection; the link in the text brings it back.
+    await set(page, { 'evidence-view': 'direct' });
+    await expect.poll(tail).toMatchObject({ shown: false });
     expect((await snapshot(page)).part).toBe('sk-tail-tip');
-    expect(await shown(page, 'sk-tail-tip')).toBe(false);
     await page.locator('a[href="?ch=rebuilding-evidence&b=1&part=sk-tail-tip"]:visible').click();
     await ready(page);
-    await expect.poll(() => shown(page, 'sk-tail-tip')).toBe(true);
+    await expect.poll(tail).toMatchObject({ shown: true, onScreen: true });
     expect((await snapshot(page)).part).toBe('sk-tail-tip');
     expect((await sim(page)).values['evidence-view']).toBe('whole');
   });

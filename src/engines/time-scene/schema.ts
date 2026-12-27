@@ -264,7 +264,7 @@ export const movementSchema = z
     /** Number of people involved; drives arrow width. Absent or 0 = unknown: no "people" line is shown. */
     strength: z.number().nonnegative().optional(),
     /**
-     * Keep the finished line (40% opacity, arrowhead at the end) until this
+     * Keep the finished line (60% opacity, arrowhead at the end) until this
      * date, then fade it out. Default: the line disappears right after `to`.
      */
     linger: timePoint.optional(),

@@ -186,6 +186,33 @@ describe('TimeScene HUD framing lifecycle', () => {
     expect(s.map.easeTo).toHaveBeenCalledTimes(1);
   });
 
+  it('says it has settled only for the host\'s own rect, with nothing left to move and the map still', () => {
+    const s = setup();
+    let moving = false;
+    s.map.isMoving = () => moving;
+    const settled = () => s.container.dataset.hudSettled;
+    // Before the scene's own camera has been applied (the map still loading): not settled.
+    s.resizes[0]!(); s.settle(); s.handlers.get('moveend')!({}); s.settle();
+    expect(settled()).toBeUndefined();
+    s.framing.target(authored);
+    s.handlers.get('moveend')!({}); s.settle();
+    expect(settled()).toBe(s.container.dataset.hudFrame);
+    // Another rect: not settled from the change on, nor while the re-fit eases, only after it has landed.
+    s.free(350, 0, 850, 700);
+    expect(settled()).toBeUndefined();
+    moving = true; s.settle();
+    expect(s.map.easeTo).toHaveBeenCalledTimes(1);
+    s.resizes[0]!(); s.settle();
+    expect(settled()).toBeUndefined();
+    moving = false;
+    s.handlers.get('moveend')!({}); s.settle();
+    expect(settled()).toBe('362,12,838,688');
+    // The canvas alone, before the host has measured its blocks, is never settled.
+    s.hud.setState({ freeStage: null }); s.settle(); s.settle();
+    s.handlers.get('moveend')!({}); s.settle();
+    expect(settled()).toBeUndefined();
+  });
+
   it('leaves the reader\'s own view still after a pan or wheel zoom, moving only the padding', () => {
     const s = setup();
     s.framing.target(authored);

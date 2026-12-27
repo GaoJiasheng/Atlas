@@ -49,7 +49,7 @@ export interface Frame {
 /** Share of the timeline span over which a newly joined entity glows. */
 export const FLASH_SHARE = 0.04;
 /** Opacity of a finished movement line kept by `linger`. */
-export const LINGER_OPACITY = 0.4;
+export const LINGER_OPACITY = 0.6;
 /** Share of the timeline span over which a lingering line fades out once `linger` has passed. */
 export const LINGER_FADE_SHARE = 0.02;
 /** Opacity of a finished `persist` line (a pipeline that stays built). */

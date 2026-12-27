@@ -453,6 +453,8 @@
   "math.input.d": "分母",
   "math.input.w": "整数部分",
   "math.input.keypad": "数字键",
+  "math.input.keysShow": "打开数字键",
+  "math.input.keysHide": "收起数字键",
   "math.input.back": "删除",
   "math.symbol.label": "选一个符号",
   "math.symbol.less": "小于",

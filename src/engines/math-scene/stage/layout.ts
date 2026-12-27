@@ -34,7 +34,7 @@ export type LayoutMode = 'hud' | 'bare' | 'present';
 const PAD = 14;
 /** Below this stage width (a phone), the gap kept between the model and the docked tray, and the HUD panels above it. */
 const PHONE = 760;
-const PHONE_GAP = 8;
+export const PHONE_GAP = 8;
 
 const visible = (el: Element) => {
   const r = el.getBoundingClientRect();

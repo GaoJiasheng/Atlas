@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { sceneReady, signalTimeout } from './scene-signals';
 
 /**
  * four-taps is an island topic (`basemap.island`, lib/hud-framing.ts `islandZoom`): on a phone the
@@ -10,19 +11,14 @@ import { expect, test, type Page } from '@playwright/test';
 const WEST = 103.6057, EAST = 104.0885;
 
 async function settled(page: Page) {
-  expect(await page.evaluate(async () => {
-    for (let i = 0; i < 200 && !window.__atlas; i++) await new Promise((resolve) => setTimeout(resolve, 50));
-    return window.__atlas?.ready;
-  })).toBe(true);
+  await sceneReady(page);
   await expect(page.locator('.ts-geo')).toHaveAttribute('data-status', 'ready');
-  // The HUD re-fit eases the camera into the measured free rect (0.6 s after the HUD settles): wait for a still zoom.
-  let last = NaN;
-  await expect.poll(async () => {
-    const zoom = await page.evaluate(() => window.__atlas!.stats().zoom as number);
-    const still = zoom === last;
-    last = zoom;
-    return still;
-  }, { intervals: [700], timeout: 15_000 }).toBe(true);
+  // The camera has arrived in the free rect the host measured (lib/hud-framing.ts sets this once nothing is left to move);
+  // a zoom that merely stands still may be the authored one, before the HUD was measured.
+  await page.waitForFunction(() => {
+    const el = document.querySelector<HTMLElement>('[data-hud-frame]');
+    return !!el?.dataset.hudSettled && el.dataset.hudSettled === el.dataset.hudFrame;
+  }, null, { timeout: signalTimeout() });
 }
 
 /** Page x of a point on the map, from the camera centre, the zoom and the free rect. */
