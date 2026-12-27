@@ -1,7 +1,14 @@
 import {pathToFileURL} from 'node:url';
 import {assert,poly,surface,block,line,path,ellipse,type Point,type Plate,render} from './volume-img6-lib.js';
 import {screw} from './graphite.js';
-export const ROPES=5;
+export const ROPES=6;
+/** Add the sixth inner groove; the five accepted rope planes stay fixed. */
+export const ROPE_OFFSETS=[0,5.5,11,16.5,22,25.5] as const;
+export function hoistingRope(index:number){
+ const d=ROPE_OFFSETS[index]!,nx=.17862,ny=-Math.sqrt(1-nx*nx),r1=52-d,r2=39-d;
+ return {offset:d,carX:475+d,counterweightX:760-d,r1,r2,
+  d:`M${475+d} 720V157 A${r1} ${r1} 0 0 1 ${527+r1*nx} ${157+r1*ny} L${721+r2*nx} ${179+r2*ny} A${r2} ${r2} 0 0 1 ${760-d} 179V320`};
+}
 export const LIFT_LAYOUT={landings:[460,730,1000],rails:[390,670,722,828],shaftTop:235,shaftBottom:1070,carCrosshead:720,counterweightCrosshead:320} as const;
 const bar=(x:number,y:number,w:number,h:number,tone='url(#metal)')=>surface(`M${x} ${y}h${w}v${h}h${-w}Z`,tone,'metal',x+y);
 export function traction(){
@@ -21,12 +28,9 @@ export function traction(){
  b+=bar(414,201,186,16,'url(#rock)')+ellipse(506,157,76,63,'url(#rock)','#555555',2);
  for(let a=0;a<10;a++){const ang=a*Math.PI/5;b+=line([[506+Math.cos(ang)*50,157+Math.sin(ang)*44],[506+Math.cos(ang)*66,157+Math.sin(ang)*56]],'#595959',2);}
  b+=ellipse(527,157,52,52,'url(#metal)','#555555',2)+ellipse(527,157,32,32,'url(#rock)','#555555',1.2)+screw(527,157,9);
- // A second wheel has the same rope-plane offsets; five continuous 1:1 paths.
+ // Six continuous 1:1 rope paths over both sheaves, in parallel planes.
  b+=ellipse(721,179,39,39,'url(#metal)','#555555',1.7)+ellipse(721,179,19,19,'url(#rock)','#555555',1)+screw(721,179,6);
- for(let i=0;i<ROPES;i++){
-  const d=i*5.5,nx=.17862,ny=-Math.sqrt(1-nx*nx),r1=52-d,r2=39-d;
-  b+=path(`M${475+d} 720V157 A${r1} ${r1} 0 0 1 ${527+r1*nx} ${157+r1*ny} L${721+r2*nx} ${179+r2*ny} A${r2} ${r2} 0 0 1 ${760-d} 179V320`,'none','#444444',1.7);
- }
+ for(let i=0;i<ROPES;i++)b+=path(hoistingRope(i).d,'none','#444444',1.7,`data-hoisting-rope="${i+1}"`);
  // One car with its cabin doors visibly retracted to either side.
  b+=bar(395,713,275,20,'url(#rock)')+bar(405,733,18,273,'url(#rock)')+bar(645,733,18,273,'url(#rock)')+bar(395,1005,275,20,'url(#rock)');
  b+=bar(423,749,220,245,'url(#metal)')+bar(445,770,176,210,'url(#sand)');
@@ -86,7 +90,19 @@ export function otis(){
  return b;
 }
 export function assertLift(){
- assert.equal(ROPES,5);assert.equal(new Set(LIFT_LAYOUT.rails).size,4);
+ assert.equal(ROPES,6);
+ const ropes=Array.from({length:ROPES},(_,i)=>hoistingRope(i));
+ assert.equal(new Set(ropes.map(r=>r.carX)).size,6);
+ assert.equal(new Set(ropes.map(r=>r.counterweightX)).size,6);
+ assert.equal((traction().match(/data-hoisting-rope=/g)??[]).length,6);
+ for(let i=0;i<ropes.length;i++){
+  const r=ropes[i]!;
+  assert(r.d.startsWith(`M${r.carX} 720V157`)&&r.d.endsWith(`${r.counterweightX} 179V320`),'each rope joins both crossheads over both sheaves');
+  assert(r.r2>0&&r.r1-r.r2===13);
+  if(i){const gap=r.carX-ropes[i-1]!.carX;assert(gap>=3.5);assert.equal(ropes[i-1]!.counterweightX-r.counterweightX,gap);}
+ }
+ assert((3.5-1.7)*(1600/1200)>2,'separate ropes have >2 px clear gaps in the 2x cover');
+ assert(ropes.at(-1)!.counterweightX-1.7/2>732,'innermost rope clears the counterweight guide rail');assert.equal(new Set(LIFT_LAYOUT.rails).size,4);
  assert.equal(LIFT_LAYOUT.landings.length,3);assert.equal(LIFT_LAYOUT.landings[1]-LIFT_LAYOUT.landings[0],270);assert.equal(LIFT_LAYOUT.landings[2]-LIFT_LAYOUT.landings[1],270);
  assert(LIFT_LAYOUT.counterweightCrosshead<LIFT_LAYOUT.carCrosshead);assert(LIFT_LAYOUT.shaftTop<LIFT_LAYOUT.counterweightCrosshead&&LIFT_LAYOUT.carCrosshead<LIFT_LAYOUT.shaftBottom);
  assert.equal(GEAR.freeGap-GEAR.lift*GEAR.slope,0);assert(GEAR.freeGap>0);
@@ -95,7 +111,7 @@ export function assertLift(){
  assert(993>1010-19*1.7&&993<1010,'inset catch tip lies inside a tooth valley');
 }
 export function liftPlates():Plate[]{return [
- {slug:'hdb-lift',id:'cover',chapter:'whole-lift',square:true,body:traction(),subject:'A continuous generic traction lift cutaway with three landings, open car doors, one car, one counterweight, five ropes, two sheaves, four rails and two pit buffers.',checks:['One car lower down, one stacked counterweight higher up; each has exactly two guide rails.','Five individually countable continuous ropes attach at car crosshead, pass round drive and deflector sheaves, and end at counterweight crosshead.','Flat round motor behind grooved drive sheave in roof machine room; exactly two pit buffers centered under suspended objects.','One continuous shaft and four continuous rails, three landings with blank lift doors, and open cabin doors; no break lines.','No people, floor numbers, button writing, display digits, brand, background buildings or ground shadow.'],facts:{cars:1,counterweights:1,ropes:5,sheaves:2,rails:4,buffers:2,method:'code: connectivity takes precedence over suggested AI'},alt:{en:'A continuous lift shaft has three landings, an open cabin below, and a higher counterweight suspended from five ropes over two wheels.',zh:'连续电梯井道中有三处层站、下方开门的轿厢，以及由五根绳绕过两只轮悬挂的高处对重。'},caption:{en:'The car and counterweight hang from the same steel ropes over a grooved wheel in the machine room.',zh:'轿厢和对重挂在同一组钢丝绳两端，绳绕过机房里带槽的轮子。'}},
+ {slug:'hdb-lift',id:'cover',chapter:'whole-lift',square:true,body:traction(),subject:'A continuous generic traction lift cutaway with three landings, open car doors, one car, one counterweight, six ropes, two sheaves, four rails and two pit buffers.',checks:['One car lower down, one stacked counterweight higher up; each has exactly two guide rails.','Six individually countable continuous ropes attach at car crosshead, pass round drive and deflector sheaves, and end at counterweight crosshead.','Flat round motor behind grooved drive sheave in roof machine room; exactly two pit buffers centered under suspended objects.','One continuous shaft and four continuous rails, three landings with blank lift doors, and open cabin doors; no break lines.','No people, floor numbers, button writing, display digits, brand, background buildings or ground shadow.'],facts:{cars:1,counterweights:1,ropes:6,sheaves:2,rails:4,buffers:2,method:'code: connectivity takes precedence over suggested AI'},alt:{en:'A continuous lift shaft has three landings, an open cabin below, and a higher counterweight suspended from six ropes over two wheels.',zh:'连续电梯井道中有三处层站、下方开门的轿厢，以及由六根绳绕过两只轮悬挂的高处对重。'},caption:{en:'The car and counterweight hang from the same six steel ropes over a grooved wheel in the machine room.',zh:'轿厢和对重挂在同一组六根钢丝绳两端，绳绕过机房里带槽的轮子。'}},
  {slug:'hdb-lift',id:'otis-1854',chapter:'otis-to-every-floor',body:otis(),subject:'An empty 1850s-style wooden hoisting platform with intact rope, bow spring, paired catches and toothed guide posts; separate engaged-catch inset.',checks:['Two wooden guide posts each have an inward-facing vertical toothed rack; a pulley and intact rope are above the empty platform.','One bow spring spans above the platform; its ends join two catches facing their racks.','Main platform is static and empty; local circular inset shows a catch tip inserted between rack teeth.','Schematic mechanism informed by US31128A, not a claim to reproduce the 1854 exhibition apparatus exactly.','No people, cargo, severed rope, axe, audience, exhibition hall, text or date in image.'],facts:{posts:2,racks:2,springs:1,platforms:1,inset:'engaged catch',source:'https://patents.google.com/patent/US31128A/en'},alt:{en:'A wooden lifting platform hangs under an intact rope. A bowed spring joins catches beside two toothed posts; an inset shows one catch engaging.',zh:'木制平台由完好的吊绳悬挂。弓形板簧连接两侧齿条旁的卡爪，圆形局部图显示卡爪咬入齿间。'},caption:{en:'A schematic of the safety idea Otis demonstrated in 1854: a spring can push catches into teeth on the guide posts.',zh:'奥的斯 1854 年演示的安全原理示意：弹簧可将卡爪推进导柱的齿间。'}},
  {slug:'hdb-lift',id:'safety-gear',chapter:'stopping-safely',body:gear(false,300)+gear(true,900),subject:'Two matching cutaway safety-gear assemblies around T rails: free left, raised inward wedges gripping right.',checks:['Both rails have the same T cap: flange:depth:web thickness=90:75:16, as the illustrative proportions specified in §3.2 #31.','Housing ramps taper upward; both wedges are raised 96 units and move 32 units inward in the right panel.','Left wedge-to-web clearance is 32 units per side; right clearance is exactly zero.','Two panels share the same housing, rail, scale and wedge shape; only wedge and attached pull-rod positions differ.','Cut metal uses 45° section hatching; no arrows, movement lines, sparks, numerals or text.'],facts:GEAR,alt:{en:'Matching cutaways of safety gear show lowered wedges clear of the T rail on the left and raised wedges gripping it on the right.',zh:'两幅相同安全钳剖面：左侧楔块较低，与 T 形导轨留有间隙；右侧楔块上提后贴紧导轨。'},caption:{en:'Safety gear on its guide rail: free (left) and gripping (right) after the wedges are pulled up.',zh:'导轨上的安全钳：左边是松开的，右边是楔块被提起后夹紧导轨。'}}
  ];}
