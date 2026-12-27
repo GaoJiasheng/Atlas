@@ -2,6 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 import worlds from '../src/play/worlds.json' with { type: 'json' };
 
 /** One sticker for each topic on the page. */
+const MACHINES = worlds.worlds.find((w) => w.id === 'machine')!.groups.flatMap((g) => g.topics).length;
 const TOPICS = new Set(worlds.worlds.flatMap((w) => w.groups.flatMap((g) => g.topics))).size;
 
 /** The iPad app's entry page (docs/94). It is in every build but only the app opens it. */
@@ -80,7 +81,7 @@ test('a topic opened from the page has a coloured sticker on the way back', asyn
   await book.click();
   await expect(tray).toHaveClass(/open/);
   await expect(tray.locator('h2')).toHaveText('Machines');
-  await expect(tray.locator('.sticker:visible')).toHaveCount(13);
+  await expect(tray.locator('.sticker:visible')).toHaveCount(MACHINES);
   await page.locator('.tabs button').nth(5).click(); // the page turns with the world behind it
   await expect(tray.locator('h2')).toHaveText('Maths');
   await expect(world(page, 'math')).toBeInViewport();

@@ -116,7 +116,7 @@ for (const locale of LOCALES) {
     await expect(page.locator('[data-topic]:visible')).toHaveCount(18);
     await expect(page.locator('[data-section="history"]')).toBeHidden();
     await page.locator('[data-filter="subject"][data-value="math"]').click();
-    await expect(page.locator('[data-topic]:visible')).toHaveCount(11);
+    await expect(page.locator('[data-topic]:visible')).toHaveCount(12);
     await page.locator('[data-filter="subject"][data-value="computer"]').click();
     await expect(page.locator('[data-topic]:visible')).toHaveCount(1);
     await page.locator('[data-filter="subject"][data-value="geography"]').click();
@@ -151,7 +151,7 @@ for (const locale of LOCALES) {
     await expect(page.locator('[data-topic] [data-figure="drawing"] img')).toHaveCount(82);
     const ww2 = page.locator('[data-topic]', { has: page.locator(`a[href$="/${locale}/topics/ww2/"]`) });
     await expect(ww2.locator('[data-stats]')).toHaveText(WW2_STATS[locale]);
-    await expect(ww2.locator('.plate__no')).toHaveText(locale === 'en' ? 'Plate 79' : '图版 79');
+    await expect(ww2.locator('.plate__no')).toHaveText(locale === 'en' ? 'Plate 81' : '图版 81');
     await expect(page.locator('[data-topic] [data-stats]:empty')).toHaveCount(0);
     // Reserved image boxes: no layout shift while drawings load.
     const box = await page.locator('[data-topic] [data-figure] img').first().boundingBox();
