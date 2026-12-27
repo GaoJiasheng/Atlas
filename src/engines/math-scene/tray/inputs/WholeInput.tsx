@@ -14,6 +14,7 @@ import { squared, unitText, type Unit } from '../../lib/value';
 import type { InputSpec } from '../../schema';
 import { renderRich } from '../../../../lib/rich-text';
 import { isMeasureTask } from '../../lib/measure-kind';
+import { isVolumeTask } from '../../lib/volume-kind';
 import { printedUnit, unitChips } from '../../lib/measure-tasks';
 import { convertSentence } from '../../lib/measure-working';
 import { Chips, Keypad, tr, useBoxes, type InputProps } from './boxes';
@@ -46,8 +47,8 @@ export function WholeInput(p: InputProps) {
   // A sentence prints its words and operators with a box for each `?`.
   const sentence = spec.sentence ?? (task.kind === 'split-figure' || task.kind === 'split-array' ? '? + ? = ?' : (opSentence(spec) ?? convertSentence(spec)));
   const parts = sentence ? sentence.split('?') : null;
-  // The grid's chips (its unit and its square); an instrument's from the task (docs/32 M6).
-  const units: Unit[] = measuring ? unitChips(spec) : gridUnit === 'unit' ? ['unit', 'unit2'] : ['cm', 'cm2', 'm', 'm2'];
+  // The grid's chips (its unit and its square), a volume's (length, area, volume); an instrument's from the task (docs/32 M6).
+  const units: Unit[] = measuring ? unitChips(spec) : isVolumeTask(task) ? (spec.unit === 'm3' ? ['m', 'm2', 'm3'] : ['cm', 'cm2', 'cm3']) : gridUnit === 'unit' ? ['unit', 'unit2'] : ['cm', 'cm2', 'm', 'm2'];
   return (
     <div className="ms-input" data-keys="own">
       <div className="ms-input__rows ms-input__rows--whole">

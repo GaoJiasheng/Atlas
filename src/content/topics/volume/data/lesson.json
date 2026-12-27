@@ -1,0 +1,5984 @@
+{
+  "syllabus": [
+    {
+      "id": "p3-measurement-1-3",
+      "level": "P3",
+      "ref": "P3 Measurement 1.3",
+      "page": 36,
+      "source": "S1",
+      "text": {
+        "en": "converting a measurement in compound units to the smaller unit, and vice versa … litres and millilitres",
+        "zh": "把复名数的量化成较小的单位，以及反过来换算……升和毫升"
+      }
+    },
+    {
+      "id": "p4-nets-4-1",
+      "level": "P4",
+      "ref": "P4 Geometry 4.1",
+      "page": 39,
+      "source": "S1",
+      "text": {
+        "en": "identifying 2D representations of cube, cuboid …",
+        "zh": "认出正方体、长方体……的平面表示"
+      }
+    },
+    {
+      "id": "p5-decimals-1-2",
+      "level": "P5",
+      "ref": "P5 Decimals 1.2",
+      "page": 41,
+      "source": "S1",
+      "text": {
+        "en": "converting a measurement from a smaller unit to a larger unit in decimal form, and vice versa … litres and millilitres",
+        "zh": "把较小单位的量用小数写成较大的单位，以及反过来换算……升和毫升"
+      }
+    },
+    {
+      "id": "p5-volume-2-1",
+      "level": "P5",
+      "ref": "P5 Area and Volume 2.1",
+      "page": 42,
+      "source": "S1",
+      "text": {
+        "en": "building solids with unit cubes",
+        "zh": "用单位立方体搭立体"
+      }
+    },
+    {
+      "id": "p5-volume-2-2",
+      "level": "P5",
+      "ref": "P5 Area and Volume 2.2",
+      "page": 42,
+      "source": "S1",
+      "text": {
+        "en": "measuring volume in cubic units, cm³/m³, excluding conversion between cm³ and m³",
+        "zh": "用立方单位 cm³、m³ 量体积（不包括 cm³ 与 m³ 之间的换算）"
+      }
+    },
+    {
+      "id": "p5-volume-2-3",
+      "level": "P5",
+      "ref": "P5 Area and Volume 2.3",
+      "page": 42,
+      "source": "S1",
+      "text": {
+        "en": "drawing cubes and cuboids on isometric grid",
+        "zh": "在等距点格纸上画正方体和长方体"
+      }
+    },
+    {
+      "id": "p5-volume-2-4",
+      "level": "P5",
+      "ref": "P5 Area and Volume 2.4",
+      "page": 42,
+      "source": "S1",
+      "text": {
+        "en": "volume of a cube/cuboid",
+        "zh": "正方体和长方体的体积"
+      }
+    },
+    {
+      "id": "p5-volume-2-5",
+      "level": "P5",
+      "ref": "P5 Area and Volume 2.5",
+      "page": 42,
+      "source": "S1",
+      "text": {
+        "en": "finding the volume of liquid in a rectangular tank",
+        "zh": "求长方体水箱里液体的体积"
+      }
+    },
+    {
+      "id": "p5-volume-2-6",
+      "level": "P5",
+      "ref": "P5 Area and Volume 2.6",
+      "page": 42,
+      "source": "S1",
+      "text": {
+        "en": "relationship between ℓ (or ml) with cm³",
+        "zh": "ℓ（或 ml）与 cm³ 的关系"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-cubes",
+      "lo": [
+        "p5-volume-2-1"
+      ],
+      "limits": {
+        "maxCubes": 24
+      },
+      "beats": [
+        {
+          "model": {
+            "kind": "cubes",
+            "pair": [
+              {
+                "cells": [
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              {
+                "size": [
+                  6,
+                  1,
+                  1
+                ]
+              }
+            ]
+          },
+          "caption": {
+            "en": "This is a unit cube: every edge is 1 unit long. Put 6 of them in a row and you have built a solid.",
+            "zh": "这是一个单位立方体：每条棱长都是 1。把 6 块排成一排，就搭成了一个立体。"
+          },
+          "words": {
+            "en": "1 unit cube · 6 unit cubes",
+            "zh": "1 个单位立方体 · 6 个单位立方体"
+          }
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "set": [
+              {
+                "size": [
+                  6,
+                  1,
+                  1
+                ]
+              },
+              {
+                "size": [
+                  3,
+                  2,
+                  1
+                ]
+              },
+              {
+                "cells": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ],
+                  [
+                    3,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    2,
+                    0
+                  ]
+                ]
+              }
+            ]
+          },
+          "caption": {
+            "en": "Rebuild the same 6 cubes in other ways. Each solid takes up the space of 6 unit cubes: they have the same volume.",
+            "zh": "同样 6 块换几种搭法。每个立体都占 6 个单位立方体的空间：它们的体积一样。"
+          },
+          "equation": "6 · 6 · 6",
+          "move": "morph"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              2,
+              2,
+              2
+            ],
+            "apart": true,
+            "tone": {
+              "layer-2": "signal"
+            }
+          },
+          "caption": {
+            "en": "Here are 8 cubes in a bigger cube. Lift the top layer: 4 on top and 4 underneath, 8 in all.",
+            "zh": "这个大正方体里有 8 块。把上面一层抬起来：上层 4 块，下层 4 块，一共 8 块。"
+          },
+          "equation": "4 + 4 = 8",
+          "move": "split"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              3,
+              2,
+              2
+            ],
+            "apart": 3,
+            "tone": {
+              "[0,1,0]": "hot",
+              "[1,1,0]": "hot"
+            }
+          },
+          "caption": {
+            "en": "From the front you see only 10 cubes. Lift the top layer and 2 more appear at the back. The solid has 12 unit cubes.",
+            "zh": "从前面看只能看到 10 块。把上层抬起来，后面还有 2 块。这个立体是 12 个单位立方体。"
+          },
+          "equation": "10 + 2 = 12",
+          "move": "split"
+        }
+      ],
+      "pool": [
+        {
+          "id": "uc-build-8",
+          "kind": "build-cubes",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ]
+          },
+          "base": [
+            4,
+            3
+          ],
+          "target": {
+            "count": 8,
+            "cuboid": true
+          },
+          "prompt": {
+            "en": "Build a cuboid with 8 unit cubes.",
+            "zh": "用 8 块单位立方体搭一个长方体。"
+          },
+          "guide": {
+            "en": "Every pile must be the same height, and the piles must fill a rectangle.",
+            "zh": "每一摞要一样高，占的格子要成一个长方形。"
+          },
+          "hints": [
+            {
+              "en": "Tap a square on the plan to add a cube.",
+              "zh": "点一下底面图上的格子，就加一块。"
+            },
+            {
+              "en": "Try 4 cubes on the ground, then a second layer of 4.",
+              "zh": "先在地上摆 4 块，再叠一层 4 块。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 8 cubes, all piles the same height: a cuboid.",
+              "zh": "对。8 块，每一摞一样高，是一个长方体。"
+            },
+            "fallback": {
+              "en": "Not yet. Are all the piles the same height? Are there 8 cubes?",
+              "zh": "还没对。每一摞一样高吗？够不够 8 块？"
+            },
+            "reveal": {
+              "en": "4 × 2 cubes in one layer make a cuboid of 8. So do 2 layers of 2 × 2.",
+              "zh": "一层摆 4 × 2 块就是 8 块的长方体，摆 2 层、每层 2 × 2 块也行。"
+            },
+            "wrong": []
+          }
+        },
+        {
+          "id": "uc-build-3-2-2",
+          "kind": "build-cubes",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ]
+          },
+          "base": [
+            4,
+            3
+          ],
+          "target": {
+            "size": [
+              3,
+              2,
+              2
+            ]
+          },
+          "prompt": {
+            "en": "Build a cuboid 3 cubes long, 2 cubes wide and 2 cubes high.",
+            "zh": "搭一个长 3 块、宽 2 块、高 2 块的长方体。"
+          },
+          "guide": {
+            "en": "Make the bottom layer first, then stack the second layer on it.",
+            "zh": "先摆好底下一层，再叠第二层。"
+          },
+          "hints": [
+            {
+              "en": "The bottom layer is 3 cubes long and 2 cubes wide.",
+              "zh": "底层长 3 块、宽 2 块。"
+            },
+            {
+              "en": "Tap each of the 6 squares twice.",
+              "zh": "6 个格子每个点两下。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 6 cubes in each layer and 2 layers: 12 cubes.",
+              "zh": "对。每层 6 块，一共 2 层：12 块。"
+            },
+            "fallback": {
+              "en": "Not yet. Look at the bottom layer first: is it 3 by 2? Then check that every pile is 2 high.",
+              "zh": "还没对。先看底层：是不是 3 × 2？再看每一摞是不是 2 块高。"
+            },
+            "reveal": {
+              "en": "A bottom layer of 3 × 2 cubes, and the same again on top.",
+              "zh": "底层 3 × 2 块，上面再叠一样的一层。"
+            },
+            "wrong": []
+          }
+        },
+        {
+          "id": "uc-build-12-high-3",
+          "kind": "build-cubes",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ]
+          },
+          "base": [
+            4,
+            3
+          ],
+          "target": {
+            "count": 12,
+            "cuboid": true,
+            "height": 3
+          },
+          "prompt": {
+            "en": "Build a cuboid with 12 unit cubes that is 3 cubes high.",
+            "zh": "用 12 块单位立方体搭一个 3 层高的长方体。"
+          },
+          "guide": {
+            "en": "Share the 12 cubes into 3 equal layers.",
+            "zh": "把 12 块平均分成 3 层。"
+          },
+          "hints": [
+            {
+              "en": "12 cubes in 3 layers: 12 ÷ 3 = 4 in each layer.",
+              "zh": "12 块分成 3 层：12 ÷ 3 = 4，每层 4 块。"
+            },
+            {
+              "en": "Put 4 cubes on the ground in a rectangle, then make every pile 3 high.",
+              "zh": "在地上摆 4 块，摆成长方形，再把每一摞都叠到 3 块高。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 4 cubes in each layer and 3 layers: 12 cubes.",
+              "zh": "对。每层 4 块，一共 3 层：12 块。"
+            },
+            "fallback": {
+              "en": "Not yet. Is every pile 3 cubes high? Are there 12 cubes?",
+              "zh": "还没对。每一摞都是 3 块高吗？够不够 12 块？"
+            },
+            "reveal": {
+              "en": "Put 2 × 2 cubes on the ground and stack 3 layers.",
+              "zh": "地上摆 2 × 2 块，叠 3 层。"
+            },
+            "wrong": []
+          }
+        },
+        {
+          "id": "uc-count-3-2-2",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              3,
+              2,
+              2
+            ]
+          },
+          "form": "whole",
+          "answer": 12,
+          "vol": {
+            "ask": "count"
+          },
+          "prompt": {
+            "en": "How many unit cubes make this solid?",
+            "zh": "这个立体由几个单位立方体组成？"
+          },
+          "guide": {
+            "en": "Count the cubes in one layer, then count the layers.",
+            "zh": "先数一层有几块，再数有几层。"
+          },
+          "hints": [
+            {
+              "en": "Look at the top layer. How many cubes long and how many wide is it?",
+              "zh": "看上面一层：长几块，宽几块？"
+            },
+            {
+              "en": "The layer underneath has just as many cubes.",
+              "zh": "下面一层的块数和它一样多。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 6 in the top layer and 6 underneath: 12.",
+              "zh": "对。上层 6 块，下层 6 块：12 块。"
+            },
+            "fallback": {
+              "en": "Not yet. Count the cubes in one layer, then count the layers.",
+              "zh": "还没对。先数一层有几块，再数有几层。"
+            },
+            "reveal": {
+              "en": "Each layer has 3 × 2 = 6 cubes. There are 2 layers: 12 cubes.",
+              "zh": "每层 3 × 2 = 6 块，一共 2 层：12 块。"
+            },
+            "wrong": [
+              {
+                "when": "visible-only",
+                "say": {
+                  "en": "Some cubes are hidden behind and under the others. Count layer by layer: 6 on top and 6 underneath.",
+                  "zh": "有的方块被挡在后面、压在下面。一层一层地数：上层 6 块，下层 6 块。"
+                },
+                "sample": "10"
+              },
+              {
+                "when": "faces-counted",
+                "say": {
+                  "en": "You counted the squares you can see. One cube shows up to 3 of them. Count cubes, not faces.",
+                  "zh": "你数的是看得见的小正方形。一个方块最多露出 3 个面。要数方块，不是数面。"
+                },
+                "sample": "16"
+              }
+            ]
+          }
+        },
+        {
+          "id": "uc-count-2-2-2",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              2,
+              2,
+              2
+            ]
+          },
+          "form": "whole",
+          "answer": 8,
+          "vol": {
+            "ask": "count"
+          },
+          "prompt": {
+            "en": "How many unit cubes make this cube?",
+            "zh": "这个大正方体由几个单位立方体组成？"
+          },
+          "guide": {
+            "en": "Count the cubes in one layer, then count the layers.",
+            "zh": "先数一层有几块，再数有几层。"
+          },
+          "hints": [
+            {
+              "en": "How many cubes are in the top layer?",
+              "zh": "上面一层有几块？"
+            },
+            {
+              "en": "The bottom layer has the same number, even the one you cannot see.",
+              "zh": "下面一层的块数一样，看不见的那一块也要算。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 4 on top and 4 underneath: 8.",
+              "zh": "对。上层 4 块，下层 4 块：8 块。"
+            },
+            "fallback": {
+              "en": "Not yet. Count the cubes in one layer, then count the layers.",
+              "zh": "还没对。先数一层有几块，再数有几层。"
+            },
+            "reveal": {
+              "en": "Each layer has 2 × 2 = 4 cubes. There are 2 layers: 8 cubes.",
+              "zh": "每层 2 × 2 = 4 块，一共 2 层：8 块。"
+            },
+            "wrong": [
+              {
+                "when": "faces-counted",
+                "say": {
+                  "en": "You counted the squares you can see: 4 on top, 4 in front, 4 on the side. Count cubes, not faces.",
+                  "zh": "你数的是看得见的小正方形：上面 4 个、前面 4 个、侧面 4 个。要数方块，不是数面。"
+                },
+                "sample": "12"
+              },
+              {
+                "when": "visible-only",
+                "say": {
+                  "en": "One cube is hidden at the back of the bottom layer. Count layer by layer: 4 and 4.",
+                  "zh": "底层后面还藏着一块。一层一层地数：4 块和 4 块。"
+                },
+                "sample": "7"
+              }
+            ]
+          }
+        },
+        {
+          "id": "uc-count-stair",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "cells": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ]
+          },
+          "form": "whole",
+          "answer": 7,
+          "vol": {
+            "ask": "count"
+          },
+          "prompt": {
+            "en": "How many unit cubes make this solid? Every cube stands on the ground or on another cube.",
+            "zh": "这个立体由几个单位立方体组成？方块都落在地上或压在别的方块上。"
+          },
+          "guide": {
+            "en": "Count the cubes in one layer, then count the layers.",
+            "zh": "先数一层有几块，再数有几层。"
+          },
+          "hints": [
+            {
+              "en": "Two cubes stand on top. Something must hold them up.",
+              "zh": "上面有两块。它们下面一定有方块垫着。"
+            },
+            {
+              "en": "Count the bottom layer: 2 in the front row and 3 in the back row.",
+              "zh": "数底层：前排 2 块，后排 3 块。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 5 in the bottom layer and 2 on top: 7.",
+              "zh": "对。底层 5 块，上层 2 块：7 块。"
+            },
+            "fallback": {
+              "en": "Not yet. Count the bottom layer first, with the cubes under the top ones.",
+              "zh": "还没对。先数底层，压在上层下面的也要算。"
+            },
+            "reveal": {
+              "en": "The bottom layer has 5 cubes and the top layer has 2: 7 cubes.",
+              "zh": "底层 5 块，上层 2 块：7 块。"
+            },
+            "wrong": [
+              {
+                "when": "visible-only",
+                "say": {
+                  "en": "Those are the cubes you can see. The 2 cubes on top stand on 2 hidden ones.",
+                  "zh": "这是看得见的块数。上面的 2 块下面，还压着看不见的 2 块。"
+                },
+                "sample": "5"
+              }
+            ]
+          }
+        },
+        {
+          "id": "uc-same-volume",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ]
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": true,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  3,
+                  2,
+                  1
+                ]
+              }
+            },
+            {
+              "id": "b",
+              "correct": true,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  2,
+                  1,
+                  3
+                ]
+              }
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  2,
+                  2,
+                  2
+                ]
+              }
+            },
+            {
+              "id": "d",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  5,
+                  1,
+                  1
+                ]
+              }
+            }
+          ],
+          "multi": true,
+          "prompt": {
+            "en": "Which two solids have the same volume?",
+            "zh": "哪两个立体的体积一样？"
+          },
+          "guide": {
+            "en": "Count the unit cubes in each solid. The shape does not matter.",
+            "zh": "数一数每个立体有几块。样子不同没关系。"
+          },
+          "hints": [
+            {
+              "en": "A solid lying down and a solid standing up can have the same number of cubes.",
+              "zh": "躺着的和站着的立体，块数可以一样。"
+            },
+            {
+              "en": "Look for two solids with 6 cubes.",
+              "zh": "找出两个 6 块的。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. A and B are both made of 6 unit cubes.",
+              "zh": "对。A 和 B 都是 6 块。"
+            },
+            "fallback": {
+              "en": "Not yet. Count the cubes in each solid again.",
+              "zh": "还没对。再数一数每个立体的块数。"
+            },
+            "reveal": {
+              "en": "A has 6 cubes, B has 6, C has 8 and D has 5. A and B have the same volume.",
+              "zh": "A 有 6 块，B 有 6 块，C 有 8 块，D 有 5 块。A 和 B 的体积一样。"
+            },
+            "wrong": []
+          }
+        },
+        {
+          "id": "uc-ten-cubes",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ]
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": true,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  5,
+                  2,
+                  1
+                ]
+              }
+            },
+            {
+              "id": "b",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  3,
+                  2,
+                  2
+                ]
+              },
+              "misconception": "visible-only"
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  3,
+                  3,
+                  1
+                ]
+              }
+            }
+          ],
+          "prompt": {
+            "en": "Which solid is made of exactly 10 unit cubes?",
+            "zh": "哪个立体正好由 10 个单位立方体组成？"
+          },
+          "guide": {
+            "en": "Count the cubes in one layer, then count the layers.",
+            "zh": "先数一层有几块，再数有几层。"
+          },
+          "hints": [
+            {
+              "en": "Do not stop at the cubes you can see.",
+              "zh": "别只数看得见的。"
+            },
+            {
+              "en": "Work out each layer: rows × cubes in a row.",
+              "zh": "算每一层：几排 × 每排几块。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. A is one layer of 5 × 2 = 10 cubes.",
+              "zh": "对。A 只有一层：5 × 2 = 10 块。"
+            },
+            "fallback": {
+              "en": "Not yet. Count each solid layer by layer.",
+              "zh": "还没对。每个立体都一层一层地数。"
+            },
+            "reveal": {
+              "en": "A has 10 cubes. B has 12, with 2 of them hidden, and C has 9.",
+              "zh": "A 有 10 块。B 有 12 块，其中 2 块看不见。C 有 9 块。"
+            },
+            "wrong": [
+              {
+                "when": "visible-only",
+                "say": {
+                  "en": "In B you can see 10 cubes, but 2 more are hidden at the back: it has 12.",
+                  "zh": "B 看得见 10 块，后面还藏着 2 块：一共 12 块。"
+                },
+                "sample": "b"
+              }
+            ]
+          }
+        },
+        {
+          "id": "uc-how-many-hidden",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              3,
+              3,
+              2
+            ]
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "text": {
+                "en": "none",
+                "zh": "没有"
+              },
+              "misconception": "visible-only"
+            },
+            {
+              "id": "b",
+              "correct": false,
+              "text": {
+                "en": "2 cubes",
+                "zh": "2 块"
+              }
+            },
+            {
+              "id": "c",
+              "correct": true,
+              "text": {
+                "en": "4 cubes",
+                "zh": "4 块"
+              }
+            },
+            {
+              "id": "d",
+              "correct": false,
+              "text": {
+                "en": "9 cubes",
+                "zh": "9 块"
+              }
+            }
+          ],
+          "prompt": {
+            "en": "You can see 14 cubes of this solid. How many are hidden?",
+            "zh": "这个立体看得见 14 块。看不见的有几块？"
+          },
+          "guide": {
+            "en": "Find the number of cubes in all, then take away the 14 you can see.",
+            "zh": "先算一共有几块，再减去看得见的 14 块。"
+          },
+          "hints": [
+            {
+              "en": "Each layer has 3 × 3 cubes.",
+              "zh": "每层有 3 × 3 块。"
+            },
+            {
+              "en": "There are 18 cubes in all.",
+              "zh": "一共有 18 块。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 18 cubes in all, 14 seen: 4 are hidden in the bottom layer.",
+              "zh": "对。一共 18 块，看得见 14 块：底层藏着 4 块。"
+            },
+            "fallback": {
+              "en": "Not yet. Count the cubes in one layer, then count the layers.",
+              "zh": "还没对。先数一层有几块，再数有几层。"
+            },
+            "reveal": {
+              "en": "2 layers of 9 make 18 cubes. 18 − 14 = 4 are hidden.",
+              "zh": "2 层，每层 9 块，一共 18 块。18 − 14 = 4，有 4 块看不见。"
+            },
+            "wrong": [
+              {
+                "when": "visible-only",
+                "say": {
+                  "en": "Every cube of the top layer stands on a cube. Some of those underneath cannot be seen.",
+                  "zh": "上层每一块下面都垫着一块，下面的有些看不见。"
+                },
+                "sample": "a"
+              }
+            ]
+          }
+        }
+      ],
+      "keyFacts": [
+        {
+          "en": "A unit cube has edges 1 unit long.",
+          "zh": "单位立方体的棱长是 1。"
+        },
+        {
+          "en": "Solids made of the same number of unit cubes have the same volume.",
+          "zh": "同样多块单位立方体搭成的立体，体积相同。"
+        },
+        {
+          "en": "Count the hidden cubes too.",
+          "zh": "看不见的方块也要数。"
+        }
+      ]
+    },
+    {
+      "id": "cubic-units",
+      "lo": [
+        "p5-volume-2-2"
+      ],
+      "limits": {
+        "maxCubes": 36
+      },
+      "beats": [
+        {
+          "model": {
+            "kind": "cubes",
+            "cells": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "unit": "cm",
+            "dims": "1 cm"
+          },
+          "caption": {
+            "en": "A cube with edges of {u:1 cm} has a volume of 1 cubic centimetre, written {u:1 cm3}. It is small enough to sit on a fingertip.",
+            "zh": "棱长 {u:1 cm} 的正方体，体积是 1 立方厘米，写作 {u:1 cm3}。它很小，放得上指尖。"
+          },
+          "equation": "{u:1 cm3}"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              4,
+              3,
+              1
+            ],
+            "unit": "cm"
+          },
+          "caption": {
+            "en": "This solid is made of 12 of those cubes, so its volume is {u:12 cm3}.",
+            "zh": "这个立体由 12 块这样的小正方体组成，体积是 {u:12 cm3}。"
+          },
+          "words": {
+            "en": "12 cubes → {u:12 cm3}",
+            "zh": "12 块 → {u:12 cm3}"
+          },
+          "move": "morph"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "cells": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "unit": "m",
+            "dims": "1 m",
+            "ruler": "desk"
+          },
+          "caption": {
+            "en": "A cube with edges of {u:1 m} has a volume of 1 cubic metre, {u:1 m3}: taller than a school desk. Big things, like a room, are measured in m³.",
+            "zh": "棱长 {u:1 m} 的正方体，体积是 1 立方米，写作 {u:1 m3}，比课桌还高。房间这样的大东西用 m³ 量。"
+          },
+          "equation": "{u:1 m3}",
+          "move": "morph"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "pair": [
+              {
+                "flat": [
+                  1,
+                  1
+                ],
+                "unit": "cm",
+                "dims": "1 cm",
+                "label": {
+                  "en": "area 1 cm²",
+                  "zh": "面积 1 cm²"
+                }
+              },
+              {
+                "cells": [
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "unit": "cm",
+                "dims": "1 cm",
+                "tone": {
+                  "all": "signal"
+                },
+                "label": {
+                  "en": "volume 1 cm³",
+                  "zh": "体积 1 cm³"
+                }
+              }
+            ]
+          },
+          "caption": {
+            "en": "A flat square of {u:1 cm} by {u:1 cm} has an area of {u:1 cm2}. A {u:1 cm} cube takes up space: {u:1 cm3}. Flat surfaces use square units; space uses cubic units.",
+            "zh": "边长 {u:1 cm} 的平面正方形，面积是 {u:1 cm2}。{u:1 cm} 的正方体占空间，是 {u:1 cm3}。平面用平方单位，空间用立方单位。"
+          },
+          "equation": "cm² · cm³",
+          "move": "morph"
+        }
+      ],
+      "pool": [
+        {
+          "id": "cu-2-3-2",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              2,
+              3,
+              2
+            ],
+            "unit": "cm"
+          },
+          "form": "measure",
+          "answer": 12,
+          "vol": {
+            "ask": "volume"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "Each cube has edges of {u:1 cm}. Write the volume of the solid.",
+            "zh": "每一块的棱长都是 {u:1 cm}。写出这个立体的体积。"
+          },
+          "guide": {
+            "en": "Count the cubes layer by layer. Then choose the unit for space.",
+            "zh": "一层一层数方块，再选量空间的单位。"
+          },
+          "hints": [
+            {
+              "en": "Each layer has 2 × 3 cubes.",
+              "zh": "每层有 2 × 3 块。"
+            },
+            {
+              "en": "One cube of {u:1 cm} is {u:1 cm3}.",
+              "zh": "棱长 {u:1 cm} 的一块是 {u:1 cm3}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 2 layers of 6 cubes: {u:12 cm3}.",
+              "zh": "对。2 层，每层 6 块：{u:12 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Count both layers, and choose a cubic unit.",
+              "zh": "还没对。两层都要数，单位选立方的。"
+            },
+            "reveal": {
+              "en": "6 cubes in each layer, 2 layers: 12 cubes of {u:1 cm3} make {u:12 cm3}.",
+              "zh": "每层 6 块，一共 2 层：12 块 {u:1 cm3} 就是 {u:12 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                  "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+                },
+                "sample": "12 cm2"
+              },
+              {
+                "when": "visible-only",
+                "say": {
+                  "en": "10 is what you can see. 2 cubes are hidden at the back of the bottom layer.",
+                  "zh": "看得见的是 10 块。底层后面还藏着 2 块。"
+                },
+                "sample": "10 cm3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cu-4-2-1",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              4,
+              2,
+              1
+            ],
+            "unit": "cm"
+          },
+          "form": "measure",
+          "answer": 8,
+          "vol": {
+            "ask": "volume"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "Each cube has edges of {u:1 cm}. Write the volume of the solid.",
+            "zh": "每一块的棱长都是 {u:1 cm}。写出这个立体的体积。"
+          },
+          "guide": {
+            "en": "Count the cubes, then choose the unit for space.",
+            "zh": "先数方块，再选量空间的单位。"
+          },
+          "hints": [
+            {
+              "en": "There are 2 rows of 4 cubes.",
+              "zh": "有 2 排，每排 4 块。"
+            },
+            {
+              "en": "A unit with a small 3 counts cubes.",
+              "zh": "右上角带小 3 的单位，数的是小方块。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 8 cubes of {u:1 cm3}: {u:8 cm3}.",
+              "zh": "对。8 块 {u:1 cm3}：{u:8 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Count every cube, and choose a cubic unit.",
+              "zh": "还没对。每一块都要数，单位选立方的。"
+            },
+            "reveal": {
+              "en": "4 × 2 = 8 cubes, so the volume is {u:8 cm3}.",
+              "zh": "4 × 2 = 8 块，体积是 {u:8 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                  "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+                },
+                "sample": "8 cm2"
+              },
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "4 + 2 + 1 adds the lengths of three edges. Count the cubes: 2 rows of 4.",
+                  "zh": "4 + 2 + 1 是三条棱的长度。要数方块：2 排，每排 4 块。"
+                },
+                "sample": "7 cm3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cu-stair",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "cells": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ],
+            "unit": "cm"
+          },
+          "form": "measure",
+          "answer": 7,
+          "vol": {
+            "ask": "volume"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "Each cube has edges of {u:1 cm}. Write the volume of the solid.",
+            "zh": "每一块的棱长都是 {u:1 cm}。写出这个立体的体积。"
+          },
+          "guide": {
+            "en": "The cubes on top stand on others. Count those too.",
+            "zh": "上面的方块压在别的方块上，那些也要数。"
+          },
+          "hints": [
+            {
+              "en": "The bottom layer has 5 cubes.",
+              "zh": "底层有 5 块。"
+            },
+            {
+              "en": "Add the 2 cubes on top.",
+              "zh": "再加上层的 2 块。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 5 + 2 = 7 cubes: {u:7 cm3}.",
+              "zh": "对。5 + 2 = 7 块：{u:7 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Count the bottom layer first, then the top one.",
+              "zh": "还没对。先数底层，再数上层。"
+            },
+            "reveal": {
+              "en": "5 cubes in the bottom layer and 2 on top: {u:7 cm3}.",
+              "zh": "底层 5 块，上层 2 块：{u:7 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                  "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+                },
+                "sample": "7 cm2"
+              },
+              {
+                "when": "visible-only",
+                "say": {
+                  "en": "You can see 5 cubes. The 2 on top stand on 2 hidden ones.",
+                  "zh": "看得见的是 5 块。上层的 2 块下面还压着 2 块。"
+                },
+                "sample": "5 cm3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cu-3-2-1-m",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              3,
+              2,
+              1
+            ],
+            "unit": "m"
+          },
+          "form": "measure",
+          "answer": 6,
+          "vol": {
+            "ask": "volume"
+          },
+          "unit": "m3",
+          "prompt": {
+            "en": "Each cube has edges of {u:1 m}. Write the volume of the solid.",
+            "zh": "每一块的棱长都是 {u:1 m}。写出这个立体的体积。"
+          },
+          "guide": {
+            "en": "Count the cubes. What is the volume of one of them?",
+            "zh": "先数方块。一块的体积是多少？"
+          },
+          "hints": [
+            {
+              "en": "One cube of {u:1 m} is {u:1 m3}.",
+              "zh": "棱长 {u:1 m} 的一块是 {u:1 m3}。"
+            },
+            {
+              "en": "There are 2 rows of 3 cubes.",
+              "zh": "有 2 排，每排 3 块。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 6 cubes of {u:1 m3}: {u:6 m3}.",
+              "zh": "对。6 块 {u:1 m3}：{u:6 m3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Count every cube, and choose a cubic unit.",
+              "zh": "还没对。每一块都要数，单位选立方的。"
+            },
+            "reveal": {
+              "en": "3 × 2 = 6 cubes, so the volume is {u:6 m3}.",
+              "zh": "3 × 2 = 6 块，体积是 {u:6 m3}。"
+            },
+            "wrong": [
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "m² measures a flat surface. Space is measured in cubes: m³.",
+                  "zh": "m² 量的是一个平面。空间要用小方块量：m³。"
+                },
+                "sample": "6 m2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cu-classroom",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "cells": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "unit": "m",
+            "dims": "1 m",
+            "ruler": "desk"
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "text": {
+                "en": "cm³",
+                "zh": "cm³"
+              }
+            },
+            {
+              "id": "b",
+              "correct": true,
+              "text": {
+                "en": "m³",
+                "zh": "m³"
+              }
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "text": {
+                "en": "m²",
+                "zh": "m²"
+              },
+              "misconception": "square-units"
+            }
+          ],
+          "prompt": {
+            "en": "Which unit would you use for the volume of a classroom?",
+            "zh": "量一间教室的体积，用哪个单位？"
+          },
+          "guide": {
+            "en": "A classroom is big, and volume needs a cubic unit.",
+            "zh": "教室很大，体积要用立方单位。"
+          },
+          "hints": [
+            {
+              "en": "Think of cubes: tiny ones, or ones as tall as you see here?",
+              "zh": "想一想用小方块还是用图上这么大的方块？"
+            },
+            {
+              "en": "m² is for the floor only.",
+              "zh": "m² 只能量地面。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. A classroom holds many cubes of {u:1 m3}.",
+              "zh": "对。教室里放得下很多个 {u:1 m3} 的正方体。"
+            },
+            "fallback": {
+              "en": "Not yet. How many tiny cubes of {u:1 cm} would it take?",
+              "zh": "还没对。要是用 {u:1 cm} 的小方块，得用多少块？"
+            },
+            "reveal": {
+              "en": "m³: a cubic unit, and big enough for a room.",
+              "zh": "m³：是立方单位，大小也适合量房间。"
+            },
+            "wrong": [
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "m² measures the floor, which is flat. The space in the room is measured in m³.",
+                  "zh": "m² 量的是地面，地面是平的。房间的空间用 m³ 量。"
+                },
+                "sample": "c"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cu-eraser",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "cells": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "unit": "cm",
+            "dims": "1 cm"
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": true,
+              "text": {
+                "en": "cm³",
+                "zh": "cm³"
+              }
+            },
+            {
+              "id": "b",
+              "correct": false,
+              "text": {
+                "en": "m³",
+                "zh": "m³"
+              }
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "text": {
+                "en": "cm²",
+                "zh": "cm²"
+              },
+              "misconception": "square-units"
+            }
+          ],
+          "prompt": {
+            "en": "Which unit would you use for the volume of an eraser?",
+            "zh": "量一块橡皮的体积，用哪个单位？"
+          },
+          "guide": {
+            "en": "An eraser is small, and volume needs a cubic unit.",
+            "zh": "橡皮很小，体积要用立方单位。"
+          },
+          "hints": [
+            {
+              "en": "How many cubes like this one would be as big as an eraser?",
+              "zh": "多少块这样的小方块合起来和一块橡皮差不多大？"
+            },
+            {
+              "en": "cm² is for one flat face only.",
+              "zh": "cm² 只能量一个平的面。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. A few cubes of {u:1 cm3} are as big as an eraser.",
+              "zh": "对。几块 {u:1 cm3} 的小方块合起来，就和一块橡皮差不多大。"
+            },
+            "fallback": {
+              "en": "Not yet. Would an eraser fill a cube with edges of {u:1 m}?",
+              "zh": "还没对。棱长 {u:1 m} 的正方体，一块橡皮装得满吗？"
+            },
+            "reveal": {
+              "en": "cm³: a cubic unit, and small enough for an eraser.",
+              "zh": "cm³：是立方单位，大小也适合量橡皮。"
+            },
+            "wrong": [
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures one flat face of the eraser. The space it takes up is in cm³.",
+                  "zh": "cm² 量的是橡皮的一个面。它占的空间用 cm³ 量。"
+                },
+                "sample": "c"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cu-which-is-1-m3",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "cells": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "unit": "m",
+            "dims": "1 m",
+            "ruler": "desk"
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "text": {
+                "en": "a box with every edge {u:1 cm}",
+                "zh": "每条棱都是 {u:1 cm} 的盒子"
+              }
+            },
+            {
+              "id": "b",
+              "correct": false,
+              "text": {
+                "en": "a square {u:1 m} by {u:1 m} drawn on the floor",
+                "zh": "画在地上的正方形，边长 {u:1 m}"
+              },
+              "misconception": "square-units"
+            },
+            {
+              "id": "c",
+              "correct": true,
+              "text": {
+                "en": "a box with every edge {u:1 m}",
+                "zh": "每条棱都是 {u:1 m} 的箱子"
+              }
+            }
+          ],
+          "prompt": {
+            "en": "Which of these has a volume of {u:1 m3}?",
+            "zh": "哪一个的体积是 {u:1 m3}？"
+          },
+          "guide": {
+            "en": "{u:1 m3} is the space of a cube with edges of {u:1 m}.",
+            "zh": "{u:1 m3} 是棱长 {u:1 m} 的正方体占的空间。"
+          },
+          "hints": [
+            {
+              "en": "It must be {u:1 m} long, {u:1 m} wide and {u:1 m} high.",
+              "zh": "它要长 {u:1 m}、宽 {u:1 m}、高 {u:1 m}。"
+            },
+            {
+              "en": "A thing with no height takes up no space.",
+              "zh": "没有高度的东西不占空间。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. {u:1 m} long, {u:1 m} wide and {u:1 m} high: {u:1 m3}.",
+              "zh": "对。长、宽、高都是 {u:1 m}：{u:1 m3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Check all three edges: length, breadth and height.",
+              "zh": "还没对。长、宽、高三条棱都要看。"
+            },
+            "reveal": {
+              "en": "The box with three edges of {u:1 m} has a volume of {u:1 m3}.",
+              "zh": "三条棱都是 {u:1 m} 的箱子，体积是 {u:1 m3}。"
+            },
+            "wrong": [
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "A square drawn on the floor has an area of {u:1 m2}. It has no height, so it takes up no space.",
+                  "zh": "画在地上的正方形，面积是 {u:1 m2}。它没有高度，不占空间。"
+                },
+                "sample": "b"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cu-flat-sheet",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "flat": [
+              3,
+              2
+            ],
+            "unit": "cm"
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": true,
+              "text": {
+                "en": "an area of {u:6 cm2}",
+                "zh": "面积 {u:6 cm2}"
+              }
+            },
+            {
+              "id": "b",
+              "correct": false,
+              "text": {
+                "en": "a volume of {u:6 cm3}",
+                "zh": "体积 {u:6 cm3}"
+              },
+              "misconception": "square-units"
+            }
+          ],
+          "prompt": {
+            "en": "Each square has sides of {u:1 cm}. What does this picture show?",
+            "zh": "每个小正方形的边长是 {u:1 cm}。这幅图画的是什么？"
+          },
+          "guide": {
+            "en": "Is it flat, or does it take up space?",
+            "zh": "它是平的，还是占空间的？"
+          },
+          "hints": [
+            {
+              "en": "You see squares here, not cubes.",
+              "zh": "这里看到的是正方形，不是方块。"
+            },
+            {
+              "en": "Flat surfaces use square units.",
+              "zh": "平面用平方单位。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. A flat sheet of 6 squares has an area of {u:6 cm2}.",
+              "zh": "对。平的，有 6 个小正方形，面积是 {u:6 cm2}。"
+            },
+            "fallback": {
+              "en": "Not yet. Look again: squares or cubes?",
+              "zh": "还没对。再看看：是正方形还是方块？"
+            },
+            "reveal": {
+              "en": "It is flat, so it has an area: {u:6 cm2}.",
+              "zh": "它是平的，所以有面积：{u:6 cm2}。"
+            },
+            "wrong": [
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "This sheet is flat. Squares count area, in cm². Cubes count volume, in cm³.",
+                  "zh": "这张图是平的。数正方形得到面积，用 cm²；数方块得到体积，用 cm³。"
+                },
+                "sample": "b"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cu-solid-of-6",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              3,
+              2,
+              1
+            ],
+            "unit": "cm"
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "text": {
+                "en": "an area of {u:6 cm2}",
+                "zh": "面积 {u:6 cm2}"
+              },
+              "misconception": "square-units"
+            },
+            {
+              "id": "b",
+              "correct": true,
+              "text": {
+                "en": "a volume of {u:6 cm3}",
+                "zh": "体积 {u:6 cm3}"
+              }
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "text": {
+                "en": "a length of {u:6 cm}",
+                "zh": "长度 {u:6 cm}"
+              }
+            }
+          ],
+          "prompt": {
+            "en": "Each cube has edges of {u:1 cm}. What does this picture show?",
+            "zh": "每一块的棱长都是 {u:1 cm}。这幅图画的是什么？"
+          },
+          "guide": {
+            "en": "Is it flat, or does it take up space?",
+            "zh": "它是平的，还是占空间的？"
+          },
+          "hints": [
+            {
+              "en": "You see cubes here, not squares.",
+              "zh": "这里看到的是方块，不是正方形。"
+            },
+            {
+              "en": "Space uses cubic units.",
+              "zh": "空间用立方单位。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 6 cubes of {u:1 cm3} make a volume of {u:6 cm3}.",
+              "zh": "对。6 块 {u:1 cm3}，体积是 {u:6 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Look again: squares or cubes?",
+              "zh": "还没对。再看看：是正方形还是方块？"
+            },
+            "reveal": {
+              "en": "It is a solid of 6 cubes, so it has a volume: {u:6 cm3}.",
+              "zh": "它是 6 块搭成的立体，体积是 {u:6 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "These are cubes, and they take up space. Count them in cm³.",
+                  "zh": "这些是方块，占空间。要用 cm³ 来数。"
+                },
+                "sample": "a"
+              }
+            ]
+          }
+        }
+      ],
+      "keyFacts": [
+        {
+          "en": "{u:1 cm3} is the space a {u:1 cm} cube takes up.",
+          "zh": "{u:1 cm3} 是棱长 {u:1 cm} 的正方体占的空间。"
+        },
+        {
+          "en": "{u:1 m3} is the space a {u:1 m} cube takes up.",
+          "zh": "{u:1 m3} 是棱长 {u:1 m} 的正方体占的空间。"
+        },
+        {
+          "en": "Area uses square units. Volume uses cubic units.",
+          "zh": "面积用平方单位，体积用立方单位。"
+        }
+      ]
+    },
+    {
+      "id": "isometric-drawing",
+      "lo": [
+        "p5-volume-2-3",
+        "p4-nets-4-1"
+      ],
+      "beats": [
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ],
+            "paper": "iso"
+          },
+          "caption": {
+            "en": "On isometric grid paper the dots line up in three directions. A unit cube drawn here shows 3 faces: the top, the front and one side.",
+            "zh": "等距点格纸上的点沿三个方向排成直线。在上面画一个单位立方体，看得到 3 个面：顶面、正面和一个侧面。"
+          },
+          "words": {
+            "en": "3 faces seen",
+            "zh": "看得见 3 个面"
+          }
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ],
+            "paper": "iso",
+            "edges": "ways"
+          },
+          "caption": {
+            "en": "Every edge goes one of three ways: straight up, or along one of the two slanted dot lines. Edges that are parallel on the cube stay parallel in the drawing.",
+            "zh": "每条棱只有三个方向：竖直向上，或者沿两条斜的点线。正方体上平行的棱，画出来也平行。"
+          },
+          "words": {
+            "en": "3 directions",
+            "zh": "3 个方向"
+          },
+          "move": "shade"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              3,
+              2,
+              2
+            ],
+            "paper": "iso",
+            "edges": "order",
+            "dims": {
+              "l": "3",
+              "b": "2",
+              "h": "2"
+            }
+          },
+          "caption": {
+            "en": "To draw a cuboid 3 long, 2 wide and 2 high, start with the nearest upright edge. Count 3 spaces one way and 2 the other. Nine edges can be seen.",
+            "zh": "画长 3、宽 2、高 2 的长方体：先画最靠近你的竖棱，再沿一边数 3 个间隔，沿另一边数 2 个。看得见的棱一共 9 条。"
+          },
+          "equation": "3 · 2 · 2",
+          "move": "place"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "pair": [
+              {
+                "size": [
+                  3,
+                  2,
+                  2
+                ],
+                "paper": "iso",
+                "count": "spaces",
+                "label": {
+                  "en": "3 spaces ✓",
+                  "zh": "3 个间隔 ✓"
+                }
+              },
+              {
+                "size": [
+                  2,
+                  2,
+                  2
+                ],
+                "paper": "iso",
+                "count": "dots",
+                "hidden": "solid",
+                "tone": {
+                  "all": "hot"
+                },
+                "label": {
+                  "en": "3 dots, hidden edges ○",
+                  "zh": "3 个点、多画了棱 ○"
+                }
+              }
+            ]
+          },
+          "caption": {
+            "en": "Count spaces between dots, not dots: 3 spaces is a length of 3. And the 3 edges at the back cannot be seen, so they are not drawn.",
+            "zh": "数点之间的间隔，不是数点：3 个间隔才是长 3。后面那 3 条棱看不见，所以不画。"
+          },
+          "words": {
+            "en": "spaces ✓ · dots ○",
+            "zh": "数间隔 ✓ · 数点 ○"
+          },
+          "move": "morph"
+        }
+      ],
+      "pool": [
+        {
+          "id": "id-cube-2",
+          "kind": "draw-iso",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              2,
+              2,
+              2
+            ],
+            "paper": "iso"
+          },
+          "paper": [
+            7,
+            6
+          ],
+          "solid": [
+            2,
+            2,
+            2
+          ],
+          "at": [
+            3,
+            0
+          ],
+          "given": [
+            "up",
+            "low-left",
+            "low-right",
+            "up-left",
+            "back-left",
+            "back-right"
+          ],
+          "prompt": {
+            "en": "Complete the drawing of a cube with edges 2 units long.",
+            "zh": "补全一个棱长 2 的正方体。"
+          },
+          "guide": {
+            "en": "Follow the dots. Parallel edges stay parallel and have the same length.",
+            "zh": "沿着点来画。平行的棱画出来也平行，而且一样长。"
+          },
+          "hints": [
+            {
+              "en": "Tap a dot where an edge starts, then the dot where it ends.",
+              "zh": "点一下棱开始的那个点，再点它结束的点。"
+            },
+            {
+              "en": "Each missing edge has a partner already drawn: the same way, the same length.",
+              "zh": "每条缺的棱都能找到一条画好的：方向一样，长度一样。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. Nine edges can be seen, and they are all there.",
+              "zh": "对。看得见的 9 条棱都画好了。"
+            },
+            "fallback": {
+              "en": "Not yet. Look for a corner where an edge is missing. Compare its length with the edge beside it.",
+              "zh": "还没对。找一找哪个角还缺一条棱，再和旁边平行的棱比一比长短。"
+            },
+            "reveal": {
+              "en": "The dashed lines finish the drawing: nine edges, and none of the three hidden ones.",
+              "zh": "虚线把图补全了：一共 9 条棱，看不见的 3 条不画。"
+            },
+            "wrong": [
+              {
+                "when": "edge-length-wrong",
+                "say": {
+                  "en": "This edge should be 2 units long: count 2 spaces between dots, not 2 dots.",
+                  "zh": "这条棱长 2，要数 2 个点间隔，不是数 2 个点。"
+                },
+                "sample": "edges:top-left-1,top-right,up-right"
+              },
+              {
+                "when": "hidden-edge-drawn",
+                "say": {
+                  "en": "From this side you cannot see the three edges at the back, so they are not drawn.",
+                  "zh": "从这边看不到后面那三条棱，所以不画。"
+                },
+                "sample": "edges:all,hidden"
+              }
+            ]
+          }
+        },
+        {
+          "id": "id-3-2-1",
+          "kind": "draw-iso",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              3,
+              2,
+              1
+            ],
+            "paper": "iso"
+          },
+          "paper": [
+            8,
+            5
+          ],
+          "solid": [
+            3,
+            2,
+            1
+          ],
+          "at": [
+            4,
+            0
+          ],
+          "given": [
+            "up",
+            "low-left",
+            "low-right",
+            "top-right",
+            "up-right"
+          ],
+          "prompt": {
+            "en": "Complete the drawing of a cuboid 3 long, 2 wide and 1 high.",
+            "zh": "补全一个长 3、宽 2、高 1 的长方体。"
+          },
+          "guide": {
+            "en": "Follow the dots. Parallel edges stay parallel and have the same length.",
+            "zh": "沿着点来画。平行的棱画出来也平行，而且一样长。"
+          },
+          "hints": [
+            {
+              "en": "Tap a dot where an edge starts, then the dot where it ends.",
+              "zh": "点一下棱开始的那个点，再点它结束的点。"
+            },
+            {
+              "en": "Each missing edge has a partner already drawn: the same way, the same length.",
+              "zh": "每条缺的棱都能找到一条画好的：方向一样，长度一样。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. Nine edges can be seen, and they are all there.",
+              "zh": "对。看得见的 9 条棱都画好了。"
+            },
+            "fallback": {
+              "en": "Not yet. Look for a corner where an edge is missing. Compare its length with the edge beside it.",
+              "zh": "还没对。找一找哪个角还缺一条棱，再和旁边平行的棱比一比长短。"
+            },
+            "reveal": {
+              "en": "The dashed lines finish the drawing: nine edges, and none of the three hidden ones.",
+              "zh": "虚线把图补全了：一共 9 条棱，看不见的 3 条不画。"
+            },
+            "wrong": [
+              {
+                "when": "edge-length-wrong",
+                "say": {
+                  "en": "This edge should be 3 units long: count 3 spaces between dots, not 3 dots.",
+                  "zh": "这条棱长 3，要数 3 个点间隔，不是数 3 个点。"
+                },
+                "sample": "edges:top-left-1,up-left,back-left,back-right"
+              },
+              {
+                "when": "hidden-edge-drawn",
+                "say": {
+                  "en": "From this side you cannot see the three edges at the back, so they are not drawn.",
+                  "zh": "从这边看不到后面那三条棱，所以不画。"
+                },
+                "sample": "edges:all,hidden"
+              }
+            ]
+          }
+        },
+        {
+          "id": "id-4-1-2",
+          "kind": "draw-iso",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              4,
+              1,
+              2
+            ],
+            "paper": "iso"
+          },
+          "paper": [
+            8,
+            7
+          ],
+          "solid": [
+            4,
+            1,
+            2
+          ],
+          "at": [
+            5,
+            0
+          ],
+          "given": [
+            "up",
+            "low-left",
+            "low-right",
+            "top-right",
+            "up-left",
+            "up-right",
+            "back-right"
+          ],
+          "prompt": {
+            "en": "Complete the drawing of a cuboid 4 long, 1 wide and 2 high.",
+            "zh": "补全一个长 4、宽 1、高 2 的长方体。"
+          },
+          "guide": {
+            "en": "Follow the dots. Parallel edges stay parallel and have the same length.",
+            "zh": "沿着点来画。平行的棱画出来也平行，而且一样长。"
+          },
+          "hints": [
+            {
+              "en": "Tap a dot where an edge starts, then the dot where it ends.",
+              "zh": "点一下棱开始的那个点，再点它结束的点。"
+            },
+            {
+              "en": "Each missing edge has a partner already drawn: the same way, the same length.",
+              "zh": "每条缺的棱都能找到一条画好的：方向一样，长度一样。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. Nine edges can be seen, and they are all there.",
+              "zh": "对。看得见的 9 条棱都画好了。"
+            },
+            "fallback": {
+              "en": "Not yet. Look for a corner where an edge is missing. Compare its length with the edge beside it.",
+              "zh": "还没对。找一找哪个角还缺一条棱，再和旁边平行的棱比一比长短。"
+            },
+            "reveal": {
+              "en": "The dashed lines finish the drawing: nine edges, and none of the three hidden ones.",
+              "zh": "虚线把图补全了：一共 9 条棱，看不见的 3 条不画。"
+            },
+            "wrong": [
+              {
+                "when": "edge-length-wrong",
+                "say": {
+                  "en": "This edge should be 4 units long: count 4 spaces between dots, not 4 dots.",
+                  "zh": "这条棱长 4，要数 4 个点间隔，不是数 4 个点。"
+                },
+                "sample": "edges:top-left-1,back-left"
+              },
+              {
+                "when": "hidden-edge-drawn",
+                "say": {
+                  "en": "From this side you cannot see the three edges at the back, so they are not drawn.",
+                  "zh": "从这边看不到后面那三条棱，所以不画。"
+                },
+                "sample": "edges:all,hidden"
+              }
+            ]
+          }
+        },
+        {
+          "id": "id-unit-cube",
+          "kind": "draw-iso",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ],
+            "paper": "iso"
+          },
+          "paper": [
+            5,
+            4
+          ],
+          "solid": [
+            1,
+            1,
+            1
+          ],
+          "at": [
+            2,
+            0
+          ],
+          "given": [
+            "up"
+          ],
+          "prompt": {
+            "en": "One upright edge is drawn. Draw the rest of the unit cube.",
+            "zh": "已经画好一条竖棱。画出这个单位立方体的其余部分。"
+          },
+          "guide": {
+            "en": "The edge drawn is the nearest one. From each of its ends, one edge goes left and one goes right.",
+            "zh": "画好的是最靠近你的那条棱。从它的两端各向左、向右画一条。"
+          },
+          "hints": [
+            {
+              "en": "Draw one edge to the left and one to the right from the bottom dot, then the same from the top dot.",
+              "zh": "从下面的点向左、向右各画一条，再从上面的点也这样画。"
+            },
+            {
+              "en": "Join their far ends with two upright edges. Then close the top with two more.",
+              "zh": "用两条竖棱连接它们的末端，再画两条，把顶面围好。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. Three faces, nine edges: a unit cube.",
+              "zh": "对。3 个面，9 条棱：一个单位立方体。"
+            },
+            "fallback": {
+              "en": "Not yet. Look for a corner where an edge is missing. Compare its length with the edge beside it.",
+              "zh": "还没对。找一找哪个角还缺一条棱，再和旁边平行的棱比一比长短。"
+            },
+            "reveal": {
+              "en": "The dashed lines finish the drawing: nine edges, and none of the three hidden ones.",
+              "zh": "虚线把图补全了：一共 9 条棱，看不见的 3 条不画。"
+            },
+            "wrong": [
+              {
+                "when": "hidden-edge-drawn",
+                "say": {
+                  "en": "From this side you cannot see the three edges at the back, so they are not drawn.",
+                  "zh": "从这边看不到后面那三条棱，所以不画。"
+                },
+                "sample": "edges:all,hidden"
+              },
+              {
+                "when": "edge-length-wrong",
+                "say": {
+                  "en": "Every edge of a unit cube is 1 space long, between two dots that are next to each other.",
+                  "zh": "单位立方体的每条棱只有 1 个间隔长，连的是相邻的两个点。"
+                },
+                "sample": "edges:low-left+1,low-right,top-left,top-right,up-left,up-right,back-left,back-right"
+              }
+            ]
+          }
+        },
+        {
+          "id": "id-3-3-1",
+          "kind": "draw-iso",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              3,
+              3,
+              1
+            ],
+            "paper": "iso"
+          },
+          "paper": [
+            9,
+            6
+          ],
+          "solid": [
+            3,
+            3,
+            1
+          ],
+          "at": [
+            4,
+            0
+          ],
+          "given": [
+            "up",
+            "low-left",
+            "low-right",
+            "up-left"
+          ],
+          "prompt": {
+            "en": "Complete the drawing of a cuboid 3 long, 3 wide and 1 high.",
+            "zh": "补全一个长 3、宽 3、高 1 的长方体。"
+          },
+          "guide": {
+            "en": "Follow the dots. Parallel edges stay parallel and have the same length.",
+            "zh": "沿着点来画。平行的棱画出来也平行，而且一样长。"
+          },
+          "hints": [
+            {
+              "en": "Tap a dot where an edge starts, then the dot where it ends.",
+              "zh": "点一下棱开始的那个点，再点它结束的点。"
+            },
+            {
+              "en": "Each missing edge has a partner already drawn: the same way, the same length.",
+              "zh": "每条缺的棱都能找到一条画好的：方向一样，长度一样。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. Nine edges can be seen, and they are all there.",
+              "zh": "对。看得见的 9 条棱都画好了。"
+            },
+            "fallback": {
+              "en": "Not yet. Look for a corner where an edge is missing. Compare its length with the edge beside it.",
+              "zh": "还没对。找一找哪个角还缺一条棱，再和旁边平行的棱比一比长短。"
+            },
+            "reveal": {
+              "en": "The dashed lines finish the drawing: nine edges, and none of the three hidden ones.",
+              "zh": "虚线把图补全了：一共 9 条棱，看不见的 3 条不画。"
+            },
+            "wrong": [
+              {
+                "when": "edge-length-wrong",
+                "say": {
+                  "en": "This edge should be 3 units long: count 3 spaces between dots, not 3 dots.",
+                  "zh": "这条棱长 3，要数 3 个点间隔，不是数 3 个点。"
+                },
+                "sample": "edges:back-left-1,top-left,top-right,up-right,back-right"
+              },
+              {
+                "when": "hidden-edge-drawn",
+                "say": {
+                  "en": "From this side you cannot see the three edges at the back, so they are not drawn.",
+                  "zh": "从这边看不到后面那三条棱，所以不画。"
+                },
+                "sample": "edges:all,hidden"
+              }
+            ]
+          }
+        },
+        {
+          "id": "id-2-1-3",
+          "kind": "draw-iso",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              2,
+              1,
+              3
+            ],
+            "paper": "iso"
+          },
+          "paper": [
+            6,
+            7
+          ],
+          "solid": [
+            2,
+            1,
+            3
+          ],
+          "at": [
+            3,
+            0
+          ],
+          "given": [
+            "up",
+            "low-left",
+            "low-right",
+            "top-left",
+            "top-right",
+            "back-right"
+          ],
+          "prompt": {
+            "en": "Complete the drawing of a cuboid 2 long, 1 wide and 3 high.",
+            "zh": "补全一个长 2、宽 1、高 3 的长方体。"
+          },
+          "guide": {
+            "en": "Follow the dots. Parallel edges stay parallel and have the same length.",
+            "zh": "沿着点来画。平行的棱画出来也平行，而且一样长。"
+          },
+          "hints": [
+            {
+              "en": "Tap a dot where an edge starts, then the dot where it ends.",
+              "zh": "点一下棱开始的那个点，再点它结束的点。"
+            },
+            {
+              "en": "Each missing edge has a partner already drawn: the same way, the same length.",
+              "zh": "每条缺的棱都能找到一条画好的：方向一样，长度一样。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. Nine edges can be seen, and they are all there.",
+              "zh": "对。看得见的 9 条棱都画好了。"
+            },
+            "fallback": {
+              "en": "Not yet. Look for a corner where an edge is missing. Compare its length with the edge beside it.",
+              "zh": "还没对。找一找哪个角还缺一条棱，再和旁边平行的棱比一比长短。"
+            },
+            "reveal": {
+              "en": "The dashed lines finish the drawing: nine edges, and none of the three hidden ones.",
+              "zh": "虚线把图补全了：一共 9 条棱，看不见的 3 条不画。"
+            },
+            "wrong": [
+              {
+                "when": "edge-length-wrong",
+                "say": {
+                  "en": "This edge should be 3 units long: count 3 spaces between dots, not 3 dots.",
+                  "zh": "这条棱长 3，要数 3 个点间隔，不是数 3 个点。"
+                },
+                "sample": "edges:up-left-1,up-right,back-left"
+              },
+              {
+                "when": "hidden-edge-drawn",
+                "say": {
+                  "en": "From this side you cannot see the three edges at the back, so they are not drawn.",
+                  "zh": "从这边看不到后面那三条棱，所以不画。"
+                },
+                "sample": "edges:all,hidden"
+              }
+            ]
+          }
+        },
+        {
+          "id": "id-which-3-2-1",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ],
+            "paper": "iso"
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": true,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  3,
+                  2,
+                  1
+                ],
+                "paper": "iso"
+              }
+            },
+            {
+              "id": "b",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  2,
+                  2,
+                  1
+                ],
+                "paper": "iso"
+              },
+              "misconception": "edge-length-wrong"
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  3,
+                  2,
+                  2
+                ],
+                "paper": "iso"
+              }
+            }
+          ],
+          "prompt": {
+            "en": "Which drawing shows a cuboid 3 long, 2 wide and 1 high?",
+            "zh": "哪一幅画的是长 3、宽 2、高 1 的长方体？"
+          },
+          "guide": {
+            "en": "Count the spaces along each of the three ways.",
+            "zh": "沿三个方向，各数一数有几个间隔。"
+          },
+          "hints": [
+            {
+              "en": "Start at the lowest corner and count the spaces going left.",
+              "zh": "从最下面的角开始，向左数间隔。"
+            },
+            {
+              "en": "The height is 1 space, straight up.",
+              "zh": "高是竖直向上 1 个间隔。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 3 spaces one way, 2 the other, and 1 up.",
+              "zh": "对。一边 3 个间隔，另一边 2 个，向上 1 个。"
+            },
+            "fallback": {
+              "en": "Not yet. Count the spaces along each way again.",
+              "zh": "还没对。再沿每个方向数一数间隔。"
+            },
+            "reveal": {
+              "en": "A is 3 spaces long, 2 wide and 1 high. B is only 2 long, and C is 2 high.",
+              "zh": "A 长 3 个间隔、宽 2 个、高 1 个。B 只有 2 长，C 有 2 高。"
+            },
+            "wrong": [
+              {
+                "when": "edge-length-wrong",
+                "say": {
+                  "en": "B has 3 dots along its length, but only 2 spaces. Count the spaces.",
+                  "zh": "B 的长边上有 3 个点，可是只有 2 个间隔。要数间隔。"
+                },
+                "sample": "b"
+              }
+            ]
+          }
+        },
+        {
+          "id": "id-right-cube",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ],
+            "paper": "iso"
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  2,
+                  2,
+                  2
+                ],
+                "paper": "iso",
+                "hidden": "solid"
+              },
+              "misconception": "hidden-edge-drawn"
+            },
+            {
+              "id": "b",
+              "correct": true,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  2,
+                  2,
+                  2
+                ],
+                "paper": "iso"
+              }
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  1,
+                  2,
+                  2
+                ],
+                "paper": "iso"
+              },
+              "misconception": "edge-length-wrong"
+            }
+          ],
+          "prompt": {
+            "en": "Which drawing of a cube with edges 2 units long is right?",
+            "zh": "哪一幅画对了棱长 2 的正方体？"
+          },
+          "guide": {
+            "en": "Check the length of every edge. Then check that no hidden edge is drawn.",
+            "zh": "先看每条棱的长度，再看有没有画出看不见的棱。"
+          },
+          "hints": [
+            {
+              "en": "All the edges of a cube have the same length.",
+              "zh": "正方体的棱都一样长。"
+            },
+            {
+              "en": "Nine edges can be seen.",
+              "zh": "看得见的棱有 9 条。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. Every edge is 2 spaces long, and only the nine edges you can see are drawn.",
+              "zh": "对。每条棱都是 2 个间隔，而且只画了看得见的 9 条。"
+            },
+            "fallback": {
+              "en": "Not yet. Count the edges and the spaces along them.",
+              "zh": "还没对。数一数有几条棱，每条有几个间隔。"
+            },
+            "reveal": {
+              "en": "B is right. A shows three hidden edges, and C is 1 space too short one way.",
+              "zh": "B 对。A 多画了 3 条看不见的棱，C 有一个方向短了 1 个间隔。"
+            },
+            "wrong": [
+              {
+                "when": "hidden-edge-drawn",
+                "say": {
+                  "en": "A also draws the three edges at the back. From this side they cannot be seen.",
+                  "zh": "A 把后面的 3 条棱也画出来了，从这边是看不见的。"
+                },
+                "sample": "a"
+              },
+              {
+                "when": "edge-length-wrong",
+                "say": {
+                  "en": "One way in C is only 1 space long. A cube has the same length every way.",
+                  "zh": "C 有一个方向只有 1 个间隔。正方体每个方向都一样长。"
+                },
+                "sample": "c"
+              }
+            ]
+          }
+        },
+        {
+          "id": "id-how-many-cubes",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              3,
+              2,
+              2
+            ],
+            "paper": "iso"
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "text": {
+                "en": "7 cubes",
+                "zh": "7 块"
+              },
+              "misconception": "dimensions-added"
+            },
+            {
+              "id": "b",
+              "correct": false,
+              "text": {
+                "en": "10 cubes",
+                "zh": "10 块"
+              },
+              "misconception": "visible-only"
+            },
+            {
+              "id": "c",
+              "correct": true,
+              "text": {
+                "en": "12 cubes",
+                "zh": "12 块"
+              }
+            }
+          ],
+          "prompt": {
+            "en": "This cuboid is solid. How many unit cubes is it made of?",
+            "zh": "这个长方体是实心的。它由几个单位立方体组成？"
+          },
+          "guide": {
+            "en": "Read the length, breadth and height in spaces. Then count one layer.",
+            "zh": "先数出长、宽、高各几个间隔，再数一层有几块。"
+          },
+          "hints": [
+            {
+              "en": "It is 3 long, 2 wide and 2 high.",
+              "zh": "它长 3、宽 2、高 2。"
+            },
+            {
+              "en": "One layer has 6 cubes.",
+              "zh": "一层有 6 块。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 6 cubes in each layer, 2 layers: 12.",
+              "zh": "对。每层 6 块，一共 2 层：12 块。"
+            },
+            "fallback": {
+              "en": "Not yet. Count the cubes in one layer, then count the layers.",
+              "zh": "还没对。先数一层有几块，再数有几层。"
+            },
+            "reveal": {
+              "en": "3 × 2 = 6 cubes in a layer, and 2 layers: 12 cubes.",
+              "zh": "一层 3 × 2 = 6 块，一共 2 层：12 块。"
+            },
+            "wrong": [
+              {
+                "when": "visible-only",
+                "say": {
+                  "en": "10 is how many you would see from here. 2 more are hidden at the back.",
+                  "zh": "10 是从这边看得见的块数。后面还藏着 2 块。"
+                },
+                "sample": "b"
+              },
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "3 + 2 + 2 adds three edges. Count the cubes in a layer, then the layers.",
+                  "zh": "3 + 2 + 2 是三条棱加起来。先数一层几块，再数几层。"
+                },
+                "sample": "a"
+              }
+            ]
+          }
+        }
+      ],
+      "keyFacts": [
+        {
+          "en": "Upright edges stay upright. The others follow the slanted dot lines.",
+          "zh": "竖的棱画竖直，别的棱沿着斜的点线画。"
+        },
+        {
+          "en": "Count spaces, not dots.",
+          "zh": "数间隔，不数点。"
+        },
+        {
+          "en": "Hidden edges are not drawn.",
+          "zh": "看不见的棱不画。"
+        }
+      ]
+    },
+    {
+      "id": "cuboid-volume",
+      "lo": [
+        "p5-volume-2-4"
+      ],
+      "limits": {
+        "maxVolume": 8000
+      },
+      "beats": [
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              4,
+              3,
+              1
+            ],
+            "dims": true
+          },
+          "caption": {
+            "en": "The bottom layer is 4 cubes long and 3 cubes wide, so it has 4 × 3 = 12 cubes, counted like the area of a rectangle.",
+            "zh": "底层长 4 块、宽 3 块，所以有 4 × 3 = 12 块，和数长方形的面积一样。"
+          },
+          "equation": "4 × 3 = 12"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              4,
+              3,
+              3
+            ],
+            "dims": true,
+            "tone": {
+              "layer-2": "signal",
+              "layer-3": "signal"
+            }
+          },
+          "caption": {
+            "en": "Stack 2 more layers of 12. There are 3 layers, so 12 × 3 = 36 cubes.",
+            "zh": "再叠两层，每层 12 块。一共 3 层：12 × 3 = 36 块。"
+          },
+          "equation": "12 × 3 = 36",
+          "move": "layer"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              4,
+              3,
+              3
+            ],
+            "unit": "cm",
+            "dims": true,
+            "seams": false
+          },
+          "caption": {
+            "en": "So the volume of a cuboid is length × breadth × height. With edges in cm: 4 × 3 × 3 = {u:36 cm3}. Any order of multiplying gives the same answer.",
+            "zh": "所以长方体的体积 = 长 × 宽 × 高。棱长用 cm：4 × 3 × 3 = {u:36 cm3}。先乘哪两个都一样。"
+          },
+          "equation": "4 × 3 × 3 = {u:36 cm3}",
+          "move": "shade"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              4,
+              3,
+              3
+            ],
+            "unit": "cm",
+            "dims": true,
+            "tone": {
+              "layer-1": "hot"
+            }
+          },
+          "caption": {
+            "en": "Adding the edges gives 10, which is only a length. 12 is one layer. The volume counts every layer: {u:36 cm3}.",
+            "zh": "把三条棱加起来是 10，那只是长度。12 只是一层。体积要把每一层都算上：{u:36 cm3}。"
+          },
+          "words": {
+            "en": "4 × 3 × 3, not 4 + 3 + 3",
+            "zh": "4 × 3 × 3，不是 4 + 3 + 3"
+          },
+          "move": "cross"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "size": [
+              5,
+              5,
+              5
+            ],
+            "unit": "cm",
+            "dims": "5 cm",
+            "seams": false
+          },
+          "caption": {
+            "en": "A cube has three equal edges. A {u:5 cm} cube has a volume of 5 × 5 × 5 = {u:125 cm3}, not 5 × 3 = 15.",
+            "zh": "正方体三条棱一样长。棱长 {u:5 cm} 的正方体，体积是 5 × 5 × 5 = {u:125 cm3}，不是 5 × 3 = 15。"
+          },
+          "equation": "5 × 5 × 5 = {u:125 cm3}",
+          "move": "morph"
+        }
+      ],
+      "pool": [
+        {
+          "id": "cv-6-5-4",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              6,
+              5,
+              4
+            ],
+            "unit": "cm",
+            "dims": true,
+            "seams": false
+          },
+          "form": "measure",
+          "answer": 120,
+          "vol": {
+            "ask": "volume"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "Find the volume of this cuboid.",
+            "zh": "求这个长方体的体积。"
+          },
+          "guide": {
+            "en": "Think of cubes of {u:1 cm3}. How many are in one layer? How many layers?",
+            "zh": "想象里面摆满 {u:1 cm3} 的小方块。一层有几块？有几层？"
+          },
+          "hints": [
+            {
+              "en": "Volume = length × breadth × height.",
+              "zh": "体积 = 长 × 宽 × 高。"
+            },
+            {
+              "en": "One layer is 6 × 5 = 30.",
+              "zh": "一层是 6 × 5 = 30。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 6 × 5 × 4 = {u:120 cm3}.",
+              "zh": "对。6 × 5 × 4 = {u:120 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Multiply the length, the breadth and the height. Then check the unit.",
+              "zh": "还没对。把长、宽、高乘起来，再看看单位。"
+            },
+            "reveal": {
+              "en": "One layer is 6 × 5 = 30. 4 layers: 30 × 4 = 120, so {u:120 cm3}.",
+              "zh": "一层是 6 × 5 = 30，一共 4 层：30 × 4 = 120，体积是 {u:120 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "6 + 5 + 4 is only the length of three edges. One layer has 6 × 5 cubes, and there are 4 layers.",
+                  "zh": "6 + 5 + 4 只是三条棱的长度。一层有 6 × 5 块，一共 4 层。"
+                },
+                "sample": "15 cm3"
+              },
+              {
+                "when": "one-layer-only",
+                "say": {
+                  "en": "30 is one layer. The cuboid is 4 layers high.",
+                  "zh": "30 是一层的块数。这个长方体有 4 层高。"
+                },
+                "sample": "30 cm3"
+              },
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                  "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+                },
+                "sample": "120 cm2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cv-10-8-3",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              10,
+              8,
+              3
+            ],
+            "unit": "cm",
+            "dims": true,
+            "seams": false
+          },
+          "form": "measure",
+          "answer": 240,
+          "vol": {
+            "ask": "volume"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "Find the volume of this cuboid.",
+            "zh": "求这个长方体的体积。"
+          },
+          "guide": {
+            "en": "Think of cubes of {u:1 cm3}. How many are in one layer? How many layers?",
+            "zh": "想象里面摆满 {u:1 cm3} 的小方块。一层有几块？有几层？"
+          },
+          "hints": [
+            {
+              "en": "Volume = length × breadth × height.",
+              "zh": "体积 = 长 × 宽 × 高。"
+            },
+            {
+              "en": "One layer is 10 × 8 = 80.",
+              "zh": "一层是 10 × 8 = 80。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 10 × 8 × 3 = {u:240 cm3}.",
+              "zh": "对。10 × 8 × 3 = {u:240 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Multiply the length, the breadth and the height. Then check the unit.",
+              "zh": "还没对。把长、宽、高乘起来，再看看单位。"
+            },
+            "reveal": {
+              "en": "One layer is 10 × 8 = 80. 3 layers: 80 × 3 = 240, so {u:240 cm3}.",
+              "zh": "一层是 10 × 8 = 80，一共 3 层：80 × 3 = 240，体积是 {u:240 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "10 + 8 + 3 is only the length of three edges. One layer has 10 × 8 cubes, and there are 3 layers.",
+                  "zh": "10 + 8 + 3 只是三条棱的长度。一层有 10 × 8 块，一共 3 层。"
+                },
+                "sample": "21 cm3"
+              },
+              {
+                "when": "one-layer-only",
+                "say": {
+                  "en": "80 is one layer. The cuboid is 3 layers high.",
+                  "zh": "80 是一层的块数。这个长方体有 3 层高。"
+                },
+                "sample": "80 cm3"
+              },
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                  "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+                },
+                "sample": "240 cm2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cv-12-5-2-m",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              12,
+              5,
+              2
+            ],
+            "unit": "m",
+            "dims": true,
+            "seams": false
+          },
+          "form": "measure",
+          "answer": 120,
+          "vol": {
+            "ask": "volume"
+          },
+          "unit": "m3",
+          "prompt": {
+            "en": "A store room is {u:12 m} long, {u:5 m} wide and {u:2 m} high. Find its volume.",
+            "zh": "一间储藏室长 {u:12 m}、宽 {u:5 m}、高 {u:2 m}。求它的体积。"
+          },
+          "guide": {
+            "en": "Think of cubes of {u:1 m3}. How many are in one layer? How many layers?",
+            "zh": "想象里面摆满 {u:1 m3} 的小方块。一层有几块？有几层？"
+          },
+          "hints": [
+            {
+              "en": "Volume = length × breadth × height.",
+              "zh": "体积 = 长 × 宽 × 高。"
+            },
+            {
+              "en": "One layer is 12 × 5 = 60.",
+              "zh": "一层是 12 × 5 = 60。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 12 × 5 × 2 = {u:120 m3}.",
+              "zh": "对。12 × 5 × 2 = {u:120 m3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Multiply the length, the breadth and the height. Then check the unit.",
+              "zh": "还没对。把长、宽、高乘起来，再看看单位。"
+            },
+            "reveal": {
+              "en": "One layer is 12 × 5 = 60. 2 layers: 60 × 2 = 120, so {u:120 m3}.",
+              "zh": "一层是 12 × 5 = 60，一共 2 层：60 × 2 = 120，体积是 {u:120 m3}。"
+            },
+            "wrong": [
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "12 + 5 + 2 is only the length of three edges. One layer has 12 × 5 cubes, and there are 2 layers.",
+                  "zh": "12 + 5 + 2 只是三条棱的长度。一层有 12 × 5 块，一共 2 层。"
+                },
+                "sample": "19 m3"
+              },
+              {
+                "when": "one-layer-only",
+                "say": {
+                  "en": "60 is one layer. The cuboid is 2 layers high.",
+                  "zh": "60 是一层的块数。这个长方体有 2 层高。"
+                },
+                "sample": "60 m3"
+              },
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "m² measures a flat surface. Space is measured in cubes: m³.",
+                  "zh": "m² 量的是一个平面。空间要用小方块量：m³。"
+                },
+                "sample": "120 m2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cv-cube-3",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              3,
+              3,
+              3
+            ],
+            "unit": "cm",
+            "dims": "3 cm",
+            "seams": false
+          },
+          "form": "measure",
+          "answer": 27,
+          "vol": {
+            "ask": "volume"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "Find the volume of a cube with edges of {u:3 cm}.",
+            "zh": "求棱长 {u:3 cm} 的正方体的体积。"
+          },
+          "guide": {
+            "en": "The length, the breadth and the height of a cube are all the same.",
+            "zh": "正方体的长、宽、高都一样。"
+          },
+          "hints": [
+            {
+              "en": "Volume of a cube = edge × edge × edge.",
+              "zh": "正方体的体积 = 棱长 × 棱长 × 棱长。"
+            },
+            {
+              "en": "One layer is 3 × 3 = 9.",
+              "zh": "一层是 3 × 3 = 9。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 3 × 3 × 3 = {u:27 cm3}.",
+              "zh": "对。3 × 3 × 3 = {u:27 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Multiply the edge by itself, then by itself again.",
+              "zh": "还没对。棱长乘棱长，再乘一次棱长。"
+            },
+            "reveal": {
+              "en": "One layer is 3 × 3 = 9, and there are 3 layers: {u:27 cm3}.",
+              "zh": "一层是 3 × 3 = 9，一共 3 层：{u:27 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "edge-times-three",
+                "say": {
+                  "en": "3 × 3 adds three edges. A cube's volume is 3 × 3 × 3.",
+                  "zh": "3 × 3 是三条棱加起来。正方体的体积是 3 × 3 × 3。"
+                },
+                "sample": "9 cm3"
+              },
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                  "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+                },
+                "sample": "27 cm2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cv-cube-10",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              10,
+              10,
+              10
+            ],
+            "unit": "cm",
+            "dims": "10 cm",
+            "seams": false
+          },
+          "form": "measure",
+          "answer": 1000,
+          "vol": {
+            "ask": "volume"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "Find the volume of a cube with edges of {u:10 cm}.",
+            "zh": "求棱长 {u:10 cm} 的正方体的体积。"
+          },
+          "guide": {
+            "en": "The length, the breadth and the height of a cube are all the same.",
+            "zh": "正方体的长、宽、高都一样。"
+          },
+          "hints": [
+            {
+              "en": "Volume of a cube = edge × edge × edge.",
+              "zh": "正方体的体积 = 棱长 × 棱长 × 棱长。"
+            },
+            {
+              "en": "One layer is 10 × 10 = 100.",
+              "zh": "一层是 10 × 10 = 100。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 10 × 10 × 10 = {u:1000 cm3}.",
+              "zh": "对。10 × 10 × 10 = {u:1000 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Multiply the edge by itself, then by itself again.",
+              "zh": "还没对。棱长乘棱长，再乘一次棱长。"
+            },
+            "reveal": {
+              "en": "One layer is 10 × 10 = 100, and there are 10 layers: {u:1000 cm3}.",
+              "zh": "一层是 10 × 10 = 100，一共 10 层：{u:1000 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "edge-times-three",
+                "say": {
+                  "en": "10 × 3 adds three edges. A cube's volume is 10 × 10 × 10.",
+                  "zh": "10 × 3 是三条棱加起来。正方体的体积是 10 × 10 × 10。"
+                },
+                "sample": "30 cm3"
+              },
+              {
+                "when": "one-layer-only",
+                "say": {
+                  "en": "100 is one layer. The cube is 10 layers high.",
+                  "zh": "100 是一层的块数。这个正方体有 10 层高。"
+                },
+                "sample": "100 cm3"
+              },
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                  "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+                },
+                "sample": "1000 cm2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cv-milk",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              6,
+              6,
+              20
+            ],
+            "unit": "cm",
+            "dims": true,
+            "seams": false
+          },
+          "form": "measure",
+          "answer": 720,
+          "vol": {
+            "ask": "volume"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "A milk carton is a cuboid {u:6 cm} by {u:6 cm} by {u:20 cm}. Find its volume.",
+            "zh": "一个牛奶盒是长方体，长 {u:6 cm}、宽 {u:6 cm}、高 {u:20 cm}。求它的体积。"
+          },
+          "guide": {
+            "en": "Think of cubes of {u:1 cm3}. How many are in one layer? How many layers?",
+            "zh": "想象里面摆满 {u:1 cm3} 的小方块。一层有几块？有几层？"
+          },
+          "hints": [
+            {
+              "en": "Volume = length × breadth × height.",
+              "zh": "体积 = 长 × 宽 × 高。"
+            },
+            {
+              "en": "One layer is 6 × 6 = 36.",
+              "zh": "一层是 6 × 6 = 36。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 6 × 6 × 20 = {u:720 cm3}.",
+              "zh": "对。6 × 6 × 20 = {u:720 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Multiply the length, the breadth and the height. Then check the unit.",
+              "zh": "还没对。把长、宽、高乘起来，再看看单位。"
+            },
+            "reveal": {
+              "en": "One layer is 6 × 6 = 36. 20 layers: 36 × 20 = 720, so {u:720 cm3}.",
+              "zh": "一层是 6 × 6 = 36，一共 20 层：36 × 20 = 720，体积是 {u:720 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "6 + 6 + 20 is only the length of three edges. One layer has 6 × 6 cubes, and there are 20 layers.",
+                  "zh": "6 + 6 + 20 只是三条棱的长度。一层有 6 × 6 块，一共 20 层。"
+                },
+                "sample": "32 cm3"
+              },
+              {
+                "when": "one-layer-only",
+                "say": {
+                  "en": "36 is one layer. The cuboid is 20 layers high.",
+                  "zh": "36 是一层的块数。这个长方体有 20 层高。"
+                },
+                "sample": "36 cm3"
+              },
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                  "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+                },
+                "sample": "720 cm2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cv-build-18",
+          "kind": "build-cubes",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ]
+          },
+          "base": [
+            4,
+            3
+          ],
+          "target": {
+            "count": 18,
+            "cuboid": true,
+            "height": 3
+          },
+          "prompt": {
+            "en": "Build a cuboid with a volume of 18 cubic units that is 3 cubes high.",
+            "zh": "搭一个体积是 18 个单位立方体、3 层高的长方体。"
+          },
+          "guide": {
+            "en": "How many cubes must each of the 3 layers have?",
+            "zh": "3 层里，每层要有几块？"
+          },
+          "hints": [
+            {
+              "en": "18 ÷ 3 = 6 cubes in each layer.",
+              "zh": "18 ÷ 3 = 6，每层 6 块。"
+            },
+            {
+              "en": "Make a bottom layer of 3 × 2, then stack to 3 high.",
+              "zh": "底层摆 3 × 2 块，再叠到 3 层高。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 6 cubes in each layer and 3 layers: 18.",
+              "zh": "对。每层 6 块，一共 3 层：18 块。"
+            },
+            "fallback": {
+              "en": "Not yet. Is every pile 3 high? Are there 18 cubes?",
+              "zh": "还没对。每一摞都是 3 块高吗？够不够 18 块？"
+            },
+            "reveal": {
+              "en": "A bottom layer of 3 × 2 cubes, stacked 3 high: 3 × 2 × 3 = 18.",
+              "zh": "底层 3 × 2 块，叠 3 层：3 × 2 × 3 = 18。"
+            },
+            "wrong": []
+          }
+        },
+        {
+          "id": "cv-same-volume",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              1,
+              1,
+              1
+            ]
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": true,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  2,
+                  3,
+                  4
+                ],
+                "label": {
+                  "en": "2 × 3 × 4",
+                  "zh": "2 × 3 × 4"
+                }
+              }
+            },
+            {
+              "id": "b",
+              "correct": true,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  4,
+                  3,
+                  2
+                ],
+                "label": {
+                  "en": "4 × 3 × 2",
+                  "zh": "4 × 3 × 2"
+                }
+              }
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "size": [
+                  3,
+                  3,
+                  3
+                ],
+                "label": {
+                  "en": "3 × 3 × 3",
+                  "zh": "3 × 3 × 3"
+                }
+              },
+              "misconception": "dimensions-added"
+            }
+          ],
+          "multi": true,
+          "prompt": {
+            "en": "Which two cuboids have the same volume?",
+            "zh": "哪两个长方体的体积一样？"
+          },
+          "guide": {
+            "en": "Multiply the three edges of each one.",
+            "zh": "把每个长方体的三条棱乘起来。"
+          },
+          "hints": [
+            {
+              "en": "The order of multiplying does not matter.",
+              "zh": "先乘哪两个都一样。"
+            },
+            {
+              "en": "2 × 3 × 4 = 24.",
+              "zh": "2 × 3 × 4 = 24。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 2 × 3 × 4 and 4 × 3 × 2 are both 24.",
+              "zh": "对。2 × 3 × 4 和 4 × 3 × 2 都是 24。"
+            },
+            "fallback": {
+              "en": "Not yet. Multiply, do not add.",
+              "zh": "还没对。要乘，不是加。"
+            },
+            "reveal": {
+              "en": "A is 24, B is 24 and C is 27. A and B have the same volume.",
+              "zh": "A 是 24，B 是 24，C 是 27。A 和 B 的体积一样。"
+            },
+            "wrong": [
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "The edges of A and of C both add up to 9, but volume multiplies: 24 and 27.",
+                  "zh": "A 和 C 的三条棱加起来都是 9，可是体积要乘：24 和 27。"
+                },
+                "sample": "a,c"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cv-which-working",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              7,
+              4,
+              2
+            ],
+            "unit": "cm",
+            "dims": true,
+            "seams": false
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "text": {
+                "en": "7 + 4 + 2",
+                "zh": "7 + 4 + 2"
+              },
+              "misconception": "dimensions-added"
+            },
+            {
+              "id": "b",
+              "correct": false,
+              "text": {
+                "en": "7 × 4",
+                "zh": "7 × 4"
+              },
+              "misconception": "one-layer-only"
+            },
+            {
+              "id": "c",
+              "correct": true,
+              "text": {
+                "en": "7 × 4 × 2",
+                "zh": "7 × 4 × 2"
+              }
+            }
+          ],
+          "prompt": {
+            "en": "Which working gives the volume of this cuboid?",
+            "zh": "哪个算式求的是这个长方体的体积？"
+          },
+          "guide": {
+            "en": "One layer is length × breadth. Then count every layer.",
+            "zh": "一层是长 × 宽，再把每一层都算上。"
+          },
+          "hints": [
+            {
+              "en": "The cuboid is 2 layers high.",
+              "zh": "这个长方体有 2 层高。"
+            },
+            {
+              "en": "All three edges are multiplied.",
+              "zh": "三条棱都要乘。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 7 × 4 is one layer, and there are 2 layers.",
+              "zh": "对。7 × 4 是一层，一共 2 层。"
+            },
+            "fallback": {
+              "en": "Not yet. The volume needs all three edges, multiplied.",
+              "zh": "还没对。求体积要把三条棱都乘起来。"
+            },
+            "reveal": {
+              "en": "7 × 4 × 2 = {u:56 cm3}.",
+              "zh": "7 × 4 × 2 = {u:56 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "Adding gives the length of three edges, not the space inside.",
+                  "zh": "加起来是三条棱的长度，不是里面的空间。"
+                },
+                "sample": "a"
+              },
+              {
+                "when": "one-layer-only",
+                "say": {
+                  "en": "7 × 4 is one layer only. There are 2 layers.",
+                  "zh": "7 × 4 只是一层。一共有 2 层。"
+                },
+                "sample": "b"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cv-pencil-box",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "size": [
+              20,
+              8,
+              5
+            ],
+            "unit": "cm",
+            "dims": true,
+            "seams": false
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "text": {
+                "en": "{u:33 cm3}",
+                "zh": "{u:33 cm3}"
+              },
+              "misconception": "dimensions-added"
+            },
+            {
+              "id": "b",
+              "correct": false,
+              "text": {
+                "en": "{u:160 cm3}",
+                "zh": "{u:160 cm3}"
+              },
+              "misconception": "one-layer-only"
+            },
+            {
+              "id": "c",
+              "correct": true,
+              "text": {
+                "en": "{u:800 cm3}",
+                "zh": "{u:800 cm3}"
+              }
+            },
+            {
+              "id": "d",
+              "correct": false,
+              "text": {
+                "en": "{u:800 cm2}",
+                "zh": "{u:800 cm2}"
+              },
+              "misconception": "square-units"
+            }
+          ],
+          "prompt": {
+            "en": "A pencil box is {u:20 cm} long, {u:8 cm} wide and {u:5 cm} high. What is its volume?",
+            "zh": "一个文具盒长 {u:20 cm}、宽 {u:8 cm}、高 {u:5 cm}。它的体积是多少？"
+          },
+          "guide": {
+            "en": "Volume = length × breadth × height.",
+            "zh": "体积 = 长 × 宽 × 高。"
+          },
+          "hints": [
+            {
+              "en": "One layer is 20 × 8 = 160.",
+              "zh": "一层是 20 × 8 = 160。"
+            },
+            {
+              "en": "The box is 5 layers high.",
+              "zh": "盒子有 5 层高。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 20 × 8 × 5 = {u:800 cm3}.",
+              "zh": "对。20 × 8 × 5 = {u:800 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Multiply all three edges, and look at the unit.",
+              "zh": "还没对。三条棱都要乘，再看看单位。"
+            },
+            "reveal": {
+              "en": "20 × 8 = 160 and 160 × 5 = 800, so {u:800 cm3}.",
+              "zh": "20 × 8 = 160，160 × 5 = 800，体积是 {u:800 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "20 + 8 + 5 = 33 adds three lengths. Multiply them.",
+                  "zh": "20 + 8 + 5 = 33 是三条棱加起来。要乘起来。"
+                },
+                "sample": "a"
+              },
+              {
+                "when": "one-layer-only",
+                "say": {
+                  "en": "160 is one layer. The box is 5 layers high.",
+                  "zh": "160 是一层。盒子有 5 层高。"
+                },
+                "sample": "b"
+              },
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures a flat surface. Space is measured in cm³.",
+                  "zh": "cm² 量的是平面。空间用 cm³ 量。"
+                },
+                "sample": "d"
+              }
+            ]
+          }
+        }
+      ],
+      "keyFacts": [
+        {
+          "en": "Volume of a cuboid = length × breadth × height.",
+          "zh": "长方体的体积 = 长 × 宽 × 高。"
+        },
+        {
+          "en": "Volume of a cube = edge × edge × edge.",
+          "zh": "正方体的体积 = 棱长 × 棱长 × 棱长。"
+        },
+        {
+          "en": "The answer is in cubic units.",
+          "zh": "答案用立方单位。"
+        }
+      ]
+    },
+    {
+      "id": "litres-and-cubic-centimetres",
+      "lo": [
+        "p5-volume-2-6",
+        "p3-measurement-1-3",
+        "p5-decimals-1-2"
+      ],
+      "limits": {
+        "maxVolume": 20000
+      },
+      "beats": [
+        {
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                1,
+                1,
+                1
+              ],
+              "water": 1
+            },
+            "unit": "cm",
+            "dims": "1 cm"
+          },
+          "caption": {
+            "en": "A hollow cube of {u:1 cm} holds exactly {u:1 ml} of water. So {u:1 cm3} and {u:1 ml} are the same amount of space.",
+            "zh": "一个 {u:1 cm} 的空心小方块正好装 {u:1 ml} 的水。所以 {u:1 cm3} 和 {u:1 ml} 一样大。"
+          },
+          "equation": "{u:1 cm3} = {u:1 ml}"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                10,
+                10,
+                10
+              ],
+              "water": 10
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "caption": {
+            "en": "A hollow cube with {u:10 cm} edges holds 10 × 10 × 10 = {u:1000 cm3}. Pour in {u:1 l} of water and it is exactly full: {u:1 l} = {u:1000 cm3}.",
+            "zh": "棱长 {u:10 cm} 的空心正方体能装 10 × 10 × 10 = {u:1000 cm3}。倒进 {u:1 l} 水，正好装满：{u:1 l} = {u:1000 cm3}。"
+          },
+          "equation": "10 × 10 × 10 = {u:1000 cm3} = {u:1 l}",
+          "move": "pour"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                25,
+                10,
+                10
+              ],
+              "water": 10
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "caption": {
+            "en": "{u:2500 cm3} of water is {u:2500 ml}, which is {u:2.5 l}, or {u:2 l 500 ml}, as you learnt with decimals.",
+            "zh": "{u:2500 cm3} 的水就是 {u:2500 ml}，也就是 {u:2.5 l}，或者 {u:2 l 500 ml}，和学小数时一样换算。"
+          },
+          "equation": "{u:2500 cm3} = {u:2500 ml} = {u:2.5 l}",
+          "move": "morph"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "set": [
+              {
+                "size": [
+                  10,
+                  1,
+                  1
+                ],
+                "seams": true,
+                "tone": {
+                  "all": "hot"
+                },
+                "label": {
+                  "en": "10 cm³",
+                  "zh": "10 cm³"
+                }
+              },
+              {
+                "size": [
+                  10,
+                  10,
+                  1
+                ],
+                "seams": true,
+                "tone": {
+                  "all": "hot"
+                },
+                "label": {
+                  "en": "100 cm³",
+                  "zh": "100 cm³"
+                }
+              },
+              {
+                "size": [
+                  10,
+                  10,
+                  10
+                ],
+                "seams": true,
+                "label": {
+                  "en": "1000 cm³ = 1 ℓ",
+                  "zh": "1000 cm³ = 1 ℓ"
+                }
+              }
+            ]
+          },
+          "caption": {
+            "en": "{u:1 l} is not 10 or {u:100 cm3}. A row of 10 small cubes is {u:10 cm3}, and one layer of 100 is {u:100 cm3}. It takes 10 layers to make a litre.",
+            "zh": "{u:1 l} 不是 {u:10 cm3}，也不是 {u:100 cm3}。一排 10 块是 {u:10 cm3}，一层 100 块是 {u:100 cm3}，要 10 层才是 1 升。"
+          },
+          "equation": "{u:1 l} = {u:1000 cm3}",
+          "move": "morph"
+        }
+      ],
+      "pool": [
+        {
+          "id": "lc-3-l",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                10,
+                10,
+                30
+              ],
+              "water": 30
+            },
+            "unit": "cm"
+          },
+          "form": "whole",
+          "answer": 3000,
+          "vol": {
+            "ask": "convert",
+            "from": "3 l"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "The tank holds {u:3 l} of water. Write it in cm³.",
+            "zh": "水箱里有 {u:3 l} 水。写成 cm³。"
+          },
+          "guide": {
+            "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+            "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+          },
+          "hints": [
+            {
+              "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            {
+              "en": "{u:3 l} is 3 lots of {u:1000 cm3}.",
+              "zh": "{u:3 l} 是 3 个 {u:1000 cm3}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 3 × 1000 = {u:3000 cm3}.",
+              "zh": "对。3 × 1000 = {u:3000 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. {u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "还没对。{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            "reveal": {
+              "en": "3 × 1000 = 3000, so {u:3 l} = {u:3000 cm3}.",
+              "zh": "3 × 1000 = 3000，所以 {u:3 l} = {u:3000 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "{u:1 l} is {u:1000 cm3}, not 100. Ten layers of 100 small cubes fill a litre.",
+                  "zh": "{u:1 l} 是 {u:1000 cm3}，不是 100。每层 100 块小方块，要 10 层才是 1 升。"
+                },
+                "sample": "300"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lc-450-cm3",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                15,
+                10,
+                5
+              ],
+              "water": 3
+            },
+            "unit": "cm"
+          },
+          "form": "whole",
+          "answer": 450,
+          "vol": {
+            "ask": "convert",
+            "from": "450 cm3"
+          },
+          "unit": "ml",
+          "prompt": {
+            "en": "The tank holds {u:450 cm3} of water. Write it in ml.",
+            "zh": "水箱里有 {u:450 cm3} 水。写成 ml。"
+          },
+          "guide": {
+            "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+            "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+          },
+          "hints": [
+            {
+              "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            {
+              "en": "Each cm³ holds {u:1 ml}.",
+              "zh": "每 {u:1 cm3} 装 {u:1 ml}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. {u:1 cm3} = {u:1 ml}, so the number stays the same.",
+              "zh": "对。{u:1 cm3} = {u:1 ml}，数字不变。"
+            },
+            "fallback": {
+              "en": "Not yet. {u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "还没对。{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            "reveal": {
+              "en": "{u:1 cm3} = {u:1 ml}, so {u:450 cm3} = {u:450 ml}.",
+              "zh": "{u:1 cm3} = {u:1 ml}，所以 {u:450 cm3} = {u:450 ml}。"
+            },
+            "wrong": [
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "{u:1 cm3} holds exactly {u:1 ml}, so nothing is multiplied or divided.",
+                  "zh": "{u:1 cm3} 正好装 {u:1 ml}，不用乘也不用除。"
+                },
+                "sample": "45"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lc-1-5-l",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                15,
+                10,
+                12
+              ],
+              "water": 10
+            },
+            "unit": "cm"
+          },
+          "form": "whole",
+          "answer": 1500,
+          "vol": {
+            "ask": "convert",
+            "from": "1.5 l"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "The tank holds {u:1.5 l} of water. Write it in cm³.",
+            "zh": "水箱里有 {u:1.5 l} 水。写成 cm³。"
+          },
+          "guide": {
+            "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+            "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+          },
+          "hints": [
+            {
+              "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            {
+              "en": "{u:1 l} is {u:1000 cm3}, and {u:0.5 l} is {u:500 cm3}.",
+              "zh": "{u:1 l} 是 {u:1000 cm3}，{u:0.5 l} 是 {u:500 cm3}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 1.5 × 1000 = {u:1500 cm3}.",
+              "zh": "对。1.5 × 1000 = {u:1500 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. {u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "还没对。{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            "reveal": {
+              "en": "1.5 × 1000 = 1500, so {u:1.5 l} = {u:1500 cm3}.",
+              "zh": "1.5 × 1000 = 1500，所以 {u:1.5 l} = {u:1500 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "{u:1 l} is {u:1000 cm3}, not 100. Ten layers of 100 small cubes fill a litre.",
+                  "zh": "{u:1 l} 是 {u:1000 cm3}，不是 100。每层 100 块小方块，要 10 层才是 1 升。"
+                },
+                "sample": "150"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lc-4-l-200-ml",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                21,
+                20,
+                12
+              ],
+              "water": 10
+            },
+            "unit": "cm"
+          },
+          "form": "whole",
+          "answer": 4200,
+          "vol": {
+            "ask": "convert",
+            "from": "4 l 200 ml"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "The tank holds {u:4 l 200 ml} of water. Write it in cm³.",
+            "zh": "水箱里有 {u:4 l 200 ml} 水。写成 cm³。"
+          },
+          "guide": {
+            "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+            "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+          },
+          "hints": [
+            {
+              "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            {
+              "en": "{u:4 l} is {u:4000 cm3}, and {u:200 ml} is {u:200 cm3}.",
+              "zh": "{u:4 l} 是 {u:4000 cm3}，{u:200 ml} 是 {u:200 cm3}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 4000 + 200 = {u:4200 cm3}.",
+              "zh": "对。4000 + 200 = {u:4200 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. {u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "还没对。{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            "reveal": {
+              "en": "4000 + 200 = 4200, so {u:4 l 200 ml} = {u:4200 cm3}.",
+              "zh": "4000 + 200 = 4200，所以 {u:4 l 200 ml} = {u:4200 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "{u:1 l} is {u:1000 cm3}, not 100. Ten layers of 100 small cubes fill a litre.",
+                  "zh": "{u:1 l} 是 {u:1000 cm3}，不是 100。每层 100 块小方块，要 10 层才是 1 升。"
+                },
+                "sample": "420"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lc-6000-cm3",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                30,
+                20,
+                12
+              ],
+              "water": 10
+            },
+            "unit": "cm"
+          },
+          "form": "decimal",
+          "answer": "6",
+          "vol": {
+            "ask": "convert",
+            "from": "6000 cm3"
+          },
+          "unit": "l",
+          "prompt": {
+            "en": "The tank holds {u:6000 cm3} of water. Write it in litres.",
+            "zh": "水箱里有 {u:6000 cm3} 水。写成升。"
+          },
+          "guide": {
+            "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+            "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+          },
+          "hints": [
+            {
+              "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            {
+              "en": "How many lots of {u:1000 cm3} are in {u:6000 cm3}?",
+              "zh": "{u:6000 cm3} 里有几个 {u:1000 cm3}？"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 6000 ÷ 1000 = {u:6 l}.",
+              "zh": "对。6000 ÷ 1000 = {u:6 l}。"
+            },
+            "fallback": {
+              "en": "Not yet. {u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "还没对。{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            "reveal": {
+              "en": "6000 ÷ 1000 = 6, so {u:6000 cm3} = {u:6 l}.",
+              "zh": "6000 ÷ 1000 = 6，所以 {u:6000 cm3} = {u:6 l}。"
+            },
+            "wrong": [
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "{u:1 l} is {u:1000 cm3}, not 100. Ten layers of 100 small cubes fill a litre.",
+                  "zh": "{u:1 l} 是 {u:1000 cm3}，不是 100。每层 100 块小方块，要 10 层才是 1 升。"
+                },
+                "sample": "60"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lc-2750-cm3",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                25,
+                11,
+                12
+              ],
+              "water": 10
+            },
+            "unit": "cm"
+          },
+          "form": "compound",
+          "answer": "2 l 750 ml",
+          "vol": {
+            "ask": "convert",
+            "from": "2750 cm3"
+          },
+          "prompt": {
+            "en": "The tank holds {u:2750 cm3} of water. Write it in ℓ and ml.",
+            "zh": "水箱里有 {u:2750 cm3} 水。写成几 ℓ 几 ml。"
+          },
+          "guide": {
+            "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+            "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+          },
+          "hints": [
+            {
+              "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            {
+              "en": "Take out as many lots of 1000 as you can. What is left is ml.",
+              "zh": "先取出几个 1000，剩下的就是 ml。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 2 lots of {u:1000 cm3}, and {u:750 cm3} left over.",
+              "zh": "对。2 个 {u:1000 cm3}，还剩 {u:750 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. {u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "还没对。{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            "reveal": {
+              "en": "{u:2000 cm3} is {u:2 l} and {u:750 cm3} is {u:750 ml}: {u:2 l 750 ml}.",
+              "zh": "{u:2000 cm3} 是 {u:2 l}，{u:750 cm3} 是 {u:750 ml}：{u:2 l 750 ml}。"
+            },
+            "wrong": [
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "That makes {u:1 l} only {u:100 cm3}. {u:1 l} is {u:1000 cm3}: how many thousands are in 2750?",
+                  "zh": "这样 {u:1 l} 就只有 {u:100 cm3} 了。{u:1 l} 是 {u:1000 cm3}：2750 里有几个一千？"
+                },
+                "sample": "27,50"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lc-3500-cm3",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                35,
+                10,
+                12
+              ],
+              "water": 10
+            },
+            "unit": "cm"
+          },
+          "form": "decimal",
+          "answer": "3.5",
+          "vol": {
+            "ask": "convert",
+            "from": "3500 cm3"
+          },
+          "unit": "l",
+          "prompt": {
+            "en": "The tank holds {u:3500 cm3} of water. Write it in litres.",
+            "zh": "水箱里有 {u:3500 cm3} 水。写成升。"
+          },
+          "guide": {
+            "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+            "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+          },
+          "hints": [
+            {
+              "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            {
+              "en": "{u:3000 cm3} is {u:3 l}. What part of a litre is {u:500 cm3}?",
+              "zh": "{u:3000 cm3} 是 {u:3 l}。{u:500 cm3} 是一升的几分之几？"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 3500 ÷ 1000 = {u:3.5 l}.",
+              "zh": "对。3500 ÷ 1000 = {u:3.5 l}。"
+            },
+            "fallback": {
+              "en": "Not yet. {u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+              "zh": "还没对。{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+            },
+            "reveal": {
+              "en": "3500 ÷ 1000 = 3.5, so {u:3500 cm3} = {u:3.5 l}.",
+              "zh": "3500 ÷ 1000 = 3.5，所以 {u:3500 cm3} = {u:3.5 l}。"
+            },
+            "wrong": [
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "{u:1 l} is {u:1000 cm3}, not 100. Ten layers of 100 small cubes fill a litre.",
+                  "zh": "{u:1 l} 是 {u:1000 cm3}，不是 100。每层 100 块小方块，要 10 层才是 1 升。"
+                },
+                "sample": "35"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lc-holds-1-litre",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                10,
+                10,
+                10
+              ]
+            },
+            "unit": "cm"
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "tank": {
+                  "size": [
+                    10,
+                    10,
+                    1
+                  ]
+                },
+                "unit": "cm",
+                "label": {
+                  "en": "10 × 10 × 1",
+                  "zh": "10 × 10 × 1"
+                }
+              },
+              "misconception": "unit-factor-wrong"
+            },
+            {
+              "id": "b",
+              "correct": true,
+              "model": {
+                "kind": "cubes",
+                "tank": {
+                  "size": [
+                    10,
+                    10,
+                    10
+                  ]
+                },
+                "unit": "cm",
+                "label": {
+                  "en": "10 × 10 × 10",
+                  "zh": "10 × 10 × 10"
+                }
+              }
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "model": {
+                "kind": "cubes",
+                "tank": {
+                  "size": [
+                    10,
+                    10,
+                    5
+                  ]
+                },
+                "unit": "cm",
+                "label": {
+                  "en": "10 × 10 × 5",
+                  "zh": "10 × 10 × 5"
+                }
+              }
+            }
+          ],
+          "prompt": {
+            "en": "Which box holds exactly {u:1 l} of water? The edges are in cm.",
+            "zh": "哪个盒子正好装 {u:1 l} 水？棱长的单位都是 cm。"
+          },
+          "guide": {
+            "en": "{u:1 l} is {u:1000 cm3}. Multiply the three edges.",
+            "zh": "{u:1 l} 是 {u:1000 cm3}。把三条棱乘起来。"
+          },
+          "hints": [
+            {
+              "en": "10 × 10 is one layer of {u:100 cm3}.",
+              "zh": "10 × 10 是一层，{u:100 cm3}。"
+            },
+            {
+              "en": "How many layers of 100 make 1000?",
+              "zh": "几层 100 才是 1000？"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 10 × 10 × 10 = {u:1000 cm3} = {u:1 l}.",
+              "zh": "对。10 × 10 × 10 = {u:1000 cm3} = {u:1 l}。"
+            },
+            "fallback": {
+              "en": "Not yet. Work out the volume of each box in cm³.",
+              "zh": "还没对。算出每个盒子的体积是多少 cm³。"
+            },
+            "reveal": {
+              "en": "B holds {u:1000 cm3}, which is {u:1 l}. A holds {u:100 cm3} and C holds {u:500 cm3}.",
+              "zh": "B 装 {u:1000 cm3}，就是 {u:1 l}。A 装 {u:100 cm3}，C 装 {u:500 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "A holds 10 × 10 × 1 = {u:100 cm3}. That is 1 layer; a litre needs 10.",
+                  "zh": "A 装 10 × 10 × 1 = {u:100 cm3}，只是 1 层。1 升要 10 层。"
+                },
+                "sample": "a"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lc-500-ml",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                10,
+                10,
+                10
+              ]
+            },
+            "unit": "cm",
+            "label": {
+              "en": "This box holds 1 ℓ.",
+              "zh": "这个盒子装 1 ℓ。"
+            }
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "text": {
+                "en": "{u:10 cm} × {u:5 cm} × {u:1 cm}",
+                "zh": "{u:10 cm} × {u:5 cm} × {u:1 cm}"
+              },
+              "misconception": "unit-factor-wrong"
+            },
+            {
+              "id": "b",
+              "correct": false,
+              "text": {
+                "en": "{u:5 cm} × {u:5 cm} × {u:5 cm}",
+                "zh": "{u:5 cm} × {u:5 cm} × {u:5 cm}"
+              }
+            },
+            {
+              "id": "c",
+              "correct": true,
+              "text": {
+                "en": "{u:10 cm} × {u:10 cm} × {u:5 cm}",
+                "zh": "{u:10 cm} × {u:10 cm} × {u:5 cm}"
+              }
+            }
+          ],
+          "prompt": {
+            "en": "A bottle has {u:500 ml} of water. Which box can take all of it?",
+            "zh": "一瓶水有 {u:500 ml}。哪个盒子装得下全部的水？"
+          },
+          "guide": {
+            "en": "{u:500 ml} is {u:500 cm3}. Find the volume of each box.",
+            "zh": "{u:500 ml} 就是 {u:500 cm3}。算出每个盒子的体积。"
+          },
+          "hints": [
+            {
+              "en": "Multiply the three edges of each box.",
+              "zh": "把每个盒子的三条棱乘起来。"
+            },
+            {
+              "en": "The box must hold at least {u:500 cm3}.",
+              "zh": "盒子至少要装得下 {u:500 cm3}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 10 × 10 × 5 = {u:500 cm3}, just enough for {u:500 ml}.",
+              "zh": "对。10 × 10 × 5 = {u:500 cm3}，正好装下 {u:500 ml}。"
+            },
+            "fallback": {
+              "en": "Not yet. Find the volume of the box in cm³ and compare it with 500.",
+              "zh": "还没对。算出盒子的体积是多少 cm³，再和 500 比。"
+            },
+            "reveal": {
+              "en": "The box {u:10 cm} × {u:10 cm} × {u:5 cm} holds {u:500 cm3} = {u:500 ml}. The others hold {u:50 cm3} and {u:125 cm3}.",
+              "zh": "{u:10 cm} × {u:10 cm} × {u:5 cm} 的盒子装 {u:500 cm3} = {u:500 ml}。另外两个只装 {u:50 cm3} 和 {u:125 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "10 × 5 × 1 = {u:50 cm3}, which is only {u:50 ml}. {u:1 cm3} is {u:1 ml}.",
+                  "zh": "10 × 5 × 1 = {u:50 cm3}，只有 {u:50 ml}。{u:1 cm3} 就是 {u:1 ml}。"
+                },
+                "sample": "a"
+              }
+            ]
+          }
+        }
+      ],
+      "keyFacts": [
+        {
+          "en": "{u:1 cm3} = {u:1 ml}.",
+          "zh": "{u:1 cm3} = {u:1 ml}。"
+        },
+        {
+          "en": "{u:1000 cm3} = {u:1 l}.",
+          "zh": "{u:1000 cm3} = {u:1 l}。"
+        },
+        {
+          "en": "A cube with edges of {u:10 cm} holds 1 litre.",
+          "zh": "棱长 {u:10 cm} 的正方体装 1 升。"
+        }
+      ]
+    },
+    {
+      "id": "water-in-a-tank",
+      "lo": [
+        "p5-volume-2-5",
+        "p5-volume-2-6"
+      ],
+      "limits": {
+        "maxVolume": 200000
+      },
+      "beats": [
+        {
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                30,
+                20,
+                25
+              ],
+              "water": 10
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "caption": {
+            "en": "This tank is {u:30 cm} long, {u:20 cm} wide and {u:25 cm} high. The water in it is a cuboid too, only {u:10 cm} deep: 30 × 20 × 10 = {u:6000 cm3}.",
+            "zh": "这个水箱长 {u:30 cm}、宽 {u:20 cm}、高 {u:25 cm}。里面的水也是长方体，只有 {u:10 cm} 深：30 × 20 × 10 = {u:6000 cm3}。"
+          },
+          "equation": "30 × 20 × 10 = {u:6000 cm3}"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                30,
+                20,
+                25
+              ],
+              "water": 10
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "caption": {
+            "en": "{u:1000 cm3} is {u:1 l}, so {u:6000 cm3} of water is {u:6 l}.",
+            "zh": "{u:1000 cm3} 是 {u:1 l}，所以 {u:6000 cm3} 的水是 {u:6 l}。"
+          },
+          "equation": "{u:6000 cm3} = {u:6 l}"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                30,
+                20,
+                25
+              ],
+              "water": 10,
+              "full": true
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "caption": {
+            "en": "Use the depth of the water, not the height of the tank. 30 × 20 × 25 would be the water in a full tank.",
+            "zh": "用水的深度，不是水箱的高度。30 × 20 × 25 是水箱装满时的水。"
+          },
+          "words": {
+            "en": "30 × 20 × 10, not 30 × 20 × 25",
+            "zh": "30 × 20 × 10，不是 30 × 20 × 25"
+          },
+          "move": "cross"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                30,
+                20,
+                25
+              ],
+              "water": 10,
+              "empty": true
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "caption": {
+            "en": "How much more water fills the tank? The empty part above the water is 25 − 10 = {u:15 cm} high: 30 × 20 × 15 = {u:9000 cm3}, or {u:9 l}.",
+            "zh": "还要倒多少水才满？水上面空的部分高 25 − 10 = {u:15 cm}：30 × 20 × 15 = {u:9000 cm3}，也就是 {u:9 l}。"
+          },
+          "equation": "30 × 20 × 15 = {u:9000 cm3} = {u:9 l}",
+          "move": "shade"
+        },
+        {
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                40,
+                25,
+                32
+              ],
+              "water": "3/4"
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "caption": {
+            "en": "A tank {u:32 cm} high is {3/4} full, so the water is {3/4} of 32 = {u:24 cm} deep. The water is 40 × 25 × 24 = {u:24000 cm3}, which is {u:24 l}.",
+            "zh": "{u:32 cm} 高的水箱装了 {3/4} 满，水深是 32 的 {3/4}，{u:24 cm}。水是 40 × 25 × 24 = {u:24000 cm3}，就是 {u:24 l}。"
+          },
+          "equation": "{3/4} × 32 = 24 · 40 × 25 × 24 = {u:24000 cm3} = {u:24 l}",
+          "move": "pour"
+        }
+      ],
+      "pool": [
+        {
+          "id": "wt-50-30-12",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                50,
+                30,
+                20
+              ],
+              "water": 12
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "form": "whole",
+          "answer": 18000,
+          "vol": {
+            "ask": "water"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "Find the volume of the water in this tank.",
+            "zh": "求这个水箱里水的体积。"
+          },
+          "guide": {
+            "en": "The water is a cuboid: as long and as wide as the tank, and as high as the water is deep.",
+            "zh": "水是一个长方体：长和宽跟水箱一样，高是水的深度。"
+          },
+          "hints": [
+            {
+              "en": "Use the depth of the water, not the height of the tank.",
+              "zh": "用水的深度，不是水箱的高度。"
+            },
+            {
+              "en": "The water is {u:50 cm} by {u:30 cm} by {u:12 cm}.",
+              "zh": "水长 {u:50 cm}、宽 {u:30 cm}、高 {u:12 cm}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 50 × 30 × 12 = {u:18000 cm3}.",
+              "zh": "对。50 × 30 × 12 = {u:18000 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Use the depth of the water, not the height of the tank. Then check the unit.",
+              "zh": "还没对。用水的深度，不是水箱的高度。再看看单位。"
+            },
+            "reveal": {
+              "en": "50 × 30 × 12 = 18000, so the water is {u:18000 cm3}.",
+              "zh": "50 × 30 × 12 = 18000，水有 {u:18000 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "tank-height-used",
+                "say": {
+                  "en": "The water is only {u:12 cm} deep. {u:20 cm} is the height of the tank.",
+                  "zh": "水只有 {u:12 cm} 深。{u:20 cm} 是水箱的高。"
+                },
+                "sample": "30000"
+              },
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "50 + 30 + 12 adds three lengths. Multiply them to find the space the water fills.",
+                  "zh": "50 + 30 + 12 是三个长度加起来。要乘起来才是水占的空间。"
+                },
+                "sample": "92"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wt-40-20-15",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                40,
+                20,
+                32
+              ],
+              "water": 15
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "form": "decimal",
+          "answer": "12",
+          "vol": {
+            "ask": "water"
+          },
+          "unit": "l",
+          "prompt": {
+            "en": "How many litres of water are in this tank?",
+            "zh": "这个水箱里有多少升水？"
+          },
+          "guide": {
+            "en": "The water is a cuboid: as long and as wide as the tank, and as high as the water is deep.",
+            "zh": "水是一个长方体：长和宽跟水箱一样，高是水的深度。"
+          },
+          "hints": [
+            {
+              "en": "Use the depth of the water, not the height of the tank.",
+              "zh": "用水的深度，不是水箱的高度。"
+            },
+            {
+              "en": "The water is {u:40 cm} by {u:20 cm} by {u:15 cm}.",
+              "zh": "水长 {u:40 cm}、宽 {u:20 cm}、高 {u:15 cm}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 40 × 20 × 15 = {u:12000 cm3}, which is {u:12 l}.",
+              "zh": "对。40 × 20 × 15 = {u:12000 cm3}，就是 {u:12 l}。"
+            },
+            "fallback": {
+              "en": "Not yet. Use the depth of the water, not the height of the tank. Then check the unit.",
+              "zh": "还没对。用水的深度，不是水箱的高度。再看看单位。"
+            },
+            "reveal": {
+              "en": "40 × 20 × 15 = 12000, so the water is {u:12000 cm3} = {u:12 l}.",
+              "zh": "40 × 20 × 15 = 12000，水有 {u:12000 cm3} = {u:12 l}。"
+            },
+            "wrong": [
+              {
+                "when": "tank-height-used",
+                "say": {
+                  "en": "The water is only {u:15 cm} deep. {u:32 cm} is the height of the tank.",
+                  "zh": "水只有 {u:15 cm} 深。{u:32 cm} 是水箱的高。"
+                },
+                "sample": "25.6"
+              },
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "{u:1 l} is {u:1000 cm3}. Divide the number of cm³ by 1000.",
+                  "zh": "{u:1 l} 是 {u:1000 cm3}。把 cm³ 的数除以 1000。"
+                },
+                "sample": "12000"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wt-25-20-14",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                25,
+                20,
+                20
+              ],
+              "water": 14
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "form": "measure",
+          "answer": 7000,
+          "vol": {
+            "ask": "water"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "A fish tank is {u:25 cm} long, {u:20 cm} wide and {u:20 cm} high. The water is {u:14 cm} deep. Find the volume of the water.",
+            "zh": "鱼缸长 {u:25 cm}、宽 {u:20 cm}、高 {u:20 cm}，水深 {u:14 cm}。求水的体积。"
+          },
+          "guide": {
+            "en": "The water is a cuboid: as long and as wide as the tank, and as high as the water is deep.",
+            "zh": "水是一个长方体：长和宽跟水箱一样，高是水的深度。"
+          },
+          "hints": [
+            {
+              "en": "Use the depth of the water, not the height of the tank.",
+              "zh": "用水的深度，不是水箱的高度。"
+            },
+            {
+              "en": "The water is {u:25 cm} by {u:20 cm} by {u:14 cm}.",
+              "zh": "水长 {u:25 cm}、宽 {u:20 cm}、高 {u:14 cm}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 25 × 20 × 14 = {u:7000 cm3}.",
+              "zh": "对。25 × 20 × 14 = {u:7000 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Use the depth of the water, not the height of the tank. Then check the unit.",
+              "zh": "还没对。用水的深度，不是水箱的高度。再看看单位。"
+            },
+            "reveal": {
+              "en": "25 × 20 × 14 = 7000, so the water is {u:7000 cm3}.",
+              "zh": "25 × 20 × 14 = 7000，水有 {u:7000 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "tank-height-used",
+                "say": {
+                  "en": "The water is only {u:14 cm} deep. {u:20 cm} is the height of the tank.",
+                  "zh": "水只有 {u:14 cm} 深。{u:20 cm} 是水箱的高。"
+                },
+                "sample": "10000 cm3"
+              },
+              {
+                "when": "one-layer-only",
+                "say": {
+                  "en": "500 is one layer, {u:1 cm} deep. The water is {u:14 cm} deep.",
+                  "zh": "500 是 {u:1 cm} 深的一层。水有 {u:14 cm} 深。"
+                },
+                "sample": "500 cm3"
+              },
+              {
+                "when": "square-units",
+                "say": {
+                  "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                  "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+                },
+                "sample": "7000 cm2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wt-60-30-25",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                60,
+                30,
+                40
+              ],
+              "water": 25
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "form": "decimal",
+          "answer": "45",
+          "vol": {
+            "ask": "water"
+          },
+          "unit": "l",
+          "prompt": {
+            "en": "A tank is {u:60 cm} by {u:30 cm} by {u:40 cm}. The water is {u:25 cm} deep. How many litres of water are in it?",
+            "zh": "水箱长 {u:60 cm}、宽 {u:30 cm}、高 {u:40 cm}，水深 {u:25 cm}。水箱里有多少升水？"
+          },
+          "guide": {
+            "en": "The water is a cuboid: as long and as wide as the tank, and as high as the water is deep.",
+            "zh": "水是一个长方体：长和宽跟水箱一样，高是水的深度。"
+          },
+          "hints": [
+            {
+              "en": "Use the depth of the water, not the height of the tank.",
+              "zh": "用水的深度，不是水箱的高度。"
+            },
+            {
+              "en": "The water is {u:60 cm} by {u:30 cm} by {u:25 cm}.",
+              "zh": "水长 {u:60 cm}、宽 {u:30 cm}、高 {u:25 cm}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 60 × 30 × 25 = {u:45000 cm3}, which is {u:45 l}.",
+              "zh": "对。60 × 30 × 25 = {u:45000 cm3}，就是 {u:45 l}。"
+            },
+            "fallback": {
+              "en": "Not yet. Use the depth of the water, not the height of the tank. Then check the unit.",
+              "zh": "还没对。用水的深度，不是水箱的高度。再看看单位。"
+            },
+            "reveal": {
+              "en": "60 × 30 × 25 = 45000, so the water is {u:45000 cm3} = {u:45 l}.",
+              "zh": "60 × 30 × 25 = 45000，水有 {u:45000 cm3} = {u:45 l}。"
+            },
+            "wrong": [
+              {
+                "when": "tank-height-used",
+                "say": {
+                  "en": "The water is only {u:25 cm} deep. {u:40 cm} is the height of the tank.",
+                  "zh": "水只有 {u:25 cm} 深。{u:40 cm} 是水箱的高。"
+                },
+                "sample": "72"
+              },
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "{u:1 l} is {u:1000 cm3}. Divide the number of cm³ by 1000.",
+                  "zh": "{u:1 l} 是 {u:1000 cm3}。把 cm³ 的数除以 1000。"
+                },
+                "sample": "4.5"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wt-25-15-10",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                25,
+                15,
+                20
+              ],
+              "water": 10
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "form": "compound",
+          "answer": "3 l 750 ml",
+          "vol": {
+            "ask": "water"
+          },
+          "prompt": {
+            "en": "How much water is in this tank? Write it in ℓ and ml.",
+            "zh": "这个水箱里有多少水？写成几 ℓ 几 ml。"
+          },
+          "guide": {
+            "en": "The water is a cuboid: as long and as wide as the tank, and as high as the water is deep.",
+            "zh": "水是一个长方体：长和宽跟水箱一样，高是水的深度。"
+          },
+          "hints": [
+            {
+              "en": "Use the depth of the water, not the height of the tank.",
+              "zh": "用水的深度，不是水箱的高度。"
+            },
+            {
+              "en": "The water is {u:25 cm} by {u:15 cm} by {u:10 cm}.",
+              "zh": "水长 {u:25 cm}、宽 {u:15 cm}、高 {u:10 cm}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 25 × 15 × 10 = {u:3750 cm3}: {u:3 l 750 ml}.",
+              "zh": "对。25 × 15 × 10 = {u:3750 cm3}：{u:3 l 750 ml}。"
+            },
+            "fallback": {
+              "en": "Not yet. Use the depth of the water, not the height of the tank. Then check the unit.",
+              "zh": "还没对。用水的深度，不是水箱的高度。再看看单位。"
+            },
+            "reveal": {
+              "en": "25 × 15 × 10 = 3750, so the water is {u:3 l 750 ml}.",
+              "zh": "25 × 15 × 10 = 3750，水有 {u:3 l 750 ml}。"
+            },
+            "wrong": [
+              {
+                "when": "tank-height-used",
+                "say": {
+                  "en": "The water is only {u:10 cm} deep. {u:20 cm} is the height of the tank.",
+                  "zh": "水只有 {u:10 cm} 深。{u:20 cm} 是水箱的高。"
+                },
+                "sample": "7,500"
+              },
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "3750 has 3 thousands, not 37. {u:1 l} is {u:1000 cm3}.",
+                  "zh": "3750 里有 3 个一千，不是 37 个。{u:1 l} 是 {u:1000 cm3}。"
+                },
+                "sample": "37,50"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wt-fill-40-25",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                40,
+                25,
+                20
+              ],
+              "water": 8
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "form": "decimal",
+          "answer": "12",
+          "vol": {
+            "ask": "fill"
+          },
+          "unit": "l",
+          "prompt": {
+            "en": "How many more litres of water will fill this tank?",
+            "zh": "还要倒多少升水，这个水箱才满？"
+          },
+          "guide": {
+            "en": "Look at the empty part above the water. How high is it?",
+            "zh": "看水面上方空的部分：它有多高？"
+          },
+          "hints": [
+            {
+              "en": "The empty part is 20 − 8 = {u:12 cm} high.",
+              "zh": "空的部分高 20 − 8 = {u:12 cm}。"
+            },
+            {
+              "en": "It is {u:40 cm} by {u:25 cm} by {u:12 cm}.",
+              "zh": "它长 {u:40 cm}、宽 {u:25 cm}、高 {u:12 cm}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 40 × 25 × 12 = {u:12000 cm3}, which is {u:12 l}.",
+              "zh": "对。40 × 25 × 12 = {u:12000 cm3}，就是 {u:12 l}。"
+            },
+            "fallback": {
+              "en": "Not yet. Find the height of the empty part first.",
+              "zh": "还没对。先求空的部分有多高。"
+            },
+            "reveal": {
+              "en": "20 − 8 = {u:12 cm} is empty: 40 × 25 × 12 = {u:12000 cm3} = {u:12 l}.",
+              "zh": "空的部分高 20 − 8 = {u:12 cm}：40 × 25 × 12 = {u:12000 cm3} = {u:12 l}。"
+            },
+            "wrong": [
+              {
+                "when": "filled-not-empty",
+                "say": {
+                  "en": "{u:8 l} is the water already in the tank. Work out the empty part above it.",
+                  "zh": "{u:8 l} 是水箱里已经有的水。要算的是上面空的部分。"
+                },
+                "sample": "8"
+              },
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "{u:1 l} is {u:1000 cm3}. Divide the number of cm³ by 1000.",
+                  "zh": "{u:1 l} 是 {u:1000 cm3}。把 cm³ 的数除以 1000。"
+                },
+                "sample": "12000"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wt-fill-50-20",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                50,
+                20,
+                30
+              ],
+              "water": 21
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "form": "whole",
+          "answer": 9000,
+          "vol": {
+            "ask": "fill"
+          },
+          "unit": "cm3",
+          "prompt": {
+            "en": "The water is {u:21 cm} deep. How much more water will fill the tank?",
+            "zh": "水深 {u:21 cm}。还要倒多少水，水箱才满？"
+          },
+          "guide": {
+            "en": "Look at the empty part above the water. How high is it?",
+            "zh": "看水面上方空的部分：它有多高？"
+          },
+          "hints": [
+            {
+              "en": "The empty part is 30 − 21 = {u:9 cm} high.",
+              "zh": "空的部分高 30 − 21 = {u:9 cm}。"
+            },
+            {
+              "en": "It is {u:50 cm} by {u:20 cm} by {u:9 cm}.",
+              "zh": "它长 {u:50 cm}、宽 {u:20 cm}、高 {u:9 cm}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. 50 × 20 × 9 = {u:9000 cm3}.",
+              "zh": "对。50 × 20 × 9 = {u:9000 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Find the height of the empty part first.",
+              "zh": "还没对。先求空的部分有多高。"
+            },
+            "reveal": {
+              "en": "30 − 21 = {u:9 cm} is empty: 50 × 20 × 9 = {u:9000 cm3}.",
+              "zh": "空的部分高 30 − 21 = {u:9 cm}：50 × 20 × 9 = {u:9000 cm3}。"
+            },
+            "wrong": [
+              {
+                "when": "filled-not-empty",
+                "say": {
+                  "en": "{u:21000 cm3} is the water already in the tank. Work out the empty part above it.",
+                  "zh": "{u:21000 cm3} 是水箱里已经有的水。要算的是上面空的部分。"
+                },
+                "sample": "21000"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wt-half-full",
+          "kind": "input",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                30,
+                20,
+                20
+              ],
+              "water": "1/2"
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "form": "decimal",
+          "answer": "6",
+          "vol": {
+            "ask": "water"
+          },
+          "unit": "l",
+          "prompt": {
+            "en": "A tank {u:30 cm} by {u:20 cm} by {u:20 cm} is {1/2} full. How many litres of water are in it?",
+            "zh": "水箱长 {u:30 cm}、宽 {u:20 cm}、高 {u:20 cm}，装了 {1/2} 满。水有多少升？"
+          },
+          "guide": {
+            "en": "First find how deep the water is.",
+            "zh": "先求水有多深。"
+          },
+          "hints": [
+            {
+              "en": "{1/2} of {u:20 cm} is {u:10 cm}.",
+              "zh": "{u:20 cm} 的 {1/2} 是 {u:10 cm}。"
+            },
+            {
+              "en": "The water is {u:30 cm} by {u:20 cm} by {u:10 cm}.",
+              "zh": "水长 {u:30 cm}、宽 {u:20 cm}、高 {u:10 cm}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. The water is {u:10 cm} deep: 30 × 20 × 10 = {u:6000 cm3} = {u:6 l}.",
+              "zh": "对。水深 {u:10 cm}：30 × 20 × 10 = {u:6000 cm3} = {u:6 l}。"
+            },
+            "fallback": {
+              "en": "Not yet. Find the depth of the water first, then multiply.",
+              "zh": "还没对。先求水的深度，再乘。"
+            },
+            "reveal": {
+              "en": "{1/2} of 20 is 10. 30 × 20 × 10 = {u:6000 cm3}, which is {u:6 l}.",
+              "zh": "20 的 {1/2} 是 10。30 × 20 × 10 = {u:6000 cm3}，就是 {u:6 l}。"
+            },
+            "wrong": [
+              {
+                "when": "tank-height-used",
+                "say": {
+                  "en": "{u:12 l} would fill the whole tank. It is only {1/2} full.",
+                  "zh": "{u:12 l} 是整个水箱装满的水。它只装了 {1/2}。"
+                },
+                "sample": "12"
+              },
+              {
+                "when": "unit-factor-wrong",
+                "say": {
+                  "en": "{u:1 l} is {u:1000 cm3}. Divide the number of cm³ by 1000.",
+                  "zh": "{u:1 l} 是 {u:1000 cm3}。把 cm³ 的数除以 1000。"
+                },
+                "sample": "6000"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wt-which-working",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "tank": {
+              "size": [
+                45,
+                30,
+                25
+              ],
+              "water": 10
+            },
+            "unit": "cm",
+            "dims": true
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "text": {
+                "en": "45 × 30 × 25",
+                "zh": "45 × 30 × 25"
+              },
+              "misconception": "tank-height-used"
+            },
+            {
+              "id": "b",
+              "correct": true,
+              "text": {
+                "en": "45 × 30 × 10",
+                "zh": "45 × 30 × 10"
+              }
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "text": {
+                "en": "45 + 30 + 10",
+                "zh": "45 + 30 + 10"
+              },
+              "misconception": "dimensions-added"
+            }
+          ],
+          "prompt": {
+            "en": "Which working gives the volume of the water?",
+            "zh": "哪个算式求的是水的体积？"
+          },
+          "guide": {
+            "en": "Use the depth of the water, not the height of the tank.",
+            "zh": "用水的深度，不是水箱的高度。"
+          },
+          "hints": [
+            {
+              "en": "Find the depth of the water on the drawing.",
+              "zh": "在图上找出水的深度。"
+            },
+            {
+              "en": "The water is {u:10 cm} deep. The tank is {u:25 cm} high.",
+              "zh": "水深 {u:10 cm}，水箱高 {u:25 cm}。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. Length × breadth × depth of the water.",
+              "zh": "对。长 × 宽 × 水深。"
+            },
+            "fallback": {
+              "en": "Not yet. Which three lengths belong to the water?",
+              "zh": "还没对。哪三个长度是水的？"
+            },
+            "reveal": {
+              "en": "45 × 30 × 10: the water is {u:10 cm} deep.",
+              "zh": "45 × 30 × 10：水深是 {u:10 cm}。"
+            },
+            "wrong": [
+              {
+                "when": "tank-height-used",
+                "say": {
+                  "en": "{u:25 cm} is the height of the tank. The water is only {u:10 cm} deep.",
+                  "zh": "{u:25 cm} 是水箱的高。水只有 {u:10 cm} 深。"
+                },
+                "sample": "a"
+              },
+              {
+                "when": "dimensions-added",
+                "say": {
+                  "en": "Adding gives a length. Multiply to find the space the water fills.",
+                  "zh": "加起来得到的是长度。要乘起来才是水占的空间。"
+                },
+                "sample": "c"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wt-more-water",
+          "kind": "choose",
+          "model": {
+            "kind": "cubes",
+            "pair": [
+              {
+                "tank": {
+                  "size": [
+                    20,
+                    20,
+                    30
+                  ],
+                  "water": 12
+                },
+                "unit": "cm",
+                "dims": true,
+                "label": {
+                  "en": "Tank A",
+                  "zh": "水箱 A"
+                }
+              },
+              {
+                "tank": {
+                  "size": [
+                    30,
+                    20,
+                    20
+                  ],
+                  "water": 10
+                },
+                "unit": "cm",
+                "dims": true,
+                "label": {
+                  "en": "Tank B",
+                  "zh": "水箱 B"
+                }
+              }
+            ]
+          },
+          "options": [
+            {
+              "id": "a",
+              "correct": false,
+              "text": {
+                "en": "Tank A",
+                "zh": "水箱 A"
+              }
+            },
+            {
+              "id": "b",
+              "correct": true,
+              "text": {
+                "en": "Tank B",
+                "zh": "水箱 B"
+              }
+            },
+            {
+              "id": "c",
+              "correct": false,
+              "text": {
+                "en": "The same",
+                "zh": "一样多"
+              },
+              "misconception": "tank-height-used"
+            }
+          ],
+          "prompt": {
+            "en": "Which tank has more water in it?",
+            "zh": "哪个水箱里的水多？"
+          },
+          "guide": {
+            "en": "Work out length × breadth × depth of the water for each tank.",
+            "zh": "每个水箱都算一算：长 × 宽 × 水深。"
+          },
+          "hints": [
+            {
+              "en": "Tank A: 20 × 20 × 12.",
+              "zh": "水箱 A：20 × 20 × 12。"
+            },
+            {
+              "en": "Tank B: 30 × 20 × 10.",
+              "zh": "水箱 B：30 × 20 × 10。"
+            }
+          ],
+          "feedback": {
+            "correct": {
+              "en": "Yes. A has {u:4800 cm3} and B has {u:6000 cm3}.",
+              "zh": "对。A 有 {u:4800 cm3}，B 有 {u:6000 cm3}。"
+            },
+            "fallback": {
+              "en": "Not yet. Deeper does not always mean more. Multiply all three lengths.",
+              "zh": "还没对。水深不一定就多。三个长度都要乘。"
+            },
+            "reveal": {
+              "en": "A: 20 × 20 × 12 = {u:4800 cm3}. B: 30 × 20 × 10 = {u:6000 cm3}. B has more.",
+              "zh": "A：20 × 20 × 12 = {u:4800 cm3}。B：30 × 20 × 10 = {u:6000 cm3}。B 的水多。"
+            },
+            "wrong": [
+              {
+                "when": "tank-height-used",
+                "say": {
+                  "en": "Full, both tanks would hold {u:12000 cm3}. Use the depth of the water in each one.",
+                  "zh": "装满时两个水箱都是 {u:12000 cm3}。要用各自的水深来算。"
+                },
+                "sample": "c"
+              }
+            ]
+          }
+        }
+      ],
+      "keyFacts": [
+        {
+          "en": "The water in a tank is a cuboid: tank length × tank breadth × water depth.",
+          "zh": "水箱里的水是长方体：水箱的长 × 宽 × 水深。"
+        },
+        {
+          "en": "To fill the tank up, use the empty height.",
+          "zh": "求还要多少水才满，用空的那段高度。"
+        },
+        {
+          "en": "{u:1000 cm3} = {u:1 l}.",
+          "zh": "{u:1000 cm3} = {u:1 l}。"
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "q1-count-3-3-2",
+      "revisit": [
+        "unit-cubes"
+      ],
+      "task": {
+        "id": "q1-count-3-3-2",
+        "kind": "input",
+        "model": {
+          "kind": "cubes",
+          "size": [
+            3,
+            3,
+            2
+          ]
+        },
+        "form": "whole",
+        "answer": 18,
+        "vol": {
+          "ask": "count"
+        },
+        "prompt": {
+          "en": "How many unit cubes make this solid?",
+          "zh": "这个立体由几个单位立方体组成？"
+        },
+        "guide": {
+          "en": "Count the cubes in one layer, then count the layers.",
+          "zh": "先数一层有几块，再数有几层。"
+        },
+        "hints": [
+          {
+            "en": "One layer has 3 rows of 3.",
+            "zh": "一层有 3 排，每排 3 块。"
+          }
+        ],
+        "feedback": {
+          "correct": {
+            "en": "Yes. 2 layers of 9: 18.",
+            "zh": "对。2 层，每层 9 块：18 块。"
+          },
+          "fallback": {
+            "en": "Not yet. Count the cubes in one layer, then count the layers.",
+            "zh": "还没对。先数一层有几块，再数有几层。"
+          },
+          "reveal": {
+            "en": "Each layer has 3 × 3 = 9 cubes. There are 2 layers: 18 cubes.",
+            "zh": "每层 3 × 3 = 9 块，一共 2 层：18 块。"
+          },
+          "wrong": [
+            {
+              "when": "visible-only",
+              "say": {
+                "en": "14 is what you can see. 4 cubes are hidden in the bottom layer: 9 + 9 = 18.",
+                "zh": "看得见的是 14 块。底层还藏着 4 块：9 + 9 = 18。"
+              },
+              "sample": "14"
+            },
+            {
+              "when": "faces-counted",
+              "say": {
+                "en": "You counted the squares you can see, not the cubes. Each layer has 9 cubes.",
+                "zh": "你数的是看得见的小正方形，不是方块。每层有 9 块。"
+              },
+              "sample": "21"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "q2-build-12",
+      "revisit": [
+        "unit-cubes"
+      ],
+      "task": {
+        "id": "q2-build-12",
+        "kind": "build-cubes",
+        "model": {
+          "kind": "cubes",
+          "size": [
+            1,
+            1,
+            1
+          ]
+        },
+        "base": [
+          4,
+          3
+        ],
+        "target": {
+          "count": 12,
+          "cuboid": true,
+          "height": 2
+        },
+        "prompt": {
+          "en": "Build a cuboid with a volume of 12 cubic units that is 2 cubes high.",
+          "zh": "搭一个体积是 12 个单位立方体、2 层高的长方体。"
+        },
+        "guide": {
+          "en": "Share the 12 cubes into 2 equal layers.",
+          "zh": "把 12 块平均分成 2 层。"
+        },
+        "hints": [
+          {
+            "en": "12 ÷ 2 = 6 cubes in each layer.",
+            "zh": "12 ÷ 2 = 6，每层 6 块。"
+          }
+        ],
+        "feedback": {
+          "correct": {
+            "en": "Yes. 6 cubes in each layer and 2 layers: 12.",
+            "zh": "对。每层 6 块，一共 2 层：12 块。"
+          },
+          "fallback": {
+            "en": "Not yet. Every pile must be 2 high, with 12 cubes in all.",
+            "zh": "还没对。每一摞都要 2 块高，一共 12 块。"
+          },
+          "reveal": {
+            "en": "A bottom layer of 3 × 2 cubes, stacked 2 high.",
+            "zh": "底层 3 × 2 块，叠 2 层。"
+          },
+          "wrong": []
+        }
+      }
+    },
+    {
+      "id": "q3-draw-3-2-2",
+      "revisit": [
+        "isometric-drawing"
+      ],
+      "task": {
+        "id": "q3-draw-3-2-2",
+        "kind": "draw-iso",
+        "model": {
+          "kind": "cubes",
+          "size": [
+            3,
+            2,
+            2
+          ],
+          "paper": "iso"
+        },
+        "paper": [
+          8,
+          6
+        ],
+        "solid": [
+          3,
+          2,
+          2
+        ],
+        "at": [
+          4,
+          0
+        ],
+        "given": [
+          "up",
+          "low-left",
+          "low-right",
+          "top-right",
+          "up-right"
+        ],
+        "prompt": {
+          "en": "Complete the drawing of a cuboid {u:3 cm} long, {u:2 cm} wide and {u:2 cm} high.",
+          "zh": "补全一个长 {u:3 cm}、宽 {u:2 cm}、高 {u:2 cm} 的长方体。"
+        },
+        "guide": {
+          "en": "Follow the dots. Parallel edges stay parallel and have the same length.",
+          "zh": "沿着点来画。平行的棱画出来也平行，而且一样长。"
+        },
+        "hints": [
+          {
+            "en": "Tap a dot where an edge starts, then the dot where it ends.",
+            "zh": "点一下棱开始的那个点，再点它结束的点。"
+          }
+        ],
+        "feedback": {
+          "correct": {
+            "en": "Yes. Nine edges can be seen, and they are all there.",
+            "zh": "对。看得见的 9 条棱都画好了。"
+          },
+          "fallback": {
+            "en": "Not yet. Look for a corner where an edge is missing. Compare its length with the edge beside it.",
+            "zh": "还没对。找一找哪个角还缺一条棱，再和旁边平行的棱比一比长短。"
+          },
+          "reveal": {
+            "en": "The dashed lines finish the drawing: nine edges, and none of the three hidden ones.",
+            "zh": "虚线把图补全了：一共 9 条棱，看不见的 3 条不画。"
+          },
+          "wrong": [
+            {
+              "when": "edge-length-wrong",
+              "say": {
+                "en": "This edge should be 3 units long: count 3 spaces between dots, not 3 dots.",
+                "zh": "这条棱长 3，要数 3 个点间隔，不是数 3 个点。"
+              },
+              "sample": "edges:top-left-1,up-left,back-left,back-right"
+            },
+            {
+              "when": "hidden-edge-drawn",
+              "say": {
+                "en": "From this side you cannot see the three edges at the back, so they are not drawn.",
+                "zh": "从这边看不到后面那三条棱，所以不画。"
+              },
+              "sample": "edges:all,hidden"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "q4-unit-of-volume",
+      "revisit": [
+        "cubic-units"
+      ],
+      "task": {
+        "id": "q4-unit-of-volume",
+        "kind": "choose",
+        "model": {
+          "kind": "cubes",
+          "size": [
+            10,
+            8,
+            3
+          ],
+          "unit": "cm",
+          "seams": false
+        },
+        "options": [
+          {
+            "id": "a",
+            "correct": false,
+            "text": {
+              "en": "{u:240 cm}",
+              "zh": "{u:240 cm}"
+            }
+          },
+          {
+            "id": "b",
+            "correct": false,
+            "text": {
+              "en": "{u:240 cm2}",
+              "zh": "{u:240 cm2}"
+            },
+            "misconception": "square-units"
+          },
+          {
+            "id": "c",
+            "correct": true,
+            "text": {
+              "en": "{u:240 cm3}",
+              "zh": "{u:240 cm3}"
+            }
+          }
+        ],
+        "prompt": {
+          "en": "Which of these is the volume of a box?",
+          "zh": "哪一个是盒子的体积？"
+        },
+        "guide": {
+          "en": "Volume is measured in cubic units.",
+          "zh": "体积用立方单位量。"
+        },
+        "hints": [
+          {
+            "en": "Look for the unit with a small 3.",
+            "zh": "找右上角带小 3 的单位。"
+          }
+        ],
+        "feedback": {
+          "correct": {
+            "en": "Yes. cm³ counts cubes, so it measures volume.",
+            "zh": "对。cm³ 数的是小方块，量的是体积。"
+          },
+          "fallback": {
+            "en": "Not yet. Which unit counts small cubes?",
+            "zh": "还没对。哪个单位数的是小方块？"
+          },
+          "reveal": {
+            "en": "{u:240 cm3} is a volume. {u:240 cm2} is an area and {u:240 cm} is a length.",
+            "zh": "{u:240 cm3} 是体积。{u:240 cm2} 是面积，{u:240 cm} 是长度。"
+          },
+          "wrong": [
+            {
+              "when": "square-units",
+              "say": {
+                "en": "{u:240 cm2} is an area: a flat surface. Volume is in cm³.",
+                "zh": "{u:240 cm2} 是面积，量的是平面。体积用 cm³。"
+              },
+              "sample": "b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "q5-cuboid-8-5-3",
+      "revisit": [
+        "cuboid-volume"
+      ],
+      "task": {
+        "id": "q5-cuboid-8-5-3",
+        "kind": "input",
+        "model": {
+          "kind": "cubes",
+          "size": [
+            8,
+            5,
+            3
+          ],
+          "unit": "cm",
+          "dims": true,
+          "seams": false
+        },
+        "form": "measure",
+        "answer": 120,
+        "vol": {
+          "ask": "volume"
+        },
+        "unit": "cm3",
+        "prompt": {
+          "en": "Find the volume of a cuboid {u:8 cm} long, {u:5 cm} wide and {u:3 cm} high.",
+          "zh": "求长 {u:8 cm}、宽 {u:5 cm}、高 {u:3 cm} 的长方体的体积。"
+        },
+        "guide": {
+          "en": "Think of cubes of {u:1 cm3}. How many are in one layer? How many layers?",
+          "zh": "想象里面摆满 {u:1 cm3} 的小方块。一层有几块？有几层？"
+        },
+        "hints": [
+          {
+            "en": "Volume = length × breadth × height.",
+            "zh": "体积 = 长 × 宽 × 高。"
+          }
+        ],
+        "feedback": {
+          "correct": {
+            "en": "Yes. 8 × 5 × 3 = {u:120 cm3}.",
+            "zh": "对。8 × 5 × 3 = {u:120 cm3}。"
+          },
+          "fallback": {
+            "en": "Not yet. Multiply the length, the breadth and the height. Then check the unit.",
+            "zh": "还没对。把长、宽、高乘起来，再看看单位。"
+          },
+          "reveal": {
+            "en": "One layer is 8 × 5 = 40. 3 layers: 40 × 3 = 120, so {u:120 cm3}.",
+            "zh": "一层是 8 × 5 = 40，一共 3 层：40 × 3 = 120，体积是 {u:120 cm3}。"
+          },
+          "wrong": [
+            {
+              "when": "dimensions-added",
+              "say": {
+                "en": "8 + 5 + 3 is only the length of three edges. One layer has 8 × 5 cubes, and there are 3 layers.",
+                "zh": "8 + 5 + 3 只是三条棱的长度。一层有 8 × 5 块，一共 3 层。"
+              },
+              "sample": "16 cm3"
+            },
+            {
+              "when": "one-layer-only",
+              "say": {
+                "en": "40 is one layer. The cuboid is 3 layers high.",
+                "zh": "40 是一层的块数。这个长方体有 3 层高。"
+              },
+              "sample": "40 cm3"
+            },
+            {
+              "when": "square-units",
+              "say": {
+                "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+              },
+              "sample": "120 cm2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "q6-cube-6",
+      "revisit": [
+        "cuboid-volume"
+      ],
+      "task": {
+        "id": "q6-cube-6",
+        "kind": "input",
+        "model": {
+          "kind": "cubes",
+          "size": [
+            6,
+            6,
+            6
+          ],
+          "unit": "cm",
+          "dims": "6 cm",
+          "seams": false
+        },
+        "form": "measure",
+        "answer": 216,
+        "vol": {
+          "ask": "volume"
+        },
+        "unit": "cm3",
+        "prompt": {
+          "en": "Find the volume of a cube with edges of {u:6 cm}.",
+          "zh": "求棱长 {u:6 cm} 的正方体的体积。"
+        },
+        "guide": {
+          "en": "The length, the breadth and the height of a cube are all the same.",
+          "zh": "正方体的长、宽、高都一样。"
+        },
+        "hints": [
+          {
+            "en": "Volume of a cube = edge × edge × edge.",
+            "zh": "正方体的体积 = 棱长 × 棱长 × 棱长。"
+          }
+        ],
+        "feedback": {
+          "correct": {
+            "en": "Yes. 6 × 6 × 6 = {u:216 cm3}.",
+            "zh": "对。6 × 6 × 6 = {u:216 cm3}。"
+          },
+          "fallback": {
+            "en": "Not yet. Multiply the edge by itself, then by itself again.",
+            "zh": "还没对。棱长乘棱长，再乘一次棱长。"
+          },
+          "reveal": {
+            "en": "One layer is 6 × 6 = 36, and there are 6 layers: {u:216 cm3}.",
+            "zh": "一层是 6 × 6 = 36，一共 6 层：{u:216 cm3}。"
+          },
+          "wrong": [
+            {
+              "when": "edge-times-three",
+              "say": {
+                "en": "6 × 3 adds three edges. A cube's volume is 6 × 6 × 6.",
+                "zh": "6 × 3 是三条棱加起来。正方体的体积是 6 × 6 × 6。"
+              },
+              "sample": "18 cm3"
+            },
+            {
+              "when": "one-layer-only",
+              "say": {
+                "en": "36 is one layer. The cube is 6 layers high.",
+                "zh": "36 是一层的块数。这个正方体有 6 层高。"
+              },
+              "sample": "36 cm3"
+            },
+            {
+              "when": "square-units",
+              "say": {
+                "en": "cm² measures a flat surface. Space is measured in cubes: cm³.",
+                "zh": "cm² 量的是一个平面。空间要用小方块量：cm³。"
+              },
+              "sample": "216 cm2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "q7-litres-to-cm3",
+      "revisit": [
+        "litres-and-cubic-centimetres"
+      ],
+      "task": {
+        "id": "q7-litres-to-cm3",
+        "kind": "input",
+        "model": {
+          "kind": "cubes",
+          "tank": {
+            "size": [
+              20,
+              15,
+              10
+            ],
+            "water": 8
+          },
+          "unit": "cm"
+        },
+        "form": "whole",
+        "answer": 2400,
+        "vol": {
+          "ask": "convert",
+          "from": "2.4 l"
+        },
+        "unit": "cm3",
+        "prompt": {
+          "en": "The tank holds {u:2.4 l} of water. Write it in cm³.",
+          "zh": "水箱里有 {u:2.4 l} 水。写成 cm³。"
+        },
+        "guide": {
+          "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+          "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+        },
+        "hints": [
+          {
+            "en": "{u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+            "zh": "{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+          }
+        ],
+        "feedback": {
+          "correct": {
+            "en": "Yes. 2.4 × 1000 = {u:2400 cm3}.",
+            "zh": "对。2.4 × 1000 = {u:2400 cm3}。"
+          },
+          "fallback": {
+            "en": "Not yet. {u:1 l} is {u:1000 cm3}, and {u:1 cm3} is {u:1 ml}.",
+            "zh": "还没对。{u:1 l} 是 {u:1000 cm3}，{u:1 cm3} 是 {u:1 ml}。"
+          },
+          "reveal": {
+            "en": "2.4 × 1000 = 2400, so {u:2.4 l} = {u:2400 cm3}.",
+            "zh": "2.4 × 1000 = 2400，所以 {u:2.4 l} = {u:2400 cm3}。"
+          },
+          "wrong": [
+            {
+              "when": "unit-factor-wrong",
+              "say": {
+                "en": "{u:1 l} is {u:1000 cm3}, not 100. Ten layers of 100 small cubes fill a litre.",
+                "zh": "{u:1 l} 是 {u:1000 cm3}，不是 100。每层 100 块小方块，要 10 层才是 1 升。"
+              },
+              "sample": "240"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "q8-tank-litres",
+      "revisit": [
+        "water-in-a-tank"
+      ],
+      "task": {
+        "id": "q8-tank-litres",
+        "kind": "input",
+        "model": {
+          "kind": "cubes",
+          "tank": {
+            "size": [
+              50,
+              40,
+              30
+            ],
+            "water": 20
+          },
+          "unit": "cm",
+          "dims": true
+        },
+        "form": "decimal",
+        "answer": "40",
+        "vol": {
+          "ask": "water"
+        },
+        "unit": "l",
+        "prompt": {
+          "en": "A tank {u:50 cm} by {u:40 cm} by {u:30 cm} has water {u:20 cm} deep. How many litres of water are in it?",
+          "zh": "水箱长 {u:50 cm}、宽 {u:40 cm}、高 {u:30 cm}，水深 {u:20 cm}。水箱里有多少升水？"
+        },
+        "guide": {
+          "en": "The water is a cuboid: as long and as wide as the tank, and as high as the water is deep.",
+          "zh": "水是一个长方体：长和宽跟水箱一样，高是水的深度。"
+        },
+        "hints": [
+          {
+            "en": "Use the depth of the water, not the height of the tank.",
+            "zh": "用水的深度，不是水箱的高度。"
+          }
+        ],
+        "feedback": {
+          "correct": {
+            "en": "Yes. 50 × 40 × 20 = {u:40000 cm3}, which is {u:40 l}.",
+            "zh": "对。50 × 40 × 20 = {u:40000 cm3}，就是 {u:40 l}。"
+          },
+          "fallback": {
+            "en": "Not yet. Use the depth of the water, not the height of the tank. Then check the unit.",
+            "zh": "还没对。用水的深度，不是水箱的高度。再看看单位。"
+          },
+          "reveal": {
+            "en": "50 × 40 × 20 = 40000, so the water is {u:40000 cm3} = {u:40 l}.",
+            "zh": "50 × 40 × 20 = 40000，水有 {u:40000 cm3} = {u:40 l}。"
+          },
+          "wrong": [
+            {
+              "when": "tank-height-used",
+              "say": {
+                "en": "The water is only {u:20 cm} deep. {u:30 cm} is the height of the tank.",
+                "zh": "水只有 {u:20 cm} 深。{u:30 cm} 是水箱的高。"
+              },
+              "sample": "60"
+            },
+            {
+              "when": "unit-factor-wrong",
+              "say": {
+                "en": "{u:1 l} is {u:1000 cm3}. Divide the number of cm³ by 1000.",
+                "zh": "{u:1 l} 是 {u:1000 cm3}。把 cm³ 的数除以 1000。"
+              },
+              "sample": "40000"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

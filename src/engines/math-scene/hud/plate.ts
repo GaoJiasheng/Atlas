@@ -34,6 +34,8 @@ import { asksName } from './cards/SolidCard';
 import { angleItems, armsOf, kindOf } from '../lib/angle';
 import { angleSpecOf, drawnSegment, drawnSize, isAngleModel, laidRow } from '../lib/angle-tasks';
 import { cardAngle } from '../lib/angle-description';
+import { cubeCount, layerCount } from '../lib/cubes';
+import { cubeItems, isCubesModel } from '../lib/volume-kind';
 
 const dash = '—';
 
@@ -325,5 +327,36 @@ export function anglePlateRows(m: Model, task: Task | null, state: TaskState | n
   rows.push({ key: 'math.plate.turn', value: turn, on: true });
   const row = task?.kind === 'measure-angle' && state ? laidRow(task, state) : task?.kind === 'draw-angle' && state?.aprot ? (task.open === 'ccw' ? 'inner' : 'outer') : spec.protractor?.row;
   rows.push({ key: 'math.plate.scale', value: degrees && row ? row.toLocaleUpperCase('en') : dash });
+  return rows;
+}
+
+/**
+ * Rows for unit cubes and tanks (docs/81 §3.5): MODEL CUBES (TANK, DOT PAPER) · VIEW ISO · LAYERS · CUBES, or the UNIT
+ * when the edges have one. A check to count keeps the count `?` until it is done; a solid being built shows the child's.
+ */
+export function cubePlateRows(m: Model, task: Task | null, state: TaskState | null, done: boolean): PlateRow[] | null {
+  if (!isCubesModel(m)) return null;
+  const s = cubeItems(m)[0]!;
+  const several = !!m.pair || !!m.set;
+  const rows: PlateRow[] = [
+    { key: 'math.plate.model', value: s.tank ? 'TANK' : s.paper || task?.kind === 'draw-iso' ? 'DOT PAPER' : 'CUBES' },
+    { key: 'math.plate.view', value: 'ISO' },
+  ];
+  if (task?.kind === 'build-cubes' && state) {
+    rows.push({ key: 'math.plate.layers', value: String(Math.max(0, ...state.cheights)) });
+    rows.push({ key: 'math.plate.cubes', value: String(state.cheights.reduce((a, b) => a + b, 0)), on: true });
+    return rows;
+  }
+  if (task?.kind === 'draw-iso' && state) {
+    rows.push({ key: 'math.plate.line', value: String(state.isegs.length), on: true });
+    return rows;
+  }
+  if (s.tank || s.unit) {
+    rows.push({ key: 'math.plate.unit', value: s.unit === 'm' ? 'm³' : 'cm³', on: true });
+    return rows;
+  }
+  const open = !!task && !done;
+  rows.push({ key: 'math.plate.layers', value: several ? dash : open ? '?' : String(layerCount(s)) });
+  rows.push({ key: 'math.plate.cubes', value: several ? dash : open ? '?' : String(cubeCount(s) ?? dash), on: true });
   return rows;
 }

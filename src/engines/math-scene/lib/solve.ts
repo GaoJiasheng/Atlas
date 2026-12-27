@@ -25,6 +25,7 @@ import { formatQty, isQty, parseQuantity } from './value';
 import { netSample, netSolveModel } from './net-tasks';
 import { angleSample, angleSolveModel } from './angle-tasks';
 import { dataSample, dataSolve } from './data-tasks';
+import { cubeSample, cubeSolveModel } from './cube-tasks';
 import { symSample, symSolveModel } from './symmetry-tasks';
 
 const range = (from: number, count: number) => Array.from({ length: count }, (_, i) => from + i);
@@ -138,6 +139,7 @@ export function solve(task: Task): Action[] {
   if (data) return data as Action[];
   const sym = symSolveModel(task);
   if (sym) return sym as Action[];
+  if (task.kind === 'build-cubes' || task.kind === 'draw-iso') return cubeSolveModel(task) as Action[];
   switch (task.kind) {
     case 'shade': {
       const free = range(0, start.parts * start.wholes).filter((i) => !start.given.includes(i));
@@ -354,6 +356,8 @@ export function sampleState(task: Task, sample: string): TaskState | null {
   if (angle !== undefined) return angle;
   const sym = symSample(task, start, sample, (from, moves) => apply(task, moves as Action[], from));
   if (sym !== undefined) return sym;
+  const cubes = cubeSample(task, start, sample, (from, moves) => apply(task, moves as Action[], from));
+  if (cubes !== undefined) return cubes;
   if (decimalModel(task) && task.kind !== 'compare') return decimalSample(task, start, sample, (from, moves) => apply(task, moves as Action[], from));
   if (isMeasureTask(task)) {
     const m = measureSample(task, start, sample, (from, moves) => apply(task, moves as Action[], from));
@@ -453,6 +457,8 @@ export function sampleState(task: Task, sample: string): TaskState | null {
     case 'fill-table':
     case 'even-out':
     case 'complete-symmetric':
+    case 'build-cubes':
+    case 'draw-iso':
       return null;
     case 'set-clock': {
       // `"3:50"` (the 12-hour position the hands are set to), `"3:50 pm"` with the am / pm plate.

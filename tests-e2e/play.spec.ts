@@ -1,4 +1,8 @@
 import { expect, test, type Page } from '@playwright/test';
+import worlds from '../src/play/worlds.json' with { type: 'json' };
+
+/** One sticker for each topic on the page. */
+const TOPICS = new Set(worlds.worlds.flatMap((w) => w.groups.flatMap((g) => g.topics))).size;
 
 /** The iPad app's entry page (docs/94). It is in every build but only the app opens it. */
 test.use({ viewport: { width: 1366, height: 1024 }, serviceWorkers: 'block' });
@@ -71,8 +75,8 @@ test('a topic opened from the page has a coloured sticker on the way back', asyn
   await open(page, '/en/play/#machine');
   const book = page.locator('.book-button');
   const tray = page.locator('.tray');
-  await expect(book).toHaveText('Stickers 0/79');
-  await expect(tray.locator('.sticker')).toHaveCount(79);
+  await expect(book).toHaveText(`Stickers 0/${TOPICS}`);
+  await expect(tray.locator('.sticker')).toHaveCount(TOPICS);
   await book.click();
   await expect(tray).toHaveClass(/open/);
   await expect(tray.locator('h2')).toHaveText('Machines');
@@ -83,7 +87,7 @@ test('a topic opened from the page has a coloured sticker on the way back', asyn
   await tray.locator('[data-topic="fractions"]').click();
   await page.waitForURL('**/en/topics/fractions/');
   await page.goto('/en/play/');
-  await expect(book).toHaveText('Stickers 1/79');
+  await expect(book).toHaveText(`Stickers 1/${TOPICS}`);
   await expect(tray.locator('[data-topic="fractions"]')).toHaveClass(/on/);
   await expect(tray.locator('[data-topic="fractions"] img')).toHaveAttribute('src', '/play/c-fractions.webp');
 });

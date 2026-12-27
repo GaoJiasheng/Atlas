@@ -21,6 +21,7 @@ import { parseFrac, type Frac } from './lib/fraction';
 import { ANSWER_UNITS, CLOCK12_NOTATIONS, CLOCK24_NOTATIONS, COMPOUND_PAIRS, DAY, DEFAULT_NOTATION, parseClock, parseDuration, parseQuantity, parseTagged, parseWhole, UNITS, WHOLE_MAX, type AnswerValue, type DecValue, type DurValue, type QtyValue } from './lib/value';
 import { DECIMAL_MAX_WHOLE, fromWhole, parseDecimal, wholePart, type Decimal } from './lib/decimal';
 import { CUBE_NET_NAMES } from './lib/net';
+import { ISO_EDGES } from './lib/cubes';
 
 export { DPLACES } from './constants';
 
@@ -175,6 +176,10 @@ export const DATA_CODES = [
 export const DATA_SHARED_CODES = ['interval-misread', 'unequal-parts', 'remainder-dropped'] as const;
 /** Line symmetry (docs/79 §2.1; rules in lib/diagnose/symmetry.ts). The first four are diagnosed by `choose` options only; the last three are worked out from a completed figure. */
 export const SYMMETRY_CODES = ['equal-halves', 'upright-line-only', 'outline-only', 'line-count', 'slid-not-flipped', 'distance-not-kept', 'half-not-flipped'] as const;
+/** Volume (docs/81 §2.1; rules in lib/diagnose/volume.ts). The last two are worked out from a drawing on isometric grid paper. */
+export const VOLUME_CODES = ['visible-only', 'faces-counted', 'dimensions-added', 'one-layer-only', 'edge-times-three', 'square-units', 'tank-height-used', 'filled-not-empty', 'edge-length-wrong', 'hidden-edge-drawn'] as const;
+/** Codes registered elsewhere that volume uses too: 1 ℓ taken as 100 cm³ (docs/81 §3.4). */
+export const VOLUME_SHARED_CODES = ['unit-factor-wrong'] as const;
 /** The domains, each with the codes its tasks may use (a task's codes come from one domain, validate). */
 export const MISCONCEPTION_DOMAINS = {
   fractions: FRACTION_CODES,
@@ -187,10 +192,11 @@ export const MISCONCEPTION_DOMAINS = {
   angles: [...ANGLES_CODES, ...ANGLES_SHARED_CODES],
   data: [...DATA_CODES, ...DATA_SHARED_CODES],
   symmetry: SYMMETRY_CODES,
+  volume: [...VOLUME_CODES, ...VOLUME_SHARED_CODES],
 } as const;
 export type MisconceptionDomain = keyof typeof MISCONCEPTION_DOMAINS;
 /** Misconceptions the feedback is designed around, each registered once in its home domain (docs/19 §3.0 G5); one flat list, every code unique. */
-export const MISCONCEPTIONS = [...FRACTION_CODES, ...MEASURE_CODES, ...WHOLE_OPS_CODES, ...TIME_CODES, ...DECIMAL_CODES, ...MEASURE_READING_CODES, ...NETS_CODES, ...DATA_CODES, ...SYMMETRY_CODES, ...ANGLES_CODES] as const;
+export const MISCONCEPTIONS = [...FRACTION_CODES, ...MEASURE_CODES, ...WHOLE_OPS_CODES, ...TIME_CODES, ...DECIMAL_CODES, ...MEASURE_READING_CODES, ...NETS_CODES, ...DATA_CODES, ...SYMMETRY_CODES, ...ANGLES_CODES, ...VOLUME_CODES] as const;
 export const misconception = z.enum(MISCONCEPTIONS);
 export type MisconceptionCode = (typeof MISCONCEPTIONS)[number];
 
@@ -234,6 +240,8 @@ export const TASK_KINDS = [
   'fill-table',
   'even-out',
   'complete-symmetric',
+  'build-cubes',
+  'draw-iso',
 ] as const;
 /** Task kinds on the square grid (docs/21 §3.2). */
 export const GRID_KINDS = ['count-squares', 'trace-perimeter', 'draw-rectangle', 'split-figure'] as const;
@@ -253,13 +261,15 @@ export const ANGLE_KINDS = ['measure-angle', 'draw-angle', 'draw-segment'] as co
 export const DATA_KINDS = ['fill-table', 'even-out'] as const;
 /** Task kinds on a line of symmetry (docs/79 §3.2). */
 export const SYMMETRY_KINDS = ['complete-symmetric'] as const;
+/** Task kinds on unit cubes and isometric grid paper (docs/81 §3.2–3.3). */
+export const CUBE_KINDS = ['build-cubes', 'draw-iso'] as const;
 export type TaskKind = (typeof TASK_KINDS)[number];
 
 /**
  * Model views a step may switch between (the VIEW group). `clock` and `timeline` are the time lesson's (docs/20 §3, model A3); `decimal-grid`, `place-value` and `money` the decimals' (docs/29 A6; their number line is `numberline`);
- * `instrument` the measuring lesson's and `straight` its dial or jug drawn as the straight number line it is (docs/32 §3.7); `net` the nets lesson's (docs/39 §3.7).
+ * `instrument` the measuring lesson's and `straight` its dial or jug drawn as the straight number line it is (docs/32 §3.7); `net` the nets lesson's (docs/39 §3.7); `cubes` the volume lesson's (docs/81 §3.1).
  */
-export const MODEL_VIEWS = ['bar', 'circle', 'numberline', 'wall', 'barmodel', 'grid', 'array', 'blocks', 'clock', 'timeline', 'decimal-grid', 'place-value', 'money', 'instrument', 'straight', 'net', 'chart', 'angle'] as const;
+export const MODEL_VIEWS = ['bar', 'circle', 'numberline', 'wall', 'barmodel', 'grid', 'array', 'blocks', 'clock', 'timeline', 'decimal-grid', 'place-value', 'money', 'instrument', 'straight', 'net', 'chart', 'angle', 'cubes'] as const;
 export const modelView = z.enum(MODEL_VIEWS);
 export type ModelView = (typeof MODEL_VIEWS)[number];
 
@@ -1142,6 +1152,71 @@ export type AngleModelSpec = z.output<typeof angleModel>;
 export type AngleArc = z.output<typeof angleArc>;
 export type DotPaper = z.output<typeof dotPaper>;
 
+/* Unit cubes, cuboids and a tank of water (docs/81 §3.1, model E-VO1): x runs to the right and towards the viewer, y to the right and away, z up; the nearest upright edge stands at (l, 0). */
+const cubeInt = (max: number) => z.number().int().min(1).max(max);
+/** Length × breadth × height. */
+const cubeSize = z.tuple([cubeInt(100), cubeInt(100), cubeInt(100)]);
+const cubeCell = z.tuple([z.number().int().min(0).max(9), z.number().int().min(0).max(9), z.number().int().min(0).max(9)]);
+const cubeTone = z.enum(['cold', 'hot', 'signal']);
+const cubesTank = z
+  .object({
+    /** Inside length × breadth × height. */
+    size: cubeSize,
+    /** How deep the water is (in the tank's unit), or what fraction of the tank it fills (`"3/4"`). */
+    water: z.union([z.number().min(0).max(100), z.string().regex(/^[1-9]\/[1-9]$/, 'a fraction, "3/4"')]).optional(),
+    /** The empty part above the water, hatched. */
+    empty: z.boolean().optional(),
+    /** The water drawn dashed up to the top of the tank (the height of the tank used by mistake). */
+    full: z.boolean().optional(),
+  })
+  .strict();
+const cubesSpec = z.object({
+  /** A whole cuboid; or */
+  size: cubeSize.optional(),
+  /** single cubes, each on the ground or on another cube; or */
+  cells: z.array(cubeCell).min(1).max(60).optional(),
+  /** a flat sheet of unit squares seen straight on, across × up; or */
+  flat: z.tuple([cubeInt(12), cubeInt(12)]).optional(),
+  /** a glass tank. */
+  tank: cubesTank.optional(),
+  /** The joins between cubes (default: drawn while every edge is at most 6). */
+  seams: z.boolean().optional(),
+  /** Only the first so many layers of `size`. */
+  layers: z.number().int().min(1).max(20).optional(),
+  /** The layers lifted apart (`true`: far enough to see the cubes behind, at most two cubes; or how far, 1 = one cube). */
+  apart: z.union([z.boolean(), z.number().min(0).max(3)]).optional(),
+  /** Colours by layer (`"layer-2"`, from the ground), by cube (`"[0,1,0]"`) or for `all`; a `hot` cube is drawn as a dashed frame. */
+  tone: z.record(z.string().regex(/^(?:all|layer-[1-9]\d*|\[\d,\d,\d\])$/), cubeTone).optional(),
+  /** The lengths along the three edges: their numbers with the unit, one text on all three, or each its own (a missing one is not drawn). */
+  dims: z.union([z.literal(true), z.string().min(1), z.object({ l: z.string().optional(), b: z.string().optional(), h: z.string().optional() }).strict()]).optional(),
+  unit: z.enum(['cm', 'm']).optional(),
+  /** On isometric grid paper: only the edges are drawn, their ends on the dots. */
+  paper: z.literal('iso').optional(),
+  /** On paper: the nine visible edges coloured by their direction (`ways`) or numbered in the order they are drawn (`order`). */
+  edges: z.enum(['ways', 'order']).optional(),
+  /** The three hidden edges: dashed, or drawn as if they could be seen (a wrong drawing). */
+  hidden: z.enum(['dashed', 'solid']).optional(),
+  /** On paper: the spaces (or, wrongly, the dots) numbered along the length. */
+  count: z.enum(['spaces', 'dots']).optional(),
+  /** Beside a 1 m cube: a hairline 75 cm up, the height of a school desk. */
+  ruler: z.literal('desk').optional(),
+  /** A caption under the drawing. */
+  label: bilingual.optional(),
+});
+const cubesModel = cubesSpec
+  .extend({
+    kind: z.literal('cubes'),
+    /** Two drawings side by side, one scale. */
+    pair: z.array(cubesSpec.strict()).length(2).optional(),
+    /** 3–4 drawings in a row, one scale. */
+    set: z.array(cubesSpec.strict()).min(3).max(4).optional(),
+  })
+  .strict();
+export type CubesSpec = z.output<typeof cubesSpec>;
+export type CubesModelSpec = z.output<typeof cubesModel>;
+export type CubeSize = z.output<typeof cubeSize>;
+export type CubeTone = z.output<typeof cubeTone>;
+
 /* The clock face and the timeline (docs/20 §3.1–3.2, model A3): times in 24-hour time, the face shows their 12-hour position. */
 const clockFace = z.object({
   /** The time the hands show (default 12:00); am / pm follow from it. */
@@ -1332,7 +1407,7 @@ const chartModel = chartSpec
   .strict();
 export type ChartModelSpec = z.output<typeof chartModel>;
 
-const baseModels = z.discriminatedUnion('kind', [barModel, circleModel, numberLineModel, wallModel, barModelDiagram, gridModel, arrayModel, blocksModel, clockModel, timelineModel, decimalGridModel, placeValueModel, moneyModel, instrumentModel, netModel, chartModel, angleModel]);
+const baseModels = z.discriminatedUnion('kind', [barModel, circleModel, numberLineModel, wallModel, barModelDiagram, gridModel, arrayModel, blocksModel, clockModel, timelineModel, decimalGridModel, placeValueModel, moneyModel, instrumentModel, netModel, chartModel, angleModel, cubesModel]);
 const isDecimalLine = (v: unknown): boolean => !!v && typeof v === 'object' && (v as { kind?: unknown }).kind === 'numberline' && (v as { scale?: unknown }).scale === 'decimal';
 /** A model: by `kind`, the number line by `scale` too (a decimal line has decimal ends and a decimal step). */
 export const model = z.unknown().transform((v, ctx): z.output<typeof baseModels> | DecimalLineSpec => {
@@ -1480,6 +1555,20 @@ export const inputSpec = z
         /** The one that joins or leaves; `joined`: the average after it joined. */
         value: z.number().min(0).max(1000).optional(),
         after: z.number().min(0).max(1000).optional(),
+      })
+      .strict()
+      .optional(),
+    /**
+     * Volume (docs/81 §3.4): what the number is, worked out from the solid or the tank on the stage (or from `size` and `water` here) —
+     * how many cubes, a cuboid's volume, the water in a tank, what still fits in, or `from` written in the other unit (`"3 l"`,
+     * `"2750 cm3"`, `"4 l 200 ml"`). Checked against the answer by validate; what the diagnosis looks for.
+     */
+    vol: z
+      .object({
+        ask: z.enum(['count', 'volume', 'water', 'fill', 'convert']),
+        size: cubeSize.optional(),
+        water: z.number().min(0).max(100).optional(),
+        from: z.string().min(1).optional(),
       })
       .strict()
       .optional(),
@@ -1765,6 +1854,26 @@ const drawSegmentFields = z.object({
   /** The segment on the paper it is drawn against (index; not used by `symmetry`). */
   to: z.number().int().min(0).max(11).default(0),
 });
+/* Cube tasks (docs/81 §3.2–3.3) */
+const buildCubesFields = z.object({
+  /** The base plan the cubes are stacked on, across × back. */
+  base: z.tuple([cubeInt(5), cubeInt(4)]),
+  maxHeight: z.number().int().min(1).max(4).default(4),
+  /** What the solid must be: so many cubes, a cuboid of this size (any way round), any cuboid, this many layers high. */
+  target: z.object({ count: z.number().int().min(1).max(60).optional(), size: cubeSize.optional(), cuboid: z.boolean().optional(), height: z.number().int().min(1).max(4).optional() }).strict(),
+  /** Cubes already there: the height of each pile, a row at a time from the front. */
+  start: z.array(z.array(z.number().int().min(0).max(4))).optional(),
+});
+const drawIsoFields = z.object({
+  /** Dots across × up. */
+  paper: z.tuple([z.number().int().min(3).max(12), z.number().int().min(3).max(9)]),
+  /** The cuboid to finish: length × breadth × height. */
+  solid: z.tuple([cubeInt(6), cubeInt(6), cubeInt(6)]),
+  /** The dot at the foot of the nearest upright edge (column, dot in that column from the bottom). */
+  at: z.tuple([z.number().int().min(0).max(11), z.number().int().min(0).max(8)]),
+  /** The edges already drawn. */
+  given: z.array(z.enum(ISO_EDGES)).min(1).max(8),
+});
 const tapFaceFields = z.object({
   /** The face opposite the one marked, or the bottom of a box with no lid. */
   ask: z.enum(['opposite', 'bottom']),
@@ -1820,6 +1929,8 @@ export const taskSchema = z.discriminatedUnion('kind', [
   base.extend({ kind: z.literal('fill-table') }).merge(fillTableFields).strict(),
   base.extend({ kind: z.literal('even-out') }).merge(evenOutFields).strict(),
   base.extend({ kind: z.literal('complete-symmetric') }).merge(completeSymmetricFields).strict(),
+  base.extend({ kind: z.literal('build-cubes') }).merge(buildCubesFields).strict(),
+  base.extend({ kind: z.literal('draw-iso') }).merge(drawIsoFields).strict(),
 ]);
 export type Task = z.output<typeof taskSchema>;
 export type TaskOf<K extends TaskKind> = Extract<Task, { kind: K }>;
@@ -1849,7 +1960,7 @@ const syllabusLine = z
 /* ------------------------------------------------------------------ */
 
 /** How the stage gets from the previous beat to this one (a short eased transition; `morph` = another model kind). */
-export const BEAT_MOVES = ['cut', 'shade', 'fold', 'split', 'merge', 'convert', 'place', 'cross', 'morph', 'tile', 'walk', 'arrange', 'group', 'deal', 'rotate', 'cover', 'jump', 'combine', 'trade', 'sweep', 'zoom', 'slide', 'align', 'round', 'unroll', 'fill', 'tip', 'rescale', 'stack', 'join', 'level', 'pool', 'turn', 'lay', 'overlay'] as const;
+export const BEAT_MOVES = ['cut', 'shade', 'fold', 'split', 'merge', 'convert', 'place', 'cross', 'morph', 'tile', 'walk', 'arrange', 'group', 'deal', 'rotate', 'cover', 'jump', 'combine', 'trade', 'sweep', 'zoom', 'slide', 'align', 'round', 'unroll', 'fill', 'tip', 'rescale', 'stack', 'join', 'level', 'pool', 'turn', 'lay', 'overlay', 'layer', 'pour'] as const;
 export type BeatMove = (typeof BEAT_MOVES)[number];
 
 const beatOverlay = z
@@ -1973,6 +2084,11 @@ export const stepLimits = z
     range: z.tuple([z.number().int().min(1).max(359), z.number().int().min(1).max(359)]).optional(),
     /** An angle measured or drawn is at least this far from 90° (the right-angle check means something). */
     awayFromRight: z.number().int().min(0).max(45).optional(),
+    /* Volume (docs/81 §1.3) */
+    /** Unit cubes in a solid the child counts or builds, at most. */
+    maxCubes: z.number().int().min(1).max(60).optional(),
+    /** A volume or an amount of water, at most (in the task's cubic unit). */
+    maxVolume: z.number().int().min(1).optional(),
   })
   .strict();
 export type StepLimits = z.output<typeof stepLimits>;

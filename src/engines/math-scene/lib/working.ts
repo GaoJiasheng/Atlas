@@ -34,6 +34,8 @@ import { convertSentence, measureAnswerToken, measureLines } from './measure-wor
 import { netLines } from './net-description';
 import { angleLines } from './angle-description';
 import { isAngleTask } from './angle-tasks';
+import { isVolumeTask } from './volume-kind';
+import { volumeAnswerText, volumeLines } from './cube-description';
 
 const tok = (f: Frac) => `{${formatFrac(f)}}`;
 const SYM = { '<': '<', '=': '=', '>': '>' } as const;
@@ -190,6 +192,7 @@ function sentenceOf(task: Task, spec: InputSpec): string | null {
 export function answerTokens(task: Task): string {
   const spec = inputSpecOf(task);
   if (!spec) return '';
+  if (isVolumeTask(task)) return volumeAnswerText(spec);
   if (isMeasureTask(task)) {
     const sentence = convertSentence(spec);
     const ans = measureAnswerToken(task, spec);
@@ -250,6 +253,7 @@ export function workingLines(task: Task, state: TaskState, locale: Locale, done 
   if (isDataTask(task)) return dataLines(task, state, locale, done);
   if (task.kind === 'complete-net' || task.kind === 'tap-face') return netLines(task, state, locale, done);
   if (isAngleTask(task)) return angleLines(task, state, locale, done);
+  if (isVolumeTask(task)) return volumeLines(task, state, locale, done);
   // A line of symmetry drawn on the grid: the line is the answer, there is no number sentence.
   if (task.kind === 'draw-segment') return [];
   if (isMeasureTask(task)) return measureLines(task, state, locale, done).filter(Boolean);
@@ -357,7 +361,7 @@ export function workingLines(task: Task, state: TaskState, locale: Locale, done 
  */
 export function cardValue(task: Task, state: TaskState, done = false): Frac | null {
   const m = task.model;
-  if (m.kind === 'chart' || isDataTask(task) || m.kind === 'grid' || m.kind === 'array' || m.kind === 'blocks' || m.kind === 'clock' || m.kind === 'timeline' || m.kind === 'instrument' || (m.kind === 'numberline' && m.scale === 'whole') || isDecimalTask(task) || isMeasureTask(task)) return null;
+  if (m.kind === 'chart' || isDataTask(task) || m.kind === 'grid' || m.kind === 'array' || m.kind === 'blocks' || m.kind === 'clock' || m.kind === 'timeline' || m.kind === 'instrument' || (m.kind === 'numberline' && m.scale === 'whole') || isDecimalTask(task) || isMeasureTask(task) || isVolumeTask(task)) return null;
   const spec = inputSpecOf(task);
   if (spec && usesValueBoxes(task, spec)) return null;
   const phase = phasesOf(task)[state.phase];

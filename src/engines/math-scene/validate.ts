@@ -24,6 +24,8 @@ import { isDecimalModel } from './lib/decimal-tasks';
 import { bareQuantities, instrumentModelIssues, measureTaskIssues } from './validate-measure';
 import { netModelIssues, netTaskIssues } from './validate-nets';
 import { angleBeatIssues, angleTaskIssues } from './validate-angles';
+import { volumeBeatIssues, volumeTaskIssues, volWay } from './validate-volume';
+import { isVolumeTask } from './lib/volume-kind';
 import { isNetTask, netWay } from './lib/net-tasks';
 import { chartModelIssues, dataTaskIssues } from './validate-charts';
 import { dataWay } from './lib/data-tasks';
@@ -123,8 +125,9 @@ function feedbackIssues(task: Task): string[] {
     if (task.options.every((o) => !o.correct)) out.push('no option is correct');
     for (const o of task.options) {
       // A grid choice may offer a wrong option no catalogued misconception explains (m² for a stamp): its feedback is the fallback.
+      // So may a volume choice (a box too small for 500 ml).
       // So may an angle choice (a clock face at 12.15, a line that only looks straight): its feedback is the fallback.
-      if (!o.correct && !o.misconception && task.model.kind !== 'grid' && task.model.kind !== 'angle') out.push(`option "${o.id}" is wrong but names no misconception`);
+      if (!o.correct && !o.misconception && task.model.kind !== 'grid' && task.model.kind !== 'angle' && task.model.kind !== 'cubes') out.push(`option "${o.id}" is wrong but names no misconception`);
       if (o.misconception && !codes.includes(o.misconception)) out.push(`option "${o.id}" shows "${o.misconception}" but feedback.wrong has no line for it`);
       if (!o.value && !o.model && !o.text && !o.solid && o.folds === undefined) out.push(`option "${o.id}" needs a value, a model, a text, a solid or folds`);
     }
@@ -149,6 +152,7 @@ function beatIssues(beat: Beat, limits?: StepLimits): string[] {
     if (m.kind === 'bar' && m.rows && beat.crossed) out.push('crossed is for a single bar');
   } else if (beat.crossed) out.push('crossed is for a bar or a circle');
   if (m.kind === 'angle') out.push(...angleBeatIssues(beat, limits));
+  else if (m.kind === 'cubes') out.push(...volumeBeatIssues(beat));
   else if (m.kind === 'chart') {
     out.push(...chartModelIssues(m, limits));
     if (beat.under) out.push('a chart beat has no model under it (side by side: pair)');
@@ -336,7 +340,8 @@ export function taskIssues(task: Task, where: string, opts: { bridge: boolean; p
     const r = netTaskIssues(task, opts.limits);
     for (const m of r.errors) error(m);
     for (const m of r.warns) warn(m);
-  } else if (domain === 'angles') for (const m of angleTaskIssues(task, opts.limits)) error(m);
+  } else if (domain === 'volume') for (const m of volumeTaskIssues(task, opts.limits)) error(m);
+  else if (domain === 'angles') for (const m of angleTaskIssues(task, opts.limits)) error(m);
   else if (domain === 'data') for (const m of dataTaskIssues(task, opts.limits)) error(m);
   else if (domain === 'symmetry') for (const m of symTaskIssues(task, opts.limits)) error(m);
   else if (grid) for (const m of gridTaskIssues(task, opts.limits)) error(m);
@@ -344,7 +349,7 @@ export function taskIssues(task: Task, where: string, opts: { bridge: boolean; p
   else if (domain === 'decimals') for (const m of decimalTaskIssues(task, opts.limits)) error(m);
   else if (!fractions) for (const m of valueTaskIssues(task, opts.limits)) error(m);
   // Every code from the task's own domain (docs/19 G5).
-  if (!grid || domain === 'nets') for (const c of [...task.feedback.wrong.map((w) => w.when), ...(task.kind === 'choose' && (domain === 'nets' || domain === 'angles') ? task.options.flatMap((o) => (o.misconception ? [o.misconception] : [])) : [])]) if (!(MISCONCEPTION_DOMAINS[domain] as readonly string[]).includes(c)) error(`"${c}" is a ${domainOfCode(c)} code, not one for ${domain}`);
+  if (!grid || domain === 'nets') for (const c of [...task.feedback.wrong.map((w) => w.when), ...(task.kind === 'choose' && (domain === 'nets' || domain === 'angles' || domain === 'volume') ? task.options.flatMap((o) => (o.misconception ? [o.misconception] : [])) : [])]) if (!(MISCONCEPTION_DOMAINS[domain] as readonly string[]).includes(c)) error(`"${c}" is a ${domainOfCode(c)} code, not one for ${domain}`);
   for (const m of fractions ? modelsOf(task) : []) if (m.kind === 'numberline') for (const x of valueModelIssues(m)) error(x);
   for (const f of fractions ? fractionsOf(task) : []) if (toImproper(f).d > 12 || f.d < 1) error(`denominator ${f.d} is out of range (1–12)`);
   if (!opts.bridge && fractions) {
@@ -358,7 +363,7 @@ export function taskIssues(task: Task, where: string, opts: { bridge: boolean; p
       if (s.a.d !== s.b.d && !related(s.a, s.b)) error(`${s.a.n}/${s.a.d} and ${s.b.n}/${s.b.d} are not related fractions`);
     }
   }
-  for (const m of domain === 'decimals' || domain === 'measure-reading' || domain === 'nets' || domain === 'angles' ? [] : targetIssues(task)) error(m);
+  for (const m of domain === 'decimals' || domain === 'measure-reading' || domain === 'nets' || domain === 'angles' || domain === 'volume' ? [] : targetIssues(task)) error(m);
   for (const m of feedbackIssues(task)) error(m);
   if (opts.practice && task.hints.length > 1) error('practice questions have at most one hint');
   if (textLength(task.prompt.en) > PROMPT_EN) warn(`prompt is ${textLength(task.prompt.en)} characters (EN ≤ ${PROMPT_EN})`);
@@ -449,7 +454,7 @@ export function lessonIssues(data: MathSceneData, chapters: readonly ChapterInfo
     // A nets question counts by the way it asks (docs/39 §2.3): complete-net and tap-face each ask two or three ways.
     // A chart question counts by the way it asks too (docs/77 §2.3, docs/78 §2.3): a number read, a difference, an average … are different questions.
     // A symmetry question likewise (docs/79 §2.3): a completion with squares or corners, a choice about a line, a count, pictures.
-    const kinds = new Set(lesson.practice.map((q) => (isNetTask(q.task) ? netWay(q.task) : isDataTask(q.task) ? dataWay(q.task) : isSymmetryTask(q.task) ? symWay(q.task) : q.task.kind)));
+    const kinds = new Set(lesson.practice.map((q) => (isVolumeTask(q.task) ? volWay(q.task) : isNetTask(q.task) ? netWay(q.task) : isDataTask(q.task) ? dataWay(q.task) : isSymmetryTask(q.task) ? symWay(q.task) : q.task.kind)));
     if (kinds.size < 5) error(`practice uses ${kinds.size} kinds of task (at least 5)`);
     for (const q of lesson.practice) {
       if (q.task.id !== q.id) error(`practice "${q.id}": task.id must equal the question id`);

@@ -39,6 +39,8 @@ import { instrumentText } from './lib/measure-working';
 import { isMeasureTask } from './lib/measure-kind';
 import { tappedLabel } from './lib/net-description';
 import { angleActionLabel } from './lib/angle-description';
+import { cubeActionLabel, volumeWritten } from './lib/cube-description';
+import { isVolumeTask } from './lib/volume-kind';
 
 export interface Current {
   chapter: string | null;
@@ -156,9 +158,18 @@ function describe(task: Task, action: Action, s: TaskState): string {
       return `CORNERS ${s.sym.length}`;
     case 'sfold':
       return s.sfold ? 'FOLDED' : 'UNFOLDED';
+    case 'cube':
+    case 'cubemode':
+    case 'idot':
+    case 'iline':
+      return cubeActionLabel(task, s);
     case 'input': {
       if (task.kind === 'fill-table') return `WRITE ${fillBlanks(task).map((x) => s.input[x.key] || '?').join(' · ')}`;
       const spec = inputSpecOf(task);
+      if (spec && isVolumeTask(task)) {
+        const text = volumeWritten(spec, s.input);
+        return `WRITE ${text ? plainText(text, 'en', undefined, true).toLocaleUpperCase('en') : '…'}`;
+      }
       if (spec && isMeasureTask(task)) {
         const line = workingLines(task, s, 'en', false).at(-1);
         return line ? `WRITE ${plainText(line, 'en', undefined, true).toLocaleUpperCase('en')}` : 'WRITE …';
@@ -291,6 +302,9 @@ export function answerLabel(task: Task, s: TaskState): string {
     case 'fill-table':
     case 'even-out':
       return describe(task, { do: 'input', field: '', value: '' }, s);
+    case 'build-cubes':
+    case 'draw-iso':
+      return cubeActionLabel(task, s);
     case 'complete-symmetric':
       return describe(task, task.mode === 'cells' ? { do: 'stile', key: '' } : { do: 'spoint', key: '' }, s);
   }

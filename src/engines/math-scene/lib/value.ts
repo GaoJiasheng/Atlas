@@ -251,9 +251,11 @@ export function durationText(t: number, units: readonly DurUnit[], locale: 'en' 
 
 export const LENGTH_UNITS = ['unit', 'cm', 'm'] as const;
 export const AREA_UNITS = ['unit2', 'cm2', 'm2'] as const;
+/** Volume in cubes (docs/81 E-VO4). Never converted into each other. */
+export const CUBIC_UNITS = ['cm3', 'm3'] as const;
 /** The units of the measures written in decimals (docs/29 X2): length, mass, volume of liquid (`l` is shown ℓ). */
 export const DECIMAL_UNITS = ['km', 'g', 'kg', 'l', 'ml'] as const;
-export const UNITS = [...LENGTH_UNITS, ...AREA_UNITS, ...DECIMAL_UNITS] as const;
+export const UNITS = [...LENGTH_UNITS, ...AREA_UNITS, ...CUBIC_UNITS, ...DECIMAL_UNITS] as const;
 /** What an answer box may print beside it: a unit, or `dollar` (`$` before the box). */
 export const ANSWER_UNITS = [...UNITS, 'dollar'] as const;
 export type LengthUnit = (typeof LENGTH_UNITS)[number];
@@ -273,7 +275,7 @@ export const squared = (u: LengthUnit): AreaUnit => `${u}2` as AreaUnit;
 /** The length unit of a grid unit (`cm2` → `cm`). */
 export const lengthOf = (u: LengthUnit | AreaUnit): LengthUnit => (isAreaUnit(u) ? (u.slice(0, -1) as LengthUnit) : u);
 
-const MEASURE_RE = /^\s*(\d{0,5}(?:\.\d{1,6})?)\s*(cm2|cm²|m2|m²|km|cm|ml|m|kg|g|ℓ|l|unit2|units?|square units?)\s*$/;
+const MEASURE_RE = /^\s*(\d{0,5}(?:\.\d{1,6})?)\s*(cm3|cm³|m3|m³|cm2|cm²|m2|m²|km|cm|ml|m|kg|g|ℓ|l|unit2|units?|square units?)\s*$/;
 
 /** `"28 cm2"` → 28 cm²; `"1.5 l"` → 1.5 ℓ; `null` when it is not a number with a unit. */
 export function parseMeasure(text: string): Measure | null {
@@ -281,7 +283,7 @@ export function parseMeasure(text: string): Measure | null {
   const value = m ? parseDecimal(m[1]!) : null;
   if (!m || !value) return null;
   const raw = m[2]!;
-  const unit: Unit = raw.startsWith('square') || raw === 'unit2' ? 'unit2' : raw.startsWith('unit') ? 'unit' : raw === 'ℓ' ? 'l' : (raw.replace('²', '2') as Unit);
+  const unit: Unit = raw.startsWith('square') || raw === 'unit2' ? 'unit2' : raw.startsWith('unit') ? 'unit' : raw === 'ℓ' ? 'l' : (raw.replace('²', '2').replace('³', '3') as Unit);
   return { value, unit };
 }
 
@@ -295,6 +297,8 @@ const SHOWN: Record<Unit, { en: [string, string]; zh: string }> = {
   unit2: { en: ['square unit', 'square units'], zh: '平方单位' },
   cm2: { en: ['cm²', 'cm²'], zh: 'cm²' },
   m2: { en: ['m²', 'm²'], zh: 'm²' },
+  cm3: { en: ['cm³', 'cm³'], zh: 'cm³' },
+  m3: { en: ['m³', 'm³'], zh: 'm³' },
   km: { en: ['km', 'km'], zh: 'km' },
   g: { en: ['g', 'g'], zh: 'g' },
   kg: { en: ['kg', 'kg'], zh: 'kg' },
@@ -322,6 +326,8 @@ const SPOKEN: Record<Unit, { en: [string, string]; zh: string }> = {
   unit2: { en: ['square unit', 'square units'], zh: '平方单位' },
   cm2: { en: ['square centimetre', 'square centimetres'], zh: '平方厘米' },
   m2: { en: ['square metre', 'square metres'], zh: '平方米' },
+  cm3: { en: ['cubic centimetre', 'cubic centimetres'], zh: '立方厘米' },
+  m3: { en: ['cubic metre', 'cubic metres'], zh: '立方米' },
   km: { en: ['kilometre', 'kilometres'], zh: '千米' },
   g: { en: ['gram', 'grams'], zh: '克' },
   kg: { en: ['kilogram', 'kilograms'], zh: '千克' },

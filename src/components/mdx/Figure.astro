@@ -5,6 +5,7 @@
  * scripts/illustrate.ts `figure`). Paper multiplies the graphite into the
  * sheet, the dark plate inverts it into chalk (same rule as the home
  * drawings, `.atlas-drawing`); the box is reserved so nothing shifts on load.
+ * `size={[w, h]}` is the file's own size when it is not 4:3; an upright one is held to 420 px high.
  * `pnpm validate` checks the files exist and that alt and caption are given.
  */
 import { tx, withBase, type BilingualText } from '../../i18n';
@@ -16,8 +17,11 @@ interface Props {
   caption: BilingualText | string;
   /** Preserve physical light/dark meaning (Moon phases, shadows, dark boxes). */
   invert?: boolean;
+  /** Pixels of the file, when it is not 1200 × 900. */
+  size?: [number, number];
 }
-const { src, alt, caption, invert = true } = Astro.props;
+const { src, alt, caption, invert = true, size } = Astro.props;
+const [width, height] = size ?? [1200, 900];
 const locale = pageLocale(Astro.url, Astro.currentLocale);
 const one = withBase(`/illustrations/${src}.webp`);
 ---
@@ -27,8 +31,9 @@ const one = withBase(`/illustrations/${src}.webp`);
     data-invert={invert ? undefined : 'false'}
     src={one}
     sizes="(max-width: 1023px) 92vw, 420px"
-    width="1200"
-    height="900"
+    width={width}
+    height={height}
+    style={size && `aspect-ratio: ${width} / ${height}; width: min(100%, ${Math.round((420 * width) / height)}px); margin-inline: auto`}
     alt={tx(alt, locale)}
     loading="lazy"
     decoding="async"

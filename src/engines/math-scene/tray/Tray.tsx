@@ -39,6 +39,8 @@ import { hasMeasureControls, MeasureModelControls } from './MeasureControls';
 import { isMeasureTask } from '../lib/measure-kind';
 import { NetModelControls } from './NetControls';
 import { AngleModelControls, hasAngleControls } from './AngleControls';
+import { CubeControls, hasCubeControls } from './CubeControls';
+import { isVolumeTask } from '../lib/volume-kind';
 import { EvenOutControls, TableInput } from './DataControls';
 import { optionText } from '../lib/net-description';
 import { SymmetryControls } from './SymmetryControls';
@@ -112,7 +114,7 @@ export function Tray(p: TrayProps) {
           {T('math.tray.answer')}{' '}
           {task.model.kind === 'grid'
             ? gridAnswerText(task, locale)
-            : isMeasureTask(task)
+            : isMeasureTask(task) || isVolumeTask(task)
               ? renderRich(answerTokens(task), locale, { line: true })
               : spec.form === 'decimal'
               ? renderRich(decimalAnswerLine(task, locale), locale, { line: true })
@@ -191,6 +193,8 @@ function Controls(p: TrayProps & { phase: string; locked: boolean }) {
     parts.push(<TableInput key="table" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
   } else if (phase === 'model' && task.model.kind === 'grid' && task.kind !== 'choose' && task.kind !== 'complete-symmetric' && task.kind !== 'draw-segment') {
     parts.push(<GridModelControls key="grid" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
+  } else if (hasCubeControls(task, phase)) {
+    parts.push(<CubeControls key="cubes" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
   } else if (hasAngleControls(task, phase)) {
     parts.push(<AngleModelControls key="angle" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
   } else if (phase === 'model' && task.kind === 'complete-net') {

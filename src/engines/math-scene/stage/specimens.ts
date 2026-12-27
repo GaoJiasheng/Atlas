@@ -1,5 +1,5 @@
 /** Read-only background specimens; kept separate from the optional SVG models. */
-import type { AngleModelSpec, ChartModelSpec, ArrayModelSpec, ClockModelSpec, DecimalGridModelSpec, GridModelSpec, InstrumentModelSpec, NetModelSpec } from '../schema';
+import type { AngleModelSpec, ChartModelSpec, CubesModelSpec, ArrayModelSpec, ClockModelSpec, DecimalGridModelSpec, GridModelSpec, InstrumentModelSpec, NetModelSpec } from '../schema';
 
 export const SPECIMEN_GRID: GridModelSpec = {
   kind: 'grid',
@@ -82,3 +82,6 @@ export const SPECIMEN_TOWERS: ChartModelSpec = {
   axis: { from: 0, to: 8, step: 1, labels: 1 },
   mean: 4,
 };
+
+/** The volume lesson's specimen (docs/81 §3.5): 3 × 2 × 2 cubes, the top layer lifted one cube. */
+export const SPECIMEN_CUBES: CubesModelSpec = { kind: 'cubes', size: [3, 2, 2], apart: 1 };
