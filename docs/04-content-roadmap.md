@@ -55,9 +55,9 @@
 | 平均数（P6） | MathScene | docs/78 | published 2026-11-16 |
 | 对称（P4） | MathScene | docs/79 | published 2026-11-16 |
 | 百分比（P5） | MathScene | docs/80 | spec 草案，待 Gavin 定稿 |
-| 体积（P5） | MathScene | docs/81 | spec 草案，待 Gavin 定稿 |
-| 组屋电梯 | SpaceScene | docs/82 | spec 草案，待 Gavin 定稿 |
-| 新加坡填海 | TimeScene | docs/83 | spec 草案，待 Gavin 定稿（数据下载待批） |
+| 体积（P5） | MathScene | docs/81 | published 2026-12-28 |
+| 组屋电梯 | SpaceScene | docs/82 | published 2026-12-28 |
+| 新加坡填海 | TimeScene | docs/83 | published 2026-12-28 |
 
 已上线主题的完整清单以 `src/content/topics/*/topic.yaml` 的 `status: published` 为准（2026-11-16 共 69 个，不含 sample-*）；本表早期各行的状态栏可能落后，以代码为准。
 

@@ -7,7 +7,7 @@ Decided 2026-11-13: the support and privacy pages are live with Gavin's contact 
 
 Wording rule used throughout: Guideline 2.3.8 reserves "For Kids" and "For Children" for the Kids Category, so the copy says "upper-primary pupils" and the app is not placed in that category.
 
-The topic count is **79** since version 1.2 (it was 61 at 1.0; the age-rating notes below were written then). The folders in `src/content/topics` include 33 `sample-*` engine fixtures that readers never see.
+The topic count is **79** in versions 1.2 and 1.3 build 19 (it was 61 at 1.0; the age-rating notes below were written then). The folders in `src/content/topics` include 33 `sample-*` engine fixtures that readers never see. The website has 82 since 2026-12-28 (volume, HDB lift, Singapore reclamation): change 79 to 82 in both descriptions when the first build that contains them is submitted.
 
 ---
 
