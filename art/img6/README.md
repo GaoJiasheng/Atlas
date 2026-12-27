@@ -1,25 +1,28 @@
-# img6 — Round 4 delivery
+# img6 — Round 5 delivery
 
-The HDB lift cover (1× and 2×) and its pencil/colour stickers now use **six hoisting ropes**, over both sheaves, joining the car and counterweight. Only the sixth rope was added to the accepted master: every original pixel outside that rope’s support is identical. All other public illustrations and stickers retain their prior SHA-256 hashes. Nothing was dropped.
+Only the HDB lift cover (1× / 2×) and pencil / colour stickers changed. Both pit buffers are now **oil buffers**: a plain upright cylinder, round base plate, thinner plunger and small flat cap. No coil texture remains on either buffer. Nothing was dropped this round.
 
-| Export | Method | Dimensions | WebP bytes |
-|---|---|---|---|
-| hdb-lift | Accepted graphite master plus one deterministic continuous rope | 800 × 800 | 73,114 |
-| hdb-lift@2x | Same master | 1600 × 1600 | 217,382 |
-| s-hdb-lift | Same graphite master | 240 × 240 | 6,574 |
-| c-hdb-lift | Accepted colour master plus the identical rope geometry | 400 × 400 | 19,022 |
+The car stays at its accepted height. Its empty gap is **18.25 drawing units**, against a **26-unit full buffer height** (70.2%; required ≥33⅓%). The native 240 px pencil sticker has **2 clear rows** above a 6-pixel buffer; the 400 px colour sticker has **6 clear rows** above a 9-pixel buffer. Exported gap scans use the existing sticker cleanup threshold of alpha 24/255. Both cover densities also pass the one-third-height assertion.
 
-The pencil and colour masters share identical per-pixel alpha. Existing walls, roof, slabs, machinery, colours, crop and proportions are unchanged. Neutral graphite, transparent margins, 16 continuous structural rectangles and no detached alpha specks are asserted. The SVG contains six complete rope paths. Raster scans count six separate alpha runs on both suspension sides in both cover densities; geometry checks also assert clearance from the counterweight rail. Rope and edge crops were reviewed at 2× on white, dark and blue grounds.
+| Export | Dimensions | WebP bytes |
+|---|---|---:|
+| hdb-lift.webp | 800 × 800 | 72,520 |
+| hdb-lift@2x.webp | 1600 × 1600 | 215,232 |
+| s-hdb-lift.webp | 240 × 240 | 6,510 |
+| c-hdb-lift.webp | 400 × 400 | 18,832 |
 
-The six-rope assertion, cover manifest, English/Chinese alt text and captions, current source/prompt notes, sticker registration, pixel audit and cover mask are updated. `noInvert: false` is retained. The historical Round 2/3 reports retain their original five-rope counts.
+Method: deterministic local SVG oil-buffer geometry replaces the two old buffer regions in the accepted Round 4 rasters. Pencil and colour masters have identical per-pixel alpha. Every original master pixel outside those two regions is identical, including the entire car, landings, ropes, rails, machinery and pit slab. SHA-256 comparison confirms every other public illustration and sticker is unchanged. Six complete rope paths and six separate suspension runs on both sides in both covers still pass. No detached alpha specks.
 
-- [Paper contact sheet](preview/hdb-lift-paper.png) / [cinema contact sheet](preview/hdb-lift-cinema.png), with 420 px columns.
+Cover manifest, bilingual cover alt/caption, registration, source/prompt notes, pixel audit and cover mask entries are current. The spring in the separate historical Otis figure remains correct and unchanged. Historical Round 2–4 records retain their original claims. `noInvert: false` is retained.
+
+- [Paper contact sheet](preview/hdb-lift-paper.png) / [cinema contact sheet](preview/hdb-lift-cinema.png), 420 px columns.
 - [Sticker sheet](preview/stickers.png).
-- [2× rope detail](round4/ropes-cover-2x-white.png); complete edge/background reviews in `round4/edges-*.png` and `round4/{s,c}-hdb-lift-2x-*.png`.
-- [Visual review](round4/visual-review.json), [pixel/geometry/integrity audit](round4/audit.json), [export sizes](round4/exports.json).
-- [Renderer](round4/render.ts), [metadata updater](round4/delivery.ts), [preview generator](round4/preview.py), [audit](round4/audit.py).
-- [Previous delivery](round4/README-round3.md); its accepted volume fix and all other img6 assets remain unchanged.
+- [Buffer review sheet](round5/buffer-review-sheet.png): 420 px views and native 2× crops on white, dark and blue grounds.
+- [2× cover buffer crop](round5/buffers-cover-2x-white.png); matching pencil/colour and other grounds in `round5/buffers-*.png`.
+- [Visual review](round5/visual-review.json), [pixel/geometry/integrity audit](round5/audit.json), [export sizes](round5/exports.json).
+- [Renderer](round5/render.ts), [metadata updater](round5/delivery.ts), [preview generator](round5/preview.py), [audit](round5/audit.py).
+- [Previous delivery](round5/README-round4.md).
 
-`pnpm check` passed with 0 errors, 0 warnings and 59 hints ([log](round4/check.log)). Figure geometry and play tests: **24 passed** ([log](round4/tests.log)). Lift geometry, six-rope raster counts, exact local change, shared alpha, image dimensions, colour, transparent margins and manifest links passed. Final TypeScript check: [log](round4/tsc-final.log).
+`pnpm check` passed (0 errors, 0 warnings, 59 hints; [log](round5/check.log)). Figure geometry and play tests: **24 passed** ([log](round5/tests.log)). Lift source assertions, native exported gap assertions, unchanged car/surroundings, shared outline, six ropes and public-file scope passed. Final TypeScript check: [log](round5/tsc-final.log).
 
-Cover-mask entries for integration remain in [cover-mask-entries.json](cover-mask-entries.json); only the lift entry changed this round. Do not change the engine index as part of this delivery. No browser/desktop, git writes, content JSON, docs, engine, package or lockfile changes.
+Cover-mask integration entries remain in [cover-mask-entries.json](cover-mask-entries.json). No browser/desktop, git writes, content JSON, docs, engine, package or lockfile changes.
