@@ -128,17 +128,19 @@ export function Timeline(p: TimelineProps) {
     const spare = m.clock && !clockSide ? Math.floor(Math.min(box.h - topOff - below - bandRoom - CLOCK_GAP, box.w * 0.62, 240)) : 0;
     const clockAbove = spare >= CLOCK_MIN ? spare : 0;
     const drop = clockAbove ? clockAbove + CLOCK_GAP + bandRoom : 0;
+    // The bands' names stand above the drawing (under the clock they have their own room in `drop`).
+    const namesUp = tight || drop || r.duration ? 0 : bandRoom;
     // Tight with a little height to spare (and no clock to take it): the marks' times stand further above the jumps' labels.
     const lift = tight && hasMarks && !drop ? clamp(box.h - topOff - below, 0, TIGHT_LIFT) : 0;
-    return { edgeInLabel: edges.length > 0, bandNames: !bandEdge, X, x0, width, labelledHours, arcH, labelY, worded, rowOfMark, markRowH, markOff: markOff + lift, topOff: topOff + lift, below, clockAbove, drop, need: Math.max(drop + topOff + below, clockSide) };
+    return { edgeInLabel: edges.length > 0, bandNames: !bandEdge, X, x0, width, labelledHours, arcH, labelY, worded, rowOfMark, markRowH, markOff: markOff + lift, topOff: topOff + lift, namesUp, below, clockAbove, drop, need: Math.max(drop + namesUp + topOff + below, clockSide) };
   };
   const full = plan(false);
-  const { edgeInLabel, bandNames, X, x0, width, labelledHours, arcH, labelY, worded, rowOfMark, markRowH, markOff, topOff, below, clockAbove, drop, need } = box.h >= full.need ? full : plan(true);
+  const { edgeInLabel, bandNames, X, x0, width, labelledHours, arcH, labelY, worded, rowOfMark, markRowH, markOff, topOff, namesUp, below, clockAbove, drop, need } = box.h >= full.need ? full : plan(true);
   // Whole or not at all, as every model under its minimum (Stage.tsx): a line with no room for its labels is not drawn half
   // under the docked tray.
   if (box.h < need) return null;
   // The whole drawing (labels above, hour labels and arcs back below) centred in what is left, the line where that puts it.
-  const y = Math.round(box.y + drop + Math.max(topOff, (box.h - drop - topOff - below) / 2 + topOff));
+  const y = Math.round(box.y + drop + namesUp + topOff + Math.max(0, (box.h - drop - namesUp - topOff - below) / 2));
   const markTime = y - markOff;
   const topmost = y - topOff;
 

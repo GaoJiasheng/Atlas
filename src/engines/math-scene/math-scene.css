@@ -3493,6 +3493,22 @@
     height: var(--hit);
   }
 }
+/* The keypad that may fold (tray/keypad-fold.ts): its fold key takes the jumps' note's place while it is up. */
+.ms-keys-show {
+  min-width: var(--hit);
+  padding: 0 12px;
+  font-family: var(--font-mono);
+}
+/* Folded, the answer boxes follow "Take back" on its row, then the `123` key, then the note in what is left of the last row. */
+.ms-tray-dock .ms-keys-show {
+  order: 1;
+}
+.ms-tray-dock .ms-tray__controls:has(.ms-keys-show) > .ms-hops > .ms-tray__note {
+  order: 2;
+}
+.ms-tray-dock .ms-tray__controls:has(.ms-keypad[data-folds]) > .ms-hops > .ms-tray__note {
+  display: none;
+}
 .ms-key--point {
   font-weight: 700;
   font-size: 24px;

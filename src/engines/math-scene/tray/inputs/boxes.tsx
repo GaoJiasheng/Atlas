@@ -6,12 +6,13 @@
  * and in the multi-box forms (times, durations, remainders) a box that is
  * full hands on to the next. Keys ≥ 44 px; the region is `data-keys="own"`.
  */
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Locale } from '../../../core/types';
 import { t } from '../../../../i18n';
 import type { Task } from '../../schema';
 import type { Controller } from '../../controller';
 import type { TaskState } from '../../lib/state';
+import { KeypadFoldContext } from '../keypad-fold';
 
 export interface InputProps {
   task: Task;
@@ -39,6 +40,7 @@ export function useBoxes(p: InputProps, fields: readonly string[], digits: (fiel
   const { task, state, ctl, locked } = p;
   const [active, setActive] = useState<string | null>(null);
   const refs = useRef<Record<string, HTMLInputElement | null>>({});
+  const fold = useContext(KeypadFoldContext);
   // A new sub-step (or phase) starts in its first box.
   useEffect(() => setActive(null), [task.id, state.phase]);
   const current = active ?? opts.first ?? fields[0];
@@ -93,17 +95,27 @@ export function useBoxes(p: InputProps, fields: readonly string[], digits: (fiel
       value={state.input[field] ?? ''}
       disabled={locked}
       onFocus={() => setActive(field)}
+      onClick={() => fold?.set(true)}
       onChange={(e) => write(field, e.currentTarget.value.replace(/\D/g, ''))}
     />
   );
   return { current, box, press };
 }
 
-/** The on-screen keypad: 1–9, 0, the point (decimals) and delete. */
+/** The on-screen keypad: 1–9, 0, the point (decimals) and delete; where it may fold (a phone's short stage), its own key folds it and the `123` key brings it back. */
 export function Keypad({ press, locked, locale, point }: { press(key: string): void; locked: boolean; locale: Locale; point?: boolean }) {
   const T = tr(locale);
+  // An answered check needs no keys: nothing to fold or to bring back.
+  const fold = useContext(KeypadFoldContext);
+  const folds = locked ? null : fold;
+  if (folds && !folds.open)
+    return (
+      <button type="button" className="ms-btn ms-btn--ghost ms-keys-show" data-command="keys" aria-expanded={false} aria-label={T('math.input.keysShow')} onClick={() => folds.set(true)}>
+        123
+      </button>
+    );
   return (
-    <div className="ms-keypad" role="group" aria-label={T('math.input.keypad')} data-point={point || undefined}>
+    <div className="ms-keypad" role="group" aria-label={T('math.input.keypad')} data-point={point || undefined} data-folds={folds ? '' : undefined}>
       {['1', '2', '3', '4', '5', '6', '7', '8', '9', '0'].map((k) => (
         <button key={k} type="button" className="ms-key" disabled={locked} onPointerDown={(e) => e.preventDefault()} onClick={() => press(k)}>
           {k}
@@ -117,6 +129,11 @@ export function Keypad({ press, locked, locale, point }: { press(key: string): v
       <button type="button" className="ms-key ms-key--back" aria-label={T('math.input.back')} disabled={locked} onPointerDown={(e) => e.preventDefault()} onClick={() => press('back')}>
         ⌫
       </button>
+      {folds && (
+        <button type="button" className="ms-key ms-key--fold" data-command="keys" aria-expanded aria-label={T('math.input.keysHide')} onPointerDown={(e) => e.preventDefault()} onClick={() => folds.set(false)}>
+          <span aria-hidden="true">⌄</span>
+        </button>
+      )}
     </div>
   );
 }

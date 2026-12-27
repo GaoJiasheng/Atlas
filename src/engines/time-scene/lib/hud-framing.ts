@@ -235,8 +235,9 @@ export function createMapHudFraming(map: MlMap, container: HTMLElement, options:
     if (!alive) return;
     const { width, height } = measure();
     if (framed && samePadding(framed.padding, padding) && Math.abs(framed.shift - shift) < 0.01) {
-      // Nothing left to move for this rect: say so (a check waits for it rather than for a time). A running flight's `moveend` asks again.
-      if (options.hud?.getState().freeStage && !map.isMoving()) container.dataset.hudSettled = container.dataset.hudFrame ?? '';
+      // The scene's camera is in the host's rect with nothing left to move: say so (a check waits for it rather than for a time).
+      // A running flight's `moveend` asks again.
+      if (authored && options.hud?.getState().freeStage && !map.isMoving()) container.dataset.hudSettled = container.dataset.hudFrame ?? '';
       return;
     }
     framed = { padding: { ...padding }, shift };

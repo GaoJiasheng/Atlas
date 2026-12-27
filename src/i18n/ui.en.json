@@ -453,6 +453,8 @@
   "math.input.d": "Bottom number (denominator)",
   "math.input.w": "Whole number",
   "math.input.keypad": "Number keys",
+  "math.input.keysShow": "Show the number keys",
+  "math.input.keysHide": "Hide the number keys",
   "math.input.back": "Delete",
   "math.symbol.label": "Choose a sign",
   "math.symbol.less": "is less than",

@@ -191,6 +191,9 @@ describe('TimeScene HUD framing lifecycle', () => {
     let moving = false;
     s.map.isMoving = () => moving;
     const settled = () => s.container.dataset.hudSettled;
+    // Before the scene's own camera has been applied (the map still loading): not settled.
+    s.resizes[0]!(); s.settle(); s.handlers.get('moveend')!({}); s.settle();
+    expect(settled()).toBeUndefined();
     s.framing.target(authored);
     s.handlers.get('moveend')!({}); s.settle();
     expect(settled()).toBe(s.container.dataset.hudFrame);

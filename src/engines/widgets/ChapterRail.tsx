@@ -24,17 +24,24 @@ export function ChapterRail({ chapters, currentId, locale, onSelect }: ChapterRa
   const listRef = useRef<HTMLOListElement>(null);
   const numbers = chapterNumbers(chapters);
 
-  // The list scrolls itself (not `scrollIntoView`, which also moves the page): the current chapter sits mid-list.
+  // The list scrolls itself (not `scrollIntoView`, which also moves the page): the current chapter sits mid-list,
+  // and again when the list changes size (on a phone the fold panels beside it take their room after the first layout).
   useEffect(() => {
     const list = listRef.current;
     const el = list?.querySelector<HTMLElement>('[aria-current="step"]');
     if (!list || !el) return;
-    const box = list.getBoundingClientRect();
-    const item = el.getBoundingClientRect();
-    list.scrollTo({
-      left: centredOffset(item.left - box.left + list.scrollLeft, item.width, list.clientWidth, list.scrollWidth),
-      top: centredOffset(item.top - box.top + list.scrollTop, item.height, list.clientHeight, list.scrollHeight),
-    });
+    const centre = () => {
+      const box = list.getBoundingClientRect();
+      const item = el.getBoundingClientRect();
+      list.scrollTo({
+        left: centredOffset(item.left - box.left + list.scrollLeft, item.width, list.clientWidth, list.scrollWidth),
+        top: centredOffset(item.top - box.top + list.scrollTop, item.height, list.clientHeight, list.scrollHeight),
+      });
+    };
+    // Observing reports the size once at once: the first centring too.
+    const resize = new ResizeObserver(centre);
+    resize.observe(list);
+    return () => resize.disconnect();
   }, [currentId]);
   useScrollCue(listRef, [chapters.length]);
 

@@ -16,7 +16,8 @@ import { printedUnit } from '../../lib/measure-tasks';
 import { convertSentence } from '../../lib/measure-working';
 import { t } from '../../../../i18n';
 import { Keypad, tr, type InputProps } from './boxes';
-import { useRef, useState } from 'react';
+import { useContext, useRef, useState } from 'react';
+import { KeypadFoldContext } from '../keypad-fold';
 
 const DIGITS = 12;
 
@@ -27,6 +28,7 @@ export function DecimalInput(p: InputProps) {
   const fields = decimalFields(spec);
   const [active, setActive] = useState<string | null>(null);
   const refs = useRef<Record<string, HTMLInputElement | null>>({});
+  const fold = useContext(KeypadFoldContext);
   const current = active ?? fields[0]!;
   const write = (field: string, value: string) => ctl.act({ do: 'input', field, value });
   const press = (key: string) => {
@@ -59,6 +61,7 @@ export function DecimalInput(p: InputProps) {
         value={state.input[field] ?? ''}
         disabled={locked}
         onFocus={() => setActive(field)}
+        onClick={() => fold?.set(true)}
         onChange={(e) => write(field, e.currentTarget.value.replace(/,/g, ''))}
       />
       {after && <span className="ms-input__unit">{after}</span>}

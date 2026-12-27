@@ -31,6 +31,17 @@ async function present(page: Page, chapter: string, n: number) {
 }
 const force = (page: Page, step: string, i: number) => page.evaluate(([s, k]) => (window.__atlas!.engine as unknown as Engine).goToTask(s as string, k as number, { instant: true }), [step, i] as const);
 const taskId = (page: Page) => page.evaluate(() => (window.__atlas!.engine as unknown as Engine).task().id);
+/** The docked tray's keypad up: where it would leave the model under 180 px it opens folded behind its `123` key. */
+async function keysUp(page: Page) {
+  const pad = page.locator('.ms-tray-dock .ms-keypad');
+  const show = page.locator('.ms-tray-dock .ms-keys-show');
+  await expect(pad.or(show)).toBeVisible();
+  // Settled: the fold is decided once the stage is measured for this tray.
+  await expect.poll(async () => (await show.isVisible()) || (await freeStage(page))[1]! >= 180).toBe(true);
+  if (await show.isVisible()) await show.click();
+  await expect(pad).toBeVisible();
+}
+const freeStage = (page: Page) => page.evaluate(() => (document.querySelector<HTMLElement>('.ms-root')?.dataset.stageFree ?? '0 0').split(' ').map(Number));
 const rect = async (l: Locator) => (await l.boundingBox()) as Box;
 
 async function keysInsideCard(page: Page, card: Locator) {
@@ -72,7 +83,7 @@ test.describe('MathScene fit', () => {
       await open(page, `/en/topics/${topic}/?ch=${chapter}`);
       await force(page, chapter, i);
       await expect.poll(() => taskId(page)).toBe(id);
-      await expect(page.locator('.ms-tray-dock .ms-keypad')).toBeVisible();
+      await keysUp(page);
       const freeH = () => page.evaluate(() => Number(document.querySelector<HTMLElement>('.ms-root')?.dataset.stageFree?.split(' ')[1] ?? 0));
       await expect.poll(freeH).toBeGreaterThanOrEqual(free * 844);
       await expect.poll(async () => (await rect(page.locator('.ms-svg .ms-beat'))).height).toBeGreaterThanOrEqual(drawn * 844);
@@ -92,7 +103,7 @@ test.describe('MathScene fit', () => {
     await open(page, '/en/topics/decimals/?ch=hundredths');
     await force(page, 'hundredths', 2);
     await expect.poll(() => taskId(page)).toBe('hu-write-4-hundredths');
-    await expect(page.locator('.ms-tray-dock .ms-keypad')).toBeVisible();
+    await keysUp(page);
     const tops = await page.locator('.ms-tray-dock .ms-tray__actions > .ms-btn').evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().top)));
     expect(tops.length).toBeGreaterThanOrEqual(4);
     expect(new Set(tops).size).toBe(1);
@@ -146,7 +157,8 @@ test.describe('MathScene fit', () => {
       await force(page, chapter, i);
       await expect.poll(() => taskId(page)).toBe(id);
       // A choice has no keypad: its tray holds the options.
-      await expect(page.locator(keys ? '.ms-tray-dock .ms-keypad' : '.ms-tray-dock .ms-choice').first()).toBeVisible();
+      if (keys) await keysUp(page);
+      else await expect(page.locator('.ms-tray-dock .ms-choice').first()).toBeVisible();
       await expect(page.locator('.atlas-rail')).toBeHidden();
       await expect(page.locator('[data-hud-panel="title"]')).toBeVisible();
       const free = () => page.evaluate(() => (document.querySelector<HTMLElement>('.ms-root')?.dataset.stageFree ?? '0 0').split(' ').map(Number));
@@ -170,6 +182,39 @@ test.describe('MathScene fit', () => {
       }
     });
 
+  // The model's least stage (docs/08 §2): where the keypad would leave less than 180 px the check opens with it folded. Before, at
+  // 375×667: 132 px for the kitchen scale (its printed kilograms ran into each other) and 114 px for the bus question.
+  for (const [topic, chapter, id] of [
+    ['measuring', 'compound-units', 'cp-rice-1-600'],
+    ['telling-time', 'practice', 'q8-bus-left'],
+    ['area-perimeter', 'same-area', 'sa-thirty-six-perimeter-b'],
+  ] as const)
+    test(`small phone: the check opens with 180 px of stage for the model, and an answer box brings the keypad up (${id})`, async ({ page }) => {
+      await page.setViewportSize({ width: 375, height: 667 });
+      await open(page, `/en/topics/${topic}/?ch=${chapter}`);
+      const at = await page.evaluate((k) => (window.__atlas!.engine as unknown as Engine & { tasks(): { id: string; step: string; index: number }[] }).tasks().find((x) => x.id === k)!, id);
+      await force(page, at.step, at.index);
+      await expect.poll(() => taskId(page)).toBe(id);
+      const show = page.locator('.ms-tray-dock .ms-keys-show');
+      const pad = page.locator('.ms-tray-dock .ms-keypad');
+      await expect(show).toBeVisible();
+      await expect(pad).toHaveCount(0);
+      const key = await rect(show);
+      expect(Math.min(key.width, key.height)).toBeGreaterThanOrEqual(43.5);
+      await expect.poll(async () => (await freeStage(page))[1]!).toBeGreaterThanOrEqual(180);
+      await drawnAbove(page);
+      const box = page.locator('.ms-tray-dock .ms-box').first();
+      await box.click();
+      await expect(pad).toBeVisible();
+      await page.locator('.ms-tray-dock .ms-key', { hasText: /^1$/ }).click();
+      await expect(box).toHaveValue('1');
+      // Folded again: the stage back, what was typed kept.
+      await page.locator('.ms-tray-dock .ms-key--fold').click();
+      await expect(pad).toHaveCount(0);
+      await expect(box).toHaveValue('1');
+      await expect.poll(async () => (await freeStage(page))[1]!).toBeGreaterThanOrEqual(180);
+    });
+
   test('small phone: the bus ride keeps its timeline while the child jumps, and the chapter squares come back once it is answered', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 667 });
     await open(page, '/en/topics/telling-time/?ch=timetables');
@@ -182,6 +227,7 @@ test.describe('MathScene fit', () => {
       await drawnAbove(page);
     }
     // 1 h 15 min on the keypad, then Check.
+    await keysUp(page);
     const [hours, minutes] = await page.locator('.ms-tray .ms-box').all();
     await hours!.click();
     await page.locator('.ms-tray .ms-key', { hasText: /^1$/ }).click();
@@ -315,7 +361,7 @@ test.describe('MathScene fit', () => {
     await open(page, '/en/topics/telling-time/?ch=timetables');
     await force(page, 'timetables', 1);
     await expect.poll(() => taskId(page)).toBe('tt-bus-ride');
-    await expect(page.locator('.ms-tray-dock .ms-keypad')).toBeVisible();
+    await keysUp(page);
     await expect(page.locator('.atlas-rail__item').first()).toBeVisible();
     for (const by of [600, 3600, 300]) {
       await page.locator(`.ms-tray [data-hop="${by}"]`).click();
