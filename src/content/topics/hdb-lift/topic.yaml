@@ -1,6 +1,6 @@
 # How a Lift in an HDB Block Works. Content spec: docs/82-hdb-lift-content-spec.md.
 id: hdb-lift
-title: { en: "How a Lift in an HDB Block Works", zh: "组屋电梯是怎样工作的" }
+title: { en: "How a Lift in an HDB Block Works", zh: "组屋电梯怎样工作" }
 shortTitle: { en: "HDB lift", zh: "组屋电梯" }
 subtitle: { en: "A traction lift with a counterweight, generic design study", zh: "带对重的曳引电梯 · 通用设计研究" }
 subject: science
@@ -10,5 +10,6 @@ engine: space-scene
 stage: model3d
 theme: paper
 sensitivity: open
-status: draft
+status: published
+illustration: hdb-lift
 note: { en: "Generic design study · not a specific brand, model or block · floors 3–11 left out", zh: "通用设计研究 · 不代表任何品牌、型号或楼座 · 省略 3–11 楼" }

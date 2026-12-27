@@ -522,7 +522,7 @@ SpaceScene / Model3DStage，paper 默认、cinema 可切。原型：`archetypes.
 
 ### 7.1 标题块与规格行
 
-- DOC-ID 自动：`ATL-HDBLIFT-01…07`。标题 EN "How a Lift in an HDB Block Works" / ZH "组屋电梯是怎样工作的"；副标题 "A traction lift with a counterweight, generic design study" / "带对重的曳引电梯 · 通用设计研究"。`shortTitle`：HDB lift / 组屋电梯。`illustration: hdb-lift`。
+- DOC-ID 自动：`ATL-HDBLIFT-01…07`。标题 EN "How a Lift in an HDB Block Works" / ZH "组屋电梯怎样工作"（少两个字，标题块里正好一行）；副标题 "A traction lift with a counterweight, generic design study" / "带对重的曳引电梯 · 通用设计研究"。`shortTitle`：HDB lift / 组屋电梯。`illustration: hdb-lift`。
 - `note`：见 D-6。
 - 规格行（≤ 4，tag）：
 
@@ -870,4 +870,6 @@ PLATE 读数里没有"高度 m"一行：真实高度（0 / 2.8 / 30.8 m）由试
 
 **参考图**：只用公有领域或 CC，清单（来源页、许可、大小、SHA-256）在 `scripts/geo/hdb-lift/INVENTORY.md`；PictureSG 没有下载。
 
-**未做**：§12 的 4 张插图等 Codex（正文没有留引用）；iPad 首页的贴纸与 `src/play/worlds.json` 条目；所以状态留在 `draft`。
+**插图**（Codex，分支 `codex/img6`）：封面、奥的斯安全装置（第 07 章）、安全钳剖面（第 04 章）、iPad 贴纸各一；I-4 每层都停的对比图不做，正文没有提到它。安全钳剖面与模型一致：T 形导轨比例、钳口上窄下宽、楔块上提夹紧；只有拉杆画法不同（图上每块楔块各一根弯杆，模型是一根横轴带两臂）。封面与模型有五处不同：绳 5 根（模型 6 根）；对重在右（模型在左）；层门画在井道侧面（模型在正面）；缓冲器画成弹簧式（模型和正文是油压式；1.75 m/s 按 IS 14665 也不用弹簧式）；轿厢压在缓冲器上（正文说平时碰不到）。后两处只在放大时看得出，建议下次重画。
+
+**状态**：门槛全绿后改为 `published`，并加进 `src/play/worlds.json` 机器世界"拆开来看"一组。

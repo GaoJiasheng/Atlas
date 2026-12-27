@@ -74,7 +74,7 @@
      -1.04
     ],
     "color": "enamel",
-    "tint": "#b9b4a9"
+    "tint": "#98938a"
    },
    "extra": [
     {
@@ -132,7 +132,7 @@
       -1.04
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "extrude",
@@ -194,7 +194,7 @@
       0
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "extrude",
@@ -256,7 +256,7 @@
       0
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     }
    ],
    "connects": [
@@ -299,7 +299,7 @@
      -0.035
     ],
     "color": "enamel",
-    "tint": "#b9b4a9"
+    "tint": "#98938a"
    },
    "extra": [
     {
@@ -316,7 +316,7 @@
       -0.915
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "bevelBox",
@@ -332,7 +332,7 @@
       -0.915
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "cylinder",
@@ -352,7 +352,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "cylinder",
@@ -372,7 +372,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "cylinder",
@@ -392,7 +392,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "cylinder",
@@ -412,7 +412,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "cylinder",
@@ -432,7 +432,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "cylinder",
@@ -452,7 +452,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "cylinder",
@@ -472,7 +472,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     }
    ],
    "connects": [
@@ -594,7 +594,7 @@
      0.97
     ],
     "color": "enamel",
-    "tint": "#b9b4a9"
+    "tint": "#98938a"
    },
    "extra": [
     {
@@ -672,7 +672,7 @@
       0.97
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "bevelBox",
@@ -2185,7 +2185,7 @@
    "group": "car",
    "summary": {
     "en": "The box you stand in, with a floor, walls, light and fan.",
-    "zh": "乘客站的箱子，有地板、壁板、灯和风扇。"
+    "zh": "乘客站的箱子，有灯，也有风扇。"
    },
    "detail": {
     "en": "The car in this design is 1.6 m wide, 1.4 m deep and 2.2 m high inside. It is made for a load of 1,000 kg, or 13 people counted at 75 kg each [S1].\n\nA lift car also needs a light, a fan and an intercom. In Singapore the light, the fan, the alarm and the intercom must keep working when the normal power fails [S4]. An overload device sounds a warning when too much weight is on board [S3]. The model leaves out the wall on the right so that you can look in.",
@@ -2205,7 +2205,7 @@
      -0.01
     ],
     "color": "enamel",
-    "tint": "#d9d7d0"
+    "tint": "#bab7af"
    },
    "extra": [
     {
@@ -2222,7 +2222,7 @@
       -0.7075
      ],
      "color": "enamel",
-     "tint": "#d9d7d0"
+     "tint": "#bab7af"
     },
     {
      "kind": "bevelBox",
@@ -2238,7 +2238,7 @@
       0.0025
      ],
      "color": "enamel",
-     "tint": "#d9d7d0"
+     "tint": "#bab7af"
     },
     {
      "kind": "bevelBox",
@@ -2254,7 +2254,7 @@
       -0.01
      ],
      "color": "enamel",
-     "tint": "#d9d7d0"
+     "tint": "#bab7af"
     },
     {
      "kind": "bevelBox",
@@ -2270,7 +2270,7 @@
       0.686
      ],
      "color": "enamel",
-     "tint": "#d9d7d0"
+     "tint": "#bab7af"
     },
     {
      "kind": "bevelBox",
@@ -2286,7 +2286,7 @@
       0.686
      ],
      "color": "enamel",
-     "tint": "#d9d7d0"
+     "tint": "#bab7af"
     },
     {
      "kind": "bevelBox",
@@ -2302,7 +2302,7 @@
       0.686
      ],
      "color": "enamel",
-     "tint": "#d9d7d0"
+     "tint": "#bab7af"
     },
     {
      "kind": "bevelBox",
@@ -2318,7 +2318,7 @@
       0.7425
      ],
      "color": "enamel",
-     "tint": "#d9d7d0"
+     "tint": "#bab7af"
     },
     {
      "kind": "tube",
@@ -2352,7 +2352,7 @@
       -0.665
      ],
      "color": "enamel",
-     "tint": "#d9d7d0"
+     "tint": "#bab7af"
     },
     {
      "kind": "box",
@@ -2367,7 +2367,7 @@
       -0.025
      ],
      "color": "enamel",
-     "tint": "#d9d7d0"
+     "tint": "#bab7af"
     },
     {
      "kind": "box",
@@ -2382,7 +2382,7 @@
       -0.025
      ],
      "color": "enamel",
-     "tint": "#d9d7d0"
+     "tint": "#bab7af"
     }
    ],
    "connects": [
@@ -2727,7 +2727,7 @@
    "group": "car",
    "summary": {
     "en": "Watches the doorway and opens the doors again if blocked.",
-    "zh": "看着门口，有东西挡住就让门重新打开。"
+    "zh": "看着门口，一有遮挡就重新开门。"
    },
    "detail": {
     "en": "One strip sends out a row of invisible infrared beams and the strip opposite receives them. If something breaks a beam while the doors are closing, the doors stop and open again. Singapore's rules ask for this from every door protective device [S4].\n\nThe inspection form gives a resolution of 50 mm for the device [S3], so something thinner may not be noticed.",
@@ -3976,7 +3976,7 @@
    "group": "car",
    "summary": {
     "en": "Stand for the load: 250 kg each, about three people.",
-    "zh": "代表载重：每块 250 kg，大约三个人。"
+    "zh": "代表载重，每块 250 千克。"
    },
    "detail": {
     "en": "These blocks are a counting aid and not part of a lift. Change the load in the try-it card of chapter 3 and the number of blocks changes with it, from none to four.\n\nFour blocks are 1,000 kg, the full load of this design [S1].",
@@ -6064,7 +6064,7 @@
      -1.605
     ],
     "color": "enamel",
-    "tint": "#b9b4a9"
+    "tint": "#98938a"
    },
    "extra": [
     {
@@ -6081,7 +6081,7 @@
       -0.235
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "bevelBox",
@@ -6097,7 +6097,7 @@
       -0.31
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "bevelBox",
@@ -6113,7 +6113,7 @@
       0.985
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     },
     {
      "kind": "grille",
@@ -6136,7 +6136,7 @@
       0
      ],
      "color": "enamel",
-     "tint": "#b9b4a9"
+     "tint": "#98938a"
     }
    ],
    "connects": [
@@ -7849,7 +7849,7 @@
      1.705
     ],
     "color": "enamel",
-    "tint": "#a39e92"
+    "tint": "#857f74"
    },
    "extra": [
     {
@@ -7866,7 +7866,7 @@
       1.705
      ],
      "color": "enamel",
-     "tint": "#a39e92"
+     "tint": "#857f74"
     },
     {
      "kind": "bevelBox",
@@ -7882,7 +7882,7 @@
       1.705
      ],
      "color": "enamel",
-     "tint": "#a39e92"
+     "tint": "#857f74"
     },
     {
      "kind": "bevelBox",
@@ -7898,7 +7898,7 @@
       0.84
      ],
      "color": "enamel",
-     "tint": "#a39e92"
+     "tint": "#857f74"
     },
     {
      "kind": "bevelBox",
@@ -7914,7 +7914,7 @@
       0.86
      ],
      "color": "enamel",
-     "tint": "#a39e92"
+     "tint": "#857f74"
     },
     {
      "kind": "bevelBox",
@@ -7930,7 +7930,7 @@
       0.83
      ],
      "color": "enamel",
-     "tint": "#a39e92"
+     "tint": "#857f74"
     }
    ],
    "context": true,
@@ -8038,7 +8038,7 @@
      0
     ],
     "color": "enamel",
-    "tint": "#a39e92"
+    "tint": "#857f74"
    },
    "context": true,
    "castShadow": false

@@ -73,7 +73,7 @@ describe('hdb-lift topic', () => {
     const car = file.parts.filter((p) => p.group === 'car').map((p) => p.id);
     expect(car).toEqual(expect.arrayContaining(['car-doors-r', 'safety-wedges-r']));
     for (const [name, y] of [['car-at-2', 2.8], ['car-at-12', 7.2]] as const) {
-      const moved = file.poses[name]!.parts;
+      const moved = file.poses![name]!.parts;
       expect(car.filter((id) => moved[id]?.offset?.[1] !== y)).toEqual([]);
     }
     expect((sim.bind ?? []).filter((b) => 'pose' in b)).toEqual([]);

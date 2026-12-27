@@ -47,7 +47,7 @@ const GOV = { x: 0.94, y: 11.62, z: 0.38, r: 0.15 };
 const TENSION_Y = -1.22;
 
 // ---------- colours ----------
-const CONCRETE = '#b9b4a9', SLABC = '#a39e92', DARK = '#4b4f50', MACHINE = '#6b7f86', CAB = '#d9d7d0', LINK = '#b0653a', LOADC = '#8f8574', HEAD = '#8c8f8c';
+const CONCRETE = '#98938a', SLABC = '#857f74', DARK = '#4b4f50', MACHINE = '#6b7f86', CAB = '#bab7af', LINK = '#b0653a', LOADC = '#8f8574', HEAD = '#8c8f8c';
 
 const P = [];
 const part = (id, group, primitive, more = {}) => P.push({ id, group, primitive, ...more });
