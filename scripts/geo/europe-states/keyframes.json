@@ -767,7 +767,7 @@
     },
     "livonia": {
       "en": "Livonian Confederation",
-      "zh": "立窝尼亚联盟"
+      "zh": "利沃尼亚联盟"
     },
     "lombard-principalities": {
       "en": "Lombard principalities",
@@ -1067,8 +1067,8 @@
           "holder": "roman-empire",
           "names": ["Western Roman Empire"],
           "label": {
-            "en": "Western Roman Empire: Italy and Dalmatia (last record, 469–475; the last western emperor was deposed in 476)",
-            "zh": "西罗马帝国：意大利与达尔马提亚（最后一条记录，469—475 年；476 年最后一位西部皇帝被废）"
+            "en": "Western Roman Empire: Italy and Dalmatia (469–475; the last western emperor was deposed in 476)",
+            "zh": "西罗马帝国：意大利与达尔马提亚（469—475 年；476 年最后一位西部皇帝被废）"
           },
           "partsAt": [[12.5, 42.5]]
         },
@@ -1179,7 +1179,7 @@
           "names": ["Khazaria"],
           "label": {
             "en": "Khazar Khaganate",
-            "zh": "可萨汗国"
+            "zh": "哈扎尔汗国"
           }
         },
         {
@@ -2126,8 +2126,8 @@
           "holder": "poland-lithuania",
           "names": ["House of Jagiellon"],
           "label": {
-            "en": "Poland and Lithuania (Jagiellonian kingdom and grand duchy; Cliopatria draws them as one record)",
-            "zh": "波兰与立陶宛（雅盖隆王朝的王国与大公国；Cliopatria 画作一条记录）"
+            "en": "Poland and Lithuania (Jagiellonian kingdom and grand duchy)",
+            "zh": "波兰与立陶宛（雅盖隆王朝的王国与大公国）"
           }
         },
         {
@@ -2135,7 +2135,7 @@
           "names": ["Livonian Conference"],
           "label": {
             "en": "Livonian Confederation",
-            "zh": "立窝尼亚联盟"
+            "zh": "利沃尼亚联盟"
           }
         },
         {
@@ -2386,8 +2386,8 @@
           "holder": "moldavia",
           "names": ["Principality of Moldavia"],
           "label": {
-            "en": "Moldavia (Cliopatria's 1600 record also takes in Wallachia and Transylvania, briefly united under Michael of Wallachia)",
-            "zh": "摩尔达维亚（Cliopatria 的 1600 年记录也包括瓦拉几亚和特兰西瓦尼亚，当时短暂由瓦拉几亚的米哈伊统一）"
+            "en": "Moldavia (the area drawn also takes in Wallachia and Transylvania, briefly united under Michael of Wallachia)",
+            "zh": "摩尔达维亚（图上的范围也包括瓦拉几亚和特兰西瓦尼亚，当时短暂由瓦拉几亚的米哈伊统一）"
           }
         },
         {
@@ -2555,8 +2555,8 @@
           "holder": "portugal",
           "names": ["Kingdom of Portugal"],
           "label": {
-            "en": "Kingdom of Portugal (same king as Spain, 1580–1640; nearest record 1572–1581)",
-            "zh": "葡萄牙王国（1580—1640 年与西班牙同一国王；最近一条记录为 1572—1581 年）"
+            "en": "Kingdom of Portugal (same king as Spain, 1580–1640)",
+            "zh": "葡萄牙王国（1580—1640 年与西班牙同一国王）"
           }
         },
         {
@@ -3654,8 +3654,8 @@
           "holder": "russia",
           "names": ["First French Empire"],
           "label": {
-            "en": "Lithuania and Belarus (Russian on 24 June 1812; Cliopatria's 1812 record gives them to the French advance)",
-            "zh": "立陶宛与白俄罗斯（1812 年 6 月 24 日仍属俄国；Cliopatria 的 1812 年记录把它们算作法军占领区）"
+            "en": "Lithuania and Belarus (Russian on 24 June 1812; the French advance followed)",
+            "zh": "立陶宛与白俄罗斯（1812 年 6 月 24 日仍属俄国，法军随即进入）"
           },
           "partsAt": [[25.3, 54.7]]
         },
@@ -3743,8 +3743,8 @@
           "holder": "brandenburg-prussia",
           "names": ["Confederation of the Rhine"],
           "label": {
-            "en": "Kingdom of Prussia (Cliopatria files this record as 'Confederation of the Rhine'; Prussia was not a member)",
-            "zh": "普鲁士王国（Cliopatria 把这条记录标为“莱茵邦联”；普鲁士并非成员）"
+            "en": "Kingdom of Prussia (not a member of the Confederation of the Rhine)",
+            "zh": "普鲁士王国（不是莱茵邦联的成员）"
           }
         },
         {

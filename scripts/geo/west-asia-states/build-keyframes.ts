@@ -29,7 +29,7 @@ const pre=inventory.map(f=>{
  }
  if(f.id==='K3')steps.find(s=>s.holder==='colchis-lazica')!.label={en:'Lazica',zh:'拉齐卡'};
  if(f.id==='K6'){steps.find(s=>s.holder==='armenia-kingdom')!.label={en:'Vaspurakan (Armenian kingdom)',zh:'瓦斯普拉坎（亚美尼亚王国）'};steps.find(s=>s.holder==='great-seljuk')!.label={en:'Seljuk domains (before the Great Seljuk Empire)',zh:'塞尔柱领地（大塞尔柱帝国建立前）'};}
- if(f.id==='K12')steps.find(s=>s.holder==='oman')!.label={en:'Oman (Yarubid dynasty)',zh:'阿曼（亚鲁巴王朝）'};
+ if(f.id==='K12')steps.find(s=>s.holder==='oman')!.label={en:'Oman (Yarubid dynasty)',zh:'阿曼（亚里巴王朝）'};
  if(f.id==='K13')steps.find(s=>s.holder==='afghanistan')!.label={en:'Durrani Empire',zh:'杜兰尼帝国'};
  if(f.id==='K5')steps.find(s=>s.holder==='cyprus-lusignan')!.label={en:'Cyprus (Roman–Abbasid condominium)',zh:'塞浦路斯（东罗马与阿拔斯共管）'};
  if(['K11','K12','K13'].includes(f.id))steps.push({holder:'ottoman-empire',label:label('ottoman-empire'),src:['G2','G4'],note:'Istanbul province (NE) fills a source coastal omission after 1453; entire province Ottoman on these dates',from:{geojson:'ne-admin1',where:{adm0_a3:'TUR',name:'Istanbul'}},clip:{bbox:box}});
