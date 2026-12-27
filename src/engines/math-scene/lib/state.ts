@@ -20,6 +20,7 @@ import { canHop } from './timeline';
 import { NET_ACTIONS, netClear, netInitial, netReduce, type NetAction, type NetState } from './net-tasks';
 import { ANGLE_ACTIONS, angleClear, angleInitial, angleReduce, measureInputSpec, type AngleAction, type AngleState } from './angle-tasks';
 import { DATA_ACTIONS, dataInitial, dataReduce, type DataAction, type DataState } from './data-tasks';
+import { CUBE_ACTIONS, cubeClear, cubeInitial, cubeReduce, type CubeAction, type CubeState } from './cube-tasks';
 import { SYM_ACTIONS, symClear, symInitial, symReduce, type SymAction, type SymState } from './symmetry-tasks';
 
 export type Sym = '<' | '=' | '>';
@@ -96,10 +97,12 @@ export type Action =
   | DataAction
   /** Line symmetry (docs/79 §3.2): a square or a corner put down on the other side, "Fold it". */
   | SymAction
+  /** Volume (docs/81 §3.2–3.3): a cube on or off a pile, a line on isometric dot paper. */
+  | CubeAction
   /** Angles (docs/76 §3.2): the protractor moved and turned, an arm turned, a dot picked. */
   | AngleAction;
 
-export interface TaskState extends DecimalState, MeasureState, NetState, DataState, SymState, AngleState {
+export interface TaskState extends DecimalState, MeasureState, NetState, DataState, SymState, AngleState, CubeState {
   /** Equal parts per whole (bar / circle), intervals per whole (number line); 0 = not cut yet. */
   parts: number;
   wholes: number;
@@ -236,6 +239,7 @@ export function initialState(task: Task): TaskState {
     ...angleInitial(task),
     ...dataInitial(task),
     ...symInitial(),
+    ...cubeInitial(task),
     parts: baseParts(task),
     wholes: m.kind === 'bar' ? (m.wholes ?? 1) : m.kind === 'numberline' && m.scale !== 'decimal' ? m.to - m.from : 1,
     shaded: bar ? indices(m.shaded) : [],
@@ -348,6 +352,7 @@ export function reduce(task: Task, state: TaskState, action: Action): TaskState 
   if (ANGLE_ACTIONS.has(action.do)) return angleReduce(task, state, action as AngleAction);
   if (DATA_ACTIONS.has(action.do) || (task.kind === 'fill-table' && action.do === 'input')) return dataReduce(task, state, action as DataAction);
   if (SYM_ACTIONS.has(action.do)) return symReduce(task, state, action as SymAction);
+  if (CUBE_ACTIONS.has(action.do)) return cubeReduce(task, state, action as CubeAction);
   switch (action.do) {
     case 'shade': {
       const total = state.parts * state.wholes;
@@ -434,6 +439,7 @@ export function reduce(task: Task, state: TaskState, action: Action): TaskState 
       if (task.kind === 'complete-net' || task.kind === 'tap-face') return state.nplaced.length || state.ntapped !== null ? netClear(state) : state;
       if (task.kind === 'measure-angle' || task.kind === 'draw-angle' || task.kind === 'draw-segment') return angleClear(task, state);
       if (task.kind === 'complete-symmetric') return symClear(state);
+      if (task.kind === 'build-cubes' || task.kind === 'draw-iso') return cubeClear(task, state);
       if (task.kind === 'duration') return state.hops.length ? { ...state, hops: [] } : state;
       if (task.kind === 'group' || task.kind === 'skip-count' || task.kind === 'regroup' || task.kind === 'share') {
         const start = initialState(task);

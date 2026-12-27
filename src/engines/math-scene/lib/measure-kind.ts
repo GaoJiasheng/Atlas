@@ -8,6 +8,7 @@
  */
 import type { DecimalWork, InputSpec, InstrumentModelSpec, MeasureWork, Model, Task } from '../schema';
 import { isQty } from './value';
+import { isVolumeTask } from './volume-kind';
 
 export const isInstrument = (m: Model): m is InstrumentModelSpec => m.kind === 'instrument';
 
@@ -28,6 +29,8 @@ function specOf(task: Task): InputSpec | null {
 
 /** Is the task in the measure-reading domain? */
 export function isMeasureTask(task: Task): boolean {
+  // The water in a tank in litres, or as ℓ + ml (docs/81 §3.4), is volume's.
+  if (isVolumeTask(task)) return false;
   if (task.kind === 'read-scale' || task.kind === 'set-scale' || task.kind === 'count-intervals') return true;
   if (isInstrument(task.model)) return true;
   if (task.kind === 'choose' && task.options.some((o) => (o.model && isInstrument(o.model)) || (o.value && isQty(o.value)))) return true;

@@ -21,3 +21,4 @@ export const MoneyModel = lazy(() => import('./MoneyModel').then((m) => ({ defau
 export const NetModel = lazy(() => import('./NetModel').then((m) => ({ default: m.NetModel })));
 export const AngleModel = lazy(() => import('./AngleModel').then((m) => ({ default: m.AngleModel })));
 export const ChartModel = lazy(() => import('./ChartModel').then((m) => ({ default: m.ChartModel })));
+export const CubesModel = lazy(() => import('./CubesModel').then((m) => ({ default: m.CubesModel })));

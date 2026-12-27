@@ -52,6 +52,8 @@ export function scaleFacts(s: InstrumentSpec, locale: Locale): ScaleFacts | null
 
 /** The sentence a conversion fills (`{u:3 kg 40 g} = ?`); the box prints the unit after it. */
 export function convertSentence(spec: InputSpec): string | null {
+  // cm³ and litres (docs/81 §2.2 step 05).
+  if (spec.vol?.from) return `{u:${spec.vol.from}} = ?`;
   const w = measureWorkOf(spec);
   return w ? `${qtyToken(w.from)} = ?` : null;
 }

@@ -12,6 +12,7 @@ import { decimalFields, workOf } from '../../lib/decimal-tasks';
 import { resultUnit, workSentence } from '../../lib/decimal-working';
 import { unitText, type Unit } from '../../lib/value';
 import { isMeasureTask } from '../../lib/measure-kind';
+import { isVolumeTask } from '../../lib/volume-kind';
 import { printedUnit } from '../../lib/measure-tasks';
 import { convertSentence } from '../../lib/measure-working';
 import { t } from '../../../../i18n';
@@ -38,7 +39,7 @@ export function DecimalInput(p: InputProps) {
   };
   const w = workOf(task, spec);
   // A decimal read off an instrument (docs/32 step 13): its unit after the box, a quantity's conversion before it.
-  const measuring = isMeasureTask(task);
+  const measuring = isMeasureTask(task) || isVolumeTask(task);
   const unit = measuring ? (printedUnit(task, spec) ?? undefined) : resultUnit(spec, w);
   const dollar = unit === 'dollar';
   const after = !unit || dollar ? null : unit === 'cent' ? t(locale, 'math.money.cents') : unitText(unit as Unit, locale);

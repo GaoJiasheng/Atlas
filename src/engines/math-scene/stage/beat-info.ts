@@ -1,4 +1,5 @@
 /** Pure beat metadata shared by the HUD and the optional stage renderers. */
+import { cubeItems } from '../lib/volume-kind';
 import type { Beat } from '../schema';
 import type { Frac } from '../lib/fraction';
 import { formatDecimal } from '../lib/decimal';
@@ -58,6 +59,9 @@ export function beatShape(beat: Beat): string {
     case 'angle':
       // The same arms, lines and protractor keep the drawing (arms turn, arcs grow, the protractor slides and turns); other parts remount.
       return `angle|${(m.pair ?? m.set ?? [m]).map((x) => [x.rays?.length ?? 0, x.lines?.length ?? 0, x.polygon ? x.polygon.points.length : '', x.paper ? `${x.paper.cols}x${x.paper.rows}` : '', x.protractor ? 'p' : '', x.tester ? 't' : '', x.ring ? 'r' : ''].join(',')).join('|')}`;
+    case 'cubes':
+      // The same base, tank or paper keeps the drawing (layers drop on, lift apart, water rises, edges take their colours); another solid remounts.
+      return `cubes|${cubeItems(m).map((x) => [x.tank ? `t${x.tank.size.join('x')}` : '', x.flat?.join('x') ?? '', x.paper && x.size ? `p${x.size.join('x')}` : '', x.size ? `${x.size[0]}x${x.size[1]}` : '', x.cells ? JSON.stringify(x.cells) : ''].join(',')).join('|')}`;
     case 'clock':
     case 'timeline': {
       // The same face keeps its drawing (the hands sweep to the new time, a lens comes and goes; new jumps are drawn on); another face or ruler remounts.

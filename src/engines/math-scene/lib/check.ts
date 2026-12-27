@@ -27,6 +27,7 @@ import { checkMeasureInput, checkMeasureModel, measureAnswered, measureInputAnsw
 import { checkNetInput, checkNetModel, isNetTask, netAnswered } from './net-tasks';
 import { angleAnswered, checkAngleInput, checkAngleModel, isAngleTask } from './angle-tasks';
 import { checkDataPhase, dataAnswered, isDataTask } from './data-tasks';
+import { checkCubeModel, checkVolumeInput, cubeAnswered, isVolumeTask } from './cube-tasks';
 import { checkSymModel, symAnswered } from './symmetry-tasks';
 
 /** A fraction, or a decimal (or a quantity, in its family's smallest unit) as the fraction it is (the fraction checks read decimals this way). */
@@ -559,6 +560,13 @@ export function checkPhase(task: Task, state: TaskState, phase: Phase): CheckRes
   // Line symmetry (docs/79 §3.2–3.3): a completed figure is compared with its partners; a choice is the generic one.
   const sym = checkSymModel(task, state, declaredCodes(task));
   if (sym) return sym;
+  // Volume (docs/81 §3.2–3.4): cubes stacked, a cuboid drawn, a number about a solid or a tank; a choice is the generic one.
+  if (isVolumeTask(task)) {
+    const spec = inputSpecOf(task);
+    if (phase === 'input' && spec) return checkVolumeInput(task, spec, state.input, declaredCodes(task));
+    const r = checkCubeModel(task, state, declaredCodes(task));
+    if (r) return r;
+  }
   // Nets (docs/39 §3.5–3.6): a net completed is folded, a face tapped found where it lands, a number about a net read against it; a choice is the generic one.
   if (isNetTask(task)) {
     const spec = inputSpecOf(task);
@@ -646,6 +654,8 @@ export function diagnose(task: Task, state: TaskState): MisconceptionCode | null
 /** Enough is done to press Check (a box empty, nothing marked, nothing chosen … = not yet). */
 export function answered(task: Task, state: TaskState): boolean {
   const phase = phasesOf(task)[state.phase] ?? 'model';
+  const cubes = cubeAnswered(task, state, inputSpecOf(task));
+  if (cubes !== null) return cubes;
   const net = netAnswered(task, state);
   if (net !== null) return net;
   const angle = phase === 'model' ? angleAnswered(task, state) : null;

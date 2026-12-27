@@ -29,12 +29,14 @@ import { SolidCard } from './SolidCard';
 import { isNetTask } from '../../lib/net-tasks';
 import { AngleCard } from './AngleCard';
 import { isAngleTask } from '../../lib/angle-tasks';
+import { VolumeCard } from './VolumeCard';
+import { isVolumeTask } from '../../lib/volume-kind';
 import { AverageCard, ChartCard } from './ChartCard';
 
 import { SymmetryCard } from './SymmetryCard';
 import { isSymmetryModel, isSymmetryTask } from '../../lib/symmetry-tasks';
 
-export type CardKind = 'fraction' | 'area' | 'product' | 'placeValue' | 'time' | 'decimal' | 'measure' | 'solid' | 'chart' | 'average' | 'symmetry' | 'angle';
+export type CardKind = 'fraction' | 'area' | 'product' | 'placeValue' | 'time' | 'decimal' | 'measure' | 'solid' | 'chart' | 'average' | 'symmetry' | 'angle' | 'volume';
 
 /** Card by model kind (the time lesson's `clock` and `timeline` show the TIME card). */
 export const CARD_BY_MODEL: Record<string, CardKind> = {
@@ -55,6 +57,7 @@ export const CARD_BY_MODEL: Record<string, CardKind> = {
   net: 'solid',
   angle: 'angle',
   chart: 'chart',
+  cubes: 'volume',
 };
 
 export const CARD_TITLE: Record<CardKind, UiKey> = {
@@ -70,10 +73,12 @@ export const CARD_TITLE: Record<CardKind, UiKey> = {
   chart: 'math.card.chart',
   average: 'math.card.average',
   symmetry: 'math.card.symmetry',
+  volume: 'math.card.volume',
 };
 
 /** The card for a model (and the check on show: a time or a duration written is the TIME card's). */
 export function cardKindOf(model: Model | null, task: Task | null, fallback: CardKind): CardKind {
+  if (task && isVolumeTask(task)) return 'volume';
   const spec = task ? inputSpecOf(task) : null;
   if (spec && (isTimeForm(spec.form) || spec.span || spec.convert)) return 'time';
   if (task && isNetTask(task)) return 'solid';
@@ -126,6 +131,8 @@ export function Card(p: CardProps) {
       return <SolidCard model={p.model} task={p.task} state={p.state} done={p.done} fold={p.netFold ?? null} locale={p.locale} />;
     case 'angle':
       return <AngleCard model={p.model} task={p.task} state={p.state} done={p.done} degrees={p.degrees ?? true} locale={p.locale} />;
+    case 'volume':
+      return <VolumeCard model={p.model} task={p.task} state={p.state} done={p.done} locale={p.locale} />;
     case 'chart':
       return <ChartCard model={p.model} task={p.task} state={p.state} done={p.done} locale={p.locale} />;
     case 'average':
