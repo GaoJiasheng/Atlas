@@ -923,14 +923,10 @@
     {
       "id": "S263",
       "text": {
-        "en": "Michael H. Zach, “Khartoum”, in Siegbert Uhlig, ed., Encyclopaedia Aethiopica, vol. III: He–N (Wiesbaden: Harrassowitz, 2007), pp. 392–394; full entry reproduced by Habesha History.",
-        "zh": "迈克尔·H. 察赫《喀土穆》，载西格伯特·乌利希编《埃塞俄比亚百科全书》第 3 卷（威斯巴登：哈拉索维茨出版社，2007），第 392—394 页；Habesha History 收录全文。"
+        "en": "'Khartum', Encyclopaedia Britannica, 11th edition (1911), Wikisource: the Egyptians set up a permanent camp at a small fishing village in 1822; the city grew from it and became the capital of Egypt's Sudan in 1830.",
+        "zh": "《喀土穆》，《不列颠百科全书》第 11 版（1911），维基文库：1822 年，埃及人在一个小渔村建立常驻营地，城市由此发展起来，1830 年成为埃及属苏丹的首府。"
       },
-      "url": "https://www.habeshahistory.com/encyclopedia/khartoum-p0420-a-y1139-v3",
-      "note": {
-        "en": "Read the signed encyclopaedia entry in full: the Turco-Egyptian conquest of 1820–1821, transfer of colonial government to Khartoum in 1823, and closure of its public slave market in 1854. The author explicitly notes that slave trading continued outside the market.",
-        "zh": "阅读署名百科条目全文：1820—1821 年土耳其—埃及征服，1823 年殖民政府迁往喀土穆，以及 1854 年关闭公开奴隶市场。作者明确说市场外的奴隶交易仍在继续。"
-      }
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Khartum"
     },
     {
       "id": "S264",
@@ -942,18 +938,6 @@
       "note": {
         "en": "Read the full signed museum-artwork essay. It dates the start of work to 25 April 1859 and the inaugural voyage to 17 November 1869, explaining the connection of the Red and Mediterranean Seas. The former entry's unused labour-death and share-purchase figures are omitted.",
         "zh": "已读署名的博物馆画作介绍全文：记载 1859 年 4 月 25 日动工、1869 年 11 月 17 日首航，并说明红海与地中海相连。原条目中正文未用的劳工死亡与股份购买数字不再列入。"
-      }
-    },
-    {
-      "id": "S265",
-      "text": {
-        "en": "Ali Coşkun Tunçer, Sovereign Debt and International Financial Control: The Middle East and the Balkans, 1870–1914 (Basingstoke: Palgrave Macmillan, 2015), chapter 3, “Political Control and Military Conquest: Egypt, 1862–1914”, pp. 31–37, especially pp. 36–37.",
-        "zh": "阿里·科什昆·通杰尔：《主权债务与国际金融监管：中东与巴尔干，1870—1914》（贝辛斯托克：帕尔格雷夫·麦克米伦出版社，2015），第 3 章“政治控制与军事征服：埃及，1862—1914”，第 31—37 页，尤其第 36—37 页。"
-      },
-      "url": "https://warwick.ac.uk/fac/arts/history/students/modules/hi173/classesandreading/colonialegypt/tuncer_-_middle_east_and_the_balkans_1870-1914_chapter_3_-_egypt.pdf",
-      "note": {
-        "en": "Read the full chapter passage on Egyptian borrowing, the mixed courts, the Cave report and international financial control. Tunçer dates the Caisse de la Dette Publique to 2 May 1876 and the decree unifying the entire indebtedness, then £91 million, to 7 May 1876; “Dual Control” was embodied in a decree of 18 November 1876. The old, unused £3 million-to-£100 million trajectory is not repeated as if it were this author’s estimate.",
-        "zh": "已读本章关于埃及借债、混合法庭、凯夫报告及国际财政监管的正文。通杰尔记载，公债委员会于 1876 年 5 月 2 日设立；5 月 7 日法令统一当时合计 9,100 万英镑的债务；“双重监管”则写入 11 月 18 日法令。旧引文中正文未使用的“300 万增至 1 亿英镑”轨迹不再冒充为这位作者的估计。"
       }
     },
     {
@@ -2735,6 +2719,14 @@
         "en": "Read the opening speeches of the debate and the full museum page (https://www.nam.ac.uk/explore/kenya-emergency). Read 27 December 2026.",
         "zh": "已读辩论开头的发言和博物馆页面全文（网址见英文注）。2026 年 12 月 27 日阅读。"
       }
+    },
+    {
+      "id": "S1760",
+      "text": {
+        "en": "EBSCO Research Starters, 'Ethiopia Repels Italian Invasion': at Adwa over 7,000 of the Italian army died and about 2,000 were taken prisoner; the Ethiopian army also had heavy losses.",
+        "zh": "EBSCO Research Starters，《埃塞俄比亚击退意大利入侵》：阿杜瓦之战中，意军死亡超过 7,000 人，约 2,000 人被俘；埃塞俄比亚军队也损失惨重。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/ethiopia-repels-italian-invasion"
     }
   ]
 }
