@@ -1,0 +1,163 @@
+{
+  "terms": [
+    {
+      "id": "land-reclamation",
+      "term": {
+        "en": "Land reclamation",
+        "zh": "填海"
+      },
+      "definition": {
+        "en": "Making new land by walling off shallow sea and filling it with sand or other material.",
+        "zh": "在浅海筑堤围起来，填进沙土等材料，造出新的陆地。"
+      },
+      "see": [
+        "fill",
+        "polder"
+      ]
+    },
+    {
+      "id": "fill",
+      "term": {
+        "en": "Fill",
+        "zh": "填料"
+      },
+      "definition": {
+        "en": "Sand, earth, stone or ash used to raise the seabed or a swamp until it becomes dry land.",
+        "zh": "用来把海底或沼泽填高、变成陆地的沙、泥土、石块或灰。"
+      },
+      "see": [
+        "dredging"
+      ]
+    },
+    {
+      "id": "seawall",
+      "term": {
+        "en": "Seawall",
+        "zh": "海堤"
+      },
+      "definition": {
+        "en": "A wall of rock or concrete along the shore. It holds back the waves and keeps the fill in place.",
+        "zh": "沿海岸用石块或混凝土筑成的墙，挡住海浪，也护住里面的填料。"
+      },
+      "see": [
+        "dike"
+      ]
+    },
+    {
+      "id": "dredging",
+      "term": {
+        "en": "Dredging",
+        "zh": "挖沙（疏浚）"
+      },
+      "definition": {
+        "en": "Digging up sand or mud from the bottom of the sea or a river, using a ship or a floating machine.",
+        "zh": "用船或浮在水上的机器，把海底或河底的沙和泥挖起来。"
+      },
+      "see": [
+        "sand-mining"
+      ]
+    },
+    {
+      "id": "sand-mining",
+      "term": {
+        "en": "Sand mining",
+        "zh": "采沙"
+      },
+      "definition": {
+        "en": "Digging large amounts of sand from rivers, beaches or the seabed, to use or to sell.",
+        "zh": "从河床、海滩或海底大量挖沙，拿来用或出售。"
+      },
+      "see": []
+    },
+    {
+      "id": "polder",
+      "term": {
+        "en": "Polder",
+        "zh": "圩田"
+      },
+      "definition": {
+        "en": "Land inside a dike whose ground is lower than the water outside. Drains and pumps keep it dry.",
+        "zh": "用堤围起来的土地，地面比外面的水面低，靠排水沟和抽水站保持干燥。"
+      },
+      "see": [
+        "dike"
+      ]
+    },
+    {
+      "id": "dike",
+      "term": {
+        "en": "Dike",
+        "zh": "圩堤"
+      },
+      "definition": {
+        "en": "A long bank built to keep the sea or a river out of low land.",
+        "zh": "一道长长的堤，把海水或河水挡在低地外面。"
+      },
+      "see": [
+        "seawall"
+      ]
+    },
+    {
+      "id": "mangrove",
+      "term": {
+        "en": "Mangrove",
+        "zh": "红树林"
+      },
+      "definition": {
+        "en": "A forest of trees that can live in salty mud on the shore, where the tide comes in and out.",
+        "zh": "长在海边咸泥里的树林，潮水每天在树根之间涨退。"
+      },
+      "see": []
+    },
+    {
+      "id": "coral-reef",
+      "term": {
+        "en": "Coral reef",
+        "zh": "珊瑚礁"
+      },
+      "definition": {
+        "en": "A ridge under the sea, built up over many years by tiny animals called corals. Many sea creatures live there.",
+        "zh": "珊瑚这种小动物长年累月堆成的海底礁石，许多海洋生物住在那里。"
+      },
+      "see": []
+    },
+    {
+      "id": "seagrass",
+      "term": {
+        "en": "Seagrass",
+        "zh": "海草"
+      },
+      "definition": {
+        "en": "A flowering plant, not a seaweed, that grows in sand or mud under shallow sea.",
+        "zh": "长在浅海沙泥里的开花植物，不是海藻。"
+      },
+      "see": []
+    },
+    {
+      "id": "sea-level-rise",
+      "term": {
+        "en": "Sea-level rise",
+        "zh": "海平面上升"
+      },
+      "definition": {
+        "en": "The slow rise of the average height of the sea. Warmer water takes up more room, and melting ice adds water.",
+        "zh": "海面的平均高度慢慢升高：海水变暖会膨胀，冰融化又会增加海水。"
+      },
+      "see": [
+        "coastal-protection"
+      ]
+    },
+    {
+      "id": "coastal-protection",
+      "term": {
+        "en": "Coastal protection",
+        "zh": "海岸防护"
+      },
+      "definition": {
+        "en": "Ways of keeping a shore from being flooded or worn away, such as seawalls, gates or raised land.",
+        "zh": "用海堤、水闸或垫高的土地等办法，保护海岸不被水淹、不被冲走。"
+      },
+      "see": []
+    }
+  ]
+}

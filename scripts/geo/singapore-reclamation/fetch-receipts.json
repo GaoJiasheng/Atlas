@@ -1,4 +1,76 @@
 {
+  "D1-LC08_L2SP_125059_20251205_02_T1-green": {
+    "file": "raw/LC08_L2SP_125059_20251205_02_T1-green.tif",
+    "bytes": 4095301,
+    "sha256": "705825b33512fc6768318011af66a6a3655aefaee1c4ac9dd1165002c5e6bfa9",
+    "accessed": "2026-12-27",
+    "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/125/059/LC08_L2SP_125059_20251205_20251209_02_T1/LC08_L2SP_125059_20251205_20251209_02_T1_SR_B3.TIF",
+    "scene": "LC08_L2SP_125059_20251205_02_T1",
+    "acquired": "2025-12-05T03:16:53.020717Z",
+    "scene_cloud_percent": 5.03,
+    "licence": "Public domain (USGS Landsat Collection 2)",
+    "method": "anonymous Planetary Computer token; cropped window at native resolution"
+  },
+  "D1-LC08_L2SP_125059_20251205_02_T1-qa_pixel": {
+    "file": "raw/LC08_L2SP_125059_20251205_02_T1-qa_pixel.tif",
+    "bytes": 115495,
+    "sha256": "f12c285cc3f904b7a6c06c9cf77e08f794b48fa04443d0f33da8e9012a69a0a7",
+    "accessed": "2026-12-27",
+    "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/125/059/LC08_L2SP_125059_20251205_20251209_02_T1/LC08_L2SP_125059_20251205_20251209_02_T1_QA_PIXEL.TIF",
+    "scene": "LC08_L2SP_125059_20251205_02_T1",
+    "acquired": "2025-12-05T03:16:53.020717Z",
+    "scene_cloud_percent": 5.03,
+    "licence": "Public domain (USGS Landsat Collection 2)",
+    "method": "anonymous Planetary Computer token; cropped window at native resolution"
+  },
+  "D1-LC08_L2SP_125059_20251205_02_T1-swir16": {
+    "file": "raw/LC08_L2SP_125059_20251205_02_T1-swir16.tif",
+    "bytes": 3932142,
+    "sha256": "8f5e2aa9c830990e2b445b0a2b32718f2bfd2938bf0399337a6c0902600b9b65",
+    "accessed": "2026-12-27",
+    "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/125/059/LC08_L2SP_125059_20251205_20251209_02_T1/LC08_L2SP_125059_20251205_20251209_02_T1_SR_B6.TIF",
+    "scene": "LC08_L2SP_125059_20251205_02_T1",
+    "acquired": "2025-12-05T03:16:53.020717Z",
+    "scene_cloud_percent": 5.03,
+    "licence": "Public domain (USGS Landsat Collection 2)",
+    "method": "anonymous Planetary Computer token; cropped window at native resolution"
+  },
+  "D1-LC09_L2SP_125059_20250706_02_T1-green": {
+    "file": "raw/LC09_L2SP_125059_20250706_02_T1-green.tif",
+    "bytes": 4058201,
+    "sha256": "56b35a5406179aa4bd80185960171d7d4b87fd3cf7ac17291c67a660bc0e786c",
+    "accessed": "2026-12-27",
+    "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/125/059/LC09_L2SP_125059_20250706_20250707_02_T1/LC09_L2SP_125059_20250706_20250707_02_T1_SR_B3.TIF",
+    "scene": "LC09_L2SP_125059_20250706_02_T1",
+    "acquired": "2025-07-06T03:16:21.508881Z",
+    "scene_cloud_percent": 5.59,
+    "licence": "Public domain (USGS Landsat Collection 2)",
+    "method": "anonymous Planetary Computer token; cropped window at native resolution"
+  },
+  "D1-LC09_L2SP_125059_20250706_02_T1-qa_pixel": {
+    "file": "raw/LC09_L2SP_125059_20250706_02_T1-qa_pixel.tif",
+    "bytes": 124474,
+    "sha256": "7b1c71e8c1004b28c1ab1e5403c72caf2ff89c04be8465185d4764165d7c5e10",
+    "accessed": "2026-12-27",
+    "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/125/059/LC09_L2SP_125059_20250706_20250707_02_T1/LC09_L2SP_125059_20250706_20250707_02_T1_QA_PIXEL.TIF",
+    "scene": "LC09_L2SP_125059_20250706_02_T1",
+    "acquired": "2025-07-06T03:16:21.508881Z",
+    "scene_cloud_percent": 5.59,
+    "licence": "Public domain (USGS Landsat Collection 2)",
+    "method": "anonymous Planetary Computer token; cropped window at native resolution"
+  },
+  "D1-LC09_L2SP_125059_20250706_02_T1-swir16": {
+    "file": "raw/LC09_L2SP_125059_20250706_02_T1-swir16.tif",
+    "bytes": 4056093,
+    "sha256": "c69dd5a0ccb227e1514dc8c62343c51dfaff41c0def82600976bc13739dff67e",
+    "accessed": "2026-12-27",
+    "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/125/059/LC09_L2SP_125059_20250706_20250707_02_T1/LC09_L2SP_125059_20250706_20250707_02_T1_SR_B6.TIF",
+    "scene": "LC09_L2SP_125059_20250706_02_T1",
+    "acquired": "2025-07-06T03:16:21.508881Z",
+    "scene_cloud_percent": 5.59,
+    "licence": "Public domain (USGS Landsat Collection 2)",
+    "method": "anonymous Planetary Computer token; cropped window at native resolution"
+  },
   "D2-mp2025": {
     "file": "raw/ura-mp2025-planning-area.geojson",
     "bytes": 2191270,

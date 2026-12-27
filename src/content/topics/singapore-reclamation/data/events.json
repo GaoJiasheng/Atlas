@@ -1,0 +1,698 @@
+[
+  {
+    "id": "boat-quay-fill",
+    "t": "1822",
+    "at": [
+      103.8492,
+      1.2862
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Filling the south bank",
+      "zh": "填平河南岸"
+    },
+    "summary": {
+      "en": "In 1822–23 a small hill was cut down and its earth used to fill the swamp on the south bank, where Boat Quay was built.",
+      "zh": "1822 年至 1823 年，一座小山被削平，泥土用来填河南岸的沼泽，驳船码头就建在上面。"
+    },
+    "detail": {
+      "en": "It was Singapore's first land reclamation. The hill stood where Raffles Place is now. The marker is Boat Quay.",
+      "zh": "这是新加坡第一次填土造地。被削平的小山就在今天莱佛士坊的位置。标记放在驳船码头。"
+    },
+    "sources": [
+      "S2",
+      "S4"
+    ],
+    "until": "1823"
+  },
+  {
+    "id": "telok-ayer-reclamation",
+    "t": "1879",
+    "at": [
+      103.851,
+      1.28389
+    ],
+    "kind": "political",
+    "importance": 3,
+    "title": {
+      "en": "Telok Ayer reclamation",
+      "zh": "直落亚逸填海"
+    },
+    "summary": {
+      "en": "From 1879 the bay in front of Telok Ayer Street was filled in, creating the land on which Robinson Road and Anson Road were later built; one record says it was finished by 1890, another 1897.",
+      "zh": "1879 年起，直落亚逸街前面的海湾被填平，后来罗敏申路和安顺路就建在这片新地上；一份记录说 1890 年完工，另一份说 1897 年。"
+    },
+    "detail": {
+      "en": "Much of the earth came from levelling Mount Wallich and other hills. The town shore on the map moves out in 1887, using an 1893 map. The marker is the Raffles Place area.",
+      "zh": "许多泥土来自削平华利山等小山。地图上的城区海岸在 1887 年向外推出，用的是 1893 年的地图。标记放在莱佛士坊一带。"
+    },
+    "sources": [
+      "S3",
+      "S5",
+      "S6"
+    ],
+    "until": "1897"
+  },
+  {
+    "id": "changi-airport-opens",
+    "t": "1981-07-01",
+    "at": [
+      103.989,
+      1.364
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Changi Airport opens",
+      "zh": "樟宜机场启用"
+    },
+    "summary": {
+      "en": "The new airport at the eastern tip, built partly on reclaimed land, begins operating and takes over civilian flights from Paya Lebar.",
+      "zh": "建在岛东端、部分在填海地上的新机场开始运作，接手巴耶利峇的民航班机。"
+    },
+    "sources": [
+      "S7",
+      "S13"
+    ]
+  },
+  {
+    "id": "east-coast-reclamation",
+    "t": "1966",
+    "at": [
+      103.93,
+      1.31
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "East Coast reclamation begins",
+      "zh": "东海岸填海开始"
+    },
+    "summary": {
+      "en": "The first of several reclamation phases along the east coast, which together pushed the shore out to sea over about thirty years.",
+      "zh": "东海岸分几期填海的第一期。前后约 30 年，海岸线被推向海里。"
+    },
+    "sources": [
+      "S9"
+    ]
+  },
+  {
+    "id": "marina-bay-reclamation",
+    "t": "1974",
+    "at": [
+      103.868,
+      1.285
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Reclamation around Marina Bay",
+      "zh": "滨海湾填海"
+    },
+    "summary": {
+      "en": "Land is reclaimed for Marina Centre from 1974, and later for Marina East and Marina South, enclosing what became Marina Bay.",
+      "zh": "1974 年起为滨海中心填海，之后又填出滨海东和滨海南，围出了后来的滨海湾。"
+    },
+    "sources": [
+      "S9"
+    ]
+  },
+  {
+    "id": "jurong-island-opens",
+    "t": "2000-10-14",
+    "at": [
+      103.69,
+      1.265
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Jurong Island is officially opened",
+      "zh": "裕廊岛正式启用"
+    },
+    "summary": {
+      "en": "Seven small islands off Jurong, joined by reclamation from 1993, become one island for oil refineries and chemical plants.",
+      "zh": "裕廊外海的七个小岛从 1993 年起经填海连接，成为一个岛，用来建炼油厂和化工厂。"
+    },
+    "sources": [
+      "S11",
+      "S9"
+    ],
+    "detail": {
+      "en": "The opening did not end the reclamation: the scheme was completed in 2003, and later works enlarged the island further.",
+      "zh": "启用不代表填海结束：这项计划在 2003 年完成，之后的工程又把岛扩大了。"
+    }
+  },
+  {
+    "id": "tuas-reclamation",
+    "t": "1970",
+    "at": [
+      103.63,
+      1.32
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Reclamation at Tuas",
+      "zh": "大士填海"
+    },
+    "summary": {
+      "en": "From the 1970s the coast at Tuas, at the western end of the island, is pushed out for industry; more was added from the late 1980s.",
+      "zh": "1970 年代起，岛西端大士的海岸为了工业向外推出；1980 年代末起又再扩大。"
+    },
+    "sources": [
+      "S9"
+    ],
+    "detail": {
+      "en": "No single start day is known; the marker is placed at the start of the 1970s.",
+      "zh": "没有确切的开工日期，标记放在 1970 年代开头。"
+    }
+  },
+  {
+    "id": "telok-ayer-basin-reclamation",
+    "t": "1930",
+    "at": [
+      103.85,
+      1.274
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Telok Ayer Basin is finished",
+      "zh": "直落亚逸内港填海复工"
+    },
+    "summary": {
+      "en": "Work stopped in 1910 when the seawall began to sink. It started again in 1930 and ended in 1932.",
+      "zh": "1910 年海堤下沉，工程停了下来；1930 年复工，1932 年完成。"
+    },
+    "sources": [
+      "S10",
+      "S80"
+    ],
+    "detail": {
+      "en": "The plan of 1902 to 1904 was for 88 acres; 65 had been filled when the work stopped. The marker is on the land that first shows on the 1941 map.",
+      "zh": "1902 到 1904 年的计划是填 88 英亩，停工时已经填了 65 英亩。标记放在 1941 年地图上新出现的那块地。"
+    },
+    "until": "1932"
+  },
+  {
+    "id": "kallang-basin-1930s",
+    "t": "1932-05",
+    "at": [
+      103.875,
+      1.303
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Kallang Basin is filled for an airport",
+      "zh": "加冷盆地填海建机场"
+    },
+    "summary": {
+      "en": "From May 1932 to October 1936 a mangrove swamp is filled in. Kallang Airport opens on it in June 1937.",
+      "zh": "1932 年 5 月到 1936 年 10 月，一片红树林沼泽被填平；1937 年 6 月，加冷机场在上面启用。"
+    },
+    "sources": [
+      "S10",
+      "S80"
+    ],
+    "detail": {
+      "en": "The site was 339 acres, about 137 hectares. The marker is on the part of it that shows as new land on the 1941 map.",
+      "zh": "工地有 339 英亩，约 137 公顷。标记放在 1941 年地图上显示为新地的那一部分。"
+    },
+    "until": "1936-10"
+  },
+  {
+    "id": "jurong-reclamation-1963",
+    "t": "1963",
+    "at": [
+      103.734,
+      1.304
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "First reclamation at Jurong",
+      "zh": "裕廊第一次填海"
+    },
+    "summary": {
+      "en": "46 hectares are reclaimed for the new Jurong industrial estate. Over 2,000 more follow at Jurong and Tuas in the 1970s.",
+      "zh": "为新建的裕廊工业区填出 46 公顷土地。1970 年代，裕廊和大士又填了 2000 多公顷。"
+    },
+    "sources": [
+      "S10",
+      "S81"
+    ],
+    "detail": {
+      "en": "The marker is on land at Jurong that first shows on the satellite image of October 1973.",
+      "zh": "标记放在 1973 年 10 月的卫星影像上，裕廊新出现的一块地。"
+    }
+  },
+  {
+    "id": "kallang-basin-1963",
+    "t": "1963",
+    "at": [
+      103.8651,
+      1.3123
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "Kallang Basin, second time",
+      "zh": "加冷盆地再次填海"
+    },
+    "summary": {
+      "en": "About 400 hectares of swamp are filled with earth from Toa Payoh, for homes and factories.",
+      "zh": "用大巴窑运来的泥土，填平约 400 公顷沼泽，用来建住屋和工厂。"
+    },
+    "sources": [
+      "S10"
+    ],
+    "detail": {
+      "en": "The work ended in 1971. Most of it was swamp that old maps already draw as land, so no new land is coloured here. The marker is in the middle of today's Kallang planning area.",
+      "zh": "工程在 1971 年完成。这里大多是沼泽，旧地图已经画成陆地，所以图上没有上色。标记放在今天加冷规划区的中间。"
+    },
+    "until": "1971"
+  },
+  {
+    "id": "changi-seabed-sand",
+    "t": "1975",
+    "at": [
+      103.989,
+      1.344
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Sand from the seabed at Changi",
+      "zh": "樟宜：从海床取沙"
+    },
+    "summary": {
+      "en": "Reclamation for Changi Airport begins. The fill is dredged from the seabed next to the site.",
+      "zh": "樟宜机场的填海工程开始，填料从旁边的海床挖起。"
+    },
+    "sources": [
+      "S10"
+    ]
+  },
+  {
+    "id": "tekong-reclamation-1981",
+    "t": "1981",
+    "at": [
+      104.053,
+      1.387
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "First reclamation at Pulau Tekong",
+      "zh": "德光岛第一次填海"
+    },
+    "summary": {
+      "en": "540 hectares are added to the shore of Pulau Tekong by 1985, with fill from Changi and from neighbouring countries.",
+      "zh": "到 1985 年，德光岛的岸边多出 540 公顷土地，填料来自樟宜和邻近国家。"
+    },
+    "sources": [
+      "S10"
+    ],
+    "detail": {
+      "en": "The island was later used for military training.",
+      "zh": "后来这个岛用作军事训练。"
+    },
+    "until": "1985"
+  },
+  {
+    "id": "semakau-landfill",
+    "t": "1999-04-01",
+    "at": [
+      103.775,
+      1.199
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Semakau Landfill opens",
+      "zh": "实马高垃圾埋置场启用"
+    },
+    "summary": {
+      "en": "A 7-kilometre rock wall closes off the sea between two islands. The space inside is filled with ash from burned rubbish.",
+      "zh": "一道 7 公里长的石堤，把两个岛之间的海围起来，里面填的是垃圾焚化后的灰。"
+    },
+    "sources": [
+      "S60",
+      "S61"
+    ]
+  },
+  {
+    "id": "itlos-johor-strait",
+    "t": "2003-10-08",
+    "at": [
+      104.05583,
+      1.41667
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "The Straits of Johor case: the tribunal's order",
+      "zh": "柔佛海峡填海案：法庭的命令"
+    },
+    "summary": {
+      "en": "Malaysia had taken Singapore's reclamation in the Straits of Johor to an international tribunal. It orders both countries to work together and to set up a group of independent experts.",
+      "zh": "马来西亚把新加坡在柔佛海峡的填海提交国际法庭。法庭命令两国合作，并成立独立专家小组。"
+    },
+    "sources": [
+      "S40",
+      "S41"
+    ],
+    "detail": {
+      "en": "The case was about works at Tuas and at Pulau Tekong; the marker is Pulau Tekong. The two countries signed a settlement on 26 April 2005.",
+      "zh": "案件涉及大士和德光岛两处工程，标记放在德光岛。两国在 2005 年 4 月 26 日签了和解协议。"
+    }
+  },
+  {
+    "id": "tekong-polder-announced",
+    "t": "2016",
+    "at": [
+      104.029,
+      1.431
+    ],
+    "kind": "milestone",
+    "importance": 1,
+    "title": {
+      "en": "A polder is announced",
+      "zh": "宣布建圩田"
+    },
+    "summary": {
+      "en": "The government says that new land at Pulau Tekong will be made as a polder, the first in Singapore.",
+      "zh": "政府宣布，德光岛的新地会用圩田的办法来造，这在新加坡是第一次。"
+    },
+    "sources": [
+      "S32"
+    ]
+  },
+  {
+    "id": "tekong-polder-completed",
+    "t": "2025-09-08",
+    "at": [
+      104.029,
+      1.431
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Main works of the polder are complete",
+      "zh": "圩田主体工程完成"
+    },
+    "summary": {
+      "en": "About 800 hectares at the north-western tip of Pulau Tekong lie behind a 10-kilometre dike, lower than the sea outside.",
+      "zh": "德光岛西北端约 800 公顷的土地，由 10 公里长的海堤围住，地面比外面的海低。"
+    },
+    "sources": [
+      "S30",
+      "S31"
+    ],
+    "detail": {
+      "en": "The date is the day it was announced.",
+      "zh": "日期是宣布的那一天。"
+    }
+  },
+  {
+    "id": "tuas-port-opens",
+    "t": "2022-09-01",
+    "at": [
+      103.631,
+      1.249
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "Tuas Port is officially opened",
+      "zh": "大士港正式开幕"
+    },
+    "summary": {
+      "en": "The port's first stage stands on 294 hectares reclaimed between 2015 and 2021.",
+      "zh": "港口第一期有 294 公顷的新地，是 2015 年到 2021 年填出来的。"
+    },
+    "sources": [
+      "S35"
+    ]
+  },
+  {
+    "id": "coastal-protection-agency",
+    "t": "2020-04",
+    "at": [
+      103.908,
+      1.299
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "One agency for protecting the coast",
+      "zh": "由一个机构负责保护海岸"
+    },
+    "summary": {
+      "en": "PUB, the national water agency, also becomes the national coastal protection agency.",
+      "zh": "管水的公用事业局，从这个月起也是国家海岸防护机构。"
+    },
+    "sources": [
+      "S71"
+    ],
+    "detail": {
+      "en": "The marker is on the East Coast, one of the shores being studied.",
+      "zh": "标记放在东海岸，这是正在研究的海岸之一。"
+    }
+  },
+  {
+    "id": "western-island-announced",
+    "t": "2026-08-23",
+    "at": [
+      103.76194,
+      1.20611
+    ],
+    "kind": "milestone",
+    "importance": 2,
+    "title": {
+      "en": "A plan to join the southern islands",
+      "zh": "连接南部岛屿的计划"
+    },
+    "summary": {
+      "en": "The prime minister speaks of joining Semakau, Bukom, Sudong and some smaller islands into one over the coming decades. It is being studied.",
+      "zh": "总理谈到要在未来几十年，把实马高、布康、苏东和一些小岛连成一个岛。计划还在研究。"
+    },
+    "sources": [
+      "S64",
+      "S65"
+    ]
+  },
+  {
+    "id": "site-siglap",
+    "t": "1966",
+    "at": [
+      103.936,
+      1.314
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Siglap",
+      "zh": "实乞纳"
+    },
+    "summary": {
+      "en": "Earth for the East Coast was dug from the plain of Siglap.",
+      "zh": "东海岸填海用的一部分泥土，挖自实乞纳的平地。"
+    },
+    "sources": [
+      "S10",
+      "S84"
+    ],
+    "detail": {
+      "en": "The marker is today's Siglap, not the exact place of the digging.",
+      "zh": "标记是今天的实乞纳，不是当年挖土的确切地点。"
+    }
+  },
+  {
+    "id": "site-bedok-hills",
+    "t": "1966",
+    "at": [
+      103.9273,
+      1.3236
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Hills of Bedok",
+      "zh": "勿洛的山"
+    },
+    "summary": {
+      "en": "Hills here were cut down. A moving belt carried the earth to a jetty off Bedok.",
+      "zh": "这里的山被削平，泥土由输送带运到勿洛外的码头。"
+    },
+    "sources": [
+      "S10",
+      "S84"
+    ],
+    "detail": {
+      "en": "The marker is today's Bedok; no map of the hills is used here.",
+      "zh": "标记是今天的勿洛；本主题没有用到那些山的地图。"
+    }
+  },
+  {
+    "id": "site-tampines-hills",
+    "t": "1966",
+    "at": [
+      103.957,
+      1.34959
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Hills of Tampines",
+      "zh": "淡滨尼的山"
+    },
+    "summary": {
+      "en": "More of the East Coast's earth came from hills cut down at Tampines.",
+      "zh": "东海岸填海用的泥土，也来自淡滨尼被削平的山。"
+    },
+    "sources": [
+      "S10",
+      "S84"
+    ],
+    "detail": {
+      "en": "The marker is today's Tampines; no map of the hills is used here.",
+      "zh": "标记是今天的淡滨尼；本主题没有用到那些山的地图。"
+    }
+  },
+  {
+    "id": "site-toa-payoh-hills",
+    "t": "1963",
+    "at": [
+      103.85,
+      1.335
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Earth from Toa Payoh",
+      "zh": "大巴窑的泥土"
+    },
+    "summary": {
+      "en": "Earth from Toa Payoh filled the swamps of Kallang Basin between 1963 and 1971.",
+      "zh": "1963 到 1971 年，大巴窑的泥土拿去填加冷盆地的沼泽。"
+    },
+    "sources": [
+      "S10",
+      "S84"
+    ]
+  },
+  {
+    "id": "site-sungei-buloh",
+    "t": "2002-01",
+    "at": [
+      103.72778,
+      1.44861
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Sungei Buloh Wetland Reserve",
+      "zh": "双溪布洛湿地保护区"
+    },
+    "summary": {
+      "en": "The largest mangrove area on the main island: 130 hectares, protected by law.",
+      "zh": "本岛最大的一片红树林，130 公顷，受法律保护。"
+    },
+    "sources": [
+      "S51",
+      "S84"
+    ]
+  },
+  {
+    "id": "site-chek-jawa",
+    "t": "2001-12-20",
+    "at": [
+      103.9923,
+      1.40807
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Chek Jawa",
+      "zh": "仄爪哇"
+    },
+    "summary": {
+      "en": "A shore of sand, mud, seagrass and coral on Pulau Ubin. In December 2001 the plan to reclaim it was put off for ten years.",
+      "zh": "乌敏岛上的一片海岸，有沙、泥滩、海草和珊瑚。2001 年 12 月，这里的填海计划推迟十年。"
+    },
+    "sources": [
+      "S53",
+      "S84"
+    ]
+  },
+  {
+    "id": "site-sisters-islands",
+    "t": "2014-07-12",
+    "at": [
+      103.83333,
+      1.215
+    ],
+    "kind": "site",
+    "importance": 2,
+    "title": {
+      "en": "Sisters' Islands",
+      "zh": "姐妹岛"
+    },
+    "summary": {
+      "en": "Singapore's first marine park, set up in 2014 around coral reefs.",
+      "zh": "新加坡第一个海洋公园，2014 年在珊瑚礁一带设立。"
+    },
+    "sources": [
+      "S53",
+      "S84"
+    ]
+  },
+  {
+    "id": "site-pulau-bukom",
+    "t": "1819-02-06",
+    "at": [
+      103.76667,
+      1.23333
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Pulau Bukom",
+      "zh": "布康岛"
+    },
+    "summary": {
+      "en": "An island with an oil refinery. It was enlarged from the late 1980s.",
+      "zh": "岛上有炼油厂，1980 年代末起扩大。"
+    },
+    "sources": [
+      "S10",
+      "S84"
+    ]
+  },
+  {
+    "id": "site-pulau-sudong",
+    "t": "1819-02-06",
+    "at": [
+      103.72139,
+      1.20833
+    ],
+    "kind": "site",
+    "importance": 1,
+    "title": {
+      "en": "Pulau Sudong",
+      "zh": "苏东岛"
+    },
+    "summary": {
+      "en": "Women from the village gathered seafood on its reef until the reef was reclaimed in 1977.",
+      "zh": "村里的妇女曾在礁石上采集海产，直到 1977 年礁石被填。"
+    },
+    "sources": [
+      "S53",
+      "S84"
+    ]
+  }
+]

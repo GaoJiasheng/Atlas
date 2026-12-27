@@ -12,7 +12,8 @@ RAW.mkdir(exist_ok=True)
 RECEIPTS = P / 'fetch-receipts.json'
 UA = {'User-Agent': 'static-map-build/1.0 (educational map pipeline)'}
 SODL = 'Singapore Open Data Licence v1.0 (https://data.gov.sg/open-data-licence)'
-BOX = [103.50, 1.10, 104.18, 1.52]
+BOX = [103.585, 1.135, 104.11, 1.49]
+BLOCK = 1 << 16
 
 
 def receipt(key, file, **fields):
@@ -63,12 +64,46 @@ def datagov():
         receipt(key, out, url=f'https://data.gov.sg/datasets/{ds}/view', licence=SODL)
 
 
+def ranges(url, spans, out, size):
+    """Fill `spans` (offset, length) of a sparse local copy of a remote file, a few small requests at a time, resuming after a stall."""
+    from concurrent.futures import ThreadPoolExecutor
+    done = out.with_suffix('.done')
+    have = set(done.read_text().split()) if done.exists() else set()
+    if not out.exists():
+        with out.open('wb') as f:
+            f.truncate(size)
+    blocks = sorted({k for a, n in spans for k in range(a // BLOCK, (a + n - 1) // BLOCK + 1)} - {int(h) for h in have})
+
+    def get(k):
+        lo, hi = k * BLOCK, min(size, (k + 1) * BLOCK) - 1
+        for attempt in range(60):
+            try:
+                r = requests.get(url, headers={**UA, 'Range': f'bytes={lo}-{hi}'}, timeout=(20, 60))
+                if r.status_code == 206 and len(r.content) == hi - lo + 1:
+                    return k, r.content
+            except requests.RequestException:
+                pass
+            time.sleep(1 + min(attempt, 20))
+        raise RuntimeError(f'block {k} failed')
+
+    with ThreadPoolExecutor(8) as pool, out.open('r+b') as f, done.open('a') as log:
+        for i, (k, data) in enumerate(pool.map(get, blocks)):
+            f.seek(k * BLOCK)
+            f.write(data)
+            f.flush()
+            log.write(f'{k}\n')
+            log.flush()
+            if i % 20 == 0:
+                print(f'  {out.name} {i + 1}/{len(blocks)}', flush=True)
+
+
 def landsat():
-    """Lowest-cloud 2025 Landsat 8/9 scene of path 125 row 59, cropped window of three bands."""
+    """The two lowest-cloud 2025 Landsat 8/9 scenes of path 125 row 59 (landsat-scene.txt), cropped window of three bands.
+    Only the image tiles inside the window are requested: header first, then the tiles' own byte ranges."""
     import rasterio
     from rasterio.warp import transform_bounds
     from rasterio.windows import from_bounds
-    os.environ.update(GDAL_DISABLE_READDIR_ON_OPEN='EMPTY_DIR', CPL_VSIL_CURL_ALLOWED_EXTENSIONS='.TIF', GDAL_HTTP_MAX_RETRY='8', GDAL_HTTP_RETRY_DELAY='3', GDAL_HTTP_TIMEOUT='90')
+    os.environ.update(GDAL_DISABLE_READDIR_ON_OPEN='EMPTY_DIR')
     listing = RAW / 'pc-2025.json'
     if not listing.exists():
         r = requests.post('https://planetarycomputer.microsoft.com/api/stac/v1/search', headers=UA, timeout=120, json={
@@ -77,23 +112,28 @@ def landsat():
             'query': {'landsat:wrs_path': {'eq': '125'}, 'landsat:wrs_row': {'eq': '059'}}})
         r.raise_for_status()
         listing.write_text(r.text)
-    scenes = sorted(json.loads(listing.read_text())['features'], key=lambda f: f['properties']['eo:cloud_cover'])
-    for f in scenes[:12]:
-        print(f['id'], f['properties']['datetime'][:10], f['properties']['eo:cloud_cover'], f['properties']['platform'])
-    lock = P / 'landsat-scene.txt'
-    if not lock.exists():
-        print('write the chosen scene id to landsat-scene.txt, then run again')
-        return
-    want = lock.read_text().split()
+    scenes = json.loads(listing.read_text())['features']
     token = requests.get('https://planetarycomputer.microsoft.com/api/sas/v1/token/landsat-c2-l2', headers=UA, timeout=60).json()['token']
-    for sid in want:
+    (P / 'work').mkdir(exist_ok=True)
+    for sid in (P / 'landsat-scene.txt').read_text().split():
         f = next(x for x in scenes if x['id'] == sid)
-        for band in ['green', 'swir16', 'qa_pixel']:
+        for band in ['qa_pixel', 'green', 'swir16']:
             out = RAW / f'{sid}-{band}.tif'
             href = f['assets'][band]['href']
             if not out.exists():
-                with rasterio.open(href + '?' + token) as src:
+                url = href + '?' + token
+                size = int(requests.get(url, headers={**UA, 'Range': 'bytes=0-0'}, timeout=120).headers['Content-Range'].split('/')[1])
+                part = P / 'work' / f'{sid}-{band}.sparse.tif'
+                ranges(url, [(0, 2 * BLOCK)], part, size)
+                with rasterio.open(part) as src:
                     win = from_bounds(*transform_bounds('EPSG:4326', src.crs, *BOX), transform=src.transform).round_offsets().round_lengths()
+                    bh, bw = src.block_shapes[0]
+                    tag = lambda name, x, y: int(src.get_tag_item(f'{name}_{x}_{y}', 'TIFF', bidx=1) or 0)
+                    tiles = [(tag('BLOCK_OFFSET', x, y), tag('BLOCK_SIZE', x, y))
+                             for y in range(win.row_off // bh, (win.row_off + win.height - 1) // bh + 1)
+                             for x in range(win.col_off // bw, (win.col_off + win.width - 1) // bw + 1)]
+                ranges(url, [t for t in tiles if t[1]], part, size)
+                with rasterio.open(part) as src:
                     data = src.read(1, window=win)
                     prof = src.profile.copy()
                     prof.update(width=data.shape[1], height=data.shape[0], transform=src.window_transform(win), driver='GTiff', compress='deflate')
