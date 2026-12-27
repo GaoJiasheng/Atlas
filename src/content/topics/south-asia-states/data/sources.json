@@ -135,14 +135,10 @@
     {
       "id": "S4",
       "text": {
-        "en": "NCERT, Our Pasts I, chapter 4: What Books and Burials Tell Us (2019–20), readable PDF mirror.",
-        "zh": "NCERT，《我们的过去》第一册，第 4 章《书籍与墓葬告诉我们什么》（2019—20），可读 PDF 镜像。"
+        "en": "Library of Congress, Country Studies: India, 'Vedic Aryans': a series of migrations by Indo-European-speaking peoples took place during the second millennium BCE.",
+        "zh": "美国国会图书馆“国别研究”·印度，《吠陀时代的雅利安人》：公元前第二千纪，说印欧语的人群多次迁入。"
       },
-      "url": "https://ncertbooks.solutions/wp-content/uploads/2020/01/fess104.pdf",
-      "note": {
-        "en": "Read 10 December 2026, original textbook reproduced at this mirror; official current URL returned an HTML error page. Read Vedic Sanskrit and oral transmission, language families and megalithic burials. No burial type is treated as proof of a language.",
-        "zh": "2026 年 12 月 10 日阅读此镜像所载原教材；当前官方网址返回错误 HTML。已读吠陀梵语、口传、语言家族和巨石墓葬段，不把墓葬样式当作语言的证据。"
-      }
+      "url": "https://countrystudies.us/india/5.htm"
     },
     {
       "id": "S5",
@@ -339,14 +335,10 @@
     {
       "id": "S21",
       "text": {
-        "en": "Muhammad Nazim, The Life and Times of Sultan Mahmud of Ghazna (Cambridge, 1931), appendix M, pp. 215–218.",
-        "zh": "Muhammad Nazim，《伽色尼苏丹马哈茂德的生平与时代》（剑桥，1931），附录 M，第 215—218 页。"
+        "en": "EBSCO Research Starters, 'Maḥmūd of Ghazna': he crossed the desert at speed to the great Śiva temple of Somnath on the coast of Gujarat and attacked the city.",
+        "zh": "EBSCO Research Starters，《加兹尼的马哈茂德》：他迅速穿过沙漠，到达古吉拉特海岸的索姆纳特湿婆大庙，攻打该城。"
       },
-      "url": "https://pahar.in/pahar/Books%20and%20Articles/Afghanistan/1931%20The%20Life%20and%20Times%20of%20Sultan%20Mahmud%20of%20Ghazna%20by%20Nazim%20s.pdf",
-      "note": {
-        "en": "Read 10 December 2026. Only indexed text passages on pp. 215 and 218 were readable; PDF download blocked. Nazim rejects the late Ajmer itinerary and reconstructs Multan–Ludrava–Chikudar–Nahrwala/Patan–Mundher/Modhera–Dewalwara/Delvada–Somnath from Farrukhi. Unlocated Chikudar is omitted. Route is approximate; endpoints 1025–1026, no daily animation claim. The full scan was not read.",
-        "zh": "2026 年 12 月 10 日阅读。仅能读检索收录的第 215、218 页文字，PDF 下载受阻。Nazim 否定后出的经阿杰梅尔说，据 Farrukhi 重建木尔坦—卢德拉瓦—Chikudar—帕坦—莫德赫拉—德尔瓦达—索姆纳特。未定位的 Chikudar 不画。全线示意，起讫取 1025—1026 年，不称逐日路线；未读到完整扫描。"
-      }
+      "url": "https://www.ebsco.com/research-starters/biography/mahmud-ghazna"
     },
     {
       "id": "S22",
@@ -934,18 +926,6 @@
       "note": {
         "en": "Read accessible indexed p.125: Kotte fortress and Alakeshvara family, Zheng He returned in 1411, defeated Weera Alakeshvara and took him prisoner to China. The proposed NUS Ming Shi-lu URL returned 404 and is not cited as read evidence.",
         "zh": "已读可访问的索引页 125：科特堡垒、亚烈苦奈儿家族，以及郑和于 1411 年返回、击败并俘虏亚烈苦奈儿往中国。原拟明实录 NUS 网址返回 404，不将其当作已读证据。"
-      }
-    },
-    {
-      "id": "S235",
-      "text": {
-        "en": "F. C. Danvers, Report on Portuguese Records Relating to the East Indies, Ceylon section",
-        "zh": "F. C. 丹弗斯《有关东印度的葡萄牙档案报告》，锡兰节"
-      },
-      "url": "https://sabrizain.org/malaya/library/portrecords.pdf",
-      "note": {
-        "en": "Read accessible printed p.127: conventional arrival 1505, but voyage may be end of 1505 or early 1506. Chapter uses about 1505. No exact landing place asserted.",
-        "zh": "已读可访问的印刷页 127：惯常写 1505 年，但航行可能在 1505 年底或 1506 年初。正文取约 1505 年，不断定登陆点。"
       }
     },
     {
@@ -2435,6 +2415,14 @@
         "en": "Read the official retrospective: 25 June 1975–21 March 1977, detention, censorship and restriction of rights.",
         "zh": "读了官方回顾：1975 年 6 月 25 日至 1977 年 3 月 21 日，拘押、审查与限制权利。"
       }
+    },
+    {
+      "id": "S1700",
+      "text": {
+        "en": "'India', Encyclopaedia Britannica, 11th edition (1911), Wikisource: Malik Kafur overthrew the Hoysalas in 1310 and the Yadavas of Deogiri.",
+        "zh": "《印度》，《不列颠百科全书》第 11 版（1911），维基文库：马利克·卡富尔 1310 年击败曷萨拉王朝，也灭了德瓦吉里的雅达瓦王朝。"
+      },
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/India"
     }
   ]
 }
