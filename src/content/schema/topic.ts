@@ -1,10 +1,11 @@
 import { z } from 'zod';
-import { bilingual, kebabId, level, theme } from './common';
+import { bilingual, isoDate, kebabId, level, theme } from './common';
 import { modernInsetConfigSchema } from '../../engines/time-scene/deep-time';
 import { TOKEN_NAMES } from '../../theme/theme';
 import { geographyOptions } from '../../engines/time-scene/geography-schema';
 import { monthlyLayerSchema } from '../../engines/time-scene/lib/climate';
 import { sourceId } from './sources';
+import { compareTime } from '../../lib/time';
 
 /** The six fixed top-level categories, in display order. */
 export const SUBJECTS = [
@@ -141,6 +142,8 @@ export const datedLayerDef = z
     color: z.string().refine((value) => value.startsWith('token:') && TOKEN_NAMES.some((name) => value === `token:${name}`), 'must reference a known theme token: token:<name>').optional(),
     label: bilingual,
     count: z.boolean().optional(),
+    /** The PLATE row totals a numeric property of the visible areas instead of counting them (`a`, km² per piece of new land). */
+    sum: z.object({ prop: z.string().regex(/^[a-z]\w*$/i), unit: bilingual, decimals: z.number().int().min(0).max(3).default(1) }).strict().optional(),
     /** The PLATE row's short name (`HDB blocks` / `组屋`); defaults to `label`. */
     countLabel: bilingual.optional(),
     temporal: z.discriminatedUnion('mode', [z.object({ mode: z.literal('dated') }).strict(), z.object({ mode: z.literal('reference'), note: bilingual.refine((value) => !!value.zh.trim(), 'reference note requires non-empty Chinese'), release: z.string().trim().min(1) }).strict()]).optional(),
@@ -154,7 +157,8 @@ export const datedLayerDef = z
   .refine((layer) => layer.holder !== undefined || layer.color !== undefined, { path: ['color'], message: 'a dated layer needs `holder` or `color`' })
   .refine((layer) => !layer.encoding || layer.kind === 'point', { path: ['encoding'], message: 'radius encoding requires point geometry' })
   .refine((layer) => layer.temporal?.mode !== 'reference' || layer.recent !== true, { path: ['recent'], message: 'reference layers cannot have recent points' })
-  .refine((layer) => layer.countLabel === undefined || layer.count === true, { path: ['countLabel'], message: '`countLabel` needs `count: true`' })
+  .refine((layer) => layer.sum === undefined || (layer.kind === 'area' && !layer.count && layer.temporal?.mode !== 'reference'), { path: ['sum'], message: '`sum` is for dated area layers and excludes `count`' })
+  .refine((layer) => layer.countLabel === undefined || layer.count === true || layer.sum !== undefined, { path: ['countLabel'], message: '`countLabel` needs `count: true` or `sum`' })
   .refine((layer) => layer.certainty === undefined || layer.kind === 'line', { path: ['certainty'], message: '`certainty` is for line layers (areas read it per feature)' });
 export type DatedLayerDef = z.output<typeof datedLayerDef>;
 
@@ -165,6 +169,23 @@ export const datedLayers = z.array(datedLayerDef).superRefine((layers, ctx) => {
     seen.add(layer.id);
   });
 });
+
+/**
+ * A figure published year by year (official land area), shown in the PLATE as
+ * the last value at or before the playhead. `v` is the value on date `t`.
+ */
+export const readoutDef = z
+  .object({
+    id: kebabId,
+    label: bilingual,
+    unit: bilingual,
+    decimals: z.number().int().min(0).max(3).default(1),
+    sources: z.array(sourceId).min(1),
+    series: z.array(z.object({ t: isoDate, v: z.number().finite() }).strict()).min(1),
+  })
+  .strict()
+  .refine((r) => r.series.every((p, i) => i === 0 || compareTime(r.series[i - 1]!.t, p.t)! < 0), { path: ['series'], message: 'dates must be strictly ascending' });
+export type ReadoutDef = z.output<typeof readoutDef>;
 
 /** `src/content/topics/<slug>/topic.yaml` (docs/02). */
 export const climatologyPeriod = z.object({
@@ -221,6 +242,8 @@ export const topicSchema = z
     maDigits: z.union([z.literal(0), z.literal(1), z.literal(2), z.literal(3)]).optional(),
     /** TimeScene GeoStage: dated GPU overlays from public/geo/<file>.json. */
     datedLayers: datedLayers.optional(),
+    /** TimeScene GeoStage: official yearly figures shown in the PLATE beside the playhead's date. */
+    readouts: z.array(readoutDef).min(1).refine((rows) => new Set(rows.map((r) => r.id)).size === rows.length, 'readout ids must be unique').optional(),
     temporalMode: z.enum(['chronological', 'climatology', 'geography']).default('chronological'),
     climatology: climatologyPeriod.optional(),
     geography: geographyOptions.optional(),
@@ -276,6 +299,8 @@ export const topicSchema = z
     }
     if (topic.datedLayers !== undefined && (topic.engine !== 'time-scene' || topic.stage !== 'geo'))
       ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['datedLayers'], message: '`datedLayers` requires time-scene with stage: geo' });
+    if (topic.readouts !== undefined && (topic.engine !== 'time-scene' || topic.stage !== 'geo' || topic.temporalMode !== 'chronological'))
+      ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['readouts'], message: '`readouts` requires a chronological time-scene with stage: geo' });
     if (topic.basemap?.reconstruction && (topic.engine !== 'time-scene' || topic.stage !== 'geo' || topic.datedLayers !== undefined))
       ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['basemap'], message: 'reconstruction requires time-scene/geo without datedLayers' });
     if (topic.basemap?.rotation && (topic.engine !== 'time-scene' || topic.stage !== 'geo' || topic.datedLayers !== undefined || topic.modernInset !== undefined || topic.maDigits === undefined))

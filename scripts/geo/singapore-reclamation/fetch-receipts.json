@@ -1,0 +1,81 @@
+{
+  "D2-mp2025": {
+    "file": "raw/ura-mp2025-planning-area.geojson",
+    "bytes": 2191270,
+    "sha256": "e6ecc1743de5c39ec154a30b3b8037896fbc6c5f863e10c7dbfd77de12706c9c",
+    "accessed": "2026-12-27",
+    "url": "https://data.gov.sg/datasets/d_2cc750190544007400b2cfd5d7f53209/view",
+    "licence": "Singapore Open Data Licence v1.0 (https://data.gov.sg/open-data-licence)"
+  },
+  "D3-mp1998": {
+    "file": "raw/ura-mp1998-planning-area.geojson",
+    "bytes": 1693774,
+    "sha256": "fa78ed78aa163cfa8175b04895aaa59cb44fe723fcfaf6da71a5f23adce5d6f3",
+    "accessed": "2026-12-27",
+    "url": "https://data.gov.sg/datasets/d_448eb9464bde22a85d6e9efff8489906/view",
+    "licence": "Singapore Open Data Licence v1.0 (https://data.gov.sg/open-data-licence)"
+  },
+  "D3-mp2008": {
+    "file": "raw/ura-mp2008-planning-area.geojson",
+    "bytes": 2019722,
+    "sha256": "21fa1552b73833107bd407dc2a7554b00e2313e9f55150232d9abcb88277f7ee",
+    "accessed": "2026-12-27",
+    "url": "https://data.gov.sg/datasets/d_773f010a4eaae0ce6d81cbe78d251642/view",
+    "licence": "Singapore Open Data Licence v1.0 (https://data.gov.sg/open-data-licence)"
+  },
+  "D3-mp2014": {
+    "file": "raw/ura-mp2014-planning-area.geojson",
+    "bytes": 2023864,
+    "sha256": "68ecb780ecbbb60a2917bb74a7a0d94863c8b6e036cad5ba9ee9ec56794a7e81",
+    "accessed": "2026-12-27",
+    "url": "https://data.gov.sg/datasets/d_28feff20a3500b31589c8adb057b7199/view",
+    "licence": "Singapore Open Data Licence v1.0 (https://data.gov.sg/open-data-licence)"
+  },
+  "D4-land-area": {
+    "file": "raw/land-area.csv",
+    "bytes": 745,
+    "sha256": "646ca97f7d5798677b54b874b4b426236778eb3ddac62ea26ab1b03cbb2f7a42",
+    "accessed": "2026-12-27",
+    "url": "https://data.gov.sg/datasets/d_0b2c034da121ef8efc71949af1694b4d/view",
+    "licence": "Singapore Open Data Licence v1.0 (https://data.gov.sg/open-data-licence)"
+  },
+  "D5-zhang": {
+    "file": "raw/zhang-changeyear.rar",
+    "bytes": 42421118,
+    "sha256": "072c08f1129340b2e43a82990bb764368df8da3bbadf968daba77ab376175779",
+    "accessed": "2026-12-27",
+    "url": "https://doi.org/10.6084/m9.figshare.25556901.v4",
+    "version": 5,
+    "licence": null,
+    "role": "check only, not published"
+  },
+  "D6-gmw-GMW_N02E103_2020_v3": {
+    "file": "raw/GMW_N02E103_2020_v3.tif",
+    "bytes": 262154,
+    "sha256": "e0d172aa99b36c80eb80080da44c94b3c7adc46f44f4faed476db8be25e5a73a",
+    "accessed": "2026-12-27",
+    "url": "https://doi.org/10.5281/zenodo.6894273",
+    "archive": "gmw_v3_2020_gtiff.zip",
+    "archive_md5": "md5:c85f7528de7df83e5701f3b162ac37b4",
+    "licence": "cc-by-4.0"
+  },
+  "D6-gmw-GMW_N02E104_2020_v3": {
+    "file": "raw/GMW_N02E104_2020_v3.tif",
+    "bytes": 237950,
+    "sha256": "95757498c9e0f724a23ed2f627f0bc2c71c39d790c1a15b57e03eaa80bd80631",
+    "accessed": "2026-12-27",
+    "url": "https://doi.org/10.5281/zenodo.6894273",
+    "archive": "gmw_v3_2020_gtiff.zip",
+    "archive_md5": "md5:c85f7528de7df83e5701f3b162ac37b4",
+    "licence": "cc-by-4.0"
+  },
+  "D8-wikidata": {
+    "file": "raw/wikidata-sites.json",
+    "bytes": 8377,
+    "sha256": "8ab2a24ae6c00a9f274460d7dfefaeb2a03b9d054f603020c1d2920c5992f976",
+    "accessed": "2026-12-27",
+    "url": "https://query.wikidata.org/",
+    "licence": "CC0 1.0",
+    "query": "SELECT ?item ?label ?coord ?desc WHERE { VALUES ?label { \"Mount Wallich\"@en \"Siglap\"@en \"Bedok\"@en \"Tampines\"@en \"Toa Payoh\"@en \"Sungei Buloh Wetland Reserve\"@en \"Chek Jawa\"@en \"Sisters' Islands\"@en \"Pulau Semakau\"@en \"Pulau Tekong\"@en \"Pulau Bukom\"@en \"Pulau Sudong\"@en \"Marina Barrage\"@en \"Tuas Mega Port\"@en } ?item rdfs:label ?label; wdt:P625 ?coord. OPTIONAL { ?item schema:description ?desc. FILTER(LANG(?desc)=\"en\") } ?item wdt:P17 wd:Q334. }"
+  }
+}

@@ -944,9 +944,9 @@ function TimeSceneReady({ topic, data, chapters, locale }: EngineViewProps) {
       <SceneSlot name="perf">
         <PerfReadout read={readStats} />
       </SceneSlot>
-      {topic.datedLayers?.some((layer) => layer.count) && (
+      {(topic.readouts || topic.datedLayers?.some((layer) => layer.count || layer.sum)) && (
         <SceneSlot name="plate">
-          <DatedLayerPlate selectedSummary={pickedCatalogue?.title} catalogueLayers={catalogueLayers} definitions={topic.datedLayers} indexes={datedIndexes} layers={layers} playhead={playhead} locale={locale} />
+          <DatedLayerPlate selectedSummary={pickedCatalogue?.title} catalogueLayers={catalogueLayers} readouts={topic.readouts} definitions={topic.datedLayers ?? []} indexes={datedIndexes} layers={layers} playhead={playhead} locale={locale} />
         </SceneSlot>
       )}
 

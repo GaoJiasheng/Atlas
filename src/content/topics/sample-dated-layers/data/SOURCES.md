@@ -8,7 +8,7 @@ This draft fixture contains placeholder data, not a Singapore land-use lesson. N
 
 Rebuild from the repository root: `node src/content/topics/sample-dated-layers/generate.mjs`.
 
-`sample-dated-blocks.json`, `sample-dated-rail.json` and `sample-dated-gardens.json` are TopoJSON; each has one object named exactly like its filename stem. The blocks file is quantized (a `transform` over a 100,000-step grid, as the shared pipeline writes it). Point features have numeric `f`, optional `u`, and numeric `h` (floor height metadata). All intervals use `[f, u)`.
+`sample-dated-blocks.json`, `sample-dated-rail.json` and `sample-dated-gardens.json` are TopoJSON; each has one object named exactly like its filename stem. The blocks file is quantized (a `transform` over a 100,000-step grid, as the shared pipeline writes it). Point features have numeric `f`, optional `u`, and numeric `h` (floor height metadata). All intervals use `[f, u)`. Garden areas also carry an invented size `a` (km²) for the PLATE's `sum` row, and `topic.yaml` holds an invented yearly series for the `readouts` row.
 
 | Time | Active points | Recent points at the exact year | Meaning |
 |---|---:|---:|---|

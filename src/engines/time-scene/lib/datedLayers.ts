@@ -17,6 +17,8 @@ export interface DatedLayerIndex {
   total: number;
   mode?: 'reference' | 'dated';
   recent?: boolean;
+  /** With `sum`: running totals of the summed property over `starts` and over `ends` (`total(n)` = the first n entries). */
+  sums?: { starts: number[]; ends: number[] };
 }
 
 export interface DatedLayerLoaded {
@@ -29,7 +31,7 @@ export interface DatedLayerLoaded {
 export const decodeDatedLayer = decodeLocalLand;
 
 /** Index numeric dates independently of input order; no feature work is needed during scrubbing. */
-export function indexDatedLayer(collection: FeatureCollection, def?: Pick<DatedLayerDef, 'temporal' | 'recent'>): DatedLayerIndex {
+export function indexDatedLayer(collection: FeatureCollection, def?: Pick<DatedLayerDef, 'temporal' | 'recent' | 'sum'>): DatedLayerIndex {
   const starts: number[] = [];
   const ends: number[] = [];
   const recentEnds: number[] = [];
@@ -45,7 +47,21 @@ export function indexDatedLayer(collection: FeatureCollection, def?: Pick<DatedL
   starts.sort(ascending);
   ends.sort(ascending);
   recentEnds.sort(ascending);
-  return { starts, ends, recentEnds, total: collection.features.length, mode: def?.temporal?.mode ?? 'dated', recent: def?.recent !== false };
+  return { starts, ends, recentEnds, total: collection.features.length, mode: def?.temporal?.mode ?? 'dated', recent: def?.recent !== false, ...sumIndex(collection, def?.sum?.prop) };
+}
+
+/** Running totals of `prop` in date order, so a sum at any date is two look-ups (same order as `starts` / `ends`). */
+function sumIndex(collection: FeatureCollection, prop: string | undefined): Pick<DatedLayerIndex, 'sums'> {
+  if (prop === undefined) return {};
+  const rows = collection.features.map(({ properties }) => {
+    const { from, to } = numericDatedWindow(properties!.f as number, properties!.u as number | undefined);
+    return { from, to, v: properties![prop] as number };
+  });
+  const running = (sorted: typeof rows) => {
+    let total = 0;
+    return sorted.map((row) => (total += row.v));
+  };
+  return { sums: { starts: running([...rows].sort((a, b) => a.from - b.from)), ends: running([...rows].sort((a, b) => a.to - b.to)) } };
 }
 
 /** Number of sorted values at or before `t` (upper bound, including equal dates). */
@@ -74,6 +90,15 @@ export function datedLayerState(index: DatedLayerIndex, t: number) {
   };
 }
 
+/** The summed property (`sum`) of the areas visible at `t`. */
+export function datedLayerSum(index: DatedLayerIndex, t: number): number {
+  const total = (values: readonly number[], n: number) => (n === 0 ? 0 : values[n - 1]!);
+  return index.sums ? total(index.sums.starts, upperBound(index.starts, t)) - total(index.sums.ends, upperBound(index.ends, t)) : 0;
+}
+
+/** Index of the last date at or before `t` in ascending `dates`; -1 before the first (PLATE `readouts`). */
+export const lastAtOrBefore = (dates: readonly number[], t: number): number => upperBound(dates, t) - 1;
+
 /** Numeric GPU filter: no list of 10,000 ids, and `u` is exclusive. */
 export function datedLayerFilter(t: number, recent = false): ExpressionSpecification {
   const visible: ExpressionSpecification = ['all', ['<=', ['get', 'f'], t], ['>', ['coalesce', ['get', 'u'], 1e9], t]];
@@ -81,7 +106,7 @@ export function datedLayerFilter(t: number, recent = false): ExpressionSpecifica
 }
 
 /** Bound preparation batches so a large lazy source yields between geometry/index chunks. */
-export async function prepareDatedLayer(topo: Parameters<typeof decodeLocalLand>[0], name: string, def: Pick<DatedLayerDef, 'temporal' | 'recent'>, yieldWork: () => Promise<void> = () => new Promise((resolve) => setTimeout(resolve, 0))): Promise<{ collection: FeatureCollection; index: DatedLayerIndex } | null> {
+export async function prepareDatedLayer(topo: Parameters<typeof decodeLocalLand>[0], name: string, def: Pick<DatedLayerDef, 'temporal' | 'recent' | 'sum'>, yieldWork: () => Promise<void> = () => new Promise((resolve) => setTimeout(resolve, 0))): Promise<{ collection: FeatureCollection; index: DatedLayerIndex } | null> {
   const object = topo.objects[name];
   if (!object) return null;
   const geometries = object.type === 'GeometryCollection' ? object.geometries : [object];
@@ -91,14 +116,14 @@ export async function prepareDatedLayer(topo: Parameters<typeof decodeLocalLand>
     if (start) await yieldWork();
     const batch = decodeLocalLand({ ...topo, objects: { [name]: { type: 'GeometryCollection', geometries: geometries.slice(start, start + 250) } } }, name)!;
     collection.features.push(...batch.features);
-    const partial = indexDatedLayer(batch, def);
+    const partial = indexDatedLayer(batch, { ...def, sum: undefined });
     index.starts.push(...partial.starts);
     index.ends.push(...partial.ends);
     index.recentEnds.push(...partial.recentEnds);
     index.total += partial.total;
   }
   for (const values of [index.starts, index.ends, index.recentEnds]) values.sort((a, b) => a - b);
-  return { collection, index };
+  return { collection, index: { ...index, ...sumIndex(collection, def.sum?.prop) } };
 }
 
 /** The KEY swatch of a dated layer: a fill, a point, a solid line or (schematic lines) a dashed one. */

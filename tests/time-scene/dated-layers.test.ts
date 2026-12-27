@@ -5,7 +5,7 @@ import type { Map as MlMap } from 'maplibre-gl';
 import type { DatedLayerDef } from '../../src/content/schema/topic';
 import type { ThemeTokens } from '../../src/theme/theme';
 import { datedAt, numericDatedWindow } from '../../src/engines/time-scene/lib/dated';
-import { datedLayerFilter, datedLayerLegendKind, datedLayerState, decodeDatedLayer, indexDatedLayer } from '../../src/engines/time-scene/lib/datedLayers';
+import { datedLayerFilter, datedLayerLegendKind, datedLayerState, datedLayerSum, decodeDatedLayer, indexDatedLayer, lastAtOrBefore, prepareDatedLayer } from '../../src/engines/time-scene/lib/datedLayers';
 import { createDatedMapLayer, datedLayerStyles } from '../../src/engines/time-scene/stages/geo/datedLayers';
 import { LAYER } from '../../src/engines/time-scene/stages/geo/style';
 
@@ -63,6 +63,26 @@ describe('dated layer dates and counts', () => {
       expect(state.visible).toBe(datedAt(windows, t).length);
       expect(state.recent).toBe(datedAt(windows, t).filter((w) => w.from > t - 1).length);
     }
+  });
+
+  it('sums a property of the visible areas at any date, in both directions, whatever the file order', async () => {
+    const sized = points([{ f: 1980 }, { f: 1959, u: 1980 }, { f: 1965 }, ...Array.from({ length: 600 }, (_, i) => ({ f: 1900 + (i % 97), ...(i % 3 ? {} : { u: 2000 + (i % 7) }) }))]);
+    sized.features.forEach((f, i) => (f.properties!.a = (i % 11) + 0.25));
+    const sum = { prop: 'a', unit: { en: 'km²', zh: '平方公里' }, decimals: 1 };
+    const topology = { type: 'Topology' as const, arcs: [], objects: { areas: { type: 'GeometryCollection' as const, geometries: sized.features.map((f) => ({ ...(f.geometry as { type: 'Point'; coordinates: number[] }), properties: f.properties })) } } };
+    const batched = (await prepareDatedLayer(topology as never, 'areas', { sum }, async () => {}))!.index;
+    const direct = indexDatedLayer(sized, { sum });
+    for (const t of [1890, 1900, 1959, 1979.9, 1980, 2003, 2030, 1965]) {
+      const expected = sized.features.filter((f) => f.properties!.f <= t && (f.properties!.u ?? Infinity) > t).reduce((n, f) => n + f.properties!.a, 0);
+      expect(datedLayerSum(direct, t)).toBeCloseTo(expected, 6);
+      expect(datedLayerSum(batched, t)).toBeCloseTo(expected, 6);
+    }
+    expect(datedLayerSum(indexDatedLayer(sized), 1980)).toBe(0);
+  });
+
+  it('a yearly readout takes the last value at or before the playhead', () => {
+    const dates = [1960.5, 1961.5, 1970.5];
+    expect([1819, 1960.5, 1961.4, 1965, 2030].map((t) => lastAtOrBefore(dates, t))).toEqual([-1, 0, 0, 1, 2]);
   });
 
   it('GPU filters use numeric dates, exclusive u and exclusive recent lower bound', () => {

@@ -42,7 +42,11 @@ for (const locale of ['en', 'zh']) {
     await expect(plate).toContainText('10,000');
     // The PLATE row uses the short `countLabel`, not the layer's legend label.
     await expect(plate.locator('[data-dated-count="sample-blocks"] dt')).toHaveText(locale === 'en' ? 'Blocks' : '楼宇');
-    const box = await plate.locator('button').boundingBox();
+    // `sum` totals the areas' sizes; `readouts` shows the last yearly value, with its source.
+    await expect(plate.locator('[data-dated-count="sample-gardens"] dd')).toHaveText(locale === 'en' ? '2.0 km²' : '2.0 平方公里');
+    await expect(plate.locator('[data-readout="sample-yearly-figure"] dd')).toHaveText(locale === 'en' ? '120.0 km²' : '120.0 平方公里');
+    await expect(plate.locator('[data-readout="sample-yearly-figure"] [data-source="S1"]')).toHaveCount(1);
+    const box = await plate.locator('button').first().boundingBox();
     expect(box?.height).toBeGreaterThanOrEqual(44);
     const toggle = page.locator('[data-layer="sample-blocks"]');
     for (const theme of ['paper', 'cinema'] as const) {
