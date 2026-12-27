@@ -1747,11 +1747,12 @@
       "zh": "黎圣宗军队攻破占婆都城，大规模杀害、俘虏居民。"
     },
     "sources": [
-      "S210"
+      "S210",
+      "S1700"
     ],
     "detail": {
-      "en": "Anchor at the Vijaya/Cha Ban site near An Nhon, not modern Quy Nhon city. Figures of over 60,000 killed and over 30,000 captured are transmitted historical claims, currently checked only through Wikipedia. No additional executions are added. Remembered for killing, captivity and dispersal; Cham communities continued.",
-      "zh": "取点于安仁附近毗阇耶／阇槃遗址，不是现代归仁市。被杀超过 6 万、被俘超过 3 万是史书流传下来的数字，目前只对照过维基百科。处决的人数没有另外加上去。今天还要记住这件事，是因为许多人被杀、被俘、流离失所；占族社群延续至今。"
+      "en": "Anchor at the Vijaya/Cha Ban site near An Nhon, not modern Quy Nhon city. Figures of over 60,000 killed and over 30,000 captured come from old chronicles, as repeated in Cœdès’s history; no list of the dead survives. No additional executions are added. Remembered for killing, captivity and dispersal; Cham communities continued.",
+      "zh": "取点于安仁附近毗阇耶／阇槃遗址，不是现代归仁市。被杀超过 6 万、被俘超过 3 万是古代史书流传下来的数字，赛代斯的历史著作沿用了它们，没有留下死者名单。处决的人数没有另外加上去。今天还要记住这件事，是因为许多人被杀、被俘、流离失所；占族社群延续至今。"
     },
     "sensitive": true
   },
@@ -1875,8 +1876,8 @@
     },
     "result": "attacker",
     "detail": {
-      "en": "Year precision avoids conflicting August dates. The chapter uses the Europe topic’s three-day sack account, currently Wikipedia-only. Remembered because conquest changed a living port community, not just a trade route.",
-      "zh": "各书对 8 月的具体日期说法不一，所以只写年份。正文说洗劫了三天，与欧洲主题相同，目前只对照过维基百科。今天还要记住这件事，是因为征服改变的不只是贸易路线，还有港口里许多人的生活。"
+      "en": "Year precision avoids conflicting August dates. The three days of plunder come from an old history based on Portuguese accounts. Remembered because conquest changed a living port community, not just a trade route.",
+      "zh": "各书对 8 月的具体日期说法不一，所以只写年份。洗劫三天的说法，出自一部依据葡萄牙人记载写成的旧史书。今天还要记住这件事，是因为征服改变的不只是贸易路线，还有港口里许多人的生活。"
     }
   },
   {

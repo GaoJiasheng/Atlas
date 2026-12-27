@@ -1672,7 +1672,7 @@
   {
     "id": "pogroms-1881-rna",
     "t": "1881-04",
-    "until": "1882",
+    "until": "1884",
     "at": [
       32.26,
       48.51
@@ -1689,11 +1689,12 @@
       "zh": "亚历山大二世遇刺后，伊丽莎白格勒的人群冲击犹太人的住宅和商店，暴力浪潮蔓延到帝国西南部。"
     },
     "detail": {
-      "en": "Approximately 250 pogroms broke out in 1881–1882; a further wave began with Kishinev in 1903.",
-      "zh": "1881 到 1882 年间发生了约 250 起暴乱；1903 年的基希讷乌暴乱又开启了新一波。"
+      "en": "About 250 pogroms broke out in 1881–1882, and a few more by 1884; a further wave began with Kishinev in 1903.",
+      "zh": "1881 到 1882 年间发生了约 250 起暴乱，到 1884 年还有零星几起；1903 年的基希讷乌暴乱又开启了新一波。"
     },
     "sources": [
-      "S213"
+      "S213",
+      "S1700"
     ]
   },
   {
@@ -2315,8 +2316,8 @@
       "zh": "强制农业集体化和征粮在苏联造成饥荒；乌克兰有 260 万到 390 万人死亡。"
     },
     "detail": {
-      "en": "Across the Soviet Union 5 to 10.8 million people starved, Kazakhs and Russians among them. Ukraine counts 28 countries, together with the European Parliament, that recognise the famine in Ukraine as a genocide; Russia says it was not, and treats it as part of a famine that struck many Soviet peoples.",
-      "zh": "全苏联有 500 万到 1,080 万人饿死，其中也有哈萨克人和俄罗斯人。据乌克兰统计，已有 28 个国家和欧洲议会等机构承认乌克兰大饥荒是种族灭绝；俄罗斯则认为不是，把它看作降临在苏联许多民族身上的一场饥荒的一部分。"
+      "en": "Across the Soviet Union 5 to 10.8 million people starved, Kazakhs and Russians among them. By Ukraine’s count of November 2025, 28 countries, together with the European Parliament, recognise the famine in Ukraine as a genocide; Russia says it was not, and treats it as part of a famine that struck many Soviet peoples.",
+      "zh": "全苏联有 500 万到 1,080 万人饿死，其中也有哈萨克人和俄罗斯人。据乌克兰 2025 年 11 月的统计，已有 28 个国家和欧洲议会等机构承认乌克兰大饥荒是种族灭绝；俄罗斯则认为不是，把它看作降临在苏联许多民族身上的一场饥荒的一部分。"
     },
     "sources": [
       "S222",
@@ -2402,14 +2403,15 @@
       "zh": "斯大林的秘密警察内务人民委员部开始针对所谓“国家敌人”的大规模行动；官方档案记有 1937 和 1938 两年共 681,692 项死刑判决。"
     },
     "detail": {
-      "en": "Michael Ellman estimates 950,000–1.2 million deaths from repression, including deaths in detention and after release. ‘National operations’ targeted Poles, Germans and other minorities: at least 111,091 people were killed in the Polish operation alone. Butovo, outside Moscow, was one of the shooting grounds.",
-      "zh": "埃尔曼估计镇压共造成 95 万至 120 万人死亡，包括拘押中与获释后的死亡。“民族行动”针对波兰人、德意志人等少数民族，仅“波兰行动”就杀害了至少 111,091 人。莫斯科郊外的布托沃是刑场之一。"
+      "en": "The historian Nicolas Werth puts the number shot at about 800,000; Michael Ellman estimates 950,000–1.2 million deaths from repression, including deaths in detention and after release. ‘National operations’ targeted Poles, Germans and other minorities: at least 111,091 people were killed in the Polish operation alone. Butovo, outside Moscow, was one of the shooting grounds.",
+      "zh": "历史学家韦尔特估计被枪决的约有 80 万人；埃尔曼估计镇压共造成 95 万至 120 万人死亡，包括拘押中与获释后的死亡。“民族行动”针对波兰人、德意志人等少数民族，仅“波兰行动”就杀害了至少 111,091 人。莫斯科郊外的布托沃是刑场之一。"
     },
     "sources": [
       "S228",
       "S229",
       "S230",
-      "S231"
+      "S231",
+      "S1701"
     ]
   },
   {
@@ -2767,8 +2769,8 @@
       "zh": "克里米亚鞑靼人被驱逐"
     },
     "summary": {
-      "en": "Accusing the whole people of collaboration with Germany, the NKVD deports more than 180,000 Crimean Tatars from Crimea in three days.",
-      "zh": "内务人民委员部指控整个民族与德国合作，在三天之内把 18 万多名克里米亚鞑靼人驱逐出克里米亚。"
+      "en": "Accusing the whole people of collaboration with Germany, the NKVD deports between 180,000 and 191,000 Crimean Tatars from Crimea in three days.",
+      "zh": "内务人民委员部指控整个民族与德国合作，在三天之内把 18 万到 19.1 万名克里米亚鞑靼人驱逐出克里米亚。"
     },
     "detail": {
       "en": "About a fifth of the deportees died by Soviet records, nearly half by Crimean Tatar estimates. They were allowed to return only from 1989.",

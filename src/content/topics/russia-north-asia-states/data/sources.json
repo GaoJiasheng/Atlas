@@ -748,8 +748,8 @@
       },
       "url": "https://meduza.io/en/feature/2017/08/01/questions-you-re-too-embarrassed-to-ask-about-stalin-s-great-terror",
       "note": {
-        "en": "A news outlet, not a scholarly work; used for the lower end of the range only.",
-        "zh": "新闻媒体，不是学术著作；只用作区间下限。"
+        "en": "A news outlet, not a scholarly work; used for the date of the order and the scale of the arrests.",
+        "zh": "新闻媒体，不是学术著作；用于命令的日期和逮捕的规模。"
       }
     },
     {
@@ -1926,6 +1926,30 @@
       "note": {
         "en": "Read 11 December 2026.",
         "zh": "2026 年 12 月 11 日阅读。"
+      }
+    },
+    {
+      "id": "S1700",
+      "text": {
+        "en": "Eugene M. Avrutin, 'Pogroms in Russia's Borderlands, 1881–1884', in Avrutin and Bemporad (eds), Pogroms: A Documentary History (Oxford University Press, 2021), abstract (University of Illinois): more than 250 anti-Jewish riots erupted in the Russian Empire between 1881 and 1884.",
+        "zh": "尤金·M. 阿夫鲁京，《俄国边疆的屠杀，1881—1884》，载阿夫鲁京、本波拉德编《集体迫害：文献史》（牛津大学出版社，2021），摘要（伊利诺伊大学）：1881 到 1884 年间，俄罗斯帝国发生了 250 多起反犹暴乱。"
+      },
+      "url": "https://experts.illinois.edu/en/publications/pogroms-in-russias-borderlands-1881-1884/",
+      "note": {
+        "en": "Abstract only; the chapter was not read.",
+        "zh": "只读了摘要，未读章节正文。"
+      }
+    },
+    {
+      "id": "S1701",
+      "text": {
+        "en": "Nicolas Werth, 'The NKVD Mass Secret Operation n° 00447 (August 1937 – November 1938)', Mass Violence & Resistance, Sciences Po: of 1.55 million people convicted on political grounds in the Great Terror, about 800,000 were executed.",
+        "zh": "尼古拉·韦尔特，《内务人民委员部第 00447 号秘密大行动（1937 年 8 月—1938 年 11 月）》，巴黎政治学院“大规模暴力与抵抗”研究网：大清洗中 155 万人以政治罪名被判刑，其中约 80 万人被处决。"
+      },
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/nkvd-mass-secret-operation-n-00447-august-1937-november-1938.html",
+      "note": {
+        "en": "An estimate higher than the police's own total of 681,692.",
+        "zh": "高于秘密警察自己统计的 681,692 人。"
       }
     }
   ]
