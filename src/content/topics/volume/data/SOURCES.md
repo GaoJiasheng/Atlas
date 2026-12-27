@@ -17,6 +17,10 @@ studies listed as candidates in docs/81 §9 (S5–S7 there) were not read and ar
 Every drawing is a true isometric view drawn by the engine. The boxes, tanks and rooms in the questions are made up. The
 line beside the 1 m cube is 75 cm high and stands for a desk; it is there for scale only and is not a standard size.
 
+The cover and the two chapter figures (public/illustrations/figures/volume-{cube-layers,half-full-tank}.webp) are drawn in
+code with graphite texture (scripts/figures/volume-plates.ts, which asserts the counts, the isometric projection and the
+half-height water). None carries numbers or letters.
+
 Download record: S1 (the syllabus PDF, licence: Ministry of Education Singapore, read for reference only, not
 redistributed) was fetched on 2026-11-16 from the URL below, 806,004 bytes, sha256
 e8f77fe10d768e2ad5266dfc39a8821674be7eb1c81bc545ba4b841b12ae70e1; it is kept outside the repository. S2 is a web page and
