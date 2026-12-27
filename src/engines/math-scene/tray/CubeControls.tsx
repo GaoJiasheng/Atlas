@@ -58,7 +58,7 @@ function Plan({ task, state, ctl, locale, locked }: ControlProps & { task: TaskO
   return (
     <div className="ms-plan" data-keys="own">
       <div>
-        <div className="ms-plan__grid" role="group" aria-label={T('math.cube.plan')} style={{ gridTemplateColumns: `repeat(${cols}, minmax(44px, 60px))` }} onKeyDown={keys}>
+        <div className="ms-plan__grid" role="group" aria-label={T('math.cube.plan')} style={{ gridTemplateColumns: `repeat(${cols}, 48px)` }} onKeyDown={keys}>
           {Array.from({ length: rows }, (_, i) => rows - 1 - i).flatMap((y) =>
             Array.from({ length: cols }, (_, x) => {
               const n = state.cheights[y * cols + x]!;

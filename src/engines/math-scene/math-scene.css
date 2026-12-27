@@ -4903,7 +4903,7 @@ path.ms-glyph--cord {
 .ms-iso__pick:focus-visible .ms-iso__cursor { stroke: var(--signal); }
 
 /* The base plan in the tray: a square for each pile, the front row at the bottom. */
-.ms-plan { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: flex-start; }
+.ms-plan { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; }
 .ms-plan__side { display: grid; gap: 6px; justify-items: stretch; }
 .ms-plan__grid { display: grid; border: 1px solid var(--ink-muted); width: max-content; }
 .ms-plan__cell {
