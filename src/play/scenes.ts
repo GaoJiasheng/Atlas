@@ -8,6 +8,8 @@ import type { WorldId } from './worlds';
 let seed = 7;
 const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const repeat = (n: number, f: (i: number) => string) => Array.from({ length: n }, (_, i) => f(i)).join('');
+/** Where the words stand (beside the object, or above it on an upright iPad): busy scenery stays out of it. */
+const underWords = (x: number, y: number) => (x < 620 && y > 230 && y < 800) || (x > 430 && x < 940 && y < 340);
 const v = (name: string) => `var(--play-${name})`;
 
 function wave(y: number, height: number, count: number, colour: string, phase = 0): string {
@@ -36,7 +38,7 @@ function block(x: number, w: number, h: number, colour: string): string {
 const SCENES: Record<WorldId, () => string> = {
   space: () =>
     `<g class="far">${repeat(90, () => `<circle cx="${random() * 1700 - 150}" cy="${random() * 760}" r="${1 + random() * 3.4}" fill="${v('white')}" opacity="${0.35 + random() * 0.6}"/>`)}
-    <circle cx="170" cy="860" r="250" fill="${v('planet')}"/><path d="M-60 770Q170 840 410 800M-76 880Q170 950 418 890" stroke="${v('planet-band')}" stroke-width="22" fill="none"/></g>
+    <circle cx="190" cy="985" r="190" fill="${v('planet')}"/><path d="M18 910Q190 962 366 930M0 1000Q190 1050 380 1004" stroke="${v('planet-band')}" stroke-width="20" fill="none"/></g>
     <circle cx="960" cy="1560" r="830" fill="${v('ground')}"/>
     <g fill="${v('crater')}"><ellipse cx="720" cy="830" rx="70" ry="20"/><ellipse cx="1200" cy="850" rx="96" ry="26"/><ellipse cx="960" cy="900" rx="54" ry="15"/></g>`,
   earth: () =>
@@ -51,26 +53,29 @@ const SCENES: Record<WorldId, () => string> = {
   body: () =>
     `<g class="far">${repeat(17, () => {
       const [x, y, r, turn] = [random() * 1600 - 120, random() * 980, 26 + random() * 46, random() * 70 - 35];
-      return `<g transform="translate(${x} ${y}) rotate(${turn})"><ellipse rx="${r}" ry="${r * 0.72}" fill="${v('cell')}"/><ellipse rx="${r * 0.5}" ry="${r * 0.32}" fill="${v('cell-dip')}"/></g>`;
+      return underWords(x, y) ? '' : `<g transform="translate(${x} ${y}) rotate(${turn})"><ellipse rx="${r}" ry="${r * 0.72}" fill="${v('cell')}"/><ellipse rx="${r * 0.5}" ry="${r * 0.32}" fill="${v('cell-dip')}"/></g>`;
     })}</g>${wave(840, 36, 2, 'tissue-1')}${wave(925, 28, 3, 'tissue-2', 2)}`,
   machine: () =>
-    `<g class="far">${gear(1190, 190, 150)}${gear(560, 120, 86)}${gear(160, 690, 170)}</g>
-    <path d="M-40 640H330V900M1420 560H1240V900" fill="none" stroke="${v('yellow')}" stroke-width="42" stroke-linejoin="round"/>
+    `<g class="far">${gear(1190, 230, 150)}${gear(520, 150, 80)}${gear(420, 700, 100)}</g>
+    <path d="M1420 560H1240V900" fill="none" stroke="${v('yellow')}" stroke-width="42" stroke-linejoin="round"/>
     <path fill="${v('floor')}" d="M-40 780H1420V1100H-40Z"/>${repeat(12, (i) => `<path fill="${v('yellow')}" d="M${i * 130 - 60} 780h60l-22 22h-60z"/>`)}`,
   math: () =>
-    `<g class="far"><circle cx="1220" cy="150" r="190" fill="${v('coral')}"/><path fill="${v('teal')}" d="M-40 560 330 640 60 910Z"/><rect x="560" y="-50" width="190" height="190" fill="${v('straw')}" transform="rotate(18 650 40)"/></g>
+    `<g class="far"><circle cx="1220" cy="190" r="190" fill="${v('coral')}"/><path fill="${v('teal')}" d="M510 742 610 580 710 742Z"/><rect x="560" y="-50" width="190" height="190" fill="${v('straw')}" transform="rotate(18 650 40)"/></g>
     <path fill="${v('cloth')}" d="M-40 740H1420V1100H-40Z"/>${repeat(8, (i) => `<rect x="${i * 176 + 48}" y="740" width="88" height="36" fill="${v('white')}"/>`)}`,
   sg: () =>
     `<rect class="dark" width="1700" height="1100" x="-160" fill="${v('night')}"/>
-    <g class="far"><circle class="day" cx="1190" cy="160" r="86" fill="${v('yellow')}"/>
-    <g class="dark"><circle cx="1190" cy="160" r="80" fill="${v('moon')}"/>${repeat(46, () => `<circle cx="${random() * 1500 - 60}" cy="${random() * 440}" r="${1.5 + random() * 2.4}" fill="${v('white')}"/>`)}</g>
-    <g class="day" fill="${v('white')}"><path d="M560 200a40 40 0 0 1 76-18 52 52 0 0 1 96 18 34 34 0 0 1 0 68H574a34 34 0 0 1-14-68z"/><path transform="translate(860 -230)" d="M80 330a30 30 0 0 1 58-14 40 40 0 0 1 72 14 26 26 0 0 1 0 52H92a26 26 0 0 1-12-52z"/></g></g>
-    ${block(-30, 170, 250, 'house-1')}${block(130, 120, 340, 'house-2')}${block(240, 200, 200, 'house-3')}${block(440, 140, 300, 'house-1')}${block(590, 170, 230, 'house-2')}${block(1120, 130, 330, 'house-3')}${block(1250, 170, 240, 'house-1')}
+    <g class="far"><circle class="day" cx="1190" cy="230" r="86" fill="${v('yellow')}"/>
+    <g class="dark"><circle cx="1190" cy="230" r="80" fill="${v('moon')}"/>${repeat(46, () => `<circle cx="${random() * 1500 - 60}" cy="${random() * 440}" r="${1.5 + random() * 2.4}" fill="${v('white')}"/>`)}</g>
+    <g class="day" fill="${v('white')}"><path transform="translate(-40 210)" d="M560 200a40 40 0 0 1 76-18 52 52 0 0 1 96 18 34 34 0 0 1 0 68H574a34 34 0 0 1-14-68z"/><path transform="translate(905 -160)" d="M80 330a30 30 0 0 1 58-14 40 40 0 0 1 72 14 26 26 0 0 1 0 52H92a26 26 0 0 1-12-52z"/></g></g>
+    ${block(-30, 170, 50, 'house-1')}${block(130, 120, 70, 'house-2')}${block(240, 200, 70, 'house-3')}${block(440, 140, 200, 'house-1')}${block(590, 170, 230, 'house-2')}${block(1120, 130, 330, 'house-3')}${block(1250, 170, 240, 'house-1')}
     <rect class="dark" x="-160" y="430" width="1700" height="360" fill="${v('night')}" opacity=".34" style="--dark:.34"/>
     ${wave(775, 12, 6, 'sea-1')}${wave(840, 14, 5, 'sea-2', 2)}${wave(920, 14, 6, 'sea-3', 4)}`,
   time: () =>
     `<g class="far">${repeat(7, (i) => `<circle cx="980" cy="430" r="${620 - i * 86}" fill="${v(i % 2 ? 'ring-2' : 'ring-1')}"/>`)}
-    <g fill="${v('yellow')}">${repeat(22, () => `<path transform="translate(${random() * 1366} ${random() * 680}) scale(${0.5 + random() * 0.8})" d="M0-14 4-4 14 0 4 4 0 14-4 4-14 0-4-4Z"/>`)}</g></g>`,
+    <g fill="${v('yellow')}">${repeat(30, () => {
+      const [x, y, size] = [random() * 1366, 90 + random() * 640, 0.5 + random() * 0.8];
+      return underWords(x, y) ? '' : `<path transform="translate(${x} ${y}) scale(${size})" d="M0-14 4-4 14 0 4 4 0 14-4 4-14 0-4-4Z"/>`;
+    })}</g></g>`,
 };
 
 export function sceneSvg(id: WorldId): string {

@@ -83,18 +83,25 @@ const TEXT: Record<WorldId, WorldText> = {
   },
 };
 
-export interface World extends WorldText {
-  id: WorldId;
+/** Topics that belong together inside a world; a world with one group needs no name for it. */
+export interface Group {
+  name?: Words;
   topics: readonly string[];
 }
 
-export const WORLDS: readonly World[] = WORLD_IDS.map((id) => ({
-  id,
-  ...TEXT[id],
-  topics: data.worlds.find((w) => w.id === id)!.topics,
-}));
+export interface World extends WorldText {
+  id: WorldId;
+  groups: readonly Group[];
+  /** Every topic of the world, group after group. */
+  topics: readonly string[];
+}
 
-/** Stops on the time dial, oldest first. Wars are on the shelf and in the sticker book, never on a toy. */
+export const WORLDS: readonly World[] = WORLD_IDS.map((id) => {
+  const groups: readonly Group[] = data.worlds.find((w) => w.id === id)!.groups;
+  return { id, ...TEXT[id], groups, topics: groups.flatMap((g) => g.topics) };
+});
+
+/** Stops on the time dial, oldest first. Wars are among the stickers, never on a toy. */
 export const ERAS: readonly { topic: string; when: Words }[] = data.eras;
 /** The stop the dial starts at: the treasure ship. */
 export const FIRST_ERA = ERAS.findIndex((e) => e.topic === 'zheng-he');
@@ -123,14 +130,14 @@ export const SHORT_NAMES: Record<string, Words> = {
 /** Everything the big objects and the page itself say. `{n}` and the like are filled by `fill`. */
 export const SAY = {
   go: { en: 'Go inside', zh: '进去看看' },
-  book: { en: 'Stickers {n}/{all}', zh: '贴纸册 {n}/{all}' },
+  book: { en: 'Stickers', zh: '贴纸册' },
+  count: { en: '{n}/{all}', zh: '{n}/{all}' },
   close: { en: 'Close', zh: '关上' },
   sound: { en: 'Sound', zh: '声音' },
-  worlds: { en: 'Worlds', zh: '八个世界' },
-  bookTitle: { en: '{n} coloured in', zh: '涂上颜色的有 {n} 张' },
-  bookTitleNone: { en: 'Open one to colour it in', zh: '点开一张，它就有颜色了' },
-  bookTitleAll: { en: 'Every one is coloured in!', zh: '全部涂满了！' },
-  bookLeft: { en: '{n} still in pencil', zh: '还有 {n} 张是铅笔稿' },
+  worlds: { en: 'Worlds', zh: '各个世界' },
+  bookNone: { en: 'Open one to colour it in', zh: '点开一张，它就有颜色了' },
+  bookAll: { en: 'The whole book is coloured in!', zh: '整本都涂满了！' },
+  bookLeft: { en: '{n} in the whole book are still in pencil', zh: '整本还有 {n} 张是铅笔稿' },
   pageTitle: { en: 'Play', zh: '开始玩' },
   longer: { en: 'Hold a little longer', zh: '再按久一点' },
   igniting: { en: 'Igniting…', zh: '点火中……' },

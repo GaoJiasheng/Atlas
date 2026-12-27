@@ -23,8 +23,8 @@ def colour(folder, slug):
 
 if __name__ == '__main__':
     data = json.load(open('src/play/worlds.json'))
-    listed = [s for w in data['worlds'] for s in w['topics']]
-    heroes = {w['topics'][0] for w in data['worlds'] if w['id'] != 'time'} | {e['topic'] for e in data['eras']}
+    listed = [s for w in data['worlds'] for g in w['groups'] for s in g['topics']]
+    heroes = {w['groups'][0]['topics'][0] for w in data['worlds'] if w['id'] != 'time'} | {e['topic'] for e in data['eras']}
     folder, only = sys.argv[1], sys.argv[2:]
     os.makedirs(OUT, exist_ok=True)
     for slug in only or listed:

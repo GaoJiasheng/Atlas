@@ -1,14 +1,15 @@
 ---
 /**
- * The iPad app's front door (docs/94): eight full-screen worlds, each with one thing to play with, and a sticker
- * book of every topic. Only the app opens it (src/play/InApp.astro, src/pages/index.astro); the website keeps its
+ * The iPad app's front door (docs/94): full-screen worlds, each with one thing to play with, over a tray that holds
+ * that world's stickers, a tab for every world, and pulls up into the sticker book. Only the app opens it (src/play/InApp.astro, src/pages/index.astro); the website keeps its
  * catalogue and `scripts/audio/stage.ts` leaves this page and its art out of the upload.
  */
 import '../../../theme/play-tokens.css';
 import '../../../play/play.css';
 import { HTML_LANG, LOCALES, t, withBase, type Locale } from '../../../i18n';
 import { getTopics } from '../../../lib/content';
-import { dialSvg, sceneSvg, SLICES } from '../../../play/scenes';
+import Hero from '../../../play/Hero.astro';
+import { dialSvg, sceneSvg } from '../../../play/scenes';
 import { fill, leadTopic, SAY, SHORT_NAMES, WORLDS, type Words } from '../../../play/worlds';
 
 export function getStaticPaths() {
@@ -22,7 +23,6 @@ const art = (name: string) => withBase(`/play/${name}.webp`);
 const names = new Map(
   (await getTopics()).map(({ id, data }) => [id, L(SHORT_NAMES[id] ?? { ...data.title, ...data.shortTitle })] as const),
 );
-const lead = (id: string) => art(`hero-${leadTopic(WORLDS.find((w) => w.id === id)!)}`);
 const total = WORLDS.reduce((n, w) => n + w.topics.length, 0);
 const ground = (w: (typeof WORLDS)[number]) => `--ground:var(--world-${w.id});--ink:var(${w.ink})`;
 ---
@@ -40,59 +40,25 @@ const ground = (w: (typeof WORLDS)[number]) => `--ground:var(--world-${w.id});--
         {WORLDS.map((w) => (
           <section class="world" data-world={w.id} aria-label={L(w.name)} style={ground(w)}>
             <Fragment set:html={sceneSvg(w.id)} />
-            <div class="copy">
-              <h1>{L(w.title)}</h1>
-              <p class="say" aria-live="polite">{L(w.say)}</p>
-              <button class="go" type="button">{L(SAY.go)}</button>
-            </div>
-            <div class="hero" role="button" tabindex="0" aria-label={L(w.say)}>
-              {w.id === 'space' && <div class="layer" id="rocket"><img class="upright" src={lead('space')} alt="" /></div>}
-              {w.id === 'earth' && (
-                <div class="layer" id="skull">
-                  <img id="strut" src={lead('earth')} alt="" />
-                  <img id="jaw" src={lead('earth')} alt="" />
-                  <img id="cranium" src={lead('earth')} alt="" />
+            <div class="stage">
+              <div class="copy">
+                <h1>{L(w.title)}</h1>
+                <p class="say" aria-live="polite">{L(w.say)}</p>
+                <button class="go" type="button">{L(SAY.go)}</button>
+              </div>
+              <div class="cast">
+                {w.id === 'time' && <div class="dial" aria-hidden="true" set:html={dialSvg()} />}
+                <div class="hero" role="button" tabindex="0" aria-label={L(w.say)}>
+                  <Hero world={w} />
+                  <div class="hint" style={`left:${w.touch[0]}%;top:${w.touch[1]}%`} />
                 </div>
-              )}
-              {w.id === 'wild' && <img id="hopper" src={lead('wild')} alt="" />}
-              {w.id === 'body' && (
-                <Fragment>
-                  <img id="lungs" src={lead('body')} alt="" />
-                  <img id="heart" src={lead('body')} alt="" />
-                </Fragment>
-              )}
-              {w.id === 'machine' && (
-                <Fragment>
-                  <img src={lead('machine')} alt="" />
-                  <div class="layer grille"><img id="fan" src={lead('machine')} alt="" /></div>
-                </Fragment>
-              )}
-              {w.id === 'math' && (
-                <Fragment>
-                  <div class="plate" />
-                  {SLICES.map((path) => <img class="slice" src={lead('math')} alt="" style={`clip-path:${path}`} />)}
-                </Fragment>
-              )}
-              {w.id === 'sg' && <img id="port" src={lead('sg')} alt="" />}
-              {w.id === 'time' && <img id="era" src={lead('time')} alt="" />}
-              <div class="hint" style={`left:${w.touch[0]}%;top:${w.touch[1]}%`} />
-            </div>
-            {w.id === 'time' && <div class="dial" aria-hidden="true" set:html={dialSvg()} />}
-            <div class="shelf">
-              {w.topics.map((slug) => (
-                <button class="sticker" type="button" data-topic={slug}>
-                  <i><img src={art(`s-${slug}`)} alt="" /></i>
-                  <span>{names.get(slug)}</span>
-                </button>
-              ))}
+              </div>
             </div>
           </section>
         ))}
       </div>
-      <canvas class="fx" aria-hidden="true"></canvas>
       <header class="top">
         <b>Atlas</b>
-        <button class="book-button" type="button">{fill(L(SAY.book), { n: 0, all: total })}</button>
         <a class="lang" href={withBase(`/${other}/play/`)} hreflang={HTML_LANG[other]}>{t(other, 'lang.short')}</a>
         <button class="sound" type="button" aria-label={L(SAY.sound)} aria-pressed="true">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -101,31 +67,53 @@ const ground = (w: (typeof WORLDS)[number]) => `--ground:var(--world-${w.id});--
           </svg>
         </button>
       </header>
-      <nav class="dock" aria-label={L(SAY.worlds)}>
-        {WORLDS.map((w) => (
-          <button type="button" aria-label={L(w.name)} style={ground(w)}><img src={art(`c-${leadTopic(w)}`)} alt="" /></button>
-        ))}
-      </nav>
-      <section class="book" aria-hidden="true">
-        <header>
-          <div>
-            <h2></h2>
-            <p class="book-left"></p>
-          </div>
-          <button class="book-close" type="button">{L(SAY.close)}</button>
+      <section class="tray">
+        <header class="head">
+          <h2></h2>
+          <span class="count"></span>
+          <p class="left"></p>
+          <button class="close" type="button">{L(SAY.close)}</button>
         </header>
-        <div class="grid">
-          {WORLDS.flatMap((w) =>
-            w.topics.map((slug) => (
-              <button class="sticker" type="button" data-topic={slug} style={ground(w)}>
-                <i><img src={art(`s-${slug}`)} alt="" loading="lazy" /></i>
-                <span>{names.get(slug)}</span>
-              </button>
-            )),
-          )}
+        <div class="pages">
+          {WORLDS.map((w) => (
+            <div class:list={['page', { single: w.groups.length === 1 }]} style={ground(w)}>
+              {w.groups.map((group) => (
+                <div class="group">
+                  {group.name && <h3>{L(group.name)}</h3>}
+                  <div class="stickers">
+                    {group.topics.map((slug) => (
+                      <button class="sticker" type="button" data-topic={slug}>
+                        <i><img src={art(`s-${slug}`)} alt="" /></i>
+                        <span>{names.get(slug)}</span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          ))}
         </div>
         <p class="note">{t(locale, 'index.footer.note')}</p>
+        <nav class="bar" aria-label={L(SAY.worlds)}>
+          <div class="tabs">
+            {WORLDS.map((w) => (
+              <button type="button" style={ground(w)}>
+                <i><img src={art(`c-${leadTopic(w)}`)} alt="" /></i>
+                <span>{L(w.name)}</span>
+              </button>
+            ))}
+          </div>
+          <button class="book-button" type="button" aria-expanded="false">
+            <i>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 6.5C10 4.8 7 4.3 3.5 4.5v13.6c3.5-.2 6.5.3 8.5 2 2-1.7 5-2.2 8.5-2V4.5C17 4.3 14 4.8 12 6.5zM12 6.5v13.6" />
+              </svg>
+            </i>
+            <span>{L(SAY.book)} <b class="count">{fill(L(SAY.count), { n: 0, all: total })}</b></span>
+          </button>
+        </nav>
       </section>
+      <canvas class="fx" aria-hidden="true"></canvas>
       <div class="dive" aria-hidden="true">
         <img alt="" />
         <p></p>

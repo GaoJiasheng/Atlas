@@ -2,6 +2,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { parse } from 'yaml';
+import { layPage, rowGap } from '../src/play/page';
 import { sceneSvg } from '../src/play/scenes';
 import { readOpened, syncOpened } from '../src/play/stickers';
 import { ERAS, fill, FIRST_ERA, leadTopic, SAY, SHORT_NAMES, WORLDS } from '../src/play/worlds';
@@ -25,9 +26,9 @@ describe('the app’s entry page (docs/94)', () => {
   });
 
   it('says everything in both languages', () => {
-    const words = [...Object.values(SAY), ...Object.values(SHORT_NAMES), ...ERAS.map((e) => e.when), ...WORLDS.flatMap((w) => [w.name, w.title, w.say])];
+    const words = [...Object.values(SAY), ...Object.values(SHORT_NAMES), ...ERAS.map((e) => e.when), ...WORLDS.flatMap((w) => [w.name, w.title, w.say, ...w.groups.flatMap((g) => g.name ?? [])])];
     for (const w of words) expect(w.en.trim() && w.zh.trim(), JSON.stringify(w)).toBeTruthy();
-    expect(fill(SAY.book.zh, { n: 3, all: 79 })).toBe('贴纸册 3/79');
+    expect(fill(SAY.count.zh, { n: 3, all: 79 })).toBe('3/79');
   });
 
   it('keeps wars off the time dial', () => {
@@ -42,6 +43,36 @@ describe('the app’s entry page (docs/94)', () => {
     expect([...new Set(used)].filter((name) => !tokens.includes(`${name}:`))).toEqual([]);
     expect(css).not.toMatch(/#[0-9a-f]{3,8}\b(?=[^{}]*;)/i);
   });
+});
+
+describe('a page of the sticker book', () => {
+  // Width and height of the page on a 13-inch iPad and an iPad mini, both ways up.
+  const pages = [[1238, 690], [928, 1034], [1020, 402], [670, 791]] as const;
+
+  it('shows every world of today at once, with cards big enough to tap', () => {
+    for (const [width, height] of pages) for (const w of WORLDS) {
+      const groups = w.groups.map((g) => g.topics.length);
+      const { card, columns } = layPage(groups, width, height);
+      const lines = groups.reduce((sum, n) => sum + Math.ceil(n / columns), 0);
+      expect(card, `${w.id} at ${width}`).toBeGreaterThanOrEqual(92);
+      expect(columns * (card + 16) - 16, `${w.id} at ${width}`).toBeLessThanOrEqual(width);
+      expect(lines * (card * 0.86 + 56), `${w.id} at ${width}`).toBeLessThanOrEqual(height);
+    }
+  });
+
+  it('spreads one group evenly, saves lonely rows, and scrolls when there is too much', () => {
+    expect(layPage([6], 1238, 690).columns).toBe(3);
+    expect(layPage([5, 6], 1238, 690).columns).toBe(6);
+    expect(layPage([60, 60, 60], 1020, 402)).toEqual({ card: 132, columns: 7 });
+  });
+});
+
+it('a row too long for the screen shows half of its last sticker', () => {
+  for (const [width, card] of [[1307, 118], [1150, 95], [1076, 88], [980, 120], [707, 120], [482, 117]] as const) {
+    const gap = rowGap(width, card);
+    expect(gap).toBeGreaterThanOrEqual(8);
+    expect((width / (card + gap)) % 1).toBeCloseTo(0.5);
+  }
 });
 
 describe('opened topics', () => {

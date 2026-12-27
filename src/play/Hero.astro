@@ -1,0 +1,42 @@
+---
+/** The big object of a world: its lead drawing, cut into the parts its toy moves (src/play/toys.ts). */
+import { withBase } from '../i18n';
+import { SLICES } from './scenes';
+import { leadTopic, type World } from './worlds';
+
+interface Props {
+  world: World;
+}
+const { world } = Astro.props;
+const { id } = world;
+const src = withBase(`/play/hero-${leadTopic(world)}.webp`);
+---
+{id === 'space' && <div class="layer" id="rocket"><img class="upright" src={src} alt="" /></div>}
+{id === 'earth' && (
+  <div class="layer" id="skull">
+    <img id="strut" src={src} alt="" />
+    <img id="jaw" src={src} alt="" />
+    <img id="cranium" src={src} alt="" />
+  </div>
+)}
+{id === 'wild' && <img id="hopper" src={src} alt="" />}
+{id === 'body' && (
+  <Fragment>
+    <img id="lungs" src={src} alt="" />
+    <img id="heart" src={src} alt="" />
+  </Fragment>
+)}
+{id === 'machine' && (
+  <Fragment>
+    <img src={src} alt="" />
+    <div class="layer grille"><img id="fan" src={src} alt="" /></div>
+  </Fragment>
+)}
+{id === 'math' && (
+  <Fragment>
+    <div class="plate" />
+    {SLICES.map((path) => <img class="slice" src={src} alt="" style={`clip-path:${path}`} />)}
+  </Fragment>
+)}
+{id === 'sg' && <img id="port" src={src} alt="" />}
+{id === 'time' && <img id="era" src={src} alt="" />}
