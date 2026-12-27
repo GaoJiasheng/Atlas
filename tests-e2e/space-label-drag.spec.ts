@@ -1,8 +1,8 @@
 import { browserFrames, poll, sceneReady, signalTimeout } from './scene-signals';
 import { expect, test, type Locator, type Page } from '@playwright/test';
 
-// Software WebGL needs time to load two scenes and settle the damped camera.
-test.describe.configure({ timeout: 120_000 });
+// Software WebGL needs time to load two scenes and settle the damped camera: 80 s on an idle machine, more on a shared one.
+test.describe.configure({ timeout: 240_000 });
 
 type Point = { x: number; y: number };
 const state = (page: Page) => page.evaluate(() => window.__atlas!.state() as ReturnType<NonNullable<typeof window.__atlas>['state']> & { part: string | null });
