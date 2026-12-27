@@ -84,7 +84,7 @@ const platesLabel = t(locale, plates.length === 1 ? 'index.plates.one' : 'index.
       <span class="hidden text-sm text-ink-muted sm:inline">· {t(locale, 'site.tagline')}</span>
     </a>
     <div class="flex-1"></div>
-    <SiteToggles client:idle locale={locale} path={Astro.url.pathname} />
+    <SiteToggles client:load locale={locale} path={Astro.url.pathname} />
   </header>
 
   <main id="atlas-main" class="home">

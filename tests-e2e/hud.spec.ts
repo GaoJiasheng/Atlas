@@ -586,6 +586,7 @@ test('LOOK and language are hairline dropdowns in the HUD: menu, Esc, outside cl
 
 test('index: LOOK and language dropdowns work with 44 px hit areas', async ({ page }) => {
   await page.goto('/en/?subject=history');
+  await expect(page.locator('astro-island[ssr]')).toHaveCount(0); // Astro drops `ssr` once the menus respond
   const look = page.getByRole('button', { name: 'Look' });
   const box = await look.boundingBox();
   expect(box).not.toBeNull();
