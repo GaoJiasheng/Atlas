@@ -17,7 +17,7 @@ const claims: Record<string,[string,string,string]>={
  'Gilgit-Baltistan':['pakistan','Gilgit-Baltistan (Pakistan-administered; claimed by India)','吉尔吉特—巴尔蒂斯坦（巴基斯坦管辖；印度主张）'],
  'Azad Kashmir':['pakistan','Azad Kashmir (Pakistan-administered; claimed by India)','阿扎德克什米尔（巴基斯坦管辖；印度主张）'],
  'Aksai Chin':['china','Aksai Chin (China-administered; claimed by India)','阿克赛钦（中国管辖；印度主张）'],
- 'Shaksgam Valley':['china','Shaksgam (China-administered; ceded by Pakistan; claimed by India)','沙克斯干（中国管辖；巴基斯坦移交，印度主张）'],
+ 'Shaksgam Valley':['china','Shaksgam (China-administered; ceded by Pakistan; claimed by India)','沙克斯甘（中国管辖；巴基斯坦移交，印度主张）'],
  'Arunachal Pradesh':['india','Arunachal Pradesh (Indian-administered; claimed by China)','阿鲁纳恰尔邦（印度管辖；中国主张）'],
  'Siachen Glacier':['india','Siachen (Indian military control since 1984; claimed by India and Pakistan)','锡亚琴（1984年起印度军事控制；印度、巴基斯坦均主张）'],
 };
@@ -35,7 +35,7 @@ for(const s of specs){
 const areas: Record<string,unknown>[]=[];
 for(const f of disputed.features){
  const p=f.properties!;const n=String(p.BRK_NAME);let c=claims[n];
- if(!c&&String(p.NOTE_BRK).includes('Ceded to China'))c=['china','Shaksgam (China-administered; ceded by Pakistan; claimed by India)','沙克斯干（中国管辖；巴基斯坦移交，印度主张）'];
+ if(!c&&String(p.NOTE_BRK).includes('Ceded to China'))c=['china','Shaksgam (China-administered; ceded by Pakistan; claimed by India)','沙克斯甘（中国管辖；巴基斯坦移交，印度主张）'];
  if(!c)continue;
  const id=`claim-${n.toLowerCase().replace(/[^a-z0-9]+/g,'-')}-ca`;const file=`central-asia-states-${id}`;
  const fc=await mapshaper('-i a.json -clip bbox=44,24,100,56 -simplify dp interval=500 keep-shapes',{a:{type:'FeatureCollection',features:[f]}});
