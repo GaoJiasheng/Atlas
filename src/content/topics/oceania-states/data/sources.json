@@ -2235,6 +2235,30 @@
         "en": "At the time of this report the deaths numbered 13; later counts give 14 [S341].",
         "zh": "报告发表时死亡人数为 13 人；后来的统计为 14 人［S341］。"
       }
+    },
+    {
+      "id": "S1700",
+      "text": {
+        "en": "Polynesian Voyaging Society, 'Raʻiatea' (1992 voyage archive), drawing on Peter Buck: Raʻiatea is considered the homeland of central Polynesian chiefly culture and a major centre of religion and learning, with the marae Taputapuātea and its offshoots on other islands.",
+        "zh": "波利尼西亚航海协会，《赖阿特阿》（1992 年航行档案），引彼得·巴克：赖阿特阿被视为中波利尼西亚首领文化的故乡、宗教与学问的重要中心；塔普塔普阿泰阿会堂在别的岛上也有分支。"
+      },
+      "url": "https://archive.hokulea.com/1992/raiatea.html"
+    },
+    {
+      "id": "S1701",
+      "text": {
+        "en": "Tasmanian Aboriginal Centre, 'About palawa kani, the language of Tasmanian Aborigines': palawa kani is the only Aboriginal language in lutruwita/Tasmania today.",
+        "zh": "塔斯马尼亚原住民中心，《关于塔斯马尼亚原住民的语言 palawa kani》：palawa kani 是今天卢特鲁维塔（塔斯马尼亚）唯一的原住民语言。"
+      },
+      "url": "https://tacinc.com.au/programs/palawa-kani/"
+    },
+    {
+      "id": "S1702",
+      "text": {
+        "en": "National Security Archive, 'Indonesia's 1969 Takeover of West Papua Not by \"Free Choice\"', 2004: Indonesian authorities selected 1,022 West Papuans to vote publicly and unanimously for integration.",
+        "zh": "美国国家安全档案馆，《印度尼西亚 1969 年接管西巴布亚并非出于“自由选择”》，2004 年：印尼当局挑选 1,022 名西巴布亚人，公开投票，一致赞成并入。"
+      },
+      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB128/index.htm"
     }
   ]
 }

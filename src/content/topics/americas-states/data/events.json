@@ -107,7 +107,10 @@
     "summary": {
       "en": "A Zapotec city built on a levelled mountain top above the valley of Oaxaca from about 500 BCE; it was the region's capital for more than a thousand years. Today in Mexico.",
       "zh": "萨波特克人约从公元前 500 年起在瓦哈卡谷地上方一座削平的山顶上建起的城市，此后一千多年都是这一地区的都城。今天在墨西哥。"
-    }
+    },
+    "sources": [
+      "S1700"
+    ]
   },
   {
     "id": "teotihuacan-am",
@@ -174,9 +177,12 @@
       "zh": "莫切：太阳神庙与月亮神庙"
     },
     "summary": {
-      "en": "Two huge adobe platforms in the Moche valley on the north coast of Peru, centre of the Moche people from about 100 to 800 CE, famous for metalwork and painted pottery. Today in Peru.",
-      "zh": "秘鲁北部海岸莫切河谷里的两座土坯大平台，约公元 100 至 800 年是莫切人的中心，以金属器和彩绘陶器闻名。今天在秘鲁。"
-    }
+      "en": "Two huge adobe platforms in the Moche valley on the north coast of Peru, centre of the Moche people from about 100 to 700 CE, famous for metalwork and painted pottery. Today in Peru.",
+      "zh": "秘鲁北部海岸莫切河谷里的两座土坯大平台，约公元 100 至 700 年是莫切人的中心，以金属器和彩绘陶器闻名。今天在秘鲁。"
+    },
+    "sources": [
+      "S1701"
+    ]
   },
   {
     "id": "wari-am",
@@ -194,7 +200,10 @@
     "summary": {
       "en": "Capital of a highland state near today's Ayacucho that spread its roads, buildings and goods across much of the Peruvian Andes from about 600 to 1000 CE. Today in Peru.",
       "zh": "今天阿亚库乔附近一个高原国家的都城，约 600 至 1000 年把它的道路、建筑和器物带到秘鲁安第斯山区的大部分地方。今天在秘鲁。"
-    }
+    },
+    "sources": [
+      "S1702"
+    ]
   },
   {
     "id": "tiwanaku-am",
@@ -212,7 +221,10 @@
     "summary": {
       "en": "A city of stone gateways and platforms near Lake Titicaca, centre of a society that farmed raised fields and herded llamas from about 500 to 1000 CE. Today in Bolivia.",
       "zh": "的的喀喀湖附近一座有石门和平台的城市，约 500 至 1000 年是一个靠垄田耕作、放牧骆马的社会的中心。今天在玻利维亚。"
-    }
+    },
+    "sources": [
+      "S1702"
+    ]
   },
   {
     "id": "chaco-canyon",
@@ -873,7 +885,11 @@
     "summary": {
       "en": "Samuel de Champlain builds a trading post at Quebec on the St Lawrence, the start of New France; it depends on alliances with the Wendat, Innu and Algonquin peoples.",
       "zh": "萨米埃尔·德·尚普兰在圣劳伦斯河畔的魁北克建起贸易站，新法兰西由此开始；它靠的是与温达特人、因努人和阿尔冈昆人的结盟。"
-    }
+    },
+    "sources": [
+      "S1703",
+      "S1704"
+    ]
   },
   {
     "id": "new-amsterdam-1626",
@@ -891,7 +907,10 @@
     "summary": {
       "en": "The Dutch West India Company settles the southern tip of Manhattan, in Lenape country, as New Amsterdam; in 1664 an English fleet takes it without a fight and renames it New York.",
       "zh": "荷兰西印度公司在曼哈顿岛南端建立新阿姆斯特丹，那里是莱纳佩人的土地；1664 年，一支英格兰舰队不战而取，改名纽约。"
-    }
+    },
+    "sources": [
+      "S1705"
+    ]
   },
   {
     "id": "mystic-1637",
@@ -1352,12 +1371,13 @@
       "zh": "法国最富的蔗糖殖民地圣多明各北部平原上，被奴役的人起来反抗种植园主。这场革命一直持续到 1804 年。"
     },
     "detail": {
-      "en": "The 1789 census counted 434,429 enslaved people, 30,831 whites and 24,848 free people of colour, and undercounted the enslaved. Within weeks the rebels numbered tens of thousands; they killed about 4,000 whites and burned some 180 plantations, and planters and troops killed rebels and suspects in return. France abolished slavery in its colonies in February 1794, and Toussaint Louverture, a formerly enslaved man, became the colony's leading general.",
-      "zh": "1789 年的人口普查统计被奴役者 434,429 人、白人 30,831 人、自由有色人 24,848 人，被奴役者的人数还被低估了。几周之内，起义者达到数万人，杀死约 4,000 名白人，烧毁约 180 座种植园；种植园主和军队也杀害起义者和嫌疑者作为报复。1794 年 2 月，法国在殖民地废除奴隶制；曾被奴役的杜桑·卢维杜尔成为殖民地最主要的将领。"
+      "en": "The 1789 census counted 434,429 enslaved people, 30,831 whites and 24,848 free people of colour, and undercounted the enslaved. More than 100,000 people rose; they killed between 2,000 and 4,000 whites and burned about 1,000 plantations, and planters and troops killed about 10,000 black people. France abolished slavery in its colonies in February 1794, and Toussaint Louverture, a formerly enslaved man, became the colony's leading general.",
+      "zh": "1789 年的人口普查统计被奴役者 434,429 人、白人 30,831 人、自由有色人 24,848 人，被奴役者的人数还被低估了。超过 10 万人参加起义，杀死 2,000 到 4,000 名白人，烧毁约 1,000 座种植园；种植园主和军队杀死约 1 万名黑人。1794 年 2 月，法国在殖民地废除奴隶制；曾被奴役的杜桑·卢维杜尔成为殖民地最主要的将领。"
     },
     "sources": [
       "S229",
-      "S236"
+      "S236",
+      "S1717"
     ]
   },
   {
@@ -1576,7 +1596,11 @@
     "summary": {
       "en": "After the royalist officer Agustín de Iturbide joins the insurgent Vicente Guerrero, their army enters Mexico City and Mexico declares its independence; in 1822 Iturbide makes himself emperor.",
       "zh": "保王派军官阿古斯丁·德·伊图尔维德与起义军领袖比森特·格雷罗联手，他们的军队进入墨西哥城，墨西哥宣布独立；1822 年伊图尔维德自立为皇帝。"
-    }
+    },
+    "sources": [
+      "S1706",
+      "S1707"
+    ]
   },
   {
     "id": "brazil-independence-1822",
@@ -1594,7 +1618,10 @@
     "summary": {
       "en": "Near São Paulo, Pedro, the son of Portugal's king, declares Brazil independent; he is crowned Emperor Pedro I. Brazil keeps its monarchy, its unity and slavery.",
       "zh": "在圣保罗附近，葡萄牙国王之子佩德罗宣布巴西独立，随后加冕为佩德罗一世皇帝。巴西保留了君主制、统一，也保留了奴隶制。"
-    }
+    },
+    "sources": [
+      "S1708"
+    ]
   },
   {
     "id": "central-america-1823",
@@ -1616,7 +1643,10 @@
     "detail": {
       "en": "The federation broke apart in civil wars between 1838 and 1840 into Guatemala, Honduras, El Salvador, Nicaragua and Costa Rica.",
       "zh": "1838 至 1840 年间，联邦在内战中分裂为危地马拉、洪都拉斯、萨尔瓦多、尼加拉瓜和哥斯达黎加。"
-    }
+    },
+    "sources": [
+      "S1709"
+    ]
   },
   {
     "id": "ayacucho-1824",
@@ -1664,7 +1694,10 @@
     "summary": {
       "en": "With British mediation, Brazil and the United Provinces of the Río de la Plata end their war over the Banda Oriental and agree that it will be an independent state, Uruguay.",
       "zh": "在英国调停下，巴西与拉普拉塔联合省结束了争夺东岸地区的战争，同意让它成为独立国家乌拉圭。"
-    }
+    },
+    "sources": [
+      "S1710"
+    ]
   },
   {
     "id": "gran-colombia-ends-1830",
@@ -1682,7 +1715,11 @@
     "summary": {
       "en": "Simón Bolívar dies of tuberculosis near Santa Marta. That year Venezuela and Ecuador have left Gran Colombia, and what remains becomes New Granada, today's Colombia and Panama.",
       "zh": "西蒙·玻利瓦尔在圣玛尔塔附近死于肺结核。同年，委内瑞拉和厄瓜多尔已脱离大哥伦比亚，剩下的部分成为新格拉纳达，即今天的哥伦比亚和巴拿马。"
-    }
+    },
+    "sources": [
+      "S1711",
+      "S1712"
+    ]
   },
   {
     "id": "louisiana-1803",
@@ -2541,7 +2578,10 @@
     "summary": {
       "en": "Army officers in Rio de Janeiro depose Emperor Pedro II and proclaim the republic; the imperial family goes into exile in Europe.",
       "zh": "里约热内卢的军官们废黜皇帝佩德罗二世，宣布成立共和国；皇室流亡欧洲。"
-    }
+    },
+    "sources": [
+      "S1713"
+    ]
   },
   {
     "id": "wounded-knee",

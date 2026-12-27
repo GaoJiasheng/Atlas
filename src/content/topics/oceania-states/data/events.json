@@ -319,7 +319,10 @@
     "summary": {
       "en": "A marae (sacred meeting place) on Raʻiātea in the Society Islands, remembered across East Polynesia as a centre of voyaging and ceremony.",
       "zh": "社会群岛赖阿特阿岛上的一处会堂圣地（marae），整个东波利尼西亚都记得它是远航和祭祀的中心。"
-    }
+    },
+    "sources": [
+      "S1700"
+    ]
   },
   {
     "id": "nan-madol-saudeleur",
@@ -1048,7 +1051,11 @@
     "detail": {
       "en": "The point marks one named place in this people's Country. It is not a boundary: the edges of Country are set by each people's own law and knowledge, and this map does not draw them.",
       "zh": "这个点只标出这个民族 Country 里一个有名字的地方，不是边界：Country 的范围由各民族自己的法律和知识确定，本地图不画。"
-    }
+    },
+    "sources": [
+      "S1701",
+      "S42"
+    ]
   },
   {
     "id": "pinjarra-1834",
@@ -3856,6 +3863,9 @@
     "summary": {
       "en": "Western New Guinea, under Indonesian administration since 1963, is confirmed as part of Indonesia after a disputed 1969 consultation; conflict there continues. The Southeast Asia topic tells this story.",
       "zh": "1963 年起由印度尼西亚管理的新几内亚西部，经 1969 年一次有争议的协商后被确认为印尼的一部分；当地冲突至今未止。东南亚主题讲述这段历史。"
-    }
+    },
+    "sources": [
+      "S1702"
+    ]
   }
 ]
