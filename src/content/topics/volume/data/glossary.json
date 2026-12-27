@@ -1,0 +1,196 @@
+{
+  "terms": [
+    {
+      "id": "volume",
+      "term": {
+        "en": "volume",
+        "zh": "体积"
+      },
+      "definition": {
+        "en": "How much space a solid takes up. A solid made of 12 unit cubes has a volume of 12 cubic units. The volume of a liquid is how much of it there is.",
+        "zh": "一个立体占多大的空间。12 个单位立方体搭成的立体，体积就是 12 个立方单位。量液体有多少时，也常叫“容量”。"
+      },
+      "see": [
+        "cubic-unit",
+        "unit-cube"
+      ]
+    },
+    {
+      "id": "unit-cube",
+      "term": {
+        "en": "unit cube",
+        "zh": "单位立方体"
+      },
+      "definition": {
+        "en": "A cube whose edges are all 1 unit long. It is what we count when we measure volume.",
+        "zh": "每条棱长都是 1 的正方体。量体积，就是数有多少个它。"
+      },
+      "see": [
+        "cube",
+        "cubic-unit"
+      ]
+    },
+    {
+      "id": "cubic-unit",
+      "term": {
+        "en": "cubic unit",
+        "zh": "立方单位"
+      },
+      "definition": {
+        "en": "A unit for volume: the space one unit cube takes up. cm³ and m³ are cubic units.",
+        "zh": "量体积的单位：一个单位立方体占的空间。cm³ 和 m³ 都是立方单位。"
+      },
+      "see": [
+        "cubic-centimetre",
+        "cubic-metre"
+      ]
+    },
+    {
+      "id": "cubic-centimetre",
+      "term": {
+        "en": "cubic centimetre (cm³)",
+        "zh": "立方厘米（cm³）"
+      },
+      "definition": {
+        "en": "The volume of a cube with edges of 1 cm. {u:1 cm3} = {u:1 ml}.",
+        "zh": "棱长 1 cm 的正方体的体积。{u:1 cm3} = {u:1 ml}。"
+      },
+      "see": [
+        "cubic-metre",
+        "millilitre"
+      ]
+    },
+    {
+      "id": "cubic-metre",
+      "term": {
+        "en": "cubic metre (m³)",
+        "zh": "立方米（m³）"
+      },
+      "definition": {
+        "en": "The volume of a cube with edges of 1 m. It is used for big things, such as a room.",
+        "zh": "棱长 1 m 的正方体的体积。房间这样的大东西用它来量。"
+      },
+      "see": [
+        "cubic-centimetre"
+      ]
+    },
+    {
+      "id": "cube",
+      "term": {
+        "en": "cube",
+        "zh": "正方体"
+      },
+      "definition": {
+        "en": "A solid whose 6 faces are all squares of the same size. A dice is shaped like a cube.",
+        "zh": "6 个面都是一样大的正方形的立体。骰子就是正方体的形状。"
+      },
+      "see": [
+        "cuboid",
+        "unit-cube"
+      ]
+    },
+    {
+      "id": "cuboid",
+      "term": {
+        "en": "cuboid",
+        "zh": "长方体"
+      },
+      "definition": {
+        "en": "A solid with 6 rectangle faces in 3 pairs; one pair may be squares. Many paper boxes are cuboids.",
+        "zh": "有 6 个长方形的面、面成 3 对的立体，其中一对也可以是正方形。很多纸盒是长方体。"
+      },
+      "see": [
+        "cube",
+        "length-breadth-height"
+      ]
+    },
+    {
+      "id": "length-breadth-height",
+      "term": {
+        "en": "length, breadth, height",
+        "zh": "长、宽、高"
+      },
+      "definition": {
+        "en": "The three edge lengths of a cuboid, one for each direction. Volume = length × breadth × height.",
+        "zh": "长方体三个方向的棱长。体积 = 长 × 宽 × 高。"
+      },
+      "see": [
+        "cuboid",
+        "edge"
+      ]
+    },
+    {
+      "id": "layer",
+      "term": {
+        "en": "layer",
+        "zh": "层"
+      },
+      "definition": {
+        "en": "Cubes lying flat at the same height. A layer 4 cubes long and 3 cubes wide has 12 cubes.",
+        "zh": "平铺在同一高度的方块。长 4 块、宽 3 块的一层有 12 块。"
+      },
+      "see": [
+        "unit-cube"
+      ]
+    },
+    {
+      "id": "edge",
+      "term": {
+        "en": "edge",
+        "zh": "棱"
+      },
+      "definition": {
+        "en": "The line where two faces of a solid meet. A cube has 12 edges, all the same length.",
+        "zh": "立体上两个面相接的那条线。正方体有 12 条棱，都一样长。"
+      },
+      "see": [
+        "cube",
+        "cuboid"
+      ]
+    },
+    {
+      "id": "isometric-grid",
+      "term": {
+        "en": "isometric grid",
+        "zh": "等距点格纸"
+      },
+      "definition": {
+        "en": "Paper with dots that line up in three directions, all the same distance apart. It is used for drawing solids.",
+        "zh": "点沿三个方向排成直线、相邻两点一样远的纸，用来画立体。"
+      },
+      "see": [
+        "edge"
+      ]
+    },
+    {
+      "id": "litre",
+      "term": {
+        "en": "litre (ℓ)",
+        "zh": "升（ℓ）"
+      },
+      "definition": {
+        "en": "A unit for the volume of a liquid, written ℓ. {u:1 l} = {u:1000 ml} = {u:1000 cm3}.",
+        "zh": "量液体的单位，写作 ℓ。{u:1 l} = {u:1000 ml} = {u:1000 cm3}。"
+      },
+      "see": [
+        "millilitre",
+        "cubic-centimetre"
+      ]
+    },
+    {
+      "id": "millilitre",
+      "term": {
+        "en": "millilitre (ml)",
+        "zh": "毫升（ml）"
+      },
+      "definition": {
+        "en": "A unit for small amounts of liquid. {u:1 ml} = {u:1 cm3}.",
+        "zh": "量少量液体的单位。{u:1 ml} = {u:1 cm3}。"
+      },
+      "see": [
+        "litre",
+        "cubic-centimetre"
+      ]
+    }
+  ]
+}

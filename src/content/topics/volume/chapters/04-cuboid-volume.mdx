@@ -1,0 +1,55 @@
+---
+id: cuboid-volume
+order: 4
+title: { en: "Volume of a cuboid and a cube", zh: "长方体和正方体的体积" }
+state:
+  summary: { en: "One layer is length × breadth, and the height tells how many layers: volume = length × breadth × height.", zh: "一层是长 × 宽，高告诉你有几层：体积 = 长 × 宽 × 高。" }
+---
+
+<Lang en>
+
+Counting cubes one by one takes a long time when the box is big. Cubes in a cuboid are in neat rows and layers, so you can multiply instead.
+
+First, <Beat n={1}>count the bottom layer</Beat>. It is 4 cubes long and 3 cubes wide, so it has 4 × 3 = 12 cubes. This is how you find the area of a rectangle too: a row of 4, three times.
+
+Now <Beat n={2}>stack two more layers</Beat>. Each has 12 cubes, just like the first. There are 3 layers, so there are 12 × 3 = 36 cubes. The height tells you how many layers there are.
+
+Next, <Beat n={3}>take away the lines between the cubes</Beat>. The <Term id="cuboid">cuboid</Term> still has the same volume, and its edges are 4 cm, 3 cm and 3 cm. So its volume is <Term id="length-breadth-height">length × breadth × height</Term>: 4 × 3 × 3 = 36 cm³. You do not need to see the cubes any more.
+
+Then <Beat n={4}>look at two mistakes</Beat>. 4 + 3 + 3 = 10 adds three edges, and that is only a length. 4 × 3 = 12 is one layer, and it forgets the other two. The volume counts every cube in every layer.
+
+Finally, <Beat n={5}>find the volume of a cube</Beat>. A <Term id="cube">cube</Term> has the same length, breadth and height. For a 5 cm cube, one layer is 5 × 5 = 25 and there are 5 layers: 5 × 5 × 5 = 125 cm³. It is not 5 × 3 = 15, which only adds three edges.
+
+<More title={{ en: "Which side is the height?", zh: "哪一边算高？" }}>
+
+Turn a box onto another side and its height changes, but the box takes up the same space. 2 × 3 × 4 and 4 × 3 × 2 are both 24. You can start with the two numbers that are easiest to multiply.
+
+</More>
+
+When you are ready, <Task id="cuboid-volume">try one question</Task> on finding a volume.
+
+</Lang>
+
+<Lang zh>
+
+盒子大了，一块一块地数就太慢了。长方体里的方块排得整整齐齐，一排一排、一层一层，可以用乘法来算。
+
+先<Beat n={1}>数底下一层</Beat>。它长 4 块、宽 3 块，所以有 4 × 3 = 12 块。这和求长方形的面积是一个办法：一排 4 块，有 3 排。
+
+再<Beat n={2}>叠上两层</Beat>。每层都和第一层一样，有 12 块。一共 3 层，就是 12 × 3 = 36 块。高是多少，就有几层。
+
+接着<Beat n={3}>把方块之间的线去掉</Beat>。这个<Term id="cuboid">长方体</Term>的体积没有变，三条棱是 4 cm、3 cm、3 cm。所以体积就是<Term id="length-breadth-height">长 × 宽 × 高</Term>：4 × 3 × 3 = 36 cm³。看不到小方块，也能算出来。
+
+然后<Beat n={4}>看两种常见的错误</Beat>。4 + 3 + 3 = 10 是把三条棱加起来，那只是一个长度。4 × 3 = 12 只算了一层，忘了另外两层。体积要把每一层的每一块都算上。
+
+最后<Beat n={5}>求正方体的体积</Beat>。<Term id="cube">正方体</Term>的长、宽、高都一样。棱长 5 cm 的正方体，一层是 5 × 5 = 25 块，一共 5 层：5 × 5 × 5 = 125 cm³。不是 5 × 3 = 15，那只是三条棱加起来。
+
+<More title={{ en: "Which side is the height?", zh: "哪一边算高？" }}>
+
+把盒子翻到另一面放，高就变了，可是盒子占的空间没有变。2 × 3 × 4 和 4 × 3 × 2 都是 24。先挑两个好乘的数来乘就行。
+
+</More>
+
+准备好了，就<Task id="cuboid-volume">做一道小题</Task>：求一个体积。
+
+</Lang>

@@ -1,0 +1,17 @@
+# Volume: unit cubes, cm³ and m³, drawing cuboids on isometric grid paper, length × breadth × height, litres and cm³, water in a tank (MathScene lesson).
+# Spec: docs/81-volume-content-spec.md.
+id: volume
+title: { en: "Volume", zh: "体积" }
+subtitle: { en: "How much space a solid takes up: from counting unit cubes to the water in a tank", zh: "一个立体占多大的空间：从数单位立方体，到算水箱里的水" }
+subject: math
+levels: [P5]
+tags: [measurement, geometry, singapore]
+moe: ["MOE 2021 P5 Area and Volume 2 (Volume of Cube and Cuboid)"]
+mode: lesson
+engine: math-scene
+stage: svg
+theme: paper
+sensitivity: open
+note: { en: "Interactive lesson · aligned to the MOE 2021 syllabus", zh: "交互课 · 对照 MOE 2021 课纲" }
+status: draft
+shortTitle: { en: "Volume", zh: "体积" }
