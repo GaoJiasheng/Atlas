@@ -1,0 +1,103 @@
+---
+id: doors-and-locks
+order: 5
+title: { en: "Doors, locks and sensors", zh: "门、门锁和传感器" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: door-vane
+  run: true
+  cutaway: none
+  layers: [shaft, car]
+  hide: [front-wall]
+  labels: [landing-doors-1, car-doors, door-vane]
+  camera: { position: [2.9, 2.6, 3.3], target: [-0.1, 1.55, 0.78], fov: 30 }
+  sim: { set: { car: doors, load: 0, counterweight: with, direction: up } }
+  summary: { en: "The landing door on each floor stays locked until the car is there, and the lift cannot move until every door is closed and locked.", zh: "每层的层门一直锁着，轿厢到了才打开；所有的门都关好、锁好，电梯才能走。" }
+  beats:
+    - camera: { position: [3.1, 2.3, 4.3], target: [0, 1.2, 0.78], fov: 32 }
+      part: null
+      labels: [landing-doors-1, car-doors, door-operator]
+      caption: { en: "The front wall is taken away. There are two pairs of doors: the landing doors belong to the floor, and the car doors travel with the car. They open and close together.", zh: "这里拿开了前墙。门有两道：层门装在楼层上，轿门跟着轿厢走。它们一起开，一起关。" }
+    - camera: { position: [-0.75, 2.75, 1.75], target: [-0.18, 2.17, 0.79], fov: 26 }
+      hide: [front-wall, landing-doors-1]
+      labels: [door-vane, landing-locks, door-operator]
+      caption: { en: "The landing door is hidden here to show the lock. The yellow vane on the car door sits round two rollers. As it moves it releases the hook and takes the landing door along.", zh: "为了看清门锁，这里藏起了层门。轿门上的黄色门刀卡着两只滚轮，它一移动，钩子就松开，层门也跟着打开。" }
+    - camera: { position: [7.0, 4.6, 12.0], target: [0, 4.4, 0.6], fov: 34 }
+      sim: { set: { car: floor-1 } }
+      part: landing-locks
+      labels: [landing-doors-1, landing-doors-2, landing-doors-12, landing-locks]
+      caption: { en: "Every landing door has its own lock, and all the locks are checked together. If one door is not locked, the lift does not move.", zh: "每道层门都有自己的锁，所有的锁一起检查。只要有一道没锁好，电梯就不走。" }
+    - camera: { position: [2.3, 1.5, 3.9], target: [0, 0.75, 0.78], fov: 32 }
+      hide: [front-wall, landing-doors-1]
+      part: light-curtain
+      labels: [light-curtain, light-beams, car-doors, car-apron]
+      caption: { en: "Infrared beams cross the doorway. We cannot see them, so the model draws them in red. If something blocks a beam while the doors close, they open again.", zh: "红外光束横过门口。眼睛看不见，所以模型画成红色。关门时有东西挡住光束，门就重新打开。" }
+  index:
+    parts: [landing-doors-1, landing-doors-2, landing-doors-12, car-doors, door-operator, door-vane, landing-locks, light-curtain, light-beams, car-apron, car-panel]
+---
+
+<Lang en>
+
+When the doors open you walk through two pairs of them. The outer pair is the <Term id="landing-door">landing door</Term>, and each floor has its own. The inner pair belongs to the car and travels with it. A small motor on the car roof moves only the inner doors.
+
+So what opens the outer ones? On the car door there are two upright plates, the vane. When the car stops level with a floor, two rollers on the landing door sit between those plates. The car door starts to slide, the vane pushes a roller, the hook of the lock lets go, and both doors move together. On every other floor there is no vane between the rollers, so those doors stay shut. <FlyTo preset="doorway-view">Look at the doorway from above</FlyTo>
+
+The lock has a second job. Together with an electric contact it forms the <Term id="door-interlock">door interlock</Term>. The contact closes only when the hook is home. In Singapore the rules ask that a lift moves only when <Num s="S4">every</Num> car door and landing door is closed and locked, and that it stops at once if one is opened on the way.
+
+A <Term id="light-curtain">light curtain</Term> watches the doorway: a row of infrared beams from one side to the other. When something breaks a beam, the closing doors stop and open again. The inspection form gives its resolution as <Num s="S3">50 mm</Num>, so it may miss something thin such as a string or a leash. The sure way to keep the doors open is the door-open button inside the car.
+
+Below the sill of the car hangs a plate, the apron. It covers the gap under the car if the car ever stops above a floor.
+
+<More title={{ en: "Why the landing door has no motor", zh: "层门为什么没有电动机" }}>
+
+A landing door that could open by itself would leave an open shaft. Because only the car can release the lock, the door opens where there is a floor to step on to. An Indian standard puts it this way: a landing door can be unlocked only when the car has stopped, or is about to stop, within <Num s="S8">0.35 m</Num> of that floor.
+
+</More>
+
+<More title={{ en: "How gently the doors close", zh: "门关得有多轻" }}>
+
+The inspection form also has a line for the force of the closing doors. It must be no more than <Num s="S3">150 N</Num>. The newton (N) is the unit of force, which you will use in secondary school. Pressing the door-open button makes doors that are <Num s="S4">partly closed</Num> open again.
+
+</More>
+
+<More title={{ en: "What is drawn differently", zh: "哪里画得不一样" }}>
+
+The model draws <Num s="S1">16</Num> beams as red lines; real beams cannot be seen. The lock and the vane are drawn larger than real ones and are coloured, and a real vane has more moving parts. The doors move on their own here so that you can watch the lock.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+电梯开门时，你走过的其实是两道门。外面一道是<Term id="landing-door">层门</Term>，每层楼都有自己的；里面一道是轿门，跟着轿厢走。轿厢顶上有一台小电动机，它只带动里面的轿门。
+
+那么外面的层门靠什么打开？轿门上有两块竖着的板，叫门刀。轿厢停得和楼面一样平时，层门上的两只滚轮正好夹在两块板之间。轿门一开始滑动，门刀推着滚轮，锁钩松开，两道门就一起移动。其他楼层的滚轮之间没有门刀，那些层门便一直关着。<FlyTo preset="doorway-view">从上面看门口</FlyTo>
+
+门锁还有第二个用处。它和一个电触点组成<Term id="door-interlock">门锁装置</Term>，钩子到位，触点才接通。新加坡的法规要求：<Num s="S4">所有</Num>轿门和层门都关好、锁好，电梯才能走；半路上有门被打开，就要立即停下。
+
+看着门口的是<Term id="light-curtain">光幕</Term>，也就是从一边射到另一边的一排红外光束。有东西挡住光束，正在关的门就停下，重新打开。检验表写明它的分辨力是 <Num s="S3">50 毫米</Num>，所以细绳、牵狗的带子这类细的东西，它可能发现不了。想让门开着，最可靠的办法是按住轿厢里的开门按钮。
+
+轿厢门槛下面还挂着一块板，叫护脚板。轿厢万一停得比楼面高，它就挡住下面的空隙。
+
+<More title={{ en: "Why the landing door has no motor", zh: "层门为什么没有电动机" }}>
+
+层门如果能自己打开，门后面可能就是空的井道。只有轿厢能松开门锁，门就只会在有地方可以踏上去的时候打开。印度的一份标准是这样规定的：轿厢已经停下，或者马上要停下，而且离这一层不超过 <Num s="S8">0.35 米</Num>，层门才能开锁。
+
+</More>
+
+<More title={{ en: "How gently the doors close", zh: "门关得有多轻" }}>
+
+检验表里还有一项是关门的力，不能超过 <Num s="S3">150 N</Num>。N 读作“牛顿”，是力的单位，中学会用到。门关到<Num s="S4">一半</Num>时按开门按钮，门就会重新打开。
+
+</More>
+
+<More title={{ en: "What is drawn differently", zh: "哪里画得不一样" }}>
+
+模型用红线画出 <Num s="S1">16</Num> 束光，真正的光束是看不见的。门锁和门刀画得比真的大，还涂了颜色；真的门刀活动零件更多。这里让门自己一开一关，是为了看清门锁怎样动。
+
+</More>
+
+</Lang>

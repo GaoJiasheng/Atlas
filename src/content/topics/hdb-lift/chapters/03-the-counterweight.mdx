@@ -1,0 +1,125 @@
+---
+id: the-counterweight
+order: 3
+title: { en: "Why a counterweight saves energy", zh: "对重为什么省电" }
+sensitive: false
+state:
+  view: xray
+  explode: 0
+  part: counterweight
+  run: true
+  cutaway: none
+  layers: [car, machine, ropes-rails, energy-signals]
+  hide: [machine-room]
+  labels: [counterweight, car-cabin, traction-motor]
+  camera: { position: [14, 8, 22], target: [-0.2, 5.6, 0], fov: 30 }
+  sim:
+    set: { car: trip, load: 0, counterweight: with, direction: up }
+    try:
+      vary: load
+      also: [counterweight, direction]
+      keep: [counterweight, direction]
+      observe: [imbalance-kg, role, motor-kw, trip-wh, back-wh]
+      record: { chart: { y: motor-kw } }
+      predict:
+        prompt: { en: "A full car goes up with the counterweight. If the counterweight were taken away, what would happen to the power the motor takes?", zh: "满载的轿厢往上走，有对重。如果拿掉对重，电动机的功率会怎样？" }
+        start: { load: 1000, counterweight: with, direction: up }
+        change: { counterweight: without }
+        observe: motor-kw
+        options:
+          - { id: more, label: { en: "It takes more", zh: "变大" }, means: more }
+          - { id: same, label: { en: "No change", zh: "不变" }, means: same }
+          - { id: less, label: { en: "It takes less", zh: "变小" }, means: less }
+  summary: { en: "The counterweight weighs as much as the car plus about half a full load, so the motor only has to make up the difference between the two sides.", zh: "对重大约等于轿厢加上一半满载的重量，所以电动机只需要补上两边的差。" }
+  beats:
+    - sim: { set: { car: trip, load: 500, counterweight: with, direction: up } }
+      labels: [counterweight, car-cabin, load-blocks]
+      caption: { en: "With two blocks in the car, about six or seven people, the two sides weigh almost the same. The motor hardly has to lift anything.", zh: "轿厢里放两块，相当于六七个人，两边几乎一样重。电动机差不多不用提起什么。" }
+    - sim: { set: { car: trip, load: 1000, counterweight: with, direction: up } }
+      labels: [load-blocks, car-cabin, counterweight, traction-motor]
+      caption: { en: "Now the car is full. In this simulation the motor takes 11.8 kilowatts to lift it, because the car side is 550 kilograms heavier.", zh: "现在轿厢满载，比对重那边重 550 千克。在这个模拟里，电动机要用 11.8 千瓦把它提上去。" }
+    - sim: { set: { car: trip, load: 1000, counterweight: without, direction: up } }
+      labels: [load-blocks, car-cabin, traction-motor]
+      caption: { en: "Suppose there were no counterweight. The motor would have to lift everything, and the same trip would take 45 kilowatts, almost four times as much.", zh: "假如没有对重，全部重量都要电动机来提，同样一趟就要 45 千瓦，将近四倍。" }
+    - sim: { set: { car: trip, load: 0, counterweight: with, direction: up } }
+      labels: [counterweight, traction-motor, controller]
+      caption: { en: "An empty car goes up because the heavier counterweight goes down. The motor holds it back, works as a generator and can send electricity back.", zh: "空的轿厢往上走，是因为更重的对重在往下走。电动机拉住它，像发电机一样，还能把电送回去。" }
+    - camera: machine-view
+      sim: { set: { car: trip, load: 1000, counterweight: with, direction: up } }
+      labels: [traction-motor, controller, machine-brake]
+      caption: { en: "The motor, the cabinet and the brake all get warm. That energy has not disappeared. It has become heat.", zh: "电动机、控制柜和制动器都会变热。这些能量没有消失，只是变成了热。" }
+  index:
+    parts: [counterweight, car-cabin, load-blocks, hoist-ropes-car, hoist-ropes-cw, traction-motor, controller, machine-brake]
+---
+
+<Lang en>
+
+Lifting something gives it potential energy, as <TopicLink slug="energy-conversion" ch="up-high-and-moving">Up high, moving fast</TopicLink> explains. That energy has to come from somewhere. In a lift, a large part of it comes from the counterweight.
+
+The counterweight here is <Num s="S1">1,550 kg</Num>: as heavy as the empty car, <Num s="S1">1,100 kg</Num>, plus <Num s="S1">45 per cent</Num> of a full load. When the car goes up, the counterweight goes down by the same distance. As the car gains potential energy, the counterweight loses it. The motor only has to supply the difference.
+
+Try it with the card on this page. With a full car going up, the motor takes <Num s="S1">11.8 kW</Num> in this simulation. Take the counterweight away and it needs <Num s="S1">45.0 kW</Num>, almost four times as much.
+
+Now empty the car. The counterweight is heavier, so it pulls the car up on its way down. The motor has to hold it back. A motor that is being turned can work as a generator, and a lift with a <Term id="regenerative-drive">regenerative drive</Term> sends that electricity back for other uses. The same thing happens when a full car goes down. HDB has fitted a system of this kind to some of its lifts. It cuts the electricity they use by an average of <Num s="S18">20 per cent</Num>.
+
+Some energy always ends up as heat, in the motor, the cabinet and the brake. Heat is energy too, so nothing is lost: <TopicLink slug="energy-conversion" ch="never-used-up">energy is never used up</TopicLink>.
+
+<More title={{ en: "Numbers in this simulation", zh: "这个模拟里的数字" }}>
+
+The card shows worked-out values, not measurements. One trip is <Num s="S1">30.8 m</Num>. A full car going up uses <Num s="S1">58 Wh</Num> with the counterweight and <Num s="S1">220 Wh</Num> without it. An empty car going up can send back <Num s="S1">30 Wh</Num>, and a full car going down <Num s="S1">37 Wh</Num>.
+
+The model counts the motor and its drive as <Num s="S1">80 per cent</Num> efficient. It leaves out the weight of the ropes, friction on the rails, starting and stopping, and the lights and fan. In a real lift the numbers differ, but the pattern is the same.
+
+</More>
+
+<More title={{ en: "Why about half a load", zh: "为什么取一半左右" }}>
+
+If the counterweight were only as heavy as the empty car, the motor would work hardest whenever the car was full. If it matched a full car, the motor would work hardest whenever the car was empty. A weight in between keeps the difference small in both cases. An Indian standard uses <Num s="S9">half</Num> the load as the normal value, and one lift maker's glossary also says <Num s="S12">50 per cent</Num> is often taken.
+
+In this design both sides weigh the same with <Num s="S1">450 kg</Num> on board, about six people.
+
+</More>
+
+<More title={{ en: "Using the energy again", zh: "把能量再用一次" }}>
+
+HDB's Elevator Energy Regenerative System takes energy from the moving and braking lift and uses it for the lights, the fan and the display in the car. By the end of January 2025 more than <Num s="S18">500</Num> lifts had it, and HDB planned to bring the number to <Num s="S18">7,400</Num>. BCA's guide says that a regenerative drive can save up to <Num s="S6">30 per cent</Num>.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+东西举高了，就有了势能，<TopicLink slug="energy-conversion" ch="up-high-and-moving">举高与运动</TopicLink>一章讲过。这份能量总要有个来处。在电梯里，很大一部分来自对重。
+
+这里的对重重 <Num s="S1">1,550 kg</Num>：和空轿厢一样重的 <Num s="S1">1,100 kg</Num>，再加上满载的 <Num s="S1">45 %</Num>。轿厢升高多少，对重就降低多少；轿厢的势能增加，对重的势能减少。电动机只需要补上两边的差。
+
+用这一页的卡片试一试。满载上行时，在这个模拟里电动机要用 <Num s="S1">11.8 kW</Num>。把对重拿掉，就要 <Num s="S1">45.0 kW</Num>，将近四倍。
+
+再把轿厢清空。这时对重更重，它往下走，就把轿厢拉了上去，电动机反而要拉住它。电动机被带着转的时候可以当发电机用；有<Term id="regenerative-drive">能量回馈</Term>的电梯，会把这些电送回去给别处用。满载的轿厢往下走，情形也一样。建屋局在一部分组屋电梯上装了这类系统，平均省下 <Num s="S18">20 %</Num> 的电。
+
+总有一部分能量会在电动机、控制柜和制动器里变成热。热也是能量，所以并没有少：<TopicLink slug="energy-conversion" ch="never-used-up">能量不会用完</TopicLink>。
+
+<More title={{ en: "Numbers in this simulation", zh: "这个模拟里的数字" }}>
+
+卡片上的数是算出来的，不是量出来的。一趟是 <Num s="S1">30.8 米</Num>。满载上行，有对重时用电 <Num s="S1">58 Wh</Num>，没有对重时用 <Num s="S1">220 Wh</Num>。空梯上行可以送回 <Num s="S1">30 Wh</Num>，满载下行可以送回 <Num s="S1">37 Wh</Num>。
+
+模型把电动机连同驱动的效率算作 <Num s="S1">80 %</Num>，没有计入绳的重量、导轨的摩擦、起步和停车，也没有计入灯和风扇。真电梯的数字会不同，规律是一样的。
+
+</More>
+
+<More title={{ en: "Why about half a load", zh: "为什么取一半左右" }}>
+
+对重如果只和空轿厢一样重，满载时电动机就最吃力；如果和满载的轿厢一样重，空载时又最吃力。取中间，两种情况的差都不大。印度的一份标准以载重的 <Num s="S9">一半</Num>为一般取值，一家电梯公司的词汇表也说常取 <Num s="S12">50 %</Num>。
+
+在这项设计里，载重 <Num s="S1">450 kg</Num>、大约六个人时，两边正好一样重。
+
+</More>
+
+<More title={{ en: "Using the energy again", zh: "把能量再用一次" }}>
+
+建屋局的“电梯能量回收系统”把电梯运行和制动时的能量收回来，供轿厢里的灯、风扇和显示屏使用。到 2025 年 1 月底，已有 <Num s="S18">500</Num> 多部电梯装上，计划增加到 <Num s="S18">7,400</Num> 部。建设局的指南说，能量回馈驱动最多可省 <Num s="S6">30 %</Num> 的电。
+
+</More>
+
+</Lang>

@@ -1,0 +1,11671 @@
+{
+ "parts": [
+  {
+   "id": "shaft-walls",
+   "name": {
+    "en": "Shaft walls",
+    "zh": "井道墙"
+   },
+   "chainName": {
+    "en": "Shaft walls",
+    "zh": "井道墙"
+   },
+   "group": "shaft",
+   "summary": {
+    "en": "A tall concrete tube the car and counterweight run in.",
+    "zh": "竖直的混凝土井道，轿厢和对重在里面上下走。"
+   },
+   "detail": {
+    "en": "The shaft runs through the whole block, from the pit below floor 1 to the machine room on the roof. The rails that guide the car and the counterweight are fixed to its walls.\n\nThis design serves 12 floors, 2.8 m apart, so the car can rise 30.8 m [S1]. Drawn in full, the parts would be too small to see. The zigzag break in the walls stands for floors 3 to 11, which are left out, and the wall on the right is left off so that you can look in.",
+    "zh": "井道贯穿整座楼，从 1 楼下面的底坑一直通到楼顶的机房。轿厢和对重的导轨都固定在井道墙上。\n\n这项设计有 12 层，每层相隔 2.8 m，轿厢最多升高 30.8 m [S1]。照实画，零件会小得看不清。墙上的锯齿断口代表省略掉的 3 到 11 楼；右边那面墙也没有画，方便看到里面。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -1.63,
+      -1.6
+     ],
+     [
+      1.23,
+      -1.6
+     ],
+     [
+      1.23,
+      5.4
+     ],
+     [
+      0.8725,
+      5.52
+     ],
+     [
+      0.515,
+      5.4
+     ],
+     [
+      0.1575,
+      5.52
+     ],
+     [
+      -0.2,
+      5.4
+     ],
+     [
+      -0.5575,
+      5.52
+     ],
+     [
+      -0.915,
+      5.4
+     ],
+     [
+      -1.2725,
+      5.52
+     ],
+     [
+      -1.63,
+      5.4
+     ]
+    ],
+    "depth": 0.18,
+    "at": [
+     0,
+     0,
+     -1.04
+    ],
+    "color": "enamel",
+    "tint": "#c9c6bf"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -1.63,
+       6
+      ],
+      [
+       -1.2725,
+       6.12
+      ],
+      [
+       -0.915,
+       6
+      ],
+      [
+       -0.5575,
+       6.12
+      ],
+      [
+       -0.2,
+       6
+      ],
+      [
+       0.1575,
+       6.12
+      ],
+      [
+       0.515,
+       6
+      ],
+      [
+       0.8725,
+       6.12
+      ],
+      [
+       1.23,
+       6
+      ],
+      [
+       1.23,
+       11
+      ],
+      [
+       -1.63,
+       11
+      ]
+     ],
+     "depth": 0.18,
+     "at": [
+      0,
+      0,
+      -1.04
+     ],
+     "color": "enamel",
+     "tint": "#c9c6bf"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.88,
+       -1.6
+      ],
+      [
+       0.95,
+       -1.6
+      ],
+      [
+       0.95,
+       5.4
+      ],
+      [
+       0.7212,
+       5.52
+      ],
+      [
+       0.4925,
+       5.4
+      ],
+      [
+       0.2637,
+       5.52
+      ],
+      [
+       0.035,
+       5.4
+      ],
+      [
+       -0.1938,
+       5.52
+      ],
+      [
+       -0.4225,
+       5.4
+      ],
+      [
+       -0.6513,
+       5.52
+      ],
+      [
+       -0.88,
+       5.4
+      ]
+     ],
+     "depth": 0.18,
+     "rotation": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      -1.54,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#c9c6bf"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.88,
+       6
+      ],
+      [
+       -0.6512,
+       6.12
+      ],
+      [
+       -0.4225,
+       6
+      ],
+      [
+       -0.1937,
+       6.12
+      ],
+      [
+       0.035,
+       6
+      ],
+      [
+       0.2638,
+       6.12
+      ],
+      [
+       0.4925,
+       6
+      ],
+      [
+       0.7213,
+       6.12
+      ],
+      [
+       0.95,
+       6
+      ],
+      [
+       0.95,
+       11
+      ],
+      [
+       -0.88,
+       11
+      ]
+     ],
+     "depth": 0.18,
+     "rotation": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      -1.54,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#c9c6bf"
+    }
+   ],
+   "connects": [
+    "pit",
+    "machine-room"
+   ],
+   "shell": true,
+   "castShadow": true
+  },
+  {
+   "id": "pit",
+   "name": {
+    "en": "Pit",
+    "zh": "底坑"
+   },
+   "chainName": {
+    "en": "Pit",
+    "zh": "底坑"
+   },
+   "group": "shaft",
+   "summary": {
+    "en": "The space below the lowest floor, for the buffers.",
+    "zh": "最低一层下面的空间，放着缓冲器。"
+   },
+   "detail": {
+    "en": "The car's frame and safety gear hang below its floor, so the shaft has to go deeper than floor 1. The two buffers and the wheel that keeps the governor rope tight stand here too. Technicians climb down the ladder to check them.\n\nThe pit in this design is 1.6 m deep [S1]. Singapore's inspection form has a line for the emergency stop switch in the pit [S3].",
+    "zh": "轿架和安全钳在轿厢地板下面，所以井道要比 1 楼再深一段。两只缓冲器和拉紧限速器绳的轮子也在这里。维修人员从爬梯下去检查。\n\n这项设计的底坑深 1.6 m [S1]。新加坡的检验表里，有一项就是检查底坑里的急停开关 [S3]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     2.86,
+     0.12,
+     2.19
+    ],
+    "bevel": 0.01,
+    "at": [
+     -0.2,
+     -1.66,
+     -0.035
+    ],
+    "color": "enamel",
+    "tint": "#c9c6bf"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.04,
+      2.1,
+      0.03
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.38,
+      -0.55,
+      -0.915
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.04,
+      2.1,
+      0.03
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.02,
+      -0.55,
+      -0.915
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.012,
+      0.012,
+      0.32
+     ],
+     "at": [
+      -0.2,
+      -1.35,
+      -0.915
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.012,
+      0.012,
+      0.32
+     ],
+     "at": [
+      -0.2,
+      -1.08,
+      -0.915
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.012,
+      0.012,
+      0.32
+     ],
+     "at": [
+      -0.2,
+      -0.81,
+      -0.915
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.012,
+      0.012,
+      0.32
+     ],
+     "at": [
+      -0.2,
+      -0.54,
+      -0.915
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.012,
+      0.012,
+      0.32
+     ],
+     "at": [
+      -0.2,
+      -0.27,
+      -0.915
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.012,
+      0.012,
+      0.32
+     ],
+     "at": [
+      -0.2,
+      0,
+      -0.915
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.012,
+      0.012,
+      0.32
+     ],
+     "at": [
+      -0.2,
+      0.27,
+      -0.915
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    }
+   ],
+   "connects": [
+    "car-buffer",
+    "cw-buffer",
+    "tension-pulley"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "front-wall",
+   "name": {
+    "en": "Front wall",
+    "zh": "井道前墙"
+   },
+   "chainName": {
+    "en": "Front wall",
+    "zh": "前墙"
+   },
+   "group": "shaft",
+   "summary": {
+    "en": "Separates the landings from the shaft, with a doorway each.",
+    "zh": "把走廊和井道隔开，每层留一个门洞。"
+   },
+   "detail": {
+    "en": "This is the wall you face while you wait. Each floor has one doorway in it, and a landing door fills the doorway whenever the car is not there.\n\nThe doorways in this design are 0.9 m wide and 2.1 m high [S1]. The model draws three of the 12 floors: floor 1, floor 2 and floor 12.",
+    "zh": "等电梯时面对的就是这面墙。每一层都有一个门洞，轿厢不在时由层门挡住。\n\n这项设计的门洞宽 0.9 m、高 2.1 m [S1]。12 层里，模型只画出 1 楼、2 楼和 12 楼。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -1.63,
+      -1.6
+     ],
+     [
+      1.23,
+      -1.6
+     ],
+     [
+      1.23,
+      5.4
+     ],
+     [
+      0.8725,
+      5.52
+     ],
+     [
+      0.515,
+      5.4
+     ],
+     [
+      0.1575,
+      5.52
+     ],
+     [
+      -0.2,
+      5.4
+     ],
+     [
+      -0.5575,
+      5.52
+     ],
+     [
+      -0.915,
+      5.4
+     ],
+     [
+      -1.2725,
+      5.52
+     ],
+     [
+      -1.63,
+      5.4
+     ]
+    ],
+    "holes": [
+     [
+      [
+       -0.45,
+       0
+      ],
+      [
+       0.45,
+       0
+      ],
+      [
+       0.45,
+       2.1
+      ],
+      [
+       -0.45,
+       2.1
+      ]
+     ],
+     [
+      [
+       -0.45,
+       2.8
+      ],
+      [
+       0.45,
+       2.8
+      ],
+      [
+       0.45,
+       4.9
+      ],
+      [
+       -0.45,
+       4.9
+      ]
+     ]
+    ],
+    "depth": 0.18,
+    "at": [
+     0,
+     0,
+     0.97
+    ],
+    "color": "enamel",
+    "tint": "#c9c6bf"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -1.63,
+       6
+      ],
+      [
+       -1.2725,
+       6.12
+      ],
+      [
+       -0.915,
+       6
+      ],
+      [
+       -0.5575,
+       6.12
+      ],
+      [
+       -0.2,
+       6
+      ],
+      [
+       0.1575,
+       6.12
+      ],
+      [
+       0.515,
+       6
+      ],
+      [
+       0.8725,
+       6.12
+      ],
+      [
+       1.23,
+       6
+      ],
+      [
+       1.23,
+       11
+      ],
+      [
+       -1.63,
+       11
+      ]
+     ],
+     "holes": [
+      [
+       [
+        -0.45,
+        7.2
+       ],
+       [
+        0.45,
+        7.2
+       ],
+       [
+        0.45,
+        9.3
+       ],
+       [
+        -0.45,
+        9.3
+       ]
+      ]
+     ],
+     "depth": 0.18,
+     "at": [
+      0,
+      0,
+      0.97
+     ],
+     "color": "enamel",
+     "tint": "#c9c6bf"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 1.6
+   },
+   "connects": [
+    "landing-doors-1",
+    "landing-doors-2",
+    "landing-doors-12"
+   ],
+   "shell": true,
+   "castShadow": true
+  },
+  {
+   "id": "landing-doors-1",
+   "name": {
+    "en": "Landing doors, floor 1",
+    "zh": "1 楼层门"
+   },
+   "chainName": {
+    "en": "Doors L1",
+    "zh": "1 楼层门"
+   },
+   "group": "shaft",
+   "summary": {
+    "en": "Close off the shaft until the car is at floor 1.",
+    "zh": "挡住井道，轿厢到了 1 楼才打开。"
+   },
+   "detail": {
+    "en": "The landing doors belong to the floor, not to the car. They have no motor of their own. When the car stops here, the vane on the car doors catches two rollers on the landing door, releases its lock and takes the door along.\n\nBoth leaves slide sideways from the middle. Singapore's rules say that a lift must stop at once if a landing door is opened or unlocked while the car is moving [S4].",
+    "zh": "层门装在楼层上，不跟着轿厢走。它自己没有电动机：轿厢停在这一层时，轿门上的门刀卡住层门上的两只滚轮，松开门锁，再把层门一起带开。\n\n两扇门从中间向两边滑开。新加坡的法规要求：轿厢运行时，只要有一道层门被打开或没锁住，电梯就要立即停下 [S4]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.45,
+     2.114,
+     0.028
+    ],
+    "bevel": 0.004,
+    "at": [
+     -0.227,
+     1.063,
+     0.826
+    ],
+    "color": "stainless"
+   },
+   "bilateral": {
+    "axis": "x"
+   },
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.8
+   },
+   "connects": [
+    "landing-locks",
+    "car-doors"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "landing-doors-2",
+   "name": {
+    "en": "Landing doors, floor 2",
+    "zh": "2 楼层门"
+   },
+   "chainName": {
+    "en": "Doors L2",
+    "zh": "2 楼层门"
+   },
+   "group": "shaft",
+   "summary": {
+    "en": "Close off the shaft until the car is at floor 2.",
+    "zh": "挡住井道，轿厢到了 2 楼才打开。"
+   },
+   "detail": {
+    "en": "These doors work in the same way as the doors on floor 1, and they have a lock of their own. While the car stands at floor 1, nothing on this side can release that lock, so the doors stay shut.\n\nA lift maintained to Singapore's rules moves only when every landing door is closed and locked [S4]. One unlocked door on any floor is enough to keep the car where it is.",
+    "zh": "这道门的工作方式和 1 楼的一样，也有自己的门锁。轿厢停在 1 楼时，这里没有东西能松开门锁，门就一直关着。\n\n按新加坡的法规，每一道层门都关好、锁好，电梯才能走 [S4]。任何一层有一道门没锁好，轿厢就会留在原处。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.45,
+     2.114,
+     0.028
+    ],
+    "bevel": 0.004,
+    "at": [
+     -0.227,
+     3.863,
+     0.826
+    ],
+    "color": "stainless"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.45,
+      2.114,
+      0.028
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.227,
+      3.863,
+      0.826
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.84,
+      0.05,
+      0.08
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      2.775,
+      0.84
+     ],
+     "color": "stainless",
+     "tint": "#8c8f8c"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.84,
+      0.08,
+      0.03
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      5,
+      0.86
+     ],
+     "color": "stainless",
+     "tint": "#8c8f8c"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.22,
+      0.03,
+      0.03
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.13,
+      5.06,
+      0.815
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.02,
+      0.075,
+      0.03
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.02,
+      5.0375,
+      0.815
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.02,
+      0.02,
+      0.05
+     ],
+     "at": [
+      -0.215,
+      4.97,
+      0.8
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.02,
+      0.02,
+      0.05
+     ],
+     "at": [
+      -0.17,
+      4.97,
+      0.8
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.12,
+      0.125,
+      0.01
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.19,
+      4.9825,
+      0.827
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.8
+   },
+   "connects": [
+    "front-wall"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "landing-doors-12",
+   "name": {
+    "en": "Landing doors, floor 12",
+    "zh": "12 楼层门"
+   },
+   "chainName": {
+    "en": "Doors L12",
+    "zh": "12 楼层门"
+   },
+   "group": "shaft",
+   "summary": {
+    "en": "Close off the shaft until the car is at floor 12.",
+    "zh": "挡住井道，轿厢到了 12 楼才打开。"
+   },
+   "detail": {
+    "en": "This is the highest landing in the design. When the car stands here, the counterweight is near the bottom of the shaft.\n\nIn a real block of this height the doorway would be 30.8 m above floor 1 [S1]. The model draws it 7.2 m above, because floors 3 to 11 are left out.",
+    "zh": "这是这项设计里最高的一层。轿厢停在这里时，对重在井道底部附近。\n\n真实的楼里，这个门洞比 1 楼高 30.8 m [S1]。模型省略了 3 到 11 楼，所以只画高 7.2 m。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.45,
+     2.114,
+     0.028
+    ],
+    "bevel": 0.004,
+    "at": [
+     -0.227,
+     8.263,
+     0.826
+    ],
+    "color": "stainless"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.45,
+      2.114,
+      0.028
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.227,
+      8.263,
+      0.826
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.84,
+      0.05,
+      0.08
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      7.175,
+      0.84
+     ],
+     "color": "stainless",
+     "tint": "#8c8f8c"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.84,
+      0.08,
+      0.03
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      9.4,
+      0.86
+     ],
+     "color": "stainless",
+     "tint": "#8c8f8c"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.22,
+      0.03,
+      0.03
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.13,
+      9.46,
+      0.815
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.02,
+      0.075,
+      0.03
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.02,
+      9.4375,
+      0.815
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.02,
+      0.02,
+      0.05
+     ],
+     "at": [
+      -0.215,
+      9.37,
+      0.8
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.02,
+      0.02,
+      0.05
+     ],
+     "at": [
+      -0.17,
+      9.37,
+      0.8
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.12,
+      0.125,
+      0.01
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.19,
+      9.3825,
+      0.827
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.8
+   },
+   "connects": [
+    "front-wall"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "landing-locks",
+   "name": {
+    "en": "Landing door lock",
+    "zh": "层门锁"
+   },
+   "chainName": {
+    "en": "Door lock",
+    "zh": "层门锁"
+   },
+   "group": "shaft",
+   "summary": {
+    "en": "Hooks the landing door shut and tells the controller so.",
+    "zh": "钩住层门，并告诉控制器“已经锁好”。"
+   },
+   "detail": {
+    "en": "A hook holds the door, and an electric contact closes only when the hook is home. The contacts of all the floors are part of one safety circuit. If one contact is open, the motor and the brake get no power and the car cannot move [S10].\n\nThe two rollers beside the hook are what the car's door vane pushes to release it [S25]. Every floor has a lock like this one. The model draws the locks larger than real ones so that you can see them.",
+    "zh": "一只钩子钩住层门，钩子到位时，电触点才接通。所有楼层的触点都连在同一条安全回路里：只要有一个断开，电动机和制动器就没有电，轿厢不能走 [S10]。\n\n钩子旁边的两只滚轮，就是轿厢门刀推开门锁的地方 [S25]。每一层都有这样一把锁。为了看得清楚，模型把门锁画大了。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.22,
+     0.03,
+     0.03
+    ],
+    "bevel": 0.004,
+    "at": [
+     -0.13,
+     2.26,
+     0.815
+    ],
+    "color": "steel",
+    "tint": "#b0653a"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.02,
+      0.075,
+      0.03
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.02,
+      2.2375,
+      0.815
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.02,
+      0.02,
+      0.05
+     ],
+     "at": [
+      -0.215,
+      2.17,
+      0.8
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.02,
+      0.02,
+      0.05
+     ],
+     "at": [
+      -0.17,
+      2.17,
+      0.8
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.12,
+      0.125,
+      0.01
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.19,
+      2.1825,
+      0.827
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.8
+   },
+   "connects": [
+    "landing-doors-1",
+    "controller"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "hall-buttons",
+   "name": {
+    "en": "Call buttons",
+    "zh": "召唤按钮"
+   },
+   "chainName": {
+    "en": "Call buttons",
+    "zh": "召唤按钮"
+   },
+   "group": "shaft",
+   "summary": {
+    "en": "Tell the controller where you are and which way to go.",
+    "zh": "告诉控制器：你在哪一层，想上还是想下。"
+   },
+   "detail": {
+    "en": "One button is for going up and one for going down. The controller uses the direction to plan its stops, so pressing only the button you need helps it to plan well.\n\nThe signal travels along a thin cable in the shaft to the cabinet on the roof. The model marks the two directions with small raised triangles and shows no lettering.",
+    "zh": "一个按钮表示要上楼，一个表示要下楼。控制器按方向来安排停靠，所以只按需要的那一个就好。\n\n信号沿着井道里的细电缆送到楼顶的控制柜。模型用凸起的小三角表示方向，没有写字。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.1,
+     0.26,
+     0.012
+    ],
+    "bevel": 0.004,
+    "at": [
+     0.71,
+     1.11,
+     1.066
+    ],
+    "color": "stainless"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.026,
+      0.026,
+      0.012
+     ],
+     "at": [
+      0.71,
+      1.165,
+      1.076
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.012,
+       -0.008
+      ],
+      [
+       0.012,
+       -0.008
+      ],
+      [
+       0,
+       0.013
+      ]
+     ],
+     "depth": 0.004,
+     "at": [
+      0.71,
+      1.165,
+      1.084
+     ],
+     "color": "plastic",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.026,
+      0.026,
+      0.012
+     ],
+     "at": [
+      0.71,
+      1.055,
+      1.076
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.012,
+       0.008
+      ],
+      [
+       0.012,
+       0.008
+      ],
+      [
+       0,
+       -0.013
+      ]
+     ],
+     "depth": 0.004,
+     "at": [
+      0.71,
+      1.055,
+      1.084
+     ],
+     "color": "plastic",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.1,
+      0.26,
+      0.012
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.71,
+      3.91,
+      1.066
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.026,
+      0.026,
+      0.012
+     ],
+     "at": [
+      0.71,
+      3.965,
+      1.076
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.012,
+       -0.008
+      ],
+      [
+       0.012,
+       -0.008
+      ],
+      [
+       0,
+       0.013
+      ]
+     ],
+     "depth": 0.004,
+     "at": [
+      0.71,
+      3.965,
+      1.084
+     ],
+     "color": "plastic",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.026,
+      0.026,
+      0.012
+     ],
+     "at": [
+      0.71,
+      3.855,
+      1.076
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.012,
+       0.008
+      ],
+      [
+       0.012,
+       0.008
+      ],
+      [
+       0,
+       -0.013
+      ]
+     ],
+     "depth": 0.004,
+     "at": [
+      0.71,
+      3.855,
+      1.084
+     ],
+     "color": "plastic",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.1,
+      0.26,
+      0.012
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.71,
+      8.31,
+      1.066
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.026,
+      0.026,
+      0.012
+     ],
+     "at": [
+      0.71,
+      8.365,
+      1.076
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.012,
+       -0.008
+      ],
+      [
+       0.012,
+       -0.008
+      ],
+      [
+       0,
+       0.013
+      ]
+     ],
+     "depth": 0.004,
+     "at": [
+      0.71,
+      8.365,
+      1.084
+     ],
+     "color": "plastic",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.026,
+      0.026,
+      0.012
+     ],
+     "at": [
+      0.71,
+      8.255,
+      1.076
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.012,
+       0.008
+      ],
+      [
+       0.012,
+       0.008
+      ],
+      [
+       0,
+       -0.013
+      ]
+     ],
+     "depth": 0.004,
+     "at": [
+      0.71,
+      8.255,
+      1.084
+     ],
+     "color": "plastic",
+     "tint": "#4b4f50"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 1.8
+   },
+   "connects": [
+    "controller"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "car-frame",
+   "name": {
+    "en": "Car frame",
+    "zh": "轿架"
+   },
+   "chainName": {
+    "en": "Car frame",
+    "zh": "轿架"
+   },
+   "group": "car",
+   "summary": {
+    "en": "The steel frame that hangs on the ropes and holds the car.",
+    "zh": "挂在钢丝绳上的钢框，把轿厢托在里面。"
+   },
+   "detail": {
+    "en": "The ropes do not pull on the walls of the car. They are fixed to the top beam of a steel frame, and the car sits inside the frame on its bottom beam. The guide shoes and the safety gear are fixed to the same frame.\n\nSo if the safety gear grips the rails, the force goes into the frame and the frame holds up the car. In this design the car, its frame and its doors weigh 1,100 kg together [S1].",
+    "zh": "钢丝绳并不直接拉着轿厢的壁板，而是固定在钢框的上梁；轿厢放在钢框里，由下梁托住。导靴和安全钳也装在这个钢框上。\n\n安全钳夹住导轨时，力传给轿架，再由轿架托住轿厢。在这项设计里，轿厢、轿架和轿门加起来重 1,100 kg [S1]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     1.74,
+     0.16,
+     0.16
+    ],
+    "bevel": 0.006,
+    "at": [
+     0,
+     2.7,
+     0
+    ],
+    "color": "steel",
+    "tint": "#4b4f50"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.66,
+      0.15,
+      0.16
+     ],
+     "bevel": 0.006,
+     "at": [
+      0,
+      -0.175,
+      0
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.04,
+      3.28,
+      0.16
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.85,
+      1.14,
+      0
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.04,
+      3.28,
+      0.16
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.85,
+      1.14,
+      0
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.14,
+      0.015,
+      0.15
+     ],
+     "bevel": 0.003,
+     "at": [
+      0,
+      2.7875,
+      0
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0075,
+      0.0085,
+      0.05
+     ],
+     "at": [
+      0,
+      2.82,
+      -0.045
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0075,
+      0.0085,
+      0.05
+     ],
+     "at": [
+      0,
+      2.82,
+      -0.027
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0075,
+      0.0085,
+      0.05
+     ],
+     "at": [
+      0,
+      2.82,
+      -0.009
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0075,
+      0.0085,
+      0.05
+     ],
+     "at": [
+      0,
+      2.82,
+      0.009
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0075,
+      0.0085,
+      0.05
+     ],
+     "at": [
+      0,
+      2.82,
+      0.027
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0075,
+      0.0085,
+      0.05
+     ],
+     "at": [
+      0,
+      2.82,
+      0.045
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "tube",
+     "path": [
+      [
+       0,
+       0.495,
+       -0.265
+      ],
+      [
+       0,
+       -0.495,
+       0.265
+      ]
+     ],
+     "radius": 0.014,
+     "bendRadius": 0.02,
+     "at": [
+      -0.85,
+      0.405,
+      0.355
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "tube",
+     "path": [
+      [
+       0,
+       0.495,
+       -0.265
+      ],
+      [
+       0,
+       -0.495,
+       0.265
+      ]
+     ],
+     "radius": 0.014,
+     "bendRadius": 0.02,
+     "at": [
+      0.85,
+      0.405,
+      0.355
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    }
+   ],
+   "connects": [
+    "car-cabin",
+    "hoist-ropes-car",
+    "safety-gear",
+    "guide-shoes"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "car-cabin",
+   "name": {
+    "en": "Lift car",
+    "zh": "轿厢"
+   },
+   "chainName": {
+    "en": "Car",
+    "zh": "轿厢"
+   },
+   "group": "car",
+   "summary": {
+    "en": "The box you stand in, with a floor, walls, light and fan.",
+    "zh": "乘客站的箱子，有地板、壁板、灯和风扇。"
+   },
+   "detail": {
+    "en": "The car in this design is 1.6 m wide, 1.4 m deep and 2.2 m high inside. It is made for a load of 1,000 kg, or 13 people counted at 75 kg each [S1].\n\nA lift car also needs a light, a fan and an intercom. In Singapore the light, the fan, the alarm and the intercom must keep working when the normal power fails [S4]. An overload device sounds a warning when too much weight is on board [S3].",
+    "zh": "这项设计的轿厢，里面宽 1.6 m、深 1.4 m、高 2.2 m；最多载 1,000 kg，按每人 75 kg 算是 13 人 [S1]。\n\n轿厢里还要有灯、风扇和对讲机。在新加坡，正常供电中断时，灯、风扇、警铃和对讲机都必须照常工作 [S4]。载重太多时，超载装置会发出提醒 [S3]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     1.64,
+     0.085,
+     1.42
+    ],
+    "bevel": 0.004,
+    "at": [
+     0,
+     -0.0425,
+     -0.01
+    ],
+    "color": "enamel",
+    "tint": "#d9d7d0"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.64,
+      2.29,
+      0.025
+     ],
+     "bevel": 0.003,
+     "at": [
+      0,
+      1.145,
+      -0.7075
+     ],
+     "color": "enamel",
+     "tint": "#d9d7d0"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.025,
+      2.29,
+      1.395
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.8075,
+      1.145,
+      0.0025
+     ],
+     "color": "enamel",
+     "tint": "#d9d7d0"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.025,
+      2.29,
+      1.395
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.8075,
+      1.145,
+      0.0025
+     ],
+     "color": "enamel",
+     "tint": "#d9d7d0"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.64,
+      0.025,
+      1.42
+     ],
+     "bevel": 0.003,
+     "at": [
+      0,
+      2.2825,
+      -0.01
+     ],
+     "color": "enamel",
+     "tint": "#d9d7d0"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.345,
+      2.27,
+      0.028
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.6225,
+      1.135,
+      0.686
+     ],
+     "color": "enamel",
+     "tint": "#d9d7d0"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.345,
+      2.27,
+      0.028
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.6225,
+      1.135,
+      0.686
+     ],
+     "color": "enamel",
+     "tint": "#d9d7d0"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.9,
+      0.17,
+      0.028
+     ],
+     "bevel": 0.003,
+     "at": [
+      0,
+      2.185,
+      0.686
+     ],
+     "color": "enamel",
+     "tint": "#d9d7d0"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.64,
+      0.05,
+      0.085
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      -0.025,
+      0.7425
+     ],
+     "color": "enamel",
+     "tint": "#d9d7d0"
+    },
+    {
+     "kind": "tube",
+     "path": [
+      [
+       -0.6,
+       0,
+       -0.025
+      ],
+      [
+       -0.6,
+       0,
+       0.025
+      ],
+      [
+       0.6,
+       0,
+       0.025
+      ],
+      [
+       0.6,
+       0,
+       -0.025
+      ]
+     ],
+     "radius": 0.014,
+     "bendRadius": 0.03,
+     "at": [
+      0,
+      0.92,
+      -0.665
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.2,
+      0.008,
+      0.95
+     ],
+     "at": [
+      -0.45,
+      2.266,
+      -0.025
+     ],
+     "color": "glass",
+     "tint": "#fbf6e2"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.2,
+      0.008,
+      0.95
+     ],
+     "at": [
+      0.45,
+      2.266,
+      -0.025
+     ],
+     "color": "glass",
+     "tint": "#fbf6e2"
+    }
+   ],
+   "connects": [
+    "car-frame",
+    "car-doors",
+    "car-panel"
+   ],
+   "shell": true,
+   "castShadow": true
+  },
+  {
+   "id": "car-doors",
+   "name": {
+    "en": "Car doors",
+    "zh": "轿门"
+   },
+   "chainName": {
+    "en": "Car doors",
+    "zh": "轿门"
+   },
+   "group": "car",
+   "summary": {
+    "en": "Close the car, and pull the landing doors along.",
+    "zh": "关住轿厢，开门时带着层门一起动。"
+   },
+   "detail": {
+    "en": "These are the inner doors, and they travel with the car. A motor on the car roof moves them. The landing doors in front have no motor and simply follow.\n\nIn Singapore a lift must stop at once if its car door is opened while the car is moving [S4]. The inspection form also limits how hard the doors may push while they close: no more than 150 N [S3].",
+    "zh": "这是里面的一道门，跟着轿厢走。轿厢顶上的电动机带动它们；外面的层门没有电动机，只是跟着动。\n\n在新加坡，轿厢运行时轿门一旦被打开，电梯必须立即停下 [S4]。检验表还限制了关门的力：不能超过 150 N [S3]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.45,
+     2.114,
+     0.025
+    ],
+    "bevel": 0.004,
+    "at": [
+     -0.227,
+     1.063,
+     0.7475
+    ],
+    "color": "stainless"
+   },
+   "bilateral": {
+    "axis": "x"
+   },
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.35
+   },
+   "connects": [
+    "door-operator",
+    "door-vane"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "door-operator",
+   "name": {
+    "en": "Door operator",
+    "zh": "门机"
+   },
+   "chainName": {
+    "en": "Door operator",
+    "zh": "门机"
+   },
+   "group": "car",
+   "summary": {
+    "en": "A small motor and belt that slide the car doors.",
+    "zh": "一台小电动机，用皮带推拉轿门。"
+   },
+   "detail": {
+    "en": "The motor turns a belt that runs along the top of the car. One door leaf is fixed to the upper run of the belt and the other to the lower run, so the two leaves always move in opposite directions.\n\nThis is a different motor from the big one on the roof. It only moves the doors.",
+    "zh": "电动机带动轿厢顶上的一条皮带。一扇门连在皮带的上边，另一扇连在下边，所以两扇门总是朝相反的方向移动。\n\n它和楼顶那台大电动机不是同一台，只负责开门、关门。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     1.84,
+     0.12,
+     0.03
+    ],
+    "bevel": 0.004,
+    "at": [
+     0,
+     2.2,
+     0.73
+    ],
+    "color": "casing"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.24,
+      0.035,
+      0.14
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      2.3175,
+      0.67
+     ],
+     "color": "casing"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.075,
+      0.075,
+      0.14
+     ],
+     "at": [
+      -0.42,
+      2.415,
+      0.66
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "casing",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.05,
+      0.05,
+      0.02
+     ],
+     "at": [
+      -0.42,
+      2.415,
+      0.742
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "casing",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.05,
+      0.05,
+      0.02
+     ],
+     "at": [
+      0.5,
+      2.415,
+      0.742
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "casing",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "tube",
+     "path": [
+      [
+       -0.46,
+       0,
+       0
+      ],
+      [
+       0.46,
+       0,
+       0
+      ]
+     ],
+     "radius": 0.006,
+     "bendRadius": 0.01,
+     "at": [
+      0.04,
+      2.465,
+      0.742
+     ],
+     "color": "casing",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "tube",
+     "path": [
+      [
+       -0.46,
+       0,
+       0
+      ],
+      [
+       0.46,
+       0,
+       0
+      ]
+     ],
+     "radius": 0.006,
+     "bendRadius": 0.01,
+     "at": [
+      0.04,
+      2.365,
+      0.742
+     ],
+     "color": "casing",
+     "tint": "#4b4f50"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0.6,
+     1
+    ],
+    "dist": 0.35
+   },
+   "connects": [
+    "car-doors",
+    "controller"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "door-vane",
+   "name": {
+    "en": "Door vane",
+    "zh": "门刀"
+   },
+   "chainName": {
+    "en": "Door vane",
+    "zh": "门刀"
+   },
+   "group": "car",
+   "summary": {
+    "en": "Two plates that catch the landing door's rollers.",
+    "zh": "两块竖板，卡住层门上的滚轮。"
+   },
+   "detail": {
+    "en": "The vane is fixed to the car door. When the car is level with a floor, the two rollers of the landing door sit between its plates. As the car door starts to slide, a plate pushes a roller, the lock lets go, and both doors move together [S25].\n\nAt every other floor there is no vane between the rollers, so those landing doors stay locked. It is painted yellow here to make it easy to find.",
+    "zh": "门刀固定在轿门上。轿厢和楼面平齐时，层门的两只滚轮正好在两块板之间。轿门一开始滑动，板就推动滚轮，门锁松开，两道门便一起移动 [S25]。\n\n其他楼层的滚轮之间没有门刀，所以那些层门都还锁着。模型把门刀涂成黄色，方便找到。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.012,
+     0.5,
+     0.045
+    ],
+    "bevel": 0.003,
+    "at": [
+     -0.246,
+     2.11,
+     0.7825
+    ],
+    "color": "steel",
+    "tint": "#c79a2b"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.012,
+      0.5,
+      0.045
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.139,
+      2.11,
+      0.7825
+     ],
+     "color": "steel",
+     "tint": "#c79a2b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.119,
+      0.03,
+      0.009
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.1925,
+      1.945,
+      0.7635
+     ],
+     "color": "steel",
+     "tint": "#c79a2b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.119,
+      0.03,
+      0.009
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.1925,
+      2.065,
+      0.7635
+     ],
+     "color": "steel",
+     "tint": "#c79a2b"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.5
+   },
+   "connects": [
+    "car-doors",
+    "landing-locks"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "light-curtain",
+   "name": {
+    "en": "Light curtain",
+    "zh": "光幕"
+   },
+   "chainName": {
+    "en": "Light curtain",
+    "zh": "光幕"
+   },
+   "group": "car",
+   "summary": {
+    "en": "Watches the doorway and opens the doors again if blocked.",
+    "zh": "看着门口，有东西挡住就让门重新打开。"
+   },
+   "detail": {
+    "en": "One strip sends out a row of invisible infrared beams and the strip opposite receives them. If something breaks a beam while the doors are closing, the doors stop and open again. Singapore's rules ask for this from every door protective device [S4].\n\nThe inspection form gives a resolution of 50 mm for the device [S3], so something thinner may not be noticed.",
+    "zh": "一根竖条发出一排看不见的红外光束，对面的竖条接收。关门时，只要有东西挡住光束，门就停下来，重新打开。新加坡的法规对门的保护装置就是这样要求的 [S4]。\n\n检验表写明这种装置的分辨力是 50 mm [S3]，所以更细的东西它不一定能发现。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.024,
+     1.77,
+     0.022
+    ],
+    "bevel": 0.004,
+    "at": [
+     -0.47,
+     0.935,
+     0.779
+    ],
+    "color": "plastic",
+    "tint": "#4b4f50"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.024,
+      1.77,
+      0.022
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.47,
+      0.935,
+      0.779
+     ],
+     "color": "plastic",
+     "tint": "#4b4f50"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.5
+   },
+   "connects": [
+    "light-beams",
+    "controller"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "light-beams",
+   "name": {
+    "en": "Infrared beams",
+    "zh": "红外光束"
+   },
+   "chainName": {
+    "en": "Beams",
+    "zh": "光束"
+   },
+   "group": "car",
+   "summary": {
+    "en": "The beams across the doorway, drawn so you can see them.",
+    "zh": "横过门口的光束，模型把它们画了出来。"
+   },
+   "detail": {
+    "en": "Our eyes cannot see infrared light. The model draws 16 beams as thin red lines to show where they run; the number and the spacing are part of this design and not of a product [S1].\n\nThe beams cross the doorway between the car doors and the landing doors.",
+    "zh": "眼睛看不见红外光。模型用红色细线画出 16 束，表示它们的位置；数目和间距是这项设计定的，不代表某个产品 [S1]。\n\n光束从轿门和层门之间横过门口。"
+   },
+   "primitive": {
+    "kind": "cylinder",
+    "size": [
+     0.0025,
+     0.0025,
+     0.916
+    ],
+    "at": [
+     0,
+     0.13,
+     0.779
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "color": "token:hot"
+   },
+   "repeat": {
+    "count": 16,
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "spacing": 0.108
+   },
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.5
+   },
+   "connects": [
+    "light-curtain"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "car-panel",
+   "name": {
+    "en": "Car button panel",
+    "zh": "轿内操纵盘"
+   },
+   "chainName": {
+    "en": "Car panel",
+    "zh": "操纵盘"
+   },
+   "group": "car",
+   "summary": {
+    "en": "Choose a floor, hold the doors open, or call for help.",
+    "zh": "选楼层、让门开着，或者求助。"
+   },
+   "detail": {
+    "en": "The floor buttons send your choice to the controller. The door-open button stops closing doors and opens them again, and it keeps them open while you press it [S4].\n\nThe red button is the alarm and the amber one is the intercom. If a lift stops with you inside, Singapore's Building and Construction Authority (BCA) says to press the alarm button and wait for help [S7]. The model shows no numbers.",
+    "zh": "楼层按钮把选择送到控制器。按开门按钮，正在关的门会重新打开；一直按着，门就一直开着 [S4]。\n\n红色的是警铃按钮，琥珀色的是对讲按钮。电梯停住、人在里面时，新加坡建设局的建议是按警铃，等待救援 [S7]。模型没有画数字。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.017,
+     0.8,
+     0.22
+    ],
+    "bevel": 0.004,
+    "at": [
+     0.7865,
+     1.22,
+     0.39
+    ],
+    "color": "stainless"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.08,
+      0.35
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.08,
+      0.43
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.155,
+      0.35
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.155,
+      0.43
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.23,
+      0.35
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.23,
+      0.43
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.305,
+      0.35
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.305,
+      0.43
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.38,
+      0.35
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.38,
+      0.43
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.455,
+      0.35
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.024,
+      0.024,
+      0.014
+     ],
+     "at": [
+      0.772,
+      1.455,
+      0.43
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#f1efe8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.026,
+      0.026,
+      0.014
+     ],
+     "at": [
+      0.772,
+      0.93,
+      0.35
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#c0392b"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.026,
+      0.026,
+      0.014
+     ],
+     "at": [
+      0.772,
+      0.93,
+      0.43
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "plastic",
+     "tint": "#e0a92e"
+    }
+   ],
+   "connects": [
+    "controller"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "safety-gear",
+   "name": {
+    "en": "Safety gear",
+    "zh": "安全钳"
+   },
+   "chainName": {
+    "en": "Safety gear",
+    "zh": "安全钳"
+   },
+   "group": "car",
+   "summary": {
+    "en": "Grips the rails and stops the car if it goes too fast.",
+    "zh": "轿厢下行太快时夹住导轨，让它停下。"
+   },
+   "detail": {
+    "en": "A strong steel body sits on each side under the car, with the blade of the rail running through it. The space inside gets narrower towards the top. When the wedges are pulled up, they are squeezed between the body and the rail, and friction stops the car.\n\nIt needs no electricity and no lifting ropes. This design uses the progressive kind, which slows the car over a short distance. In this simulation the car goes from 2.1 m/s to a stop in about 0.37 m [S1]; an Indian standard gives 0.35 to 0.90 m for that speed [S8].\n\nAfterwards the car has to be raised to free the wedges, and a trained person must put the lift back into service [S8].",
+    "zh": "轿厢下面左右各有一个结实的钢座，导轨从钢座中间穿过。钢座里面的空隙越往上越窄：楔块被提起来，就挤在钢座和导轨之间，靠摩擦让轿厢停下。\n\n它不用电，也不靠吊着轿厢的钢丝绳。这项设计用的是渐进式，让轿厢在一小段距离里慢下来：在这个模拟里，轿厢从每秒 2.1 m 到停住大约走 0.37 m [S1]；按印度标准，这个速度应在 0.35 到 0.90 m 内停住 [S8]。\n\n之后要把轿厢往上提，楔块才会松开，再由受过训练的人让电梯恢复运行 [S8]。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -0.037,
+      -0.335
+     ],
+     [
+      -0.085,
+      -0.335
+     ],
+     [
+      -0.085,
+      -0.125
+     ],
+     [
+      -0.016,
+      -0.125
+     ]
+    ],
+    "depth": 0.062,
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "at": [
+     0.931,
+     0,
+     0
+    ],
+    "color": "steel",
+    "tint": "#6b7f86"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       0.085,
+       -0.335
+      ],
+      [
+       0.037,
+       -0.335
+      ],
+      [
+       0.016,
+       -0.125
+      ],
+      [
+       0.085,
+       -0.125
+      ]
+     ],
+     "depth": 0.062,
+     "rotation": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      0.931,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.037,
+       -0.335
+      ],
+      [
+       -0.085,
+       -0.335
+      ],
+      [
+       -0.085,
+       -0.125
+      ],
+      [
+       -0.016,
+       -0.125
+      ]
+     ],
+     "depth": 0.062,
+     "rotation": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      -0.931,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       0.085,
+       -0.335
+      ],
+      [
+       0.037,
+       -0.335
+      ],
+      [
+       0.016,
+       -0.125
+      ],
+      [
+       0.085,
+       -0.125
+      ]
+     ],
+     "depth": 0.062,
+     "rotation": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      -0.931,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.028,
+      0.21,
+      0.055
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.885,
+      -0.23,
+      0.0575
+     ],
+     "color": "steel",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.028,
+      0.21,
+      0.055
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.885,
+      -0.23,
+      -0.0575
+     ],
+     "color": "steel",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.028,
+      0.21,
+      0.055
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.885,
+      -0.23,
+      0.0575
+     ],
+     "color": "steel",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.028,
+      0.21,
+      0.055
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.885,
+      -0.23,
+      -0.0575
+     ],
+     "color": "steel",
+     "tint": "#6b7f86"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "dist": 0.35
+   },
+   "connects": [
+    "car-frame",
+    "safety-wedges",
+    "car-rails"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "safety-wedges",
+   "name": {
+    "en": "Safety wedges",
+    "zh": "安全钳楔块"
+   },
+   "chainName": {
+    "en": "Wedges",
+    "zh": "楔块"
+   },
+   "group": "car",
+   "summary": {
+    "en": "Slide up a slope and squeeze the rail from both sides.",
+    "zh": "沿斜面往上滑，从两边夹紧导轨。"
+   },
+   "detail": {
+    "en": "At rest there is a small gap between each wedge and the rail, so the car runs freely. When the linkage lifts the wedges, the sloping back pushes them inwards until they touch the rail. The car's own downward movement then pulls them in tighter.\n\nIn the model the wedges rise 35 mm and move in 3.5 mm [S1]. The orange colour is only there to make them easy to find.",
+    "zh": "平时，楔块和导轨之间留着一点空隙，轿厢可以自由上下。拉杆把楔块提起来，背后的斜面就把它们往里推，直到贴住导轨；轿厢再往下走一点，它们就夹得更紧。\n\n模型里的楔块上升 35 mm，向里移动 3.5 mm [S1]。涂成橙色只是为了好认。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -0.0115,
+      -0.31
+     ],
+     [
+      -0.0345,
+      -0.31
+     ],
+     [
+      -0.0235,
+      -0.2
+     ],
+     [
+      -0.0115,
+      -0.2
+     ]
+    ],
+    "depth": 0.054,
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "at": [
+     0.931,
+     0,
+     0
+    ],
+    "color": "steel",
+    "tint": "#b0653a"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.0115,
+       -0.31
+      ],
+      [
+       -0.0345,
+       -0.31
+      ],
+      [
+       -0.0235,
+       -0.2
+      ],
+      [
+       -0.0115,
+       -0.2
+      ]
+     ],
+     "depth": 0.054,
+     "rotation": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      -0.931,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.056,
+      0.029,
+      0.0115
+     ],
+     "bevel": 0.002,
+     "at": [
+      0.902,
+      -0.3505,
+      0.0183
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.056,
+      0.029,
+      0.0115
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.902,
+      -0.3505,
+      0.0183
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.022,
+      0.06,
+      0.0115
+     ],
+     "bevel": 0.002,
+     "at": [
+      0.919,
+      -0.33,
+      0.0183
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.022,
+      0.06,
+      0.0115
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.919,
+      -0.33,
+      0.0183
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    }
+   ],
+   "bilateral": {
+    "axis": "z"
+   },
+   "explode": {
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "dist": 0.55
+   },
+   "connects": [
+    "safety-gear",
+    "safety-linkage",
+    "car-rails"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "safety-linkage",
+   "name": {
+    "en": "Safety linkage",
+    "zh": "安全钳拉杆"
+   },
+   "chainName": {
+    "en": "Linkage",
+    "zh": "拉杆"
+   },
+   "group": "car",
+   "summary": {
+    "en": "Joins the governor rope to the wedges on both sides.",
+    "zh": "把限速器绳和两边的楔块连起来。"
+   },
+   "detail": {
+    "en": "A clamp ties this lever to the governor rope. On a normal trip the clamp, the lever and the rope all move with the car, so nothing turns.\n\nIf the governor holds its rope still while the car is still going down, the lever is pulled up. The cross shaft turns and lifts the wedges on both sides at the same time, so the car stays level.",
+    "zh": "绳夹把这根杠杆和限速器绳连在一起。平时，绳夹、杠杆、绳都跟着轿厢一起走，杠杆不会转动。\n\n如果限速器卡住了绳，轿厢却还在往下走，杠杆就被拉起来，横轴转动，把两边的楔块同时提起，轿厢因此保持水平。"
+   },
+   "primitive": {
+    "kind": "cylinder",
+    "size": [
+     0.013,
+     0.013,
+     1.81
+    ],
+    "at": [
+     0,
+     -0.385,
+     -0.14
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "color": "steel",
+    "tint": "#c79a2b"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.022,
+      0.023,
+      0.19
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.887,
+      -0.3835,
+      -0.055
+     ],
+     "color": "steel",
+     "tint": "#c79a2b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.022,
+      0.023,
+      0.4
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.887,
+      -0.3835,
+      0.05
+     ],
+     "color": "steel",
+     "tint": "#c79a2b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.075,
+      0.06,
+      0.036
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.9175,
+      -0.385,
+      0.23
+     ],
+     "color": "steel",
+     "tint": "#c79a2b"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     -1,
+     0
+    ],
+    "dist": 0.7
+   },
+   "connects": [
+    "governor-rope",
+    "safety-wedges"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "guide-shoes",
+   "name": {
+    "en": "Guide shoes",
+    "zh": "导靴"
+   },
+   "chainName": {
+    "en": "Guide shoes",
+    "zh": "导靴"
+   },
+   "group": "car",
+   "summary": {
+    "en": "Keep the car on its rails so that it does not sway.",
+    "zh": "让轿厢贴着导轨走，不会左右晃动。"
+   },
+   "detail": {
+    "en": "Two shoes at the top of the frame and two at the bottom wrap round the blades of the rails. They slide along as the car moves, and a lining inside takes the wear. Many lifts use small rollers for the same job.\n\nSingapore's rules ask for guide shoes or rollers on both the car and the counterweight, with linings that are not worn out [S4].",
+    "zh": "轿架上面两只、下面两只，套在导轨的薄边上，跟着轿厢滑动，里面的衬垫承受磨损。许多电梯用小滚轮来做同样的事。\n\n新加坡的法规要求轿厢和对重都要有导靴或滚轮，衬垫不能磨坏 [S4]。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      0.871,
+      -0.042
+     ],
+     [
+      0.94,
+      -0.042
+     ],
+     [
+      0.94,
+      -0.0095
+     ],
+     [
+      0.902,
+      -0.0095
+     ],
+     [
+      0.902,
+      0.0095
+     ],
+     [
+      0.94,
+      0.0095
+     ],
+     [
+      0.94,
+      0.042
+     ],
+     [
+      0.871,
+      0.042
+     ]
+    ],
+    "depth": 0.12,
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "at": [
+     0,
+     2.72,
+     0
+    ],
+    "color": "powder",
+    "tint": "#7d5a3a"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.871,
+       0.042
+      ],
+      [
+       -0.94,
+       0.042
+      ],
+      [
+       -0.94,
+       0.0095
+      ],
+      [
+       -0.902,
+       0.0095
+      ],
+      [
+       -0.902,
+       -0.0095
+      ],
+      [
+       -0.94,
+       -0.0095
+      ],
+      [
+       -0.94,
+       -0.042
+      ],
+      [
+       -0.871,
+       -0.042
+      ]
+     ],
+     "depth": 0.12,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      2.72,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7d5a3a"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       0.871,
+       -0.042
+      ],
+      [
+       0.94,
+       -0.042
+      ],
+      [
+       0.94,
+       -0.0095
+      ],
+      [
+       0.902,
+       -0.0095
+      ],
+      [
+       0.902,
+       0.0095
+      ],
+      [
+       0.94,
+       0.0095
+      ],
+      [
+       0.94,
+       0.042
+      ],
+      [
+       0.871,
+       0.042
+      ]
+     ],
+     "depth": 0.09,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      -0.455,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7d5a3a"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.871,
+       0.042
+      ],
+      [
+       -0.94,
+       0.042
+      ],
+      [
+       -0.94,
+       0.0095
+      ],
+      [
+       -0.902,
+       0.0095
+      ],
+      [
+       -0.902,
+       -0.0095
+      ],
+      [
+       -0.94,
+       -0.0095
+      ],
+      [
+       -0.94,
+       -0.042
+      ],
+      [
+       -0.871,
+       -0.042
+      ]
+     ],
+     "depth": 0.09,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      -0.455,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7d5a3a"
+    }
+   ],
+   "connects": [
+    "car-frame",
+    "car-rails"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "car-apron",
+   "name": {
+    "en": "Car apron",
+    "zh": "护脚板"
+   },
+   "chainName": {
+    "en": "Car apron",
+    "zh": "护脚板"
+   },
+   "group": "car",
+   "summary": {
+    "en": "A plate under the sill that covers the gap below the car.",
+    "zh": "门槛下的挡板，遮住轿厢下面的空隙。"
+   },
+   "detail": {
+    "en": "If the car ever stops a little above a landing, there is an opening into the shaft below its floor. The apron covers it, so nobody can fall into the shaft while people are being helped out.\n\nBCA lists it among the features to add when an older lift is modernised [S6]. An Indian standard asks for at least 750 mm [S8], and the apron in this design is about that long [S1].",
+    "zh": "轿厢万一停得比楼面高一点，地板下面就会露出通往井道的空隙。护脚板挡住这个空隙，救援时人就不会掉进去。\n\n建设局把它列为旧电梯更新时应加装的项目之一 [S6]。印度标准要求至少 750 mm [S8]，这项设计差不多就是这个长度 [S1]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.9,
+     0.748,
+     0.012
+    ],
+    "bevel": 0.003,
+    "at": [
+     0,
+     -0.426,
+     0.778
+    ],
+    "color": "steel",
+    "tint": "#a6a184"
+   },
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.35
+   },
+   "connects": [
+    "car-cabin"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "load-blocks",
+   "name": {
+    "en": "Load blocks",
+    "zh": "载重方块"
+   },
+   "chainName": {
+    "en": "Load",
+    "zh": "载重"
+   },
+   "group": "car",
+   "summary": {
+    "en": "Stand for the load: 250 kg each, about three people.",
+    "zh": "代表载重：每块 250 kg，大约三个人。"
+   },
+   "detail": {
+    "en": "These blocks are a counting aid and not part of a lift. Change the load in the try-it card of chapter 3 and the number of blocks changes with it, from none to four.\n\nFour blocks are 1,000 kg, the full load of this design [S1].",
+    "zh": "这些方块用来表示载重，不是电梯的零件。在第 3 章的“试一试”里改变载重，方块会从零块变到四块。\n\n四块就是 1,000 kg，也就是这项设计的满载 [S1]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.34,
+     0.34,
+     0.34
+    ],
+    "bevel": 0.01,
+    "at": [
+     -0.57,
+     0.17,
+     -0.15
+    ],
+    "color": "plastic",
+    "tint": "#8f8574"
+   },
+   "repeat": {
+    "count": 4,
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "spacing": 0.38
+   },
+   "connects": [
+    "car-cabin"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "traction-motor",
+   "name": {
+    "en": "Motor",
+    "zh": "电动机"
+   },
+   "chainName": {
+    "en": "Motor",
+    "zh": "电动机"
+   },
+   "group": "machine",
+   "summary": {
+    "en": "Turns electrical energy into movement at the sheave.",
+    "zh": "把电能转换成动能，转动曳引轮。"
+   },
+   "detail": {
+    "en": "This motor is flat, wide and slow. It turns the sheave directly, with no gearbox between them. At 1.75 m/s the sheave goes round about 70 times a minute [S1].\n\nIn this simulation the motor takes 11.8 kW to raise a full car [S1]. Some of the electrical energy becomes heat, so the motor gets warm and the machine room needs openings for air.",
+    "zh": "这台电动机又扁又宽，转得不快，直接带动曳引轮，中间没有齿轮箱。轿厢每秒走 1.75 m 时，曳引轮每分钟大约转 70 圈 [S1]。\n\n在这个模拟里，电动机把满载的轿厢升上去要用 11.8 kW [S1]。一部分电能变成了热，所以电动机会发热，机房也要有通风口。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0,
+      -0.13
+     ],
+     [
+      0.3,
+      -0.13
+     ],
+     [
+      0.345,
+      -0.1
+     ],
+     [
+      0.35,
+      -0.08
+     ],
+     [
+      0.35,
+      0.08
+     ],
+     [
+      0.345,
+      0.1
+     ],
+     [
+      0.3,
+      0.13
+     ],
+     [
+      0.12,
+      0.13
+     ],
+     [
+      0.12,
+      0.15
+     ],
+     [
+      0,
+      0.15
+     ]
+    ],
+    "segments": 56,
+    "at": [
+     -0.24,
+     11.85,
+     -0.33
+    ],
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "color": "powder",
+    "tint": "#6b7f86"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.6,
+       11.36
+      ],
+      [
+       0.12,
+       11.36
+      ],
+      [
+       0.04,
+       11.68
+      ],
+      [
+       -0.52,
+       11.68
+      ]
+     ],
+     "depth": 0.2,
+     "at": [
+      0,
+      0,
+      -0.33
+     ],
+     "color": "powder",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.16,
+      0.16
+     ],
+     "bevel": 0.01,
+     "at": [
+      -0.24,
+      12.26,
+      -0.34
+     ],
+     "color": "powder",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.74,
+      0.16,
+      0.08
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.45,
+      11.28,
+      -0.24
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.74,
+      0.16,
+      0.08
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.45,
+      11.28,
+      -0.42
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.14,
+      0.14,
+      0.08
+     ],
+     "bevel": 0.006,
+     "at": [
+      -1.05,
+      11.43,
+      -0.24
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "dist": 0.7
+   },
+   "connects": [
+    "traction-sheave",
+    "machine-brake",
+    "controller"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "traction-sheave",
+   "name": {
+    "en": "Traction sheave",
+    "zh": "曳引轮"
+   },
+   "chainName": {
+    "en": "Sheave",
+    "zh": "曳引轮"
+   },
+   "group": "machine",
+   "summary": {
+    "en": "A grooved wheel that drives the ropes by friction.",
+    "zh": "带槽的轮子，靠摩擦带动钢丝绳。"
+   },
+   "detail": {
+    "en": "The ropes lie in six grooves and are not fixed to the wheel. The heavy car on one side and the heavy counterweight on the other press the ropes into the grooves, and friction makes the ropes move with the wheel [S9].\n\nThe sheave in this design is 480 mm across, 48 times the thickness of a rope [S1]. An Indian standard asks for at least 40 times, because sharp bending wears ropes out [S8]. If the grooves wear smooth, the ropes can slip, so they are checked.",
+    "zh": "钢丝绳搭在六道槽里，并没有固定在轮子上。一边是轿厢，一边是对重，两边的重量把绳压进槽里，靠摩擦，绳就跟着轮子走 [S9]。\n\n这项设计的曳引轮直径 480 mm，是绳直径的 48 倍 [S1]。印度标准要求至少 40 倍，因为弯得太急，绳容易坏 [S8]。槽磨光了，绳会打滑，所以要定期检查。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.2,
+      -0.056
+     ],
+     [
+      0.256,
+      -0.056
+     ],
+     [
+      0.256,
+      -0.0535
+     ],
+     [
+      0.2425,
+      -0.0515
+     ],
+     [
+      0.2335,
+      -0.045
+     ],
+     [
+      0.2425,
+      -0.0385
+     ],
+     [
+      0.256,
+      -0.0365
+     ],
+     [
+      0.256,
+      -0.0355
+     ],
+     [
+      0.2425,
+      -0.0335
+     ],
+     [
+      0.2335,
+      -0.027
+     ],
+     [
+      0.2425,
+      -0.0205
+     ],
+     [
+      0.256,
+      -0.0185
+     ],
+     [
+      0.256,
+      -0.0175
+     ],
+     [
+      0.2425,
+      -0.0155
+     ],
+     [
+      0.2335,
+      -0.009
+     ],
+     [
+      0.2425,
+      -0.0025
+     ],
+     [
+      0.256,
+      -0.0005
+     ],
+     [
+      0.256,
+      0.0005
+     ],
+     [
+      0.2425,
+      0.0025
+     ],
+     [
+      0.2335,
+      0.009
+     ],
+     [
+      0.2425,
+      0.0155
+     ],
+     [
+      0.256,
+      0.0175
+     ],
+     [
+      0.256,
+      0.0185
+     ],
+     [
+      0.2425,
+      0.0205
+     ],
+     [
+      0.2335,
+      0.027
+     ],
+     [
+      0.2425,
+      0.0335
+     ],
+     [
+      0.256,
+      0.0355
+     ],
+     [
+      0.256,
+      0.0365
+     ],
+     [
+      0.2425,
+      0.0385
+     ],
+     [
+      0.2335,
+      0.045
+     ],
+     [
+      0.2425,
+      0.0515
+     ],
+     [
+      0.256,
+      0.0535
+     ],
+     [
+      0.256,
+      0.056
+     ],
+     [
+      0.2,
+      0.056
+     ],
+     [
+      0.2,
+      -0.056
+     ]
+    ],
+    "segments": 64,
+    "at": [
+     -0.24,
+     11.85,
+     0
+    ],
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "color": "steel"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.055,
+      0.055,
+      0.2
+     ],
+     "at": [
+      -0.24,
+      11.85,
+      -0.03
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.155,
+      0.036,
+      0.05
+     ],
+     "at": [
+      -0.1125,
+      11.85,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.155,
+      0.036,
+      0.05
+     ],
+     "at": [
+      -0.1762,
+      11.9604,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      60
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.155,
+      0.036,
+      0.05
+     ],
+     "at": [
+      -0.3037,
+      11.9604,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      120
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.155,
+      0.036,
+      0.05
+     ],
+     "at": [
+      -0.3675,
+      11.85,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.155,
+      0.036,
+      0.05
+     ],
+     "at": [
+      -0.3038,
+      11.7396,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      240
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.155,
+      0.036,
+      0.05
+     ],
+     "at": [
+      -0.1762,
+      11.7396,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      300
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0,
+       -0.04
+      ],
+      [
+       0.296,
+       -0.04
+      ],
+      [
+       0.3,
+       -0.036
+      ],
+      [
+       0.3,
+       0.036
+      ],
+      [
+       0.296,
+       0.04
+      ],
+      [
+       0,
+       0.04
+      ]
+     ],
+     "segments": 64,
+     "at": [
+      -0.24,
+      11.85,
+      -0.13
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.5
+   },
+   "connects": [
+    "traction-motor",
+    "hoist-ropes-top",
+    "machine-brake"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "machine-brake",
+   "name": {
+    "en": "Brake",
+    "zh": "制动器"
+   },
+   "chainName": {
+    "en": "Brake",
+    "zh": "制动器"
+   },
+   "group": "machine",
+   "summary": {
+    "en": "Springs hold it shut; electricity opens it.",
+    "zh": "弹簧把它压紧，通电才松开。"
+   },
+   "detail": {
+    "en": "Two arms press curved pads on to a drum that turns with the sheave. The springs do the pressing, so the brake holds when there is no electricity at all. Before the car moves, an electromagnet pulls the arms apart. If the power fails, the springs close the brake [S8].\n\nThe pads really move by less than a millimetre or so; the model shows a wider gap. Singapore's inspection checks that a single brake can stop a fully loaded car at its rated speed [S3].",
+    "zh": "两只制动臂把弯弯的闸瓦压在鼓上，鼓和曳引轮一起转。压紧靠的是弹簧，所以完全没有电时，制动器也是合上的。轿厢要走之前，电磁铁把两臂拉开；一停电，弹簧就让它合上 [S8]。\n\n真实的闸瓦只移动很小的距离，模型把间隙画大了。新加坡的检验会检查：只靠一组制动器，也能让满载、以额定速度运行的轿厢停下 [S3]。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -0.504,
+      12.0562
+     ],
+     [
+      -0.5344,
+      12.0098
+     ],
+     [
+      -0.5567,
+      11.9591
+     ],
+     [
+      -0.5704,
+      11.9053
+     ],
+     [
+      -0.575,
+      11.85
+     ],
+     [
+      -0.5704,
+      11.7947
+     ],
+     [
+      -0.5567,
+      11.7409
+     ],
+     [
+      -0.5344,
+      11.6902
+     ],
+     [
+      -0.504,
+      11.6438
+     ],
+     [
+      -0.478,
+      11.6641
+     ],
+     [
+      -0.5054,
+      11.7059
+     ],
+     [
+      -0.5255,
+      11.7517
+     ],
+     [
+      -0.5379,
+      11.8002
+     ],
+     [
+      -0.542,
+      11.85
+     ],
+     [
+      -0.5379,
+      11.8998
+     ],
+     [
+      -0.5255,
+      11.9483
+     ],
+     [
+      -0.5054,
+      11.9941
+     ],
+     [
+      -0.478,
+      12.0359
+     ]
+    ],
+    "depth": 0.07,
+    "at": [
+     0,
+     0,
+     -0.13
+    ],
+    "color": "powder",
+    "tint": "#b0653a"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       0.024,
+       11.6438
+      ],
+      [
+       0.0544,
+       11.6902
+      ],
+      [
+       0.0767,
+       11.7409
+      ],
+      [
+       0.0904,
+       11.7947
+      ],
+      [
+       0.095,
+       11.85
+      ],
+      [
+       0.0904,
+       11.9053
+      ],
+      [
+       0.0767,
+       11.9591
+      ],
+      [
+       0.0544,
+       12.0098
+      ],
+      [
+       0.024,
+       12.0562
+      ],
+      [
+       -0.002,
+       12.0359
+      ],
+      [
+       0.0254,
+       11.9941
+      ],
+      [
+       0.0455,
+       11.9483
+      ],
+      [
+       0.0579,
+       11.8998
+      ],
+      [
+       0.062,
+       11.85
+      ],
+      [
+       0.0579,
+       11.8002
+      ],
+      [
+       0.0455,
+       11.7517
+      ],
+      [
+       0.0254,
+       11.7059
+      ],
+      [
+       -0.002,
+       11.6641
+      ]
+     ],
+     "depth": 0.07,
+     "at": [
+      0,
+      0,
+      -0.13
+     ],
+     "color": "powder",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.043,
+      0.87,
+      0.06
+     ],
+     "bevel": 0.006,
+     "at": [
+      -0.5935,
+      11.835,
+      -0.13
+     ],
+     "color": "powder",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.043,
+      0.87,
+      0.06
+     ],
+     "bevel": 0.006,
+     "at": [
+      0.1135,
+      11.835,
+      -0.13
+     ],
+     "color": "powder",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.24,
+      0.125,
+      0.12
+     ],
+     "bevel": 0.012,
+     "at": [
+      -0.24,
+      12.2275,
+      -0.13
+     ],
+     "color": "powder",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.01,
+      0.01,
+      0.38
+     ],
+     "at": [
+      -0.54,
+      12.2,
+      -0.13
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.01,
+      0.01,
+      0.38
+     ],
+     "at": [
+      0.06,
+      12.2,
+      -0.13
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "coil",
+     "radius": 0.028,
+     "wire": 0.006,
+     "turns": 6,
+     "length": 0.1,
+     "at": [
+      -0.668,
+      12.2,
+      -0.13
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "segments": 14,
+     "radial": 6,
+     "color": "steel"
+    },
+    {
+     "kind": "coil",
+     "radius": 0.028,
+     "wire": 0.006,
+     "turns": 6,
+     "length": 0.1,
+     "at": [
+      0.188,
+      12.2,
+      -0.13
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "segments": 14,
+     "radial": 6,
+     "color": "steel"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.032,
+      0.032,
+      0.012
+     ],
+     "at": [
+      -0.724,
+      12.2,
+      -0.13
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.032,
+      0.032,
+      0.012
+     ],
+     "at": [
+      0.244,
+      12.2,
+      -0.13
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "steel"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.7
+   },
+   "connects": [
+    "traction-motor",
+    "controller"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "deflector-sheave",
+   "name": {
+    "en": "Deflector sheave",
+    "zh": "导向轮"
+   },
+   "chainName": {
+    "en": "Deflector",
+    "zh": "导向轮"
+   },
+   "group": "machine",
+   "summary": {
+    "en": "Leads the ropes across to the counterweight.",
+    "zh": "把钢丝绳引到对重那一边。"
+   },
+   "detail": {
+    "en": "The counterweight hangs further from the car than the sheave is wide. This second wheel moves the ropes sideways so that they drop straight down to the counterweight.\n\nIt has no motor. The ropes turn it as they pass.",
+    "zh": "对重和轿厢之间的距离，比曳引轮的直径大。这只轮子把绳子往旁边引，让绳正好垂直落到对重上。\n\n它没有电动机，是绳经过时带着它转。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.16,
+      -0.056
+     ],
+     [
+      0.214,
+      -0.056
+     ],
+     [
+      0.214,
+      -0.0535
+     ],
+     [
+      0.2025,
+      -0.0515
+     ],
+     [
+      0.1935,
+      -0.045
+     ],
+     [
+      0.2025,
+      -0.0385
+     ],
+     [
+      0.214,
+      -0.0365
+     ],
+     [
+      0.214,
+      -0.0355
+     ],
+     [
+      0.2025,
+      -0.0335
+     ],
+     [
+      0.1935,
+      -0.027
+     ],
+     [
+      0.2025,
+      -0.0205
+     ],
+     [
+      0.214,
+      -0.0185
+     ],
+     [
+      0.214,
+      -0.0175
+     ],
+     [
+      0.2025,
+      -0.0155
+     ],
+     [
+      0.1935,
+      -0.009
+     ],
+     [
+      0.2025,
+      -0.0025
+     ],
+     [
+      0.214,
+      -0.0005
+     ],
+     [
+      0.214,
+      0.0005
+     ],
+     [
+      0.2025,
+      0.0025
+     ],
+     [
+      0.1935,
+      0.009
+     ],
+     [
+      0.2025,
+      0.0155
+     ],
+     [
+      0.214,
+      0.0175
+     ],
+     [
+      0.214,
+      0.0185
+     ],
+     [
+      0.2025,
+      0.0205
+     ],
+     [
+      0.1935,
+      0.027
+     ],
+     [
+      0.2025,
+      0.0335
+     ],
+     [
+      0.214,
+      0.0355
+     ],
+     [
+      0.214,
+      0.0365
+     ],
+     [
+      0.2025,
+      0.0385
+     ],
+     [
+      0.1935,
+      0.045
+     ],
+     [
+      0.2025,
+      0.0515
+     ],
+     [
+      0.214,
+      0.0535
+     ],
+     [
+      0.214,
+      0.056
+     ],
+     [
+      0.16,
+      0.056
+     ],
+     [
+      0.16,
+      -0.056
+     ]
+    ],
+    "segments": 56,
+    "at": [
+     -1.05,
+     11.42,
+     0
+    ],
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "color": "steel"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.035,
+      0.035,
+      0.36
+     ],
+     "at": [
+      -1.05,
+      11.42,
+      -0.11
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.135,
+      0.03,
+      0.03
+     ],
+     "at": [
+      -0.9525,
+      11.42,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.135,
+      0.03,
+      0.03
+     ],
+     "at": [
+      -1.0199,
+      11.5127,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      72
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.135,
+      0.03,
+      0.03
+     ],
+     "at": [
+      -1.1289,
+      11.4773,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      144
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.135,
+      0.03,
+      0.03
+     ],
+     "at": [
+      -1.1289,
+      11.3627,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      216
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.135,
+      0.03,
+      0.03
+     ],
+     "at": [
+      -1.0199,
+      11.3273,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      288
+     ],
+     "color": "steel"
+    }
+   ],
+   "explode": {
+    "dir": [
+     -0.3,
+     0,
+     1
+    ],
+    "dist": 0.5
+   },
+   "connects": [
+    "hoist-ropes-top",
+    "hoist-ropes-cw"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "controller",
+   "name": {
+    "en": "Controller",
+    "zh": "控制柜"
+   },
+   "chainName": {
+    "en": "Controller",
+    "zh": "控制柜"
+   },
+   "group": "machine",
+   "summary": {
+    "en": "Decides when to go, how fast, and where to stop.",
+    "zh": "决定什么时候走、走多快、在哪里停。"
+   },
+   "detail": {
+    "en": "The cabinet holds a computer and the drive that feeds the motor. The drive changes the electricity supplied to the motor, so the car starts gently, runs at a steady speed and slows down before its floor. Singapore's rules ask the car to stop within 10 mm of the floor level [S4].\n\nThe controller also watches the safety circuit. If it finds a fault, it stops the lift and keeps it from moving [S4].",
+    "zh": "柜子里有一台计算机，还有给电动机供电的变频驱动。变频驱动改变送给电动机的电，让轿厢慢慢起步、平稳地走、到站前慢下来。新加坡的法规要求，轿厢停下时和楼面相差不超过 10 mm [S4]。\n\n控制器还一直监视安全回路。一发现不安全，就让电梯停下，不再移动 [S4]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.76,
+     1.75,
+     0.38
+    ],
+    "bevel": 0.012,
+    "at": [
+     -1.24,
+     12.075,
+     -1.31
+    ],
+    "color": "enamel",
+    "tint": "#bfc4bd"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.006,
+      1.6,
+      0.008
+     ],
+     "bevel": 0.001,
+     "at": [
+      -1.24,
+      12.08,
+      -1.118
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "grille",
+     "style": "slats",
+     "size": [
+      0.24,
+      0.16,
+      0.006
+     ],
+     "count": 7,
+     "bar": 0.008,
+     "at": [
+      -1.43,
+      12.62,
+      -1.117
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "grille",
+     "style": "slats",
+     "size": [
+      0.24,
+      0.16,
+      0.006
+     ],
+     "count": 7,
+     "bar": 0.008,
+     "at": [
+      -1.43,
+      11.5,
+      -1.117
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "grille",
+     "style": "slats",
+     "size": [
+      0.24,
+      0.16,
+      0.006
+     ],
+     "count": 7,
+     "bar": 0.008,
+     "at": [
+      -1.05,
+      12.62,
+      -1.117
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "grille",
+     "style": "slats",
+     "size": [
+      0.24,
+      0.16,
+      0.006
+     ],
+     "count": 7,
+     "bar": 0.008,
+     "at": [
+      -1.05,
+      11.5,
+      -1.117
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.02,
+      0.18,
+      0.02
+     ],
+     "bevel": 0.004,
+     "at": [
+      -1.2,
+      12.07,
+      -1.11
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "tube",
+     "path": [
+      [
+       -0.27,
+       -0.5,
+       -0.39
+      ],
+      [
+       -0.07,
+       -0.5,
+       -0.39
+      ],
+      [
+       -0.07,
+       -0.5,
+       0.21
+      ],
+      [
+       0.27,
+       -0.5,
+       0.21
+      ],
+      [
+       0.27,
+       0.5,
+       0.21
+      ],
+      [
+       0.27,
+       0.5,
+       0.39
+      ]
+     ],
+     "radius": 0.02,
+     "bendRadius": 0.06,
+     "at": [
+      -0.63,
+      11.76,
+      -0.81
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    }
+   ],
+   "explode": {
+    "dir": [
+     -1,
+     0,
+     -0.4
+    ],
+    "dist": 0.6
+   },
+   "connects": [
+    "traction-motor",
+    "machine-brake",
+    "governor",
+    "ard",
+    "landing-locks",
+    "hall-buttons",
+    "car-panel",
+    "door-operator",
+    "light-curtain"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "ard",
+   "name": {
+    "en": "Automatic rescue device",
+    "zh": "自动救援装置"
+   },
+   "chainName": {
+    "en": "Rescue unit",
+    "zh": "救援装置"
+   },
+   "group": "machine",
+   "summary": {
+    "en": "Uses batteries to bring the car to a floor in a power cut.",
+    "zh": "停电时，用电池把轿厢送到最近一层。"
+   },
+   "detail": {
+    "en": "When the mains power fails, the brake closes and the car stops wherever it is. This device then runs the lift from its batteries, moves the car to the nearest floor and lets the passengers out [S6].\n\nBCA lists it among eight features that older lifts often lack and that owners should consider adding [S6].",
+    "zh": "停电时，制动器合上，轿厢停在原处。接着，这个装置用电池供电，把轿厢送到最近的一层，让乘客出来 [S6]。\n\n建设局列出了八项旧电梯常常没有、建议加装的功能，它是其中之一 [S6]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.55,
+     0.75,
+     0.3
+    ],
+    "bevel": 0.012,
+    "at": [
+     0.475,
+     11.575,
+     -1.35
+    ],
+    "color": "powder",
+    "tint": "#8fa08a"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.25,
+      0.012
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.36,
+      11.425,
+      -1.196
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.25,
+      0.012
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.59,
+      11.425,
+      -1.196
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "grille",
+     "style": "slats",
+     "size": [
+      0.4,
+      0.14,
+      0.006
+     ],
+     "count": 6,
+     "bar": 0.008,
+     "at": [
+      0.475,
+      11.78,
+      -1.197
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    }
+   ],
+   "explode": {
+    "dir": [
+     1,
+     0,
+     -0.2
+    ],
+    "dist": 0.6
+   },
+   "connects": [
+    "controller"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "governor",
+   "name": {
+    "en": "Overspeed governor",
+    "zh": "限速器"
+   },
+   "chainName": {
+    "en": "Governor",
+    "zh": "限速器"
+   },
+   "group": "machine",
+   "summary": {
+    "en": "Spins with the car and notices when it goes too fast.",
+    "zh": "跟着轿厢转，走得太快就会动作。"
+   },
+   "detail": {
+    "en": "A thin rope joined to the car turns this wheel, so the wheel always turns at a speed that matches the car. Two weights on the wheel swing outwards as it turns faster. At a set speed they trip a switch that cuts the power; if the car is still too fast, they release a jaw that grips the rope [S26].\n\nIn this design the jaw is released at 2.1 m/s, which is 1.2 times the rated speed [S1]. A Californian rule asks for at least 115 % of the rated speed [S19], and an Indian standard gives the same lower limit [S8].",
+    "zh": "一根连着轿厢的细绳带动这只轮子，所以轮子转得快不快，就表示轿厢走得快不快。轮子上有两块重锤，转得越快，甩得越开。到了设定的速度，它们先碰动开关，切断电源；还是太快，就放下夹爪，卡住这根绳 [S26]。\n\n这项设计在每秒 2.1 m 时放下夹爪，是额定速度的 1.2 倍 [S1]。美国加州的规定是不低于额定速度的 115 % [S19]，印度标准的下限也一样 [S8]。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.118,
+      -0.016
+     ],
+     [
+      0.158,
+      -0.016
+     ],
+     [
+      0.158,
+      -0.009
+     ],
+     [
+      0.145,
+      0
+     ],
+     [
+      0.158,
+      0.009
+     ],
+     [
+      0.158,
+      0.016
+     ],
+     [
+      0.118,
+      0.016
+     ],
+     [
+      0.118,
+      -0.016
+     ]
+    ],
+    "segments": 40,
+    "at": [
+     0.94,
+     11.62,
+     0.38
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "color": "steel",
+    "tint": "#8f9ca0"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.022,
+      0.022,
+      0.1
+     ],
+     "at": [
+      0.94,
+      11.62,
+      0.38
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "steel",
+     "tint": "#8f9ca0"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.016,
+      0.024,
+      0.1
+     ],
+     "at": [
+      0.94,
+      11.62,
+      0.45
+     ],
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#8f9ca0"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.016,
+      0.024,
+      0.1
+     ],
+     "at": [
+      0.94,
+      11.69,
+      0.38
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#8f9ca0"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.016,
+      0.024,
+      0.1
+     ],
+     "at": [
+      0.94,
+      11.62,
+      0.31
+     ],
+     "rotation": [
+      -180,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#8f9ca0"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.016,
+      0.024,
+      0.1
+     ],
+     "at": [
+      0.94,
+      11.55,
+      0.38
+     ],
+     "rotation": [
+      -270,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#8f9ca0"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.022,
+      0.05,
+      0.085
+     ],
+     "bevel": 0.006,
+     "at": [
+      0.964,
+      11.6623,
+      0.4419
+     ],
+     "rotation": [
+      55.6225,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.022,
+      0.05,
+      0.085
+     ],
+     "bevel": 0.006,
+     "at": [
+      0.964,
+      11.5777,
+      0.3181
+     ],
+     "rotation": [
+      -124.3775,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.5
+   },
+   "connects": [
+    "governor-jaw",
+    "governor-rope",
+    "controller"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "governor-jaw",
+   "name": {
+    "en": "Governor rope jaw",
+    "zh": "限速器夹爪"
+   },
+   "chainName": {
+    "en": "Rope jaw",
+    "zh": "夹爪"
+   },
+   "group": "machine",
+   "summary": {
+    "en": "Pins the governor rope so that it stops moving.",
+    "zh": "把限速器绳夹住，让它停下来。"
+   },
+   "detail": {
+    "en": "The rope runs between this jaw and a fixed plate. Normally there is a gap. When the governor trips, the jaw drops against the rope and holds it still.\n\nThe jaw does not stop the car by itself. It only holds the thin rope, and the car pulling away from that rope is what lifts the safety wedges.",
+    "zh": "限速器绳从夹爪和一块固定的板之间穿过，平时留有空隙。限速器动作时，夹爪落下，把绳压住。\n\n夹爪并不直接让轿厢停下。它只卡住这根细绳；轿厢继续往下走，绳却不动，楔块就这样被提了起来。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.028,
+     0.07,
+     0.03
+    ],
+    "bevel": 0.004,
+    "at": [
+     0.94,
+     11.395,
+     0.27
+    ],
+    "color": "steel",
+    "tint": "#b0653a"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.024,
+      0.02,
+      0.06
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.94,
+      11.395,
+      0.31
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.012,
+      0.012,
+      0.05
+     ],
+     "at": [
+      0.94,
+      11.395,
+      0.34
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.25
+   },
+   "connects": [
+    "governor",
+    "governor-rope"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "tension-pulley",
+   "name": {
+    "en": "Tension pulley",
+    "zh": "张紧轮"
+   },
+   "chainName": {
+    "en": "Tension pulley",
+    "zh": "张紧轮"
+   },
+   "group": "ropes-rails",
+   "summary": {
+    "en": "Keeps the governor rope tight at the bottom.",
+    "zh": "在井底把限速器绳拉紧。"
+   },
+   "detail": {
+    "en": "A weight hangs on this wheel and pulls the loop tight. A slack rope would not turn the governor properly.\n\nA switch beside a pulley like this stops the lift if the rope becomes too long or too loose. BCA lists that switch among the features to add to older lifts [S6].",
+    "zh": "轮子下面挂着重物，把绳圈拉紧。绳松了，就不能好好带动限速器。\n\n这样的轮子旁边有一只开关：绳变得太长、太松，电梯就会停下。建设局把这只开关列为旧电梯应加装的功能之一 [S6]。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.118,
+      -0.016
+     ],
+     [
+      0.158,
+      -0.016
+     ],
+     [
+      0.158,
+      -0.009
+     ],
+     [
+      0.145,
+      0
+     ],
+     [
+      0.158,
+      0.009
+     ],
+     [
+      0.158,
+      0.016
+     ],
+     [
+      0.118,
+      0.016
+     ],
+     [
+      0.118,
+      -0.016
+     ]
+    ],
+    "segments": 40,
+    "at": [
+     0.94,
+     -1.22,
+     0.38
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "color": "steel",
+    "tint": "#8f9ca0"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.022,
+      0.022,
+      0.08
+     ],
+     "at": [
+      0.94,
+      -1.22,
+      0.38
+     ],
+     "rotation": [
+      0,
+      0,
+      90
+     ],
+     "color": "steel",
+     "tint": "#8f9ca0"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.016,
+      0.024,
+      0.1
+     ],
+     "at": [
+      0.94,
+      -1.22,
+      0.45
+     ],
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#8f9ca0"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.016,
+      0.024,
+      0.1
+     ],
+     "at": [
+      0.94,
+      -1.15,
+      0.38
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#8f9ca0"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.016,
+      0.024,
+      0.1
+     ],
+     "at": [
+      0.94,
+      -1.22,
+      0.31
+     ],
+     "rotation": [
+      -180,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#8f9ca0"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.016,
+      0.024,
+      0.1
+     ],
+     "at": [
+      0.94,
+      -1.29,
+      0.38
+     ],
+     "rotation": [
+      -270,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#8f9ca0"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.4
+   },
+   "connects": [
+    "governor-rope",
+    "pit"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "machine-room",
+   "name": {
+    "en": "Machine room",
+    "zh": "机房"
+   },
+   "chainName": {
+    "en": "Machine room",
+    "zh": "机房"
+   },
+   "group": "machine",
+   "summary": {
+    "en": "A small room on the roof for the motor and controls.",
+    "zh": "楼顶的小房间，放电动机和控制设备。"
+   },
+   "detail": {
+    "en": "The motor sits right above the shaft, so the ropes can drop straight down through holes in its floor. There is room here for technicians to work, and openings for air to carry heat away.\n\nSome HDB blocks have lifts without a machine room. Their motor fits inside the top of the shaft [S15]. The room in the model has no front and right wall so that you can see in.",
+    "zh": "电动机就在井道正上方，钢丝绳穿过地板上的孔直接垂下去。这里有地方让维修人员工作，也有通风口把热带走。\n\n有些组屋的电梯没有机房，电动机装在井道顶部 [S15]。模型没有画机房前面和右边的墙，方便看到里面。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     3.46,
+     2.25,
+     0.15
+    ],
+    "bevel": 0.01,
+    "at": [
+     -0.1,
+     12.325,
+     -1.605
+    ],
+    "color": "enamel",
+    "tint": "#c9c6bf"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.15,
+      2.25,
+      2.59
+     ],
+     "bevel": 0.01,
+     "at": [
+      -1.755,
+      12.325,
+      -0.235
+     ],
+     "color": "enamel",
+     "tint": "#c9c6bf"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      3.7,
+      0.15,
+      2.98
+     ],
+     "bevel": 0.01,
+     "at": [
+      -0.1,
+      13.525,
+      -0.31
+     ],
+     "color": "enamel",
+     "tint": "#c9c6bf"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.15,
+      2.25,
+      0.15
+     ],
+     "bevel": 0.01,
+     "at": [
+      1.555,
+      12.325,
+      0.985
+     ],
+     "color": "enamel",
+     "tint": "#c9c6bf"
+    },
+    {
+     "kind": "grille",
+     "style": "slats",
+     "size": [
+      0.6,
+      0.4,
+      0.04
+     ],
+     "count": 8,
+     "bar": 0.03,
+     "at": [
+      1.1,
+      12.85,
+      -1.52
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#4b4f50"
+    }
+   ],
+   "connects": [
+    "shaft-walls",
+    "controller"
+   ],
+   "shell": true,
+   "castShadow": true
+  },
+  {
+   "id": "hoist-ropes-car",
+   "name": {
+    "en": "Steel ropes, car side",
+    "zh": "钢丝绳（轿厢侧）"
+   },
+   "chainName": {
+    "en": "Car ropes",
+    "zh": "轿厢侧绳"
+   },
+   "group": "ropes-rails",
+   "summary": {
+    "en": "Six steel ropes that carry the car.",
+    "zh": "六根钢丝绳，吊着轿厢。"
+   },
+   "detail": {
+    "en": "Each rope is made of many thin steel wires twisted together, which makes it strong and still able to bend round a wheel. The six ropes share the load.\n\nThe ropes in this design are 10 mm thick [S1]; the model draws them a little thicker. An Indian standard asks for at least three ropes of this size, each strong enough to carry at least ten times its share at this speed [S8]. Singapore's rules ask that the ropes are evenly tightened and not worn beyond the limit [S4].",
+    "zh": "每根绳都由许多细钢丝绞成，又结实，又能绕着轮子弯。六根绳一起分担重量。\n\n这项设计的绳直径 10 mm [S1]，模型画得稍粗一些。印度标准规定，这种粗细的绳至少要三根，在这个速度下，每根的强度至少是所受拉力的十倍 [S8]。新加坡的法规要求各根绳松紧一致，磨损不能超过限度 [S4]。"
+   },
+   "primitive": {
+    "kind": "cylinder",
+    "size": [
+     0.007,
+     0.007,
+     9.01
+    ],
+    "at": [
+     0,
+     7.345,
+     -0.045
+    ],
+    "color": "steel",
+    "tint": "#6f7476"
+   },
+   "repeat": {
+    "count": 6,
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "spacing": 0.018
+   },
+   "connects": [
+    "hoist-ropes-top",
+    "car-frame"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "hoist-ropes-top",
+   "name": {
+    "en": "Steel ropes over the sheave",
+    "zh": "绕过曳引轮的钢丝绳"
+   },
+   "chainName": {
+    "en": "Ropes on top",
+    "zh": "顶部钢丝绳"
+   },
+   "group": "ropes-rails",
+   "summary": {
+    "en": "Where the ropes bend over the wheels and are driven.",
+    "zh": "绳绕过轮子、被带动的那一段。"
+   },
+   "detail": {
+    "en": "These are the same six ropes. They come up from the car, go over the sheave, slope down to the deflector sheave and drop to the counterweight. The part lying on the sheave is where friction drives them.\n\nNo rope is ever wound up. When the car side gets shorter, the counterweight side gets longer by the same amount.",
+    "zh": "这还是那六根绳：从轿厢上来，绕过曳引轮，斜着到导向轮，再垂到对重。搭在曳引轮上的这一段，就是靠摩擦被带动的地方。\n\n绳从来不会卷起来：轿厢这边短了多少，对重那边就长了多少。"
+   },
+   "primitive": {
+    "kind": "tube",
+    "path": [
+     [
+      0.625,
+      0.095,
+      0
+     ],
+     [
+      0.6229,
+      0.1264,
+      0
+     ],
+     [
+      0.6168,
+      0.1574,
+      0
+     ],
+     [
+      0.6066,
+      0.1872,
+      0
+     ],
+     [
+      0.5926,
+      0.2154,
+      0
+     ],
+     [
+      0.575,
+      0.2416,
+      0
+     ],
+     [
+      0.5542,
+      0.2652,
+      0
+     ],
+     [
+      0.5304,
+      0.2859,
+      0
+     ],
+     [
+      0.5042,
+      0.3033,
+      0
+     ],
+     [
+      0.4758,
+      0.3171,
+      0
+     ],
+     [
+      0.4459,
+      0.3271,
+      0
+     ],
+     [
+      0.415,
+      0.3331,
+      0
+     ],
+     [
+      0.3835,
+      0.335,
+      0
+     ],
+     [
+      0.3521,
+      0.3327,
+      0
+     ],
+     [
+      0.3212,
+      0.3264,
+      0
+     ],
+     [
+      0.2915,
+      0.316,
+      0
+     ],
+     [
+      0.2633,
+      0.3019,
+      0
+     ],
+     [
+      -0.5264,
+      -0.1626,
+      0
+     ],
+     [
+      -0.5546,
+      -0.1827,
+      0
+     ],
+     [
+      -0.5789,
+      -0.2073,
+      0
+     ],
+     [
+      -0.5986,
+      -0.2357,
+      0
+     ],
+     [
+      -0.6131,
+      -0.2671,
+      0
+     ],
+     [
+      -0.622,
+      -0.3005,
+      0
+     ],
+     [
+      -0.625,
+      -0.335,
+      0
+     ]
+    ],
+    "radius": 0.007,
+    "bendRadius": 0.02,
+    "at": [
+     -0.625,
+     11.755,
+     -0.045
+    ],
+    "color": "steel",
+    "tint": "#6f7476"
+   },
+   "repeat": {
+    "count": 6,
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "spacing": 0.018
+   },
+   "connects": [
+    "traction-sheave",
+    "deflector-sheave",
+    "hoist-ropes-car",
+    "hoist-ropes-cw"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "hoist-ropes-cw",
+   "name": {
+    "en": "Steel ropes, counterweight side",
+    "zh": "钢丝绳（对重侧）"
+   },
+   "chainName": {
+    "en": "CW ropes",
+    "zh": "对重侧绳"
+   },
+   "group": "ropes-rails",
+   "summary": {
+    "en": "The other end of the same ropes, holding the counterweight.",
+    "zh": "同样六根绳的另一头，吊着对重。"
+   },
+   "detail": {
+    "en": "The ropes carry the counterweight here. Because both sides hang from the same ropes, the car and the counterweight always move by the same distance in opposite directions.\n\nIn this simulation the counterweight side pulls with 15.2 kN, and the full car on the other side with 20.6 kN [S1]. Friction on the sheave has to hold that difference.",
+    "zh": "绳的这一头吊着对重。两边挂在同样的绳上，所以轿厢和对重走的距离总是一样，方向相反。\n\n在这个模拟里，对重这边的拉力是 15.2 kN，另一边满载轿厢的拉力是 20.6 kN [S1]。曳引轮上的摩擦要撑得住两边的差。"
+   },
+   "primitive": {
+    "kind": "cylinder",
+    "size": [
+     0.007,
+     0.007,
+     1.86
+    ],
+    "at": [
+     -1.25,
+     10.49,
+     -0.045
+    ],
+    "color": "steel",
+    "tint": "#6f7476"
+   },
+   "repeat": {
+    "count": 6,
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "spacing": 0.018
+   },
+   "connects": [
+    "hoist-ropes-top",
+    "counterweight"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "counterweight",
+   "name": {
+    "en": "Counterweight",
+    "zh": "对重"
+   },
+   "chainName": {
+    "en": "Counterweight",
+    "zh": "对重"
+   },
+   "group": "ropes-rails",
+   "summary": {
+    "en": "Balances the car, so the motor lifts only the difference.",
+    "zh": "和轿厢互相平衡，电动机只需补上差额。"
+   },
+   "detail": {
+    "en": "A steel frame holds a stack of heavy blocks. In this design it weighs 1,550 kg: the 1,100 kg of the car plus 45 % of the full load [S1]. A lift maker's glossary says that about 50 % is often chosen [S12].\n\nBlocks can be added or taken out to get the balance right. With about six people on board this car, the two sides weigh the same.",
+    "zh": "钢框里叠着一块块沉重的铁块。在这项设计里它重 1,550 kg：轿厢的 1,100 kg，加上满载的 45 % [S1]。一家电梯公司的词汇表说，常取 50 % 左右 [S12]。\n\n铁块可以加，也可以减，用来调平衡。这部电梯里大约有六个人时，两边正好一样重。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.14,
+     0.11,
+     1
+    ],
+    "bevel": 0.004,
+    "at": [
+     -1.25,
+     7.655,
+     0
+    ],
+    "color": "powder",
+    "tint": "#4b4f50"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.14,
+      0.13,
+      1
+     ],
+     "bevel": 0.004,
+     "at": [
+      -1.25,
+      9.435,
+      0
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.12,
+      1.66,
+      0.045
+     ],
+     "bevel": 0.003,
+     "at": [
+      -1.25,
+      8.54,
+      -0.4775
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.12,
+      1.66,
+      0.045
+     ],
+     "bevel": 0.003,
+     "at": [
+      -1.25,
+      8.54,
+      0.4775
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      7.768,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      7.88,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      7.992,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      8.104,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      8.216,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      8.328,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      8.44,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      8.552,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      8.664,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      8.776,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      8.888,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      9,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      9.112,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.18,
+      0.104,
+      0.9
+     ],
+     "bevel": 0.008,
+     "at": [
+      -1.25,
+      9.224,
+      0
+     ],
+     "color": "powder",
+     "tint": "#7a7d7b"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0085,
+      0.0075,
+      0.06
+     ],
+     "at": [
+      -1.25,
+      9.53,
+      -0.045
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0085,
+      0.0075,
+      0.06
+     ],
+     "at": [
+      -1.25,
+      9.53,
+      -0.027
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0085,
+      0.0075,
+      0.06
+     ],
+     "at": [
+      -1.25,
+      9.53,
+      -0.009
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0085,
+      0.0075,
+      0.06
+     ],
+     "at": [
+      -1.25,
+      9.53,
+      0.009
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0085,
+      0.0075,
+      0.06
+     ],
+     "at": [
+      -1.25,
+      9.53,
+      0.027
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0085,
+      0.0075,
+      0.06
+     ],
+     "at": [
+      -1.25,
+      9.53,
+      0.045
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.07,
+      0.1,
+      0.045
+     ],
+     "bevel": 0.004,
+     "at": [
+      -1.25,
+      7.655,
+      0.5225
+     ],
+     "color": "powder",
+     "tint": "#7d5a3a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.07,
+      0.1,
+      0.045
+     ],
+     "bevel": 0.004,
+     "at": [
+      -1.25,
+      7.655,
+      -0.5225
+     ],
+     "color": "powder",
+     "tint": "#7d5a3a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.07,
+      0.1,
+      0.045
+     ],
+     "bevel": 0.004,
+     "at": [
+      -1.25,
+      9.435,
+      0.5225
+     ],
+     "color": "powder",
+     "tint": "#7d5a3a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.07,
+      0.1,
+      0.045
+     ],
+     "bevel": 0.004,
+     "at": [
+      -1.25,
+      9.435,
+      -0.5225
+     ],
+     "color": "powder",
+     "tint": "#7d5a3a"
+    }
+   ],
+   "explode": {
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "dist": 0.8
+   },
+   "connects": [
+    "hoist-ropes-cw",
+    "cw-rails"
+   ],
+   "castShadow": true
+  },
+  {
+   "id": "car-rails",
+   "name": {
+    "en": "Car guide rails",
+    "zh": "轿厢导轨"
+   },
+   "chainName": {
+    "en": "Car rails",
+    "zh": "轿厢导轨"
+   },
+   "group": "ropes-rails",
+   "summary": {
+    "en": "Guide the car, and give the safety gear a hold.",
+    "zh": "引导轿厢，也是安全钳夹住的地方。"
+   },
+   "detail": {
+    "en": "Each rail is a long bar of steel shaped like a letter T. The flat side is fixed to brackets, and the blade points at the car. The guide shoes slide along the blade.\n\nThe rails do not carry the car on a normal trip. They carry it only when the safety gear grips them. Singapore's inspection form names an international standard for their shape [S3].",
+    "zh": "每根导轨都是截面像字母 T 的长钢条。平的一面固定在支架上，薄边朝着轿厢，导靴就贴着薄边滑动。\n\n平时导轨并不吊着轿厢，只有安全钳夹住它们时，才由导轨托住轿厢。新加坡的检验表为导轨的形状指定了一项国际标准 [S3]。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      0.906,
+      -0.008
+     ],
+     [
+      0.968,
+      -0.008
+     ],
+     [
+      0.972,
+      -0.0445
+     ],
+     [
+      0.984,
+      -0.0445
+     ],
+     [
+      0.984,
+      0.0445
+     ],
+     [
+      0.972,
+      0.0445
+     ],
+     [
+      0.968,
+      0.008
+     ],
+     [
+      0.906,
+      0.008
+     ]
+    ],
+    "depth": 12.52,
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "at": [
+     0,
+     4.68,
+     0
+    ],
+    "color": "steel"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.906,
+       0.008
+      ],
+      [
+       -0.968,
+       0.008
+      ],
+      [
+       -0.972,
+       0.0445
+      ],
+      [
+       -0.984,
+       0.0445
+      ],
+      [
+       -0.984,
+       -0.0445
+      ],
+      [
+       -0.972,
+       -0.0445
+      ],
+      [
+       -0.968,
+       -0.008
+      ],
+      [
+       -0.906,
+       -0.008
+      ]
+     ],
+     "depth": 12.52,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      4.68,
+      0
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.035,
+      0.05,
+      0.995
+     ],
+     "at": [
+      1.0025,
+      -0.875,
+      -0.4525
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.035,
+      0.05,
+      0.995
+     ],
+     "at": [
+      -1.0025,
+      -0.875,
+      -0.4525
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.035,
+      0.05,
+      0.995
+     ],
+     "at": [
+      1.0025,
+      1.625,
+      -0.4525
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.035,
+      0.05,
+      0.995
+     ],
+     "at": [
+      -1.0025,
+      1.625,
+      -0.4525
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.035,
+      0.05,
+      0.995
+     ],
+     "at": [
+      1.0025,
+      4.125,
+      -0.4525
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.035,
+      0.05,
+      0.995
+     ],
+     "at": [
+      -1.0025,
+      4.125,
+      -0.4525
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.035,
+      0.05,
+      0.995
+     ],
+     "at": [
+      1.0025,
+      6.925,
+      -0.4525
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.035,
+      0.05,
+      0.995
+     ],
+     "at": [
+      -1.0025,
+      6.925,
+      -0.4525
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.035,
+      0.05,
+      0.995
+     ],
+     "at": [
+      1.0025,
+      9.425,
+      -0.4525
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.035,
+      0.05,
+      0.995
+     ],
+     "at": [
+      -1.0025,
+      9.425,
+      -0.4525
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    }
+   ],
+   "connects": [
+    "car-frame",
+    "guide-shoes",
+    "safety-gear"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "cw-rails",
+   "name": {
+    "en": "Counterweight guide rails",
+    "zh": "对重导轨"
+   },
+   "chainName": {
+    "en": "CW rails",
+    "zh": "对重导轨"
+   },
+   "group": "ropes-rails",
+   "summary": {
+    "en": "Keep the counterweight running straight.",
+    "zh": "让对重沿直线上下走。"
+   },
+   "detail": {
+    "en": "The counterweight has a pair of rails of its own. They keep it clear of the car as the two pass each other in the middle of the shaft.\n\nThese rails can be thinner than the car's rails, because in this design the counterweight has no safety gear.",
+    "zh": "对重有自己的一对导轨。轿厢和对重在井道中间交会时，导轨让它们不会相碰。\n\n这对导轨可以比轿厢的细，因为在这项设计里，对重没有安全钳。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -1.2545,
+      0.55
+     ],
+     [
+      -1.2455,
+      0.55
+     ],
+     [
+      -1.2455,
+      0.595
+     ],
+     [
+      -1.216,
+      0.598
+     ],
+     [
+      -1.216,
+      0.607
+     ],
+     [
+      -1.284,
+      0.607
+     ],
+     [
+      -1.284,
+      0.598
+     ],
+     [
+      -1.2545,
+      0.595
+     ]
+    ],
+    "depth": 12.52,
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "at": [
+     0,
+     4.68,
+     0
+    ],
+    "color": "steel"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -1.2545,
+       -0.595
+      ],
+      [
+       -1.284,
+       -0.598
+      ],
+      [
+       -1.284,
+       -0.607
+      ],
+      [
+       -1.216,
+       -0.607
+      ],
+      [
+       -1.216,
+       -0.598
+      ],
+      [
+       -1.2455,
+       -0.595
+      ],
+      [
+       -1.2455,
+       -0.55
+      ],
+      [
+       -1.2545,
+       -0.55
+      ]
+     ],
+     "depth": 12.52,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      4.68,
+      0
+     ],
+     "color": "steel"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.234,
+      0.05,
+      0.032
+     ],
+     "at": [
+      -1.333,
+      -0.875,
+      0.624
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.234,
+      0.05,
+      0.032
+     ],
+     "at": [
+      -1.333,
+      -0.875,
+      -0.624
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.234,
+      0.05,
+      0.032
+     ],
+     "at": [
+      -1.333,
+      1.625,
+      0.624
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.234,
+      0.05,
+      0.032
+     ],
+     "at": [
+      -1.333,
+      1.625,
+      -0.624
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.234,
+      0.05,
+      0.032
+     ],
+     "at": [
+      -1.333,
+      4.125,
+      0.624
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.234,
+      0.05,
+      0.032
+     ],
+     "at": [
+      -1.333,
+      4.125,
+      -0.624
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.234,
+      0.05,
+      0.032
+     ],
+     "at": [
+      -1.333,
+      6.925,
+      0.624
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.234,
+      0.05,
+      0.032
+     ],
+     "at": [
+      -1.333,
+      6.925,
+      -0.624
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.234,
+      0.05,
+      0.032
+     ],
+     "at": [
+      -1.333,
+      9.425,
+      0.624
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.234,
+      0.05,
+      0.032
+     ],
+     "at": [
+      -1.333,
+      9.425,
+      -0.624
+     ],
+     "color": "steel",
+     "tint": "#4b4f50"
+    }
+   ],
+   "connects": [
+    "counterweight"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "governor-rope",
+   "name": {
+    "en": "Governor rope",
+    "zh": "限速器绳"
+   },
+   "chainName": {
+    "en": "Governor rope",
+    "zh": "限速器绳"
+   },
+   "group": "ropes-rails",
+   "summary": {
+    "en": "A thin loop that carries the car's speed to the governor.",
+    "zh": "细绳圈，把轿厢的速度传给限速器。"
+   },
+   "detail": {
+    "en": "This rope makes a loop from the governor at the top to a weighted pulley in the pit. One point of the loop is clamped to the car, so the whole loop runs round as the car moves.\n\nIt does not carry the car. An Indian standard asks for a very flexible wire rope at least 6 mm thick [S8]. In Singapore the lift must also stop if this rope stretches too much [S4].",
+    "zh": "这根绳绕成一圈，上面绕过限速器，下面绕过底坑里带重物的轮子。绳圈上有一处夹在轿厢上，轿厢一动，整圈绳就跟着转。\n\n它不吊轿厢。印度标准要求用很柔软的钢丝绳，至少 6 mm 粗 [S8]。在新加坡，这根绳如果拉得太长，电梯也必须停下 [S4]。"
+   },
+   "primitive": {
+    "kind": "cylinder",
+    "size": [
+     0.005,
+     0.005,
+     12.84
+    ],
+    "at": [
+     0.94,
+     5.2,
+     0.23
+    ],
+    "color": "steel",
+    "tint": "#6f7476"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.005,
+      0.005,
+      12.84
+     ],
+     "at": [
+      0.94,
+      5.2,
+      0.53
+     ],
+     "color": "steel",
+     "tint": "#6f7476"
+    },
+    {
+     "kind": "tube",
+     "path": [
+      [
+       0,
+       -0.075,
+       -0.15
+      ],
+      [
+       0,
+       -0.0362,
+       -0.1449
+      ],
+      [
+       0,
+       0,
+       -0.1299
+      ],
+      [
+       0,
+       0.0311,
+       -0.1061
+      ],
+      [
+       0,
+       0.0549,
+       -0.075
+      ],
+      [
+       0,
+       0.0699,
+       -0.0388
+      ],
+      [
+       0,
+       0.075,
+       0
+      ],
+      [
+       0,
+       0.0699,
+       0.0388
+      ],
+      [
+       0,
+       0.0549,
+       0.075
+      ],
+      [
+       0,
+       0.0311,
+       0.1061
+      ],
+      [
+       0,
+       0,
+       0.1299
+      ],
+      [
+       0,
+       -0.0362,
+       0.1449
+      ],
+      [
+       0,
+       -0.075,
+       0.15
+      ]
+     ],
+     "radius": 0.005,
+     "bendRadius": 0.02,
+     "at": [
+      0.94,
+      11.695,
+      0.38
+     ],
+     "color": "steel",
+     "tint": "#6f7476"
+    },
+    {
+     "kind": "tube",
+     "path": [
+      [
+       0,
+       0.075,
+       -0.15
+      ],
+      [
+       0,
+       0.0362,
+       -0.1449
+      ],
+      [
+       0,
+       0,
+       -0.1299
+      ],
+      [
+       0,
+       -0.0311,
+       -0.1061
+      ],
+      [
+       0,
+       -0.0549,
+       -0.075
+      ],
+      [
+       0,
+       -0.0699,
+       -0.0388
+      ],
+      [
+       0,
+       -0.075,
+       0
+      ],
+      [
+       0,
+       -0.0699,
+       0.0388
+      ],
+      [
+       0,
+       -0.0549,
+       0.075
+      ],
+      [
+       0,
+       -0.0311,
+       0.1061
+      ],
+      [
+       0,
+       0,
+       0.1299
+      ],
+      [
+       0,
+       0.0362,
+       0.1449
+      ],
+      [
+       0,
+       0.075,
+       0.15
+      ]
+     ],
+     "radius": 0.005,
+     "bendRadius": 0.02,
+     "at": [
+      0.94,
+      -1.295,
+      0.38
+     ],
+     "color": "steel",
+     "tint": "#6f7476"
+    }
+   ],
+   "connects": [
+    "governor",
+    "governor-jaw",
+    "tension-pulley",
+    "safety-linkage"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "car-buffer",
+   "name": {
+    "en": "Car buffer",
+    "zh": "轿厢缓冲器"
+   },
+   "chainName": {
+    "en": "Car buffer",
+    "zh": "轿厢缓冲器"
+   },
+   "group": "ropes-rails",
+   "summary": {
+    "en": "A cushion under the car, at the very bottom.",
+    "zh": "轿厢正下方、井道最底下的缓冲装置。"
+   },
+   "detail": {
+    "en": "If the car ever went past floor 1, it would meet this buffer. Its rod slides down into a cylinder of oil, and pushing the oil through small holes slows the car. On normal trips the car never touches it.\n\nIn an Indian standard, spring buffers are for lifts of up to 1.5 m/s, and oil buffers may be used at any speed [S8]. This design runs at 1.75 m/s, so it has oil buffers [S1].",
+    "zh": "轿厢万一越过 1 楼继续往下，就会碰到它。柱塞压进装着油的缸体，油从小孔挤过去，轿厢就慢下来。平时运行，轿厢碰不到它。\n\n按印度标准，弹簧缓冲器用于速度不超过每秒 1.5 m 的电梯，油压缓冲器各种速度都能用 [S8]。这项设计每秒走 1.75 m，所以用油压缓冲器 [S1]。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      0.13,
+      0
+     ],
+     [
+      0.13,
+      0.02
+     ],
+     [
+      0.075,
+      0.03
+     ],
+     [
+      0.075,
+      0.4
+     ],
+     [
+      0.062,
+      0.42
+     ],
+     [
+      0.04,
+      0.42
+     ],
+     [
+      0.04,
+      0.74
+     ],
+     [
+      0.07,
+      0.745
+     ],
+     [
+      0.07,
+      0.8
+     ],
+     [
+      0,
+      0.8
+     ]
+    ],
+    "segments": 32,
+    "at": [
+     0,
+     -1.6,
+     0
+    ],
+    "color": "powder",
+    "tint": "#a8893f"
+   },
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.6
+   },
+   "connects": [
+    "pit",
+    "car-frame"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "cw-buffer",
+   "name": {
+    "en": "Counterweight buffer",
+    "zh": "对重缓冲器"
+   },
+   "chainName": {
+    "en": "CW buffer",
+    "zh": "对重缓冲器"
+   },
+   "group": "ropes-rails",
+   "summary": {
+    "en": "The same kind of cushion, under the counterweight.",
+    "zh": "对重下面同样的缓冲装置。"
+   },
+   "detail": {
+    "en": "When the car is at the top of the shaft, the counterweight is at the bottom. If the car went too high, the counterweight would come to rest on this buffer.\n\nThen the ropes on that side carry no weight, they stop pressing into the grooves, and the sheave can no longer lift the car. Singapore's inspection includes a test of exactly this [S3].",
+    "zh": "轿厢在最上面时，对重就在最下面。轿厢万一升得太高，对重会先落在这只缓冲器上。\n\n这时对重那边的绳不再受力，压不住绳槽，曳引轮就没法再把轿厢往上拉。新加坡的检验里就有这样一项测试 [S3]。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      0.117,
+      0
+     ],
+     [
+      0.117,
+      0.02
+     ],
+     [
+      0.0675,
+      0.03
+     ],
+     [
+      0.0675,
+      0.4
+     ],
+     [
+      0.0558,
+      0.42
+     ],
+     [
+      0.036000000000000004,
+      0.42
+     ],
+     [
+      0.036000000000000004,
+      0.74
+     ],
+     [
+      0.06300000000000001,
+      0.745
+     ],
+     [
+      0.06300000000000001,
+      0.8
+     ],
+     [
+      0,
+      0.8
+     ]
+    ],
+    "segments": 32,
+    "at": [
+     -1.25,
+     -1.6,
+     0
+    ],
+    "color": "powder",
+    "tint": "#a8893f"
+   },
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.6
+   },
+   "connects": [
+    "pit",
+    "counterweight"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "floor-slabs",
+   "name": {
+    "en": "Floors",
+    "zh": "楼板"
+   },
+   "summary": {
+    "en": "Slices of the corridor at floors 1, 2 and 12.",
+    "zh": "1 楼、2 楼和 12 楼的走廊切片。"
+   },
+   "detail": {
+    "en": "These slabs show where the corridor of each drawn floor is. The rest of the building is left out.",
+    "zh": "这些楼板表示画出来的几层走廊在哪里，楼的其他部分省略了。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     4.2,
+     0.2,
+     1.29
+    ],
+    "bevel": 0.01,
+    "at": [
+     -0.2,
+     -0.1,
+     1.705
+    ],
+    "color": "enamel",
+    "tint": "#b9b6ae"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      4.2,
+      0.2,
+      1.29
+     ],
+     "bevel": 0.01,
+     "at": [
+      -0.2,
+      2.7,
+      1.705
+     ],
+     "color": "enamel",
+     "tint": "#b9b6ae"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      4.2,
+      0.2,
+      1.29
+     ],
+     "bevel": 0.01,
+     "at": [
+      -0.2,
+      7.1,
+      1.705
+     ],
+     "color": "enamel",
+     "tint": "#b9b6ae"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.84,
+      0.05,
+      0.08
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      -0.025,
+      0.84
+     ],
+     "color": "enamel",
+     "tint": "#b9b6ae"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.84,
+      0.08,
+      0.03
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      2.2,
+      0.86
+     ],
+     "color": "enamel",
+     "tint": "#b9b6ae"
+    }
+   ],
+   "context": true,
+   "castShadow": false
+  },
+  {
+   "id": "roof-slab",
+   "name": {
+    "en": "Roof",
+    "zh": "屋面"
+   },
+   "summary": {
+    "en": "The roof, with holes for the ropes.",
+    "zh": "楼顶，留有穿绳的孔。"
+   },
+   "detail": {
+    "en": "The roof slab is also the floor of the machine room. The hoisting ropes and the governor rope pass through the holes.",
+    "zh": "屋面板也是机房的地板，钢丝绳和限速器绳从孔里穿过。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -2.5,
+      -2
+     ],
+     [
+      2.2,
+      -2
+     ],
+     [
+      2.2,
+      2
+     ],
+     [
+      -2.5,
+      2
+     ]
+    ],
+    "holes": [
+     [
+      [
+       -0.09,
+       -0.11
+      ],
+      [
+       0.09,
+       -0.11
+      ],
+      [
+       0.09,
+       0.11
+      ],
+      [
+       -0.09,
+       0.11
+      ]
+     ],
+     [
+      [
+       -1.34,
+       -0.11
+      ],
+      [
+       -1.16,
+       -0.11
+      ],
+      [
+       -1.16,
+       0.11
+      ],
+      [
+       -1.34,
+       0.11
+      ]
+     ],
+     [
+      [
+       0.88,
+       0.17
+      ],
+      [
+       1,
+       0.17
+      ],
+      [
+       1,
+       0.59
+      ],
+      [
+       0.88,
+       0.59
+      ]
+     ]
+    ],
+    "depth": 0.2,
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "at": [
+     0,
+     11.1,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#b9b6ae"
+   },
+   "context": true,
+   "castShadow": false
+  },
+  {
+   "id": "governor-stand",
+   "name": {
+    "en": "Governor stand",
+    "zh": "限速器支架"
+   },
+   "summary": {
+    "en": "Fixed supports for the governor and its rope.",
+    "zh": "限速器和限速器绳的固定支架。"
+   },
+   "detail": {
+    "en": "This stand holds the governor wheel, its switch and the plate the jaw presses against. The weighted frame of the tension pulley is drawn with it.",
+    "zh": "支架撑着限速器的轮子、开关，还有夹爪压向的那块固定板。张紧轮的重物也画在这里。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.045,
+     0.5,
+     0.16
+    ],
+    "bevel": 0.006,
+    "at": [
+     0.8725,
+     11.45,
+     0.38
+    ],
+    "color": "powder",
+    "tint": "#6b7f86"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.17,
+      0.025,
+      0.12
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.935,
+      11.2125,
+      0.66
+     ],
+     "color": "powder",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.045,
+      0.025,
+      0.6
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.8725,
+      11.2125,
+      0.42
+     ],
+     "color": "powder",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.066,
+      0.09,
+      0.0235
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.923,
+      11.395,
+      0.2118
+     ],
+     "color": "powder",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.045,
+      0.09,
+      0.14
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.8725,
+      11.395,
+      0.27
+     ],
+     "color": "powder",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.04,
+      0.06,
+      0.065
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.99,
+      11.63,
+      0.6075
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.12,
+      0.01,
+      0.065
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.95,
+      11.595,
+      0.6075
+     ],
+     "color": "powder",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.045,
+      0.375,
+      0.04
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.8725,
+      11.4125,
+      0.62
+     ],
+     "color": "powder",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.035,
+      0.29,
+      0.06
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.8875,
+      -1.315,
+      0.38
+     ],
+     "color": "powder",
+     "tint": "#6b7f86"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.22,
+      0.13,
+      0.24
+     ],
+     "bevel": 0.01,
+     "at": [
+      0.93,
+      -1.485,
+      0.38
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    }
+   ],
+   "context": true,
+   "castShadow": false
+  }
+ ],
+ "groups": [
+  {
+   "id": "shaft",
+   "name": {
+    "en": "Shaft and landings",
+    "zh": "井道与层站"
+   },
+   "color": "token:ink-3"
+  },
+  {
+   "id": "car",
+   "name": {
+    "en": "Car and doors",
+    "zh": "轿厢与门"
+   },
+   "color": "token:ink-2"
+  },
+  {
+   "id": "machine",
+   "name": {
+    "en": "Machine room",
+    "zh": "机房"
+   },
+   "color": "token:neutral"
+  },
+  {
+   "id": "ropes-rails",
+   "name": {
+    "en": "Ropes, counterweight and rails",
+    "zh": "绳、对重与导轨"
+   },
+   "color": "token:ink"
+  },
+  {
+   "id": "energy-signals",
+   "name": {
+    "en": "Energy and signals",
+    "zh": "能量与信号"
+   },
+   "color": "token:en-electrical"
+  }
+ ],
+ "flows": [
+  {
+   "id": "power-in",
+   "group": "energy-signals",
+   "path": [
+    [
+     -1.6,
+     13.3,
+     -1.3
+    ],
+    [
+     -1.24,
+     13.3,
+     -1.3
+    ],
+    [
+     -1.24,
+     11.9,
+     -1.3
+    ],
+    [
+     -0.9,
+     11.26,
+     -1.2
+    ],
+    [
+     -0.7,
+     11.26,
+     -1.2
+    ],
+    [
+     -0.7,
+     11.26,
+     -0.6
+    ],
+    [
+     -0.36,
+     11.26,
+     -0.6
+    ],
+    [
+     -0.36,
+     12.26,
+     -0.6
+    ],
+    [
+     -0.36,
+     12.26,
+     -0.4
+    ],
+    [
+     -0.24,
+     11.95,
+     -0.33
+    ]
+   ],
+   "speed": 0.7,
+   "color": "token:en-electrical",
+   "ends": "fade",
+   "count": 220,
+   "size": 1.1,
+   "spread": 0.012,
+   "clip": false,
+   "parts": [
+    "controller",
+    "traction-motor"
+   ]
+  },
+  {
+   "id": "power-back",
+   "group": "energy-signals",
+   "path": [
+    [
+     -0.24,
+     11.95,
+     -0.33
+    ],
+    [
+     -0.36,
+     12.26,
+     -0.4
+    ],
+    [
+     -0.36,
+     12.26,
+     -0.6
+    ],
+    [
+     -0.36,
+     11.26,
+     -0.6
+    ],
+    [
+     -0.7,
+     11.26,
+     -0.6
+    ],
+    [
+     -0.7,
+     11.26,
+     -1.2
+    ],
+    [
+     -0.9,
+     11.26,
+     -1.2
+    ],
+    [
+     -1.24,
+     11.9,
+     -1.3
+    ],
+    [
+     -1.24,
+     13.3,
+     -1.3
+    ],
+    [
+     -1.6,
+     13.3,
+     -1.3
+    ]
+   ],
+   "speed": 0.7,
+   "color": "token:en-electrical",
+   "ends": "fade",
+   "count": 220,
+   "size": 1.1,
+   "spread": 0.012,
+   "clip": false,
+   "parts": [
+    "traction-motor",
+    "controller"
+   ]
+  },
+  {
+   "id": "machine-heat",
+   "group": "energy-signals",
+   "paths": [
+    {
+     "id": "motor",
+     "path": [
+      [
+       -0.39,
+       12.2,
+       -0.33
+      ],
+      [
+       -0.37,
+       12.55,
+       -0.33
+      ],
+      [
+       -0.39,
+       12.9,
+       -0.33
+      ]
+     ]
+    },
+    {
+     "id": "cabinet",
+     "path": [
+      [
+       -1.24,
+       12.98,
+       -1.3
+      ],
+      [
+       -1.22,
+       13.33,
+       -1.3
+      ],
+      [
+       -1.24,
+       13.68,
+       -1.3
+      ]
+     ]
+    },
+    {
+     "id": "brake",
+     "path": [
+      [
+       0.06,
+       12.3,
+       -0.13
+      ],
+      [
+       0.08,
+       12.65,
+       -0.13
+      ],
+      [
+       0.06,
+       13,
+       -0.13
+      ]
+     ]
+    }
+   ],
+   "speed": 0.16,
+   "color": "token:en-heat",
+   "ends": "fade",
+   "count": 240,
+   "size": 1.1,
+   "spread": [
+    0.12,
+    0.02,
+    0.05
+   ],
+   "clip": false,
+   "parts": [
+    "traction-motor",
+    "controller",
+    "machine-brake"
+   ]
+  },
+  {
+   "id": "call-signal",
+   "group": "energy-signals",
+   "path": [
+    [
+     0.71,
+     1.11,
+     1.1
+    ],
+    [
+     0.71,
+     1.11,
+     0.97
+    ],
+    [
+     1.12,
+     1.3,
+     0.97
+    ],
+    [
+     1.12,
+     10.9,
+     0.97
+    ],
+    [
+     1.12,
+     11.3,
+     0.9
+    ],
+    [
+     1,
+     11.3,
+     -1.3
+    ],
+    [
+     -0.9,
+     11.4,
+     -1.3
+    ]
+   ],
+   "speed": 2.2,
+   "color": "token:signal",
+   "ends": "fade",
+   "count": 260,
+   "size": 1,
+   "spread": 0.012,
+   "clip": false,
+   "parts": [
+    "hall-buttons",
+    "controller"
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "id": "trip-up-car-frame",
+   "target": "car-frame",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-car-cabin",
+   "target": "car-cabin",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-car-doors",
+   "target": "car-doors",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-door-operator",
+   "target": "door-operator",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-door-vane",
+   "target": "door-vane",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-light-curtain",
+   "target": "light-curtain",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-light-beams",
+   "target": "light-beams",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-car-panel",
+   "target": "car-panel",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-safety-gear",
+   "target": "safety-gear",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-safety-wedges",
+   "target": "safety-wedges",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-safety-linkage",
+   "target": "safety-linkage",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-guide-shoes",
+   "target": "guide-shoes",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-car-apron",
+   "target": "car-apron",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-load-blocks",
+   "target": "load-blocks",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-counterweight",
+   "target": "counterweight",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      -7.2,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      -7.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-hoist-ropes-car",
+   "target": "hoist-ropes-car",
+   "kind": "sequence",
+   "pivot": [
+    0,
+    11.85,
+    0
+   ],
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 1,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 6,
+     "scale": [
+      1,
+      0.200888,
+      1
+     ]
+    },
+    {
+     "t": 8,
+     "scale": [
+      1,
+      0.200888,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-hoist-ropes-cw",
+   "target": "hoist-ropes-cw",
+   "kind": "sequence",
+   "pivot": [
+    -1.25,
+    11.42,
+    0
+   ],
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 1,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 6,
+     "scale": [
+      1,
+      4.870968,
+      1
+     ]
+    },
+    {
+     "t": 8,
+     "scale": [
+      1,
+      4.870968,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-traction-sheave",
+   "target": "traction-sheave",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "rotation": [
+      0,
+      0,
+      1718.87
+     ]
+    },
+    {
+     "t": 8,
+     "rotation": [
+      0,
+      0,
+      1718.87
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-deflector-sheave",
+   "target": "deflector-sheave",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "rotation": [
+      0,
+      0,
+      2062.65
+     ]
+    },
+    {
+     "t": 8,
+     "rotation": [
+      0,
+      0,
+      2062.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-governor",
+   "target": "governor",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "rotation": [
+      2750.2,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "rotation": [
+      2750.2,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-tension-pulley",
+   "target": "tension-pulley",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "rotation": [
+      2750.2,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "rotation": [
+      2750.2,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-up-brake",
+   "target": "machine-brake",
+   "kind": "sequence",
+   "pivot": [
+    -0.24,
+    11.85,
+    -0.13
+   ],
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 0.6,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 0.9,
+     "scale": [
+      1.04,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 6.1,
+     "scale": [
+      1.04,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 6.4,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 8,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-car-frame",
+   "target": "car-frame",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-car-cabin",
+   "target": "car-cabin",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-car-doors",
+   "target": "car-doors",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-door-operator",
+   "target": "door-operator",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-door-vane",
+   "target": "door-vane",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-light-curtain",
+   "target": "light-curtain",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-light-beams",
+   "target": "light-beams",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-car-panel",
+   "target": "car-panel",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-safety-gear",
+   "target": "safety-gear",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-safety-wedges",
+   "target": "safety-wedges",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-safety-linkage",
+   "target": "safety-linkage",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-guide-shoes",
+   "target": "guide-shoes",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-car-apron",
+   "target": "car-apron",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-load-blocks",
+   "target": "load-blocks",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-counterweight",
+   "target": "counterweight",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      -7.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      -7.2,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-hoist-ropes-car",
+   "target": "hoist-ropes-car",
+   "kind": "sequence",
+   "pivot": [
+    0,
+    11.85,
+    0
+   ],
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "scale": [
+      1,
+      0.200888,
+      1
+     ]
+    },
+    {
+     "t": 1,
+     "scale": [
+      1,
+      0.200888,
+      1
+     ]
+    },
+    {
+     "t": 6,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 8,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-hoist-ropes-cw",
+   "target": "hoist-ropes-cw",
+   "kind": "sequence",
+   "pivot": [
+    -1.25,
+    11.42,
+    0
+   ],
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "scale": [
+      1,
+      4.870968,
+      1
+     ]
+    },
+    {
+     "t": 1,
+     "scale": [
+      1,
+      4.870968,
+      1
+     ]
+    },
+    {
+     "t": 6,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 8,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-traction-sheave",
+   "target": "traction-sheave",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "rotation": [
+      0,
+      0,
+      1718.87
+     ]
+    },
+    {
+     "t": 1,
+     "rotation": [
+      0,
+      0,
+      1718.87
+     ]
+    },
+    {
+     "t": 6,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-deflector-sheave",
+   "target": "deflector-sheave",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "rotation": [
+      0,
+      0,
+      2062.65
+     ]
+    },
+    {
+     "t": 1,
+     "rotation": [
+      0,
+      0,
+      2062.65
+     ]
+    },
+    {
+     "t": 6,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-governor",
+   "target": "governor",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "rotation": [
+      2750.2,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "rotation": [
+      2750.2,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-tension-pulley",
+   "target": "tension-pulley",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "rotation": [
+      2750.2,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "rotation": [
+      2750.2,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 6,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trip-down-brake",
+   "target": "machine-brake",
+   "kind": "sequence",
+   "pivot": [
+    -0.24,
+    11.85,
+    -0.13
+   ],
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 0.6,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 0.9,
+     "scale": [
+      1.04,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 6.1,
+     "scale": [
+      1.04,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 6.4,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 8,
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doors-car-doors",
+   "target": "car-doors",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3,
+     "offset": [
+      -0.45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 5,
+     "offset": [
+      -0.45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 7,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doors-landing-doors-1",
+   "target": "landing-doors-1",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3,
+     "offset": [
+      -0.45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 5,
+     "offset": [
+      -0.45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 7,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doors-door-vane",
+   "target": "door-vane",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3,
+     "offset": [
+      -0.45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 5,
+     "offset": [
+      -0.45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 7,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doors-landing-locks",
+   "target": "landing-locks",
+   "kind": "sequence",
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3,
+     "offset": [
+      -0.45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 5,
+     "offset": [
+      -0.45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 7,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "views": {
+  "assembled": {
+   "camera": {
+    "position": [
+     17.5,
+     10,
+     27.5
+    ],
+    "target": [
+     0,
+     5.9,
+     0
+    ],
+    "fov": 30
+   }
+  },
+  "xray": {
+   "camera": {
+    "position": [
+     17.5,
+     10,
+     27.5
+    ],
+    "target": [
+     0,
+     5.9,
+     0
+    ],
+    "fov": 30
+   }
+  },
+  "exploded": {
+   "camera": {
+    "position": [
+     19,
+     10,
+     29
+    ],
+    "target": [
+     0,
+     5.9,
+     0.4
+    ],
+    "fov": 30
+   }
+  },
+  "cutaway": {
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "offset": 0.02
+  },
+  "cuts": {
+   "doorway": {
+    "normal": [
+     -1,
+     0,
+     0
+    ],
+    "offset": 0.02,
+    "label": {
+     "en": "Doorway section",
+     "zh": "门口剖面"
+    }
+   }
+  },
+  "section": {
+   "plane": "xy"
+  },
+  "cover": {
+   "position": [
+    16.5,
+    9.5,
+    26
+   ],
+   "target": [
+    0,
+    5.9,
+    0
+   ],
+   "fov": 30
+  }
+ },
+ "spec": [
+  {
+   "key": {
+    "en": "Type",
+    "zh": "类型"
+   },
+   "value": {
+    "en": "Traction · machine room",
+    "zh": "曳引式 · 有机房"
+   },
+   "tag": "design"
+  },
+  {
+   "key": {
+    "en": "Load",
+    "zh": "载重"
+   },
+   "value": {
+    "en": "1,000 kg · 13 persons",
+    "zh": "1,000 kg · 13 人"
+   },
+   "tag": "design"
+  },
+  {
+   "key": {
+    "en": "Speed",
+    "zh": "速度"
+   },
+   "value": {
+    "en": "1.75 m/s · 12 floors",
+    "zh": "1.75 m/s · 12 层"
+   },
+   "tag": "design"
+  },
+  {
+   "key": {
+    "en": "Counterweight",
+    "zh": "对重"
+   },
+   "value": {
+    "en": "1,550 kg",
+    "zh": "1,550 kg"
+   },
+   "tag": "design"
+  }
+ ],
+ "telemetry": [
+  {
+   "key": {
+    "en": "Motor",
+    "zh": "电动机"
+   },
+   "unit": "kW",
+   "follow": "motor-kw",
+   "lag": 0,
+   "decimals": 1
+  },
+  {
+   "key": {
+    "en": "Per trip",
+    "zh": "一趟用电"
+   },
+   "unit": "Wh",
+   "follow": "trip-wh",
+   "lag": 0,
+   "decimals": 0
+  },
+  {
+   "key": {
+    "en": "Car minus CW",
+    "zh": "两边相差"
+   },
+   "unit": "kg",
+   "follow": "imbalance-kg",
+   "lag": 0,
+   "decimals": 0
+  },
+  {
+   "key": {
+    "en": "Sent back",
+    "zh": "送回的电"
+   },
+   "unit": "Wh",
+   "follow": "back-wh",
+   "lag": 0,
+   "decimals": 0
+  }
+ ],
+ "presets": [
+  {
+   "id": "hero",
+   "label": {
+    "en": "Hero",
+    "zh": "全景"
+   },
+   "camera": {
+    "position": [
+     17.5,
+     10,
+     27.5
+    ],
+    "target": [
+     0,
+     5.9,
+     0
+    ],
+    "fov": 30
+   }
+  },
+  {
+   "id": "landing",
+   "label": {
+    "en": "Landing",
+    "zh": "候梯厅"
+   },
+   "camera": {
+    "position": [
+     2.6,
+     1.9,
+     7.2
+    ],
+    "target": [
+     0.1,
+     1.25,
+     0.95
+    ],
+    "fov": 32
+   }
+  },
+  {
+   "id": "whole-shaft",
+   "label": {
+    "en": "Shaft",
+    "zh": "井道"
+   },
+   "camera": {
+    "position": [
+     14,
+     8,
+     22
+    ],
+    "target": [
+     -0.2,
+     5.6,
+     0
+    ],
+    "fov": 30
+   },
+   "view": "xray"
+  },
+  {
+   "id": "machine-view",
+   "label": {
+    "en": "Machine",
+    "zh": "机房"
+   },
+   "camera": {
+    "position": [
+     2.4,
+     13.3,
+     4.6
+    ],
+    "target": [
+     -0.35,
+     11.85,
+     -0.2
+    ],
+    "fov": 32
+   },
+   "view": "xray"
+  },
+  {
+   "id": "safety",
+   "label": {
+    "en": "Safety gear",
+    "zh": "安全钳"
+   },
+   "camera": {
+    "position": [
+     1.75,
+     0.15,
+     1.35
+    ],
+    "target": [
+     0.9,
+     -0.26,
+     0.05
+    ],
+    "fov": 30
+   },
+   "view": "xray"
+  },
+  {
+   "id": "doorway-view",
+   "label": {
+    "en": "Doorway",
+    "zh": "门口"
+   },
+   "camera": {
+    "position": [
+     2.9,
+     2.6,
+     3.3
+    ],
+    "target": [
+     -0.1,
+     1.55,
+     0.78
+    ],
+    "fov": 30
+   }
+  }
+ ],
+ "poses": {
+  "car-at-2": {
+   "car-frame": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "car-cabin": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "car-doors": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "door-operator": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "door-vane": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "light-curtain": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "light-beams": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "car-panel": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "safety-gear": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "safety-wedges": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "safety-linkage": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "guide-shoes": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "car-apron": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "load-blocks": {
+    "offset": [
+     0,
+     2.8,
+     0
+    ]
+   },
+   "counterweight": {
+    "offset": [
+     0,
+     -2.8,
+     0
+    ]
+   },
+   "hoist-ropes-car": {
+    "pivot": [
+     0,
+     11.85,
+     0
+    ],
+    "scale": [
+     1,
+     0.689234,
+     1
+    ]
+   },
+   "hoist-ropes-cw": {
+    "pivot": [
+     -1.25,
+     11.42,
+     0
+    ],
+    "scale": [
+     1,
+     2.505376,
+     1
+    ]
+   },
+   "duration": 1.2
+  },
+  "car-at-12": {
+   "car-frame": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "car-cabin": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "car-doors": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "door-operator": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "door-vane": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "light-curtain": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "light-beams": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "car-panel": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "safety-gear": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "safety-wedges": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "safety-linkage": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "guide-shoes": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "car-apron": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "load-blocks": {
+    "offset": [
+     0,
+     7.2,
+     0
+    ]
+   },
+   "counterweight": {
+    "offset": [
+     0,
+     -7.2,
+     0
+    ]
+   },
+   "hoist-ropes-car": {
+    "pivot": [
+     0,
+     11.85,
+     0
+    ],
+    "scale": [
+     1,
+     0.200888,
+     1
+    ]
+   },
+   "hoist-ropes-cw": {
+    "pivot": [
+     -1.25,
+     11.42,
+     0
+    ],
+    "scale": [
+     1,
+     4.870968,
+     1
+    ]
+   },
+   "duration": 1.6
+  },
+  "doors-open-1": {
+   "car-doors": {
+    "offset": [
+     -0.45,
+     0,
+     0
+    ]
+   },
+   "landing-doors-1": {
+    "offset": [
+     -0.45,
+     0,
+     0
+    ]
+   },
+   "door-vane": {
+    "offset": [
+     -0.45,
+     0,
+     0
+    ]
+   },
+   "landing-locks": {
+    "offset": [
+     -0.45,
+     0,
+     0
+    ]
+   },
+   "duration": 1.2
+  },
+  "brake-open": {
+   "machine-brake": {
+    "pivot": [
+     -0.24,
+     11.85,
+     -0.13
+    ],
+    "scale": [
+     1.04,
+     1,
+     1
+    ]
+   },
+   "duration": 0.6
+  },
+  "safety-test": {
+   "governor-jaw": {
+    "pivot": [
+     0.94,
+     11.395,
+     0.34
+    ],
+    "offset": [
+     0,
+     0,
+     -0.0265
+    ]
+   },
+   "safety-wedges": {
+    "offset": [
+     0,
+     0.035,
+     -0.0035
+    ]
+   },
+   "safety-linkage": {
+    "pivot": [
+     0,
+     -0.385,
+     -0.14
+    ],
+    "rotation": [
+     -14.48,
+     0,
+     0
+    ]
+   },
+   "duration": 0.8
+  }
+ },
+ "sim": {
+  "kind": "table",
+  "controls": [
+   {
+    "id": "load",
+    "kind": "step",
+    "values": [
+     0,
+     250,
+     500,
+     750,
+     1000
+    ],
+    "default": 0,
+    "unit": "kg",
+    "label": {
+     "en": "Load in the car",
+     "zh": "轿厢里的载重"
+    }
+   },
+   {
+    "id": "counterweight",
+    "kind": "choice",
+    "default": "with",
+    "label": {
+     "en": "Counterweight",
+     "zh": "对重"
+    },
+    "options": [
+     {
+      "id": "with",
+      "label": {
+       "en": "With",
+       "zh": "有"
+      }
+     },
+     {
+      "id": "without",
+      "label": {
+       "en": "Without",
+       "zh": "没有"
+      }
+     }
+    ]
+   },
+   {
+    "id": "direction",
+    "kind": "choice",
+    "default": "up",
+    "label": {
+     "en": "Trip",
+     "zh": "这一趟"
+    },
+    "options": [
+     {
+      "id": "up",
+      "label": {
+       "en": "Up to floor 12",
+       "zh": "上到 12 楼"
+      }
+     },
+     {
+      "id": "down",
+      "label": {
+       "en": "Down to floor 1",
+       "zh": "下到 1 楼"
+      }
+     }
+    ]
+   },
+   {
+    "id": "car",
+    "kind": "choice",
+    "default": "trip",
+    "label": {
+     "en": "Car",
+     "zh": "轿厢"
+    },
+    "options": [
+     {
+      "id": "trip",
+      "label": {
+       "en": "Travels",
+       "zh": "运行"
+      }
+     },
+     {
+      "id": "floor-1",
+      "label": {
+       "en": "At floor 1",
+       "zh": "停在 1 楼"
+      }
+     },
+     {
+      "id": "floor-2",
+      "label": {
+       "en": "At floor 2",
+       "zh": "停在 2 楼"
+      }
+     },
+     {
+      "id": "floor-12",
+      "label": {
+       "en": "At floor 12",
+       "zh": "停在 12 楼"
+      }
+     },
+     {
+      "id": "doors",
+      "label": {
+       "en": "Doors open and close",
+       "zh": "开门关门"
+      }
+     },
+     {
+      "id": "call",
+      "label": {
+       "en": "Is called to floor 1",
+       "zh": "被叫到 1 楼"
+      }
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "id": "imbalance-kg",
+    "label": {
+     "en": "Car side minus counterweight side",
+     "zh": "轿厢一边减对重一边"
+    },
+    "unit": "kg",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "motor-kw",
+    "label": {
+     "en": "Power the motor takes",
+     "zh": "电动机的功率"
+    },
+    "unit": "kW",
+    "decimals": 1,
+    "tag": "sim"
+   },
+   {
+    "id": "trip-wh",
+    "label": {
+     "en": "Electricity for one trip",
+     "zh": "一趟用的电"
+    },
+    "unit": "Wh",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "back-wh",
+    "label": {
+     "en": "Electricity sent back",
+     "zh": "送回去的电"
+    },
+    "unit": "Wh",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "role",
+    "kind": "state",
+    "label": {
+     "en": "What the motor does",
+     "zh": "电动机在做什么"
+    },
+    "states": {
+     "lifts": {
+      "en": "Lifts the heavier side",
+      "zh": "提起重的一边"
+     },
+     "holds-back": {
+      "en": "Holds back the heavier side",
+      "zh": "拉住重的一边"
+     }
+    }
+   }
+  ],
+  "table": {
+   "experiments": {
+    "balance": {
+     "keys": [
+      "load",
+      "counterweight",
+      "direction"
+     ],
+     "rows": [
+      {
+       "when": {
+        "load": 0,
+        "counterweight": "with",
+        "direction": "up"
+       },
+       "set": {
+        "imbalance-kg": -450,
+        "motor-kw": 0,
+        "trip-wh": 0,
+        "back-wh": 30,
+        "role": "holds-back"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 0,
+        "counterweight": "with",
+        "direction": "down"
+       },
+       "set": {
+        "imbalance-kg": -450,
+        "motor-kw": 9.6,
+        "trip-wh": 47,
+        "back-wh": 0,
+        "role": "lifts"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 0,
+        "counterweight": "without",
+        "direction": "up"
+       },
+       "set": {
+        "imbalance-kg": 1100,
+        "motor-kw": 23.6,
+        "trip-wh": 115,
+        "back-wh": 0,
+        "role": "lifts"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 0,
+        "counterweight": "without",
+        "direction": "down"
+       },
+       "set": {
+        "imbalance-kg": 1100,
+        "motor-kw": 0,
+        "trip-wh": 0,
+        "back-wh": 74,
+        "role": "holds-back"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 250,
+        "counterweight": "with",
+        "direction": "up"
+       },
+       "set": {
+        "imbalance-kg": -200,
+        "motor-kw": 0,
+        "trip-wh": 0,
+        "back-wh": 13,
+        "role": "holds-back"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 250,
+        "counterweight": "with",
+        "direction": "down"
+       },
+       "set": {
+        "imbalance-kg": -200,
+        "motor-kw": 4.3,
+        "trip-wh": 21,
+        "back-wh": 0,
+        "role": "lifts"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 250,
+        "counterweight": "without",
+        "direction": "up"
+       },
+       "set": {
+        "imbalance-kg": 1350,
+        "motor-kw": 28.9,
+        "trip-wh": 141,
+        "back-wh": 0,
+        "role": "lifts"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 250,
+        "counterweight": "without",
+        "direction": "down"
+       },
+       "set": {
+        "imbalance-kg": 1350,
+        "motor-kw": 0,
+        "trip-wh": 0,
+        "back-wh": 91,
+        "role": "holds-back"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 500,
+        "counterweight": "with",
+        "direction": "up"
+       },
+       "set": {
+        "imbalance-kg": 50,
+        "motor-kw": 1.1,
+        "trip-wh": 5,
+        "back-wh": 0,
+        "role": "lifts"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 500,
+        "counterweight": "with",
+        "direction": "down"
+       },
+       "set": {
+        "imbalance-kg": 50,
+        "motor-kw": 0,
+        "trip-wh": 0,
+        "back-wh": 3,
+        "role": "holds-back"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 500,
+        "counterweight": "without",
+        "direction": "up"
+       },
+       "set": {
+        "imbalance-kg": 1600,
+        "motor-kw": 34.3,
+        "trip-wh": 168,
+        "back-wh": 0,
+        "role": "lifts"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 500,
+        "counterweight": "without",
+        "direction": "down"
+       },
+       "set": {
+        "imbalance-kg": 1600,
+        "motor-kw": 0,
+        "trip-wh": 0,
+        "back-wh": 107,
+        "role": "holds-back"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 750,
+        "counterweight": "with",
+        "direction": "up"
+       },
+       "set": {
+        "imbalance-kg": 300,
+        "motor-kw": 6.4,
+        "trip-wh": 31,
+        "back-wh": 0,
+        "role": "lifts"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 750,
+        "counterweight": "with",
+        "direction": "down"
+       },
+       "set": {
+        "imbalance-kg": 300,
+        "motor-kw": 0,
+        "trip-wh": 0,
+        "back-wh": 20,
+        "role": "holds-back"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 750,
+        "counterweight": "without",
+        "direction": "up"
+       },
+       "set": {
+        "imbalance-kg": 1850,
+        "motor-kw": 39.7,
+        "trip-wh": 194,
+        "back-wh": 0,
+        "role": "lifts"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 750,
+        "counterweight": "without",
+        "direction": "down"
+       },
+       "set": {
+        "imbalance-kg": 1850,
+        "motor-kw": 0,
+        "trip-wh": 0,
+        "back-wh": 124,
+        "role": "holds-back"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 1000,
+        "counterweight": "with",
+        "direction": "up"
+       },
+       "set": {
+        "imbalance-kg": 550,
+        "motor-kw": 11.8,
+        "trip-wh": 58,
+        "back-wh": 0,
+        "role": "lifts"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 1000,
+        "counterweight": "with",
+        "direction": "down"
+       },
+       "set": {
+        "imbalance-kg": 550,
+        "motor-kw": 0,
+        "trip-wh": 0,
+        "back-wh": 37,
+        "role": "holds-back"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 1000,
+        "counterweight": "without",
+        "direction": "up"
+       },
+       "set": {
+        "imbalance-kg": 2100,
+        "motor-kw": 45,
+        "trip-wh": 220,
+        "back-wh": 0,
+        "role": "lifts"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "load": 1000,
+        "counterweight": "without",
+        "direction": "down"
+       },
+       "set": {
+        "imbalance-kg": 2100,
+        "motor-kw": 0,
+        "trip-wh": 0,
+        "back-wh": 141,
+        "role": "holds-back"
+       },
+       "source": [
+        "S1"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "bind": [
+   {
+    "control": "car",
+    "part": [
+     "car-frame",
+     "car-cabin",
+     "car-doors",
+     "door-operator",
+     "door-vane",
+     "light-curtain",
+     "light-beams",
+     "car-panel",
+     "safety-gear",
+     "safety-wedges",
+     "safety-linkage",
+     "guide-shoes",
+     "car-apron",
+     "load-blocks",
+     "counterweight",
+     "hoist-ropes-car",
+     "hoist-ropes-cw"
+    ],
+    "pose": {
+     "floor-1": null,
+     "floor-2": "car-at-2",
+     "floor-12": "car-at-12",
+     "call": "car-at-12"
+    }
+   },
+   {
+    "control": "load",
+    "part": "load-blocks",
+    "count": {
+     "per": 250
+    }
+   },
+   {
+    "control": "counterweight",
+    "part": [
+     "counterweight",
+     "hoist-ropes-cw"
+    ],
+    "visible": {
+     "eq": "with"
+    }
+   },
+   {
+    "output": "role",
+    "flow": "power-in",
+    "visible": {
+     "eq": "lifts"
+    }
+   },
+   {
+    "output": "role",
+    "flow": "power-back",
+    "visible": {
+     "eq": "holds-back"
+    }
+   },
+   {
+    "control": "car",
+    "flow": [
+     "power-in",
+     "power-back",
+     "machine-heat"
+    ],
+    "visible": {
+     "eq": "trip"
+    }
+   },
+   {
+    "control": "car",
+    "flow": "call-signal",
+    "visible": {
+     "eq": "call"
+    }
+   },
+   {
+    "control": "car",
+    "animation": [
+     "trip-up-car-frame",
+     "trip-up-car-cabin",
+     "trip-up-car-doors",
+     "trip-up-door-operator",
+     "trip-up-door-vane",
+     "trip-up-light-curtain",
+     "trip-up-light-beams",
+     "trip-up-car-panel",
+     "trip-up-safety-gear",
+     "trip-up-safety-wedges",
+     "trip-up-safety-linkage",
+     "trip-up-guide-shoes",
+     "trip-up-car-apron",
+     "trip-up-load-blocks",
+     "trip-up-counterweight",
+     "trip-up-hoist-ropes-car",
+     "trip-up-hoist-ropes-cw",
+     "trip-up-traction-sheave",
+     "trip-up-deflector-sheave",
+     "trip-up-governor",
+     "trip-up-tension-pulley",
+     "trip-up-brake",
+     "trip-down-car-frame",
+     "trip-down-car-cabin",
+     "trip-down-car-doors",
+     "trip-down-door-operator",
+     "trip-down-door-vane",
+     "trip-down-light-curtain",
+     "trip-down-light-beams",
+     "trip-down-car-panel",
+     "trip-down-safety-gear",
+     "trip-down-safety-wedges",
+     "trip-down-safety-linkage",
+     "trip-down-guide-shoes",
+     "trip-down-car-apron",
+     "trip-down-load-blocks",
+     "trip-down-counterweight",
+     "trip-down-hoist-ropes-car",
+     "trip-down-hoist-ropes-cw",
+     "trip-down-traction-sheave",
+     "trip-down-deflector-sheave",
+     "trip-down-governor",
+     "trip-down-tension-pulley",
+     "trip-down-brake"
+    ],
+    "enabled": {
+     "eq": "trip"
+    }
+   },
+   {
+    "control": "direction",
+    "animation": [
+     "trip-up-car-frame",
+     "trip-up-car-cabin",
+     "trip-up-car-doors",
+     "trip-up-door-operator",
+     "trip-up-door-vane",
+     "trip-up-light-curtain",
+     "trip-up-light-beams",
+     "trip-up-car-panel",
+     "trip-up-safety-gear",
+     "trip-up-safety-wedges",
+     "trip-up-safety-linkage",
+     "trip-up-guide-shoes",
+     "trip-up-car-apron",
+     "trip-up-load-blocks",
+     "trip-up-counterweight",
+     "trip-up-hoist-ropes-car",
+     "trip-up-hoist-ropes-cw",
+     "trip-up-traction-sheave",
+     "trip-up-deflector-sheave",
+     "trip-up-governor",
+     "trip-up-tension-pulley",
+     "trip-up-brake"
+    ],
+    "enabled": {
+     "eq": "up"
+    }
+   },
+   {
+    "control": "direction",
+    "animation": [
+     "trip-down-car-frame",
+     "trip-down-car-cabin",
+     "trip-down-car-doors",
+     "trip-down-door-operator",
+     "trip-down-door-vane",
+     "trip-down-light-curtain",
+     "trip-down-light-beams",
+     "trip-down-car-panel",
+     "trip-down-safety-gear",
+     "trip-down-safety-wedges",
+     "trip-down-safety-linkage",
+     "trip-down-guide-shoes",
+     "trip-down-car-apron",
+     "trip-down-load-blocks",
+     "trip-down-counterweight",
+     "trip-down-hoist-ropes-car",
+     "trip-down-hoist-ropes-cw",
+     "trip-down-traction-sheave",
+     "trip-down-deflector-sheave",
+     "trip-down-governor",
+     "trip-down-tension-pulley",
+     "trip-down-brake"
+    ],
+    "enabled": {
+     "eq": "down"
+    }
+   },
+   {
+    "control": "car",
+    "animation": [
+     "doors-car-doors",
+     "doors-landing-doors-1",
+     "doors-door-vane",
+     "doors-landing-locks"
+    ],
+    "enabled": {
+     "eq": "doors"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,240 @@
+{
+  "terms": [
+    {
+      "id": "lift-car",
+      "term": {
+        "en": "Lift car",
+        "zh": "轿厢"
+      },
+      "definition": {
+        "en": "The box that people stand in. It sits in a steel frame that hangs on the ropes.",
+        "zh": "乘客站的箱子，放在一个挂在钢丝绳上的钢框里。"
+      },
+      "see": [
+        "counterweight"
+      ]
+    },
+    {
+      "id": "lift-shaft",
+      "term": {
+        "en": "Lift shaft",
+        "zh": "井道"
+      },
+      "definition": {
+        "en": "The tall, closed space that the car and the counterweight move up and down in.",
+        "zh": "轿厢和对重上下走的竖直空间，四面封闭。"
+      },
+      "see": [
+        "lift-car"
+      ]
+    },
+    {
+      "id": "machine-room",
+      "term": {
+        "en": "Machine room",
+        "zh": "机房"
+      },
+      "definition": {
+        "en": "The room above the shaft that holds the motor, the governor and the controller.",
+        "zh": "井道顶上的房间，放着电动机、限速器和控制柜。"
+      },
+      "see": [
+        "lift-shaft"
+      ]
+    },
+    {
+      "id": "counterweight",
+      "term": {
+        "en": "Counterweight",
+        "zh": "对重"
+      },
+      "definition": {
+        "en": "A stack of heavy blocks on the other end of the car's ropes. It balances the car and part of its load.",
+        "zh": "挂在钢丝绳另一头的一叠重块，用来平衡轿厢和一部分载重。"
+      },
+      "see": [
+        "lift-car"
+      ]
+    },
+    {
+      "id": "traction-sheave",
+      "term": {
+        "en": "Traction sheave",
+        "zh": "曳引轮"
+      },
+      "definition": {
+        "en": "A wheel with grooves, turned by the motor. The ropes lie in the grooves and move with the wheel.",
+        "zh": "由电动机带动、带槽的轮子。钢丝绳搭在槽里，跟着轮子走。"
+      },
+      "see": [
+        "traction"
+      ]
+    },
+    {
+      "id": "traction",
+      "term": {
+        "en": "Traction",
+        "zh": "曳引"
+      },
+      "definition": {
+        "en": "Moving the ropes by friction between the ropes and the grooves of a turning wheel.",
+        "zh": "靠绳和轮槽之间的摩擦，让转动的轮子带着绳走。"
+      },
+      "see": [
+        "traction-sheave"
+      ]
+    },
+    {
+      "id": "regenerative-drive",
+      "term": {
+        "en": "Regenerative drive",
+        "zh": "能量回馈"
+      },
+      "definition": {
+        "en": "A way of using the motor as a generator while the heavier side goes down, so that some electricity is sent back.",
+        "zh": "重的一边往下走时，让电动机当发电机用，把一部分电送回去。"
+      },
+      "see": [
+        "counterweight"
+      ]
+    },
+    {
+      "id": "brake",
+      "term": {
+        "en": "Brake",
+        "zh": "制动器"
+      },
+      "definition": {
+        "en": "The part that holds the sheave still. Springs press it shut and electricity opens it.",
+        "zh": "让曳引轮停住的装置：弹簧把它压紧，通电才松开。"
+      },
+      "see": [
+        "traction-sheave"
+      ]
+    },
+    {
+      "id": "overspeed-governor",
+      "term": {
+        "en": "Overspeed governor",
+        "zh": "限速器"
+      },
+      "definition": {
+        "en": "A wheel that turns with the car's movement and grips its own rope if the car goes too fast.",
+        "zh": "跟着轿厢转的轮子；轿厢走得太快，它就卡住自己的那根绳。"
+      },
+      "see": [
+        "safety-gear"
+      ]
+    },
+    {
+      "id": "safety-gear",
+      "term": {
+        "en": "Safety gear",
+        "zh": "安全钳"
+      },
+      "definition": {
+        "en": "Wedges under the car that can grip the guide rails, stop the car and hold it there.",
+        "zh": "轿厢下面的楔块装置，能夹住导轨，让轿厢停下并停在原处。"
+      },
+      "see": [
+        "overspeed-governor"
+      ]
+    },
+    {
+      "id": "buffer",
+      "term": {
+        "en": "Buffer",
+        "zh": "缓冲器"
+      },
+      "definition": {
+        "en": "A cushion in the pit that would slow the car or the counterweight if it went past its lowest stop.",
+        "zh": "底坑里的缓冲装置；轿厢或对重万一越过最低位置，由它让它们慢下来。"
+      },
+      "see": [
+        "safety-gear"
+      ]
+    },
+    {
+      "id": "landing-door",
+      "term": {
+        "en": "Landing door",
+        "zh": "层门"
+      },
+      "definition": {
+        "en": "The door on each floor that closes off the shaft. The car's doors open it.",
+        "zh": "每一层挡住井道的门，由轿厢的门带着打开。"
+      },
+      "see": [
+        "door-interlock"
+      ]
+    },
+    {
+      "id": "door-interlock",
+      "term": {
+        "en": "Door interlock",
+        "zh": "门锁"
+      },
+      "definition": {
+        "en": "A lock with an electric contact. The lift can move only when every landing door is locked.",
+        "zh": "带电触点的锁。每一道层门都锁好，电梯才能走。"
+      },
+      "see": [
+        "landing-door"
+      ]
+    },
+    {
+      "id": "light-curtain",
+      "term": {
+        "en": "Light curtain",
+        "zh": "光幕"
+      },
+      "definition": {
+        "en": "A row of invisible infrared beams across the doorway. Blocking one makes the doors open again.",
+        "zh": "横过门口的一排看不见的红外光束，挡住一束，门就重新打开。"
+      },
+      "see": [
+        "landing-door"
+      ]
+    },
+    {
+      "id": "controller",
+      "term": {
+        "en": "Controller",
+        "zh": "控制器"
+      },
+      "definition": {
+        "en": "The computer that decides where the car goes, how fast it moves and where it stops.",
+        "zh": "决定轿厢往哪走、走多快、在哪停的计算机。"
+      },
+      "see": [
+        "machine-room"
+      ]
+    },
+    {
+      "id": "automatic-rescue-device",
+      "term": {
+        "en": "Automatic rescue device",
+        "zh": "自动救援装置"
+      },
+      "definition": {
+        "en": "A unit with batteries that takes the car to a nearby floor and opens the doors when the power fails.",
+        "zh": "带电池的装置；停电时把轿厢送到附近的楼层，把门打开。"
+      },
+      "see": [
+        "controller",
+        "brake"
+      ]
+    },
+    {
+      "id": "permit-to-operate",
+      "term": {
+        "en": "Permit to Operate",
+        "zh": "运营许可证"
+      },
+      "definition": {
+        "en": "The permit from Singapore's Building and Construction Authority that a lift needs before people may use it.",
+        "zh": "新加坡建设局发出的许可证，电梯有了它才可以给人使用。"
+      }
+    }
+  ]
+}
