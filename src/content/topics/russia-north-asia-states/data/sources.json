@@ -195,14 +195,10 @@
     {
       "id": "S4",
       "text": {
-        "en": "'Birch bark manuscript', Wikipedia (English), read 11 December 2026, citing Jos Schaeken, Voices on Birchbark (2018), pp. 19–20: as of 2018, 1,113 birch-bark documents had been found in Novgorod and 1,222 in twelve cities in all; the first was found in Novgorod on 26 July 1951; letter no. 202 holds the spelling exercises and drawings of a boy named Onfim, about six or seven years old.",
-        "zh": "维基百科（英文）“桦树皮文书”条，2026 年 12 月 11 日读取，引 Jos Schaeken《桦树皮上的声音》（2018）第 19–20 页：截至 2018 年，诺夫哥罗德出土桦树皮文书 1,113 件，12 座城市共 1,222 件；第一件 1951 年 7 月 26 日在诺夫哥罗德出土；第 202 号文书上有一个叫翁菲姆的男孩的拼写练习和图画，他大约六七岁。"
+        "en": "The Old Russian Birchbark (gramoty.ru), database of the birch-bark letters: 1,319 letters from 13 towns, 1,203 of them from Novgorod (counted on 28 December 2026); excavated there since 1951; written from the 11th to the 15th century. Letter no. 199, from the 1240s–1250s, holds the alphabet, syllables and a drawing by the boy Onfim.",
+        "zh": "“古罗斯桦树皮文书”数据库（gramoty.ru）：收录 13 座城市的 1,319 件文书，其中诺夫哥罗德 1,203 件（2026 年 12 月 28 日统计）；1951 年起在当地发掘；写于 11 至 15 世纪。第 199 号文书属于 1240 至 1250 年代，上面有男孩翁菲姆写的字母表、音节和一幅画。"
       },
-      "url": "https://en.wikipedia.org/wiki/Birch_bark_manuscript",
-      "note": {
-        "en": "Wikipedia only; Schaeken's book was not read.",
-        "zh": "只读到维基百科；Schaeken 原书未读。"
-      }
+      "url": "https://www.gramoty.ru/birchbark/document/list/"
     },
     {
       "id": "S5",
@@ -384,8 +380,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Yasak",
       "note": {
-        "en": "Wikipedia only.",
-        "zh": "只读到维基百科。"
+        "en": "Wikipedia, now used only for the count of tribute books; hostages, the oath and the furs are in Richards [S13].",
+        "zh": "维基百科，现在只用于实物税册的数目；人质、宣誓和毛皮见理查兹 [S13]。"
       }
     },
     {
@@ -1336,8 +1332,8 @@
       },
       "url": "http://countrystudies.us/russia/92.htm",
       "note": {
-        "en": "Read 11 December 2026 (countrystudies.us mirror). It gives years only; days come from the other sources cited with each event.",
-        "zh": "2026 年 12 月 11 日阅读（countrystudies.us 转载）。只给年份，具体日期见各事件所注的其他来源。"
+        "en": "Read 11 December 2026 (countrystudies.us mirror). It gives years only; days come from the other sources cited with each event. Also read for 1547, 1556, 1613, 1917, 1918, 1921, 1940 and 1985.",
+        "zh": "2026 年 12 月 11 日阅读（countrystudies.us 转载）。只给年份，具体日期见各事件所注的其他来源。另用于核对 1547、1556、1613、1917、1918、1921、1940 和 1985 年的条目。"
       }
     },
     {
@@ -1951,6 +1947,414 @@
         "en": "An estimate higher than the police's own total of 681,692.",
         "zh": "高于秘密警察自己统计的 681,692 人。"
       }
+    },
+    {
+      "id": "S1702",
+      "text": {
+        "en": "Christina Franken, Hendrik Rohland, Ulambayar Erdenebat, Mendbazar Oyuntulga and Bat-Ochir Dejidmaa, 'Water for the Khan: Unveiling the Hidden Well of Karabalgasun', Mongolian Journal of Anthropology, Archaeology and Ethnology 15 (2026), pp. 48–57: the Uyghur capital, founded in 745 and destroyed by the Yenisei Kyrgyz in 840, stretched over about 44 km² and was a hub of the Silk Road trade; its walled imperial city holds the remains of large temple buildings.",
+        "zh": "Christina Franken 等，《可汗的水：哈拉巴拉嘎斯隐藏的水井》，《蒙古人类学、考古学与民族学学刊》第 15 卷（2026），第 48—57 页：回鹘都城建于 745 年，840 年被叶尼塞黠戛斯人摧毁；全城约 44 平方公里，是丝绸之路贸易的枢纽；有围墙的皇城里留有大型庙宇的遗迹。"
+      },
+      "url": "https://journal.num.edu.mn/MJAAE/article/download/11040/9559/22848"
+    },
+    {
+      "id": "S1703",
+      "text": {
+        "en": "Michael C. Brose, 'The Medieval Uyghurs of the 8th through 14th Centuries', Oxford Research Encyclopedia of Asian History (2017), author's copy in the Indiana University repository: the Uyghur capital on the Orkhon; the royal clan converted to Manichaeism after a qaghan brought Manichaean monks back from China.",
+        "zh": "Michael C. Brose，《8 至 14 世纪的中世纪回鹘人》，《牛津亚洲史研究百科》（2017），印第安纳大学机构库作者存档：鄂尔浑河边的回鹘都城；一位可汗从中国带回摩尼教僧人之后，王族改信摩尼教。"
+      },
+      "url": "https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/79fa8118-faa6-40a5-a183-8ad3f0ea7101/content"
+    },
+    {
+      "id": "S1704",
+      "text": {
+        "en": "'Byzantine Empire', Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies): the Rus' besieged Constantinople in 860.",
+        "zh": "《拜占庭帝国》，乌克兰网络百科全书（加拿大乌克兰研究所）：860 年，罗斯人围攻君士坦丁堡。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CB%5CY%5CByzantineEmpire.htm",
+      "note": {
+        "en": "It confirms the attack and the year; it does not give the day or describe the sermons of Photius.",
+        "zh": "证实进攻一事和年份；没有给出日期，也没有讲佛提乌的布道。"
+      }
+    },
+    {
+      "id": "S1705",
+      "text": {
+        "en": "'Liubech congress of princes', Internet Encyclopedia of Ukraine: six princes met in 1097; each prince was to keep the lands ruled by his father, which turned the state into a group of independent states.",
+        "zh": "《柳别奇王公会议》，乌克兰网络百科全书：1097 年，六位王公开会，约定各自保有父亲统治过的土地，国家由此变成一批各自独立的公国。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CL%5CI%5CLiubechCongressofPrinces.htm"
+    },
+    {
+      "id": "S1706",
+      "text": {
+        "en": "'Ivan', Encyclopaedia Britannica, 11th edition (1911), Wikisource: Novgorod surrendered to Ivan III on 14 January 1478 and its leading families were later removed; the two armies faced each other on the Ugra until 11 November 1480; Ivan IV was crowned tsar on 16 January 1547 and collapsed and died on 18 March 1584 (Old Style).",
+        "zh": "《伊凡》，《不列颠百科全书》第 11 版（1911），维基文库：1478 年 1 月 14 日，诺夫哥罗德向伊凡三世投降，名门大族后来被迁走；两军在乌格拉河对峙到 1480 年 11 月 11 日；伊凡四世 1547 年 1 月 16 日加冕为沙皇，1584 年 3 月 18 日（旧历）病倒去世。"
+      },
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ivan",
+      "note": {
+        "en": "An old encyclopaedia, used here for dates and events only.",
+        "zh": "旧百科全书，这里只用来核对日期和事件。"
+      }
+    },
+    {
+      "id": "S1707",
+      "text": {
+        "en": "'Lublin, Union of', Internet Encyclopedia of Ukraine: signed on 1 July 1569; one state with a common elected monarch and a common diet; the Polish crown obtained Ukrainian territories from Lithuania.",
+        "zh": "《卢布林联合》，乌克兰网络百科全书：1569 年 7 月 1 日签署；两国合为一国，共同选举君主，共有一个议会；波兰王国从立陶宛得到乌克兰的土地。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CL%5CU%5CLublinUnionof.htm"
+    },
+    {
+      "id": "S1708",
+      "text": {
+        "en": "Library of Congress, Country Studies: Russia, 'Early Imperial Russia': Peter took Azov in 1696 after a first failure and returned it in 1711; he built St Petersburg from 1703 on land newly conquered from Sweden; Poltava, 1709; by the Treaty of Nystad (1721) Russia kept Livonia, Estonia and Ingria.",
+        "zh": "美国国会图书馆“国别研究”·俄罗斯，《帝国早期的俄国》：彼得第一次失败后，于 1696 年攻下亚速，1711 年归还；1703 年起，他在刚从瑞典夺来的土地上修建圣彼得堡；1709 年波尔塔瓦之战；《尼什塔特和约》（1721）让俄国保有利沃尼亚、爱沙尼亚和英格利亚。"
+      },
+      "url": "https://countrystudies.us/russia/4.htm"
+    },
+    {
+      "id": "S1709",
+      "text": {
+        "en": "EBSCO Research Starters, 'Founding of St. Petersburg': founded on 27 May 1703 with the Peter and Paul Fortress on the Neva; named the new capital by 1712; many labourers died.",
+        "zh": "EBSCO Research Starters，《圣彼得堡的建立》：1703 年 5 月 27 日，城市随涅瓦河上的彼得保罗要塞而建立；到 1712 年成为新首都；许多劳工死去。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/founding-st-petersburg"
+    },
+    {
+      "id": "S1710",
+      "text": {
+        "en": "'Mazepa, Ivan', Internet Encyclopedia of Ukraine: Mazepa and Charles XII were defeated at Poltava on 8 July 1709.",
+        "zh": "《马泽帕》，乌克兰网络百科全书：1709 年 7 月 8 日，马泽帕与查理十二世在波尔塔瓦战败。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CA%5CMazepaIvan.htm"
+    },
+    {
+      "id": "S1711",
+      "text": {
+        "en": "EBSCO Research Starters, 'Pugachev's Revolt': 1773–1775; Cossacks, Bashkirs, runaway serfs and workers of the Ural mines and factories followed Pugachev, who claimed to be Peter III.",
+        "zh": "EBSCO Research Starters，《普加乔夫起义》：1773—1775 年；哥萨克、巴什基尔人、逃亡农奴以及乌拉尔矿山和工厂的工人跟随自称彼得三世的普加乔夫。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/pugachevs-revolt"
+    },
+    {
+      "id": "S1712",
+      "text": {
+        "en": "'Zaporozhian Sich', Internet Encyclopedia of Ukraine: the last Sich was destroyed by a Russian army on 15–16 June 1775, in the reign of Catherine II.",
+        "zh": "《扎波罗热塞契》，乌克兰网络百科全书：叶卡捷琳娜二世在位时，1775 年 6 月 15 日至 16 日，俄军摧毁了最后一座塞契。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CZ%5CA%5CZaporozhianSich.htm"
+    },
+    {
+      "id": "S1713",
+      "text": {
+        "en": "Treaty of Georgievsk, signed on 24 July 1783 (Old Style; 4 August), English text, Wikisource: the kingdom of Kartli and Kakheti comes under the protection of the Russian Empire.",
+        "zh": "《格奥尔吉耶夫斯克条约》，1783 年 7 月 24 日（旧历；新历 8 月 4 日）签署，英文文本，维基文库：卡特利—卡赫季王国受俄罗斯帝国保护。"
+      },
+      "url": "https://en.wikisource.org/wiki/Treaty_of_Georgievsk"
+    },
+    {
+      "id": "S1714",
+      "text": {
+        "en": "Edward P. Keleher, revised by Carl Rollyson, 'Partitioning of Poland', EBSCO Research Starters: the partitions of 1772, 1793 and 1795 by Russia, Prussia and Austria.",
+        "zh": "爱德华·P. 凯莱赫著、卡尔·罗利森修订，《瓜分波兰》，EBSCO Research Starters：俄、普、奥在 1772、1793 和 1795 年瓜分波兰。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/partitioning-poland"
+    },
+    {
+      "id": "S1715",
+      "text": {
+        "en": "Library of Congress, Country Studies: Georgia, 'Within the Russian Empire': in 1801 Alexander I abolished the kingdom of Kartli-Kakheti and the heir was forced to abdicate.",
+        "zh": "美国国会图书馆“国别研究”·格鲁吉亚，《在俄罗斯帝国之内》：1801 年，亚历山大一世废除卡特利—卡赫季王国，王位继承人被迫退位。"
+      },
+      "url": "https://countrystudies.us/georgia/5.htm"
+    },
+    {
+      "id": "S1716",
+      "text": {
+        "en": "Treaty of Turkmenchay (1828), English translation, the Republic of Azerbaijan's portal azerbaijan.az: Article III hands Russia the khanates of Erivan and Nakhchivan on both sides of the Aras.",
+        "zh": "《土库曼恰伊条约》（1828 年）英译本，阿塞拜疆共和国门户网站 azerbaijan.az：第三条把阿拉斯河两岸的埃里温汗国和纳希切万汗国交给俄国。"
+      },
+      "url": "https://azerbaijan.az/portal/History/HistDocs/Qarabag/en/03.pdf",
+      "note": {
+        "en": "A government portal’s own translation, used only for Article III.",
+        "zh": "政府门户网站自己的译文，只用第三条。"
+      }
+    },
+    {
+      "id": "S1717",
+      "text": {
+        "en": "'Persia', Encyclopaedia Britannica, 11th edition (1911), Wikisource: the frontier from Mount Ararat to Astara was defined by the treaty of Turkmanchai of 22 February 1828.",
+        "zh": "《波斯》，《不列颠百科全书》第 11 版（1911），维基文库：从亚拉腊山到阿斯塔拉的边界由 1828 年 2 月 22 日的《土库曼恰伊条约》划定。"
+      },
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Persia"
+    },
+    {
+      "id": "S1718",
+      "text": {
+        "en": "'Daghestan', Encyclopaedia Britannica, 11th edition (1911), Wikisource: Shamil made his last stand at the mountain fastness of Gunib in 1859.",
+        "zh": "《达吉斯坦》，《不列颠百科全书》第 11 版（1911），维基文库：1859 年，沙米尔在古尼布山寨作最后的抵抗。"
+      },
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Daghestan"
+    },
+    {
+      "id": "S1719",
+      "text": {
+        "en": "'Shamyl', Encyclopaedia Britannica, 11th edition (1911), Wikisource: he led the mountain peoples against Russia for twenty-five years, 1834–1859.",
+        "zh": "《沙米尔》，《不列颠百科全书》第 11 版（1911），维基文库：1834 至 1859 年，他领导山地各民族抗俄二十五年。"
+      },
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Shamyl"
+    },
+    {
+      "id": "S1720",
+      "text": {
+        "en": "'Vladivostok', Encyclopaedia Britannica, 11th edition (1911), Wikisource: the town on the Golden Horn was founded in 1860–1861.",
+        "zh": "《符拉迪沃斯托克》，《不列颠百科全书》第 11 版（1911），维基文库：金角湾边的这座城市建于 1860—1861 年。"
+      },
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Vladivostok"
+    },
+    {
+      "id": "S1721",
+      "text": {
+        "en": "'Port Arthur (Manchuria)', Encyclopaedia Britannica, 11th edition (1911), Wikisource: leased to Russia in 1898 together with Talienwan; a railway joined it to Mukden and the Trans-Siberian line; the lease passed to Japan in 1905.",
+        "zh": "《旅顺口》，《不列颠百科全书》第 11 版（1911），维基文库：1898 年，旅顺与大连湾一同租给俄国；有铁路通往奉天，与西伯利亚铁路相接；1905 年租约转给日本。"
+      },
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Port_Arthur_(Manchuria)"
+    },
+    {
+      "id": "S1722",
+      "text": {
+        "en": "EBSCO Research Starters, 'Bloody Sunday': on 22 January 1905 soldiers fired on a peaceful workers' march in St Petersburg; the tsar later granted a representative assembly, the Duma.",
+        "zh": "EBSCO Research Starters，《流血星期日》：1905 年 1 月 22 日，军队在圣彼得堡向和平游行的工人开枪；沙皇后来同意设立代议机构杜马。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/bloody-sunday"
+    },
+    {
+      "id": "S1723",
+      "text": {
+        "en": "EBSCO Research Starters, 'Battle of Tsushima': 27–29 May 1905; the Japanese fleet under Tōgō defeated squadrons sent from Russia's Baltic Fleet.",
+        "zh": "EBSCO Research Starters，《对马海战》：1905 年 5 月 27 日至 29 日，东乡平八郎率领的日本舰队击败俄国波罗的海舰队派来的分舰队。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/battle-tsushima"
+    },
+    {
+      "id": "S1724",
+      "text": {
+        "en": "US Department of State, Office of the Historian, 'The Treaty of Portsmouth and the Russo-Japanese War, 1904–1905': signed in September 1905, the treaty ceded the southern half of Sakhalin to Japan.",
+        "zh": "美国国务院历史学家办公室，《朴次茅斯条约与日俄战争（1904—1905）》：1905 年 9 月签署，把库页岛南半部割给日本。"
+      },
+      "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty"
+    },
+    {
+      "id": "S1725",
+      "text": {
+        "en": "Library of Congress, Country Studies: Russia, 'Revolutions and Civil War': the Bolsheviks overthrew the Provisional Government on 7 November 1917; the Treaty of Brest-Litovsk of 3 March 1918 gave up Poland, the Baltic lands, Finland and Ukraine; the Red Terror followed the attempt on Lenin's life in August 1918, and both Reds and Whites murdered and executed opponents.",
+        "zh": "美国国会图书馆“国别研究”·俄罗斯，《革命与内战》：1917 年 11 月 7 日，布尔什维克推翻临时政府；1918 年 3 月 3 日的《布列斯特—立陶夫斯克条约》放弃波兰、波罗的海地区、芬兰和乌克兰；1918 年 8 月列宁遇刺后开始红色恐怖，红白双方都杀害、处决对手。"
+      },
+      "url": "https://countrystudies.us/russia/8.htm"
+    },
+    {
+      "id": "S1726",
+      "text": {
+        "en": "'Ukrainian National Republic', Internet Encyclopedia of Ukraine: full independence was declared in the Fourth Universal of 25 January 1918, back-dated to 22 January.",
+        "zh": "《乌克兰人民共和国》，乌克兰网络百科全书：1918 年 1 月 25 日的《第四次宣言》宣布完全独立，日期倒签为 1 月 22 日。"
+      },
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CU%5CK%5CUkrainianNationalRepublic.htm"
+    },
+    {
+      "id": "S1727",
+      "text": {
+        "en": "EBSCO Research Starters, 'Russian Civil War': fighting broke out in Siberia in 1918 between Soviet troops and the Czechoslovak Legion of former prisoners of war; Kolchak, the White 'supreme ruler', advanced towards the Volga until the Red Army drove him back in April 1919.",
+        "zh": "EBSCO Research Starters，《俄国内战》：1918 年，苏维埃军队与由战俘组成的捷克斯洛伐克军团在西伯利亚交战；白军“最高执政”高尔察克向伏尔加河推进，1919 年 4 月被红军击退。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/russian-civil-war"
+    },
+    {
+      "id": "S1728",
+      "text": {
+        "en": "'Resolution on Red Terror', 5 September 1918, Seventeen Moments in Soviet History (Michigan State University): class enemies are to be isolated in concentration camps, and everyone linked to White Guard organisations, plots and rebellions is liable to be shot.",
+        "zh": "《关于红色恐怖的决议》，1918 年 9 月 5 日，“苏联历史的十七个瞬间”（密歇根州立大学）：把阶级敌人关进集中营隔离；凡与白卫组织、阴谋和叛乱有牵连的人一律可以枪决。"
+      },
+      "url": "https://soviethistory.msu.edu/1917/state-security/state-security-texts/resolution-on-red-terror/"
+    },
+    {
+      "id": "S1729",
+      "text": {
+        "en": "'Order for Intensified Red Terror', September 1918, Seventeen Moments in Soviet History (Michigan State University): the Commissar for Internal Affairs orders hostages to be taken from the bourgeoisie and the officers, and mass shootings at the first sign of resistance.",
+        "zh": "《关于加强红色恐怖的命令》，1918 年 9 月，“苏联历史的十七个瞬间”（密歇根州立大学）：内务人民委员下令从资产阶级和军官中扣押人质，一有反抗迹象就大规模枪决。"
+      },
+      "url": "https://soviethistory.msu.edu/1917/state-security/state-security-texts/order-for-intensified-red-terror/"
+    },
+    {
+      "id": "S1730",
+      "text": {
+        "en": "Papers Relating to the Foreign Relations of the United States, 1918, Russia, volume II, document 531 and chapter contents: the establishment of Kolchak at Omsk, 18 November 1918.",
+        "zh": "《美国对外关系文件集》，1918 年，俄国，第二卷，第 531 号文件及章目：1918 年 11 月 18 日，高尔察克在鄂木斯克掌权。"
+      },
+      "url": "https://history.state.gov/historicaldocuments/frus1918Russiav02/d531",
+      "note": {
+        "en": "Neither source read describes his end at Irkutsk.",
+        "zh": "已读的两个来源都没有讲到他在伊尔库茨克的结局。"
+      }
+    },
+    {
+      "id": "S1731",
+      "text": {
+        "en": "Library of Congress, Country Studies: Georgia, 'The Interwar Years': in 1921 the Red Army invaded Georgia and forced its Menshevik leader to flee.",
+        "zh": "美国国会图书馆“国别研究”·格鲁吉亚，《两次大战之间》：1921 年，红军入侵格鲁吉亚，孟什维克领导人被迫出逃。"
+      },
+      "url": "https://countrystudies.us/georgia/9.htm"
+    },
+    {
+      "id": "S1732",
+      "text": {
+        "en": "Library of Congress, Country Studies: Poland, on the war of 1919–1921: the peace signed at Riga split the disputed territory in Belarus and Ukraine between Poland and Soviet Russia.",
+        "zh": "美国国会图书馆“国别研究”·波兰，关于 1919—1921 年战争的章节：在里加签订的和约让波兰与苏俄分割了白俄罗斯和乌克兰的争议土地。"
+      },
+      "url": "https://countrystudies.us/poland/14.htm"
+    },
+    {
+      "id": "S1733",
+      "text": {
+        "en": "Library of Congress, Country Studies: Russia, 'The Era of the New Economic Policy': the USSR was formed in December 1922.",
+        "zh": "美国国会图书馆“国别研究”·俄罗斯，《新经济政策时期》：苏联于 1922 年 12 月成立。"
+      },
+      "url": "https://countrystudies.us/russia/9.htm"
+    },
+    {
+      "id": "S1734",
+      "text": {
+        "en": "Library of Congress, Country Studies: Mongolia: from May to September 1939 Soviet and Mongolian troops under Zhukov fought and severely defeated a Japanese army along the Khalkhyn Gol.",
+        "zh": "美国国会图书馆“国别研究”·蒙古：1939 年 5 月至 9 月，朱可夫指挥的苏蒙军队在哈拉哈河一带作战，重创日军。"
+      },
+      "url": "https://countrystudies.us/mongolia/30.htm"
+    },
+    {
+      "id": "S1735",
+      "text": {
+        "en": "Secret Additional Protocol to the Treaty of Non-Aggression between Germany and the USSR, 23 August 1939, Avalon Project, Yale Law School.",
+        "zh": "《苏德互不侵犯条约》秘密附加议定书，1939 年 8 月 23 日，耶鲁大学法学院阿瓦隆项目。"
+      },
+      "url": "https://avalon.law.yale.edu/20th_century/addsepro.asp"
+    },
+    {
+      "id": "S1736",
+      "text": {
+        "en": "Library of Congress, Country Studies: Belarus, 'World War II': two and a half weeks after 1 September 1939 Soviet troops moved into western Belarus and Ukraine; about 300,000 people were deported from western Belarus by June 1941.",
+        "zh": "美国国会图书馆“国别研究”·白俄罗斯，《第二次世界大战》：1939 年 9 月 1 日之后两个半星期，苏军进入白俄罗斯西部和乌克兰西部；到 1941 年 6 月，约 30 万人被逐出白俄罗斯西部。"
+      },
+      "url": "https://countrystudies.us/belarus/10.htm"
+    },
+    {
+      "id": "S1737",
+      "text": {
+        "en": "EBSCO Research Starters, 'Winter War': 30 November 1939 to 13 March 1940; Finland ceded part of its territory, including Karelian land, but remained independent.",
+        "zh": "EBSCO Research Starters，《冬季战争》：1939 年 11 月 30 日至 1940 年 3 月 13 日；芬兰割让包括卡累利阿土地在内的部分领土，但保住了独立。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/winter-war"
+    },
+    {
+      "id": "S1738",
+      "text": {
+        "en": "US Department of State, Office of the Historian, 'Latvia': the USSR occupied and annexed Latvia, Estonia and Lithuania in August 1940; the United States never recognised it.",
+        "zh": "美国国务院历史学家办公室，《拉脱维亚》：1940 年 8 月，苏联占领并吞并拉脱维亚、爱沙尼亚和立陶宛；美国从未承认。"
+      },
+      "url": "https://history.state.gov/countries/latvia"
+    },
+    {
+      "id": "S1739",
+      "text": {
+        "en": "EBSCO Research Starters, 'Germany Invades Russia': the invasion began on 22 June 1941.",
+        "zh": "EBSCO Research Starters，《德国入侵俄国》：入侵始于 1941 年 6 月 22 日。"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/germany-invades-russia"
+    },
+    {
+      "id": "S1740",
+      "text": {
+        "en": "'Deportation of Ukrainians in 1947: Operation West', deportation.org.ua: from 21 to 26 October 1947, with most families taken in the first two days, 26,682 families, 77,808 people, were sent to Siberia and Kazakhstan.",
+        "zh": "《1947 年对乌克兰人的驱逐：“西方”行动》，deportation.org.ua：1947 年 10 月 21 日至 26 日，共 26,682 个家庭、77,808 人被送往西伯利亚和哈萨克斯坦，大多数家庭在头两天被带走。"
+      },
+      "url": "https://deportation.org.ua/deportation-of-ukrainians-in-1947-operation-west/"
+    },
+    {
+      "id": "S1741",
+      "text": {
+        "en": "Joint Declaration by the USSR and Japan, Moscow, 19 October 1956, 'The World and Japan' database: the state of war ends; the USSR agrees to transfer the Habomai islands and Shikotan after a peace treaty.",
+        "zh": "《苏日共同宣言》，莫斯科，1956 年 10 月 19 日，“世界与日本”数据库：战争状态结束；苏联同意在缔结和约后移交齿舞群岛和色丹岛。"
+      },
+      "url": "https://worldjpn.net/documents/texts/docs/19561019.D1E.html"
+    },
+    {
+      "id": "S1742",
+      "text": {
+        "en": "Library of Congress, Country Studies: Mongolia: the country was admitted to the United Nations in October 1961.",
+        "zh": "美国国会图书馆“国别研究”·蒙古：该国于 1961 年 10 月加入联合国。"
+      },
+      "url": "https://countrystudies.us/mongolia/32.htm"
+    },
+    {
+      "id": "S1743",
+      "text": {
+        "en": "BBC News, 'Chechnya profile – Timeline': in 1991 Dzhokhar Dudayev won the presidency and proclaimed Chechnya independent of Russia; in August 1996 the Khasavyurt ceasefire accords were signed, followed by an agreement on Russian withdrawal.",
+        "zh": "英国广播公司新闻，《车臣概况·时间线》：1991 年，焦哈尔·杜达耶夫当选总统，宣布车臣脱离俄罗斯独立；1996 年 8 月签署《哈萨维尤尔特停火协议》，随后商定俄军撤离。"
+      },
+      "url": "https://www.bbc.com/news/world-europe-18190473"
+    },
+    {
+      "id": "S1744",
+      "text": {
+        "en": "BBC News, 'Trans-Dniester profile': fighting peaked in June 1992 with up to 700 dead in the conflict; a ceasefire was signed in July 1992.",
+        "zh": "英国广播公司新闻，《德涅斯特河沿岸概况》：战斗在 1992 年 6 月达到高峰，冲突中死亡多达 700 人；1992 年 7 月签署停火协议。"
+      },
+      "url": "https://www.bbc.com/news/world-europe-18286268"
+    },
+    {
+      "id": "S1745",
+      "text": {
+        "en": "Human Rights Watch, World Report 1994, 'Russia': the events of 3 and 4 October 1993 in Moscow; government sources estimated that 143 people died.",
+        "zh": "人权观察《1994 年世界报告·俄罗斯》：1993 年 10 月 3 日至 4 日莫斯科的事件；官方估计 143 人死亡。"
+      },
+      "url": "https://www.hrw.org/reports/1994/WR94/Helsinki-18.htm"
+    },
+    {
+      "id": "S1746",
+      "text": {
+        "en": "BBC News, 'Russia profile – Timeline': Yeltsin sent troops to seize parliament in September–October 1993; in December a referendum approved a constitution giving the president sweeping powers.",
+        "zh": "英国广播公司新闻，《俄罗斯概况·时间线》：1993 年 9 月至 10 月，叶利钦派军队夺取议会；12 月，公投通过赋予总统很大权力的宪法。"
+      },
+      "url": "https://www.bbc.com/news/world-europe-17840446"
+    },
+    {
+      "id": "S1747",
+      "text": {
+        "en": "Human Rights Watch, World Report 1997, 'The Russian Federation': the Khasavyurt agreements of August 1996 ended twenty months of war in Chechnya.",
+        "zh": "人权观察《1997 年世界报告·俄罗斯联邦》：1996 年 8 月的《哈萨维尤尔特协议》结束了车臣二十个月的战争。"
+      },
+      "url": "https://www.hrw.org/reports/1997/WR97/HELSINKI-13.htm"
+    },
+    {
+      "id": "S1748",
+      "text": {
+        "en": "Human Rights Watch, World Report 2001, 'Russian Federation': Russian forces took Grozny in early February 2000 after prolonged bombing and shelling.",
+        "zh": "人权观察《2001 年世界报告·俄罗斯联邦》：俄军经过长时间轰炸和炮击，于 2000 年 2 月初占领格罗兹尼。"
+      },
+      "url": "https://www.hrw.org/legacy/wr2k1/europe/russian.html"
+    },
+    {
+      "id": "S1749",
+      "text": {
+        "en": "BBC News, 'Ukraine profile – Timeline': protests began in November 2013 when the government dropped an agreement with the EU; in February 2014 security forces killed at least 77 protesters in Kyiv and Yanukovych fled to Russia.",
+        "zh": "英国广播公司新闻，《乌克兰概况·时间线》：2013 年 11 月，政府放弃与欧盟的协定，抗议开始；2014 年 2 月，安全部队在基辅打死至少 77 名抗议者，亚努科维奇逃往俄罗斯。"
+      },
+      "url": "https://www.bbc.com/news/world-europe-18010123"
+    },
+    {
+      "id": "S1750",
+      "text": {
+        "en": "United Nations Security Council, resolution 2202 (2015), annex I: 'Package of Measures for the Implementation of the Minsk Agreements', Minsk, 12 February 2015.",
+        "zh": "联合国安理会第 2202（2015）号决议附件一：《执行明斯克协议的一揽子措施》，2015 年 2 月 12 日于明斯克。"
+      },
+      "url": "https://www.securitycouncilreport.org/wp-content/uploads/s_res_2202.pdf"
     }
   ]
 }

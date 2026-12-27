@@ -63,9 +63,13 @@
       "zh": "斡耳朵八里：回鹘汗国的都城"
     },
     "summary": {
-      "en": "The walled capital of the Uyghur Khaganate in the Orkhon valley of today's Mongolia, a city of traders, farmers and Manichaean temples in the middle of the steppe.",
-      "zh": "回鹘汗国在今天蒙古国鄂尔浑河谷的都城，有城墙，草原中间住着商人、农夫，还有摩尼教的寺庙。"
-    }
+      "en": "The walled capital of the Uyghur Khaganate in the Orkhon valley of today's Mongolia, a city of palaces, temples and Silk Road traders in the middle of the steppe.",
+      "zh": "回鹘汗国在今天蒙古国鄂尔浑河谷的都城，有城墙；草原中间有宫殿和庙宇，还住着丝绸之路上的商人。"
+    },
+    "sources": [
+      "S1702",
+      "S1703"
+    ]
   },
   {
     "id": "constantinople-860",
@@ -92,7 +96,10 @@
     "detail": {
       "en": "It is the first time Greek writers name the Rus'. The Patriarch Photios described the shock in two sermons. Over the next century the Rus' raided Constantinople several times and also signed trade treaties with it.",
       "zh": "这是希腊作者第一次写到罗斯人。牧首佛提乌在两篇布道词里描写了城中的惊恐。此后一个世纪里，罗斯人多次袭击君士坦丁堡，也与它签订了贸易条约。"
-    }
+    },
+    "sources": [
+      "S1704"
+    ]
   },
   {
     "id": "kyiv-882-rna",
@@ -199,7 +206,10 @@
     "detail": {
       "en": "The Rus' took their church, its Slavonic liturgy and its art from Constantinople, not Rome. Russia, Ukraine and Belarus all trace their Christianity to this event.",
       "zh": "罗斯人的教会、斯拉夫语礼仪和宗教艺术都来自君士坦丁堡，而不是罗马。俄罗斯、乌克兰和白俄罗斯都把自己的基督教追溯到这一事件。"
-    }
+    },
+    "sources": [
+      "S250"
+    ]
   },
   {
     "id": "lyubech-1097",
@@ -221,7 +231,10 @@
     "detail": {
       "en": "The agreement was meant to stop the princes fighting each other while the Polovtsians raided from the steppe. It did not hold for long, but the principle of hereditary lands stayed: Chernihiv, Galicia-Volhynia, Polotsk, Vladimir-Suzdal and others went their own ways, and Novgorod chose and dismissed its own princes.",
       "zh": "这份协议本想在波洛伏齐人从草原袭来的时候，让王公们不再自相残杀。它没有维持多久，但“世袭领地”的原则留了下来：切尔尼戈夫、加利奇—沃伦、波洛茨克、弗拉基米尔—苏兹达尔等各走各的路，诺夫哥罗德则由城里人自己挑选和罢免王公。"
-    }
+    },
+    "sources": [
+      "S1705"
+    ]
   },
   {
     "id": "site-novgorod",
@@ -549,7 +562,10 @@
     "detail": {
       "en": "Moscow had defeated Novgorod's army in 1471, accusing the city of seeking the protection of Lithuania. With Novgorod came its vast northern lands reaching to the White Sea and the Urals, the source of its furs. Tver followed in 1485.",
       "zh": "1471 年，莫斯科指控诺夫哥罗德想投靠立陶宛，击败了它的军队。随着诺夫哥罗德一起归入莫斯科的，还有它一直延伸到白海和乌拉尔山的广大北方土地，那里是毛皮的产地。1485 年特维尔也被吞并。"
-    }
+    },
+    "sources": [
+      "S1706"
+    ]
   },
   {
     "id": "ugra-1480-rna",
@@ -571,7 +587,10 @@
     "detail": {
       "en": "Russian historians later treated the stand as the end of the 'Tatar yoke'. Ivan III had married Sophia Palaiologina, niece of the last Eastern Roman emperor, and his court began to use Roman and Byzantine symbols such as the double-headed eagle.",
       "zh": "后来的俄国史学把这次对峙当作“鞑靼桎梏”的终结。伊凡三世娶了末代东罗马皇帝的侄女索菲娅·帕列奥罗格，他的宫廷开始使用双头鹰等罗马和拜占庭的象征。"
-    }
+    },
+    "sources": [
+      "S1706"
+    ]
   },
   {
     "id": "ivan-iv-tsar-1547",
@@ -593,7 +612,11 @@
     "summary": {
       "en": "Ivan IV, grand prince of Moscow, is crowned 'tsar', from the Roman title caesar, which Rus' writers had used for the emperor in Constantinople and for the khans of the Horde.",
       "zh": "莫斯科大公伊凡四世加冕为“沙皇”。这个称号源自罗马的“恺撒”，罗斯的作者曾用它称呼君士坦丁堡的皇帝和金帐汗国的大汗。"
-    }
+    },
+    "sources": [
+      "S1706",
+      "S252"
+    ]
   },
   {
     "id": "kazan-1552",
@@ -674,7 +697,11 @@
     "detail": {
       "en": "Control of the Volga opened the river trade to Persia and Central Asia, and later the route to the Caucasus.",
       "zh": "控制伏尔加河，打开了通往波斯和中亚的河上贸易，后来也打开了通往高加索的道路。"
-    }
+    },
+    "sources": [
+      "S251",
+      "S252"
+    ]
   },
   {
     "id": "lublin-1569",
@@ -692,7 +719,10 @@
     "summary": {
       "en": "The Kingdom of Poland and the Grand Duchy of Lithuania unite into one Commonwealth with a single king and parliament. The Ukrainian lands, including Kyiv, pass from Lithuania to the Polish crown.",
       "zh": "波兰王国与立陶宛大公国合并为一个联邦，共用一位国王和一个议会。包括基辅在内的乌克兰土地从立陶宛划归波兰王室。"
-    }
+    },
+    "sources": [
+      "S1707"
+    ]
   },
   {
     "id": "novgorod-massacre-1570",
@@ -792,7 +822,10 @@
     "summary": {
       "en": "Ivan IV dies in Moscow. He leaves a tsardom that reaches from the Baltic coast near Narva to the Caspian, after a lost war in Livonia and years of terror at home.",
       "zh": "伊凡四世在莫斯科去世。他留下的沙皇国从纳尔瓦附近的波罗的海岸一直延伸到里海，但利沃尼亚战争打输了，国内也经历了多年的恐怖统治。"
-    }
+    },
+    "sources": [
+      "S1706"
+    ]
   },
   {
     "id": "yermak-1582",
@@ -866,7 +899,11 @@
     "summary": {
       "en": "An assembly of the land in Moscow chooses the young Michael Romanov as tsar, ending the Time of Troubles, during which Polish-Lithuanian troops had held the Kremlin.",
       "zh": "莫斯科的全国缙绅会议推举年轻的米哈伊尔·罗曼诺夫为沙皇，结束了“混乱时期”；在那段时间里，波兰—立陶宛军队曾占据克里姆林宫。"
-    }
+    },
+    "sources": [
+      "S251",
+      "S252"
+    ]
   },
   {
     "id": "yasak-hostages",
@@ -1204,7 +1241,10 @@
     "detail": {
       "en": "Russia had to give Azov back to the Ottomans in 1711, after Peter's defeat on the Pruth.",
       "zh": "1711 年彼得在普鲁特河战败后，俄国不得不把亚速还给奥斯曼帝国。"
-    }
+    },
+    "sources": [
+      "S1708"
+    ]
   },
   {
     "id": "st-petersburg-1703",
@@ -1226,7 +1266,11 @@
     "detail": {
       "en": "The city was built by conscripted peasants, soldiers and prisoners of war; many died of disease, cold and hunger in the marshes.",
       "zh": "建城的是被征发的农民、士兵和战俘；许多人在沼泽里死于疾病、寒冷和饥饿。"
-    }
+    },
+    "sources": [
+      "S1708",
+      "S1709"
+    ]
   },
   {
     "id": "poltava-rna",
@@ -1253,7 +1297,11 @@
     "detail": {
       "en": "The Cossack hetman Ivan Mazepa had joined Charles against Peter; Ukrainian and Russian memories of him still differ sharply.",
       "zh": "哥萨克盖特曼伊凡·马泽帕曾倒向卡尔、反对彼得；乌克兰和俄罗斯对他的记忆至今截然不同。"
-    }
+    },
+    "sources": [
+      "S1708",
+      "S1710"
+    ]
   },
   {
     "id": "nystad-1721",
@@ -1271,7 +1319,10 @@
     "summary": {
       "en": "Sweden gives up Livonia, Estonia and Ingria to Russia, ending the Great Northern War; Peter I takes the title of emperor.",
       "zh": "瑞典把利沃尼亚、爱沙尼亚和英格里亚让给俄国，大北方战争结束；彼得一世随后称帝。"
-    }
+    },
+    "sources": [
+      "S1708"
+    ]
   },
   {
     "id": "kiakhta-1727",
@@ -1344,7 +1395,10 @@
     "detail": {
       "en": "The rebels took towns along the Volga and the Urals and killed landlords and officials; government troops crushed the rising, and Pugachev was beheaded in Moscow in January 1775.",
       "zh": "起义者攻占伏尔加河和乌拉尔一带的城镇，杀死地主和官员；政府军镇压了起义，普加乔夫于 1775 年 1 月在莫斯科被斩首。"
-    }
+    },
+    "sources": [
+      "S1711"
+    ]
   },
   {
     "id": "sich-1775",
@@ -1362,7 +1416,10 @@
     "summary": {
       "en": "On Catherine II's orders, Russian troops surround and close the Zaporozhian Sich, the self-governing fortress of the Dnipro Cossacks.",
       "zh": "奉叶卡捷琳娜二世之命，俄军包围并取缔了扎波罗热营地，那是第聂伯河哥萨克的自治要塞。"
-    }
+    },
+    "sources": [
+      "S1712"
+    ]
   },
   {
     "id": "crimea-1783",
@@ -1406,7 +1463,10 @@
     "summary": {
       "en": "King Erekle II of Kartli-Kakheti places eastern Georgia under Russian protection.",
       "zh": "卡特利—卡赫季国王埃雷克莱二世把东格鲁吉亚置于俄国保护之下。"
-    }
+    },
+    "sources": [
+      "S1713"
+    ]
   },
   {
     "id": "kodiak-1784",
@@ -1452,7 +1512,10 @@
     "summary": {
       "en": "Russia, Prussia and Austria divide Poland–Lithuania in three steps, in 1772, 1793 and 1795; Russia takes most of today's Belarus, Lithuania and western Ukraine.",
       "zh": "俄国、普鲁士和奥地利在 1772、1793、1795 年分三次瓜分波兰—立陶宛；俄国得到今天白俄罗斯、立陶宛和乌克兰西部的大部分。"
-    }
+    },
+    "sources": [
+      "S1714"
+    ]
   },
   {
     "id": "georgia-1801",
@@ -1470,7 +1533,10 @@
     "summary": {
       "en": "Tsar Alexander I proclaims the kingdom of Kartli-Kakheti part of the Russian Empire and removes its royal family.",
       "zh": "沙皇亚历山大一世宣布把卡特利—卡赫季王国并入俄罗斯帝国，废黜其王室。"
-    }
+    },
+    "sources": [
+      "S1715"
+    ]
   },
   {
     "id": "turkmenchay-1828",
@@ -1488,7 +1554,11 @@
     "summary": {
       "en": "After two wars with Iran, Russia gains the khanates of Erivan and Nakhchivan; the Aras river becomes the border.",
       "zh": "两次对伊朗战争之后，俄国取得埃里温和纳希切万两个汗国，阿拉斯河成为边界。"
-    }
+    },
+    "sources": [
+      "S1716",
+      "S1717"
+    ]
   },
   {
     "id": "shamil-1859",
@@ -1506,7 +1576,11 @@
     "summary": {
       "en": "Imam Shamil, who had led the resistance of Dagestan and Chechnya since 1834, surrenders to the Russian army at the mountain village of Gunib.",
       "zh": "自 1834 年起领导达吉斯坦和车臣抵抗的伊玛目沙米勒，在山村古尼布向俄军投降。"
-    }
+    },
+    "sources": [
+      "S1718",
+      "S1719"
+    ]
   },
   {
     "id": "circassian-expulsion-rna",
@@ -1576,7 +1650,10 @@
     "summary": {
       "en": "Russian soldiers set up a post on the Golden Horn Bay and name it Vladivostok, 'ruler of the East'; Chinese sources call the place Haishenwai.",
       "zh": "俄国士兵在金角湾设立哨所，命名为符拉迪沃斯托克，意为“统治东方”；中国称此地为海参崴。"
-    }
+    },
+    "sources": [
+      "S1720"
+    ]
   },
   {
     "id": "peking-1860",
@@ -1761,7 +1838,10 @@
     "summary": {
       "en": "Russia leases Port Arthur (Lüshun) and Dalian from the Qing and links them by rail to the Chinese Eastern Railway.",
       "zh": "俄国向清朝租借旅顺和大连，并修铁路与中东铁路相连。"
-    }
+    },
+    "sources": [
+      "S1721"
+    ]
   },
   {
     "id": "blagoveshchensk-1900",
@@ -1812,7 +1892,10 @@
     "detail": {
       "en": "In October Nicholas II promised civil rights and an elected parliament, the Duma.",
       "zh": "10 月，尼古拉二世许诺公民权利和民选议会杜马。"
-    }
+    },
+    "sources": [
+      "S1722"
+    ]
   },
   {
     "id": "tsushima-1905",
@@ -1835,7 +1918,10 @@
     "summary": {
       "en": "The Japanese navy destroys the Russian fleet that had sailed from the Baltic, deciding the Russo-Japanese War.",
       "zh": "日本海军歼灭了从波罗的海远航而来的俄国舰队，决定了日俄战争的胜负。"
-    }
+    },
+    "sources": [
+      "S1723"
+    ]
   },
   {
     "id": "south-sakhalin-1905",
@@ -1853,7 +1939,11 @@
     "summary": {
       "en": "By the Treaty of Portsmouth Russia gives Japan the southern half of Sakhalin, below the 50th parallel, and its lease of Port Arthur.",
       "zh": "根据《朴次茅斯条约》，俄国把北纬 50 度以南的库页岛南半部和旅顺的租借权让给日本。"
-    }
+    },
+    "sources": [
+      "S1724",
+      "S1721"
+    ]
   },
   {
     "id": "mongolia-1911-rna",
@@ -1875,7 +1965,10 @@
     "detail": {
       "en": "Russia supported the new state; agreements in 1913–1915 reduced it to autonomy under nominal Chinese suzerainty.",
       "zh": "俄国支持这个新国家；1913 至 1915 年的协议把它降为在名义上受中国宗主权管辖的自治。"
-    }
+    },
+    "sources": [
+      "S255"
+    ]
   },
   {
     "id": "tuva-1914",
@@ -1914,7 +2007,11 @@
     "summary": {
       "en": "In Petrograd the Bolsheviks under Lenin overthrow the Provisional Government that had ruled since the tsar's abdication in March.",
       "zh": "在彼得格勒，列宁领导的布尔什维克推翻了自 3 月沙皇退位以来执政的临时政府。"
-    }
+    },
+    "sources": [
+      "S1725",
+      "S252"
+    ]
   },
   {
     "id": "unr-1918",
@@ -1936,7 +2033,11 @@
     "detail": {
       "en": "Belarus (March 1918), Georgia, Armenia and Azerbaijan (May 1918) and other peoples of the empire also declared their own states.",
       "zh": "白俄罗斯（1918 年 3 月）、格鲁吉亚、亚美尼亚和阿塞拜疆（1918 年 5 月）以及帝国的其他民族也纷纷宣布建国。"
-    }
+    },
+    "sources": [
+      "S1726",
+      "S252"
+    ]
   },
   {
     "id": "brest-litovsk-rna",
@@ -1954,7 +2055,10 @@
     "summary": {
       "en": "Soviet Russia makes peace with Germany and its allies, giving up Finland, the Baltic lands, Poland and Ukraine.",
       "zh": "苏俄与德国及其盟国媾和，放弃芬兰、波罗的海地区、波兰和乌克兰。"
-    }
+    },
+    "sources": [
+      "S1725"
+    ]
   },
   {
     "id": "czechoslovak-legion-1918",
@@ -1972,7 +2076,10 @@
     "summary": {
       "en": "Czech and Slovak former prisoners of war travelling east to leave Russia rise against the Bolsheviks and take over towns along the Trans-Siberian Railway.",
       "zh": "准备东行离开俄国的捷克和斯洛伐克前战俘起兵反对布尔什维克，占领了西伯利亚大铁路沿线的城镇。"
-    }
+    },
+    "sources": [
+      "S1727"
+    ]
   },
   {
     "id": "red-terror-1918",
@@ -1990,13 +2097,18 @@
       "zh": "宣布“红色恐怖”"
     },
     "summary": {
-      "en": "After an attempt on Lenin's life, the Soviet government orders the secret police, the Cheka, to shoot hostages and 'class enemies'.",
-      "zh": "列宁遇刺未遂之后，苏维埃政府命令秘密警察“契卡”枪决人质和“阶级敌人”。"
+      "en": "After an attempt on Lenin's life, the Soviet government orders 'class enemies' to be locked in camps and people linked to White plots to be shot; the secret police, the Cheka, takes hostages and shoots them too.",
+      "zh": "列宁遇刺未遂之后，苏维埃政府下令把“阶级敌人”关进集中营，枪决与白军密谋有牵连的人；秘密警察“契卡”还扣押人质并加以枪杀。"
     },
     "detail": {
       "en": "White forces also carried out mass executions and reprisals in the regions they held.",
       "zh": "白军在其控制地区也进行了大规模处决和报复。"
-    }
+    },
+    "sources": [
+      "S1725",
+      "S1728",
+      "S1729"
+    ]
   },
   {
     "id": "kolchak-1918",
@@ -2018,7 +2130,11 @@
     "detail": {
       "en": "His armies advanced towards the Volga in 1919 and then retreated across Siberia; he was handed over and shot at Irkutsk in February 1920.",
       "zh": "他的军队 1919 年向伏尔加河推进，随后横穿西伯利亚败退；1920 年 2 月他被移交并在伊尔库茨克被枪决。"
-    }
+    },
+    "sources": [
+      "S1727",
+      "S1730"
+    ]
   },
   {
     "id": "pogroms-1918-1921",
@@ -2090,7 +2206,11 @@
     "summary": {
       "en": "The Red Army invades the Democratic Republic of Georgia and takes its capital; the Georgian government goes into exile.",
       "zh": "红军入侵格鲁吉亚民主共和国，攻占首都；格鲁吉亚政府流亡国外。"
-    }
+    },
+    "sources": [
+      "S252",
+      "S1731"
+    ]
   },
   {
     "id": "riga-1921",
@@ -2108,7 +2228,11 @@
     "summary": {
       "en": "Poland and Soviet Russia and Ukraine end their war and divide Belarus and Ukraine between them.",
       "zh": "波兰与苏俄、苏维埃乌克兰结束战争，在两国之间分割白俄罗斯和乌克兰。"
-    }
+    },
+    "sources": [
+      "S252",
+      "S1732"
+    ]
   },
   {
     "id": "ungern-urga-1921",
@@ -2246,7 +2370,10 @@
     "summary": {
       "en": "Russia, Ukraine, Belarus and the Transcaucasian republic, all under Bolshevik rule after the civil war, form the Union of Soviet Socialist Republics.",
       "zh": "内战之后都处于布尔什维克统治下的俄罗斯、乌克兰、白俄罗斯和外高加索共和国，组成苏维埃社会主义共和国联盟。"
-    }
+    },
+    "sources": [
+      "S1733"
+    ]
   },
   {
     "id": "mpr-1924",
@@ -2491,7 +2618,10 @@
     "summary": {
       "en": "On the border between Mongolia and Manchukuo, Soviet and Mongolian troops under Georgy Zhukov defeat the Japanese Kwantung Army.",
       "zh": "在蒙古与“满洲国”的边界上，朱可夫指挥的苏蒙军队击败日本关东军。"
-    }
+    },
+    "sources": [
+      "S1734"
+    ]
   },
   {
     "id": "molotov-ribbentrop-rna",
@@ -2509,7 +2639,10 @@
     "summary": {
       "en": "Germany and the Soviet Union sign a non-aggression pact whose secret protocol divides eastern Europe between them.",
       "zh": "德国与苏联签订互不侵犯条约，其秘密议定书在两国之间瓜分东欧。"
-    }
+    },
+    "sources": [
+      "S1735"
+    ]
   },
   {
     "id": "soviet-invasion-poland-rna",
@@ -2531,7 +2664,10 @@
     "detail": {
       "en": "Soviet histories called this the liberation of western Ukraine and Belarus; in 1940–1941 the Soviet police deported large numbers of Poles and others to Siberia and Kazakhstan.",
       "zh": "苏联史书称之为“解放西乌克兰和西白俄罗斯”；1940 至 1941 年，苏联警察把大批波兰人和其他居民押往西伯利亚和哈萨克斯坦。"
-    }
+    },
+    "sources": [
+      "S1736"
+    ]
   },
   {
     "id": "winter-war-rna",
@@ -2555,7 +2691,10 @@
     "summary": {
       "en": "The Soviet Union attacks Finland. In March 1940 Finland keeps its independence but gives up Vyborg and much of Karelia.",
       "zh": "苏联进攻芬兰。1940 年 3 月，芬兰保住了独立，但割让了维堡和卡累利阿的大片土地。"
-    }
+    },
+    "sources": [
+      "S1737"
+    ]
   },
   {
     "id": "bessarabia-1940",
@@ -2573,7 +2712,10 @@
     "summary": {
       "en": "Under a Soviet ultimatum, Romania gives up Bessarabia and northern Bukovina.",
       "zh": "在苏联最后通牒下，罗马尼亚交出比萨拉比亚和北布科维纳。"
-    }
+    },
+    "sources": [
+      "S252"
+    ]
   },
   {
     "id": "baltic-annexation-1940-rna",
@@ -2592,7 +2734,10 @@
     "summary": {
       "en": "After occupying them in June, the Soviet Union annexes Lithuania, Latvia and Estonia; the Soviets call it voluntary entry into the Union.",
       "zh": "6 月占领之后，苏联吞并立陶宛、拉脱维亚和爱沙尼亚；苏联称之为“自愿加入联盟”。"
-    }
+    },
+    "sources": [
+      "S1738"
+    ]
   },
   {
     "id": "barbarossa-rna",
@@ -2616,7 +2761,10 @@
     "summary": {
       "en": "Germany and its allies invade the Soviet Union along a front from the Baltic to the Black Sea.",
       "zh": "德国及其盟国沿着从波罗的海到黑海的战线入侵苏联。"
-    }
+    },
+    "sources": [
+      "S1739"
+    ]
   },
   {
     "id": "nkvd-prison-killings-1941",
@@ -2952,9 +3100,12 @@
       "zh": "西乌克兰的大规模流放"
     },
     "summary": {
-      "en": "In one night the Soviet security police deport whole families accused of helping the Ukrainian Insurgent Army to Siberia and Kazakhstan; the insurgents in turn kill Soviet officials and villagers they see as collaborators.",
-      "zh": "一夜之间，苏联安全机关把被指控帮助乌克兰起义军的整户人家流放到西伯利亚和哈萨克斯坦；起义军则杀害苏联官员和他们视为合作者的村民。"
-    }
+      "en": "Within a few days the Soviet security police deport about 78,000 people, whole families accused of helping the Ukrainian Insurgent Army to Siberia and Kazakhstan; the insurgents in turn kill Soviet officials and villagers they see as collaborators.",
+      "zh": "几天之内，苏联安全机关把被指控帮助乌克兰起义军的整户人家流放到西伯利亚和哈萨克斯坦；起义军则杀害苏联官员和他们视为合作者的村民。"
+    },
+    "sources": [
+      "S1740"
+    ]
   },
   {
     "id": "crimea-transfer-1954",
@@ -3001,7 +3152,10 @@
     "summary": {
       "en": "Japan and the Soviet Union end the state of war and restore relations; the Soviet Union agrees to hand over Shikotan and the Habomai islands after a peace treaty, which has never been signed.",
       "zh": "日本与苏联结束战争状态、恢复外交关系；苏联同意在缔结和约后交还色丹岛和齿舞群岛，但和约至今没有签订。"
-    }
+    },
+    "sources": [
+      "S1741"
+    ]
   },
   {
     "id": "kyshtym-1957",
@@ -3044,7 +3198,10 @@
     "summary": {
       "en": "The Mongolian People's Republic becomes a member of the United Nations.",
       "zh": "蒙古人民共和国成为联合国会员国。"
-    }
+    },
+    "sources": [
+      "S1742"
+    ]
   },
   {
     "id": "novocherkassk-1962",
@@ -3118,7 +3275,10 @@
     "summary": {
       "en": "Mikhail Gorbachev becomes General Secretary of the Soviet Communist Party.",
       "zh": "米哈伊尔·戈尔巴乔夫出任苏联共产党总书记。"
-    }
+    },
+    "sources": [
+      "S252"
+    ]
   },
   {
     "id": "chernobyl-1986",
@@ -3309,7 +3469,10 @@
     "summary": {
       "en": "Chechnya's new president, Dzhokhar Dudayev, declares the republic independent of Russia; no state recognises it.",
       "zh": "车臣新总统焦哈尔·杜达耶夫宣布车臣脱离俄罗斯独立；没有任何国家承认。"
-    }
+    },
+    "sources": [
+      "S1743"
+    ]
   },
   {
     "id": "belovezha-1991",
@@ -3370,7 +3533,10 @@
     "summary": {
       "en": "Moldovan forces fight Transnistrian forces east of the Dniester; Russia's 14th Army, stationed there, intervenes on the Transnistrian side in June, and a ceasefire is signed on 21 July.",
       "zh": "摩尔多瓦军队与德涅斯特河东岸的德涅斯特河沿岸武装交战；驻在当地的俄罗斯第 14 集团军 6 月介入、站在德涅斯特河沿岸一方，7 月 21 日签订停火协议。"
-    }
+    },
+    "sources": [
+      "S1744"
+    ]
   },
   {
     "id": "abkhazia-war-1992",
@@ -3445,7 +3611,11 @@
     "summary": {
       "en": "After a standoff between President Yeltsin and the parliament, the army shells the parliament building in Moscow; a new constitution gives the president strong powers.",
       "zh": "叶利钦总统与议会对峙之后，军队炮击莫斯科的议会大楼；新宪法赋予总统强大的权力。"
-    }
+    },
+    "sources": [
+      "S1745",
+      "S1746"
+    ]
   },
   {
     "id": "grozny-1995",
@@ -3547,7 +3717,11 @@
     "summary": {
       "en": "Russia and the Chechen side agree to stop fighting and to postpone the question of Chechnya's status for five years; Russian troops leave Chechnya.",
       "zh": "俄罗斯与车臣方面同意停火，把车臣地位问题推迟五年再定；俄军撤出车臣。"
-    }
+    },
+    "sources": [
+      "S1743",
+      "S1747"
+    ]
   },
   {
     "id": "dagestan-1999",
@@ -3625,7 +3799,10 @@
     "summary": {
       "en": "Russian forces besiege and bomb Grozny for six weeks and take the ruined city in February 2000.",
       "zh": "俄军围困并轰炸格罗兹尼六周，2000 年 2 月占领这座废墟般的城市。"
-    }
+    },
+    "sources": [
+      "S1748"
+    ]
   },
   {
     "id": "moscow-theatre-2002",
@@ -3808,7 +3985,10 @@
     "summary": {
       "en": "Protests in Kyiv's Independence Square (the Maidan) begin when President Yanukovych drops an agreement with the EU; after police and protesters are killed in February 2014, he flees to Russia.",
       "zh": "亚努科维奇总统放弃与欧盟的协议后，基辅独立广场（迈丹）爆发抗议；2014 年 2 月警察和抗议者相继被杀，亚努科维奇逃往俄罗斯。"
-    }
+    },
+    "sources": [
+      "S1749"
+    ]
   },
   {
     "id": "crimea-2014-rna",
@@ -3906,7 +4086,10 @@
     "summary": {
       "en": "Russia, Ukraine, France and Germany agree a ceasefire and a plan for Donetsk and Luhansk; the line of contact then stays roughly where it is until 2022.",
       "zh": "俄罗斯、乌克兰、法国、德国就停火和顿涅茨克、卢甘斯克问题的方案达成协议；此后接触线大致维持到 2022 年。"
-    }
+    },
+    "sources": [
+      "S1750"
+    ]
   },
   {
     "id": "invasion-2022-rna",
