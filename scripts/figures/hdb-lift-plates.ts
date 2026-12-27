@@ -10,6 +10,29 @@ export function hoistingRope(index:number){
   d:`M${475+d} 720V157 A${r1} ${r1} 0 0 1 ${527+r1*nx} ${157+r1*ny} L${721+r2*nx} ${179+r2*ny} A${r2} ${r2} 0 0 1 ${760-d} 179V320`};
 }
 export const LIFT_LAYOUT={landings:[460,730,1000],rails:[390,670,722,828],shaftTop:235,shaftBottom:1070,carCrosshead:720,counterweightCrosshead:320} as const;
+// Measured outer bounds include the half-unit contour stroke. The car stays
+// at its accepted height; shortening the buffer creates normal-running space.
+export const OIL_BUFFER={top:1044,bottom:1070,carUnderside:1025.75,bodyTop:1052,bodyBottom:1066,bodyRadius:13,plungerRadius:4.5,capRadius:9,baseRadius:26} as const;
+export const BUFFER_GAP=OIL_BUFFER.top-OIL_BUFFER.carUnderside;
+export function oilBuffers(colour=false){
+ const ink=colour?'#405967':'#555555',light=colour?'#e7fcff':'#eeeeee',mid=colour?'#72b5c7':'#b9b9b9',dark=colour?'#355360':'#686868';
+ let b=`<defs><linearGradient id="oil-cylinder"><stop stop-color="${mid}"/><stop offset=".27" stop-color="${light}"/><stop offset=".6" stop-color="${mid}"/><stop offset="1" stop-color="${dark}"/></linearGradient></defs>`;
+ for(const [name,x,scale] of [['car',532,1],['counterweight',777,.82]] as const){
+  const r=OIL_BUFFER.bodyRadius*scale,pr=OIL_BUFFER.plungerRadius*scale,br=OIL_BUFFER.baseRadius*scale,cr=OIL_BUFFER.capRadius*scale;
+  const capY=OIL_BUFFER.top+1,bodyY=OIL_BUFFER.bodyTop,baseY=OIL_BUFFER.bottom-3,bodyEnd=OIL_BUFFER.bodyBottom-1;
+  // Round plate, plain oil cylinder, slender polished plunger and flat cap.
+  // No helical texture or repeated horizontal bands on either cylinder.
+  b+=`<g data-oil-buffer="${name}" stroke="${ink}" stroke-width="1">`;
+  b+=`<path data-part="round-base" d="M${x-br} ${baseY}Q${x} ${baseY-4} ${x+br} ${baseY}V${baseY+1}Q${x} ${baseY+4} ${x-br} ${baseY+1}Z" fill="url(#oil-cylinder)"/>`;
+  b+=ellipse(x,baseY,br,1.8,mid,ink,1);
+  b+=`<path data-part="cylinder" d="M${x-r} ${bodyY}H${x+r}V${bodyEnd}Q${x} ${bodyEnd+3} ${x-r} ${bodyEnd}Z" fill="url(#oil-cylinder)"/>`;
+  b+=ellipse(x,bodyY,r,1.8,mid,ink,1);
+  b+=`<rect data-part="plunger" x="${x-pr}" y="${capY+1}" width="${pr*2}" height="${bodyY-capY}" fill="url(#oil-cylinder)"/>`;
+  b+=`<path data-part="flat-cap" d="M${x-cr} ${capY}H${x+cr}V${capY+2}H${x-cr}Z" fill="${ink}"/>`;
+  b+=ellipse(x,capY,cr,.5,ink,ink,1)+'</g>';
+ }
+ return b;
+}
 const bar=(x:number,y:number,w:number,h:number,tone='url(#metal)')=>surface(`M${x} ${y}h${w}v${h}h${-w}Z`,tone,'metal',x+y);
 export function traction(){
  let b='';
@@ -42,8 +65,8 @@ export function traction(){
  // Counterweight: one frame containing a stack, not a second car.
  b+=bar(725,316,105,13,'url(#metal)')+bar(725,329,10,185)+bar(820,329,10,185)+bar(725,514,105,13);
  for(let i=0;i<9;i++)b+=bar(737,333+i*19,80,16,'url(#rock)');
- // Separate pit buffers, centered under car and counterweight.
- for(const [x,w] of ([[532,40],[777,32]] as const)){b+=bar(x-w/2-8,1059,w+16,11,'url(#rock)')+bar(x-w/2,1036,w,23,'url(#rock)')+bar(x-w/4,1024,w/2,12)+ellipse(x,1024,w*.42,4,'#555555','#555555',1);}
+ // Oil buffers stand clear of both suspended objects in normal running.
+ b+=oilBuffers();
  return b;
 }
 export const GEAR={flange:90,webDepth:75,webThickness:16,freeGap:32,lift:96,slope:1/3,freeTop:390,height:200};
@@ -90,6 +113,10 @@ export function otis(){
  return b;
 }
 export function assertLift(){
+ assert(BUFFER_GAP>=(OIL_BUFFER.bottom-OIL_BUFFER.top)/3,'car-to-buffer empty gap is at least one third of the full buffer height');
+ assert(BUFFER_GAP*240/1200>=3,'gap geometry projects to at least three pixels at native pencil sticker size');
+ assert(OIL_BUFFER.plungerRadius<OIL_BUFFER.bodyRadius&&OIL_BUFFER.capRadius<OIL_BUFFER.bodyRadius&&OIL_BUFFER.bodyRadius<OIL_BUFFER.baseRadius);
+ assert.equal((oilBuffers().match(/data-oil-buffer=/g)??[]).length,2);
  assert.equal(ROPES,6);
  const ropes=Array.from({length:ROPES},(_,i)=>hoistingRope(i));
  assert.equal(new Set(ropes.map(r=>r.carX)).size,6);
@@ -111,7 +138,7 @@ export function assertLift(){
  assert(993>1010-19*1.7&&993<1010,'inset catch tip lies inside a tooth valley');
 }
 export function liftPlates():Plate[]{return [
- {slug:'hdb-lift',id:'cover',chapter:'whole-lift',square:true,body:traction(),subject:'A continuous generic traction lift cutaway with three landings, open car doors, one car, one counterweight, six ropes, two sheaves, four rails and two pit buffers.',checks:['One car lower down, one stacked counterweight higher up; each has exactly two guide rails.','Six individually countable continuous ropes attach at car crosshead, pass round drive and deflector sheaves, and end at counterweight crosshead.','Flat round motor behind grooved drive sheave in roof machine room; exactly two pit buffers centered under suspended objects.','One continuous shaft and four continuous rails, three landings with blank lift doors, and open cabin doors; no break lines.','No people, floor numbers, button writing, display digits, brand, background buildings or ground shadow.'],facts:{cars:1,counterweights:1,ropes:6,sheaves:2,rails:4,buffers:2,method:'code: connectivity takes precedence over suggested AI'},alt:{en:'A continuous lift shaft has three landings, an open cabin below, and a higher counterweight suspended from six ropes over two wheels.',zh:'连续电梯井道中有三处层站、下方开门的轿厢，以及由六根绳绕过两只轮悬挂的高处对重。'},caption:{en:'The car and counterweight hang from the same six steel ropes over a grooved wheel in the machine room.',zh:'轿厢和对重挂在同一组六根钢丝绳两端，绳绕过机房里带槽的轮子。'}},
+ {slug:'hdb-lift',id:'cover',chapter:'whole-lift',square:true,body:traction(),subject:'A continuous generic traction lift cutaway with three landings, open car doors, one car, one counterweight, six ropes, two sheaves, four rails and two oil buffers clear of the suspended objects.',checks:['One car lower down, one stacked counterweight higher up; each has exactly two guide rails.','Six individually countable continuous ropes attach at car crosshead, pass round drive and deflector sheaves, and end at counterweight crosshead.','Flat round motor behind grooved drive sheave in roof machine room; exactly two oil buffers centered under suspended objects, each with a plain cylinder, thinner plunger, flat cap and round base; car gap 18.25 units exceeds one third of the 26-unit buffer height.','One continuous shaft and four continuous rails, three landings with blank lift doors, and open cabin doors; no break lines.','No people, floor numbers, button writing, display digits, brand, background buildings or ground shadow.'],facts:{cars:1,counterweights:1,ropes:6,sheaves:2,rails:4,buffers:2,bufferType:'oil',bufferHeight:OIL_BUFFER.bottom-OIL_BUFFER.top,carBufferGap:BUFFER_GAP,method:'code: connectivity takes precedence over suggested AI'},alt:{en:'A continuous lift shaft has three landings, an open cabin below, and a higher counterweight suspended from six ropes over two wheels. Two oil buffers stand in the pit, clear of the car and counterweight.',zh:'连续电梯井道中有三处层站、下方开门的轿厢，以及由六根绳绕过两只轮悬挂的高处对重。底坑中有两只油压缓冲器，与轿厢及对重留有空隙。'},caption:{en:'The car and counterweight hang from the same six steel ropes over a grooved wheel in the machine room. Neither touches its oil buffer during normal running.',zh:'轿厢和对重挂在同一组六根钢丝绳两端，绳绕过机房里带槽的轮子。正常运行时，两者都不接触底坑的油压缓冲器。'}},
  {slug:'hdb-lift',id:'otis-1854',chapter:'otis-to-every-floor',body:otis(),subject:'An empty 1850s-style wooden hoisting platform with intact rope, bow spring, paired catches and toothed guide posts; separate engaged-catch inset.',checks:['Two wooden guide posts each have an inward-facing vertical toothed rack; a pulley and intact rope are above the empty platform.','One bow spring spans above the platform; its ends join two catches facing their racks.','Main platform is static and empty; local circular inset shows a catch tip inserted between rack teeth.','Schematic mechanism informed by US31128A, not a claim to reproduce the 1854 exhibition apparatus exactly.','No people, cargo, severed rope, axe, audience, exhibition hall, text or date in image.'],facts:{posts:2,racks:2,springs:1,platforms:1,inset:'engaged catch',source:'https://patents.google.com/patent/US31128A/en'},alt:{en:'A wooden lifting platform hangs under an intact rope. A bowed spring joins catches beside two toothed posts; an inset shows one catch engaging.',zh:'木制平台由完好的吊绳悬挂。弓形板簧连接两侧齿条旁的卡爪，圆形局部图显示卡爪咬入齿间。'},caption:{en:'A schematic of the safety idea Otis demonstrated in 1854: a spring can push catches into teeth on the guide posts.',zh:'奥的斯 1854 年演示的安全原理示意：弹簧可将卡爪推进导柱的齿间。'}},
  {slug:'hdb-lift',id:'safety-gear',chapter:'stopping-safely',body:gear(false,300)+gear(true,900),subject:'Two matching cutaway safety-gear assemblies around T rails: free left, raised inward wedges gripping right.',checks:['Both rails have the same T cap: flange:depth:web thickness=90:75:16, as the illustrative proportions specified in §3.2 #31.','Housing ramps taper upward; both wedges are raised 96 units and move 32 units inward in the right panel.','Left wedge-to-web clearance is 32 units per side; right clearance is exactly zero.','Two panels share the same housing, rail, scale and wedge shape; only wedge and attached pull-rod positions differ.','Cut metal uses 45° section hatching; no arrows, movement lines, sparks, numerals or text.'],facts:GEAR,alt:{en:'Matching cutaways of safety gear show lowered wedges clear of the T rail on the left and raised wedges gripping it on the right.',zh:'两幅相同安全钳剖面：左侧楔块较低，与 T 形导轨留有间隙；右侧楔块上提后贴紧导轨。'},caption:{en:'Safety gear on its guide rail: free (left) and gripping (right) after the wedges are pulled up.',zh:'导轨上的安全钳：左边是松开的，右边是楔块被提起后夹紧导轨。'}}
  ];}
