@@ -1,0 +1,316 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "text": {
+        "en": "Atlas design study for this topic: a general traction lift with a machine room, not a specific brand, model or block (docs/82 §1.2). Design values: 12 floors 2.8 m apart, rise 30.8 m; rated load 1,000 kg, 13 persons counted at 75 kg; rated speed 1.75 m/s; car, frame and doors 1,100 kg; counterweight 1,550 kg; six ropes of 10 mm; sheave 480 mm; governor wheel 300 mm, jaw released at 2.1 m/s; motor and drive efficiency 0.80. Simulated results: a full car going up takes 11.8 kW and 58 Wh a trip, or 45.0 kW and 220 Wh with no counterweight.",
+        "zh": "本主题的 Atlas 设计研究：一部通用的有机房曳引式电梯，不代表任何品牌、型号或楼座（docs/82 §1.2）。设计值：12 层，层高 2.8 m，行程 30.8 m；额定载重 1,000 kg，按每人 75 kg 算 13 人；额定速度 1.75 m/s；轿厢连轿架和轿门 1,100 kg；对重 1,550 kg；六根 10 mm 钢丝绳；曳引轮 480 mm；限速器轮 300 mm，2.1 m/s 时放下夹爪；电动机连驱动的效率 0.80。模拟结果：满载上行功率 11.8 kW，一趟 58 Wh；没有对重时是 45.0 kW 和 220 Wh。"
+      },
+      "note": {
+        "en": "Not a measurement, and not the figures of any HDB lift. Difference W = car + load − counterweight. When the heavier side is lifted, power = W × 9.8 × 1.75 ÷ 0.80 and energy = W × 9.8 × 30.8 ÷ 0.80 ÷ 3,600. When it is held back, the motor takes no power and can send back W × 9.8 × 30.8 × 0.80 ÷ 3,600. Rope weight, rail friction, starting and stopping, and the car's lights are left out. Sheave speed = 1.75 ÷ (π × 0.48) × 60 ≈ 70 turns a minute. Safety gear: from 2.1 m/s at 0.6 of gravity, 0.37 m and 0.36 s. The governor and stopping values lie within the limits of S8; the counterweight share is 45 %, close to S9 and S12. Load, speed, car weight and storey height are chosen for the study, because no public HDB specification was found.",
+        "zh": "不是实测值，也不是任何一部组屋电梯的数据。两边相差 W = 轿厢 + 载重 − 对重。提起重的一边时，功率 = W × 9.8 × 1.75 ÷ 0.80，电能 = W × 9.8 × 30.8 ÷ 0.80 ÷ 3,600。拉住重的一边时，电动机不取电，可送回 W × 9.8 × 30.8 × 0.80 ÷ 3,600。没有计入绳的重量、导轨摩擦、起步停车和轿厢照明。曳引轮转速 = 1.75 ÷ (π × 0.48) × 60 ≈ 每分钟 70 圈。安全钳：从 2.1 m/s 以 0.6 倍重力加速度减速，0.37 m、0.36 秒。限速器和停车距离在 S8 的限值之内；对重比例取 45 %，与 S9、S12 接近。载重、速度、轿厢重量和层高是为本研究选的，因为没有找到公开的组屋电梯规格。"
+      },
+      "design": true
+    },
+    {
+      "id": "S2",
+      "text": {
+        "en": "Ministry of Education Singapore, Science Teaching & Learning Syllabus, Primary Three to Six, Standard / Foundation (from the 2023 Primary Three cohort). Printed pp. 63–64, Interaction of Forces: a force can move, stop or slow an object; frictional and gravitational force; objects have weight because of gravity. Printed p. 80, Energy Conversion: electrical, kinetic, potential and heat energy; conversion from one form to another; conserving energy.",
+        "zh": "新加坡教育部《小学三至六年级科学教学大纲》（标准／基础，2023 年小三起实施）。印刷页第 63–64 页“力的相互作用”：力能使物体运动、停下或变慢；摩擦力和重力；物体有重量是因为重力。印刷页第 80 页“能量转换”：电能、动能、势能和热能；能量形式之间的转换；节约能源。"
+      },
+      "url": "https://www.moe.gov.sg/api/media/ba3562d3-5b31-4459-8693-45cde7b97273/Primary-Science-Syllabus-2023_May24.pdf",
+      "note": {
+        "en": "Page numbers as checked for the topics on forces and energy (2026-10-18). Pulleys and calculations with newtons, watts or joules are not part of this syllabus.",
+        "zh": "页码沿用“力”和“能量转换”两个主题的核对结果（2026-10-18）。滑轮以及牛顿、瓦特、焦耳的计算不在这份大纲之内。"
+      }
+    },
+    {
+      "id": "S3",
+      "text": {
+        "en": "Building and Construction Authority (BCA), Inspection report, SS 550 traction lift (template): door protective device resolution 50 mm; car door closing force no more than 150 N; guide rails to ISO 7465; governor must engage the safety gear on the rails; pit switches and emergency stops; overload device; single brake to stop the rated load at rated speed; safety gear test; traction check with the counterweight on its buffer.",
+        "zh": "新加坡建设局（BCA）《SS 550 曳引式电梯检验报告》模板：门保护装置分辨力 50 mm；轿门关门力不超过 150 N；导轨按 ISO 7465；限速器须能让安全钳夹住导轨；底坑开关和急停；超载装置；单组制动器须让额定载重、额定速度的轿厢停下；安全钳试验；对重压在缓冲器上时的曳引检查。"
+      },
+      "url": "https://isomer-user-content.by.gov.sg/338/f0703617-8c27-48e6-ac84-16b6e6104b52/inspection-report---ss550-traction-lift-v1.pdf",
+      "note": {
+        "en": "Read in full 2026-12-27. SS 550 itself is a paid standard and was not read; only what this public form states is used.",
+        "zh": "2026-12-27 全文读取。SS 550 标准本身要付费，没有读到；这里只用公开表格上写着的内容。"
+      }
+    },
+    {
+      "id": "S4",
+      "text": {
+        "en": "Singapore, Building Control (Fixed Installations) Regulations 2025: maintenance outcomes for lifts (doors, brake, governor, ropes, buffers, guide shoes, controller, emergency power, stopping within 10 mm of the floor); maintenance at the maker's recommended frequency or once a month, whichever is more frequent, with a lower frequency only where approved.",
+        "zh": "新加坡《2025 年建筑管制（固定装置）条例》：电梯的保养结果要求（门、制动器、限速器、钢丝绳、缓冲器、导靴、控制器、应急电源、停站与楼面相差不超过 10 mm）；按厂家建议的频率或每月一次保养，取较频繁的一种，经批准才可降低频率。"
+      },
+      "url": "https://isomer-user-content.by.gov.sg/338/e2a8ca10-1662-492f-be27-09c768c16480/bc(fixedinstallations)regs2025-(v14)-print.pdf",
+      "note": {
+        "en": "Read 2026-12-27 from the copy published by BCA. The outcomes describe a lift that is being maintained as the law asks.",
+        "zh": "2026-12-27 读取建设局发布的文本。这些要求描述的是按法规保养的电梯应有的状态。"
+      }
+    },
+    {
+      "id": "S5",
+      "text": {
+        "en": "BCA, Fixed Installations (Lifts, Escalators and Mechanised Car Parking Systems) Legislations: a valid Permit to Operate is needed before a lift is used; yearly examination, inspection and testing. The 2025 regulations replaced the 2016 regulations on 1 October 2025.",
+        "zh": "建设局《固定装置（电梯、自动扶梯和机械停车系统）法规》：电梯使用前须有有效的运营许可证；每年检查、检验和测试。2025 年的条例自 2025 年 10 月 1 日起取代 2016 年的条例。"
+      },
+      "url": "https://www1.bca.gov.sg/guidelines-and-requirements/fixed-installations-lifts-escalators-and-mechanised-car-parking-system-legislations/",
+      "note": {
+        "en": "Read 2026-12-27.",
+        "zh": "2026-12-27 读取。"
+      }
+    },
+    {
+      "id": "S6",
+      "text": {
+        "en": "BCA, Good Practices Guide for Lift Owners: eight items recommended when older lifts are modernised (upward overspeed protection, unintended movement protection, governor rope switch, light curtain, door panel switches, car apron, intercom, automatic rescue device); regenerative drive returns energy when a heavy car goes down or a light car goes up, saving up to 30 %; variable-frequency control gives a smoother ride and better levelling.",
+        "zh": "建设局《电梯业主良好做法指南》：旧电梯更新时建议加装的八项（上行超速保护、防意外移动保护、限速器绳开关、光幕、门扇开关、护脚板、对讲机、自动救援装置）；能量回馈驱动在轿厢载重下行或轻载上行时送回能量，最多可省 30 %；变频控制让乘坐更平稳、平层更准。"
+      },
+      "url": "https://isomer-user-content.by.gov.sg/338/e4e01105-45e4-41ff-a4de-c18e37b41016/good-practices-guide-for-lift-owners.pdf",
+      "note": {
+        "en": "Read in full 2026-12-27. The guide's figures are from June 2019.",
+        "zh": "2026-12-27 全文读取。指南中的数字截至 2019 年 6 月。"
+      }
+    },
+    {
+      "id": "S7",
+      "text": {
+        "en": "BCA, Lift and Escalator Safety: if a lift stops with you inside, do not panic, press the alarm button and wait for help; do not try to force the doors open.",
+        "zh": "建设局《电梯与自动扶梯安全》：被困在电梯里时不要惊慌，按警铃并等待救援；不要试图扒开门。"
+      },
+      "url": "https://www1.bca.gov.sg/guidelines-and-requirements/lift-and-escalator-safety/",
+      "note": {
+        "en": "Read 2026-12-27.",
+        "zh": "2026-12-27 读取。"
+      }
+    },
+    {
+      "id": "S8",
+      "text": {
+        "en": "Bureau of Indian Standards, IS 14665 (Part 4/Sec 1 to 9): 2001, Electric Traction Lifts, Components: buffers, guide shoes, ropes, sheaves, apron, safety gear, overspeed governor, door locks, brakes.",
+        "zh": "印度标准局 IS 14665（第 4 部分第 1–9 节）：2001《电力曳引电梯 部件》：缓冲器、导靴、钢丝绳、绳轮、护脚板、安全钳、限速器、门锁、制动器。"
+      },
+      "url": "https://law.resource.org/pub/in/bis/S05/is.14665.4.1-9.2001.pdf",
+      "note": {
+        "en": "Read 2026-12-27. Used because the full text is free to read, while SS 550 and EN 81 are not; it is not the standard for Singapore lifts. Governor limits: at least 115 % of the rated speed, at most 115 % plus 0.25 m/s, so 2.01 to 2.26 m/s here. Stopping distance: 145 V² + 256 mm at most, 51 V² + 122 mm at least, so 0.35 to 0.90 m at 2.1 m/s.",
+        "zh": "2026-12-27 读取。采用它是因为全文可以免费阅读，而 SS 550 和 EN 81 不能；它不是新加坡电梯所用的标准。限速器：不低于额定速度的 115 %，不高于 115 % 加 0.25 m/s，这里就是 2.01–2.26 m/s。停车距离：最多 145 V² + 256 mm，最少 51 V² + 122 mm，速度 2.1 m/s 时是 0.35–0.90 m。"
+      }
+    },
+    {
+      "id": "S9",
+      "text": {
+        "en": "Bureau of Indian Standards, IS 14665 (Part 2/Sec 1 and 2): 2000, Electric Traction Lifts, Code of practice: in a traction drive the ropes are driven by friction in the grooves of the sheave; the balancing factor for the load is normally 0.5; levelling with a variable voltage system.",
+        "zh": "印度标准局 IS 14665（第 2 部分第 1、2 节）：2000《电力曳引电梯 实施规程》：曳引驱动靠绳与轮槽之间的摩擦带动钢丝绳；载重的平衡系数一般取 0.5；变压系统的平层。"
+      },
+      "url": "https://law.resource.org/pub/in/bis/S05/is.14665.2.1-2.2000.pdf",
+      "note": {
+        "en": "Read 2026-12-27.",
+        "zh": "2026-12-27 读取。"
+      }
+    },
+    {
+      "id": "S10",
+      "text": {
+        "en": "Bureau of Indian Standards, IS 14665 (Part 3/Sec 1 and 2): 2000, Electric Traction Lifts, Safety rules: the brake is released electrically and applied by springs or gravity when power is removed; an electromechanical lock on every landing door prevents the lift from moving while a door is open.",
+        "zh": "印度标准局 IS 14665（第 3 部分第 1、2 节）：2000《电力曳引电梯 安全规则》：制动器通电松开，断电时由弹簧或重力压紧；每道层门都有机电门锁，门开着时电梯不能走。"
+      },
+      "url": "https://law.resource.org/pub/in/bis/S05/is.14665.3.1-2.2000.pdf",
+      "note": {
+        "en": "Read 2026-12-27.",
+        "zh": "2026-12-27 读取。"
+      }
+    },
+    {
+      "id": "S11",
+      "text": {
+        "en": "Otis, High-rise elevator safety systems: in a traction lift a motor-driven sheave at the top drives the steel ropes that carry the lift car and a counterweight.",
+        "zh": "Otis《高层电梯安全系统》：曳引式电梯顶部由电动机带动的曳引轮驱动钢丝绳，钢丝绳两端分别吊着轿厢和对重。"
+      },
+      "url": "https://www.otis.com/en/us/tools-resources/high-rise-safety-systems/",
+      "note": {
+        "en": "Read 2026-10-18 for the topic on forces. A maker's general description.",
+        "zh": "2026-10-18 为“力”主题读取。电梯制造商的一般性说明。"
+      }
+    },
+    {
+      "id": "S12",
+      "text": {
+        "en": "KONE, Elevator glossary, 'Counterweight': a weight that balances the lift car and a part of its rated load, often taken as 50 %.",
+        "zh": "通力电梯《电梯词汇表》“对重”：平衡轿厢和一部分额定载重的重物，常取额定载重的 50 %。"
+      },
+      "url": "https://www.kone.om/en/tools-downloads/glossary/",
+      "note": {
+        "en": "Read 2026-10-18 for the topic on energy. No Singapore rule for the share was found.",
+        "zh": "2026-10-18 为“能量转换”主题读取。没有找到新加坡关于这个比例的规定。"
+      }
+    },
+    {
+      "id": "S13",
+      "text": {
+        "en": "Ministry of National Development, written answer on lift accessibility at HDB blocks, 10 September 2024: the Lift Upgrading Programme was introduced in 2001 and carried out in more than 5,000 blocks built without a lift stop on every floor; about 99 % of HDB blocks have direct lift access; about 1 %, around 2,000 flats, do not, because of high cost or technical limits.",
+        "zh": "国家发展部关于组屋电梯通达的书面答复，2024 年 9 月 10 日：电梯翻新计划 2001 年推出，已在 5,000 多座原本不是每层停电梯的组屋完成；约 99 % 的组屋已有每层直达的电梯；约 1 %、约 2,000 个单位因费用高或技术限制还没有。"
+      },
+      "url": "https://www.mnd.gov.sg/newsroom/speeches/view/written-answer-by-ministry-of-national-development-on-lift-accessibility-at-hdb-blocks-mnd",
+      "note": {
+        "en": "Read in full 2026-12-27. The Chinese name of the programme is this topic's own wording.",
+        "zh": "2026-12-27 全文读取。计划的中文名是本主题的译法。"
+      }
+    },
+    {
+      "id": "S14",
+      "text": {
+        "en": "Ministry of National Development, written answer on the status of the Lift Enhancement Programme, 3 July 2023: about 20,000 lifts will benefit; at 31 May 2023 tenders had been awarded for 57 % of them and works completed for 28 %.",
+        "zh": "国家发展部关于电梯改进计划进度的书面答复，2023 年 7 月 3 日：约 20,000 部电梯受惠；截至 2023 年 5 月 31 日，其中 57 % 已招标，28 % 已完工。"
+      },
+      "url": "https://www.mnd.gov.sg/newsroom/speeches/view/written-answer-by-ministry-of-national-development-on-status-of-lift-enhancement-programme-to-help-town-councils-modernise-existing-hdb-lifts",
+      "note": {
+        "en": "Read in full 2026-12-27. A later count was not found.",
+        "zh": "2026-12-27 全文读取。没有找到更新的数字。"
+      }
+    },
+    {
+      "id": "S15",
+      "text": {
+        "en": "Ministry of National Development, written answer on HDB blocks without lift access, 4 July 2023: about 140 blocks without direct access; machine-room-less lifts, home lifts and bubble lifts were used to reach more blocks; some residents climb about one flight of stairs instead of three or four.",
+        "zh": "国家发展部关于仍无直达电梯的组屋的书面答复，2023 年 7 月 4 日：约 140 座还没有；为让更多组屋有电梯，采用了无机房电梯、家用电梯和观光式电梯；有些居民要走的楼梯从三四段减到约一段。"
+      },
+      "url": "https://www.mnd.gov.sg/newsroom/speeches/view/written-answer-by-ministry-of-national-development-on-hdb-blocks-without-lift-access-after-completion-of-first-round-of-lift-upgrading-programme-and-subsequent-retrofitting",
+      "note": {
+        "en": "Read in full 2026-12-27.",
+        "zh": "2026-12-27 全文读取。"
+      }
+    },
+    {
+      "id": "S16",
+      "text": {
+        "en": "Ministry of National Development, written answer on innovative technologies to help provide lift access, 20 February 2017: at the start of the programme more than 5,300 HDB blocks had no lift stop on some floors; machine-room-less lifts have no machine room at the top of the shaft.",
+        "zh": "国家发展部关于用创新技术提供电梯通达的书面答复，2017 年 2 月 20 日：计划开始时，有 5,300 多座组屋不是每层都有电梯停；无机房电梯在井道顶上没有机房。"
+      },
+      "url": "https://www.mnd.gov.sg/newsroom/speeches/view/written-answer-by-ministry-of-national-development-on-innovative-technologies-to-help-provide-lift-access",
+      "note": {
+        "en": "Read in full 2026-12-27.",
+        "zh": "2026-12-27 全文读取。"
+      }
+    },
+    {
+      "id": "S17",
+      "text": {
+        "en": "Ministry of National Development, written answer on qualifying criteria for the Lift Enhancement Programme, 7 November 2016: the programme helps Town Councils modernise lifts that have run for 18 years or less, at an estimated cost of about $450 million.",
+        "zh": "国家发展部关于电梯改进计划条件的书面答复，2016 年 11 月 7 日：计划帮助市镇会更新使用不超过 18 年的电梯，估计费用约 4.5 亿新元。"
+      },
+      "url": "https://www.mnd.gov.sg/newsroom/speeches/view/written-answer-by-ministry-of-national-development-on-qualifying-criteria-for-the-lift-enhancement-programme",
+      "note": {
+        "en": "Read in full 2026-12-27.",
+        "zh": "2026-12-27 全文读取。"
+      }
+    },
+    {
+      "id": "S18",
+      "text": {
+        "en": "Housing & Development Board, annex to the news release of 3 February 2025: the Elevator Energy Regenerative System recovers energy from lift motion and braking for the lift's lights, ventilation and display, and lowers lift energy use by 20 % on average; more than 500 lifts fitted by the end of January 2025, with tenders to bring the total to 7,400.",
+        "zh": "建屋发展局 2025 年 2 月 3 日新闻稿附件：电梯能量回收系统把电梯运行和制动时的能量回收，供轿厢照明、通风和显示屏使用，平均降低电梯用电 20 %；截至 2025 年 1 月底已装 500 多部，招标后总数将达 7,400 部。"
+      },
+      "url": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2025/hdb-to-extend-cool-coatings-initiative-to-all-existing-hdb-estates/03022025-Annex.pdf",
+      "note": {
+        "en": "Read 2026-12-27.",
+        "zh": "2026-12-27 读取。"
+      }
+    },
+    {
+      "id": "S19",
+      "text": {
+        "en": "California Code of Regulations, Title 8, Section 3036, Governors: a car safety governor trips at not less than 115 % of the rated speed.",
+        "zh": "美国加州法规第 8 篇第 3036 条“限速器”：轿厢安全钳的限速器，动作速度不低于额定速度的 115 %。"
+      },
+      "url": "https://www.dir.ca.gov/title8/3036.html",
+      "note": {
+        "en": "Read 2026-12-27.",
+        "zh": "2026-12-27 读取。"
+      }
+    },
+    {
+      "id": "S20",
+      "text": {
+        "en": "Encyclopaedia Britannica, 'Elisha Otis': in May 1854 at the Crystal Palace in New York he rode a platform up and had its rope cut; on 23 March 1857 his first safety lift for passengers was installed in the Haughwout store.",
+        "zh": "《不列颠百科全书》“Elisha Otis”：1854 年 5 月，他在纽约水晶宫站在升起的平台上让人砍断绳子；1857 年 3 月 23 日，他的第一部载客安全电梯装在 Haughwout 商店。"
+      },
+      "url": "https://www.britannica.com/biography/Elisha-Otis",
+      "note": {
+        "en": "Read 2026-12-27. S21 gives 1853 for the demonstration.",
+        "zh": "2026-12-27 读取。S21 把这次展示写作 1853 年。"
+      }
+    },
+    {
+      "id": "S21",
+      "text": {
+        "en": "D. Cooper, 'A History of the Lift Safety Gear', 7th Symposium on Lift & Escalator Technologies: racks on the guide posts and dogs worked by springs; a flyball governor for safety gear invented in 1878; gentle stopping needed at higher speeds.",
+        "zh": "D. Cooper《电梯安全钳的历史》，第 7 届电梯与自动扶梯技术研讨会：导柱上的齿条和由弹簧带动的卡爪；1878 年发明带动安全钳的飞球式限速器；速度更高时需要较平缓地停下。"
+      },
+      "url": "https://liftescalatorlibrary.org/paper_indexing/papers/00000123.pdf",
+      "note": {
+        "en": "Read in full 2026-12-27.",
+        "zh": "2026-12-27 全文读取。"
+      }
+    },
+    {
+      "id": "S22",
+      "text": {
+        "en": "E. G. Otis, 'Improvement in hoisting apparatus', United States patent 31,128, 15 January 1861.",
+        "zh": "E. G. Otis《起重装置的改进》，美国专利第 31,128 号，1861 年 1 月 15 日。"
+      },
+      "url": "https://patents.google.com/patent/US31128A/en",
+      "note": {
+        "en": "Read 2026-12-27.",
+        "zh": "2026-12-27 读取。"
+      }
+    },
+    {
+      "id": "S23",
+      "text": {
+        "en": "Meile der Innovationen, Mannheim: in 1880 Werner von Siemens presented an electric lift at an exhibition in Mannheim, and more than 8,000 visitors rode in it.",
+        "zh": "曼海姆“创新之路”：1880 年，维尔纳·冯·西门子在曼海姆的一个展览会上展出电力电梯，8,000 多名参观者乘坐过。"
+      },
+      "url": "https://www.meile-der-innovationen.de/en/innovationen/1880-erster-fahrstuhl-praesentiert-in-mannheim-werner-von-siemens",
+      "note": {
+        "en": "Read 2026-12-27. Siemens' own history gives the same year and city.",
+        "zh": "2026-12-27 读取。西门子公司的历史资料给出相同的年份和城市。"
+      }
+    },
+    {
+      "id": "S24",
+      "text": {
+        "en": "Housing & Development Board, Green Innovations, 'Solar panels': solar panels on HDB blocks power common services such as lifts, lights and water pumps in the daytime.",
+        "zh": "建屋发展局《绿色创新》“太阳能板”：组屋屋顶的太阳能板白天为电梯、照明、水泵等公共设施供电。"
+      },
+      "url": "https://www.hdb.gov.sg/about-us/our-role/create-smart-and-sustainable-homes/green-innovations",
+      "note": {
+        "en": "Read 2026-10-18 for the topic on energy.",
+        "zh": "2026-10-18 为“能量转换”主题读取。"
+      }
+    },
+    {
+      "id": "S25",
+      "text": {
+        "en": "United States patent 5,899,302, 'Elevator door interlock', 1999: describes the common arrangement in which a vane on the car door contacts a pair of rollers on the landing door so that both doors open together.",
+        "zh": "美国专利第 5,899,302 号《电梯门联锁装置》，1999 年：介绍了常见的做法，即轿门上的门刀接触层门上的一对滚轮，让两道门一起打开。"
+      },
+      "url": "https://patents.google.com/patent/US5899302A/en",
+      "note": {
+        "en": "Read 2026-12-27; used for the working principle and as a drawing reference.",
+        "zh": "2026-12-27 读取，用于工作原理，也作为建模参考图。"
+      }
+    },
+    {
+      "id": "S26",
+      "text": {
+        "en": "United States patent 3,327,811, 'Governor', 1967: weights on a wheel turned by the governor rope fly outwards as the car speeds up; they first work switches and, at a higher speed, release a swinging jaw that grips the rope against a nearly fixed jaw.",
+        "zh": "美国专利第 3,327,811 号《限速器》，1967 年：限速器绳带动的轮子上有重锤，轿厢越快，重锤甩得越开；先碰动开关，速度更高时放下摆动夹爪，把绳夹在另一块几乎固定的夹爪上。"
+      },
+      "url": "https://patents.google.com/patent/US3327811A/en",
+      "note": {
+        "en": "Read 2026-12-27; used for the working principle and as a drawing reference.",
+        "zh": "2026-12-27 读取，用于工作原理，也作为建模参考图。"
+      }
+    }
+  ]
+}

@@ -558,6 +558,8 @@ export const partSchema = z
     group: kebabId.optional(),
     /** Where the leader label points, from `primitive.at` (default: computed): for parts with a hole at their centre, such as a ring-shaped seal. */
     labelPoint: vec3.optional(),
+    /** The leader label rides on the part's own animations (a lift car on its trip). Default: it stays where the pose puts the part. */
+    labelMoves: z.literal(true).optional(),
     /** Required, except for parts that link a `muscle` (then the muscle sheet's). */
     summary: bilingual.optional(),
     /**

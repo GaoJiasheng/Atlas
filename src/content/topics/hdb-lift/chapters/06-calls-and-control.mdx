@@ -1,0 +1,105 @@
+---
+id: calls-and-control
+order: 6
+title: { en: "Buttons, control and rescue", zh: "按钮、控制和救援" }
+sensitive: false
+state:
+  view: xray
+  explode: 0
+  part: controller
+  run: true
+  cutaway: none
+  layers: [shaft, car, machine, ropes-rails, energy-signals]
+  hide: [front-wall, shaft-walls, machine-room]
+  labels: [controller, traction-motor, ard]
+  camera: { position: [2.4, 13.3, 4.6], target: [-0.35, 11.85, -0.2], fov: 32 }
+  sim: { set: { car: trip, load: 0, counterweight: with, direction: down } }
+  summary: { en: "Pressing a button sends a signal to the controller, which decides where the car goes, how fast it moves and where it stops. Batteries stand ready in case the power fails.", zh: "按下按钮，信号就送到控制器。它决定轿厢往哪走、走多快、在哪停。旁边还备着电池，以防停电。" }
+  beats:
+    - camera: whole-shaft
+      pose: car-at-12
+      sim: { set: { car: call } }
+      part: hall-buttons
+      labels: [hall-buttons, controller, car-cabin]
+      caption: { en: "The car is at the top and somebody presses the button on floor 1. The signal runs up the shaft to the control cabinet on the roof.", zh: "轿厢在最上面，有人在 1 楼按下按钮。信号沿着井道一直送到楼顶的控制柜。" }
+    - labels: [controller, traction-motor, machine-brake]
+      caption: { en: "The controller opens the brake and feeds the motor. The car starts gently, runs at a steady speed and slows down before it stops.", zh: "控制器让制动器松开，给电动机供电。轿厢慢慢起步，平稳地走，停站前再慢下来。" }
+    - camera: { position: [2.5, 1.75, -1.55], target: [0.45, 1.1, 0.35], fov: 32 }
+      sim: { set: { car: stopped } }
+      hide: [front-wall, shaft-walls, machine-room]
+      layers: [car]
+      part: car-panel
+      labels: [car-panel, car-cabin]
+      caption: { en: "Inside the car, the buttons choose the floor. The red button is the alarm and the amber one is the intercom.", zh: "在轿厢里，按钮用来选楼层。红色的是警铃，琥珀色的是对讲。" }
+    - run: false
+      part: ard
+      camera: { position: [2.9, 13.2, 3.0], target: [-0.1, 11.8, -0.6], fov: 34 }
+      labels: [ard, controller, machine-brake]
+      caption: { en: "If the power fails, the brake closes. Then the rescue unit uses its batteries to move the car to the nearest floor and open the doors.", zh: "停电时，制动器先合上。接着救援装置用电池把轿厢送到最近的一层，打开门。" }
+  index:
+    parts: [hall-buttons, car-panel, controller, ard, traction-motor, machine-brake, car-cabin]
+---
+
+<Lang en>
+
+Press the call button and a signal travels up the shaft to the cabinet in the machine room. This is the <Term id="controller">controller</Term>, the computer that runs the lift. It knows where the car is, which way it is going and who is waiting. Inside the car, the floor buttons send their signals to the same place. <FlyTo preset="landing">Find the call buttons</FlyTo>
+
+The up button and the down button tell the controller which way you want to go. Pressing both does not bring the lift sooner. It only makes the car stop once more than it needs to.
+
+The controller also decides how fast the motor turns. It does not simply switch the motor on and off. It changes the electricity fed to the motor little by little, so the car speeds up gently and slows down before its floor. The car should stop level with the floor, and Singapore's rules allow a difference of no more than <Num s="S4">10 mm</Num>. A larger step could trip somebody up. <FlyTo preset="machine-view">See the control cabinet</FlyTo>
+
+All the time, the controller watches the door locks, the governor and other safety switches. If one of them reports a problem, it stops the lift.
+
+What if there is a power cut? The brake closes at once. In a lift with an <Term id="automatic-rescue-device">automatic rescue device</Term>, batteries then move the car to the nearest floor and the doors open. The emergency light, the fan, the alarm and the intercom also have a supply of their own.
+
+<More title={{ en: "If a lift stops with you inside", zh: "如果被困在电梯里" }}>
+
+BCA's advice has <Num s="S7">three</Num> parts: stay calm, press the alarm button and wait for help. Do not try to force the doors open: the car may be between two floors. The intercom lets you talk to somebody outside who can send help.
+
+</More>
+
+<More title={{ en: "Too many people", zh: "人太多了" }}>
+
+A device in the lift measures the load. When there is too much weight on board, it gives a warning, and somebody has to step out. Singapore's inspection form has <Num s="S3">a line</Num> for this device, its alarm and its indicator.
+
+</More>
+
+<More title={{ en: "Smooth starts and stops", zh: "平稳地起步和停下" }}>
+
+The mains supply always changes direction at the same rhythm. The drive in the cabinet makes a supply with a rhythm of its own, slow for a slow motor and faster for a faster one. BCA's guide of <Num s="S6">2019</Num> says that this kind of control gives a more comfortable ride and stops the car more exactly at the floor.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+按下召唤按钮，信号就沿着井道送到机房的柜子里。那是<Term id="controller">控制器</Term>，一台管着整部电梯的计算机。它知道轿厢在哪里、正往哪走、哪一层有人在等。轿厢里的楼层按钮，也把信号送到同一个地方。<FlyTo preset="landing">找一找召唤按钮</FlyTo>
+
+向上和向下两个按钮，是告诉控制器你想往哪个方向走。两个都按，电梯不会来得更快，只会让它多停一次。
+
+电动机转多快，也由控制器决定。它不是简单地把电动机打开、关掉，而是一点一点改变送过去的电，让轿厢慢慢加速，到站之前再慢慢减速。停下时，轿厢要和楼面一样平；新加坡的法规要求相差不超过 <Num s="S4">10 毫米</Num>，高低差大了，会把人绊倒。<FlyTo preset="machine-view">看控制柜</FlyTo>
+
+控制器还一直看着门锁、限速器和别的安全开关。只要有一处不对，它就让电梯停下来。
+
+停电了怎么办？制动器马上合上。如果装有<Term id="automatic-rescue-device">自动救援装置</Term>，电池会接着把轿厢送到最近的一层，把门打开。应急灯、风扇、警铃和对讲机也有自己的备用电源。
+
+<More title={{ en: "If a lift stops with you inside", zh: "如果被困在电梯里" }}>
+
+建设局的建议有<Num s="S7">三点</Num>：不要惊慌，按警铃，等人来帮忙。不要去扒门，因为轿厢可能停在两层楼之间。用对讲机可以和外面的人说话，请他们派人来。
+
+</More>
+
+<More title={{ en: "Too many people", zh: "人太多了" }}>
+
+电梯里有装置测量载重。太重时，它会发出提醒，这时就要有人先出去。新加坡的检验表里，有<Num s="S3">一项</Num>专门检查这个装置和它的警报、指示灯。
+
+</More>
+
+<More title={{ en: "Smooth starts and stops", zh: "平稳地起步和停下" }}>
+
+电网送来的交流电，方向来回变化的节奏是固定的。控制柜里的变频驱动能自己做出不同的节奏：要电动机慢，节奏就慢；要它快，节奏就快。建设局 <Num s="S6">2019 年</Num>的指南说，用这种控制方式，乘坐更舒服，停站也更准。
+
+</More>
+
+</Lang>

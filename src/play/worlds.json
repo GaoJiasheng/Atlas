@@ -28,7 +28,7 @@
     {
       "id": "machine",
       "groups": [
-        { "name": { "en": "Take one apart", "zh": "拆开来看" }, "topics": ["aircon", "refrigerator", "b200-server", "steam-engine"] },
+        { "name": { "en": "Take one apart", "zh": "拆开来看" }, "topics": ["aircon", "refrigerator", "b200-server", "steam-engine", "hdb-lift"] },
         { "name": { "en": "The science inside", "zh": "背后的科学" }, "topics": ["circuits", "magnets", "forces", "energy-conversion", "heat", "sound", "light-and-shadows", "states-of-matter", "materials"] }
       ]
     },

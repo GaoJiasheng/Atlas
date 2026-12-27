@@ -1,0 +1,115 @@
+---
+id: ropes-and-sheave
+order: 2
+title: { en: "Ropes, sheave and motor", zh: "钢丝绳、曳引轮和电动机" }
+sensitive: false
+state:
+  view: xray
+  explode: 0
+  part: traction-sheave
+  run: true
+  cutaway: none
+  layers: [car, machine, ropes-rails]
+  hide: [machine-room]
+  labels: [traction-sheave, traction-motor, deflector-sheave]
+  camera: { position: [2.4, 13.3, 4.6], target: [-0.35, 11.85, -0.2], fov: 32 }
+  sim: { set: { car: trip, load: 1000, counterweight: with, direction: up } }
+  summary: { en: "The ropes are not wound up. They lie in the grooves of a wheel, and friction makes them move with the turning wheel: one side goes up and the other comes down.", zh: "钢丝绳不是被卷起来的。它们搭在轮子的槽里，靠摩擦跟着轮子走：一边上升，一边下降。" }
+  beats:
+    - camera: whole-shaft
+      part: null
+      labels: [car-cabin, counterweight, hoist-ropes-car, hoist-ropes-cw]
+      caption: { en: "The car goes up and the counterweight comes down. They always move by the same distance, in opposite directions.", zh: "轿厢往上走，对重就往下走。两边走的距离总是一样，方向相反。" }
+    - labels: [traction-sheave, hoist-ropes-top, deflector-sheave]
+      caption: { en: "Six ropes lie in the grooves of the traction sheave. Friction makes them move with it. The second wheel only leads them across to the counterweight.", zh: "六根钢丝绳搭在曳引轮的槽里，靠摩擦跟着它走。另一只轮子只负责把绳引到对重那一边。" }
+    - part: traction-motor
+      labels: [traction-motor, traction-sheave, machine-brake]
+      caption: { en: "The motor turns the sheave directly. In this simulation the sheave goes round about seventy times a minute. On screen the car's trip is shorter, so the wheel turns less.", zh: "电动机直接转动曳引轮。在这个模拟里，它每分钟大约转 70 圈。画面上轿厢走得短，轮子也转得少。" }
+    - camera: { position: [4.6, 4.2, 6.4], target: [-0.2, 1.9, 0], fov: 32 }
+      run: false
+      part: hoist-ropes-car
+      labels: [hoist-ropes-car, car-frame, car-cabin]
+      caption: { en: "The car is standing still. The ropes pull the frame up and gravity pulls the car down, and the two forces are equal.", zh: "轿厢停着不动。钢丝绳向上拉着轿架，重力向下拉着轿厢，两个力一样大。" }
+    - part: controller
+      layers: [car, machine, ropes-rails, energy-signals]
+      labels: [controller, traction-motor, traction-sheave]
+      caption: { en: "Electricity flows from the control cabinet into the motor. The motor turns electrical energy into kinetic energy, the energy of movement.", zh: "电从控制柜送进电动机。电动机把电能转换成动能，也就是运动的能量。" }
+  index:
+    parts: [traction-sheave, traction-motor, machine-brake, deflector-sheave, hoist-ropes-car, hoist-ropes-top, hoist-ropes-cw, car-frame, car-cabin, counterweight, controller]
+---
+
+<Lang en>
+
+A car that is standing still has two forces on it. <TopicLink slug="forces" ch="gravity-and-weight">Gravity</TopicLink> pulls it down, and the ropes pull it up just as hard. To move the car, something has to move the ropes.
+
+That is the job of the <Term id="traction-sheave">traction sheave</Term>, a steel wheel with <Num s="S1">six</Num> grooves round its rim. One rope lies in each groove. Nothing ties the ropes to the wheel. The weight on both sides presses them into the grooves, and <TopicLink slug="forces" ch="friction-starting">friction</TopicLink> makes them move when the wheel turns. This is called <Term id="traction">traction</Term>. <FlyTo preset="machine-view">Watch the ropes on the sheave</FlyTo>
+
+No rope is ever rolled up. As the car side gets shorter, the counterweight side gets longer by the same amount. A second wheel, the deflector sheave, has no motor. It leads the ropes sideways so that they fall straight down to the counterweight.
+
+The motor sits right behind the sheave and turns it directly. It changes electrical energy into kinetic energy. When the car travels at <Num s="S1">1.75 metres per second</Num>, the sheave goes round about <Num s="S1">70 times a minute</Num>. At that speed, going from floor 1 to floor 12 takes about <Num s="S1">18 seconds</Num>, not counting the time to start and stop.
+
+Between the motor and the sheave is a brake. It is closed while the car stands at a floor and opens just before the car moves. Chapter 4 shows how it works.
+
+<More title={{ en: "Friction, not winding", zh: "靠摩擦，不是卷绳" }}>
+
+Some hoists wind their rope on a drum. A longer lift then needs a bigger drum. With traction, a taller building needs only longer ropes. In <TopicLink slug="container-port" ch="the-crane-load-path">the crane at a container port</TopicLink> the ropes also carry a hanging load, but there is no counterweight on their other end.
+
+The grooves have to be in good shape. If they wear smooth, the ropes can slip. Singapore's inspection form has <Num s="S3">a test</Num> of the grip between them, done with the counterweight resting on its buffer.
+
+</More>
+
+<More title={{ en: "How hard the ropes pull", zh: "绳要用多大的力" }}>
+
+In this simulation the car side weighs <Num s="S1">2,100 kg</Num> with a full load. The six ropes together pull with about <Num s="S1">20.6 kN</Num>, or about <Num s="S1">3.4 kN</Num> each. The counterweight side pulls with about <Num s="S1">15.2 kN</Num>. The kilonewton (kN) is a unit of force that you will meet in secondary school.
+
+One published standard, from India, asks that ropes on lifts of up to <Num s="S8">2 metres per second</Num> be at least <Num s="S8">10 times</Num> as strong as their load needs, and that there be at least <Num s="S8">three</Num> ropes of this thickness.
+
+</More>
+
+<More title={{ en: "Why the sheave is so large", zh: "曳引轮为什么这么大" }}>
+
+A rope is made of many thin steel wires. Each time it goes round a wheel, the wires bend and straighten again. A tight bend wears them out sooner. The same standard asks for a wheel at least <Num s="S8">40 times</Num> as wide as the rope is thick. Here the rope is <Num s="S1">10 mm</Num> thick and the sheave <Num s="S1">480 mm</Num> across, which is 48 times.
+
+The model draws the ropes a little thicker than they are, so that you can see them from far away.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+轿厢停着的时候，身上有两个力：<TopicLink slug="forces" ch="gravity-and-weight">重力</TopicLink>把它往下拉，钢丝绳用同样大的力把它往上拉。要让轿厢动起来，就得让钢丝绳动起来。
+
+这件事由<Term id="traction-sheave">曳引轮</Term>来做。它是一只钢轮，轮边有 <Num s="S1">六</Num>道槽，每道槽里搭着一根绳。绳并没有绑在轮子上，是两边的重量把绳压进槽里；轮子一转，<TopicLink slug="forces" ch="friction-starting">摩擦力</TopicLink>就带着绳一起走。这种方法叫<Term id="traction">曳引</Term>。<FlyTo preset="machine-view">看绳怎样跟着轮子走</FlyTo>
+
+绳从头到尾都没有被卷起来：轿厢这边短了多少，对重那边就长了多少。旁边还有一只导向轮，它没有电动机，只把绳往旁边引，让绳正好垂直落到对重上。
+
+电动机紧挨着曳引轮，直接带动它，把电能转换成动能。轿厢每秒走 <Num s="S1">1.75 米</Num>时，曳引轮每分钟大约转 <Num s="S1">70 圈</Num>。按这个速度，从 1 楼到 12 楼大约要 <Num s="S1">18 秒</Num>，起步和停车的时间还没有算进去。
+
+电动机和曳引轮之间有一组制动器。轿厢停在楼层时，它是合上的；轿厢要走了，它才松开。第 4 章会讲它怎样工作。
+
+<More title={{ en: "Friction, not winding", zh: "靠摩擦，不是卷绳" }}>
+
+有些起重设备把绳卷在卷筒上，提得越高，卷筒就要越大。用曳引的办法，楼再高，也只要把绳加长。<TopicLink slug="container-port" ch="the-crane-load-path">货柜码头的岸桥</TopicLink>也用绳吊着重物，不过绳的另一头没有对重。
+
+轮槽要保持良好。槽磨光了，绳就可能打滑。新加坡的检验表里有<Num s="S3">一项</Num>测试，让对重压在缓冲器上，查看轮子和绳之间的摩擦。
+
+</More>
+
+<More title={{ en: "How hard the ropes pull", zh: "绳要用多大的力" }}>
+
+在这个模拟里，满载时轿厢这边共重 <Num s="S1">2,100 kg</Num>，六根绳合起来的拉力约 <Num s="S1">20.6 kN</Num>，每根约 <Num s="S1">3.4 kN</Num>；对重那边约 <Num s="S1">15.2 kN</Num>。kN 读作“千牛”，是力的单位，中学会学到。
+
+印度有一份公开的标准规定：速度不超过每秒 <Num s="S8">2 米</Num>的电梯，绳的强度至少是所受拉力的 <Num s="S8">10 倍</Num>；这种粗细的绳至少要用 <Num s="S8">三根</Num>。
+
+</More>
+
+<More title={{ en: "Why the sheave is so large", zh: "曳引轮为什么这么大" }}>
+
+钢丝绳是用许多细钢丝绞成的。每绕过一次轮子，钢丝就弯一次、直一次。弯得越急，坏得越快。同一份标准要求轮子的直径至少是绳直径的 <Num s="S8">40 倍</Num>。这里的绳粗 <Num s="S1">10 毫米</Num>，曳引轮直径 <Num s="S1">480 毫米</Num>，是 48 倍。
+
+模型把绳画得稍微粗一点，从远处也能看见。
+
+</More>
+
+</Lang>

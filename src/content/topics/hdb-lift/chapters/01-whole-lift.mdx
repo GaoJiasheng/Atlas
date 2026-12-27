@@ -1,0 +1,108 @@
+---
+id: whole-lift
+order: 1
+title: { en: "A lift in an HDB block", zh: "组屋里的一部电梯" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [shaft, car, machine, ropes-rails]
+  hide: [car-panel, light-curtain, safety-wedges, safety-linkage, door-vane, governor-jaw]
+  labels: [machine-room, landing-doors-12, landing-doors-1]
+  camera: { position: [17.5, 10.0, 27.5], target: [0, 5.9, 0], fov: 30 }
+  pose: car-at-2
+  sim: { set: { car: stopped, load: 0, counterweight: with, direction: up } }
+  summary: { en: "A lift is a car and a counterweight hung from the two ends of the same steel ropes, with a motor on the roof that moves the ropes.", zh: "同一组钢丝绳，一头吊着轿厢，一头吊着对重，楼顶的电动机带动钢丝绳，这就是电梯。" }
+  beats:
+    - caption: { en: "This is the lift of a block with twelve floors. The shaft runs from the pit below floor 1 up to the machine room on the roof. Floors 3 to 11 are left out at the zigzag line.", zh: "这是一座 12 层楼的电梯。井道从 1 楼下面的底坑一直通到楼顶的机房。锯齿线的地方省略了 3 到 11 楼。" }
+      labels: [machine-room, shaft-walls, landing-doors-12, landing-doors-2, landing-doors-1, pit]
+    - camera: landing
+      labels: [landing-doors-1, hall-buttons]
+      caption: { en: "On every floor there is a landing door and a pair of call buttons. The car is at floor 2 now, so the landing door on floor 1 stays locked.", zh: "每层都有一道层门和一对召唤按钮。现在轿厢停在 2 楼，所以 1 楼的层门锁着。" }
+    - view: xray
+      hide: [front-wall, shaft-walls, car-panel, light-curtain, safety-wedges, safety-linkage, door-vane, governor-jaw]
+      labels: [car-cabin, counterweight, car-rails, hoist-ropes-car, hoist-ropes-cw]
+      caption: { en: "With the walls taken away you can see the car and the counterweight. They hang from the two ends of the same ropes, and each runs along its own rails.", zh: "拿开墙，就能看到轿厢和对重。它们挂在同一组钢丝绳的两头，各沿自己的导轨上下走。" }
+    - view: xray
+      camera: machine-view
+      hide: [machine-room]
+      labels: [traction-motor, traction-sheave, controller, governor]
+      caption: { en: "In the machine room are the motor, the wheel that drives the ropes, the control cabinet and the governor, which checks the speed.", zh: "机房里有电动机、带动钢丝绳的轮子、控制柜，还有检查速度的限速器。" }
+  index:
+    parts: [shaft-walls, pit, front-wall, landing-doors-1, landing-doors-2, landing-doors-12, hall-buttons, car-cabin, counterweight, car-rails, hoist-ropes-car, hoist-ropes-cw, machine-room, traction-motor, traction-sheave, controller, governor]
+---
+
+<Lang en>
+
+Stand in the corridor and you see two things: a pair of steel doors and a pair of call buttons. Behind the doors is the <Term id="lift-shaft">lift shaft</Term>, a tall closed space that runs through the whole block. <FlyTo preset="landing">Look at the landing on floor 1</FlyTo>
+
+The box you ride in is called the <Term id="lift-car">lift car</Term>. It hangs on steel ropes. The ropes go up over a wheel at the top and come down again to a stack of heavy blocks, the <Term id="counterweight">counterweight</Term>. When the car goes up, the counterweight comes down. Both of them slide along steel rails fixed to the shaft walls. <FlyTo preset="whole-shaft">See the whole shaft</FlyTo>
+
+At the top, on the roof, is the <Term id="machine-room">machine room</Term>. The motor that moves the ropes stands here, together with the cabinet that controls the lift. At the bottom is the pit, a space below floor 1 with a cushion for the car and another for the counterweight.
+
+This is a design study, not a copy of one real lift. It carries <Num s="S1">1,000 kg</Num>, or <Num s="S1">13</Num> people, and travels at <Num s="S1">1.75 metres per second</Num>. It serves <Num s="S1">12</Num> floors and can rise <Num s="S1">30.8 m</Num>. The parts have their real sizes. The block is squeezed, because at full height the parts would look tiny.
+
+Singapore has a great many lifts: a guide from <Num s="S6">2019</Num> counts about <Num s="S6">70,000</Num>. The last chapter tells how nearly every HDB block came to have one that stops on every floor.
+
+<More title={{ en: "How big this lift is", zh: "这部电梯有多大" }}>
+
+Inside, the car is <Num s="S1">1.6 m</Num> wide, <Num s="S1">1.4 m</Num> deep and <Num s="S1">2.2 m</Num> high. The doorway is <Num s="S1">0.9 m</Num> wide. The number of persons comes from counting <Num s="S1">75 kg</Num> for each: 1,000 divided by 75 is a little over 13.
+
+These sizes are chosen for this study. The sign inside a real lift tells you the load that lift is made for.
+
+</More>
+
+<More title={{ en: "What the model leaves out", zh: "模型省略了什么" }}>
+
+Floors 3 to 11 are left out at the zigzag line, so the car travels <Num s="S1">7.2 m</Num> on screen in place of <Num s="S1">30.8 m</Num>. The electric cable that hangs below a real car is left out too, and so are the wiring, the lights in the shaft and the call buttons' markings.
+
+The right-hand walls of the shaft and of the car, and the front of the machine room, are not drawn, so that you can look inside.
+
+</More>
+
+<More title={{ en: "With or without a machine room", zh: "有机房和无机房" }}>
+
+Not every lift has a machine room. In some, a slimmer motor is fixed inside the top of the shaft. In <Num s="S16">2017</Num> the ministry named them as one way HDB had brought lifts to blocks where the work was difficult. The model uses a machine room because all the important parts can then be seen in one place.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+站在走廊里等电梯，能看到的只有两样东西：一道钢门和一对召唤按钮。门后面是<Term id="lift-shaft">井道</Term>，一条贯通整座楼的竖直空间。<FlyTo preset="landing">看看 1 楼的候梯厅</FlyTo>
+
+人站进去的箱子叫<Term id="lift-car">轿厢</Term>，它吊在钢丝绳上。钢丝绳向上绕过顶部的轮子，另一头垂下来，吊着一叠沉重的铁块，这就是<Term id="counterweight">对重</Term>。轿厢上升，对重就下降。两样东西都贴着固定在墙上的钢导轨走。<FlyTo preset="whole-shaft">看整条井道</FlyTo>
+
+楼顶上有一间<Term id="machine-room">机房</Term>，带动钢丝绳的电动机和指挥电梯的控制柜都在里面。最底下是底坑，比 1 楼还低，放着两只缓冲器，轿厢和对重各一只。
+
+这个模型是一项设计研究，不是照某一部真电梯画的。它最多载 <Num s="S1">1,000 kg</Num>，也就是 <Num s="S1">13</Num> 个人，每秒走 <Num s="S1">1.75 米</Num>，服务 <Num s="S1">12</Num> 层，最多升高 <Num s="S1">30.8 米</Num>。零件按真实大小画，楼却压矮了，不然零件会小得看不清。
+
+新加坡的电梯很多，<Num s="S6">2019</Num> 年的一份指南说大约有 <Num s="S6">70,000</Num> 部。最后一章会讲，几乎每座组屋是怎样做到每层都有电梯停的。
+
+<More title={{ en: "How big this lift is", zh: "这部电梯有多大" }}>
+
+轿厢里面宽 <Num s="S1">1.6 米</Num>、深 <Num s="S1">1.4 米</Num>、高 <Num s="S1">2.2 米</Num>，门口宽 <Num s="S1">0.9 米</Num>。能坐几个人，是按每人 <Num s="S1">75 kg</Num> 算的：1,000 除以 75，得 13 多一点。
+
+这些尺寸是为这项研究选的。真电梯能载多少，看轿厢里的标牌就知道。
+
+</More>
+
+<More title={{ en: "What the model leaves out", zh: "模型省略了什么" }}>
+
+锯齿线的地方省略了 3 到 11 楼，所以画面上轿厢只走 <Num s="S1">7.2 米</Num>，代表真实的 <Num s="S1">30.8 米</Num>。真电梯的轿厢下面还拖着一条电缆，模型没有画；电线、井道里的灯和按钮上的标记也没有画。
+
+井道和轿厢右边的墙，还有机房的前墙，也没有画，方便看到里面。
+
+</More>
+
+<More title={{ en: "With or without a machine room", zh: "有机房和无机房" }}>
+
+不是每部电梯都有机房。有些电梯用较薄的电动机，直接装在井道顶部。国家发展部在 <Num s="S16">2017 年</Num>提到，建屋局用过这种电梯，让一些不容易加装电梯的组屋也有了电梯。模型选有机房的电梯，是因为重要的零件都在一处，看得最清楚。
+
+</More>
+
+</Lang>

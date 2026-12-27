@@ -1,0 +1,128 @@
+---
+id: stopping-safely
+order: 4
+title: { en: "Brake, governor and safety gear", zh: "制动器、限速器和安全钳" }
+sensitive: false
+state:
+  view: xray
+  explode: 0
+  part: safety-gear
+  run: false
+  cutaway: none
+  layers: [car, machine, ropes-rails]
+  hide: [machine-room]
+  labels: [safety-gear, car-rails, governor-rope]
+  camera: { position: [2.25, 0.0, 0.75], target: [0.9, -0.24, 0.04], fov: 26 }
+  sim: { set: { car: stopped, load: 0, counterweight: with, direction: up } }
+  summary: { en: "A lift has several separate ways to stop: a brake that closes when the power is off, a governor that watches the speed, safety gear that grips the rails, and buffers in the pit.", zh: "电梯有几道各自独立的停车装置：断电就合上的制动器、看着速度的限速器、夹住导轨的安全钳，还有井底的缓冲器。" }
+  beats:
+    - camera: { position: [1.5, 13.0, 2.7], target: [-0.24, 11.85, -0.1], fov: 30 }
+      pose: brake-open
+      part: machine-brake
+      labels: [machine-brake, traction-sheave]
+      caption: { en: "Electricity is holding the brake open here. When the power is switched off, springs press its two arms on to the drum, and the sheave cannot turn.", zh: "这时通着电，制动器是松开的。一断电，弹簧就把两只制动臂压在鼓上，曳引轮便转不动。" }
+    - camera: { position: [3.4, 12.5, 2.4], target: [0.9, 11.55, 0.35], fov: 24 }
+      part: governor
+      labels: [governor, governor-rope, governor-jaw]
+      caption: { en: "The governor turns whenever the car moves, because a thin rope joins them. If it turns too fast, its weights swing out, cut the power and then release a jaw.", zh: "一根细绳把限速器和轿厢连在一起，轿厢一动，它就转。转得太快，重锤甩开，先切断电源，再放下夹爪。" }
+    - pose: safety-test
+      cutaway: rail
+      labels: [safety-wedges, safety-gear, safety-linkage, car-rails, governor-rope]
+      caption: { en: "This is a safety gear test. The model is cut through the rail. The governor rope is held still, the lever is pulled up, and the wedges slide up and grip the rail from both sides.", zh: "这是安全钳试验，模型在导轨处剖开。限速器绳被卡住，拉杆被提起，楔块沿斜面往上滑，从两边夹住导轨。" }
+    - camera: { position: [3.3, 0.0, 4.6], target: [-0.05, -1.05, 0], fov: 30 }
+      hide: [machine-room, front-wall, car-apron]
+      layers: [shaft, car, machine, ropes-rails]
+      part: car-buffer
+      labels: [car-buffer, cw-buffer, tension-pulley]
+      caption: { en: "At the bottom of the shaft stand two buffers, one for the car and one for the counterweight. On a normal trip nothing touches them.", zh: "井道最底下有两只缓冲器，轿厢和对重各一只。平时运行，什么都碰不到它们。" }
+    - camera: whole-shaft
+      part: null
+      labels: [machine-brake, governor, safety-gear, car-buffer]
+      caption: { en: "The brake is at the top, the safety gear is on the car and the buffers are at the bottom. Each works in its own way and does not depend on the others.", zh: "制动器在顶上，安全钳在轿厢上，缓冲器在井底。它们各有各的工作方式，互不依靠。" }
+  index:
+    parts: [machine-brake, governor, governor-jaw, governor-rope, tension-pulley, safety-linkage, safety-wedges, safety-gear, car-rails, car-buffer, cw-buffer, pit, traction-sheave]
+---
+
+<Lang en>
+
+Every time the car stops at a floor, the <Term id="brake">brake</Term> holds the sheave still. Two curved pads press on a drum, and friction does the rest, just as in <TopicLink slug="forces" ch="friction-and-motion">Friction slows moving things</TopicLink>. The pads are pressed by springs. Electricity is needed only to pull them away. So when the power fails, the brake closes by itself and the car stays where it is.
+
+A second device watches the speed. The <Term id="overspeed-governor">overspeed governor</Term> is a wheel turned by a thin rope that is joined to the car. The faster the car goes, the further two weights on the wheel swing out. If the car goes too fast, they first cut the power. At <Num s="S1">2.1 metres per second</Num>, which is <Num s="S1">1.2 times</Num> the normal speed in this design, they release a jaw that grips the thin rope.
+
+That rope is tied to the <Term id="safety-gear">safety gear</Term> under the car. The rope stands still while the car is still going down, so a lever is pulled up. It lifts steel wedges into a narrowing gap beside the rails. The wedges grip the rails and hold the car. <FlyTo preset="safety">Look at the wedges beside the rail</FlyTo>
+
+<Figure src="figures/hdb-lift-safety-gear" alt={{ en: "Two matching sections of safety gear. On the left the wedges are low and clear of the T-shaped rail; on the right they are raised and press against it.", zh: "两幅同样的安全钳剖面图：左边的楔块在下面，没有碰到 T 形导轨；右边的楔块升上去，从两侧压紧导轨。" }} caption={{ en: "Safety gear on its guide rail: free (left) and gripping (right) after the wedges are pulled up.", zh: "导轨上的安全钳。左边松开着；右边的楔块被提了起来，夹紧导轨。" }} />
+
+The governor and the safety gear are mechanical. They need no electricity, and they do not depend on the ropes that carry the car.
+
+Last of all, in the pit, there is a <Term id="buffer">buffer</Term> under the car and another under the counterweight. They are cushions filled with oil, and on normal trips nothing touches them.
+
+These parts are looked after and tested. Singapore's inspection form has the inspector check that <Num s="S3">one</Num> brake alone can stop a full car, and that the governor can make the safety gear grip the rails.
+
+<More title={{ en: "Stopping gently", zh: "平缓地停下" }}>
+
+Safety gear for faster lifts is called progressive: it grips with a limited force and lets the car slide a short way. In this simulation, slowing from <Num s="S1">2.1 m/s</Num> takes about <Num s="S1">0.37 m</Num> and <Num s="S1">0.36 seconds</Num>. An Indian standard sets both a longest and a shortest stopping distance, <Num s="S8">0.90 m</Num> and <Num s="S8">0.35 m</Num> for that speed. A shorter stop would be too sudden.
+
+</More>
+
+<More title={{ en: "If the ropes did not hold", zh: "如果钢丝绳吊不住" }}>
+
+The safety gear is made for that case too. The same standard asks that it can stop and hold a <Num s="S8">fully loaded</Num> car even if the ropes no longer carry it. The governor and the wedges hang on nothing but their own thin rope and the rails. In this design <Num s="S1">six</Num> ropes also share the load, and in Singapore <Num s="S4">all</Num> the ropes must be evenly tightened and not worn past their limit.
+
+</More>
+
+<More title={{ en: "What opens the brake", zh: "什么把制动器拉开" }}>
+
+An electromagnet does. While current flows through its coil it is a magnet and pulls the two arms away from the drum. When the current stops, so does the pull. <TopicLink slug="magnets" ch="making-magnets">Making a magnet</TopicLink> shows how a coil becomes a magnet.
+
+</More>
+
+<More title={{ en: "Watching the way up as well", zh: "往上走也要看着" }}>
+
+An empty car is lighter than the counterweight, so it could also go too fast upwards. BCA advises owners of older lifts to add <Num s="S6">eight</Num> features. One of them is a protection against this, and another stops the car from leaving a floor when it should not.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+轿厢每次停站，都由<Term id="brake">制动器</Term>让曳引轮停住。两块弯弯的闸瓦压在鼓上，靠摩擦让它不转，和<TopicLink slug="forces" ch="friction-and-motion">摩擦力让运动的物体慢下来</TopicLink>是同一个道理。压紧闸瓦的是弹簧，只有要松开时才用电。所以一停电，制动器自己就合上，轿厢停在原处。
+
+第二道装置看着速度，叫<Term id="overspeed-governor">限速器</Term>。它是一只轮子，由一根连着轿厢的细绳带动。轿厢走得越快，轮子上的两块重锤就甩得越开。太快了，重锤先切断电源；到了每秒 <Num s="S1">2.1 米</Num>，也就是这项设计正常速度的 <Num s="S1">1.2 倍</Num>，它们就放下夹爪，卡住这根细绳。
+
+细绳的另一处连着轿厢下面的<Term id="safety-gear">安全钳</Term>。绳停住了，轿厢还在往下走，拉杆就被提起来，把钢楔块推进导轨旁边越来越窄的缝里。楔块夹住导轨，轿厢便停下来，停在原处。<FlyTo preset="safety">看导轨旁的楔块</FlyTo>
+
+<Figure src="figures/hdb-lift-safety-gear" alt={{ en: "Two matching sections of safety gear. On the left the wedges are low and clear of the T-shaped rail; on the right they are raised and press against it.", zh: "两幅同样的安全钳剖面图：左边的楔块在下面，没有碰到 T 形导轨；右边的楔块升上去，从两侧压紧导轨。" }} caption={{ en: "Safety gear on its guide rail: free (left) and gripping (right) after the wedges are pulled up.", zh: "导轨上的安全钳。左边松开着；右边的楔块被提了起来，夹紧导轨。" }} />
+
+限速器和安全钳都是机械的，不用电，也不靠吊着轿厢的钢丝绳。
+
+最后一道在底坑里：轿厢和对重下面各有一只<Term id="buffer">缓冲器</Term>，里面装着油，像垫子一样。平时运行，什么都碰不到它们。
+
+这些装置都有人保养和检验。新加坡的检验表要求查看：只靠<Num s="S3">一组</Num>制动器，能不能让满载的轿厢停下；限速器能不能让安全钳夹住导轨。
+
+<More title={{ en: "Stopping gently", zh: "平缓地停下" }}>
+
+速度较快的电梯用渐进式安全钳：它夹的力有限度，让轿厢滑一小段再停。在这个模拟里，从每秒 <Num s="S1">2.1 米</Num>停下来，大约走 <Num s="S1">0.37 米</Num>，用 <Num s="S1">0.36 秒</Num>。印度的一份标准规定了最长和最短的停车距离，这个速度下是 <Num s="S8">0.90 米</Num>和 <Num s="S8">0.35 米</Num>。停得太短，就太猛了。
+
+</More>
+
+<More title={{ en: "If the ropes did not hold", zh: "如果钢丝绳吊不住" }}>
+
+安全钳也是为这种情况准备的。同一份标准要求，就算钢丝绳不再吊着轿厢，安全钳也要能让<Num s="S8">满载</Num>的轿厢停下并停住。限速器和楔块只靠自己的那根细绳和导轨。这项设计还有<Num s="S1">六根</Num>绳一起分担重量；在新加坡，<Num s="S4">每根</Num>绳都要松紧一致，磨损不能超过限度。
+
+</More>
+
+<More title={{ en: "What opens the brake", zh: "什么把制动器拉开" }}>
+
+是电磁铁。线圈里有电流时，它就成了磁铁，把两只制动臂从鼓上拉开；电流一停，拉力也没有了。线圈怎样变成磁铁，见<TopicLink slug="magnets" ch="making-magnets">制作磁铁</TopicLink>。
+
+</More>
+
+<More title={{ en: "Watching the way up as well", zh: "往上走也要看着" }}>
+
+空轿厢比对重轻，所以往上走也有可能太快。建设局建议旧电梯加装<Num s="S6">八项</Num>功能，其中一项就是防止这种情况，另一项是在轿厢不该动的时候，不让它离开楼层。
+
+</More>
+
+</Lang>

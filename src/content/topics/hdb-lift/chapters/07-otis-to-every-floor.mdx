@@ -1,0 +1,138 @@
+---
+id: otis-to-every-floor
+order: 7
+title: { en: "From 1854 to every floor", zh: "从 1854 年到每层都停" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [shaft, car, machine, ropes-rails]
+  hide: [car-panel, light-curtain, safety-wedges, safety-linkage, door-vane, governor-jaw]
+  labels: [landing-doors-1, landing-doors-2, landing-doors-12]
+  camera: { position: [17.5, 10.0, 27.5], target: [0, 5.9, 0], fov: 30 }
+  sim: { set: { car: stopped, load: 0, counterweight: with, direction: up } }
+  summary: { en: "In the 1850s Elisha Otis showed a safety device that gripped the rails, and lifts began to carry people. Today almost every HDB block has a lift that stops on every floor.", zh: "十九世纪五十年代，奥的斯展示了能咬住导轨的安全装置，电梯开始载人。今天，几乎每座组屋都有每层都停的电梯。" }
+  beats:
+    - view: xray
+      layers: [car, ropes-rails]
+      camera: safety
+      pose: safety-test
+      cutaway: rail
+      hide: []
+      part: safety-gear
+      labels: [safety-gear, car-rails, safety-wedges]
+      caption: { en: "In New York in the 1850s, Elisha Otis showed a safety device that held a platform by its rails when the rope was cut. The safety gear of today follows the same idea.", zh: "十九世纪五十年代，奥的斯在纽约展示了一种安全装置：绳断开时，它靠导轨把平台停住。今天的安全钳用的是同一个想法。" }
+    - labels: [landing-doors-1, landing-doors-2, landing-doors-12]
+      caption: { en: "In many older HDB blocks the lift did not stop on every floor. Upgrading began in 2001, and today about 99 per cent of the blocks have direct lift access.", zh: "许多老组屋的电梯原来不是每层都停。2001 年开始翻新，如今大约 99% 的组屋都有直达各层的电梯。" }
+    - camera: { position: [2.3, 1.5, 3.9], target: [0, 0.75, 0.78], fov: 32 }
+      hide: [front-wall, landing-doors-1]
+      layers: [shaft, car]
+      labels: [light-curtain, car-apron, car-doors]
+      caption: { en: "Older lifts can be given newer safety features, such as a light curtain across the doorway and an apron below the car.", zh: "旧电梯也可以加装新的安全装置，例如门口的光幕、轿厢下面的护脚板。" }
+    - view: xray
+      camera: machine-view
+      hide: [machine-room]
+      labels: [controller, traction-motor, machine-brake, governor]
+      caption: { en: "Every lift needs a permit before people may use it. Technicians look after it regularly, and it is examined and tested every year.", zh: "每部电梯都要有许可证才能使用。技术人员定期保养，每年还要检查和测试。" }
+  index:
+    parts: [safety-gear, safety-wedges, car-rails, landing-doors-1, landing-doors-2, landing-doors-12, light-curtain, car-apron, ard, controller, traction-motor, machine-brake, governor]
+---
+
+<Lang en>
+
+The first lifts Elisha Otis sold, in <Num s="S20">1853</Num>, carried goods. For people to ride too, there had to be a way to hold the platform if its rope gave way.
+
+In New York in <Num s="S20">May 1854</Num>, he stood on a platform high above a crowd and had its rope cut. A spring pushed out two catches, they hooked into toothed rails, and the platform stayed up. In <Num s="S20">1857</Num> a store in the same city put in his first safety lift for passengers. The safety gear in this model works in another way, but the idea has not changed: hold on to the rails, not the rope. <FlyTo preset="safety">Compare the safety gear</FlyTo>
+
+<Figure src="figures/hdb-lift-otis-1854" alt={{ en: "A wooden lifting platform hangs on a whole rope. A bowed spring joins two catches beside two toothed posts; a round close-up shows one catch hooked between the teeth.", zh: "一块木平台吊在完好的绳子下面，弓形弹簧两头各连着一只卡爪，旁边的柱子上有一排齿；圆圈里放大画出卡爪卡在齿间的样子。" }} caption={{ en: "The safety idea Otis showed in 1854: when the rope goes slack, a spring pushes catches into teeth on the guide posts.", zh: "奥的斯 1854 年展示的办法：绳子一松，弹簧就把卡爪推进导柱的齿里。" }} />
+
+Electric lifts followed. In <Num s="S23">1880</Num> Werner von Siemens showed one at an exhibition in Mannheim, Germany, and more than <Num s="S23">8,000</Num> visitors rode in it. With lifts, people could live and work much higher up.
+
+In Singapore, many older HDB blocks had lifts that stopped only at some floors, so people on the other floors had to use the stairs. In <Num s="S13">2001</Num> the Lift Upgrading Programme began to change that. It has been carried out in more than <Num s="S13">5,000</Num> blocks. By <Num s="S13">2024</Num>, about <Num s="S13">99 per cent</Num> of HDB blocks had direct lift access. For the rest, the cost was very high or the building made it too difficult.
+
+A second programme makes existing lifts safer and more reliable. About <Num s="S14">20,000</Num> lifts are to benefit from it.
+
+A lift also needs care. In Singapore each one must have a <Term id="permit-to-operate">Permit to Operate</Term>, regular maintenance, normally at least <Num s="S4">once a month</Num>, and an examination and test <Num s="S5">every year</Num>.
+
+<More title={{ en: "1853 or 1854", zh: "1853 年还是 1854 年" }}>
+
+The sources do not agree on the year of the demonstration. Britannica gives <Num s="S20">May 1854</Num>, and a history of safety gear gives <Num s="S21">1853</Num>. Both place it at the Crystal Palace exhibition in New York. In <Num s="S22">January 1861</Num> Otis received a patent for improvements in hoisting apparatus.
+
+The governor came later. A type with swinging weights was invented in <Num s="S21">1878</Num> to work the safety gear of faster lifts, which have to stop more gently.
+
+</More>
+
+<More title={{ en: "Reaching every floor", zh: "让每层都有电梯" }}>
+
+When the upgrading programme began, more than <Num s="S16">5,300</Num> blocks had floors where no lift stopped. At some of them the work was costly or hard to fit in. HDB used <Num s="S15">three</Num> other kinds of lift there: lifts without a machine room, home lifts and bubble lifts. In some blocks people still climb about <Num s="S15">one</Num> flight of stairs, where before it was three or four.
+
+About <Num s="S13">2,000</Num> flats could not be reached. Residents there who need a lift for health reasons can apply for a grant to help them move.
+
+</More>
+
+<More title={{ en: "Who looks after the lifts", zh: "谁来照看电梯" }}>
+
+Town Councils look after the lifts in HDB estates. The Lift Enhancement Programme, announced in 2016, helps them to modernise lifts that had been running for <Num s="S17">18 years</Num> or less, at an estimated cost of <Num s="S17">$450 million</Num>. By the end of May 2023, work was finished on <Num s="S14">28 per cent</Num> of the lifts.
+
+BCA makes the rules and issues the permits. New regulations took the place of the older ones on <Num s="S5">1 October 2025</Num>.
+
+</More>
+
+<More title={{ en: "Sunlight for the lifts", zh: "用阳光开电梯" }}>
+
+Many HDB roofs carry solar panels. In the daytime their electricity helps to run <Num s="S24">three</Num> shared services: lifts, lights and water pumps. <TopicLink slug="energy-conversion" ch="energy-from-the-sun">Energy from the Sun</TopicLink> shows how.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+<Num s="S20">1853 年</Num>，奥的斯（Elisha Otis）卖出他的第一部电梯，用来运货。要让人也能坐，就得解决一个问题：绳断了，怎样让平台停住。
+
+<Num s="S20">1854 年 5 月</Num>，在纽约，他站在高高升起的平台上，当着众人让人把绳砍断。弹簧推出两只卡爪，咬住导轨上的齿，平台停住了。<Num s="S20">1857 年</Num>，纽约一家商店装上了他的第一部载客安全电梯。模型里的安全钳做法不同，想法却没有变：抓住导轨，不靠绳子。<FlyTo preset="safety">对照看看安全钳</FlyTo>
+
+<Figure src="figures/hdb-lift-otis-1854" alt={{ en: "A wooden lifting platform hangs on a whole rope. A bowed spring joins two catches beside two toothed posts; a round close-up shows one catch hooked between the teeth.", zh: "一块木平台吊在完好的绳子下面，弓形弹簧两头各连着一只卡爪，旁边的柱子上有一排齿；圆圈里放大画出卡爪卡在齿间的样子。" }} caption={{ en: "The safety idea Otis showed in 1854: when the rope goes slack, a spring pushes catches into teeth on the guide posts.", zh: "奥的斯 1854 年展示的办法：绳子一松，弹簧就把卡爪推进导柱的齿里。" }} />
+
+后来有了电力电梯。<Num s="S23">1880 年</Num>，维尔纳·冯·西门子在德国曼海姆的展览会上展出了一部，<Num s="S23">8,000</Num> 多名参观者坐过。有了电梯，人们才能住得更高，在更高的楼里工作。
+
+在新加坡，许多老组屋的电梯只停其中几层，住在别的楼层就要走楼梯。<Num s="S13">2001 年</Num>开始的“电梯翻新计划”改变了这种情况，已经在 <Num s="S13">5,000</Num> 多座组屋完成。到 <Num s="S13">2024 年</Num>，大约 <Num s="S13">99 %</Num> 的组屋都有直达各层的电梯。剩下的那些，不是费用太高，就是受楼的条件限制，很难加装。
+
+另一项计划让现有的电梯更安全、更可靠，大约有 <Num s="S14">20,000</Num> 部电梯受惠。
+
+电梯也需要照看。在新加坡，每部电梯都要有<Term id="permit-to-operate">运营许可证</Term>；要定期保养，一般至少<Num s="S4">每月一次</Num>；还要<Num s="S5">每年</Num>检查和测试。
+
+<More title={{ en: "1853 or 1854", zh: "1853 年还是 1854 年" }}>
+
+这次展示是哪一年，各家说法不同：《不列颠百科全书》写 <Num s="S20">1854 年 5 月</Num>，一篇讲安全钳历史的论文写 <Num s="S21">1853 年</Num>。两者都说是在纽约的水晶宫展览会上。<Num s="S22">1861 年 1 月</Num>，奥的斯得到一项改进起重装置的专利。
+
+限速器出现得晚一些。<Num s="S21">1878 年</Num>有人发明了带摆动重锤的限速器，用来带动较快的电梯上的安全钳，因为速度快，就要停得平缓一些。
+
+</More>
+
+<More title={{ en: "Reaching every floor", zh: "让每层都有电梯" }}>
+
+翻新计划开始时，有 <Num s="S16">5,300</Num> 多座组屋不是每层都有电梯停。有些楼加装起来费用高，或者很难施工，建屋局就用了另外<Num s="S15">三种</Num>电梯：无机房电梯、家用电梯和观光式电梯。有些楼的居民现在还要走大约 <Num s="S15">一</Num>段楼梯，以前要走三四段。
+
+大约还有 <Num s="S13">2,000</Num> 个单位装不了。住在那里、因健康需要电梯的居民，可以申请津贴，搬到有电梯直达的单位。
+
+</More>
+
+<More title={{ en: "Who looks after the lifts", zh: "谁来照看电梯" }}>
+
+组屋区的电梯由市镇会照看。2016 年宣布的“电梯改进计划”，帮助市镇会更新使用不超过 <Num s="S17">18 年</Num>的电梯，估计要花 <Num s="S17">4.5 亿新元</Num>。到 2023 年 5 月底，其中 <Num s="S14">28 %</Num> 已经完工。
+
+定规则、发许可证的是建设局。<Num s="S5">2025 年 10 月 1 日</Num>，新条例取代了旧条例。
+
+</More>
+
+<More title={{ en: "Sunlight for the lifts", zh: "用阳光开电梯" }}>
+
+许多组屋的屋顶装着太阳能板。白天，它们发的电供<Num s="S24">三种</Num>公共设施使用：电梯、照明和水泵。怎样做到，见<TopicLink slug="energy-conversion" ch="energy-from-the-sun">来自太阳的能量</TopicLink>。
+
+</More>
+
+</Lang>
