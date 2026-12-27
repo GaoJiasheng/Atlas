@@ -74,7 +74,7 @@
      -1.04
     ],
     "color": "enamel",
-    "tint": "#c9c6bf"
+    "tint": "#b9b4a9"
    },
    "extra": [
     {
@@ -132,7 +132,7 @@
       -1.04
      ],
      "color": "enamel",
-     "tint": "#c9c6bf"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "extrude",
@@ -194,7 +194,7 @@
       0
      ],
      "color": "enamel",
-     "tint": "#c9c6bf"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "extrude",
@@ -256,7 +256,7 @@
       0
      ],
      "color": "enamel",
-     "tint": "#c9c6bf"
+     "tint": "#b9b4a9"
     }
    ],
    "connects": [
@@ -299,7 +299,7 @@
      -0.035
     ],
     "color": "enamel",
-    "tint": "#c9c6bf"
+    "tint": "#b9b4a9"
    },
    "extra": [
     {
@@ -316,7 +316,7 @@
       -0.915
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "bevelBox",
@@ -332,7 +332,7 @@
       -0.915
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "cylinder",
@@ -352,7 +352,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "cylinder",
@@ -372,7 +372,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "cylinder",
@@ -392,7 +392,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "cylinder",
@@ -412,7 +412,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "cylinder",
@@ -432,7 +432,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "cylinder",
@@ -452,7 +452,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "cylinder",
@@ -472,7 +472,7 @@
       90
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#b9b4a9"
     }
    ],
    "connects": [
@@ -594,7 +594,7 @@
      0.97
     ],
     "color": "enamel",
-    "tint": "#c9c6bf"
+    "tint": "#b9b4a9"
    },
    "extra": [
     {
@@ -672,7 +672,142 @@
       0.97
      ],
      "color": "enamel",
-     "tint": "#c9c6bf"
+     "tint": "#b9b4a9"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.05,
+      2.15,
+      0.205
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.475,
+      1.075,
+      0.9725
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.05,
+      2.15,
+      0.205
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.475,
+      1.075,
+      0.9725
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.9,
+      0.05,
+      0.205
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      2.125,
+      0.9725
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.05,
+      2.15,
+      0.205
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.475,
+      3.875,
+      0.9725
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.05,
+      2.15,
+      0.205
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.475,
+      3.875,
+      0.9725
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.9,
+      0.05,
+      0.205
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      4.925,
+      0.9725
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.05,
+      2.15,
+      0.205
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.475,
+      8.275,
+      0.9725
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.05,
+      2.15,
+      0.205
+     ],
+     "bevel": 0.004,
+     "at": [
+      0.475,
+      8.275,
+      0.9725
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.9,
+      0.05,
+      0.205
+     ],
+     "bevel": 0.004,
+     "at": [
+      0,
+      9.325,
+      0.9725
+     ],
+     "color": "stainless"
     }
    ],
    "explode": {
@@ -713,18 +848,35 @@
    "primitive": {
     "kind": "bevelBox",
     "size": [
-     0.45,
+     0.488,
      2.114,
      0.028
     ],
     "bevel": 0.004,
     "at": [
-     -0.227,
+     -0.246,
      1.063,
      0.826
     ],
     "color": "stainless"
    },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.08,
+      0.3,
+      0.012
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.32,
+      2.25,
+      0.834
+     ],
+     "color": "stainless"
+    }
+   ],
    "bilateral": {
     "axis": "x"
    },
@@ -740,7 +892,8 @@
     "landing-locks",
     "car-doors"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "landing-doors-2",
@@ -764,13 +917,13 @@
    "primitive": {
     "kind": "bevelBox",
     "size": [
-     0.45,
+     0.488,
      2.114,
      0.028
     ],
     "bevel": 0.004,
     "at": [
-     -0.227,
+     -0.246,
      3.863,
      0.826
     ],
@@ -780,13 +933,13 @@
     {
      "kind": "bevelBox",
      "size": [
-      0.45,
+      0.488,
       2.114,
       0.028
      ],
      "bevel": 0.004,
      "at": [
-      0.227,
+      0.246,
       3.863,
       0.826
      ],
@@ -795,7 +948,37 @@
     {
      "kind": "bevelBox",
      "size": [
-      1.84,
+      0.08,
+      0.3,
+      0.012
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.32,
+      5.05,
+      0.834
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.08,
+      0.3,
+      0.012
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.32,
+      5.05,
+      0.834
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      2,
       0.05,
       0.08
      ],
@@ -805,111 +988,160 @@
       2.775,
       0.84
      ],
-     "color": "stainless",
-     "tint": "#8c8f8c"
+     "color": "stainless"
     },
     {
      "kind": "bevelBox",
      "size": [
-      1.84,
+      2,
       0.08,
       0.03
      ],
      "bevel": 0.004,
      "at": [
       0,
-      5,
+      5.17,
       0.86
      ],
-     "color": "stainless",
-     "tint": "#8c8f8c"
+     "color": "stainless"
     },
     {
      "kind": "bevelBox",
      "size": [
-      0.22,
-      0.03,
-      0.03
+      0.015,
+      0.027,
+      0.06
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.0485,
+      4.9385,
+      0.83
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.173,
+      0.028,
+      0.018
      ],
      "bevel": 0.004,
      "at": [
-      -0.13,
-      5.06,
-      0.815
+      -0.1035,
+      4.97,
+      0.809
      ],
-     "color": "steel",
+     "color": "stainless",
      "tint": "#b0653a"
     },
     {
      "kind": "bevelBox",
      "size": [
-      0.02,
-      0.075,
-      0.03
+      0.015,
+      0.043,
+      0.018
      ],
-     "bevel": 0.003,
+     "bevel": 0.002,
      "at": [
-      -0.02,
-      5.0375,
-      0.815
+      -0.0245,
+      4.9485,
+      0.809
      ],
-     "color": "steel",
+     "color": "stainless",
      "tint": "#b0653a"
     },
     {
      "kind": "cylinder",
      "size": [
-      0.02,
-      0.02,
-      0.05
+      0.024,
+      0.024,
+      0.045
      ],
      "at": [
-      -0.215,
+      -0.19,
       4.97,
-      0.8
+      0.805
      ],
      "rotation": [
       90,
       0,
       0
      ],
-     "color": "steel",
-     "tint": "#b0653a"
-    },
-    {
-     "kind": "cylinder",
-     "size": [
-      0.02,
-      0.02,
-      0.05
-     ],
-     "at": [
-      -0.17,
-      4.97,
-      0.8
-     ],
-     "rotation": [
-      90,
-      0,
-      0
-     ],
-     "color": "steel",
+     "color": "stainless",
      "tint": "#b0653a"
     },
     {
      "kind": "bevelBox",
      "size": [
-      0.12,
-      0.125,
-      0.01
+      0.072,
+      0.02,
+      0.008
      ],
      "bevel": 0.002,
      "at": [
       -0.19,
-      4.9825,
-      0.827
+      5.072,
+      0.81
      ],
-     "color": "steel",
+     "color": "stainless",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.02,
+      0.1,
+      0.008
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.19,
+      5.02,
+      0.81
+     ],
+     "color": "stainless",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.022,
+      0.022,
+      0.04
+     ],
+     "at": [
+      -0.2125,
+      5.072,
+      0.786
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "stainless",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.022,
+      0.022,
+      0.04
+     ],
+     "at": [
+      -0.1675,
+      5.072,
+      0.786
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "stainless",
      "tint": "#b0653a"
     }
    ],
@@ -948,13 +1180,13 @@
    "primitive": {
     "kind": "bevelBox",
     "size": [
-     0.45,
+     0.488,
      2.114,
      0.028
     ],
     "bevel": 0.004,
     "at": [
-     -0.227,
+     -0.246,
      8.263,
      0.826
     ],
@@ -964,13 +1196,13 @@
     {
      "kind": "bevelBox",
      "size": [
-      0.45,
+      0.488,
       2.114,
       0.028
      ],
      "bevel": 0.004,
      "at": [
-      0.227,
+      0.246,
       8.263,
       0.826
      ],
@@ -979,7 +1211,37 @@
     {
      "kind": "bevelBox",
      "size": [
-      1.84,
+      0.08,
+      0.3,
+      0.012
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.32,
+      9.45,
+      0.834
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.08,
+      0.3,
+      0.012
+     ],
+     "bevel": 0.003,
+     "at": [
+      0.32,
+      9.45,
+      0.834
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      2,
       0.05,
       0.08
      ],
@@ -989,111 +1251,160 @@
       7.175,
       0.84
      ],
-     "color": "stainless",
-     "tint": "#8c8f8c"
+     "color": "stainless"
     },
     {
      "kind": "bevelBox",
      "size": [
-      1.84,
+      2,
       0.08,
       0.03
      ],
      "bevel": 0.004,
      "at": [
       0,
-      9.4,
+      9.57,
       0.86
      ],
-     "color": "stainless",
-     "tint": "#8c8f8c"
+     "color": "stainless"
     },
     {
      "kind": "bevelBox",
      "size": [
-      0.22,
-      0.03,
-      0.03
+      0.015,
+      0.027,
+      0.06
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.0485,
+      9.3385,
+      0.83
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.173,
+      0.028,
+      0.018
      ],
      "bevel": 0.004,
      "at": [
-      -0.13,
-      9.46,
-      0.815
+      -0.1035,
+      9.37,
+      0.809
      ],
-     "color": "steel",
+     "color": "stainless",
      "tint": "#b0653a"
     },
     {
      "kind": "bevelBox",
      "size": [
-      0.02,
-      0.075,
-      0.03
+      0.015,
+      0.043,
+      0.018
      ],
-     "bevel": 0.003,
+     "bevel": 0.002,
      "at": [
-      -0.02,
-      9.4375,
-      0.815
+      -0.0245,
+      9.3485,
+      0.809
      ],
-     "color": "steel",
+     "color": "stainless",
      "tint": "#b0653a"
     },
     {
      "kind": "cylinder",
      "size": [
-      0.02,
-      0.02,
-      0.05
+      0.024,
+      0.024,
+      0.045
      ],
      "at": [
-      -0.215,
+      -0.19,
       9.37,
-      0.8
+      0.805
      ],
      "rotation": [
       90,
       0,
       0
      ],
-     "color": "steel",
-     "tint": "#b0653a"
-    },
-    {
-     "kind": "cylinder",
-     "size": [
-      0.02,
-      0.02,
-      0.05
-     ],
-     "at": [
-      -0.17,
-      9.37,
-      0.8
-     ],
-     "rotation": [
-      90,
-      0,
-      0
-     ],
-     "color": "steel",
+     "color": "stainless",
      "tint": "#b0653a"
     },
     {
      "kind": "bevelBox",
      "size": [
-      0.12,
-      0.125,
-      0.01
+      0.072,
+      0.02,
+      0.008
      ],
      "bevel": 0.002,
      "at": [
       -0.19,
-      9.3825,
-      0.827
+      9.472,
+      0.81
      ],
-     "color": "steel",
+     "color": "stainless",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.02,
+      0.1,
+      0.008
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.19,
+      9.42,
+      0.81
+     ],
+     "color": "stainless",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.022,
+      0.022,
+      0.04
+     ],
+     "at": [
+      -0.2125,
+      9.472,
+      0.786
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "stainless",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.022,
+      0.022,
+      0.04
+     ],
+     "at": [
+      -0.1675,
+      9.472,
+      0.786
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "stainless",
      "tint": "#b0653a"
     }
    ],
@@ -1132,15 +1443,15 @@
    "primitive": {
     "kind": "bevelBox",
     "size": [
-     0.22,
-     0.03,
-     0.03
+     0.173,
+     0.028,
+     0.018
     ],
     "bevel": 0.004,
     "at": [
-     -0.13,
-     2.26,
-     0.815
+     -0.1035,
+     2.17,
+     0.809
     ],
     "color": "steel",
     "tint": "#b0653a"
@@ -1149,15 +1460,15 @@
     {
      "kind": "bevelBox",
      "size": [
-      0.02,
-      0.075,
-      0.03
+      0.015,
+      0.043,
+      0.018
      ],
-     "bevel": 0.003,
+     "bevel": 0.002,
      "at": [
-      -0.02,
-      2.2375,
-      0.815
+      -0.0245,
+      2.1485,
+      0.809
      ],
      "color": "steel",
      "tint": "#b0653a"
@@ -1165,34 +1476,14 @@
     {
      "kind": "cylinder",
      "size": [
-      0.02,
-      0.02,
-      0.05
+      0.024,
+      0.024,
+      0.045
      ],
      "at": [
-      -0.215,
+      -0.19,
       2.17,
-      0.8
-     ],
-     "rotation": [
-      90,
-      0,
-      0
-     ],
-     "color": "steel",
-     "tint": "#b0653a"
-    },
-    {
-     "kind": "cylinder",
-     "size": [
-      0.02,
-      0.02,
-      0.05
-     ],
-     "at": [
-      -0.17,
-      2.17,
-      0.8
+      0.805
      ],
      "rotation": [
       90,
@@ -1205,15 +1496,71 @@
     {
      "kind": "bevelBox",
      "size": [
-      0.12,
-      0.125,
-      0.01
+      0.072,
+      0.02,
+      0.008
      ],
      "bevel": 0.002,
      "at": [
       -0.19,
-      2.1825,
-      0.827
+      2.272,
+      0.81
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.02,
+      0.1,
+      0.008
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.19,
+      2.22,
+      0.81
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.022,
+      0.022,
+      0.04
+     ],
+     "at": [
+      -0.2125,
+      2.272,
+      0.786
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel",
+     "tint": "#b0653a"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.022,
+      0.022,
+      0.04
+     ],
+     "at": [
+      -0.1675,
+      2.272,
+      0.786
+     ],
+     "rotation": [
+      90,
+      0,
+      0
      ],
      "color": "steel",
      "tint": "#b0653a"
@@ -1231,7 +1578,8 @@
     "landing-doors-1",
     "controller"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "hall-buttons",
@@ -1310,8 +1658,7 @@
       1.165,
       1.084
      ],
-     "color": "plastic",
-     "tint": "#4b4f50"
+     "color": "stainless"
     },
     {
      "kind": "cylinder",
@@ -1355,8 +1702,7 @@
       1.055,
       1.084
      ],
-     "color": "plastic",
-     "tint": "#4b4f50"
+     "color": "stainless"
     },
     {
      "kind": "bevelBox",
@@ -1415,8 +1761,7 @@
       3.965,
       1.084
      ],
-     "color": "plastic",
-     "tint": "#4b4f50"
+     "color": "stainless"
     },
     {
      "kind": "cylinder",
@@ -1460,8 +1805,7 @@
       3.855,
       1.084
      ],
-     "color": "plastic",
-     "tint": "#4b4f50"
+     "color": "stainless"
     },
     {
      "kind": "bevelBox",
@@ -1520,8 +1864,7 @@
       8.365,
       1.084
      ],
-     "color": "plastic",
-     "tint": "#4b4f50"
+     "color": "stainless"
     },
     {
      "kind": "cylinder",
@@ -1565,8 +1908,7 @@
       8.255,
       1.084
      ],
-     "color": "plastic",
-     "tint": "#4b4f50"
+     "color": "stainless"
     }
    ],
    "explode": {
@@ -1827,7 +2169,8 @@
     "safety-gear",
     "guide-shoes"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "car-cabin",
@@ -1845,8 +2188,8 @@
     "zh": "乘客站的箱子，有地板、壁板、灯和风扇。"
    },
    "detail": {
-    "en": "The car in this design is 1.6 m wide, 1.4 m deep and 2.2 m high inside. It is made for a load of 1,000 kg, or 13 people counted at 75 kg each [S1].\n\nA lift car also needs a light, a fan and an intercom. In Singapore the light, the fan, the alarm and the intercom must keep working when the normal power fails [S4]. An overload device sounds a warning when too much weight is on board [S3].",
-    "zh": "这项设计的轿厢，里面宽 1.6 m、深 1.4 m、高 2.2 m；最多载 1,000 kg，按每人 75 kg 算是 13 人 [S1]。\n\n轿厢里还要有灯、风扇和对讲机。在新加坡，正常供电中断时，灯、风扇、警铃和对讲机都必须照常工作 [S4]。载重太多时，超载装置会发出提醒 [S3]。"
+    "en": "The car in this design is 1.6 m wide, 1.4 m deep and 2.2 m high inside. It is made for a load of 1,000 kg, or 13 people counted at 75 kg each [S1].\n\nA lift car also needs a light, a fan and an intercom. In Singapore the light, the fan, the alarm and the intercom must keep working when the normal power fails [S4]. An overload device sounds a warning when too much weight is on board [S3]. The model leaves out the wall on the right so that you can look in.",
+    "zh": "这项设计的轿厢，里面宽 1.6 m、深 1.4 m、高 2.2 m；最多载 1,000 kg，按每人 75 kg 算是 13 人 [S1]。\n\n轿厢里还要有灯、风扇和对讲机。在新加坡，正常供电中断时，灯、风扇、警铃和对讲机都必须照常工作 [S4]。载重太多时，超载装置会发出提醒 [S3]。模型没有画右边的壁板，方便看到里面。"
    },
    "primitive": {
     "kind": "bevelBox",
@@ -1891,22 +2234,6 @@
      "bevel": 0.003,
      "at": [
       -0.8075,
-      1.145,
-      0.0025
-     ],
-     "color": "enamel",
-     "tint": "#d9d7d0"
-    },
-    {
-     "kind": "bevelBox",
-     "size": [
-      0.025,
-      2.29,
-      1.395
-     ],
-     "bevel": 0.003,
-     "at": [
-      0.8075,
       1.145,
       0.0025
      ],
@@ -2024,7 +2351,8 @@
       0.92,
       -0.665
      ],
-     "color": "stainless"
+     "color": "enamel",
+     "tint": "#d9d7d0"
     },
     {
      "kind": "box",
@@ -2038,8 +2366,8 @@
       2.266,
       -0.025
      ],
-     "color": "glass",
-     "tint": "#fbf6e2"
+     "color": "enamel",
+     "tint": "#d9d7d0"
     },
     {
      "kind": "box",
@@ -2053,8 +2381,8 @@
       2.266,
       -0.025
      ],
-     "color": "glass",
-     "tint": "#fbf6e2"
+     "color": "enamel",
+     "tint": "#d9d7d0"
     }
    ],
    "connects": [
@@ -2062,8 +2390,8 @@
     "car-doors",
     "car-panel"
    ],
-   "shell": true,
-   "castShadow": true
+   "castShadow": true,
+   "labelMoves": true
   },
   {
    "id": "car-doors",
@@ -2087,13 +2415,13 @@
    "primitive": {
     "kind": "bevelBox",
     "size": [
-     0.45,
+     0.478,
      2.114,
      0.025
     ],
     "bevel": 0.004,
     "at": [
-     -0.227,
+     -0.241,
      1.063,
      0.7475
     ],
@@ -2114,7 +2442,8 @@
     "door-operator",
     "door-vane"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "door-operator",
@@ -2183,8 +2512,7 @@
       0,
       0
      ],
-     "color": "casing",
-     "tint": "#4b4f50"
+     "color": "casing"
     },
     {
      "kind": "cylinder",
@@ -2203,8 +2531,7 @@
       0,
       0
      ],
-     "color": "casing",
-     "tint": "#4b4f50"
+     "color": "casing"
     },
     {
      "kind": "cylinder",
@@ -2223,8 +2550,7 @@
       0,
       0
      ],
-     "color": "casing",
-     "tint": "#4b4f50"
+     "color": "casing"
     },
     {
      "kind": "tube",
@@ -2247,8 +2573,7 @@
       2.465,
       0.742
      ],
-     "color": "casing",
-     "tint": "#4b4f50"
+     "color": "casing"
     },
     {
      "kind": "tube",
@@ -2271,8 +2596,7 @@
       2.365,
       0.742
      ],
-     "color": "casing",
-     "tint": "#4b4f50"
+     "color": "casing"
     }
    ],
    "explode": {
@@ -2287,7 +2611,8 @@
     "car-doors",
     "controller"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "door-vane",
@@ -2386,7 +2711,8 @@
     "car-doors",
     "landing-locks"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "light-curtain",
@@ -2453,7 +2779,8 @@
     "light-beams",
     "controller"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "light-beams",
@@ -2513,7 +2840,8 @@
    "connects": [
     "light-curtain"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "car-panel",
@@ -2537,15 +2865,15 @@
    "primitive": {
     "kind": "bevelBox",
     "size": [
-     0.017,
+     0.2,
      0.8,
-     0.22
+     0.014
     ],
     "bevel": 0.004,
     "at": [
-     0.7865,
+     0.64,
      1.22,
-     0.39
+     0.665
     ],
     "color": "stainless"
    },
@@ -2558,14 +2886,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.6,
       1.08,
-      0.35
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2578,14 +2906,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.68,
       1.08,
-      0.43
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2598,14 +2926,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.6,
       1.155,
-      0.35
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2618,14 +2946,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.68,
       1.155,
-      0.43
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2638,14 +2966,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.6,
       1.23,
-      0.35
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2658,14 +2986,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.68,
       1.23,
-      0.43
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2678,14 +3006,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.6,
       1.305,
-      0.35
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2698,14 +3026,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.68,
       1.305,
-      0.43
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2718,14 +3046,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.6,
       1.38,
-      0.35
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2738,14 +3066,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.68,
       1.38,
-      0.43
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2758,14 +3086,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.6,
       1.455,
-      0.35
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2778,14 +3106,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.68,
       1.455,
-      0.43
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#f1efe8"
@@ -2798,14 +3126,14 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.68,
       0.93,
-      0.35
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#c0392b"
@@ -2818,23 +3146,32 @@
       0.014
      ],
      "at": [
-      0.772,
+      0.6,
       0.93,
-      0.43
+      0.652
      ],
      "rotation": [
+      90,
       0,
-      0,
-      90
+      0
      ],
      "color": "plastic",
      "tint": "#e0a92e"
     }
    ],
+   "explode": {
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "dist": 0.6
+   },
    "connects": [
     "controller"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "safety-gear",
@@ -3070,7 +3407,8 @@
     "safety-wedges",
     "car-rails"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "safety-wedges",
@@ -3241,7 +3579,8 @@
     "safety-linkage",
     "car-rails"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "safety-linkage",
@@ -3344,7 +3683,8 @@
     "governor-rope",
     "safety-wedges"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "guide-shoes",
@@ -3571,7 +3911,8 @@
     "car-frame",
     "car-rails"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "car-apron",
@@ -3619,7 +3960,8 @@
    "connects": [
     "car-cabin"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "load-blocks",
@@ -3668,7 +4010,8 @@
    "connects": [
     "car-cabin"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "traction-motor",
@@ -3792,54 +4135,6 @@
      ],
      "color": "powder",
      "tint": "#6b7f86"
-    },
-    {
-     "kind": "bevelBox",
-     "size": [
-      1.74,
-      0.16,
-      0.08
-     ],
-     "bevel": 0.004,
-     "at": [
-      -0.45,
-      11.28,
-      -0.24
-     ],
-     "color": "powder",
-     "tint": "#4b4f50"
-    },
-    {
-     "kind": "bevelBox",
-     "size": [
-      1.74,
-      0.16,
-      0.08
-     ],
-     "bevel": 0.004,
-     "at": [
-      -0.45,
-      11.28,
-      -0.42
-     ],
-     "color": "powder",
-     "tint": "#4b4f50"
-    },
-    {
-     "kind": "bevelBox",
-     "size": [
-      0.14,
-      0.14,
-      0.08
-     ],
-     "bevel": 0.006,
-     "at": [
-      -1.05,
-      11.43,
-      -0.24
-     ],
-     "color": "powder",
-     "tint": "#4b4f50"
     }
    ],
    "explode": {
@@ -4222,7 +4517,8 @@
     "hoist-ropes-top",
     "machine-brake"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "machine-brake",
@@ -4479,7 +4775,8 @@
       0,
       90
      ],
-     "color": "steel"
+     "color": "powder",
+     "tint": "#b0653a"
     },
     {
      "kind": "cylinder",
@@ -4498,7 +4795,8 @@
       0,
       90
      ],
-     "color": "steel"
+     "color": "powder",
+     "tint": "#b0653a"
     },
     {
      "kind": "coil",
@@ -4518,7 +4816,8 @@
      ],
      "segments": 14,
      "radial": 6,
-     "color": "steel"
+     "color": "powder",
+     "tint": "#b0653a"
     },
     {
      "kind": "coil",
@@ -4538,7 +4837,8 @@
      ],
      "segments": 14,
      "radial": 6,
-     "color": "steel"
+     "color": "powder",
+     "tint": "#b0653a"
     },
     {
      "kind": "cylinder",
@@ -4557,7 +4857,8 @@
       0,
       90
      ],
-     "color": "steel"
+     "color": "powder",
+     "tint": "#b0653a"
     },
     {
      "kind": "cylinder",
@@ -4576,7 +4877,8 @@
       0,
       90
      ],
-     "color": "steel"
+     "color": "powder",
+     "tint": "#b0653a"
     }
    ],
    "explode": {
@@ -4591,7 +4893,8 @@
     "traction-motor",
     "controller"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "deflector-sheave",
@@ -4897,7 +5200,8 @@
     "hoist-ropes-top",
     "hoist-ropes-cw"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "controller",
@@ -4949,7 +5253,7 @@
       -1.118
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#bfc4bd"
     },
     {
      "kind": "grille",
@@ -4972,7 +5276,7 @@
       0
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#bfc4bd"
     },
     {
      "kind": "grille",
@@ -4995,7 +5299,7 @@
       0
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#bfc4bd"
     },
     {
      "kind": "grille",
@@ -5018,7 +5322,7 @@
       0
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#bfc4bd"
     },
     {
      "kind": "grille",
@@ -5041,7 +5345,7 @@
       0
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#bfc4bd"
     },
     {
      "kind": "bevelBox",
@@ -5057,51 +5361,46 @@
       -1.11
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#bfc4bd"
     },
     {
      "kind": "tube",
      "path": [
       [
-       -0.27,
        -0.5,
-       -0.39
+       0.175,
+       -0.48
       ],
       [
-       -0.07,
        -0.5,
-       -0.39
+       0.395,
+       -0.48
       ],
       [
-       -0.07,
        -0.5,
-       0.21
+       0.395,
+       0.48
       ],
       [
-       0.27,
-       -0.5,
-       0.21
-      ],
-      [
-       0.27,
        0.5,
-       0.21
+       0.395,
+       0.48
       ],
       [
-       0.27,
        0.5,
-       0.39
+       -0.395,
+       0.48
       ]
      ],
-     "radius": 0.02,
+     "radius": 0.022,
      "bendRadius": 0.06,
      "at": [
-      -0.63,
-      11.76,
-      -0.81
+      -0.74,
+      12.725,
+      -0.82
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#bfc4bd"
     }
    ],
    "explode": {
@@ -5175,7 +5474,7 @@
       -1.196
      ],
      "color": "powder",
-     "tint": "#4b4f50"
+     "tint": "#8fa08a"
     },
     {
      "kind": "bevelBox",
@@ -5191,7 +5490,7 @@
       -1.196
      ],
      "color": "powder",
-     "tint": "#4b4f50"
+     "tint": "#8fa08a"
     },
     {
      "kind": "grille",
@@ -5214,7 +5513,7 @@
       0
      ],
      "color": "powder",
-     "tint": "#4b4f50"
+     "tint": "#8fa08a"
     }
    ],
    "explode": {
@@ -5456,7 +5755,8 @@
     "governor-rope",
     "controller"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "governor-jaw",
@@ -5728,7 +6028,8 @@
     "governor-rope",
     "pit"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "machine-room",
@@ -5763,7 +6064,7 @@
      -1.605
     ],
     "color": "enamel",
-    "tint": "#c9c6bf"
+    "tint": "#b9b4a9"
    },
    "extra": [
     {
@@ -5780,7 +6081,7 @@
       -0.235
      ],
      "color": "enamel",
-     "tint": "#c9c6bf"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "bevelBox",
@@ -5796,7 +6097,7 @@
       -0.31
      ],
      "color": "enamel",
-     "tint": "#c9c6bf"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "bevelBox",
@@ -5812,7 +6113,7 @@
       0.985
      ],
      "color": "enamel",
-     "tint": "#c9c6bf"
+     "tint": "#b9b4a9"
     },
     {
      "kind": "grille",
@@ -5835,7 +6136,7 @@
       0
      ],
      "color": "enamel",
-     "tint": "#4b4f50"
+     "tint": "#b9b4a9"
     }
    ],
    "connects": [
@@ -5892,7 +6193,8 @@
     "hoist-ropes-top",
     "car-frame"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "hoist-ropes-top",
@@ -6111,7 +6413,8 @@
     "hoist-ropes-top",
     "counterweight"
    ],
-   "castShadow": false
+   "castShadow": false,
+   "labelMoves": true
   },
   {
    "id": "counterweight",
@@ -6120,7 +6423,7 @@
     "zh": "对重"
    },
    "chainName": {
-    "en": "Counterweight",
+    "en": "Counter-weight",
     "zh": "对重"
    },
    "group": "ropes-rails",
@@ -6525,7 +6828,7 @@
       0.5225
      ],
      "color": "powder",
-     "tint": "#7d5a3a"
+     "tint": "#4b4f50"
     },
     {
      "kind": "bevelBox",
@@ -6541,7 +6844,7 @@
       -0.5225
      ],
      "color": "powder",
-     "tint": "#7d5a3a"
+     "tint": "#4b4f50"
     },
     {
      "kind": "bevelBox",
@@ -6557,7 +6860,7 @@
       0.5225
      ],
      "color": "powder",
-     "tint": "#7d5a3a"
+     "tint": "#4b4f50"
     },
     {
      "kind": "bevelBox",
@@ -6573,7 +6876,7 @@
       -0.5225
      ],
      "color": "powder",
-     "tint": "#7d5a3a"
+     "tint": "#4b4f50"
     }
    ],
    "explode": {
@@ -6588,7 +6891,8 @@
     "hoist-ropes-cw",
     "cw-rails"
    ],
-   "castShadow": true
+   "castShadow": true,
+   "labelMoves": true
   },
   {
    "id": "car-rails",
@@ -6720,8 +7024,7 @@
       -0.875,
       -0.4525
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -6735,8 +7038,7 @@
       -0.875,
       -0.4525
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -6750,8 +7052,7 @@
       1.625,
       -0.4525
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -6765,8 +7066,7 @@
       1.625,
       -0.4525
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -6780,8 +7080,7 @@
       4.125,
       -0.4525
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -6795,8 +7094,7 @@
       4.125,
       -0.4525
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -6810,8 +7108,7 @@
       6.925,
       -0.4525
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -6825,8 +7122,7 @@
       6.925,
       -0.4525
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -6840,8 +7136,7 @@
       9.425,
       -0.4525
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -6855,8 +7150,7 @@
       9.425,
       -0.4525
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     }
    ],
    "connects": [
@@ -6996,8 +7290,7 @@
       -0.875,
       0.624
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -7011,8 +7304,7 @@
       -0.875,
       -0.624
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -7026,8 +7318,7 @@
       1.625,
       0.624
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -7041,8 +7332,7 @@
       1.625,
       -0.624
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -7056,8 +7346,7 @@
       4.125,
       0.624
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -7071,8 +7360,7 @@
       4.125,
       -0.624
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -7086,8 +7374,7 @@
       6.925,
       0.624
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -7101,8 +7388,7 @@
       6.925,
       -0.624
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -7116,8 +7402,7 @@
       9.425,
       0.624
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     },
     {
      "kind": "box",
@@ -7131,8 +7416,7 @@
       9.425,
       -0.624
      ],
-     "color": "steel",
-     "tint": "#4b4f50"
+     "color": "steel"
     }
    ],
    "connects": [
@@ -7565,7 +7849,7 @@
      1.705
     ],
     "color": "enamel",
-    "tint": "#b9b6ae"
+    "tint": "#a39e92"
    },
    "extra": [
     {
@@ -7582,7 +7866,7 @@
       1.705
      ],
      "color": "enamel",
-     "tint": "#b9b6ae"
+     "tint": "#a39e92"
     },
     {
      "kind": "bevelBox",
@@ -7598,12 +7882,12 @@
       1.705
      ],
      "color": "enamel",
-     "tint": "#b9b6ae"
+     "tint": "#a39e92"
     },
     {
      "kind": "bevelBox",
      "size": [
-      1.84,
+      2,
       0.05,
       0.08
      ],
@@ -7614,23 +7898,39 @@
       0.84
      ],
      "color": "enamel",
-     "tint": "#b9b6ae"
+     "tint": "#a39e92"
     },
     {
      "kind": "bevelBox",
      "size": [
-      1.84,
+      2,
       0.08,
       0.03
      ],
      "bevel": 0.004,
      "at": [
       0,
-      2.2,
+      2.37,
       0.86
      ],
      "color": "enamel",
-     "tint": "#b9b6ae"
+     "tint": "#a39e92"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.015,
+      0.027,
+      0.06
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.0485,
+      2.1385,
+      0.83
+     ],
+     "color": "enamel",
+     "tint": "#a39e92"
     }
    ],
    "context": true,
@@ -7738,7 +8038,7 @@
      0
     ],
     "color": "enamel",
-    "tint": "#b9b6ae"
+    "tint": "#a39e92"
    },
    "context": true,
    "castShadow": false
@@ -7774,6 +8074,54 @@
     "tint": "#6b7f86"
    },
    "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.74,
+      0.16,
+      0.08
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.45,
+      11.28,
+      -0.24
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      1.74,
+      0.16,
+      0.08
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.45,
+      11.28,
+      -0.42
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.14,
+      0.14,
+      0.08
+     ],
+     "bevel": 0.006,
+     "at": [
+      -1.05,
+      11.43,
+      -0.24
+     ],
+     "color": "powder",
+     "tint": "#4b4f50"
+    },
     {
      "kind": "bevelBox",
      "size": [
@@ -7971,49 +8319,34 @@
    "group": "energy-signals",
    "path": [
     [
-     -1.6,
-     13.3,
+     -1.68,
+     12.4,
      -1.3
     ],
     [
      -1.24,
-     13.3,
+     12.4,
      -1.3
     ],
     [
      -1.24,
-     11.9,
+     13.12,
      -1.3
     ],
     [
-     -0.9,
-     11.26,
-     -1.2
+     -1.24,
+     13.12,
+     -0.34
     ],
     [
-     -0.7,
-     11.26,
-     -1.2
+     -0.24,
+     13.12,
+     -0.34
     ],
     [
-     -0.7,
-     11.26,
-     -0.6
-    ],
-    [
-     -0.36,
-     11.26,
-     -0.6
-    ],
-    [
-     -0.36,
-     12.26,
-     -0.6
-    ],
-    [
-     -0.36,
-     12.26,
-     -0.4
+     -0.24,
+     12.33,
+     -0.34
     ],
     [
      -0.24,
@@ -8024,9 +8357,9 @@
    "speed": 0.7,
    "color": "token:en-electrical",
    "ends": "fade",
-   "count": 220,
-   "size": 1.1,
-   "spread": 0.012,
+   "count": 200,
+   "size": 1.6,
+   "spread": 0.03,
    "clip": false,
    "parts": [
     "controller",
@@ -8043,57 +8376,42 @@
      -0.33
     ],
     [
-     -0.36,
-     12.26,
-     -0.4
+     -0.24,
+     12.33,
+     -0.34
     ],
     [
-     -0.36,
-     12.26,
-     -0.6
-    ],
-    [
-     -0.36,
-     11.26,
-     -0.6
-    ],
-    [
-     -0.7,
-     11.26,
-     -0.6
-    ],
-    [
-     -0.7,
-     11.26,
-     -1.2
-    ],
-    [
-     -0.9,
-     11.26,
-     -1.2
+     -0.24,
+     13.12,
+     -0.34
     ],
     [
      -1.24,
-     11.9,
+     13.12,
+     -0.34
+    ],
+    [
+     -1.24,
+     13.12,
      -1.3
     ],
     [
      -1.24,
-     13.3,
+     12.4,
      -1.3
     ],
     [
-     -1.6,
-     13.3,
+     -1.68,
+     12.4,
      -1.3
     ]
    ],
    "speed": 0.7,
    "color": "token:en-electrical",
    "ends": "fade",
-   "count": 220,
-   "size": 1.1,
-   "spread": 0.012,
+   "count": 200,
+   "size": 1.6,
+   "spread": 0.03,
    "clip": false,
    "parts": [
     "traction-motor",
@@ -8108,19 +8426,19 @@
      "id": "motor",
      "path": [
       [
-       -0.39,
+       -0.44,
        12.2,
-       -0.33
+       -0.4
       ],
       [
-       -0.37,
+       -0.42,
        12.55,
-       -0.33
+       -0.4
       ],
       [
-       -0.39,
+       -0.44,
        12.9,
-       -0.33
+       -0.4
       ]
      ]
     },
@@ -8168,8 +8486,8 @@
    "speed": 0.16,
    "color": "token:en-heat",
    "ends": "fade",
-   "count": 240,
-   "size": 1.1,
+   "count": 110,
+   "size": 1,
    "spread": [
     0.12,
     0.02,
@@ -8226,8 +8544,8 @@
    "color": "token:signal",
    "ends": "fade",
    "count": 260,
-   "size": 1,
-   "spread": 0.012,
+   "size": 2.2,
+   "spread": 0.02,
    "clip": false,
    "parts": [
     "hall-buttons",
@@ -10081,47 +10399,39 @@
      ]
     },
     {
-     "t": 3,
+     "t": 1.6,
      "offset": [
-      -0.45,
+      -0.024,
       0,
       0
      ]
     },
     {
-     "t": 5,
+     "t": 3.6,
      "offset": [
-      -0.45,
+      -0.474,
       0,
       0
      ]
     },
     {
-     "t": 7,
+     "t": 5.6,
      "offset": [
-      0,
+      -0.474,
       0,
       0
      ]
     },
     {
-     "t": 8,
+     "t": 7.6,
      "offset": [
-      0,
+      -0.024,
       0,
       0
      ]
-    }
-   ]
-  },
-  {
-   "id": "doors-landing-doors-1",
-   "target": "landing-doors-1",
-   "kind": "sequence",
-   "loop": true,
-   "keys": [
+    },
     {
-     "t": 0,
+     "t": 8.2,
      "offset": [
       0,
       0,
@@ -10129,39 +10439,7 @@
      ]
     },
     {
-     "t": 1,
-     "offset": [
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "t": 3,
-     "offset": [
-      -0.45,
-      0,
-      0
-     ]
-    },
-    {
-     "t": 5,
-     "offset": [
-      -0.45,
-      0,
-      0
-     ]
-    },
-    {
-     "t": 7,
-     "offset": [
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "t": 8,
+     "t": 9,
      "offset": [
       0,
       0,
@@ -10193,23 +10471,39 @@
      ]
     },
     {
-     "t": 3,
+     "t": 1.6,
      "offset": [
-      -0.45,
+      -0.024,
       0,
       0
      ]
     },
     {
-     "t": 5,
+     "t": 3.6,
      "offset": [
-      -0.45,
+      -0.474,
       0,
       0
      ]
     },
     {
-     "t": 7,
+     "t": 5.6,
+     "offset": [
+      -0.474,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 7.6,
+     "offset": [
+      -0.024,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 8.2,
      "offset": [
       0,
       0,
@@ -10217,7 +10511,7 @@
      ]
     },
     {
-     "t": 8,
+     "t": 9,
      "offset": [
       0,
       0,
@@ -10227,8 +10521,8 @@
    ]
   },
   {
-   "id": "doors-landing-locks",
-   "target": "landing-locks",
+   "id": "doors-landing-doors-1",
+   "target": "landing-doors-1",
    "kind": "sequence",
    "loop": true,
    "keys": [
@@ -10249,7 +10543,15 @@
      ]
     },
     {
-     "t": 3,
+     "t": 1.6,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3.6,
      "offset": [
       -0.45,
       0,
@@ -10257,7 +10559,7 @@
      ]
     },
     {
-     "t": 5,
+     "t": 5.6,
      "offset": [
       -0.45,
       0,
@@ -10265,7 +10567,7 @@
      ]
     },
     {
-     "t": 7,
+     "t": 7.6,
      "offset": [
       0,
       0,
@@ -10273,8 +10575,133 @@
      ]
     },
     {
-     "t": 8,
+     "t": 8.2,
      "offset": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 9,
+     "offset": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doors-landing-locks",
+   "target": "landing-locks",
+   "kind": "sequence",
+   "pivot": [
+    -0.19,
+    2.17,
+    0.805
+   ],
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.6,
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      14
+     ]
+    },
+    {
+     "t": 3.6,
+     "offset": [
+      -0.45,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      14
+     ]
+    },
+    {
+     "t": 5.6,
+     "offset": [
+      -0.45,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      14
+     ]
+    },
+    {
+     "t": 7.6,
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      14
+     ]
+    },
+    {
+     "t": 8.2,
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 9,
+     "offset": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
       0,
       0,
       0
@@ -10348,6 +10775,18 @@
     "label": {
      "en": "Doorway section",
      "zh": "门口剖面"
+    }
+   },
+   "rail": {
+    "normal": [
+     -1,
+     0,
+     0
+    ],
+    "offset": 0.9595,
+    "label": {
+     "en": "Section through the rail",
+     "zh": "导轨处的剖面"
     }
    }
   },
@@ -10547,16 +10986,16 @@
    },
    "camera": {
     "position": [
-     1.75,
-     0.15,
-     1.35
+     2.25,
+     0,
+     0.75
     ],
     "target": [
      0.9,
-     -0.26,
-     0.05
+     -0.24,
+     0.04
     ],
-    "fov": 30
+    "fov": 26
    },
    "view": "xray"
   },
@@ -10568,13 +11007,13 @@
    },
    "camera": {
     "position": [
-     2.9,
-     2.6,
-     3.3
+     -1.5,
+     2.45,
+     2.5
     ],
     "target": [
-     -0.1,
-     1.55,
+     -0.15,
+     1.95,
      0.78
     ],
     "fov": 30
@@ -10849,7 +11288,14 @@
   "doors-open-1": {
    "car-doors": {
     "offset": [
-     -0.45,
+     -0.474,
+     0,
+     0
+    ]
+   },
+   "door-vane": {
+    "offset": [
+     -0.474,
      0,
      0
     ]
@@ -10861,18 +11307,21 @@
      0
     ]
    },
-   "door-vane": {
-    "offset": [
-     -0.45,
-     0,
-     0
-    ]
-   },
    "landing-locks": {
+    "pivot": [
+     -0.19,
+     2.17,
+     0.805
+    ],
     "offset": [
      -0.45,
      0,
      0
+    ],
+    "rotation": [
+     0,
+     0,
+     14
     ]
    },
    "duration": 1.2
@@ -11014,24 +11463,10 @@
       }
      },
      {
-      "id": "floor-1",
+      "id": "stopped",
       "label": {
-       "en": "At floor 1",
-       "zh": "停在 1 楼"
-      }
-     },
-     {
-      "id": "floor-2",
-      "label": {
-       "en": "At floor 2",
-       "zh": "停在 2 楼"
-      }
-     },
-     {
-      "id": "floor-12",
-      "label": {
-       "en": "At floor 12",
-       "zh": "停在 12 楼"
+       "en": "Stands still",
+       "zh": "停着"
       }
      },
      {
@@ -11466,38 +11901,17 @@
   },
   "bind": [
    {
-    "control": "car",
-    "part": [
-     "car-frame",
-     "car-cabin",
-     "car-doors",
-     "door-operator",
-     "door-vane",
-     "light-curtain",
-     "light-beams",
-     "car-panel",
-     "safety-gear",
-     "safety-wedges",
-     "safety-linkage",
-     "guide-shoes",
-     "car-apron",
-     "load-blocks",
-     "counterweight",
-     "hoist-ropes-car",
-     "hoist-ropes-cw"
-    ],
-    "pose": {
-     "floor-1": null,
-     "floor-2": "car-at-2",
-     "floor-12": "car-at-12",
-     "call": "car-at-12"
-    }
-   },
-   {
     "control": "load",
     "part": "load-blocks",
     "count": {
      "per": 250
+    }
+   },
+   {
+    "control": "car",
+    "part": "light-beams",
+    "visible": {
+     "eq": "doors"
     }
    },
    {
@@ -11658,8 +12072,8 @@
     "control": "car",
     "animation": [
      "doors-car-doors",
-     "doors-landing-doors-1",
      "doors-door-vane",
+     "doors-landing-doors-1",
      "doors-landing-locks"
     ],
     "enabled": {

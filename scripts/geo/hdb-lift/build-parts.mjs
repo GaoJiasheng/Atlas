@@ -47,7 +47,7 @@ const GOV = { x: 0.94, y: 11.62, z: 0.38, r: 0.15 };
 const TENSION_Y = -1.22;
 
 // ---------- colours ----------
-const CONCRETE = '#c9c6bf', SLABC = '#b9b6ae', DARK = '#4b4f50', MACHINE = '#6b7f86', CAB = '#d9d7d0', LINK = '#b0653a', LOADC = '#8f8574', HEAD = '#8c8f8c';
+const CONCRETE = '#b9b4a9', SLABC = '#a39e92', DARK = '#4b4f50', MACHINE = '#6b7f86', CAB = '#d9d7d0', LINK = '#b0653a', LOADC = '#8f8574', HEAD = '#8c8f8c';
 
 const P = [];
 const part = (id, group, primitive, more = {}) => P.push({ id, group, primitive, ...more });
@@ -72,31 +72,40 @@ part('shaft-walls', 'shaft', plate(lowerWall(-1.63, 1.23), 0.18, [0, 0, SHAFT.z0
 });
 part('pit', 'shaft', bevel(box(-1.63, 1.23, PIT - 0.12, PIT, SHAFT.z0 - 0.18, 1.06), 0.01, 'enamel', CONCRETE), {
   extra: [
-    bevel(box(-0.40, -0.36, PIT, 0.5, -0.93, -0.90), 0.004, 'enamel', DARK), bevel(box(-0.04, 0.0, PIT, 0.5, -0.93, -0.90), 0.004, 'enamel', DARK),
-    ...[-1.35, -1.08, -0.81, -0.54, -0.27, 0, 0.27].map((y) => cyl('x', 0.012, 0.32, [-0.2, y, -0.915], 'enamel', DARK)),
+    bevel(box(-0.40, -0.36, PIT, 0.5, -0.93, -0.90), 0.004, 'enamel', CONCRETE), bevel(box(-0.04, 0.0, PIT, 0.5, -0.93, -0.90), 0.004, 'enamel', CONCRETE),
+    ...[-1.35, -1.08, -0.81, -0.54, -0.27, 0, 0.27].map((y) => cyl('x', 0.012, 0.32, [-0.2, y, -0.915], 'enamel', CONCRETE)),
   ],
   connects: ['car-buffer', 'cw-buffer', 'tension-pulley'], castShadow: false,
 });
 const door = (y) => [[-0.45, y], [0.45, y], [0.45, y + 2.1], [-0.45, y + 2.1]];
 part('front-wall', 'shaft', plate(lowerWall(-1.63, 1.23), 0.18, [0, 0, 0.97], null, 'enamel', CONCRETE, [door(FLOORS[1]), door(FLOORS[2])]), {
-  extra: [plate(upperWall(-1.63, 1.23), 0.18, [0, 0, 0.97], null, 'enamel', CONCRETE, [door(FLOORS[12])])],
+  extra: [
+    plate(upperWall(-1.63, 1.23), 0.18, [0, 0, 0.97], null, 'enamel', CONCRETE, [door(FLOORS[12])]),
+    // steel frame round each doorway
+    ...[1, 2, 12].map((f) => FLOORS[f]).flatMap((y) => [bevel(box(-0.5, -0.45, y, y + 2.15, 0.87, 1.075), 0.004, 'stainless'), bevel(box(0.45, 0.5, y, y + 2.15, 0.87, 1.075), 0.004, 'stainless'), bevel(box(-0.45, 0.45, y + 2.1, y + 2.15, 0.87, 1.075), 0.004, 'stainless')]),
+  ],
   explode: { dir: [0, 0, 1], dist: 1.6 }, connects: ['landing-doors-1', 'landing-doors-2', 'landing-doors-12'], shell: true, castShadow: true,
 });
 const LEAF = [0.812, 0.84]; // landing door leaf, z
-const leaf = (side, y) => bevel(box(side < 0 ? -0.452 : 0.002, side < 0 ? -0.002 : 0.452, y + 0.006, y + 2.12, ...LEAF), 0.004, 'stainless');
-const landingFixed = (y) => [ // sill and hanger track of one landing: they stay when the leaves slide
-  bevel(box(-0.92, 0.92, y - 0.05, y, 0.80, 0.88), 0.004, 'stainless', HEAD),
-  bevel(box(-0.92, 0.92, y + 2.16, y + 2.24, 0.845, 0.875), 0.004, 'stainless', HEAD),
+const leaf = (side, y) => bevel(box(side < 0 ? -0.49 : 0.002, side < 0 ? -0.002 : 0.49, y + 0.006, y + 2.12, ...LEAF), 0.004, 'stainless');
+const hanger = (side, y) => bevel(box(side < 0 ? -0.36 : 0.28, side < 0 ? -0.28 : 0.36, y + 2.1, y + 2.4, 0.828, 0.84), 0.003, 'stainless');
+const landingFixed = (y) => [ // sill, hanger track and lock catch of one landing: they stay when the leaves slide
+  bevel(box(-1.0, 1.0, y - 0.05, y, 0.80, 0.88), 0.004, 'stainless'),
+  bevel(box(-1.0, 1.0, y + 2.33, y + 2.41, 0.845, 0.875), 0.004, 'stainless'),
+  bevel(box(-0.056, -0.041, y + 2.125, y + 2.152, 0.80, 0.86), 0.002, 'stainless'),
 ];
-const lockOf = (y) => [ // hook, contact box and the two release rollers of the left leaf
-  bevel(box(-0.24, -0.02, y + 2.245, y + 2.275, 0.80, 0.83), 0.004, 'steel', LINK),
-  bevel(box(-0.03, -0.01, y + 2.20, y + 2.275, 0.80, 0.83), 0.003, 'steel', LINK),
-  cyl('z', 0.02, 0.05, [-0.215, y + 2.17, 0.80], 'steel', LINK), cyl('z', 0.02, 0.05, [-0.17, y + 2.17, 0.80], 'steel', LINK),
-  bevel(box(-0.25, -0.13, y + 2.12, y + 2.245, 0.822, 0.832), 0.002, 'steel', LINK),
+/** The lock on the left leaf: hub, hook bar with its tip behind the catch, and the arm with two rollers above the hub. */
+const HUB = [-0.19, 2.17];
+const lockOf = (y, color = 'steel', tint = LINK) => [
+  bevel(box(HUB[0], -0.017, y + 2.156, y + 2.184, 0.80, 0.818), 0.004, color, tint),
+  bevel(box(-0.032, -0.017, y + 2.127, y + 2.17, 0.80, 0.818), 0.002, color, tint),
+  cyl('z', 0.024, 0.045, [HUB[0], y + HUB[1], 0.805], color, tint),
+  bevel(box(-0.226, -0.154, y + 2.262, y + 2.282, 0.806, 0.814), 0.002, color, tint), bevel(box(-0.2, -0.18, y + 2.17, y + 2.27, 0.806, 0.814), 0.002, color, tint),
+  cyl('z', 0.022, 0.04, [-0.2125, y + 2.272, 0.786], color, tint), cyl('z', 0.022, 0.04, [-0.1675, y + 2.272, 0.786], color, tint),
 ];
-part('landing-doors-1', 'shaft', leaf(-1, 0), { bilateral: { axis: 'x' }, explode: { dir: [0, 0, 1], dist: 0.8 }, connects: ['landing-locks', 'car-doors'], castShadow: false });
+part('landing-doors-1', 'shaft', leaf(-1, 0), { extra: [hanger(-1, 0)], bilateral: { axis: 'x' }, explode: { dir: [0, 0, 1], dist: 0.8 }, connects: ['landing-locks', 'car-doors'], castShadow: false });
 for (const f of [2, 12]) {
-  part(`landing-doors-${f}`, 'shaft', leaf(-1, FLOORS[f]), { extra: [leaf(1, FLOORS[f]), ...landingFixed(FLOORS[f]), ...lockOf(FLOORS[f])], explode: { dir: [0, 0, 1], dist: 0.8 }, connects: ['front-wall'], castShadow: false });
+  part(`landing-doors-${f}`, 'shaft', leaf(-1, FLOORS[f]), { extra: [leaf(1, FLOORS[f]), hanger(-1, FLOORS[f]), hanger(1, FLOORS[f]), ...landingFixed(FLOORS[f]), ...lockOf(FLOORS[f], 'stainless', undefined)], explode: { dir: [0, 0, 1], dist: 0.8 }, connects: ['front-wall'], castShadow: false });
 }
 {
   const [first, ...rest] = lockOf(0);
@@ -107,7 +116,7 @@ const button = (y) => [
   ...[1, -1].flatMap((d) => [
     cyl('z', 0.026, 0.012, [0.71, y + 1.11 + d * 0.055, 1.076], 'plastic', '#f1efe8'),
     // the raised triangle of the button: up or down, no lettering
-    { kind: 'extrude', shape: [[-0.012, -0.008 * d], [0.012, -0.008 * d], [0, 0.013 * d]], depth: 0.004, at: R([0.71, y + 1.11 + d * 0.055, 1.084]), color: 'plastic', tint: DARK },
+    { kind: 'extrude', shape: [[-0.012, -0.008 * d], [0.012, -0.008 * d], [0, 0.013 * d]], depth: 0.004, at: R([0.71, y + 1.11 + d * 0.055, 1.084]), color: 'stainless' },
   ]),
 ];
 {
@@ -132,24 +141,24 @@ part('car-frame', 'car', bevel(box(-0.87, 0.87, 2.62, 2.78, -0.08, 0.08), 0.006,
 part('car-cabin', 'car', bevel(box(-0.82, 0.82, -0.085, 0, -0.72, 0.70), 0.004, 'enamel', CAB), {
   extra: [
     bevel(box(-0.82, 0.82, 0, 2.29, -0.72, -0.695), 0.003, 'enamel', CAB),
-    bevel(box(-0.82, -0.795, 0, 2.29, -0.695, 0.70), 0.003, 'enamel', CAB), bevel(box(0.795, 0.82, 0, 2.29, -0.695, 0.70), 0.003, 'enamel', CAB),
+    bevel(box(-0.82, -0.795, 0, 2.29, -0.695, 0.70), 0.003, 'enamel', CAB), 
     bevel(box(-0.82, 0.82, 2.27, 2.295, -0.72, 0.70), 0.003, 'enamel', CAB),
     bevel(box(-0.795, -0.45, 0, 2.27, 0.672, 0.70), 0.003, 'enamel', CAB), bevel(box(0.45, 0.795, 0, 2.27, 0.672, 0.70), 0.003, 'enamel', CAB),
     bevel(box(-0.45, 0.45, 2.1, 2.27, 0.672, 0.70), 0.003, 'enamel', CAB),
-    // sill, handrail, lighting strips
+    // sill, handrail, raised lighting strips; the right side is left open to look in
     bevel(box(-0.82, 0.82, -0.05, 0, 0.70, 0.785), 0.004, 'enamel', CAB),
-    tube([[-0.6, 0.92, -0.69], [-0.6, 0.92, -0.64], [0.6, 0.92, -0.64], [0.6, 0.92, -0.69]], 0.014, 0.03, 'stainless'),
-    plain(box(-0.55, -0.35, 2.262, 2.27, -0.5, 0.45), 'glass', '#fbf6e2'), plain(box(0.35, 0.55, 2.262, 2.27, -0.5, 0.45), 'glass', '#fbf6e2'),
+    tube([[-0.6, 0.92, -0.69], [-0.6, 0.92, -0.64], [0.6, 0.92, -0.64], [0.6, 0.92, -0.69]], 0.014, 0.03, 'enamel', CAB),
+    plain(box(-0.55, -0.35, 2.262, 2.27, -0.5, 0.45), 'enamel', CAB), plain(box(0.35, 0.55, 2.262, 2.27, -0.5, 0.45), 'enamel', CAB),
   ],
-  connects: ['car-frame', 'car-doors', 'car-panel'], shell: true, castShadow: true,
+  connects: ['car-frame', 'car-doors', 'car-panel'], castShadow: true,
 });
 const CARLEAF = [0.735, 0.76];
-part('car-doors', 'car', bevel(box(-0.452, -0.002, 0.006, 2.12, ...CARLEAF), 0.004, 'stainless'), { bilateral: { axis: 'x' }, explode: { dir: [0, 0, 1], dist: 0.35 }, connects: ['door-operator', 'door-vane'], castShadow: false });
+part('car-doors', 'car', bevel(box(-0.48, -0.002, 0.006, 2.12, ...CARLEAF), 0.004, 'stainless'), { bilateral: { axis: 'x' }, explode: { dir: [0, 0, 1], dist: 0.35 }, connects: ['door-operator', 'door-vane'], castShadow: false });
 part('door-operator', 'car', bevel(box(-0.92, 0.92, 2.14, 2.26, 0.715, 0.745), 0.004, 'casing'), {
   extra: [
     bevel(box(-0.62, 0.62, 2.30, 2.335, 0.60, 0.74), 0.004, 'casing'),
-    cyl('z', 0.075, 0.14, [-0.42, 2.415, 0.66], 'casing', DARK), cyl('z', 0.05, 0.02, [-0.42, 2.415, 0.742], 'casing', DARK), cyl('z', 0.05, 0.02, [0.5, 2.415, 0.742], 'casing', DARK),
-    tube([[-0.42, 2.465, 0.742], [0.5, 2.465, 0.742]], 0.006, 0.01, 'casing', DARK), tube([[-0.42, 2.365, 0.742], [0.5, 2.365, 0.742]], 0.006, 0.01, 'casing', DARK),
+    cyl('z', 0.075, 0.14, [-0.42, 2.415, 0.66], 'casing'), cyl('z', 0.05, 0.02, [-0.42, 2.415, 0.742], 'casing'), cyl('z', 0.05, 0.02, [0.5, 2.415, 0.742], 'casing'),
+    tube([[-0.42, 2.465, 0.742], [0.5, 2.465, 0.742]], 0.006, 0.01, 'casing'), tube([[-0.42, 2.365, 0.742], [0.5, 2.365, 0.742]], 0.006, 0.01, 'casing'),
   ],
   explode: { dir: [0, 0.6, 1], dist: 0.35 }, connects: ['car-doors', 'controller'], castShadow: false,
 });
@@ -162,12 +171,12 @@ part('light-curtain', 'car', bevel(box(-0.482, -0.458, 0.05, 1.82, 0.768, 0.79),
   explode: { dir: [0, 0, 1], dist: 0.5 }, connects: ['light-beams', 'controller'], castShadow: false,
 });
 part('light-beams', 'car', { kind: 'cylinder', size: [0.0025, 0.0025, 0.916], at: [0, 0.13, 0.779], rotation: [0, 0, 90], color: 'token:hot' }, { repeat: { count: 16, axis: [0, 1, 0], spacing: 0.108 }, explode: { dir: [0, 0, 1], dist: 0.5 }, connects: ['light-curtain'], castShadow: false });
-part('car-panel', 'car', bevel(box(0.778, 0.795, 0.82, 1.62, 0.28, 0.5), 0.004, 'stainless'), {
+part('car-panel', 'car', bevel(box(0.54, 0.74, 0.82, 1.62, 0.658, 0.672), 0.004, 'stainless'), {
   extra: [
-    ...[0, 1, 2, 3, 4, 5].flatMap((i) => [0.35, 0.43].map((z) => cyl('x', 0.024, 0.014, [0.772, 1.08 + i * 0.075, z], 'plastic', '#f1efe8'))),
-    cyl('x', 0.026, 0.014, [0.772, 0.93, 0.35], 'plastic', '#c0392b'), cyl('x', 0.026, 0.014, [0.772, 0.93, 0.43], 'plastic', '#e0a92e'),
+    ...[0, 1, 2, 3, 4, 5].flatMap((i) => [0.6, 0.68].map((x) => cyl('z', 0.024, 0.014, [x, 1.08 + i * 0.075, 0.652], 'plastic', '#f1efe8'))),
+    cyl('z', 0.026, 0.014, [0.68, 0.93, 0.652], 'plastic', '#c0392b'), cyl('z', 0.026, 0.014, [0.6, 0.93, 0.652], 'plastic', '#e0a92e'),
   ],
-  explode: { dir: [-1, 0, 0], dist: 0 }, connects: ['controller'], castShadow: false,
+  explode: { dir: [1, 0, 0], dist: 0.6 }, connects: ['controller'], castShadow: false,
 });
 // Safety gear: a body on each side whose two cheeks straddle the rail blade; the cheeks lean in towards the top (1 in 10).
 const TAPER = 0.1, WEDGE_Y = [-0.31, -0.2], BODY_Y = [-0.335, -0.125], WEDGE_IN = 0.0115, WEDGE_TOP = 0.0235;
@@ -218,10 +227,6 @@ part('traction-motor', 'machine', { kind: 'lathe', profile: [[0, -0.13], [0.3, -
   extra: [
     { kind: 'extrude', shape: [[-0.4, 11.36], [0.32, 11.36], [0.24, 11.68], [-0.32, 11.68]].map(([x, y]) => R([x + SX + 0.04, y])), depth: 0.2, at: [0, 0, -0.33], color: 'powder', tint: MACHINE },
     bevel(box(SX - 0.09, SX + 0.09, 12.18, 12.34, -0.42, -0.26), 0.01, 'powder', MACHINE),
-    // supporting beams on the machine-room floor
-    bevel(box(-1.32, 0.42, SLAB[1], 11.36, -0.28, -0.2), 0.004, 'powder', DARK), bevel(box(-1.32, 0.42, SLAB[1], 11.36, -0.46, -0.38), 0.004, 'powder', DARK),
-    // bearing of the deflector wheel
-    bevel(box(DEFLECTOR.x - 0.07, DEFLECTOR.x + 0.07, 11.36, 11.5, -0.28, -0.2), 0.006, 'powder', DARK),
   ],
   explode: { dir: [0, 0, -1], dist: 0.7 }, connects: ['traction-sheave', 'machine-brake', 'controller'], castShadow: false,
 });
@@ -237,9 +242,9 @@ part('traction-sheave', 'machine', { kind: 'lathe', profile: rim, segments: 64, 
   const arc = (r0, r1, a0, a1) => { const n = 8, o = [], i2 = []; for (let i = 0; i <= n; i++) { const a = ((a0 + ((a1 - a0) * i) / n) * Math.PI) / 180; o.push([r1 * Math.cos(a), r1 * Math.sin(a)]); i2.push([r0 * Math.cos(a), r0 * Math.sin(a)]); } return [...o, ...i2.reverse()]; };
   const shoeOf = (s) => ({ kind: 'extrude', shape: (s > 0 ? arc(0.302, 0.335, -38, 38) : arc(0.302, 0.335, 142, 218)).map(([x, y]) => R([x + SX, y + SY])), depth: 0.07, at: [0, 0, -0.13], color: 'powder', tint: LINK });
   const armOf = (s) => bevel(box(...(s > 0 ? [SX + 0.332, SX + 0.375] : [SX - 0.375, SX - 0.332]), 11.4, 12.27, -0.16, -0.1), 0.006, 'powder', LINK);
-  const springOf = (s) => ({ kind: 'coil', radius: 0.028, wire: 0.006, turns: 6, length: 0.1, at: R([SX + s * 0.428, 12.2, -0.13]), rotation: [0, 0, 90], segments: 14, radial: 6, color: 'steel' });
-  const rodOf = (s) => cyl('x', 0.01, 0.38, [SX + s * 0.3, 12.2, -0.13], 'steel');
-  const nutOf = (s) => cyl('x', 0.032, 0.012, [SX + s * 0.484, 12.2, -0.13], 'steel');
+  const springOf = (s) => ({ kind: 'coil', radius: 0.028, wire: 0.006, turns: 6, length: 0.1, at: R([SX + s * 0.428, 12.2, -0.13]), rotation: [0, 0, 90], segments: 14, radial: 6, color: 'powder', tint: LINK });
+  const rodOf = (s) => cyl('x', 0.01, 0.38, [SX + s * 0.3, 12.2, -0.13], 'powder', LINK);
+  const nutOf = (s) => cyl('x', 0.032, 0.012, [SX + s * 0.484, 12.2, -0.13], 'powder', LINK);
   part('machine-brake', 'machine', shoeOf(-1), {
     extra: [shoeOf(1), armOf(-1), armOf(1), bevel(box(SX - 0.12, SX + 0.12, 12.165, 12.29, -0.19, -0.07), 0.012, 'powder', LINK), rodOf(-1), rodOf(1), springOf(-1), springOf(1), nutOf(-1), nutOf(1)],
     explode: { dir: [0, 1, 0], dist: 0.7 }, connects: ['traction-motor', 'controller'], castShadow: false,
@@ -256,16 +261,16 @@ part('traction-sheave', 'machine', { kind: 'lathe', profile: rim, segments: 64, 
 }
 part('controller', 'machine', bevel(box(-1.62, -0.86, SLAB[1], 12.95, -1.5, -1.12), 0.012, 'enamel', '#bfc4bd'), {
   extra: [
-    bevel(box(-1.243, -1.237, 11.28, 12.88, -1.122, -1.114), 0.001, 'enamel', DARK),
-    ...[-1.43, -1.05].flatMap((x) => [12.62, 11.5].map((y) => ({ kind: 'grille', style: 'slats', size: [0.24, 0.16, 0.006], count: 7, bar: 0.008, at: [x, y, -1.117], rotation: [90, 0, 0], color: 'enamel', tint: DARK }))),
-    bevel(box(-1.21, -1.19, 11.98, 12.16, -1.12, -1.1), 0.004, 'enamel', DARK),
-    // cable duct to the motor
-    tube([[-0.9, 11.26, -1.2], [-0.7, 11.26, -1.2], [-0.7, 11.26, -0.6], [SX - 0.12, 11.26, -0.6], [SX - 0.12, 12.26, -0.6], [SX - 0.12, 12.26, -0.42]], 0.02, 0.06, 'enamel', DARK),
+    bevel(box(-1.243, -1.237, 11.28, 12.88, -1.122, -1.114), 0.001, 'enamel', '#bfc4bd'),
+    ...[-1.43, -1.05].flatMap((x) => [12.62, 11.5].map((y) => ({ kind: 'grille', style: 'slats', size: [0.24, 0.16, 0.006], count: 7, bar: 0.008, at: [x, y, -1.117], rotation: [90, 0, 0], color: 'enamel', tint: '#bfc4bd' }))),
+    bevel(box(-1.21, -1.19, 11.98, 12.16, -1.12, -1.1), 0.004, 'enamel', '#bfc4bd'),
+    // cable duct overhead to the motor's terminal box
+    tube([[-1.24, 12.9, -1.3], [-1.24, 13.12, -1.3], [-1.24, 13.12, -0.34], [SX, 13.12, -0.34], [SX, 12.33, -0.34]], 0.022, 0.06, 'enamel', '#bfc4bd'),
   ],
   explode: { dir: [-1, 0, -0.4], dist: 0.6 }, connects: ['traction-motor', 'machine-brake', 'governor', 'ard', 'landing-locks', 'hall-buttons', 'car-panel', 'door-operator', 'light-curtain'], castShadow: false,
 });
 part('ard', 'machine', bevel(box(0.2, 0.75, SLAB[1], 11.95, -1.5, -1.2), 0.012, 'powder', '#8fa08a'), {
-  extra: [bevel(box(0.27, 0.45, 11.3, 11.55, -1.202, -1.19), 0.004, 'powder', DARK), bevel(box(0.5, 0.68, 11.3, 11.55, -1.202, -1.19), 0.004, 'powder', DARK), { kind: 'grille', style: 'slats', size: [0.4, 0.14, 0.006], count: 6, bar: 0.008, at: [0.475, 11.78, -1.197], rotation: [90, 0, 0], color: 'powder', tint: DARK }],
+  extra: [bevel(box(0.27, 0.45, 11.3, 11.55, -1.202, -1.19), 0.004, 'powder', '#8fa08a'), bevel(box(0.5, 0.68, 11.3, 11.55, -1.202, -1.19), 0.004, 'powder', '#8fa08a'), { kind: 'grille', style: 'slats', size: [0.4, 0.14, 0.006], count: 6, bar: 0.008, at: [0.475, 11.78, -1.197], rotation: [90, 0, 0], color: 'powder', tint: '#8fa08a' }],
   explode: { dir: [1, 0, -0.2], dist: 0.6 }, connects: ['controller'], castShadow: false,
 });
 {
@@ -286,7 +291,7 @@ part('machine-room', 'machine', bevel(box(ROOM.x0, ROOM.x1, SLAB[1], ROOM.y1, RO
     bevel(box(ROOM.x0, ROOM.x0 + 0.15, SLAB[1], ROOM.y1, ROOM.z0 + 0.15, ROOM.z1), 0.01, 'enamel', CONCRETE),
     bevel(box(ROOM.x0 - 0.12, ROOM.x1 + 0.12, ROOM.y1, ROOM.y1 + 0.15, ROOM.z0 - 0.12, ROOM.z1 + 0.12), 0.01, 'enamel', CONCRETE),
     bevel(box(ROOM.x1 - 0.15, ROOM.x1, SLAB[1], ROOM.y1, ROOM.z1 - 0.15, ROOM.z1), 0.01, 'enamel', CONCRETE),
-    { kind: 'grille', style: 'slats', size: [0.6, 0.4, 0.04], count: 8, bar: 0.03, at: [1.1, 12.85, ROOM.z0 + 0.16], rotation: [90, 0, 0], color: 'enamel', tint: DARK },
+    { kind: 'grille', style: 'slats', size: [0.6, 0.4, 0.04], count: 8, bar: 0.03, at: [1.1, 12.85, ROOM.z0 + 0.16], rotation: [90, 0, 0], color: 'enamel', tint: CONCRETE },
   ],
   connects: ['shaft-walls', 'controller'], shell: true, castShadow: true,
 });
@@ -317,7 +322,7 @@ part('hoist-ropes-cw', 'ropes-rails', rope(CW.x, HITCH_CW, DEFLECTOR.y), { repea
       bevel(box(x0 + 0.03, x1 - 0.03, b + 0.11, top - 0.13, -0.5, -0.455), 0.003, 'powder', DARK), bevel(box(x0 + 0.03, x1 - 0.03, b + 0.11, top - 0.13, 0.455, 0.5), 0.003, 'powder', DARK),
       ...Array.from({ length: 14 }, (_, i) => bevel(box(x0, x1, b + 0.116 + i * 0.112, b + 0.116 + i * 0.112 + 0.104, -0.45, 0.45), 0.008, 'powder', '#7a7d7b')),
       ...ROPE_Z.map((z) => ({ kind: 'cylinder', size: [0.0085, 0.0075, 0.06], at: R([CW.x, HITCH_CW - 0.03, z]), color: 'powder', tint: DARK })),
-      ...[b + 0.055, top - 0.065].flatMap((y) => [1, -1].map((s) => bevel(box(CW.x - 0.035, CW.x + 0.035, y - 0.05, y + 0.05, ...(s > 0 ? [0.5, 0.545] : [-0.545, -0.5])), 0.004, 'powder', '#7d5a3a'))),
+      ...[b + 0.055, top - 0.065].flatMap((y) => [1, -1].map((s) => bevel(box(CW.x - 0.035, CW.x + 0.035, y - 0.05, y + 0.05, ...(s > 0 ? [0.5, 0.545] : [-0.545, -0.5])), 0.004, 'powder', DARK))),
     ],
     explode: { dir: [-1, 0, 0], dist: 0.8 }, connects: ['hoist-ropes-cw', 'cw-rails'], castShadow: true,
   });
@@ -327,12 +332,12 @@ part('hoist-ropes-cw', 'ropes-rails', rope(CW.x, HITCH_CW, DEFLECTOR.y), { repea
   const carT = [[0.906, -0.008], [0.968, -0.008], [0.972, -0.0445], [0.984, -0.0445], [0.984, 0.0445], [0.972, 0.0445], [0.968, 0.008], [0.906, 0.008]];
   const ys = [-0.9, 1.6, 4.1, 6.9, 9.4];
   part('car-rails', 'ropes-rails', prism(carT, ...RY, 'steel'), {
-    extra: [prism(mirrorX(carT), ...RY, 'steel'), ...ys.flatMap((y) => [1, -1].map((s) => plain(box(...(s > 0 ? [0.985, 1.02] : [-1.02, -0.985]), y, y + 0.05, SHAFT.z0, 0.045), 'steel', DARK)))],
+    extra: [prism(mirrorX(carT), ...RY, 'steel'), ...ys.flatMap((y) => [1, -1].map((s) => plain(box(...(s > 0 ? [0.985, 1.02] : [-1.02, -0.985]), y, y + 0.05, SHAFT.z0, 0.045), 'steel')))],
     connects: ['car-frame', 'guide-shoes', 'safety-gear'], castShadow: false,
   });
   const cwT = (s) => { const q = [[-0.0045, 0.55], [0.0045, 0.55], [0.0045, 0.595], [0.034, 0.598], [0.034, 0.607], [-0.034, 0.607], [-0.034, 0.598], [-0.0045, 0.595]].map(([x, z]) => [x + CW.x, s * z]); return s > 0 ? q : q.reverse(); };
   part('cw-rails', 'ropes-rails', prism(cwT(1), ...RY, 'steel'), {
-    extra: [prism(cwT(-1), ...RY, 'steel'), ...ys.flatMap((y) => [1, -1].map((s) => plain(box(SHAFT.x0, CW.x + 0.034, y, y + 0.05, ...(s > 0 ? [0.608, 0.64] : [-0.64, -0.608])), 'steel', DARK)))],
+    extra: [prism(cwT(-1), ...RY, 'steel'), ...ys.flatMap((y) => [1, -1].map((s) => plain(box(SHAFT.x0, CW.x + 0.034, y, y + 0.05, ...(s > 0 ? [0.608, 0.64] : [-0.64, -0.608])), 'steel')))],
     connects: ['counterweight'], castShadow: false,
   });
 }
@@ -356,6 +361,9 @@ part('floor-slabs', undefined, slabOf(FLOORS[1]), { extra: [slabOf(FLOORS[2]), s
 }
 part('governor-stand', undefined, bevel(box(GOV.x - 0.09, GOV.x - 0.045, SLAB[1], 11.7, 0.3, 0.46), 0.006, 'powder', MACHINE), {
   extra: [
+    // supporting beams of the machine and the bearing of the deflector wheel
+    bevel(box(-1.32, 0.42, SLAB[1], 11.36, -0.28, -0.2), 0.004, 'powder', DARK), bevel(box(-1.32, 0.42, SLAB[1], 11.36, -0.46, -0.38), 0.004, 'powder', DARK),
+    bevel(box(DEFLECTOR.x - 0.07, DEFLECTOR.x + 0.07, 11.36, 11.5, -0.28, -0.2), 0.006, 'powder', DARK),
     bevel(box(GOV.x - 0.09, GOV.x + 0.08, SLAB[1], 11.225, 0.6, 0.72), 0.004, 'powder', MACHINE), bevel(box(GOV.x - 0.09, GOV.x - 0.045, SLAB[1], 11.225, 0.12, 0.72), 0.004, 'powder', MACHINE),
     // the fixed plate the jaw presses the rope against
     bevel(box(GOV.x - 0.05, GOV.x + 0.016, 11.35, 11.44, 0.2, 0.2235), 0.003, 'powder', MACHINE), bevel(box(GOV.x - 0.09, GOV.x - 0.045, 11.35, 11.44, 0.2, 0.34), 0.003, 'powder', MACHINE),
@@ -408,16 +416,23 @@ const clip = (dir) => {
 };
 const OPEN = { scale: [1.04, 1, 1] }, SHUT = { scale: [1, 1, 1] };
 const brakeClip = (dir) => ({ id: `trip-${dir}-brake`, target: 'machine-brake', kind: 'sequence', pivot: [SX, SY, -0.13], loop: true, keys: [{ t: 0, ...SHUT }, { t: 0.6, ...SHUT }, { t: 0.9, ...OPEN }, { t: 6.1, ...OPEN }, { t: 6.4, ...SHUT }, { t: T.end, ...SHUT }] });
-const SLIDE = -0.45;
-const doorsClip = ['car-doors', 'landing-doors-1', 'door-vane', 'landing-locks'].map((id) => ({
-  id: `doors-${id}`, target: id, kind: 'sequence', loop: true, keys: [{ t: 0, offset: [0, 0, 0] }, { t: 1, offset: [0, 0, 0] }, { t: 3, offset: [SLIDE, 0, 0] }, { t: 5, offset: [SLIDE, 0, 0] }, { t: 7, offset: [0, 0, 0] }, { t: 8, offset: [0, 0, 0] }],
+// Doors: the car doors start first; the vane pushes the rollers, the hook lifts out of its catch, and only then the landing doors follow.
+const SLIDE = -0.45, LEAD = -0.024, HOOK = 14, HUB_AT = [HUB[0], HUB[1], 0.805];
+const doorMove = (lead, lift) => {
+  const shut = { offset: [0, 0, 0], ...(lift ? { rotation: [0, 0, 0] } : {}) }, free = { offset: [lead, 0, 0], ...(lift ? { rotation: [0, 0, lift] } : {}) }, open = { offset: [r(SLIDE + lead), 0, 0], ...(lift ? { rotation: [0, 0, lift] } : {}) };
+  return { shut, free, open };
+};
+const DOORS = { 'car-doors': doorMove(LEAD, 0), 'door-vane': doorMove(LEAD, 0), 'landing-doors-1': doorMove(0, 0), 'landing-locks': doorMove(0, HOOK) };
+const doorsClip = Object.entries(DOORS).map(([id, m]) => ({
+  id: `doors-${id}`, target: id, kind: 'sequence', ...(id === 'landing-locks' ? { pivot: HUB_AT } : {}), loop: true,
+  keys: [{ t: 0, ...m.shut }, { t: 1, ...m.shut }, { t: 1.6, ...m.free }, { t: 3.6, ...m.open }, { t: 5.6, ...m.open }, { t: 7.6, ...m.free }, { t: 8.2, ...m.shut }, { t: 9, ...m.shut }],
 }));
 const animations = [...clip('up'), brakeClip('up'), ...clip('down'), brakeClip('down'), ...doorsClip];
 const LIFT = 0.035, TILT = r((-Math.asin(LIFT / -SHAFT_AT[2]) * 180) / Math.PI, 2);
 const poses = {
   'car-at-2': { ...withPivot(moved(FLOORS[2])), duration: 1.2 },
   'car-at-12': { ...withPivot(moved(RISE)), duration: 1.6 },
-  'doors-open-1': { ...Object.fromEntries(['car-doors', 'landing-doors-1', 'door-vane', 'landing-locks'].map((id) => [id, { offset: [SLIDE, 0, 0] }])), duration: 1.2 },
+  'doors-open-1': { ...Object.fromEntries(Object.entries(DOORS).map(([id, m]) => [id, { ...(id === 'landing-locks' ? { pivot: HUB_AT } : {}), ...m.open }])), duration: 1.2 },
   'brake-open': { 'machine-brake': { pivot: [SX, SY, -0.13], ...OPEN }, duration: 0.6 },
   'safety-test': {
     'governor-jaw': { pivot: [GOV.x, 11.395, 0.34], offset: [0, 0, -0.0265] },
@@ -428,15 +443,15 @@ const poses = {
 };
 
 // ---------- flows ----------
-const duct = [[-1.24, 11.9, -1.3], [-0.9, 11.26, -1.2], [-0.7, 11.26, -1.2], [-0.7, 11.26, -0.6], [SX - 0.12, 11.26, -0.6], [SX - 0.12, 12.26, -0.6], [SX - 0.12, 12.26, -0.4], [SX, 11.95, -0.33]];
-const supply = [[-1.6, 13.3, -1.3], [-1.24, 13.3, -1.3], [-1.24, 11.9, -1.3]];
+const duct = [[-1.24, 12.4, -1.3], [-1.24, 13.12, -1.3], [-1.24, 13.12, -0.34], [SX, 13.12, -0.34], [SX, 12.33, -0.34], [SX, 11.95, -0.33]];
+const supply = [[-1.68, 12.4, -1.3], [-1.24, 12.4, -1.3]];
 const EL = 'token:en-electrical', HEAT = 'token:en-heat', SIG = 'token:signal';
 const plume = (id, x, y, z) => ({ id, path: [[x, y, z], [x + 0.02, y + 0.35, z], [x, y + 0.7, z]] });
 const flows = [
-  { id: 'power-in', group: 'energy-signals', path: [...supply, ...duct.slice(1)], speed: 0.7, color: EL, ends: 'fade', count: 220, size: 1.1, spread: 0.012, clip: false, parts: ['controller', 'traction-motor'] },
-  { id: 'power-back', group: 'energy-signals', path: [...duct].reverse().concat([...supply].reverse().slice(1)), speed: 0.7, color: EL, ends: 'fade', count: 220, size: 1.1, spread: 0.012, clip: false, parts: ['traction-motor', 'controller'] },
-  { id: 'machine-heat', group: 'energy-signals', paths: [plume('motor', SX - 0.15, 12.2, -0.33), plume('cabinet', -1.24, 12.98, -1.3), plume('brake', SX + 0.3, 12.3, -0.13)], speed: 0.16, color: HEAT, ends: 'fade', count: 240, size: 1.1, spread: [0.12, 0.02, 0.05], clip: false, parts: ['traction-motor', 'controller', 'machine-brake'] },
-  { id: 'call-signal', group: 'energy-signals', path: [[0.71, 1.11, 1.1], [0.71, 1.11, 0.97], [1.12, 1.3, 0.97], [1.12, 10.9, 0.97], [1.12, 11.3, 0.9], [1.0, 11.3, -1.3], [-0.9, 11.4, -1.3]], speed: 2.2, color: SIG, ends: 'fade', count: 260, size: 1.0, spread: 0.012, clip: false, parts: ['hall-buttons', 'controller'] },
+  { id: 'power-in', group: 'energy-signals', path: [...supply, ...duct.slice(1)], speed: 0.7, color: EL, ends: 'fade', count: 200, size: 1.6, spread: 0.03, clip: false, parts: ['controller', 'traction-motor'] },
+  { id: 'power-back', group: 'energy-signals', path: [...duct].reverse().concat([...supply].reverse().slice(1)), speed: 0.7, color: EL, ends: 'fade', count: 200, size: 1.6, spread: 0.03, clip: false, parts: ['traction-motor', 'controller'] },
+  { id: 'machine-heat', group: 'energy-signals', paths: [plume('motor', SX - 0.2, 12.2, -0.4), plume('cabinet', -1.24, 12.98, -1.3), plume('brake', SX + 0.3, 12.3, -0.13)], speed: 0.16, color: HEAT, ends: 'fade', count: 110, size: 1.0, spread: [0.12, 0.02, 0.05], clip: false, parts: ['traction-motor', 'controller', 'machine-brake'] },
+  { id: 'call-signal', group: 'energy-signals', path: [[0.71, 1.11, 1.1], [0.71, 1.11, 0.97], [1.12, 1.3, 0.97], [1.12, 10.9, 0.97], [1.12, 11.3, 0.9], [1.0, 11.3, -1.3], [-0.9, 11.4, -1.3]], speed: 2.2, color: SIG, ends: 'fade', count: 260, size: 2.2, spread: 0.02, clip: false, parts: ['hall-buttons', 'controller'] },
 ].map((f) => (f.path ? { ...f, path: f.path.map(R) } : { ...f, paths: f.paths.map((p) => ({ ...p, path: p.path.map(R) })) }));
 
 // ---------- the try-it table: worked out from the design study (sources.json S1) ----------
@@ -472,7 +487,7 @@ const data = {
     xray: { camera: hero },
     exploded: { camera: cam([19, 10, 29], [0, 5.9, 0.4], 30) },
     cutaway: { normal: [-1, 0, 0], offset: 0.02 },
-    cuts: { doorway: { normal: [-1, 0, 0], offset: 0.02, label: { en: 'Doorway section', zh: '门口剖面' } } },
+    cuts: { doorway: { normal: [-1, 0, 0], offset: 0.02, label: { en: 'Doorway section', zh: '门口剖面' } }, rail: { normal: [-1, 0, 0], offset: 0.9595, label: { en: 'Section through the rail', zh: '导轨处的剖面' } } },
     section: { plane: 'xy' },
     cover: cam([16.5, 9.5, 26], [0, 5.9, 0], 30),
   },
@@ -488,8 +503,8 @@ const data = {
     { id: 'landing', label: { en: 'Landing', zh: '候梯厅' }, camera: cam([2.6, 1.9, 7.2], [0.1, 1.25, 0.95], 32) },
     { id: 'whole-shaft', label: { en: 'Shaft', zh: '井道' }, camera: cam([14, 8, 22], [-0.2, 5.6, 0], 30), view: 'xray' },
     { id: 'machine-view', label: { en: 'Machine', zh: '机房' }, camera: cam([2.4, 13.3, 4.6], [-0.35, 11.85, -0.2], 32), view: 'xray' },
-    { id: 'safety', label: { en: 'Safety gear', zh: '安全钳' }, camera: cam([1.75, 0.15, 1.35], [0.9, -0.26, 0.05], 30), view: 'xray' },
-    { id: 'doorway-view', label: { en: 'Doorway', zh: '门口' }, camera: cam([2.9, 2.6, 3.3], [-0.1, 1.55, 0.78], 30) },
+    { id: 'safety', label: { en: 'Safety gear', zh: '安全钳' }, camera: cam([2.25, 0.0, 0.75], [0.9, -0.24, 0.04], 26), view: 'xray' },
+    { id: 'doorway-view', label: { en: 'Doorway', zh: '门口' }, camera: cam([-1.5, 2.45, 2.5], [-0.15, 1.95, 0.78], 30) },
   ],
   poses,
   sim: {
@@ -498,7 +513,7 @@ const data = {
       { id: 'load', kind: 'step', values: STUDY.loads, default: 0, unit: 'kg', label: C.load.label },
       { id: 'counterweight', kind: 'choice', default: 'with', label: C.counterweight.label, options: ['with', 'without'].map((id) => ({ id, label: C.counterweight.options[id] })) },
       { id: 'direction', kind: 'choice', default: 'up', label: C.direction.label, options: ['up', 'down'].map((id) => ({ id, label: C.direction.options[id] })) },
-      { id: 'car', kind: 'choice', default: 'trip', label: C.car.label, options: ['trip', 'floor-1', 'floor-2', 'floor-12', 'doors', 'call'].map((id) => ({ id, label: C.car.options[id] })) },
+      { id: 'car', kind: 'choice', default: 'trip', label: C.car.label, options: ['trip', 'stopped', 'doors', 'call'].map((id) => ({ id, label: C.car.options[id] })) },
     ],
     outputs: [
       { id: 'imbalance-kg', label: O['imbalance-kg'].label, unit: 'kg', decimals: 0, tag: 'sim' },
@@ -509,8 +524,8 @@ const data = {
     ],
     table: { experiments: { balance: { keys: ['load', 'counterweight', 'direction'], rows } } },
     bind: [
-      { control: 'car', part: [...CAR, 'counterweight', 'hoist-ropes-car', 'hoist-ropes-cw'], pose: { 'floor-1': null, 'floor-2': 'car-at-2', 'floor-12': 'car-at-12', call: 'car-at-12' } },
       { control: 'load', part: 'load-blocks', count: { per: 250 } },
+      { control: 'car', part: 'light-beams', visible: { eq: 'doors' } },
       { control: 'counterweight', part: ['counterweight', 'hoist-ropes-cw'], visible: { eq: 'with' } },
       { output: 'role', flow: 'power-in', visible: { eq: 'lifts' } },
       { output: 'role', flow: 'power-back', visible: { eq: 'holds-back' } },
@@ -523,5 +538,8 @@ const data = {
     ],
   },
 };
+// A label rides along with a part that a clip carries.
+const carried = new Set(animations.filter((a) => a.kind === 'sequence').map((a) => a.target));
+for (const p of data.parts) if (carried.has(p.id) && !p.context) p.labelMoves = true;
 writeFileSync(out, JSON.stringify(data, null, 1) + '\n');
 console.log('parts', parts.length, 'animations', animations.length, 'rope lengths', r(lenCar), r(lenCw), 'tilt', TILT);

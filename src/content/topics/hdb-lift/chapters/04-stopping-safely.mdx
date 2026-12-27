@@ -12,8 +12,8 @@ state:
   layers: [car, machine, ropes-rails]
   hide: [machine-room]
   labels: [safety-gear, car-rails, governor-rope]
-  camera: { position: [1.75, 0.15, 1.35], target: [0.9, -0.26, 0.05], fov: 30 }
-  sim: { set: { car: floor-1, load: 0, counterweight: with, direction: up } }
+  camera: { position: [2.25, 0.0, 0.75], target: [0.9, -0.24, 0.04], fov: 26 }
+  sim: { set: { car: stopped, load: 0, counterweight: with, direction: up } }
   summary: { en: "A lift has several separate ways to stop: a brake that closes when the power is off, a governor that watches the speed, safety gear that grips the rails, and buffers in the pit.", zh: "电梯有几道各自独立的停车装置：断电就合上的制动器、看着速度的限速器、夹住导轨的安全钳，还有井底的缓冲器。" }
   beats:
     - camera: { position: [1.5, 13.0, 2.7], target: [-0.24, 11.85, -0.1], fov: 30 }
@@ -26,13 +26,14 @@ state:
       labels: [governor, governor-rope, governor-jaw]
       caption: { en: "The governor turns whenever the car moves, because a thin rope joins them. If it turns too fast, its weights swing out, cut the power and then release a jaw.", zh: "一根细绳把限速器和轿厢连在一起，轿厢一动，它就转。转得太快，重锤甩开，先切断电源，再放下夹爪。" }
     - pose: safety-test
+      cutaway: rail
       labels: [safety-wedges, safety-gear, safety-linkage, car-rails, governor-rope]
-      caption: { en: "This is a safety gear test. The governor rope is held still, the lever is pulled up, and the wedges slide up and grip the rail from both sides.", zh: "这是安全钳试验。限速器绳被卡住，拉杆被提起，楔块沿斜面往上滑，从两边夹住导轨。" }
-    - camera: { position: [2.9, 0.0, 4.6], target: [-0.45, -1.05, 0], fov: 30 }
+      caption: { en: "This is a safety gear test. The model is cut through the rail. The governor rope is held still, the lever is pulled up, and the wedges slide up and grip the rail from both sides.", zh: "这是安全钳试验，模型在导轨处剖开。限速器绳被卡住，拉杆被提起，楔块沿斜面往上滑，从两边夹住导轨。" }
+    - camera: { position: [3.3, 0.0, 4.6], target: [-0.05, -1.05, 0], fov: 30 }
       hide: [machine-room, front-wall, car-apron]
       layers: [shaft, car, machine, ropes-rails]
       part: car-buffer
-      labels: [car-buffer, cw-buffer, tension-pulley, pit]
+      labels: [car-buffer, cw-buffer, tension-pulley]
       caption: { en: "At the bottom of the shaft stand two buffers, one for the car and one for the counterweight. On a normal trip nothing touches them.", zh: "井道最底下有两只缓冲器，轿厢和对重各一只。平时运行，什么都碰不到它们。" }
     - camera: whole-shaft
       part: null

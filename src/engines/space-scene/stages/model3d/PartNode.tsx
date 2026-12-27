@@ -1170,6 +1170,11 @@ export function PartNode(props: PartNodeProps) {
         aboutPivot(anim.matrix, tmpM.makeScale(tmpS3[0], tmpS3[1], tmpS3[2]), props.anchorOffset);
       }
       anim.matrixWorldNeedsUpdate = true;
+      if (part.labelMoves && poseRef.current) {
+        for (const [rest, out] of [[props.anchorPoint, handle.point], [props.anchorOffset, handle.offset]] as const) {
+          tmpV.set(rest[0], rest[1], rest[2]).applyMatrix4(anim.matrix).applyMatrix4(poseRef.current.matrix).toArray(out);
+        }
+      }
       if (props.castShadow && runtime.energy > 0) runtime.shadowDirty = true;
     }
     // `each` animations: every copy about its own centre, written into the instance matrices.

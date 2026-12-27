@@ -17,15 +17,16 @@ state:
   summary: { en: "Pressing a button sends a signal to the controller, which decides where the car goes, how fast it moves and where it stops. Batteries stand ready in case the power fails.", zh: "按下按钮，信号就送到控制器。它决定轿厢往哪走、走多快、在哪停。旁边还备着电池，以防停电。" }
   beats:
     - camera: whole-shaft
+      pose: car-at-12
       sim: { set: { car: call } }
       part: hall-buttons
       labels: [hall-buttons, controller, car-cabin]
       caption: { en: "The car is at the top and somebody presses the button on floor 1. The signal runs up the shaft to the control cabinet on the roof.", zh: "轿厢在最上面，有人在 1 楼按下按钮。信号沿着井道一直送到楼顶的控制柜。" }
     - labels: [controller, traction-motor, machine-brake]
       caption: { en: "The controller opens the brake and feeds the motor. The car starts gently, runs at a steady speed and slows down before it stops.", zh: "控制器让制动器松开，给电动机供电。轿厢慢慢起步，平稳地走，停站前再慢下来。" }
-    - camera: { position: [-0.95, 1.75, 2.3], target: [0.55, 1.15, 0.2], fov: 34 }
-      sim: { set: { car: floor-1 } }
-      hide: [front-wall, shaft-walls, machine-room, landing-doors-1, car-doors]
+    - camera: { position: [2.5, 1.75, -1.55], target: [0.45, 1.1, 0.35], fov: 32 }
+      sim: { set: { car: stopped } }
+      hide: [front-wall, shaft-walls, machine-room]
       layers: [car]
       part: car-panel
       labels: [car-panel, car-cabin]
