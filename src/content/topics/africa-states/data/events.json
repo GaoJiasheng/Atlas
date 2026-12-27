@@ -61,7 +61,10 @@
     "detail": {
       "en": "The date comes from Greek writers centuries later; the exact date and circumstances of the founding are not known.",
       "zh": "这个年份出自几百年后的希腊作者，建城的确切年代和经过并不清楚。"
-    }
+    },
+    "sources": [
+      "S1700"
+    ]
   },
   {
     "id": "kush-napata",
@@ -702,7 +705,11 @@
     "summary": {
       "en": "One of the walled Hausa city-states of today's northern Nigeria, a centre of crafts and trade on the routes to the Sahara; not drawn on the map as a state.",
       "zh": "今天尼日利亚北部有城墙的豪萨城邦之一，是通往撒哈拉商路上的手工业和贸易中心；地图上没有把它画成国家。"
-    }
+    },
+    "sources": [
+      "S1701",
+      "S1702"
+    ]
   },
   {
     "id": "site-katsina",
@@ -720,7 +727,10 @@
     "summary": {
       "en": "A Hausa city-state west of Kano and a terminus of caravans from the Sahara; not drawn on the map as a state.",
       "zh": "卡诺以西的豪萨城邦，撒哈拉商队的终点之一；地图上没有把它画成国家。"
-    }
+    },
+    "sources": [
+      "S1701"
+    ]
   },
   {
     "id": "site-ouagadougou",
@@ -738,7 +748,10 @@
     "summary": {
       "en": "Centre of the Mossi kingdoms in today's Burkina Faso, which kept their own rulers beside Mali and Songhai; not drawn on the map as a state.",
       "zh": "今天布基纳法索境内莫西诸王国的中心，在马里和桑海旁边保持着自己的统治者；地图上没有把它画成国家。"
-    }
+    },
+    "sources": [
+      "S1703"
+    ]
   },
   {
     "id": "sonni-ali",
@@ -921,8 +934,8 @@
       "zh": "伊本·白图泰到基尔瓦"
     },
     "summary": {
-      "en": "In the early 1330s the traveller Ibn Battuta visits Kilwa, the richest of the Swahili towns, which controls the gold trade from Sofala.",
-      "zh": "14 世纪 30 年代初，旅行家伊本·白图泰来到斯瓦希里城镇中最富的基尔瓦；它控制着来自索法拉的黄金贸易。"
+      "en": "Around 1330 the traveller Ibn Battuta visits Kilwa, the richest of the Swahili towns, which controls the gold trade from Sofala.",
+      "zh": "1330 年前后，旅行家伊本·白图泰来到斯瓦希里城镇中最富的基尔瓦；它控制着来自索法拉的黄金贸易。"
     },
     "sources": [
       "S200",
@@ -1537,7 +1550,8 @@
       "zh": "奥斯曼军官穆罕默德·阿里成为埃及总督，建立新式军队、工厂和学校。"
     },
     "sources": [
-      "S262"
+      "S262",
+      "S1724"
     ]
   },
   {
@@ -1580,7 +1594,8 @@
     },
     "sources": [
       "S262",
-      "S263"
+      "S263",
+      "S1724"
     ],
     "until": "1821",
     "sensitive": true
@@ -2119,7 +2134,9 @@
     },
     "sources": [
       "S314",
-      "S315"
+      "S315",
+      "S1725",
+      "S1760"
     ],
     "sides": {
       "attacker": "italy",
@@ -2578,7 +2595,10 @@
     "summary": {
       "en": "British Commonwealth, African and Ethiopian forces drive the Italians out of Ethiopia; the emperor returns to his capital five years to the day after Italian troops entered it.",
       "zh": "英联邦军队、非洲士兵和埃塞俄比亚武装把意大利人赶出埃塞俄比亚；皇帝回到首都，恰好是意军入城五周年。"
-    }
+    },
+    "sources": [
+      "S1704"
+    ]
   },
   {
     "id": "el-alamein-af",
@@ -2602,7 +2622,10 @@
     "summary": {
       "en": "British Commonwealth forces defeat the German and Italian army in Egypt's Western Desert; the fighting across Libya and Egypt leaves towns damaged and the desert full of landmines.",
       "zh": "英联邦军队在埃及西部沙漠击败德意军队；利比亚和埃及沿海的战事毁坏了城镇，也在沙漠里留下大量地雷。"
-    }
+    },
+    "sources": [
+      "S1705"
+    ]
   },
   {
     "id": "thiaroye-1944",
@@ -2693,7 +2716,10 @@
     "summary": {
       "en": "Activists from Africa, the Caribbean and Britain, among them Kwame Nkrumah and Jomo Kenyatta, call for independence for the colonies.",
       "zh": "来自非洲、加勒比和英国的活动人士，包括夸梅·恩克鲁玛和乔莫·肯雅塔，在会上要求殖民地独立。"
-    }
+    },
+    "sources": [
+      "S1706"
+    ]
   },
   {
     "id": "apartheid-1948",
@@ -2736,7 +2762,10 @@
     "summary": {
       "en": "Following a UN General Assembly decision, the former Italian colony becomes the United Kingdom of Libya under King Idris.",
       "zh": "根据联合国大会的决定，这块意大利旧殖民地成为以伊德里斯国王为首的利比亚联合王国。"
-    }
+    },
+    "sources": [
+      "S1707"
+    ]
   },
   {
     "id": "mau-mau",
@@ -2759,7 +2788,8 @@
     },
     "sources": [
       "S411",
-      "S412"
+      "S412",
+      "S1726"
     ]
   },
   {
@@ -2803,7 +2833,8 @@
       "zh": "霍拉拘押营的看守殴打拒绝强迫劳动的被拘押者，11 人死亡；英国国内的舆论哗然加快了紧急状态的结束。"
     },
     "sources": [
-      "S411"
+      "S411",
+      "S1726"
     ]
   },
   {
@@ -2822,7 +2853,10 @@
     "summary": {
       "en": "Britain and Egypt end their joint rule of Sudan; a war between the government and southern rebels has already begun.",
       "zh": "英国和埃及结束对苏丹的共管；政府与南方反叛者之间的战争此时已经开始。"
-    }
+    },
+    "sources": [
+      "S1708"
+    ]
   },
   {
     "id": "morocco-tunisia-1956",
@@ -2840,7 +2874,10 @@
     "summary": {
       "en": "France gives up its protectorates over Morocco and, on 20 March, Tunisia; Spain hands back most of its zone in northern Morocco.",
       "zh": "法国放弃对摩洛哥的保护权，3 月 20 日又放弃突尼斯；西班牙交还它在摩洛哥北部的大部分区域。"
-    }
+    },
+    "sources": [
+      "S1709"
+    ]
   },
   {
     "id": "suez-1956",
@@ -2859,7 +2896,10 @@
     "summary": {
       "en": "After Egypt nationalises the Suez Canal, Israel invades Sinai and British and French troops land at Port Said; pressure from the United States and the Soviet Union forces them to withdraw.",
       "zh": "埃及把苏伊士运河收归国有后，以色列入侵西奈，英法军队在塞得港登陆；在美国和苏联的压力下，三国被迫撤军。"
-    }
+    },
+    "sources": [
+      "S1710"
+    ]
   },
   {
     "id": "ghana-1957",
@@ -2877,7 +2917,10 @@
     "summary": {
       "en": "The Gold Coast becomes Ghana under Kwame Nkrumah, the first colony south of the Sahara to win independence after the Second World War.",
       "zh": "黄金海岸在夸梅·恩克鲁玛领导下成为加纳，是二战后撒哈拉以南第一个独立的殖民地。"
-    }
+    },
+    "sources": [
+      "S1711"
+    ]
   },
   {
     "id": "guinea-1958",
@@ -2970,7 +3013,7 @@
   {
     "id": "congo-crisis",
     "t": "1960-06-30",
-    "until": "1965-11-24",
+    "until": "1965-11-25",
     "at": [
       15.31,
       -4.32
@@ -2985,7 +3028,10 @@
     "summary": {
       "en": "Days after independence from Belgium the Congo's army mutinies, Katanga and South Kasai break away, and UN troops arrive; the crisis ends with Mobutu's seizure of power in 1965.",
       "zh": "刚果从比利时独立几天后，军队哗变，加丹加和南开赛宣布脱离，联合国部队开进；危机以 1965 年蒙博托夺权告终。"
-    }
+    },
+    "sources": [
+      "S1712"
+    ]
   },
   {
     "id": "katanga-secession",
@@ -3004,7 +3050,11 @@
     "summary": {
       "en": "Moïse Tshombe declares the mining province of Katanga independent, with Belgian officers and mercenaries; UN forces end the secession in January 1963.",
       "zh": "莫伊兹·冲伯在比利时军官和雇佣兵的支持下，宣布矿业省份加丹加独立；1963 年 1 月联合国部队结束了这次分离。"
-    }
+    },
+    "sources": [
+      "S1712",
+      "S1713"
+    ]
   },
   {
     "id": "lumumba-killed",
@@ -3092,7 +3142,10 @@
     "summary": {
       "en": "Armed risings begin in Angola, then Guinea-Bissau (1963) and Mozambique (1964); Portugal fights all three until its own revolution in 1974.",
       "zh": "安哥拉首先爆发武装起义，随后是几内亚比绍（1963）和莫桑比克（1964）；葡萄牙在三地作战，直到 1974 年本国发生革命。"
-    }
+    },
+    "sources": [
+      "S1714"
+    ]
   },
   {
     "id": "rhodesia-udi",
@@ -3110,7 +3163,10 @@
     "summary": {
       "en": "Ian Smith's white-minority government declares Rhodesia independent of Britain rather than accept majority rule; no country recognises it, and the UN imposes sanctions.",
       "zh": "伊恩·史密斯的白人少数政府不愿接受多数统治，宣布脱离英国独立；没有任何国家承认，联合国实施制裁。"
-    }
+    },
+    "sources": [
+      "S1716"
+    ]
   },
   {
     "id": "biafra",
@@ -3221,7 +3277,11 @@
     "summary": {
       "en": "Portuguese officers tired of the colonial wars overthrow the dictatorship in Lisbon; the new government agrees to leave its African colonies.",
       "zh": "厌倦殖民地战争的葡萄牙军官推翻里斯本的独裁政权；新政府同意撤出非洲殖民地。"
-    }
+    },
+    "sources": [
+      "S1715",
+      "S1714"
+    ]
   },
   {
     "id": "mozambique-1975",
@@ -3239,7 +3299,10 @@
     "summary": {
       "en": "FRELIMO takes power in Mozambique, with Samora Machel as president.",
       "zh": "莫桑比克解放阵线执政，萨莫拉·马谢尔任总统。"
-    }
+    },
+    "sources": [
+      "S1717"
+    ]
   },
   {
     "id": "angola-1975",
@@ -3403,7 +3466,10 @@
     "summary": {
       "en": "After a war between the Rhodesian government and the ZANU and ZAPU guerrillas, elections bring Robert Mugabe to power and Rhodesia becomes Zimbabwe.",
       "zh": "罗得西亚政府与津民盟、津人盟游击队打了多年仗后，选举使罗伯特·穆加贝上台，罗得西亚成为津巴布韦。"
-    }
+    },
+    "sources": [
+      "S1718"
+    ]
   },
   {
     "id": "gukurahundi",
@@ -3540,7 +3606,10 @@
     "summary": {
       "en": "Nine days after President de Klerk lifts the ban on the ANC and other movements, Nelson Mandela walks out of prison after 27 years.",
       "zh": "德克勒克总统解除对非洲人国民大会（非国大）等组织的禁令九天后，坐牢 27 年的纳尔逊·曼德拉走出监狱。"
-    }
+    },
+    "sources": [
+      "S1719"
+    ]
   },
   {
     "id": "namibia-1990",
@@ -3558,7 +3627,10 @@
     "summary": {
       "en": "Under the agreements of December 1988, Cuban troops leave Angola, South Africa leaves Namibia, and UN-supervised elections bring SWAPO to power.",
       "zh": "按 1988 年 12 月的协议，古巴军队撤出安哥拉，南非撤出纳米比亚，联合国监督下的选举让西南非人民组织执政。"
-    }
+    },
+    "sources": [
+      "S1720"
+    ]
   },
   {
     "id": "somalia-1991",
@@ -3576,7 +3648,10 @@
     "summary": {
       "en": "Siad Barre flees Mogadishu; clan militias fight over the capital, and Somalia is left without a working central government.",
       "zh": "西亚德·巴雷逃离摩加迪沙；各部族武装争夺首都，索马里从此没有能运作的中央政府。"
-    }
+    },
+    "sources": [
+      "S1721"
+    ]
   },
   {
     "id": "somaliland-1991",
@@ -3594,7 +3669,11 @@
     "summary": {
       "en": "Meeting at Burao, leaders of the north-west declare the Republic of Somaliland within the borders of the former British protectorate; no country recognises it for 34 years.",
       "zh": "西北部的领袖在布劳开会，在前英属保护地的范围内宣布成立索马里兰共和国；此后 34 年没有任何国家承认。"
-    }
+    },
+    "sources": [
+      "S1722",
+      "S1504"
+    ]
   },
   {
     "id": "eritrea-1993",
@@ -3823,7 +3902,10 @@
     "summary": {
       "en": "Protests that begin in Sidi Bouzid topple the rulers of Tunisia in January 2011 and Egypt in February; in Libya a civil war and NATO bombing end Gaddafi's rule.",
       "zh": "从西迪布济德开始的抗议在 2011 年 1 月推翻突尼斯的统治者，2 月推翻埃及的统治者；利比亚则爆发内战，在北约轰炸下卡扎菲政权倒台。"
-    }
+    },
+    "sources": [
+      "S1723"
+    ]
   },
   {
     "id": "south-sudan-2011",

@@ -231,7 +231,10 @@
     "summary": {
       "en": "A British colony; the New Territories north of Kowloon were added on a lease in 1898.",
       "zh": "英国殖民地；九龙以北的“新界”于 1898 年以租借方式划入。"
-    }
+    },
+    "sources": [
+      "S411"
+    ]
   },
   {
     "id": "site-macau",
@@ -249,7 +252,10 @@
     "summary": {
       "en": "Under Portuguese administration.",
       "zh": "由葡萄牙管治。"
-    }
+    },
+    "sources": [
+      "S412"
+    ]
   },
   {
     "id": "wuchang-uprising",
@@ -2265,12 +2271,14 @@
       "zh": "在哈尔滨附近的平房，关东军第 731 部队用被俘者做细菌和武器试验；1940 至 1942 年，日军在浙江、湖南向平民散布鼠疫等病菌。"
     },
     "detail": {
-      "en": "Records of the Soviet trial at Khabarovsk in 1949 give more than 3,000 people killed in experiments at Pingfang between 1940 and 1945, not counting branch units. In 2002 the Tokyo District Court found that the unit used germ weapons on civilians in Quzhou, Ningbo and Changde, but rejected compensation for 180 Chinese plaintiffs. Estimates of deaths from the germ attacks go as high as 200,000 and are disputed. The point marks Pingfang.",
-      "zh": "1949 年苏联哈巴罗夫斯克审判的记录显示，1940 至 1945 年仅平房本部的试验就害死 3,000 多人，分支部队不计在内。2002 年东京地方法院认定该部队在衢州、宁波、常德对平民使用细菌武器，但驳回了 180 名中国原告的赔偿要求。细菌战的死亡人数估计最高达 20 万，有争议。图上的点标在平房。"
+      "en": "Specialists widely accept that about 3,000 people were killed at Pingfang by 1945. The Soviet Union tried twelve members of the unit at Khabarovsk in 1949. In 2002 the Tokyo District Court found that the unit used germ weapons on civilians in Quzhou, Ningbo and Changde, but rejected compensation for 180 Chinese plaintiffs. Estimates of deaths from the germ attacks go as high as 200,000 and are disputed. The point marks Pingfang.",
+      "zh": "专家普遍认为，到 1945 年约有 3,000 人在平房被害。1949 年，苏联在哈巴罗夫斯克审判了该部队的 12 名成员。2002 年东京地方法院认定该部队在衢州、宁波、常德对平民使用细菌武器，但驳回了 180 名中国原告的赔偿要求。细菌战的死亡人数估计最高达 20 万，有争议。图上的点标在平房。"
     },
     "sources": [
       "S403",
-      "S404"
+      "S404",
+      "S409",
+      "S410"
     ],
     "sensitive": true
   },
@@ -2722,17 +2730,17 @@
       "zh": "河南大饥荒"
     },
     "summary": {
-      "en": "Drought, locusts, war and continued grain levies cause a famine in Nationalist-held Henan; estimates of the dead run from about 700,000 to 3 million.",
-      "zh": "旱灾、蝗灾、战争和照旧征粮，使国民政府控制下的河南发生大饥荒；对死亡人数的估计从约 70 万到 300 万不等。"
+      "en": "Drought, locusts, war and continued grain levies cause a famine in Nationalist-held Henan; estimates of the dead run from just under 1 million to 3 million.",
+      "zh": "旱灾、蝗灾、战争和照旧征粮，使国民政府控制下的河南发生大饥荒；对死亡人数的估计从略低于 100 万到 300 万不等。"
     },
     "detail": {
-      "en": "An official count of 1943 gave 1,484,983 deaths but included births not made and people who left. Anthony Garnaut estimates about 700,000; Lloyd Eastman gives 2–3 million dead and 3 million refugees. Theodore White's report in Time on 22 March 1943 led to more relief. The point marks central Henan, not a single place.",
-      "zh": "1943 年的官方统计为 1,484,983 人，但算进了出生减少和外逃人口。加诺特估计约 70 万；易劳逸估计死亡 200 万到 300 万，另有 300 万人逃荒。白修德 1943 年 3 月 22 日在《时代》周刊的报道促成了更多救济。图上的点代表豫中，不指某一处。"
+      "en": "An official count of 1943 gave 1,484,983 deaths but included births not made and people who left. Anthony Garnaut estimates a little less than 1 million dead; an older, often quoted figure is 3 million. Perhaps 3 million more fled. Theodore White's report in Time on 22 March 1943 led to more relief. The point marks central Henan, not a single place.",
+      "zh": "1943 年的官方统计为 1,484,983 人，但算进了出生减少和外逃人口。加诺特估计死亡略低于 100 万；更早而常见的说法是 300 万。另有约 300 万人逃荒。白修德 1943 年 3 月 22 日在《时代》周刊的报道促成了更多救济。图上的点代表豫中，不指某一处。"
     },
     "sources": [
       "S217",
-      "S218",
-      "S219"
+      "S219",
+      "S408"
     ],
     "sensitive": true
   },

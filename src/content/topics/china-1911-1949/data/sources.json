@@ -880,20 +880,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Chinese_famine_of_1942%E2%80%931943",
       "note": {
-        "en": "The figures come from Wikipedia's summary of Garnaut; the article itself is behind a paywall and was not read in full.",
-        "zh": "数字来自维基百科对加诺特论文的概述；论文全文需付费，没有通读。"
-      }
-    },
-    {
-      "id": "S218",
-      "text": {
-        "en": "Wikipedia, 'Chinese famine of 1942–1943' (used as an index), citing Lloyd Eastman in The Cambridge History of China vol. 13 (1986): two to three million died as a result of the famine and a further three million left the province as refugees; grain requisitions continued and relief came as money rather than food (citing Rana Mitter, China's War with Japan, 2013).",
-        "zh": "维基百科“1942–1943 年中国饥荒”条（作索引用），引易劳逸（Lloyd Eastman）《剑桥中华民国史》第 13 卷（1986）：饥荒造成 200 万到 300 万人死亡，另有 300 万人逃离河南；征粮照旧，救济发的是钱而不是粮（引芮纳·米特《中国，被遗忘的盟友》，2013）。"
-      },
-      "url": "https://en.wikipedia.org/wiki/Chinese_famine_of_1942%E2%80%931943",
-      "note": {
-        "en": "Eastman's chapter was not read directly; the high end of the range rests on Wikipedia's citation.",
-        "zh": "没有直接读到易劳逸原文；区间上限依据维基百科的引述。"
+        "en": "Used only for the 1943 count of 1,484,983 and what it included; the estimates of the dead are now from Baker [S408].",
+        "zh": "只用于 1943 年统计的 1,484,983 人及其口径；死亡人数的估计改引贝克 [S408]。"
       }
     },
     {
@@ -1299,13 +1287,13 @@
     {
       "id": "S331",
       "text": {
-        "en": "Wikipedia, 'Martial law in Taiwan': the Declaration of Martial Law in Taiwan Province was issued by Chen Cheng on 19 May 1949 and took effect on 20 May; it was lifted in the Taiwan area by presidential order of Chiang Ching-kuo on 15 July 1987.",
-        "zh": "维基百科“Martial law in Taiwan”（台湾戒严）：陈诚 1949 年 5 月 19 日颁布《台湾省戒严令》，5 月 20 日生效；1987 年 7 月 15 日蒋经国以总统令解除台湾地区戒严。"
+        "en": "Taipei Times, 'The KMT's martial law hypocrisy', 26 December 2024: on 20 May 1949 martial law was declared by Chen Cheng, Taiwan's provincial governor and garrison commander.",
+        "zh": "《台北时报》，《国民党在戒严问题上的虚伪》，2024 年 12 月 26 日：1949 年 5 月 20 日，台湾省主席兼警备总司令陈诚宣布戒严。"
       },
-      "url": "https://en.wikipedia.org/wiki/Martial_law_in_Taiwan",
+      "url": "https://taipeitimes.com/News/editorials/archives/2024/12/26/2003829116",
       "note": {
-        "en": "Wikipedia used for the two dates, which it sources to the Taipei Times and the National Central Library Gazette; the length (38 years) is confirmed by [S332].",
-        "zh": "两个日期用维基百科，它引的是《台北时报》和国家图书馆政府公报；戒严时长 38 年另见 [S332]。"
+        "en": "An opinion article, used only for the date and the name. The day martial law ended, 15 July 1987, is from the Taipei Times, 9 July 2017 (https://www.taipeitimes.com/News/feat/archives/2017/07/09/2003674180).",
+        "zh": "评论文章，只用日期和人名。解除戒严的日子 1987 年 7 月 15 日见《台北时报》2017 年 7 月 9 日报道（https://www.taipeitimes.com/News/feat/archives/2017/07/09/2003674180）。"
       }
     },
     {
@@ -1620,8 +1608,8 @@
       },
       "url": "https://en.wikipedia.org/wiki/Unit_731",
       "note": {
-        "en": "Wikipedia, used as an index; the trial materials and Barenblatt's book were not opened. The 200,000 figure is the low end of its 200,000–300,000 estimate and is contested.",
-        "zh": "维基百科，仅作索引；伯力审判材料和 Barenblatt 的书未查阅。20 万是其 20–30 万估计的下限，有争议。"
+        "en": "Used for the trial of twelve members and the towns named in the 2002 judgment; the figures now rest on [S409] and [S410].",
+        "zh": "用于 12 名成员受审一事和 2002 年判决所列城市；数字改据 [S409] 和 [S410]。"
       }
     },
     {
@@ -1643,6 +1631,46 @@
         "en": "A historian's summary drawing on Chris Courtney's The Nature of Disaster in China (2018); Chinese historians working from press reports give lower totals. Atlas has not read those directly.",
         "zh": "历史学者的综述，依据 Chris Courtney《中国灾害的本质》（2018）；中国学者依据当时报刊统计的总数较低，本书未直接查阅。"
       }
+    },
+    {
+      "id": "S408",
+      "text": {
+        "en": "Mark Baker, 'The Slow, the Quick and the Dead: Environment, Politics and Temporality in the Henan Famine, 1942–43', ANU Press (open access): around one million people died of starvation-related causes and perhaps three million fled their homes; Anthony Garnaut's estimate is a little less than one million; the commonly quoted figure is three million.",
+        "zh": "马克·贝克，《慢、快与死者：1942—1943 年河南饥荒中的环境、政治与时间》，澳大利亚国立大学出版社（开放获取）：约 100 万人死于饥饿及相关原因，另约 300 万人离家逃荒；加诺特的估计略低于 100 万；常见的说法是 300 万。"
+      },
+      "url": "https://press-files.anu.edu.au/downloads/press/n4392/pdf/article06.pdf"
+    },
+    {
+      "id": "S409",
+      "text": {
+        "en": "Tsuneishi Keiichi, 'Unit 731 and the Japanese Imperial Army's Biological Warfare Program', The Asia-Pacific Journal: Japan Focus, with the editors' introduction: the figure of 3,000 people killed at Pingfang by 1945 is widely accepted among specialists; the destruction of sites and documents makes precise counts difficult.",
+        "zh": "常石敬一，《731 部队与日本陆军的细菌战计划》，《亚太学刊：日本焦点》，附编者导言：到 1945 年在平房被杀害 3,000 人这一数字为专家普遍接受；设施和文件被销毁，难以精确统计。"
+      },
+      "url": "https://apjjf.org/Tsuneishi-Keiichi/2194/article"
+    },
+    {
+      "id": "S410",
+      "text": {
+        "en": "Federation of American Scientists, 'Japan: Biological Weapons Program': tens of thousands, and perhaps as many as 200,000, Chinese died of the diseases spread.",
+        "zh": "美国科学家联合会，《日本：生物武器计划》：死于所散布疾病的中国人有数万，也许多达 20 万。"
+      },
+      "url": "https://nuke.fas.org/guide/japan/bw/"
+    },
+    {
+      "id": "S411",
+      "text": {
+        "en": "EBSCO Research Starters, 'Hong Kong': the New Territories were added in 1898 under a ninety-nine-year lease.",
+        "zh": "EBSCO Research Starters，《香港》：1898 年，“新界”以 99 年租约并入。"
+      },
+      "url": "https://www.ebsco.com/research-starters/geography-and-cartography/hong-kong"
+    },
+    {
+      "id": "S412",
+      "text": {
+        "en": "'Macao', Encyclopaedia Britannica, 11th edition (1911), Wikisource: an arrangement of 1887 confirmed Portugal's perpetual occupation and government of Macao.",
+        "zh": "《澳门》，《不列颠百科全书》第 11 版（1911），维基文库：1887 年的协议确认葡萄牙永久占据并管理澳门。"
+      },
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Macao"
     }
   ]
 }
