@@ -2472,6 +2472,19 @@ scripts/math/check-pool.ts   题库草稿自证：pnpm tsx scripts/math/check-po
 - **HUD**：右上卡 **ANGLE / 角**（讲解拍：点亮的弧的度数或 `?` + 和直角比；无度数的步只写"比直角小 / 直角 / 比直角大"；小测：量角 `?` 到做完、画角写要画的度数、点阵写孩子的走法）；PLATE：MODEL ANGLE（点阵 DOT PAPER）· ARMS · TURN · SCALE（INNER / OUTER / —）。背景章标本：50° 的角 + 摆好的量角器（`SPECIMEN ANGLE · 50°`）。
 - **测试**：`tests/math-scene/{angle,diagnose-angles,angles-lesson}.test.ts`；e2e `tests-e2e/angles.spec.ts`。
 
+### 体积（docs/81 §3，E-VO1–E-VO6 与模型 `cubes`）
+
+- **坐标**（`lib/cubes.ts`，纯函数）：x = 长，向右前；y = 宽，向右后；z 向上；最靠近读者的竖棱在 (长, 0)。看得见的三个面是顶、左前（−y）、右前（+x）。投影是 `lib/project.ts` 的真等轴测（只读不改），画面坐标在 `lib/cubes-layout.ts`。
+- **模型 `cubes`**（`schema.ts cubesModel`）：四选一：`size: [长, 宽, 高]`、`cells: [[x,y,z]…]`、`flat: [长, 宽]`（平面方格，讲 cm² 时用）、`tank: { size, water: 数 | "3/4", empty?, full? }`；并排用 `pair`（2 个）或 `set`（3–4 个），同一个比例。选项：`seams`（边长都 ≤ 6 时默认画接缝）、`layers`（只画前几层）、`apart`（层与层拉开几块；`true` = 够看到后面的块，最多 2）、`tone`（`all` / `layer-N` / `[x,y,z]`；`hot` 画虚线框）、`dims`（`true` 按 `unit` 标长宽高）、`unit: cm | m`、`paper: iso`（等距点格纸）、`edges: ways | order`（按方向上色 / 按画的顺序标 1–9）、`hidden: dashed | solid`、`count: spaces | dots`、`ruler: desk`（75 cm 的课桌线，只和 1 m 的正方体一起用）、`label`。最长边 ÷ 最短边 ≤ 10。
+- **数出来的数**：`cubeCount`、`seen`（看得见的块与面，按视线逐格算，单测用射线法核对）、`volumeOf`、`waterDepth`；validate 拿它们核对算式里的乘积和第一个 `{u:N cm3}`。
+- **过渡**：`split`（层拉开）、`layer`（新的一层落下）、`pour`（水涨到水深）、`morph`、`shade`、`place`、`cross`；820 ms，减少动态时直接到位（根元素 `data-water` 是水深，`data-moving` 只在动时有）。
+- **题型**：`build-cubes` `{ base: [列, 排], maxHeight, target: { count?, size?, cuboid?, height? }, start? }`：底面图在托盘里（HTML 按钮，前排在下，`data-cell="x,y"`），点一下加一块，"拿走"后点一下减一块；方向键移动、Enter 加、Backspace 减；`sample` = `"h:2,2,2/2,2,2"`（从前排写起）。`draw-iso` `{ paper: [列, 行], solid, at, given: [棱名] }`：点两个点画一条线（`data-dot="列,行"`），键盘同一套动作；棱名见 `ISO_EDGES`（up、low-left、low-right、top-left、top-right、up-left、up-right、back-left、back-right）；`sample` = `"edges:up,top-left-1"`（短一格）、`"edges:all,hidden"`、`"seg:(3,0)-(3,2)"`。写数的题用 `input` + `vol: { ask: count | volume | water | fill | convert, from? }`，答案由模型算出来核对。
+- **误解**（`volume` 域，`lib/diagnose/volume.ts`）：`visible-only`、`faces-counted`、`dimensions-added`、`one-layer-only`、`edge-times-three`、`square-units`、`tank-height-used`、`filled-not-empty`、`edge-length-wrong`、`hidden-edge-drawn`，加共用的 `unit-factor-wrong`；同一个数两条都说得通时，题里先写的那条算数。1 × 1 × 1 的隐藏棱落在看得见的棱的延长线上，所以那道题把 `hidden-edge-drawn` 写在前面。
+- **校验**（`validate-volume.ts`，与 `check-pool` 共用）：形状、比例、水深、答案与模型一致；`limits.maxCubes`、`limits.maxVolume`（cm³ 或 m³）。
+- **HUD**：右上卡 **VOLUME / 体积**（长、宽、高、水深、层数、体积；小测里要求的写 `?`）；PLATE：MODEL CUBES · VIEW ISO · LAYERS · CUBES 或 UNIT。背景章标本：3 × 2 × 2，上层抬起。
+- **上色**：`.ms-cube`、`.ms-iso` 用 `data-hue`，不用 `data-tone`：图表的 `[data-tone] > path` 会盖掉面的明暗。
+- **测试**：`tests/math-scene/{cubes,diagnose-volume,volume-lesson}.test.ts`；e2e `tests-e2e/volume.spec.ts`。
+
 ### 舞台、阅读面板、HUD（docs/08 §2 全引擎 HUD 铁律）
 
 - **舞台**：讲解拍由 `BeatModel` 画（只读）；结构变了（模型种类、份数）整幅重挂载并按 `move` 播放过渡，只有标记变了时逐份过渡。模型的空间（`stage/layout.ts freeRect`，纯函数有单测）取几块里最大的（按面积、宽至多算 2.2 × 高）：两列之间整高、两列之下整宽、**短的一列之下、长的一列旁边**（1024 × 768 阅读面板开着时：右列只有卡片，模型在卡片下、左列旁边）；舞台宽 < 860 px（阅读面板开在旁边的 1024–1279 px 屏）时控制面板像手机一样折成 "TOOLS AND KEY" 按钮，右列变短，模型约 334 × 360 px（以前夹在两列之间只有 48 px 宽，每拍的算式都溢出）。模型下方一行算式（`.ms-equation`，贴在模型包围盒下方）：讲解拍 = `equation`，小测 = `workingLines` 的最后一行（不先说答案），练习不显示；**算式框不再等于模型宽**：至少模型宽，要更宽时取那一高度上 HUD 面板之间的空当（`spanAt`，尽量以模型为中心），还放不下才把字缩小（至多到 72 %），再放不下才折行，从不溢出、不被裁（`.ms-equation-measure` 是量字宽用的隐形副本）。

@@ -4839,14 +4839,14 @@ path.ms-glyph--cord {
 
 /* Paper faces lit from above (top lightest, right darkest) in the tone: given cold, new and water signal, hidden or wrong hot and dashed. */
 .ms-cube { --tone: var(--cold); }
-.ms-cube[data-tone="hot"] { --tone: var(--hot); }
-.ms-cube[data-tone="signal"] { --tone: var(--signal); }
+.ms-cube[data-hue="hot"] { --tone: var(--hot); }
+.ms-cube[data-hue="signal"] { --tone: var(--signal); }
 .ms-cube__body { fill: var(--panel-solid); }
 .ms-cube__face--top { fill: color-mix(in srgb, var(--tone) 10%, transparent); }
 .ms-cube__face--left { fill: color-mix(in srgb, var(--tone) 24%, transparent); }
 .ms-cube__face--right { fill: color-mix(in srgb, var(--tone) 40%, transparent); }
-.ms-cube__edge { fill: none; stroke: var(--ink); stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round; }
-.ms-cube__seam { fill: none; stroke: var(--ink); stroke-width: 0.8; opacity: 0.55; }
+.ms-cube__edge { fill: none; stroke: color-mix(in srgb, var(--tone) 65%, var(--ink)); stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round; }
+.ms-cube__seam { fill: none; stroke: color-mix(in srgb, var(--tone) 65%, var(--ink)); stroke-width: 0.9; opacity: 0.6; }
 .ms-cube[data-dashed] .ms-cube__edge { stroke: var(--hot); stroke-width: 1.8; stroke-dasharray: 6 4; }
 .ms-cube[data-dashed] .ms-cube__seam { stroke: var(--hot); stroke-dasharray: 3 3; }
 .ms-cube[data-dashed] .ms-cube__face { fill: color-mix(in srgb, var(--hot) 9%, transparent); }
@@ -4858,10 +4858,10 @@ path.ms-glyph--cord {
 .ms-cube__dim path { fill: none; stroke: var(--ink-muted); stroke-width: 0.9; }
 .ms-cube__dim text,
 .ms-cube__fraction text { fill: var(--ink); font-family: var(--font-mono); font-size: 14px; font-weight: 600; }
-.ms-cube__dim[data-tone="signal"] path { stroke: var(--signal); }
-.ms-cube__dim[data-tone="signal"] text { fill: var(--signal); }
-.ms-cube__dim[data-tone="hot"] path { stroke: var(--hot); }
-.ms-cube__dim[data-tone="hot"] text { fill: var(--hot); }
+.ms-cube__dim[data-hue="signal"] path { stroke: var(--signal); }
+.ms-cube__dim[data-hue="signal"] text { fill: var(--signal); }
+.ms-cube__dim[data-hue="hot"] path { stroke: var(--hot); }
+.ms-cube__dim[data-hue="hot"] text { fill: var(--hot); }
 .ms-cube__fraction line { stroke: var(--signal); stroke-width: 1.4; }
 .ms-cube__caption { fill: var(--ink); font-size: 15px; }
 .ms-cube__front { fill: var(--ink-muted); font-size: 14px; }
@@ -4876,8 +4876,8 @@ path.ms-glyph--cord {
 
 /* Isometric dot paper: ink edges, the three ways in three tones, hidden edges dashed (or, in a wrong drawing, solid). */
 .ms-iso { --tone: var(--cold); }
-.ms-iso[data-tone="hot"] { --tone: var(--hot); }
-.ms-iso[data-tone="signal"] { --tone: var(--signal); }
+.ms-iso[data-hue="hot"] { --tone: var(--hot); }
+.ms-iso[data-hue="signal"] { --tone: var(--signal); }
 .ms-iso__dots circle { fill: var(--ink-muted); }
 .ms-iso__faces { transition: opacity 260ms var(--ease-out); }
 .ms-iso__faces path { fill: color-mix(in srgb, var(--tone) 9%, transparent); }
@@ -4886,8 +4886,8 @@ path.ms-glyph--cord {
 .ms-iso__mine,
 .ms-iso__ghost { fill: none; stroke: var(--tone); stroke-width: 2.6; stroke-linecap: round; }
 .ms-iso__edge[data-way="l"] { stroke: var(--cold); }
-.ms-iso__edge[data-way="b"] { stroke: var(--hot); }
-.ms-iso__edge[data-way="h"] { stroke: var(--signal); }
+.ms-iso__edge[data-way="b"] { stroke: var(--signal); }
+.ms-iso__edge[data-way="h"] { stroke: var(--ink); }
 .ms-iso__given { stroke: var(--cold); }
 .ms-iso__mine { stroke: var(--signal); stroke-width: 3; }
 .ms-iso__ghost { stroke: var(--ink); stroke-width: 1.8; stroke-dasharray: 6 5; }

@@ -96,9 +96,6 @@ export function toneOf(s: CubesSpec, c: Cell): CubeTone {
 /** Nearer the viewer is larger. */
 export const depthOf = (c: Cell): number => c[0] - c[1] + c[2];
 
-/** Cells in the order they are painted, farthest first. */
-export const paintCells = (cells: readonly Cell[]): Cell[] => [...cells].sort((a, b) => depthOf(a) - depthOf(b));
-
 type Face = 'top' | 'left' | 'right';
 
 /** The two paper triangles a unit face covers (as sums of their corners on the dot lattice: unique to each triangle). */

@@ -125,7 +125,7 @@ function Block({ f, at, size, tone, seams, water, dashed, opacity }: BlockProps)
   }
   const edges = Object.values(visibleEdges([l, b, h])).map(([p, q]) => seg(P(x0 + p[0], y0 + p[1], z0 + p[2]), P(x0 + q[0], y0 + q[1], z0 + q[2])));
   return (
-    <g className="ms-cube" data-tone={tone} data-water={water ? '' : undefined} data-dashed={dashed ? '' : undefined} opacity={opacity !== undefined && opacity < 1 ? opacity : undefined}>
+    <g className="ms-cube" data-hue={tone} data-water={water ? '' : undefined} data-dashed={dashed ? '' : undefined} opacity={opacity !== undefined && opacity < 1 ? opacity : undefined}>
       {!water && !dashed && <path className="ms-cube__body" d={`${poly([P(x0, y0, z0), P(x1, y0, z0), P(x1, y1, z0), P(x1, y1, z1), P(x0, y1, z1), P(x0, y0, z1)])}`} />}
       <path className="ms-cube__face ms-cube__face--top" d={poly([P(x0, y0, z1), P(x1, y0, z1), P(x1, y1, z1), P(x0, y1, z1)])} />
       <path className="ms-cube__face ms-cube__face--left" d={poly([P(x0, y0, z0), P(x1, y0, z0), P(x1, y0, z1), P(x0, y0, z1)])} />
@@ -145,7 +145,7 @@ function Dim({ a, b, out, text, tone, off = 14 }: { a: [number, number]; b: [num
   const mid = move([(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], off + 8);
   const anchor = out[0] < -0.3 ? 'end' : out[0] > 0.3 ? 'start' : 'middle';
   return (
-    <g className="ms-cube__dim" data-tone={tone}>
+    <g className="ms-cube__dim" data-hue={tone}>
       <path d={`${seg(move(a, off), move(b, off))}${seg(move(a, 4), move(a, off + 4))}${seg(move(b, 4), move(b, off + 4))}`} />
       {typeof text === 'string' ? (
         <text x={fmt(mid[0])} y={fmt(mid[1])} dy="0.36em" textAnchor={anchor}>
@@ -289,7 +289,7 @@ function Paper({ s, even, f, move }: DrawProps) {
     [[size[0], 0, 0], [size[0], size[1], 0], [size[0], size[1], size[2]], [size[0], 0, size[2]]],
   ] as Vec3[][];
   return (
-    <g className="ms-iso" data-tone={tone}>
+    <g className="ms-iso" data-hue={tone}>
       <Dots f={f} cols={cols} rows={rows} at={at} l={size[0]} />
       <g className="ms-iso__faces" opacity={drawing ? 0 : 1}>
         {faces.map((pts, i) => (
@@ -349,7 +349,7 @@ function Sheet({ s, f }: DrawProps) {
   const lines = [...Array.from({ length: a - 1 }, (_, i) => seg(P(i + 1, 0), P(i + 1, b))), ...Array.from({ length: b - 1 }, (_, j) => seg(P(0, j + 1), P(a, j + 1)))];
   const text = s.dims === true ? { l: lengthText(a, s.unit), b: undefined, h: lengthText(b, s.unit) } : typeof s.dims === 'string' ? { l: s.dims, b: undefined, h: s.dims } : s.dims;
   return (
-    <g className="ms-cube" data-tone={s.tone?.all ?? 'cold'}>
+    <g className="ms-cube" data-hue={s.tone?.all ?? 'cold'}>
       <path className="ms-cube__face ms-cube__face--top" d={poly([P(0, 0), P(a, 0), P(a, b), P(0, b)])} />
       {lines.length > 0 && <path className="ms-cube__seam" d={lines.join('')} />}
       <path className="ms-cube__edge" d={poly([P(0, 0), P(a, 0), P(a, b), P(0, b)])} />
