@@ -21,7 +21,7 @@
     {
       "id": "body",
       "groups": [
-        { "name": { "en": "Organs and bones", "zh": "器官和骨骼" }, "topics": ["heart-and-lungs", "brain-and-nerves", "eyes-and-ears", "digestive-system", "bones-and-joints"] },
+        { "name": { "en": "Organs and bones", "zh": "器官和骨骼" }, "topics": ["heart-and-lungs", "brain-and-nerves", "eyes-and-ears", "digestive-system", "teeth", "bones-and-joints"] },
         { "name": { "en": "Muscles", "zh": "肌肉" }, "topics": ["muscles-arms", "muscles-chest", "muscles-shoulders", "muscles-back", "muscles-core", "muscles-legs"] }
       ]
     },

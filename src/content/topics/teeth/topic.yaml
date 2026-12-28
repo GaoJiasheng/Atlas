@@ -10,5 +10,6 @@ engine: space-scene
 stage: model3d
 theme: paper
 sensitivity: open
-status: draft
+status: published
+illustration: teeth
 note: { en: "Ages are typical ranges · the jaw is drawn at one size · adult teeth: Z-Anatomy / BodyParts3D, CC BY-SA 4.0", zh: "年龄为常见范围 · 颌骨只画一种大小 · 恒牙：Z-Anatomy / BodyParts3D，CC BY-SA 4.0" }
