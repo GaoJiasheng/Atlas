@@ -58,8 +58,13 @@
 | 体积（P5） | MathScene | docs/81 | published 2026-12-28 |
 | 组屋电梯 | SpaceScene | docs/82 | published 2026-12-28 |
 | 新加坡填海 | TimeScene | docs/83 | published 2026-12-28 |
+| 位值与加减竖式（P1–P3） | MathScene | docs/96 | published 2026-12-29 |
+| 模型图应用题（P2–P4） | MathScene | docs/97 | published 2026-12-29 |
+| 霸王龙的身体 | SpaceScene | docs/98 | published 2026-12-29 |
+| 牙齿 | SpaceScene（Z-Anatomy 恒牙） | docs/99 | published 2026-12-29 |
+| 抽水马桶和下水道 | SpaceScene | docs/100 | published 2026-12-29 |
 
-已上线主题的完整清单以 `src/content/topics/*/topic.yaml` 的 `status: published` 为准（2026-11-16 共 69 个，不含 sample-*）；本表早期各行的状态栏可能落后，以代码为准。
+已上线主题的完整清单以 `src/content/topics/*/topic.yaml` 的 `status: published` 为准（2026-12-29 共 87 个，不含 sample-*）；本表早期各行的状态栏可能落后，以代码为准。
 
 ## 二战主题大纲（一期 10 章）
 
