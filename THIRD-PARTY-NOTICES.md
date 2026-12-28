@@ -126,6 +126,24 @@ The glb and the geometry derived from it (`scripts/anatomy/brain-nerves/landmark
 `routes.json`, `cord.json`, and the flow paths, pivots and camera targets taken from them
 into the topic's `parts.json`) are CC BY-SA 4.0.
 
+### Teeth (`public/models/teeth.glb`)
+
+The 28 adult teeth from the central incisor to the second molar derive from the
+cached Z-Anatomy / BodyParts3D anatomy source (`SkeletalSystem100.fbx`). The GLB
+carries the upstream attribution:
+
+```
+BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan
+Z-Anatomy - The open source atlas of anatomy - CC-BY-SA 4.0
+```
+
+Source: https://github.com/LluisV/Z-Anatomy. Changes for Atlas: the 14 left teeth
+selected and mirrored, simplified, resized to published crown and root
+measurements, coloured in two parts (crown and root), and the lower jaw opened. The
+wisdom teeth, milk teeth, gums, the cut and changing teeth and the animal teeth are
+original Atlas models. `public/models/teeth.glb` is licensed CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/).
+
 ### Bones and joints (`public/models/bones-and-joints.glb`)
 
 The adult skeleton, seven hand-bone detail specimens, two arm-muscle groups and

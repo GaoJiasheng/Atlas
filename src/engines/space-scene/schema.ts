@@ -1257,7 +1257,8 @@ export const partsFileBase = z
       for (const p of file.parts) if (spanTargets.has(p.id) && p.bilateral) ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['parts', p.id, 'bilateral'], message: 'span target cannot be bilateral' });
       const countable = new Set(file.parts.filter((p) => p.repeat !== undefined && (p.extra ?? []).length === 0).map((p) => p.id));
       for (const x of simIssues(file.sim, {
-        parts: new Set(file.parts.map((p) => p.id)),
+        // A binding may name a mirror twin (`<id>-r`): it is not mirrored by itself.
+        parts: new Set(file.parts.flatMap((p) => { const spec = bilateralSpec(p.bilateral); return spec ? [p.id, twinId(p.id, spec)] : [p.id]; })),
         partData: file.parts,
         flows: new Map(file.flows.map((f) => [f.id, { paths: f.paths, own: f.path.length > 0 }])),
         animations: new Map(file.animations.map((a) => [a.id, { kind: a.kind, target: a.target, ...(a.kind === 'sequence' ? { loop: a.loop } : {}) }])),

@@ -1,0 +1,104 @@
+---
+id: other-animals
+order: 7
+title: { en: "Teeth of Other Animals", zh: "其他动物的牙" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [animal-teeth]
+  hide: [beaver-incisors, elephant-molar, scale-adult-molar, alligator-family, alligator-jaw, cut-front, plaque-film]
+  labels: [shark-row-1, shark-row-2, shark-row-3]
+  camera: { position: [9.0, 1.15, 3.6], target: [8, -0.02, 0.1], fov: 30 }
+  summary: { en: "Some animals replace their teeth again and again, and some have teeth that never stop growing.", zh: "有的动物一次又一次换牙，有的动物的牙一直在长。" }
+  beats:
+    - run: true
+      labels: [shark-row-1, shark-row-2, shark-row-3]
+      caption: { en: "A shark has rows of teeth. The rows behind move forward and take the place of lost teeth. One shark may use as many as 30,000 in its life.", zh: "鲨鱼的牙一排接一排。后面的往前移，补上掉了的牙。一条鲨鱼一生可能用掉多达三万颗。" }
+      hide: [beaver-incisors, elephant-molar, scale-adult-molar, alligator-family, alligator-jaw, cut-front, plaque-film]
+    - hide: [shark-row-1, shark-row-2, shark-row-3, shark-row-4, shark-jaw, elephant-molar, scale-adult-molar, alligator-family, alligator-jaw, cut-front, plaque-film]
+      camera: { position: [11.9, 0.25, 1.75], target: [10.6, -0.06, -0.1], fov: 30 }
+      labels: [beaver-incisors]
+      caption: { en: "The front teeth of a beaver never stop growing. Gnawing wood wears them down. Iron in the enamel makes the front orange.", zh: "河狸的门牙一直在长，啃木头又把它磨短。牙釉质里有铁，所以前面是橙色的。" }
+    - hide: [shark-row-1, shark-row-2, shark-row-3, shark-row-4, shark-jaw, beaver-incisors, alligator-family, alligator-jaw, cut-front, plaque-film]
+      camera: { position: [15.3, 3.6, 5.6], target: [13.75, -0.2, 0.1], fov: 30 }
+      labels: [elephant-molar, scale-adult-molar]
+      caption: { en: "An elephant gets six sets of molars, one after another, moving in from the back. One tooth is about as big as a brick. A human molar stands beside it.", zh: "大象一生有六组磨牙，一组接一组从后面往前移。一颗约有一块砖那么大，旁边是人的磨牙。" }
+    - hide: [shark-row-1, shark-row-2, shark-row-3, shark-row-4, shark-jaw, beaver-incisors, elephant-molar, scale-adult-molar, cut-front, plaque-film]
+      camera: { position: [17.95, 0.15, 1.75], target: [17.6, -0.07, 0], fov: 30 }
+      labels: [alligator-family, alligator-jaw]
+      caption: { en: "Each tooth place in an alligator has a working tooth and a new one below it. One tooth may be replaced up to 50 times. People replace theirs once.", zh: "短吻鳄的每个牙位都有一颗正在用的牙，下面还有一颗新牙。一颗牙最多可换五十次，人只换一次。" }
+  index:
+    parts: [shark-row-1, shark-row-2, beaver-incisors, elephant-molar, scale-adult-molar, alligator-family]
+---
+
+<Lang en>
+
+People have two sets of teeth and no more. Other animals have other patterns.
+
+A shark has teeth in rows. The front row does the biting. Behind it, new rows lie folded back. When teeth are lost, the ones behind move forward and take their places. One shark may use as many as <Num s="S23">30,000</Num> teeth in a lifetime.
+
+A beaver has only one set of front teeth, but they never stop growing. Gnawing wood wears the tips away. The front looks orange because its enamel contains iron.
+
+An elephant chews with four huge molars, one on each side of each jaw. One tooth is about the size of a brick and weighs about <Num s="S25">2.3 kg</Num>. A new tooth comes in from the back and pushes forward as the old one wears away. This happens in <Num s="S31">six</Num> sets over a lifetime. The human molar beside it is drawn at the same scale.
+
+An alligator has a new tooth ready under each working tooth, together with tissue that can make another one. One tooth may be replaced up to <Num s="S36">50</Num> times.
+
+So how often teeth are replaced varies greatly: many times in a shark or an alligator, one tooth after another in an elephant, and only once in people. An adult tooth has to last for the rest of a person's life.
+
+<More title={{ en: "Tusks are teeth", zh: "象牙也是牙" }}>
+
+An elephant's tusks are upper incisors that keep growing [S25, S31]. They are teeth and not horns.
+
+</More>
+
+<More title={{ en: "Why the beaver's enamel resists acid", zh: "河狸的牙釉质为什么耐酸" }}>
+
+A study in 2024 looked at the front teeth of several rodents, the group that beavers belong to. Their outer enamel holds a small amount of iron in a mineral between the crystals, and it stands up to acid better than enamel without it [S32].
+
+</More>
+
+<More title={{ en: "What a fossil tooth tells", zh: "牙化石能告诉我们什么" }}>
+
+Teeth are so hard that they often last as fossils. <TopicLink slug="fossils-and-skeletons" ch="body-track-leaf">Body, track and leaf</TopicLink> shows other kinds of fossils.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+人只有两套牙，没有第三套。别的动物各有各的方式。
+
+鲨鱼的牙是一排一排的。最前面一排用来咬，后面的新牙向后倒着。前面的牙掉了，后面的就往前移，补上去。一条鲨鱼一生可能用掉多达 <Num s="S23">30,000 颗</Num>牙。
+
+河狸的门牙只有一套，可是一直在长。它啃木头，把牙尖磨掉。牙的前面是橙色的，因为那里的牙釉质含铁。
+
+大象用四颗巨大的磨牙嚼食物，上下左右各一颗。一颗约有一块砖那么大，重约 <Num s="S25">2.3 kg</Num>。旧牙渐渐磨损，新牙从后面往前移，一生一共有<Num s="S31">六组</Num>。旁边那颗人的磨牙，是用同一比例画的。
+
+短吻鳄每颗正在用的牙下面都有一颗新牙，还有能再长出牙的组织。一颗牙最多可以换 <Num s="S36">50 次</Num>。
+
+可见换牙的次数差别很大：鲨鱼和短吻鳄换许多次，大象一颗接一颗地换，人只换一次。恒牙长出来以后，要用一辈子。
+
+<More title={{ en: "Tusks are teeth", zh: "象牙也是牙" }}>
+
+大象的长牙是一直生长的上门牙 [S25, S31]。它是牙，不是角。
+
+</More>
+
+<More title={{ en: "Why the beaver's enamel resists acid", zh: "河狸的牙釉质为什么耐酸" }}>
+
+2024 年的一项研究检查了几种啮齿动物的门牙，河狸也属于这一类动物。它们外层的牙釉质里，晶体之间的矿物含有少量的铁，比没有铁的牙釉质更耐酸 [S32]。
+
+</More>
+
+<More title={{ en: "What a fossil tooth tells", zh: "牙化石能告诉我们什么" }}>
+
+牙很硬，常常能留下来成为化石。别的化石见<TopicLink slug="fossils-and-skeletons" ch="body-track-leaf">身体、足迹与叶子</TopicLink>。
+
+</More>
+
+</Lang>

@@ -1,0 +1,201 @@
+{
+  "terms": [
+    {
+      "id": "milk-tooth",
+      "term": {
+        "en": "Milk tooth",
+        "zh": "乳牙"
+      },
+      "definition": {
+        "en": "One of the 20 teeth of a young child, also called a baby tooth. It falls out later.",
+        "zh": "小孩子的 20 颗牙之一，也有人叫奶牙，以后会掉。"
+      },
+      "see": [
+        "adult-tooth"
+      ]
+    },
+    {
+      "id": "adult-tooth",
+      "term": {
+        "en": "Adult tooth",
+        "zh": "恒牙"
+      },
+      "definition": {
+        "en": "A tooth of the second set, also called a permanent tooth. Nothing grows to replace it.",
+        "zh": "第二套牙里的牙，掉了不会再长新的。"
+      },
+      "see": [
+        "milk-tooth"
+      ]
+    },
+    {
+      "id": "crown",
+      "term": {
+        "en": "Crown",
+        "zh": "牙冠"
+      },
+      "definition": {
+        "en": "The part of a tooth above the gum.",
+        "zh": "牙露在牙龈外面的部分。"
+      },
+      "see": [
+        "root"
+      ]
+    },
+    {
+      "id": "root",
+      "term": {
+        "en": "Root",
+        "zh": "牙根"
+      },
+      "definition": {
+        "en": "The part of a tooth held in the jawbone.",
+        "zh": "牙埋在颌骨里的部分。"
+      },
+      "see": [
+        "crown"
+      ]
+    },
+    {
+      "id": "enamel",
+      "term": {
+        "en": "Enamel",
+        "zh": "牙釉质"
+      },
+      "definition": {
+        "en": "The hard outer layer of the crown.",
+        "zh": "牙冠最外面的坚硬一层，也叫珐琅质。"
+      },
+      "see": [
+        "dentine"
+      ]
+    },
+    {
+      "id": "dentine",
+      "term": {
+        "en": "Dentine",
+        "zh": "牙本质"
+      },
+      "definition": {
+        "en": "The hard tissue under the enamel. It makes up most of the tooth.",
+        "zh": "牙釉质下面的硬组织，占牙的大部分。"
+      },
+      "see": [
+        "enamel",
+        "pulp"
+      ]
+    },
+    {
+      "id": "pulp",
+      "term": {
+        "en": "Pulp",
+        "zh": "牙髓"
+      },
+      "definition": {
+        "en": "The soft middle of a tooth, with blood vessels and nerves.",
+        "zh": "牙正中的柔软组织，有血管和神经。"
+      },
+      "see": [
+        "dentine"
+      ]
+    },
+    {
+      "id": "incisor",
+      "term": {
+        "en": "Incisor",
+        "zh": "门牙"
+      },
+      "definition": {
+        "en": "A front tooth with a thin edge for cutting.",
+        "zh": "前面的牙，边缘薄，用来切断食物。"
+      },
+      "see": [
+        "canine"
+      ]
+    },
+    {
+      "id": "canine",
+      "term": {
+        "en": "Canine",
+        "zh": "犬牙"
+      },
+      "definition": {
+        "en": "A tooth with one point, beside the incisors.",
+        "zh": "门牙旁边有一个尖的牙。"
+      },
+      "see": [
+        "incisor"
+      ]
+    },
+    {
+      "id": "premolar",
+      "term": {
+        "en": "Premolar",
+        "zh": "前磨牙"
+      },
+      "definition": {
+        "en": "A tooth between the canine and the molars. Milk teeth do not include any.",
+        "zh": "犬牙和磨牙之间的牙。乳牙里没有这一种。"
+      },
+      "see": [
+        "molar"
+      ]
+    },
+    {
+      "id": "molar",
+      "term": {
+        "en": "Molar",
+        "zh": "磨牙"
+      },
+      "definition": {
+        "en": "A wide back tooth for grinding.",
+        "zh": "后面宽大的牙，用来磨碎食物。"
+      },
+      "see": [
+        "premolar"
+      ]
+    },
+    {
+      "id": "plaque",
+      "term": {
+        "en": "Plaque",
+        "zh": "菌斑"
+      },
+      "definition": {
+        "en": "A thin film of bacteria that forms on teeth.",
+        "zh": "牙面上由细菌组成的薄膜。"
+      },
+      "see": [
+        "cavity"
+      ]
+    },
+    {
+      "id": "fluoride",
+      "term": {
+        "en": "Fluoride",
+        "zh": "氟化物"
+      },
+      "definition": {
+        "en": "A mineral that strengthens enamel. It is in many toothpastes and, in small amounts, in tap water in Singapore.",
+        "zh": "能加强牙釉质的矿物质。许多牙膏里有，新加坡的自来水里也有少量。"
+      },
+      "see": [
+        "enamel"
+      ]
+    },
+    {
+      "id": "cavity",
+      "term": {
+        "en": "Cavity",
+        "zh": "蛀洞"
+      },
+      "definition": {
+        "en": "A hole in a tooth made by decay.",
+        "zh": "蛀牙在牙上形成的洞。"
+      },
+      "see": [
+        "plaque"
+      ]
+    }
+  ]
+}

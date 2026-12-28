@@ -1,0 +1,123 @@
+---
+id: brushing-and-fluoride
+order: 6
+title: { en: "Brushing and Fluoride", zh: "刷牙与氟化物" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: true
+  cutaway: none
+  layers: [cut-tooth]
+  hide: [cut-front, plaque-film]
+  labels: [cut-enamel]
+  camera: { position: [3.3, 1.5, 5], target: [2.8, 0.9, 0], fov: 30 }
+  sim:
+    set: { age: 8, sugar: few, brush: twice, minerals: both }
+    try:
+      vary: brush
+      also: [sugar]
+      observe: [balance]
+  summary: { en: "Brushing removes plaque, and fluoride helps minerals go back into the enamel.", zh: "刷牙去掉菌斑，氟化物帮助矿物质回到牙釉质。" }
+  beats:
+    - run: false
+      layers: [milk-teeth, adult-teeth]
+      hide: [cut-front, plaque-film]
+      camera: { position: [0.7, 0.4, 5.2], target: [0, 0.06, -0.1], fov: 30 }
+      labels: [adult-upper-central, milk-upper-canine, adult-lower-molar-1]
+      caption: { en: "Brushing removes plaque. The advice in Singapore is to brush twice a day, in the morning and before going to sleep.", zh: "刷牙能去掉菌斑。新加坡的建议是每天刷两次，早上一次，睡前一次。" }
+    - run: false
+      layers: [milk-teeth, adult-teeth]
+      hide: [cut-front, plaque-film]
+      camera: lower-from-above
+      labels: [adult-lower-central, milk-lower-molar-1, adult-lower-molar-1]
+      caption: { en: "Each tooth has an outer side, an inner side and a biting surface. All three need the brush.", zh: "每颗牙都有外侧、内侧和咬合面，三个面都要刷到。" }
+    - run: false
+      layers: [milk-teeth, adult-teeth]
+      hide: [cut-front, plaque-film]
+      camera: back-teeth
+      labels: [adult-upper-molar-1, adult-lower-molar-1]
+      highlight: { signal: [adult-upper-molar-1, adult-upper-molar-1-r, adult-lower-molar-1, adult-lower-molar-1-r], cold: [] }
+      caption: { en: "The first adult molars are at the very back, behind the milk teeth. The brush has to reach that far.", zh: "第一恒磨牙在最里面，在乳牙的后面。牙刷要伸到那里。" }
+    - sim: { set: { sugar: few, brush: twice, minerals: returning } }
+      labels: [cut-enamel]
+      caption: { en: "Fluoride in toothpaste helps minerals go back into the enamel and makes it stronger. The dots show direction only.", zh: "牙膏里的氟化物帮助矿物质回到牙釉质，让它更坚固。点只表示方向。" }
+    - run: false
+      labels: [cut-enamel, cut-gum]
+      caption: { en: "Tap water in Singapore has had a little fluoride added since 1957. In 2025 the average was 0.45 milligrams in each litre.", zh: "新加坡的自来水从 1957 年起加入少量氟化物。2025 年平均每升有 0.45 毫克。" }
+  index:
+    parts: [adult-lower-molar-1, adult-upper-molar-1, milk-lower-molar-1, cut-enamel, cut-gum, plaque-film]
+---
+
+<Lang en>
+
+Plaque comes back every day, so brushing is a daily job too.
+
+HealthHub, from Singapore's health authorities, advises brushing <Num s="S5">twice</Num> a day, in the morning and before sleep. Brush the outer sides, the inner sides and the biting surfaces. <FlyTo preset="back-teeth">Reach right to the back</FlyTo>, where the first adult molars come in behind the milk teeth.
+
+Use toothpaste with <Term id="fluoride">fluoride</Term>, a mineral that strengthens enamel. It helps minerals return to places that acid has weakened. It cannot close a hole.
+
+What you eat between brushings matters as well. When sweet food and drinks come many times a day, acid is made many times a day. In the card you can change both habits. It shows which way the balance leans. It is a direction, not a prediction for your teeth, so there is no score.
+
+There is fluoride in the tap water too. In Singapore a small amount has been added since <Num s="S12">1957</Num>. In 2025 the average was <Num s="S13">0.45 mg</Num> in each litre, and the law sets a maximum of <Num s="S12">0.7 mg</Num>. <TopicLink slug="water" ch="reservoir-to-tap">From reservoir to tap</TopicLink> shows how the water is cleaned.
+
+Dentists can find small changes early. HealthHub suggests a first visit by a child's <Num s="S5">first</Num> birthday. If you have a question about your own teeth, ask a dentist.
+
+<More title={{ en: "How much toothpaste", zh: "牙膏挤多少" }}>
+
+HealthHub advises toothpaste with at least <Num s="S5">1,000 ppm</Num> of fluoride. Under three years, use a thin smear the size of a grain of rice. From three, use as much as a pea. An adult should watch and help until about <Num s="S5">seven to nine</Num> years. Change the brush every <Num s="S5">three to four</Num> months.
+
+</More>
+
+<More title={{ en: "Fluoride: how much is enough", zh: "氟化物：多少才合适" }}>
+
+The World Health Organization's guideline for drinking water is at most <Num s="S12">1.5 mg</Num> in each litre. Singapore's limit is lower. Young children who often swallow too much toothpaste may get changes in the colour or surface of their teeth [S5, S29], so they use only a little.
+
+How much does fluoride in water help today? A large review in 2024 found that it may slightly reduce decay in milk teeth. The effect is smaller than in studies from before <Num s="S16">1975</Num>, and for adult teeth the review could not be sure. Its authors link the change to fluoride toothpaste, which became common after that time.
+
+</More>
+
+<More title={{ en: "Seeing a dentist", zh: "去看牙医" }}>
+
+A dentist looks at each tooth and at the gums, and can see early changes that do not hurt. Dentists can also cover the grooves of the back teeth with a sealant [S5].
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+菌斑每天都会再长出来，所以牙也要每天刷。
+
+新加坡卫生部门的 HealthHub 建议每天刷牙<Num s="S5">两次</Num>，早上一次，睡前一次。牙的外侧、内侧和咬合面都要刷。<FlyTo preset="back-teeth">牙刷要伸到最里面</FlyTo>，第一恒磨牙就在那里，在乳牙的后面。
+
+用含<Term id="fluoride">氟化物</Term>的牙膏。氟化物是一种矿物质，能加强牙釉质，也帮助矿物质回到被酸削弱的地方。它不能把已经有的洞补上。
+
+两次刷牙之间吃什么，也有关系。一天里吃甜的次数多，产生酸的次数也多。在卡片上可以改变这两个习惯，看看哪一边占先。卡片表示的是方向，不是对你的牙的预测，所以没有分数。
+
+自来水里也有氟化物。新加坡从 <Num s="S12">1957 年</Num>起在自来水里加入少量，2025 年平均每升 <Num s="S13">0.45 mg</Num>，法定上限是每升 <Num s="S12">0.7 mg</Num>。水怎样变干净，见<TopicLink slug="water" ch="reservoir-to-tap">从水库到水龙头</TopicLink>。
+
+牙医可以早早发现小的变化。HealthHub 建议孩子满<Num s="S5">一岁</Num>前第一次看牙医。对自己的牙有疑问，就去问牙医。
+
+<More title={{ en: "How much toothpaste", zh: "牙膏挤多少" }}>
+
+HealthHub 建议用含氟至少 <Num s="S5">1,000 ppm</Num> 的牙膏。三岁以下只抹薄薄一层，像一粒米那么多；三岁起用豌豆大小。大人要在旁边看着、帮着，直到孩子大约<Num s="S5">七到九岁</Num>。牙刷每<Num s="S5">三到四个月</Num>换一把。
+
+</More>
+
+<More title={{ en: "Fluoride: how much is enough", zh: "氟化物：多少才合适" }}>
+
+世界卫生组织对饮用水的指导值是每升不超过 <Num s="S12">1.5 mg</Num>，新加坡的上限更低。幼儿如果常常吞下太多牙膏，牙的颜色或表面可能会有变化 [S5, S29]，所以他们只用一点点。
+
+水里的氟化物今天有多大用处？2024 年的一份大型综述发现，它可能让乳牙的蛀牙稍微少一点，效果比 <Num s="S16">1975 年</Num>以前的研究小；对恒牙有没有效，综述不能确定。作者认为，这和后来含氟牙膏变得普遍有关。
+
+</More>
+
+<More title={{ en: "Seeing a dentist", zh: "去看牙医" }}>
+
+牙医会检查每颗牙和牙龈，能看出还不痛的早期变化。牙医也可以给后面的牙做窝沟封闭 [S5]。
+
+</More>
+
+</Lang>

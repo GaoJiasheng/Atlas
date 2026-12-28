@@ -1,0 +1,129 @@
+---
+id: two-sets-of-teeth
+order: 1
+title: { en: "Two Sets of Teeth", zh: "两套牙" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [milk-teeth, adult-teeth]
+  hide: [cut-front, plaque-film]
+  labels: [milk-upper-canine, adult-lower-central, adult-upper-molar-1]
+  camera: { position: [0.7, 0.4, 5.2], target: [0, 0.06, -0.1], fov: 30 }
+  sim:
+    set: { age: 8 }
+    try:
+      vary: age
+      observe: [milk-count, adult-count, total-count, more-of]
+      record: { chart: { y: milk-count } }
+      predict: { prompt: { en: "In this model a six-year-old has 20 milk teeth and no adult teeth. At nine, which kind is there more of?", zh: "在这个模型里，六岁时有 20 颗乳牙，没有恒牙。到九岁，哪一种多？" }, start: { age: 6 }, change: { age: 9 }, observe: more-of, options: [{ id: milk, label: { en: "More milk teeth", zh: "乳牙多" }, means: milk }, { id: same, label: { en: "The same number", zh: "一样多" }, means: same }, { id: adult, label: { en: "More adult teeth", zh: "恒牙多" }, means: adult }] }
+  summary: { en: "People grow two sets of teeth: 20 milk teeth first, then up to 32 adult teeth.", zh: "人一生长两套牙：先是 20 颗乳牙，后来是最多 32 颗恒牙。" }
+  beats:
+    - sim: { set: { age: 3 } }
+      labels: [milk-upper-central, milk-upper-canine, milk-lower-molar-2]
+      caption: { en: "By about three, most children have 20 milk teeth: ten in the upper jaw and ten in the lower jaw.", zh: "三岁左右，多数孩子有 20 颗乳牙，上颌十颗，下颌十颗。" }
+      hide: [cut-front, plaque-film]
+    - sim: { set: { age: 6 } }
+      camera: { position: [0.35, 0.35, 3.6], target: [0, -0.3, -0.15], fov: 30 }
+      labels: [milk-lower-central]
+      highlight: { signal: [milk-lower-central, milk-lower-central-r], cold: [] }
+      caption: { en: "The first milk teeth usually fall out between five and seven years. The two in the middle of the lower jaw often go first.", zh: "第一颗乳牙通常在五到七岁掉。下面正中的两颗常常最先掉。" }
+      hide: [cut-front, plaque-film]
+    - sim: { set: { age: 7 } }
+      camera: back-teeth
+      labels: [adult-upper-molar-1, adult-lower-molar-1]
+      highlight: { signal: [adult-upper-molar-1, adult-upper-molar-1-r, adult-lower-molar-1, adult-lower-molar-1-r], cold: [] }
+      caption: { en: "At about six, four adult molars come in behind the milk teeth. No milk tooth falls out before them, so they are easy to miss.", zh: "六岁左右，乳牙后面长出四颗恒磨牙。它们长出时没有乳牙掉，所以容易被忽略。" }
+      hide: [cut-front, plaque-film]
+    - sim: { set: { age: 9 } }
+      labels: [milk-upper-canine, adult-upper-central, milk-lower-molar-1, adult-lower-central]
+      caption: { en: "From about six to twelve, milk teeth and adult teeth share the mouth. The whiter, smaller ones here are milk teeth.", zh: "大约六到十二岁，乳牙和恒牙一起在口里。图里较白、较小的是乳牙。" }
+      hide: [cut-front, plaque-film]
+    - sim: { set: { age: 13 } }
+      labels: [adult-upper-central, adult-upper-canine, adult-lower-premolar-1, adult-lower-molar-2]
+      caption: { en: "In this model all 28 adult teeth are in place at 13. Real mouths can be earlier or later.", zh: "在这个模型里，十三岁时 28 颗恒牙都长好了。真实的口里会早一些或晚一些。" }
+      hide: [cut-front, plaque-film]
+    - sim: { set: { age: 21 } }
+      camera: back-teeth
+      labels: [adult-upper-molar-3, adult-lower-molar-3]
+      highlight: { signal: [adult-upper-molar-3, adult-upper-molar-3-r, adult-lower-molar-3, adult-lower-molar-3-r], cold: [] }
+      caption: { en: "Wisdom teeth usually come in between 17 and 21, at the very back. With all four there are 32 teeth. Some stay inside the jaw.", zh: "智齿通常在 17 到 21 岁长出，在最后面。四颗都长出来，一共 32 颗。有的会一直留在颌骨里。" }
+      hide: [cut-front, plaque-film]
+  index:
+    parts: [milk-lower-central, milk-upper-canine, milk-lower-molar-2, adult-lower-central, adult-upper-molar-1, adult-lower-molar-1, adult-upper-premolar-1, adult-lower-molar-3]
+---
+
+<Lang en>
+
+Run your tongue along your teeth. If you are between six and twelve, you may have two kinds in your mouth at once.
+
+The first set is the <Term id="milk-tooth">milk teeth</Term>, also called baby teeth. The first one usually comes in at about <Num s="S5">six months</Num>, and by three most children have all <Num s="S5">20</Num>. The second set is the <Term id="adult-tooth">adult teeth</Term>, also called permanent teeth. A full set has <Num s="S2">32</Num>.
+
+<FlyTo preset="lower-from-above">Look at the lower jaw.</FlyTo> The two milk teeth in the middle often fall out first, between <Num s="S6">five and seven</Num> years. Adult teeth take their places. The change goes on until about <Num s="S6">twelve</Num>.
+
+Not every adult tooth replaces a milk tooth. <FlyTo preset="back-teeth">Look at the back.</FlyTo> At about <Num s="S6">six</Num>, the first adult <Term id="molar">molars</Term> come in behind the last milk teeth. Nothing falls out to make room for them, so many families do not notice. There are four, one on each side of each jaw.
+
+<Figure src="figures/teeth-mixed-set" alt={{ en: "The lower jaw from above with twelve teeth: four narrow front teeth, a pointed tooth on each side, two broad teeth behind each of those, and one larger molar at each end.", zh: "从上面看下颌，共十二颗牙：前面四颗窄的门牙，两边各一颗尖的犬牙，后面各两颗宽一些的磨牙，最里面两头各有一颗更大的磨牙。" }} caption={{ en: "A lower jaw at about seven or eight. The four front teeth and the two largest molars are adult teeth. The other six are milk teeth.", zh: "七八岁左右的下颌。前面四颗门牙和最里面两颗最大的磨牙是恒牙，其余六颗是乳牙。" }} invert={false} />
+
+The second molars follow at about <Num s="S4">11 to 13</Num> years. That makes 28 teeth. The last four, the wisdom teeth, usually come at <Num s="S4">17 to 21</Num>. Sometimes they stay inside the jaw.
+
+Move the age control in the card to see which teeth are there. The model changes each tooth in the middle of its usual range, so your own teeth will not match it exactly.
+
+The shapes of the adult teeth come from Z-Anatomy / BodyParts3D, CC BY-SA 4.0 [S33]. Milk teeth, wisdom teeth and gums are drawn by Atlas.
+
+<More title={{ en: "Ages for every tooth", zh: "每颗牙的年龄" }}>
+
+These ranges come from a table used in the United States. In the upper jaw, the middle incisor falls out at <Num s="S4">6 to 7</Num> and its adult tooth comes at <Num s="S4">7 to 8</Num>. The side incisor goes at <Num s="S4">7 to 8</Num>, and the new one comes at <Num s="S4">8 to 9</Num>. The milk molars go at <Num s="S4">9 to 12</Num>, and the canine at <Num s="S4">10 to 12</Num>.
+
+In the lower jaw most teeth are a little earlier. Select any tooth in the model to read its own ages.
+
+</More>
+
+<More title={{ en: "Early, late and in a different order", zh: "早一点、晚一点、次序不同" }}>
+
+The ages in the table are ranges, and the ranges are a year or more wide. Two children of the same age can have different numbers of adult teeth. The left and right sides may also change at different times. In the model both sides change together, and the jaw keeps one size. A real jaw grows.
+
+A dentist can check whether a tooth that seems late needs attention.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+用舌头沿着牙齿舔一圈。如果你在六到十二岁之间，口里可能同时有两种牙。
+
+第一套是<Term id="milk-tooth">乳牙</Term>。第一颗大约在<Num s="S5">六个月</Num>大时长出，到三岁，多数孩子 <Num s="S5">20 颗</Num>都长齐了。第二套是<Term id="adult-tooth">恒牙</Term>，长齐了有 <Num s="S2">32 颗</Num>。
+
+<FlyTo preset="lower-from-above">看看下颌。</FlyTo>正中的两颗乳牙常常最先掉，通常在<Num s="S6">五到七岁</Num>，恒牙随后长到它们的位置上。这样一颗一颗地换，到<Num s="S6">十二岁</Num>左右换完。
+
+不是每颗恒牙都接替一颗乳牙。<FlyTo preset="back-teeth">看看最后面。</FlyTo>大约<Num s="S6">六岁</Num>，第一恒<Term id="molar">磨牙</Term>从最后一颗乳牙的后面长出来。它长出时没有乳牙掉，许多家庭都没留意。这样的牙一共四颗，上下左右各一颗。
+
+<Figure src="figures/teeth-mixed-set" alt={{ en: "The lower jaw from above with twelve teeth: four narrow front teeth, a pointed tooth on each side, two broad teeth behind each of those, and one larger molar at each end.", zh: "从上面看下颌，共十二颗牙：前面四颗窄的门牙，两边各一颗尖的犬牙，后面各两颗宽一些的磨牙，最里面两头各有一颗更大的磨牙。" }} caption={{ en: "A lower jaw at about seven or eight. The four front teeth and the two largest molars are adult teeth. The other six are milk teeth.", zh: "七八岁左右的下颌。前面四颗门牙和最里面两颗最大的磨牙是恒牙，其余六颗是乳牙。" }} invert={false} />
+
+第二恒磨牙大约在 <Num s="S4">11 到 13 岁</Num>长出，这时有 28 颗恒牙。最后四颗是智齿，通常在 <Num s="S4">17 到 21 岁</Num>长出，也有的一直留在颌骨里。
+
+在卡片上改变年龄，看看口里有哪些牙。模型让每颗牙都在常见范围的正中间换，所以不会和你的牙完全一样。
+
+恒牙的形状取自 Z-Anatomy / BodyParts3D，CC BY-SA 4.0 [S33]。乳牙、智齿和牙龈由 Atlas 绘制。
+
+<More title={{ en: "Ages for every tooth", zh: "每颗牙的年龄" }}>
+
+下面的范围来自美国使用的一张表。上颌的乳中门牙在 <Num s="S4">6 到 7 岁</Num>掉，恒牙在 <Num s="S4">7 到 8 岁</Num>长出。侧门牙在 <Num s="S4">7 到 8 岁</Num>掉，新的在 <Num s="S4">8 到 9 岁</Num>长出。乳磨牙在 <Num s="S4">9 到 12 岁</Num>掉，乳犬牙在 <Num s="S4">10 到 12 岁</Num>掉。
+
+下颌的牙大多早一点。在模型里点任何一颗牙，都能读到它自己的年龄。
+
+</More>
+
+<More title={{ en: "Early, late and in a different order", zh: "早一点、晚一点、次序不同" }}>
+
+表里写的是范围，前后相差一年或更多。两个同岁的孩子，恒牙的数目可以不同，左右两边也不一定同时换。模型里左右一起换，颌骨也只画一种大小；真实的颌骨会长大。
+
+觉得哪颗牙长得特别晚，可以请牙医看一看。
+
+</More>
+
+</Lang>

@@ -1,0 +1,141 @@
+---
+id: how-a-tooth-lets-go
+order: 3
+title: { en: "How a Milk Tooth Lets Go", zh: "乳牙怎样松脱" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [changing-tooth]
+  hide: [cut-front, plaque-film]
+  labels: [loose-root-0, coming-incisor, changing-jawbone]
+  camera: { position: [-1.9, 0.4, 11], target: [-2.85, -0.05, 0], fov: 30 }
+  sim:
+    set: { root-left: 100 }
+    try:
+      vary: root-left
+      observe: [hold]
+  summary: { en: "The body slowly dissolves the root of a milk tooth while the adult tooth moves up below it.", zh: "恒牙在下面往上移，身体慢慢分解乳牙的牙根。" }
+  beats:
+    - sim: { set: { root-left: 100 } }
+      labels: [loose-root-0, coming-incisor, changing-jawbone]
+      caption: { en: "This is the front of the lower jaw, cut open and seen from the side. While the milk tooth is still firm, the adult tooth is already growing below it.", zh: "这是下颌的前面，剖开后从侧面看。乳牙还很牢的时候，恒牙已经在它下面长着。" }
+      hide: [cut-front, plaque-film]
+    - sim: { set: { root-left: 67 } }
+      camera: { position: [-2.2, 0.2, 9.2], target: [-2.75, -0.1, 0], fov: 30 }
+      labels: [loose-root-1, coming-incisor]
+      caption: { en: "The adult tooth moves up. The body dissolves the milk root from the bottom, so it gets shorter.", zh: "恒牙往上移。身体从底下开始分解乳牙的牙根，牙根变短了。" }
+      hide: [cut-front, plaque-film]
+    - sim: { set: { root-left: 33 } }
+      run: true
+      camera: { position: [-2.2, 0.4, 8.6], target: [-2.75, 0.15, 0], fov: 30 }
+      labels: [loose-root-2, coming-incisor]
+      caption: { en: "When only a short piece of root is left, the tooth wobbles.", zh: "牙根只剩一小段，牙就会摇。" }
+      hide: [cut-front, plaque-film]
+    - sim: { set: { root-left: 0 } }
+      labels: [loose-root-3, coming-incisor]
+      caption: { en: "Almost no root is left, and the milk tooth comes out. In the model only its crown remains.", zh: "牙根几乎没有了，乳牙掉下来。模型里只剩下牙冠。" }
+      hide: [cut-front, plaque-film]
+    - sim: { set: { root-left: 0 } }
+      pose: incisor-through
+      labels: [coming-incisor, changing-jawbone]
+      caption: { en: "The adult tooth comes through the gum. It needs time to reach its full height, and its own root is still growing.", zh: "恒牙从牙龈里长出来。它要过一段时间才长到位，自己的牙根也还在长。" }
+      hide: [cut-front, plaque-film]
+  index:
+    parts: [loose-root-0, loose-root-1, loose-root-2, loose-root-3, coming-incisor, changing-jawbone]
+---
+
+<Lang en>
+
+Does one of your teeth wobble? The change began long before you felt it.
+
+Adult teeth grow inside the jaw, below the milk teeth in the lower jaw and above them in the upper jaw. <FlyTo preset="changing-tooth-view">The model shows one place at the front</FlyTo>, cut open and seen from the side. The milk tooth is on top. The adult tooth is under it, still in the bone.
+
+As the adult tooth moves up, the body slowly dissolves the root of the milk tooth. Special cells take the root apart, starting near the adult tooth. The root gets shorter and shorter. The adult tooth does not bite through it or knock it out.
+
+A short root cannot hold a tooth firmly, so the tooth starts to wobble. When almost no root is left, it comes out. In the model, only the crown remains.
+
+<Figure src="figures/teeth-under-milk-teeth" alt={{ en: "A cut jawbone with two milk molars. Between the roots of each lies an adult tooth with a finished crown and a short root that is open at the end. The milk roots are partly worn away beside it.", zh: "剖开的颌骨上有两颗乳磨牙。每颗的牙根之间都藏着一颗恒牙，牙冠已经长好，牙根还很短，末端开着口。旁边的乳牙牙根已经少了一部分。" }} caption={{ en: "The same thing happens at the back. Under each milk molar a premolar is growing, and the milk roots are being dissolved.", zh: "后面的牙也是这样。每颗乳磨牙下面都有一颗前磨牙在长，乳牙的牙根正在被分解。" }} invert={false} />
+
+Then the adult tooth comes through the gum. It takes time to reach its full height. Its own root is still growing: a lower middle <Term id="incisor">incisor</Term> comes in at about <Num s="S17">6 to 7 years</Num>, and its root is complete at about <Num s="S17">9 to 10</Num>.
+
+The first adult molars are different. They grow behind all the milk teeth, so no milk root is dissolved for them.
+
+If you are worried about a tooth, ask a dentist.
+
+<More title={{ en: "What to do with a loose tooth", zh: "牙松动了怎么办" }}>
+
+Singapore's Health Promotion Board says that a loose tooth usually falls out by itself within a few days or weeks, and that there is normally no need to have it taken out. Until then, eat softer food in smaller pieces and keep brushing. After it has come out, rinse with water [S6].
+
+</More>
+
+<More title={{ en: "When to ask a dentist", zh: "什么时候问牙医" }}>
+
+The same advice names two signs. One is an adult tooth that is fully out while the milk tooth in its place is still firm. The other is a milk tooth that stays when the same tooth on the other side fell out and its adult tooth came in more than <Num s="S6">six months</Num> ago.
+
+</More>
+
+<More title={{ en: "If an adult tooth is knocked out", zh: "恒牙被撞掉了" }}>
+
+Tell an adult at once and go to a dentist straight away. The National Dental Centre Singapore says to pick the tooth up by the crown and not to touch the root. Keep it in cold milk, not in water. A milk tooth should not be put back [S28].
+
+</More>
+
+<More title={{ en: "A tooth with no successor", zh: "没有接替者的乳牙" }}>
+
+Sometimes there is no adult tooth under a milk tooth. The milk tooth usually comes out in the end too. How this happens is not fully understood [S7].
+
+Dissolving a root is work done by cells. <TopicLink slug="cells" ch="cells-and-systems">Cells and systems</TopicLink> shows how cells work together.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+你有没有哪颗牙在摇？在你感觉到以前，变化早就开始了。
+
+恒牙长在颌骨里面：在下颌，它在乳牙的下方；在上颌，它在乳牙的上方。<FlyTo preset="changing-tooth-view">模型画的是最前面的一个牙位</FlyTo>，剖开后从侧面看。上面是乳牙，下面还在骨头里的是恒牙。
+
+恒牙往上移的时候，身体慢慢分解、吸收乳牙的牙根。做这件事的是一类特别的细胞，从靠近恒牙的一头开始，一点一点拆掉。牙根越来越短。恒牙并没有把牙根咬断，也没有把乳牙撞掉。
+
+牙根短了，就固定不住，牙开始摇。等牙根几乎没有了，乳牙就掉下来。模型里只剩下牙冠。
+
+<Figure src="figures/teeth-under-milk-teeth" alt={{ en: "A cut jawbone with two milk molars. Between the roots of each lies an adult tooth with a finished crown and a short root that is open at the end. The milk roots are partly worn away beside it.", zh: "剖开的颌骨上有两颗乳磨牙。每颗的牙根之间都藏着一颗恒牙，牙冠已经长好，牙根还很短，末端开着口。旁边的乳牙牙根已经少了一部分。" }} caption={{ en: "The same thing happens at the back. Under each milk molar a premolar is growing, and the milk roots are being dissolved.", zh: "后面的牙也是这样。每颗乳磨牙下面都有一颗前磨牙在长，乳牙的牙根正在被分解。" }} invert={false} />
+
+接着，恒牙从牙龈里长出来，要过一段时间才长到位。它自己的牙根这时也还在长：下颌的中<Term id="incisor">门牙</Term>约 <Num s="S17">6 到 7 岁</Num>长出，牙根约 <Num s="S17">9 到 10 岁</Num>才长好。
+
+第一恒磨牙不一样。它长在所有乳牙的后面，不需要哪颗乳牙先掉。
+
+担心哪颗牙，就去问牙医。
+
+<More title={{ en: "What to do with a loose tooth", zh: "牙松动了怎么办" }}>
+
+新加坡保健促进局说，松动的牙通常在几天到几周内自己掉，一般不用去拔。掉以前，吃软一点、小块一点的食物，照常刷牙。掉了以后，用清水漱口 [S6]。
+
+</More>
+
+<More title={{ en: "When to ask a dentist", zh: "什么时候问牙医" }}>
+
+同一份资料列出两种情形。一种是恒牙已经完全长出来，那个位置的乳牙还很牢。另一种是另一边同样的牙早已掉了，恒牙也长出超过<Num s="S6">半年</Num>，这一边的乳牙还在。
+
+</More>
+
+<More title={{ en: "If an adult tooth is knocked out", zh: "恒牙被撞掉了" }}>
+
+马上告诉大人，立刻去看牙医。新加坡国家牙科中心说：拿起牙时要拿牙冠，不要碰牙根；把牙放在冷牛奶里，不要放在水里。乳牙掉了就不要放回去 [S28]。
+
+</More>
+
+<More title={{ en: "A tooth with no successor", zh: "没有接替者的乳牙" }}>
+
+有时候，乳牙下面没有恒牙。这样的乳牙到最后通常也会掉，经过怎样，现在还不完全清楚 [S7]。
+
+分解牙根是细胞做的事。<TopicLink slug="cells" ch="cells-and-systems">细胞与系统</TopicLink>讲细胞怎样一起工作。
+
+</More>
+
+</Lang>

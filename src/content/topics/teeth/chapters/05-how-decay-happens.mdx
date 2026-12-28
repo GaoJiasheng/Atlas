@@ -1,0 +1,115 @@
+---
+id: how-decay-happens
+order: 5
+title: { en: "How Decay Happens", zh: "蛀牙怎样形成" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [cut-tooth]
+  hide: [cut-front, plaque-film]
+  labels: [cut-enamel, cut-dentine, cut-pulp]
+  camera: { position: [3.3, 1.4, 5.6], target: [2.8, 0.7, 0], fov: 30 }
+  sim:
+    set: { decay-step: sound, minerals: hidden }
+    try:
+      vary: decay-step
+      observe: [layer, recover]
+      predict: { prompt: { en: "A white spot is the first step. If the surface then breaks and a hole forms in the enamel, what can happen next?", zh: "白斑是第一步。如果接着表面破了，牙釉质上有了洞，接下来会怎样？" }, start: { decay-step: spot }, change: { decay-step: enamel }, observe: recover, options: [{ id: recovers, label: { en: "It can still recover by itself", zh: "还能自己恢复" }, means: can }, { id: dentist, label: { en: "A dentist needs to mend it", zh: "要牙医来修" }, means: dentist }, { id: nothing, label: { en: "There is nothing to mend", zh: "不用修" }, means: well }] }
+  summary: { en: "Bacteria on teeth turn sugar into acid. Acid takes minerals out of enamel, and saliva puts some back.", zh: "牙面上的细菌把糖变成酸。酸带走牙釉质里的矿物质，唾液又补回一些。" }
+  beats:
+    - part: plaque-film
+      camera: { position: [3.25, 1.75, 4.3], target: [2.8, 1.05, 0], fov: 30 }
+      hide: [cut-front]
+      labels: [plaque-film, cut-enamel]
+      caption: { en: "A thin film of bacteria called plaque forms on teeth all the time. It is drawn much thicker here, over the groove of the molar.", zh: "牙面上随时都有一层细菌组成的薄膜，叫菌斑。图里画在磨牙的沟上，比真的厚很多。" }
+    - camera: { position: [3.25, 1.75, 4.3], target: [2.8, 1.05, 0], fov: 30 }
+      run: true
+      hide: [cut-front]
+      sim: { set: { sugar: many, brush: none, minerals: leaving } }
+      labels: [plaque-film, cut-enamel]
+      caption: { en: "The bacteria use sugar from food and make acid. The acid takes some minerals out of the enamel. The dots stand for minerals; their number is not real.", zh: "细菌利用食物里的糖产生酸，酸把牙釉质里的一些矿物质溶出来。点代表矿物质，数目不是真的。" }
+    - camera: { position: [3.25, 1.75, 4.3], target: [2.8, 1.05, 0], fov: 30 }
+      run: true
+      sim: { set: { sugar: few, brush: none, minerals: both } }
+      labels: [cut-enamel]
+      caption: { en: "Saliva brings minerals back to the enamel. Loss and repair both go on through the day.", zh: "唾液又把矿物质带回牙釉质。一天里，失去和补回一直都在进行。" }
+    - camera: { position: [3.25, 1.75, 4.3], target: [2.8, 1.05, 0], fov: 30 }
+      part: decay-1
+      sim: { set: { decay-step: spot } }
+      labels: [decay-1, cut-enamel]
+      caption: { en: "If more is lost than comes back for a long time, a white spot can appear. At this stage decay can still stop, and the enamel can recover.", zh: "如果长时间失去的比补回的多，会出现一块白斑。到这一步，蛀牙还能停住，牙釉质还能恢复。" }
+    - part: decay-4
+      sim: { set: { decay-step: pulp } }
+      labels: [decay-2, decay-3, decay-4, cut-pulp]
+      caption: { en: "Once the surface breaks, there is a hole, called a cavity. It does not close by itself. Without a dentist to mend it, it can go deeper, to the dentine and the pulp.", zh: "表面一旦破了，就成了蛀洞。它不会自己长好，要牙医来补。不补，会往里走到牙本质和牙髓。" }
+  index:
+    parts: [plaque-film, cut-enamel, cut-dentine, cut-pulp, decay-1, decay-2, decay-3, decay-4]
+---
+
+<Lang en>
+
+Tooth decay is very common, and it starts too small to see.
+
+Bacteria live in every mouth. On teeth they form a thin, sticky film called <Term id="plaque">plaque</Term>. When you eat or drink something with sugar or starch, the bacteria use it and make acid. The acid takes some minerals out of the <Term id="enamel">enamel</Term>.
+
+Saliva works the other way. It carries minerals, and they go back into the enamel. <Term id="fluoride">Fluoride</Term> helps. Loss and repair both happen many times a day.
+
+If the enamel keeps losing more than it gets back, a white spot can appear. The surface is still whole. At this stage decay can stop, and the enamel can recover.
+
+If the loss goes on, the surface breaks. Now there is a hole, a <Term id="cavity">cavity</Term>. It cannot close by itself, because enamel does not grow back. A dentist cleans the hole and fills it. If it is left, decay can go on into the dentine and then to the pulp.
+
+Use the card to look at one step at a time. The shapes are drawings and do not show a real case. How long each step takes differs from tooth to tooth, so the model gives no times.
+
+If you see a spot or a hole, or a tooth hurts, ask a dentist.
+
+<More title={{ en: "Four steps inward", zh: "由外到里的四步" }}>
+
+The first step is a white spot on whole enamel. The second is a hole in the enamel, which does not hurt. When decay reaches the dentine, hot and cold things can hurt for a moment. When it reaches the pulp, where the nerves are, toothache can be strong [S10, S11]. A tooth can have decay without hurting, so dentists look for it before that.
+
+</More>
+
+<More title={{ en: "How often matters", zh: "次数也很重要" }}>
+
+Each time sugar or starch arrives, the bacteria make acid again. When this happens many times a day, there is less time for minerals to come back [S10]. HealthHub suggests three meals and at most <Num s="S29">two</Num> snacks a day for young children.
+
+The World Health Organization advises that free sugars, such as sugar added to drinks, give less than <Num s="S15">10 per cent</Num> of a person's energy, and better still less than <Num s="S15">5 per cent</Num>.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+蛀牙很常见，刚开始时小得看不见。
+
+每个人的口里都有细菌。它们在牙面上结成一层黏黏的薄膜，叫<Term id="plaque">菌斑</Term>。吃了喝了有糖或淀粉的东西，细菌就利用它们产生酸。酸会把<Term id="enamel">牙釉质</Term>里的矿物质溶出一些。
+
+唾液做的正好相反。唾液里有矿物质，可以补回到牙釉质里，<Term id="fluoride">氟化物</Term>也能帮忙。失去和补回，每天都要反复许多次。
+
+如果一直是失去的多，补回的少，牙面上会出现一块白斑。这时表面还没有破，蛀牙可以停住，牙釉质也可以恢复。
+
+再继续失去，表面就破了，成为<Term id="cavity">蛀洞</Term>。牙釉质长不回来，所以洞不会自己长好。牙医会把洞清理干净，再补上。不补的话，它会继续往里，先到牙本质，再到牙髓。
+
+用卡片一步一步地看。图里的形状是示意，不是真实的病例。每一步要多久，各颗牙都不同，所以模型不写时间。
+
+看到牙上有斑或有洞，或者牙痛，就去问牙医。
+
+<More title={{ en: "Four steps inward", zh: "由外到里的四步" }}>
+
+第一步是白斑，牙釉质还完整。第二步是牙釉质里有了洞，这时不痛。到了牙本质，碰到冷的热的会痛一下。到了有神经的牙髓，会很痛 [S10, S11]。有蛀牙不一定会痛，所以牙医会在痛以前就检查。
+
+</More>
+
+<More title={{ en: "How often matters", zh: "次数也很重要" }}>
+
+每来一次糖或淀粉，细菌就产生一次酸。一天里次数多，矿物质补回去的时间就少 [S10]。HealthHub 建议幼儿一天三餐，点心最多<Num s="S29">两次</Num>。
+
+世界卫生组织建议，游离糖（例如加在饮料里的糖）提供的能量要少于总能量的 <Num s="S15">10 %</Num>，最好少于 <Num s="S15">5 %</Num>。
+
+</More>
+
+</Lang>

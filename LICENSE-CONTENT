@@ -108,6 +108,14 @@ Nerves and Foramina (CC BY 4.0), and are licensed CC BY-SA 4.0
 `THIRD-PARTY-NOTICES.md`. The texts and the other data files of this topic stay
 under CC BY-NC-SA 4.0 as above.
 
+Exception — teeth (topic `teeth`): the model `public/models/teeth.glb`, the
+tooth outlines, pivots and camera targets taken from it into
+`src/content/topics/teeth/data/parts.json`, and model screenshots under
+`docs/screenshots/teeth/` are derived from Z-Anatomy (CC BY-SA 4.0) and are
+licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), with the
+attribution given in `THIRD-PARTY-NOTICES.md`. The texts and the other data files
+of this topic stay under CC BY-NC-SA 4.0 as above.
+
 Exception — bones and joints (topic `bones-and-joints`): the model
 `public/models/bones-and-joints.glb`, the entire
 `src/content/topics/bones-and-joints/data/parts.json`, the geometry manifests,
