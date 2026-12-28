@@ -42,22 +42,26 @@ export function skin(tris: number): Mesh {
   // Tail, trunk and the root of the neck in one tube; the thighs and shoulders swell out of it.
   b.add(tube(TAIL_TIP - .05, 3.30,
     [[TAIL_TIP - .05, 3.262], [-5.6, 3.165], [-4.2, 3.17], [-2.8, 3.35], [-1.6, 3.62], [-.7, 3.79], [0, 3.86], [.7, 3.88], [1.4, 3.84], [2.1, 3.75], [2.7, 3.68], [3.05, 3.62], [3.30, 3.36]],
-    [[TAIL_TIP - .05, 3.226], [-5.6, 3.02], [-4.2, 2.80], [-3, 2.56], [-2.1, 2.36], [-1.5, 2.20], [-1.0, 1.93], [-.5, 1.80], [0, 1.72], [.4, 1.67], [.9, 1.55], [1.5, 1.512], [2.0, 1.555], [2.45, 1.73], [2.85, 2.06], [3.15, 2.58], [3.30, 3.0]],
-    [[TAIL_TIP - .05, .018], [-5.6, .075], [-4.2, .165], [-3, .275], [-2, .38], [-1.2, .45], [-.4, .47], [.2, .48], [.7, .60], [1.2, .755], [1.6, .80], [2.0, .775], [2.45, .66], [2.9, .47], [3.30, .20]], .06), 0);
+    [[TAIL_TIP - .05, 3.226], [-5.6, 3.02], [-4.2, 2.80], [-3, 2.56], [-2.1, 2.36], [-1.5, 2.20], [-1.0, 1.90], [-.5, 1.83], [0, 1.72], [.4, 1.635], [.9, 1.575], [1.5, 1.50], [2.0, 1.495], [2.45, 1.73], [2.85, 2.06], [3.15, 2.58], [3.30, 3.0]],
+    [[TAIL_TIP - .05, .018], [-5.6, .075], [-4.2, .165], [-3, .275], [-2, .38], [-1.2, .45], [-.4, .44], [.2, .42], [.5, .47], [.72, .59], [.95, .715], [1.2, .78], [1.6, .81], [2.0, .775], [2.45, .66], [2.9, .47], [3.30, .20]], .06), 0);
   b.add(NECK_SKIN(), .30);
   b.add(place(head(), SKULL_AT, [0, 0, SKULL_PITCH]), .20);
   for (const [leg, k] of [[REST.right, 1], [REST.left, -1]] as const) {
     const q = (p: P3, x: number, y: number, z = 0): P3 => [p[0] + x, p[1] + y, p[2] + z * k], mix = (a: P3, c: P3, t: number): P3 => a.map((v, i) => lerp(v, c[i]!, t)) as P3;
-    b.add(chain([q(leg.hip, -.04, .32, -.05), q(mix(leg.hip, leg.knee, .20), -.08, 0, -.005), q(mix(leg.hip, leg.knee, .55), -.09, 0, .02), q(mix(leg.hip, leg.knee, .92), -.03, 0)], [.42, .55, .455, .265], { flat: .66 }), .22);
+    // Thigh: one broad mass from the crest of the hip to the knee, with a front and a rear edge; the flank dips in front of it.
+    b.add(chain([q(leg.hip, .0, .26, -.02), q(leg.hip, .0, -.10, .025), q(mix(leg.hip, leg.knee, .52), -.03, 0, .035), q(mix(leg.hip, leg.knee, .95), -.02, 0, .005)], [.44, .57, .47, .275], { flat: .60 }), .17);
+    b.add(chain([[.78, 3.45, .25 * k], [.44, 3.645, .25 * k], [.05, 3.665, .25 * k], [-.34, 3.61, .25 * k], [-.68, 3.40, .24 * k]], [.10, .125, .13, .125, .10]), .16);
+    b.cut(chain([[.78, 3.10, .80 * k], [.76, 2.70, .845 * k], [.74, 2.25, .83 * k]], [.07, .115, .10]), .20);
     b.add(chain([q(leg.knee, .0, .03), q(mix(leg.knee, leg.ankle, .22), -.070, 0, .025), q(mix(leg.knee, leg.ankle, .55), -.035, 0, .018), q(leg.ankle, -.010, .02, .005)], [.240, .300, .215, .146], { flat: .82 }), .11);
     b.add(chain([q(leg.ankle, -.005, 0), q(mix(leg.ankle, leg.ball, .5), -.012, 0), q(leg.ball, .0, -.005)], [.144, .136, .146], { flat: 1.18 }), .06);
     b.add(ellipsoid(q(leg.ankle, .002, .012), [.150, .140, .188]), .05); b.add(ellipsoid(q(leg.ball, -.01, .0), [.155, .140, .235]), .05); b.add(ellipsoid(q(leg.knee, .05, -.02), [.17, .20, .190]), .10);
-    for (const [yaw, z, len] of [[0, 0, .515], [-.24, -.126, .365], [.27, .128, .455]] as const) b.add(chain([q(leg.ball, -.02, -.010, z * .6), q(leg.ball, len * .45 * Math.cos(yaw), -.052, z + len * .45 * Math.sin(yaw)), q(leg.ball, len * .85 * Math.cos(yaw), -.074, z + len * .85 * Math.sin(yaw)), q(leg.ball, len * Math.cos(yaw), -.080, z + len * Math.sin(yaw))], [.104, .094, .077, .058], { flat: 1.06 }), .035);
-    b.add(chain([q(GLENOID, -.62, .56, -.06), q(GLENOID, -.10, .10, -.09)].map(p => [p[0], p[1], Math.abs(p[2]) * k] as P3), [.13, .25]), .24);
-    b.add(chain([q(GLENOID, -.06, .16, -.10), q(GLENOID, 0, 0, .0), q(ELBOW, 0, 0)].map(p => [p[0], p[1], Math.abs(p[2]) * k] as P3), [.20, .155, .088]), .11);
+    for (const [yaw, z, len] of [[0, 0, .515], [-.24, -.126, .378], [.27, .128, .468]] as const) b.add(chain([q(leg.ball, -.02, -.010, z * .6), q(leg.ball, len * .45 * Math.cos(yaw), -.052, z + len * .45 * Math.sin(yaw)), q(leg.ball, len * .85 * Math.cos(yaw), -.074, z + len * .85 * Math.sin(yaw)), q(leg.ball, len * Math.cos(yaw), -.080, z + len * Math.sin(yaw))], [.104, .094, .077, .058], { flat: 1.06 }), .035);
+    const arm = (p: P3): P3 => [p[0], p[1], Math.abs(p[2]) * k];
+    b.add(chain([q(GLENOID, -.62, .60, -.06), q(GLENOID, -.16, .20, .02), q(GLENOID, .0, -.02, .03)].map(arm), [.14, .27, .185]), .20);
+    b.add(chain([q(GLENOID, -.03, .06, .02), q(mix(GLENOID, ELBOW, .5), 0, 0, .02), q(ELBOW, 0, 0)].map(arm), [.205, .160, .094]), .10);
     const e: P3 = [ELBOW[0], ELBOW[1], ELBOW[2] * k], w: P3 = [WRIST[0], WRIST[1], WRIST[2] * k];
     b.add(chain([e, w], [.086, .054]), .03);
-    b.add([chain([w, [w[0] + .070, w[1] - .052, w[2] - .030 * k], [w[0] + .130, w[1] - .102, w[2] - .038 * k]], [.040, .027, .020]), chain([w, [w[0] + .072, w[1] - .066, w[2] + .022 * k], [w[0] + .134, w[1] - .128, w[2] + .028 * k]], [.040, .028, .021])], .018);
+    b.add([chain([w, [w[0] + .070, w[1] - .052, w[2] - .030 * k], [w[0] + .130, w[1] - .102, w[2] - .038 * k]], [.043, .031, .022]), chain([w, [w[0] + .072, w[1] - .066, w[2] + .022 * k], [w[0] + .134, w[1] - .128, w[2] + .028 * k]], [.043, .032, .023])], .018);
   }
   const at = (p: P3, k: number): P3 => { const q = skullPoint(p); return [q[0], q[1], q[2] * k]; };
   b.add(ellipsoid(at([X(.035), -.125 * L, 0], 1), [.075, .080, .085]), .06);
