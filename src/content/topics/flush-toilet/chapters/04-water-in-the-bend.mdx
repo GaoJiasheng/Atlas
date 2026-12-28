@@ -1,0 +1,122 @@
+---
+id: water-in-the-bend
+order: 4
+title: { en: "The water that stays", zh: "留在弯管里的水" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: trap-bend-water
+  run: true
+  cutaway: middle
+  layers: [cistern, pan, flush-flow]
+  hide: [paper, seat-cover]
+  labels: [bowl-water, trap-bend-water, trap-water]
+  camera: { position: [-0.04, 0.24, 0.98], target: [-0.09, 0.185, 0], fov: 26 }
+  sim:
+    set: { flush: full, moment: ready, trap: filled }
+    try:
+      vary: moment
+      also: [trap]
+      keep: [trap]
+      observe: [seal-mm, smell, bowl-ml, gone-ml]
+      record: true
+      predict:
+        prompt: { en: "The water in the bend has run low, and air from the pipe can get in. After one full flush, when all is still again, what happens to that air?", zh: "弯管里的水快干了，管道里的空气能进来。全冲一次，等水静下来，这些空气会怎样？" }
+        start: { trap: low, flush: full, moment: ready }
+        change: { moment: full-again }
+        observe: smell
+        options:
+          - { id: held, label: { en: "It is held back", zh: "被挡住" }, means: held }
+          - { id: through, label: { en: "It can still get in", zh: "还能进来" }, means: through }
+  summary: { en: "Some clean water always stays in the bend. It fills the way through, so air from the pipes cannot bring smells up into the room.", zh: "弯管里总留着一些干净的水。它把通道堵住，管道里的空气就不能把气味带进来。" }
+  beats:
+    - run: false
+      labels: [bowl-water, trap-bend-water, trap-water]
+      caption: { en: "After a flush, the bend is still full of water. This is the last clean water from the cistern. On both sides it stands at the same height.", zh: "冲完以后，弯管里还装着水。这是水箱里最后流下来的干净水，两边的水面一样高。" }
+    - layers: [cistern, pan, block, flush-flow, pipe-smell]
+      camera: { position: [-0.2, 0.26, 1.25], target: [-0.23, 0.19, 0], fov: 28 }
+      sim: { set: { flush: full, moment: ready, trap: filled } }
+      labels: [trap-water, trapway, discharge-pipe]
+      caption: { en: "Orange dots show air from the pipe, which can smell. It comes as far as the water and can go no further, because the water fills the bend.", zh: "橙色的点是管道里的空气，会有气味。它来到水面前就过不去了，因为弯管被水装满了。" }
+    - layers: [cistern, pan, block, flush-flow, pipe-smell]
+      camera: { position: [-0.2, 0.26, 1.25], target: [-0.23, 0.19, 0], fov: 28 }
+      sim: { set: { flush: full, moment: ready, trap: low } }
+      labels: [bowl-water, trap-water, trapway]
+      caption: { en: "If a toilet is not used for a long time, its water slowly evaporates. Once the level is below the top of the opening in the bend, air can get through.", zh: "马桶很久不用，水会慢慢蒸发变少。水面低过弯管入口的上沿，空气就能钻过来。" }
+    - layers: [cistern, pan, block, flush-flow, pipe-smell]
+      camera: { position: [-0.2, 0.26, 1.25], target: [-0.23, 0.19, 0], fov: 28 }
+      sim: { set: { flush: full, moment: full-again, trap: low } }
+      labels: [bowl-water, trap-bend-water, trap-water]
+      caption: { en: "One flush fills the bend again. The way is closed, and the smell is held back.", zh: "冲一次水，弯管又装满了。通道堵上，气味又被挡住。" }
+    - layers: [cistern, pan, block, flush-flow, pipe-smell]
+      camera: { position: [1.15, -0.05, 1.7], target: [0.78, -0.2, 0], fov: 30 }
+      labels: [floor-trap]
+      caption: { en: "The drain in the bathroom floor has a bend like this too. A little water stays in it and holds back the smell.", zh: "厕所地面的地漏下面，也有这样一段弯管。里面留着一点水，同样能挡住气味。" }
+  index:
+    parts: [bowl-water, trap-bend-water, trap-water, trapway, discharge-pipe, floor-trap]
+---
+
+<Lang en>
+
+Look into a toilet that has just been flushed. There is water in it. It is easy to think that this water has been left behind by mistake, but it is there for a reason. It is the last water to come from the cistern, so it is clean. <FlyTo preset="trap-view">Look at the water in the bend</FlyTo>
+
+The other end of the bend leads to the pipes of the whole block. The air in those pipes can smell. To come into the room, it would have to pass under the upper lip of the bend. In this model the lip reaches <Num s="S1">50 mm</Num> below the water, so there is no gap for air. This water is called the <Term id="water-seal">water seal</Term>.
+
+Why is the water as high on the far side as in the bowl? The two sides are joined at the bottom, and both are open to the air. Water flows until its surface is level, as <TopicLink slug="states-of-matter" ch="liquids">Liquids</TopicLink> shows.
+
+If nobody uses a toilet for a long time, the water slowly evaporates, just as puddles dry up in <TopicLink slug="water" ch="the-water-cycle">the water cycle</TopicLink>. When the level drops below the lip, there is a gap, and air from the pipe can come in. One flush puts the seal back.
+
+Sinks, showers and floor drains have bends too. So one simple idea keeps smells out of every bathroom and kitchen in the block.
+
+<More title={{ en: "How deep is the seal", zh: "水封有多深" }}>
+
+In Singapore the seal of a floor trap must be at least <Num s="S3">50 mm</Num> deep. In the United Kingdom at least <Num s="S24">50 mm</Num> must be left in a toilet after a flush. We did not find Singapore's figure for toilets in a source that is free to read, so the <Num s="S1">50 mm</Num> in this model is a design value.
+
+</More>
+
+<More title={{ en: "A floor drain nobody uses", zh: "很少用到的地漏" }}>
+
+A floor drain holds less water than a toilet, so it dries out sooner. Hong Kong's Buildings Department asks people to pour about <Num s="S26">half a litre</Num> of water into a floor drain once a week if it gets no water. The same thing helps anywhere.
+
+</More>
+
+<More title={{ en: "An idea from 1775", zh: "1775 年的办法" }}>
+
+In <Num s="S16">1775</Num> Alexander Cumming took out an English patent for a flush toilet with an S-shaped pipe under the bowl. Water stayed in the bend and kept smells back. The shape of the bend has changed since then, but the idea is the same.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+看看刚冲完的马桶，里面还有水。你也许以为这是没冲干净剩下的，其实它有用处。它是水箱里最后流下来的水，所以是干净的。<FlyTo preset="trap-view">看看弯管里的水</FlyTo>
+
+弯管的另一头，通向整座楼的管道。管道里的空气会有气味。空气要进到厕所，得从弯管入口的上沿下面钻过来。在这个模型里，上沿伸到水面以下 <Num s="S1">50 mm</Num>，没有留下空隙，空气过不来。这段水叫<Term id="water-seal">水封</Term>。
+
+为什么另一边的水面和便盆里的一样高？两边在底下是相通的，上面又都通着空气。水会一直流到两边一样平，见<TopicLink slug="states-of-matter" ch="liquids">液体</TopicLink>。
+
+马桶很久没人用，水会慢慢蒸发，就像<TopicLink slug="water" ch="the-water-cycle">水循环</TopicLink>里地上的水洼会干一样。水面低过上沿，就露出空隙，管道里的空气能进来。冲一次水，水封就回来了。
+
+洗手盆、淋浴和地漏下面也有弯管。就靠这个简单的办法，整座楼的厕所和厨房都闻不到管道里的气味。
+
+<More title={{ en: "How deep is the seal", zh: "水封有多深" }}>
+
+在新加坡，地漏的水封至少要有 <Num s="S3">50 mm</Num> 深。在英国，马桶冲完水后，至少要留下 <Num s="S24">50 mm</Num>。新加坡对马桶的规定，我们没有找到可以免费阅读的出处，所以模型里的 <Num s="S1">50 mm</Num> 是设计值。
+
+</More>
+
+<More title={{ en: "A floor drain nobody uses", zh: "很少用到的地漏" }}>
+
+地漏里的水比马桶少，干得也更快。香港屋宇署提醒居民：地漏平时没有水流进去，就每星期倒大约<Num s="S26">半升</Num>水。这个办法在哪里都管用。
+
+</More>
+
+<More title={{ en: "An idea from 1775", zh: "1775 年的办法" }}>
+
+<Num s="S16">1775</Num> 年，亚历山大·卡明（Alexander Cumming）为一种抽水马桶取得英国专利，便盆下面接着一段 S 形的管子，弯里留着水，把气味挡住。后来弯管的形状变了，办法还是这一个。
+
+</More>
+
+</Lang>

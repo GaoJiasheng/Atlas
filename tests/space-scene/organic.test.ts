@@ -111,6 +111,32 @@ describe('sweep (B2)', () => {
       expect(outwardShare(g)).toBeGreaterThan(0.97);
     }
   });
+
+  it('level sections with a flat ratio per point: a bowl round at the water, oval at the rim', () => {
+    const BOWL = { kind: 'sweep', path: [[0, 0, 0], [0.02, 0.5, 0], [0.2, 1, 0]], radius: [0.5, 0.6, 1], section: { flat: [1, 1, 0.7] }, up: [0, 0, 1], level: true, hollow: 0.05, caps: 'flat' };
+    const p = prim(BOWL) as Extract<Primitive, { kind: 'sweep' }>;
+    const { stations } = sweepStations(p);
+    for (const st of stations) {
+      expect(Math.abs(st.n[1]) + Math.abs(st.b[1])).toBeLessThan(1e-9);
+      expect(Math.abs(st.t[1])).toBeCloseTo(1, 9);
+    }
+    expect(stations[0]!.flat).toBeCloseTo(1, 6);
+    expect(stations.at(-1)!.flat).toBeCloseTo(0.7, 6);
+    const box = sweepBox(p);
+    expect(box.max[0]).toBeCloseTo(1.2, 2);
+    expect(box.max[2]).toBeCloseTo(0.7, 2);
+    const g = sweepGeometry(p);
+    g.computeBoundingBox();
+    for (const [i, k] of (['x', 'y', 'z'] as const).entries()) {
+      expect(g.boundingBox!.min[k]).toBeGreaterThanOrEqual(box.min[i]! - 1e-6);
+      expect(g.boundingBox!.max[k]).toBeLessThanOrEqual(box.max[i]! + 1e-6);
+    }
+    expect(outwardShare(g)).toBeGreaterThan(0.97);
+    const accepted = (extra: Record<string, unknown>) => primitiveSchema.safeParse({ at: [0, 0, 0], color: 'chitin', ...BOWL, ...extra }).success;
+    expect(accepted({})).toBe(true);
+    expect(accepted({ section: { flat: [1, 0.7] } })).toBe(false);
+    expect(accepted({ path: [[0, 0, 0], [0.02, 0.5, 0], [0.2, 0.4, 0]] })).toBe(false);
+  });
 });
 
 describe('scale (B3)', () => {

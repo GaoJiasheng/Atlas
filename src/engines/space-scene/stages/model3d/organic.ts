@@ -25,6 +25,7 @@ interface Ring {
   n: readonly number[];
   b: readonly number[];
   r: number;
+  flat: number;
   /** Surface-normal tilt towards the tangent (radius slope, cap curvature). */
   tilt: number;
   /** Normal blend towards ±t (round caps): 0 = radial. */
@@ -39,7 +40,7 @@ export function sweepRadial(p: Sweep): number {
 
 export function sweepGeometry(p: Sweep): BufferGeometry {
   const { stations, length, loop } = sweepStations(p);
-  const { flat, open } = sweepSection(p);
+  const { open } = sweepSection(p);
   const wall = sweepWall(p);
   const R = sweepRadial(p);
   const caps = loop ? 'none' : p.caps;
@@ -61,12 +62,12 @@ export function sweepGeometry(p: Sweep): BufferGeometry {
   };
   const point = (g: Ring, th: number, r: number): number[] => {
     const cx = Math.cos(th) * r;
-    const sy = Math.sin(th) * r * flat;
+    const sy = Math.sin(th) * r * g.flat;
     return [0, 1, 2].map((i) => g.c[i]! + g.b[i]! * cx + g.n[i]! * sy);
   };
 
   // Outer surface rings: stations, plus dome rings for round caps (solid only).
-  const base: Ring[] = stations.map((st) => ({ c: st.p, t: st.t, n: st.n, b: st.b, r: st.r, tilt: st.dr, cap: 0, s: st.s }));
+  const base: Ring[] = stations.map((st) => ({ c: st.p, t: st.t, n: st.n, b: st.b, r: st.r, flat: st.flat, tilt: st.dr, cap: 0, s: st.s }));
   let outer = base;
   if (caps === 'round' && wall === 0) {
     const Q = 6;
@@ -83,7 +84,7 @@ export function sweepGeometry(p: Sweep): BufferGeometry {
     const start = pos.length / 3;
     // The hot loop of a sweep: point() and normal() written out (same arithmetic), without arrays per vertex.
     for (const g of rings) {
-      const { c, b, n, t } = g;
+      const { c, b, n, t, flat } = g;
       const r = Math.max(g.r * 0.08, g.r - inset);
       const kc = Math.cos(g.cap), ks = Math.sin(g.cap), u = g.s * uScale;
       for (let j = 0; j <= R; j++) {
@@ -129,7 +130,7 @@ export function sweepGeometry(p: Sweep): BufferGeometry {
         base.forEach((g, k) => {
           const th = th0 + ((th1 - th0) * j) / R;
           // Edge normal: along the arc direction, outward from the opening.
-          const tn = [0, 1, 2].map((i) => side * (-g.b[i]! * Math.sin(th) + g.n[i]! * Math.cos(th) * flat));
+          const tn = [0, 1, 2].map((i) => side * (-g.b[i]! * Math.sin(th) + g.n[i]! * Math.cos(th) * g.flat));
           const o = pos.slice(ring(k, j, false) * 3, ring(k, j, false) * 3 + 3);
           const n = pos.slice(ring(k, j, true) * 3, ring(k, j, true) * 3 + 3);
           vtx(o, tn, g.s * uScale, 0);

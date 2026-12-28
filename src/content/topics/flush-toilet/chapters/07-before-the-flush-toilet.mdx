@@ -1,0 +1,102 @@
+---
+id: before-the-flush-toilet
+order: 7
+title: { en: "Before the flush toilet", zh: "有抽水马桶以前" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [cistern, pan, flush-flow]
+  hide: [paper]
+  labels: [cistern-body, pan-body]
+  camera: { position: [1.25, 0.95, 1.75], target: [-0.02, 0.36, 0], fov: 28 }
+  sim: { set: { flush: full, moment: ready, trap: filled } }
+  summary: { en: "A flush toilet with water in a bend was patented in 1775. In Singapore, buckets were still collected by hand until 1987.", zh: "弯管里留着水的抽水马桶，1775 年取得专利。在新加坡，人工收集夜香桶一直到 1987 年才结束。" }
+  beats:
+    - camera: trap-view
+      cutaway: middle
+      labels: [trapway, trap-water, bowl-water]
+      caption: { en: "A bend with water in it holds back the smell. A flush toilet with such a bend was patented in England in 1775.", zh: "弯管里留着水，就能挡住气味。1775 年，带这种弯管的抽水马桶在英国取得专利。" }
+    - labels: [pan-body]
+      caption: { en: "In Singapore, many homes once had no toilet like this. They used a bucket, and workers carried the buckets away. The last centre for collecting them closed in 1987.", zh: "在新加坡，从前许多人家没有这样的马桶，用的是桶，由工人收走。最后一个收集中心在 1987 年关闭。" }
+    - camera: ground-view
+      cutaway: middle
+      layers: [cistern, pan, block, underground, flush-flow, pipe-water]
+      labels: [public-sewer, drain-line]
+      caption: { en: "A flush toilet needs pipes to carry the water away. Singapore laid its sewers bit by bit, over many years. More and more homes could be joined to them.", zh: "有了抽水马桶，还要有管子把水送走。新加坡用了很多年，一段一段地铺设污水管，接上的人家越来越多。" }
+    - labels: [cistern-body, full-button, pan-body]
+      caption: { en: "By 1997 every home and building in Singapore had modern sanitation. Today one press of a button does the work.", zh: "到 1997 年，全新加坡的房屋都有了现代卫生设施。今天，按一下按钮就行了。" }
+  index:
+    parts: [trapway, trap-water, public-sewer, pan-body, cistern-body]
+---
+
+<Lang en>
+
+People tried out flush toilets long before most homes had one. In <Num s="S16">1596</Num> Sir John Harington, in England, wrote about one he had made. In <Num s="S16">1775</Num> Alexander Cumming patented a toilet with water standing in a bent pipe, and in <Num s="S16">1778</Num> Joseph Bramah improved its valve. But a toilet like that is of little use without water from a tap and pipes to take the water away.
+
+In Singapore, before <Num s="S15">1910</Num>, most people used buckets. What was in them was called <Term id="night-soil">night soil</Term>. Workers were paid to take it from the outhouses, small sheds outside the homes, and it was taken to vegetable gardens and plantations to feed the plants <Num s="S13">(Infopedia)</Num>.
+
+The town depended on this work. Buckets fill up, so someone had to keep coming to empty them. Without the workers, the waste would have stayed beside the homes, and human waste can spread disease.
+
+A plan for sewers was adopted in <Num s="S13">1911</Num>. The pipes spread slowly, and the buckets stayed in use for many more years. How people lived in those years is told in <TopicLink slug="singapore-land-use" ch="crowded-city">A crowded city and the first flats</TopicLink>. By <Num s="S13">1984</Num> more than <Num s="S13">90 per cent</Num> of people had modern sanitation. The last collection centre, at Lorong Halus, closed in <Num s="S9">1987</Num>. By <Num s="S9">1997</Num> every building had modern sanitation.
+
+Now look at the toilet again. The bend with water in it is still the idea of 1775. <FlyTo preset="trap-view">Look at the bend</FlyTo>
+
+<More title={{ en: "Rules for the work", zh: "关于这份工作的规定" }}>
+
+As the town grew, the government made rules. In <Num s="S13">1889</Num> it fixed the hours when night soil could be collected. In <Num s="S13">1891</Num> it banned wooden buckets.
+
+Collecting was also a business. Until the <Num s="S14">1880s</Num>, Chinese syndicates, groups of businessmen, had the night soil collected and taken to market gardens and plantations, where it was used as fertiliser.
+
+</More>
+
+<More title={{ en: "A bucket in the museum", zh: "博物馆里的一只桶" }}>
+
+The National Museum of Singapore keeps a night-soil bucket from the <Num s="S14">1900s</Num>. It is made of galvanised iron, which is iron with a thin coat of zinc to keep it from rusting. A thing that people used every day tells us how they lived.
+
+</More>
+
+<More title={{ en: "Ask someone older", zh: "问问家里的长辈" }}>
+
+The last buckets were collected in <Num s="S15">1987</Num>, so there may be people in your family, or among your neighbours, who remember them. You could ask what the toilet was like where they grew up, and when their home got a flush toilet.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+抽水马桶很早就有人做过，过了很久才进入普通人家。<Num s="S16">1596</Num> 年，英国的约翰·哈林顿爵士（Sir John Harington）写下了自己做的一种。<Num s="S16">1775</Num> 年，亚历山大·卡明取得专利，他的马桶下面有一段装着水的弯管；<Num s="S16">1778</Num> 年，约瑟夫·布拉默（Joseph Bramah）又改进了阀门。不过，光有马桶还不够，要有自来水，也要有管子把用过的水送走。
+
+在新加坡，<Num s="S15">1910</Num> 年以前，大多数人用的是桶。桶里的大小便叫<Term id="night-soil">夜香</Term>。厕所是屋外的小棚子，工人受雇到那里把夜香收走，再送到菜园和种植园，给作物当肥料<Num s="S13">（新加坡百科）</Num>。
+
+整座城都靠这份工作。桶会满，总得有人一次又一次来收。没有这些工人，大小便就会留在住家旁边，还可能传播疾病。
+
+<Num s="S13">1911</Num> 年，政府采纳了铺设污水管的计划。管子铺得很慢，桶又用了许多年。那些年人们住得怎样，见<TopicLink slug="singapore-land-use" ch="crowded-city">拥挤的城市与第一批组屋</TopicLink>。到 <Num s="S13">1984</Num> 年，超过 <Num s="S13">90 %</Num> 的人用上了现代卫生设施。<Num s="S9">1987</Num> 年，最后一个收集中心在罗弄哈鲁士（Lorong Halus）关闭。到 <Num s="S9">1997</Num> 年，全国的房屋都有了现代卫生设施。
+
+再看看这只马桶。用一弯水挡住气味，还是 1775 年的那个办法。<FlyTo preset="trap-view">看看弯管</FlyTo>
+
+<More title={{ en: "Rules for the work", zh: "关于这份工作的规定" }}>
+
+城市越来越大，政府定下了规矩。<Num s="S13">1889</Num> 年，规定了收夜香的时间；<Num s="S13">1891</Num> 年，禁止使用木桶。
+
+收夜香也是一门生意。<Num s="S14">19 世纪 80 年代</Num>以前，由华人商团组织人手收集，运到菜园和种植园当肥料。
+
+</More>
+
+<More title={{ en: "A bucket in the museum", zh: "博物馆里的一只桶" }}>
+
+新加坡国家博物馆收藏着一只 <Num s="S14">20 世纪初</Num>的夜香桶，是镀锌铁做的，就是在铁的外面镀上薄薄一层锌，不容易生锈。人们天天用的东西，能让我们知道他们怎样生活。
+
+</More>
+
+<More title={{ en: "Ask someone older", zh: "问问家里的长辈" }}>
+
+夜香桶到 <Num s="S15">1987</Num> 年才不再收集，所以家里的长辈或者邻居，可能还记得。你可以问问他们：小时候家里的厕所是什么样的，什么时候才有了抽水马桶。
+
+</More>
+
+</Lang>

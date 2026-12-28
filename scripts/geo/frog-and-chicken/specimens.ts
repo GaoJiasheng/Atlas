@@ -136,12 +136,11 @@ export function bird(adult:boolean, detailed=true):P[] {
   const primitive=primitiveSchema.parse(p[0]);
   if(primitive.kind!=='sweep')throw new Error('plumage body must be a sweep');
   const stations=sweepStations(primitive).stations;
-  const flat=typeof primitive.section==='object'&&'flat' in primitive.section?primitive.section.flat!:1;
   for(let tract=0;tract<(detailed?(adult?7:8):0);tract++) {
     const feathers:Strand[]=[],group=tract;
     const point=(u:number,theta:number,lift=0):V=>{
       const st=stations[Math.min(stations.length-1,Math.max(0,Math.round(u*(stations.length-1))))]!;
-      return [0,1,2].map(i=>st.p[i]!+st.b[i]!*Math.cos(theta)*(st.r+lift)+st.n[i]!*Math.sin(theta)*(st.r*flat+lift)) as V;
+      return [0,1,2].map(i=>st.p[i]!+st.b[i]!*Math.cos(theta)*(st.r+lift)+st.n[i]!*Math.sin(theta)*(st.r*st.flat+lift)) as V;
     };
     const rows=2,count=adult?9:4;
     for(let row=0;row<rows;row++)for(let j=0;j<count;j++){

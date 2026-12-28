@@ -1,0 +1,13508 @@
+{
+ "parts": [
+  {
+   "id": "cistern-body",
+   "name": {
+    "en": "Cistern",
+    "zh": "水箱"
+   },
+   "chainName": {
+    "en": "Cistern",
+    "zh": "水箱"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Holds the water for the next flush.",
+    "zh": "存着下一次冲水要用的水。"
+   },
+   "detail": {
+    "en": "The cistern stands on the back of the pan, higher than the bowl. That is why its water can fall into the bowl by its own weight.\n\nIn this model it holds 6.0 L when it is full [S1]. A flush does not empty it: a full flush lets out 4.0 L and leaves 2.0 L behind. The body is glazed china, like the pan [S19].",
+    "zh": "水箱坐在便盆后面，比便盆高，所以里面的水靠自己的重量就能落进便盆。\n\n在这个模型里，水箱装满是 6.0 L [S1]。冲一次水并不会放空：全冲放掉 4.0 L，还剩 2.0 L。水箱和便盆一样，都是上了釉的陶瓷 [S19]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.009,
+     0.355,
+     0.315
+    ],
+    "bevel": 0.004,
+    "at": [
+     -0.1759,
+     0.5825,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#dedbd2"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.009,
+      0.355,
+      0.315
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.3211,
+      0.5825,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.1402,
+      0.355,
+      0.0119
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.2485,
+      0.5825,
+      -0.1515
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.1402,
+      0.355,
+      0.0119
+     ],
+     "bevel": 0.004,
+     "at": [
+      -0.2485,
+      0.5825,
+      0.1516
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.3186,
+       -0.1476
+      ],
+      [
+       -0.1784,
+       -0.1476
+      ],
+      [
+       -0.1784,
+       0.1476
+      ],
+      [
+       -0.3186,
+       0.1476
+      ]
+     ],
+     "holes": [
+      [
+       [
+        -0.2235,
+        0
+       ],
+       [
+        -0.2241,
+        0.0056
+       ],
+       [
+        -0.226,
+        0.0108
+       ],
+       [
+        -0.229,
+        0.0156
+       ],
+       [
+        -0.2329,
+        0.0195
+       ],
+       [
+        -0.2377,
+        0.0225
+       ],
+       [
+        -0.2429,
+        0.0244
+       ],
+       [
+        -0.2485,
+        0.025
+       ],
+       [
+        -0.2541,
+        0.0244
+       ],
+       [
+        -0.2593,
+        0.0225
+       ],
+       [
+        -0.2641,
+        0.0195
+       ],
+       [
+        -0.268,
+        0.0156
+       ],
+       [
+        -0.271,
+        0.0108
+       ],
+       [
+        -0.2729,
+        0.0056
+       ],
+       [
+        -0.2735,
+        0
+       ],
+       [
+        -0.2729,
+        -0.0056
+       ],
+       [
+        -0.271,
+        -0.0108
+       ],
+       [
+        -0.268,
+        -0.0156
+       ],
+       [
+        -0.2641,
+        -0.0195
+       ],
+       [
+        -0.2593,
+        -0.0225
+       ],
+       [
+        -0.2541,
+        -0.0244
+       ],
+       [
+        -0.2485,
+        -0.025
+       ],
+       [
+        -0.2429,
+        -0.0244
+       ],
+       [
+        -0.2377,
+        -0.0225
+       ],
+       [
+        -0.2329,
+        -0.0195
+       ],
+       [
+        -0.229,
+        -0.0156
+       ],
+       [
+        -0.226,
+        -0.0108
+       ],
+       [
+        -0.2241,
+        -0.0056
+       ]
+      ]
+     ],
+     "depth": 0.0114,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      0.4107,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.025,
+       0.416
+      ],
+      [
+       0.031,
+       0.416
+      ],
+      [
+       0.028,
+       0.4225
+      ],
+      [
+       0.025,
+       0.4225
+      ],
+      [
+       0.025,
+       0.416
+      ]
+     ],
+     "segments": 48,
+     "at": [
+      -0.2485,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#e4e1d8"
+    }
+   ],
+   "connects": [
+    "cistern-lid",
+    "pan-body"
+   ],
+   "shell": true,
+   "castShadow": true,
+   "labelPoint": [
+    -0.0045,
+    0.1175,
+    -0.08
+   ]
+  },
+  {
+   "id": "cistern-lid",
+   "name": {
+    "en": "Cistern lid",
+    "zh": "水箱盖"
+   },
+   "chainName": {
+    "en": "Cistern lid",
+    "zh": "水箱盖"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Covers the cistern and carries the buttons.",
+    "zh": "盖住水箱，按钮就装在上面。"
+   },
+   "detail": {
+    "en": "The lid keeps dust out of the cistern. The two buttons sit in a hole in its middle.\n\nIf something inside needs repair, ask an adult. The lid is heavy china and can break.",
+    "zh": "盖子挡住灰尘，中间的孔里装着两块按钮。\n\n里面有东西要修，请大人来处理。盖子是陶瓷的，又重又容易摔碎。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.1642,
+     0.02,
+     0.325
+    ],
+    "bevel": 0.006,
+    "at": [
+     -0.2485,
+     0.77,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#dedbd2"
+   },
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.3
+   },
+   "connects": [
+    "cistern-body"
+   ],
+   "shell": true,
+   "castShadow": true,
+   "labelPoint": [
+    0.03,
+    0.01,
+    -0.12
+   ]
+  },
+  {
+   "id": "full-button",
+   "name": {
+    "en": "Full flush button",
+    "zh": "全冲按钮"
+   },
+   "chainName": {
+    "en": "Full button",
+    "zh": "全冲按钮"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "The larger half: press it for a full flush.",
+    "zh": "大的一半，按下去是全冲。"
+   },
+   "detail": {
+    "en": "Pressing this half lifts the flush valve high. The valve stays up until 4.0 L has gone, then drops back [S1].\n\nThe limit for a full flush in Singapore is 4.0 L [S5].",
+    "zh": "按这一半，排水阀被提得高，放掉 4.0 L 水才落回去 [S1]。\n\n新加坡规定，全冲不能超过 4.0 L [S5]。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -0.2544,
+      -0.0222
+     ],
+     [
+      -0.2498,
+      -0.023
+     ],
+     [
+      -0.2451,
+      -0.0228
+     ],
+     [
+      -0.2406,
+      -0.0216
+     ],
+     [
+      -0.2364,
+      -0.0196
+     ],
+     [
+      -0.2327,
+      -0.0167
+     ],
+     [
+      -0.2296,
+      -0.0132
+     ],
+     [
+      -0.2274,
+      -0.0091
+     ],
+     [
+      -0.226,
+      -0.0046
+     ],
+     [
+      -0.2255,
+      0
+     ],
+     [
+      -0.226,
+      0.0046
+     ],
+     [
+      -0.2274,
+      0.0091
+     ],
+     [
+      -0.2296,
+      0.0132
+     ],
+     [
+      -0.2327,
+      0.0167
+     ],
+     [
+      -0.2364,
+      0.0196
+     ],
+     [
+      -0.2406,
+      0.0216
+     ],
+     [
+      -0.2451,
+      0.0228
+     ],
+     [
+      -0.2498,
+      0.023
+     ],
+     [
+      -0.2544,
+      0.0222
+     ]
+    ],
+    "depth": 0.01,
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "at": [
+     0,
+     0.782,
+     0
+    ],
+    "color": "stainless"
+   },
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.42
+   },
+   "connects": [
+    "flush-valve"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "half-button",
+   "name": {
+    "en": "Half flush button",
+    "zh": "半冲按钮"
+   },
+   "chainName": {
+    "en": "Half button",
+    "zh": "半冲按钮"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "The smaller half: press it for a half flush.",
+    "zh": "小的一半，按下去是半冲。"
+   },
+   "detail": {
+    "en": "Pressing this half lifts the flush valve only a little, so it drops back sooner. In this model 3.0 L goes and 3.0 L stays in the cistern [S1].\n\nPeople call it a half flush, but it is more than half: 3.0 L against 4.0 L. The rules call it a reduced flush, and allow no more than 3.0 L [S5].",
+    "zh": "按这一半，排水阀提得低，早一点落回去。在这个模型里放掉 3.0 L，水箱里还留着 3.0 L [S1]。\n\n大家叫它“半冲”，其实不止一半：3.0 L 对 4.0 L。规定里叫“减量冲”，不能超过 3.0 L [S5]。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -0.2568,
+      0.0214
+     ],
+     [
+      -0.2596,
+      0.0202
+     ],
+     [
+      -0.2622,
+      0.0185
+     ],
+     [
+      -0.2645,
+      0.0165
+     ],
+     [
+      -0.2666,
+      0.0142
+     ],
+     [
+      -0.2683,
+      0.0117
+     ],
+     [
+      -0.2697,
+      0.009
+     ],
+     [
+      -0.2707,
+      0.0061
+     ],
+     [
+      -0.2713,
+      0.0031
+     ],
+     [
+      -0.2715,
+      0
+     ],
+     [
+      -0.2713,
+      -0.0031
+     ],
+     [
+      -0.2707,
+      -0.0061
+     ],
+     [
+      -0.2697,
+      -0.009
+     ],
+     [
+      -0.2683,
+      -0.0117
+     ],
+     [
+      -0.2666,
+      -0.0142
+     ],
+     [
+      -0.2645,
+      -0.0165
+     ],
+     [
+      -0.2622,
+      -0.0185
+     ],
+     [
+      -0.2596,
+      -0.0202
+     ],
+     [
+      -0.2568,
+      -0.0214
+     ]
+    ],
+    "depth": 0.01,
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "at": [
+     0,
+     0.782,
+     0
+    ],
+    "color": "stainless"
+   },
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.42
+   },
+   "connects": [
+    "flush-valve"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "cistern-water",
+   "name": {
+    "en": "Water in the cistern",
+    "zh": "水箱里的水"
+   },
+   "chainName": {
+    "en": "Cistern water",
+    "zh": "水箱里的水"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "The water waiting to be used for a flush.",
+    "zh": "等着用来冲厕的水。"
+   },
+   "detail": {
+    "en": "The level you see is worked out from the volume: each litre is 25.5 mm deep in this cistern, so 6.0 L stands 153 mm deep [S1]. The space taken up by the valves is left out.\n\nThis water has come straight from the tap supply and has not touched the bowl.",
+    "zh": "画面上的水面是按水量算出来的：在这只水箱里，每 1 L 水深 25.5 mm，6.0 L 就是 153 mm [S1]。阀门占去的一点体积没有计入。\n\n这些水直接来自自来水，还没有碰过便盆。"
+   },
+   "primitive": {
+    "kind": "box",
+    "size": [
+     0.135,
+     0.2,
+     0.29
+    ],
+    "at": [
+     -0.2485,
+     0.517,
+     0
+    ],
+    "color": "membrane",
+    "tint": "#6c919a"
+   },
+   "connects": [
+    "float",
+    "flush-valve"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.045,
+    -0.017,
+    -0.02
+   ]
+  },
+  {
+   "id": "stop-valve",
+   "name": {
+    "en": "Stop valve",
+    "zh": "角阀"
+   },
+   "chainName": {
+    "en": "Stop valve",
+    "zh": "角阀"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Turns the toilet's water supply on and off.",
+    "zh": "控制这只马桶的进水总开关。"
+   },
+   "detail": {
+    "en": "This small tap on the wall is normally left open. Turning it off stops new water, so that an adult can repair the cistern without shutting off the whole flat.",
+    "zh": "墙上的这个小龙头平时一直开着。关上它，就没有新水进来，大人修水箱时不必关掉全屋的水。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      0.018,
+      0
+     ],
+     [
+      0.018,
+      0.006
+     ],
+     [
+      0.009,
+      0.01
+     ],
+     [
+      0.009,
+      0.045
+     ],
+     [
+      0.012,
+      0.048
+     ],
+     [
+      0.012,
+      0.075
+     ],
+     [
+      0,
+      0.075
+     ]
+    ],
+    "segments": 48,
+    "at": [
+     -0.36,
+     0.18,
+     -0.215
+    ],
+    "color": "stainless",
+    "rotation": [
+     0,
+     0,
+     -90
+    ]
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0075,
+      0.0075,
+      0.03
+     ],
+     "at": [
+      -0.3,
+      0.198,
+      -0.215
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.006,
+      0.006,
+      0.03
+     ],
+     "at": [
+      -0.3,
+      0.18,
+      -0.192
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.032,
+      0.016,
+      0.008
+     ],
+     "bevel": 0.003,
+     "at": [
+      -0.3,
+      0.18,
+      -0.176
+     ],
+     "color": "stainless"
+    }
+   ],
+   "explode": {
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "dist": 0.15
+   },
+   "connects": [
+    "inlet-hose"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "inlet-hose",
+   "name": {
+    "en": "Inlet hose",
+    "zh": "进水软管"
+   },
+   "chainName": {
+    "en": "Inlet hose",
+    "zh": "进水软管"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Carries tap water from the wall to the cistern.",
+    "zh": "把自来水从墙边送到水箱。"
+   },
+   "detail": {
+    "en": "The hose joins the bottom of the fill valve. It is always full of water under pressure. The water moves only while the fill valve is open.",
+    "zh": "软管接在进水阀的底部。管里一直有水，而且有水压；进水阀打开时，水才会流动。"
+   },
+   "primitive": {
+    "kind": "sweep",
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0.002,
+      0.058,
+      0.002
+     ],
+     [
+      0.038,
+      0.118,
+      0.055
+     ],
+     [
+      0.0515,
+      0.158,
+      0.107
+     ],
+     [
+      0.0515,
+      0.194,
+      0.109
+     ]
+    ],
+    "radius": 0.007,
+    "at": [
+     -0.3,
+     0.212,
+     -0.215
+    ],
+    "color": "stainless",
+    "caps": "flat",
+    "radial": 14,
+    "rings": {
+     "every": 0.006,
+     "depth": 0.12
+    }
+   },
+   "explode": {
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "dist": 0.15
+   },
+   "connects": [
+    "stop-valve",
+    "fill-valve"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "fill-valve",
+   "name": {
+    "en": "Fill valve",
+    "zh": "进水阀"
+   },
+   "chainName": {
+    "en": "Fill valve",
+    "zh": "进水阀"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Lets new water into the cistern until it is full.",
+    "zh": "放新水进水箱，满了就停。"
+   },
+   "detail": {
+    "en": "When the float is low, this valve is open and water runs in through the thin pipe at its side. When the float is back at the top, its rod lifts the lever and shuts the valve.\n\nIn this model it lets in 0.1 L each second [S1]. No electricity is used here: the rising water does the work.",
+    "zh": "浮子低的时候，这个阀门开着，水从旁边的细管流进水箱。浮子回到高处，它上面的小杆把拨片顶起来，阀门就关上。\n\n在这个模型里，每秒进水 0.1 L [S1]。这里不用电，是上升的水面在出力。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0,
+      0.398
+     ],
+     [
+      0.013,
+      0.398
+     ],
+     [
+      0.013,
+      0.41
+     ],
+     [
+      0.018,
+      0.417
+     ],
+     [
+      0.018,
+      0.424
+     ],
+     [
+      0.011,
+      0.428
+     ],
+     [
+      0.011,
+      0.635
+     ],
+     [
+      0.02,
+      0.64
+     ],
+     [
+      0.022,
+      0.672
+     ],
+     [
+      0.014,
+      0.682
+     ],
+     [
+      0,
+      0.682
+     ]
+    ],
+    "segments": 48,
+    "at": [
+     -0.2485,
+     0,
+     -0.106
+    ],
+    "color": "plastic",
+    "tint": "#e4e1d8"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.058,
+      0.007,
+      0.012
+     ],
+     "bevel": 0.002,
+     "at": [
+      -0.2255,
+      0.6855,
+      -0.106
+     ],
+     "color": "plastic",
+     "tint": "#e4e1d8"
+    },
+    {
+     "kind": "sweep",
+     "path": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -0.016,
+       -0.004,
+       0
+      ],
+      [
+       -0.022,
+       -0.032,
+       0
+      ],
+      [
+       -0.022,
+       -0.202,
+       0
+      ]
+     ],
+     "radius": 0.005,
+     "at": [
+      -0.2685,
+      0.652,
+      -0.106
+     ],
+     "color": "plastic",
+     "tint": "#e4e1d8",
+     "caps": "flat",
+     "radial": 12
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "dist": 0.18
+   },
+   "connects": [
+    "inlet-hose",
+    "float"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "float",
+   "name": {
+    "en": "Float",
+    "zh": "浮子"
+   },
+   "chainName": {
+    "en": "Float",
+    "zh": "浮子"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Floats on the water and shuts the fill valve when the cistern is full.",
+    "zh": "浮在水面上，水满时把进水阀关上。"
+   },
+   "detail": {
+    "en": "The float is hollow and light, so it always rides on the surface. When the water goes down, it goes down too, and the fill valve opens. When the water comes back up, the float shuts the valve again. The height of the float sets how full the cistern gets [S21].\n\nHere the float is a cup that slides on the valve's stem. In other cisterns it is a ball on a long arm.",
+    "zh": "浮子中间是空的，很轻，总是跟着水面走。水面下降，它也下降，进水阀就打开；水面升回来，它又把阀门关上。水箱装到多满，由浮子的高度决定 [S21]。\n\n这里的浮子是套在阀杆上的一个杯形塑料件。有的水箱用的是长臂上的一只圆球。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.0125,
+      0.5363
+     ],
+     [
+      0.029,
+      0.5363
+     ],
+     [
+      0.031,
+      0.5403
+     ],
+     [
+      0.031,
+      0.5863
+     ],
+     [
+      0.028,
+      0.5913
+     ],
+     [
+      0.0125,
+      0.5913
+     ],
+     [
+      0.0125,
+      0.5363
+     ]
+    ],
+    "segments": 48,
+    "at": [
+     -0.2485,
+     0,
+     -0.106
+    ],
+    "color": "plastic",
+    "tint": "#4d7f93"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0022,
+      0.0022,
+      0.0735
+     ],
+     "at": [
+      -0.2245,
+      0.6278,
+      -0.106
+     ],
+     "color": "plastic",
+     "tint": "#e4e1d8"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "dist": 0.26
+   },
+   "connects": [
+    "fill-valve",
+    "cistern-water",
+    "adjusting-screw"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.031,
+    0.5663,
+    0
+   ]
+  },
+  {
+   "id": "adjusting-screw",
+   "name": {
+    "en": "Level adjusting screw",
+    "zh": "水位调节螺丝"
+   },
+   "chainName": {
+    "en": "Level screw",
+    "zh": "调节螺丝"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Sets how high the water stands in the cistern.",
+    "zh": "调节水箱里的水装到多高。"
+   },
+   "detail": {
+    "en": "Turning this screw changes the height at which the float shuts the fill valve, and so changes the water level [S21]. It should not be set above the mark in the cistern. This is a job for an adult.",
+    "zh": "转动这颗螺丝，浮子关上进水阀的高度就会改变，水位也跟着改变 [S21]。水位不应高过水箱里的标线。这件事请大人来做。"
+   },
+   "primitive": {
+    "kind": "cylinder",
+    "size": [
+     0.0032,
+     0.0032,
+     0.034
+    ],
+    "at": [
+     -0.2245,
+     0.68,
+     -0.106
+    ],
+    "color": "brass"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0062,
+      0.0062,
+      0.005
+     ],
+     "at": [
+      -0.2245,
+      0.699,
+      -0.106
+     ],
+     "color": "brass"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "dist": 0.26
+   },
+   "connects": [
+    "fill-valve",
+    "float"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "flush-valve",
+   "name": {
+    "en": "Flush valve",
+    "zh": "排水阀"
+   },
+   "chainName": {
+    "en": "Flush valve",
+    "zh": "排水阀"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Opens the hole in the cistern floor so the water can fall.",
+    "zh": "打开水箱底的口子，让水落下去。"
+   },
+   "detail": {
+    "en": "Pressing a button lifts this valve 25 mm off its seat [S1]. The water then falls through a hole 50 mm across, by its own weight. The cup around the valve helps it float, so it stays up while the water drains; a small press lifts it less, and it sinks back sooner [S18].\n\nReal valves are built in several ways. The levers under the button are not drawn.",
+    "zh": "按下按钮，这个阀门被提离底座 25 mm [S1]，水靠自己的重量，从直径 50 mm 的口子落下去。阀上的浮筒帮它浮着，放水时不会马上落下；按小按钮时提得低，就早一点落回 [S18]。\n\n实际产品有好几种做法。按钮下面的拨杆没有画出来。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.0155,
+      0.4275
+     ],
+     [
+      0.033,
+      0.4275
+     ],
+     [
+      0.033,
+      0.433
+     ],
+     [
+      0.02,
+      0.437
+     ],
+     [
+      0.02,
+      0.452
+     ],
+     [
+      0.03,
+      0.456
+     ],
+     [
+      0.03,
+      0.498
+     ],
+     [
+      0.0155,
+      0.502
+     ],
+     [
+      0.0155,
+      0.4275
+     ]
+    ],
+    "segments": 48,
+    "at": [
+     -0.2485,
+     0,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#e4e1d8"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0025,
+      0.0025,
+      0.22
+     ],
+     "at": [
+      -0.228,
+      0.608,
+      -0.008
+     ],
+     "color": "plastic",
+     "tint": "#e4e1d8"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0025,
+      0.0025,
+      0.22
+     ],
+     "at": [
+      -0.269,
+      0.608,
+      -0.008
+     ],
+     "color": "plastic",
+     "tint": "#e4e1d8"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.22
+   },
+   "connects": [
+    "valve-seal",
+    "overflow-tube",
+    "full-button",
+    "half-button",
+    "flushway"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.03,
+    0.478,
+    -0.004
+   ]
+  },
+  {
+   "id": "valve-housing",
+   "name": {
+    "en": "Valve housing",
+    "zh": "按钮座"
+   },
+   "chainName": {
+    "en": "Valve housing",
+    "zh": "按钮座"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Guides the pull rods under the buttons.",
+    "zh": "按钮下面的座子，引导两根拉杆。"
+   },
+   "detail": {
+    "en": "The two thin rods of the flush valve slide in here. When a button goes down, a lever inside pulls the rods up. The lever is left out of this model.",
+    "zh": "排水阀的两根细拉杆就在这里上下滑动。按钮往下按，里面的拨杆把拉杆往上提。这个模型没有画出拨杆。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.026,
+      0.68
+     ],
+     [
+      0.03,
+      0.68
+     ],
+     [
+      0.03,
+      0.752
+     ],
+     [
+      0.024,
+      0.76
+     ],
+     [
+      0.02,
+      0.76
+     ],
+     [
+      0.026,
+      0.75
+     ],
+     [
+      0.026,
+      0.68
+     ]
+    ],
+    "segments": 48,
+    "at": [
+     -0.2485,
+     0,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#e4e1d8"
+   },
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.24
+   },
+   "connects": [
+    "flush-valve",
+    "full-button",
+    "half-button"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.03,
+    0.71,
+    -0.004
+   ]
+  },
+  {
+   "id": "valve-seal",
+   "name": {
+    "en": "Flush valve washer",
+    "zh": "排水阀的胶垫"
+   },
+   "chainName": {
+    "en": "Valve washer",
+    "zh": "阀的胶垫"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "A rubber ring that makes the shut flush valve watertight.",
+    "zh": "一圈胶垫，让关上的排水阀不漏水。"
+   },
+   "detail": {
+    "en": "The weight of the water presses this ring down on its seat. If water keeps running into the bowl, a worn ring or some grit under it is a common cause [S21]. Ask an adult to have it changed.",
+    "zh": "水的重量把胶垫压紧在底座上。如果水一直流进便盆，常见原因是胶垫旧了，或者夹了细沙 [S21]。请大人找人更换。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.0155,
+      0.4225
+     ],
+     [
+      0.0335,
+      0.4225
+     ],
+     [
+      0.0335,
+      0.4275
+     ],
+     [
+      0.0155,
+      0.4275
+     ],
+     [
+      0.0155,
+      0.4225
+     ]
+    ],
+    "segments": 48,
+    "at": [
+     -0.2485,
+     0,
+     0
+    ],
+    "color": "rubber"
+   },
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.16
+   },
+   "connects": [
+    "flush-valve"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.0335,
+    0.425,
+    -0.004
+   ]
+  },
+  {
+   "id": "overflow-tube",
+   "name": {
+    "en": "Overflow tube",
+    "zh": "溢流管"
+   },
+   "chainName": {
+    "en": "Overflow tube",
+    "zh": "溢流管"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Leads extra water into the bowl if the cistern gets too full.",
+    "zh": "水太满时，把多出来的水引进便盆。"
+   },
+   "detail": {
+    "en": "The open top of this tube is 20 mm above the full level [S1]. If the fill valve ever fails to shut, the water rises to the top of the tube and runs down inside it to the bowl, instead of over the floor.",
+    "zh": "管口比满水位高 20 mm [S1]。万一进水阀关不住，水升到管口，就从管子里流进便盆，不会流到地上。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.0125,
+      0.418
+     ],
+     [
+      0.0152,
+      0.418
+     ],
+     [
+      0.0152,
+      0.5903
+     ],
+     [
+      0.0125,
+      0.5903
+     ],
+     [
+      0.0125,
+      0.418
+     ]
+    ],
+    "segments": 48,
+    "at": [
+     -0.2485,
+     0,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#e4e1d8"
+   },
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.22
+   },
+   "connects": [
+    "flush-valve"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.015,
+    0.5823,
+    -0.004
+   ]
+  },
+  {
+   "id": "coupling-seal",
+   "name": {
+    "en": "Coupling ring",
+    "zh": "连接胶圈"
+   },
+   "chainName": {
+    "en": "Coupling ring",
+    "zh": "连接胶圈"
+   },
+   "group": "cistern",
+   "summary": {
+    "en": "Seals the joint between cistern and pan.",
+    "zh": "封住水箱和便盆之间的接口。"
+   },
+   "detail": {
+    "en": "The cistern stands on the pan with a hole between them. This thick rubber ring keeps the falling water inside the joint.",
+    "zh": "水箱坐在便盆上，中间有孔相通。这圈厚胶圈让落下来的水不会从接口漏出去。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.029,
+      0.3955
+     ],
+     [
+      0.05,
+      0.3955
+     ],
+     [
+      0.05,
+      0.405
+     ],
+     [
+      0.029,
+      0.405
+     ],
+     [
+      0.029,
+      0.3955
+     ]
+    ],
+    "segments": 48,
+    "at": [
+     -0.2485,
+     0,
+     0
+    ],
+    "color": "rubber"
+   },
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.08
+   },
+   "connects": [
+    "cistern-body",
+    "flushway"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.05,
+    0.4,
+    -0.004
+   ]
+  },
+  {
+   "id": "pan-body",
+   "name": {
+    "en": "Pan (outer body)",
+    "zh": "便盆外壳"
+   },
+   "chainName": {
+    "en": "Pan",
+    "zh": "便盆外壳"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "The china body that carries the seat, the bowl and the cistern.",
+    "zh": "陶瓷外壳，托着座圈、便盆和水箱。"
+   },
+   "detail": {
+    "en": "The whole pan is one piece of glazed china, bend included. The smooth glaze lets water and paper slide off. This one is 665 mm long and its rim is 400 mm above the floor; the sizes follow a maker's drawing [S19].",
+    "zh": "整个便盆连同弯管，是一整件上了釉的陶瓷。釉面光滑，水和纸容易滑下去。这一只长 665 mm，盆沿离地 400 mm，尺寸参照厂家的图纸 [S19]。"
+   },
+   "primitive": {
+    "kind": "sweep",
+    "path": [
+     [
+      0.03,
+      0,
+      0
+     ],
+     [
+      0.03,
+      0.05,
+      0
+     ],
+     [
+      0.033,
+      0.13,
+      0
+     ],
+     [
+      0.044,
+      0.21,
+      0
+     ],
+     [
+      0.063,
+      0.28,
+      0
+     ],
+     [
+      0.082,
+      0.335,
+      0
+     ],
+     [
+      0.09,
+      0.37,
+      0
+     ],
+     [
+      0.09,
+      0.4,
+      0
+     ]
+    ],
+    "radius": [
+     0.148,
+     0.142,
+     0.141,
+     0.158,
+     0.193,
+     0.229,
+     0.243,
+     0.245
+    ],
+    "section": {
+     "u": 52
+    },
+    "up": [
+     1,
+     0,
+     0
+    ],
+    "level": true,
+    "hollow": 0.009,
+    "caps": "flat",
+    "radial": 48,
+    "segments": 28,
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     0.7347
+    ],
+    "color": "enamel",
+    "tint": "#dedbd2"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       0.335,
+       0
+      ],
+      [
+       0.3329,
+       0.0235
+      ],
+      [
+       0.3267,
+       0.0466
+      ],
+      [
+       0.3164,
+       0.0689
+      ],
+      [
+       0.3022,
+       0.09
+      ],
+      [
+       0.2844,
+       0.1096
+      ],
+      [
+       0.2632,
+       0.1273
+      ],
+      [
+       0.2391,
+       0.1428
+      ],
+      [
+       0.2125,
+       0.1559
+      ],
+      [
+       0.1838,
+       0.1663
+      ],
+      [
+       0.1534,
+       0.1739
+      ],
+      [
+       0.122,
+       0.1785
+      ],
+      [
+       0.09,
+       0.18
+      ],
+      [
+       0.058,
+       0.1785
+      ],
+      [
+       0.0266,
+       0.1739
+      ],
+      [
+       -0.0038,
+       0.1663
+      ],
+      [
+       -0.0325,
+       0.1559
+      ],
+      [
+       -0.0591,
+       0.1428
+      ],
+      [
+       -0.0832,
+       0.1273
+      ],
+      [
+       -0.1044,
+       0.1096
+      ],
+      [
+       -0.1222,
+       0.09
+      ],
+      [
+       -0.1364,
+       0.0689
+      ],
+      [
+       -0.1467,
+       0.0466
+      ],
+      [
+       -0.1529,
+       0.0235
+      ],
+      [
+       -0.155,
+       0
+      ],
+      [
+       -0.1529,
+       -0.0235
+      ],
+      [
+       -0.1467,
+       -0.0466
+      ],
+      [
+       -0.1364,
+       -0.0689
+      ],
+      [
+       -0.1222,
+       -0.09
+      ],
+      [
+       -0.1044,
+       -0.1096
+      ],
+      [
+       -0.0832,
+       -0.1273
+      ],
+      [
+       -0.0591,
+       -0.1428
+      ],
+      [
+       -0.0325,
+       -0.1559
+      ],
+      [
+       -0.0038,
+       -0.1663
+      ],
+      [
+       0.0266,
+       -0.1739
+      ],
+      [
+       0.058,
+       -0.1785
+      ],
+      [
+       0.09,
+       -0.18
+      ],
+      [
+       0.122,
+       -0.1785
+      ],
+      [
+       0.1534,
+       -0.1739
+      ],
+      [
+       0.1838,
+       -0.1663
+      ],
+      [
+       0.2125,
+       -0.1559
+      ],
+      [
+       0.2391,
+       -0.1428
+      ],
+      [
+       0.2632,
+       -0.1273
+      ],
+      [
+       0.2844,
+       -0.1096
+      ],
+      [
+       0.3022,
+       -0.09
+      ],
+      [
+       0.3164,
+       -0.0689
+      ],
+      [
+       0.3267,
+       -0.0466
+      ],
+      [
+       0.3329,
+       -0.0235
+      ]
+     ],
+     "holes": [
+      [
+       [
+        0.296,
+        0
+       ],
+       [
+        0.2942,
+        0.0184
+       ],
+       [
+        0.289,
+        0.0365
+       ],
+       [
+        0.2803,
+        0.054
+       ],
+       [
+        0.2684,
+        0.0705
+       ],
+       [
+        0.2534,
+        0.0858
+       ],
+       [
+        0.2357,
+        0.0997
+       ],
+       [
+        0.2154,
+        0.1119
+       ],
+       [
+        0.193,
+        0.1221
+       ],
+       [
+        0.1688,
+        0.1303
+       ],
+       [
+        0.1433,
+        0.1362
+       ],
+       [
+        0.1169,
+        0.1398
+       ],
+       [
+        0.09,
+        0.141
+       ],
+       [
+        0.0631,
+        0.1398
+       ],
+       [
+        0.0367,
+        0.1362
+       ],
+       [
+        0.0112,
+        0.1303
+       ],
+       [
+        -0.013,
+        0.1221
+       ],
+       [
+        -0.0354,
+        0.1119
+       ],
+       [
+        -0.0557,
+        0.0997
+       ],
+       [
+        -0.0734,
+        0.0858
+       ],
+       [
+        -0.0884,
+        0.0705
+       ],
+       [
+        -0.1003,
+        0.054
+       ],
+       [
+        -0.109,
+        0.0365
+       ],
+       [
+        -0.1142,
+        0.0184
+       ],
+       [
+        -0.116,
+        0
+       ],
+       [
+        -0.1142,
+        -0.0184
+       ],
+       [
+        -0.109,
+        -0.0365
+       ],
+       [
+        -0.1003,
+        -0.054
+       ],
+       [
+        -0.0884,
+        -0.0705
+       ],
+       [
+        -0.0734,
+        -0.0858
+       ],
+       [
+        -0.0557,
+        -0.0997
+       ],
+       [
+        -0.0354,
+        -0.1119
+       ],
+       [
+        -0.013,
+        -0.1221
+       ],
+       [
+        0.0112,
+        -0.1303
+       ],
+       [
+        0.0367,
+        -0.1362
+       ],
+       [
+        0.0631,
+        -0.1398
+       ],
+       [
+        0.09,
+        -0.141
+       ],
+       [
+        0.1169,
+        -0.1398
+       ],
+       [
+        0.1433,
+        -0.1362
+       ],
+       [
+        0.1688,
+        -0.1303
+       ],
+       [
+        0.193,
+        -0.1221
+       ],
+       [
+        0.2154,
+        -0.1119
+       ],
+       [
+        0.2357,
+        -0.0997
+       ],
+       [
+        0.2534,
+        -0.0858
+       ],
+       [
+        0.2684,
+        -0.0705
+       ],
+       [
+        0.2803,
+        -0.054
+       ],
+       [
+        0.289,
+        -0.0365
+       ],
+       [
+        0.2942,
+        -0.0184
+       ]
+      ]
+     ],
+     "depth": 0.008,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      0.396,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.33,
+       -0.098
+      ],
+      [
+       -0.12,
+       -0.105
+      ],
+      [
+       -0.12,
+       0.105
+      ],
+      [
+       -0.33,
+       0.098
+      ]
+     ],
+     "holes": [
+      [
+       [
+        -0.218,
+        0
+       ],
+       [
+        -0.2188,
+        0.0068
+       ],
+       [
+        -0.221,
+        0.0132
+       ],
+       [
+        -0.2247,
+        0.019
+       ],
+       [
+        -0.2295,
+        0.0238
+       ],
+       [
+        -0.2353,
+        0.0275
+       ],
+       [
+        -0.2417,
+        0.0297
+       ],
+       [
+        -0.2485,
+        0.0305
+       ],
+       [
+        -0.2553,
+        0.0297
+       ],
+       [
+        -0.2617,
+        0.0275
+       ],
+       [
+        -0.2675,
+        0.0238
+       ],
+       [
+        -0.2723,
+        0.019
+       ],
+       [
+        -0.276,
+        0.0132
+       ],
+       [
+        -0.2782,
+        0.0068
+       ],
+       [
+        -0.279,
+        0
+       ],
+       [
+        -0.2782,
+        -0.0068
+       ],
+       [
+        -0.276,
+        -0.0132
+       ],
+       [
+        -0.2723,
+        -0.019
+       ],
+       [
+        -0.2675,
+        -0.0238
+       ],
+       [
+        -0.2617,
+        -0.0275
+       ],
+       [
+        -0.2553,
+        -0.0297
+       ],
+       [
+        -0.2485,
+        -0.0305
+       ],
+       [
+        -0.2417,
+        -0.0297
+       ],
+       [
+        -0.2353,
+        -0.0275
+       ],
+       [
+        -0.2295,
+        -0.0238
+       ],
+       [
+        -0.2247,
+        -0.019
+       ],
+       [
+        -0.221,
+        -0.0132
+       ],
+       [
+        -0.2188,
+        -0.0068
+       ]
+      ]
+     ],
+     "depth": 0.014,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      0.389,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.3,
+       0
+      ],
+      [
+       -0.03,
+       0
+      ],
+      [
+       -0.05,
+       0.2
+      ],
+      [
+       -0.1,
+       0.27
+      ],
+      [
+       -0.15,
+       0.33
+      ],
+      [
+       -0.15,
+       0.383
+      ],
+      [
+       -0.325,
+       0.383
+      ],
+      [
+       -0.325,
+       0.36
+      ],
+      [
+       -0.3,
+       0.32
+      ]
+     ],
+     "depth": 0.009,
+     "at": [
+      0,
+      0,
+      -0.074
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.3,
+       0
+      ],
+      [
+       -0.03,
+       0
+      ],
+      [
+       -0.05,
+       0.2
+      ],
+      [
+       -0.1,
+       0.27
+      ],
+      [
+       -0.15,
+       0.33
+      ],
+      [
+       -0.15,
+       0.383
+      ],
+      [
+       -0.325,
+       0.383
+      ],
+      [
+       -0.325,
+       0.36
+      ],
+      [
+       -0.3,
+       0.32
+      ]
+     ],
+     "depth": 0.009,
+     "at": [
+      0,
+      0,
+      0.074
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    }
+   ],
+   "connects": [
+    "cistern-body",
+    "bowl",
+    "seat"
+   ],
+   "shell": true,
+   "castShadow": true,
+   "labelPoint": [
+    0.21,
+    0.24,
+    -0.09
+   ]
+  },
+  {
+   "id": "bowl",
+   "name": {
+    "en": "Bowl (inside)",
+    "zh": "便盆内壁"
+   },
+   "chainName": {
+    "en": "Bowl",
+    "zh": "便盆内壁"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "The open bowl: water washes down its walls to the pool below.",
+    "zh": "敞开的盆，水顺着盆壁冲到底下的水里。"
+   },
+   "detail": {
+    "en": "The bowl is wide at the rim and narrow at the bottom, so the whole flush ends up in one small pool.\n\nIn many real toilets the pool is oval. Here the part under the water is drawn round, so that the amount of water can be worked out exactly.",
+    "zh": "盆口宽，盆底窄，冲下来的水最后都集中到底下的一小汪水里。\n\n许多真马桶的水面是椭圆形。这里把水面以下画成正圆，水量才算得准。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.0684,
+      0.15
+     ],
+     [
+      0.0804,
+      0.2
+     ],
+     [
+      0.0944,
+      0.235
+     ],
+     [
+      0.0864,
+      0.235
+     ],
+     [
+      0.0724,
+      0.2
+     ],
+     [
+      0.0604,
+      0.15
+     ],
+     [
+      0.0684,
+      0.15
+     ]
+    ],
+    "segments": 64,
+    "at": [
+     0.03,
+     0,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#dedbd2"
+   },
+   "extra": [
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.034,
+       0.0776
+      ],
+      [
+       0.034,
+       0.0672
+      ],
+      [
+       0.0535,
+       0.082
+      ],
+      [
+       0.068,
+       0.15
+      ],
+      [
+       0.0604,
+       0.15
+      ],
+      [
+       0.0454,
+       0.085
+      ],
+      [
+       0.034,
+       0.0776
+      ]
+     ],
+     "segments": 48,
+     "at": [
+      0.03,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2",
+     "arc": 296,
+     "rotation": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0,
+       0.0668
+      ],
+      [
+       0.0338,
+       0.0672
+      ],
+      [
+       0.0338,
+       0.0774
+      ],
+      [
+       0.03,
+       0.0756
+      ],
+      [
+       0,
+       0.0746
+      ]
+     ],
+     "segments": 32,
+     "at": [
+      0.03,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "box",
+     "size": [
+      0.0275,
+      0.0077,
+      0.008
+     ],
+     "at": [
+      -0.0178,
+      0.0708,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "sweep",
+     "path": [
+      [
+       0.03,
+       0.233,
+       0
+      ],
+      [
+       0.0315,
+       0.2459,
+       0
+      ],
+      [
+       0.0359,
+       0.2588,
+       0
+      ],
+      [
+       0.0425,
+       0.2717,
+       0
+      ],
+      [
+       0.0506,
+       0.2846,
+       0
+      ],
+      [
+       0.0594,
+       0.2975,
+       0
+      ],
+      [
+       0.0682,
+       0.3104,
+       0
+      ],
+      [
+       0.0764,
+       0.3233,
+       0
+      ],
+      [
+       0.0833,
+       0.3362,
+       0
+      ],
+      [
+       0.088,
+       0.3491,
+       0
+      ],
+      [
+       0.09,
+       0.362,
+       0
+      ]
+     ],
+     "radius": [
+      0.0964,
+      0.1035,
+      0.1144,
+      0.1281,
+      0.1438,
+      0.1603,
+      0.1768,
+      0.1923,
+      0.2058,
+      0.2164,
+      0.223
+     ],
+     "section": {
+      "flat": [
+       1,
+       0.9848,
+       0.9472,
+       0.9007,
+       0.8543,
+       0.8126,
+       0.7775,
+       0.7496,
+       0.7288,
+       0.715,
+       0.7085
+      ]
+     },
+     "up": [
+      0,
+      0,
+      1
+     ],
+     "level": true,
+     "hollow": 0.011,
+     "caps": "flat",
+     "radial": 48,
+     "segments": 24,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    }
+   ],
+   "connects": [
+    "rim-channel",
+    "trapway",
+    "bowl-water"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.09,
+    0.285,
+    -0.09
+   ]
+  },
+  {
+   "id": "rim-channel",
+   "name": {
+    "en": "Rim channel",
+    "zh": "冲水圈"
+   },
+   "chainName": {
+    "en": "Rim channel",
+    "zh": "冲水圈"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "A hollow ring under the rim that spreads the water all round.",
+    "zh": "盆沿里的空心圈，把水分到四周。"
+   },
+   "detail": {
+    "en": "Water from the cistern runs into this ring and leaves through small holes underneath. So the walls are washed on every side.",
+    "zh": "水箱里的水流进这一圈，再从下面的小孔流出来，四面的盆壁都能冲到。"
+   },
+   "primitive": {
+    "kind": "sweep",
+    "path": [
+     [
+      0.3115,
+      0.377,
+      0
+     ],
+     [
+      0.3088,
+      0.377,
+      0.0245
+     ],
+     [
+      0.3007,
+      0.377,
+      0.0484
+     ],
+     [
+      0.2874,
+      0.377,
+      0.071
+     ],
+     [
+      0.2692,
+      0.377,
+      0.092
+     ],
+     [
+      0.2466,
+      0.377,
+      0.1107
+     ],
+     [
+      0.2202,
+      0.377,
+      0.1266
+     ],
+     [
+      0.1906,
+      0.377,
+      0.1394
+     ],
+     [
+      0.1584,
+      0.377,
+      0.1488
+     ],
+     [
+      0.1247,
+      0.377,
+      0.1546
+     ],
+     [
+      0.09,
+      0.377,
+      0.1565
+     ],
+     [
+      0.0553,
+      0.377,
+      0.1546
+     ],
+     [
+      0.0216,
+      0.377,
+      0.1488
+     ],
+     [
+      -0.0106,
+      0.377,
+      0.1394
+     ],
+     [
+      -0.0402,
+      0.377,
+      0.1266
+     ],
+     [
+      -0.0666,
+      0.377,
+      0.1107
+     ],
+     [
+      -0.0892,
+      0.377,
+      0.092
+     ],
+     [
+      -0.1074,
+      0.377,
+      0.071
+     ],
+     [
+      -0.1207,
+      0.377,
+      0.0484
+     ],
+     [
+      -0.1288,
+      0.377,
+      0.0245
+     ],
+     [
+      -0.1315,
+      0.377,
+      0
+     ],
+     [
+      -0.1288,
+      0.377,
+      -0.0245
+     ],
+     [
+      -0.1207,
+      0.377,
+      -0.0484
+     ],
+     [
+      -0.1074,
+      0.377,
+      -0.071
+     ],
+     [
+      -0.0892,
+      0.377,
+      -0.092
+     ],
+     [
+      -0.0666,
+      0.377,
+      -0.1107
+     ],
+     [
+      -0.0402,
+      0.377,
+      -0.1266
+     ],
+     [
+      -0.0106,
+      0.377,
+      -0.1394
+     ],
+     [
+      0.0216,
+      0.377,
+      -0.1488
+     ],
+     [
+      0.0553,
+      0.377,
+      -0.1546
+     ],
+     [
+      0.09,
+      0.377,
+      -0.1565
+     ],
+     [
+      0.1247,
+      0.377,
+      -0.1546
+     ],
+     [
+      0.1584,
+      0.377,
+      -0.1488
+     ],
+     [
+      0.1906,
+      0.377,
+      -0.1394
+     ],
+     [
+      0.2202,
+      0.377,
+      -0.1266
+     ],
+     [
+      0.2466,
+      0.377,
+      -0.1107
+     ],
+     [
+      0.2692,
+      0.377,
+      -0.092
+     ],
+     [
+      0.2874,
+      0.377,
+      -0.071
+     ],
+     [
+      0.3007,
+      0.377,
+      -0.0484
+     ],
+     [
+      0.3088,
+      0.377,
+      -0.0245
+     ]
+    ],
+    "radius": 0.0152,
+    "hollow": 0.003,
+    "closed": true,
+    "radial": 16,
+    "segments": 96,
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#dedbd2"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.3022,
+      0.3618,
+      0.0261
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.2766,
+      0.3618,
+      0.0752
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.2285,
+      0.3618,
+      0.1153
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.1637,
+      0.3618,
+      0.1414
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.09,
+      0.3618,
+      0.1505
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.0163,
+      0.3618,
+      0.1414
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      -0.0485,
+      0.3618,
+      0.1153
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      -0.0966,
+      0.3618,
+      0.0753
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      -0.1222,
+      0.3618,
+      0.0261
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      -0.1222,
+      0.3618,
+      -0.0261
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      -0.0966,
+      0.3618,
+      -0.0753
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      -0.0485,
+      0.3618,
+      -0.1153
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.0163,
+      0.3618,
+      -0.1414
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.09,
+      0.3618,
+      -0.1505
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.1637,
+      0.3618,
+      -0.1414
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.2285,
+      0.3618,
+      -0.1153
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.2766,
+      0.3618,
+      -0.0752
+     ],
+     "color": "rubber"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.0035,
+      0.0035,
+      0.004
+     ],
+     "at": [
+      0.3022,
+      0.3618,
+      -0.0261
+     ],
+     "color": "rubber"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.1
+   },
+   "connects": [
+    "flushway",
+    "bowl"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.11,
+    0.377,
+    -0.1565
+   ]
+  },
+  {
+   "id": "flushway",
+   "name": {
+    "en": "Flush passage",
+    "zh": "冲水通道"
+   },
+   "chainName": {
+    "en": "Flush passage",
+    "zh": "冲水通道"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "Takes the falling water from the cistern to the rim.",
+    "zh": "把落下来的水从水箱引到盆沿。"
+   },
+   "detail": {
+    "en": "This short passage is hidden in the china behind the seat. The water arrives here about 2 L each second in this model [S1].",
+    "zh": "这段短短的通道藏在座圈后面的陶瓷里。在这个模型里，每秒约有 2 L 水经过 [S1]。"
+   },
+   "primitive": {
+    "kind": "sweep",
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      -0.0225,
+      0
+     ],
+     [
+      0.01,
+      -0.0515,
+      0
+     ],
+     [
+      0.042,
+      -0.0655,
+      0
+     ],
+     [
+      0.0805,
+      -0.0555,
+      0
+     ],
+     [
+      0.1045,
+      -0.0325,
+      0
+     ]
+    ],
+    "radius": [
+     0.029,
+     0.029,
+     0.028,
+     0.026,
+     0.021,
+     0.014
+    ],
+    "at": [
+     -0.2485,
+     0.4045,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#dedbd2",
+    "hollow": 0.004,
+    "caps": "flat",
+    "radial": 28,
+    "segments": 40
+   },
+   "connects": [
+    "flush-valve",
+    "rim-channel"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.042,
+    -0.0445,
+    -0.02
+   ]
+  },
+  {
+   "id": "trapway",
+   "name": {
+    "en": "Bend (trap)",
+    "zh": "弯管（存水弯）"
+   },
+   "chainName": {
+    "en": "Bend",
+    "zh": "弯管"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "A bend behind the bowl that always keeps some water in it.",
+    "zh": "便盆后面的弯管，里面总留着水。"
+   },
+   "detail": {
+    "en": "The passage dips down, climbs over a bump and then goes out to the wall. The top of the bump is called the weir. Water stands level with it, 200 mm above the floor here. The upper lip of the passage reaches 50 mm below the water, so air cannot get past [S1].\n\nIn a flush, the water rises above the weir and pushes the paper over it.",
+    "zh": "通道先往下，再翻过一道坎，然后通向墙里。平时水面和坎一样高，在这里是离地 200 mm。通道的上唇伸到水面以下 50 mm，空气就过不去 [S1]。\n\n冲水时，水面升得比坎高，把纸推过去。"
+   },
+   "primitive": {
+    "kind": "sweep",
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      -0.0245,
+      0,
+      0
+     ],
+     [
+      -0.0495,
+      0,
+      0
+     ],
+     [
+      -0.0634,
+      0.0022,
+      0
+     ],
+     [
+      -0.076,
+      0.0086,
+      0
+     ],
+     [
+      -0.0859,
+      0.0185,
+      0
+     ],
+     [
+      -0.0923,
+      0.0311,
+      0
+     ],
+     [
+      -0.0945,
+      0.045,
+      0
+     ],
+     [
+      -0.0945,
+      0.0625,
+      0
+     ],
+     [
+      -0.0945,
+      0.0775,
+      0
+     ],
+     [
+      -0.0964,
+      0.0917,
+      0
+     ],
+     [
+      -0.1019,
+      0.105,
+      0
+     ],
+     [
+      -0.1106,
+      0.1164,
+      0
+     ],
+     [
+      -0.122,
+      0.1251,
+      0
+     ],
+     [
+      -0.1353,
+      0.1306,
+      0
+     ],
+     [
+      -0.1495,
+      0.1325,
+      0
+     ],
+     [
+      -0.1845,
+      0.126,
+      0
+     ],
+     [
+      -0.2195,
+      0.1065,
+      0
+     ],
+     [
+      -0.2545,
+      0.086,
+      0
+     ],
+     [
+      -0.2795,
+      0.0785,
+      0
+     ],
+     [
+      -0.2995,
+      0.0775,
+      0
+     ]
+    ],
+    "radius": [
+     0.0449,
+     0.0449,
+     0.0449,
+     0.0449,
+     0.0449,
+     0.0449,
+     0.0449,
+     0.0449,
+     0.0449,
+     0.0449,
+     0.0461,
+     0.0474,
+     0.0486,
+     0.0499,
+     0.0511,
+     0.0524,
+     0.0524,
+     0.0524,
+     0.0524,
+     0.0524,
+     0.0524
+    ],
+    "at": [
+     -0.0305,
+     0.1125,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#dedbd2",
+    "hollow": 0.007,
+    "caps": "flat",
+    "radial": 32,
+    "segments": 72
+   },
+   "connects": [
+    "bowl",
+    "outlet-connector",
+    "trap-water"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    -0.1495,
+    0.1555,
+    -0.03
+   ]
+  },
+  {
+   "id": "bowl-water",
+   "name": {
+    "en": "Water in the bowl",
+    "zh": "便盆里的水"
+   },
+   "chainName": {
+    "en": "Bowl water",
+    "zh": "便盆里的水"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "The pool you see in the bowl.",
+    "zh": "你在盆底看到的那汪水。"
+   },
+   "detail": {
+    "en": "At rest the pool is as high as the weir in the bend. During a full flush it rises 35 mm in this model, then settles back [S1].\n\nReal water in the bowl and the bend is all one body. The model draws it in three pieces.",
+    "zh": "平时，水面和弯管里的坎一样高。在这个模型里，冲水时它升高 35 mm，然后退回去 [S1]。\n\n真的水从便盆到弯管是连成一片的，模型分成三块来画。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0,
+      0.075
+     ],
+     [
+      0.03,
+      0.076
+     ],
+     [
+      0.045,
+      0.085
+     ],
+     [
+      0.06,
+      0.15
+     ],
+     [
+      0.072,
+      0.2
+     ],
+     [
+      0.086,
+      0.235
+     ],
+     [
+      0.09,
+      0.245
+     ],
+     [
+      0,
+      0.245
+     ]
+    ],
+    "segments": 64,
+    "at": [
+     0.03,
+     0,
+     0
+    ],
+    "color": "membrane",
+    "tint": "#6c919a"
+   },
+   "connects": [
+    "trap-bend-water",
+    "bowl"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.02,
+    0.17,
+    -0.004
+   ]
+  },
+  {
+   "id": "trap-water",
+   "name": {
+    "en": "Water on the far side of the bend",
+    "zh": "弯管另一边的水"
+   },
+   "chainName": {
+    "en": "Far side water",
+    "zh": "弯管另一边的水"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "The water on the far side of the bend, as high as in the bowl.",
+    "zh": "弯管另一边的水，和便盆里一样高。"
+   },
+   "detail": {
+    "en": "Water that is joined up and open to the air at both ends stands at the same height on both sides. So this side is always level with the pool in the bowl.\n\nIt is part of one body of water, drawn in three pieces.",
+    "zh": "连在一起、两头都通空气的水，两边水面一样高。所以这边的水面总和便盆里的一样平。\n\n它和便盆里的水本是一片，模型分成三块来画。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0,
+      0.13
+     ],
+     [
+      0.0322,
+      0.13
+     ],
+     [
+      0.0351,
+      0.14
+     ],
+     [
+      0.0375,
+      0.1575
+     ],
+     [
+      0.0375,
+      0.2
+     ],
+     [
+      0.036,
+      0.21
+     ],
+     [
+      0.033,
+      0.222
+     ],
+     [
+      0.028,
+      0.237
+     ],
+     [
+      0.026,
+      0.242
+     ],
+     [
+      0,
+      0.242
+     ]
+    ],
+    "segments": 64,
+    "at": [
+     -0.125,
+     0,
+     0
+    ],
+    "color": "membrane",
+    "tint": "#6c919a"
+   },
+   "connects": [
+    "trap-bend-water",
+    "trapway"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0,
+    0.18,
+    -0.004
+   ]
+  },
+  {
+   "id": "trap-bend-water",
+   "name": {
+    "en": "Water at the bottom of the bend",
+    "zh": "弯管底部的水"
+   },
+   "chainName": {
+    "en": "Bend water",
+    "zh": "弯管底的水"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "The water at the bottom of the bend. It blocks the way for air.",
+    "zh": "弯管底部的水，把空气的路堵住。"
+   },
+   "detail": {
+    "en": "Air and smells in the pipe would have to pass under the lip to reach the room. This water fills the gap under the lip, so they cannot.\n\nIt is part of one body of water, drawn in three pieces.",
+    "zh": "管道里的空气和气味要进到厕所，得从弯管的上唇底下钻过来。这里装满了水，它们就过不来。\n\n它和两边的水本是一片，模型分成三块来画。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      0,
+      0.076
+     ],
+     [
+      -0.015,
+      0.085
+     ],
+     [
+      -0.0277,
+      0.14
+     ],
+     [
+      -0.0899,
+      0.14
+     ],
+     [
+      -0.0928,
+      0.13
+     ],
+     [
+      -0.1568,
+      0.13
+     ],
+     [
+      -0.1541,
+      0.1234
+     ],
+     [
+      -0.1509,
+      0.117
+     ],
+     [
+      -0.147,
+      0.111
+     ],
+     [
+      -0.1427,
+      0.1053
+     ],
+     [
+      -0.1379,
+      0.1
+     ],
+     [
+      -0.1326,
+      0.0952
+     ],
+     [
+      -0.127,
+      0.0908
+     ],
+     [
+      -0.121,
+      0.0869
+     ],
+     [
+      -0.1146,
+      0.0836
+     ],
+     [
+      -0.108,
+      0.0809
+     ],
+     [
+      -0.1012,
+      0.0787
+     ],
+     [
+      -0.0942,
+      0.0772
+     ],
+     [
+      -0.0871,
+      0.0762
+     ],
+     [
+      -0.08,
+      0.0759
+     ]
+    ],
+    "depth": 0.006,
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "color": "membrane",
+    "tint": "#41626c"
+   },
+   "connects": [
+    "bowl-water",
+    "trap-water",
+    "trapway"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    -0.07,
+    0.11,
+    0
+   ]
+  },
+  {
+   "id": "trap-lip-water",
+   "name": {
+    "en": "Water under the lip",
+    "zh": "上唇下的水"
+   },
+   "chainName": {
+    "en": "Water under the lip",
+    "zh": "上唇下的水"
+   },
+   "summary": {
+    "en": "Part of the water in the bend.",
+    "zh": "弯管里的水的一部分。"
+   },
+   "detail": {
+    "en": "Drawn only while the seal is there.",
+    "zh": "有水封时才画出来。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -0.0899,
+      0.14
+     ],
+     [
+      -0.0875,
+      0.1575
+     ],
+     [
+      -0.0869,
+      0.1546
+     ],
+     [
+      -0.0853,
+      0.1522
+     ],
+     [
+      -0.0829,
+      0.1506
+     ],
+     [
+      -0.08,
+      0.15
+     ],
+     [
+      -0.03,
+      0.15
+     ],
+     [
+      -0.0277,
+      0.14
+     ]
+    ],
+    "depth": 0.006,
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "color": "membrane",
+    "tint": "#41626c"
+   },
+   "context": true,
+   "castShadow": false
+  },
+  {
+   "id": "seat",
+   "name": {
+    "en": "Seat",
+    "zh": "座圈"
+   },
+   "chainName": {
+    "en": "Seat",
+    "zh": "座圈"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "The ring you sit on, hinged at the back.",
+    "zh": "坐的那一圈，后面有铰链。"
+   },
+   "detail": {
+    "en": "The seat is plastic and lies on the rim of the pan. Two hinges at the back let it lift up for cleaning.",
+    "zh": "座圈是塑料的，搁在盆沿上。后面两个铰链让它可以掀起来，方便清洁。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      0.325,
+      0
+     ],
+     [
+      0.3231,
+      0.0232
+     ],
+     [
+      0.3173,
+      0.0461
+     ],
+     [
+      0.3079,
+      0.0681
+     ],
+     [
+      0.2949,
+      0.089
+     ],
+     [
+      0.2785,
+      0.1084
+     ],
+     [
+      0.2591,
+      0.1259
+     ],
+     [
+      0.237,
+      0.1412
+     ],
+     [
+      0.2125,
+      0.1542
+     ],
+     [
+      0.1861,
+      0.1645
+     ],
+     [
+      0.1582,
+      0.1719
+     ],
+     [
+      0.1294,
+      0.1765
+     ],
+     [
+      0.1,
+      0.178
+     ],
+     [
+      0.0706,
+      0.1765
+     ],
+     [
+      0.0418,
+      0.1719
+     ],
+     [
+      0.0139,
+      0.1645
+     ],
+     [
+      -0.0125,
+      0.1542
+     ],
+     [
+      -0.037,
+      0.1412
+     ],
+     [
+      -0.0591,
+      0.1259
+     ],
+     [
+      -0.0785,
+      0.1084
+     ],
+     [
+      -0.0949,
+      0.089
+     ],
+     [
+      -0.1079,
+      0.0681
+     ],
+     [
+      -0.1173,
+      0.0461
+     ],
+     [
+      -0.1231,
+      0.0232
+     ],
+     [
+      -0.125,
+      0
+     ],
+     [
+      -0.1231,
+      -0.0232
+     ],
+     [
+      -0.1173,
+      -0.0461
+     ],
+     [
+      -0.1079,
+      -0.0681
+     ],
+     [
+      -0.0949,
+      -0.089
+     ],
+     [
+      -0.0785,
+      -0.1084
+     ],
+     [
+      -0.0591,
+      -0.1259
+     ],
+     [
+      -0.037,
+      -0.1412
+     ],
+     [
+      -0.0125,
+      -0.1542
+     ],
+     [
+      0.0139,
+      -0.1645
+     ],
+     [
+      0.0418,
+      -0.1719
+     ],
+     [
+      0.0706,
+      -0.1765
+     ],
+     [
+      0.1,
+      -0.178
+     ],
+     [
+      0.1294,
+      -0.1765
+     ],
+     [
+      0.1582,
+      -0.1719
+     ],
+     [
+      0.1861,
+      -0.1645
+     ],
+     [
+      0.2125,
+      -0.1542
+     ],
+     [
+      0.237,
+      -0.1412
+     ],
+     [
+      0.2591,
+      -0.1259
+     ],
+     [
+      0.2785,
+      -0.1084
+     ],
+     [
+      0.2949,
+      -0.089
+     ],
+     [
+      0.3079,
+      -0.0681
+     ],
+     [
+      0.3173,
+      -0.0461
+     ],
+     [
+      0.3231,
+      -0.0232
+     ]
+    ],
+    "holes": [
+     [
+      [
+       0.26,
+       0
+      ],
+      [
+       0.2588,
+       0.0136
+      ],
+      [
+       0.2552,
+       0.0269
+      ],
+      [
+       0.2492,
+       0.0398
+      ],
+      [
+       0.241,
+       0.052
+      ],
+      [
+       0.2307,
+       0.0633
+      ],
+      [
+       0.2184,
+       0.0735
+      ],
+      [
+       0.2044,
+       0.0825
+      ],
+      [
+       0.189,
+       0.0901
+      ],
+      [
+       0.1723,
+       0.0961
+      ],
+      [
+       0.1548,
+       0.1005
+      ],
+      [
+       0.1365,
+       0.1031
+      ],
+      [
+       0.118,
+       0.104
+      ],
+      [
+       0.0995,
+       0.1031
+      ],
+      [
+       0.0812,
+       0.1005
+      ],
+      [
+       0.0637,
+       0.0961
+      ],
+      [
+       0.047,
+       0.0901
+      ],
+      [
+       0.0316,
+       0.0825
+      ],
+      [
+       0.0176,
+       0.0735
+      ],
+      [
+       0.0053,
+       0.0633
+      ],
+      [
+       -0.005,
+       0.052
+      ],
+      [
+       -0.0132,
+       0.0398
+      ],
+      [
+       -0.0192,
+       0.0269
+      ],
+      [
+       -0.0228,
+       0.0136
+      ],
+      [
+       -0.024,
+       0
+      ],
+      [
+       -0.0228,
+       -0.0136
+      ],
+      [
+       -0.0192,
+       -0.0269
+      ],
+      [
+       -0.0132,
+       -0.0398
+      ],
+      [
+       -0.005,
+       -0.052
+      ],
+      [
+       0.0053,
+       -0.0633
+      ],
+      [
+       0.0176,
+       -0.0735
+      ],
+      [
+       0.0316,
+       -0.0825
+      ],
+      [
+       0.047,
+       -0.0901
+      ],
+      [
+       0.0637,
+       -0.0961
+      ],
+      [
+       0.0812,
+       -0.1005
+      ],
+      [
+       0.0995,
+       -0.1031
+      ],
+      [
+       0.118,
+       -0.104
+      ],
+      [
+       0.1365,
+       -0.1031
+      ],
+      [
+       0.1548,
+       -0.1005
+      ],
+      [
+       0.1723,
+       -0.0961
+      ],
+      [
+       0.189,
+       -0.0901
+      ],
+      [
+       0.2044,
+       -0.0825
+      ],
+      [
+       0.2184,
+       -0.0735
+      ],
+      [
+       0.2307,
+       -0.0633
+      ],
+      [
+       0.241,
+       -0.052
+      ],
+      [
+       0.2492,
+       -0.0398
+      ],
+      [
+       0.2552,
+       -0.0269
+      ],
+      [
+       0.2588,
+       -0.0136
+      ]
+     ]
+    ],
+    "depth": 0.016,
+    "bevel": 0.004,
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "at": [
+     0,
+     0.411,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#e4e1d8"
+   },
+   "extra": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.008,
+      0.008,
+      0.2
+     ],
+     "at": [
+      -0.128,
+      0.418,
+      0
+     ],
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#e4e1d8"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.55
+   },
+   "connects": [
+    "pan-body",
+    "seat-cover"
+   ],
+   "castShadow": true,
+   "labelPoint": [
+    0.2,
+    0.008,
+    -0.13
+   ]
+  },
+  {
+   "id": "seat-cover",
+   "name": {
+    "en": "Seat cover",
+    "zh": "马桶盖"
+   },
+   "chainName": {
+    "en": "Seat cover",
+    "zh": "马桶盖"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "Closes the toilet when it is not in use.",
+    "zh": "不用的时候盖上。"
+   },
+   "detail": {
+    "en": "The cover closes over the bowl when the toilet is not in use. In the first chapters of this model it is taken off, so that the water can be seen.",
+    "zh": "不用马桶时，盖子盖在便盆上。这个模型的前几章没有画盖子，好让你看见里面的水。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      0.328,
+      0
+     ],
+     [
+      0.326,
+      0.0236
+     ],
+     [
+      0.3202,
+      0.0468
+     ],
+     [
+      0.3106,
+      0.0693
+     ],
+     [
+      0.2975,
+      0.0905
+     ],
+     [
+      0.2809,
+      0.1102
+     ],
+     [
+      0.2612,
+      0.128
+     ],
+     [
+      0.2388,
+      0.1436
+     ],
+     [
+      0.214,
+      0.1568
+     ],
+     [
+      0.1873,
+      0.1672
+     ],
+     [
+      0.159,
+      0.1748
+     ],
+     [
+      0.1298,
+      0.1795
+     ],
+     [
+      0.1,
+      0.181
+     ],
+     [
+      0.0702,
+      0.1795
+     ],
+     [
+      0.041,
+      0.1748
+     ],
+     [
+      0.0127,
+      0.1672
+     ],
+     [
+      -0.014,
+      0.1568
+     ],
+     [
+      -0.0388,
+      0.1436
+     ],
+     [
+      -0.0612,
+      0.128
+     ],
+     [
+      -0.0809,
+      0.1102
+     ],
+     [
+      -0.0975,
+      0.0905
+     ],
+     [
+      -0.1106,
+      0.0693
+     ],
+     [
+      -0.1202,
+      0.0468
+     ],
+     [
+      -0.126,
+      0.0236
+     ],
+     [
+      -0.128,
+      0
+     ],
+     [
+      -0.126,
+      -0.0236
+     ],
+     [
+      -0.1202,
+      -0.0468
+     ],
+     [
+      -0.1106,
+      -0.0693
+     ],
+     [
+      -0.0975,
+      -0.0905
+     ],
+     [
+      -0.0809,
+      -0.1102
+     ],
+     [
+      -0.0612,
+      -0.128
+     ],
+     [
+      -0.0388,
+      -0.1436
+     ],
+     [
+      -0.014,
+      -0.1568
+     ],
+     [
+      0.0127,
+      -0.1672
+     ],
+     [
+      0.041,
+      -0.1748
+     ],
+     [
+      0.0702,
+      -0.1795
+     ],
+     [
+      0.1,
+      -0.181
+     ],
+     [
+      0.1298,
+      -0.1795
+     ],
+     [
+      0.159,
+      -0.1748
+     ],
+     [
+      0.1873,
+      -0.1672
+     ],
+     [
+      0.214,
+      -0.1568
+     ],
+     [
+      0.2388,
+      -0.1436
+     ],
+     [
+      0.2612,
+      -0.128
+     ],
+     [
+      0.2809,
+      -0.1102
+     ],
+     [
+      0.2975,
+      -0.0905
+     ],
+     [
+      0.3106,
+      -0.0693
+     ],
+     [
+      0.3202,
+      -0.0468
+     ],
+     [
+      0.326,
+      -0.0236
+     ]
+    ],
+    "depth": 0.013,
+    "bevel": 0.005,
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "at": [
+     0,
+     0.4275,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#e4e1d8"
+   },
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.62
+   },
+   "connects": [
+    "seat"
+   ],
+   "castShadow": true
+  },
+  {
+   "id": "paper",
+   "name": {
+    "en": "Pieces of paper",
+    "zh": "几片白纸"
+   },
+   "chainName": {
+    "en": "Paper",
+    "zh": "几片纸"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "A few pieces of white paper, to show where the flush goes.",
+    "zh": "几片白纸，用来看清水往哪里走。"
+   },
+   "detail": {
+    "en": "The paper stands for toilet paper. It shows the moment when the water pushes something over the weir. Toilet paper is made to go down the toilet; wet wipes are not [S25].",
+    "zh": "这几片纸代表厕纸，让你看清水把东西推过坎的那一刻。厕纸可以冲走，湿纸巾不行 [S25]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.056,
+     0.0016,
+     0.047
+    ],
+    "bevel": 0.0006,
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "color": "fabric",
+    "tint": "#f4f1ea"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.05,
+      0.0016,
+      0.042
+     ],
+     "bevel": 0.0006,
+     "at": [
+      0.005,
+      0.0048,
+      -0.001
+     ],
+     "color": "fabric",
+     "tint": "#f4f1ea",
+     "rotation": [
+      6,
+      35,
+      9
+     ]
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.044,
+      0.0016,
+      0.046
+     ],
+     "bevel": 0.0006,
+     "at": [
+      -0.008,
+      -0.0046,
+      0.003
+     ],
+     "color": "fabric",
+     "tint": "#f4f1ea",
+     "rotation": [
+      -8,
+      -20,
+      -7
+     ]
+    }
+   ],
+   "connects": [
+    "bowl-water",
+    "trapway"
+   ],
+   "castShadow": false
+  },
+  {
+   "id": "outlet-connector",
+   "name": {
+    "en": "Outlet joint",
+    "zh": "出水接头"
+   },
+   "chainName": {
+    "en": "Outlet joint",
+    "zh": "出水接头"
+   },
+   "group": "pan",
+   "summary": {
+    "en": "A rubber sleeve that joins the pan to the pipe in the wall.",
+    "zh": "一段胶套，把便盆接到墙里的管子。"
+   },
+   "detail": {
+    "en": "The outlet of the pan points straight back, 190 mm above the floor. This sleeve pushes over it and fits into the pipe, so that neither water nor smells get out.",
+    "zh": "便盆的出水口朝后，中心离地 190 mm。胶套一头套住它，一头插进管子，水和气味都不会漏出来。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.0465,
+      0
+     ],
+     [
+      0.058,
+      0
+     ],
+     [
+      0.058,
+      0.012
+     ],
+     [
+      0.054,
+      0.015
+     ],
+     [
+      0.054,
+      0.05
+     ],
+     [
+      0.061,
+      0.054
+     ],
+     [
+      0.061,
+      0.075
+     ],
+     [
+      0.0535,
+      0.075
+     ],
+     [
+      0.0535,
+      0.02
+     ],
+     [
+      0.0465,
+      0.02
+     ],
+     [
+      0.0465,
+      0
+     ]
+    ],
+    "segments": 48,
+    "at": [
+     -0.322,
+     0.19,
+     0
+    ],
+    "color": "rubber",
+    "rotation": [
+     0,
+     0,
+     90
+    ]
+   },
+   "explode": {
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "dist": 0.12
+   },
+   "connects": [
+    "trapway",
+    "discharge-pipe"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    -0.038,
+    0.06,
+    -0.004
+   ]
+  },
+  {
+   "id": "discharge-pipe",
+   "name": {
+    "en": "Branch pipe",
+    "zh": "排水支管"
+   },
+   "chainName": {
+    "en": "Branch pipe",
+    "zh": "排水支管"
+   },
+   "group": "block",
+   "summary": {
+    "en": "Takes the flush from one toilet to the tall pipe.",
+    "zh": "把一只马桶冲下来的水送到立管。"
+   },
+   "detail": {
+    "en": "The branch is 100 mm wide and slopes gently, falling 1 in every 20 to 60 [S3]. It goes out through the wall above the floor, so it does not have to hang under the ceiling of the flat below.\n\nIn a flat, the resident looks after this pipe [S22].",
+    "zh": "支管直径 100 mm，微微往下斜，每 20 到 60 份长度降低 1 份 [S3]。它在地面以上穿墙出去，不必挂在楼下人家的天花板底下。\n\n屋里的支管由住户自己保养 [S22]。"
+   },
+   "primitive": {
+    "kind": "sweep",
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      -0.098,
+      -0.002,
+      0
+     ],
+     [
+      -0.148,
+      -0.007,
+      0
+     ],
+     [
+      -0.193,
+      -0.037,
+      0
+     ],
+     [
+      -0.24,
+      -0.084,
+      0
+     ]
+    ],
+    "radius": 0.0535,
+    "at": [
+     -0.372,
+     0.189,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#8f9797",
+    "hollow": 0.0035,
+    "caps": "flat",
+    "radial": 28,
+    "segments": 30
+   },
+   "explode": {
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "dist": 0.2
+   },
+   "connects": [
+    "outlet-connector",
+    "main-stack"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    -0.098,
+    0.046,
+    -0.01
+   ]
+  },
+  {
+   "id": "main-stack",
+   "name": {
+    "en": "Main stack",
+    "zh": "主立管"
+   },
+   "chainName": {
+    "en": "Main stack",
+    "zh": "主立管"
+   },
+   "group": "block",
+   "summary": {
+    "en": "The tall pipe that takes used water from flat after flat down the block.",
+    "zh": "贯通全楼的粗管，把各家用过的水送下去。"
+   },
+   "detail": {
+    "en": "The main stack is 150 mm wide [S3]. The water does not fill it. It slides down the wall in a thin layer, with air in the middle [S23].\n\nFlats from the fourth storey up are joined to it. The zigzag breaks stand for floors that are left out.",
+    "zh": "主立管直径 150 mm [S3]。水并不会把它灌满，而是贴着管壁成薄薄一层往下流，中间是空气 [S23]。\n\n4 楼以上的人家接在这根管上。锯齿断口代表省略掉的楼层。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.075,
+      -1
+     ],
+     [
+      0.08,
+      -1
+     ],
+     [
+      0.08,
+      -0.475
+     ],
+     [
+      0.075,
+      -0.475
+     ],
+     [
+      0.075,
+      -1
+     ]
+    ],
+    "segments": 36,
+    "at": [
+     -0.65,
+     0,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#8f9797"
+   },
+   "extra": [
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       -0.475
+      ],
+      [
+       0.08,
+       -0.475
+      ],
+      [
+       0.08,
+       -0.335
+      ],
+      [
+       0.075,
+       -0.335
+      ],
+      [
+       0.075,
+       -0.475
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797",
+     "arc": 276,
+     "rotation": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       -0.335
+      ],
+      [
+       0.08,
+       -0.335
+      ],
+      [
+       0.08,
+       0.05
+      ],
+      [
+       0.075,
+       0.05
+      ],
+      [
+       0.075,
+       -0.335
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       0.05
+      ],
+      [
+       0.08,
+       0.05
+      ],
+      [
+       0.08,
+       0.22
+      ],
+      [
+       0.075,
+       0.22
+      ],
+      [
+       0.075,
+       0.05
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797",
+     "arc": 276,
+     "rotation": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       0.22
+      ],
+      [
+       0.08,
+       0.22
+      ],
+      [
+       0.08,
+       1.64
+      ],
+      [
+       0.075,
+       1.64
+      ],
+      [
+       0.075,
+       0.22
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       1.64
+      ],
+      [
+       0.08,
+       1.64
+      ],
+      [
+       0.08,
+       1.8
+      ],
+      [
+       0.075,
+       1.8
+      ],
+      [
+       0.075,
+       1.64
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797",
+     "arc": 276,
+     "rotation": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       1.8
+      ],
+      [
+       0.08,
+       1.8
+      ],
+      [
+       0.08,
+       3.2
+      ],
+      [
+       0.075,
+       3.2
+      ],
+      [
+       0.075,
+       1.8
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       3.7
+      ],
+      [
+       0.08,
+       3.7
+      ],
+      [
+       0.08,
+       3.78
+      ],
+      [
+       0.075,
+       3.78
+      ],
+      [
+       0.075,
+       3.7
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       3.78
+      ],
+      [
+       0.08,
+       3.78
+      ],
+      [
+       0.08,
+       3.94
+      ],
+      [
+       0.075,
+       3.94
+      ],
+      [
+       0.075,
+       3.78
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797",
+     "arc": 276,
+     "rotation": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       3.94
+      ],
+      [
+       0.08,
+       3.94
+      ],
+      [
+       0.08,
+       4.16
+      ],
+      [
+       0.075,
+       4.16
+      ],
+      [
+       0.075,
+       3.94
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       -6.12
+      ],
+      [
+       0.08,
+       -6.12
+      ],
+      [
+       0.08,
+       -5.4
+      ],
+      [
+       0.075,
+       -5.4
+      ],
+      [
+       0.075,
+       -6.12
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       -5.4
+      ],
+      [
+       0.08,
+       -5.4
+      ],
+      [
+       0.08,
+       -5.24
+      ],
+      [
+       0.075,
+       -5.24
+      ],
+      [
+       0.075,
+       -5.4
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797",
+     "arc": 276,
+     "rotation": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.075,
+       -5.24
+      ],
+      [
+       0.08,
+       -5.24
+      ],
+      [
+       0.08,
+       -1.6
+      ],
+      [
+       0.075,
+       -1.6
+      ],
+      [
+       0.075,
+       -5.24
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0,
+       4.16
+      ],
+      [
+       0.084,
+       4.16
+      ],
+      [
+       0.084,
+       4.175
+      ],
+      [
+       0,
+       4.175
+      ]
+     ],
+     "segments": 48,
+     "at": [
+      -0.65,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797"
+    },
+    {
+     "kind": "sweep",
+     "path": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       -0.042,
+       0
+      ],
+      [
+       0,
+       -0.082,
+       0
+      ],
+      [
+       -0.0068,
+       -0.1338,
+       0
+      ],
+      [
+       -0.0268,
+       -0.182,
+       0
+      ],
+      [
+       -0.0586,
+       -0.2234,
+       0
+      ],
+      [
+       -0.1,
+       -0.2552,
+       0
+      ],
+      [
+       -0.1482,
+       -0.2752,
+       0
+      ],
+      [
+       -0.2,
+       -0.282,
+       0
+      ],
+      [
+       -0.65,
+       -0.291,
+       0
+      ],
+      [
+       -1.51,
+       -0.312,
+       0
+      ]
+     ],
+     "radius": 0.08,
+     "at": [
+      -0.65,
+      -6.118,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797",
+     "hollow": 0.005,
+     "caps": "flat",
+     "radial": 28,
+     "segments": 40
+    }
+   ],
+   "explode": {
+    "dir": [
+     -1,
+     0,
+     0
+    ],
+    "dist": 0.6
+   },
+   "connects": [
+    "discharge-pipe",
+    "cross-vent",
+    "inspection-chamber"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.02,
+    0.4,
+    -0.05
+   ]
+  },
+  {
+   "id": "secondary-stack",
+   "name": {
+    "en": "Secondary stack and vent",
+    "zh": "副立管兼通气管"
+   },
+   "chainName": {
+    "en": "Second stack",
+    "zh": "副立管"
+   },
+   "group": "block",
+   "summary": {
+    "en": "A second tall pipe: a drain for the 2nd and 3rd storeys, an air pipe above.",
+    "zh": "第二根立管：低处给 2、3 楼排水，高处走空气。"
+   },
+   "detail": {
+    "en": "This pipe is 100 mm wide. The 2nd and 3rd storeys drain into it. Above them it carries only air, up to the roof [S3].\n\nSo the used water of all the floors above does not go through the pipe of the lowest ones.",
+    "zh": "这根管直径 100 mm。2 楼和 3 楼的水排进这里；再往上，它只走空气，一直通到屋顶 [S3]。\n\n这样，上面许多层用过的水，就不经过最低这两层的管子。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.05,
+      -1
+     ],
+     [
+      0.0535,
+      -1
+     ],
+     [
+      0.0535,
+      2.1
+     ],
+     [
+      0.05,
+      2.1
+     ],
+     [
+      0.05,
+      -1
+     ]
+    ],
+    "segments": 36,
+    "at": [
+     -1.1,
+     0,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#b3b8b4"
+   },
+   "extra": [
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.05,
+       2.1
+      ],
+      [
+       0.0535,
+       2.1
+      ],
+      [
+       0.0535,
+       2.24
+      ],
+      [
+       0.05,
+       2.24
+      ],
+      [
+       0.05,
+       2.1
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -1.1,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4",
+     "arc": 242,
+     "rotation": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.05,
+       2.24
+      ],
+      [
+       0.0535,
+       2.24
+      ],
+      [
+       0.0535,
+       3.2
+      ],
+      [
+       0.05,
+       3.2
+      ],
+      [
+       0.05,
+       2.24
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -1.1,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.05,
+       3.7
+      ],
+      [
+       0.0535,
+       3.7
+      ],
+      [
+       0.0535,
+       4.24
+      ],
+      [
+       0.05,
+       4.24
+      ],
+      [
+       0.05,
+       3.7
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -1.1,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.05,
+       4.24
+      ],
+      [
+       0.0535,
+       4.24
+      ],
+      [
+       0.0535,
+       4.38
+      ],
+      [
+       0.05,
+       4.38
+      ],
+      [
+       0.05,
+       4.24
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -1.1,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4",
+     "arc": 242,
+     "rotation": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.05,
+       4.38
+      ],
+      [
+       0.0535,
+       4.38
+      ],
+      [
+       0.0535,
+       4.58
+      ],
+      [
+       0.05,
+       4.58
+      ],
+      [
+       0.05,
+       4.38
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -1.1,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.05,
+       -5.86
+      ],
+      [
+       0.0535,
+       -5.86
+      ],
+      [
+       0.0535,
+       -4.94
+      ],
+      [
+       0.05,
+       -4.94
+      ],
+      [
+       0.05,
+       -5.86
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -1.1,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.05,
+       -4.94
+      ],
+      [
+       0.0535,
+       -4.94
+      ],
+      [
+       0.0535,
+       -4.8
+      ],
+      [
+       0.05,
+       -4.8
+      ],
+      [
+       0.05,
+       -4.94
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -1.1,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4",
+     "arc": 242,
+     "rotation": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.05,
+       -4.8
+      ],
+      [
+       0.0535,
+       -4.8
+      ],
+      [
+       0.0535,
+       -1.6
+      ],
+      [
+       0.05,
+       -1.6
+      ],
+      [
+       0.05,
+       -4.8
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -1.1,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4"
+    },
+    {
+     "kind": "sweep",
+     "path": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       -0.032,
+       0
+      ],
+      [
+       0,
+       -0.062,
+       0
+      ],
+      [
+       -0.0051,
+       -0.1008,
+       0
+      ],
+      [
+       -0.0201,
+       -0.137,
+       0
+      ],
+      [
+       -0.0439,
+       -0.1681,
+       0
+      ],
+      [
+       -0.075,
+       -0.1919,
+       0
+      ],
+      [
+       -0.1112,
+       -0.2069,
+       0
+      ],
+      [
+       -0.15,
+       -0.212,
+       0
+      ],
+      [
+       -0.5,
+       -0.22,
+       0
+      ],
+      [
+       -1.06,
+       -0.234,
+       0
+      ]
+     ],
+     "radius": 0.0535,
+     "at": [
+      -1.1,
+      -5.858,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4",
+     "hollow": 0.0035,
+     "caps": "flat",
+     "radial": 28,
+     "segments": 36
+    }
+   ],
+   "explode": {
+    "dir": [
+     -1,
+     0,
+     -0.5
+    ],
+    "dist": 0.67
+   },
+   "connects": [
+    "cross-vent",
+    "roof-vent",
+    "pan-second-floor",
+    "inspection-chamber"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.01,
+    2.65,
+    -0.035
+   ]
+  },
+  {
+   "id": "cross-vent",
+   "name": {
+    "en": "Cross-vent",
+    "zh": "横向通气管"
+   },
+   "chainName": {
+    "en": "Cross-vent",
+    "zh": "横向通气管"
+   },
+   "group": "block",
+   "summary": {
+    "en": "Lets air pass between the two tall pipes.",
+    "zh": "让空气在两根立管之间流通。"
+   },
+   "detail": {
+    "en": "A cross-vent joins the two stacks every three storeys, at a slant of 45 degrees, and it is as wide as the smaller stack [S3]. Air can move to where it is needed, so the pressure stays even and the water in every bend stays in place [S4].",
+    "zh": "每隔三层，就有一根斜 45° 的横管把两根立管连起来，粗细和副立管一样 [S3]。空气可以流到需要的地方，气压保持平稳，每家弯管里的水就留得住 [S4]。"
+   },
+   "primitive": {
+    "kind": "sweep",
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      -0.163,
+      0.163,
+      0
+     ],
+     [
+      -0.35,
+      0.35,
+      0
+     ]
+    ],
+    "radius": 0.0535,
+    "at": [
+     -0.712,
+     1.782,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#b3b8b4",
+    "hollow": 0.0035,
+    "caps": "flat",
+    "radial": 28,
+    "segments": 10
+   },
+   "extra": [
+    {
+     "kind": "sweep",
+     "path": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -0.163,
+       0.163,
+       0
+      ],
+      [
+       -0.35,
+       0.35,
+       0
+      ]
+     ],
+     "radius": 0.0535,
+     "at": [
+      -0.712,
+      3.922,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4",
+     "hollow": 0.0035,
+     "caps": "flat",
+     "radial": 28,
+     "segments": 10
+    },
+    {
+     "kind": "sweep",
+     "path": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -0.163,
+       0.163,
+       0
+      ],
+      [
+       -0.35,
+       0.35,
+       0
+      ]
+     ],
+     "radius": 0.0535,
+     "at": [
+      -0.712,
+      -5.258,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4",
+     "hollow": 0.0035,
+     "caps": "flat",
+     "radial": 28,
+     "segments": 10
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     -1
+    ],
+    "dist": 0.3
+   },
+   "connects": [
+    "main-stack",
+    "secondary-stack"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    -0.163,
+    0.163,
+    -0.035
+   ]
+  },
+  {
+   "id": "roof-vent",
+   "name": {
+    "en": "Roof vent",
+    "zh": "屋顶通气口"
+   },
+   "chainName": {
+    "en": "Roof vent",
+    "zh": "屋顶通气口"
+   },
+   "group": "block",
+   "summary": {
+    "en": "The open top of the pipes, above the roof.",
+    "zh": "管道在屋顶上的开口。"
+   },
+   "detail": {
+    "en": "Air goes in and out here. It has to stay open, and it stands at the highest point of the block, so that any smell is carried off above everyone's windows [S4].",
+    "zh": "空气从这里进出，所以要一直开着。它设在楼的最高处，气味就从大家的窗户上方散走 [S4]。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.064,
+      4.57
+     ],
+     [
+      0.068,
+      4.57
+     ],
+     [
+      0.068,
+      5.6
+     ],
+     [
+      0.064,
+      5.6
+     ],
+     [
+      0.064,
+      4.57
+     ]
+    ],
+    "segments": 36,
+    "at": [
+     -1.1,
+     0,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#b3b8b4"
+   },
+   "extra": [
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.088,
+       5.6
+      ],
+      [
+       0.1,
+       5.6
+      ],
+      [
+       0.05,
+       5.72
+      ],
+      [
+       0,
+       5.73
+      ],
+      [
+       0,
+       5.715
+      ],
+      [
+       0.044,
+       5.705
+      ],
+      [
+       0.088,
+       5.6
+      ]
+     ],
+     "segments": 48,
+     "at": [
+      -1.1,
+      0,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.004,
+      0.004,
+      0.09
+     ],
+     "at": [
+      -1.0554,
+      5.63,
+      0.0459
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.004,
+      0.004,
+      0.09
+     ],
+     "at": [
+      -1.1459,
+      5.63,
+      0.0446
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.004,
+      0.004,
+      0.09
+     ],
+     "at": [
+      -1.1446,
+      5.63,
+      -0.0459
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4"
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.004,
+      0.004,
+      0.09
+     ],
+     "at": [
+      -1.0541,
+      5.63,
+      -0.0446
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.4
+   },
+   "connects": [
+    "secondary-stack"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.05,
+    5.66,
+    -0.04
+   ]
+  },
+  {
+   "id": "floor-slabs",
+   "name": {
+    "en": "Floors and walls",
+    "zh": "楼板和墙"
+   },
+   "chainName": {
+    "en": "Floors and walls",
+    "zh": "楼板和墙"
+   },
+   "group": "block",
+   "summary": {
+    "en": "The concrete floors and walls the pipes pass through.",
+    "zh": "管道穿过的混凝土楼板和墙。"
+   },
+   "detail": {
+    "en": "Each floor has holes for the stacks. The storeys here are 2.8 m high in this design. Most of the block is left out, and the zigzag edges show where.",
+    "zh": "每层楼板都留了孔让立管穿过。这项设计的层高是 2.8 m。整座楼大部分没有画，锯齿边就是省略的地方。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -1.42,
+      -1.25
+     ],
+     [
+      1.25,
+      -1.25
+     ],
+     [
+      1.25,
+      0.95
+     ],
+     [
+      -1.42,
+      0.95
+     ]
+    ],
+    "holes": [
+     [
+      [
+       -0.564,
+       0
+      ],
+      [
+       -0.5662,
+       0.0191
+      ],
+      [
+       -0.5725,
+       0.0373
+      ],
+      [
+       -0.5828,
+       0.0536
+      ],
+      [
+       -0.5964,
+       0.0672
+      ],
+      [
+       -0.6127,
+       0.0775
+      ],
+      [
+       -0.6309,
+       0.0838
+      ],
+      [
+       -0.65,
+       0.086
+      ],
+      [
+       -0.6691,
+       0.0838
+      ],
+      [
+       -0.6873,
+       0.0775
+      ],
+      [
+       -0.7036,
+       0.0672
+      ],
+      [
+       -0.7172,
+       0.0536
+      ],
+      [
+       -0.7275,
+       0.0373
+      ],
+      [
+       -0.7338,
+       0.0191
+      ],
+      [
+       -0.736,
+       0
+      ],
+      [
+       -0.7338,
+       -0.0191
+      ],
+      [
+       -0.7275,
+       -0.0373
+      ],
+      [
+       -0.7172,
+       -0.0536
+      ],
+      [
+       -0.7036,
+       -0.0672
+      ],
+      [
+       -0.6873,
+       -0.0775
+      ],
+      [
+       -0.6691,
+       -0.0838
+      ],
+      [
+       -0.65,
+       -0.086
+      ],
+      [
+       -0.6309,
+       -0.0838
+      ],
+      [
+       -0.6127,
+       -0.0775
+      ],
+      [
+       -0.5964,
+       -0.0672
+      ],
+      [
+       -0.5828,
+       -0.0536
+      ],
+      [
+       -0.5725,
+       -0.0373
+      ],
+      [
+       -0.5662,
+       -0.0191
+      ]
+     ],
+     [
+      [
+       -1.0405,
+       0
+      ],
+      [
+       -1.042,
+       0.0132
+      ],
+      [
+       -1.0464,
+       0.0258
+      ],
+      [
+       -1.0535,
+       0.0371
+      ],
+      [
+       -1.0629,
+       0.0465
+      ],
+      [
+       -1.0742,
+       0.0536
+      ],
+      [
+       -1.0868,
+       0.058
+      ],
+      [
+       -1.1,
+       0.0595
+      ],
+      [
+       -1.1132,
+       0.058
+      ],
+      [
+       -1.1258,
+       0.0536
+      ],
+      [
+       -1.1371,
+       0.0465
+      ],
+      [
+       -1.1465,
+       0.0371
+      ],
+      [
+       -1.1536,
+       0.0258
+      ],
+      [
+       -1.158,
+       0.0132
+      ],
+      [
+       -1.1595,
+       0
+      ],
+      [
+       -1.158,
+       -0.0132
+      ],
+      [
+       -1.1536,
+       -0.0258
+      ],
+      [
+       -1.1465,
+       -0.0371
+      ],
+      [
+       -1.1371,
+       -0.0465
+      ],
+      [
+       -1.1258,
+       -0.0536
+      ],
+      [
+       -1.1132,
+       -0.058
+      ],
+      [
+       -1.1,
+       -0.0595
+      ],
+      [
+       -1.0868,
+       -0.058
+      ],
+      [
+       -1.0742,
+       -0.0536
+      ],
+      [
+       -1.0629,
+       -0.0465
+      ],
+      [
+       -1.0535,
+       -0.0371
+      ],
+      [
+       -1.0464,
+       -0.0258
+      ],
+      [
+       -1.042,
+       -0.0132
+      ]
+     ],
+     [
+      [
+       0.776,
+       0
+      ],
+      [
+       0.7746,
+       0.0125
+      ],
+      [
+       0.7705,
+       0.0243
+      ],
+      [
+       0.7638,
+       0.0349
+      ],
+      [
+       0.7549,
+       0.0438
+      ],
+      [
+       0.7443,
+       0.0505
+      ],
+      [
+       0.7325,
+       0.0546
+      ],
+      [
+       0.72,
+       0.056
+      ],
+      [
+       0.7075,
+       0.0546
+      ],
+      [
+       0.6957,
+       0.0505
+      ],
+      [
+       0.6851,
+       0.0438
+      ],
+      [
+       0.6762,
+       0.0349
+      ],
+      [
+       0.6695,
+       0.0243
+      ],
+      [
+       0.6654,
+       0.0125
+      ],
+      [
+       0.664,
+       0
+      ],
+      [
+       0.6654,
+       -0.0125
+      ],
+      [
+       0.6695,
+       -0.0243
+      ],
+      [
+       0.6762,
+       -0.0349
+      ],
+      [
+       0.6851,
+       -0.0438
+      ],
+      [
+       0.6957,
+       -0.0505
+      ],
+      [
+       0.7075,
+       -0.0546
+      ],
+      [
+       0.72,
+       -0.056
+      ],
+      [
+       0.7325,
+       -0.0546
+      ],
+      [
+       0.7443,
+       -0.0505
+      ],
+      [
+       0.7549,
+       -0.0438
+      ],
+      [
+       0.7638,
+       -0.0349
+      ],
+      [
+       0.7705,
+       -0.0243
+      ],
+      [
+       0.7746,
+       -0.0125
+      ]
+     ]
+    ],
+    "depth": 0.2,
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "at": [
+     0,
+     -0.1,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#98938a"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -1.42,
+       -1.25
+      ],
+      [
+       1.25,
+       -1.25
+      ],
+      [
+       1.25,
+       0.95
+      ],
+      [
+       -1.42,
+       0.95
+      ]
+     ],
+     "holes": [
+      [
+       [
+        -0.564,
+        0
+       ],
+       [
+        -0.5662,
+        0.0191
+       ],
+       [
+        -0.5725,
+        0.0373
+       ],
+       [
+        -0.5828,
+        0.0536
+       ],
+       [
+        -0.5964,
+        0.0672
+       ],
+       [
+        -0.6127,
+        0.0775
+       ],
+       [
+        -0.6309,
+        0.0838
+       ],
+       [
+        -0.65,
+        0.086
+       ],
+       [
+        -0.6691,
+        0.0838
+       ],
+       [
+        -0.6873,
+        0.0775
+       ],
+       [
+        -0.7036,
+        0.0672
+       ],
+       [
+        -0.7172,
+        0.0536
+       ],
+       [
+        -0.7275,
+        0.0373
+       ],
+       [
+        -0.7338,
+        0.0191
+       ],
+       [
+        -0.736,
+        0
+       ],
+       [
+        -0.7338,
+        -0.0191
+       ],
+       [
+        -0.7275,
+        -0.0373
+       ],
+       [
+        -0.7172,
+        -0.0536
+       ],
+       [
+        -0.7036,
+        -0.0672
+       ],
+       [
+        -0.6873,
+        -0.0775
+       ],
+       [
+        -0.6691,
+        -0.0838
+       ],
+       [
+        -0.65,
+        -0.086
+       ],
+       [
+        -0.6309,
+        -0.0838
+       ],
+       [
+        -0.6127,
+        -0.0775
+       ],
+       [
+        -0.5964,
+        -0.0672
+       ],
+       [
+        -0.5828,
+        -0.0536
+       ],
+       [
+        -0.5725,
+        -0.0373
+       ],
+       [
+        -0.5662,
+        -0.0191
+       ]
+      ],
+      [
+       [
+        -1.0405,
+        0
+       ],
+       [
+        -1.042,
+        0.0132
+       ],
+       [
+        -1.0464,
+        0.0258
+       ],
+       [
+        -1.0535,
+        0.0371
+       ],
+       [
+        -1.0629,
+        0.0465
+       ],
+       [
+        -1.0742,
+        0.0536
+       ],
+       [
+        -1.0868,
+        0.058
+       ],
+       [
+        -1.1,
+        0.0595
+       ],
+       [
+        -1.1132,
+        0.058
+       ],
+       [
+        -1.1258,
+        0.0536
+       ],
+       [
+        -1.1371,
+        0.0465
+       ],
+       [
+        -1.1465,
+        0.0371
+       ],
+       [
+        -1.1536,
+        0.0258
+       ],
+       [
+        -1.158,
+        0.0132
+       ],
+       [
+        -1.1595,
+        0
+       ],
+       [
+        -1.158,
+        -0.0132
+       ],
+       [
+        -1.1536,
+        -0.0258
+       ],
+       [
+        -1.1465,
+        -0.0371
+       ],
+       [
+        -1.1371,
+        -0.0465
+       ],
+       [
+        -1.1258,
+        -0.0536
+       ],
+       [
+        -1.1132,
+        -0.058
+       ],
+       [
+        -1.1,
+        -0.0595
+       ],
+       [
+        -1.0868,
+        -0.058
+       ],
+       [
+        -1.0742,
+        -0.0536
+       ],
+       [
+        -1.0629,
+        -0.0465
+       ],
+       [
+        -1.0535,
+        -0.0371
+       ],
+       [
+        -1.0464,
+        -0.0258
+       ],
+       [
+        -1.042,
+        -0.0132
+       ]
+      ]
+     ],
+     "depth": 0.2,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      2.7,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -1.42,
+       -1.25
+      ],
+      [
+       1.25,
+       -1.25
+      ],
+      [
+       1.25,
+       0.95
+      ],
+      [
+       -1.42,
+       0.95
+      ]
+     ],
+     "holes": [
+      [
+       [
+        -0.564,
+        0
+       ],
+       [
+        -0.5662,
+        0.0191
+       ],
+       [
+        -0.5725,
+        0.0373
+       ],
+       [
+        -0.5828,
+        0.0536
+       ],
+       [
+        -0.5964,
+        0.0672
+       ],
+       [
+        -0.6127,
+        0.0775
+       ],
+       [
+        -0.6309,
+        0.0838
+       ],
+       [
+        -0.65,
+        0.086
+       ],
+       [
+        -0.6691,
+        0.0838
+       ],
+       [
+        -0.6873,
+        0.0775
+       ],
+       [
+        -0.7036,
+        0.0672
+       ],
+       [
+        -0.7172,
+        0.0536
+       ],
+       [
+        -0.7275,
+        0.0373
+       ],
+       [
+        -0.7338,
+        0.0191
+       ],
+       [
+        -0.736,
+        0
+       ],
+       [
+        -0.7338,
+        -0.0191
+       ],
+       [
+        -0.7275,
+        -0.0373
+       ],
+       [
+        -0.7172,
+        -0.0536
+       ],
+       [
+        -0.7036,
+        -0.0672
+       ],
+       [
+        -0.6873,
+        -0.0775
+       ],
+       [
+        -0.6691,
+        -0.0838
+       ],
+       [
+        -0.65,
+        -0.086
+       ],
+       [
+        -0.6309,
+        -0.0838
+       ],
+       [
+        -0.6127,
+        -0.0775
+       ],
+       [
+        -0.5964,
+        -0.0672
+       ],
+       [
+        -0.5828,
+        -0.0536
+       ],
+       [
+        -0.5725,
+        -0.0373
+       ],
+       [
+        -0.5662,
+        -0.0191
+       ]
+      ],
+      [
+       [
+        -1.0405,
+        0
+       ],
+       [
+        -1.042,
+        0.0132
+       ],
+       [
+        -1.0464,
+        0.0258
+       ],
+       [
+        -1.0535,
+        0.0371
+       ],
+       [
+        -1.0629,
+        0.0465
+       ],
+       [
+        -1.0742,
+        0.0536
+       ],
+       [
+        -1.0868,
+        0.058
+       ],
+       [
+        -1.1,
+        0.0595
+       ],
+       [
+        -1.1132,
+        0.058
+       ],
+       [
+        -1.1258,
+        0.0536
+       ],
+       [
+        -1.1371,
+        0.0465
+       ],
+       [
+        -1.1465,
+        0.0371
+       ],
+       [
+        -1.1536,
+        0.0258
+       ],
+       [
+        -1.158,
+        0.0132
+       ],
+       [
+        -1.1595,
+        0
+       ],
+       [
+        -1.158,
+        -0.0132
+       ],
+       [
+        -1.1536,
+        -0.0258
+       ],
+       [
+        -1.1465,
+        -0.0371
+       ],
+       [
+        -1.1371,
+        -0.0465
+       ],
+       [
+        -1.1258,
+        -0.0536
+       ],
+       [
+        -1.1132,
+        -0.058
+       ],
+       [
+        -1.1,
+        -0.0595
+       ],
+       [
+        -1.0868,
+        -0.058
+       ],
+       [
+        -1.0742,
+        -0.0536
+       ],
+       [
+        -1.0629,
+        -0.0465
+       ],
+       [
+        -1.0535,
+        -0.0371
+       ],
+       [
+        -1.0464,
+        -0.0258
+       ],
+       [
+        -1.042,
+        -0.0132
+       ]
+      ]
+     ],
+     "depth": 0.2,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      -2.9,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -1.6,
+       -1.35
+      ],
+      [
+       1.4,
+       -1.35
+      ],
+      [
+       1.4,
+       1
+      ],
+      [
+       -1.6,
+       1
+      ]
+     ],
+     "holes": [
+      [
+       [
+        -1.026,
+        0
+       ],
+       [
+        -1.0279,
+        0.0165
+       ],
+       [
+        -1.0333,
+        0.0321
+       ],
+       [
+        -1.0421,
+        0.0461
+       ],
+       [
+        -1.0539,
+        0.0579
+       ],
+       [
+        -1.0679,
+        0.0667
+       ],
+       [
+        -1.0835,
+        0.0721
+       ],
+       [
+        -1.1,
+        0.074
+       ],
+       [
+        -1.1165,
+        0.0721
+       ],
+       [
+        -1.1321,
+        0.0667
+       ],
+       [
+        -1.1461,
+        0.0579
+       ],
+       [
+        -1.1579,
+        0.0461
+       ],
+       [
+        -1.1667,
+        0.0321
+       ],
+       [
+        -1.1721,
+        0.0165
+       ],
+       [
+        -1.174,
+        0
+       ],
+       [
+        -1.1721,
+        -0.0165
+       ],
+       [
+        -1.1667,
+        -0.0321
+       ],
+       [
+        -1.1579,
+        -0.0461
+       ],
+       [
+        -1.1461,
+        -0.0579
+       ],
+       [
+        -1.1321,
+        -0.0667
+       ],
+       [
+        -1.1165,
+        -0.0721
+       ],
+       [
+        -1.1,
+        -0.074
+       ],
+       [
+        -1.0835,
+        -0.0721
+       ],
+       [
+        -1.0679,
+        -0.0667
+       ],
+       [
+        -1.0539,
+        -0.0579
+       ],
+       [
+        -1.0421,
+        -0.0461
+       ],
+       [
+        -1.0333,
+        -0.0321
+       ],
+       [
+        -1.0279,
+        -0.0165
+       ]
+      ]
+     ],
+     "depth": 0.2,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      4.5,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.95,
+       0.004
+      ],
+      [
+       1.25,
+       0.004
+      ],
+      [
+       1.25,
+       2.596
+      ],
+      [
+       -0.95,
+       2.596
+      ]
+     ],
+     "holes": [
+      [
+       [
+        0.058,
+        0.19
+       ],
+       [
+        0.056545818906545774,
+        0.20290621416946625
+       ],
+       [
+        0.05225619433834031,
+        0.21516525686881838
+       ],
+       [
+        0.04534622598314573,
+        0.22616240850780656
+       ],
+       [
+        0.03616240850780655,
+        0.23534622598314572
+       ],
+       [
+        0.025165256868818375,
+        0.2422561943383403
+       ],
+       [
+        0.012906214169466239,
+        0.24654581890654578
+       ],
+       [
+        3.551475717527324e-18,
+        0.248
+       ],
+       [
+        -0.012906214169466232,
+        0.24654581890654578
+       ],
+       [
+        -0.02516525686881837,
+        0.2422561943383403
+       ],
+       [
+        -0.03616240850780655,
+        0.23534622598314575
+       ],
+       [
+        -0.045346225983145715,
+        0.22616240850780656
+       ],
+       [
+        -0.052256194338340306,
+        0.21516525686881838
+       ],
+       [
+        -0.05654581890654578,
+        0.20290621416946622
+       ],
+       [
+        -0.058,
+        0.19
+       ],
+       [
+        -0.05654581890654578,
+        0.1770937858305338
+       ],
+       [
+        -0.05225619433834031,
+        0.16483474313118163
+       ],
+       [
+        -0.045346225983145715,
+        0.15383759149219345
+       ],
+       [
+        -0.036162408507806554,
+        0.14465377401685428
+       ],
+       [
+        -0.025165256868818382,
+        0.1377438056616597
+       ],
+       [
+        -0.012906214169466248,
+        0.13345418109345422
+       ],
+       [
+        -1.0654427152581972e-17,
+        0.132
+       ],
+       [
+        0.012906214169466175,
+        0.13345418109345422
+       ],
+       [
+        0.02516525686881836,
+        0.13774380566165967
+       ],
+       [
+        0.03616240850780654,
+        0.14465377401685425
+       ],
+       [
+        0.04534622598314572,
+        0.15383759149219345
+       ],
+       [
+        0.05225619433834033,
+        0.16483474313118165
+       ],
+       [
+        0.05654581890654577,
+        0.17709378583053376
+       ]
+      ]
+     ],
+     "depth": 0.1,
+     "rotation": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      -0.42,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.95,
+       -2.796
+      ],
+      [
+       1.25,
+       -2.796
+      ],
+      [
+       1.25,
+       -1.62
+      ],
+      [
+       -0.95,
+       -1.62
+      ]
+     ],
+     "holes": [
+      [
+       [
+        0.508,
+        -2.61
+       ],
+       [
+        0.5065458189065458,
+        -2.5970937858305336
+       ],
+       [
+        0.5022561943383403,
+        -2.5848347431311813
+       ],
+       [
+        0.49534622598314576,
+        -2.573837591492193
+       ],
+       [
+        0.48616240850780656,
+        -2.564653774016854
+       ],
+       [
+        0.4751652568688184,
+        -2.5577438056616595
+       ],
+       [
+        0.46290621416946626,
+        -2.553454181093454
+       ],
+       [
+        0.45,
+        -2.552
+       ],
+       [
+        0.43709378583053377,
+        -2.553454181093454
+       ],
+       [
+        0.42483474313118164,
+        -2.5577438056616595
+       ],
+       [
+        0.41383759149219346,
+        -2.564653774016854
+       ],
+       [
+        0.4046537740168543,
+        -2.573837591492193
+       ],
+       [
+        0.3977438056616597,
+        -2.5848347431311813
+       ],
+       [
+        0.3934541810934542,
+        -2.5970937858305336
+       ],
+       [
+        0.392,
+        -2.61
+       ],
+       [
+        0.3934541810934542,
+        -2.622906214169466
+       ],
+       [
+        0.3977438056616597,
+        -2.6351652568688184
+       ],
+       [
+        0.4046537740168543,
+        -2.6461624085078066
+       ],
+       [
+        0.41383759149219346,
+        -2.6553462259831457
+       ],
+       [
+        0.42483474313118164,
+        -2.6622561943383403
+       ],
+       [
+        0.43709378583053377,
+        -2.666545818906546
+       ],
+       [
+        0.45,
+        -2.6679999999999997
+       ],
+       [
+        0.4629062141694662,
+        -2.666545818906546
+       ],
+       [
+        0.4751652568688184,
+        -2.6622561943383403
+       ],
+       [
+        0.48616240850780656,
+        -2.6553462259831457
+       ],
+       [
+        0.4953462259831457,
+        -2.6461624085078066
+       ],
+       [
+        0.5022561943383403,
+        -2.6351652568688184
+       ],
+       [
+        0.5065458189065458,
+        -2.622906214169466
+       ]
+      ]
+     ],
+     "depth": 0.1,
+     "rotation": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      -0.42,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -1.42,
+       -1
+      ],
+      [
+       -1.153,
+       -0.93
+      ],
+      [
+       -0.886,
+       -1
+      ],
+      [
+       -0.619,
+       -0.93
+      ],
+      [
+       -0.352,
+       -1
+      ],
+      [
+       -0.085,
+       -0.93
+      ],
+      [
+       0.182,
+       -1
+      ],
+      [
+       0.449,
+       -0.93
+      ],
+      [
+       0.716,
+       -1
+      ],
+      [
+       0.983,
+       -0.93
+      ],
+      [
+       1.25,
+       -1
+      ],
+      [
+       1.25,
+       3.2
+      ],
+      [
+       0.983,
+       3.27
+      ],
+      [
+       0.716,
+       3.2
+      ],
+      [
+       0.449,
+       3.27
+      ],
+      [
+       0.182,
+       3.2
+      ],
+      [
+       -0.085,
+       3.27
+      ],
+      [
+       -0.352,
+       3.2
+      ],
+      [
+       -0.619,
+       3.27
+      ],
+      [
+       -0.886,
+       3.2
+      ],
+      [
+       -1.153,
+       3.27
+      ],
+      [
+       -1.42,
+       3.2
+      ]
+     ],
+     "depth": 0.1,
+     "at": [
+      0,
+      0,
+      -1.32
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -1.42,
+       -5.6
+      ],
+      [
+       1.25,
+       -5.6
+      ],
+      [
+       1.25,
+       -1.6
+      ],
+      [
+       0.983,
+       -1.53
+      ],
+      [
+       0.716,
+       -1.6
+      ],
+      [
+       0.449,
+       -1.53
+      ],
+      [
+       0.182,
+       -1.6
+      ],
+      [
+       -0.085,
+       -1.53
+      ],
+      [
+       -0.352,
+       -1.6
+      ],
+      [
+       -0.619,
+       -1.53
+      ],
+      [
+       -0.886,
+       -1.6
+      ],
+      [
+       -1.153,
+       -1.53
+      ],
+      [
+       -1.42,
+       -1.6
+      ]
+     ],
+     "depth": 0.1,
+     "at": [
+      0,
+      0,
+      -1.32
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -1.42,
+       3.7
+      ],
+      [
+       -1.153,
+       3.77
+      ],
+      [
+       -0.886,
+       3.7
+      ],
+      [
+       -0.619,
+       3.77
+      ],
+      [
+       -0.352,
+       3.7
+      ],
+      [
+       -0.085,
+       3.77
+      ],
+      [
+       0.182,
+       3.7
+      ],
+      [
+       0.449,
+       3.77
+      ],
+      [
+       0.716,
+       3.7
+      ],
+      [
+       0.983,
+       3.77
+      ],
+      [
+       1.25,
+       3.7
+      ],
+      [
+       1.25,
+       4.4
+      ],
+      [
+       -1.42,
+       4.4
+      ]
+     ],
+     "depth": 0.1,
+     "at": [
+      0,
+      0,
+      -1.32
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    }
+   ],
+   "connects": [
+    "main-stack",
+    "secondary-stack"
+   ],
+   "shell": true,
+   "castShadow": true,
+   "labelPoint": [
+    0.95,
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "id": "floor-trap",
+   "name": {
+    "en": "Floor trap",
+    "zh": "地漏"
+   },
+   "chainName": {
+    "en": "Floor trap",
+    "zh": "地漏"
+   },
+   "group": "block",
+   "summary": {
+    "en": "Drains the bathroom floor, with its own small bend of water.",
+    "zh": "排走厕所地面的水，下面也有一小段存水的弯管。"
+   },
+   "detail": {
+    "en": "Water on the floor runs through the grating and round a bend like the one in the toilet. The seal in the bend has to be at least 50 mm deep [S3]; here it is 60 mm [S1].\n\nIf no water goes in for a long time, the seal can dry up. A little water poured in fills it again [S26].",
+    "zh": "地上的水从格栅流下去，再绕过一段弯管，和马桶里的道理一样。规定这里的水封至少深 50 mm [S3]，这个模型是 60 mm [S1]。\n\n很久没有水流进去，水封会干掉，倒一点水就补满了 [S26]。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.041,
+      -0.02
+     ],
+     [
+      0.062,
+      -0.02
+     ],
+     [
+      0.062,
+      0.003
+     ],
+     [
+      0.052,
+      0.003
+     ],
+     [
+      0.052,
+      -0.012
+     ],
+     [
+      0.041,
+      -0.012
+     ],
+     [
+      0.041,
+      -0.02
+     ]
+    ],
+    "segments": 48,
+    "at": [
+     0.72,
+     0,
+     0
+    ],
+    "color": "stainless"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.008,
+      0.01,
+      0.0592
+     ],
+     "bevel": 0.001,
+     "at": [
+      0.6813,
+      -0.004,
+      0
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.008,
+      0.01,
+      0.0886
+     ],
+     "bevel": 0.001,
+     "at": [
+      0.6968,
+      -0.004,
+      0
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.008,
+      0.01,
+      0.1013
+     ],
+     "bevel": 0.001,
+     "at": [
+      0.7122,
+      -0.004,
+      0
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.008,
+      0.01,
+      0.1013
+     ],
+     "bevel": 0.001,
+     "at": [
+      0.7278,
+      -0.004,
+      0
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.008,
+      0.01,
+      0.0886
+     ],
+     "bevel": 0.001,
+     "at": [
+      0.7433,
+      -0.004,
+      0
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.008,
+      0.01,
+      0.0592
+     ],
+     "bevel": 0.001,
+     "at": [
+      0.7587,
+      -0.004,
+      0
+     ],
+     "color": "stainless"
+    },
+    {
+     "kind": "sweep",
+     "path": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       -0.088,
+       0
+      ],
+      [
+       0,
+       -0.228,
+       0
+      ],
+      [
+       0,
+       -0.368,
+       0
+      ],
+      [
+       -0.0029,
+       -0.3865,
+       0
+      ],
+      [
+       -0.0115,
+       -0.4033,
+       0
+      ],
+      [
+       -0.0247,
+       -0.4165,
+       0
+      ],
+      [
+       -0.0415,
+       -0.4251,
+       0
+      ],
+      [
+       -0.06,
+       -0.428,
+       0
+      ],
+      [
+       -0.0785,
+       -0.4251,
+       0
+      ],
+      [
+       -0.0953,
+       -0.4165,
+       0
+      ],
+      [
+       -0.1085,
+       -0.4033,
+       0
+      ],
+      [
+       -0.1171,
+       -0.3865,
+       0
+      ],
+      [
+       -0.12,
+       -0.368,
+       0
+      ],
+      [
+       -0.12,
+       -0.348,
+       0
+      ],
+      [
+       -0.1229,
+       -0.3295,
+       0
+      ],
+      [
+       -0.1315,
+       -0.3127,
+       0
+      ],
+      [
+       -0.1447,
+       -0.2995,
+       0
+      ],
+      [
+       -0.1615,
+       -0.2909,
+       0
+      ],
+      [
+       -0.18,
+       -0.288,
+       0
+      ],
+      [
+       -0.42,
+       -0.303,
+       0
+      ],
+      [
+       -1.02,
+       -0.328,
+       0
+      ],
+      [
+       -1.18,
+       -0.334,
+       0
+      ],
+      [
+       -1.28,
+       -0.368,
+       0
+      ],
+      [
+       -1.332,
+       -0.42,
+       0
+      ]
+     ],
+     "radius": 0.0435,
+     "at": [
+      0.72,
+      -0.012,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797",
+     "hollow": 0.0035,
+     "caps": "flat",
+     "radial": 20,
+     "segments": 90
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       0.5604,
+       -0.38
+      ],
+      [
+       0.5616,
+       -0.3956
+      ],
+      [
+       0.5653,
+       -0.4108
+      ],
+      [
+       0.5713,
+       -0.4252
+      ],
+      [
+       0.5794,
+       -0.4385
+      ],
+      [
+       0.5896,
+       -0.4504
+      ],
+      [
+       0.6015,
+       -0.4606
+      ],
+      [
+       0.6148,
+       -0.4687
+      ],
+      [
+       0.6292,
+       -0.4747
+      ],
+      [
+       0.6444,
+       -0.4784
+      ],
+      [
+       0.66,
+       -0.4796
+      ],
+      [
+       0.6756,
+       -0.4784
+      ],
+      [
+       0.6908,
+       -0.4747
+      ],
+      [
+       0.7052,
+       -0.4687
+      ],
+      [
+       0.7185,
+       -0.4606
+      ],
+      [
+       0.7304,
+       -0.4504
+      ],
+      [
+       0.7406,
+       -0.4385
+      ],
+      [
+       0.7487,
+       -0.4252
+      ],
+      [
+       0.7547,
+       -0.4108
+      ],
+      [
+       0.7584,
+       -0.3956
+      ],
+      [
+       0.7596,
+       -0.38
+      ],
+      [
+       0.7596,
+       -0.34
+      ],
+      [
+       0.6804,
+       -0.34
+      ],
+      [
+       0.6804,
+       -0.38
+      ],
+      [
+       0.6794,
+       -0.3863
+      ],
+      [
+       0.6765,
+       -0.392
+      ],
+      [
+       0.672,
+       -0.3965
+      ],
+      [
+       0.6663,
+       -0.3994
+      ],
+      [
+       0.66,
+       -0.4004
+      ],
+      [
+       0.6537,
+       -0.3994
+      ],
+      [
+       0.648,
+       -0.3965
+      ],
+      [
+       0.6435,
+       -0.392
+      ],
+      [
+       0.6406,
+       -0.3863
+      ],
+      [
+       0.6396,
+       -0.38
+      ],
+      [
+       0.6396,
+       -0.34
+      ],
+      [
+       0.5604,
+       -0.34
+      ]
+     ],
+     "depth": 0.006,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "color": "membrane",
+     "tint": "#41626c"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     1,
+     0
+    ],
+    "dist": 0.15
+   },
+   "connects": [
+    "main-stack"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    -0.06,
+    -0.46,
+    -0.003
+   ]
+  },
+  {
+   "id": "pan-second-floor",
+   "name": {
+    "en": "Toilet on the 2nd storey",
+    "zh": "2 楼的马桶"
+   },
+   "chainName": {
+    "en": "2nd-storey toilet",
+    "zh": "2 楼的马桶"
+   },
+   "group": "block",
+   "summary": {
+    "en": "A toilet near the ground, joined to the second stack.",
+    "zh": "靠近地面的马桶，接在副立管上。"
+   },
+   "detail": {
+    "en": "The rules join the 2nd and 3rd storeys to the secondary stack, not to the main one [S3]. This toilet is drawn in a simple shape.",
+    "zh": "按规定，2 楼和 3 楼接在副立管上，不接主立管 [S3]。这只马桶只画了简单的外形。"
+   },
+   "primitive": {
+    "kind": "sweep",
+    "path": [
+     [
+      0.03,
+      0,
+      0
+     ],
+     [
+      0.033,
+      0.13,
+      0
+     ],
+     [
+      0.063,
+      0.28,
+      0
+     ],
+     [
+      0.09,
+      0.4,
+      0
+     ]
+    ],
+    "radius": [
+     0.148,
+     0.141,
+     0.193,
+     0.245
+    ],
+    "up": [
+     0,
+     0,
+     1
+    ],
+    "section": {
+     "flat": 0.735
+    },
+    "level": true,
+    "caps": "flat",
+    "radial": 32,
+    "segments": 14,
+    "at": [
+     0,
+     -2.8,
+     -0.45
+    ],
+    "color": "enamel",
+    "tint": "#dedbd2"
+   },
+   "extra": [
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.28,
+      0.39,
+      0.16
+     ],
+     "bevel": 0.01,
+     "at": [
+      -0.19,
+      -2.605,
+      -0.45
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.16,
+      0.38,
+      0.316
+     ],
+     "bevel": 0.01,
+     "at": [
+      -0.25,
+      -2.21,
+      -0.45
+     ],
+     "color": "enamel",
+     "tint": "#dedbd2"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       0.328,
+       -0.45
+      ],
+      [
+       0.326,
+       -0.4264
+      ],
+      [
+       0.3202,
+       -0.4032
+      ],
+      [
+       0.3106,
+       -0.3807
+      ],
+      [
+       0.2975,
+       -0.3595
+      ],
+      [
+       0.2809,
+       -0.3398
+      ],
+      [
+       0.2612,
+       -0.322
+      ],
+      [
+       0.2388,
+       -0.3064
+      ],
+      [
+       0.214,
+       -0.2932
+      ],
+      [
+       0.1873,
+       -0.2828
+      ],
+      [
+       0.159,
+       -0.2752
+      ],
+      [
+       0.1298,
+       -0.2705
+      ],
+      [
+       0.1,
+       -0.269
+      ],
+      [
+       0.0702,
+       -0.2705
+      ],
+      [
+       0.041,
+       -0.2752
+      ],
+      [
+       0.0127,
+       -0.2828
+      ],
+      [
+       -0.014,
+       -0.2932
+      ],
+      [
+       -0.0388,
+       -0.3064
+      ],
+      [
+       -0.0612,
+       -0.322
+      ],
+      [
+       -0.0809,
+       -0.3398
+      ],
+      [
+       -0.0975,
+       -0.3595
+      ],
+      [
+       -0.1106,
+       -0.3807
+      ],
+      [
+       -0.1202,
+       -0.4032
+      ],
+      [
+       -0.126,
+       -0.4264
+      ],
+      [
+       -0.128,
+       -0.45
+      ],
+      [
+       -0.126,
+       -0.4736
+      ],
+      [
+       -0.1202,
+       -0.4968
+      ],
+      [
+       -0.1106,
+       -0.5193
+      ],
+      [
+       -0.0975,
+       -0.5405
+      ],
+      [
+       -0.0809,
+       -0.5602
+      ],
+      [
+       -0.0612,
+       -0.578
+      ],
+      [
+       -0.0388,
+       -0.5936
+      ],
+      [
+       -0.014,
+       -0.6068
+      ],
+      [
+       0.0127,
+       -0.6172
+      ],
+      [
+       0.041,
+       -0.6248
+      ],
+      [
+       0.0702,
+       -0.6295
+      ],
+      [
+       0.1,
+       -0.631
+      ],
+      [
+       0.1298,
+       -0.6295
+      ],
+      [
+       0.159,
+       -0.6248
+      ],
+      [
+       0.1873,
+       -0.6172
+      ],
+      [
+       0.214,
+       -0.6068
+      ],
+      [
+       0.2388,
+       -0.5936
+      ],
+      [
+       0.2612,
+       -0.578
+      ],
+      [
+       0.2809,
+       -0.5602
+      ],
+      [
+       0.2975,
+       -0.5405
+      ],
+      [
+       0.3106,
+       -0.5193
+      ],
+      [
+       0.3202,
+       -0.4968
+      ],
+      [
+       0.326,
+       -0.4736
+      ]
+     ],
+     "depth": 0.034,
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      -2.383,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#e4e1d8"
+    },
+    {
+     "kind": "sweep",
+     "path": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -0.37,
+       -0.01,
+       0
+      ],
+      [
+       -0.62,
+       -0.018,
+       0.04
+      ],
+      [
+       -0.74,
+       -0.05,
+       0.27
+      ],
+      [
+       -0.77,
+       -0.09,
+       0.41
+      ]
+     ],
+     "radius": 0.0535,
+     "at": [
+      -0.33,
+      -2.61,
+      -0.45
+     ],
+     "color": "plastic",
+     "tint": "#b3b8b4",
+     "hollow": 0.0035,
+     "caps": "flat",
+     "radial": 20,
+     "segments": 36
+    }
+   ],
+   "connects": [
+    "secondary-stack"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.09,
+    0.434,
+    0
+   ]
+  },
+  {
+   "id": "inspection-chamber",
+   "name": {
+    "en": "Inspection chamber",
+    "zh": "检查井"
+   },
+   "chainName": {
+    "en": "Inspection chamber",
+    "zh": "检查井"
+   },
+   "group": "underground",
+   "summary": {
+    "en": "A small underground room where the pipes meet, with a cover at ground level.",
+    "zh": "地下的小井，管子在这里汇合，上面有盖。"
+   },
+   "detail": {
+    "en": "Chambers are built where pipes meet, turn or change size [S3]. Workers lift the cover to look at the pipes and check that the water is flowing. The floor has a half-round channel for the water. This one is 1.0 m deep [S1].",
+    "zh": "管子汇合、转弯或变粗细的地方，都要建检查井 [S3]。工人掀开井盖，就能查看管子，看水流得顺不顺。井底有一条半圆的水槽。这一个深 1.0 m [S1]。"
+   },
+   "primitive": {
+    "kind": "bevelBox",
+    "size": [
+     0.8,
+     0.1,
+     0.96
+    ],
+    "bevel": 0.008,
+    "at": [
+     -2.5,
+     -6.65,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#98938a"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.4,
+       -6.6
+      ],
+      [
+       0.4,
+       -6.6
+      ],
+      [
+       0.4,
+       -5.64
+      ],
+      [
+       -0.4,
+       -5.64
+      ]
+     ],
+     "holes": [
+      [
+       [
+        0.082,
+        -6.43
+       ],
+       [
+        0.07994408879890955,
+        -6.411753283415582
+       ],
+       [
+        0.07387944716799838,
+        -6.39442153339236
+       ],
+       [
+        0.06411018156237845,
+        -6.378873836247584
+       ],
+       [
+        0.05112616375241616,
+        -6.365889818437621
+       ],
+       [
+        0.035578466607639775,
+        -6.356120552832001
+       ],
+       [
+        0.018246716584417785,
+        -6.35005591120109
+       ],
+       [
+        5.0210518765041486e-18,
+        -6.348
+       ],
+       [
+        -0.018246716584417778,
+        -6.35005591120109
+       ],
+       [
+        -0.03557846660763976,
+        -6.356120552832001
+       ],
+       [
+        -0.051126163752416146,
+        -6.365889818437621
+       ],
+       [
+        -0.06411018156237842,
+        -6.378873836247584
+       ],
+       [
+        -0.07387944716799837,
+        -6.39442153339236
+       ],
+       [
+        -0.07994408879890955,
+        -6.411753283415582
+       ],
+       [
+        -0.082,
+        -6.43
+       ],
+       [
+        -0.07994408879890955,
+        -6.448246716584418
+       ],
+       [
+        -0.07387944716799838,
+        -6.4655784666076395
+       ],
+       [
+        -0.06411018156237842,
+        -6.481126163752416
+       ],
+       [
+        -0.051126163752416166,
+        -6.4941101815623785
+       ],
+       [
+        -0.03557846660763978,
+        -6.503879447167998
+       ],
+       [
+        -0.0182467165844178,
+        -6.5099440887989095
+       ],
+       [
+        -1.5063155629512445e-17,
+        -6.512
+       ],
+       [
+        0.018246716584417694,
+        -6.5099440887989095
+       ],
+       [
+        0.035578466607639754,
+        -6.503879447167998
+       ],
+       [
+        0.05112616375241614,
+        -6.4941101815623785
+       ],
+       [
+        0.06411018156237844,
+        -6.481126163752416
+       ],
+       [
+        0.0738794471679984,
+        -6.4655784666076395
+       ],
+       [
+        0.07994408879890953,
+        -6.448246716584418
+       ]
+      ],
+      [
+       [
+        0.056,
+        -6.092
+       ],
+       [
+        0.054595963082182127,
+        -6.079538827698446
+       ],
+       [
+        0.050454256602535476,
+        -6.067702510609417
+       ],
+       [
+        0.043782563018209666,
+        -6.057084571095911
+       ],
+       [
+        0.03491542890408908,
+        -6.04821743698179
+       ],
+       [
+        0.02429748939058326,
+        -6.041545743397464
+       ],
+       [
+        0.01246117230155361,
+        -6.037404036917818
+       ],
+       [
+        3.429011037612589e-18,
+        -6.036
+       ],
+       [
+        -0.012461172301553603,
+        -6.037404036917818
+       ],
+       [
+        -0.024297489390583252,
+        -6.041545743397464
+       ],
+       [
+        -0.03491542890408907,
+        -6.04821743698179
+       ],
+       [
+        -0.04378256301820965,
+        -6.057084571095911
+       ],
+       [
+        -0.05045425660253547,
+        -6.067702510609417
+       ],
+       [
+        -0.05459596308218213,
+        -6.079538827698446
+       ],
+       [
+        -0.056,
+        -6.092
+       ],
+       [
+        -0.05459596308218213,
+        -6.104461172301553
+       ],
+       [
+        -0.050454256602535476,
+        -6.116297489390583
+       ],
+       [
+        -0.04378256301820966,
+        -6.126915428904089
+       ],
+       [
+        -0.03491542890408909,
+        -6.13578256301821
+       ],
+       [
+        -0.024297489390583266,
+        -6.1424542566025355
+       ],
+       [
+        -0.012461172301553617,
+        -6.146595963082182
+       ],
+       [
+        -1.0287033112837766e-17,
+        -6.148
+       ],
+       [
+        0.012461172301553547,
+        -6.146595963082182
+       ],
+       [
+        0.024297489390583245,
+        -6.1424542566025355
+       ],
+       [
+        0.03491542890408907,
+        -6.13578256301821
+       ],
+       [
+        0.043782563018209666,
+        -6.126915428904089
+       ],
+       [
+        0.05045425660253548,
+        -6.116297489390583
+       ],
+       [
+        0.05459596308218212,
+        -6.104461172301553
+       ]
+      ]
+     ],
+     "depth": 0.08,
+     "rotation": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      -2.14,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -0.4,
+       -6.6
+      ],
+      [
+       0.4,
+       -6.6
+      ],
+      [
+       0.4,
+       -5.64
+      ],
+      [
+       -0.4,
+       -5.64
+      ]
+     ],
+     "holes": [
+      [
+       [
+        0.082,
+        -6.47
+       ],
+       [
+        0.07994408879890955,
+        -6.451753283415582
+       ],
+       [
+        0.07387944716799838,
+        -6.43442153339236
+       ],
+       [
+        0.06411018156237845,
+        -6.418873836247584
+       ],
+       [
+        0.05112616375241616,
+        -6.405889818437621
+       ],
+       [
+        0.035578466607639775,
+        -6.396120552832001
+       ],
+       [
+        0.018246716584417785,
+        -6.39005591120109
+       ],
+       [
+        5.0210518765041486e-18,
+        -6.388
+       ],
+       [
+        -0.018246716584417778,
+        -6.39005591120109
+       ],
+       [
+        -0.03557846660763976,
+        -6.396120552832001
+       ],
+       [
+        -0.051126163752416146,
+        -6.405889818437621
+       ],
+       [
+        -0.06411018156237842,
+        -6.418873836247584
+       ],
+       [
+        -0.07387944716799837,
+        -6.43442153339236
+       ],
+       [
+        -0.07994408879890955,
+        -6.451753283415582
+       ],
+       [
+        -0.082,
+        -6.47
+       ],
+       [
+        -0.07994408879890955,
+        -6.488246716584418
+       ],
+       [
+        -0.07387944716799838,
+        -6.5055784666076395
+       ],
+       [
+        -0.06411018156237842,
+        -6.521126163752416
+       ],
+       [
+        -0.051126163752416166,
+        -6.5341101815623785
+       ],
+       [
+        -0.03557846660763978,
+        -6.543879447167998
+       ],
+       [
+        -0.0182467165844178,
+        -6.5499440887989095
+       ],
+       [
+        -1.5063155629512445e-17,
+        -6.552
+       ],
+       [
+        0.018246716584417694,
+        -6.5499440887989095
+       ],
+       [
+        0.035578466607639754,
+        -6.543879447167998
+       ],
+       [
+        0.05112616375241614,
+        -6.5341101815623785
+       ],
+       [
+        0.06411018156237844,
+        -6.521126163752416
+       ],
+       [
+        0.0738794471679984,
+        -6.5055784666076395
+       ],
+       [
+        0.07994408879890953,
+        -6.488246716584418
+       ]
+      ]
+     ],
+     "depth": 0.08,
+     "rotation": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      -2.86,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.8,
+      0.96,
+      0.08
+     ],
+     "bevel": 0.008,
+     "at": [
+      -2.5,
+      -6.12,
+      -0.44
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.8,
+      0.96,
+      0.08
+     ],
+     "bevel": 0.008,
+     "at": [
+      -2.5,
+      -6.12,
+      0.44
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "sweep",
+     "path": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       -0.68,
+       -0.038,
+       0
+      ]
+     ],
+     "radius": 0.08,
+     "at": [
+      -2.16,
+      -6.432,
+      0
+     ],
+     "color": "plastic",
+     "tint": "#8f9797",
+     "hollow": 0.005,
+     "caps": "flat",
+     "radial": 28,
+     "section": {
+      "u": 170
+     },
+     "up": [
+      0,
+      -1,
+      0
+     ],
+     "segments": 6
+    },
+    {
+     "kind": "bevelBox",
+     "size": [
+      0.72,
+      0.06,
+      0.84
+     ],
+     "bevel": 0.01,
+     "at": [
+      -2.5,
+      -5.61,
+      0
+     ],
+     "color": "steel"
+    }
+   ],
+   "explode": {
+    "dir": [
+     0,
+     0,
+     1
+    ],
+    "dist": 0.4
+   },
+   "connects": [
+    "main-stack",
+    "secondary-stack",
+    "drain-line"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0,
+    0.7,
+    -0.38
+   ]
+  },
+  {
+   "id": "drain-line",
+   "name": {
+    "en": "Drain outside the block",
+    "zh": "屋外排水管"
+   },
+   "chainName": {
+    "en": "Drain",
+    "zh": "屋外排水管"
+   },
+   "group": "underground",
+   "summary": {
+    "en": "Takes the used water from the block to the public sewer.",
+    "zh": "把整座楼用过的水送到公共污水管。"
+   },
+   "detail": {
+    "en": "This pipe is 150 mm wide, the smallest allowed for a drain outside a building [S3]. It slopes all the way, so the water needs no pump here. In the model it is much shorter and steeper than a real one.",
+    "zh": "这根管直径 150 mm，是屋外排水管允许的最小尺寸 [S3]。它一路往下斜，所以这里不用水泵。模型里画得比真的短得多，也陡得多。"
+   },
+   "primitive": {
+    "kind": "sweep",
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      -0.76,
+      -0.08,
+      0
+     ],
+     [
+      -1.51,
+      -0.25,
+      0
+     ],
+     [
+      -2.01,
+      -0.63,
+      0
+     ],
+     [
+      -2.26,
+      -1.03,
+      0
+     ],
+     [
+      -2.36,
+      -1.25,
+      0
+     ]
+    ],
+    "radius": 0.08,
+    "at": [
+     -2.84,
+     -6.47,
+     0
+    ],
+    "color": "plastic",
+    "tint": "#8f9797",
+    "hollow": 0.005,
+    "caps": "flat",
+    "radial": 28,
+    "segments": 60
+   },
+   "connects": [
+    "inspection-chamber",
+    "public-sewer"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    -0.76,
+    0,
+    -0.03
+   ]
+  },
+  {
+   "id": "public-sewer",
+   "name": {
+    "en": "Public sewer",
+    "zh": "公共污水管"
+   },
+   "chainName": {
+    "en": "Public sewer",
+    "zh": "公共污水管"
+   },
+   "group": "underground",
+   "summary": {
+    "en": "The pipe under the street that many buildings share.",
+    "zh": "街道底下的管子，许多楼共用。"
+   },
+   "detail": {
+    "en": "New public sewers are at least 200 mm wide, and rainwater must not run into them [S3]. Singapore has about 3,700 km of them [S9]. They are not made to run full, so there is air above the water.",
+    "zh": "新建的公共污水管直径至少 200 mm，雨水不准流进去 [S3]。全新加坡约有 3,700 km [S9]。设计时不让它流满，水的上方还有空气。"
+   },
+   "primitive": {
+    "kind": "sweep",
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      -1.1,
+      -0.045,
+      0
+     ],
+     [
+      -1.99,
+      -0.081,
+      0
+     ]
+    ],
+    "radius": 0.115,
+    "at": [
+     -4.3,
+     -7.755,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#8b8f8c",
+    "hollow": 0.015,
+    "caps": "flat",
+    "radial": 28,
+    "segments": 40
+   },
+   "connects": [
+    "drain-line",
+    "drop-shaft"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    -1.45,
+    0.055,
+    -0.04
+   ]
+  },
+  {
+   "id": "drop-shaft",
+   "name": {
+    "en": "Shaft",
+    "zh": "竖井"
+   },
+   "chainName": {
+    "en": "Shaft",
+    "zh": "竖井"
+   },
+   "group": "underground",
+   "summary": {
+    "en": "Leads used water from the sewers down to the deep tunnel.",
+    "zh": "把污水管里的水引到深处的隧道。"
+   },
+   "detail": {
+    "en": "The shaft joins the shallow sewers to the tunnel far below. Its width and shape here are only a sketch, and most of its depth is left out at the zigzag break.",
+    "zh": "竖井把浅处的污水管和很深的隧道连起来。它的粗细和形状在这里只是示意，大部分深度在锯齿断口处省略了。"
+   },
+   "primitive": {
+    "kind": "lathe",
+    "profile": [
+     [
+      0.225,
+      -9.6
+     ],
+     [
+      0.27,
+      -9.6
+     ],
+     [
+      0.27,
+      -7.97
+     ],
+     [
+      0.225,
+      -7.97
+     ],
+     [
+      0.225,
+      -9.6
+     ]
+    ],
+    "segments": 36,
+    "at": [
+     -6.5,
+     0,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#98938a"
+   },
+   "extra": [
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.225,
+       -7.97
+      ],
+      [
+       0.27,
+       -7.97
+      ],
+      [
+       0.27,
+       -7.7
+      ],
+      [
+       0.225,
+       -7.7
+      ],
+      [
+       0.225,
+       -7.97
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -6.5,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a",
+     "arc": 300,
+     "rotation": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.225,
+       -7.7
+      ],
+      [
+       0.27,
+       -7.7
+      ],
+      [
+       0.27,
+       -7.3
+      ],
+      [
+       0.225,
+       -7.3
+      ],
+      [
+       0.225,
+       -7.7
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -6.5,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0,
+       -7.3
+      ],
+      [
+       0.27,
+       -7.3
+      ],
+      [
+       0.27,
+       -7.24
+      ],
+      [
+       0,
+       -7.24
+      ]
+     ],
+     "segments": 48,
+     "at": [
+      -6.5,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    },
+    {
+     "kind": "lathe",
+     "profile": [
+      [
+       0.225,
+       -10.9
+      ],
+      [
+       0.27,
+       -10.9
+      ],
+      [
+       0.27,
+       -10.2
+      ],
+      [
+       0.225,
+       -10.2
+      ],
+      [
+       0.225,
+       -10.9
+      ]
+     ],
+     "segments": 36,
+     "at": [
+      -6.5,
+      0,
+      0
+     ],
+     "color": "enamel",
+     "tint": "#98938a"
+    }
+   ],
+   "connects": [
+    "public-sewer",
+    "deep-tunnel"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    0.1,
+    -9,
+    -0.24
+   ]
+  },
+  {
+   "id": "deep-tunnel",
+   "name": {
+    "en": "Deep tunnel sewer",
+    "zh": "深隧道"
+   },
+   "chainName": {
+    "en": "Deep tunnel",
+    "zh": "深隧道"
+   },
+   "group": "underground",
+   "summary": {
+    "en": "A large sloping tunnel that takes used water to a water reclamation plant.",
+    "zh": "很大的斜隧道，把用过的水送到再生水厂。"
+   },
+   "detail": {
+    "en": "Singapore's deep tunnels run for 206 km in all, with the link sewers, and the water flows through them by gravity [S11]. The newer tunnel for homes is 3 to 6 m wide and lies 35 to 55 m below the ground, about as deep as a block of 12 to 19 storeys is tall [S12]. The model shows one 3 m wide, and draws it much nearer the surface.",
+    "zh": "新加坡的深隧道连同连接管，全长 206 km，水靠重力在里面流 [S11]。较新的一段生活用水隧道，直径 3 到 6 m，在地下 35 到 55 m 深处，相当于把一座 12 到 19 层的楼倒过来放进地里 [S12]。模型画的是 3 m 粗的一段，位置比实际浅得多。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      1.75,
+      0
+     ],
+     [
+      1.7416,
+      0.1715
+     ],
+     [
+      1.7164,
+      0.3414
+     ],
+     [
+      1.6746,
+      0.508
+     ],
+     [
+      1.6168,
+      0.6697
+     ],
+     [
+      1.5434,
+      0.8249
+     ],
+     [
+      1.4551,
+      0.9722
+     ],
+     [
+      1.3528,
+      1.1102
+     ],
+     [
+      1.2374,
+      1.2374
+     ],
+     [
+      1.1102,
+      1.3528
+     ],
+     [
+      0.9722,
+      1.4551
+     ],
+     [
+      0.8249,
+      1.5434
+     ],
+     [
+      0.6697,
+      1.6168
+     ],
+     [
+      0.508,
+      1.6746
+     ],
+     [
+      0.3414,
+      1.7164
+     ],
+     [
+      0.1715,
+      1.7416
+     ],
+     [
+      0,
+      1.75
+     ],
+     [
+      -0.1715,
+      1.7416
+     ],
+     [
+      -0.3414,
+      1.7164
+     ],
+     [
+      -0.508,
+      1.6746
+     ],
+     [
+      -0.6697,
+      1.6168
+     ],
+     [
+      -0.8249,
+      1.5434
+     ],
+     [
+      -0.9722,
+      1.4551
+     ],
+     [
+      -1.1102,
+      1.3528
+     ],
+     [
+      -1.2374,
+      1.2374
+     ],
+     [
+      -1.3528,
+      1.1102
+     ],
+     [
+      -1.4551,
+      0.9722
+     ],
+     [
+      -1.5434,
+      0.8249
+     ],
+     [
+      -1.6168,
+      0.6697
+     ],
+     [
+      -1.6746,
+      0.508
+     ],
+     [
+      -1.7164,
+      0.3414
+     ],
+     [
+      -1.7416,
+      0.1715
+     ],
+     [
+      -1.75,
+      0
+     ],
+     [
+      -1.7416,
+      -0.1715
+     ],
+     [
+      -1.7164,
+      -0.3414
+     ],
+     [
+      -1.6746,
+      -0.508
+     ],
+     [
+      -1.6168,
+      -0.6697
+     ],
+     [
+      -1.5434,
+      -0.8249
+     ],
+     [
+      -1.4551,
+      -0.9722
+     ],
+     [
+      -1.3528,
+      -1.1102
+     ],
+     [
+      -1.2374,
+      -1.2374
+     ],
+     [
+      -1.1102,
+      -1.3528
+     ],
+     [
+      -0.9722,
+      -1.4551
+     ],
+     [
+      -0.8249,
+      -1.5434
+     ],
+     [
+      -0.6697,
+      -1.6168
+     ],
+     [
+      -0.508,
+      -1.6746
+     ],
+     [
+      -0.3414,
+      -1.7164
+     ],
+     [
+      -0.1715,
+      -1.7416
+     ],
+     [
+      0,
+      -1.75
+     ],
+     [
+      0.1715,
+      -1.7416
+     ],
+     [
+      0.3414,
+      -1.7164
+     ],
+     [
+      0.508,
+      -1.6746
+     ],
+     [
+      0.6697,
+      -1.6168
+     ],
+     [
+      0.8249,
+      -1.5434
+     ],
+     [
+      0.9722,
+      -1.4551
+     ],
+     [
+      1.1102,
+      -1.3528
+     ],
+     [
+      1.2374,
+      -1.2374
+     ],
+     [
+      1.3528,
+      -1.1102
+     ],
+     [
+      1.4551,
+      -0.9722
+     ],
+     [
+      1.5434,
+      -0.8249
+     ],
+     [
+      1.6168,
+      -0.6697
+     ],
+     [
+      1.6746,
+      -0.508
+     ],
+     [
+      1.7164,
+      -0.3414
+     ],
+     [
+      1.7416,
+      -0.1715
+     ]
+    ],
+    "holes": [
+     [
+      [
+       1.5,
+       0
+      ],
+      [
+       1.4928,
+       0.147
+      ],
+      [
+       1.4712,
+       0.2926
+      ],
+      [
+       1.4354,
+       0.4354
+      ],
+      [
+       1.3858,
+       0.574
+      ],
+      [
+       1.3229,
+       0.7071
+      ],
+      [
+       1.2472,
+       0.8334
+      ],
+      [
+       1.1595,
+       0.9516
+      ],
+      [
+       1.0607,
+       1.0607
+      ],
+      [
+       0.9516,
+       1.1595
+      ],
+      [
+       0.8334,
+       1.2472
+      ],
+      [
+       0.7071,
+       1.3229
+      ],
+      [
+       0.574,
+       1.3858
+      ],
+      [
+       0.4354,
+       1.4354
+      ],
+      [
+       0.2926,
+       1.4712
+      ],
+      [
+       0.147,
+       1.4928
+      ],
+      [
+       0,
+       1.5
+      ],
+      [
+       -0.147,
+       1.4928
+      ],
+      [
+       -0.2926,
+       1.4712
+      ],
+      [
+       -0.4354,
+       1.4354
+      ],
+      [
+       -0.574,
+       1.3858
+      ],
+      [
+       -0.7071,
+       1.3229
+      ],
+      [
+       -0.8334,
+       1.2472
+      ],
+      [
+       -0.9516,
+       1.1595
+      ],
+      [
+       -1.0607,
+       1.0607
+      ],
+      [
+       -1.1595,
+       0.9516
+      ],
+      [
+       -1.2472,
+       0.8334
+      ],
+      [
+       -1.3229,
+       0.7071
+      ],
+      [
+       -1.3858,
+       0.574
+      ],
+      [
+       -1.4354,
+       0.4354
+      ],
+      [
+       -1.4712,
+       0.2926
+      ],
+      [
+       -1.4928,
+       0.147
+      ],
+      [
+       -1.5,
+       0
+      ],
+      [
+       -1.4928,
+       -0.147
+      ],
+      [
+       -1.4712,
+       -0.2926
+      ],
+      [
+       -1.4354,
+       -0.4354
+      ],
+      [
+       -1.3858,
+       -0.574
+      ],
+      [
+       -1.3229,
+       -0.7071
+      ],
+      [
+       -1.2472,
+       -0.8334
+      ],
+      [
+       -1.1595,
+       -0.9516
+      ],
+      [
+       -1.0607,
+       -1.0607
+      ],
+      [
+       -0.9516,
+       -1.1595
+      ],
+      [
+       -0.8334,
+       -1.2472
+      ],
+      [
+       -0.7071,
+       -1.3229
+      ],
+      [
+       -0.574,
+       -1.3858
+      ],
+      [
+       -0.4354,
+       -1.4354
+      ],
+      [
+       -0.2926,
+       -1.4712
+      ],
+      [
+       -0.147,
+       -1.4928
+      ],
+      [
+       0,
+       -1.5
+      ],
+      [
+       0.147,
+       -1.4928
+      ],
+      [
+       0.2926,
+       -1.4712
+      ],
+      [
+       0.4354,
+       -1.4354
+      ],
+      [
+       0.574,
+       -1.3858
+      ],
+      [
+       0.7071,
+       -1.3229
+      ],
+      [
+       0.8334,
+       -1.2472
+      ],
+      [
+       0.9516,
+       -1.1595
+      ],
+      [
+       1.0607,
+       -1.0607
+      ],
+      [
+       1.1595,
+       -0.9516
+      ],
+      [
+       1.2472,
+       -0.8334
+      ],
+      [
+       1.3229,
+       -0.7071
+      ],
+      [
+       1.3858,
+       -0.574
+      ],
+      [
+       1.4354,
+       -0.4354
+      ],
+      [
+       1.4712,
+       -0.2926
+      ],
+      [
+       1.4928,
+       -0.147
+      ]
+     ]
+    ],
+    "depth": 2.4,
+    "at": [
+     -6.5,
+     -12.5,
+     -0.3
+    ],
+    "color": "enamel",
+    "tint": "#98938a"
+   },
+   "extra": [
+    {
+     "kind": "box",
+     "size": [
+      2.36,
+      0.02,
+      2.3
+     ],
+     "at": [
+      -6.5,
+      -13.4,
+      -0.33
+     ],
+     "color": "membrane",
+     "tint": "#6c919a"
+    }
+   ],
+   "connects": [
+    "drop-shaft"
+   ],
+   "castShadow": false,
+   "labelPoint": [
+    1.2,
+    0.9,
+    0.28
+   ]
+  },
+  {
+   "id": "ground",
+   "name": {
+    "en": "Ground",
+    "zh": "地面"
+   },
+   "chainName": {
+    "en": "Ground",
+    "zh": "地面"
+   },
+   "summary": {
+    "en": "The ground around the pipes.",
+    "zh": "管道周围的泥土。"
+   },
+   "detail": {
+    "en": "Drawn as a thin slice.",
+    "zh": "只画薄薄一层。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -8.6,
+      -1.6
+     ],
+     [
+      1.6,
+      -1.6
+     ],
+     [
+      1.6,
+      1
+     ],
+     [
+      -8.6,
+      1
+     ]
+    ],
+    "holes": [
+     [
+      [
+       -2.91,
+       -0.5
+      ],
+      [
+       -2.09,
+       -0.5
+      ],
+      [
+       -2.09,
+       0.5
+      ],
+      [
+       -2.91,
+       0.5
+      ]
+     ],
+     [
+      [
+       -4.5,
+       -1.55
+      ],
+      [
+       -4.02,
+       -1.55
+      ],
+      [
+       -4.02,
+       0.95
+      ],
+      [
+       -4.5,
+       0.95
+      ]
+     ],
+     [
+      [
+       -0.56,
+       0
+      ],
+      [
+       -0.5623,
+       0.02
+      ],
+      [
+       -0.5689,
+       0.039
+      ],
+      [
+       -0.5796,
+       0.0561
+      ],
+      [
+       -0.5939,
+       0.0704
+      ],
+      [
+       -0.611,
+       0.0811
+      ],
+      [
+       -0.63,
+       0.0877
+      ],
+      [
+       -0.65,
+       0.09
+      ],
+      [
+       -0.67,
+       0.0877
+      ],
+      [
+       -0.689,
+       0.0811
+      ],
+      [
+       -0.7061,
+       0.0704
+      ],
+      [
+       -0.7204,
+       0.0561
+      ],
+      [
+       -0.7311,
+       0.039
+      ],
+      [
+       -0.7377,
+       0.02
+      ],
+      [
+       -0.74,
+       0
+      ],
+      [
+       -0.7377,
+       -0.02
+      ],
+      [
+       -0.7311,
+       -0.039
+      ],
+      [
+       -0.7204,
+       -0.0561
+      ],
+      [
+       -0.7061,
+       -0.0704
+      ],
+      [
+       -0.689,
+       -0.0811
+      ],
+      [
+       -0.67,
+       -0.0877
+      ],
+      [
+       -0.65,
+       -0.09
+      ],
+      [
+       -0.63,
+       -0.0877
+      ],
+      [
+       -0.611,
+       -0.0811
+      ],
+      [
+       -0.5939,
+       -0.0704
+      ],
+      [
+       -0.5796,
+       -0.0561
+      ],
+      [
+       -0.5689,
+       -0.039
+      ],
+      [
+       -0.5623,
+       -0.02
+      ]
+     ],
+     [
+      [
+       -1.035,
+       0
+      ],
+      [
+       -1.0366,
+       0.0145
+      ],
+      [
+       -1.0414,
+       0.0282
+      ],
+      [
+       -1.0492,
+       0.0405
+      ],
+      [
+       -1.0595,
+       0.0508
+      ],
+      [
+       -1.0718,
+       0.0586
+      ],
+      [
+       -1.0855,
+       0.0634
+      ],
+      [
+       -1.1,
+       0.065
+      ],
+      [
+       -1.1145,
+       0.0634
+      ],
+      [
+       -1.1282,
+       0.0586
+      ],
+      [
+       -1.1405,
+       0.0508
+      ],
+      [
+       -1.1508,
+       0.0405
+      ],
+      [
+       -1.1586,
+       0.0282
+      ],
+      [
+       -1.1634,
+       0.0145
+      ],
+      [
+       -1.165,
+       0
+      ],
+      [
+       -1.1634,
+       -0.0145
+      ],
+      [
+       -1.1586,
+       -0.0282
+      ],
+      [
+       -1.1508,
+       -0.0405
+      ],
+      [
+       -1.1405,
+       -0.0508
+      ],
+      [
+       -1.1282,
+       -0.0586
+      ],
+      [
+       -1.1145,
+       -0.0634
+      ],
+      [
+       -1.1,
+       -0.065
+      ],
+      [
+       -1.0855,
+       -0.0634
+      ],
+      [
+       -1.0718,
+       -0.0586
+      ],
+      [
+       -1.0595,
+       -0.0508
+      ],
+      [
+       -1.0492,
+       -0.0405
+      ],
+      [
+       -1.0414,
+       -0.0282
+      ],
+      [
+       -1.0366,
+       -0.0145
+      ]
+     ]
+    ],
+    "depth": 0.159,
+    "rotation": [
+     90,
+     0,
+     0
+    ],
+    "at": [
+     0,
+     -5.6805,
+     0
+    ],
+    "color": "enamel",
+    "tint": "#9a8769"
+   },
+   "extra": [
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -8.6,
+       -9.6
+      ],
+      [
+       -8.175,
+       -9.5
+      ],
+      [
+       -7.75,
+       -9.6
+      ],
+      [
+       -7.325,
+       -9.5
+      ],
+      [
+       -6.9,
+       -9.6
+      ],
+      [
+       -6.475,
+       -9.5
+      ],
+      [
+       -6.05,
+       -9.6
+      ],
+      [
+       -5.625,
+       -9.5
+      ],
+      [
+       -5.2,
+       -9.6
+      ],
+      [
+       -4.775,
+       -9.5
+      ],
+      [
+       -4.35,
+       -9.6
+      ],
+      [
+       -3.925,
+       -9.5
+      ],
+      [
+       -3.5,
+       -9.6
+      ],
+      [
+       -3.075,
+       -9.5
+      ],
+      [
+       -2.65,
+       -9.6
+      ],
+      [
+       -2.225,
+       -9.5
+      ],
+      [
+       -1.8,
+       -9.6
+      ],
+      [
+       -1.375,
+       -9.5
+      ],
+      [
+       -0.95,
+       -9.6
+      ],
+      [
+       -0.525,
+       -9.5
+      ],
+      [
+       -0.1,
+       -9.6
+      ],
+      [
+       0.325,
+       -9.5
+      ],
+      [
+       0.75,
+       -9.6
+      ],
+      [
+       1.175,
+       -9.5
+      ],
+      [
+       1.6,
+       -9.6
+      ],
+      [
+       1.6,
+       -5.76
+      ],
+      [
+       -8.6,
+       -5.76
+      ]
+     ],
+     "depth": 0.08,
+     "at": [
+      0,
+      0,
+      -1.62
+     ],
+     "color": "enamel",
+     "tint": "#9a8769"
+    },
+    {
+     "kind": "extrude",
+     "shape": [
+      [
+       -8.6,
+       -14.6
+      ],
+      [
+       -4.4,
+       -14.6
+      ],
+      [
+       -4.4,
+       -10.2
+      ],
+      [
+       -4.82,
+       -10.1
+      ],
+      [
+       -5.24,
+       -10.2
+      ],
+      [
+       -5.66,
+       -10.1
+      ],
+      [
+       -6.08,
+       -10.2
+      ],
+      [
+       -6.5,
+       -10.1
+      ],
+      [
+       -6.92,
+       -10.2
+      ],
+      [
+       -7.34,
+       -10.1
+      ],
+      [
+       -7.76,
+       -10.2
+      ],
+      [
+       -8.18,
+       -10.1
+      ],
+      [
+       -8.6,
+       -10.2
+      ]
+     ],
+     "depth": 0.08,
+     "at": [
+      0,
+      0,
+      -1.62
+     ],
+     "color": "enamel",
+     "tint": "#9a8769"
+    }
+   ],
+   "context": true,
+   "castShadow": false
+  },
+  {
+   "id": "rain-drain",
+   "name": {
+    "en": "Rainwater drain",
+    "zh": "雨水沟"
+   },
+   "chainName": {
+    "en": "Rainwater drain",
+    "zh": "雨水沟"
+   },
+   "group": "underground",
+   "summary": {
+    "en": "An open drain for rain. It never joins the sewer.",
+    "zh": "收集雨水的明沟，和污水管不相通。"
+   },
+   "detail": {
+    "en": "Rain falling on roofs and roads runs into drains like this one, and on to canals and reservoirs. Used water takes the sewer. In Singapore the two systems are kept apart [S4].",
+    "zh": "落在屋顶和路面的雨水流进这样的沟，再流向水道和蓄水池。用过的水走污水管。在新加坡，这两套系统是分开的 [S4]。"
+   },
+   "primitive": {
+    "kind": "extrude",
+    "shape": [
+     [
+      -4.5,
+      -5.6
+     ],
+     [
+      -4.5,
+      -6.08
+     ],
+     [
+      -4.02,
+      -6.08
+     ],
+     [
+      -4.02,
+      -5.6
+     ],
+     [
+      -4.1,
+      -5.6
+     ],
+     [
+      -4.1,
+      -6
+     ],
+     [
+      -4.42,
+      -6
+     ],
+     [
+      -4.42,
+      -5.6
+     ]
+    ],
+    "depth": 2.5,
+    "at": [
+     0,
+     0,
+     -0.3
+    ],
+    "color": "enamel",
+    "tint": "#98938a"
+   },
+   "connects": [],
+   "castShadow": false,
+   "labelPoint": [
+    -4.26,
+    -6,
+    0.2
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "cistern",
+   "name": {
+    "en": "Cistern",
+    "zh": "水箱"
+   },
+   "color": "token:ink-2"
+  },
+  {
+   "id": "pan",
+   "name": {
+    "en": "Pan and trap",
+    "zh": "便盆和弯管"
+   },
+   "color": "token:ink"
+  },
+  {
+   "id": "block",
+   "name": {
+    "en": "Pipes in the block",
+    "zh": "楼里的管道"
+   },
+   "color": "token:neutral"
+  },
+  {
+   "id": "underground",
+   "name": {
+    "en": "Under the ground",
+    "zh": "地下"
+   },
+   "color": "token:ink-3"
+  },
+  {
+   "id": "flush-flow",
+   "name": {
+    "en": "Clean water",
+    "zh": "干净的水"
+   },
+   "color": "token:xray"
+  },
+  {
+   "id": "pipe-water",
+   "name": {
+    "en": "Used water in the pipes",
+    "zh": "管道里用过的水"
+   },
+   "color": "token:xray"
+  },
+  {
+   "id": "pipe-air",
+   "name": {
+    "en": "Air in the pipes",
+    "zh": "管道里的空气"
+   },
+   "color": "token:neutral"
+  },
+  {
+   "id": "pipe-smell",
+   "name": {
+    "en": "Air that can smell",
+    "zh": "有气味的空气"
+   },
+   "color": "token:hot"
+  }
+ ],
+ "flows": [
+  {
+   "id": "inlet-water",
+   "group": "flush-flow",
+   "path": [
+    [
+     -0.36,
+     0.18,
+     -0.215
+    ],
+    [
+     -0.3,
+     0.182,
+     -0.215
+    ],
+    [
+     -0.298,
+     0.27,
+     -0.213
+    ],
+    [
+     -0.262,
+     0.33,
+     -0.16
+    ],
+    [
+     -0.2485,
+     0.37,
+     -0.106
+    ],
+    [
+     -0.2485,
+     0.64,
+     -0.106
+    ],
+    [
+     -0.2845,
+     0.648,
+     -0.106
+    ],
+    [
+     -0.2905,
+     0.61,
+     -0.106
+    ],
+    [
+     -0.2905,
+     0.452,
+     -0.106
+    ],
+    [
+     -0.2685,
+     0.432,
+     -0.056
+    ]
+   ],
+   "speed": 0.35,
+   "color": "token:xray",
+   "count": 90,
+   "size": 0.5,
+   "spread": 0.0025,
+   "clip": false,
+   "parts": [
+    "stop-valve",
+    "inlet-hose",
+    "fill-valve"
+   ]
+  },
+  {
+   "id": "flush-water",
+   "group": "flush-flow",
+   "paths": [
+    {
+     "id": "fall",
+     "path": [
+      [
+       -0.1985,
+       0.47,
+       -0.02
+      ],
+      [
+       -0.2125,
+       0.43,
+       -0.012
+      ],
+      [
+       -0.2305,
+       0.414,
+       -0.004
+      ],
+      [
+       -0.2485,
+       0.4,
+       0
+      ],
+      [
+       -0.2485,
+       0.375,
+       0
+      ],
+      [
+       -0.2365,
+       0.353,
+       0
+      ],
+      [
+       -0.2065,
+       0.339,
+       0
+      ],
+      [
+       -0.168,
+       0.349,
+       0
+      ],
+      [
+       -0.142,
+       0.372,
+       -0.002
+      ]
+     ]
+    },
+    {
+     "id": "back",
+     "path": [
+      [
+       -0.1135,
+       0.36,
+       -0.0295
+      ],
+      [
+       -0.0917,
+       0.33,
+       -0.0266
+      ],
+      [
+       -0.0708,
+       0.29,
+       -0.0225
+      ],
+      [
+       -0.0624,
+       0.25,
+       -0.0187
+      ],
+      [
+       -0.0463,
+       0.225,
+       -0.0158
+      ]
+     ]
+    },
+    {
+     "id": "wall-140",
+     "path": [
+      [
+       -0.1315,
+       0.377,
+       0
+      ],
+      [
+       -0.13,
+       0.377,
+       -0.0182
+      ],
+      [
+       -0.1255,
+       0.377,
+       -0.0361
+      ],
+      [
+       -0.1181,
+       0.377,
+       -0.0535
+      ],
+      [
+       -0.1079,
+       0.377,
+       -0.0702
+      ],
+      [
+       -0.0951,
+       0.377,
+       -0.086
+      ],
+      [
+       -0.0797,
+       0.377,
+       -0.1006
+      ],
+      [
+       -0.0693,
+       0.36,
+       -0.0913
+      ],
+      [
+       -0.0539,
+       0.33,
+       -0.0823
+      ],
+      [
+       -0.0428,
+       0.29,
+       -0.0694
+      ],
+      [
+       -0.0412,
+       0.25,
+       -0.0579
+      ],
+      [
+       -0.0298,
+       0.225,
+       -0.0489
+      ]
+     ]
+    },
+    {
+     "id": "wall-110",
+     "path": [
+      [
+       -0.1315,
+       0.377,
+       0
+      ],
+      [
+       -0.1269,
+       0.377,
+       -0.0316
+      ],
+      [
+       -0.1134,
+       0.377,
+       -0.062
+      ],
+      [
+       -0.0914,
+       0.377,
+       -0.0898
+      ],
+      [
+       -0.062,
+       0.377,
+       -0.1138
+      ],
+      [
+       -0.0263,
+       0.377,
+       -0.1332
+      ],
+      [
+       0.0142,
+       0.377,
+       -0.1471
+      ],
+      [
+       0.0189,
+       0.36,
+       -0.1334
+      ],
+      [
+       0.0215,
+       0.33,
+       -0.1203
+      ],
+      [
+       0.0132,
+       0.29,
+       -0.1015
+      ],
+      [
+       0.0012,
+       0.25,
+       -0.0846
+      ],
+      [
+       0.0033,
+       0.225,
+       -0.0714
+      ]
+     ]
+    },
+    {
+     "id": "wall-80",
+     "path": [
+      [
+       -0.1315,
+       0.377,
+       0
+      ],
+      [
+       -0.1222,
+       0.377,
+       -0.0449
+      ],
+      [
+       -0.0951,
+       0.377,
+       -0.086
+      ],
+      [
+       -0.0524,
+       0.377,
+       -0.1199
+      ],
+      [
+       0.0023,
+       0.377,
+       -0.1437
+      ],
+      [
+       0.0643,
+       0.377,
+       -0.1554
+      ],
+      [
+       0.1285,
+       0.377,
+       -0.1541
+      ],
+      [
+       0.1261,
+       0.36,
+       -0.1398
+      ],
+      [
+       0.1133,
+       0.33,
+       -0.1261
+      ],
+      [
+       0.0813,
+       0.29,
+       -0.1064
+      ],
+      [
+       0.0528,
+       0.25,
+       -0.0886
+      ],
+      [
+       0.0435,
+       0.225,
+       -0.0748
+      ]
+     ]
+    },
+    {
+     "id": "wall-50",
+     "path": [
+      [
+       -0.1315,
+       0.377,
+       0
+      ],
+      [
+       -0.1159,
+       0.377,
+       -0.0578
+      ],
+      [
+       -0.0711,
+       0.377,
+       -0.1074
+      ],
+      [
+       -0.0036,
+       0.377,
+       -0.1418
+      ],
+      [
+       0.0771,
+       0.377,
+       -0.1562
+      ],
+      [
+       0.1597,
+       0.377,
+       -0.1486
+      ],
+      [
+       0.2324,
+       0.377,
+       -0.1199
+      ],
+      [
+       0.2237,
+       0.36,
+       -0.1088
+      ],
+      [
+       0.1968,
+       0.33,
+       -0.0981
+      ],
+      [
+       0.1432,
+       0.29,
+       -0.0827
+      ],
+      [
+       0.0997,
+       0.25,
+       -0.0689
+      ],
+      [
+       0.0801,
+       0.225,
+       -0.0582
+      ]
+     ]
+    },
+    {
+     "id": "wall-22",
+     "path": [
+      [
+       -0.1315,
+       0.377,
+       0
+      ],
+      [
+       -0.1085,
+       0.377,
+       -0.0694
+      ],
+      [
+       -0.0443,
+       0.377,
+       -0.1244
+      ],
+      [
+       0.0477,
+       0.377,
+       -0.1536
+      ],
+      [
+       0.1486,
+       0.377,
+       -0.1509
+      ],
+      [
+       0.2373,
+       0.377,
+       -0.1169
+      ],
+      [
+       0.2954,
+       0.377,
+       -0.0586
+      ],
+      [
+       0.2829,
+       0.36,
+       -0.0532
+      ],
+      [
+       0.2475,
+       0.33,
+       -0.0479
+      ],
+      [
+       0.1807,
+       0.29,
+       -0.0405
+      ],
+      [
+       0.1281,
+       0.25,
+       -0.0337
+      ],
+      [
+       0.1023,
+       0.225,
+       -0.0285
+      ]
+     ]
+    }
+   ],
+   "speed": 0.6,
+   "color": "token:xray",
+   "count": 520,
+   "size": 0.55,
+   "spread": 0.004,
+   "parts": [
+    "flush-valve",
+    "flushway",
+    "rim-channel",
+    "bowl"
+   ]
+  },
+  {
+   "id": "trap-over",
+   "group": "flush-flow",
+   "paths": [
+    {
+     "id": "middle",
+     "path": [
+      [
+       -0.02,
+       0.112,
+       0
+      ],
+      [
+       -0.055,
+       0.1125,
+       0
+      ],
+      [
+       -0.08,
+       0.1125,
+       0
+      ],
+      [
+       -0.0939,
+       0.1147,
+       0
+      ],
+      [
+       -0.1065,
+       0.1211,
+       0
+      ],
+      [
+       -0.1164,
+       0.131,
+       0
+      ],
+      [
+       -0.1228,
+       0.1436,
+       0
+      ],
+      [
+       -0.125,
+       0.1575,
+       0
+      ],
+      [
+       -0.125,
+       0.175,
+       0
+      ],
+      [
+       -0.125,
+       0.19,
+       0
+      ],
+      [
+       -0.1269,
+       0.2042,
+       0
+      ],
+      [
+       -0.1324,
+       0.2175,
+       0
+      ],
+      [
+       -0.1411,
+       0.2289,
+       0
+      ],
+      [
+       -0.1525,
+       0.2276,
+       0
+      ],
+      [
+       -0.1658,
+       0.2331,
+       0
+      ],
+      [
+       -0.18,
+       0.235,
+       0
+      ],
+      [
+       -0.215,
+       0.215,
+       0
+      ],
+      [
+       -0.25,
+       0.194,
+       0
+      ],
+      [
+       -0.285,
+       0.172,
+       0
+      ],
+      [
+       -0.33,
+       0.162,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "left",
+     "path": [
+      [
+       -0.02,
+       0.112,
+       -0.018
+      ],
+      [
+       -0.055,
+       0.1125,
+       -0.018
+      ],
+      [
+       -0.08,
+       0.1125,
+       -0.018
+      ],
+      [
+       -0.0939,
+       0.1147,
+       -0.018
+      ],
+      [
+       -0.1065,
+       0.1211,
+       -0.018
+      ],
+      [
+       -0.1164,
+       0.131,
+       -0.018
+      ],
+      [
+       -0.1228,
+       0.1436,
+       -0.018
+      ],
+      [
+       -0.125,
+       0.1575,
+       -0.018
+      ],
+      [
+       -0.125,
+       0.175,
+       -0.018
+      ],
+      [
+       -0.125,
+       0.19,
+       -0.018
+      ],
+      [
+       -0.1269,
+       0.2042,
+       -0.018
+      ],
+      [
+       -0.1324,
+       0.2175,
+       -0.018
+      ],
+      [
+       -0.1411,
+       0.2289,
+       -0.018
+      ],
+      [
+       -0.1525,
+       0.2276,
+       -0.018
+      ],
+      [
+       -0.1658,
+       0.2331,
+       -0.018
+      ],
+      [
+       -0.18,
+       0.235,
+       -0.018
+      ],
+      [
+       -0.215,
+       0.215,
+       -0.018
+      ],
+      [
+       -0.25,
+       0.194,
+       -0.018
+      ],
+      [
+       -0.285,
+       0.172,
+       -0.018
+      ],
+      [
+       -0.33,
+       0.162,
+       -0.018
+      ]
+     ]
+    }
+   ],
+   "speed": 0.5,
+   "color": "token:xray",
+   "count": 220,
+   "size": 0.6,
+   "spread": 0.009,
+   "parts": [
+    "bowl",
+    "trapway",
+    "outlet-connector"
+   ]
+  },
+  {
+   "id": "branch-water",
+   "group": "pipe-water",
+   "path": [
+    [
+     -0.34,
+     0.158,
+     -0.004
+    ],
+    [
+     -0.47,
+     0.152,
+     -0.004
+    ],
+    [
+     -0.53,
+     0.142,
+     -0.004
+    ],
+    [
+     -0.6,
+     0.075,
+     -0.004
+    ]
+   ],
+   "speed": 0.6,
+   "color": "token:xray",
+   "count": 130,
+   "size": 0.7,
+   "spread": 0.009,
+   "parts": [
+    "discharge-pipe",
+    "main-stack"
+   ]
+  },
+  {
+   "id": "stack-water",
+   "group": "pipe-water",
+   "paths": [
+    {
+     "id": "wall-8",
+     "path": [
+      [
+       -0.5846,
+       3.2,
+       -0.0092
+      ],
+      [
+       -0.5846,
+       -1,
+       -0.0092
+      ]
+     ]
+    },
+    {
+     "id": "wall-40",
+     "path": [
+      [
+       -0.5994,
+       3.2,
+       -0.0424
+      ],
+      [
+       -0.5994,
+       -1,
+       -0.0424
+      ]
+     ]
+    },
+    {
+     "id": "wall-72",
+     "path": [
+      [
+       -0.6296,
+       3.2,
+       -0.0628
+      ],
+      [
+       -0.6296,
+       -1,
+       -0.0628
+      ]
+     ]
+    },
+    {
+     "id": "wall-108",
+     "path": [
+      [
+       -0.6704,
+       3.2,
+       -0.0628
+      ],
+      [
+       -0.6704,
+       -1,
+       -0.0628
+      ]
+     ]
+    },
+    {
+     "id": "wall-140",
+     "path": [
+      [
+       -0.7006,
+       3.2,
+       -0.0424
+      ],
+      [
+       -0.7006,
+       -1,
+       -0.0424
+      ]
+     ]
+    },
+    {
+     "id": "wall-172",
+     "path": [
+      [
+       -0.7154,
+       3.2,
+       -0.0092
+      ],
+      [
+       -0.7154,
+       -1,
+       -0.0092
+      ]
+     ]
+    },
+    {
+     "id": "low-8",
+     "path": [
+      [
+       -0.5846,
+       -1.6,
+       -0.0092
+      ],
+      [
+       -0.5846,
+       -6.15,
+       -0.0092
+      ]
+     ]
+    },
+    {
+     "id": "low-40",
+     "path": [
+      [
+       -0.5994,
+       -1.6,
+       -0.0424
+      ],
+      [
+       -0.5994,
+       -6.15,
+       -0.0424
+      ]
+     ]
+    },
+    {
+     "id": "low-72",
+     "path": [
+      [
+       -0.6296,
+       -1.6,
+       -0.0628
+      ],
+      [
+       -0.6296,
+       -6.15,
+       -0.0628
+      ]
+     ]
+    },
+    {
+     "id": "low-108",
+     "path": [
+      [
+       -0.6704,
+       -1.6,
+       -0.0628
+      ],
+      [
+       -0.6704,
+       -6.15,
+       -0.0628
+      ]
+     ]
+    },
+    {
+     "id": "low-140",
+     "path": [
+      [
+       -0.7006,
+       -1.6,
+       -0.0424
+      ],
+      [
+       -0.7006,
+       -6.15,
+       -0.0424
+      ]
+     ]
+    },
+    {
+     "id": "low-172",
+     "path": [
+      [
+       -0.7154,
+       -1.6,
+       -0.0092
+      ],
+      [
+       -0.7154,
+       -6.15,
+       -0.0092
+      ]
+     ]
+    },
+    {
+     "id": "foot",
+     "path": [
+      [
+       -0.68,
+       -6.2,
+       -0.01
+      ],
+      [
+       -0.85,
+       -6.44,
+       -0.01
+      ],
+      [
+       -1.3,
+       -6.468,
+       -0.01
+      ],
+      [
+       -2.12,
+       -6.49,
+       -0.01
+      ]
+     ]
+    }
+   ],
+   "speed": 1.4,
+   "color": "token:xray",
+   "count": 1000,
+   "size": 1,
+   "spread": 0.004,
+   "parts": [
+    "main-stack",
+    "inspection-chamber"
+   ]
+  },
+  {
+   "id": "sewer-water",
+   "group": "pipe-water",
+   "paths": [
+    {
+     "id": "drain",
+     "path": [
+      [
+       -2.12,
+       -6.45,
+       0
+      ],
+      [
+       -2.88,
+       -6.5,
+       0
+      ],
+      [
+       -3.6,
+       -6.595,
+       0
+      ],
+      [
+       -4.35,
+       -6.765,
+       0
+      ],
+      [
+       -4.82,
+       -7.13,
+       0
+      ],
+      [
+       -5.06,
+       -7.52,
+       0
+      ],
+      [
+       -5.18,
+       -7.76,
+       0
+      ],
+      [
+       -5.4,
+       -7.86,
+       0
+      ],
+      [
+       -6.29,
+       -7.9,
+       0
+      ],
+      [
+       -6.42,
+       -8.1,
+       -0.05
+      ],
+      [
+       -6.44,
+       -8.6,
+       -0.1
+      ]
+     ]
+    },
+    {
+     "id": "shaft",
+     "path": [
+      [
+       -6.5,
+       -8.5,
+       -0.1
+      ],
+      [
+       -6.5,
+       -9.6,
+       -0.1
+      ]
+     ]
+    },
+    {
+     "id": "deep-shaft",
+     "path": [
+      [
+       -6.5,
+       -10.2,
+       -0.1
+      ],
+      [
+       -6.5,
+       -13.36,
+       -0.12
+      ]
+     ]
+    },
+    {
+     "id": "tunnel-1",
+     "path": [
+      [
+       -7.2,
+       -13.37,
+       0
+      ],
+      [
+       -7.2,
+       -13.38,
+       -1.45
+      ]
+     ]
+    },
+    {
+     "id": "tunnel-2",
+     "path": [
+      [
+       -6.5,
+       -13.37,
+       0
+      ],
+      [
+       -6.5,
+       -13.38,
+       -1.45
+      ]
+     ]
+    },
+    {
+     "id": "tunnel-3",
+     "path": [
+      [
+       -5.8,
+       -13.37,
+       0
+      ],
+      [
+       -5.8,
+       -13.38,
+       -1.45
+      ]
+     ]
+    }
+   ],
+   "speed": 0.8,
+   "color": "token:xray",
+   "count": 620,
+   "size": 1.1,
+   "spread": 0.02,
+   "parts": [
+    "inspection-chamber",
+    "drain-line",
+    "public-sewer",
+    "drop-shaft",
+    "deep-tunnel"
+   ]
+  },
+  {
+   "id": "vent-air",
+   "group": "pipe-air",
+   "paths": [
+    {
+     "id": "roof",
+     "path": [
+      [
+       -1.3,
+       5.72,
+       -0.02
+      ],
+      [
+       -1.14,
+       5.63,
+       -0.02
+      ],
+      [
+       -1.1,
+       5.5,
+       -0.02
+      ],
+      [
+       -1.1,
+       3.7,
+       -0.02
+      ]
+     ]
+    },
+    {
+     "id": "middle",
+     "path": [
+      [
+       -1.1,
+       3.2,
+       -0.02
+      ],
+      [
+       -1.1,
+       2.22,
+       -0.02
+      ],
+      [
+       -1.04,
+       2.1,
+       -0.02
+      ],
+      [
+       -0.71,
+       1.79,
+       -0.02
+      ],
+      [
+       -0.65,
+       1.64,
+       -0.02
+      ],
+      [
+       -0.65,
+       -1,
+       -0.02
+      ]
+     ]
+    },
+    {
+     "id": "top",
+     "path": [
+      [
+       -1.1,
+       4.28,
+       -0.02
+      ],
+      [
+       -0.71,
+       3.93,
+       -0.02
+      ],
+      [
+       -0.65,
+       3.7,
+       -0.02
+      ]
+     ]
+    }
+   ],
+   "speed": 0.5,
+   "color": "token:neutral",
+   "count": 420,
+   "size": 1.2,
+   "spread": 0.012,
+   "parts": [
+    "roof-vent",
+    "secondary-stack",
+    "cross-vent",
+    "main-stack"
+   ]
+  },
+  {
+   "id": "drain-air",
+   "group": "pipe-smell",
+   "path": [
+    [
+     -0.65,
+     0.02,
+     -0.01
+    ],
+    [
+     -0.62,
+     0.12,
+     -0.01
+    ],
+    [
+     -0.53,
+     0.185,
+     -0.01
+    ],
+    [
+     -0.4,
+     0.195,
+     -0.01
+    ],
+    [
+     -0.3,
+     0.205,
+     -0.01
+    ],
+    [
+     -0.23,
+     0.236,
+     -0.01
+    ],
+    [
+     -0.18,
+     0.25,
+     -0.01
+    ],
+    [
+     -0.15,
+     0.24,
+     -0.01
+    ],
+    [
+     -0.129,
+     0.212,
+     -0.01
+    ]
+   ],
+   "speed": 0.12,
+   "color": "token:hot",
+   "count": 130,
+   "size": 0.6,
+   "spread": 0.012,
+   "parts": [
+    "main-stack",
+    "discharge-pipe",
+    "trapway"
+   ]
+  },
+  {
+   "id": "drain-air-in",
+   "group": "pipe-smell",
+   "path": [
+    [
+     -0.65,
+     0.02,
+     -0.006
+    ],
+    [
+     -0.62,
+     0.12,
+     -0.006
+    ],
+    [
+     -0.53,
+     0.185,
+     -0.006
+    ],
+    [
+     -0.4,
+     0.195,
+     -0.006
+    ],
+    [
+     -0.3,
+     0.205,
+     -0.006
+    ],
+    [
+     -0.23,
+     0.236,
+     -0.006
+    ],
+    [
+     -0.18,
+     0.25,
+     -0.006
+    ],
+    [
+     -0.135,
+     0.225,
+     -0.006
+    ],
+    [
+     -0.125,
+     0.18,
+     -0.006
+    ],
+    [
+     -0.107,
+     0.1475,
+     -0.004
+    ],
+    [
+     -0.08,
+     0.1448,
+     -0.002
+    ],
+    [
+     -0.036,
+     0.1448,
+     -0.002
+    ],
+    [
+     -0.015,
+     0.165,
+     -0.006
+    ],
+    [
+     0.01,
+     0.24,
+     -0.01
+    ],
+    [
+     0.06,
+     0.36,
+     -0.01
+    ],
+    [
+     0.09,
+     0.52,
+     -0.01
+    ]
+   ],
+   "speed": 0.12,
+   "color": "token:hot",
+   "count": 200,
+   "size": 0.6,
+   "spread": 0.0035,
+   "parts": [
+    "main-stack",
+    "discharge-pipe",
+    "trapway",
+    "bowl"
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "id": "paper-trip",
+   "target": "paper",
+   "kind": "sequence",
+   "loop": false,
+   "keys": [
+    {
+     "t": 0,
+     "offset": [
+      0.05,
+      0.238,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 0.7,
+     "offset": [
+      0.04,
+      0.236,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      12
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "t": 1.5,
+     "offset": [
+      0.02,
+      0.17,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      50
+     ],
+     "scale": [
+      0.62,
+      1,
+      0.75
+     ]
+    },
+    {
+     "t": 2.1,
+     "offset": [
+      -0.02,
+      0.118,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      20
+     ],
+     "scale": [
+      0.62,
+      1,
+      0.75
+     ]
+    },
+    {
+     "t": 2.7,
+     "offset": [
+      -0.075,
+      0.112,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      -10
+     ],
+     "scale": [
+      0.62,
+      1,
+      0.75
+     ]
+    },
+    {
+     "t": 3.2,
+     "offset": [
+      -0.121,
+      0.155,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      -80
+     ],
+     "scale": [
+      0.62,
+      1,
+      0.75
+     ]
+    },
+    {
+     "t": 3.7,
+     "offset": [
+      -0.133,
+      0.215,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      -60
+     ],
+     "scale": [
+      0.62,
+      1,
+      0.75
+     ]
+    },
+    {
+     "t": 4.1,
+     "offset": [
+      -0.18,
+      0.242,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.62,
+      1,
+      0.75
+     ]
+    },
+    {
+     "t": 4.6,
+     "offset": [
+      -0.25,
+      0.21,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      25
+     ],
+     "scale": [
+      0.62,
+      1,
+      0.75
+     ]
+    },
+    {
+     "t": 5.1,
+     "offset": [
+      -0.345,
+      0.178,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      5
+     ],
+     "scale": [
+      0.62,
+      1,
+      0.75
+     ]
+    }
+   ]
+  }
+ ],
+ "views": {
+  "assembled": {
+   "camera": {
+    "position": [
+     1.25,
+     0.95,
+     1.75
+    ],
+    "target": [
+     -0.02,
+     0.36,
+     0
+    ],
+    "fov": 28
+   }
+  },
+  "xray": {
+   "camera": {
+    "position": [
+     1.25,
+     0.95,
+     1.75
+    ],
+    "target": [
+     -0.02,
+     0.36,
+     0
+    ],
+    "fov": 28
+   }
+  },
+  "exploded": {
+   "camera": {
+    "position": [
+     1.7,
+     1.2,
+     2.4
+    ],
+    "target": [
+     -0.05,
+     0.55,
+     0
+    ],
+    "fov": 30
+   }
+  },
+  "cutaway": {
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "offset": 0
+  },
+  "cuts": {
+   "middle": {
+    "normal": [
+     0,
+     0,
+     -1
+    ],
+    "offset": 0,
+    "label": {
+     "en": "Section through the middle",
+     "zh": "从正中剖开"
+    }
+   }
+  },
+  "section": {
+   "plane": "xy"
+  },
+  "cover": {
+   "position": [
+    1.15,
+    0.8,
+    1.6
+   ],
+   "target": [
+    -0.02,
+    0.38,
+    0
+   ],
+   "fov": 28
+  }
+ },
+ "spec": [
+  {
+   "key": {
+    "en": "Full flush",
+    "zh": "全冲"
+   },
+   "value": {
+    "en": "4.0 L",
+    "zh": "4.0 L"
+   },
+   "tag": "design"
+  },
+  {
+   "key": {
+    "en": "Half flush",
+    "zh": "半冲"
+   },
+   "value": {
+    "en": "3.0 L",
+    "zh": "3.0 L"
+   },
+   "tag": "design"
+  },
+  {
+   "key": {
+    "en": "Water seal",
+    "zh": "水封"
+   },
+   "value": {
+    "en": "50 mm",
+    "zh": "50 mm"
+   },
+   "tag": "design"
+  },
+  {
+   "key": {
+    "en": "Main stack",
+    "zh": "主立管"
+   },
+   "value": {
+    "en": "150 mm",
+    "zh": "150 mm"
+   },
+   "tag": "design"
+  }
+ ],
+ "telemetry": [
+  {
+   "key": {
+    "en": "Water in the cistern",
+    "zh": "水箱里的水"
+   },
+   "unit": "L",
+   "follow": "cistern-l",
+   "lag": 0,
+   "decimals": 1
+  },
+  {
+   "key": {
+    "en": "Level above the weir",
+    "zh": "水面比坎高"
+   },
+   "unit": "mm",
+   "follow": "rise-mm",
+   "lag": 0,
+   "decimals": 0
+  },
+  {
+   "key": {
+    "en": "Water seal",
+    "zh": "水封"
+   },
+   "unit": "mm",
+   "follow": "seal-mm",
+   "lag": 0,
+   "decimals": 0
+  },
+  {
+   "key": {
+    "en": "Gone to the pipe",
+    "zh": "流进管道的水"
+   },
+   "unit": "mL",
+   "follow": "gone-ml",
+   "lag": 0,
+   "decimals": 0
+  }
+ ],
+ "presets": [
+  {
+   "id": "hero",
+   "label": {
+    "en": "Hero",
+    "zh": "全景"
+   },
+   "camera": {
+    "position": [
+     1.25,
+     0.95,
+     1.75
+    ],
+    "target": [
+     -0.02,
+     0.36,
+     0
+    ],
+    "fov": 28
+   }
+  },
+  {
+   "id": "cistern-view",
+   "label": {
+    "en": "Cistern",
+    "zh": "水箱"
+   },
+   "camera": {
+    "position": [
+     0.08,
+     0.64,
+     1.25
+    ],
+    "target": [
+     -0.2485,
+     0.545,
+     0
+    ],
+    "fov": 26
+   }
+  },
+  {
+   "id": "bowl-view",
+   "label": {
+    "en": "Bowl",
+    "zh": "便盆"
+   },
+   "camera": {
+    "position": [
+     0.12,
+     0.42,
+     1.55
+    ],
+    "target": [
+     0,
+     0.225,
+     0
+    ],
+    "fov": 26
+   }
+  },
+  {
+   "id": "trap-view",
+   "label": {
+    "en": "Trap",
+    "zh": "弯管"
+   },
+   "camera": {
+    "position": [
+     -0.04,
+     0.24,
+     0.98
+    ],
+    "target": [
+     -0.09,
+     0.185,
+     0
+    ],
+    "fov": 26
+   }
+  },
+  {
+   "id": "block-view",
+   "label": {
+    "en": "Block",
+    "zh": "整座楼"
+   },
+   "camera": {
+    "position": [
+     3.4,
+     0.6,
+     18
+    ],
+    "target": [
+     -0.6,
+     -1.1,
+     0
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "ground-view",
+   "label": {
+    "en": "Under the ground",
+    "zh": "地下"
+   },
+   "camera": {
+    "position": [
+     -0.4,
+     -5.2,
+     10.5
+    ],
+    "target": [
+     -3.6,
+     -6.6,
+     0
+    ],
+    "fov": 32
+   }
+  }
+ ],
+ "poses": {
+  "press-full": {
+   "full-button": {
+    "offset": [
+     0,
+     -0.006,
+     0
+    ]
+   },
+   "duration": 0.25
+  },
+  "press-half": {
+   "half-button": {
+    "offset": [
+     0,
+     -0.006,
+     0
+    ]
+   },
+   "duration": 0.25
+  }
+ },
+ "sim": {
+  "kind": "table",
+  "controls": [
+   {
+    "id": "flush",
+    "kind": "choice",
+    "default": "full",
+    "label": {
+     "en": "Button",
+     "zh": "按哪个按钮"
+    },
+    "options": [
+     {
+      "id": "full",
+      "label": {
+       "en": "Full flush",
+       "zh": "全冲"
+      }
+     },
+     {
+      "id": "half",
+      "label": {
+       "en": "Half flush",
+       "zh": "半冲"
+      }
+     }
+    ]
+   },
+   {
+    "id": "moment",
+    "kind": "choice",
+    "default": "ready",
+    "label": {
+     "en": "Moment",
+     "zh": "时刻"
+    },
+    "options": [
+     {
+      "id": "ready",
+      "label": {
+       "en": "Ready",
+       "zh": "等着"
+      }
+     },
+     {
+      "id": "pouring",
+      "label": {
+       "en": "Pouring down",
+       "zh": "冲下来"
+      }
+     },
+     {
+      "id": "valve-shut",
+      "label": {
+       "en": "Flush valve shuts",
+       "zh": "排水阀关上"
+      }
+     },
+     {
+      "id": "refilling",
+      "label": {
+       "en": "Filling up",
+       "zh": "补水"
+      }
+     },
+     {
+      "id": "full-again",
+      "label": {
+       "en": "Full again",
+       "zh": "又满了"
+      }
+     }
+    ]
+   },
+   {
+    "id": "trap",
+    "kind": "choice",
+    "default": "filled",
+    "label": {
+     "en": "Water in the bend",
+     "zh": "弯管里的水"
+    },
+    "options": [
+     {
+      "id": "filled",
+      "label": {
+       "en": "Enough",
+       "zh": "够"
+      }
+     },
+     {
+      "id": "low",
+      "label": {
+       "en": "Running low",
+       "zh": "快干了"
+      }
+     }
+    ]
+   },
+   {
+    "id": "halves",
+    "kind": "step",
+    "values": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "default": 0,
+    "label": {
+     "en": "Half flushes out of five",
+     "zh": "五次里用几次半冲"
+    }
+   }
+  ],
+  "outputs": [
+   {
+    "id": "seconds",
+    "label": {
+     "en": "Time since the press",
+     "zh": "按下以后"
+    },
+    "unit": "s",
+    "decimals": 1,
+    "tag": "sim"
+   },
+   {
+    "id": "cistern-l",
+    "label": {
+     "en": "Water in the cistern",
+     "zh": "水箱里的水"
+    },
+    "unit": "L",
+    "decimals": 1,
+    "tag": "sim"
+   },
+   {
+    "id": "cistern-ml",
+    "label": {
+     "en": "Water in the cistern",
+     "zh": "水箱里的水"
+    },
+    "unit": "mL",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "level-mm",
+    "label": {
+     "en": "Depth in the cistern",
+     "zh": "水箱里的水深"
+    },
+    "unit": "mm",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "valve-lift-mm",
+    "label": {
+     "en": "Flush valve lifted",
+     "zh": "排水阀提起"
+    },
+    "unit": "mm",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "bowl-ml",
+    "label": {
+     "en": "Water in the bowl",
+     "zh": "便盆里的水"
+    },
+    "unit": "mL",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "leg-ml",
+    "label": {
+     "en": "Water in the bend's far side",
+     "zh": "弯管另一边的水"
+    },
+    "unit": "mL",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "rise-mm",
+    "label": {
+     "en": "Level above the weir",
+     "zh": "水面比坎高"
+    },
+    "unit": "mm",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "seal-mm",
+    "label": {
+     "en": "Water seal",
+     "zh": "水封"
+    },
+    "unit": "mm",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "gone-ml",
+    "label": {
+     "en": "Gone to the pipe",
+     "zh": "流进管道的水"
+    },
+    "unit": "mL",
+    "decimals": 0,
+    "tag": "sim"
+   },
+   {
+    "id": "fill-valve-state",
+    "kind": "state",
+    "label": {
+     "en": "Fill valve",
+     "zh": "进水阀"
+    },
+    "states": {
+     "open": {
+      "en": "open",
+      "zh": "开"
+     },
+     "shut": {
+      "en": "shut",
+      "zh": "关"
+     }
+    }
+   },
+   {
+    "id": "flush-valve-state",
+    "kind": "state",
+    "label": {
+     "en": "Flush valve",
+     "zh": "排水阀"
+    },
+    "states": {
+     "open": {
+      "en": "open",
+      "zh": "开"
+     },
+     "shut": {
+      "en": "shut",
+      "zh": "关"
+     }
+    }
+   },
+   {
+    "id": "button",
+    "kind": "state",
+    "label": {
+     "en": "Button pressed",
+     "zh": "按下的按钮"
+    },
+    "states": {
+     "none": {
+      "en": "none",
+      "zh": "没有"
+     },
+     "full": {
+      "en": "full",
+      "zh": "全冲"
+     },
+     "half": {
+      "en": "half",
+      "zh": "半冲"
+     }
+    }
+   },
+   {
+    "id": "smell",
+    "kind": "state",
+    "label": {
+     "en": "Air from the pipe",
+     "zh": "管道里的空气"
+    },
+    "states": {
+     "held": {
+      "en": "held back",
+      "zh": "被挡住"
+     },
+     "through": {
+      "en": "can get in",
+      "zh": "能进来"
+     }
+    }
+   },
+   {
+    "id": "five-litres",
+    "label": {
+     "en": "Water for five flushes",
+     "zh": "五次一共用水"
+    },
+    "unit": "L",
+    "decimals": 0,
+    "tag": "sim"
+   }
+  ],
+  "table": {
+   "experiments": {
+    "one-flush": {
+     "keys": [
+      "flush",
+      "moment",
+      "trap"
+     ],
+     "rows": [
+      {
+       "when": {
+        "flush": "full",
+        "moment": "ready",
+        "trap": "filled"
+       },
+       "set": {
+        "seconds": 0,
+        "cistern-ml": 6000,
+        "level-mm": 153,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1294,
+        "leg-ml": 296,
+        "rise-mm": 0,
+        "seal-mm": 50,
+        "gone-ml": 0,
+        "cistern-l": 6,
+        "fill-valve-state": "shut",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "full",
+        "moment": "ready",
+        "trap": "low"
+       },
+       "set": {
+        "seconds": 0,
+        "cistern-ml": 6000,
+        "level-mm": 153,
+        "valve-lift-mm": 0,
+        "bowl-ml": 499,
+        "leg-ml": 36,
+        "rise-mm": -60,
+        "seal-mm": 0,
+        "gone-ml": 0,
+        "cistern-l": 6,
+        "fill-valve-state": "shut",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "through"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "full",
+        "moment": "pouring",
+        "trap": "filled"
+       },
+       "set": {
+        "seconds": 1,
+        "cistern-ml": 4000,
+        "level-mm": 102,
+        "valve-lift-mm": 25,
+        "bowl-ml": 1982,
+        "leg-ml": 422,
+        "rise-mm": 35,
+        "seal-mm": 85,
+        "gone-ml": 1186,
+        "cistern-l": 4,
+        "fill-valve-state": "open",
+        "flush-valve-state": "open",
+        "button": "full",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "full",
+        "moment": "pouring",
+        "trap": "low"
+       },
+       "set": {
+        "seconds": 1,
+        "cistern-ml": 4000,
+        "level-mm": 102,
+        "valve-lift-mm": 25,
+        "bowl-ml": 1982,
+        "leg-ml": 422,
+        "rise-mm": 35,
+        "seal-mm": 85,
+        "gone-ml": 95,
+        "cistern-l": 4,
+        "fill-valve-state": "open",
+        "flush-valve-state": "open",
+        "button": "full",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "full",
+        "moment": "valve-shut",
+        "trap": "filled"
+       },
+       "set": {
+        "seconds": 2,
+        "cistern-ml": 2000,
+        "level-mm": 51,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1466,
+        "leg-ml": 338,
+        "rise-mm": 10,
+        "seal-mm": 60,
+        "gone-ml": 3786,
+        "cistern-l": 2,
+        "fill-valve-state": "open",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "full",
+        "moment": "valve-shut",
+        "trap": "low"
+       },
+       "set": {
+        "seconds": 2,
+        "cistern-ml": 2000,
+        "level-mm": 51,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1466,
+        "leg-ml": 338,
+        "rise-mm": 10,
+        "seal-mm": 60,
+        "gone-ml": 2695,
+        "cistern-l": 2,
+        "fill-valve-state": "open",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "full",
+        "moment": "refilling",
+        "trap": "filled"
+       },
+       "set": {
+        "seconds": 22,
+        "cistern-ml": 4000,
+        "level-mm": 102,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1294,
+        "leg-ml": 296,
+        "rise-mm": 0,
+        "seal-mm": 50,
+        "gone-ml": 4000,
+        "cistern-l": 4,
+        "fill-valve-state": "open",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "full",
+        "moment": "refilling",
+        "trap": "low"
+       },
+       "set": {
+        "seconds": 22,
+        "cistern-ml": 4000,
+        "level-mm": 102,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1294,
+        "leg-ml": 296,
+        "rise-mm": 0,
+        "seal-mm": 50,
+        "gone-ml": 2909,
+        "cistern-l": 4,
+        "fill-valve-state": "open",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "full",
+        "moment": "full-again",
+        "trap": "filled"
+       },
+       "set": {
+        "seconds": 42,
+        "cistern-ml": 6000,
+        "level-mm": 153,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1294,
+        "leg-ml": 296,
+        "rise-mm": 0,
+        "seal-mm": 50,
+        "gone-ml": 4000,
+        "cistern-l": 6,
+        "fill-valve-state": "shut",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "full",
+        "moment": "full-again",
+        "trap": "low"
+       },
+       "set": {
+        "seconds": 42,
+        "cistern-ml": 6000,
+        "level-mm": 153,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1294,
+        "leg-ml": 296,
+        "rise-mm": 0,
+        "seal-mm": 50,
+        "gone-ml": 2909,
+        "cistern-l": 6,
+        "fill-valve-state": "shut",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "half",
+        "moment": "ready",
+        "trap": "filled"
+       },
+       "set": {
+        "seconds": 0,
+        "cistern-ml": 6000,
+        "level-mm": 153,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1294,
+        "leg-ml": 296,
+        "rise-mm": 0,
+        "seal-mm": 50,
+        "gone-ml": 0,
+        "cistern-l": 6,
+        "fill-valve-state": "shut",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "half",
+        "moment": "ready",
+        "trap": "low"
+       },
+       "set": {
+        "seconds": 0,
+        "cistern-ml": 6000,
+        "level-mm": 153,
+        "valve-lift-mm": 0,
+        "bowl-ml": 499,
+        "leg-ml": 36,
+        "rise-mm": -60,
+        "seal-mm": 0,
+        "gone-ml": 0,
+        "cistern-l": 6,
+        "fill-valve-state": "shut",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "through"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "half",
+        "moment": "pouring",
+        "trap": "filled"
+       },
+       "set": {
+        "seconds": 1,
+        "cistern-ml": 4000,
+        "level-mm": 102,
+        "valve-lift-mm": 25,
+        "bowl-ml": 1982,
+        "leg-ml": 422,
+        "rise-mm": 35,
+        "seal-mm": 85,
+        "gone-ml": 1186,
+        "cistern-l": 4,
+        "fill-valve-state": "open",
+        "flush-valve-state": "open",
+        "button": "half",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "half",
+        "moment": "pouring",
+        "trap": "low"
+       },
+       "set": {
+        "seconds": 1,
+        "cistern-ml": 4000,
+        "level-mm": 102,
+        "valve-lift-mm": 25,
+        "bowl-ml": 1982,
+        "leg-ml": 422,
+        "rise-mm": 35,
+        "seal-mm": 85,
+        "gone-ml": 95,
+        "cistern-l": 4,
+        "fill-valve-state": "open",
+        "flush-valve-state": "open",
+        "button": "half",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "half",
+        "moment": "valve-shut",
+        "trap": "filled"
+       },
+       "set": {
+        "seconds": 1.5,
+        "cistern-ml": 3000,
+        "level-mm": 77,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1466,
+        "leg-ml": 338,
+        "rise-mm": 10,
+        "seal-mm": 60,
+        "gone-ml": 2786,
+        "cistern-l": 3,
+        "fill-valve-state": "open",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "half",
+        "moment": "valve-shut",
+        "trap": "low"
+       },
+       "set": {
+        "seconds": 1.5,
+        "cistern-ml": 3000,
+        "level-mm": 77,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1466,
+        "leg-ml": 338,
+        "rise-mm": 10,
+        "seal-mm": 60,
+        "gone-ml": 1695,
+        "cistern-l": 3,
+        "fill-valve-state": "open",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "half",
+        "moment": "refilling",
+        "trap": "filled"
+       },
+       "set": {
+        "seconds": 21.5,
+        "cistern-ml": 5000,
+        "level-mm": 128,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1294,
+        "leg-ml": 296,
+        "rise-mm": 0,
+        "seal-mm": 50,
+        "gone-ml": 3000,
+        "cistern-l": 5,
+        "fill-valve-state": "open",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "half",
+        "moment": "refilling",
+        "trap": "low"
+       },
+       "set": {
+        "seconds": 21.5,
+        "cistern-ml": 5000,
+        "level-mm": 128,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1294,
+        "leg-ml": 296,
+        "rise-mm": 0,
+        "seal-mm": 50,
+        "gone-ml": 1909,
+        "cistern-l": 5,
+        "fill-valve-state": "open",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "half",
+        "moment": "full-again",
+        "trap": "filled"
+       },
+       "set": {
+        "seconds": 31.5,
+        "cistern-ml": 6000,
+        "level-mm": 153,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1294,
+        "leg-ml": 296,
+        "rise-mm": 0,
+        "seal-mm": 50,
+        "gone-ml": 3000,
+        "cistern-l": 6,
+        "fill-valve-state": "shut",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "flush": "half",
+        "moment": "full-again",
+        "trap": "low"
+       },
+       "set": {
+        "seconds": 31.5,
+        "cistern-ml": 6000,
+        "level-mm": 153,
+        "valve-lift-mm": 0,
+        "bowl-ml": 1294,
+        "leg-ml": 296,
+        "rise-mm": 0,
+        "seal-mm": 50,
+        "gone-ml": 1909,
+        "cistern-l": 6,
+        "fill-valve-state": "shut",
+        "flush-valve-state": "shut",
+        "button": "none",
+        "smell": "held"
+       },
+       "source": [
+        "S1"
+       ]
+      }
+     ]
+    },
+    "five-flushes": {
+     "keys": [
+      "halves"
+     ],
+     "rows": [
+      {
+       "when": {
+        "halves": 0
+       },
+       "set": {
+        "five-litres": 20
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "halves": 1
+       },
+       "set": {
+        "five-litres": 19
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "halves": 2
+       },
+       "set": {
+        "five-litres": 18
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "halves": 3
+       },
+       "set": {
+        "five-litres": 17
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "halves": 4
+       },
+       "set": {
+        "five-litres": 16
+       },
+       "source": [
+        "S1"
+       ]
+      },
+      {
+       "when": {
+        "halves": 5
+       },
+       "set": {
+        "five-litres": 15
+       },
+       "source": [
+        "S1"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "bind": [
+   {
+    "output": "cistern-ml",
+    "part": "cistern-water",
+    "fill": {
+     "per": 0.000001,
+     "ease": 1.2
+    }
+   },
+   {
+    "output": "bowl-ml",
+    "part": "bowl-water",
+    "fill": {
+     "per": 0.000001,
+     "ease": 0.6
+    }
+   },
+   {
+    "output": "leg-ml",
+    "part": "trap-water",
+    "fill": {
+     "per": 0.000001,
+     "ease": 0.6
+    }
+   },
+   {
+    "output": "seal-mm",
+    "part": "trap-lip-water",
+    "visible": {
+     "gte": 1
+    }
+   },
+   {
+    "output": "level-mm",
+    "part": "float",
+    "offset": {
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "per": 0.001,
+     "origin": 153
+    }
+   },
+   {
+    "output": "valve-lift-mm",
+    "part": [
+     "flush-valve",
+     "valve-seal",
+     "overflow-tube"
+    ],
+    "offset": {
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "per": 0.001
+    }
+   },
+   {
+    "output": "button",
+    "part": "full-button",
+    "pose": {
+     "none": null,
+     "full": "press-full",
+     "half": null
+    }
+   },
+   {
+    "output": "button",
+    "part": "half-button",
+    "pose": {
+     "none": null,
+     "full": null,
+     "half": "press-half"
+    }
+   },
+   {
+    "output": "fill-valve-state",
+    "flow": "inlet-water",
+    "visible": {
+     "eq": "open"
+    }
+   },
+   {
+    "output": "flush-valve-state",
+    "flow": "flush-water",
+    "visible": {
+     "eq": "open"
+    }
+   },
+   {
+    "output": "rise-mm",
+    "flow": [
+     "trap-over",
+     "branch-water"
+    ],
+    "visible": {
+     "gte": 1
+    }
+   },
+   {
+    "output": "smell",
+    "flow": "drain-air",
+    "visible": {
+     "eq": "held"
+    }
+   },
+   {
+    "output": "smell",
+    "flow": "drain-air-in",
+    "visible": {
+     "eq": "through"
+    }
+   }
+  ]
+ }
+}

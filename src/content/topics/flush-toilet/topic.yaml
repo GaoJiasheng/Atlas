@@ -1,0 +1,14 @@
+# How a Flush Toilet Works. Content spec: docs/100-flush-toilet-content-spec.md.
+id: flush-toilet
+title: { en: "How a Flush Toilet Works", zh: "抽水马桶和下水道" }
+shortTitle: { en: "Flush toilet", zh: "抽水马桶" }
+subtitle: { en: "From the button to the pipes under the street", zh: "从按钮一直到街道底下的管子" }
+subject: science
+moe: ["MOE 2023 Primary Science P5 Cycles in Matter and Water (Water), pp. 49–50"]
+mode: space
+engine: space-scene
+stage: model3d
+theme: paper
+sensitivity: open
+status: draft
+note: { en: "Generic design study · one common kind in Singapore · building height and tunnel depth shortened", zh: "通用设计研究 · 新加坡常见的一种 · 楼高和隧道深度已缩短" }

@@ -1,0 +1,110 @@
+---
+id: press-the-button
+order: 1
+title: { en: "A flush from start to finish", zh: "按下按钮之后" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [cistern, pan, flush-flow]
+  hide: [paper, seat-cover]
+  labels: [cistern-body, full-button, pan-body]
+  camera: { position: [1.2, 1.3, 1.65], target: [-0.02, 0.36, 0], fov: 28 }
+  sim: { set: { flush: full, moment: ready, trap: filled } }
+  summary: { en: "Press the button and a few litres of water push everything out of the bowl. The water falls by its own weight, so the flush itself needs no electricity.", zh: "按下按钮，几升水就把便盆冲干净。水靠自己的重量落下去，冲水这一下不用电。" }
+  beats:
+    - labels: [cistern-body, full-button, half-button, pan-body]
+      caption: { en: "The box at the back is the cistern, where water waits. The bowl is in front and lower down. There is always a small pool at the bottom of it.", zh: "后面高处的箱子是水箱，水在里面等着。前面低处是便盆，盆底总有一汪水。" }
+    - view: xray
+      labels: [fill-valve, flush-valve, trapway, bowl-water]
+      caption: { en: "Seen through the china, there are two valves in the cistern, and a bend hidden behind the bowl. These three parts do most of the work.", zh: "透过陶瓷看进去：水箱里有两个阀门，便盆后面藏着一段弯管。冲水主要靠这三样。" }
+    - camera: { position: [0.12, 0.5, 2.0], target: [-0.05, 0.36, 0], fov: 26 }
+      cutaway: middle
+      run: true
+      sim: { set: { flush: full, moment: pouring, trap: filled } }
+      labels: [cistern-water, flushway, bowl-water, trapway]
+      caption: { en: "The toilet is cut in half here. Water falls from the cistern into the bowl, and goes out through the bend.", zh: "这里把马桶从正中切开。水从水箱落进便盆，再从弯管出去。" }
+    - camera: block-view
+      cutaway: middle
+      hide: [paper]
+      layers: [cistern, pan, block, underground, flush-flow, pipe-water]
+      labels: [pan-body, main-stack]
+      caption: { en: "Behind the wall, the water goes into a tall pipe and down to the ground. The zigzag lines mark floors that are left out of the model.", zh: "出了马桶，水进入墙后的立管，一直往下到地底。锯齿线的地方省略了一些楼层。" }
+  index:
+    parts: [cistern-body, full-button, half-button, pan-body, seat, seat-cover, bowl-water, trapway, fill-valve, flush-valve, main-stack]
+---
+
+<Lang en>
+
+Look at a toilet and you see four things: a tank at the back, a button, a bowl, and a small pool of water at the bottom of the bowl. The tank is called the <Term id="cistern">cistern</Term>. <FlyTo preset="hero">Look at the whole toilet</FlyTo>
+
+The parts that do the work are out of sight. Inside the cistern are two valves. Behind the bowl, inside the china, is a bend called the <Term id="trap">trap</Term>. Behind the wall is a tall pipe that runs down the block.
+
+Here is one flush. You press the button. A valve opens and the water in the cistern falls into the bowl. The water in the bowl rises, spills over a bump in the bend and takes everything with it. Then the valve shuts, the cistern fills up again, and fresh water is left standing in the bend. The next chapters take these steps one at a time.
+
+Nothing here is plugged in. The cistern is higher than the bowl, so <TopicLink slug="forces" ch="gravity-and-weight">gravity</TopicLink> pulls the water down. A full flush in this model uses <Num s="S1">4.0 L</Num>, and it is over in about <Num s="S1">2 seconds</Num>.
+
+This is one common kind of toilet in Singapore. The cistern sits on the bowl, there are two buttons, and the outlet goes straight back into the wall. The model is a design study, not a copy of one product.
+
+<More title={{ en: "How this model shows water", zh: "模型里的水是怎样画的" }}>
+
+The blue-grey shapes show how much water there is, and how high it stands. The moving dots show which way it goes. The levels are worked out from the volume of water, but the model does not calculate every splash and swirl.
+
+Paper is shown as a few white pieces. The pipes in the block and under the ground keep their real widths, but the block is much shorter than a real one and the tunnel is much nearer the surface.
+
+</More>
+
+<More title={{ en: "Other kinds of toilet", zh: "别的马桶" }}>
+
+A squatting pan is set into the floor. Some bowls hang on the wall, with the cistern hidden behind it. An old Singapore standard for bowls already listed sitting, squatting and wall-hung types, each with a bend of its own <Num s="S7">(1996)</Num>.
+
+Whatever the shape, the bend with water in it is there.
+
+</More>
+
+<More title={{ en: "Where electricity does come in", zh: "什么地方要用电" }}>
+
+The flush needs no electricity, but the water had to get up to the cistern first. In Singapore, buildings low enough take water straight from the mains. For taps and cisterns more than about <Num s="S27">37 m</Num> above sea level, pumps lift the water to a tank high in the building.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+看一只马桶，看得见的有四样：后面的箱子、按钮、便盆，还有盆底的一汪水。后面的箱子叫<Term id="cistern">水箱</Term>。<FlyTo preset="hero">看看整只马桶</FlyTo>
+
+真正做事的零件都藏着。水箱里有两个阀门；便盆后面的陶瓷里，有一段<Term id="trap">弯管</Term>，也叫存水弯；墙的后面，有一根贯通全楼的粗管。
+
+冲一次水是这样的：按下按钮，一个阀门打开，水箱里的水落进便盆；盆里的水面升高，越过弯管里的一道坎，把东西一起带走；然后阀门关上，水箱重新装满，弯管里留下干净的水。后面几章一步一步地看。
+
+这里没有插头。水箱比便盆高，<TopicLink slug="forces" ch="gravity-and-weight">重力</TopicLink>把水往下拉。这个模型全冲一次用 <Num s="S1">4.0 L</Num> 水，大约 <Num s="S1">2 秒</Num>就放完了。
+
+这是新加坡常见的一种马桶：水箱坐在便盆上，有两个按钮，出水口朝后，直接通进墙里。模型是一项设计研究，没有照着某一款产品做。
+
+<More title={{ en: "How this model shows water", zh: "模型里的水是怎样画的" }}>
+
+蓝灰色的形状表示有多少水、水面多高，移动的小点表示水往哪边走。水面的高度按水量算出来，水花和漩涡没有计算。
+
+纸用几片白色的小片表示。楼里和地下的管子，粗细照真的画；楼矮了很多，隧道也画得离地面近了很多。
+
+</More>
+
+<More title={{ en: "Other kinds of toilet", zh: "别的马桶" }}>
+
+蹲厕的便盆嵌在地面里。有的便盆挂在墙上，水箱藏在墙后。新加坡一份旧标准<Num s="S7">（1996 年）</Num>里就列着坐式、蹲式和挂墙式，每一种都带着弯管。
+
+样子各不相同，那段装着水的弯管都在。
+
+</More>
+
+<More title={{ en: "Where electricity does come in", zh: "什么地方要用电" }}>
+
+冲水不用电，可是水先要送到水箱里。在新加坡，位置够低的房子直接用自来水管的水压供水；高出海平面约 <Num s="S27">37 米</Num>以上的水龙头和水箱，要先用水泵把水送到楼上高处的水箱。
+
+</More>
+
+</Lang>
