@@ -6,13 +6,13 @@
  * open term lives in the HUD store (`glossary`), ESC closes it. The terms come
  * from the topic's `data/glossary.json`; nothing is fetched.
  */
-import { useEffect, useMemo, useRef } from 'react';
+import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 import type { Locale } from '../core/types';
 import { GLOSSARY_ALL } from '../core/controls';
 import type { GlossaryTerm } from '../../content/schema/glossary';
 import { t, tx } from '../../i18n';
 import { Icon } from './icons';
-import { renderRich } from '../../lib/rich-text';
+import { renderNumbers } from '../../lib/number-text';
 
 /** The topic's glossary terms from the loaded engine data (`[]` when it has none). */
 export function topicGlossary(data: unknown): readonly GlossaryTerm[] {
@@ -27,11 +27,13 @@ export interface GlossaryCardProps {
   open: string;
   locale: Locale;
   onOpen(id: string | null): void;
+  /** How a definition is typeset: decimals and money by default; GlossaryCardRich adds the lessons' `{…}` tokens. */
+  render?(text: string, locale: Locale): ReactNode;
 }
 
 const otherLang = (locale: Locale) => (locale === 'zh' ? 'en' : 'zh-Hans');
 
-export function GlossaryCard({ terms, open, locale, onOpen }: GlossaryCardProps) {
+export function GlossaryCard({ terms, open, locale, onOpen, render = renderNumbers }: GlossaryCardProps) {
   const ref = useRef<HTMLElement>(null);
   const byId = useMemo(() => new Map(terms.map((term) => [term.id, term])), [terms]);
   const sorted = useMemo(
@@ -73,7 +75,7 @@ export function GlossaryCard({ terms, open, locale, onOpen }: GlossaryCardProps)
             {tx(term.term, locale)}
             {other(term.term) && <small lang={otherLang(locale)}>{other(term.term)}</small>}
           </h3>
-          <p className="atlas-gloss__def">{renderRich(tx(term.definition, locale), locale)}</p>
+          <p className="atlas-gloss__def">{render(tx(term.definition, locale), locale)}</p>
           {(term.see ?? []).some((id) => byId.has(id)) && (
             <p className="atlas-gloss__see">
               <span>{t(locale, 'glossary.see')}</span>

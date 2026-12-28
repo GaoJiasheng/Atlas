@@ -47,18 +47,17 @@ import { hasMapAnchor, missionBadge } from '../../lib/missions';
 import { referencePair } from '../../lib/stats';
 import { formatTime, formatTimeRange } from '../../lib/format';
 import { aspectBounds, regionGraticule, regionMaxBounds } from '../../lib/region';
-import { parseRivers, riverCollection, riversAt, type RiverN } from '../../lib/rivers';
+import type { RiverN } from '../../lib/rivers';
 import { decodeLocalLand, localEraAt, localLandFilter, parseLocalLand, type LocalEra } from '../../lib/localLand';
-import { catalogueHitDistance, catalogueVisible, nearestCatalogue, type CatalogueLayer } from '../../lib/catalogue';
+import type { CatalogueLayer } from '../../lib/catalogue';
 import type { CatalogueEntry, CatalogueIndex } from '../../catalogueSchema';
-import { createCatalogueLoader } from '../../lib/catalogueLoader';
-import { prepareDatedLayer, type DatedLayerLoaded } from '../../lib/datedLayers';
+import type { DatedLayerLoaded } from '../../lib/datedLayers';
+import { kits } from '../../kits';
 import { routeColor } from '../../lib/route-color';
-import { createLeaders, intersects, type LeaderItem } from './leaders';
+import { createLeaders, intersects, type LeaderItem, type LeaderMark } from './leaders';
 import { markerFocus, type MarkerFocus } from '../../lib/markers';
 import { createTerritoryLabels, nameKey } from './territory';
-import { createRiverLabels } from './rivers';
-import { createDatedMapLayer, datedLayerStyles, type DatedLayerStats, type DatedMapLayer } from './datedLayers';
+import type { DatedLayerStats, DatedMapLayer } from './datedLayers';
 import { EMPTY, GROUPS, HI, HI_BBOX, HI_LOAD_ZOOM, LAYER, LOCAL, LOCAL_MIN_ZOOM, MAX_ZOOM, DASH_SEQUENCE, DASH_STEP_MS, REFERENCE_MS, REGION, SRC, buildGeoStyle, graticule, riverFilter } from './style';
 
 export interface GeoControllerOptions {
@@ -852,13 +851,14 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
 
   /* ---------- rivers of a regional plate (dated courses; names follow N) ---------- */
   let rivers: RiverN[] = [];
-  const riverLabels = createRiverLabels(map);
-  disposers.push(() => riverLabels.destroy());
+  const riverKit = kits.rivers;
+  const riverLabels = riverKit?.createRiverLabels(map);
+  disposers.push(() => riverLabels?.destroy());
   let riverSig = '';
   /** Show the courses that exist at `t`: re-filter the layers (and the names) only when that set changes. */
   const updateRivers = (t: number) => {
-    if (!region || !rivers.length) return;
-    const ids = riversAt(rivers, t);
+    if (!riverKit || !riverLabels || !rivers.length) return;
+    const ids = riverKit.riversAt(rivers, t);
     const sig = `${ids.join(',')}|${territoryOn}|${locale}`;
     if (sig === riverSig) return;
     riverSig = sig;
@@ -924,8 +924,13 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
     const on = layersOn();
     const hl = new Set(highlight());
     const items: LeaderItem[] = [];
+    const marks: LeaderMark[] = [];
+    const focus = beatFocus();
     if (on.has('battles')) {
       for (const ef of frame.events) {
+        // Marks a beat has faded back do not hold placards off.
+        const mark = markerFocus(focus, ef.active, false) >= 0.45 ? model.events.find((x) => x.event.id === ef.id)!.event : null;
+        if (mark && hasMapAnchor(mark)) marks.push(mark);
         if (!ef.active && !hl.has(ef.id)) continue;
         // A beat labels only what it names; one that names nothing keeps the events under way.
         if ((presenting || (inBeat() && hl.size > 0)) && !hl.has(ef.id)) continue;
@@ -1009,7 +1014,7 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
         });
       }
     }
-    leaders.setItems(presenting ? items.filter((i) => i.pinned).slice(0, PRESENTATION_MAX_LABELS) : items);
+    leaders.setItems(presenting ? items.filter((i) => i.pinned).slice(0, PRESENTATION_MAX_LABELS) : items, marks);
   };
 
   /* ---------- place names (modern countries, borders on; HTML markers, max 8, greedy de-overlap) ---------- */
@@ -1086,7 +1091,7 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
    */
   const LABEL_PAD = 4;
   const resolveLabelCollisions = () => {
-    if (region) riverLabels.resolve([...leaders.rects(), ...territory.rects()]);
+    riverLabels?.resolve([...leaders.rects(), ...territory.rects()]);
     const ordered = [...labels.values()].sort((a, b) => b.label.priority - a.label.priority);
     if (labels.size === 0) return;
     const occupied: DOMRect[] = [...leaders.rects(), ...territory.rects()];
@@ -1137,19 +1142,20 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
     const placed = events.filter((ev): ev is typeof ev & { at: LngLat } => ev.at !== undefined);
     const eventId = eventAtDisplayPoint(placed, (at) => map.project(at), e.point, 22, displayOffsetScale(map.getZoom()));
     if (eventId) { options.onSelectEvent(eventId); return; }
+    if (!datedKit || !catalogueKit || !catalogueLoader) return;
     const candidates: { id: string; distance: number }[] = [];
     const active = datedLayers.filter((layer) => on.has(layer.id) && layer.def.catalogue);
-    const drawIds = active.flatMap((layer) => datedLayerStyles(layer.def, tokens, datedColor(layer.def, playhead.get()), playhead.get()).filter((style) => !style.id.endsWith('-recent')).map((style) => style.id));
+    const drawIds = active.flatMap((layer) => datedKit.datedLayerStyles(layer.def, tokens, datedColor(layer.def, playhead.get()), playhead.get()).filter((style) => !style.id.endsWith('-recent')).map((style) => style.id));
     if (drawIds.length) for (const hit of map.queryRenderedFeatures([[x - 22, y - 22], [x + 22, y + 22]], { layers: drawIds })) {
       const id = hit.properties?.id as string | undefined;
       if (!id) continue;
       const sourceLayer = catalogueLayers.find((layer) => layer.features.features.some((feature) => feature.properties?.id === id));
-      if (!sourceLayer || !catalogueVisible(sourceLayer.def, hit, playhead.get())) continue;
+      if (!sourceLayer || !catalogueKit.catalogueVisible(sourceLayer.def, hit, playhead.get())) continue;
       const project = (p: number[]) => projectNearCentre((q) => map.project(q), p as LngLat, x);
-      const distance = catalogueHitDistance(hit.geometry, e.point, project);
+      const distance = catalogueKit.catalogueHitDistance(hit.geometry, e.point, project);
       candidates.push({ id, distance });
     }
-    const id = nearestCatalogue(candidates);
+    const id = catalogueKit.nearestCatalogue(candidates);
     if (id) {
       catalogueLoader.requestPick(id, store.getState().layers);
       options.onSelectCatalogue?.(id);
@@ -1218,12 +1224,15 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
     def.color ? resolveColorRef(def.color, tokens) : def.holder ? entityColor(def.holder, t) : tokens.ink;
   let catalogueLayers: CatalogueLayer[] = [];
   const loadingLayers = new Set<string>();
-  const catalogueLoader = createCatalogueLoader(options.datedLayers ?? [], async (def) => {
-    const metadata = await fetchJson<{ entries: CatalogueEntry[] }>(withBase(`/geo/${def.catalogue!.file}.json`));
-    return metadata.entries;
+  const datedKit = kits.dated;
+  const catalogueKit = kits.catalogue;
+  const catalogueLoader = datedKit?.createCatalogueLoader(options.datedLayers ?? [], ({ catalogue }) => {
+    const { file } = catalogue!;
+    return datedKit.readCatalogue(file, async () => (await fetchJson<{ entries: CatalogueEntry[] }>(withBase(`/geo/${file}.json`))).entries);
   }, (layers) => { catalogueLayers = layers; options.onCatalogueLayers?.(layers); });
-  disposers.push(() => catalogueLoader.dispose());
+  disposers.push(() => catalogueLoader?.dispose());
   const loadDatedLayers = async () => {
+    if (!datedKit || !catalogueLoader) return;
     // Catalogue geometry loads when first switched on; reader text loads on demand. Plain dated layers keep
     // the eager load existing topics rely on (every PLATE count and legend row ready at the map's load).
     const definitions = (options.datedLayers ?? []).filter((def) => (layersOn().has(def.id) || !def.catalogue) && !loadingLayers.has(def.id));
@@ -1235,7 +1244,7 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
       const work = (async () => {
         const topo = await fetchJson<Parameters<typeof topoFeature>[0]>(withBase(`/geo/${def.file}.json`));
         if (destroyed) return null;
-        return await prepareDatedLayer(topo, def.file, def);
+        return await datedKit.prepareDatedLayer(topo, def.file, def);
       })().then((value) => ({ ok: true as const, value }), () => ({ ok: false as const, value: null }));
       return { def, work };
     });
@@ -1248,7 +1257,7 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
       }
       const { collection, index } = result.value;
       const t = playhead.get();
-      const drawn = createDatedMapLayer(map, def, collection, tokens, datedColor(def, t), t, index);
+      const drawn = datedKit.createDatedMapLayer(map, def, collection, tokens, datedColor(def, t), t, index);
       drawn.setSelected(store.getState().pick ?? null);
       datedLayers.push(drawn);
       catalogueLoader.geometryReady(def.id, collection);
@@ -1273,13 +1282,13 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
       source('land')?.setData(topoFeature(topo, obj) as FeatureCollection);
     })();
     const water = (async () => {
-      if (!riversUrl) return;
+      if (!riversUrl || !riverKit || !riverLabels) return;
       const res = await fetch(riversUrl);
       if (!res.ok) throw new Error(`${res.status} ${riversUrl}`);
       const raw: unknown = await res.json();
       if (destroyed) return;
-      rivers = parseRivers(raw);
-      source(REGION.rivers)?.setData(riverCollection(rivers));
+      rivers = riverKit.parseRivers(raw);
+      source(REGION.rivers)?.setData(riverKit.riverCollection(rivers));
       riverLabels.set(rivers);
       riverSig = '';
       requestRender();
@@ -1355,7 +1364,7 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
         applyVisibility();
         requestRender();
       }
-      if (s.pick !== prev.pick || s.layers !== prev.layers) catalogueLoader.requestPick(s.pick, s.layers);
+      if (s.pick !== prev.pick || s.layers !== prev.layers) catalogueLoader?.requestPick(s.pick, s.layers);
       if (s.pick !== prev.pick) for (const layer of datedLayers) layer.setSelected(s.pick ?? null);
       if (s.highlight !== prev.highlight || s.pick !== prev.pick || s.beat !== prev.beat) requestRender();
     }),
@@ -1402,7 +1411,7 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
   });
 
   return {
-    setCatalogueIndex(index) { catalogueLoader.requestIndex(index); },
+    setCatalogueIndex(index) { catalogueLoader?.requestIndex(index); },
     catalogueScreen(at) { const p = map.project(at); const rect = container.getBoundingClientRect(); return [p.x + rect.left, p.y + rect.top]; },
     setLocale(next) {
       if (next === locale) return;

@@ -491,12 +491,14 @@ pnpm shoot sample-time --shots mine.json hero    # 自定义截图表（{name: {
 index.ts              descriptor（扩展字段 t / highlight，未变）
 schema.ts             zod（构建期），客户端只 import type
 View.tsx              组装：GeoStage + 底部条 + 参与卡 + 控制面板 + 事件 / 实体详情；store ↔ 播放头同步；控件注册（地理预设、模式、演示节拍）
+kits.ts / first-frame.ts   只有部分主题用的地图与 HUD 代码（带日期图层、目录、河流），宿主在视图渲染前取齐；first-frame 给预加载与 js-budget 列首帧模块。新加按主题数据才用的功能放进 kit，不要静态 import 进 View / controller
+inspectors.ts              点选后才显示的详情卡，读者第一次按下时取
 stages/geo/GeoStage.tsx    React 壳，懒加载 controller（MapLibre 在这个 chunk 里），提供引线标签层、比例尺和宿主 leaders svg
 stages/geo/controller.ts   命令式驱动 MapLibre：图层、斜线填充、流线、事件环、领土名称、国名、比例尺、REFERENCE、镜头、主题
 stages/geo/style.ts        MapLibre 样式（纯函数，有单测）：底图、1:10m 东南亚、岛尺度陆地、区域图版（陆地 / 河流 / 纸边）、数据图层
 stages/geo/rivers.ts       区域图版的河名（HTML marker，沿河倾斜，跟 N 开关）
 stages/geo/territory.ts    领土名称（谁占着哪里，跟关键帧淡入淡出、按屏幕面积分级、避让）；纯算法在 lib/territory.ts（polylabel、分级、配对、贪心放置，有单测）
-stages/geo/leaders.ts      引线标注（两列、避让、逐帧投影）
+stages/geo/leaders.ts      引线标注（两列、避让、逐帧投影）；摆放在 lib/leader-layout.ts（纯函数，有单测）：先按锚点归列；挤在一起（有标签放不下、引线穿过别的标签或互相交叉、标签压住没点名的事件标记）时逐个试着换到锚点另一侧，更好才换，上一帧的侧有迟滞
 timeline/Timeline.tsx      唯一的底部条（bottomBar）：泳道开关 · 标尺 · 状态串，下方可展开三条泳道（PRESENT 在顶栏）
 hud/HudPanels.tsx          card 参与与面积条带卡（可展开、行可点）、perf 读数
 hud/shared.tsx             useSize / usePlayheadT / useUnit / 斜线图案 / 章节时间窗

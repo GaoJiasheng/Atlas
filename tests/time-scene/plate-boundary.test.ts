@@ -1,13 +1,13 @@
 import { readFileSync } from 'node:fs';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import type { DatedLayerDef } from '../../src/content/schema/topic';
 import type { CatalogueEntry } from '../../src/engines/time-scene/catalogueSchema';
 import { CatalogueIndex } from '../../src/engines/time-scene/CatalogueIndex';
 import { CatalogueInspector } from '../../src/engines/time-scene/CatalogueInspector';
 import { cataloguePage, type CatalogueLayer } from '../../src/engines/time-scene/lib/catalogue';
-import { createCatalogueLoader } from '../../src/engines/time-scene/lib/catalogueLoader';
+import { createCatalogueLoader, readCatalogue } from '../../src/engines/time-scene/lib/catalogueLoader';
 import { decodePlateBoundary, readablePlateBoundary } from '../../src/engines/time-scene/lib/plateBoundary';
 
 const entries = ['divergent', 'transform', 'subduction', 'convergent'].flatMap((suffix) =>
@@ -50,9 +50,9 @@ describe('Bird (2003) boundary names', () => {
 
   it('loads readable titles for search and both reader views, retaining the code only in details', async () => {
     let layers: CatalogueLayer[] = [];
-    const loader = createCatalogueLoader([def], async () => [example], (value) => { layers = value; });
+    const loader = createCatalogueLoader([def], ({ catalogue }) => readCatalogue(catalogue!.file, async () => [example]), (value) => { layers = value; });
     loader.request(def.id);
-    await Promise.resolve();
+    await vi.waitFor(() => expect(layers[0]?.entries).toHaveLength(1));
     const entry = layers[0]!.entries[0]!;
     expect(entry.title).toEqual(expected);
     expect(cataloguePage([entry], 'Antarctic', 0).rows).toEqual([entry]);
@@ -75,9 +75,9 @@ describe('Bird (2003) boundary names', () => {
   it('leaves other catalogues unchanged and gives unrecognised future boundaries a readable heading', async () => {
     let layers: CatalogueLayer[] = [];
     const other = { ...def, id: 'other-layer', catalogue: { file: 'other-catalogue' } };
-    const loader = createCatalogueLoader([other], async () => [example], (value) => { layers = value; });
+    const loader = createCatalogueLoader([other], ({ catalogue }) => readCatalogue(catalogue!.file, async () => [example]), (value) => { layers = value; });
     loader.request(other.id);
-    await Promise.resolve();
+    await vi.waitFor(() => expect(layers[0]?.entries).toHaveLength(1));
     expect(layers[0]!.entries).toEqual([example]);
     const unknown = readablePlateBoundary({ ...example, title: { en: 'AN-XX/SUB', zh: 'AN-XX/SUB' } });
     expect(unknown.title).toEqual({ en: 'Plate boundary', zh: '板块边界' });

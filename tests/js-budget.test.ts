@@ -1,10 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
-import { assertBudgets, BUDGET_KB, measureBudgets, staticClosure, type BudgetResult } from '../scripts/js-budget';
+import { assertBudgets, BUDGET_KB, measureBudgets, pageProps, staticClosure, type BudgetResult } from '../scripts/js-budget';
 import { needsSimTimeText } from '../src/engines/core/loading-data';
-import { topicGlossary } from '../src/engines/core/reader-data';
+import { glossaryCardModule, topicGlossary } from '../src/engines/core/reader-data';
 import { needsBendKit } from '../src/engines/space-scene/stages/model3d/kits';
 import { needsMotion } from '../src/engines/space-scene/first-frame';
+import { timeKits } from '../src/engines/time-scene/kits';
 
 describe('first-screen JS budget', () => {
   it('counts static imports transitively, once, through cycles', () => {
@@ -23,9 +24,11 @@ describe('first-screen JS budget', () => {
     const results = measureBudgets();
     expect(results.length).toBeGreaterThan(0);
     assertBudgets(results);
-    // A ratchet: the SpaceScene limit sits just above today's peak and comes down with it.
-    const peak = Math.max(...results.filter(r => r.engine === 'space-scene').map(r => r.gzipKB));
-    expect(BUDGET_KB['space-scene']! - peak, 'lower the space-scene ratchet to the new peak + ~3 KB').toBeLessThan(5);
+    // Ratchets: these limits sit just above today's peak and come down with it.
+    for (const engine of ['space-scene', 'time-scene']) {
+      const peak = Math.max(...results.filter(r => r.engine === engine).map(r => r.gzipKB));
+      expect(BUDGET_KB[engine]! - peak, `lower the ${engine} ratchet to the new peak + ~3 KB`).toBeLessThan(5);
+    }
     const visits = new Map(measureBudgets('dist', undefined, { firstVisit: true }).map(r => [`${r.topic}/${r.locale}`, r.files]));
     const graph = JSON.parse(readFileSync('dist/_astro/js-budget-graph.json', 'utf8')) as Record<string, { modules: string[]; imports: string[] }>;
     const descriptor = Object.keys(graph).find(file => graph[file]!.modules.some(m => m.endsWith('/space-scene/index.ts')))!;
@@ -40,9 +43,9 @@ describe('first-screen JS budget', () => {
       const group = row.engine.split('-')[0];
       expect(words.every(m => !m.includes('?') || m.endsWith(`?${group}`)), `${row.topic}/${row.locale} unrelated UI words`).toBe(true);
       const data = JSON.parse(readFileSync(`dist/topics/${row.topic}/data.json`, 'utf8'));
-      // The site's existing clock text/speech and the glossary card's rich text use these four pure notation helpers.
-      // They are required only by time-formatted simulations and glossaries, never other engines' UI.
-      const notation = (row.engine === 'space-scene' && needsSimTimeText('space-scene', data)) || topicGlossary(data).length > 0
+      // The site's existing clock text/speech and a glossary with `{…}` tokens use these four pure notation helpers.
+      // They are required only by time-formatted simulations and such glossaries, never other engines' UI.
+      const notation = (row.engine === 'space-scene' && needsSimTimeText('space-scene', data)) || glossaryCardModule(topicGlossary(data)) === 'widgets/GlossaryCardRich.tsx'
         ? ['fraction', 'decimal', 'value', 'words'].map(name => `/math-scene/lib/${name}.ts`) : [];
       for (const other of ['space-scene', 'time-scene', 'math-scene']) {
         if (other !== row.engine) expect(modules.some(m => m.includes(`/src/engines/${other}/`) && !notation.some(suffix => m.endsWith(suffix))), `${row.topic} unrelated engine ${other}`).toBe(false);
@@ -53,6 +56,15 @@ describe('first-screen JS budget', () => {
         // Stage code only some topics run stays with them: the strip bend (a kit) and the joint maths (with MotionDriver).
         expect(modules.some(m => m.endsWith('/space-scene/lib/bend.ts')), `${row.topic} bend kit`).toBe(needsBendKit(data.parts));
         expect(modules.some(m => m.endsWith('/space-scene/lib/rig.ts')), `${row.topic} joint maths`).toBe(needsMotion(data.parts, data.fitness));
+      }
+      if (row.engine === 'time-scene') {
+        const { topic } = pageProps(readFileSync(`dist/${row.locale}/topics/${row.topic}/index.html`, 'utf8'));
+        for (const kit of ['dated', 'catalogue', 'rivers'] as const) expect(modules.some(m => m.endsWith(`/time-scene/kits/${kit}.ts`)), `${row.topic} ${kit} kit`).toBe(timeKits(topic).includes(kit));
+        // Only a pick shows these: a plain visit neither loads nor hides them in another chunk.
+        expect(modules.some(m => /\/time-scene\/(EventInspector|EntityInspector|CatalogueInspector|lib\/plateBoundary)\.tsx?$/.test(m)), `${row.topic} eager details`).toBe(false);
+        expect(modules.filter(m => /\/time-scene\/(stages\/geo\/(controller|climatologyController)|rotation-map|reconstruction-map)\.ts$/.test(m)), `${row.topic} one map`).toHaveLength(1);
+      }
+      if (row.engine === 'space-scene' || row.engine === 'time-scene') {
         // The page preloads every chunk of a plain visit, so none is requested only once the import that needs it runs.
         const html = readFileSync(`dist/${row.locale}/topics/${row.topic}/index.html`, 'utf8');
         const listed = new Set([...html.matchAll(/(?:component-url|renderer-url|src|href)="[^"]*?(_astro\/[^"?#]+\.js)/g)].map(m => m[1]));

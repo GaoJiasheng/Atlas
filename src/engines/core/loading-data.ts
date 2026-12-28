@@ -1,4 +1,4 @@
-import type { EngineId } from './types';
+import type { EngineId, TopicMeta } from './types';
 import type { SimKind } from '../space-scene/sim-schema';
 
 /** Engine data is validated at build time; keep feature selection independent of renderers. */
@@ -20,8 +20,9 @@ export function needsSimTools(engine: EngineId, data: unknown): boolean {
 }
 
 /** Complete data-selected dependencies before the engine renders or signals its first frame. */
-export async function prepareEngineData(engine: EngineId, data: unknown): Promise<void> {
+export async function prepareEngineData(engine: EngineId, data: unknown, topic?: TopicMeta): Promise<void> {
   const pending: Promise<unknown>[] = [];
+  if (engine === 'time-scene' && topic) pending.push(import('../time-scene/kits').then(m => m.loadTimeKits(topic)));
   if (needsSimTools(engine, data)) {
     pending.push(import('../space-scene/lib/sim/sim-tools-resource').then(m => m.loadSimTools()));
     const kind = (data as { parts: { sim: { kind?: SimKind } } }).parts.sim.kind;

@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { createElement, type ComponentProps, type ReactNode } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { parse } from 'yaml';
 import { topicSchema } from '../../src/content/schema/topic';
 import { SceneContext, type SceneContextValue } from '../../src/engines/core/context';
@@ -11,6 +11,7 @@ import { createSceneStore } from '../../src/engines/core/store';
 import type { Chapter, EngineViewProps, Locale } from '../../src/engines/core/types';
 import { timeSceneEngine, type TimeSceneExt } from '../../src/engines/time-scene';
 import TimeSceneView from '../../src/engines/time-scene/View';
+import { loadTimeKits } from '../../src/engines/time-scene/kits';
 import GeographyView from '../../src/engines/time-scene/GeographyView';
 import ClimatologyView from '../../src/engines/time-scene/ClimatologyView';
 import { GeologyPlate, ModernEvidence, ModernInset, ReconstructionReadout, type GeologyReadoutProps, type ModernInsetProps } from '../../src/engines/time-scene/ModernInset';
@@ -68,6 +69,8 @@ function expectFold(html: string, open: boolean, panel?: string) {
 const measures: HudMeasurements = { top: 90, bottom: 90, reader: 400, edge: 24, tab: 44, left: { width: 300, height: 580, metadata: 180 }, right: { width: 264, height: 500, legends: 160, card: 180 } };
 
 beforeEach(() => { headers.length = 0; });
+// The host loads the topic's kits before the view renders (core/loading-data.ts).
+beforeAll(() => loadTimeKits(fixture('sample-dated-layers').topic));
 describe('TimeScene HUD folds', () => {
   for (const [slug, View, panel] of [
     ['sample-dated-layers', TimeSceneView, 'plate'],

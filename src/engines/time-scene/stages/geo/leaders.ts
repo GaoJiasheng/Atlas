@@ -12,8 +12,9 @@
  *    `relayout()` (resize, new items, a slow interval), never per frame.
  *  - Placement is lib/leader-layout.ts: two columns near their anchors, a
  *    placard far from its column pulled in beside its anchor, level with it as
- *    far as stacking allows and clear of `[data-hud-panel]` blocks; one that
- *    finds no room is hidden. Anchors off the stage fade out.
+ *    far as stacking allows and clear of `[data-hud-panel]` blocks; crowded
+ *    ones split to both sides so no leader runs through another placard; one
+ *    that finds no room is hidden. Anchors off the stage fade out.
  *  - Visibility follows the host switches through CSS
  *    (`data-labels="off"`, `data-hud="off"`).
  */
@@ -21,7 +22,7 @@ import type { Map as MlMap } from 'maplibre-gl';
 import type { Locale } from '../../../core/types';
 import type { LngLat } from '../../lib/geo';
 import { displayOffsetScale, eventDisplayPoint, type DisplayOffset } from '../../lib/event-display';
-import { placeLeaders, START_GAP } from '../../lib/leader-layout';
+import { leaderPoints, placeLeaders } from '../../lib/leader-layout';
 
 export interface LeaderItem {
   /** Unique key (`event:sample-meeting`). */
@@ -43,8 +44,11 @@ export interface LeaderItem {
   clickable: boolean;
 }
 
+export type LeaderMark = Pick<LeaderItem, 'id' | 'at' | 'displayOffset'>;
+
 export interface LeaderSystem {
-  setItems(items: LeaderItem[]): void;
+  /** The placards to show, and the event marks drawn on the map (placards keep off the ones they do not name where they can). */
+  setItems(items: LeaderItem[], marks?: readonly LeaderMark[]): void;
   setSvg(svg: SVGSVGElement | null): void;
   /** Re-project anchors and place placards (cheap; every map render). */
   update(): void;
@@ -68,7 +72,6 @@ const MAX_ITEMS = 8;
 /** Design px (× --u). */
 const GAP = 8;
 const EDGE = 22;
-const ELBOW = 14;
 const MIN_COL = 120;
 const MAX_COL = 210;
 
@@ -133,6 +136,7 @@ export function createLeaders(options: {
   };
   canvasContainer.addEventListener('pointerup', releasePointerFocus);
   const entries = new Map<string, Entry>();
+  let marks: readonly LeaderMark[] = [];
   let svg: SVGSVGElement | null = null;
   let group: SVGGElement | null = null;
   let band: Band | null = null;
@@ -224,7 +228,8 @@ export function createLeaders(options: {
   const signature = (i: LeaderItem) => `${options.locale()}|${i.badge ?? ''}|${i.en}|${i.zh}|${i.note}|${i.date ?? ''}|${i.pinned}|${i.clickable}`;
   const sigs = new Map<string, string>();
 
-  function setItems(items: LeaderItem[]) {
+  function setItems(items: LeaderItem[], drawn: readonly LeaderMark[] = []) {
+    marks = drawn;
     const chosen = [...items].sort((a, b) => Number(b.pinned) - Number(a.pinned)).slice(0, MAX_ITEMS);
     const keep = new Set(chosen.map((i) => i.key));
     for (const [key, e] of entries) {
@@ -340,9 +345,11 @@ export function createLeaders(options: {
       e.sx = p.x;
       e.sy = p.y;
     }
+    const named = new Set([...entries.values()].map((e) => e.item.id));
+    const unnamed = marks.filter((m) => !named.has(m.id)).map((m) => eventDisplayPoint((q) => map.project(q), m, width / 2, scale));
     const slots = placeLeaders(
-      [...entries.values()].map((e) => ({ key: e.item.key, w: e.w, h: e.h, sx: e.sx, sy: e.sy, side: e.side })),
-      { left: b.left, right: b.right, top: b.top, bottom: b.bottom, u: b.u, obstacles: b.obstacles.map((r) => ({ x: r.x, y: r.y, w: r.width, h: r.height })) },
+      [...entries.values()].map((e) => ({ key: e.item.key, w: e.w, h: e.h, sx: e.sx, sy: e.sy, side: e.side, pinned: e.item.pinned })),
+      { left: b.left, right: b.right, top: b.top, bottom: b.bottom, u: b.u, obstacles: b.obstacles.map((r) => ({ x: r.x, y: r.y, w: r.width, h: r.height })), marks: unnamed },
       width,
       height,
     );
@@ -360,9 +367,7 @@ export function createLeaders(options: {
       e.el.dataset.hidden = 'false';
       e.el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;
       e.el.style.opacity = '1';
-      const ly = y + Math.min(e.h / 2, 9 * b.u);
-      const lx = side === 'L' ? x + e.w + START_GAP * b.u : x - START_GAP * b.u;
-      const ex = lx + (side === 'L' ? ELBOW : -ELBOW) * b.u;
+      const [[lx, ly], [ex]] = leaderPoints(slot, e.sx, e.sy, b.u);
       const ax = e.sx + b.ox;
       const ay = e.sy + b.oy;
       e.path.setAttribute('d', `M${(lx + b.ox).toFixed(1)} ${(ly + b.oy).toFixed(1)}H${(ex + b.ox).toFixed(1)}L${ax.toFixed(1)} ${ay.toFixed(1)}`);
