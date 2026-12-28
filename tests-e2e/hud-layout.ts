@@ -89,6 +89,76 @@ export function hudLayoutIssues(page: Page): Promise<string[]> {
   });
 }
 
+/**
+ * Touch rules (docs/95 §2, docs/67 §2-7): in the top bar and the dock every control can be hit on 44 × 44 px and no two
+ * hit areas overlap; HUD text is at least 12 px. Hit area = the box plus its absolutely placed `::before` / `::after`.
+ * Two controls share room by design: a beat tick is 44 px tall and as wide as its share of its chapter's segment (the
+ * reader's ‹ › do the same on 44 px), and the timeline's playhead lies over the tick it rests on.
+ * Empty on a page without a coarse pointer.
+ */
+export function touchIssues(page: Page): Promise<string[]> {
+  return page.evaluate(() => {
+    if (!window.matchMedia('(pointer: coarse)').matches) return [];
+    const out: string[] = [];
+    const shown = (el: Element) => {
+      for (let e: Element | null = el; e; e = e.parentElement) {
+        const cs = getComputedStyle(e);
+        if (cs.display === 'none' || cs.visibility === 'hidden' || Number.parseFloat(cs.opacity) < 0.05 || cs.clipPath === 'inset(50%)') return false;
+      }
+      const r = el.getBoundingClientRect();
+      return r.width > 1 && r.height > 1 && r.right > 0 && r.bottom > 0 && r.left < innerWidth && r.top < innerHeight;
+    };
+    const name = (el: Element) => `${(el.getAttribute('aria-label') || el.textContent || '').trim().slice(0, 24)} .${(el.getAttribute('class') ?? '').split(' ')[0]}`;
+    const hitBox = (el: Element) => {
+      const r = el.getBoundingClientRect();
+      const box = { l: r.left, t: r.top, r: r.right, b: r.bottom };
+      for (const pseudo of ['::before', '::after']) {
+        const cs = getComputedStyle(el, pseudo);
+        if (cs.content === 'none' || cs.display === 'none' || cs.position !== 'absolute') continue;
+        const [x, y, w, h] = [cs.left, cs.top, cs.width, cs.height].map(Number.parseFloat) as [number, number, number, number];
+        if (![x, y, w, h].every(Number.isFinite)) continue;
+        const m = new DOMMatrixReadOnly(cs.transform === 'none' ? undefined : cs.transform);
+        const [l, t] = [r.left + el.clientLeft + x + m.e, r.top + el.clientTop + y + m.f];
+        Object.assign(box, { l: Math.min(box.l, l), t: Math.min(box.t, t), r: Math.max(box.r, l + w), b: Math.max(box.b, t + h) });
+      }
+      return box;
+    };
+    const controls = [...document.querySelectorAll('.atlas-topbar__row, .atlas-hud__dock')]
+      .flatMap((root) => [...root.querySelectorAll('a[href], button, input, select, [role="slider"]')])
+      .filter(shown)
+      .map((el) => ({ el, tick: el.hasAttribute('data-beat'), box: hitBox(el) }));
+    for (const { el, tick, box } of controls) {
+      const [w, h] = [box.r - box.l, box.b - box.t];
+      if ((w < 43.5 && !tick) || h < 43.5) out.push(`touch target: ${name(el)} ${Math.round(w)}×${Math.round(h)}`);
+    }
+    for (const [i, a] of controls.entries())
+      for (const b of controls.slice(i + 1)) {
+        if (a.el.matches('[role="slider"]') || b.el.matches('[role="slider"]')) continue;
+        if (a.tick !== b.tick && a.el.closest('li') === b.el.closest('li')) continue;
+        const [x, y] = [Math.min(a.box.r, b.box.r) - Math.max(a.box.l, b.box.l), Math.min(a.box.b, b.box.b) - Math.max(a.box.t, b.box.t)];
+        if (x > 1.5 && y > 1.5) out.push(`touch overlap: ${name(a.el)} × ${name(b.el)} ${Math.round(x)}×${Math.round(y)}`);
+      }
+    const small = new Map<string, string>();
+    const scene = document.querySelector('.atlas-scene');
+    const walker = scene && document.createTreeWalker(scene, NodeFilter.SHOW_TEXT);
+    while (walker?.nextNode()) {
+      const text = walker.currentNode.textContent!.trim();
+      const el = walker.currentNode.parentElement!;
+      if (!text || el.closest('script, style, title, desc')) continue;
+      let px = Number.parseFloat(getComputedStyle(el).fontSize);
+      if (el instanceof SVGGraphicsElement) {
+        const m = el.getScreenCTM();
+        if (m) px *= Math.hypot(m.b, m.d);
+      }
+      if (px >= 11.9 || !shown(el)) continue;
+      const cls = (e: Element) => (e.getAttribute('class') ?? '').split(' ')[0];
+      const key = `.${cls(el) || `${cls(el.closest('[class]') ?? el)} ${el.tagName.toLowerCase()}`}`;
+      if (!small.has(key)) small.set(key, `small text: ${key} ${px.toFixed(1)}px "${text.slice(0, 24)}"`);
+    }
+    return [...out, ...small.values()];
+  });
+}
+
 /** Seed before navigation in e2e, except the explicit first-run case. */
 export async function seedGuideSeen(page: Page): Promise<void> {
   await page.addInitScript(() => { try { localStorage.setItem('atlas:guide-seen', '1'); } catch { /* blocked storage */ } });

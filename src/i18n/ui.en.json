@@ -166,6 +166,7 @@
   "time.result.draw": "Neither side won",
   "time.result.inconclusive": "No clear result",
   "hud.view": "View",
+  "hud.more": "More",
   "hud.viewN": "View {n}",
   "hud.free": "Free camera",
   "hud.chapterView": "Chapter {n} view",

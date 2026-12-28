@@ -31,6 +31,16 @@ const devices = [
 ];
 
 describe('HUD room policy', () => {
+  it('starts a touch portrait with the left column folded; landscape, a mouse and the reader’s own choice do not', () => {
+    const roomy = { ...sizes, left: { width: 200, height: 300, metadata: 100 } };
+    const left = (width: number, height: number, touch: boolean, manual = {}) => solveHudRoom({ width, height, touch }, roomy, manual).folds.leftColumn;
+    expect(left(1024, 1366, true)).toBe('collapsed');
+    expect(left(1024, 1366, false)).toBe('open');
+    expect(left(744, 1133, true)).toBe('collapsed'); // iPad mini
+    expect(left(1366, 1024, true)).toBe(left(1366, 1024, false));
+    expect(left(1024, 1366, true, { leftColumn: 'open' })).toBe('open');
+    expect(left(390, 844, true)).toBe(left(390, 844, false));
+  });
   for (const [width, height] of devices)
     for (const chrome of [0, 90])
       it(`${width}×${height}, browser chrome ${chrome}: preserves primary stage share`, () => {

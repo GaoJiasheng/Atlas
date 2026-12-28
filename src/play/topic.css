@@ -1,0 +1,158 @@
+/*
+ * A topic page inside the iPad app (docs/95): the colour of the world the child came from (src/play/worlds.json) on
+ * the top bar, the Next button and the marks of where the reader is (`--here`), and round buttons as on the entry
+ * page. Maps, models, links and data keep their colours. No motion, no decoration.
+ *
+ * Built into /play/topic.css together with the tokens (src/pages/play/topic.css.ts) and linked before first paint by
+ * src/play/WorldHead.astro in the app only; the website's deploy leaves out /play/ altogether.
+ */
+:root[data-world="space"] {
+  --bar: var(--world-space);
+  --bar-ink: var(--play-white);
+  --bar-pill: var(--world-space-pill);
+  --world-mark: var(--world-space-mark);
+  --world-mark-dark: var(--world-space-mark-dark);
+}
+:root[data-world="earth"] {
+  --bar: var(--world-earth);
+  --bar-ink: var(--play-earth-ink);
+  --bar-pill: var(--world-earth-pill);
+  --world-mark: var(--world-earth-mark);
+  --world-mark-dark: var(--world-earth-mark-dark);
+}
+:root[data-world="wild"] {
+  --bar: var(--world-wild-bar);
+  --bar-ink: var(--play-white);
+  --bar-pill: var(--world-wild-pill);
+  --world-mark: var(--world-wild-mark);
+  --world-mark-dark: var(--world-wild-mark-dark);
+}
+:root[data-world="body"] {
+  --bar: var(--world-body);
+  --bar-ink: var(--play-white);
+  --bar-pill: var(--world-body-pill);
+  --world-mark: var(--world-body-mark);
+  --world-mark-dark: var(--world-body-mark-dark);
+}
+:root[data-world="machine"] {
+  --bar: var(--world-machine);
+  --bar-ink: var(--play-machine-ink);
+  --bar-pill: var(--world-machine-pill);
+  --world-mark: var(--world-machine-mark);
+  --world-mark-dark: var(--world-machine-mark-dark);
+}
+:root[data-world="math"] {
+  --bar: var(--world-math);
+  --bar-ink: var(--play-math-ink);
+  --bar-pill: var(--world-math-pill);
+  --world-mark: var(--world-math-mark);
+  --world-mark-dark: var(--world-math-mark-dark);
+}
+:root[data-world="sg"] {
+  --bar: var(--world-sg-bar);
+  --bar-ink: var(--play-white);
+  --bar-pill: var(--world-sg-pill);
+  --world-mark: var(--world-sg-mark);
+  --world-mark-dark: var(--world-sg-mark-dark);
+}
+:root[data-world="time"] {
+  --bar: var(--world-time);
+  --bar-ink: var(--play-white);
+  --bar-pill: var(--world-time-pill);
+  --world-mark: var(--world-time-mark);
+  --world-mark-dark: var(--world-time-mark-dark);
+}
+/* On a white button: the bar's own colour, or the dark ink where the world is light. */
+:root[data-world] {
+  --bar-on-white: var(--bar);
+  --here: var(--world-mark);
+}
+:root:is([data-world="earth"], [data-world="machine"], [data-world="math"]) {
+  --bar-on-white: var(--bar-ink);
+}
+:root[data-world][data-theme="cinema"] {
+  --here: var(--world-mark-dark);
+}
+
+:root[data-world] .atlas-panel__footer .atlas-control {
+  border-radius: 14px;
+}
+:root[data-world] :is(.space-beatline__btn, .ms-beatline__btn, .clim-beatline button, .ts-beatline button) {
+  border-radius: 50%;
+}
+:root[data-world] .atlas-panel__next {
+  border-color: var(--bar);
+  background: var(--bar);
+  color: var(--bar-ink);
+}
+/* The darkest worlds need an edge on the dark plate. */
+:root[data-world][data-theme="cinema"] .atlas-panel__next {
+  border-color: var(--line);
+}
+
+@media (pointer: coarse) {
+  :root[data-world] .atlas-topbar {
+    background: var(--bar);
+    color: var(--bar-ink);
+  }
+  :root[data-world] .atlas-topbar__row {
+    border-bottom-color: transparent;
+  }
+  :root[data-world] .atlas-brand {
+    color: var(--bar-ink);
+  }
+  :root[data-world] .atlas-brand b {
+    border-color: currentColor;
+  }
+  :root[data-world] .atlas-topbar__row :is(.hud-btn--present, .atlas-dd__btn) {
+    border-color: transparent;
+    border-radius: 22px;
+    background: var(--bar-pill);
+    color: var(--bar-ink);
+  }
+  :root[data-world] .atlas-topbar__row :is(.hud-btn--present, .atlas-dd__btn[aria-expanded="true"]) {
+    background: var(--play-white);
+    color: var(--bar-on-white);
+  }
+  :root[data-world] .atlas-topbar__row :is(a, button):focus-visible {
+    outline: 2px solid var(--bar-ink);
+    outline-offset: 2px;
+  }
+  :root[data-world] .atlas-dd--touch .atlas-dd__list {
+    border-radius: 14px;
+  }
+  :root[data-world] .atlas-dd--touch .atlas-dd__item {
+    border-color: transparent;
+    border-radius: 10px;
+  }
+  :root[data-world] .atlas-dd--touch .atlas-dd__item.on {
+    background: var(--bar);
+    color: var(--bar-ink);
+  }
+}
+/* On a phone the way back is a chevron beside the subject's name, without the disc. */
+@media (pointer: coarse) and (min-width: 600px) {
+  :root[data-world] .atlas-brand {
+    position: relative;
+    isolation: isolate;
+  }
+  :root[data-world] .atlas-brand b {
+    box-sizing: content-box;
+    width: 9px;
+    height: 9px;
+    margin: 0;
+    padding: 0;
+    border-color: var(--bar-on-white);
+    translate: 2px 0;
+  }
+  /* The chevron on its white disc, 44 px across. */
+  :root[data-world] .atlas-brand::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: var(--hit);
+    height: var(--hit);
+    border-radius: 50%;
+    background: var(--play-white);
+  }
+}

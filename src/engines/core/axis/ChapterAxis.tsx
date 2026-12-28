@@ -11,7 +11,8 @@
  * The chevron at the left folds the axis into a labelled 44px strip with the chapter
  * number (the engine keeps the state; SpaceScene uses the HUD store's
  * `panelsOpen`, per tab). Phones (< 760 px): numbers only, no ticks; beats are
- * stepped from the reading panel's beat line.
+ * stepped from the reading panel's beat line. On a touch screen a segment is at least 44 px
+ * wide (10 px a beat); when they do not all fit, the row scrolls and keeps the current one in view.
  *
  * Keyboard: segments are tab stops, the current segment's ticks too (the
  * others are reached by pointer, or after picking their segment); the host's
@@ -20,9 +21,11 @@
  * Engines render it into their `bottomBar` slot. TimeScene's Timeline and
  * MathScene's step bar are the same family (to be unified on this component).
  */
-import type { CSSProperties, MouseEvent, ReactNode } from 'react';
+import { useEffect, useRef, type CSSProperties, type MouseEvent, type ReactNode } from 'react';
 import type { Locale } from '../types';
 import { t } from '../../../i18n';
+import { centredOffset } from '../scroll-cue';
+import { useScrollCue } from '../useScrollCue';
 import { segmentFill, tickPosition } from './axis';
 
 export interface AxisChapter {
@@ -60,6 +63,13 @@ export function ChapterAxis({ chapters, chapter, beat, open, onOpen, onChapter, 
   const current = chapters.findIndex((c) => c.id === chapter);
   const here = chapters[current];
   const fold = t(locale, open ? 'axis.fold' : 'axis.unfold');
+  const segs = useRef<HTMLOListElement>(null);
+  useScrollCue(segs, [open, chapters.length]);
+  useEffect(() => {
+    const list = segs.current;
+    const seg = list?.children[current] as HTMLElement | undefined;
+    if (list && seg) list.scrollLeft = centredOffset(seg.offsetLeft, seg.offsetWidth, list.clientWidth, list.scrollWidth);
+  }, [current, open]);
   return (
     <div className="atlas-axis" role="group" aria-label={t(locale, 'axis.label')} data-folded={open ? undefined : ''}>
       <button
@@ -79,7 +89,7 @@ export function ChapterAxis({ chapters, chapter, beat, open, onOpen, onChapter, 
         {!open && here && <b>{here.number}</b>}
       </button>
       {open ? (
-        <ol className="atlas-axis__segs">
+        <ol ref={segs} className="atlas-axis__segs">
           {chapters.map((c, ci) => {
             const state = ci < current ? 'done' : ci === current ? 'current' : 'todo';
             const n = c.beats.length;

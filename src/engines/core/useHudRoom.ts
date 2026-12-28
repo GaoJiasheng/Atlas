@@ -169,7 +169,7 @@ export function useHudRoom(root: RefObject<HTMLElement | null>, hud: HudStore, a
       }
       // Keep the natural reader width independently of the solver's narrowed width.
       sizes.reader = Math.min(640, Math.max(340, 400 * Math.max(1, Number(scene.style.getPropertyValue('--k')) || 1)));
-      const room = solveHudRoom({ width: bounds.width, height: bounds.height }, sizes, state.manual);
+      const room = solveHudRoom({ width: bounds.width, height: bounds.height, touch: window.matchMedia('(pointer: coarse)').matches }, sizes, state.manual);
       // In a drawer layout the reader is the drawer: opened for a selection without becoming a kept choice,
       // so the solver leaves it alone there.
       const { reader: readerFold, ...rest } = room.folds;

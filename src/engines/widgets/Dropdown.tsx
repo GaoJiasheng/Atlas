@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react';
+import { Fragment, useEffect, useId, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react';
 
 export interface DropdownItem {
   id: string;
@@ -6,17 +6,23 @@ export interface DropdownItem {
   /** Renders a link (works as a plain navigation without JS handlers). */
   href?: string;
   lang?: string;
+  /** Opens a named section of the menu. */
+  heading?: string;
+  /** Not one choice of a set, which is the default. */
+  kind?: 'switch' | 'command';
+  /** Whether it is on, where `selectedId` cannot say it (a switch, a menu with several sets). */
+  checked?: boolean;
 }
 
 export interface DropdownProps {
-  /** `hud`: 18 px hairline buttons in the scene top bar; `site`: same grammar, scaled up, on the index. */
-  variant?: 'site' | 'hud';
+  /** `hud`: 18 px hairline buttons in the scene top bar; `touch`: its 44 px form, the only one on a touch screen; `site`: same grammar, scaled up, on the index. */
+  variant?: 'site' | 'hud' | 'touch';
   /** Accessible name of the menu button and the list. */
   label: string;
   /** Visible trigger text; a `▾` is appended. */
   text: string;
   items: readonly DropdownItem[];
-  selectedId: string;
+  selectedId?: string | null;
   onPick(item: DropdownItem, event: MouseEvent<HTMLElement>): void;
 }
 
@@ -35,9 +41,11 @@ export function Dropdown({ variant = 'site', label, text, items, selectedId, onP
 
   useEffect(() => {
     if (!open) return;
+    const list = rootRef.current?.querySelector<HTMLElement>('.atlas-dd__list');
+    const chosen = list?.querySelector<HTMLElement>('[role="menuitemradio"][aria-checked="true"]');
+    chosen?.scrollIntoView({ block: 'nearest' });
     if (focusOnOpen.current) {
-      const list = rootRef.current?.querySelector<HTMLElement>('.atlas-dd__list');
-      (list?.querySelector<HTMLElement>('[aria-checked="true"]') ?? list?.querySelector<HTMLElement>('[role^="menuitem"]'))?.focus();
+      (chosen ?? list?.querySelector<HTMLElement>('[role^="menuitem"]'))?.focus();
       focusOnOpen.current = false;
     }
     const inside = (target: EventTarget | null) => !!rootRef.current && target instanceof Node && rootRef.current.contains(target);
@@ -54,11 +62,11 @@ export function Dropdown({ variant = 'site', label, text, items, selectedId, onP
       setOpen(false);
       buttonRef.current?.focus();
     };
-    document.addEventListener('pointerdown', onDown);
+    document.addEventListener('pointerdown', onDown, true); // before a stage that keeps the press to itself
     document.addEventListener('focusin', onFocusIn);
     document.addEventListener('keydown', onKey, true);
     return () => {
-      document.removeEventListener('pointerdown', onDown);
+      document.removeEventListener('pointerdown', onDown, true);
       document.removeEventListener('focusin', onFocusIn);
       document.removeEventListener('keydown', onKey, true);
     };
@@ -111,10 +119,10 @@ export function Dropdown({ variant = 'site', label, text, items, selectedId, onP
       {open && (
         <ul id={listId} className="atlas-dd__list" role="menu" aria-label={label} onKeyDown={onListKey}>
           {items.map((item) => {
-            const selected = item.id === selectedId;
+            const selected = item.checked ?? item.id === selectedId;
             const common = {
-              role: 'menuitemradio' as const,
-              'aria-checked': selected,
+              role: item.kind === 'command' ? ('menuitem' as const) : item.kind === 'switch' ? ('menuitemcheckbox' as const) : ('menuitemradio' as const),
+              'aria-checked': item.kind === 'command' ? undefined : selected,
               className: selected ? 'hud-btn atlas-dd__item on' : 'hud-btn atlas-dd__item',
               'data-dd-item': item.id,
               onClick: (e: MouseEvent<HTMLElement>) => {
@@ -124,17 +132,20 @@ export function Dropdown({ variant = 'site', label, text, items, selectedId, onP
               },
             };
             return (
-              <li key={item.id} role="none">
-                {item.href ? (
-                  <a {...common} href={item.href} hrefLang={item.lang} lang={item.lang}>
-                    {item.label}
-                  </a>
-                ) : (
-                  <button type="button" {...common}>
-                    {item.label}
-                  </button>
-                )}
-              </li>
+              <Fragment key={item.id}>
+                {item.heading && <li role="separator" aria-label={item.heading} className="atlas-dd__head">{item.heading}</li>}
+                <li role="none">
+                  {item.href ? (
+                    <a {...common} href={item.href} hrefLang={item.lang} lang={item.lang}>
+                      {item.label}
+                    </a>
+                  ) : (
+                    <button type="button" {...common}>
+                      {item.label}
+                    </button>
+                  )}
+                </li>
+              </Fragment>
             );
           })}
         </ul>

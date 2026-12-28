@@ -9,6 +9,8 @@
  *   --cold    cold / primary side / Allied        --hot   hot / combustion / Axis
  *   --loop    secondary loop                      --neutral  neutral side
  *   --signal  emphasis: selection, current chapter
+ *   --here    where the reader is: current chapter, beat on show, playhead. The same as --signal, except in the
+ *             iPad app, where it is the colour of the topic's world (src/play/topic.css)
  *   --xray    X-RAY state                         --cut   cutaway face (ochre)
  *   --food    food in a gut (ochre-green)         --haemolymph  insect blood (teal-grey)
  *   --lamp    a lit filament's glow (warm white)  --current  electric current in a circuit (dark gold)
@@ -84,6 +86,8 @@
   /* Small leader descriptions: AA on the sheet and the darker paper tones. */
   --leader-note: var(--ink);
   --hit: 44px; /* minimum touch target */
+  /* Smallest HUD type: `max(var(--type-min), …)` around every size under 12 px. No floor with a mouse, 12 px on touch. */
+  --type-min: 0px;
   --reader-width: clamp(340px, calc(400px * var(--kb)), 640px);
 
   /* Motion. */
@@ -93,6 +97,14 @@
   --dur-med: 260ms;
   --dur-hud: 350ms;
   --dur-slow: 600ms;
+
+  --here: var(--signal);
+}
+
+@media (pointer: coarse) {
+  :root {
+    --type-min: 12px;
+  }
 }
 
 :root[lang="zh-Hans"] {

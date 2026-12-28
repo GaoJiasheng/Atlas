@@ -24,7 +24,7 @@
  * segment); segments are buttons; the current segment's ticks are tab stops
  * too (the others are reached by pointer, or after picking their segment).
  */
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type KeyboardEvent, type PointerEvent, type ReactNode, type RefObject } from 'react';
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties, type KeyboardEvent, type PointerEvent, type ReactNode, type RefObject } from 'react';
 import type { Chapter, Locale } from '../../core/types';
 import { t as translate, tx, type BilingualText, type UiKey } from '../../../i18n';
 import { useT } from '../../core/context';
@@ -32,7 +32,7 @@ import type { TimeModel } from '../lib/model';
 import type { Playhead } from '../lib/playhead';
 import { fromNumber, precisionFor } from '../lib/time';
 import { coarser, formatTime, yearLabel } from '../lib/format';
-import { createSegmentScale, type Anchor, type ScaleSegment, type SegmentScale, type SegmentSpec } from '../lib/segmentScale';
+import { createSegmentScale, SEGMENT_GAP, type Anchor, type ScaleSegment, type SegmentScale, type SegmentSpec } from '../lib/segmentScale';
 import { frameAt } from '../lib/frame';
 import { frameStats } from '../lib/stats';
 import { timeHudAvailability } from '../lib/hud';
@@ -76,8 +76,8 @@ const DATE_GLYPH = { latin: 5.8, cjk: 9.5 } as const;
 
 /** The segment's date as it fits its width: the full label, else its first form ('250 Ma' of
  * '250 Ma / 250百万年前'), else nothing (the button's title and aria-label keep the full date). */
-export function fittedSegmentDate(date: string, width: number): string | null {
-  const advance = (s: string) => [...s].reduce((n, c) => n + (/[\u2E80-\u9FFF\uFF00-\uFFEF]/.test(c) ? DATE_GLYPH.cjk : DATE_GLYPH.latin), 0);
+export function fittedSegmentDate(date: string, width: number, fontSize = 9.5): string | null {
+  const advance = (s: string) => (fontSize / 9.5) * [...s].reduce((n, c) => n + (/[\u2E80-\u9FFF\uFF00-\uFFEF]/.test(c) ? DATE_GLYPH.cjk : DATE_GLYPH.latin), 0);
   if (width < DATE_LABEL_MIN) return null;
   for (const form of [date, date.split(' / ')[0]!]) if (advance(form) <= width - 4) return form;
   return null;
@@ -154,6 +154,7 @@ export function Timeline(props: TimelineProps) {
   const t = useSyncExternalStore(playhead.subscribe, playhead.get, playhead.get);
   const [railRef, width] = useWidth<HTMLDivElement>();
   const [lanesOpen, setLanesOpen] = useState(false);
+  const [touch] = useState(() => typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches);
   const [tip, setTip] = useState<{ segment: number; tick: number } | null>(null);
 
   const scale = useMemo(() => createSegmentScale({ segments, max: model.max, width }), [segments, model, width]);
@@ -286,7 +287,7 @@ export function Timeline(props: TimelineProps) {
                   const date = segmentDate(seg.start, model, locale);
                   const state = seg.index < current ? 'done' : seg.index === current ? 'current' : 'todo';
                   const label = tr('time.segment', { n: seg.index + 1, title: tx(chapter.title, locale), time: date });
-                  const shownDate = fittedSegmentDate(date, seg.x1 - seg.x0);
+                  const shownDate = fittedSegmentDate(date, seg.x1 - seg.x0, touch ? 12 : 9.5);
                   return (
                     <li key={seg.id} className="ts-seg" data-state={state} style={{ left: `${seg.x0}px`, width: `${seg.x1 - seg.x0}px` }}>
                       <button
@@ -307,12 +308,14 @@ export function Timeline(props: TimelineProps) {
                       </button>
                       {seg.ticks.map((k, j) => {
                         const { caption, date: time } = props.beatLabel(seg.id, k.index);
-                        // The hit area reaches halfway to the neighbouring ticks (10–44 px).
+                        // The hit area reaches halfway to the neighbouring ticks (10–44 px); under a finger each side on
+                        // its own and never past the segment, so that no two areas overlap.
                         const sorted = [...seg.ticks].sort((a, b) => a.x - b.x);
                         const at = sorted.indexOf(k);
-                        const left = at > 0 ? (k.x - sorted[at - 1]!.x) / 2 : 22;
-                        const right = at < sorted.length - 1 ? (sorted[at + 1]!.x - k.x) / 2 : 22;
-                        const hit = Math.max(10, Math.min(44, 2 * Math.min(left, right)));
+                        const before = at > 0 ? (k.x - sorted[at - 1]!.x) / 2 : touch ? k.x - seg.x0 + SEGMENT_GAP / 2 : 22;
+                        const after = at < sorted.length - 1 ? (sorted[at + 1]!.x - k.x) / 2 : touch ? seg.x1 - k.x + SEGMENT_GAP / 2 : 22;
+                        const near = Math.max(5, Math.min(22, before, after));
+                        const [left, right] = touch ? [Math.min(22, before), Math.min(22, after)] : [near, near];
                         return (
                           <button
                             key={j}
@@ -322,7 +325,7 @@ export function Timeline(props: TimelineProps) {
                             data-filled={(state === 'current' && filled === k.index) || undefined}
                             tabIndex={state === 'current' ? 0 : -1}
                             aria-label={tr('time.beatTick', { n: seg.index + 1, k: k.index + 1, time, caption })}
-                            style={{ left: `${k.x - seg.x0}px`, width: `${hit}px` }}
+                            style={{ left: `${k.x - seg.x0}px`, width: `${left + right}px`, '--at': `${left}px` } as CSSProperties}
                             onClick={(e) => {
                               if (swallowClick.current) return;
                               props.onBeat(seg.id, k.index);
