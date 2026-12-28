@@ -171,7 +171,9 @@ test.describe('touch controls', () => {
     expect(
       await page.locator('.atlas-scene').evaluate((el) => Number(getComputedStyle(el).getPropertyValue('--k'))),
     ).toBeGreaterThanOrEqual(1);
-    await page.locator('.atlas-guide-toggle').tap();
+    // On a touch screen Help is in the More menu (docs/95).
+    await page.locator('.atlas-topbar .atlas-dd--touch').last().getByRole('button').tap();
+    await page.locator('.atlas-topbar [data-dd-item="guide"]').tap();
     const pointer = (await page.locator('.atlas-guide [data-device="pointer"]').boundingBox())!;
     const touch = (await page.locator('.atlas-guide [data-device="touch"]').boundingBox())!;
     expect(touch.y).toBeLessThan(pointer.y);

@@ -1,0 +1,199 @@
+import { readdirSync, readFileSync } from 'node:fs';
+import { expect, type Page } from '@playwright/test';
+import { hudLayoutIssues, hudTest as test, touchIssues } from './hud-layout';
+
+/** Topic pages on an iPad (docs/95): one top bar, menus, the portrait fold, and the world's colour in the app only. */
+const ENGINES = [
+  { slug: 'aircon', world: 'machine' },
+  { slug: 'ww2', world: 'time' },
+  { slug: 'average', world: 'math' },
+] as const;
+const LAND = { width: 1180, height: 820 };
+const PORT = { width: 820, height: 1180 };
+
+test.use({ hasTouch: true, isMobile: true, viewport: LAND, serviceWorkers: 'block' });
+
+const ready = async (page: Page, path: string) => {
+  await page.goto(path);
+  await page.waitForFunction(() => window.__atlas);
+  await page.evaluate(() => window.__atlas!.ready);
+};
+const state = (page: Page) => page.evaluate(() => window.__atlas!.state());
+const open = (page: Page, slug: string, locale = 'en') => ready(page, `/${locale}/topics/${slug}/`);
+const view = (page: Page) => page.locator('.atlas-topbar .atlas-dd--touch').first();
+const more = (page: Page) => page.locator('.atlas-topbar .atlas-dd--touch').last();
+
+/**
+ * The app's page in a browser: the built HTML as it is, with the one test for the app (`capacitor:`) answered yes.
+ * Everything after that test (the mark on <html>, the stylesheet from this build) is the shipped code.
+ */
+const GUARD = "location.protocol === 'capacitor:'";
+const asApp = (page: Page) =>
+  page.route('**/topics/**', async (route) => {
+    if (route.request().resourceType() !== 'document') return route.continue();
+    const response = await route.fetch();
+    const html = await response.text();
+    expect(html).toContain(GUARD);
+    await route.fulfill({ response, body: html.replaceAll(GUARD, 'true') });
+  });
+
+for (const { slug } of ENGINES)
+  for (const viewport of [LAND, PORT])
+    test(`${slug} ${viewport.width}×${viewport.height}: one 60 px bar, 44 px controls, 12 px text`, async ({ page }) => {
+      await page.setViewportSize(viewport);
+      await open(page, slug);
+      expect((await page.locator('.atlas-topbar').boundingBox())!.height).toBeLessThanOrEqual(61);
+      await expect(page.locator('.atlas-topbar__title')).toBeVisible();
+      await expect(page.locator('.atlas-topbar :is(.atlas-chips, small, kbd)').filter({ visible: true })).toHaveCount(0);
+      await expect(page.locator(':is(.atlas-perf, .space-perf, .atlas-ctl__key)').filter({ visible: true })).toHaveCount(0);
+      expect(await touchIssues(page)).toEqual([]);
+      expect(await hudLayoutIssues(page)).toEqual([]);
+    });
+
+test('the camera menu lists every view, marks the one in use and closes on Escape or a tap outside', async ({ page }) => {
+  await open(page, 'aircon');
+  const button = view(page).getByRole('button');
+  await expect(button).toHaveAttribute('aria-expanded', 'false');
+  await button.tap();
+  await expect(button).toHaveAttribute('aria-expanded', 'true');
+  const items = view(page).getByRole('menuitemradio');
+  expect(await items.count()).toBe(await page.locator('.hud-group--view [data-preset]').count());
+  for (const box of await items.evaluateAll((els) => els.map((el) => el.getBoundingClientRect().height))) expect(box).toBeGreaterThanOrEqual(44);
+  const id = (await items.nth(2).getAttribute('data-dd-item'))!;
+  await items.nth(2).tap();
+  await expect(items).toHaveCount(0);
+  await expect.poll(async () => (await state(page)).preset).toBe(id);
+  await button.tap();
+  await expect(view(page).locator(`[data-dd-item="${id}"]`)).toHaveAttribute('aria-checked', 'true');
+  await page.keyboard.press('Escape');
+  await expect(items).toHaveCount(0);
+  await button.tap();
+  await expect(items.first()).toBeVisible();
+  await page.touchscreen.tap(420, 500);
+  await expect(items).toHaveCount(0);
+});
+
+test('More holds stage only, help, the look and the language', async ({ page }) => {
+  await open(page, 'aircon');
+  const button = more(page).getByRole('button', { expanded: false });
+  await button.tap();
+  await expect(more(page).getByRole('menuitemcheckbox')).toHaveAttribute('aria-checked', 'false');
+  await more(page).getByRole('menuitemcheckbox').tap();
+  await expect.poll(async () => (await state(page)).stageOnly).toBe(true);
+  await page.keyboard.press('z');
+  await expect.poll(async () => (await state(page)).stageOnly).toBe(false);
+
+  await button.tap();
+  await more(page).locator('[data-dd-item="guide"]').tap();
+  await expect(page.locator('.atlas-guide')).toBeVisible();
+  await expect(page.locator('.atlas-guide kbd').first()).toBeVisible();
+  await page.locator('.atlas-guide__head button').tap();
+
+  await button.tap();
+  await more(page).locator('[data-dd-item="cinema"]').tap();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'cinema');
+  await button.tap();
+  await expect(more(page).locator('[data-dd-item="cinema"]')).toHaveAttribute('aria-checked', 'true');
+  await more(page).locator('[data-dd-item="zh"]').tap();
+  await expect(page).toHaveURL(/\/zh\/topics\/aircon\//);
+});
+
+test('portrait starts with the left column folded; the reader’s own choice stays', async ({ page }) => {
+  await page.setViewportSize(PORT);
+  await open(page, 'ww2');
+  const scene = page.locator('.atlas-scene');
+  await expect(scene).toHaveAttribute('data-left', 'collapsed');
+  await page.locator('.atlas-left-tab').tap();
+  await expect(scene).toHaveAttribute('data-left', 'open');
+  await page.reload();
+  await page.waitForFunction(() => window.__atlas);
+  await expect(scene).toHaveAttribute('data-left', 'open');
+});
+
+for (const { slug } of ENGINES)
+  test(`${slug}: every chapter is a tap away with the dock folded`, async ({ page }) => {
+    await open(page, slug);
+    const fold = page.locator('.atlas-axis__fold');
+    if (await fold.count()) {
+      if ((await fold.getAttribute('aria-expanded')) === 'true') await fold.tap();
+      await expect(fold).toHaveAttribute('aria-expanded', 'false');
+      expect((await fold.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+      await fold.tap();
+    }
+    const chapters = page.locator('.atlas-axis__btn, .ts-seg__btn');
+    const n = await chapters.count();
+    expect(n).toBeGreaterThan(3);
+    for (const i of [n - 1, 1]) {
+      const chapter = chapters.nth(i);
+      const id = (await chapter.getAttribute('data-chapter')) ?? (await chapter.getAttribute('data-segment'));
+      // On its label: the beats above (timeline) or below (axis) are their own targets.
+      const label = (await chapter.locator('.atlas-axis__no, .ts-seg__no').boundingBox())!;
+      await page.touchscreen.tap(label.x + label.width / 2, label.y + label.height / 2);
+      await expect.poll(async () => (await state(page)).chapter).toBe(id);
+    }
+  });
+
+for (const { slug, world } of ENGINES)
+  test(`in the app ${slug} wears the ${world} world`, async ({ page }) => {
+    await asApp(page);
+    await page.addInitScript(() => {
+      // The first frame that has a body must already have the colour (no flash).
+      const look = () => {
+        if (!document.body) return requestAnimationFrame(look);
+        (window as unknown as { firstBar: string }).firstBar = getComputedStyle(document.documentElement).getPropertyValue('--bar').trim();
+      };
+      requestAnimationFrame(look);
+    });
+    const errors: string[] = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await open(page, slug, 'zh');
+    await expect(page.locator('html')).toHaveAttribute('data-world', world);
+    expect(await page.evaluate(() => (window as unknown as { firstBar: string }).firstBar)).not.toBe('');
+    const paint = await page.evaluate(() => {
+      const probe = document.body.appendChild(document.createElement('i'));
+      const of = (token: string) => ((probe.style.color = `var(${token})`), getComputedStyle(probe).color);
+      const css = (selector: string) => getComputedStyle(document.querySelector(selector)!);
+      return {
+        want: { bar: of('--bar'), ink: of('--bar-ink'), here: of('--here'), signal: of('--signal') },
+        bar: css('.atlas-topbar').backgroundColor,
+        next: css('.atlas-panel__next').backgroundColor,
+        nextInk: css('.atlas-panel__next').color,
+        here: css('[data-state="current"] :is(.atlas-axis__no, .ts-seg__no)').color,
+      };
+    });
+    expect(paint.bar).toBe(paint.want.bar);
+    expect(paint.next).toBe(paint.want.bar);
+    expect(paint.nextInk).toBe(paint.want.ink);
+    expect(paint.here).toBe(paint.want.here);
+    expect(paint.want.here).not.toBe(paint.want.signal);
+    expect(await touchIssues(page)).toEqual([]);
+    expect(errors).toEqual([]);
+    await page.locator('.atlas-brand').tap();
+    await expect(page).toHaveURL(/\/zh\/play\//);
+  });
+
+test('the website stays as it is: no world, no app colours, no request for them', async ({ page }) => {
+  const asked: string[] = [];
+  page.on('request', (r) => asked.push(new URL(r.url()).pathname));
+  for (const { slug } of ENGINES) {
+    await open(page, slug);
+    await expect(page.locator('html')).not.toHaveAttribute('data-world');
+    expect(
+      await page.evaluate(() => {
+        const cs = getComputedStyle(document.documentElement);
+        return [cs.getPropertyValue('--world-space'), cs.getPropertyValue('--bar'), cs.getPropertyValue('--here') === cs.getPropertyValue('--signal')];
+      }),
+    ).toEqual(['', '', true]);
+  }
+  expect(asked.filter((path) => path.includes('/play/'))).toEqual([]);
+});
+
+test('a topic in no world keeps the plain look in the app too', () => {
+  const { worlds } = JSON.parse(readFileSync(new URL('../src/play/worlds.json', import.meta.url), 'utf8')) as { worlds: { groups: { topics: string[] }[] }[] };
+  const placed = new Set(worlds.flatMap((w) => w.groups.flatMap((g) => g.topics)));
+  const root = new URL('../dist/en/topics/', import.meta.url);
+  const pages = readdirSync(root, { withFileTypes: true }).filter((d) => d.isDirectory());
+  const loose = pages.filter((d) => !placed.has(d.name));
+  expect(loose.length).toBeGreaterThan(0);
+  for (const { name } of pages) expect(readFileSync(new URL(`${name}/index.html`, root), 'utf8').includes('dataset.world'), name).toBe(placed.has(name));
+});

@@ -13,5 +13,6 @@ describe('chapter-axis segment dates fit their segment', () => {
     expect(fittedSegmentDate('2000-01', 40)).toBeNull();
     expect(fittedSegmentDate('1939-09-01', 50)).toBeNull();
     expect(fittedSegmentDate('1939-09', 48)).toBe('1939-09');
+    expect(fittedSegmentDate('1939-09', 48, 12)).toBeNull(); // 12 px on a touch screen
   });
 });
