@@ -3656,12 +3656,29 @@
     mask-image: linear-gradient(to right, transparent, var(--ink) var(--fade-start, 0px), var(--ink) calc(100% - var(--fade-end, 0px)), transparent);
   }
 }
+/* The open card of a drawing: laid out in design pixels, so on touch the whole card grows, box and type together, until its
+   10 px type is 12 px (docs/95). Its header keeps the size of the other panels. */
+@media (pointer: coarse) and (min-width: 600px) and (max-width: 2303px) {
+  .atlas-scene:not([data-engine="math-scene"]) .atlas-card {
+    --kt: 1.2;
+    --u: 1.2px;
+    align-self: flex-end;
+    width: calc(330 * var(--u));
+  }
+  .atlas-card > .atlas-card__head {
+    --kt: 1;
+    --u: 1px;
+  }
+}
 /* iPad mini in portrait: the panels stay at the right edge when the left column is folded. */
 @media (pointer: coarse) and (min-width: 600px) and (max-width: 759px) {
   .atlas-hud__right {
     align-items: flex-end;
     width: 52vw;
     margin-left: auto;
+  }
+  .atlas-hud__right > .atlas-card {
+    max-width: 100%;
   }
 }
 /* Phones (an iPad mini in portrait, 744 px, is not one here): back and the subject, then More. The topic's name is the title below, as before. */

@@ -38,6 +38,20 @@ export function useUnit(ref: RefObject<Element | null>, deps: unknown): number {
   return u;
 }
 
+let ruler: CanvasRenderingContext2D | null = null;
+/** `text` cut to `room` px with an ellipsis; a trailing bracket goes first: `Triple Alliance (Aztec Empire)` → `Triple Alliance`. */
+export function fitName(text: string, room: number, font: string, spacing: number): string {
+  ruler ??= document.createElement('canvas').getContext('2d');
+  if (!ruler) return text;
+  ruler.font = font;
+  const wide = (s: string) => ruler!.measureText(s).width + s.length * spacing > room;
+  if (!wide(text)) return text;
+  let out = text.replace(/\s*[(（][^()（）]*[)）]$/, '');
+  if (!wide(out)) return out;
+  while (out.length > 1 && wide(`${out}…`)) out = out.slice(0, -1).trimEnd();
+  return `${out}…`;
+}
+
 export const upper = (s: string) => s.toLocaleUpperCase('en');
 
 /** Hatch patterns, one per colour (`colorKey`): each bloc, plus entities with their own colour. */

@@ -23,7 +23,7 @@ import { planBandRows, rankBandEntities, type BandRowPlan } from '../lib/bandRow
 import { createSegmentScale, type Anchor, type SegmentSpec } from '../lib/segmentScale';
 import { BLOC_CSS, colorKey, entityCssColor } from '../colors';
 import { blocSpansN } from '../lib/bloc';
-import { HatchDefs, upper, usePlayheadT, useSize, useUnit } from './shared';
+import { fitName, HatchDefs, upper, usePlayheadT, useSize, useUnit } from './shared';
 
 /* ------------------------------------------------------------------ */
 /* Card: participation + area band chart                               */
@@ -35,6 +35,9 @@ const BAND_MIN_ROW = 25;
 const BAND_EXPANDED_ROW = 30;
 /** The slim "+N others" row that stands in for the entities that do not fit. */
 const BAND_REST_ROW = 15;
+/** Width of the names' column; on touch wider, and names are cut to it. */
+const BAND_NAMES = 104;
+const BAND_NAMES_TOUCH = 150;
 
 export const fmtArea = (km2: number) =>
   km2 >= 1e6 ? `≈${(km2 / 1e6).toFixed(2)}M KM²` : km2 >= 1e3 ? `≈${Math.round(km2 / 1e3)}K KM²` : `≈${Math.round(km2)} KM²`;
@@ -74,7 +77,8 @@ export function BandCard({ model, playhead, locale, highlight, segments, anchor,
   const all = useMemo(() => [...model.entities.values()], [model]);
 
   const pad = 10 * u;
-  const x0 = 104 * u;
+  const [touch] = useState(() => matchMedia('(pointer: coarse)').matches);
+  const x0 = (touch ? BAND_NAMES_TOUCH : BAND_NAMES) * u;
   const x1 = Math.max(x0 + 1, w - pad);
   const axisH = 20 * u;
   const top = (missions ? 42 : 6) * u;
@@ -143,6 +147,9 @@ export function BandCard({ model, playhead, locale, highlight, segments, anchor,
   };
 
   if (w === 0) return <div ref={ref} className="ts-card" data-expanded={expanded || undefined} />;
+  const family = touch && ref.current ? getComputedStyle(ref.current).getPropertyValue('--font-hud') : '';
+  const fit = (name: string, weight: number, spacing: number) =>
+    touch ? fitName(name, x0 - pad - 6 * u, `${weight} ${10.2 * u}px ${family}`, spacing * 10.2 * u) : name;
   const rowsH = expanded ? rowsBottom + 4 * u : h - axisH;
   return (
     <div ref={ref as RefObject<HTMLDivElement>} className="ts-card" data-expanded={expanded || undefined}>
@@ -179,11 +186,11 @@ export function BandCard({ model, playhead, locale, highlight, segments, anchor,
             >
               <rect className="ts-card__hit" x={0} y={base - rowH + 3 * u} width={w} height={rowH} />
               <text className="ts-svg__name" x={pad} y={base - rowH + 14 * u}>
-                {upper(entity.name.en)}
+                {fit(upper(entity.name.en), 600, 0.1)}
               </text>
               {rowH >= BAND_MIN_ROW * u - 0.5 && (
                 <text className="ts-svg__sub" x={pad} y={base - rowH + 26 * u} lang="zh-Hans">
-                  {entity.name.zh}
+                  {fit(entity.name.zh, 400, 0.06)}
                 </text>
               )}
               {!missions && rowH > 42 * u && (

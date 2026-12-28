@@ -8,7 +8,7 @@
  * that flow's colour at that point of its chain (its `stops`) and march;
  * flows without `parts` colour the lines inside their group.
  */
-import { useMemo } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import { useScene } from '../../core/context';
 import { tx } from '../../../i18n';
 import { resolveColorRef } from '../../../theme/theme';
@@ -40,6 +40,24 @@ export function PartChainCard({ file }: { file: PartsFile }) {
   const lineH = layout.compact ? 10 : 11;
   const textDy = layout.compact ? 3.5 : 3.8;
 
+  // On touch a name that still runs past its node (wide letters) is condensed to the node. A folded card has no text
+  // lengths, so this waits until the drawing has a size.
+  const svg = useRef<SVGSVGElement>(null);
+  useEffect(() => {
+    const el = svg.current;
+    if (!el || !matchMedia('(pointer: coarse)').matches) return;
+    const fit = () => {
+      for (const name of el.querySelectorAll<SVGTextElement>('.space-chain__name:not([textLength])')) {
+        if (name.getComputedTextLength() <= layout.lineWidth) continue;
+        name.setAttribute('textLength', String(layout.lineWidth));
+        name.setAttribute('lengthAdjust', 'spacingAndGlyphs');
+      }
+    };
+    const shown = new ResizeObserver(() => void document.fonts.ready.then(fit));
+    shown.observe(el);
+    return () => shown.disconnect();
+  }, [layout]);
+
   const linkColor = (a: string, b: string, group: string | null): string | undefined => {
     const hit = onFlow.get(chainKey(a, b));
     const flow = hit ? flows.get(hit.flow) : undefined;
@@ -51,6 +69,7 @@ export function PartChainCard({ file }: { file: PartsFile }) {
 
   return (
     <svg
+      ref={svg}
       className="space-chain"
       data-compact={layout.compact || undefined}
       viewBox={`0 0 ${W} ${layout.height + 4}`}

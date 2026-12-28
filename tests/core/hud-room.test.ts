@@ -41,6 +41,15 @@ describe('HUD room policy', () => {
     expect(left(1024, 1366, true, { leftColumn: 'open' })).toBe('open');
     expect(left(390, 844, true)).toBe(left(390, 844, false));
   });
+  it('starts a touch portrait with the card and the panels folded at every tablet width; the reader’s own choice wins', () => {
+    const roomy = { ...sizes, left: { width: 200, height: 300, metadata: 100 } };
+    const folds = (width: number, height: number, touch: boolean, manual = {}) => solveHudRoom({ width, height, touch }, roomy, manual).folds;
+    for (const [w, h] of [[744, 1133], [820, 1180], [1024, 1366]] as const) expect(folds(w, h, true)).toMatchObject({ cardOpen: false, legendsOpen: false });
+    expect(folds(1024, 1366, true, { cardOpen: true, legendsOpen: true })).toMatchObject({ cardOpen: true, legendsOpen: true });
+    expect(folds(1024, 1366, false)).toEqual(solveHudRoom({ width: 1024, height: 1366 }, roomy).folds);
+    expect(folds(1366, 1024, true)).toEqual(folds(1366, 1024, false));
+    expect(folds(390, 844, true)).toEqual(folds(390, 844, false));
+  });
   for (const [width, height] of devices)
     for (const chrome of [0, 90])
       it(`${width}×${height}, browser chrome ${chrome}: preserves primary stage share`, () => {

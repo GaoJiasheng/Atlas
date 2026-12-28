@@ -396,6 +396,41 @@ div.space-inspector__detail:not([hidden]) {
   fill: var(--ink-on);
 }
 
+/* Drawings whose layout is worked out from their letters: type and layout scale together, so a floor in screen pixels has
+   no place inside them (it pushes names out of their boxes). On touch the card itself is wide enough for the type (docs/95). */
+:is(.space-chain, .space-ec) {
+  --type-min: 0px;
+}
+@media (pointer: coarse) {
+  .space-chain {
+    padding-inline: calc(6 * var(--u));
+  }
+  .atlas-card .space-orbit {
+    margin: 0;
+    padding: 0 12px 8px;
+    border: 0;
+  }
+}
+/* A cap on the height would shrink the type: a drawing taller than the stage scrolls inside its card instead. */
+@media (pointer: coarse) and (min-width: 600px) {
+  .atlas-card .space-key {
+    width: 90%;
+    max-height: none;
+    margin-inline: auto;
+  }
+  .atlas-card .space-orbit > svg {
+    max-height: 125px;
+  }
+  .atlas-card:has(.space-chain, .space-key) {
+    max-height: 100%;
+  }
+  .atlas-card:has(.space-chain, .space-key) > .hud-panel__body {
+    overflow: hidden auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--line) transparent;
+  }
+}
+
 /* ------------------------------------------------------------------ */
 /* PLATE block (slot `plate`, foot of the left column): elevation,     */
 /* state rows, selection, perf (docs/08 §2 HUD 铁律 b)                  */
@@ -2289,6 +2324,13 @@ button.space-plate__sel:focus-visible {
   .atlas-hud__right:has(.space-orbit) :is(.atlas-ctl__row, .atlas-card__toggle) {
     min-height: var(--hit);
     min-width: var(--hit);
+  }
+}
+
+@media (pointer: coarse) and (min-width: 760px) {
+  /* The column clips what it scrolls: on touch it is as wide as its card. */
+  .atlas-hud__right:has(.space-orbit) {
+    margin-left: min(0px, 100% - 396px);
   }
 }
 

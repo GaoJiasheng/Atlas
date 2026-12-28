@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { expect, type Page } from '@playwright/test';
-import { hudLayoutIssues, hudTest as test, touchIssues } from './hud-layout';
+import { DIAGRAM_MIN, hudLayoutIssues, hudTest as test, textIssues, touchIssues } from './hud-layout';
 
 /** Topic pages on an iPad (docs/95): one top bar, menus, the portrait fold, and the world's colour in the app only. */
 const ENGINES = [
@@ -10,6 +10,7 @@ const ENGINES = [
 ] as const;
 const LAND = { width: 1180, height: 820 };
 const PORT = { width: 820, height: 1180 };
+const PORT13 = { width: 1024, height: 1366 };
 const MINI = { width: 744, height: 1133 };
 
 test.use({ hasTouch: true, isMobile: true, viewport: LAND, serviceWorkers: 'block' });
@@ -39,7 +40,7 @@ const asApp = (page: Page) =>
   });
 
 for (const { slug } of ENGINES)
-  for (const viewport of [LAND, PORT, MINI])
+  for (const viewport of [LAND, PORT, PORT13, MINI])
     test(`${slug} ${viewport.width}×${viewport.height}: one 60 px bar, 44 px controls, 12 px text`, async ({ page }) => {
       await page.setViewportSize(viewport);
       await open(page, slug);
@@ -51,6 +52,25 @@ for (const { slug } of ENGINES)
       expect(await touchIssues(page)).toEqual([]);
       expect(await hudLayoutIssues(page)).toEqual([]);
     });
+
+/** One topic for each kind of card with a drawing, the widest names first. */
+const CARDS = ['how-planes-fly', 'aircon', 'saturn-v', 'circuits', 'energy-conversion', 'living-things', 'frog-and-chicken', 'sun-earth-moon', 'coral-reef', 'ww2', 'americas-states', 'dinosaur-earth', 'average'];
+for (const slug of CARDS)
+  test(`${slug}: the open card’s text keeps to its boxes and stays readable`, async ({ page }) => {
+    test.setTimeout(90_000);
+    for (const [viewport, locale] of [[LAND, 'en'], [PORT, 'zh'], [PORT13, 'en']] as const) {
+      await page.setViewportSize(viewport);
+      await open(page, slug, locale);
+      const card = page.locator('#atlas-card');
+      await page.evaluate(() => window.__atlas!.setCard(true));
+      await expect(card).toBeVisible();
+      const where = `${slug} ${viewport.width}×${viewport.height} ${locale}`;
+      await expect.poll(async () => (await textIssues(page)).texts, where).toBeGreaterThan(3); // The drawing loads on its own.
+      await expect.poll(async () => (await textIssues(page)).issues, where).toEqual([]);
+      const { min } = await textIssues(page);
+      if (min !== null) expect(min, where).toBeGreaterThanOrEqual(DIAGRAM_MIN);
+    }
+  });
 
 test('the camera menu lists every view, marks the one in use and closes on Escape or a tap outside', async ({ page }) => {
   await open(page, 'aircon');
@@ -98,6 +118,34 @@ test('More holds stage only, help, the look and the language', async ({ page }) 
   await expect(more(page).locator('[data-dd-item="cinema"]')).toHaveAttribute('aria-checked', 'true');
   await more(page).locator('[data-dd-item="zh"]').tap();
   await expect(page).toHaveURL(/\/zh\/topics\/aircon\//);
+});
+
+for (const viewport of [PORT, PORT13, MINI])
+  test(`portrait ${viewport.width}: the card and the panels start folded; the reader’s own choice stays`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    await open(page, 'aircon');
+    expect(await state(page)).toMatchObject({ card: false, legends: false });
+    await page.locator('.atlas-card__tab').tap();
+    await expect(page.locator('#atlas-card')).toBeVisible();
+    await page.reload();
+    await page.waitForFunction(() => window.__atlas);
+    await expect(page.locator('#atlas-card')).toBeVisible();
+    expect(await state(page)).toMatchObject({ card: true, legends: false });
+  });
+
+test('the fractions background chapter offers four pictures and draws the one picked', async ({ page }) => {
+  await open(page, 'fractions', 'zh');
+  const items = view(page).getByRole('menuitemradio');
+  const drawing = page.locator('.ms-svg');
+  let before = await drawing.innerHTML();
+  await view(page).getByRole('button').tap();
+  await expect(items).toHaveCount(4);
+  for (const i of [1, 2, 3]) {
+    if (i > 1) await view(page).getByRole('button').tap();
+    await items.nth(i).tap();
+    await expect.poll(() => drawing.innerHTML()).not.toBe(before);
+    before = await drawing.innerHTML();
+  }
 });
 
 test('portrait starts with the left column folded; the reader’s own choice stays', async ({ page }) => {
