@@ -2502,6 +2502,17 @@ scripts/math/check-pool.ts   题库草稿自证：pnpm tsx scripts/math/check-po
 - **HUD**：右上卡 PLACE VALUE 到千位时四格，小测里要读的数写 `?`；PLATE：MODEL BLOCKS / DISCS / COLUMN · Th · H · T · O · TRADES。背景章标本：234。
 - **测试**：`tests/math-scene/{sums,diagnose-sums,place-mat-layout,place-value-lesson}.test.ts`；e2e `tests-e2e/place-value.spec.ts`。
 
+### 应用题的模型图（docs/97 §3，E-BM1–E-BM4）
+
+- **模型 `amounts`**（`lib/amounts.ts`，纯函数）：`type: part-whole | comparison | loose`（loose 是两个数并排，还不是图），`bars` 每条写 `v`，或 `parts`（几段），或 `units`（几份，每份的数在 `each`）；`difference`、`total`、`same`、`count` 标在图上。每个量的 `show`：`known` 写数，`ask` 写 `?`，`found` 是算出来的数（虚线框），不写就不标。内容里只写数，条的长短由引擎按数值算；`amountsOf`、`workOf` 从图上认出每个量，并推出算式（`LONGER − SHORTER`、`BAR ÷ UNITS` …）。`pair` 并排第二幅，`ghost` 画一条按错法算出的虚线条，`asks` 在旁边列四问。
+- **画**：`stage/AmountsModel.tsx`（按需加载）+ `stage/amounts-layout.ts`（纯函数，有单测）：一幅图一个比例尺；名字在条的左边，窄的舞台放条的上面，又窄又矮时回到左边；段太窄时数字写到旁边。
+- **故事 `story`**（拍和小测都能写）：`{k:345}` 是已知数，`{q:…}` 是问句（`lib/story.ts`，`hud/StoryText.tsx`）。校验（`validate-story.ts`）：图上每个 `known` 都要在故事里，两种语言的数一样，问句只有一句。故事有问句的填数题不再显示 `prompt`（只留给读屏）。
+- **题型 `label-model`**：不写答案，从 `model` 来：`known` 和 `ask` 的位置先空着，数字和 `?` 变成卡片；`names: true` 时名字也是卡片。`then: { answer }` 接着填得数。先拿卡片再点位置（`data-card`、`data-slot`，都能用 Tab + Enter）。`sample` 如 `"nurul=68,difference=215,daniel=?"`，名字写 `"@nurul=daniel"`。
+- **一题两格**：`input` 的 `answer` 写两个整数，`boxNames` 写格的名字。
+- **误解**（`lib/diagnose/story.ts`）：`added-not-multiplied`、`units-miscounted`、`keyword-operation`、`first-step-only`、`all-numbers-added`、`asked-for-other`、`longer-bar-swapped`、`model-mismatch`，加共用的 `operation-swapped`。每个错例的数由引擎从图算，同一题两个码得同一个数时校验报错。
+- **HUD**：右上卡 MODEL（求什么、怎么来），小测做完以前写 `?`；台上的朗读描述同样不说答案和算法。练习章"至少五种题型"按 `storyWay` 数：填数题按算法分（`input:difference`、`input:bar-units` …）。
+- **测试**：`tests/math-scene/{amounts,diagnose-story,amounts-layout,bar-model-lesson}.test.ts`；e2e `tests-e2e/bar-model-problems.spec.ts`。
+
 ### 舞台、阅读面板、HUD（docs/08 §2 全引擎 HUD 铁律）
 
 - **舞台**：讲解拍由 `BeatModel` 画（只读）；结构变了（模型种类、份数）整幅重挂载并按 `move` 播放过渡，只有标记变了时逐份过渡。模型的空间（`stage/layout.ts freeRect`，纯函数有单测）取几块里最大的（按面积、宽至多算 2.2 × 高）：两列之间整高、两列之下整宽、**短的一列之下、长的一列旁边**（1024 × 768 阅读面板开着时：右列只有卡片，模型在卡片下、左列旁边）；舞台宽 < 860 px（阅读面板开在旁边的 1024–1279 px 屏）时控制面板像手机一样折成 "TOOLS AND KEY" 按钮，右列变短，模型约 334 × 360 px（以前夹在两列之间只有 48 px 宽，每拍的算式都溢出）。模型下方一行算式（`.ms-equation`，贴在模型包围盒下方）：讲解拍 = `equation`，小测 = `workingLines` 的最后一行（不先说答案），练习不显示；**算式框不再等于模型宽**：至少模型宽，要更宽时取那一高度上 HUD 面板之间的空当（`spanAt`，尽量以模型为中心），还放不下才把字缩小（至多到 72 %），再放不下才折行，从不溢出、不被裁（`.ms-equation-measure` 是量字宽用的隐形副本）。

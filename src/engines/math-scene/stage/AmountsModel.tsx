@@ -97,7 +97,7 @@ function PictureView({ d, off, filling, task, state, act, editable, ghost, local
       <g key={id} className="ms-place" data-slot={id} data-filled={card ? '' : undefined} data-open={live && fits && !card ? '' : undefined} role="button" tabIndex={live ? 0 : -1} aria-disabled={!live || undefined} aria-label={t(locale, card ? 'math.story.placeFilled' : 'math.story.placeEmpty', { place: placeName(id), card: card ? cardName(card) : '' })} onClick={live ? put : undefined} onKeyDown={live ? onKey : undefined}>
         <rect x={r.x} y={r.y} width={r.w} height={r.h} rx={3} />
         {card && (
-          <text x={r.x + r.w / 2} y={r.y + r.h / 2} dy="0.35em" textAnchor="middle" fontSize={id.startsWith('@') ? 14 : size}>
+          <text x={r.x + r.w / 2} y={r.y + r.h / 2} dy="0.35em" textAnchor="middle" fontSize={id.startsWith('@') ? Math.min(16, d.nameSize) : size}>
             {cardName(card)}
           </text>
         )}
@@ -123,7 +123,7 @@ function PictureView({ d, off, filling, task, state, act, editable, ghost, local
         places?.has(`@${n.key}`) && n.slot ? (
           slot(`@${n.key}`, n.slot, 14)
         ) : (
-          <text key={n.key} className="ms-amounts__name" x={n.x} y={n.y} textAnchor={n.anchor}>
+          <text key={n.key} className="ms-amounts__name" style={{ fontSize: d.nameSize }} x={n.x} y={n.y} textAnchor={n.anchor}>
             {n.text}
           </text>
         ),
@@ -139,7 +139,7 @@ function PictureView({ d, off, filling, task, state, act, editable, ghost, local
               {text}
             </text>
             {m.words && (
-              <text className="ms-amounts__name" x={m.x + w / 2 + 6} y={m.y} dy="0.35em">
+              <text className="ms-amounts__name" style={{ fontSize: d.nameSize }} x={m.x + w / 2 + 6} y={m.y} dy="0.35em">
                 {m.words}
               </text>
             )}

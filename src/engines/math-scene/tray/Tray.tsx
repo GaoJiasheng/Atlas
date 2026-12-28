@@ -95,6 +95,8 @@ export function Tray(p: TrayProps) {
   const fb = run.feedback;
   const ready = !locked && answered(task, run.state);
   const spec = inputSpecOf(task);
+  // The story ends with its question: a number to write does not ask it twice (the words stay for a screen reader).
+  const told = task.kind === 'input' && !!task.story?.en.includes('{q:');
   return (
     <div ref={rootRef} className="ms-tray" data-hud-panel={p.compact ? undefined : 'task'} data-compact={p.compact || undefined} onKeyDown={onKey} role="group" aria-label={T('math.tray.label')}>
       {p.captioned && task.story && <div className="ms-story ms-story--tray"><StoryText story={task.story} locale={locale} /></div>}
@@ -102,7 +104,7 @@ export function Tray(p: TrayProps) {
         <div className="ms-tray__head">
           {p.where && <span className="ms-tray__where">{p.where}</span>}
           {task.story && <div className="ms-story ms-story--tray"><StoryText story={task.story} locale={locale} /></div>}
-          <p className="ms-tray__prompt">{renderRich(tx(task.prompt, locale), locale)}</p>
+          <p className="ms-tray__prompt" data-told={told || undefined}>{renderRich(tx(task.prompt, locale), locale)}</p>
         </div>
       )}
       <Controls {...p} phase={phase} locked={locked} />

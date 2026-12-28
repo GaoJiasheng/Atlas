@@ -5624,7 +5624,7 @@
           },
           "story": {
             "en": "Three boxes hold {k:12}, {k:20} and {k:28} pencils. {q:How many pencils are there?}",
-            "zh": "三个盒子里各有 {k:12} 支、{k:20} 支和 {k:28} 支铅笔。{q:一共有多少支？}"
+            "zh": "三个盒子里分别有 {k:12} 支、{k:20} 支和 {k:28} 支铅笔。{q:一共有多少支？}"
           },
           "options": [
             {

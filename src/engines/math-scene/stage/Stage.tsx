@@ -394,14 +394,17 @@ function TaskModel(p: StageContentProps & { task: Task; state: TaskState; view: 
     const whole = pictures.length > 0 && pictures.every((pm) => pm.kind === 'array' || pm.kind === 'blocks' || (pm.kind === 'numberline' && pm.scale === 'whole'));
     const aspect = whole ? Math.exp(pictures.reduce((s, pm) => s + Math.log(pm.kind === 'array' ? clamp(arrayAspect(pm), 0.6, 8) : pm.kind === 'numberline' ? 4.5 : 1.3), 0) / pictures.length) : undefined;
     const fitted = aspect ? optionGrid(cells.length, area.w, area.h < 520 ? area.h : Math.max(300, area.h * 0.6), aspect) : null;
-    const gh = fitted ? fitted.h : Math.min(area.h, cells.length > 3 ? area.h : clamp(area.w / cells.length, 140, 300));
+    // Bars of whole amounts are wide: their cards stand one under another.
+    const low = pictures.length > 0 && pictures.every((pm) => pm.kind === 'amounts');
+    const gh = fitted ? fitted.h : low ? Math.min(area.h - 16, cells.length * 150) : Math.min(area.h, cells.length > 3 ? area.h : clamp(area.w / cells.length, 140, 300));
     return (
       <OptionGrid
         x={area.x}
         y={area.y + (area.h - gh) / 2}
         w={area.w}
         h={gh}
-        shape={fitted ?? undefined}
+        shape={low ? { cols: 1, rows: cells.length } : (fitted ?? undefined)}
+        low={low}
         cells={cells}
         multi={!!task.multi}
         chosen={state.chosen}

@@ -54,6 +54,8 @@ export interface Picture {
   segs: Seg[];
   marks: Mark[];
   names: Name[];
+  /** How large the names are written. */
+  nameSize: number;
   braces: Brace[];
   /** Dashed boxes: the difference, a slip's bar, a bar's units ringed. */
   boxes: { key: string; rect: Rect; kind: 'difference' | 'ghost' | 'ring' }[];
@@ -76,7 +78,7 @@ export interface LayoutOptions {
 }
 
 export const TOUCH = 44;
-const WIDEST = 920;
+const WIDEST = 1100;
 
 /** About how wide a text is drawn (the HUD's letters 0.58 em, a Chinese character 1 em). */
 export const textWidth = (s: string, size: number): number => [...s].reduce((n, c) => n + (c.charCodeAt(0) > 0x2e80 ? 1 : 0.6), 0) * size;
@@ -112,11 +114,15 @@ interface Frame {
 }
 
 function frameOf(p: AmountPicture, box: Rect, o: LayoutOptions): Frame {
-  const size = o.mini ? (box.w < 200 ? 13 : 15) : box.w < 480 ? 17 : 21;
-  const nameSize = o.mini ? 12 : box.w < 480 ? 13 : 14;
+  // Numbers and names read from arm's length where the stage is large.
+  const big = box.w >= 600 && box.h >= 380;
+  const size = o.mini ? (box.w < 200 ? 13 : 15) : box.w < 480 ? 17 : big ? 26 : 21;
+  const nameSize = o.mini ? (box.w < 400 ? 12 : 14) : box.w < 480 ? 13 : big ? 18 : 15;
   const names = [...p.bars.flatMap((b) => (b.label ? [o.text(b.label)] : [])), ...(p.ghost?.label ? [o.text(p.ghost.label)] : [])];
   const widest = Math.max(0, ...names.map((n) => textWidth(n, nameSize)));
-  const side = !o.mini && names.length > 0 && p.type !== 'loose' && box.w >= 520;
+  // On the left where there is width for them, and on a small stage where names above the bars would cost too much height.
+  const low = box.w >= 230 && box.h < 280 && Math.max(widest + 16, o.nameSlots ? 104 : 0) <= box.w * 0.36;
+  const side = names.length > 0 && p.type !== 'loose' && ((!o.mini && box.w >= 520) || low);
   const left = side ? Math.min(170, Math.max(widest + 16, o.nameSlots ? 104 : 0)) : 0;
   const cmp = comparedOf(p);
   const totalW = p.total ? 14 + (o.slots ? TOUCH + 12 : textWidth(p.total === 'ask' ? '?' : '0000', size) + 12) : 0;
@@ -141,7 +147,7 @@ export function layoutAmounts(p: AmountPicture, box: Rect, o: LayoutOptions): Pi
   const scale = Math.min(o.scale ?? Infinity, f.w / longestOf(p) - (p.type === 'loose' ? 28 / longestOf(p) : 0));
   const cmp = comparedOf(p);
   const { size, nameSize } = f;
-  const out: Picture = { segs: [], marks: [], names: [], braces: [], boxes: [], dots: [], edge: null, size: { w: 0, h: 0 } };
+  const out: Picture = { segs: [], marks: [], names: [], nameSize: f.nameSize, braces: [], boxes: [], dots: [], edge: null, size: { w: 0, h: 0 } };
   const nameH = o.nameSlots ? TOUCH + 6 : nameSize + 8;
   const small = o.mini ? 6 : 10;
 
@@ -158,11 +164,11 @@ export function layoutAmounts(p: AmountPicture, box: Rect, o: LayoutOptions): Pi
     const name = !f.side && bars.some((x) => x.label) ? nameH : 0;
     return { bars, cut, over, named, fits, under, name, above: name + (over ? f.brace : 0) };
   });
-  const gap = o.mini ? 10 : f.side ? 22 : 14;
+  const gap = o.mini ? 10 : f.side && box.h >= 280 ? 22 : 14;
   const ghostRow = p.ghost ? gap + (!f.side && p.ghost.label ? nameSize + 8 : 0) : 0;
   const fixed = rows.reduce((n, r) => n + r.above + r.under, 0) + gap * (rows.length - 1) + ghostRow;
   const least = o.slots ? TOUCH : o.mini ? 18 : 28;
-  const most = o.mini ? 34 : 68;
+  const most = o.mini ? 34 : box.w >= 600 && box.h >= 380 ? 96 : 68;
   const count = rows.length + (p.ghost ? 1 : 0);
   const barH = Math.max(least, Math.min(most, (box.h - fixed) / count));
   const total = fixed + count * barH;

@@ -15,7 +15,7 @@ import { join } from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
 import { measurePainted } from './math-painted';
 
-const TOPICS = ['area-perimeter', 'angles', 'average', 'decimals', 'fractions', 'graphs', 'multiplication-division', 'measuring', 'nets-and-solids', 'place-value', 'symmetry', 'telling-time', 'volume', 'sample-lesson-measure', 'sample-lesson-decimal', 'sample-lesson-net', 'sample-lesson-whole'];
+const TOPICS = ['area-perimeter', 'angles', 'average', 'bar-model-problems', 'decimals', 'fractions', 'graphs', 'multiplication-division', 'measuring', 'nets-and-solids', 'place-value', 'symmetry', 'telling-time', 'volume', 'sample-lesson-measure', 'sample-lesson-decimal', 'sample-lesson-net', 'sample-lesson-whole'];
 const OUT = process.env.ATLAS_AUDIT_DIR ?? 'test-results/math-phone-audit';
 
 type Row = { topic: string; locale: string; phase: 'open' | 'wrong'; step: string; index: number; id: string; kind: string; result: 'drawn' | 'not-drawn' | 'overlaps' | 'under-hud' | 'no-tray'; hud: string; model: string; bottom: number; trayTop: number; height: number };
