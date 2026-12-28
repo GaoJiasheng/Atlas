@@ -2449,6 +2449,9 @@
 .ms-pm :is(.ms-mat__head, .ms-mat__head--zh) {
   font-size: calc(max(var(--type-min), 11px) * var(--pm-type, 1));
 }
+.ms-pm .ms-mat__head--short {
+  letter-spacing: 0;
+}
 .ms-pm .ms-mat__count {
   font-size: calc(15px * var(--pm-type, 1));
 }

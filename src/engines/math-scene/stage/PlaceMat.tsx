@@ -190,7 +190,7 @@ export function PlaceMat({ box, model: m, locale, label, move, task = null, stat
         <g key={`col${p}`} className="ms-mat__col" data-place={p} data-lit={scene.lit === p || undefined}>
           <rect className="ms-mat__band" x={x} y={mat.y} width={c.w} height={mat.h} />
           {L.compact ? (
-            <text className="ms-mat__head" x={mid} y={mat.y + 16 * type} textAnchor="middle">
+            <text className="ms-mat__head ms-mat__head--short" x={mid} y={mat.y + 16 * type} textAnchor="middle">
               {HEAD[p]}
               <tspan className="ms-mat__head--zh" dx={3} lang="zh-Hans">
                 {t('zh', `math.pv.${p}`)}

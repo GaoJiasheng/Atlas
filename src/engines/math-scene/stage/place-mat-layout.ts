@@ -140,7 +140,7 @@ function matAt(s: PlaceMatSpec, u: number, per: number, compact: boolean, type: 
     // Ones and discs keep the width of a full line, so a column does not look different for two and for five.
     const line = s.look === 'discs' || p === 'O' ? Math.max(most, set.per) : p === 'T' ? Math.max(most, 5) : most;
     const need = roomFor(s.look, p, set, line, u).w;
-    const w = Math.round(Math.max(need + 2 * pad, (compact ? (p === 'Th' ? 56 : 44) : 84) * type));
+    const w = Math.round(Math.max(need + 2 * pad, (compact ? 44 : 84) * type));
     cols[p] = { x, w, pad: Math.round((w - need) / 2), set };
     x += w;
   }
