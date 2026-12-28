@@ -1324,8 +1324,8 @@
       },
       "url": "https://www.habeshahistory.com/encyclopedia/adwa-battle-of-p0137-a-y3311",
       "note": {
-        "en": "Read the complete named-author article body, including the treatment of Wuchale, mobilisation, battle and casualties. It puts the Ethiopian force above 100,000 and the Italian/Eritrean army assembled in mid-February at about 20,000; on 1 March it records about 7,000 Italian/Eritrean dead, 3,000 prisoners, and 4,000–6,000 Ethiopian dead. The chapter now follows these figures with their timing clearly stated. This is a reproduction of Erlich's encyclopaedia article rather than Wikipedia; the printed encyclopaedia volume itself was not accessed.",
-        "zh": "已读有署名的完整词条正文，包括乌查利条约、动员、战斗和伤亡。埃塞俄比亚兵力估计超过 10 万，2 月中旬集结的意大利与厄立特里亚军队约 2 万；3 月 1 日之战意方约 7,000 人死亡、3,000 人被俘，埃塞俄比亚方死亡 4,000 至 6,000 人。正文改用这些数字，并说清集结时间。此为埃尔利希百科词条的转载，非维基百科；未直接查阅百科全书纸本。"
+        "en": "Read the complete named-author article body. Cited for the lower estimate of Ethiopian dead (its range is 4,000–6,000). This is a reproduction on a non-official site; no better copy was readable.",
+        "zh": "已读有署名的词条全文。用于埃塞俄比亚方死亡人数的较低估计（原文范围为 4,000—6,000）。这是非官方网站的转载，未找到可读的更好版本。"
       }
     },
     {
@@ -2704,8 +2704,8 @@
       },
       "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-adowa",
       "note": {
-        "en": "Read the full entry. It agrees with [S314] on both armies and on the Italian losses; it gives no Ethiopian deaths, for which [S314] is the only source. Read 27 December 2026.",
-        "zh": "已读词条全文。双方兵力和意军损失与 [S314] 一致；没有写埃塞俄比亚方的死亡人数，这一项只有 [S314]。2026 年 12 月 27 日阅读。"
+        "en": "Accessed 2026-12-28. Read the full entry: Menelik marched some 100,000 troops; Italy sent some 20,000 under Baratieri; about 7,000 Italian dead, 1,500 wounded and some 3,000 prisoners. It gives no Ethiopian deaths.",
+        "zh": "2026-12-28 读取。已读词条全文：孟尼利克率约 10 万军队；意大利派出约 2 万人，由巴拉蒂耶里指挥；意军约 7,000 人死亡、1,500 人受伤、约 3,000 人被俘。没有写埃塞俄比亚方死亡人数。"
       }
     },
     {
@@ -2727,6 +2727,18 @@
         "zh": "EBSCO Research Starters，《埃塞俄比亚击退意大利入侵》：阿杜瓦之战中，意军死亡超过 7,000 人，约 2,000 人被俘；埃塞俄比亚军队也损失惨重。"
       },
       "url": "https://www.ebsco.com/research-starters/history/ethiopia-repels-italian-invasion"
+    },
+    {
+      "id": "S1761",
+      "text": {
+        "en": "Michael Ruth, Battle of Adwa, EBSCO Research Starters (history)",
+        "zh": "Michael Ruth《阿杜瓦战役》，EBSCO Research Starters（历史）"
+      },
+      "url": "https://www.ebsco.com/research-starters/history/battle-adwa",
+      "note": {
+        "en": "Accessed 2026-12-28. Read: about seven thousand Ethiopians died in the battle. Its figures for the Italian army and Italian dead differ from [S1725] and are not used.",
+        "zh": "2026-12-28 读取。已读：此役埃塞俄比亚方约 7,000 人死亡。它给出的意军兵力和死亡人数与 [S1725] 不同，不采用。"
+      }
     }
   ]
 }

@@ -295,7 +295,7 @@
       "zh": "5 世纪，嚈哒势力扩及吐火罗斯坦与粟特；标记放在巴尔赫，只表示大致地区，并不是说它是首都。"
     },
     "sources": [
-      "S14"
+      "S914"
     ],
     "at": [
       66.9,
@@ -316,7 +316,7 @@
       "zh": "552 年：土门领导的阿史那氏势力推翻柔然，建立汗国。"
     },
     "sources": [
-      "S14"
+      "S913"
     ],
     "at": [
       88,
@@ -341,7 +341,7 @@
       "zh": "6 世纪后期：突厥王族东西统治者竞争；约 583 年是渐进分裂过程的惯用标记。"
     },
     "sources": [
-      "S14",
+      "S913",
       "S34"
     ],
     "at": [
@@ -407,8 +407,8 @@
       "zh": "沛肯特陷落与守军被杀"
     },
     "summary": {
-      "en": "706: Qutayba’s army takes Paykent in the Bukhara oasis, killing defenders and destroying the town’s defences.",
-      "zh": "706 年：屈底波军队攻取布哈拉绿洲的沛肯特，杀死守军，摧毁防御。"
+      "en": "706: Qutayba’s army sacks Paykent in the Bukhara oasis, killing its fighting men and enslaving women and children.",
+      "zh": "706 年：屈底波军队洗劫布哈拉绿洲的沛肯特，杀死作战男子，把妇女儿童掳为奴隶。"
     },
     "sources": [
       "S16"
@@ -418,8 +418,8 @@
       39.5
     ],
     "detail": {
-      "en": "UNESCO’s account describes the town taken twice and destroyed. No reliable civilian death total is given. The victims are remembered because urban conquest could destroy the community whose wealth armies sought.",
-      "zh": "教科文组织著作记述该城被攻取两次并遭摧毁，未给可信平民死亡总数。今天还要记住受害者，是因为军队争夺的是城市的财富，毁掉的却是创造这些财富的人。"
+      "en": "H. A. R. Gibb’s history says the town came to terms after a siege of about two months, then rose against the garrison and was sacked. No reliable civilian death total is given. The victims are remembered because urban conquest could destroy the community whose wealth armies sought.",
+      "zh": "吉布的著作记述，该城被围约两个月后议和，随后反抗驻军，遭到洗劫。没有可信的平民死亡总数。今天还要记住受害者，是因为军队争夺的是城市的财富，毁掉的却是创造这些财富的人。"
     },
     "sensitive": true
   },
@@ -512,7 +512,6 @@
       "zh": "755 年：叛乱在本图版以外的唐朝东北部爆发，西部兵力东调，改变中亚形势。"
     },
     "sources": [
-      "S14",
       "S17",
       "S20"
     ],
@@ -2371,7 +2370,7 @@
       "zh": "哈萨克领袖组织阿拉什自治；此后有人与苏维埃合作，也有人遭镇压。"
     },
     "sources": [
-      "S445"
+      "S918"
     ]
   },
   {
@@ -2393,7 +2392,7 @@
     },
     "sources": [
       "S403",
-      "S411"
+      "S916"
     ],
     "until": "1931",
     "detail": {
@@ -2419,6 +2418,7 @@
       "zh": "红军于 1920 年推翻希瓦与布哈拉旧统治者，随后建立花剌子模及布哈拉人民苏维埃共和国。"
     },
     "sources": [
+      "S916",
       "S445"
     ]
   },
@@ -2441,6 +2441,7 @@
     },
     "sources": [
       "S402",
+      "S916",
       "S445"
     ],
     "until": "1936-12-05",
@@ -2698,7 +2699,8 @@
     },
     "sources": [
       "S444",
-      "S445"
+      "S920",
+      "S411"
     ],
     "detail": {
       "en": "Amanullah’s reforms met resistance and he fell in 1929. Zahir Shah reigned 1933–1973. Daoud overthrew the monarchy in 1973 and established a republic.",
@@ -2724,7 +2726,7 @@
     },
     "sources": [
       "S444",
-      "S445"
+      "S411"
     ]
   },
   {
@@ -2771,7 +2773,7 @@
       "zh": "1954 年开始垦荒运动；1955 年建设拜科努尔，使哈萨克草原与苏联航天计划相连。"
     },
     "sources": [
-      "S445",
+      "S917",
       "S449"
     ]
   },
@@ -2888,7 +2890,6 @@
       "zh": "苏军及阿富汗政府军作战摧毁村庄；抵抗组织也袭击平民、杀害俘虏。"
     },
     "sources": [
-      "S411",
       "S414",
       "S459"
     ],
@@ -2916,7 +2917,7 @@
       "zh": "反对莫斯科更换哈萨克党领导人的示威遭武力驱散。"
     },
     "sources": [
-      "S445"
+      "S919"
     ]
   },
   {
@@ -2980,7 +2981,6 @@
       "zh": "最后一批苏军从铁尔梅兹附近友谊桥撤出，阿富汗战争仍在继续。"
     },
     "sources": [
-      "S411",
       "S413",
       "S454"
     ]
