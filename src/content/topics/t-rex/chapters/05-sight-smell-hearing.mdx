@@ -1,0 +1,88 @@
+---
+id: sight-smell-hearing
+order: 5
+title: { en: "Sight, Smell and Hearing", zh: "视觉、嗅觉和听觉" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [head, trunk-arms]
+  hide: [replacement-tooth, scent]
+  ghost: [skull]
+  labels: [brain-cavity, eye-socket-eye]
+  camera: { position: [6.7, 4.35, 4.4], target: [4.7, 3.62, 0], fov: 28 }
+  summary: { en: "Eyes, noses and brains rot away. The spaces they left in the skull tell us something about what this animal could sense.", zh: "眼睛、鼻子和脑子都会腐烂。它们在头骨里留下的空间，告诉了我们一些关于感觉的事。" }
+  beats:
+    - camera: { position: [9.4, 3.85, 1.5], target: [4.8, 3.6, 0], fov: 24 }
+      ghost: []
+      hide: [replacement-tooth, brain-cavity, scent]
+      labels: [eye-socket-eye, skull]
+      caption: { en: "Fossils show: the openings for the eyes are high on the skull, and the face in front of them is narrow. The eyeballs are drawn in to fit.", zh: "化石显示：眼孔在头骨的高处，前面的脸比较窄。眼球是照着眼孔的大小画上去的。" }
+    - camera: { position: [5.9, 4.7, 3.1], target: [4.6, 3.6, 0], fov: 26 }
+      labels: [brain-cavity]
+      hide: [replacement-tooth, eye-socket-eye, scent]
+      caption: { en: "Fossils show: a brain does not last, but the hollow in the skull keeps its rough shape. Here that hollow is drawn as a solid, and the skull is faint.", zh: "化石显示：脑子留不下来，头骨里的空腔却保存了它的大致形状。这里把空腔画成实心的，把头骨画淡。" }
+    - camera: { position: [7.5, 4.3, 5.2], target: [5.2, 3.6, 0], fov: 28 }
+      run: true
+      hide: [replacement-tooth, eye-socket-eye]
+      labels: [brain-cavity]
+      caption: { en: "Worked out from the bones: the part of the brain for smell was large, so it probably smelled things well. The dots show scent reaching the nostrils.", zh: "据推算：脑子里管嗅觉的部分比较大，所以它的嗅觉多半很好。小点表示气味飘到鼻孔。" }
+    - camera: { position: [1.9, 5.3, 4.9], target: [4.45, 3.7, 0], fov: 28 }
+      pose: head-turn
+      hide: [replacement-tooth, scent]
+      labels: [brain-cavity, eye-socket-eye, neck]
+      caption: { en: "Worked out from the bones: the shape of the inner ear suggests that head and eyes could turn quickly together. It may also have heard low sounds well.", zh: "据推算：从内耳的形状看，它的头和眼睛能很快地一起转动，也可能听得清低沉的声音。" }
+  index:
+    parts: [skull, brain-cavity, eye-socket-eye, neck]
+---
+
+<Lang en>
+
+Nobody has found a fossil eye, nose or brain of Tyrannosaurus. Soft things rot. The skull, though, is full of spaces where soft things used to be, and spaces can be measured. <FlyTo preset="head-view">Look at the head</FlyTo>
+
+The eyes sat high on the skull, behind a long and rather narrow face. <TopicLink slug="eyes-and-ears" ch="an-image-on-the-retina">An image on the retina</TopicLink> shows how a human eye works, but the eyes of an extinct animal cannot be tested. This topic therefore gives no number for how far it could see.
+
+The brain left more behind. It lay in a closed box of bone, and the shape of that box is called an <Term id="endocast">endocast</Term>. Scientists scan a skull and let a computer fill the hollow. At the front are the <Term id="olfactory-bulb">olfactory bulbs</Term>, which receive smells. In tyrannosaurs they were large for the size of the animal <Num s="S16">2009</Num>. Another study in the same year showed that some older drawings had made them too large, but it also found that smell was important.
+
+At the sides lies the inner ear, with three small loops. In living animals such loops help to keep the eyes steady while the head turns. The loops of Tyrannosaurus suggest quick movements of head and eyes. A long part of the inner ear suggests that it heard low sounds <Num s="S17">2009</Num>. What sounds it made itself, nobody knows.
+
+<More title={{ en: "How clever was it", zh: "它有多聪明" }}>
+
+Some scientists tried to work out the number of brain cells from the size of the hollow, and from that how clever the animal was. Others answered that this goes too far: the number of cells is hard to work out from a hollow, and it does not tell us how an animal behaves <Num s="S24">2024</Num>. The discussion goes on <Num s="S25">2025</Num>.
+
+</More>
+
+<More title={{ en: "A warm body", zh: "温暖的身体" }}>
+
+A tooth keeps a trace of the temperature at which it grew. Three teeth of Tyrannosaurus gave about <Num s="S15">36 °C</Num>, with an uncertainty of <Num s="S15">2.5 °C</Num> up or down. A person’s body is at about 37 °C.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+没有人找到过霸王龙的眼睛、鼻子或者脑子的化石，软的东西都会腐烂。可是头骨里有许多空间，原来装的就是这些软的东西，而空间是可以量的。<FlyTo preset="head-view">看看它的头</FlyTo>
+
+它的眼睛长在头骨的高处，前面是一张又长又窄的脸。人的眼睛怎样看见东西，<TopicLink slug="eyes-and-ears" ch="an-image-on-the-retina">视网膜上的像</TopicLink>一章讲过；已经灭绝的动物，眼睛没有办法拿来试。所以这里不写它能看多远。
+
+脑子留下的线索多一些。它装在一个封闭的骨头盒子里，盒子里面的形状叫<Term id="endocast">脑腔内模</Term>。科学家扫描头骨，让电脑把空腔填满。最前面是<Term id="olfactory-bulb">嗅球</Term>，用来接收气味。和身体大小相比，暴龙类的嗅球算是大的 <Num s="S16">（2009 年）</Num>。同一年的另一项研究发现，有些旧图把嗅球画得太大了，不过它也认为嗅觉对霸王龙很重要。
+
+两侧是内耳，里面有三个小环。在活着的动物身上，这样的小环能在转头时让眼睛保持稳定。从霸王龙的小环看，它的头和眼能很快地动。内耳里还有一段比较长，说明它可能听得见低沉的声音 <Num s="S17">（2009 年）</Num>。它自己会发出什么声音，没有人知道。
+
+<More title={{ en: "How clever was it", zh: "它有多聪明" }}>
+
+有些科学家想从空腔的大小推算脑细胞的数目，再由数目推算它有多聪明。另一些科学家认为这样推得太远了：从空腔很难算准细胞的数目，光凭数目，也看不出动物会怎样做事 <Num s="S24">（2024 年）</Num>。讨论还在继续 <Num s="S25">（2025 年）</Num>。
+
+</More>
+
+<More title={{ en: "A warm body", zh: "温暖的身体" }}>
+
+牙在什么温度下长成，会在牙里留下痕迹。三颗霸王龙的牙给出的体温约为 <Num s="S15">36 °C</Num>，上下可能差 <Num s="S15">2.5 °C</Num>。人的体温约 37 °C。
+
+</More>
+
+</Lang>

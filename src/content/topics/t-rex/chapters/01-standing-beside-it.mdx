@@ -1,0 +1,117 @@
+---
+id: standing-beside-it
+order: 1
+title: { en: "Standing Beside It", zh: "站在它旁边" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [head, trunk-arms, hips-legs, tail, beside]
+  hide: [replacement-tooth, brain-cavity, eye-socket-eye, tail-muscle, single-tooth, scent]
+  labels: [skull, hips, tail-back, child]
+  camera: { position: [2.2, 3.3, 21.5], target: [-0.75, 2.05, 0], fov: 30 }
+  sim:
+    set: { beside: child }
+    try:
+      vary: beside
+      observe: [measured, beside-size, rex-size, times]
+      record: true
+      predict:
+        prompt: { en: "A child stands beside it now. If a double-decker bus takes the child's place, will the T. rex still be several times as big?", zh: "现在站在旁边的是孩子。换成一辆双层巴士，霸王龙还会是它的好几倍吗？" }
+        start: { beside: child }
+        change: { beside: bus }
+        observe: times
+        options:
+          - { id: more, label: { en: "Even more times", zh: "倍数更大" }, means: more }
+          - { id: same, label: { en: "About the same", zh: "差不多" }, means: same }
+          - { id: less, label: { en: "Fewer times", zh: "倍数变小" }, means: less }
+  summary: { en: "An adult Tyrannosaurus rex was about as long as a double-decker bus, and its hips were about as high as three nine-year-olds.", zh: "一头成年霸王龙和一辆双层巴士差不多长，髋部有三个九岁孩子那么高。" }
+  beats:
+    - labels: [skull, hips, tail-back, child]
+      caption: { en: "Fossils show: an adult Tyrannosaurus rex was about 12 metres long from its nose to the tip of its tail. The grey outline is a nine-year-old child, 1.33 metres tall.", zh: "化石显示：一头成年霸王龙从鼻尖到尾巴尖长约 12 米。灰色剪影是一个九岁孩子，高 1.33 米。" }
+    - camera: { position: [3.4, 1.4, 10.4], target: [0.6, 1.75, 0], fov: 38 }
+      pose: child-at-hip
+      labels: [hips, child, thigh-bone]
+      caption: { en: "Fossils show: the hips were very high. One museum gives about 4 metres for the skeleton called Sue. Three nine-year-olds, one on top of another, would reach that far.", zh: "化石显示：它的髋部很高。一家博物馆给出的数是约 4 米，量的是名叫“苏”的骨架，差不多是三个九岁孩子叠起来的高度。" }
+    - camera: { position: [4.6, 4.6, 24.5], target: [-0.65, 2.05, -1.2], fov: 30 }
+      sim: { set: { beside: bus } }
+      labels: [bus, skull, tail-back]
+      caption: { en: "Fossils show: from end to end it was about as long as a double-decker bus. Half of that length is tail.", zh: "化石显示：从头到尾，它和一辆双层巴士差不多长。其中一半是尾巴。" }
+    - camera: { position: [9.8, 3.4, 17.2], target: [-0.35, 2.1, 0], fov: 30 }
+      layers: [head, trunk-arms, hips-legs, tail, beside, skin]
+      hide: [replacement-tooth, brain-cavity, tail-muscle, single-tooth, scent]
+      labels: [body-skin]
+      caption: { en: "Worked out from the bones: an adult weighed about 6 to 8 tonnes. Nobody has ever weighed one. Scientists build a solid shape around the skeleton and work out its weight.", zh: "据推算：成年个体重约 6 到 8 吨。没有人称过它。科学家围着骨架做出立体的外形，再算出重量。" }
+    - camera: { position: [-6.2, 3.7, 9.6], target: [-3.9, 2.95, 0], fov: 32 }
+      labels: [tail-front, tail-back]
+      caption: { en: "Worked out from the bones: the thin end of the tail is often missing. It is filled in from close relatives, so the total length is an estimate too.", zh: "据推算：尾巴细的那一头常常找不到，要照近亲的样子补上。所以，总长也是一个估计。" }
+  index:
+    parts: [skull, neck, back, ribs, hips, thigh-bone, tail-front, tail-back, child, bus, hatchling, body-skin]
+---
+
+<Lang en>
+
+Imagine standing on the ground beside an adult <Term id="tyrannosaurus">Tyrannosaurus rex</Term>. Its knee would be higher than the top of your head. Its nose would be far to one side of you and the tip of its tail far to the other. The skeleton called Sue measures <Num s="S2">12.29 m</Num> from end to end, and other large skeletons are only a little shorter. <FlyTo preset="side">See the whole animal from the side</FlyTo>
+
+The highest part of the standing animal is at the hips and the head. The Field Museum, where Sue is kept, gives about <Num s="S3">4 m</Num> for the hips. That is three nine-year-olds high. <FlyTo preset="beside-it">Stand beside it</FlyTo>
+
+Its weight is harder to know. Bones can be measured with a tape, but nobody has ever put a living Tyrannosaurus on a scale. Scientists make a solid model of the body on a computer, and the model gives a weight of about <Num s="S2">6 to 8 tonnes</Num> for most adults. For the largest skeletons the estimates are higher.
+
+The model on this page is a drawing in three dimensions, one metre for one metre. It is not a copy of one animal. The head, the thigh and the total length follow Sue. The neck and the arms follow another skeleton. Some bones in every museum skeleton are <Term id="cast">casts</Term> or repairs, and <TopicLink slug="fossils-and-skeletons" ch="rebuilding-evidence">rebuilding a skeleton</TopicLink> explains how museums decide.
+
+<More title={{ en: "Five skeletons measured", zh: "量过的五具骨架" }}>
+
+One study measured four large skeletons in the same way: Sue <Num s="S2">12.29 m</Num>, Carnegie <Num s="S2">11.88 m</Num>, Stan <Num s="S2">11.78 m</Num> and MOR 555 <Num s="S2">11.60 m</Num>. The fifth, a smaller skeleton called Jane, is one that scientists do not agree about: it may not be a Tyrannosaurus rex at all. The last chapter comes back to this.
+
+The names belong to the skeletons. Nobody knows whether Sue was male or female; the name comes from Sue Hendrickson, who found it.
+
+</More>
+
+<More title={{ en: "Weighing an animal from its bones", zh: "用骨头称体重" }}>
+
+The study wrapped a body shape around each skeleton, once thin and once fat. The true weight should lie between the two. For Sue the result was perhaps <Num s="S2">9,500 kg</Num>. Another skeleton, called Scotty, was estimated in a different study to be the heaviest of all <Num s="S26">2019</Num>.
+
+</More>
+
+<More title={{ en: "When it lived", zh: "它生活在什么时候" }}>
+
+Tyrannosaurus rex lived from about <Num s="S6">68 to 66 million</Num> years ago, at the very end of the age of the large dinosaurs. <TopicLink slug="dinosaur-earth" ch="cretaceous-world">The world of that time</TopicLink> had different coastlines from ours.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+想象你站在一头成年<Term id="tyrannosaurus">霸王龙</Term>（学名 Tyrannosaurus rex）旁边。它的膝盖比你的头顶还高。它的鼻尖远在你的一侧，尾巴尖远在另一侧。名叫“苏”的骨架全长 <Num s="S2">12.29 米</Num>，另外几具大骨架只短一点点。<FlyTo preset="side">从侧面看全身</FlyTo>
+
+站着的时候，它最高的地方是髋部和头。收藏“苏”的菲尔德博物馆说，髋部约高 <Num s="S3">4 米</Num>，相当于三个九岁孩子叠起来。<FlyTo preset="beside-it">站到它旁边看看</FlyTo>
+
+体重就没那么容易知道了。骨头可以拿尺子量，活的霸王龙却从来没有人称过。科学家在电脑里围着骨架做出身体的立体外形，再由外形算出重量：多数成年个体约 <Num s="S2">6 到 8 吨</Num>，最大的几具估计还要更重。
+
+这一页的模型是一幅立体的图，一米就画一米。它不是照某一头霸王龙做的：头、大腿和全长取自“苏”，脖子和前肢取自另一具骨架。博物馆里的骨架，也总有一些骨头是<Term id="cast">复制件</Term>或者修补过的，<TopicLink slug="fossils-and-skeletons" ch="rebuilding-evidence">拼出一具骨架</TopicLink>一章讲了怎样决定。
+
+<More title={{ en: "Five skeletons measured", zh: "量过的五具骨架" }}>
+
+有一项研究用同一种方法量了四具大骨架：“苏” <Num s="S2">12.29 米</Num>，“卡内基” <Num s="S2">11.88 米</Num>，“斯坦” <Num s="S2">11.78 米</Num>，MOR 555 <Num s="S2">11.60 米</Num>。第五具叫“简”，个头小一些。科学家对它看法不一：它也许根本不是霸王龙。最后一章会再讲到。
+
+这些是骨架的名字。“苏”是雄是雌，没有人知道；名字取自发现它的苏·亨德里克森。
+
+</More>
+
+<More title={{ en: "Weighing an animal from its bones", zh: "用骨头称体重" }}>
+
+研究者给每具骨架套上身体外形，一次做得瘦，一次做得胖，真正的体重应该在两者之间。“苏”的结果可能约为 <Num s="S2">9,500 千克</Num>。另一项研究估计，名叫“斯科蒂”的骨架是最重的一具 <Num s="S26">（2019 年）</Num>。
+
+</More>
+
+<More title={{ en: "When it lived", zh: "它生活在什么时候" }}>
+
+霸王龙生活在约 <Num s="S6">6,800 万到 6,600 万</Num>年前，正是大型恐龙时代的最后一段。<TopicLink slug="dinosaur-earth" ch="cretaceous-world">那时的世界</TopicLink>，海岸线和今天很不一样。
+
+</More>
+
+</Lang>

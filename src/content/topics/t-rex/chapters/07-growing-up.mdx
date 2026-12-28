@@ -1,0 +1,106 @@
+---
+id: growing-up
+order: 7
+title: { en: "From Hatchling to Adult", zh: "从幼体到成年" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [head, trunk-arms, hips-legs, tail, beside]
+  hide: [replacement-tooth, brain-cavity, eye-socket-eye, tail-muscle, single-tooth, scent]
+  labels: [hatchling, child, thigh-bone, skull]
+  camera: { position: [5.4, 2.9, 20.2], target: [-0.6, 2.05, 0], fov: 30 }
+  sim:
+    set: { beside: hatchling, growth-study: y2004 }
+    try:
+      vary: growth-study
+      observe: [grown-by, growth-rate]
+      record: true
+  summary: { en: "It began about 0.7 m long and grew into an animal of several tonnes. How many years that took is still debated.", zh: "它刚孵出时约 0.7 米长，后来长成重达好几吨的大动物。用了多少年，仍有争论。" }
+  beats:
+    - camera: { position: [4.9, 0.95, 5.9], target: [3.85, 0.62, 1.4], fov: 30 }
+      labels: [hatchling, child]
+      caption: { en: "Worked out from the bones: soon after hatching, a young one was about 0.7 metres long and weighed about 2.5 kilograms. Only its size is worked out. The shape is a guess.", zh: "据推算：刚孵出不久的幼体长约 0.7 米，重约 2.5 千克。推算出来的只有大小，这里的样子是猜的。" }
+    - labels: [hatchling, child, skull]
+      caption: { en: "Worked out from the bones: an adult weighed more than two thousand times as much as this young one.", zh: "据推算：成年个体的体重是这只幼体的两千多倍。" }
+    - camera: { position: [2.7, 2.6, 5.6], target: [0.25, 2.35, 0.2], fov: 30 }
+      labels: [thigh-bone, shin-bones]
+      caption: { en: "Fossils show: a thin slice of leg bone has lines in it, a little like the rings of a tree. They help scientists to work out an age.", zh: "化石显示：把腿骨切下薄薄一片，能看到一圈圈的线，有点像树的年轮。科学家用它们来估计年龄。" }
+    - labels: [thigh-bone, hips, skull]
+      caption: { en: "Still debated: how long it took to grow up. A study from 2004 says about 20 years. A study from 2026 says 35 to 40 years.", zh: "仍有争论：长到最大要多少年。2004 年的研究说约 20 年，2026 年的研究说要 35 到 40 年。" }
+    - camera: { position: [7.0, 4.1, 5.0], target: [4.6, 3.55, 0], fov: 30 }
+      labels: [skull, teeth-upper, lower-jaw]
+      caption: { en: "Still debated: some smaller skeletons were once called young Tyrannosaurus. Newer studies say they belong to another dinosaur, Nanotyrannus. This skull is an adult Tyrannosaurus.", zh: "仍有争论：有些较小的骨架曾被当作年轻的霸王龙。较新的研究认为它们是另一种恐龙，叫矮暴龙。图中的头骨属于成年霸王龙。" }
+    - labels: [skull, hips, tail-back, child]
+      camera: { position: [9.2, 2.6, 18.0], target: [-0.4, 2.05, 0], fov: 30 }
+      caption: { en: "Still debated: many of these answers. New fossils and new ways of measuring will change some of them again.", zh: "仍有争论：这里的许多答案都是这样。新的化石和新的测量方法，还会改变其中一些。" }
+  index:
+    parts: [hatchling, child, thigh-bone, shin-bones, skull]
+---
+
+<Lang en>
+
+No complete skeleton of a newly hatched Tyrannosaurus has been found, and no egg that is certainly its own. What scientists have is one small foot bone. From its size, a study from <Num s="S20">2026</Num> estimates an animal about <Num s="S20">0.7 m</Num> long, with a weight of about <Num s="S20">2.5 kg</Num>. <FlyTo preset="beside-it">Look for the small one beside the adult</FlyTo>
+
+An adult weighed <Num s="S2">6 to 8 tonnes</Num>, more than two thousand times as much. To get there, a young animal had to grow quickly for years.
+
+Bones keep a diary of this. When growth slows down for part of a year, a thin <Term id="growth-line">growth line</Term> stays in the bone. Scientists cut a slice, count the lines and measure the gaps. Wide gaps mean fast growth.
+
+Two teams have done this with Tyrannosaurus, and their answers are far apart. The first, in <Num s="S18">2004</Num>, found that it was fully grown at about <Num s="S18">20 years</Num> and gained up to <Num s="S18">2.1 kg</Num> a day. The second, in <Num s="S19">2026</Num>, had more bones, from <Num s="S19">17</Num> animals. It found slower growth that went on for about <Num s="S19">35 to 40 years</Num>.
+
+Both teams worked carefully. The newer one could see more lines, and it used a different way of adding them up. This is how knowledge about the past usually changes: not all at once, but with one more bone and one better method.
+
+<More title={{ en: "Reading growth lines", zh: "怎样读生长线" }}>
+
+The middle of a leg bone is hollow, and the hollow becomes wider as the animal grows. The oldest lines disappear. So nobody can simply count from one. Scientists compare bones of different sizes and work out how many lines are missing.
+
+</More>
+
+<More title={{ en: "Nanotyrannus: the evidence so far", zh: "矮暴龙：目前的证据" }}>
+
+In <Num s="S21">2020</Num> a team looked at the leg bones of two smaller skeletons, one of them called Jane, and read them as young Tyrannosaurus. In <Num s="S22">2025</Num> another team studied a new skeleton and named the small ones <Term id="nanotyrannus">Nanotyrannus</Term>, a different dinosaur that lived at the same time. In <Num s="S23">2026</Num> a third team looked at the first skull that had been given this name and found that the animal was nearly grown up. The discussion is still going on, and older books tell the older story.
+
+</More>
+
+<More title={{ en: "The end of the Cretaceous", zh: "白垩纪的结束" }}>
+
+Tyrannosaurus rex was among the last of the large dinosaurs. <TopicLink slug="dinosaur-earth" ch="impact-boundary">A thin layer in the rock</TopicLink> marks the time when they disappeared.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+到现在还没有人找到过刚孵出的霸王龙的完整骨架，也没有找到能确定是它的蛋。科学家手里只有一小块脚掌骨。<Num s="S20">2026</Num> 年的一项研究根据它的大小估计，这只幼体长约 <Num s="S20">0.7 米</Num>，重约 <Num s="S20">2.5 千克</Num>。<FlyTo preset="beside-it">在成年个体旁边找找那只小的</FlyTo>
+
+成年个体重 <Num s="S2">6 到 8 吨</Num>，是它的两千多倍。要长到那么大，得一连好多年都长得很快。
+
+骨头把这件事记了下来。一年中有一段时间长得慢，骨头里就会留下一条细细的<Term id="growth-line">生长线</Term>。科学家切下薄片，数一数线，再量量线和线之间有多宽。宽，就说明那一年长得快。
+
+有两组人这样研究过霸王龙，得出的答案差得很远。第一组在 <Num s="S18">2004</Num> 年发表，认为它约 <Num s="S18">20 年</Num>长成，最快时一天长 <Num s="S18">2.1 千克</Num>。第二组在 <Num s="S19">2026</Num> 年发表，看了 <Num s="S19">17</Num> 具标本的骨头，认为它长得慢一些，一直长了约 <Num s="S19">35 到 40 年</Num>。
+
+两组人都做得很认真。后一组看到的线更多，计算的办法也不同。我们对过去的认识常常就是这样改变的：多一块骨头，多一种更好的方法，一点一点地改。
+
+<More title={{ en: "Reading growth lines", zh: "怎样读生长线" }}>
+
+腿骨的中间是空的，动物越长大，空腔越宽，最早的线就没有了，所以不能简单地从一数起。科学家要比较大小不同的骨头，算出少了几条线。
+
+</More>
+
+<More title={{ en: "Nanotyrannus: the evidence so far", zh: "矮暴龙：目前的证据" }}>
+
+<Num s="S21">2020</Num> 年，有一组人看了两具较小骨架的腿骨，其中一具叫“简”，认为它们是年轻的霸王龙。<Num s="S22">2025</Num> 年，另一组人研究了一具新的骨架，认为这些小个子是同时期的另一种恐龙，叫<Term id="nanotyrannus">矮暴龙</Term>。<Num s="S23">2026</Num> 年，又有一组人检查了最早叫这个名字的头骨，发现它的主人已经快长成了。讨论还在继续，旧书里写的还是旧的说法。
+
+</More>
+
+<More title={{ en: "The end of the Cretaceous", zh: "白垩纪的结束" }}>
+
+霸王龙是最后一批大型恐龙中的一种。<TopicLink slug="dinosaur-earth" ch="impact-boundary">岩石里薄薄的一层</TopicLink>，记下了它们消失的时间。
+
+</More>
+
+</Lang>

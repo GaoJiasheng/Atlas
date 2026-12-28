@@ -1,0 +1,116 @@
+---
+id: skull-and-bite
+order: 2
+title: { en: "Skull, Bite and Teeth", zh: "头骨、咬力和牙" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [head, trunk-arms, beside]
+  hide: [replacement-tooth, brain-cavity, eye-socket-eye, single-tooth, scent]
+  labels: [skull, lower-jaw, teeth-upper, child]
+  camera: { position: [6.1, 2.7, 8.6], target: [4.5, 2.25, 0], fov: 32 }
+  sim:
+    set: { bite-study: y2017, bite-end: low }
+    try:
+      vary: bite-study
+      also: [bite-end]
+      observe: [bite-force, bite-weight]
+      record: true
+  summary: { en: "The skull was as long as a nine-year-old is tall. It held about 60 thick teeth and a bite that is still being worked out.", zh: "头骨的长度和九岁孩子的身高差不多，里面有约 60 颗粗壮的牙。它的咬力有多大，科学家还在推算。" }
+  beats:
+    - camera: { position: [6.0, 3.6, 6.4], target: [4.55, 3.2, 0], fov: 30 }
+      pose: child-by-head
+      labels: [skull, child]
+      caption: { en: "Fossils show: the skull was 1.1 to 1.4 metres long. Here a nine-year-old’s outline is laid along the head, and the two are about the same length.", zh: "化石显示：头骨长 1.1 到 1.4 米，这里把九岁孩子的剪影横过来放在旁边，两者差不多长。" }
+    - camera: { position: [2.35, 5.9, 2.7], target: [4.65, 3.75, 0], fov: 30 }
+      hide: [replacement-tooth, brain-cavity, eye-socket-eye, single-tooth, scent, neck, back, child]
+      labels: [skull, lower-jaw]
+      caption: { en: "Fossils show: behind the eyes the skull is very wide, and there are large openings at the sides and on top. Thick jaw muscles had room there.", zh: "化石显示：头骨在眼睛后面特别宽，两侧和顶上有大开孔，给粗厚的咬肌留出了地方。" }
+    - camera: { position: [6.4, 3.75, 5.6], target: [4.65, 3.35, 0], fov: 28 }
+      pose: jaw-open
+      labels: [skull, lower-jaw, teeth-upper, teeth-lower]
+      caption: { en: "Worked out from the bones: the bite reached tens of thousands of newtons, the unit of force. Two studies give different numbers. The mouth is drawn open by 45 degrees.", zh: "据推算：它的咬力可达几万牛顿。牛顿是力的单位。两项研究给出的数不一样。图里的嘴张开 45 度。" }
+    - camera: { position: [5.7, 1.0, 5.9], target: [4.75, 0.6, 1.25], fov: 28 }
+      hide: [replacement-tooth, brain-cavity, eye-socket-eye, scent]
+      labels: [single-tooth, child]
+      caption: { en: "Fossils show: the longest teeth are about 30 centimetres long with their roots, the length of a long school ruler. Here one stands next to the child.", zh: "化石显示：最长的牙连牙根约 30 厘米，和一把长尺子一样长。这里把一颗牙立在孩子旁边。" }
+    - camera: { position: [5.36, 0.8, 2.15], target: [5.14, 0.735, 1.25], fov: 28 }
+      hide: [replacement-tooth, brain-cavity, eye-socket-eye, scent]
+      labels: [single-tooth]
+      caption: { en: "Fossils show: both edges of a tooth carry a row of tiny points, like a saw. They are drawn larger here, because real ones are very fine.", zh: "化石显示：牙的前后两边各有一排细小的锯齿。真的锯齿非常细，这里画大了。" }
+    - camera: { position: [5.75, 3.72, 2.35], target: [4.95, 3.47, 0.15], fov: 28 }
+      hide: [brain-cavity, eye-socket-eye, single-tooth, scent, child]
+      ghost: [skull]
+      labels: [teeth-upper, replacement-tooth]
+      caption: { en: "Fossils show: meat-eating dinosaurs kept growing new teeth in the jaw, beside the roots of the old ones. The skull is drawn faint, and the new teeth are orange.", zh: "化石显示：吃肉的恐龙会不断长新牙，新牙就在颌骨里、旧牙的牙根旁边。这里把头骨画淡了，新牙涂成橙色。" }
+  index:
+    parts: [skull, lower-jaw, teeth-upper, teeth-lower, replacement-tooth, single-tooth, child]
+---
+
+<Lang en>
+
+Put a nine-year-old beside the head, and the two are nearly the same length. Seven skulls that scientists measured are between <Num s="S4">1.1 and 1.4 m</Num> long. The one drawn here is <Num s="S4">0.90 m</Num> wide, about as wide as a doorway. <FlyTo preset="head-view">Look at the head</FlyTo>
+
+The holes in the skull are not damage. They belong to it. One is for the nostril, one is in front of the eye, one is for the eye, and the ones behind it gave the jaw muscles room to pass.
+
+The lower jaw turned at a joint far back in the head. One study worked out that the mouth could open by more than <Num s="S34">60 degrees</Num>. In this model it opens by 45.
+
+The jaw muscles made a hard bite. A bite is a push, and a push is measured in newtons. One study worked out <Num s="S4">18,000 to 35,000 newtons</Num> for adults, and another found <Num s="S5">35,000 to 57,000 newtons</Num> at a single back tooth. At the low end, that is like <Num s="S1">1,840 kg</Num> pressing down. <TopicLink slug="forces" ch="gravity-and-weight">Gravity and weight</TopicLink> explains how newtons and kilograms belong together, and <TopicLink slug="bones-and-joints" ch="muscles-and-levers">Muscles and levers</TopicLink> shows how a muscle moves a jaw.
+
+Museums count about <Num s="S6">60</Num> teeth. They are thick and slightly curved, and the edges carry fine <Term id="serration">serrations</Term>. New teeth grew in the jaw all the time. In Tyrannosaurus the change was probably slow, because its teeth are so thick.
+
+<More title={{ en: "Why two studies disagree", zh: "两项研究为什么不一样" }}>
+
+Nobody can measure the bite of an animal that is no longer alive. Both teams built a jaw with muscles on a computer. To do that, a team has to choose how large and how strong the muscles were, and a small change there makes a large change in the answer. The questions were not quite the same either: one team looked for the greatest bite of several adults, the other for the push at one back tooth. So the answers differ. Both say that the bite was very strong.
+
+</More>
+
+<More title={{ en: "Bones with bite marks", zh: "留着咬痕的骨头" }}>
+
+Tyrannosaurus ate other animals. Some fossil bones carry deep marks that fit its teeth, and fossil dung contains pieces of broken bone <Num s="S4">2017</Num>.
+
+</More>
+
+<More title={{ en: "Teeth in different places", zh: "不同位置的牙" }}>
+
+Teeth at the front of the upper jaw are smaller and stand close together in this model, and those at the sides are longer and thicker. One museum gives 6 inches, about <Num s="S7">15 cm</Num>, for the largest tooth, and another gives <Num s="S6">30 cm</Num> with the root. The first museum does not say whether it counted the root, the part that is hidden in the jaw.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+让一个九岁孩子躺在它的头旁边，两者几乎一样长。科学家量过七个头骨，长 <Num s="S4">1.1 到 1.4 米</Num>。这里画的这个宽 <Num s="S4">0.90 米</Num>，和一扇门差不多宽。<FlyTo preset="head-view">看看它的头</FlyTo>
+
+头骨上的大洞不是坏掉的地方，本来就长成这样。一个是鼻孔，一个在眼睛前面，一个装眼睛，后面的几个让咬肌穿过去。
+
+下颌的关节在头的最后面。一项研究推算，它的嘴可以张开 <Num s="S34">60 度</Num>以上。这个模型只张开 45 度。
+
+咬肌咬起来很有力。咬是一种压力，用牛顿来量。一项研究算出，成年个体的咬力是 <Num s="S4">18,000 到 35,000 牛顿</Num>；另一项研究只看一颗后牙，算出 <Num s="S5">35,000 到 57,000 牛顿</Num>。就算取最低的数，也相当于 <Num s="S1">1,840 千克</Num>的东西压在上面。牛顿和千克是什么关系，见<TopicLink slug="forces" ch="gravity-and-weight">重力和重量</TopicLink>；肌肉怎样带动颌骨，见<TopicLink slug="bones-and-joints" ch="muscles-and-levers">肌肉与杠杆</TopicLink>。
+
+博物馆数出来的牙约有 <Num s="S6">60</Num> 颗，又粗又略微弯曲，边上有细细的<Term id="serration">锯齿</Term>。颌骨里一直在长新牙。霸王龙的牙特别粗，换得多半比较慢。
+
+<More title={{ en: "Why two studies disagree", zh: "两项研究为什么不一样" }}>
+
+动物已经不在了，它的咬力就没法直接量。两组人都在电脑里做了带肌肉的颌骨。肌肉有多大、多有力，要由研究者来选，选得稍有不同，得数就差很多。两组人问的问题也不太一样：一组找几头成年个体的最大咬力，一组看一颗后牙上的力。所以得数不同。两项研究都认为它咬得非常有力。
+
+</More>
+
+<More title={{ en: "Bones with bite marks", zh: "留着咬痕的骨头" }}>
+
+霸王龙吃别的动物。有些骨头化石上留着很深的痕迹，和它的牙对得上；粪化石里也找到过碎骨头 <Num s="S4">（2017 年的研究）</Num>。
+
+</More>
+
+<More title={{ en: "Teeth in different places", zh: "不同位置的牙" }}>
+
+在这个模型里，上颌最前面的牙比较小，挤在一起；两侧的牙更长、更粗。一家博物馆说最大的牙有 6 英寸，约 <Num s="S7">15 厘米</Num>；另一家说连牙根有 <Num s="S6">30 厘米</Num>。前一家没有说明有没有把牙根算进去。牙根是藏在颌骨里的那一段。
+
+</More>
+
+</Lang>

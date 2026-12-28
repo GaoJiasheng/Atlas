@@ -1,0 +1,15 @@
+# The Body of Tyrannosaurus rex. Content spec: docs/98-t-rex-content-spec.md.
+id: t-rex
+title: { en: "The Body of Tyrannosaurus rex", zh: "霸王龙的身体" }
+shortTitle: { en: "T. rex", zh: "霸王龙" }
+subtitle: { en: "How big it was, how it was built, and how we know", zh: "它有多大，身体怎样组成，我们怎么知道的" }
+subject: science
+levels: [P3, P4, P5, P6]
+tags: [beyond-syllabus, dinosaurs]
+mode: space
+engine: space-scene
+stage: model3d
+theme: paper
+sensitivity: open
+status: draft
+note: { en: "A general adult, built from published measurements · skin, muscles and colour are inferred", zh: "一般的成年个体，按公开测量值制作 · 皮肤、肌肉和颜色为推断" }
