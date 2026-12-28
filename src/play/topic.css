@@ -131,7 +131,7 @@
   }
 }
 /* On a phone the way back is a chevron beside the subject's name, without the disc. */
-@media (pointer: coarse) and (min-width: 760px) {
+@media (pointer: coarse) and (min-width: 600px) {
   :root[data-world] .atlas-brand {
     position: relative;
     isolation: isolate;

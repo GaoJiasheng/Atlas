@@ -154,8 +154,7 @@ export function Timeline(props: TimelineProps) {
   const t = useSyncExternalStore(playhead.subscribe, playhead.get, playhead.get);
   const [railRef, width] = useWidth<HTMLDivElement>();
   const [lanesOpen, setLanesOpen] = useState(false);
-  /** Segment date size: 12 px under a finger (`--type-min`), 9.5 px with a mouse. */
-  const [dateSize] = useState(() => (typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches ? 12 : 9.5));
+  const [touch] = useState(() => typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches);
   const [tip, setTip] = useState<{ segment: number; tick: number } | null>(null);
 
   const scale = useMemo(() => createSegmentScale({ segments, max: model.max, width }), [segments, model, width]);
@@ -288,7 +287,7 @@ export function Timeline(props: TimelineProps) {
                   const date = segmentDate(seg.start, model, locale);
                   const state = seg.index < current ? 'done' : seg.index === current ? 'current' : 'todo';
                   const label = tr('time.segment', { n: seg.index + 1, title: tx(chapter.title, locale), time: date });
-                  const shownDate = fittedSegmentDate(date, seg.x1 - seg.x0, dateSize);
+                  const shownDate = fittedSegmentDate(date, seg.x1 - seg.x0, touch ? 12 : 9.5);
                   return (
                     <li key={seg.id} className="ts-seg" data-state={state} style={{ left: `${seg.x0}px`, width: `${seg.x1 - seg.x0}px` }}>
                       <button
@@ -309,11 +308,14 @@ export function Timeline(props: TimelineProps) {
                       </button>
                       {seg.ticks.map((k, j) => {
                         const { caption, date: time } = props.beatLabel(seg.id, k.index);
-                        // The hit area reaches halfway to the neighbouring ticks, at most 22 px, and stays in its own segment.
+                        // The hit area reaches halfway to the neighbouring ticks (10–44 px); under a finger each side on
+                        // its own and never past the segment, so that no two areas overlap.
                         const sorted = [...seg.ticks].sort((a, b) => a.x - b.x);
                         const at = sorted.indexOf(k);
-                        const left = Math.min(22, at > 0 ? (k.x - sorted[at - 1]!.x) / 2 : k.x - seg.x0 + SEGMENT_GAP / 2);
-                        const right = Math.min(22, at < sorted.length - 1 ? (sorted[at + 1]!.x - k.x) / 2 : seg.x1 - k.x + SEGMENT_GAP / 2);
+                        const before = at > 0 ? (k.x - sorted[at - 1]!.x) / 2 : touch ? k.x - seg.x0 + SEGMENT_GAP / 2 : 22;
+                        const after = at < sorted.length - 1 ? (sorted[at + 1]!.x - k.x) / 2 : touch ? seg.x1 - k.x + SEGMENT_GAP / 2 : 22;
+                        const near = Math.max(5, Math.min(22, before, after));
+                        const [left, right] = touch ? [Math.min(22, before), Math.min(22, after)] : [near, near];
                         return (
                           <button
                             key={j}

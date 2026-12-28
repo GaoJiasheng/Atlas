@@ -3536,6 +3536,7 @@
     gap: 10px;
   }
   .atlas-topbar__ctl {
+    display: flex;
     flex: none;
     flex-wrap: nowrap;
     gap: 10px;
@@ -3629,7 +3630,7 @@
     display: none;
   }
 }
-@media (pointer: coarse) and (min-width: 760px) {
+@media (pointer: coarse) and (min-width: 600px) {
   .atlas-brand span {
     display: none;
   }
@@ -3655,8 +3656,16 @@
     mask-image: linear-gradient(to right, transparent, var(--ink) var(--fade-start, 0px), var(--ink) calc(100% - var(--fade-end, 0px)), transparent);
   }
 }
-/* Phones: back and the subject, then More. The topic's name is the title below, as before. */
-@media (pointer: coarse) and (max-width: 759px) {
+/* iPad mini in portrait: the panels stay at the right edge when the left column is folded. */
+@media (pointer: coarse) and (min-width: 600px) and (max-width: 759px) {
+  .atlas-hud__right {
+    align-items: flex-end;
+    width: 52vw;
+    margin-left: auto;
+  }
+}
+/* Phones (an iPad mini in portrait, 744 px, is not one here): back and the subject, then More. The topic's name is the title below, as before. */
+@media (pointer: coarse) and (max-width: 599px) {
   .atlas-topbar {
     padding-inline: max(8px, var(--safe-left)) max(12px, var(--safe-right));
   }

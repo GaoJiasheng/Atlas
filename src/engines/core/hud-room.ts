@@ -40,6 +40,8 @@ export const OPEN_FOLDS: HudFolds = {
 };
 /** Phones (< 760 CSS px): the left column is a short header (title + the rail's chip row), not a column. */
 export const PHONE_MAX_WIDTH = 759;
+/** Touch screens from this width are tablets for the top bar and the portrait fold (an iPad mini is 744 px; docs/95). */
+export const TABLET_MIN_WIDTH = 600;
 export function usesReaderDrawer(width: number, height: number): boolean {
   return width < 1024 || (height > width && width < 1100);
 }
@@ -62,7 +64,7 @@ export function solveHudRoom(viewport: { width: number; height: number; touch?: 
   // On a phone the left block sits above the stage instead of beside it: it never narrows the
   // stage and is never folded automatically (the rail's chip row is the phone's chapter list).
   const phone = w <= PHONE_MAX_WIDTH;
-  const folds: HudFolds = { ...OPEN_FOLDS, ...(viewport.touch && h > w && !phone ? { leftColumn: 'collapsed' as const } : {}), ...manual };
+  const folds: HudFolds = { ...OPEN_FOLDS, ...(viewport.touch && h > w && w >= TABLET_MIN_WIDTH ? { leftColumn: 'collapsed' as const } : {}), ...manual };
   let readerWidth = Math.max(340, sizes.reader);
   const steps: HudRoom['steps'] = [];
   const rect = (): FreeStage => {

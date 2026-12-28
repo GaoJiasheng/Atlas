@@ -754,7 +754,7 @@ button.ts-co:focus-visible {
   outline: 1px solid var(--signal);
   outline-offset: -1px;
 }
-/* A tick per beat on the track; its hit area reaches halfway to its neighbours (box and `--at`, the dot's place in it, set inline). */
+/* A tick per beat on the track; its hit area reaches halfway to its neighbours (width set inline). */
 .ts-seg__tick {
   position: absolute;
   z-index: 1;
@@ -764,7 +764,7 @@ button.ts-co:focus-visible {
   padding: 0;
   border: 0;
   background: transparent;
-  transform: translateX(calc(-1 * var(--at)));
+  transform: translateX(-50%);
   cursor: pointer;
   pointer-events: auto;
 }
@@ -778,7 +778,7 @@ button.ts-co:focus-visible {
 .ts-seg__tick::before {
   content: "";
   position: absolute;
-  left: var(--at);
+  left: 50%;
   top: 50%;
   width: 7px;
   height: 7px;
@@ -890,27 +890,16 @@ button.ts-co:focus-visible {
   color: var(--signal);
 }
 
-/* Touch: room for two 12 px lines under the track, a 44 px fold button, and no keyframe blend readout. */
+/* Touch: no keyframe blend readout, and a tick's two sides may differ (`--at` is the dot's place in its hit area). */
 @media (pointer: coarse) {
-  .ts-timeline__grid {
-    column-gap: 6px;
-    margin-inline: -6px; /* fourteen chapters still get 44 px each beside the reader */
+  .ts-state :is([data-stat="keyframe"], i:has(+ [data-stat="keyframe"])) {
+    display: none;
   }
-  .ts-rule__rail {
-    height: 59px;
+  .ts-seg__tick {
+    transform: translateX(calc(-1 * var(--at)));
   }
-  .ts-seg__btn {
-    height: 51px;
-    padding-top: 24px;
-  }
-  /* The gap between two segments belongs to both buttons. */
-  .ts-seg__btn {
-    left: -3px;
-    right: -3px;
-    padding-left: 3px;
-  }
-  .ts-state {
-    margin-top: 8px;
+  .ts-seg__tick::before {
+    left: var(--at);
   }
   /* A placard's date (often a span) is never cut off: the note may take a second line. */
   .ts-co__note {
@@ -920,12 +909,19 @@ button.ts-co:focus-visible {
     line-clamp: 2;
     white-space: normal;
   }
-  .ts-state :is([data-stat="keyframe"], i:has(+ [data-stat="keyframe"])) {
-    display: none;
+  .ts-timeline__lanes.hud-btn::after {
+    display: block;
+    inset: -5px 0;
+    height: auto;
+    transform: none;
   }
 }
-/* On a phone the fold button keeps its small face (its hit area is 44 px): the map needs the row. */
-@media (pointer: coarse) and (min-width: 760px) {
+/* iPad: a 44 px fold button, room for two 12 px lines under the track, and 44 px a chapter for fourteen beside the reader. */
+@media (pointer: coarse) and (min-width: 600px) {
+  .ts-timeline__grid {
+    column-gap: 6px;
+    margin-inline: -6px;
+  }
   .ts-timeline__lanes.hud-btn {
     width: var(--hit);
     height: var(--hit);
@@ -933,6 +929,19 @@ button.ts-co:focus-visible {
   }
   .ts-timeline__lanes.hud-btn::after {
     display: none;
+  }
+  .ts-rule__rail {
+    height: 59px;
+  }
+  /* The gap between two segments belongs to both buttons. */
+  .ts-seg__btn {
+    left: -3px;
+    right: -3px;
+    height: 51px;
+    padding: 24px 0 0 3px;
+  }
+  .ts-state {
+    margin-top: 8px;
   }
 }
 
