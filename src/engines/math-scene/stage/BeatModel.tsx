@@ -10,7 +10,7 @@
  * marks keeps it and the parts' fills ease.
  */
 import { beatValue } from './beat-info';
-import { BarModel, CircleModel, NumberLine, Rows, BarModelDiagram, ArrayModel, BlocksModel, WholeLine, DecimalGrid, PlaceValueChart, DecimalLine, MoneyModel, ClockModel, Timeline, InstrumentModel, NetModel, ChartModel, AngleModel, CubesModel } from './lazy-models';
+import { BarModel, CircleModel, NumberLine, Rows, BarModelDiagram, ArrayModel, BlocksModel, PlaceMat, WholeLine, DecimalGrid, PlaceValueChart, DecimalLine, MoneyModel, ClockModel, Timeline, InstrumentModel, NetModel, ChartModel, AngleModel, CubesModel, AmountsModel } from './lazy-models';
 import type { Locale } from '../../core/types';
 import { t, tx } from '../../../i18n';
 import type { Beat, DecimalLineSpec } from '../schema';
@@ -26,6 +26,7 @@ import type { DisplayModes } from './Stage';
 import { plainText } from '../../../lib/rich-text';
 import { layoutOf } from '../lib/array';
 import { gridsOf, wholesOf } from '../lib/dgrid';
+import { isPlaceMat } from '../lib/sum-tasks';
 import { isDecimalModel } from '../lib/decimal-tasks';
 import { type NetPlay, type NetShown } from './NetModel';
 
@@ -85,6 +86,7 @@ export function BeatModel({ beat, box, defs, modes, locale, net }: { beat: Beat;
       </g>
     );
   }
+  if (m.kind === 'amounts') return <AmountsModel model={m} box={box} locale={locale} label={label} />;
   if (m.kind === 'clock' || m.kind === 'timeline') {
     // A clock and a timeline together: side by side on a wide stage (the clock first), else one above the other.
     const pair = beat.under;
@@ -303,6 +305,7 @@ export function ValueModel({ model: m, box, defs, label, locale, move }: { model
   if (m.kind === 'array') return <ArrayModel defs={defs} box={box} model={m} locale={locale} label={label} move={move} />;
   if (m.kind === 'clock') return <ClockModel defs={defs} box={box} model={m} locale={locale} label={label} move={move} />;
   if (m.kind === 'timeline') return <Timeline defs={defs} box={box} model={m} locale={locale} label={label} move={move} />;
+  if (m.kind === 'blocks' && isPlaceMat(m)) return <PlaceMat box={box} model={m} locale={locale} label={label} move={move} />;
   if (m.kind === 'blocks') return <BlocksModel box={box} model={m} locale={locale} label={label} move={move} />;
   if (m.kind === 'numberline' && m.scale === 'whole') {
     const w = clamp(box.w - 80, 240, 960);

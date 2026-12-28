@@ -5,6 +5,7 @@
  * `sampleState` builds the state of a wrong answer written in a task's
  * answer notation (the `sample` of a `feedback.wrong` entry, docs/06 MathScene).
  */
+import { TRADES } from '../constants';
 import type { PlaceKey, Task, TaskOf, Trade } from '../schema';
 import { parseFrac, valueOnLine, type Frac } from './fraction';
 import { answersOf, asFrac, check, inputValues, sortedOrder, usesValueBoxes } from './check';
@@ -14,7 +15,7 @@ import { drawnRight } from './diagnose/measure';
 import { HOUR, MINUTE, parseMeasure } from './value';
 import { answerValues, sampleBoxes, valueBoxes } from './forms';
 import { groupTarget, skipTarget } from './diagnose/whole-ops';
-import { applyTrade, canTrade, type Counts } from './blocks';
+import { applyTrade, canTrade, counts, type Counts } from './blocks';
 import { decimalBoxes, decimalSample, decimalSampleBoxes, decimalSolveModel, isDecimalTask, onChart } from './decimal-tasks';
 import { wholePart } from './decimal';
 import { HALF_DAY } from './clock';
@@ -25,6 +26,9 @@ import { formatQty, isQty, parseQuantity } from './value';
 import { netSample, netSolveModel } from './net-tasks';
 import { angleSample, angleSolveModel } from './angle-tasks';
 import { dataSample, dataSolve } from './data-tasks';
+import { columnSample, columnSolve } from './sum-tasks';
+import { labelSample, labelSolve } from './story-tasks';
+import { tradesTo } from './sums';
 import { cubeSample, cubeSolveModel } from './cube-tasks';
 import { symSample, symSolveModel } from './symmetry-tasks';
 
@@ -69,12 +73,13 @@ function splitArrayAnswers(task: Task): Frac[] | null {
   return [p * other, (whole - p) * other, task.rows * task.cols].map((n) => ({ n, d: 1 }));
 }
 
-/** Trades that bring every place under 10 (ones first). */
-function regroupTrades(start: Counts): Trade[] {
+/** Trades that bring every place under 10 (ones first), or to the blocks asked for. */
+function regroupTrades(start: Counts, goal?: Counts): Trade[] {
+  if (goal) return tradesTo(start, goal) ?? [];
   const out: Trade[] = [];
   let c = start;
-  for (const t of ['O>T', 'T>H'] as const) {
-    while (canTrade(c, t) && c[t === 'O>T' ? 'O' : 'T'] >= 10) {
+  for (const t of ['O>T', 'T>H', 'H>Th'] as const) {
+    while (canTrade(c, t)) {
       c = applyTrade(c, t);
       out.push(t);
     }
@@ -140,6 +145,8 @@ export function solve(task: Task): Action[] {
   const sym = symSolveModel(task);
   if (sym) return sym as Action[];
   if (task.kind === 'build-cubes' || task.kind === 'draw-iso') return cubeSolveModel(task) as Action[];
+  if (task.kind === 'work-column') return columnSolve(task);
+  if (task.kind === 'label-model') return withInput(task, labelSolve(task));
   switch (task.kind) {
     case 'shade': {
       const free = range(0, start.parts * start.wholes).filter((i) => !start.given.includes(i));
@@ -218,7 +225,7 @@ export function solve(task: Task): Action[] {
     case 'split-array':
       return withInput(task, [{ do: 'arraycut', cut: splitArrayCut(task) }]);
     case 'regroup':
-      return withInput(task, regroupTrades(start.mat).map((trade) => ({ do: 'trade', trade }) as Action));
+      return withInput(task, regroupTrades(start.mat, task.goal && counts(task.goal)).map((trade) => ({ do: 'trade', trade }) as Action));
     case 'share':
       return withInput(task, shareActions(task));
     case 'shade-decimal':
@@ -358,6 +365,14 @@ export function sampleState(task: Task, sample: string): TaskState | null {
   if (sym !== undefined) return sym;
   const cubes = cubeSample(task, start, sample, (from, moves) => apply(task, moves as Action[], from));
   if (cubes !== undefined) return cubes;
+  if (task.kind === 'work-column') {
+    const moves = columnSample(task, sample);
+    return moves && apply(task, moves, start);
+  }
+  if (task.kind === 'label-model') {
+    const moves = labelSample(task, sample);
+    return moves && apply(task, moves, start);
+  }
   if (decimalModel(task) && task.kind !== 'compare') return decimalSample(task, start, sample, (from, moves) => apply(task, moves as Action[], from));
   if (isMeasureTask(task)) {
     const m = measureSample(task, start, sample, (from, moves) => apply(task, moves as Action[], from));
@@ -472,7 +487,7 @@ export function sampleState(task: Task, sample: string): TaskState | null {
       // A list of moves from the start: `T>H` a trade, `T` share that place (`T,T>O,O`).
       let s = start;
       for (const move of sample.split(',').map((x) => x.trim())) {
-        const a: Action | null = /^[HTO]>[HTO]$/.test(move) ? { do: 'trade', trade: move as Trade } : /^[HTO]$/.test(move) && task.kind === 'share' ? { do: 'share', place: move as PlaceKey } : null;
+        const a: Action | null = (TRADES as readonly string[]).includes(move) ? { do: 'trade', trade: move as Trade } : /^[HTO]$/.test(move) && task.kind === 'share' ? { do: 'share', place: move as PlaceKey } : null;
         if (!a) return null;
         const next = reduce(task, s, a);
         if (next === s) return null;

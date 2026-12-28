@@ -29,6 +29,8 @@ export interface OptionGridProps {
   locale: Locale;
   /** The arrangement, when the cards were sized for their pictures (`optionGrid`); else cards near square. */
   shape?: { cols: number; rows: number };
+  /** Wide, low cards (word problems' drawings): the letter stands beside the picture, not above it. */
+  low?: boolean;
 }
 
 const GAP = 18;
@@ -96,7 +98,7 @@ export function OptionGrid(p: OptionGridProps) {
             <text className="ms-option__letter" x={x + 12} y={y + 22}>
               {c.letter}
             </text>
-            {c.draw({ x: x + PAD_W / 2, y: y + 34, w: cw - PAD_W, h: ch - PAD_H })}
+            {c.draw(p.low ? { x: x + 34, y: y + 8, w: cw - 44, h: ch - 16 } : { x: x + PAD_W / 2, y: y + 34, w: cw - PAD_W, h: ch - PAD_H })}
             {p.ghost?.includes(c.id) && <rect className="ms-ghost__part" x={x - 6} y={y - 6} width={cw + 12} height={ch + 12} />}
           </g>
         );

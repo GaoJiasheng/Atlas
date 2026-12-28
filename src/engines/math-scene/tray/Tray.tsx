@@ -39,11 +39,14 @@ import { hasMeasureControls, MeasureModelControls } from './MeasureControls';
 import { isMeasureTask } from '../lib/measure-kind';
 import { NetModelControls } from './NetControls';
 import { AngleModelControls, hasAngleControls } from './AngleControls';
+import { hasSumControls, SumControls } from './SumControls';
 import { CubeControls, hasCubeControls } from './CubeControls';
 import { isVolumeTask } from '../lib/volume-kind';
 import { EvenOutControls, TableInput } from './DataControls';
 import { optionText } from '../lib/net-description';
 import { SymmetryControls } from './SymmetryControls';
+import { StoryText } from '../hud/StoryText';
+import { StoryControls } from './StoryControls';
 import { isSymmetryTask } from '../lib/symmetry-tasks';
 
 export interface TrayProps {
@@ -92,12 +95,16 @@ export function Tray(p: TrayProps) {
   const fb = run.feedback;
   const ready = !locked && answered(task, run.state);
   const spec = inputSpecOf(task);
+  // The story ends with its question: a number to write does not ask it twice (the words stay for a screen reader).
+  const told = task.kind === 'input' && !!task.story?.en.includes('{q:');
   return (
     <div ref={rootRef} className="ms-tray" data-hud-panel={p.compact ? undefined : 'task'} data-compact={p.compact || undefined} onKeyDown={onKey} role="group" aria-label={T('math.tray.label')}>
+      {p.captioned && task.story && <div className="ms-story ms-story--tray"><StoryText story={task.story} locale={locale} /></div>}
       {!p.captioned && (
         <div className="ms-tray__head">
           {p.where && <span className="ms-tray__where">{p.where}</span>}
-          <p className="ms-tray__prompt">{renderRich(tx(task.prompt, locale), locale)}</p>
+          {task.story && <div className="ms-story ms-story--tray"><StoryText story={task.story} locale={locale} /></div>}
+          <p className="ms-tray__prompt" data-told={told || undefined}>{renderRich(tx(task.prompt, locale), locale)}</p>
         </div>
       )}
       <Controls {...p} phase={phase} locked={locked} />
@@ -193,6 +200,10 @@ function Controls(p: TrayProps & { phase: string; locked: boolean }) {
     parts.push(<TableInput key="table" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
   } else if (phase === 'model' && task.model.kind === 'grid' && task.kind !== 'choose' && task.kind !== 'complete-symmetric' && task.kind !== 'draw-segment') {
     parts.push(<GridModelControls key="grid" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
+  } else if (phase === 'model' && hasSumControls(task)) {
+    parts.push(<SumControls key="sum" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
+  } else if (phase === 'model' && task.kind === 'label-model') {
+    parts.push(<StoryControls key="story" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
   } else if (hasCubeControls(task, phase)) {
     parts.push(<CubeControls key="cubes" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
   } else if (hasAngleControls(task, phase)) {

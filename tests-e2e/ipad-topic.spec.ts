@@ -54,7 +54,7 @@ for (const { slug } of ENGINES)
     });
 
 /** One topic for each kind of card with a drawing, the widest names first. */
-const CARDS = ['how-planes-fly', 'aircon', 'flush-toilet', 'teeth', 'saturn-v', 'circuits', 'energy-conversion', 'living-things', 'frog-and-chicken', 'sun-earth-moon', 'coral-reef', 'ww2', 'americas-states', 'dinosaur-earth', 'average', 't-rex'];
+const CARDS = ['how-planes-fly', 'aircon', 'flush-toilet', 'teeth', 'saturn-v', 'circuits', 'energy-conversion', 'living-things', 'frog-and-chicken', 'sun-earth-moon', 'coral-reef', 'ww2', 'americas-states', 'dinosaur-earth', 'average', 't-rex', 'place-value', 'bar-model-problems'];
 for (const slug of CARDS)
   test(`${slug}: the open card’s text keeps to its boxes and stays readable`, async ({ page }) => {
     test.setTimeout(90_000);

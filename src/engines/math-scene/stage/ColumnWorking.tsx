@@ -12,7 +12,7 @@ import type { ColumnSpec, PlaceKey } from '../schema';
 import { columnFocus, columnProgress, divideColumns, multiplyColumns } from '../lib/blocks';
 import { placeDigits } from '../lib/value';
 
-const PLACE_OF: Record<PlaceKey, number> = { O: 0, T: 1, H: 2 };
+const PLACE_OF: Record<PlaceKey, number> = { O: 0, T: 1, H: 2, Th: 3 };
 
 /** The size of a column working in cells (columns × rows). */
 export function columnCells(c: ColumnSpec): { cols: number; rows: number } {

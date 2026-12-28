@@ -8,7 +8,7 @@ import { isDataTask } from './data-kind';
 import { dataLines } from './data-working';
 import type { Locale } from '../../core/types';
 import { t } from '../../../i18n';
-import type { InputSpec, Task } from '../schema';
+import type { TaskOf, InputSpec, Task } from '../schema';
 import { answersOf, readInput, segments, splitAnswers, usesValueBoxes } from './check';
 import { answerValues, durationBoxes, readWritten, type Written } from './forms';
 import { formatClock, formatDuration, DEFAULT_NOTATION, sep12, sep24, ampmText, isFracValue, type AnswerValue, type Notation } from './value';
@@ -16,10 +16,13 @@ import { placeValueWords } from './words';
 import { looseOf } from './state';
 import { parseArrayCut } from './array';
 import { splitArrayCut } from './solve';
-import { total as blockTotal } from './blocks';
-import { opResult } from './diagnose/whole-ops';
+import { countList, total as blockTotal } from './blocks';
+import { opResult, sumSentence } from './diagnose/whole-ops';
+import { workSum } from './sum-tasks';
+import { sumResult } from './sums';
 import { clockShown } from './clock';
 import { formatFrac, lcm, over, toImproper, toMixed, type Frac } from './fraction';
+import { isStoryTask, storyLines } from './story-tasks';
 import { inputSpecOf, modelValue, phasesOf, taskFigure, type TaskState } from './state';
 import { askOf, measured } from './diagnose/measure';
 import { cutPieces } from './check';
@@ -163,6 +166,8 @@ function sentenceOf(task: Task, spec: InputSpec): string | null {
   if (task.kind === 'split-array') return '? + ? = ?';
   const op = spec.op;
   if (op && !op.round) {
+    const sum = sumSentence(op);
+    if (sum) return sum;
     if (op.kind === '÷') return `${op.a} ÷ ${op.b} = ?`;
     if (op.missing === 'a') return `? × ${op.b} = ${op.a * op.b}`;
     if (op.missing === 'b') return `${op.a} × ? = ${op.a * op.b}`;
@@ -206,6 +211,14 @@ export function answerTokens(task: Task): string {
   return sentence.replace(/\?/g, () => tokens[i++] ?? '?');
 }
 
+/** The blocks of a `regroup`: down to a goal (the number is known) as `300 = 200 + 90 + 10`, else in words. */
+function regroupLine(task: TaskOf<'regroup'>, state: TaskState, locale: Locale): string {
+  const { Th, H, T, O } = state.mat;
+  if (!task.goal) return placeValueWords(Th ? countList(state.mat) : [O, T, H], locale);
+  const parts = [Th * 1000, H * 100, T * 10, O].filter((v) => v > 0);
+  return parts.length > 1 ? `${blockTotal(state.mat)} = ${parts.join(' + ')}` : String(parts[0] ?? 0);
+}
+
 /** The number sentence of a whole-number or time task: what the child made or wrote, never the answer before it is done. */
 function valueLines(task: Task, state: TaskState, locale: Locale, done: boolean, notation: Notation): string[] {
   const phase = phasesOf(task)[state.phase] ?? 'model';
@@ -238,7 +251,7 @@ function valueLines(task: Task, state: TaskState, locale: Locale, done: boolean,
       return [c.axis === 'rows' ? `${task.rows} × ${task.cols} = ${c.at} × ${task.cols} + ${task.rows - c.at} × ${task.cols}` : `${task.rows} × ${task.cols} = ${task.rows} × ${c.at} + ${task.rows} × ${task.cols - c.at}`];
     }
     case 'regroup':
-      return [placeValueWords([state.mat.O, state.mat.T, state.mat.H], locale)];
+      return [regroupLine(task, state, locale)];
     case 'share': {
       const d = state.dealt;
       if (d.H + d.T + d.O === 0) return [`${task.value} ÷ ${task.k}`];
@@ -256,11 +269,15 @@ export function workingLines(task: Task, state: TaskState, locale: Locale, done 
   if (isVolumeTask(task)) return volumeLines(task, state, locale, done);
   // A line of symmetry drawn on the grid: the line is the answer, there is no number sentence.
   if (task.kind === 'draw-segment') return [];
+  // A word problem: its working once it is done (which operation it takes is the question).
+  if (isStoryTask(task)) return storyLines(task, done);
   if (isMeasureTask(task)) return measureLines(task, state, locale, done).filter(Boolean);
   if (task.model.kind === 'grid') return gridLines(task, state, locale, done).filter(Boolean);
   if (isDecimalTask(task)) return decimalLines(task, state, locale, done).filter(Boolean);
   // A set clock: the time it shows once the hands have moved (the target is in the task's sentence already).
   if (task.kind === 'set-clock') return state.clock === null ? [] : [`{t:${formatClock(clockShown(task, state.clock))}${task.ampm ? '' : '|face'}}`];
+  const sum = workSum(task);
+  if (sum) return [`${sum.a} ${sum.op} ${sum.b}${done ? ` = ${sumResult(sum)}` : ''}`];
   const spec = inputSpecOf(task);
   const wholeKind = task.kind === 'group' || task.kind === 'arrange' || task.kind === 'skip-count' || task.kind === 'split-array' || task.kind === 'regroup' || task.kind === 'share';
   if (wholeKind || (spec && usesValueBoxes(task, spec))) {
@@ -269,7 +286,7 @@ export function workingLines(task: Task, state: TaskState, locale: Locale, done 
       if (task.kind === 'arrange' && state.arr) return [`${state.arr[0]} × ${state.arr[1]} = ${state.arr[0] * state.arr[1]}`];
       if (task.kind === 'skip-count') return [`${task.count} × ${task.size} = ${task.count * task.size}`];
       if (task.kind === 'group') return [`${task.total} ÷ ${task.k} = ${Math.floor(task.total / task.k)}${task.total % task.k ? ` r ${task.total % task.k}` : ''}`];
-      if (task.kind === 'regroup') return [`${placeValueWords([state.mat.O, state.mat.T, state.mat.H], locale)} = ${blockTotal(state.mat)}`];
+      if (task.kind === 'regroup') return [task.goal ? regroupLine(task, state, locale) : `${regroupLine(task, state, locale)} = ${blockTotal(state.mat)}`];
     }
     return valueLines(task, state, locale, done, notation).filter(Boolean);
   }

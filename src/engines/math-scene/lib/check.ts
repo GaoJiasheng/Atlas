@@ -7,7 +7,7 @@
  * else is `code: null` and gets the task's fallback. `not-simplest` is the
  * near miss: equal, but not in lowest terms (`near: true`, not counted as a try).
  */
-import type { InputSpec, MisconceptionCode, Model, Task, TaskOf } from '../schema';
+import type { AmountPicture, InputSpec, MisconceptionCode, Model, Task, TaskOf } from '../schema';
 import { compare, equal, equivalent, isSimplest, sign, toImproper, valueOnLine, type Frac } from './fraction';
 import { inputSpecOf, partsFor, phasesOf, taskFigure, tileKeys, type Phase, type Sym, type TaskState } from './state';
 import { boundaryEdges, isHalfKey, parseCut, piecesAfter, rectOf } from './grid';
@@ -17,7 +17,7 @@ import { answerValues, isTimeForm, isValueForm, isWholeForm, readWritten, valueF
 import { arrangedShows, diagnoseWhole, groupShows, groupsRight, landingsShow, opResult, skipTarget, wholeContextOf, type WholeWritten } from './diagnose/whole-ops';
 import { diagnoseTime, timeContextOf } from './diagnose/time';
 import { parseArrayCut } from './array';
-import { regrouped } from './blocks';
+import { counts, regrouped, sameCounts } from './blocks';
 import { fractionShows } from './diagnose/decimals';
 import { toFraction } from './decimal';
 import { checkDecimalInput, checkDecimalModel, decimalAnswered, decimalLine, isDec, isDecimalTask, onChart, readDecimals } from './decimal-tasks';
@@ -27,6 +27,10 @@ import { checkMeasureInput, checkMeasureModel, measureAnswered, measureInputAnsw
 import { checkNetInput, checkNetModel, isNetTask, netAnswered } from './net-tasks';
 import { angleAnswered, checkAngleInput, checkAngleModel, isAngleTask } from './angle-tasks';
 import { checkDataPhase, dataAnswered, isDataTask } from './data-tasks';
+import { columnAnswer, columnRight, diagnoseColumn } from './sum-tasks';
+import { diagnoseLabels, isStoryTask, labelDone, labelRight } from './story-tasks';
+import { diagnoseStory } from './diagnose/story';
+import { isAmounts } from './amounts';
 import { checkCubeModel, checkVolumeInput, cubeAnswered, isVolumeTask } from './cube-tasks';
 import { checkSymModel, symAnswered } from './symmetry-tasks';
 
@@ -290,6 +294,9 @@ export function claimedSymbol(task: TaskOf<'compare'>, state: TaskState): Sym | 
   return aBigger ? '>' : '<';
 }
 
+/** The first digit of a whole number (what a child who does not look at the places compares). */
+const firstDigit = (f: Frac): number => Number(String(f.n)[0]);
+
 function checkCompare(task: TaskOf<'compare'>, state: TaskState): CheckResult {
   const s = claimedSymbol(task, state);
   if (s === null) return NOT_YET;
@@ -301,6 +308,7 @@ function checkCompare(task: TaskOf<'compare'>, state: TaskState): CheckResult {
     'bigger-denominator-bigger': a.n === b.n && a.d !== b.d && s === SYMBOL[sign(a.d, b.d)],
     'compare-numerators-only': a.d !== b.d && s === SYMBOL[sign(a.n, b.n)],
     'gap-thinking': s === '=' && a.d - a.n === b.d - b.n,
+    'first-digit-only': a.d === 1 && b.d === 1 && s === SYMBOL[sign(firstDigit(a), firstDigit(b))],
   };
   return { ok: false, code: declaredCodes(task).find((c) => rules[c]) ?? null };
 }
@@ -321,6 +329,7 @@ function checkOrder(task: TaskOf<'order'>, state: TaskState): CheckResult {
   const rules: Partial<Record<MisconceptionCode, boolean>> = {
     'compare-numerators-only': monotone((f) => toImproper(f).n),
     'bigger-denominator-bigger': monotone((f) => f.d),
+    'first-digit-only': items.every((f) => f.d === 1) && monotone(firstDigit),
   };
   return { ok: false, code: declaredCodes(task).find((c) => rules[c]) ?? null };
 }
@@ -516,7 +525,7 @@ function checkWholeModel(task: Task, state: TaskState): CheckResult {
       return !at || (at.axis === c.axis && at.at === c.at) ? OK : NOT_YET;
     }
     case 'regroup':
-      return regrouped(state.mat) ? OK : NOT_YET;
+      return (task.goal ? sameCounts(state.mat, counts(task.goal)) : regrouped(state.mat)) ? OK : NOT_YET;
     case 'share': {
       const m = state.mat;
       if (m.H === 0 && m.T === 0 && m.O < task.k) return OK;
@@ -553,6 +562,15 @@ function checkSetClock(task: TaskOf<'set-clock'>, state: TaskState): CheckResult
   if (clockSetRight(task, state.clock)) return OK;
   const code = diagnoseTime(declaredCodes(task), { form: task.ampm ? 'time12' : 'face', answer: task.target }, setClockWritten(task, state.clock));
   return { ok: false, code };
+}
+
+/** The numbers of a word problem: the last one answers it (a slip is looked for there), those before are the steps on the way. */
+function checkStoryInput(model: AmountPicture, spec: InputSpec, written: readonly Written[] | null, codes: readonly MisconceptionCode[]): CheckResult {
+  if (!written) return NOT_YET;
+  const want = answerValues(spec).map((a) => ('n' in a ? a.n : NaN));
+  const got = written.map((w) => (w.kind === 'whole' ? w.n : NaN));
+  if (got.every((n, i) => n === want[i])) return OK;
+  return { ok: false, code: diagnoseStory(codes, model, want.at(-1)!, got.at(-1)!) };
 }
 
 /** Check one phase of a task. */
@@ -595,6 +613,12 @@ export function checkPhase(task: Task, state: TaskState, phase: Phase): CheckRes
     const r = checkMeasureModel(task, state, declaredCodes(task));
     if (r) return r;
   }
+  // A word problem (docs/97 §3.3–3.4): a drawing filled in, a number read against its drawing; a choice is the generic one.
+  if (isStoryTask(task)) {
+    if (task.kind === 'label-model' && phase === 'model') return !labelDone(task, state) ? NOT_YET : labelRight(task, state) ? OK : { ok: false, code: diagnoseLabels(task, state, declaredCodes(task)) };
+    const spec = phase === 'input' ? inputSpecOf(task) : null;
+    if (spec && isAmounts(task.model)) return checkStoryInput(task.model, spec, readWritten(spec, state.input), declaredCodes(task));
+  }
   if (phase === 'input') {
     const spec = inputSpecOf(task);
     if (!spec) return NOT_YET;
@@ -613,6 +637,7 @@ export function checkPhase(task: Task, state: TaskState, phase: Phase): CheckRes
   if (decimalModelPhase(task)) return checkDecimalModel(task, state, declaredCodes(task));
   if (task.kind === 'count-squares' || task.kind === 'trace-perimeter' || task.kind === 'draw-rectangle' || task.kind === 'split-figure') return checkGridModel(task, state);
   if (task.kind === 'group' || task.kind === 'arrange' || task.kind === 'skip-count' || task.kind === 'split-array' || task.kind === 'regroup' || task.kind === 'share') return checkWholeModel(task, state);
+  if (task.kind === 'work-column') return columnAnswer(task, state) === null ? NOT_YET : columnRight(task, state) ? OK : { ok: false, code: diagnoseColumn(task, state, declaredCodes(task)) };
   if (task.kind === 'set-clock') return checkSetClock(task, state);
   switch (task.kind) {
     case 'shade':
@@ -714,6 +739,10 @@ export function answered(task: Task, state: TaskState): boolean {
       return state.landings.length > 0;
     case 'regroup':
       return state.trades > 0;
+    case 'work-column':
+      return columnAnswer(task, state) !== null;
+    case 'label-model':
+      return labelDone(task, state);
     case 'share':
       return state.dealt.H + state.dealt.T + state.dealt.O > 0;
     case 'set-clock':

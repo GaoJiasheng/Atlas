@@ -1,0 +1,160 @@
+{
+  "terms": [
+    {
+      "id": "bar-model",
+      "term": {
+        "en": "bar model",
+        "zh": "模型图"
+      },
+      "definition": {
+        "en": "A drawing that shows amounts as bars. A longer bar stands for more.",
+        "zh": "用长条表示数量的图。条越长，表示越多。"
+      },
+      "see": [
+        "part",
+        "difference"
+      ]
+    },
+    {
+      "id": "part",
+      "term": {
+        "en": "part",
+        "zh": "部分"
+      },
+      "definition": {
+        "en": "Some of the whole. The parts together make the whole, so a part is less than the whole.",
+        "zh": "整体里的一些。部分合起来就是整体，所以一部分总比整体小。"
+      },
+      "see": [
+        "whole"
+      ]
+    },
+    {
+      "id": "whole",
+      "term": {
+        "en": "whole",
+        "zh": "整体"
+      },
+      "definition": {
+        "en": "All the parts taken together. On the model a brace covers it.",
+        "zh": "所有的部分合在一起。图上用大括号把它包住。"
+      },
+      "see": [
+        "part",
+        "total"
+      ]
+    },
+    {
+      "id": "known",
+      "term": {
+        "en": "what we know",
+        "zh": "知道的"
+      },
+      "definition": {
+        "en": "A number that the story tells you. In the story here it has a line under it.",
+        "zh": "故事直接告诉你的数。这节课里，这样的数下面画了线。"
+      },
+      "see": [
+        "to-find"
+      ]
+    },
+    {
+      "id": "to-find",
+      "term": {
+        "en": "what we need to find",
+        "zh": "要求的"
+      },
+      "definition": {
+        "en": "The amount that the question asks about. On the model it is written as ?.",
+        "zh": "问句问的那个量。在图上写作 ?。"
+      },
+      "see": [
+        "known"
+      ]
+    },
+    {
+      "id": "difference",
+      "term": {
+        "en": "difference",
+        "zh": "差"
+      },
+      "definition": {
+        "en": "How much one amount is greater than another. 286 and 194 have a difference of 92.",
+        "zh": "一个量比另一个多出来的那些。286 和 194 的差是 92。"
+      },
+      "see": [
+        "more-than"
+      ]
+    },
+    {
+      "id": "more-than",
+      "term": {
+        "en": "more than, fewer than",
+        "zh": "比……多，比……少"
+      },
+      "definition": {
+        "en": "Words that say how far apart two amounts are, and which is greater. They do not say whether to add or subtract.",
+        "zh": "说的是两个量相差多少、哪一个多。它们不会告诉你该加还是该减。"
+      },
+      "see": [
+        "difference"
+      ]
+    },
+    {
+      "id": "times-as-many",
+      "term": {
+        "en": "times as many",
+        "zh": "几倍"
+      },
+      "definition": {
+        "en": "4 times as many as 48 is 4 units of 48, which is 192.",
+        "zh": "48 的 4 倍，就是 4 个 48，也就是 192。"
+      },
+      "see": [
+        "unit"
+      ]
+    },
+    {
+      "id": "unit",
+      "term": {
+        "en": "unit",
+        "zh": "份"
+      },
+      "definition": {
+        "en": "One of the equal boxes on a bar model. If 4 units are 180, 1 unit is 45.",
+        "zh": "模型图上一样大的一格。4 份是 180，1 份就是 45。"
+      },
+      "see": [
+        "times-as-many"
+      ]
+    },
+    {
+      "id": "total",
+      "term": {
+        "en": "total, altogether",
+        "zh": "总数、一共"
+      },
+      "definition": {
+        "en": "All the amounts put together.",
+        "zh": "把所有的量合起来的数。"
+      },
+      "see": [
+        "whole"
+      ]
+    },
+    {
+      "id": "two-step",
+      "term": {
+        "en": "two-step problem",
+        "zh": "两步题"
+      },
+      "definition": {
+        "en": "A story where you first have to find a number that the question does not ask for, and then use it.",
+        "zh": "要先求出一个问句没有问的数，再用它回答问句的题。"
+      },
+      "see": [
+        "to-find"
+      ]
+    }
+  ]
+}

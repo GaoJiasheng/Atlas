@@ -1,5 +1,7 @@
 /** Pure beat metadata shared by the HUD and the optional stage renderers. */
 import { cubeItems } from '../lib/volume-kind';
+import { isPlaceMat } from '../lib/sum-tasks';
+import { matOf, total } from '../lib/blocks';
 import type { Beat } from '../schema';
 import type { Frac } from '../lib/fraction';
 import { formatDecimal } from '../lib/decimal';
@@ -34,6 +36,8 @@ export function beatShape(beat: Beat): string {
       // The same things keep the drawing (grouped, dealt, arranged: each one moves); a quarter turn remounts it, turning in.
       return `array|${m.object}|${thingsOf(m)}|${m.pair ? 'pair' : ''}${beat.move === 'rotate' ? `|turn${m.rows}x${m.cols}` : ''}${beat.under ? `|${beatShape({ ...beat, model: beat.under, under: undefined })}` : ''}`;
     case 'blocks':
+      // A sum keeps its drawing while it is worked, a number while it is traded: every block moves. Another sum or number remounts.
+      if (isPlaceMat(m)) return `mat|${m.look ?? ''}|${m.mat}|${m.sum ? `${m.sum.a}${m.sum.op}${m.sum.b}` : (m.rows?.join(',') ?? total(matOf(m)))}`;
       // The rows of a × pushed together, a trade or a share change in place (each block keeps its key); another number remounts.
       return `blocks|${m.value ?? ''}|${m.mat}|${m.plates ?? 0}|${m.column ? `${m.column.op}${m.column.a}.${m.column.b}` : ''}`;
     case 'decimal-grid':
@@ -62,6 +66,9 @@ export function beatShape(beat: Beat): string {
     case 'cubes':
       // The same base, tank or paper keeps the drawing (layers drop on, lift apart, water rises, edges take their colours); another solid remounts.
       return `cubes|${cubeItems(m).map((x) => [x.tank ? `t${x.tank.size.join('x')}` : '', x.flat?.join('x') ?? '', x.paper && x.size ? `p${x.size.join('x')}` : '', x.size ? `${x.size[0]}x${x.size[1]}` : '', x.cells ? JSON.stringify(x.cells) : ''].join(',')).join('|')}`;
+    case 'amounts':
+      // The same amounts keep the drawing (put end to end, lined up, a `?` found: each bar moves); other bars remount.
+      return `amounts|${[m, ...(m.pair ? [m.pair] : [])].map((p) => p.bars.flatMap((b) => b.parts?.map((x) => x.id) ?? [b.units ? `${b.id}*` : b.id]).sort().join(',')).join('|')}`;
     case 'clock':
     case 'timeline': {
       // The same face keeps its drawing (the hands sweep to the new time, a lens comes and goes; new jumps are drawn on); another face or ruler remounts.

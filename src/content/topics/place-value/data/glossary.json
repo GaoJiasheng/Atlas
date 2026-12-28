@@ -1,0 +1,191 @@
+{
+  "terms": [
+    {
+      "id": "digit",
+      "term": {
+        "en": "digit",
+        "zh": "数字"
+      },
+      "definition": {
+        "en": "One of the ten signs 0 to 9 that numbers are written with. 352 has three digits.",
+        "zh": "0 到 9 这十个写法。352 有三个数字。"
+      },
+      "see": [
+        "place-value"
+      ]
+    },
+    {
+      "id": "place-value",
+      "term": {
+        "en": "place value",
+        "zh": "位值"
+      },
+      "definition": {
+        "en": "What a digit is worth because of the place it stands in. The 5 in 352 stands in the tens place, so it is worth 50.",
+        "zh": "数字站在哪一位，就值多少。352 里的 5 在十位，值 50。"
+      },
+      "see": [
+        "digit",
+        "expanded-form"
+      ]
+    },
+    {
+      "id": "ones",
+      "term": {
+        "en": "ones",
+        "zh": "个位、一"
+      },
+      "definition": {
+        "en": "The first place from the right. It counts single things, 0 to 9 of them. Ten ones make one ten.",
+        "zh": "从右边数的第一位，数的是一个一个，最多写 9。10 个一是 1 个十。"
+      },
+      "see": [
+        "tens"
+      ]
+    },
+    {
+      "id": "tens",
+      "term": {
+        "en": "tens",
+        "zh": "十位、十"
+      },
+      "definition": {
+        "en": "The second place from the right. One ten is 10 ones. Ten tens make one hundred.",
+        "zh": "从右边数的第二位。1 个十是 10 个一，10 个十是 1 个百。"
+      },
+      "see": [
+        "ones",
+        "hundreds"
+      ]
+    },
+    {
+      "id": "hundreds",
+      "term": {
+        "en": "hundreds",
+        "zh": "百位、百"
+      },
+      "definition": {
+        "en": "The third place from the right. One hundred is 10 tens. Ten hundreds make one thousand.",
+        "zh": "从右边数的第三位。1 个百是 10 个十，10 个百是 1 个千。"
+      },
+      "see": [
+        "tens",
+        "thousands"
+      ]
+    },
+    {
+      "id": "thousands",
+      "term": {
+        "en": "thousands",
+        "zh": "千位、千"
+      },
+      "definition": {
+        "en": "The fourth place from the right. One thousand is 10 hundreds.",
+        "zh": "从右边数的第四位。1 个千是 10 个百。"
+      },
+      "see": [
+        "hundreds"
+      ]
+    },
+    {
+      "id": "expanded-form",
+      "term": {
+        "en": "expanded form",
+        "zh": "展开写法"
+      },
+      "definition": {
+        "en": "A number written as the sum of what its digits are worth: 352 = 300 + 50 + 2.",
+        "zh": "把每个数字值多少写成加法：352 = 300 + 50 + 2。"
+      },
+      "see": [
+        "place-value"
+      ]
+    },
+    {
+      "id": "regroup",
+      "term": {
+        "en": "regroup (your teacher may say rename)",
+        "zh": "换（进位、退位）"
+      },
+      "definition": {
+        "en": "To trade 10 of one place for 1 of the next, or 1 for 10. The blocks change, the number does not.",
+        "zh": "拿一个位上的 10 个，换前一位的 1 个；或者把 1 个拆成右边一位的 10 个。方块换了，数没有变。"
+      },
+      "see": [
+        "carry",
+        "break-up"
+      ]
+    },
+    {
+      "id": "column-method",
+      "term": {
+        "en": "column method",
+        "zh": "竖式"
+      },
+      "definition": {
+        "en": "A way to write a sum with ones under ones and tens under tens, and work it out one place at a time from the ones.",
+        "zh": "把个位对个位、十位对十位写好，从个位起一位一位算的写法。"
+      },
+      "see": [
+        "carry",
+        "break-up"
+      ]
+    },
+    {
+      "id": "carry",
+      "term": {
+        "en": "carry",
+        "zh": "进位"
+      },
+      "definition": {
+        "en": "When a place reaches 10 in an addition, ten of them become 1 of the next place. The ones of 47 + 35 are 12, so 1 ten is carried.",
+        "zh": "加法里一个位满 10 个，就换成前一位的 1 个。47 + 35 的个位是 12，进 1 个十。"
+      },
+      "see": [
+        "regroup"
+      ]
+    },
+    {
+      "id": "break-up",
+      "term": {
+        "en": "break up a ten",
+        "zh": "退位"
+      },
+      "definition": {
+        "en": "When there are not enough to take away, 1 of the place on the left is broken into 10. 52 becomes 4 tens and 12 ones.",
+        "zh": "减法里一个位不够拿，就把左边一位的 1 个拆成 10 个。52 变成 4 个十和 12 个一。"
+      },
+      "see": [
+        "regroup"
+      ]
+    },
+    {
+      "id": "sum-and-difference",
+      "term": {
+        "en": "sum, difference",
+        "zh": "和、差"
+      },
+      "definition": {
+        "en": "The answer to an addition is the sum; the answer to a subtraction is the difference. The sum of 47 and 35 is 82; the difference of 82 and 35 is 47.",
+        "zh": "加法的结果叫和，减法的结果叫差。47 和 35 的和是 82，82 和 35 的差是 47。"
+      },
+      "see": [
+        "inverse"
+      ]
+    },
+    {
+      "id": "inverse",
+      "term": {
+        "en": "inverse operations",
+        "zh": "逆运算"
+      },
+      "definition": {
+        "en": "Two operations that undo each other, like adding and subtracting: 47 + 35 = 82, so 82 − 35 = 47.",
+        "zh": "互相倒回去的两种运算，比如加和减：47 + 35 = 82，所以 82 − 35 = 47。"
+      },
+      "see": [
+        "sum-and-difference"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 /** Read-only background specimens; kept separate from the optional SVG models. */
-import type { AngleModelSpec, ChartModelSpec, CubesModelSpec, ArrayModelSpec, ClockModelSpec, DecimalGridModelSpec, GridModelSpec, InstrumentModelSpec, NetModelSpec } from '../schema';
+import type { AngleModelSpec, BlocksModelSpec, ChartModelSpec, AmountsModelSpec, CubesModelSpec, ArrayModelSpec, ClockModelSpec, DecimalGridModelSpec, GridModelSpec, InstrumentModelSpec, NetModelSpec } from '../schema';
 
 export const SPECIMEN_GRID: GridModelSpec = {
   kind: 'grid',
@@ -27,6 +27,9 @@ export const SPECIMEN_SYMMETRY: GridModelSpec = {
 };
 
 export const SPECIMEN_ARRAY: ArrayModelSpec = { kind: 'array', object: 'dot', layout: 'rows', rows: 3, cols: 4, braces: true, container: 'ring' };
+
+/** The column lesson's (docs/96): 2 hundreds, 3 tens and 4 ones. */
+export const SPECIMEN_BLOCKS: BlocksModelSpec = { kind: 'blocks', look: 'blocks', value: 234, mat: true };
 
 export const SPECIMEN_CLOCK: ClockModelSpec = { kind: 'clock', time: 7 * 3600 + 20 * 60, face: 'clock', numerals: true, ticks: 'minutes', minuteLabels: true };
 
@@ -85,3 +88,14 @@ export const SPECIMEN_TOWERS: ChartModelSpec = {
 
 /** The volume lesson's specimen (docs/81 §3.5): 3 × 2 × 2 cubes, the top layer lifted one cube. */
 export const SPECIMEN_CUBES: CubesModelSpec = { kind: 'cubes', size: [3, 2, 2], apart: 1 };
+
+/** The word problems' specimen (docs/97): Ravi's bar and Mei Ling's from one line on the left, the difference marked. */
+export const SPECIMEN_AMOUNTS: AmountsModelSpec = {
+  kind: 'amounts',
+  type: 'comparison',
+  bars: [
+    { id: 'ravi', label: { en: 'Ravi', zh: 'Ravi' }, v: 50, show: 'known' },
+    { id: 'mei-ling', label: { en: 'Mei Ling', zh: 'Mei Ling' }, v: 30, show: 'known' },
+  ],
+  difference: 'ask',
+};

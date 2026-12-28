@@ -1,0 +1,55 @@
+---
+id: across-zeros
+order: 8
+title: { en: "Subtracting across zeros", zh: "遇到 0 怎么退" }
+state:
+  summary: { en: "If the next place is 0, go further left, then break up one place at a time. 1000 = 900 + 90 + 10.", zh: "左边是 0，就再往左找，然后一位一位拆过来。1000 = 900 + 90 + 10。" }
+---
+
+<Lang en>
+
+<Beat n={1}>Look at 304 − 128</Beat>. 4 ones are not enough for 8, so you want to break up a ten. But the tens place is 0. There is no ten there. What now?
+
+Go one place further left. There are 3 hundreds. Break one of them into 10 tens. You still do not have more ones, but now there are tens to use. <Beat n={2}>Break up one of those tens</Beat>. 9 tens stay, and there are 14 ones. So the 0 became 10 first, and then 9. After that you take away as usual: 304 − 128 = 176.
+
+The number 1000 has three zeros and only one block. <Beat n={3}>Break up the thousand</Beat> into 10 hundreds. Then break one of the hundreds into 10 tens. <Beat n={4}>Last, break up one ten</Beat> into 10 ones. Stop here and count: 9 hundreds, 9 tens, 10 ones. 900 + 90 + 10 is still 1000. Now you know why the zeros turn into 9, 9 and 10. Each of the first two got ten and gave one away. The last one gave nothing away.
+
+<Figure src="figures/place-value-thousand-opened" alt={{ en: "One thousand cube. Beside and below it are nine hundred flats, nine ten rods and ten single cubes.", zh: "一个千块。旁边和下面是九块百板、九根十条和十个小方块。" }} caption={{ en: "One thousand, and the same thousand broken up: 9 hundreds, 9 tens and 10 ones.", zh: "一个千，拆开以后是 9 个百、9 个十和 10 个一，还是 1000。" }} />
+
+<Beat n={5}>Take away 376</Beat>, and 624 is left. The dashed columns show two slips. 734 used 10 where only 9 were left. 1624 kept the thousand, although it had been broken up.
+
+This is the same as paying $5 for something that costs $1.47: you go from the dollars, step by step, to the cents.
+
+<More title={{ en: "Another way to do 1000 − 376", zh: "1000 − 376 的另一种办法" }}>
+
+Take 1 from both numbers: 999 − 375. The difference stays the same, because both moved down by 1. Now every place has enough, and nothing has to be broken up: 999 − 375 = 624.
+
+</More>
+
+When you are ready, <Task id="across-zeros">try one question</Task> with zeros in it.
+
+</Lang>
+
+<Lang zh>
+
+<Beat n={1}>看 304 − 128</Beat>。个位 4 个不够拿 8 个，想拆 1 个十，可是十位是 0，一个十也没有。怎么办？
+
+再往左走一位。百位有 3 个，把其中 1 个拆成 10 个十。个位还没有变多，可是十位有东西可拆了。<Beat n={2}>再拆 1 个十</Beat>，十位剩 9 个，个位有 14 个。所以十位的 0 先变成 10，再变成 9。接下来照常拿走：304 − 128 = 176。
+
+1000 有三个 0，方块却只有 1 个。<Beat n={3}>把这个千拆开</Beat>，变成 10 个百，再把 1 个百拆成 10 个十。<Beat n={4}>最后拆 1 个十</Beat>，变成 10 个一。在这里停下来数一数：9 个百、9 个十、10 个一。900 + 90 + 10，还是 1000。现在你知道三个 0 为什么会变成 9、9、10 了：百位和十位都是来了 10 个，又拆走 1 个；个位来了 10 个，不用再拆。
+
+<Figure src="figures/place-value-thousand-opened" alt={{ en: "One thousand cube. Beside and below it are nine hundred flats, nine ten rods and ten single cubes.", zh: "一个千块。旁边和下面是九块百板、九根十条和十个小方块。" }} caption={{ en: "One thousand, and the same thousand broken up: 9 hundreds, 9 tens and 10 ones.", zh: "一个千，拆开以后是 9 个百、9 个十和 10 个一，还是 1000。" }} />
+
+<Beat n={5}>拿走 376</Beat>，剩 624。旁边两个虚线框是两种错法：734 是该剩 9 的地方还当 10 用；1624 是千已经拆开了，却还留着。
+
+如果你学过小数，付 5 元买 1.47 元的东西要找多少钱，也是同样的道理：从元开始，一位一位拆到分。
+
+<More title={{ en: "Another way to do 1000 − 376", zh: "1000 − 376 的另一种办法" }}>
+
+两个数都少 1：999 − 375。两个数一起少 1，相差多少不会变。这样每一位都够拿，一次也不用拆：999 − 375 = 624。
+
+</More>
+
+准备好了，就<Task id="across-zeros">做一道小题</Task>，试试有 0 的数。
+
+</Lang>

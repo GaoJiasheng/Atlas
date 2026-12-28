@@ -6,9 +6,10 @@
  * measured before the box (`area =`) and its unit after it, or a measure's
  * unit chips (cm, cm², m, m²). With the keypad.
  */
-import { t } from '../../../../i18n';
+import { t, tx } from '../../../../i18n';
 import { boxDigits, inputSpecOf } from '../../lib/state';
 import { inputFields } from '../../lib/check';
+import { sumSentence } from '../../lib/diagnose/whole-ops';
 import { askOf } from '../../lib/diagnose/measure';
 import { squared, unitText, type Unit } from '../../lib/value';
 import type { InputSpec } from '../../schema';
@@ -23,6 +24,8 @@ import { Chips, Keypad, tr, useBoxes, type InputProps } from './boxes';
 export function opSentence(spec: InputSpec): string | null {
   const op = spec.op;
   if (!op || op.round) return null;
+  const sum = sumSentence(op);
+  if (sum) return sum;
   if (op.kind === '÷') return `${op.a} ÷ ${op.b} = ?`;
   const c = op.a * op.b;
   if (op.missing === 'a') return `? × ${op.b} = ${c}`;
@@ -42,7 +45,8 @@ export function WholeInput(p: InputProps) {
   const ask = askOf(task, spec)?.ask;
   const measuring = isMeasureTask(task);
   const printed: Unit | null = measuring ? printedUnit(task, spec) : ((spec.unit === 'dollar' ? null : spec.unit) ?? (grid ? (ask === 'area' ? squared(gridUnit) : gridUnit) : null));
-  const label = (i: number) => (ask ? t(locale, `math.grid.${ask}`) : T('math.input.w')) + (fields.length > 1 ? ` ${i + 1}` : '');
+  const names = spec.boxNames;
+  const label = (i: number) => names?.[i] ? tx(names[i], locale) : (ask ? t(locale, `math.grid.${ask}`) : T('math.input.w')) + (fields.length > 1 ? ` ${i + 1}` : '');
   const box = (field: string, i: number) => b.box(field, { label: label(i), digits: boxDigits(spec, field), className: 'ms-box--whole' });
   // A sentence prints its words and operators with a box for each `?`.
   const sentence = spec.sentence ?? (task.kind === 'split-figure' || task.kind === 'split-array' ? '? + ? = ?' : (opSentence(spec) ?? convertSentence(spec)));
@@ -51,8 +55,15 @@ export function WholeInput(p: InputProps) {
   const units: Unit[] = measuring ? unitChips(spec) : isVolumeTask(task) ? (spec.unit === 'm3' ? ['m', 'm2', 'm3'] : ['cm', 'cm2', 'cm3']) : gridUnit === 'unit' ? ['unit', 'unit2'] : ['cm', 'cm2', 'm', 'm2'];
   return (
     <div className="ms-input" data-keys="own">
-      <div className="ms-input__rows ms-input__rows--whole">
-        {parts ? (
+      <div className="ms-input__rows ms-input__rows--whole" data-named={names ? '' : undefined}>
+        {names ? (
+          fields.map((f, i) => (
+            <span key={f} className="ms-input__part">
+              <span className="ms-input__name">{names[i] && tx(names[i], locale)}</span>
+              {box(f, i)}
+            </span>
+          ))
+        ) : parts ? (
           parts.map((text, i) => (
             <span key={i} className="ms-input__part">
               {text.trim() && <span className="ms-input__eq">{renderRich(text.trim(), locale, { line: true })}</span>}

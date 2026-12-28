@@ -12,6 +12,7 @@
 import type { ReactNode } from 'react';
 import type { DecimalColumnSpec } from '../schema';
 import { add, divWhole, fracDigits, sub, wholePart, type Decimal } from '../lib/decimal';
+import { columnMarks } from '../lib/sums';
 import { ColumnWorking, columnCells } from './ColumnWorking';
 
 /** The digits of a decimal by place exponent (ones 0, tenths −1 …), from its top place to `dp` places. */
@@ -97,34 +98,8 @@ export function DecimalColumn({ spec, x, y, cell }: { spec: DecimalColumnSpec; x
   const B = digitsByExp(spec.b, P);
   const R = digitsByExp(result, P);
   const px = x + colOf(0) * cell + cell;
-  // Carries (+) and the digits after a trade (−), right to left.
-  const above = new Map<number, string>();
-  const struck = new Set<number>();
-  if (spec.op === '+') {
-    let carry = 0;
-    for (let e = -P; e <= top; e++) {
-      const s = (A.get(e) ?? 0) + (B.get(e) ?? 0) + carry;
-      carry = s >= 10 ? 1 : 0;
-      if (carry && e + 1 <= top) above.set(e + 1, '1');
-    }
-  } else {
-    const work = new Map<number, number>();
-    for (let e = -P; e <= top; e++) work.set(e, A.get(e) ?? 0);
-    for (let e = -P; e <= top; e++) {
-      if (work.get(e)! < (B.get(e) ?? 0)) {
-        let k = e + 1;
-        while (k <= top && work.get(k)! === 0) k++;
-        for (let j = k; j > e; j--) {
-          work.set(j, work.get(j)! - 1);
-          work.set(j - 1, work.get(j - 1)! + 10);
-        }
-      }
-    }
-    for (let e = -P; e <= top; e++) if (work.get(e) !== (A.get(e) ?? 0)) {
-      above.set(e, String(work.get(e)));
-      struck.add(e);
-    }
-  }
+  // The traded digits, small above their places.
+  const { above, struck } = columnMarks(spec.op, A, B, -P, top);
   const show = spec.show === 'all';
   for (let e = top; e >= -P; e--) {
     const c = colOf(e);

@@ -43,7 +43,7 @@ import { formatFrac } from './lib/fraction';
 import { clockText } from './lib/value';
 import { Defs } from './stage/svg';
 import { StageContent } from './stage/Stage';
-import { SPECIMEN_ANGLE, SPECIMEN_CUBES, SPECIMEN_ARRAY, SPECIMEN_CHART, SPECIMEN_CLOCK, SPECIMEN_DECIMAL, SPECIMEN_DIAL, SPECIMEN_GRID, SPECIMEN_NET, SPECIMEN_SYMMETRY, SPECIMEN_TOWERS } from './stage/specimens';
+import { SPECIMEN_ANGLE, SPECIMEN_CUBES, SPECIMEN_ARRAY, SPECIMEN_BLOCKS, SPECIMEN_CHART, SPECIMEN_CLOCK, SPECIMEN_DECIMAL, SPECIMEN_DIAL, SPECIMEN_GRID, SPECIMEN_NET, SPECIMEN_SYMMETRY, SPECIMEN_TOWERS, SPECIMEN_AMOUNTS } from './stage/specimens';
 import { isSymmetryModel } from './lib/symmetry-tasks';
 import { symmetryPlateRows } from './hud/cards/SymmetryCard';
 import type { NetShown } from './stage/NetModel';
@@ -51,6 +51,7 @@ import { NetTools, Tray, PracticeSummary } from './lazy-ui';
 import { foldOf, lessonSolids, netItems } from './lib/net-view';
 import { solidName } from './lib/net-description';
 import { isDecimalModel } from './lib/decimal-tasks';
+import { isPlaceMat } from './lib/sum-tasks';
 import { beatCounts, beatFraction, beatPair, beatShape, beatTime } from './stage/beat-info';
 import { PHONE_GAP, spanAt, useStageLayout, type LayoutMode, type Rect } from './stage/layout';
 import { fitTransform, paintedBox } from './stage/fit';
@@ -64,6 +65,8 @@ import { factsOf, figureOf } from './lib/grid';
 import type { GridModelSpec, Model } from './schema';
 import { isFractionModel } from './lib/check';
 import { MathOverlay } from './hud/Overlay';
+import { StoryText } from './hud/StoryText';
+import { isAmounts } from './lib/amounts';
 import { BeatLine } from './hud/BeatLine';
 import { ChapterIndex } from './hud/ChapterIndex';
 import { PlateBlock, modelRows, type PlateRow } from './hud/PlateBlock';
@@ -90,6 +93,7 @@ const VIEW_KEY: Record<ModelView, Parameters<typeof t>[1]> = {
   net: 'math.view.net',
   angle: 'math.view.angle',
   cubes: 'math.view.cubes',
+  amounts: 'math.view.amounts',
   chart: 'math.view.chart',
 };
 const SPECIMEN_VIEWS: ModelView[] = ['bar', 'circle', 'numberline', 'wall'];
@@ -113,6 +117,8 @@ function gridRows(m: GridModelSpec, state: { tiles: string[]; edges: string[] } 
 const BEAT_SETTLE_MS = 650;
 /** Below this stage width the control panel is folded (the model's room between the HUD columns would be under ~300 px). */
 const NARROW_STAGE = 860;
+/** Between a word problem's text and its drawing. */
+const STORY_GAP = 12;
 /** Height of the number-sentence line under the model. */
 const EQUATION_H = 58;
 /**
@@ -125,7 +131,7 @@ const SHORT_STAGE = 180;
  * (only read, or tapped as a whole part), so a scaled drawing answers taps as it did.
  */
 const SCALED_KINDS: ReadonlySet<string> = new Set(['input', 'choose', 'order']);
-const SCALED_MODELS: ReadonlySet<string> = new Set(['blocks', 'money', 'place-value', 'decimal-grid', 'chart', 'cubes']);
+const SCALED_MODELS: ReadonlySet<string> = new Set(['blocks', 'money', 'place-value', 'decimal-grid', 'chart', 'cubes', 'amounts']);
 /** Space kept between the card's edge tab and the docked tray under it. */
 const TAB_GAP = 8;
 /** Height of a net's FOLD slider and turn buttons at the stage's bottom right (docs/39 §3.5). */
@@ -190,9 +196,14 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
   const angleLesson = useMemo(() => lesson.steps.some((x) => x.beats.some((b) => b.model.kind === 'angle')), [lesson]);
   // A lesson on volume (docs/81 §3.5): its background shows 3 × 2 × 2 cubes, the top layer lifted; its spec table the cubic units.
   const volumeLesson = useMemo(() => lesson.steps.some((x) => x.beats.some((b) => b.model.kind === 'cubes')), [lesson]);
+  // A lesson on word problems (docs/97): its background shows two bars compared.
+  const storyLesson = useMemo(() => lesson.steps.some((x) => x.beats.some((b) => isAmounts(b.model))), [lesson]);
   const fractionLesson = useMemo(() => !decimalLesson && !chartLesson && lesson.steps.some((x) => x.beats.some((b) => isFractionModel(b.model))), [lesson, decimalLesson]);
   const firstKind = lesson.steps[0]?.beats[0]?.model.kind ?? 'bar';
-  const specimenModel: Model | null = fractionLesson ? null : volumeLesson ? SPECIMEN_CUBES : angleLesson ? SPECIMEN_ANGLE : chartLesson ? (averageLesson ? SPECIMEN_TOWERS : SPECIMEN_CHART) : symmetryLesson ? SPECIMEN_SYMMETRY : netLesson ? SPECIMEN_NET : measureLesson ? SPECIMEN_DIAL : decimalLesson ? SPECIMEN_DECIMAL : firstKind === 'grid' ? SPECIMEN_GRID : firstKind === 'array' || firstKind === 'blocks' || firstKind === 'numberline' ? SPECIMEN_ARRAY : firstKind === 'clock' || firstKind === 'timeline' ? SPECIMEN_CLOCK : null;
+  // A lesson that opens on the place-value mat (docs/96): its background shows 234 in blocks.
+  const first = lesson.steps[0]?.beats[0]?.model;
+  const columnLesson = first?.kind === 'blocks' && isPlaceMat(first);
+  const specimenModel: Model | null = fractionLesson ? null : storyLesson ? SPECIMEN_AMOUNTS : volumeLesson ? SPECIMEN_CUBES : angleLesson ? SPECIMEN_ANGLE : chartLesson ? (averageLesson ? SPECIMEN_TOWERS : SPECIMEN_CHART) : symmetryLesson ? SPECIMEN_SYMMETRY : netLesson ? SPECIMEN_NET : measureLesson ? SPECIMEN_DIAL : decimalLesson ? SPECIMEN_DECIMAL : firstKind === 'grid' ? SPECIMEN_GRID : columnLesson ? SPECIMEN_BLOCKS : firstKind === 'array' || firstKind === 'blocks' || firstKind === 'numberline' ? SPECIMEN_ARRAY : firstKind === 'clock' || firstKind === 'timeline' ? SPECIMEN_CLOCK : null;
   const lessonCard: CardKind = fractionLesson ? 'fraction' : chartLesson ? (averageLesson ? 'average' : 'chart') : cardKindOf(specimenModel, null, 'fraction');
   const assists = fractionLesson;
   const explain = slot.kind === 'explain' ? slot.beat : null;
@@ -413,9 +424,17 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
       netShown.current = info;
     },
   };
+  /* ---------- a word problem's text over its drawing (docs/97 §3.2): it takes its height from the model's ---------- */
+  const story = explain?.story && !showSummaryOf(practice, u.summary) ? explain.story : null;
+  const storyRef = useRef<HTMLDivElement>(null);
+  const [storyH, setStoryH] = useState(0);
+  useLayoutEffect(() => {
+    const h = storyRef.current ? Math.ceil(storyRef.current.offsetHeight) + STORY_GAP : 0;
+    if (h !== storyH) setStoryH(h);
+  });
   const toolsH = netTools ? 44 + (legendsOpen ? NET_TOOLS_H : 0) : 0;
   const equationH = equation ? (presenting ? 0 : 44) + (presenting || legendsOpen ? EQUATION_H : 0) : 0;
-  const modelBox: Rect = { ...L.free, h: Math.max(0, L.free.h - equationH - toolsH) };
+  const modelBox: Rect = { ...L.free, y: L.free.y + storyH, h: Math.max(0, L.free.h - storyH - equationH - toolsH) };
   const fitRef = useRef<SVGGElement>(null);
   useLayoutEffect(() => {
     const g = fitRef.current;
@@ -454,8 +473,10 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
     const g = drawingRef.current;
     // A net's sentence stays at the foot (its drawing moves as it folds): no measuring every frame.
     if (!g || !equation || netModel?.kind === 'net') return;
-    const bb = g.getBBox();
-    const top = Math.round(Math.min(modelBox.y + modelBox.h, Math.max(modelBox.y, bb.y + bb.height + 10)));
+    // Bars that slide to their places say where they will end; measured now, they would be on their way.
+    const foot = fitting ? null : g.querySelector('[data-foot]')?.getAttribute('data-foot');
+    const bb = foot ? null : g.getBBox();
+    const top = Math.round(Math.min(modelBox.y + modelBox.h, Math.max(modelBox.y, (bb ? bb.y + bb.height : Number(foot)) + 10)));
     if (top !== equationTop) setEquationTop(top);
   });
   // The sentence's box: at least the model's width, as wide as its text needs where the HUD leaves room at that height
@@ -507,7 +528,7 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
       ? [UP(t('en', 'math.check.title')), ...(value ? [`${UP(t('en', 'math.status.value'))} ${formatFrac(value)}`] : []), ...(run.done ? [UP(t('en', 'math.status.done'))] : [])]
       : explain
         ? [`${UP(t('en', 'math.beat.label'))} ${cur.beat + 1}/${count - 1}`, ...(value ? [`${UP(t('en', 'math.status.value'))} ${formatFrac(value)}`] : [])]
-        : [`${UP(t('en', 'math.status.specimen'))} ${fractionLesson ? '3/4' : volumeLesson ? '12 CUBES' : angleLesson ? 'ANGLE · 50°' : chartLesson ? (averageLesson ? '3 TOWERS · AVERAGE 4' : 'BAR GRAPH · 1 GRIDLINE = 1') : symmetryLesson ? `HOUSE · FOLD ${Math.round((SPECIMEN_SYMMETRY.fold?.t ?? 0) * 100)} %` : netLesson ? 'CUBE NET · FOLD 50 %' : measureLesson ? '0 G' : decimalLesson ? '0.35' : gridLesson && firstKind === 'grid' ? '4 × 3' : specimenModel?.kind === 'clock' ? clockText(specimenModel.time, 'face', lesson.notation) : '3 × 4'}`];
+        : [`${UP(t('en', 'math.status.specimen'))} ${fractionLesson ? '3/4' : storyLesson ? '50 AND 30' : volumeLesson ? '12 CUBES' : angleLesson ? 'ANGLE · 50°' : chartLesson ? (averageLesson ? '3 TOWERS · AVERAGE 4' : 'BAR GRAPH · 1 GRIDLINE = 1') : symmetryLesson ? `HOUSE · FOLD ${Math.round((SPECIMEN_SYMMETRY.fold?.t ?? 0) * 100)} %` : netLesson ? 'CUBE NET · FOLD 50 %' : measureLesson ? '0 G' : decimalLesson ? '0.35' : gridLesson && firstKind === 'grid' ? '4 × 3' : specimenModel?.kind === 'clock' ? clockText(specimenModel.time, 'face', lesson.notation) : columnLesson ? '234' : '3 × 4'}`];
   const [cardExpanded, setCardExpanded] = useState(false);
   const specRows = useMemo<SpecRow[]>(
     () => [
@@ -692,6 +713,11 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
           ))}
         {u.pulse > 0 && !showSummary && !explain && <rect key={u.pulse} className="ms-pulse" x={L.free.x - 6} y={L.free.y - 6} width={L.free.w + 12} height={L.free.h + 12} />}
       </svg>
+      {story && L.free.w > 0 && (
+        <div ref={storyRef} className="ms-story ms-story--stage" style={{ left: L.free.x, width: L.free.w, top: L.free.y }}>
+          <StoryText story={story} locale={locale} />
+        </div>
+      )}
       {equation && !showSummary && L.free.w > 0 && (
         <FoldPanel
           key={`${s.chapter}|${cur.beat}|${equation}`}
