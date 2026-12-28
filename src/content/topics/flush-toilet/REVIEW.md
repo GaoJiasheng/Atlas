@@ -7,7 +7,7 @@
 1. **第 07 章《有抽水马桶以前》：收夜香（先读这一段）**
    - 读哪里：正文第 2–4 段，字幕第 2、3 拍，细看《关于这份工作的规定》《博物馆里的一只桶》《问问家里的长辈》。
    - 为什么：写的是真实的工人和一份真实的工作。写法是平铺直叙：桶、谁来收、送到哪里、为什么城市离不开他们、什么时候结束。没有写气味、没有写工人的样子或籍贯的玩笑，也没有感叹。
-   - 要你定的：①“夜香”这个词要不要多解释；②“由华人商团组织人手收集”这一句留不留（来自国家文物局的藏品页）；③“问问家里的长辈”合不合适。
+   - 要你定的：①“夜香”这个词要不要多解释；②“由华人商团经营”这一句留不留（来自新加坡百科）；③“问问家里的长辈”合不合适。
    - 没写的：来源里没有核到的，例如工人的作息、怎样换桶、工钱多少。
 2. **第 06 章《到了地下》：不要冲什么**
    - 读哪里：正文第 5 段（小便、大便和厕纸；卫生巾、尿片和湿纸巾），字幕第 3 拍，细看《直接丢进垃圾桶》。
@@ -29,11 +29,11 @@
 ## 三、核对过但没有写的
 
 - “厕纸遇水会散开”、为什么盆壁做得陡、夜香一词的来历、馆藏桶的尺寸（原页没有单位）、湿纸巾在新加坡堵塞里占多少：没有可靠出处，都没写。
-- 新加坡百科（NLB Infopedia）那一页是写规格时读的，这次自动复查打不开；1987、1997 两个年份另有公用事业局的展板为证。1889、1891、1911、1984 四个年份只有这一处来源，发布前最好用浏览器再看一眼。
+- 新加坡百科（NLB Infopedia）那一页 2026-12-28 用浏览器重读过，1889、1891、1911、1913、1923、1984、1987、1997 都和原文一致。国家文物局的藏品页说商团经营到 19 世纪 80 年代，和这一页不同；正文按写得更细的新加坡百科。
 - 建屋局《居家保养指南：马桶》这次也只读到标题，正文同样是写规格时读的。
 
 ---
 
 # For Gavin, in short
 
-Read chapter 07 first (night soil: the work, written plainly), then the "do not flush" paragraph and caption in chapter 06, then chapter 03 (white paper only). The Chinese is above; the English sits in the same places. Four dates in chapter 07 (1889, 1891, 1911, 1984) rest on one page that could not be reopened by script this time.
+Read chapter 07 first (night soil: the work, written plainly), then the "do not flush" paragraph and caption in chapter 06, then chapter 03 (white paper only). The Chinese is above; the English sits in the same places. All dates in chapter 07 were checked against the source page in a browser on 2026-12-28.
