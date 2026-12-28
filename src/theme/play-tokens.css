@@ -1,7 +1,8 @@
 /*
- * Colours of the iPad app's entry page (docs/94), and only of that page: eight full-screen worlds, each one flat
- * ground colour with its own ink, plus the paints its scenery is made of. The website never loads this file.
- * The page looks the same in both themes (paper and dark plate).
+ * Colours of the iPad app (docs/94, docs/95), and only of the app: eight worlds, each one flat ground colour with its
+ * own ink, plus the paints of the entry page's scenery. A topic page wears its world's colour in its top bar, Next
+ * button and current-chapter marks (src/play/topic.css). The website never loads this file.
+ * The entry page looks the same in both themes (paper and dark plate).
  */
 :root {
   --world-space: #1d1670;
@@ -12,6 +13,36 @@
   --world-math: #ffc400;
   --world-sg: #2f8bff;
   --world-time: #6a2fd0;
+
+  /* Topic pages (docs/95 §4). Grass and Singapore blue are too light for small white text: a shade darker there. */
+  --world-wild-bar: #0d8542;
+  --world-sg-bar: #1a6fe0;
+  /* The quiet pill on a world's bar; its ink reads at 4.5:1 or better on it. */
+  --world-space-pill: #453f8a;
+  --world-earth-pill: #ff9152;
+  --world-wild-pill: #0a6b34;
+  --world-body-pill: #b8163b;
+  --world-machine-pill: #33b5cc;
+  --world-math-pill: #ffd34d;
+  --world-sg-pill: #0f55b8;
+  --world-time-pill: #7f50d6;
+  /* The world's mark (text, lines, dots) on the paper plate, and on the dark one. */
+  --world-space-mark: #1d1670;
+  --world-earth-mark: #a83c00;
+  --world-wild-mark: #0a6b34;
+  --world-body-mark: #b8163b;
+  --world-machine-mark: #006273;
+  --world-math-mark: #7a5000;
+  --world-sg-mark: #0f55b8;
+  --world-time-mark: #5a24b8;
+  --world-space-mark-dark: #aaa2ff;
+  --world-earth-mark-dark: #ff8a47;
+  --world-wild-mark-dark: #3fc97c;
+  --world-body-mark-dark: #ff7f98;
+  --world-machine-mark-dark: #35c3da;
+  --world-math-mark-dark: #ffc400;
+  --world-sg-mark-dark: #6aaeff;
+  --world-time-mark-dark: #b796ff;
 
   --play-ink: #1b1640;
   --play-white: #ffffff;

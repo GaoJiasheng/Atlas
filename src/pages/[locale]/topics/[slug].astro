@@ -24,6 +24,7 @@ import Time from '../../../components/mdx/Time.astro';
 import Dur from '../../../components/mdx/Dur.astro';
 import Qty from '../../../components/mdx/Qty.astro';
 import InApp from '../../../play/InApp.astro';
+import WorldHead from '../../../play/WorldHead.astro';
 import { LOCALES, localeHref, tx, withBase, type Locale } from '../../../i18n';
 import { chapterThemeMap, getTopicChapters, getTopics, topicEngineData, type TopicEntry } from '../../../lib/content';
 
@@ -63,6 +64,7 @@ const components = { Lang: locale === 'zh' ? LangZh : LangEn, More, Num, FlyTo, 
   themeDefault={topic.data.theme}
   chapterThemes={chapterThemeMap(chapters)}
 >
+  <WorldHead slot="head" topic={topic.id} />
   <SceneHost
     client:visible
     topic={topic.data}
