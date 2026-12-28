@@ -23,19 +23,19 @@ state:
   beats:
     - run: false
       layers: [milk-teeth, adult-teeth]
-      hide: []
+      hide: [cut-front, plaque-film]
       camera: { position: [0.7, 0.4, 5.2], target: [0, 0.06, -0.1], fov: 30 }
       labels: [adult-upper-central, milk-upper-canine, adult-lower-molar-1]
       caption: { en: "Brushing removes plaque. The advice in Singapore is to brush twice a day, in the morning and before going to sleep.", zh: "刷牙能去掉菌斑。新加坡的建议是每天刷两次，早上一次，睡前一次。" }
     - run: false
       layers: [milk-teeth, adult-teeth]
-      hide: []
+      hide: [cut-front, plaque-film]
       camera: lower-from-above
       labels: [adult-lower-central, milk-lower-molar-1, adult-lower-molar-1]
       caption: { en: "Each tooth has an outer side, an inner side and a biting surface. All three need the brush.", zh: "每颗牙都有外侧、内侧和咬合面，三个面都要刷到。" }
     - run: false
       layers: [milk-teeth, adult-teeth]
-      hide: []
+      hide: [cut-front, plaque-film]
       camera: back-teeth
       labels: [adult-upper-molar-1, adult-lower-molar-1]
       highlight: { signal: [adult-upper-molar-1, adult-upper-molar-1-r, adult-lower-molar-1, adult-lower-molar-1-r], cold: [] }

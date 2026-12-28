@@ -10,7 +10,7 @@ state:
   run: false
   cutaway: none
   layers: [animal-teeth]
-  hide: [beaver-incisors, elephant-molar, scale-adult-molar, alligator-family, alligator-jaw]
+  hide: [beaver-incisors, elephant-molar, scale-adult-molar, alligator-family, alligator-jaw, cut-front, plaque-film]
   labels: [shark-row-1, shark-row-2, shark-row-3]
   camera: { position: [9.0, 1.15, 3.6], target: [8, -0.02, 0.1], fov: 30 }
   summary: { en: "Some animals replace their teeth again and again, and some have teeth that never stop growing.", zh: "有的动物一次又一次换牙，有的动物的牙一直在长。" }
@@ -18,15 +18,16 @@ state:
     - run: true
       labels: [shark-row-1, shark-row-2, shark-row-3]
       caption: { en: "A shark has rows of teeth. The rows behind move forward and take the place of lost teeth. One shark may use as many as 30,000 in its life.", zh: "鲨鱼的牙一排接一排。后面的往前移，补上掉了的牙。一条鲨鱼一生可能用掉多达三万颗。" }
-    - hide: [shark-row-1, shark-row-2, shark-row-3, shark-row-4, shark-jaw, elephant-molar, scale-adult-molar, alligator-family, alligator-jaw]
+      hide: [beaver-incisors, elephant-molar, scale-adult-molar, alligator-family, alligator-jaw, cut-front, plaque-film]
+    - hide: [shark-row-1, shark-row-2, shark-row-3, shark-row-4, shark-jaw, elephant-molar, scale-adult-molar, alligator-family, alligator-jaw, cut-front, plaque-film]
       camera: { position: [11.9, 0.25, 1.75], target: [10.6, -0.06, -0.1], fov: 30 }
       labels: [beaver-incisors]
       caption: { en: "The front teeth of a beaver never stop growing. Gnawing wood wears them down. Iron in the enamel makes the front orange.", zh: "河狸的门牙一直在长，啃木头又把它磨短。牙釉质里有铁，所以前面是橙色的。" }
-    - hide: [shark-row-1, shark-row-2, shark-row-3, shark-row-4, shark-jaw, beaver-incisors, alligator-family, alligator-jaw]
+    - hide: [shark-row-1, shark-row-2, shark-row-3, shark-row-4, shark-jaw, beaver-incisors, alligator-family, alligator-jaw, cut-front, plaque-film]
       camera: { position: [15.3, 3.6, 5.6], target: [13.75, -0.2, 0.1], fov: 30 }
       labels: [elephant-molar, scale-adult-molar]
       caption: { en: "An elephant gets six sets of molars, one after another, moving in from the back. One tooth is about as big as a brick. A human molar stands beside it.", zh: "大象一生有六组磨牙，一组接一组从后面往前移。一颗约有一块砖那么大，旁边是人的磨牙。" }
-    - hide: [shark-row-1, shark-row-2, shark-row-3, shark-row-4, shark-jaw, beaver-incisors, elephant-molar, scale-adult-molar]
+    - hide: [shark-row-1, shark-row-2, shark-row-3, shark-row-4, shark-jaw, beaver-incisors, elephant-molar, scale-adult-molar, cut-front, plaque-film]
       camera: { position: [17.95, 0.15, 1.75], target: [17.6, -0.07, 0], fov: 30 }
       labels: [alligator-family, alligator-jaw]
       caption: { en: "Each tooth place in an alligator has a working tooth and a new one below it. One tooth may be replaced up to 50 times. People replace theirs once.", zh: "短吻鳄的每个牙位都有一颗正在用的牙，下面还有一颗新牙。一颗牙最多可换五十次，人只换一次。" }

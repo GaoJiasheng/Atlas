@@ -1,7 +1,7 @@
-/** teeth (docs/99, draft): the cards of chapters 01, 03 and 05, and the teeth on both sides of the jaw. */
+/** teeth (docs/99, draft): the cards of chapters 01, 03 and 05, and a beat link. */
 import { expect, test, type Page } from '@playwright/test';
 interface Reading { values: Record<string, string | number>; outputs: Record<string, string | number> }
-interface Engine { sim(): Reading; setSim(values: Record<string, string | number>): boolean; anchor(id: string): { x: number; y: number } | null }
+interface Engine { sim(): Reading; setSim(values: Record<string, string | number>): boolean }
 const sim = (page: Page) => page.evaluate(() => (window.__atlas!.engine as unknown as Engine).sim());
 const set = (page: Page, v: Record<string, string | number>) => page.evaluate((values) => (window.__atlas!.engine as unknown as Engine).setSim(values), v);
 const card = (page: Page) => page.locator('.space-try');
@@ -46,5 +46,5 @@ test('teeth: the brushing card changes two habits', async ({ page }) => {
 
 test('teeth: a beat link opens on its own age', async ({ page }) => {
   await open(page, 'two-sets-of-teeth', '&b=6');
-  await expect.poll(async () => (await sim(page)).values.age, { timeout: 60_000 }).toBe(21);
+  await expect.poll(() => page.evaluate(() => (window.__atlas?.engine as unknown as Partial<Engine> | undefined)?.sim?.().values.age ?? null), { timeout: 60_000 }).toBe(21);
 });

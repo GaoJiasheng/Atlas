@@ -10,7 +10,7 @@ state:
   run: false
   cutaway: none
   layers: [milk-teeth, adult-teeth]
-  hide: []
+  hide: [cut-front, plaque-film]
   labels: [adult-upper-central, adult-upper-canine, adult-lower-molar-1]
   camera: { position: [0.7, 0.4, 5.2], target: [0, 0.06, -0.1], fov: 30 }
   sim:
@@ -18,7 +18,7 @@ state:
   summary: { en: "Incisors cut, canines tear, premolars crush and molars grind.", zh: "门牙切断，犬牙撕开，前磨牙压碎，磨牙磨细。" }
   beats:
     - pose: teeth-apart
-      hide: [adult-upper-central, adult-upper-central-r, adult-upper-lateral, adult-upper-lateral-r, adult-upper-canine, adult-upper-canine-r, adult-upper-premolar-1, adult-upper-premolar-1-r, adult-upper-premolar-2, adult-upper-premolar-2-r, adult-upper-molar-1, adult-upper-molar-1-r, adult-upper-molar-2, adult-upper-molar-2-r, adult-upper-molar-3, adult-upper-molar-3-r, adult-lower-central-r, adult-lower-lateral, adult-lower-lateral-r, adult-lower-canine-r, adult-lower-premolar-1-r, adult-lower-premolar-2, adult-lower-premolar-2-r, adult-lower-molar-1-r, adult-lower-molar-2, adult-lower-molar-2-r, adult-lower-molar-3, adult-lower-molar-3-r, gum-upper, gum-lower]
+      hide: [adult-upper-central, adult-upper-central-r, adult-upper-lateral, adult-upper-lateral-r, adult-upper-canine, adult-upper-canine-r, adult-upper-premolar-1, adult-upper-premolar-1-r, adult-upper-premolar-2, adult-upper-premolar-2-r, adult-upper-molar-1, adult-upper-molar-1-r, adult-upper-molar-2, adult-upper-molar-2-r, adult-upper-molar-3, adult-upper-molar-3-r, adult-lower-central-r, adult-lower-lateral, adult-lower-lateral-r, adult-lower-canine-r, adult-lower-premolar-1-r, adult-lower-premolar-2, adult-lower-premolar-2-r, adult-lower-molar-1-r, adult-lower-molar-2, adult-lower-molar-2-r, adult-lower-molar-3, adult-lower-molar-3-r, gum-upper, gum-lower, cut-front, plaque-film]
       camera: { position: [0.25, 0.35, 4.6], target: [0, 0.02, 1.3], fov: 30 }
       labels: [adult-lower-central, adult-lower-canine, adult-lower-premolar-1, adult-lower-molar-1]
       caption: { en: "Adult teeth come in four kinds. From left to right: an incisor, a canine, a premolar and a molar, each with its root.", zh: "恒牙有四种。从左到右是门牙、犬牙、前磨牙和磨牙，都连着牙根。" }
@@ -28,20 +28,24 @@ state:
       labels: [adult-upper-central, adult-lower-central]
       highlight: { signal: [adult-upper-central, adult-upper-central-r, adult-upper-lateral, adult-upper-lateral-r, adult-lower-central, adult-lower-central-r, adult-lower-lateral, adult-lower-lateral-r], cold: [] }
       caption: { en: "Incisors have a thin, flat edge. The upper and lower ones pass each other and cut food. There are eight.", zh: "门牙的边缘又薄又平。上下门牙一错开，就把食物切断。一共八颗。" }
+      hide: [cut-front, plaque-film]
     - camera: { position: [1.9, 0.5, 3.4], target: [0.2, 0.12, 0], fov: 30 }
       labels: [adult-upper-canine, adult-lower-canine]
       highlight: { signal: [adult-upper-canine, adult-upper-canine-r, adult-lower-canine, adult-lower-canine-r], cold: [] }
       caption: { en: "Beside them are the canines. Each has one point for tearing food. There are four.", zh: "旁边是犬牙，各有一个尖，用来撕开食物。一共四颗。" }
+      hide: [cut-front, plaque-film]
     - camera: { position: [3.3, 0.4, 2.2], target: [0.3, 0.12, -0.3], fov: 30 }
       labels: [adult-upper-premolar-2, adult-lower-premolar-1]
       highlight: { signal: [adult-upper-premolar-1, adult-upper-premolar-1-r, adult-upper-premolar-2, adult-upper-premolar-2-r, adult-lower-premolar-1, adult-lower-premolar-1-r, adult-lower-premolar-2, adult-lower-premolar-2-r], cold: [] }
       caption: { en: "Next come the premolars, which crush food. There are eight. Milk teeth do not include this kind.", zh: "再往后是前磨牙，用来压碎食物，一共八颗。乳牙里没有这一种。" }
+      hide: [cut-front, plaque-film]
     - pose: jaws-together
       run: true
       camera: { position: [3.7, 0.8, 1.2], target: [0.3, 0.2, -0.5], fov: 30 }
       labels: [adult-upper-molar-1, adult-lower-molar-1, adult-lower-molar-3]
       highlight: { signal: [adult-upper-molar-1, adult-upper-molar-1-r, adult-upper-molar-2, adult-upper-molar-2-r, adult-upper-molar-3, adult-upper-molar-3-r, adult-lower-molar-1, adult-lower-molar-1-r, adult-lower-molar-2, adult-lower-molar-2-r, adult-lower-molar-3, adult-lower-molar-3-r], cold: [] }
       caption: { en: "Molars have wide, bumpy tops that grind food as the lower jaw moves. With the wisdom teeth there are twelve.", zh: "磨牙的顶面宽，高低不平，下颌一动就把食物磨细。连智齿一共十二颗。" }
+      hide: [cut-front, plaque-film]
   index:
     parts: [adult-upper-central, adult-lower-lateral, adult-upper-canine, adult-lower-premolar-1, adult-upper-premolar-2, adult-upper-molar-1, adult-lower-molar-2, adult-upper-molar-3]
 ---

@@ -10,7 +10,7 @@ state:
   run: false
   cutaway: none
   layers: [milk-teeth, adult-teeth]
-  hide: []
+  hide: [cut-front, plaque-film]
   labels: [milk-upper-canine, adult-lower-central, adult-upper-molar-1]
   camera: { position: [0.7, 0.4, 5.2], target: [0, 0.06, -0.1], fov: 30 }
   sim:
@@ -25,27 +25,33 @@ state:
     - sim: { set: { age: 3 } }
       labels: [milk-upper-central, milk-upper-canine, milk-lower-molar-2]
       caption: { en: "By about three, most children have 20 milk teeth: ten in the upper jaw and ten in the lower jaw.", zh: "三岁左右，多数孩子有 20 颗乳牙，上颌十颗，下颌十颗。" }
+      hide: [cut-front, plaque-film]
     - sim: { set: { age: 6 } }
       camera: { position: [0.35, 0.35, 3.6], target: [0, -0.3, -0.15], fov: 30 }
       labels: [milk-lower-central]
       highlight: { signal: [milk-lower-central, milk-lower-central-r], cold: [] }
       caption: { en: "The first milk teeth usually fall out between five and seven years. The two in the middle of the lower jaw often go first.", zh: "第一颗乳牙通常在五到七岁掉。下面正中的两颗常常最先掉。" }
+      hide: [cut-front, plaque-film]
     - sim: { set: { age: 7 } }
       camera: back-teeth
       labels: [adult-upper-molar-1, adult-lower-molar-1]
       highlight: { signal: [adult-upper-molar-1, adult-upper-molar-1-r, adult-lower-molar-1, adult-lower-molar-1-r], cold: [] }
       caption: { en: "At about six, four adult molars come in behind the milk teeth. No milk tooth falls out before them, so they are easy to miss.", zh: "六岁左右，乳牙后面长出四颗恒磨牙。它们长出时没有乳牙掉，所以容易被忽略。" }
+      hide: [cut-front, plaque-film]
     - sim: { set: { age: 9 } }
       labels: [milk-upper-canine, adult-upper-central, milk-lower-molar-1, adult-lower-central]
       caption: { en: "From about six to twelve, milk teeth and adult teeth share the mouth. The whiter, smaller ones here are milk teeth.", zh: "大约六到十二岁，乳牙和恒牙一起在口里。图里较白、较小的是乳牙。" }
+      hide: [cut-front, plaque-film]
     - sim: { set: { age: 13 } }
       labels: [adult-upper-central, adult-upper-canine, adult-lower-premolar-1, adult-lower-molar-2]
       caption: { en: "In this model all 28 adult teeth are in place at 13. Real mouths can be earlier or later.", zh: "在这个模型里，十三岁时 28 颗恒牙都长好了。真实的口里会早一些或晚一些。" }
+      hide: [cut-front, plaque-film]
     - sim: { set: { age: 21 } }
       camera: back-teeth
       labels: [adult-upper-molar-3, adult-lower-molar-3]
       highlight: { signal: [adult-upper-molar-3, adult-upper-molar-3-r, adult-lower-molar-3, adult-lower-molar-3-r], cold: [] }
       caption: { en: "Wisdom teeth usually come in between 17 and 21, at the very back. With all four there are 32 teeth. Some stay inside the jaw.", zh: "智齿通常在 17 到 21 岁长出，在最后面。四颗都长出来，一共 32 颗。有的会一直留在颌骨里。" }
+      hide: [cut-front, plaque-film]
   index:
     parts: [milk-lower-central, milk-upper-canine, milk-lower-molar-2, adult-lower-central, adult-upper-molar-1, adult-lower-molar-1, adult-upper-premolar-1, adult-lower-molar-3]
 ---

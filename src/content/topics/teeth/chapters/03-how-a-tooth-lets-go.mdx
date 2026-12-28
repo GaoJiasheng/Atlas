@@ -10,7 +10,7 @@ state:
   run: false
   cutaway: none
   layers: [changing-tooth]
-  hide: []
+  hide: [cut-front, plaque-film]
   labels: [loose-root-0, coming-incisor, changing-jawbone]
   camera: { position: [-1.9, 0.4, 11], target: [-2.85, -0.05, 0], fov: 30 }
   sim:
@@ -23,22 +23,27 @@ state:
     - sim: { set: { root-left: 100 } }
       labels: [loose-root-0, coming-incisor, changing-jawbone]
       caption: { en: "This is the front of the lower jaw, cut open and seen from the side. While the milk tooth is still firm, the adult tooth is already growing below it.", zh: "这是下颌的前面，剖开后从侧面看。乳牙还很牢的时候，恒牙已经在它下面长着。" }
+      hide: [cut-front, plaque-film]
     - sim: { set: { root-left: 67 } }
       camera: { position: [-2.2, 0.2, 9.2], target: [-2.75, -0.1, 0], fov: 30 }
       labels: [loose-root-1, coming-incisor]
       caption: { en: "The adult tooth moves up. The body dissolves the milk root from the bottom, so it gets shorter.", zh: "恒牙往上移。身体从底下开始分解乳牙的牙根，牙根变短了。" }
+      hide: [cut-front, plaque-film]
     - sim: { set: { root-left: 33 } }
       run: true
       camera: { position: [-2.2, 0.4, 8.6], target: [-2.75, 0.15, 0], fov: 30 }
       labels: [loose-root-2, coming-incisor]
       caption: { en: "When only a short piece of root is left, the tooth wobbles.", zh: "牙根只剩一小段，牙就会摇。" }
+      hide: [cut-front, plaque-film]
     - sim: { set: { root-left: 0 } }
       labels: [loose-root-3, coming-incisor]
       caption: { en: "Almost no root is left, and the milk tooth comes out. In the model only its crown remains.", zh: "牙根几乎没有了，乳牙掉下来。模型里只剩下牙冠。" }
+      hide: [cut-front, plaque-film]
     - sim: { set: { root-left: 0 } }
       pose: incisor-through
       labels: [coming-incisor, changing-jawbone]
       caption: { en: "The adult tooth comes through the gum. It needs time to reach its full height, and its own root is still growing.", zh: "恒牙从牙龈里长出来。它要过一段时间才长到位，自己的牙根也还在长。" }
+      hide: [cut-front, plaque-film]
   index:
     parts: [loose-root-0, loose-root-1, loose-root-2, loose-root-3, coming-incisor, changing-jawbone]
 ---
