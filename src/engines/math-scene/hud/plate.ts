@@ -11,7 +11,9 @@ import type { Model, Task } from '../schema';
 import type { TaskState } from '../lib/state';
 import { looseOf } from '../lib/state';
 import { factOf, layoutsOf, parseArrayCut, thingCount } from '../lib/array';
-import { matOf, standard, tradeOf } from '../lib/blocks';
+import { matOf, standard, total, tradeOf } from '../lib/blocks';
+import { sumPlaces, sumState } from '../lib/sums';
+import { isPlaceMat, liveSum } from '../lib/sum-tasks';
 import type { PlateRow } from './PlateBlock';
 import { digitAt, formatDecimal, withPlaces, type Decimal } from '../lib/decimal';
 import { gridsOf, shadedTh, wholesOf } from '../lib/dgrid';
@@ -136,6 +138,23 @@ export function valuePlateRows(m: Model, task: Task | null, state: TaskState | n
     if (task) return rows(dash, dash, dash);
     if (!m.jumps) return rows(dash, dash, dash);
     return rows(String(m.jumps.count), String(m.jumps.size), String((m.jumps.from ?? m.from) + m.jumps.size * m.jumps.count));
+  }
+  if (m.kind === 'blocks' && isPlaceMat(m, task)) {
+    const sum = task && state ? liveSum(task, state, done) : m.sum ? { spec: m.sum, view: sumState(m.sum) } : null;
+    const n = m.rows ? m.rows[0]! : sum ? sum.spec.a : null;
+    const c = sum ? sum.view.mat : task?.kind === 'regroup' && state ? state.mat : n !== null ? standard(n) : matOf(m);
+    // A number to read off the mat is not read out here.
+    const asked = !!task && !done && task.kind !== 'regroup' && task.kind !== 'work-column';
+    const show = (v: number) => (asked ? '?' : String(v));
+    const trades = sum ? sum.spec.trades.length : task?.kind === 'regroup' && state ? state.trades : m.trade ? 1 : 0;
+    return [
+      { key: 'math.plate.model', value: m.look === 'discs' ? 'DISCS' : m.mat ? 'BLOCKS' : 'COLUMN' },
+      ...(c.Th > 0 || (sum ? sumPlaces(sum.spec).length > 3 : total(c) >= 1000) ? [{ key: 'math.plate.thousands' as const, value: show(c.Th) }] : []),
+      { key: 'math.plate.hundreds', value: show(c.H) },
+      { key: 'math.plate.tens', value: show(c.T) },
+      { key: 'math.plate.ones', value: show(c.O) },
+      { key: 'math.plate.trades', value: String(trades), on: true },
+    ];
   }
   if (m.kind === 'blocks') {
     const c = task && state && (task.kind === 'regroup' || task.kind === 'share') ? state.mat : m.copies && !m.combined && !m.left ? standard(m.value ?? 0) : matOf(m);

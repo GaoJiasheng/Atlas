@@ -1,29 +1,32 @@
 /**
- * The PLACE VALUE card (docs/19 §3.0 G3): three cells — hundreds, tens, ones
- * — with how many blocks each place holds (12 tens is written 12: it is still
+ * The PLACE VALUE card (docs/19 §3.0 G3): three cells — hundreds, tens, ones,
+ * and thousands before them once a number has any — with how many blocks each place holds (12 tens is written 12: it is still
  * to be traded), their names, and the number they make, in words. A × beat
  * names the rows (`26 × 3`), a ÷ beat the share and what each plate has. On a
  * check the number is not given first: the cells are the child's blocks, the
- * number waits until the check is done.
+ * number waits until the check is done. A sum (docs/96) names itself; its answer
+ * follows once every digit is written.
  */
 import type { Locale } from '../../../core/types';
 import { t } from '../../../../i18n';
 import { renderRich } from '../../../../lib/rich-text';
 import type { BlocksModelSpec, PlaceKey, Task } from '../../schema';
 import type { TaskState } from '../../lib/state';
-import { counts, matOf, standard, total, type Counts } from '../../lib/blocks';
+import { countList, counts, matOf, standard, total, type Counts } from '../../lib/blocks';
+import { DOWN, sumPlaces, sumResult, sumState } from '../../lib/sums';
+import { isPlaceMat, liveSum } from '../../lib/sum-tasks';
 import { placeValueWords, wholeWords } from '../../lib/words';
 import { workingLines } from '../../lib/working';
 
 const UP = (s: string) => s.toLocaleUpperCase('en');
 const PLACES: PlaceKey[] = ['H', 'T', 'O'];
 
-function Cells({ c, lit }: { c: Counts; lit?: PlaceKey | null }) {
+function Cells({ c, lit, thousands, asked }: { c: Counts; asked?: boolean; lit?: PlaceKey | null; thousands: boolean }) {
   return (
-    <div className="ms-pv" role="presentation">
-      {PLACES.map((p) => (
+    <div className="ms-pv" role="presentation" data-cells={thousands ? 4 : undefined}>
+      {(thousands ? DOWN : PLACES).map((p) => (
         <div key={p} className="ms-pv__cell" data-lit={lit === p || undefined}>
-          <span className="ms-pv__digit">{c[p]}</span>
+          <span className="ms-pv__digit">{asked ? '?' : c[p]}</span>
           <span className="ms-pv__name">
             <b>{UP(t('en', `math.blocks.${p}`))}</b> {t('zh', `math.blocks.${p}`)}
           </span>
@@ -49,9 +52,19 @@ export function PlaceValueCard({ model, task, state, done, locale }: { model: Bl
     );
   }
   const live = task && state && (task.kind === 'regroup' || task.kind === 'share');
-  const c: Counts = live ? state.mat : model.copies && !model.combined && !model.left ? standard(model.value ?? 0) : matOf(model);
+  const working = task && state ? liveSum(task, state, done) : null;
+  const sum = model.sum ? { spec: working?.spec ?? model.sum, view: working?.view ?? sumState(model.sum) } : null;
+  const c: Counts = sum ? sum.view.mat : model.rows ? standard(model.rows[0]!) : live ? state.mat : model.copies && !model.combined && !model.left ? standard(model.value ?? 0) : matOf(model);
   const lines: { key: Parameters<typeof t>[1]; value: string }[] = [];
-  if (task && state) {
+  // A question about the mat does not give its number: a number to read or to write is what is asked.
+  const mat = isPlaceMat(model, task);
+  const asked = mat && !!task && !live && !working && !done;
+  if (sum && !asked) {
+    const all = sum.view.complete || done;
+    lines.push({ key: 'math.card.fact', value: `${sum.spec.a} ${sum.spec.op} ${sum.spec.b}${all ? ` = ${sumResult(sum.spec)}` : ''}` });
+  } else if (model.rows && !task) {
+    lines.push({ key: 'math.card.number', value: model.rows.join(' · ') });
+  } else if (task && state) {
     if (task.kind === 'share') lines.push({ key: 'math.card.fact', value: `${task.value} ÷ ${task.k}` });
     const line = workingLines(task, state, locale, done).at(-1);
     if (line && !(task.kind === 'share' && !done)) lines.push({ key: 'math.card.fact', value: line });
@@ -72,7 +85,7 @@ export function PlaceValueCard({ model, task, state, done, locale }: { model: Bl
   }
   return (
     <div className="ms-card-body ms-card-body--grid">
-      <Cells c={c} lit={model.focus ?? null} />
+      <Cells c={c} lit={sum ? sum.view.at : (model.focus ?? null)} asked={asked} thousands={mat && (c.Th > 0 || (sum ? sumPlaces(sum.spec).length > 3 : (task?.kind === 'regroup' ? Number(task.value) : (model.value ?? total(c))) >= 1000))} />
       <dl className="ms-areacard">
         {lines.map((r, i) => (
           <div key={i} className="ms-areacard__row">
@@ -83,7 +96,7 @@ export function PlaceValueCard({ model, task, state, done, locale }: { model: Bl
           </div>
         ))}
       </dl>
-      <p className="ms-card-body__words">{placeValueWords([c.O, c.T, c.H], locale)}</p>
+      <p className="ms-card-body__words">{asked ? '' : placeValueWords(mat ? countList(c) : [c.O, c.T, c.H], locale)}</p>
     </div>
   );
 }

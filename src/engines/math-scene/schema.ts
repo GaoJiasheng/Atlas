@@ -13,7 +13,7 @@
  * file, never values.
  */
 import { z } from 'zod';
-import { DPLACES } from './constants';
+import { DPLACES, PLACES, SUM_SLIPS, TRADES } from './constants';
 import { bilingual, kebabId, theme } from '../../content/schema/common';
 import { sourcesFile } from '../../content/schema/sources';
 import { glossaryFile } from '../../content/schema/glossary';
@@ -23,7 +23,7 @@ import { DECIMAL_MAX_WHOLE, fromWhole, parseDecimal, wholePart, type Decimal } f
 import { CUBE_NET_NAMES } from './lib/net';
 import { ISO_EDGES } from './lib/cubes';
 
-export { DPLACES } from './constants';
+export { DPLACES, PLACES, TRADES } from './constants';
 
 /* ------------------------------------------------------------------ */
 /* Vocabulary                                                          */
@@ -84,6 +84,10 @@ export const WHOLE_OPS_CODES = [
   'zero-in-quotient',
   'not-traded',
 ] as const;
+/** Place value, adding and subtracting whole numbers (docs/96 §2.1; rules in lib/sums.ts and lib/diagnose/whole-ops.ts); the same domain. */
+export const WHOLE_SUM_CODES = ['written-as-said', 'first-digit-only', 'wrong-place-changed', 'left-aligned', 'trade-not-reduced', 'zeros-to-tens', 'zero-nine-only'] as const;
+/** Codes registered with the decimals that whole numbers use too (docs/96 §2.1), with rules of their own in lib/sums.ts and lib/diagnose/whole-ops.ts. */
+export const WHOLE_OPS_SHARED_CODES = ['zero-placeholder', 'smaller-from-larger'] as const;
 /** Telling time and durations (docs/20 §2.1; rules in lib/diagnose/time.ts). */
 export const TIME_CODES = [
   'hands-swapped',
@@ -184,7 +188,7 @@ export const VOLUME_SHARED_CODES = ['unit-factor-wrong'] as const;
 export const MISCONCEPTION_DOMAINS = {
   fractions: FRACTION_CODES,
   measure: MEASURE_CODES,
-  'whole-ops': WHOLE_OPS_CODES,
+  'whole-ops': [...WHOLE_OPS_CODES, ...WHOLE_SUM_CODES, ...WHOLE_OPS_SHARED_CODES],
   time: TIME_CODES,
   decimals: [...DECIMAL_CODES, ...DECIMAL_SHARED_CODES],
   'measure-reading': [...MEASURE_READING_CODES, ...MEASURE_READING_SHARED_CODES],
@@ -196,7 +200,7 @@ export const MISCONCEPTION_DOMAINS = {
 } as const;
 export type MisconceptionDomain = keyof typeof MISCONCEPTION_DOMAINS;
 /** Misconceptions the feedback is designed around, each registered once in its home domain (docs/19 §3.0 G5); one flat list, every code unique. */
-export const MISCONCEPTIONS = [...FRACTION_CODES, ...MEASURE_CODES, ...WHOLE_OPS_CODES, ...TIME_CODES, ...DECIMAL_CODES, ...MEASURE_READING_CODES, ...NETS_CODES, ...DATA_CODES, ...SYMMETRY_CODES, ...ANGLES_CODES, ...VOLUME_CODES] as const;
+export const MISCONCEPTIONS = [...FRACTION_CODES, ...MEASURE_CODES, ...WHOLE_OPS_CODES, ...WHOLE_SUM_CODES, ...TIME_CODES, ...DECIMAL_CODES, ...MEASURE_READING_CODES, ...NETS_CODES, ...DATA_CODES, ...SYMMETRY_CODES, ...ANGLES_CODES, ...VOLUME_CODES] as const;
 export const misconception = z.enum(MISCONCEPTIONS);
 export type MisconceptionCode = (typeof MISCONCEPTIONS)[number];
 
@@ -222,6 +226,7 @@ export const TASK_KINDS = [
   'split-array',
   'regroup',
   'share',
+  'work-column',
   'shade-decimal',
   'round-on-line',
   'align-add',
@@ -248,7 +253,7 @@ export const GRID_KINDS = ['count-squares', 'trace-perimeter', 'draw-rectangle',
 /** Task kinds on the array and the whole-number line (docs/19 §3.1). */
 export const ARRAY_KINDS = ['group', 'arrange', 'skip-count', 'split-array'] as const;
 /** Task kinds on the place-value blocks (docs/19 §3.2). */
-export const BLOCKS_KINDS = ['regroup', 'share'] as const;
+export const BLOCKS_KINDS = ['regroup', 'share', 'work-column'] as const;
 /** Task kinds on the clock face and the timeline (docs/20 §3.4). */
 export const TIME_KINDS = ['read-clock', 'set-clock', 'duration'] as const;
 /** Task kinds on an instrument (docs/32 §3.4). */
@@ -362,13 +367,13 @@ export const numOrQty = z.string().transform((text, ctx): Frac | DecValue | QtyV
 
 /** A whole number (`26`) or a decimal (`"2.35"`, tagged): the value shared or regrouped on blocks or on the place-value chart. */
 const wholeOrDecimal = z.union([z.number(), z.string()]).transform((v, ctx): number | DecValue => {
-  if (typeof v === 'number' && Number.isInteger(v) && v >= 0 && v <= 999) return v;
+  if (typeof v === 'number' && Number.isInteger(v) && v >= 0 && v <= 9999) return v;
   if (typeof v === 'string' && /\./.test(v)) {
     const d = parseDecimal(v);
     if (d) return { kind: 'dec', ...d };
   }
-  if (typeof v === 'string' && /^\d{1,3}$/.test(v)) return Number(v);
-  ctx.addIssue({ code: z.ZodIssueCode.custom, message: typeof v === 'number' && !Number.isInteger(v) ? NOT_A_NUMBER : `"${v}" is not a whole number 0–999 or a decimal ("2.35")` });
+  if (typeof v === 'string' && /^\d{1,4}$/.test(v)) return Number(v);
+  ctx.addIssue({ code: z.ZodIssueCode.custom, message: typeof v === 'number' && !Number.isInteger(v) ? NOT_A_NUMBER : `"${v}" is not a whole number 0–9999 or a decimal ("2.35")` });
   return z.NEVER;
 });
 
@@ -545,12 +550,10 @@ const arrayModel = arrayLayout
   .strict();
 export type ArrayLayoutSpec = z.output<typeof arrayLayout>;
 
-/* Place-value blocks (docs/19 §3.2, model A2): hundreds, tens and ones on a mat */
-export const PLACES = ['H', 'T', 'O'] as const;
+/* Place-value blocks (docs/19 §3.2, model A2): hundreds, tens and ones on a mat; thousands, discs and sums (docs/96 §3) */
 export type PlaceKey = (typeof PLACES)[number];
-export const TRADES = ['O>T', 'T>H', 'T>O', 'H>T'] as const;
 export type Trade = (typeof TRADES)[number];
-const placeCounts = z.object({ H: count(30).optional(), T: count(40).optional(), O: count(40).optional() }).strict();
+const placeCounts = z.object({ Th: count(9).optional(), H: count(30).optional(), T: count(40).optional(), O: count(40).optional() }).strict();
 export const COLUMN_SHOWS = ['none', 'ones', 'carry', 'tens', 'hundreds', 'all'] as const;
 const columnWorking = z
   .object({
@@ -561,11 +564,47 @@ const columnWorking = z
     show: z.enum(COLUMN_SHOWS).default('all'),
   })
   .strict();
+/**
+ * A sum or a difference worked on the mat and in the written column at once (docs/96 §3.1). It says how far the working has
+ * got; `lib/sums.ts` works out the blocks, the small digits and the answer from it, for the mat and the column alike.
+ */
+const sumSpec = z
+  .object({
+    op: z.enum(['+', '−']),
+    a: z.number().int().min(1).max(9999),
+    b: z.number().int().min(1).max(9999),
+    /** The trades made up to this beat, in order. */
+    trades: z.array(z.enum(TRADES)).max(6).default([]),
+    /** How many of them (the last ones) this beat shows happening. */
+    fresh: z.number().int().min(0).max(2).default(0),
+    /** The places whose digit of the answer is written, from the ones up; a − has taken those blocks away. */
+    done: z.array(z.enum(PLACES)).max(4).default([]),
+    /** +: places whose blocks are pushed together before anything is written (a place traded from, or done, always is). */
+    pooled: z.array(z.enum(PLACES)).max(4).default([]),
+    /** The place lit on the mat and in the column (default: the first one not done). */
+    at: z.enum(PLACES).optional(),
+    /** +: what was taken away goes back to what is left, the two rows kept apart, the column written out (checking a −). */
+    back: z.boolean().optional(),
+    /** Beside it, the columns these slips give, in dashed frames (their numbers are worked out, never written in the data). */
+    slips: z.array(z.enum(SUM_SLIPS)).max(2).default([]),
+    /** The column alone, set out as this slip sets it out (a choice of "which one is lined up"). */
+    as: z.literal('left-aligned').optional(),
+  })
+  .strict();
+export type SumSpec = z.output<typeof sumSpec>;
 const blocksModel = z
   .object({
     kind: z.literal('blocks'),
     /** The number the blocks make (drawn in its standard form unless `left` says otherwise). */
-    value: z.number().int().min(0).max(999).optional(),
+    value: z.number().int().min(0).max(9999).optional(),
+    /** Discs with their value printed on them instead of blocks (docs/96 §3.1: thousands take up less room). */
+    look: z.enum(['blocks', 'discs']).optional(),
+    /** Numbers one under another on one chart, to compare them place by place. */
+    rows: z.array(z.number().int().min(0).max(9999)).min(2).max(3).optional(),
+    /** The row (from 0) drawn dashed: a number written with a place left out. */
+    off: z.number().int().min(0).max(2).optional(),
+    /** Two numbers added or taken away, on the mat and in the column together. */
+    sum: sumSpec.optional(),
     /** Blocks on the mat by place (still to share; or not in standard form: 18 ones). */
     left: placeCounts.optional(),
     /** × : the value drawn in `copies` equal rows (×1, ×2 …). */
@@ -1504,14 +1543,14 @@ export const inputSpec = z
     /** The sum or difference being worked out (diagnoses adding denominators, not converting). */
     sum: z.object({ op: z.enum(['+', '-']), a: frac, b: frac }).strict().optional(),
     /**
-     * The whole-number fact being worked out (docs/19 §3.3; tells the diagnosis what to look for): `a × b` or `a ÷ b`;
+     * The whole-number fact being worked out (docs/19 §3.3; tells the diagnosis what to look for): `a × b`, `a ÷ b`, `a + b` or `a − b`;
      * `missing` names the number asked for (`a` in `? × 6 = 42`; default the result); `round` for a word problem's
      * remainder (`up`: one more group for what is left, `down`: what is left does not count); `split` the known part
      * a times table is worked from (5 in 6 × 7 = 5 × 7 + 1 × 7).
      */
     op: z
       .object({
-        kind: z.enum(['×', '÷']),
+        kind: z.enum(['×', '÷', '+', '−']),
         a: z.number().int().min(0).max(WHOLE_MAX),
         b: z.number().int().min(1).max(WHOLE_MAX),
         missing: z.enum(['a', 'b', 'c']).optional(),
@@ -1718,7 +1757,7 @@ const regroupFields = z.object({
   value: wholeOrDecimal,
   /** The blocks (or discs) at the start (not in standard form: 14 tens, 13 hundredths). */
   start: dcounts,
-  /** The chart: the discs to end with when that is not every place under 10 (a tenth traded for 10 hundredths to take away). */
+  /** The blocks or discs to end with when that is not every place under 10 (52 as 4 tens 12 ones; a tenth traded for 10 hundredths to take away). */
   goal: dcounts.optional(),
   then: inputSpec.optional(),
 });
@@ -1911,6 +1950,8 @@ export const taskSchema = z.discriminatedUnion('kind', [
   base.extend({ kind: z.literal('split-array') }).merge(splitArrayFields).strict(),
   base.extend({ kind: z.literal('regroup') }).merge(regroupFields).strict(),
   base.extend({ kind: z.literal('share') }).merge(shareFields).strict(),
+  // The column method worked by the child (docs/96 §3.2): the sum, and what stands beside it (blocks, discs or nothing), are the model's `sum`, `look` and `mat`.
+  base.extend({ kind: z.literal('work-column') }).strict(),
   base.extend({ kind: z.literal('shade-decimal') }).merge(shadeDecimalFields).strict(),
   base.extend({ kind: z.literal('round-on-line') }).merge(roundOnLineFields).strict(),
   base.extend({ kind: z.literal('align-add') }).merge(alignAddFields).strict(),

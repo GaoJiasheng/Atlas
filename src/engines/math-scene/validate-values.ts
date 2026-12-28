@@ -8,13 +8,15 @@
  * (`factors`, `maxTotal`, `divisor`, `maxQuotient`, `maxValue`, `clock`,
  * `step`, `maxDuration`). Build time only; shared with `scripts/math/check-pool.ts`.
  */
-import { ARRAY_KINDS, BLOCKS_KINDS, FRACTION_FORMS, MISCONCEPTION_DOMAINS, TIME_FORMS, TIME_KINDS, type ArrayLayoutSpec, type BlocksModelSpec, type ClockFaceSpec, type ClockModelSpec, type InputSpec, type MisconceptionCode, type MisconceptionDomain, type Model, type NumberLineSpec, type StepLimits, type Task, type TimelineSpec } from './schema';
+import { ARRAY_KINDS, BLOCKS_KINDS, FRACTION_FORMS, MISCONCEPTION_DOMAINS, TIME_FORMS, TIME_KINDS, type ArrayLayoutSpec, type BlocksModelSpec, type ClockFaceSpec, type ClockModelSpec, type InputSpec, type MisconceptionCode, type MisconceptionDomain, type Model, type NumberLineSpec, type StepLimits, type SumSpec, type Task, type TimelineSpec } from './schema';
 import { inputSpecOf } from './lib/state';
 import { isFractionModel } from './lib/check';
 import { answerValues } from './lib/forms';
 import { ARRAY_MAX_DOT_ROWS, ARRAY_MAX_ROWS, ARRAY_MAX_THINGS, factOf, groupSizes, layoutOf, layoutsOf, thingCount } from './lib/array';
-import { blockCount, canTrade, counts, matOf, regrouped, standard, total } from './lib/blocks';
-import { opResult } from './lib/diagnose/whole-ops';
+import { blockCount, canTrade, counts, matOf, regrouped, standard, total, tradeOf } from './lib/blocks';
+import { opResult, sumWork } from './lib/diagnose/whole-ops';
+import { isPlaceMat, workSum } from './lib/sum-tasks';
+import { afterTrades, isSumSlip, properTrades, slipValue, startCounts, sumPlaces, sumResult, sumSpan, tradesTo, UP } from './lib/sums';
 import { isDecimalTask } from './lib/decimal-tasks';
 import { isMeasureTask } from './lib/measure-kind';
 import { isNetTask } from './lib/net-tasks';
@@ -123,8 +125,48 @@ function lineIssues(m: NumberLineSpec): string[] {
   return out;
 }
 
+/** A sum on the mat and in the column (docs/96 §3.1): every trade can be made, every written place is ready, every slip gives a number of its own. */
+function sumIssues(m: BlocksModelSpec, s: SumSpec): string[] {
+  const out: string[] = [];
+  const said = `${s.a} ${s.op} ${s.b}`;
+  if (m.value !== undefined || m.left || m.rows || m.column || m.copies || m.plates || m.trade) out.push(`${said}: a sum stands alone (no value, left, rows, column, copies, plates or trade)`);
+  if (sumResult(s) > 9999) out.push(`${said} is over 9999`);
+  if (sumResult(s) < 0) return [...out, `${said} goes below 0`];
+  const places = sumPlaces(s);
+  const { counts: after, bad } = afterTrades(startCounts(s), s.trades);
+  if (bad) out.push(`${said}: the trade ${bad} cannot be made there`);
+  if (s.fresh > s.trades.length) out.push(`${said}: fresh ${s.fresh} of ${s.trades.length} trades`);
+  s.done.forEach((p, i) => {
+    if (UP[i] !== p) out.push(`${said}: places are done from the ones up (done ${s.done.join(', ')})`);
+    if (s.op === '+' ? after[p] > 9 : after[p] < standard(s.b)[p]) out.push(`${said}: ${p} is not ready to be written (${after[p]} on the mat)`);
+    else if ((s.op === '+' ? after[p] : after[p] - standard(s.b)[p]) !== standard(sumResult(s))[p]) out.push(`${said}: ${p} would be written ${after[p]}`);
+  });
+  if (s.op === '−' && s.pooled.length) out.push(`${said}: pooled is for a +`);
+  if (s.back && (s.op !== '+' || s.trades.join() !== properTrades(s).join() || s.done.length !== places.length)) out.push(`${said}: back is a finished + (all its trades, every place done)`);
+  if (s.at && !places.includes(s.at)) out.push(`${said} has no ${s.at}`);
+  const wrong = s.slips.map((c) => slipValue(c, s));
+  s.slips.forEach((c, i) => {
+    if (wrong[i] === null) out.push(`${said}: ${c} gives the right answer, or does not apply`);
+  });
+  if (new Set(wrong).size !== wrong.length) out.push(`${said}: two slips give the same number`);
+  if (s.as && String(s.a).length === String(s.b).length) out.push(`${said}: left-aligned needs numbers of different lengths`);
+  if (s.as && m.mat) out.push(`${said}: a column set out wrong has no mat`);
+  return out;
+}
+
 function blocksIssues(m: BlocksModelSpec): string[] {
   const out: string[] = [];
+  if (m.sum) {
+    out.push(...sumIssues(m, m.sum));
+    const span = sumSpan(m.sum).rows.reduce((n, c) => n + blockCount(c), 0);
+    return span > BLOCKS_MAX ? [...out, `${span} blocks on the stage (≤ ${BLOCKS_MAX})`] : out;
+  }
+  if (m.rows) {
+    if (m.value !== undefined || m.left || m.column || m.copies || m.plates) out.push('rows stand alone (no value, left, column, copies or plates)');
+    if (m.off !== undefined && m.off >= m.rows.length) out.push(`off ${m.off} is past the last row`);
+    return out;
+  }
+  if (m.off !== undefined) out.push('off needs rows');
   const mat = matOf(m);
   const per = m.copies && !m.combined && !m.left ? blockCount(standard(m.value ?? 0)) * m.copies : blockCount(mat);
   const plates = m.plates ? blockCount(counts(m.dealt)) * m.plates : 0;
@@ -142,6 +184,8 @@ function blocksIssues(m: BlocksModelSpec): string[] {
     if (m.value !== undefined && c.a !== m.value) out.push(`the column works ${c.a}, the blocks show ${m.value}`);
   }
   if (!m.mat && !m.column) out.push('blocks without the mat need a column working');
+  if (isPlaceMat(m) && (m.copies || m.plates || m.column)) out.push('thousands and discs have no copies, plates or × ÷ column');
+  if (isPlaceMat(m) && m.look !== 'discs' && mat.Th > 2) out.push(`${mat.Th} thousand blocks (at most 2: use look: discs)`);
   return out;
 }
 
@@ -240,7 +284,8 @@ function answerIssues(task: Task, spec: InputSpec): string[] {
   const answers = answerValues(spec);
   const op = spec.op;
   if (op) {
-    if (op.kind === '÷' && op.missing && op.missing !== 'c') out.push('a division asks for its result (missing: a or b is for ×)');
+    if (op.kind === '÷' && op.missing && op.missing !== 'c') out.push('a division asks for its result (missing: a or b is for ×, + and −)');
+    if (op.kind === '−' && op.a < op.b) out.push(`${op.a} − ${op.b} goes below 0`);
     if (op.round && op.kind !== '÷') out.push('round is for a division');
     const want = opResult(op);
     const fits = answers.some((a) => ('n' in want ? (isFracValue(a) && a.d === 1 && a.n === want.n) || ('kind' in a && a.kind === 'rem' && a.r === 0 && a.q === want.n) : 'kind' in a && a.kind === 'rem' && a.q === want.q && a.r === want.r));
@@ -306,11 +351,18 @@ function undiagnosable(task: Task, code: MisconceptionCode): string | null {
     arrange: ['groups-size-swapped'],
     'skip-count': ['skip-count-slip'],
     share: ['not-traded', 'remainder-too-big'],
+    compare: ['first-digit-only'],
+    order: ['first-digit-only'],
   };
   if (modelCodes[task.kind]?.includes(code)) return null;
   if (task.kind === 'set-clock') {
     const read: MisconceptionCode[] = ['hands-swapped', 'next-hour', 'numeral-as-minutes', 'five-count-slip', ...(task.ampm ? (['am-pm', 'noon-midnight'] as const) : [])];
     return read.includes(code) ? null : `"${code}" cannot be diagnosed by setting a clock${task.ampm ? '' : ' (am-pm and noon-midnight need ampm: true)'}`;
+  }
+  const worked = workSum(task) ?? (spec?.op ? sumWork(spec.op) : null);
+  if (worked && isSumSlip(code)) {
+    const n = slipValue(code, worked);
+    return n === null ? `"${code}" does not show in ${worked.a} ${worked.op} ${worked.b}` : null;
   }
   if (!spec) return `"${code}" cannot be diagnosed by a ${task.kind} task`;
   const op = spec.op ?? (task.kind === 'split-array' ? { kind: '×' as const } : task.kind === 'share' || task.kind === 'group' ? { kind: '÷' as const } : null);
@@ -324,8 +376,9 @@ function undiagnosable(task: Task, code: MisconceptionCode): string | null {
     case 'partial-product-missed':
       return need(op?.kind === '×', 'a multiplication (op ×)');
     case 'operation-swapped':
-    case 'skip-count-slip':
       return need(!!op, 'the fact (op)');
+    case 'skip-count-slip':
+      return need(op?.kind === '×' || op?.kind === '÷', 'the fact (op × or ÷)');
     case 'remainder-too-big':
       return need(op?.kind === '÷' && spec.form === 'remainder', 'a division written with a remainder (op ÷, form remainder)');
     case 'remainder-dropped':
@@ -334,6 +387,18 @@ function undiagnosable(task: Task, code: MisconceptionCode): string | null {
       return need(op?.kind === '÷', 'a division (op ÷)');
     case 'remainder-context':
       return need(!!spec.op?.round, 'a division word problem (op ÷ with round)');
+    case 'wrong-place-changed':
+      return need(op?.kind === '+' || op?.kind === '−', 'the step (op + or −)');
+    case 'left-aligned':
+    case 'smaller-from-larger':
+    case 'trade-not-reduced':
+    case 'zeros-to-tens':
+    case 'zero-nine-only':
+      return `"${code}" needs a sum or a difference (op + or −)`;
+    case 'first-digit-only':
+      return `"${code}" is diagnosed by compare, order or a choose option`;
+    case 'zero-placeholder':
+    case 'written-as-said':
     case 'tens-as-ones':
     case 'extra-zero':
       return need(spec.form === 'whole', 'a whole number written');
@@ -377,6 +442,8 @@ function numbersOf(task: Task): { factors: [number, number][]; totals: number[];
       }
     if (m.kind === 'blocks') {
       if (m.value !== undefined) out.values.push(m.value);
+      if (m.rows) out.values.push(...m.rows);
+      if (m.sum) out.values.push(m.sum.a, m.sum.b, sumResult(m.sum));
       if (m.copies && m.value !== undefined) out.factors.push([m.value, m.copies]);
       if (m.plates && m.value !== undefined) out.divisions.push({ a: m.value, b: m.plates });
       if (m.column) {
@@ -437,7 +504,8 @@ function numbersOf(task: Task): { factors: [number, number][]; totals: number[];
       if (spec.op.kind === '×') {
         out.factors.push([spec.op.a, spec.op.b]);
         out.totals.push(spec.op.a * spec.op.b);
-      } else out.divisions.push({ a: spec.op.a, b: spec.op.b });
+      } else if (spec.op.kind !== '÷') out.values.push(sumResult({ op: spec.op.kind, a: spec.op.a, b: spec.op.b }));
+      else out.divisions.push({ a: spec.op.a, b: spec.op.b });
       out.values.push(spec.op.a, spec.op.b);
     }
     for (const a of answerValues(spec)) {
@@ -519,7 +587,23 @@ export function valueTaskIssues(task: Task, limits: StepLimits | undefined): str
   if (task.kind === 'regroup') {
     const start = counts(task.start);
     if (total(start) !== task.value) out.push(`the blocks at the start make ${total(start)}, not ${task.value}`);
-    if (regrouped(start)) out.push('the blocks start with every place under 10: nothing to trade');
+    if (!task.goal && regrouped(start)) out.push('the blocks start with every place under 10: nothing to trade');
+    if (task.goal && typeof task.value === 'number') {
+      const goal = counts(task.goal);
+      if (total(goal) !== task.value) out.push(`the goal makes ${total(goal)}, not ${task.value}`);
+      const path = tradesTo(start, goal);
+      if (!path || path.length === 0) out.push(path ? 'the blocks start as the goal' : 'the goal cannot be reached by trading');
+      else if (path.some((t) => tradeOf(t).take > 1)) out.push('a goal is reached by breaking up (the tray offers no trade up)');
+      if (m.kind === 'blocks' && blockCount(goal) > BLOCKS_MAX) out.push(`${blockCount(goal)} blocks on the stage (≤ ${BLOCKS_MAX})`);
+    }
+  }
+  if (task.kind === 'work-column') {
+    const s = workSum(task);
+    if (!s) out.push('a work-column task needs a blocks model with its sum');
+    else {
+      if (s.trades.length || s.done.length || s.pooled.length || s.at || s.slips.length || s.back || s.as || s.fresh) out.push('the sum of a work-column task is not worked yet (op, a and b only)');
+      if (s.op === '−' && task.feedback.wrong.some((w) => w.when === 'smaller-from-larger') && task.feedback.wrong.some((w) => w.when === 'trade-not-reduced') && slipValue('smaller-from-larger', s) === slipValue('trade-not-reduced', s)) out.push(`${s.a} − ${s.b}: smaller-from-larger and trade-not-reduced give the same number`);
+    }
   }
   if (task.kind === 'share' && m.kind === 'blocks' && (m.plates ?? task.k) !== task.k) out.push(`the model has ${m.plates} plates, the task shares into ${task.k}`);
   out.push(...timeTaskIssues(task));

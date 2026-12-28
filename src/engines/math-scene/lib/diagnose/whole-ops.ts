@@ -1,6 +1,6 @@
 /**
- * Diagnosis in the whole-number domain (docs/19 §2.1, §3.4): multiplication
- * and division. Every rule is a pure test of one wrong answer: a number (or a
+ * Diagnosis in the whole-number domain (docs/19 §2.1, §3.4; docs/96 §3.3):
+ * place value, adding and subtracting, multiplication and division. Every rule is a pure test of one wrong answer: a number (or a
  * quotient and remainder) the child wrote against the fact being worked out
  * (`op`), or the groups, the array, the jumps or the shared blocks the child
  * made against the task. As everywhere in the lesson, only the codes a task
@@ -11,6 +11,7 @@
  */
 import type { InputSpec, MisconceptionCode, Task, TaskOf } from '../../schema';
 import { placeDigits } from '../value';
+import { isSumSlip, slipValue, sumResult, type Sum } from '../sums';
 
 export type WholeOp = NonNullable<InputSpec['op']>;
 /** A written whole number, or a quotient and remainder. */
@@ -28,12 +29,12 @@ export interface WholeContext {
 const valueOf = (w: WholeWritten): number => ('n' in w ? w.n : w.q);
 const same = (x: WholeWritten, y: WholeWritten) => ('n' in x ? 'n' in y && x.n === y.n : 'q' in y && x.q === y.q && x.r === y.r);
 
-/** The number an `op` asks for: the product, the quotient (and remainder), or the missing factor. */
+/** The number an `op` asks for: the sum, the difference, the product, the quotient (and remainder), or the missing number. */
 export function opResult(op: WholeOp): WholeWritten {
-  if (op.kind === '×') {
+  if (op.kind !== '÷') {
     if (op.missing === 'a') return { n: op.a };
     if (op.missing === 'b') return { n: op.b };
-    return { n: op.a * op.b };
+    return { n: op.kind === '×' ? op.a * op.b : sumResult({ op: op.kind, a: op.a, b: op.b }) };
   }
   const q = Math.floor(op.a / op.b);
   const r = op.a % op.b;
@@ -91,6 +92,45 @@ export function zerosDropped(n: number): number {
   return Number(s.replace(/0+(?=[1-9])/g, '').replace(/^$/, '0'));
 }
 
+/** The + or − that finds what an `op` asks for: `? + 268 = 503` is worked as 503 − 268 (`null` for × and ÷). */
+export function sumWork(op: WholeOp): Sum | null {
+  if (op.kind !== '+' && op.kind !== '−') return null;
+  const c = sumResult({ op: op.kind, a: op.a, b: op.b });
+  if (op.kind === '+') return op.missing === 'a' ? { op: '−', a: c, b: op.b } : op.missing === 'b' ? { op: '−', a: c, b: op.a } : { op: '+', a: op.a, b: op.b };
+  return op.missing === 'a' ? { op: '+', a: c, b: op.b } : op.missing === 'b' ? { op: '−', a: op.a, b: c } : { op: '−', a: op.a, b: op.b };
+}
+
+/** The number sentence of a + or − with its box: `47 + 35 = ?`, `? + 268 = 503` (`null` for × and ÷). */
+export function sumSentence(op: WholeOp): string | null {
+  if (op.kind !== '+' && op.kind !== '−') return null;
+  const c = op.missing === 'a' || op.missing === 'b' ? sumResult({ op: op.kind, a: op.a, b: op.b }) : '?';
+  return `${op.missing === 'a' ? '?' : op.a} ${op.kind} ${op.missing === 'b' ? '?' : op.b} = ${c}`;
+}
+
+/** The empty places' zeros left out: 3070 → 370, 307 (any of them, at least one). */
+export function zerosLeftOut(right: number, n: number): boolean {
+  const want = String(right);
+  const got = String(n);
+  if (n === right || got.length >= want.length) return false;
+  let i = 0;
+  for (const ch of want) {
+    if (got[i] === ch) i++;
+    else if (ch !== '0') return false;
+  }
+  return i === got.length;
+}
+
+/** A number written as it is said, part after part: 305 → 300 and 5 → 3005. */
+export function writtenAsSaid(right: number, n: number): boolean {
+  const parts = placeDigits(right).map((d, e) => d * 10 ** e).filter((v) => v > 0).reverse();
+  for (let cuts = 1; cuts < 2 ** (parts.length - 1); cuts++) {
+    const groups: number[] = [parts[0] ?? 0];
+    parts.slice(1).forEach((v, i) => (cuts & (2 ** i) ? groups.push(v) : (groups[groups.length - 1]! += v)));
+    if (Number(groups.join('')) === n) return true;
+  }
+  return false;
+}
+
 /** Does a written number show the misconception? */
 export function wholeShows(code: MisconceptionCode, c: WholeContext, x: WholeWritten): boolean {
   if (same(x, c.answer)) return false;
@@ -99,7 +139,19 @@ export function wholeShows(code: MisconceptionCode, c: WholeContext, x: WholeWri
   const n = 'n' in x ? x.n : null;
   const times = op?.kind === '×' && (op.missing ?? 'c') === 'c';
   const divide = op?.kind === '÷' && (op.missing ?? 'c') === 'c';
+  const sum = op ? sumWork(op) : null;
+  if (sum && isSumSlip(code)) return n !== null && slipValue(code, sum) === n;
   switch (code) {
+    case 'zero-placeholder':
+      return n !== null && zerosLeftOut(right, n);
+    case 'written-as-said':
+      return n !== null && writtenAsSaid(right, n);
+    case 'wrong-place-changed': {
+      // The step added to (or taken from) the place beside its own: 3490 and 10 more → 3590.
+      if (!sum || n === null || (op!.missing ?? 'c') !== 'c') return false;
+      const by = sum.op === '+' ? 1 : -1;
+      return [sum.b * 10, ...(sum.b % 10 === 0 ? [sum.b / 10] : [])].some((step) => n === sum.a + by * step);
+    }
     case 'added-not-multiplied':
       return !!op && times && n === op.a + op.b;
     case 'skip-count-slip': {

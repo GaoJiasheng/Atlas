@@ -17,7 +17,7 @@ import { answerValues, isTimeForm, isValueForm, isWholeForm, readWritten, valueF
 import { arrangedShows, diagnoseWhole, groupShows, groupsRight, landingsShow, opResult, skipTarget, wholeContextOf, type WholeWritten } from './diagnose/whole-ops';
 import { diagnoseTime, timeContextOf } from './diagnose/time';
 import { parseArrayCut } from './array';
-import { regrouped } from './blocks';
+import { counts, regrouped, sameCounts } from './blocks';
 import { fractionShows } from './diagnose/decimals';
 import { toFraction } from './decimal';
 import { checkDecimalInput, checkDecimalModel, decimalAnswered, decimalLine, isDec, isDecimalTask, onChart, readDecimals } from './decimal-tasks';
@@ -27,6 +27,7 @@ import { checkMeasureInput, checkMeasureModel, measureAnswered, measureInputAnsw
 import { checkNetInput, checkNetModel, isNetTask, netAnswered } from './net-tasks';
 import { angleAnswered, checkAngleInput, checkAngleModel, isAngleTask } from './angle-tasks';
 import { checkDataPhase, dataAnswered, isDataTask } from './data-tasks';
+import { columnAnswer, columnRight, diagnoseColumn } from './sum-tasks';
 import { checkCubeModel, checkVolumeInput, cubeAnswered, isVolumeTask } from './cube-tasks';
 import { checkSymModel, symAnswered } from './symmetry-tasks';
 
@@ -290,6 +291,9 @@ export function claimedSymbol(task: TaskOf<'compare'>, state: TaskState): Sym | 
   return aBigger ? '>' : '<';
 }
 
+/** The first digit of a whole number (what a child who does not look at the places compares). */
+const firstDigit = (f: Frac): number => Number(String(f.n)[0]);
+
 function checkCompare(task: TaskOf<'compare'>, state: TaskState): CheckResult {
   const s = claimedSymbol(task, state);
   if (s === null) return NOT_YET;
@@ -301,6 +305,7 @@ function checkCompare(task: TaskOf<'compare'>, state: TaskState): CheckResult {
     'bigger-denominator-bigger': a.n === b.n && a.d !== b.d && s === SYMBOL[sign(a.d, b.d)],
     'compare-numerators-only': a.d !== b.d && s === SYMBOL[sign(a.n, b.n)],
     'gap-thinking': s === '=' && a.d - a.n === b.d - b.n,
+    'first-digit-only': a.d === 1 && b.d === 1 && s === SYMBOL[sign(firstDigit(a), firstDigit(b))],
   };
   return { ok: false, code: declaredCodes(task).find((c) => rules[c]) ?? null };
 }
@@ -321,6 +326,7 @@ function checkOrder(task: TaskOf<'order'>, state: TaskState): CheckResult {
   const rules: Partial<Record<MisconceptionCode, boolean>> = {
     'compare-numerators-only': monotone((f) => toImproper(f).n),
     'bigger-denominator-bigger': monotone((f) => f.d),
+    'first-digit-only': items.every((f) => f.d === 1) && monotone(firstDigit),
   };
   return { ok: false, code: declaredCodes(task).find((c) => rules[c]) ?? null };
 }
@@ -516,7 +522,7 @@ function checkWholeModel(task: Task, state: TaskState): CheckResult {
       return !at || (at.axis === c.axis && at.at === c.at) ? OK : NOT_YET;
     }
     case 'regroup':
-      return regrouped(state.mat) ? OK : NOT_YET;
+      return (task.goal ? sameCounts(state.mat, counts(task.goal)) : regrouped(state.mat)) ? OK : NOT_YET;
     case 'share': {
       const m = state.mat;
       if (m.H === 0 && m.T === 0 && m.O < task.k) return OK;
@@ -613,6 +619,7 @@ export function checkPhase(task: Task, state: TaskState, phase: Phase): CheckRes
   if (decimalModelPhase(task)) return checkDecimalModel(task, state, declaredCodes(task));
   if (task.kind === 'count-squares' || task.kind === 'trace-perimeter' || task.kind === 'draw-rectangle' || task.kind === 'split-figure') return checkGridModel(task, state);
   if (task.kind === 'group' || task.kind === 'arrange' || task.kind === 'skip-count' || task.kind === 'split-array' || task.kind === 'regroup' || task.kind === 'share') return checkWholeModel(task, state);
+  if (task.kind === 'work-column') return columnAnswer(task, state) === null ? NOT_YET : columnRight(task, state) ? OK : { ok: false, code: diagnoseColumn(task, state, declaredCodes(task)) };
   if (task.kind === 'set-clock') return checkSetClock(task, state);
   switch (task.kind) {
     case 'shade':
@@ -714,6 +721,8 @@ export function answered(task: Task, state: TaskState): boolean {
       return state.landings.length > 0;
     case 'regroup':
       return state.trades > 0;
+    case 'work-column':
+      return columnAnswer(task, state) !== null;
     case 'share':
       return state.dealt.H + state.dealt.T + state.dealt.O > 0;
     case 'set-clock':

@@ -1,0 +1,17 @@
+# Place value to thousands, comparing and patterns, adding and subtracting in columns with blocks and discs, checking (MathScene lesson).
+# Spec: docs/96-place-value-column-content-spec.md.
+id: place-value
+title: { en: "Place value and columns", zh: "位值与加减竖式" }
+subtitle: { en: "Why ten of one place make one of the next, and what the small digits in a column stand for", zh: "为什么满 10 就换前一位的 1 个，竖式里的小数字又是什么" }
+subject: math
+levels: [P1, P2, P3]
+tags: [number, singapore]
+moe: ["MOE 2021 P1 Whole Numbers 1, 2", "MOE 2021 P2 Whole Numbers 1, 2", "MOE 2021 P3 Whole Numbers 1, 2"]
+mode: lesson
+engine: math-scene
+stage: svg
+theme: paper
+sensitivity: open
+note: { en: "Interactive lesson · aligned to the MOE 2021 syllabus", zh: "交互课 · 对照 MOE 2021 课纲" }
+status: draft
+shortTitle: { en: "Place value", zh: "位值" }

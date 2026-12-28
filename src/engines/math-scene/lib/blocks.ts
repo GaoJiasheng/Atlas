@@ -1,6 +1,6 @@
 /**
  * Place-value blocks and the column method (docs/19 §3.2, model A2): blocks
- * by place (hundreds, tens, ones), trading 10 of a place for 1 of the next
+ * by place (thousands, hundreds, tens, ones), trading 10 of a place for 1 of the next
  * (and back), sharing a place into equal plates, and the written column
  * method for × and ÷ digit by digit (the long-division layout: the quotient
  * above the dividend under the bracket bar, each step's product and what is
@@ -11,20 +11,30 @@ import type { BlocksModelSpec, ColumnSpec, PlaceCounts, PlaceKey, Trade } from '
 import { placeDigits } from './value';
 
 export interface Counts {
+  Th: number;
   H: number;
   T: number;
   O: number;
 }
 
-export const ZERO: Counts = { H: 0, T: 0, O: 0 };
+export const ZERO: Counts = { Th: 0, H: 0, T: 0, O: 0 };
 
-export const counts = (c: PlaceCounts | undefined): Counts => ({ H: c?.H ?? 0, T: c?.T ?? 0, O: c?.O ?? 0 });
-export const total = (c: Counts): number => c.H * 100 + c.T * 10 + c.O;
-export const blockCount = (c: Counts): number => c.H + c.T + c.O;
+export const counts = (c: Partial<PlaceCounts> | undefined): Counts => ({ Th: c?.Th ?? 0, H: c?.H ?? 0, T: c?.T ?? 0, O: c?.O ?? 0 });
+export const total = (c: Counts): number => c.Th * 1000 + c.H * 100 + c.T * 10 + c.O;
+export const blockCount = (c: Counts): number => c.Th + c.H + c.T + c.O;
 
-/** The standard form of a number: 352 → 3 hundreds, 5 tens, 2 ones. */
+/** The same blocks in every place. */
+export const sameCounts = (x: Counts, y: Counts): boolean => x.Th === y.Th && x.H === y.H && x.T === y.T && x.O === y.O;
+/** Counts ones first, the empty places above the highest used one left out (what `placeValueWords` reads). */
+export function countList(c: Counts): number[] {
+  const list = [c.O, c.T, c.H, c.Th];
+  while (list.length > 1 && list.at(-1) === 0) list.pop();
+  return list;
+}
+
+/** The standard form of a number up to 9999: 352 → 3 hundreds, 5 tens, 2 ones. */
 export function standard(n: number): Counts {
-  return { H: Math.floor(n / 100), T: Math.floor((n % 100) / 10), O: n % 10 };
+  return { Th: Math.floor(n / 1000), H: Math.floor((n % 1000) / 100), T: Math.floor((n % 100) / 10), O: n % 10 };
 }
 
 /** The places a trade takes from and gives to, and how many go for how many. */
@@ -34,6 +44,10 @@ export function tradeOf(trade: Trade): { from: PlaceKey; to: PlaceKey; take: num
       return { from: 'O', to: 'T', take: 10, give: 1 };
     case 'T>H':
       return { from: 'T', to: 'H', take: 10, give: 1 };
+    case 'H>Th':
+      return { from: 'H', to: 'Th', take: 10, give: 1 };
+    case 'Th>H':
+      return { from: 'Th', to: 'H', take: 1, give: 10 };
     case 'T>O':
       return { from: 'T', to: 'O', take: 1, give: 10 };
     case 'H>T':
@@ -51,7 +65,7 @@ export function applyTrade(c: Counts, trade: Trade): Counts {
 }
 
 /** Every place under 10 (the number can be read off the mat). */
-export const regrouped = (c: Counts): boolean => c.H < 10 && c.T < 10 && c.O < 10;
+export const regrouped = (c: Counts): boolean => c.Th < 10 && c.H < 10 && c.T < 10 && c.O < 10;
 
 /** Share one place into `k` plates as far as it goes: each plate gets ⌊count / k⌋, the rest stays on the mat. */
 export function sharePlace(mat: Counts, dealt: Counts, place: PlaceKey, k: number): { mat: Counts; dealt: Counts } {
@@ -65,12 +79,12 @@ export function matOf(m: BlocksModelSpec): Counts {
   if (m.left) return counts(m.left);
   // A column working alone (no blocks drawn): the number it works.
   const v = standard(m.value ?? m.column?.a ?? 0);
-  if (m.combined && m.copies) return { H: v.H * m.copies, T: v.T * m.copies, O: v.O * m.copies };
+  if (m.combined && m.copies) return { Th: v.Th * m.copies, H: v.H * m.copies, T: v.T * m.copies, O: v.O * m.copies };
   return v;
 }
 
-/** The highest place a number uses (`H`, `T`, `O`). */
-export const topPlace = (n: number): PlaceKey => (n >= 100 ? 'H' : n >= 10 ? 'T' : 'O');
+/** The highest place a number uses (`Th`, `H`, `T`, `O`). */
+export const topPlace = (n: number): PlaceKey => (n >= 1000 ? 'Th' : n >= 100 ? 'H' : n >= 10 ? 'T' : 'O');
 
 /* ------------------------------------------------------------------ */
 /* The column method                                                   */

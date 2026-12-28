@@ -181,7 +181,7 @@ function firstScreenModules(engine: string, data: any, html = '', deepLinks = tr
   } else if (engine === 'math-scene') {
     const step = data.lesson?.steps[0], first = step?.beats[0];
     // `grid` is in the stage itself; every other drawing is fetched on its own.
-    const moduleOf = (kind: string, model?: any) => ({ bar: 'BarModel', circle: 'CircleModel', numberline: model?.scale === 'whole' ? 'WholeLine' : model?.scale === 'decimal' ? 'DecimalLine' : 'NumberLine', wall: 'Rows', barmodel: 'BarModelDiagram', array: 'ArrayModel', blocks: 'BlocksModel', 'decimal-grid': 'DecimalGrid', 'place-value': 'PlaceValueChart', money: 'MoneyModel', instrument: 'Instrument', clock: 'ClockModel', timeline: 'Timeline', net: 'NetModel', chart: 'ChartModel', angle: 'AngleModel', cubes: 'CubesModel', grid: 'GridModel' } as Record<string, string>)[kind];
+    const moduleOf = (kind: string, model?: any) => ({ bar: 'BarModel', circle: 'CircleModel', numberline: model?.scale === 'whole' ? 'WholeLine' : model?.scale === 'decimal' ? 'DecimalLine' : 'NumberLine', wall: 'Rows', barmodel: 'BarModelDiagram', array: 'ArrayModel', blocks: model?.look || model?.sum || model?.rows ? 'PlaceMat' : 'BlocksModel', 'decimal-grid': 'DecimalGrid', 'place-value': 'PlaceValueChart', money: 'MoneyModel', instrument: 'Instrument', clock: 'ClockModel', timeline: 'Timeline', net: 'NetModel', chart: 'ChartModel', angle: 'AngleModel', cubes: 'CubesModel', grid: 'GridModel' } as Record<string, string>)[kind];
     // A second model under the first is on the same first frame.
     for (const model of first ? [first.model, first.under].filter(Boolean) : [undefined]) {
       const kind = model?.kind ?? step?.views?.[0] ?? 'bar', name = moduleOf(kind, model);

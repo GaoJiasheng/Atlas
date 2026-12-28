@@ -1,0 +1,45 @@
+---
+id: carrying-again
+order: 5
+title: { en: "Carrying more than once", zh: "连续进位" }
+state:
+  summary: { en: "After one trade, the next place may reach 10 as well. The rule stays the same up to thousands.", zh: "换过一次以后，前一位也可能满 10。到千位都是同一条规则。" }
+---
+
+<Lang en>
+
+In the last chapter one trade was enough. With bigger numbers you may need two or three.
+
+<Beat n={1}>Take 276 + 158</Beat>. The ones make 14. Write 4, and trade 10 ones for 1 ten. So far nothing is new.
+
+<Beat n={2}>Now count the tens</Beat>. There are 7, there are 5, and there is the 1 you just made. That is 13 tens. This place has reached 10 too, so do the same again: trade 10 tens for 1 hundred, and write the 3 that stay. Did you notice that 7 and 5 alone already make 12? The new ten turns that into 13. That is why you always count the small 1 before you write.
+
+<Beat n={3}>Finish with the hundreds</Beat>. 2, 1 and the new 1 make 4. So 276 + 158 = 434.
+
+Does it still work with four digits? <Beat n={4}>Here is 2768 + 1475 in discs</Beat>. The ones make 13, the tens make 14 and the hundreds make 12. Three places reach 10, so there are three trades, and each one sends a single disc to the left. The answer is 4243. The numbers are longer, but you only ever look at one place at a time.
+
+There is one more thing to watch. <Beat n={5}>Compare the two columns for 345 + 27</Beat>. The numbers have different lengths. In the dashed one, 27 was written from the left, under the 3 and the 4. Then its 2 stands for 2 hundreds, and 27 has turned into 270. Always line up from the ones place. The 7 is 7 ones, so it goes under the 5.
+
+When you are ready, <Task id="carrying-again">try one question</Task>, and count your trades.
+
+</Lang>
+
+<Lang zh>
+
+上一章的题，换一次就够了。数大一些，可能要换两次、三次。
+
+<Beat n={1}>看 276 + 158</Beat>。个位是 14 个一：写 4，拿 10 个一换 1 个十。到这里和上一章一样。
+
+<Beat n={2}>再数十位</Beat>。有 7 个，有 5 个，还有刚换来的 1 个，一共 13 个十。这一位也满 10 了，那就再来一次：拿 10 个十换 1 个百，留下的 3 写在十位。换来的 1 要先算进去，再写数字，这一点很要紧。有时候前两个数字合起来是 9，加上小 1 才满 10。
+
+<Beat n={3}>最后加百位</Beat>。2、1，加上新换来的 1，是 4。所以 276 + 158 = 434。
+
+四位数还行得通吗？<Beat n={4}>这是用圆片摆的 2768 + 1475</Beat>。个位有 13 个，十位有 14 个，百位有 12 个。三个位都满 10，就换三次，每次送 1 个圆片到左边一位。答案是 4243。数变长了，可是你每次只看一个位，并没有变难。
+
+还有一个地方要留心。<Beat n={5}>比一比 345 + 27 的两个竖式</Beat>。两个数的位数不一样。虚线框里，27 是从左边写起的，写在 3 和 4 的下面。这样它的 2 就成了 2 个百，27 变成了 270。对齐要从个位开始：7 是 7 个一，写在 5 的下面。
+
+写竖式之前，可以先说一句“个位对个位”，再动笔。
+
+准备好了，就<Task id="carrying-again">做一道小题</Task>，数一数你换了几次。
+
+</Lang>

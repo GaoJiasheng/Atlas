@@ -43,7 +43,7 @@ import { formatFrac } from './lib/fraction';
 import { clockText } from './lib/value';
 import { Defs } from './stage/svg';
 import { StageContent } from './stage/Stage';
-import { SPECIMEN_ANGLE, SPECIMEN_CUBES, SPECIMEN_ARRAY, SPECIMEN_CHART, SPECIMEN_CLOCK, SPECIMEN_DECIMAL, SPECIMEN_DIAL, SPECIMEN_GRID, SPECIMEN_NET, SPECIMEN_SYMMETRY, SPECIMEN_TOWERS } from './stage/specimens';
+import { SPECIMEN_ANGLE, SPECIMEN_CUBES, SPECIMEN_ARRAY, SPECIMEN_BLOCKS, SPECIMEN_CHART, SPECIMEN_CLOCK, SPECIMEN_DECIMAL, SPECIMEN_DIAL, SPECIMEN_GRID, SPECIMEN_NET, SPECIMEN_SYMMETRY, SPECIMEN_TOWERS } from './stage/specimens';
 import { isSymmetryModel } from './lib/symmetry-tasks';
 import { symmetryPlateRows } from './hud/cards/SymmetryCard';
 import type { NetShown } from './stage/NetModel';
@@ -51,6 +51,7 @@ import { NetTools, Tray, PracticeSummary } from './lazy-ui';
 import { foldOf, lessonSolids, netItems } from './lib/net-view';
 import { solidName } from './lib/net-description';
 import { isDecimalModel } from './lib/decimal-tasks';
+import { isPlaceMat } from './lib/sum-tasks';
 import { beatCounts, beatFraction, beatPair, beatShape, beatTime } from './stage/beat-info';
 import { PHONE_GAP, spanAt, useStageLayout, type LayoutMode, type Rect } from './stage/layout';
 import { fitTransform, paintedBox } from './stage/fit';
@@ -192,7 +193,10 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
   const volumeLesson = useMemo(() => lesson.steps.some((x) => x.beats.some((b) => b.model.kind === 'cubes')), [lesson]);
   const fractionLesson = useMemo(() => !decimalLesson && !chartLesson && lesson.steps.some((x) => x.beats.some((b) => isFractionModel(b.model))), [lesson, decimalLesson]);
   const firstKind = lesson.steps[0]?.beats[0]?.model.kind ?? 'bar';
-  const specimenModel: Model | null = fractionLesson ? null : volumeLesson ? SPECIMEN_CUBES : angleLesson ? SPECIMEN_ANGLE : chartLesson ? (averageLesson ? SPECIMEN_TOWERS : SPECIMEN_CHART) : symmetryLesson ? SPECIMEN_SYMMETRY : netLesson ? SPECIMEN_NET : measureLesson ? SPECIMEN_DIAL : decimalLesson ? SPECIMEN_DECIMAL : firstKind === 'grid' ? SPECIMEN_GRID : firstKind === 'array' || firstKind === 'blocks' || firstKind === 'numberline' ? SPECIMEN_ARRAY : firstKind === 'clock' || firstKind === 'timeline' ? SPECIMEN_CLOCK : null;
+  // A lesson that opens on the place-value mat (docs/96): its background shows 234 in blocks.
+  const first = lesson.steps[0]?.beats[0]?.model;
+  const columnLesson = first?.kind === 'blocks' && isPlaceMat(first);
+  const specimenModel: Model | null = fractionLesson ? null : volumeLesson ? SPECIMEN_CUBES : angleLesson ? SPECIMEN_ANGLE : chartLesson ? (averageLesson ? SPECIMEN_TOWERS : SPECIMEN_CHART) : symmetryLesson ? SPECIMEN_SYMMETRY : netLesson ? SPECIMEN_NET : measureLesson ? SPECIMEN_DIAL : decimalLesson ? SPECIMEN_DECIMAL : firstKind === 'grid' ? SPECIMEN_GRID : columnLesson ? SPECIMEN_BLOCKS : firstKind === 'array' || firstKind === 'blocks' || firstKind === 'numberline' ? SPECIMEN_ARRAY : firstKind === 'clock' || firstKind === 'timeline' ? SPECIMEN_CLOCK : null;
   const lessonCard: CardKind = fractionLesson ? 'fraction' : chartLesson ? (averageLesson ? 'average' : 'chart') : cardKindOf(specimenModel, null, 'fraction');
   const assists = fractionLesson;
   const explain = slot.kind === 'explain' ? slot.beat : null;
@@ -507,7 +511,7 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
       ? [UP(t('en', 'math.check.title')), ...(value ? [`${UP(t('en', 'math.status.value'))} ${formatFrac(value)}`] : []), ...(run.done ? [UP(t('en', 'math.status.done'))] : [])]
       : explain
         ? [`${UP(t('en', 'math.beat.label'))} ${cur.beat + 1}/${count - 1}`, ...(value ? [`${UP(t('en', 'math.status.value'))} ${formatFrac(value)}`] : [])]
-        : [`${UP(t('en', 'math.status.specimen'))} ${fractionLesson ? '3/4' : volumeLesson ? '12 CUBES' : angleLesson ? 'ANGLE · 50°' : chartLesson ? (averageLesson ? '3 TOWERS · AVERAGE 4' : 'BAR GRAPH · 1 GRIDLINE = 1') : symmetryLesson ? `HOUSE · FOLD ${Math.round((SPECIMEN_SYMMETRY.fold?.t ?? 0) * 100)} %` : netLesson ? 'CUBE NET · FOLD 50 %' : measureLesson ? '0 G' : decimalLesson ? '0.35' : gridLesson && firstKind === 'grid' ? '4 × 3' : specimenModel?.kind === 'clock' ? clockText(specimenModel.time, 'face', lesson.notation) : '3 × 4'}`];
+        : [`${UP(t('en', 'math.status.specimen'))} ${fractionLesson ? '3/4' : volumeLesson ? '12 CUBES' : angleLesson ? 'ANGLE · 50°' : chartLesson ? (averageLesson ? '3 TOWERS · AVERAGE 4' : 'BAR GRAPH · 1 GRIDLINE = 1') : symmetryLesson ? `HOUSE · FOLD ${Math.round((SPECIMEN_SYMMETRY.fold?.t ?? 0) * 100)} %` : netLesson ? 'CUBE NET · FOLD 50 %' : measureLesson ? '0 G' : decimalLesson ? '0.35' : gridLesson && firstKind === 'grid' ? '4 × 3' : specimenModel?.kind === 'clock' ? clockText(specimenModel.time, 'face', lesson.notation) : columnLesson ? '234' : '3 × 4'}`];
   const [cardExpanded, setCardExpanded] = useState(false);
   const specRows = useMemo<SpecRow[]>(
     () => [

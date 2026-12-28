@@ -9,6 +9,7 @@ export const BarModelDiagram = lazy(() => import('./BarModelDiagram').then((m) =
 export const CutBar = lazy(() => import('./CutBar').then((m) => ({ default: m.CutBar })));
 export const ArrayModel = lazy(() => import('./ArrayModel').then((m) => ({ default: m.ArrayModel })));
 export const BlocksModel = lazy(() => import('./BlocksModel').then((m) => ({ default: m.BlocksModel })));
+export const PlaceMat = lazy(() => import('./PlaceMat').then((m) => ({ default: m.PlaceMat })));
 export const WholeLine = lazy(() => import('./WholeLine').then((m) => ({ default: m.WholeLine })));
 export const DecimalTask = lazy(() => import('./DecimalTask').then((m) => ({ default: m.DecimalTask })));
 export const DecimalGrid = lazy(() => import('./DecimalGrid').then((m) => ({ default: m.DecimalGrid })));

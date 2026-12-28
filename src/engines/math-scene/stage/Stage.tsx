@@ -7,8 +7,8 @@
  * the background chapter shows one specimen fraction ({3/4}) in every view.
  */
 import { Suspense, useLayoutEffect } from 'react';
-import { SPECIMEN_CHART, SPECIMEN_TOWERS, SPECIMEN_GRID, SPECIMEN_ARRAY, SPECIMEN_CLOCK, SPECIMEN_DIAL, SPECIMEN_NET, SPECIMEN_DECIMAL, SPECIMEN_ANGLE, SPECIMEN_CUBES } from './specimens';
-import { BarModel, CircleModel, NumberLine, Rows, BarModelDiagram, CutBar, ArrayModel, BlocksModel, WholeLine, DecimalTask, DecimalGrid, ClockModel, Timeline, InstrumentModel, NetModel, ChartModel, AngleModel, CubesModel } from './lazy-models';
+import { SPECIMEN_CHART, SPECIMEN_TOWERS, SPECIMEN_GRID, SPECIMEN_ARRAY, SPECIMEN_BLOCKS, SPECIMEN_CLOCK, SPECIMEN_DIAL, SPECIMEN_NET, SPECIMEN_DECIMAL, SPECIMEN_ANGLE, SPECIMEN_CUBES } from './specimens';
+import { BarModel, CircleModel, NumberLine, Rows, BarModelDiagram, CutBar, ArrayModel, BlocksModel, PlaceMat, WholeLine, DecimalTask, DecimalGrid, ClockModel, Timeline, InstrumentModel, NetModel, ChartModel, AngleModel, CubesModel } from './lazy-models';
 import type { ReactNode } from 'react';
 import type { Locale } from '../../core/types';
 import { t, tx } from '../../../i18n';
@@ -31,8 +31,10 @@ import { GridModel, describeFigure } from './GridModel';
 import { figureOf } from '../lib/grid';
 import { arrayAspect, describeArray } from './array-layout';
 import { plainText } from '../../../lib/rich-text';
-import { decimalWords, wholeWords } from '../lib/words';
-import { matOf, total as blockTotal } from '../lib/blocks';
+import { decimalWords, placeValueWords, wholeWords } from '../lib/words';
+import { countList, matOf, total as blockTotal } from '../lib/blocks';
+import { isPlaceMat } from '../lib/sum-tasks';
+import { solvedSum } from '../lib/sums';
 import { isDec, isDecimalModel, isDecimalTask } from '../lib/decimal-tasks';
 import { formatDecimal } from '../lib/decimal';
 import { decimalViewModel } from '../lib/decimal-views';
@@ -89,6 +91,13 @@ export interface StageContentProps {
 
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 
+/** A blocks card read aloud: its words when it has them, blocks not in standard form place by place, else the number. */
+function blocksAlt(o: Extract<Task, { kind: 'choose' }>['options'][number], locale: Locale): string {
+  if (o.text) return plainText(tx(o.text, locale), locale);
+  if (o.model?.kind !== 'blocks') return '';
+  return o.model.left ? placeValueWords(countList(matOf(o.model)), locale) : wholeWords(blockTotal(matOf(o.model)), locale);
+}
+
 /** The parts a "Show me" ghost outlines on a bar or circle. */
 function ghostOf(task: Task): { parts: number; marked: number[] } {
   const s = solvedState(task);
@@ -138,6 +147,7 @@ function Specimen(p: StageContentProps & { view: ModelView }) {
   if (p.view === 'clock' || p.view === 'timeline') return <ClockModel defs={defs} box={box} model={SPECIMEN_CLOCK} locale={locale} label={t(locale, 'math.specimen.clock')} />;
   if (p.view === 'grid') return <GridModel defs={defs} box={box} model={p.specimenGrid ?? SPECIMEN_GRID} locale={locale} label={t(locale, p.specimenGrid ? 'math.sym.specimen' : 'math.specimen.grid')} />;
   if (p.view === 'decimal-grid') return <DecimalGrid defs={defs} box={box} model={SPECIMEN_DECIMAL} locale={locale} label={t(locale, 'math.specimen.decimal')} />;
+  if (p.view === 'blocks') return <PlaceMat box={box} model={SPECIMEN_BLOCKS} locale={locale} label={t(locale, 'math.specimen.blocks')} />;
   if (p.view === 'array') return <ArrayModel defs={defs} box={box} model={SPECIMEN_ARRAY} locale={locale} label={t(locale, 'math.specimen.array')} />;
   const label = t(locale, 'math.specimen', { name: fractionWords({ n: 3, d: 4 }, locale) });
   const cx = box.x + box.w / 2;
@@ -226,6 +236,11 @@ function TaskModel(p: StageContentProps & { task: Task; state: TaskState; view: 
     const live = task.kind === 'choose' || task.kind === 'input' ? null : task;
     const ghostState = ghost && live ? solvedState(task) : null;
     if (m.kind === 'array') return <ArrayModel defs={defs} box={area} model={m} locale={locale} label={label} task={live} state={live ? state : null} editable={editable} act={act} ghost={ghostState} />;
+    if (m.kind === 'blocks' && isPlaceMat(m, task)) {
+      // A sum printed beside a question is worked to the end once it is answered.
+      const shown = run?.done && m.sum && task.kind === 'input' ? { ...m, sum: solvedSum(m.sum) } : m;
+      return <PlaceMat box={area} model={shown} locale={locale} label={label} task={live} state={ghostState ?? (live ? state : null)} editable={editable} act={act} done={!!run?.done} />;
+    }
     if (m.kind === 'blocks') return <BlocksModel box={area} model={m} locale={locale} label={label} task={live} state={live ? state : null} editable={editable} act={act} ghost={ghostState} />;
     const w = clamp(area.w - 80, 240, 960);
     return (
@@ -283,7 +298,7 @@ function TaskModel(p: StageContentProps & { task: Task; state: TaskState; view: 
               : o.model?.kind === 'array'
                 ? describeArray(o.model, locale)
                 : o.model?.kind === 'blocks'
-                  ? wholeWords(blockTotal(matOf(o.model)), locale)
+                  ? blocksAlt(o, locale)
                   : o.model?.kind === 'angle'
                     ? (o.text ? plainText(tx(o.text, locale), locale) : describeAngle(o.model, locale))
                   : o.model?.kind === 'cubes'
@@ -683,6 +698,7 @@ export function MiniModel({ defs, model, box, locale }: { defs: string; model: T
   if (model.kind === 'angle') return <AngleModel model={model} box={box} defs={defs} locale={locale} label={label} mini />;
   if (model.kind === 'chart') return <ChartModel model={model} box={box} locale={locale} label={label} mini />;
   if (model.kind === 'array') return <ArrayModel defs={defs} box={box} model={model} locale={locale} label={label} mini />;
+  if (model.kind === 'blocks' && isPlaceMat(model)) return <PlaceMat box={box} model={model} locale={locale} label={label} mini />;
   if (model.kind === 'blocks') return <BlocksModel box={box} model={model} locale={locale} label={label} mini />;
   if (model.kind === 'clock') return <ClockModel defs={defs} box={box} model={model} locale={locale} label={label} mini />;
   if (model.kind === 'timeline') return <Timeline defs={defs} box={box} model={model} locale={locale} label={label} />;

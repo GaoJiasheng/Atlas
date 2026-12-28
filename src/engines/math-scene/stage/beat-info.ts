@@ -1,5 +1,7 @@
 /** Pure beat metadata shared by the HUD and the optional stage renderers. */
 import { cubeItems } from '../lib/volume-kind';
+import { isPlaceMat } from '../lib/sum-tasks';
+import { matOf, total } from '../lib/blocks';
 import type { Beat } from '../schema';
 import type { Frac } from '../lib/fraction';
 import { formatDecimal } from '../lib/decimal';
@@ -34,6 +36,8 @@ export function beatShape(beat: Beat): string {
       // The same things keep the drawing (grouped, dealt, arranged: each one moves); a quarter turn remounts it, turning in.
       return `array|${m.object}|${thingsOf(m)}|${m.pair ? 'pair' : ''}${beat.move === 'rotate' ? `|turn${m.rows}x${m.cols}` : ''}${beat.under ? `|${beatShape({ ...beat, model: beat.under, under: undefined })}` : ''}`;
     case 'blocks':
+      // A sum keeps its drawing while it is worked, a number while it is traded: every block moves. Another sum or number remounts.
+      if (isPlaceMat(m)) return `mat|${m.look ?? ''}|${m.mat}|${m.sum ? `${m.sum.a}${m.sum.op}${m.sum.b}` : (m.rows?.join(',') ?? total(matOf(m)))}`;
       // The rows of a × pushed together, a trade or a share change in place (each block keeps its key); another number remounts.
       return `blocks|${m.value ?? ''}|${m.mat}|${m.plates ?? 0}|${m.column ? `${m.column.op}${m.column.a}.${m.column.b}` : ''}`;
     case 'decimal-grid':

@@ -22,29 +22,29 @@ const blocks = (fields: Record<string, unknown>) => modelSchema.parse({ kind: 'b
 
 describe('blocks', () => {
   it('make their number; standard form; the mat a beat shows', () => {
-    expect(standard(352)).toEqual({ H: 3, T: 5, O: 2 });
-    expect(total({ H: 1, T: 14, O: 18 })).toBe(258);
-    expect(matOf(blocks({ value: 26, copies: 3, combined: true }))).toEqual({ H: 0, T: 6, O: 18 });
-    expect(matOf(blocks({ value: 26, left: { T: 7, O: 8 } }))).toEqual({ H: 0, T: 7, O: 8 });
-    expect(matOf(blocks({ mat: false, column: { op: '×', a: 135, b: 4 } }))).toEqual({ H: 1, T: 3, O: 5 });
+    expect(standard(352)).toEqual({ Th: 0, H: 3, T: 5, O: 2 });
+    expect(total({ Th: 0, H: 1, T: 14, O: 18 })).toBe(258);
+    expect(matOf(blocks({ value: 26, copies: 3, combined: true }))).toEqual({ Th: 0, H: 0, T: 6, O: 18 });
+    expect(matOf(blocks({ value: 26, left: { T: 7, O: 8 } }))).toEqual({ Th: 0, H: 0, T: 7, O: 8 });
+    expect(matOf(blocks({ mat: false, column: { op: '×', a: 135, b: 4 } }))).toEqual({ Th: 0, H: 1, T: 3, O: 5 });
   });
 
   it('trade 10 for 1 and 1 for 10, keeping the value', () => {
-    const c = { H: 0, T: 14, O: 18 };
+    const c = { Th: 0, H: 0, T: 14, O: 18 };
     for (const t of ['O>T', 'T>H'] as const) {
       expect(canTrade(c, t)).toBe(true);
       expect(total(applyTrade(c, t))).toBe(total(c));
     }
-    expect(applyTrade(c, 'O>T')).toEqual({ H: 0, T: 15, O: 8 });
-    expect(applyTrade({ H: 1, T: 0, O: 2 }, 'H>T')).toEqual({ H: 0, T: 10, O: 2 });
-    expect(canTrade({ H: 0, T: 0, O: 9 }, 'O>T')).toBe(false);
-    expect(regrouped({ H: 1, T: 4, O: 0 })).toBe(true);
-    expect(regrouped({ H: 0, T: 14, O: 0 })).toBe(false);
+    expect(applyTrade(c, 'O>T')).toEqual({ Th: 0, H: 0, T: 15, O: 8 });
+    expect(applyTrade({ Th: 0, H: 1, T: 0, O: 2 }, 'H>T')).toEqual({ Th: 0, H: 0, T: 10, O: 2 });
+    expect(canTrade({ Th: 0, H: 0, T: 0, O: 9 }, 'O>T')).toBe(false);
+    expect(regrouped({ Th: 0, H: 1, T: 4, O: 0 })).toBe(true);
+    expect(regrouped({ Th: 0, H: 0, T: 14, O: 0 })).toBe(false);
   });
 
   it('share one place as far as it goes', () => {
-    expect(sharePlace(standard(72), ZERO, 'T', 3)).toEqual({ mat: { H: 0, T: 1, O: 2 }, dealt: { H: 0, T: 2, O: 0 } });
-    const same = { mat: { H: 0, T: 1, O: 2 }, dealt: ZERO };
+    expect(sharePlace(standard(72), ZERO, 'T', 3)).toEqual({ mat: { Th: 0, H: 0, T: 1, O: 2 }, dealt: { Th: 0, H: 0, T: 2, O: 0 } });
+    const same = { mat: { Th: 0, H: 0, T: 1, O: 2 }, dealt: ZERO };
     expect(sharePlace(same.mat, same.dealt, 'T', 3)).toEqual(same);
   });
 
@@ -98,9 +98,9 @@ describe('regroup', () => {
     ['extra-zero', '=1400'],
   ]);
   it('trades until every place is under 10, then writes the number', () => {
-    expect(initialState(t).mat).toEqual({ H: 0, T: 14, O: 0 });
+    expect(initialState(t).mat).toEqual({ Th: 0, H: 0, T: 14, O: 0 });
     expect(solve(t).filter((a) => a.do === 'trade')).toHaveLength(1);
-    expect(solvedState(t).mat).toEqual({ H: 1, T: 4, O: 0 });
+    expect(solvedState(t).mat).toEqual({ Th: 0, H: 1, T: 4, O: 0 });
     expect(check(t, sampleState(t, 'T>H')!).ok).toBe(true);
     expect(check(t, initialState(t)).ok).toBe(false);
     expect(proveTask(t)).toEqual([]);
@@ -115,8 +115,8 @@ describe('share', () => {
   ]);
   it('shares from the top place, trading what is left down, each plate the same', () => {
     const s = apply(t, solve(t).filter((a) => a.do !== 'check' && a.do !== 'input'));
-    expect(s.dealt).toEqual({ H: 1, T: 0, O: 3 });
-    expect(s.mat).toEqual({ H: 0, T: 0, O: 0 });
+    expect(s.dealt).toEqual({ Th: 0, H: 1, T: 0, O: 3 });
+    expect(s.mat).toEqual({ Th: 0, H: 0, T: 0, O: 0 });
     expect(reduce(t, initialState(t), { do: 'share', place: 'T' }).dealt).toEqual(ZERO);
     expect(proveTask(t)).toEqual([]);
     expect(sampleState(t, 'O>T')).toBeNull();
@@ -125,13 +125,13 @@ describe('share', () => {
   it('trades down what is left of a place in one go (regrouping still trades 10 for 1)', () => {
     const s85 = task({ kind: 'share', model: { kind: 'blocks', value: 85, plates: 5 }, value: 85, k: 5, then: { answer: 17, form: 'whole' } });
     let s = reduce(s85, initialState(s85), { do: 'share', place: 'T' });
-    expect(s.mat).toEqual({ H: 0, T: 3, O: 5 });
+    expect(s.mat).toEqual({ Th: 0, H: 0, T: 3, O: 5 });
     s = reduce(s85, s, { do: 'trade', trade: 'T>O' });
-    expect(s.mat).toEqual({ H: 0, T: 0, O: 35 });
+    expect(s.mat).toEqual({ Th: 0, H: 0, T: 0, O: 35 });
     expect(s.trades).toBe(3);
     expect(reduce(s85, s, { do: 'trade', trade: 'T>O' })).toBe(s);
-    const up = task({ kind: 'regroup', model: { kind: 'blocks', value: 140, left: { T: 14, O: 0 } }, value: 140, start: { H: 0, T: 14, O: 0 } });
-    expect(reduce(up, initialState(up), { do: 'trade', trade: 'T>H' }).mat).toEqual({ H: 1, T: 4, O: 0 });
+    const up = task({ kind: 'regroup', model: { kind: 'blocks', value: 140, left: { T: 14, O: 0 } }, value: 140, start: { Th: 0, H: 0, T: 14, O: 0 } });
+    expect(reduce(up, initialState(up), { do: 'trade', trade: 'T>H' }).mat).toEqual({ Th: 0, H: 1, T: 4, O: 0 });
   });
 
   it('checks the quotient (and remainder) against the share', () => {

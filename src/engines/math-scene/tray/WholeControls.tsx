@@ -116,7 +116,7 @@ export function WholeModelControls({ task, state, ctl, locale, locked }: { task:
     );
   }
   if (task.kind === 'share') {
-    const places: PlaceKey[] = ['H', 'T', 'O'];
+    const places = ['H', 'T', 'O'] as const;
     const down: { trade: Trade; from: PlaceKey }[] = [
       { trade: 'H>T', from: 'H' },
       { trade: 'T>O', from: 'T' },

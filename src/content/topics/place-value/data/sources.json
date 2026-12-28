@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "text": {
+        "en": "Ministry of Education Singapore, Curriculum Planning and Development Division. Mathematics Syllabus Primary One to Six (implementation starting with the 2021 Primary One cohort; updated October 2025). Whole Numbers: Primary One p. 31, Primary Two p. 33, Primary Three p. 35.",
+        "zh": "新加坡教育部课程规划与发展司：《小学一至六年级数学课程纲要》（2021 年版，2025 年 10 月更新）。整数：小一第 31 页，小二第 33 页，小三第 35 页。"
+      },
+      "url": "https://www.moe.gov.sg/api/media/92bff26d-b2b4-4535-b868-b8415c744b91/2021-Primary-Mathematics-Syllabus-P1-to-P6-Updated-October-2025.pdf",
+      "note": {
+        "en": "The only source for what each step covers; the syllabus lines in the lesson are quoted from it. Pages as printed on the PDF; wording checked against the PDF on 2026-12-28. The syllabus names the algorithms for addition and subtraction; it does not name subtracting across zeros or checking by the inverse operation as lines of their own. It writes renaming where this lesson writes regroup.",
+        "zh": "每一步学什么，只以这份课纲为准；课里的课纲条目照原文引用。页码是 PDF 上印的页码；措辞于 2026-12-28 对照 PDF 核对。课纲写了加减法的竖式算法，没有把“遇到 0 怎么退”和“用逆运算验算”单列成条。课纲用 renaming，本课英文用 regroup。"
+      }
+    },
+    {
+      "id": "S2",
+      "text": {
+        "en": "Making Sense of Math: Model Drawing for Young Learners. Slides of a parents' workshop, 22 May 2026, slides 26 and 27 (the file names no school).",
+        "zh": "《Making Sense of Math: Model Drawing for Young Learners》，家长讲座幻灯片，2026 年 5 月 22 日，第 26、27 页（文件里没有写校名）。"
+      },
+      "url": "https://isomer-user-content.by.gov.sg/640/f55db41b-8728-44fa-82a0-7136341ff717/Making%20Sense%20of%20Math_%20Model%20Drawing%20for%20Young%20Learners_Mathematics_Parents%20Workshop%202026.pdf",
+      "note": {
+        "en": "Read on 2026-12-28 for the word a teacher may use: \"Rename 2 tens 1 one to 1 ten 11 ones\".",
+        "zh": "2026-12-28 读过，用来核对老师可能用的说法：“Rename 2 tens 1 one to 1 ten 11 ones”。"
+      }
+    }
+  ]
+}

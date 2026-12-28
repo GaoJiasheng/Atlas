@@ -1,5 +1,5 @@
 /** Read-only background specimens; kept separate from the optional SVG models. */
-import type { AngleModelSpec, ChartModelSpec, CubesModelSpec, ArrayModelSpec, ClockModelSpec, DecimalGridModelSpec, GridModelSpec, InstrumentModelSpec, NetModelSpec } from '../schema';
+import type { AngleModelSpec, BlocksModelSpec, ChartModelSpec, CubesModelSpec, ArrayModelSpec, ClockModelSpec, DecimalGridModelSpec, GridModelSpec, InstrumentModelSpec, NetModelSpec } from '../schema';
 
 export const SPECIMEN_GRID: GridModelSpec = {
   kind: 'grid',
@@ -27,6 +27,9 @@ export const SPECIMEN_SYMMETRY: GridModelSpec = {
 };
 
 export const SPECIMEN_ARRAY: ArrayModelSpec = { kind: 'array', object: 'dot', layout: 'rows', rows: 3, cols: 4, braces: true, container: 'ring' };
+
+/** The column lesson's (docs/96): 2 hundreds, 3 tens and 4 ones. */
+export const SPECIMEN_BLOCKS: BlocksModelSpec = { kind: 'blocks', look: 'blocks', value: 234, mat: true };
 
 export const SPECIMEN_CLOCK: ClockModelSpec = { kind: 'clock', time: 7 * 3600 + 20 * 60, face: 'clock', numerals: true, ticks: 'minutes', minuteLabels: true };
 

@@ -38,7 +38,9 @@ export interface BlocksModelProps {
   mini?: boolean;
 }
 
-const PLACES: PlaceKey[] = ['H', 'T', 'O'];
+/** This mat stops at hundreds; thousands, discs and sums are drawn by `PlaceMat`. */
+const PLACES = ['H', 'T', 'O'] as const satisfies readonly PlaceKey[];
+type MatPlace = (typeof PLACES)[number];
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 
 /** One block at 0, 0 (top-left), unit `u`. */
@@ -470,4 +472,4 @@ export function BlocksModel(p: BlocksModelProps) {
   );
 }
 
-const ZERO_ROW: Counts = { H: 0, T: 1, O: 5 };
+const ZERO_ROW: Counts = { Th: 0, H: 0, T: 1, O: 5 };

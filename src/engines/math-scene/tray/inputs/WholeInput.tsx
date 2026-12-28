@@ -9,6 +9,7 @@
 import { t } from '../../../../i18n';
 import { boxDigits, inputSpecOf } from '../../lib/state';
 import { inputFields } from '../../lib/check';
+import { sumSentence } from '../../lib/diagnose/whole-ops';
 import { askOf } from '../../lib/diagnose/measure';
 import { squared, unitText, type Unit } from '../../lib/value';
 import type { InputSpec } from '../../schema';
@@ -23,6 +24,8 @@ import { Chips, Keypad, tr, useBoxes, type InputProps } from './boxes';
 export function opSentence(spec: InputSpec): string | null {
   const op = spec.op;
   if (!op || op.round) return null;
+  const sum = sumSentence(op);
+  if (sum) return sum;
   if (op.kind === '÷') return `${op.a} ÷ ${op.b} = ?`;
   const c = op.a * op.b;
   if (op.missing === 'a') return `? × ${op.b} = ${c}`;

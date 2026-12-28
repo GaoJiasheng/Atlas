@@ -39,6 +39,7 @@ import { hasMeasureControls, MeasureModelControls } from './MeasureControls';
 import { isMeasureTask } from '../lib/measure-kind';
 import { NetModelControls } from './NetControls';
 import { AngleModelControls, hasAngleControls } from './AngleControls';
+import { hasSumControls, SumControls } from './SumControls';
 import { CubeControls, hasCubeControls } from './CubeControls';
 import { isVolumeTask } from '../lib/volume-kind';
 import { EvenOutControls, TableInput } from './DataControls';
@@ -193,6 +194,8 @@ function Controls(p: TrayProps & { phase: string; locked: boolean }) {
     parts.push(<TableInput key="table" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
   } else if (phase === 'model' && task.model.kind === 'grid' && task.kind !== 'choose' && task.kind !== 'complete-symmetric' && task.kind !== 'draw-segment') {
     parts.push(<GridModelControls key="grid" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
+  } else if (phase === 'model' && hasSumControls(task)) {
+    parts.push(<SumControls key="sum" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
   } else if (hasCubeControls(task, phase)) {
     parts.push(<CubeControls key="cubes" task={task} state={s} ctl={ctl} locale={locale} locked={locked} />);
   } else if (hasAngleControls(task, phase)) {

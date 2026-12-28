@@ -41,6 +41,7 @@ import { tappedLabel } from './lib/net-description';
 import { angleActionLabel } from './lib/angle-description';
 import { cubeActionLabel, volumeWritten } from './lib/cube-description';
 import { isVolumeTask } from './lib/volume-kind';
+import { columnLabel } from './lib/sum-tasks';
 
 export interface Current {
   chapter: string | null;
@@ -216,7 +217,11 @@ function describe(task: Task, action: Action, s: TaskState): string {
     }
     case 'trade':
     case 'share':
-      return `H ${s.mat.H} · T ${s.mat.T} · O ${s.mat.O}${task.kind === 'share' ? ` | EACH H ${s.dealt.H} · T ${s.dealt.T} · O ${s.dealt.O}` : ''}`;
+      return `${s.mat.Th ? `TH ${s.mat.Th} · ` : ''}H ${s.mat.H} · T ${s.mat.T} · O ${s.mat.O}${task.kind === 'share' ? ` | EACH H ${s.dealt.H} · T ${s.dealt.T} · O ${s.dealt.O}` : ''}`;
+    case 'wtrade':
+    case 'wdigit':
+    case 'wat':
+      return columnLabel(task, s);
     case 'clock':
       return `CLOCK ${faceLabel(clockShown(task, s.clock))}${task.kind === 'set-clock' && task.ampm ? (clockShown(task, s.clock) >= HALF_DAY ? ' PM' : ' AM') : ''}`;
     case 'hop':
@@ -273,6 +278,8 @@ export function answerLabel(task: Task, s: TaskState): string {
     case 'regroup':
     case 'share':
       return task.model.kind === 'place-value' ? describe(task, { do: 'dtrade', trade: 'O>t' }, s) : describe(task, { do: 'trade', trade: 'O>T' }, s);
+    case 'work-column':
+      return columnLabel(task, s);
     case 'shade-decimal':
       return describe(task, { do: 'dfill', th: 0 }, s);
     case 'round-on-line':
@@ -463,6 +470,11 @@ export function createController(lesson: Lesson, scene: SceneStore<MathSceneExt>
       const next = step(task, run.state, action);
       if (sameState(next, run.state)) return false;
       const keep = run.feedback && (run.feedback.tone === 'hint' || run.feedback.tone === 'phase') ? run.feedback : null;
+      // Choosing the place to work at is not a move: there is nothing to undo.
+      if (action.do === 'wat') {
+        setRun(task, { ...run, state: next });
+        return true;
+      }
       setRun(task, { ...run, state: next, feedback: keep, log: [...run.log, { label: describe(task, action, next), state: next }].slice(-12) });
       return true;
     },
