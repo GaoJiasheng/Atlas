@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "text": {
+        "en": "Atlas design study for this topic (generic, no brand, model or specimen; docs/NN §1.2). Design values: overall size 1.2 × 0.6 × 0.6 m, speed 1,200 rpm. Simulated operating point: inputs and results.",
+        "zh": "本主题的 Atlas 设计研究（通用对象，不对应任何品牌、型号或标本；docs/NN §1.2）。设计值：外形 1.2 × 0.6 × 0.6 m，转速 1,200 rpm。模拟运行点：输入与结果。"
+      },
+      "note": {
+        "en": "Not a measurement. Each design value sits inside the typical range of the sources listed here; inputs and arithmetic are in the notes of those sources.",
+        "zh": "不是实测值。每个设计值都落在这里所列来源的典型范围内；输入数据与算法写在那些来源的说明里。"
+      }
+    }
+  ]
+}

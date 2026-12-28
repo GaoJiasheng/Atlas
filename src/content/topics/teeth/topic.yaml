@@ -1,0 +1,16 @@
+# Teeth. Content spec first: skill atlas-space-topic, references/spec-template.md (docs/12 is the aircon example).
+id: teeth
+title: { en: "Teeth", zh: "牙齿" }
+subtitle: { en: "What is inside and how it works", zh: "里面有什么、怎样工作" }
+subject: biology
+moe: []
+mode: space
+engine: space-scene
+stage: model3d
+theme: paper
+sensitivity: open
+status: draft
+# The title block's statement line (replaces "Educational visualization"). A generic machine:
+# note: { en: "Generic design study · not a specific brand or model", zh: "通用设计研究 · 不代表任何品牌或型号" }
+# An organism:
+# note: { en: "Model study · schematic proportions · not a specific specimen", zh: "模型研究 · 示意比例 · 不对应具体标本" }
