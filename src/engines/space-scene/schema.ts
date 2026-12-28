@@ -1721,6 +1721,8 @@ export const spaceBeat = z
     camera: z.union([orbitCamera, kebabId]).optional(),
     layers: z.array(kebabId).optional(),
     labels: z.array(labelRef).max(MAX_BEAT_LABELS).optional(),
+    /** Parts without a label of their own that the beat's placards must stay off (a microscope's stage under its lenses). */
+    keepClear: z.array(kebabId).min(1).max(4).optional(),
     hide: z.array(kebabId).optional(),
     /** A pose of `parts.json` `poses` for this beat (`null`: rest); default the chapter's. */
     pose: kebabId.nullable().optional(),
@@ -1849,7 +1851,7 @@ export function spaceChapterIssues(state: SpaceChapterState, data: SpaceSceneDat
   const sited = new Set((f.sites ?? []).map((x) => x.muscle));
   const check = (
     where: string,
-    s: Pick<SpaceBeat, 'part' | 'hide' | 'labels' | 'layers' | 'pose' | 'ghost' | 'cutaway' | 'exercise' | 'highlight' | 'sites' | 'sensesFrame'> & { camera?: unknown },
+    s: Pick<SpaceBeat, 'part' | 'hide' | 'labels' | 'layers' | 'pose' | 'ghost' | 'cutaway' | 'exercise' | 'highlight' | 'sites' | 'sensesFrame'> & { camera?: unknown; keepClear?: string[] | undefined },
   ) => {
     if (s.sensesFrame) {
       if (f.sim?.kind !== 'senses') out.push(`${where}sensesFrame: requires a senses sim`);
@@ -1867,6 +1869,7 @@ export function spaceChapterIssues(state: SpaceChapterState, data: SpaceSceneDat
       if (!id.startsWith(GROUP_LABEL_PREFIX)) part('labels', id, true);
       else if (!groups.has(id.slice(GROUP_LABEL_PREFIX.length))) out.push(`${where}labels: unknown group "${id.slice(GROUP_LABEL_PREFIX.length)}"`);
     }
+    for (const id of s.keepClear ?? []) part('keepClear', id, false);
     for (const id of s.layers ?? []) if (!groups.has(id)) out.push(`${where}layers: unknown group "${id}"`);
     for (const id of s.ghost ?? []) if (!groups.has(id) && !parts.has(id)) out.push(`${where}ghost: unknown group or part "${id}"`);
     if (typeof s.pose === 'string' && !poses.has(s.pose)) out.push(`${where}pose: unknown pose "${s.pose}" (not in parts.json poses)`);

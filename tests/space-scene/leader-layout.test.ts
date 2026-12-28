@@ -126,6 +126,19 @@ describe('layoutLeaders', () => {
     expect(again.map((p) => [p.id, p.x0, p.y0])).toEqual(places.map((p) => [p.id, p.x0, p.y0]));
   });
 
+  it('keeps placards off the unlabelled parts a beat names (keepClear), and changes nothing without them', () => {
+    const f = openFrame();
+    const items = [item('a', 500, 300, { x0: 450, y0: 260, x1: 560, y1: 340 }), item('b', 1100, 500, { x0: 1040, y0: 450, x1: 1180, y1: 560 })];
+    const plain = layoutLeaders(items, f);
+    expect(layoutLeaders(items, { ...f, clear: [] })).toEqual(plain);
+    const [a, b] = plain;
+    const stage: ScreenRect = { x0: a!.x0 + 20, y0: a!.y0 - 10, x1: a!.x1 + 10, y1: a!.y1 + 30 };
+    const [moved, kept] = layoutLeaders(items, { ...f, clear: [stage] });
+    expect(moved!.id).toBe('a');
+    expect(inside(moved!, stage)).toBe(false);
+    expect(kept).toEqual(b);
+  });
+
   it('leaves out a placard with no legal place (anchor boxed in by HUD blocks)', () => {
     const f: LeaderFrame = { ...openFrame(), obstacles: [{ x0: 0, y0: 0, x1: 1600, y1: 380 }, { x0: 0, y0: 420, x1: 1600, y1: 900 }] };
     expect(layoutLeaders([item('a', 800, 400)], f)).toEqual([]);

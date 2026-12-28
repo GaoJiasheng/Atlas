@@ -2118,6 +2118,7 @@ state:
   run: true             # 通电：播放 animations + flows（渐入渐出）
   cutaway: half         # none | half | views.cuts 里的名字
   pose: wings-open      # 可选：parts.json poses 里的姿态（不累积：不写 = 静止）；null = 静止
+  # 拍可选 keepClear: [零件]（≤ 4）：没有标注、但标牌不能盖住的零件，如 cells 第 1 章第 2 拍的载物台
   ghost: [exoskeleton]  # 可选：淡显的组或零件（不累积）
   layers: [refrigerant, air]   # 可见的组
   labels: [compressor, "group:outdoor"]   # 可选：本章引线标注哪些零件（默认：所有可见零件，大件优先，按镜头距离限量）；`group:<组 id>` = 整组一个标注（组锚点）

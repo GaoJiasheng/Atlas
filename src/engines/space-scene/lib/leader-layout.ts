@@ -65,6 +65,8 @@ export interface LeaderFrame {
   obstacles: readonly ScreenRect[];
   /** Readouts drawn on the stage (energy bars): no placard on them, and leaders go round when they can. */
   avoid?: readonly ScreenRect[];
+  /** Screen boxes of unlabelled parts the beat names (`keepClear`): placards keep off them as they do off the focus part. */
+  clear?: readonly ScreenRect[];
   /** Optional data-driven barrier rule, supplied by the lazy inset HUD. */
   accept?: (place: LeaderPlace, item: LeaderItem) => boolean;
   /** Framed windows (insets): a placard whose anchor sits inside one also tries just outside its left and right edges. */
@@ -403,6 +405,7 @@ function bestPlace(
         if (side !== natural) cost += W_WRONG_SIDE;
         if (item.prev && item.prev.side === side) cost += W_PREV_Y * Math.abs(item.prev.y0 - y0) + W_PREV_X * Math.abs(item.prev.x0 - x0);
         if (cost >= bestCost) continue;
+        for (const r of f.clear ?? []) cost += (overlap(box, r) / area) * W_FOCUS;
         for (const o of items) {
           if (!o.bounds) continue;
           const a = overlap(box, o.bounds);
