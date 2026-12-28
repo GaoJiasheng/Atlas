@@ -1,0 +1,205 @@
+{
+ "terms": [
+  {
+   "id": "cistern",
+   "term": {
+    "en": "Cistern",
+    "zh": "水箱"
+   },
+   "definition": {
+    "en": "The tank at the back of a toilet that holds water for the next flush.",
+    "zh": "马桶后面的箱子，存着下一次冲水要用的水。"
+   },
+   "see": [
+    "valve",
+    "float"
+   ]
+  },
+  {
+   "id": "trap",
+   "term": {
+    "en": "Trap",
+    "zh": "弯管（存水弯）"
+   },
+   "definition": {
+    "en": "A bend in a pipe that always keeps some water in it. The water stops air from the pipe coming through.",
+    "zh": "管道上的一段弯，里面总留着水。水把管道里的空气挡住。"
+   },
+   "see": [
+    "water-seal",
+    "weir"
+   ]
+  },
+  {
+   "id": "valve",
+   "term": {
+    "en": "Valve",
+    "zh": "阀门"
+   },
+   "definition": {
+    "en": "A part that opens or shuts the way for water or air.",
+    "zh": "打开或关上通道的零件，用来控制水或空气。"
+   },
+   "see": [
+    "float"
+   ]
+  },
+  {
+   "id": "float",
+   "term": {
+    "en": "Float",
+    "zh": "浮子"
+   },
+   "definition": {
+    "en": "A light, hollow part that rides on the surface of the water. In a cistern it shuts the fill valve at the right level.",
+    "zh": "中间空心、很轻，浮在水面上的零件。在水箱里，水到了合适的高度，它就把进水阀关上。"
+   },
+   "see": [
+    "valve",
+    "cistern"
+   ]
+  },
+  {
+   "id": "dual-flush",
+   "term": {
+    "en": "Dual flush",
+    "zh": "双冲水"
+   },
+   "definition": {
+    "en": "A toilet with two buttons, one for a full flush and one for a smaller, reduced flush.",
+    "zh": "有两个按钮的马桶：一个是全冲，一个用水较少，平常叫半冲。"
+   },
+   "see": [
+    "cistern"
+   ]
+  },
+  {
+   "id": "weir",
+   "term": {
+    "en": "Weir",
+    "zh": "坎"
+   },
+   "definition": {
+    "en": "The highest point of the floor of the bend. Water that rises above it spills over and flows away.",
+    "zh": "弯管底面最高的一点。水面高过它，水就翻过去流走。"
+   },
+   "see": [
+    "trap"
+   ]
+  },
+  {
+   "id": "wash-down",
+   "term": {
+    "en": "Wash-down toilet",
+    "zh": "冲落式马桶"
+   },
+   "definition": {
+    "en": "A toilet in which the falling water pushes everything over the weir.",
+    "zh": "靠落下来的水把东西推过坎的马桶。"
+   },
+   "see": [
+    "weir",
+    "siphon"
+   ]
+  },
+  {
+   "id": "siphon",
+   "term": {
+    "en": "Siphon",
+    "zh": "虹吸"
+   },
+   "definition": {
+    "en": "A bent tube filled with water that draws water up over a bend and down to a lower place, until air gets in.",
+    "zh": "弯管灌满水以后，把水吸过高处、流到更低的地方，直到空气进来才停。"
+   },
+   "see": [
+    "wash-down"
+   ]
+  },
+  {
+   "id": "water-seal",
+   "term": {
+    "en": "Water seal",
+    "zh": "水封"
+   },
+   "definition": {
+    "en": "The water in a trap that blocks the way for air. Its depth is measured from the lip of the bend up to the surface.",
+    "zh": "弯管里挡住空气的那段水。它的深度，是从弯管的上唇量到水面。"
+   },
+   "see": [
+    "trap"
+   ]
+  },
+  {
+   "id": "stack",
+   "term": {
+    "en": "Stack",
+    "zh": "立管"
+   },
+   "definition": {
+    "en": "A tall, upright pipe in a building that takes used water down from every floor.",
+    "zh": "楼里竖直的管子，把各层用过的水送下去。"
+   },
+   "see": [
+    "vent-pipe"
+   ]
+  },
+  {
+   "id": "vent-pipe",
+   "term": {
+    "en": "Vent pipe",
+    "zh": "通气管"
+   },
+   "definition": {
+    "en": "A pipe that lets air in and out of the drains, so that the pressure stays even.",
+    "zh": "让空气进出排水管的管子，使管里的气压保持平稳。"
+   },
+   "see": [
+    "stack",
+    "water-seal"
+   ]
+  },
+  {
+   "id": "used-water",
+   "term": {
+    "en": "Used water",
+    "zh": "用过的水"
+   },
+   "definition": {
+    "en": "Water that has gone down a toilet, sink, shower or drain in a building. It is cleaned before it is used again.",
+    "zh": "从马桶、水槽、淋浴和室内地漏流走的水。净化以后才会再使用。"
+   },
+   "see": [
+    "sewer"
+   ]
+  },
+  {
+   "id": "sewer",
+   "term": {
+    "en": "Sewer",
+    "zh": "污水管"
+   },
+   "definition": {
+    "en": "A pipe under the ground that carries used water to be cleaned. Rainwater has its own drains.",
+    "zh": "地下的管道，把用过的水送去净化。雨水另有自己的沟渠。"
+   },
+   "see": [
+    "used-water"
+   ]
+  },
+  {
+   "id": "night-soil",
+   "term": {
+    "en": "Night soil",
+    "zh": "夜香"
+   },
+   "definition": {
+    "en": "An old name for human waste collected from buckets in homes that had no flush toilet.",
+    "zh": "旧时的叫法，指没有抽水马桶的人家用桶装着、等人收走的大小便。"
+   },
+   "see": [
+    "sewer"
+   ]
+  }
+ ]
+}

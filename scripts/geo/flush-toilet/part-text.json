@@ -1,0 +1,1110 @@
+{
+ "groups": {
+  "cistern": {
+   "en": "Cistern",
+   "zh": "水箱"
+  },
+  "pan": {
+   "en": "Pan and trap",
+   "zh": "便盆和弯管"
+  },
+  "block": {
+   "en": "Pipes in the block",
+   "zh": "楼里的管道"
+  },
+  "underground": {
+   "en": "Under the ground",
+   "zh": "地下"
+  },
+  "flush-flow": {
+   "en": "Clean water",
+   "zh": "干净的水"
+  },
+  "pipe-water": {
+   "en": "Used water in the pipes",
+   "zh": "管道里用过的水"
+  },
+  "pipe-air": {
+   "en": "Air in the pipes",
+   "zh": "管道里的空气"
+  },
+  "pipe-smell": {
+   "en": "Air that can smell",
+   "zh": "有气味的空气"
+  }
+ },
+ "cut": {
+  "en": "Section through the middle",
+  "zh": "从正中剖开"
+ },
+ "spec": [
+  {
+   "key": {
+    "en": "Full flush",
+    "zh": "全冲"
+   },
+   "value": {
+    "en": "4.0 L",
+    "zh": "4.0 L"
+   },
+   "tag": "design"
+  },
+  {
+   "key": {
+    "en": "Half flush",
+    "zh": "半冲"
+   },
+   "value": {
+    "en": "3.0 L",
+    "zh": "3.0 L"
+   },
+   "tag": "design"
+  },
+  {
+   "key": {
+    "en": "Water seal",
+    "zh": "水封"
+   },
+   "value": {
+    "en": "50 mm",
+    "zh": "50 mm"
+   },
+   "tag": "design"
+  },
+  {
+   "key": {
+    "en": "Main stack",
+    "zh": "主立管"
+   },
+   "value": {
+    "en": "150 mm",
+    "zh": "150 mm"
+   },
+   "tag": "design"
+  }
+ ],
+ "telemetry": {
+  "cistern": {
+   "en": "Water in the cistern",
+   "zh": "水箱里的水"
+  },
+  "rise": {
+   "en": "Level above the weir",
+   "zh": "水面比坎高"
+  },
+  "seal": {
+   "en": "Water seal",
+   "zh": "水封"
+  },
+  "gone": {
+   "en": "Gone to the pipe",
+   "zh": "流进管道的水"
+  }
+ },
+ "presets": {
+  "hero": {
+   "en": "Hero",
+   "zh": "全景"
+  },
+  "cistern-view": {
+   "en": "Cistern",
+   "zh": "水箱"
+  },
+  "bowl-view": {
+   "en": "Bowl",
+   "zh": "便盆"
+  },
+  "trap-view": {
+   "en": "Trap",
+   "zh": "弯管"
+  },
+  "block-view": {
+   "en": "Block",
+   "zh": "整座楼"
+  },
+  "ground-view": {
+   "en": "Under the ground",
+   "zh": "地下"
+  }
+ },
+ "controls": {
+  "flush": {
+   "label": {
+    "en": "Button",
+    "zh": "按哪个按钮"
+   },
+   "options": {
+    "full": {
+     "en": "Full flush",
+     "zh": "全冲"
+    },
+    "half": {
+     "en": "Half flush",
+     "zh": "半冲"
+    }
+   }
+  },
+  "moment": {
+   "label": {
+    "en": "Moment",
+    "zh": "时刻"
+   },
+   "options": {
+    "ready": {
+     "en": "Ready",
+     "zh": "等着"
+    },
+    "pouring": {
+     "en": "Pouring down",
+     "zh": "冲下来"
+    },
+    "valve-shut": {
+     "en": "Flush valve shuts",
+     "zh": "排水阀关上"
+    },
+    "refilling": {
+     "en": "Filling up",
+     "zh": "补水"
+    },
+    "full-again": {
+     "en": "Full again",
+     "zh": "又满了"
+    }
+   }
+  },
+  "trap": {
+   "label": {
+    "en": "Water in the bend",
+    "zh": "弯管里的水"
+   },
+   "options": {
+    "filled": {
+     "en": "Enough",
+     "zh": "够"
+    },
+    "low": {
+     "en": "Running low",
+     "zh": "快干了"
+    }
+   }
+  },
+  "halves": {
+   "label": {
+    "en": "Half flushes out of five",
+    "zh": "五次里用几次半冲"
+   }
+  }
+ },
+ "outputs": {
+  "seconds": {
+   "label": {
+    "en": "Time since the press",
+    "zh": "按下以后"
+   }
+  },
+  "cistern-l": {
+   "label": {
+    "en": "Water in the cistern",
+    "zh": "水箱里的水"
+   }
+  },
+  "cistern-ml": {
+   "label": {
+    "en": "Water in the cistern",
+    "zh": "水箱里的水"
+   }
+  },
+  "level-mm": {
+   "label": {
+    "en": "Depth in the cistern",
+    "zh": "水箱里的水深"
+   }
+  },
+  "valve-lift-mm": {
+   "label": {
+    "en": "Flush valve lifted",
+    "zh": "排水阀提起"
+   }
+  },
+  "bowl-ml": {
+   "label": {
+    "en": "Water in the bowl",
+    "zh": "便盆里的水"
+   }
+  },
+  "leg-ml": {
+   "label": {
+    "en": "Water in the bend's far side",
+    "zh": "弯管另一边的水"
+   }
+  },
+  "rise-mm": {
+   "label": {
+    "en": "Level above the weir",
+    "zh": "水面比坎高"
+   }
+  },
+  "seal-mm": {
+   "label": {
+    "en": "Water seal",
+    "zh": "水封"
+   }
+  },
+  "gone-ml": {
+   "label": {
+    "en": "Gone to the pipe",
+    "zh": "流进管道的水"
+   }
+  },
+  "fill-valve-state": {
+   "label": {
+    "en": "Fill valve",
+    "zh": "进水阀"
+   },
+   "states": {
+    "open": {
+     "en": "open",
+     "zh": "开"
+    },
+    "shut": {
+     "en": "shut",
+     "zh": "关"
+    }
+   }
+  },
+  "flush-valve-state": {
+   "label": {
+    "en": "Flush valve",
+    "zh": "排水阀"
+   },
+   "states": {
+    "open": {
+     "en": "open",
+     "zh": "开"
+    },
+    "shut": {
+     "en": "shut",
+     "zh": "关"
+    }
+   }
+  },
+  "button": {
+   "label": {
+    "en": "Button pressed",
+    "zh": "按下的按钮"
+   },
+   "states": {
+    "none": {
+     "en": "none",
+     "zh": "没有"
+    },
+    "full": {
+     "en": "full",
+     "zh": "全冲"
+    },
+    "half": {
+     "en": "half",
+     "zh": "半冲"
+    }
+   }
+  },
+  "smell": {
+   "label": {
+    "en": "Air from the pipe",
+    "zh": "管道里的空气"
+   },
+   "states": {
+    "held": {
+     "en": "held back",
+     "zh": "被挡住"
+    },
+    "through": {
+     "en": "can get in",
+     "zh": "能进来"
+    }
+   }
+  },
+  "five-litres": {
+   "label": {
+    "en": "Water for five flushes",
+    "zh": "五次一共用水"
+   }
+  }
+ },
+ "parts": {
+  "cistern-body": {
+   "chain": {
+    "en": "Cistern",
+    "zh": "水箱"
+   },
+   "name": {
+    "en": "Cistern",
+    "zh": "水箱"
+   },
+   "summary": {
+    "en": "Holds the water for the next flush.",
+    "zh": "存着下一次冲水要用的水。"
+   },
+   "detail": {
+    "en": "The cistern stands on the back of the pan, higher than the bowl. That is why its water can fall into the bowl by its own weight.\n\nIn this model it holds 6.0 L when it is full [S1]. A flush does not empty it: a full flush lets out 4.0 L and leaves 2.0 L behind. The body is glazed china, like the pan [S19].",
+    "zh": "水箱坐在便盆后面，比便盆高，所以里面的水靠自己的重量就能落进便盆。\n\n在这个模型里，水箱装满是 6.0 L [S1]。冲一次水并不会放空：全冲放掉 4.0 L，还剩 2.0 L。水箱和便盆一样，都是上了釉的陶瓷 [S19]。"
+   }
+  },
+  "cistern-lid": {
+   "chain": {
+    "en": "Cistern lid",
+    "zh": "水箱盖"
+   },
+   "name": {
+    "en": "Cistern lid",
+    "zh": "水箱盖"
+   },
+   "summary": {
+    "en": "Covers the cistern and carries the buttons.",
+    "zh": "盖住水箱，按钮就装在上面。"
+   },
+   "detail": {
+    "en": "The lid keeps dust out of the cistern. The two buttons sit in a hole in its middle.\n\nIf something inside needs repair, ask an adult. The lid is heavy china and can break.",
+    "zh": "盖子挡住灰尘，中间的孔里装着两块按钮。\n\n里面有东西要修，请大人来处理。盖子是陶瓷的，又重又容易摔碎。"
+   }
+  },
+  "full-button": {
+   "chain": {
+    "en": "Full button",
+    "zh": "全冲按钮"
+   },
+   "name": {
+    "en": "Full flush button",
+    "zh": "全冲按钮"
+   },
+   "summary": {
+    "en": "The larger half: press it for a full flush.",
+    "zh": "大的一半，按下去是全冲。"
+   },
+   "detail": {
+    "en": "Pressing this half lifts the flush valve high. The valve stays up until 4.0 L has gone, then drops back [S1].\n\nThe limit for a full flush in Singapore is 4.0 L [S5].",
+    "zh": "按这一半，排水阀被提得高，放掉 4.0 L 水才落回去 [S1]。\n\n新加坡规定，全冲不能超过 4.0 L [S5]。"
+   }
+  },
+  "half-button": {
+   "chain": {
+    "en": "Half button",
+    "zh": "半冲按钮"
+   },
+   "name": {
+    "en": "Half flush button",
+    "zh": "半冲按钮"
+   },
+   "summary": {
+    "en": "The smaller half: press it for a half flush.",
+    "zh": "小的一半，按下去是半冲。"
+   },
+   "detail": {
+    "en": "Pressing this half lifts the flush valve only a little, so it drops back sooner. In this model 3.0 L goes and 3.0 L stays in the cistern [S1].\n\nPeople call it a half flush, but it is more than half: 3.0 L against 4.0 L. The rules call it a reduced flush, and allow no more than 3.0 L [S5].",
+    "zh": "按这一半，排水阀提得低，早一点落回去。在这个模型里放掉 3.0 L，水箱里还留着 3.0 L [S1]。\n\n大家叫它“半冲”，其实不止一半：3.0 L 对 4.0 L。规定里叫“减量冲”，不能超过 3.0 L [S5]。"
+   }
+  },
+  "cistern-water": {
+   "chain": {
+    "en": "Cistern water",
+    "zh": "水箱里的水"
+   },
+   "name": {
+    "en": "Water in the cistern",
+    "zh": "水箱里的水"
+   },
+   "summary": {
+    "en": "The water waiting to be used for a flush.",
+    "zh": "等着用来冲厕的水。"
+   },
+   "detail": {
+    "en": "The level you see is worked out from the volume: each litre is 25.5 mm deep in this cistern, so 6.0 L stands 153 mm deep [S1]. The space taken up by the valves is left out.\n\nThis water has come straight from the tap supply and has not touched the bowl.",
+    "zh": "画面上的水面是按水量算出来的：在这只水箱里，每 1 L 水深 25.5 mm，6.0 L 就是 153 mm [S1]。阀门占去的一点体积没有计入。\n\n这些水直接来自自来水，还没有碰过便盆。"
+   }
+  },
+  "stop-valve": {
+   "chain": {
+    "en": "Stop valve",
+    "zh": "角阀"
+   },
+   "name": {
+    "en": "Stop valve",
+    "zh": "角阀"
+   },
+   "summary": {
+    "en": "Turns the toilet's water supply on and off.",
+    "zh": "控制这只马桶的进水总开关。"
+   },
+   "detail": {
+    "en": "This small tap on the wall is normally left open. Turning it off stops new water, so that an adult can repair the cistern without shutting off the whole flat.",
+    "zh": "墙上的这个小龙头平时一直开着。关上它，就没有新水进来，大人修水箱时不必关掉全屋的水。"
+   }
+  },
+  "inlet-hose": {
+   "chain": {
+    "en": "Inlet hose",
+    "zh": "进水软管"
+   },
+   "name": {
+    "en": "Inlet hose",
+    "zh": "进水软管"
+   },
+   "summary": {
+    "en": "Carries tap water from the wall to the cistern.",
+    "zh": "把自来水从墙边送到水箱。"
+   },
+   "detail": {
+    "en": "The hose joins the bottom of the fill valve. It is always full of water under pressure. The water moves only while the fill valve is open.",
+    "zh": "软管接在进水阀的底部。管里一直有水，而且有水压；进水阀打开时，水才会流动。"
+   }
+  },
+  "fill-valve": {
+   "chain": {
+    "en": "Fill valve",
+    "zh": "进水阀"
+   },
+   "name": {
+    "en": "Fill valve",
+    "zh": "进水阀"
+   },
+   "summary": {
+    "en": "Lets new water into the cistern until it is full.",
+    "zh": "放新水进水箱，满了就停。"
+   },
+   "detail": {
+    "en": "When the float is low, this valve is open and water runs in through the thin pipe at its side. When the float is back at the top, its rod lifts the lever and shuts the valve.\n\nIn this model it lets in 0.1 L each second [S1]. No electricity is used here: the rising water does the work.",
+    "zh": "浮子低的时候，这个阀门开着，水从旁边的细管流进水箱。浮子回到高处，它上面的小杆把拨片顶起来，阀门就关上。\n\n在这个模型里，每秒进水 0.1 L [S1]。这里不用电，是上升的水面在出力。"
+   }
+  },
+  "float": {
+   "chain": {
+    "en": "Float",
+    "zh": "浮子"
+   },
+   "name": {
+    "en": "Float",
+    "zh": "浮子"
+   },
+   "summary": {
+    "en": "Floats on the water and shuts the fill valve when the cistern is full.",
+    "zh": "浮在水面上，水满时把进水阀关上。"
+   },
+   "detail": {
+    "en": "The float is hollow and light, so it always rides on the surface. When the water goes down, it goes down too, and the fill valve opens. When the water comes back up, the float shuts the valve again. The height of the float sets how full the cistern gets [S21].\n\nHere the float is a cup that slides on the valve's stem. In other cisterns it is a ball on a long arm.",
+    "zh": "浮子中间是空的，很轻，总是跟着水面走。水面下降，它也下降，进水阀就打开；水面升回来，它又把阀门关上。水箱装到多满，由浮子的高度决定 [S21]。\n\n这里的浮子是套在阀杆上的一个杯形塑料件。有的水箱用的是长臂上的一只圆球。"
+   }
+  },
+  "adjusting-screw": {
+   "chain": {
+    "en": "Level screw",
+    "zh": "调节螺丝"
+   },
+   "name": {
+    "en": "Level adjusting screw",
+    "zh": "水位调节螺丝"
+   },
+   "summary": {
+    "en": "Sets how high the water stands in the cistern.",
+    "zh": "调节水箱里的水装到多高。"
+   },
+   "detail": {
+    "en": "Turning this screw changes the height at which the float shuts the fill valve, and so changes the water level [S21]. It should not be set above the mark in the cistern. This is a job for an adult.",
+    "zh": "转动这颗螺丝，浮子关上进水阀的高度就会改变，水位也跟着改变 [S21]。水位不应高过水箱里的标线。这件事请大人来做。"
+   }
+  },
+  "flush-valve": {
+   "chain": {
+    "en": "Flush valve",
+    "zh": "排水阀"
+   },
+   "name": {
+    "en": "Flush valve",
+    "zh": "排水阀"
+   },
+   "summary": {
+    "en": "Opens the hole in the cistern floor so the water can fall.",
+    "zh": "打开水箱底的口子，让水落下去。"
+   },
+   "detail": {
+    "en": "Pressing a button lifts this valve 25 mm off its seat [S1]. The water then falls through a hole 50 mm across, by its own weight. The cup around the valve helps it float, so it stays up while the water drains; a small press lifts it less, and it sinks back sooner [S18].\n\nReal valves are built in several ways. The levers under the button are not drawn.",
+    "zh": "按下按钮，这个阀门被提离底座 25 mm [S1]，水靠自己的重量，从直径 50 mm 的口子落下去。阀上的浮筒帮它浮着，放水时不会马上落下；按小按钮时提得低，就早一点落回 [S18]。\n\n实际产品有好几种做法。按钮下面的拨杆没有画出来。"
+   }
+  },
+  "valve-housing": {
+   "chain": {
+    "en": "Valve housing",
+    "zh": "按钮座"
+   },
+   "name": {
+    "en": "Valve housing",
+    "zh": "按钮座"
+   },
+   "summary": {
+    "en": "Guides the pull rods under the buttons.",
+    "zh": "按钮下面的座子，引导两根拉杆。"
+   },
+   "detail": {
+    "en": "The two thin rods of the flush valve slide in here. When a button goes down, a lever inside pulls the rods up. The lever is left out of this model.",
+    "zh": "排水阀的两根细拉杆就在这里上下滑动。按钮往下按，里面的拨杆把拉杆往上提。这个模型没有画出拨杆。"
+   }
+  },
+  "valve-seal": {
+   "chain": {
+    "en": "Valve washer",
+    "zh": "阀的胶垫"
+   },
+   "name": {
+    "en": "Flush valve washer",
+    "zh": "排水阀的胶垫"
+   },
+   "summary": {
+    "en": "A rubber ring that makes the shut flush valve watertight.",
+    "zh": "一圈胶垫，让关上的排水阀不漏水。"
+   },
+   "detail": {
+    "en": "The weight of the water presses this ring down on its seat. If water keeps running into the bowl, a worn ring or some grit under it is a common cause [S21]. Ask an adult to have it changed.",
+    "zh": "水的重量把胶垫压紧在底座上。如果水一直流进便盆，常见原因是胶垫旧了，或者夹了细沙 [S21]。请大人找人更换。"
+   }
+  },
+  "overflow-tube": {
+   "chain": {
+    "en": "Overflow tube",
+    "zh": "溢流管"
+   },
+   "name": {
+    "en": "Overflow tube",
+    "zh": "溢流管"
+   },
+   "summary": {
+    "en": "Leads extra water into the bowl if the cistern gets too full.",
+    "zh": "水太满时，把多出来的水引进便盆。"
+   },
+   "detail": {
+    "en": "The open top of this tube is 20 mm above the full level [S1]. If the fill valve ever fails to shut, the water rises to the top of the tube and runs down inside it to the bowl, instead of over the floor.",
+    "zh": "管口比满水位高 20 mm [S1]。万一进水阀关不住，水升到管口，就从管子里流进便盆，不会流到地上。"
+   }
+  },
+  "coupling-seal": {
+   "chain": {
+    "en": "Coupling ring",
+    "zh": "连接胶圈"
+   },
+   "name": {
+    "en": "Coupling ring",
+    "zh": "连接胶圈"
+   },
+   "summary": {
+    "en": "Seals the joint between cistern and pan.",
+    "zh": "封住水箱和便盆之间的接口。"
+   },
+   "detail": {
+    "en": "The cistern stands on the pan with a hole between them. This thick rubber ring keeps the falling water inside the joint.",
+    "zh": "水箱坐在便盆上，中间有孔相通。这圈厚胶圈让落下来的水不会从接口漏出去。"
+   }
+  },
+  "pan-body": {
+   "chain": {
+    "en": "Pan",
+    "zh": "便盆外壳"
+   },
+   "name": {
+    "en": "Pan (outer body)",
+    "zh": "便盆外壳"
+   },
+   "summary": {
+    "en": "The china body that carries the seat, the bowl and the cistern.",
+    "zh": "陶瓷外壳，托着座圈、便盆和水箱。"
+   },
+   "detail": {
+    "en": "The whole pan is one piece of glazed china, bend included. The smooth glaze lets water and paper slide off. This one is 665 mm long and its rim is 400 mm above the floor; the sizes follow a maker's drawing [S19].",
+    "zh": "整个便盆连同弯管，是一整件上了釉的陶瓷。釉面光滑，水和纸容易滑下去。这一只长 665 mm，盆沿离地 400 mm，尺寸参照厂家的图纸 [S19]。"
+   }
+  },
+  "bowl": {
+   "chain": {
+    "en": "Bowl",
+    "zh": "便盆内壁"
+   },
+   "name": {
+    "en": "Bowl (inside)",
+    "zh": "便盆内壁"
+   },
+   "summary": {
+    "en": "The open bowl: water washes down its walls to the pool below.",
+    "zh": "敞开的盆，水顺着盆壁冲到底下的水里。"
+   },
+   "detail": {
+    "en": "The bowl is wide at the rim and narrow at the bottom, so the whole flush ends up in one small pool.\n\nIn many real toilets the pool is oval. Here the part under the water is drawn round, so that the amount of water can be worked out exactly.",
+    "zh": "盆口宽，盆底窄，冲下来的水最后都集中到底下的一小汪水里。\n\n许多真马桶的水面是椭圆形。这里把水面以下画成正圆，水量才算得准。"
+   }
+  },
+  "rim-channel": {
+   "chain": {
+    "en": "Rim channel",
+    "zh": "冲水圈"
+   },
+   "name": {
+    "en": "Rim channel",
+    "zh": "冲水圈"
+   },
+   "summary": {
+    "en": "A hollow ring under the rim that spreads the water all round.",
+    "zh": "盆沿里的空心圈，把水分到四周。"
+   },
+   "detail": {
+    "en": "Water from the cistern runs into this ring and leaves through small holes underneath. So the walls are washed on every side.",
+    "zh": "水箱里的水流进这一圈，再从下面的小孔流出来，四面的盆壁都能冲到。"
+   }
+  },
+  "flushway": {
+   "chain": {
+    "en": "Flush passage",
+    "zh": "冲水通道"
+   },
+   "name": {
+    "en": "Flush passage",
+    "zh": "冲水通道"
+   },
+   "summary": {
+    "en": "Takes the falling water from the cistern to the rim.",
+    "zh": "把落下来的水从水箱引到盆沿。"
+   },
+   "detail": {
+    "en": "This short passage is hidden in the china behind the seat. The water arrives here about 2 L each second in this model [S1].",
+    "zh": "这段短短的通道藏在座圈后面的陶瓷里。在这个模型里，每秒约有 2 L 水经过 [S1]。"
+   }
+  },
+  "trapway": {
+   "chain": {
+    "en": "Bend",
+    "zh": "弯管"
+   },
+   "name": {
+    "en": "Bend (trap)",
+    "zh": "弯管（存水弯）"
+   },
+   "summary": {
+    "en": "A bend behind the bowl that always keeps some water in it.",
+    "zh": "便盆后面的弯管，里面总留着水。"
+   },
+   "detail": {
+    "en": "The passage dips down, climbs over a bump and then goes out to the wall. The top of the bump is called the weir. Water stands level with it, 200 mm above the floor here. The upper lip of the passage reaches 50 mm below the water, so air cannot get past [S1].\n\nIn a flush, the water rises above the weir and pushes the paper over it.",
+    "zh": "通道先往下，再翻过一道坎，然后通向墙里。平时水面和坎一样高，在这里是离地 200 mm。通道的上唇伸到水面以下 50 mm，空气就过不去 [S1]。\n\n冲水时，水面升得比坎高，把纸推过去。"
+   }
+  },
+  "bowl-water": {
+   "chain": {
+    "en": "Bowl water",
+    "zh": "便盆里的水"
+   },
+   "name": {
+    "en": "Water in the bowl",
+    "zh": "便盆里的水"
+   },
+   "summary": {
+    "en": "The pool you see in the bowl.",
+    "zh": "你在盆底看到的那汪水。"
+   },
+   "detail": {
+    "en": "At rest the pool is as high as the weir in the bend. During a full flush it rises 35 mm in this model, then settles back [S1].\n\nReal water in the bowl and the bend is all one body. The model draws it in three pieces.",
+    "zh": "平时，水面和弯管里的坎一样高。在这个模型里，冲水时它升高 35 mm，然后退回去 [S1]。\n\n真的水从便盆到弯管是连成一片的，模型分成三块来画。"
+   }
+  },
+  "trap-water": {
+   "chain": {
+    "en": "Far side water",
+    "zh": "弯管另一边的水"
+   },
+   "name": {
+    "en": "Water on the far side of the bend",
+    "zh": "弯管另一边的水"
+   },
+   "summary": {
+    "en": "The water on the far side of the bend, as high as in the bowl.",
+    "zh": "弯管另一边的水，和便盆里一样高。"
+   },
+   "detail": {
+    "en": "Water that is joined up and open to the air at both ends stands at the same height on both sides. So this side is always level with the pool in the bowl.\n\nIt is part of one body of water, drawn in three pieces.",
+    "zh": "连在一起、两头都通空气的水，两边水面一样高。所以这边的水面总和便盆里的一样平。\n\n它和便盆里的水本是一片，模型分成三块来画。"
+   }
+  },
+  "trap-bend-water": {
+   "chain": {
+    "en": "Bend water",
+    "zh": "弯管底的水"
+   },
+   "name": {
+    "en": "Water at the bottom of the bend",
+    "zh": "弯管底部的水"
+   },
+   "summary": {
+    "en": "The water at the bottom of the bend. It blocks the way for air.",
+    "zh": "弯管底部的水，把空气的路堵住。"
+   },
+   "detail": {
+    "en": "Air and smells in the pipe would have to pass under the lip to reach the room. This water fills the gap under the lip, so they cannot.\n\nIt is part of one body of water, drawn in three pieces.",
+    "zh": "管道里的空气和气味要进到厕所，得从弯管的上唇底下钻过来。这里装满了水，它们就过不来。\n\n它和两边的水本是一片，模型分成三块来画。"
+   }
+  },
+  "seat": {
+   "chain": {
+    "en": "Seat",
+    "zh": "座圈"
+   },
+   "name": {
+    "en": "Seat",
+    "zh": "座圈"
+   },
+   "summary": {
+    "en": "The ring you sit on, hinged at the back.",
+    "zh": "坐的那一圈，后面有铰链。"
+   },
+   "detail": {
+    "en": "The seat is plastic and lies on the rim of the pan. Two hinges at the back let it lift up for cleaning.",
+    "zh": "座圈是塑料的，搁在盆沿上。后面两个铰链让它可以掀起来，方便清洁。"
+   }
+  },
+  "seat-cover": {
+   "chain": {
+    "en": "Seat cover",
+    "zh": "马桶盖"
+   },
+   "name": {
+    "en": "Seat cover",
+    "zh": "马桶盖"
+   },
+   "summary": {
+    "en": "Closes the toilet when it is not in use.",
+    "zh": "不用的时候盖上。"
+   },
+   "detail": {
+    "en": "The cover closes over the bowl when the toilet is not in use. In the first chapters of this model it is taken off, so that the water can be seen.",
+    "zh": "不用马桶时，盖子盖在便盆上。这个模型的前几章没有画盖子，好让你看见里面的水。"
+   }
+  },
+  "paper": {
+   "chain": {
+    "en": "Paper",
+    "zh": "几片纸"
+   },
+   "name": {
+    "en": "Pieces of paper",
+    "zh": "几片白纸"
+   },
+   "summary": {
+    "en": "A few pieces of white paper, to show where the flush goes.",
+    "zh": "几片白纸，用来看清水往哪里走。"
+   },
+   "detail": {
+    "en": "The paper stands for toilet paper. It shows the moment when the water pushes something over the weir. Toilet paper is made to go down the toilet; wet wipes are not [S25].",
+    "zh": "这几片纸代表厕纸，让你看清水把东西推过坎的那一刻。厕纸可以冲走，湿纸巾不行 [S25]。"
+   }
+  },
+  "outlet-connector": {
+   "chain": {
+    "en": "Outlet joint",
+    "zh": "出水接头"
+   },
+   "name": {
+    "en": "Outlet joint",
+    "zh": "出水接头"
+   },
+   "summary": {
+    "en": "A rubber sleeve that joins the pan to the pipe in the wall.",
+    "zh": "一段胶套，把便盆接到墙里的管子。"
+   },
+   "detail": {
+    "en": "The outlet of the pan points straight back, 190 mm above the floor. This sleeve pushes over it and fits into the pipe, so that neither water nor smells get out.",
+    "zh": "便盆的出水口朝后，中心离地 190 mm。胶套一头套住它，一头插进管子，水和气味都不会漏出来。"
+   }
+  },
+  "discharge-pipe": {
+   "chain": {
+    "en": "Branch pipe",
+    "zh": "排水支管"
+   },
+   "name": {
+    "en": "Branch pipe",
+    "zh": "排水支管"
+   },
+   "summary": {
+    "en": "Takes the flush from one toilet to the tall pipe.",
+    "zh": "把一只马桶冲下来的水送到立管。"
+   },
+   "detail": {
+    "en": "The branch is 100 mm wide and slopes gently, falling 1 in every 20 to 60 [S3]. It goes out through the wall above the floor, so it does not have to hang under the ceiling of the flat below.\n\nIn a flat, the resident looks after this pipe [S22].",
+    "zh": "支管直径 100 mm，微微往下斜，每 20 到 60 份长度降低 1 份 [S3]。它在地面以上穿墙出去，不必挂在楼下人家的天花板底下。\n\n屋里的支管由住户自己保养 [S22]。"
+   }
+  },
+  "main-stack": {
+   "chain": {
+    "en": "Main stack",
+    "zh": "主立管"
+   },
+   "name": {
+    "en": "Main stack",
+    "zh": "主立管"
+   },
+   "summary": {
+    "en": "The tall pipe that takes used water from flat after flat down the block.",
+    "zh": "贯通全楼的粗管，把各家用过的水送下去。"
+   },
+   "detail": {
+    "en": "The main stack is 150 mm wide [S3]. The water does not fill it. It slides down the wall in a thin layer, with air in the middle [S23].\n\nFlats from the fourth storey up are joined to it. The zigzag breaks stand for floors that are left out.",
+    "zh": "主立管直径 150 mm [S3]。水并不会把它灌满，而是贴着管壁成薄薄一层往下流，中间是空气 [S23]。\n\n4 楼以上的人家接在这根管上。锯齿断口代表省略掉的楼层。"
+   }
+  },
+  "secondary-stack": {
+   "chain": {
+    "en": "Second stack",
+    "zh": "副立管"
+   },
+   "name": {
+    "en": "Secondary stack and vent",
+    "zh": "副立管兼通气管"
+   },
+   "summary": {
+    "en": "A second tall pipe: a drain for the 2nd and 3rd storeys, an air pipe above.",
+    "zh": "第二根立管：低处给 2、3 楼排水，高处走空气。"
+   },
+   "detail": {
+    "en": "This pipe is 100 mm wide. The 2nd and 3rd storeys drain into it. Above them it carries only air, up to the roof [S3].\n\nSo the used water of all the floors above does not go through the pipe of the lowest ones.",
+    "zh": "这根管直径 100 mm。2 楼和 3 楼的水排进这里；再往上，它只走空气，一直通到屋顶 [S3]。\n\n这样，上面许多层用过的水，就不经过最低这两层的管子。"
+   }
+  },
+  "cross-vent": {
+   "chain": {
+    "en": "Cross-vent",
+    "zh": "横向通气管"
+   },
+   "name": {
+    "en": "Cross-vent",
+    "zh": "横向通气管"
+   },
+   "summary": {
+    "en": "Lets air pass between the two tall pipes.",
+    "zh": "让空气在两根立管之间流通。"
+   },
+   "detail": {
+    "en": "A cross-vent joins the two stacks every three storeys, at a slant of 45 degrees, and it is as wide as the smaller stack [S3]. Air can move to where it is needed, so the pressure stays even and the water in every bend stays in place [S4].",
+    "zh": "每隔三层，就有一根斜 45° 的横管把两根立管连起来，粗细和副立管一样 [S3]。空气可以流到需要的地方，气压保持平稳，每家弯管里的水就留得住 [S4]。"
+   }
+  },
+  "roof-vent": {
+   "chain": {
+    "en": "Roof vent",
+    "zh": "屋顶通气口"
+   },
+   "name": {
+    "en": "Roof vent",
+    "zh": "屋顶通气口"
+   },
+   "summary": {
+    "en": "The open top of the pipes, above the roof.",
+    "zh": "管道在屋顶上的开口。"
+   },
+   "detail": {
+    "en": "Air goes in and out here. It has to stay open, and it stands at the highest point of the block, so that any smell is carried off above everyone's windows [S4].",
+    "zh": "空气从这里进出，所以要一直开着。它设在楼的最高处，气味就从大家的窗户上方散走 [S4]。"
+   }
+  },
+  "floor-slabs": {
+   "chain": {
+    "en": "Floors and walls",
+    "zh": "楼板和墙"
+   },
+   "name": {
+    "en": "Floors and walls",
+    "zh": "楼板和墙"
+   },
+   "summary": {
+    "en": "The concrete floors and walls the pipes pass through.",
+    "zh": "管道穿过的混凝土楼板和墙。"
+   },
+   "detail": {
+    "en": "Each floor has holes for the stacks. The storeys here are 2.8 m high in this design. Most of the block is left out, and the zigzag edges show where.",
+    "zh": "每层楼板都留了孔让立管穿过。这项设计的层高是 2.8 m。整座楼大部分没有画，锯齿边就是省略的地方。"
+   }
+  },
+  "floor-trap": {
+   "chain": {
+    "en": "Floor trap",
+    "zh": "地漏"
+   },
+   "name": {
+    "en": "Floor trap",
+    "zh": "地漏"
+   },
+   "summary": {
+    "en": "Drains the bathroom floor, with its own small bend of water.",
+    "zh": "排走厕所地面的水，下面也有一小段存水的弯管。"
+   },
+   "detail": {
+    "en": "Water on the floor runs through the grating and round a bend like the one in the toilet. The seal in the bend has to be at least 50 mm deep [S3]; here it is 60 mm [S1].\n\nIf no water goes in for a long time, the seal can dry up. A little water poured in fills it again [S26].",
+    "zh": "地上的水从格栅流下去，再绕过一段弯管，和马桶里的道理一样。规定这里的水封至少深 50 mm [S3]，这个模型是 60 mm [S1]。\n\n很久没有水流进去，水封会干掉，倒一点水就补满了 [S26]。"
+   }
+  },
+  "pan-second-floor": {
+   "chain": {
+    "en": "2nd-storey toilet",
+    "zh": "2 楼的马桶"
+   },
+   "name": {
+    "en": "Toilet on the 2nd storey",
+    "zh": "2 楼的马桶"
+   },
+   "summary": {
+    "en": "A toilet near the ground, joined to the second stack.",
+    "zh": "靠近地面的马桶，接在副立管上。"
+   },
+   "detail": {
+    "en": "The rules join the 2nd and 3rd storeys to the secondary stack, not to the main one [S3]. This toilet is drawn in a simple shape.",
+    "zh": "按规定，2 楼和 3 楼接在副立管上，不接主立管 [S3]。这只马桶只画了简单的外形。"
+   }
+  },
+  "inspection-chamber": {
+   "chain": {
+    "en": "Inspection chamber",
+    "zh": "检查井"
+   },
+   "name": {
+    "en": "Inspection chamber",
+    "zh": "检查井"
+   },
+   "summary": {
+    "en": "A small underground room where the pipes meet, with a cover at ground level.",
+    "zh": "地下的小井，管子在这里汇合，上面有盖。"
+   },
+   "detail": {
+    "en": "Chambers are built where pipes meet, turn or change size [S3]. Workers lift the cover to look at the pipes and check that the water is flowing. The floor has a half-round channel for the water. This one is 1.0 m deep [S1].",
+    "zh": "管子汇合、转弯或变粗细的地方，都要建检查井 [S3]。工人掀开井盖，就能查看管子，看水流得顺不顺。井底有一条半圆的水槽。这一个深 1.0 m [S1]。"
+   }
+  },
+  "drain-line": {
+   "chain": {
+    "en": "Drain",
+    "zh": "屋外排水管"
+   },
+   "name": {
+    "en": "Drain outside the block",
+    "zh": "屋外排水管"
+   },
+   "summary": {
+    "en": "Takes the used water from the block to the public sewer.",
+    "zh": "把整座楼用过的水送到公共污水管。"
+   },
+   "detail": {
+    "en": "This pipe is 150 mm wide, the smallest allowed for a drain outside a building [S3]. It slopes all the way, so the water needs no pump here. In the model it is much shorter and steeper than a real one.",
+    "zh": "这根管直径 150 mm，是屋外排水管允许的最小尺寸 [S3]。它一路往下斜，所以这里不用水泵。模型里画得比真的短得多，也陡得多。"
+   }
+  },
+  "public-sewer": {
+   "chain": {
+    "en": "Public sewer",
+    "zh": "公共污水管"
+   },
+   "name": {
+    "en": "Public sewer",
+    "zh": "公共污水管"
+   },
+   "summary": {
+    "en": "The pipe under the street that many buildings share.",
+    "zh": "街道底下的管子，许多楼共用。"
+   },
+   "detail": {
+    "en": "New public sewers are at least 200 mm wide, and rainwater must not run into them [S3]. Singapore has about 3,700 km of them [S9]. They are not made to run full, so there is air above the water.",
+    "zh": "新建的公共污水管直径至少 200 mm，雨水不准流进去 [S3]。全新加坡约有 3,700 km [S9]。设计时不让它流满，水的上方还有空气。"
+   }
+  },
+  "drop-shaft": {
+   "chain": {
+    "en": "Shaft",
+    "zh": "竖井"
+   },
+   "name": {
+    "en": "Shaft",
+    "zh": "竖井"
+   },
+   "summary": {
+    "en": "Leads used water from the sewers down to the deep tunnel.",
+    "zh": "把污水管里的水引到深处的隧道。"
+   },
+   "detail": {
+    "en": "The shaft joins the shallow sewers to the tunnel far below. Its width and shape here are only a sketch, and most of its depth is left out at the zigzag break.",
+    "zh": "竖井把浅处的污水管和很深的隧道连起来。它的粗细和形状在这里只是示意，大部分深度在锯齿断口处省略了。"
+   }
+  },
+  "deep-tunnel": {
+   "chain": {
+    "en": "Deep tunnel",
+    "zh": "深隧道"
+   },
+   "name": {
+    "en": "Deep tunnel sewer",
+    "zh": "深隧道"
+   },
+   "summary": {
+    "en": "A large sloping tunnel that takes used water to a water reclamation plant.",
+    "zh": "很大的斜隧道，把用过的水送到再生水厂。"
+   },
+   "detail": {
+    "en": "Singapore's deep tunnels run for 206 km in all, with the link sewers, and the water flows through them by gravity [S11]. The newer tunnel for homes is 3 to 6 m wide and lies 35 to 55 m below the ground, about as deep as a block of 12 to 19 storeys is tall [S12]. The model shows one 3 m wide, and draws it much nearer the surface.",
+    "zh": "新加坡的深隧道连同连接管，全长 206 km，水靠重力在里面流 [S11]。较新的一段生活用水隧道，直径 3 到 6 m，在地下 35 到 55 m 深处，相当于把一座 12 到 19 层的楼倒过来放进地里 [S12]。模型画的是 3 m 粗的一段，位置比实际浅得多。"
+   }
+  },
+  "rain-drain": {
+   "chain": {
+    "en": "Rainwater drain",
+    "zh": "雨水沟"
+   },
+   "name": {
+    "en": "Rainwater drain",
+    "zh": "雨水沟"
+   },
+   "summary": {
+    "en": "An open drain for rain. It never joins the sewer.",
+    "zh": "收集雨水的明沟，和污水管不相通。"
+   },
+   "detail": {
+    "en": "Rain falling on roofs and roads runs into drains like this one, and on to canals and reservoirs. Used water takes the sewer. In Singapore the two systems are kept apart [S4].",
+    "zh": "落在屋顶和路面的雨水流进这样的沟，再流向水道和蓄水池。用过的水走污水管。在新加坡，这两套系统是分开的 [S4]。"
+   }
+  },
+  "trap-lip-water": {
+   "chain": {
+    "en": "Water under the lip",
+    "zh": "上唇下的水"
+   },
+   "name": {
+    "en": "Water under the lip",
+    "zh": "上唇下的水"
+   },
+   "summary": {
+    "en": "Part of the water in the bend.",
+    "zh": "弯管里的水的一部分。"
+   },
+   "detail": {
+    "en": "Drawn only while the seal is there.",
+    "zh": "有水封时才画出来。"
+   }
+  },
+  "ground": {
+   "chain": {
+    "en": "Ground",
+    "zh": "地面"
+   },
+   "name": {
+    "en": "Ground",
+    "zh": "地面"
+   },
+   "summary": {
+    "en": "The ground around the pipes.",
+    "zh": "管道周围的泥土。"
+   },
+   "detail": {
+    "en": "Drawn as a thin slice.",
+    "zh": "只画薄薄一层。"
+   }
+  }
+ }
+}

@@ -131,6 +131,8 @@ export const SHAPED_KINDS = ['lathe', 'coil', 'extrude', 'curvedPanel', 'blades'
  *          `flat` squashes the section along `up` (default +Y), a U opens on the side away
  *          from `up`; hollow: wall thickness (a cut shows the lumen); rings: {every, depth}
  *          a groove every `every` units, depth × r deep (segments, annuli, taenidia);
+ *          `flat` may be a list, one per path point; level: every section lies in the XZ plane
+ *          while its centre shifts (a bowl round at the bottom, oval at the rim; up: [0, 0, 1]);
  *          caps: round (default) | flat | none; closed: a loop
  *   wing   {outline: [[x,y]...], veins: [[[x,y]...]...], thickness, fold?: {hinge, segments, lead?, rest?, foldedWidth?}}
  *          a thin membrane in the XY plane (thickness along Z) with vein hairlines on both
@@ -385,12 +387,15 @@ export const primitiveSchema = z
         section: z
           .union([
             z.enum(['round', 'flat', 'u']),
-            z.object({ flat: z.number().min(0.05).max(1) }).strict(),
+            // One ratio, or one per path point: a bowl round at the water and oval at the rim.
+            z.object({ flat: z.union([z.number().min(0.05).max(1), z.array(z.number().min(0.05).max(1)).min(2).max(128)]) }).strict(),
             z.object({ u: z.number().min(10).max(300), flat: z.number().min(0.05).max(1).optional() }).strict(),
           ])
           .default('round'),
         up: vec3.optional(),
         hollow: positive.optional(),
+        /** Every section lies level (in the XZ plane) while its centre shifts along a rising path, instead of square to the path. */
+        level: z.literal(true).optional(),
         rings: z.object({ every: positive, depth: z.number().min(0).max(0.6) }).strict().optional(),
         closed: z.boolean().default(false),
         caps: z.enum(['round', 'flat', 'none']).default('round'),
@@ -498,6 +503,9 @@ export const primitiveSchema = z
         });
         if (Array.isArray(p.radius) && p.radius.length !== p.path.length)
           issue(['radius'], `a radius profile needs one value per path point (${p.path.length}), got ${p.radius.length}`);
+        const flat = typeof p.section === 'object' ? p.section.flat : 1;
+        if (Array.isArray(flat) && flat.length !== p.path.length) issue(['section', 'flat'], `a flat profile needs one value per path point (${p.path.length}), got ${flat.length}`);
+        if (p.level && p.path.some((pt, i) => i > 1 && (pt[1] - p.path[i - 1]![1]) * (p.path[1]![1] - p.path[0]![1]) <= 0)) issue(['level'], 'level sections need a path that only rises or only falls');
         const rmin = Array.isArray(p.radius) ? Math.min(...p.radius) : p.radius;
         if (p.hollow !== undefined && p.hollow >= rmin) issue(['hollow'], `wall ${p.hollow} must be thinner than the smallest radius ${rmin}`);
         if (p.closed && p.path.length < 3) issue(['closed'], 'a closed sweep needs at least 3 points');

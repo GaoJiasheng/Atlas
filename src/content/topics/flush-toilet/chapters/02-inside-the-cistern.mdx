@@ -1,0 +1,131 @@
+---
+id: inside-the-cistern
+order: 2
+title: { en: "Inside the cistern", zh: "水箱里面" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: float
+  run: true
+  cutaway: middle
+  layers: [cistern, pan, flush-flow]
+  hide: [paper, seat-cover]
+  labels: [fill-valve, float, flush-valve]
+  camera: { position: [0.08, 0.64, 1.25], target: [-0.2485, 0.545, 0], fov: 26 }
+  sim:
+    set: { flush: full, moment: ready, trap: filled }
+    try:
+      vary: moment
+      also: [flush]
+      keep: [flush]
+      observe: [cistern-l, seconds, flush-valve-state, fill-valve-state]
+      record: true
+      predict:
+        prompt: { en: "After a full flush, 2 litres are left when the flush valve shuts. After a half flush, how much is left at that moment?", zh: "全冲以后，排水阀关上时水箱里剩 2 升。换成半冲，那一刻剩下的水会怎样？" }
+        start: { flush: full, moment: valve-shut }
+        change: { flush: half }
+        observe: cistern-l
+        options:
+          - { id: more, label: { en: "More is left", zh: "剩得更多" }, means: more }
+          - { id: same, label: { en: "The same", zh: "一样多" }, means: same }
+          - { id: less, label: { en: "Less is left", zh: "剩得更少" }, means: less }
+  summary: { en: "Two valves share the work. One lets water out when you press the button. The other lets new water in, and a float shuts it when the cistern is full.", zh: "水箱里两个阀门分工：一个在你按按钮时放水，另一个负责进水，水满时由浮子把它关上。" }
+  beats:
+    - sim: { set: { flush: full, moment: ready, trap: filled } }
+      labels: [cistern-water, fill-valve, float, flush-valve]
+      caption: { en: "The cistern is full and waiting. Both valves are shut. The float rides on top of the water.", zh: "水箱装满了，正等着。两个阀门都关着，浮子浮在水面上。" }
+    - sim: { set: { flush: full, moment: pouring, trap: filled } }
+      labels: [full-button, flush-valve, valve-seal, flushway]
+      caption: { en: "Pressing the button lifts the flush valve off its seat. Water drops through the hole underneath and falls into the bowl by its own weight.", zh: "按下按钮，排水阀被提起来，离开底座。水从下面的口子落下去，靠自己的重量流进便盆。" }
+    - sim: { set: { flush: full, moment: valve-shut, trap: filled } }
+      labels: [float, fill-valve, cistern-water]
+      caption: { en: "The flush valve has dropped back. The water is low now, and the float has come down with it. That has opened the fill valve, and new water runs in.", zh: "排水阀落了回去。水面低了，浮子也跟着降低，进水阀因此打开，新水流进来。" }
+    - sim: { set: { flush: full, moment: refilling, trap: filled } }
+      labels: [float, fill-valve, cistern-water]
+      caption: { en: "The rising water carries the float up. When the float is back at its old height, it shuts the fill valve, and the water stops.", zh: "水面慢慢升高，托着浮子往上走。浮子回到原来的高度，就把进水阀关上，水也停了。" }
+    - sim: { set: { flush: half, moment: valve-shut, trap: filled } }
+      labels: [half-button, flush-valve, cistern-water]
+      caption: { en: "The smaller button lifts the valve less, so it drops back sooner. In this model 3 litres go out, and 1 litre more stays in the cistern.", zh: "按小按钮，排水阀提得低，早一点落回去。在这个模型里放掉 3 升，水箱里比全冲多留 1 升。" }
+    - sim: { set: { flush: full, moment: ready, trap: filled } }
+      labels: [overflow-tube, adjusting-screw, cistern-water]
+      caption: { en: "The top of this tube is a little above the water. If the fill valve ever fails to shut, extra water runs down the tube into the bowl, not onto the floor.", zh: "这根管子的口比水面高一点。万一进水阀关不住，多出来的水就从管子流进便盆，不会流到地上。" }
+  index:
+    parts: [cistern-body, cistern-lid, cistern-water, full-button, half-button, valve-housing, flush-valve, valve-seal, overflow-tube, coupling-seal, fill-valve, float, adjusting-screw, stop-valve, inlet-hose, flushway]
+---
+
+<Lang en>
+
+A <Term id="valve">valve</Term> is a part that opens or shuts the way for water. The cistern has two. The flush valve, in the middle, lets water out. The fill valve, beside it, lets water in. <FlyTo preset="cistern-view">Look inside the cistern</FlyTo>
+
+While the toilet waits, both are shut. This cistern holds <Num s="S1">6.0 L</Num>, and the water stands <Num s="S1">153 mm</Num> deep.
+
+Press the button and the flush valve is lifted. Water pours through the hole under it, about <Num s="S1">2 L</Num> every second. When enough has gone, the valve drops back and covers the hole.
+
+Meanwhile the water in the cistern has gone down, and so has the <Term id="float">float</Term>. The float is light and hollow, so it stays on the surface. When it is low, the fill valve is open and new water runs in. When the water has lifted it back to its old height, it shuts the valve. No one has to watch it. The level of the water works the valve.
+
+Two buttons give two flushes. This is called <Term id="dual-flush">dual flush</Term>. In Singapore a full flush may use at most <Num s="S5">4.0 L</Num> and the smaller one at most <Num s="S5">3.0 L</Num>. In this model a full flush leaves <Num s="S1">2.0 L</Num> in the cistern, which is full again <Num s="S1">42 seconds</Num> after the press. A half flush leaves <Num s="S1">3.0 L</Num>, and the cistern is full after <Num s="S1">31.5 seconds</Num>.
+
+<More title={{ en: "Setting the water level", zh: "水位怎样调" }}>
+
+A small screw sets the height at which the float shuts the fill valve <Num s="S21">(HDB's guide shows one)</Num>. If the level is set too high, water runs away down the overflow tube all the time. If something in the cistern needs changing, ask an adult.
+
+</More>
+
+<More title={{ en: "When the water never stops", zh: "水一直流个不停" }}>
+
+Sometimes a thin stream keeps running into the bowl after the flush. HDB's guide points to the rubber washer of the flush valve: it may be worn, or there may be grit under it <Num s="S21">(Home Care Guide)</Num>. Water then leaks past it, the float sinks, and the fill valve lets in more. An adult should have it looked at, because the leak goes on day and night.
+
+</More>
+
+<More title={{ en: "The ticks on the label", zh: "标签上的勾" }}>
+
+Cisterns sold in Singapore carry a water label with ticks. Two ticks mean more than <Num s="S8">3.5 L</Num> and up to <Num s="S8">4.0 L</Num> for a full flush. Three ticks mean at most <Num s="S8">3.5 L</Num>, with a small flush of at most <Num s="S8">2.5 L</Num>. Since April <Num s="S8">2019</Num> only cisterns with two ticks or more may be supplied and installed.
+
+</More>
+
+<More title={{ en: "How deep is one litre", zh: "一升水有多深" }}>
+
+This cistern is <Num s="S1">29 cm</Num> by <Num s="S1">13.5 cm</Num> inside. One litre is 1,000 cubic centimetres, as <TopicLink slug="volume" ch="litres-and-cubic-centimetres">Litres, millilitres and cm³</TopicLink> explains. Divide 1,000 by 29 × 13.5 and you get about <Num s="S1">2.55 cm</Num>. So every litre that goes out lowers the water, and the float, by about two and a half centimetres.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+<Term id="valve">阀门</Term>是打开或关上水路的零件。水箱里有两个：中间的排水阀放水出去，旁边的进水阀让水进来。<FlyTo preset="cistern-view">看看水箱里面</FlyTo>
+
+等着的时候，两个阀门都关着。这只水箱里有 <Num s="S1">6.0 L</Num> 水，水深 <Num s="S1">153 mm</Num>。
+
+按下按钮，排水阀被提起来，水从它下面的口子冲出去，每秒约 <Num s="S1">2 L</Num>。放够了，阀门落回去，把口子盖住。
+
+这时水箱里的水面低了，<Term id="float">浮子</Term>也低了。浮子又轻又空，总是浮在水面上。它低的时候，进水阀开着，新水流进来；水面把它托回原来的高度，它就把进水阀关上。不用人看着，水面的高低就能开关这个阀门。
+
+两个按钮，两种水量，这叫<Term id="dual-flush">双冲水</Term>。在新加坡，全冲最多用 <Num s="S5">4.0 L</Num>，小的那一档最多 <Num s="S5">3.0 L</Num>。在这个模型里，全冲以后水箱剩 <Num s="S1">2.0 L</Num>，从按下算起 <Num s="S1">42 秒</Num>又满了；半冲以后剩 <Num s="S1">3.0 L</Num>，<Num s="S1">31.5 秒</Num>就满。
+
+<More title={{ en: "Setting the water level", zh: "水位怎样调" }}>
+
+有一颗小螺丝，决定浮子升到多高才关进水阀<Num s="S21">（建屋局的指南里有图）</Num>。调得太高，水就会一直从溢流管流走。水箱里有东西要调、要换，请大人来做。
+
+</More>
+
+<More title={{ en: "When the water never stops", zh: "水一直流个不停" }}>
+
+有时候冲完水，还有一股细水不停流进便盆。建屋局的指南提到排水阀的胶垫：可能旧了，也可能垫着细沙<Num s="S21">（《居家保养指南》）</Num>。水从那里漏走，浮子下沉，进水阀又放进新水。这样日夜都在漏，要请大人找人来看。
+
+</More>
+
+<More title={{ en: "The ticks on the label", zh: "标签上的勾" }}>
+
+在新加坡出售的水箱，都贴着带勾的用水标签。两个勾，全冲用水在 <Num s="S8">3.5 L</Num> 以上、不超过 <Num s="S8">4.0 L</Num>；三个勾，全冲不超过 <Num s="S8">3.5 L</Num>，小的一档不超过 <Num s="S8">2.5 L</Num>。从 <Num s="S8">2019</Num> 年 4 月起，只有两个勾以上的水箱才可以供应和安装。
+
+</More>
+
+<More title={{ en: "How deep is one litre", zh: "一升水有多深" }}>
+
+这只水箱里面长 <Num s="S1">29 cm</Num>、宽 <Num s="S1">13.5 cm</Num>。1 升等于 1000 立方厘米，见<TopicLink slug="volume" ch="litres-and-cubic-centimetres">升、毫升和立方厘米</TopicLink>。用 1000 除以 29 × 13.5，约等于 <Num s="S1">2.55 cm</Num>。所以每放掉 1 升水，水面和浮子就下降大约两厘米半。
+
+</More>
+
+</Lang>

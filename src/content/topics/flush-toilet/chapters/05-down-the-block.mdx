@@ -1,0 +1,105 @@
+---
+id: down-the-block
+order: 5
+title: { en: "Down the block", zh: "顺着楼往下" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: main-stack
+  run: true
+  cutaway: middle
+  layers: [cistern, pan, block, underground, flush-flow, pipe-water, pipe-air]
+  hide: [paper]
+  labels: [main-stack, secondary-stack, roof-vent]
+  camera: { position: [3.4, 0.6, 18], target: [-0.6, -1.1, 0], fov: 44 }
+  sim: { set: { flush: full, moment: ready, trap: filled } }
+  summary: { en: "Behind the wall, a pipe from each toilet joins a tall pipe that runs the height of the block. Water slides down its inside wall, and air moves in the middle.", zh: "墙后面，每只马桶的管子都接到贯通全楼的立管。水贴着管壁往下流，中间是空气。" }
+  beats:
+    - camera: { position: [1.2, 0.5, 4.2], target: [-0.3, 0.3, 0], fov: 34 }
+      labels: [outlet-connector, discharge-pipe, main-stack]
+      caption: { en: "The toilet's own pipe goes straight back through the wall and joins the tall pipe. It does not have to hang under the ceiling of the flat below.", zh: "马桶的支管往后穿过墙，接到立管上，不必挂在楼下人家的天花板底下。" }
+    - camera: { position: [0.1, 0.1, 2.1], target: [-0.75, -0.02, 0], fov: 32 }
+      labels: [discharge-pipe, main-stack]
+      sim: { set: { flush: full, moment: pouring, trap: filled } }
+      caption: { en: "In the tall pipe the water spreads out and slides down the wall in a thin layer. The middle of the pipe stays open for air.", zh: "进了立管，水散开来，贴着管壁成薄薄一层往下流。管子的中间空着，留给空气。" }
+    - camera: { position: [1.6, 3.6, 8.5], target: [-0.9, 3.2, 0], fov: 36 }
+      labels: [secondary-stack, cross-vent, roof-vent]
+      caption: { en: "Grey dots show air. It goes in and out through the open ends above the roof, and through slanting pipes between the two tall ones. So the pressure inside stays even.", zh: "灰色的点是空气。它从屋顶的开口进出，也从两根立管之间的斜管通过，所以管里的气压保持平稳。" }
+    - camera: { position: [-0.2, 0.26, 1.25], target: [-0.23, 0.19, 0], fov: 28 }
+      labels: [trap-water, discharge-pipe, trapway]
+      caption: { en: "Even pressure matters here, in the bend. Without a way for air, water rushing down the tall pipe could pull this water out, and the seal would be gone.", zh: "气压平稳，对弯管里的水很要紧。要是空气没有路走，立管里冲下来的水可能把这里的水抽走，水封就没有了。" }
+    - camera: { position: [1.9, -3.0, 7.2], target: [-0.55, -3.7, 0], fov: 36 }
+      labels: [pan-second-floor]
+      caption: { en: "The second storey drains into the smaller tall pipe on the left, not the main one. The third storey does the same. Higher up, that pipe carries only air.", zh: "2 楼的水不进主立管，而是接到左边较细的那一根，3 楼也一样。再往上，那根管子只走空气。" }
+  index:
+    parts: [outlet-connector, discharge-pipe, main-stack, secondary-stack, cross-vent, roof-vent, floor-slabs, pan-second-floor, trap-water]
+---
+
+<Lang en>
+
+Go behind the wall and you find a tall pipe that passes through every floor. It is called a <Term id="stack">stack</Term>. The toilet joins it with a short pipe of its own, <Num s="S3">100 mm</Num> wide, which slopes gently down. The main stack is wider, <Num s="S3">150 mm</Num>. <FlyTo preset="block-view">See the whole block</FlyTo>
+
+You might picture a pipe full of falling water. It is not like that. The water spreads into a layer on the wall of the pipe and slides down, with air in the middle <Num s="S23">(as tests showed)</Num>. The pipes are made wide enough never to run full.
+
+The air needs a way in and out. Water rushing down drags air along with it. If no new air could get in, the pressure in the pipe would drop, and the water in the bends of nearby toilets could be drawn out. So the stacks go on up through the roof and are open at the top. A pipe that carries air like this is a <Term id="vent-pipe">vent pipe</Term>. Any smell leaves at the highest point of the building.
+
+In the system drawn here there is a second stack, <Num s="S3">100 mm</Num> wide. The 2nd and 3rd storeys drain into it. Above them it carries only air. Every three storeys a slanting pipe joins the two stacks.
+
+The toilet in this model is on a higher floor. The block is shortened, so that you can see the roof and the ground together. Lifts are another thing that runs the height of the block: see <TopicLink slug="hdb-lift" ch="whole-lift">A lift in an HDB block</TopicLink>.
+
+<More title={{ en: "Does it fall faster from a higher floor", zh: "楼层越高，落得越快吗" }}>
+
+Not much. The water rubs against the wall of the pipe, and this slows it down. In tests in the United States with a steady flow, the water reached a nearly steady speed after falling only <Num s="S23">one or two storeys</Num>. After that it went no faster, however tall the pipe was.
+
+</More>
+
+<More title={{ en: "Why the low floors have their own pipe", zh: "低楼层为什么另接一根管" }}>
+
+PUB's code names two ways a bend can lose its water: air in the pipes can draw it out, and air can push it out. In the system drawn here, the code joins the <Num s="S3">2nd and 3rd storeys</Num> to the secondary stack. So the used water of all the floors above does not go through their pipe.
+
+These are the rules for new works. An older block may have been built differently.
+
+</More>
+
+<More title={{ en: "Who looks after the pipes", zh: "管子由谁照顾" }}>
+
+In an HDB flat the resident looks after the branch pipes inside the flat. The Town Council looks after the main pipes that everyone shares <Num s="S22">(HDB)</Num>. If something blocks a shared pipe, several families notice it. This is one more reason to put only the right things down the toilet.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+墙的后面，有一根穿过每一层楼的粗管，叫<Term id="stack">立管</Term>。马桶用一段自己的支管接到上面，支管直径 <Num s="S3">100 mm</Num>，微微往下斜。主立管更粗，直径 <Num s="S3">150 mm</Num>。<FlyTo preset="block-view">看看整座楼</FlyTo>
+
+你也许会想，管子里灌满了往下落的水。其实不是。水贴在管壁上，散成一层往下滑，中间是空气<Num s="S23">（试验里看到的就是这样）</Num>。设计时管子选得够粗，不会让水灌满。
+
+空气也要有路走。往下冲的水会带走空气。要是没有新的空气进来，管里的气压就会变低，附近马桶弯管里的水可能被抽走。所以立管一直通到屋顶，上面开着口。这样走空气的管子叫<Term id="vent-pipe">通气管</Term>。有气味，也从楼的最高处散走。
+
+这里画的系统还有第二根立管，直径 <Num s="S3">100 mm</Num>。2 楼和 3 楼的水排进这一根；再往上，它只走空气。每隔三层，有一根斜管把两根立管连起来。
+
+模型里的马桶在较高的楼层。楼画矮了，屋顶和地面才能同时看到。贯通全楼的还有电梯，见<TopicLink slug="hdb-lift" ch="whole-lift">组屋里的一部电梯</TopicLink>。
+
+<More title={{ en: "Does it fall faster from a higher floor", zh: "楼层越高，落得越快吗" }}>
+
+差别不大。水和管壁摩擦，会慢下来。美国做过水流稳定时的试验：水只落下<Num s="S23">一两层楼</Num>，速度就差不多不再变了。后面的管子再长，也不会更快。
+
+</More>
+
+<More title={{ en: "Why the low floors have their own pipe", zh: "低楼层为什么另接一根管" }}>
+
+公用事业局的规范提到，弯管里的水有两种丢法：被管里的空气抽走，或者被空气顶出去。这里画的系统，规范要求把 <Num s="S3">2 楼和 3 楼</Num>接到副立管上。这样，上面那么多层用过的水，就不经过它们的管子。
+
+这是新工程的规定，较早建的楼做法可能不同。
+
+</More>
+
+<More title={{ en: "Who looks after the pipes", zh: "管子由谁照顾" }}>
+
+在组屋里，屋内的支管由住户自己照顾，大家共用的主管道由市镇会照顾<Num s="S22">（建屋局）</Num>。共用的管子堵了，好几家都会受影响。所以马桶里只能冲该冲的东西。
+
+</More>
+
+</Lang>

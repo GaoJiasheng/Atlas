@@ -1,0 +1,116 @@
+---
+id: clearing-the-bowl
+order: 3
+title: { en: "How the bowl clears", zh: "便盆怎样冲干净" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: trapway
+  run: true
+  cutaway: middle
+  layers: [cistern, pan, flush-flow]
+  hide: [paper, seat-cover]
+  labels: [bowl, trapway, bowl-water]
+  camera: { position: [0.12, 0.42, 1.55], target: [0, 0.225, 0], fov: 26 }
+  sim: { set: { flush: full, moment: ready, trap: filled } }
+  summary: { en: "The falling water lifts the level in the bowl until it spills over a bump inside the bend, and pushes the paper over with it.", zh: "落下来的水让盆里的水面升高，越过弯管里的一道坎，把纸也推过去。" }
+  beats:
+    - run: false
+      labels: [rim-channel, bowl, trapway, outlet-connector]
+      caption: { en: "Cut through the middle, the bowl shows a hollow ring under its rim. At the bottom, the bowl opens into the bend, which climbs over a bump and leads to the wall.", zh: "从正中切开：盆沿里有一圈空心的水道，盆底通到弯管。弯管翻过一道坎，再通向墙里。" }
+    - sim: { set: { flush: full, moment: pouring, trap: filled } }
+      labels: [flushway, rim-channel, bowl]
+      caption: { en: "Water from the cistern spreads round the ring. It comes out under the rim and washes down the walls of the bowl on every side.", zh: "水箱里的水分到这一圈水道里，从盆沿下面流出来，沿着四面的盆壁往下冲。" }
+    - camera: trap-view
+      hide: [seat-cover]
+      sim: { set: { flush: full, moment: pouring, trap: filled } }
+      labels: [bowl-water, trap-water, trapway]
+      caption: { en: "In this model the water rises 35 millimetres. It spills over the bump in the bend, and the push of the water carries the paper over too.", zh: "在这个模型里，水面升高 35 毫米，越过弯管里的坎。水的冲力把纸也推了过去。" }
+    - camera: trap-view
+      sim: { set: { flush: full, moment: valve-shut, trap: filled } }
+      labels: [bowl-water, trap-water, outlet-connector]
+      caption: { en: "The cistern has stopped pouring. The water that is still higher than the bump goes on spilling over it.", zh: "水箱不再放水了。比坎还高的那一点水，继续越过坎流走。" }
+    - camera: trap-view
+      sim: { set: { flush: full, moment: full-again, trap: filled } }
+      labels: [bowl-water, trap-water]
+      caption: { en: "The water comes to rest exactly as high as the bump. The bowl is clean, and ready for the next flush.", zh: "水面停下来，正好和坎一样高。便盆干净了，等着下一次冲水。" }
+  index:
+    parts: [bowl, rim-channel, flushway, trapway, bowl-water, trap-water, paper, outlet-connector]
+---
+
+<Lang en>
+
+The water from the cistern does not simply drop into the pool. It first runs round a hollow ring under the rim, and comes out through small holes. So it washes the walls of the bowl on every side as it falls. <FlyTo preset="bowl-view">See the bowl cut in half</FlyTo>
+
+At the bottom, the bowl opens into the bend. The floor of the bend dips, climbs, and then drops towards the wall. Its highest point is called the <Term id="weir">weir</Term>. Think of the edge of a full cup: pour in more, and water runs over the edge. The weir works in the same way.
+
+During a flush, water comes in quickly, about <Num s="S1">2 L</Num> each second. In this model the pool rises <Num s="S1">35 mm</Num> above the weir. Water streams over it, and the push of the moving water takes the paper along. <FlyTo preset="trap-view">Look at the weir</FlyTo>
+
+When the cistern stops pouring, the level sinks back until it is as high as the weir. Then nothing more can spill, and the water is still.
+
+A bowl that works like this is called a <Term id="wash-down">wash-down toilet</Term>. The water pushes everything out from behind. Nothing sucks it out.
+
+<More title={{ en: "Wash-down and siphonic", zh: "冲落式和虹吸式" }}>
+
+<Figure src="figures/flush-toilet-two-kinds" alt={{ en: "Two toilet bowls cut in half. On the left the bend goes over a bump and straight back to the wall. On the right a narrower bend goes over a bump and then down through the base.", zh: "两只从正中切开的便盆。左边的弯管翻过坎，直接朝后通向墙里；右边的弯管更细，翻过坎以后一直往下，从底部出去。" }} caption={{ en: "Wash-down (left) and siphonic (right). In both, the still water stands exactly as high as the bump.", zh: "左边是冲落式，右边是虹吸式。水静止的时候，两边的水面都正好和坎一样高。" }} invert={false} />
+
+There is another way. In a siphonic toilet the bend is made so that the flush fills it with water completely. The water running down its far side then draws the rest after it. This is a <Term id="siphon">siphon</Term>. The level in the bowl falls below the weir, air gets in and the siphon stops. After that, the bowl has to be filled up again <Num s="S17">(patent text)</Num>.
+
+You can tell them apart by watching the level. In a wash-down bowl the water rises and settles back. In a siphonic bowl it falls, and then the bowl fills again. The toilet in this model is the wash-down kind.
+
+</More>
+
+<More title={{ en: "What comes out of a full flush", zh: "全冲的水去了哪里" }}>
+
+One second after the press, the cistern has let out <Num s="S1">2.0 L</Num>. Of that, <Num s="S1">1.2 L</Num> has already gone over the weir, and the other <Num s="S1">0.8 L</Num> is making the water in the bowl and the bend higher for a moment.
+
+When all is still again, the bowl and the bend hold just as much as before. So the water gone down the pipe adds up to the whole flush: <Num s="S1">4.0 L</Num>. These numbers come from the model.
+
+</More>
+
+<More title={{ en: "The shape of the pool", zh: "水面的形状" }}>
+
+In many real toilets the pool is oval, and each maker shapes the bend a little differently. In this model the part of the bowl under the water is round, so that the amount of water can be worked out exactly. Above the water, it widens to an oval rim.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+水箱里的水不是直接掉进那汪水里。它先流进盆沿下面的一圈空心水道，再从小孔流出来，所以往下落的时候，四面的盆壁都冲到了。<FlyTo preset="bowl-view">看看切开的便盆</FlyTo>
+
+盆底通到弯管。弯管的底面先往下，再往上，然后朝墙的方向落下去。最高的一点叫做<Term id="weir">坎</Term>。想一想装满水的杯子：再倒一点，水就从杯口流出来。这道坎也是一样。
+
+冲水的时候，水来得很快，每秒约 <Num s="S1">2 L</Num>。在这个模型里，水面升到比坎高 <Num s="S1">35 mm</Num>，水翻过坎往外流，流动的水把纸也推了过去。<FlyTo preset="trap-view">看看这道坎</FlyTo>
+
+水箱不再放水，水面就慢慢退下来，退到和坎一样高。这时没有水能再翻过去，水面就静止了。
+
+这样工作的马桶叫<Term id="wash-down">冲落式马桶</Term>。水从后面把东西推出去，并没有什么在前面吸。
+
+<More title={{ en: "Wash-down and siphonic", zh: "冲落式和虹吸式" }}>
+
+<Figure src="figures/flush-toilet-two-kinds" alt={{ en: "Two toilet bowls cut in half. On the left the bend goes over a bump and straight back to the wall. On the right a narrower bend goes over a bump and then down through the base.", zh: "两只从正中切开的便盆。左边的弯管翻过坎，直接朝后通向墙里；右边的弯管更细，翻过坎以后一直往下，从底部出去。" }} caption={{ en: "Wash-down (left) and siphonic (right). In both, the still water stands exactly as high as the bump.", zh: "左边是冲落式，右边是虹吸式。水静止的时候，两边的水面都正好和坎一样高。" }} invert={false} />
+
+还有另一种做法。虹吸式马桶的弯管，会在冲水时整段灌满水；水从另一头往下流，把后面的水也带了过去，这就是<Term id="siphon">虹吸</Term>。盆里的水面降到比坎还低，空气进来，虹吸就停了，然后便盆要重新补上水<Num s="S17">（见专利说明）</Num>。
+
+看水面就能分出来：冲落式的水面先升高，再退回；虹吸式的水面会降下去，然后重新补满。这个模型是冲落式。
+
+</More>
+
+<More title={{ en: "What comes out of a full flush", zh: "全冲的水去了哪里" }}>
+
+按下一秒钟后，水箱放出了 <Num s="S1">2.0 L</Num>。其中 <Num s="S1">1.2 L</Num> 已经翻过了坎，另外 <Num s="S1">0.8 L</Num> 暂时留在便盆和弯管里，把水面抬高了。
+
+等水静下来，便盆和弯管里的水又和原来一样多。所以流进管道的水加起来，正好是一次全冲的 <Num s="S1">4.0 L</Num>。这些数是模型算出来的。
+
+</More>
+
+<More title={{ en: "The shape of the pool", zh: "水面的形状" }}>
+
+许多真马桶的水面是椭圆形，每家做的弯管也略有不同。这个模型把水面以下的盆画成正圆，这样才能准确算出有多少水。水面以上，盆壁再慢慢张开，变成椭圆的盆沿。
+
+</More>
+
+</Lang>

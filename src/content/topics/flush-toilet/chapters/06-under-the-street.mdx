@@ -1,0 +1,136 @@
+---
+id: under-the-street
+order: 6
+title: { en: "Under the street", zh: "到了地下" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: public-sewer
+  run: true
+  cutaway: middle
+  layers: [cistern, pan, block, underground, flush-flow, pipe-water]
+  hide: [paper]
+  labels: [inspection-chamber, public-sewer, rain-drain]
+  camera: { position: [-0.4, -5.2, 10.5], target: [-3.6, -6.6, 0], fov: 32 }
+  sim:
+    set: { halves: 0, flush: full, moment: ready, trap: filled }
+    try:
+      vary: halves
+      observe: [five-litres]
+      record: { chart: { y: five-litres } }
+      predict:
+        prompt: { en: "Five full flushes use 20 litres in this model. If three of the five are half flushes, what happens to the total?", zh: "在这个模型里，五次全冲用 20 升水。如果其中三次改成半冲，总共用的水会怎样？" }
+        start: { halves: 0 }
+        change: { halves: 3 }
+        observe: five-litres
+        options:
+          - { id: less, label: { en: "It goes down", zh: "变少" }, means: less }
+          - { id: same, label: { en: "It stays the same", zh: "不变" }, means: same }
+          - { id: more, label: { en: "It goes up", zh: "变多" }, means: more }
+  summary: { en: "Under the ground the water flows downhill through bigger and bigger pipes to a deep tunnel, and on to a plant where it is cleaned.", zh: "到了地下，水顺着越来越大的管子往低处流，进入深隧道，最后到再生水厂净化。" }
+  beats:
+    - labels: [inspection-chamber, drain-line]
+      caption: { en: "At the bottom, the tall pipes turn and meet in a small underground chamber. Its cover can be lifted, so that workers can look at the pipes.", zh: "立管到了底部，转个弯，在地下的一个小井里汇合。井盖可以掀开，工人能查看管子。" }
+    - labels: [public-sewer, drain-line, rain-drain]
+      caption: { en: "Used water flows into the sewer under the street. Rain goes into a different drain, open at the top. The two are never joined.", zh: "用过的水流进街道底下的污水管。雨水走的是另外一条露天的沟，两边不相连。" }
+    - labels: [inspection-chamber, drain-line, public-sewer]
+      camera: { position: [-1.2, -4.9, 6.6], target: [-2.9, -5.9, 0], fov: 32 }
+      caption: { en: "These pipes are made for used water and toilet paper. Wet wipes, sanitary pads and nappies can get stuck and block them. Those go into the bin.", zh: "这些管子只用来排走用过的水和厕纸。湿纸巾、卫生巾和尿片会卡在里面，把管子堵住，应该丢进垃圾桶。" }
+    - labels: [drop-shaft, deep-tunnel, public-sewer]
+      camera: { position: [-1.5, -10.5, 11], target: [-6, -10.2, 0], fov: 36 }
+      caption: { en: "A shaft leads the water down to a deep tunnel. The tunnel slopes all the way, so the water runs by itself to a water reclamation plant.", zh: "竖井把水引到深隧道。隧道一路往低处斜，水自己就能流到再生水厂。" }
+    - labels: [deep-tunnel]
+      camera: { position: [-3.4, -10.9, 9.5], target: [-6.2, -11.6, 0], fov: 34 }
+      caption: { en: "At the plant the water is cleaned. Some of it is cleaned again and becomes NEWater. The topic about water in Singapore tells that part of the story.", zh: "水在厂里净化，其中一部分再净化一次，做成新生水。这一段在“新加坡的水”那个主题里讲。" }
+  index:
+    parts: [inspection-chamber, drain-line, public-sewer, rain-drain, drop-shaft, deep-tunnel, main-stack]
+---
+
+<Lang en>
+
+Water that has gone down a toilet, a sink or a shower is called <Term id="used-water">used water</Term>. At the foot of the block it enters a chamber under the ground, where pipes meet. From there it flows into a <Term id="sewer">sewer</Term>, a pipe under the street that many buildings share. <FlyTo preset="ground-view">Look under the ground</FlyTo>
+
+The pipes slope downhill, so the water flows by itself. Singapore has about <Num s="S9">3,700 km</Num> of public sewers.
+
+Rainwater does not go this way. It runs into open drains and on towards the reservoirs. In Singapore the two systems are kept apart <Num s="S4">(PUB)</Num>, so rain is not mixed with used water.
+
+From the sewers, shafts lead down to very large tunnels. Together with their link sewers these run for <Num s="S11">206 km</Num>. The newest tunnel for water from homes is <Num s="S12">3 to 6 m</Num> wide and lies <Num s="S12">35 to 55 m</Num> under the ground. It slopes the whole way to a water reclamation plant, where the water is cleaned. What happens there is told in <TopicLink slug="water" ch="used-water-to-newater">Used water becomes NEWater</TopicLink>.
+
+<Figure src="figures/flush-toilet-deep-tunnel" alt={{ en: "A block of flats with one tall pipe inside it. The pipe runs under the street, then down a shaft with two break marks, into a wide tunnel deep in the ground. An open rainwater drain on the surface is not joined to it.", zh: "一座组屋里有一根立管，通到街道底下，再顺着竖井往下，经过两处省略记号，进入地下深处的粗隧道。地面上露天的雨水沟和它不相连。" }} caption={{ en: "From the block to the deep tunnel. The two breaks in the shaft show that some depth is left out. Rainwater has its own drain.", zh: "从组屋到深隧道。竖井上的两处断口表示省略了一段深度。雨水走自己的沟。" }} />
+
+Only three things belong in the toilet: urine, faeces and toilet paper. Sanitary pads, nappies and wet wipes go into the bin. They can block the pipe that many families share.
+
+Which button you press matters too. Five full flushes use <Num s="S1">20 L</Num> in this model. Change three of them to half flushes and it is <Num s="S1">17 L</Num>. More ways to use less are in <TopicLink slug="water" ch="every-drop">Every drop counts</TopicLink>.
+
+<More title={{ en: "Straight into the bin", zh: "直接丢进垃圾桶" }}>
+
+HDB asks residents not to put solid things such as sanitary pads and nappies into the toilet <Num s="S21">(Home Care Guide)</Num>. In the United Kingdom, the water companies say that wet wipes are a leading cause of blocked pipes, and that most products labelled "flushable" do not break down <Num s="S25">(2023)</Num>.
+
+The same factsheet names cooking fats and oils poured down the kitchen sink as part of the problem.
+
+</More>
+
+<More title={{ en: "Why Singapore built a deep tunnel", zh: "为什么要建深隧道" }}>
+
+A sewer that slopes downhill gets deeper and deeper. Before the deep tunnels, used water had to be pumped along on its way to the plants, by more than <Num s="S12">130</Num> pumping stations. The deep tunnels use gravity instead. Pumps need a lot of energy, and gravity needs none.
+
+</More>
+
+<More title={{ en: "How deep the real tunnel is", zh: "真的隧道有多深" }}>
+
+This model shows the tunnel much closer to the ground than it is. At <Num s="S12">35 to 55 m</Num>, the real one lies about as far below the ground as the top of a block of 12 to 19 storeys stands above it, counting <Num s="S1">2.8 m</Num> for each storey. The width and shape of the shaft are only a sketch.
+
+</More>
+
+<More title={{ en: "Where the solids come from", zh: "大便从哪里来" }}>
+
+Food you eat is digested, and what the body cannot use is formed into faeces in the large intestine. That is explained in <TopicLink slug="digestive-system" ch="large-intestine-chapter">the topic on the digestive system</TopicLink>. At the reclamation plant the solids are taken out of the water.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+从马桶、洗手盆和淋浴流走的水，叫<Term id="used-water">用过的水</Term>。到了楼底，它先流进地下的一个小井，几根管子在这里汇合；再流进<Term id="sewer">污水管</Term>。污水管埋在街道底下，许多楼共用。<FlyTo preset="ground-view">看看地底下</FlyTo>
+
+管子一路往低处斜，水自己就会流。全新加坡的公共污水管约有 <Num s="S9">3,700 km</Num> 长。
+
+雨水不走这条路。它流进露天的水沟，再流向蓄水池。在新加坡，这两套系统是分开的<Num s="S4">（公用事业局）</Num>，雨水不会和用过的水混在一起。
+
+污水管里的水，经过竖井流到很粗的深隧道。深隧道连同连接管，全长 <Num s="S11">206 km</Num>。最新的一段生活用水隧道，直径 <Num s="S12">3 到 6 米</Num>，在地下 <Num s="S12">35 到 55 米</Num>。它一路往低处斜，通到再生水厂，水在那里净化。后面的事，见<TopicLink slug="water" ch="used-water-to-newater">用过的水变成新生水</TopicLink>。
+
+<Figure src="figures/flush-toilet-deep-tunnel" alt={{ en: "A block of flats with one tall pipe inside it. The pipe runs under the street, then down a shaft with two break marks, into a wide tunnel deep in the ground. An open rainwater drain on the surface is not joined to it.", zh: "一座组屋里有一根立管，通到街道底下，再顺着竖井往下，经过两处省略记号，进入地下深处的粗隧道。地面上露天的雨水沟和它不相连。" }} caption={{ en: "From the block to the deep tunnel. The two breaks in the shaft show that some depth is left out. Rainwater has its own drain.", zh: "从组屋到深隧道。竖井上的两处断口表示省略了一段深度。雨水走自己的沟。" }} />
+
+马桶里只能冲三样东西：小便、大便和厕纸。卫生巾、尿片和湿纸巾，都要丢进垃圾桶。它们可能堵住许多家共用的管子。
+
+按哪个按钮也有分别。在这个模型里，五次全冲用 <Num s="S1">20 L</Num> 水；其中三次改成半冲，就是 <Num s="S1">17 L</Num>。还有哪些省水的办法，见<TopicLink slug="water" ch="every-drop">每一滴都算数</TopicLink>。
+
+<More title={{ en: "Straight into the bin", zh: "直接丢进垃圾桶" }}>
+
+建屋局请居民不要把卫生巾、尿片这类固体丢进马桶<Num s="S21">（《居家保养指南》）</Num>。英国的水务公司说，湿纸巾是管道堵塞的主要原因之一，标着“可冲”的产品大多也不会散开<Num s="S25">（2023 年）</Num>。
+
+同一份资料还提到倒进厨房水槽的食用油脂，它们也会造成堵塞。
+
+</More>
+
+<More title={{ en: "Why Singapore built a deep tunnel", zh: "为什么要建深隧道" }}>
+
+污水管一路往下斜，就会越埋越深。有深隧道以前，用过的水要靠 <Num s="S12">130</Num> 多座泵站，一站一站地送到厂里。深隧道改用重力。水泵要用很多能量，重力不用。
+
+</More>
+
+<More title={{ en: "How deep the real tunnel is", zh: "真的隧道有多深" }}>
+
+模型里的隧道画得比真的浅得多。真的在地下 <Num s="S12">35 到 55 米</Num>，每层楼按 <Num s="S1">2.8 米</Num>算，相当于把 12 到 19 层的楼倒过来放进地里。竖井的粗细和形状只是示意。
+
+</More>
+
+<More title={{ en: "Where the solids come from", zh: "大便从哪里来" }}>
+
+吃下去的食物消化以后，身体用不了的部分，在大肠里变成大便，见<TopicLink slug="digestive-system" ch="large-intestine-chapter">“消化系统”主题</TopicLink>。到了再生水厂，固体会从水里分离出来。
+
+</More>
+
+</Lang>

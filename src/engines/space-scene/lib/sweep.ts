@@ -19,8 +19,8 @@ import type { Vec3 } from './math';
 export type Sweep = Extract<Primitive, { kind: 'sweep' }>;
 
 export interface SweepSection {
-  /** Half-height along N as a fraction of the half-width (1 = round). */
-  flat: number;
+  /** Half-height along N as a fraction of the half-width (1 = round); a list gives one per path point (`SweepStation.flat`). */
+  flat: number | number[];
   /** Opening angle (radians) of a U section, centred on −N; 0 = closed ring. */
   open: number;
 }
@@ -102,6 +102,8 @@ export interface SweepStation {
   b: Vec3;
   /** Section half-width (rings applied). */
   r: number;
+  /** Half-height along N as a fraction of the half-width. */
+  flat: number;
   /** d r / d s (for the surface normal). */
   dr: number;
   /** Arc length from the start. */
@@ -125,6 +127,7 @@ export function sweepStations(p: Sweep): SweepSamples {
   const segments = p.segments ?? Math.min(512, Math.max(16, auto, ringSteps));
   const count = loop ? segments : segments + 1;
   const up = new Vector3(...(p.up ?? [0, 1, 0])).normalize();
+  const { flat } = sweepSection(p);
   const stations: SweepStation[] = [];
   let prevN: Vector3 | null = null;
   const T = new Vector3();
@@ -137,6 +140,7 @@ export function sweepStations(p: Sweep): SweepSamples {
     const t = curve.getUtoTmapping(u, 0);
     const pt = curve.getPoint(t);
     curve.getTangent(t, T).normalize();
+    if (p.level) T.set(0, Math.sign(T.y), 0);
     // N: `up` made perpendicular to T where the curve runs across `up`; the previous N carried
     // over (parallel transport) where it runs along it, blended in between, never flipping.
     U.copy(up).addScaledVector(T, -up.dot(T));
@@ -159,7 +163,7 @@ export function sweepStations(p: Sweep): SweepSamples {
     let r = sweepRadiusAt(p, t);
     if (p.rings) r *= 1 - p.rings.depth * ringGroove(s, p.rings.every);
     raw.push({ u, r });
-    stations.push({ p: [pt.x, pt.y, pt.z], t: [T.x, T.y, T.z], n: [N.x, N.y, N.z], b: [B.x, B.y, B.z], r, dr: 0, s });
+    stations.push({ p: [pt.x, pt.y, pt.z], t: [T.x, T.y, T.z], n: [N.x, N.y, N.z], b: [B.x, B.y, B.z], r, flat: typeof flat === 'number' ? flat : sweepRadiusAt({ ...p, radius: flat }, t), dr: 0, s });
   }
   // Radius slope for the normals (central differences).
   for (let k = 0; k < count; k++) {
@@ -175,13 +179,12 @@ export function sweepStations(p: Sweep): SweepSamples {
 /** Bounds of a sweep in its own frame (before `scale`, `mirror`, `rotation`): stations ± their largest half-extent. */
 export function sweepBox(p: Sweep): { min: Vec3; max: Vec3 } {
   const { stations } = sweepStations(p);
-  const { flat } = sweepSection(p);
   const min: Vec3 = [Infinity, Infinity, Infinity];
   const max: Vec3 = [-Infinity, -Infinity, -Infinity];
   for (const st of stations) {
     // Extent of the ellipse along each axis: r·|B_i| and r·flat·|N_i| combined.
     for (let i = 0; i < 3; i++) {
-      const e = Math.hypot(st.r * st.b[i]!, st.r * flat * st.n[i]!);
+      const e = Math.hypot(st.r * st.b[i]!, st.r * st.flat * st.n[i]!);
       min[i] = Math.min(min[i]!, st.p[i]! - e);
       max[i] = Math.max(max[i]!, st.p[i]! + e);
     }
