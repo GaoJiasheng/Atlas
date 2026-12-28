@@ -1,0 +1,17 @@
+# Word problems with whole numbers drawn as bar models: parts and wholes, comparing, equal units, two steps (MathScene lesson).
+# Spec: docs/97-bar-model-content-spec.md.
+id: bar-model-problems
+title: { en: "Bar models for word problems", zh: "模型图应用题" }
+subtitle: { en: "Draw the story as bars, and see whether to add, subtract, multiply or divide", zh: "把故事画成长条，就看得出该加、该减、该乘还是该除" }
+subject: math
+levels: [P2, P3, P4]
+tags: [number, singapore]
+moe: ["MOE 2021 P1 Whole Numbers 2, 3", "MOE 2021 P2 Whole Numbers 2, 3", "MOE 2021 P3 Whole Numbers 3"]
+mode: lesson
+engine: math-scene
+stage: svg
+theme: paper
+sensitivity: open
+note: { en: "Interactive lesson · aligned to the MOE 2021 syllabus", zh: "交互课 · 对照 MOE 2021 课纲" }
+status: draft
+shortTitle: { en: "Bar models", zh: "模型图" }

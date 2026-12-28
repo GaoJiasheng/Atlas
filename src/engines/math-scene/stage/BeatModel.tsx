@@ -10,7 +10,7 @@
  * marks keeps it and the parts' fills ease.
  */
 import { beatValue } from './beat-info';
-import { BarModel, CircleModel, NumberLine, Rows, BarModelDiagram, ArrayModel, BlocksModel, PlaceMat, WholeLine, DecimalGrid, PlaceValueChart, DecimalLine, MoneyModel, ClockModel, Timeline, InstrumentModel, NetModel, ChartModel, AngleModel, CubesModel } from './lazy-models';
+import { BarModel, CircleModel, NumberLine, Rows, BarModelDiagram, ArrayModel, BlocksModel, PlaceMat, WholeLine, DecimalGrid, PlaceValueChart, DecimalLine, MoneyModel, ClockModel, Timeline, InstrumentModel, NetModel, ChartModel, AngleModel, CubesModel, AmountsModel } from './lazy-models';
 import type { Locale } from '../../core/types';
 import { t, tx } from '../../../i18n';
 import type { Beat, DecimalLineSpec } from '../schema';
@@ -86,6 +86,7 @@ export function BeatModel({ beat, box, defs, modes, locale, net }: { beat: Beat;
       </g>
     );
   }
+  if (m.kind === 'amounts') return <AmountsModel model={m} box={box} locale={locale} label={label} />;
   if (m.kind === 'clock' || m.kind === 'timeline') {
     // A clock and a timeline together: side by side on a wide stage (the clock first), else one above the other.
     const pair = beat.under;

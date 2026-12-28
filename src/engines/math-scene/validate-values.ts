@@ -15,6 +15,7 @@ import { answerValues } from './lib/forms';
 import { ARRAY_MAX_DOT_ROWS, ARRAY_MAX_ROWS, ARRAY_MAX_THINGS, factOf, groupSizes, layoutOf, layoutsOf, thingCount } from './lib/array';
 import { blockCount, canTrade, counts, matOf, regrouped, standard, total, tradeOf } from './lib/blocks';
 import { opResult, sumWork } from './lib/diagnose/whole-ops';
+import { isStoryTask } from './lib/story-tasks';
 import { isPlaceMat, workSum } from './lib/sum-tasks';
 import { afterTrades, isSumSlip, properTrades, slipValue, startCounts, sumPlaces, sumResult, sumSpan, tradesTo, UP } from './lib/sums';
 import { isDecimalTask } from './lib/decimal-tasks';
@@ -43,6 +44,7 @@ const modelsOf = (task: Task): Model[] => [task.model, ...(task.kind === 'choose
 /** The domain a task's misconceptions come from (docs/19 G5): cubes and tanks → volume (docs/81), nets → nets (docs/39), grid → measure, instruments and quantities → measure-reading (docs/32), decimals → decimals, times → time, whole numbers → whole-ops, else fractions. */
 export function domainOf(task: Task): MisconceptionDomain {
   if (isVolumeTask(task)) return 'volume';
+  if (isStoryTask(task)) return 'whole-ops';
   if (isNetTask(task)) return 'nets';
   if (isAngleTask(task)) return 'angles';
   if (isDataTask(task)) return 'data';

@@ -27,6 +27,7 @@ import { netSample, netSolveModel } from './net-tasks';
 import { angleSample, angleSolveModel } from './angle-tasks';
 import { dataSample, dataSolve } from './data-tasks';
 import { columnSample, columnSolve } from './sum-tasks';
+import { labelSample, labelSolve } from './story-tasks';
 import { tradesTo } from './sums';
 import { cubeSample, cubeSolveModel } from './cube-tasks';
 import { symSample, symSolveModel } from './symmetry-tasks';
@@ -145,6 +146,7 @@ export function solve(task: Task): Action[] {
   if (sym) return sym as Action[];
   if (task.kind === 'build-cubes' || task.kind === 'draw-iso') return cubeSolveModel(task) as Action[];
   if (task.kind === 'work-column') return columnSolve(task);
+  if (task.kind === 'label-model') return withInput(task, labelSolve(task));
   switch (task.kind) {
     case 'shade': {
       const free = range(0, start.parts * start.wholes).filter((i) => !start.given.includes(i));
@@ -365,6 +367,10 @@ export function sampleState(task: Task, sample: string): TaskState | null {
   if (cubes !== undefined) return cubes;
   if (task.kind === 'work-column') {
     const moves = columnSample(task, sample);
+    return moves && apply(task, moves, start);
+  }
+  if (task.kind === 'label-model') {
+    const moves = labelSample(task, sample);
     return moves && apply(task, moves, start);
   }
   if (decimalModel(task) && task.kind !== 'compare') return decimalSample(task, start, sample, (from, moves) => apply(task, moves as Action[], from));

@@ -66,6 +66,9 @@ export function beatShape(beat: Beat): string {
     case 'cubes':
       // The same base, tank or paper keeps the drawing (layers drop on, lift apart, water rises, edges take their colours); another solid remounts.
       return `cubes|${cubeItems(m).map((x) => [x.tank ? `t${x.tank.size.join('x')}` : '', x.flat?.join('x') ?? '', x.paper && x.size ? `p${x.size.join('x')}` : '', x.size ? `${x.size[0]}x${x.size[1]}` : '', x.cells ? JSON.stringify(x.cells) : ''].join(',')).join('|')}`;
+    case 'amounts':
+      // The same amounts keep the drawing (put end to end, lined up, a `?` found: each bar moves); other bars remount.
+      return `amounts|${[m, ...(m.pair ? [m.pair] : [])].map((p) => p.bars.flatMap((b) => b.parts?.map((x) => x.id) ?? [b.units ? `${b.id}*` : b.id]).sort().join(',')).join('|')}`;
     case 'clock':
     case 'timeline': {
       // The same face keeps its drawing (the hands sweep to the new time, a lens comes and goes; new jumps are drawn on); another face or ruler remounts.

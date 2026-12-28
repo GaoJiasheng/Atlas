@@ -15,6 +15,7 @@ import { matOf, standard, total, tradeOf } from '../lib/blocks';
 import { sumPlaces, sumState } from '../lib/sums';
 import { isPlaceMat, liveSum } from '../lib/sum-tasks';
 import type { PlateRow } from './PlateBlock';
+import { storyFacts } from './cards/ModelCard';
 import { digitAt, formatDecimal, withPlaces, type Decimal } from '../lib/decimal';
 import { gridsOf, shadedTh, wholesOf } from '../lib/dgrid';
 import { levelsFor, levelsOf } from '../lib/dline';
@@ -101,6 +102,17 @@ export function decimalPlateRows(m: Model, task: Task | null, state: TaskState |
 
 /** Rows for an array, a whole-number line or the blocks (`null`: another model). */
 export function valuePlateRows(m: Model, task: Task | null, state: TaskState | null, done: boolean, notation: Notation = DEFAULT_NOTATION): PlateRow[] | null {
+  if (m.kind === 'amounts') {
+    const facts = storyFacts(m, task, done, 'en');
+    // Units still to be counted are not counted here.
+    const units = m.bars.reduce((n, b) => n + (b.units ?? 0), 0);
+    return [
+      { key: 'math.plate.model', value: m.pair ? 'TWO MODELS' : m.type === 'comparison' ? 'COMPARISON' : m.type === 'loose' ? 'TWO AMOUNTS' : 'PART–WHOLE' },
+      { key: 'math.plate.bars', value: String(m.bars.length) },
+      { key: 'math.plate.units', value: units === 0 ? dash : m.bars.some((b) => b.count === 'ask') || (task && !done) ? '?' : String(units) },
+      { key: 'math.plate.toFind', value: facts ? UP(facts.find) : dash, on: true },
+    ];
+  }
   if (m.kind === 'clock') return clockRows(m, task, state, done, notation);
   if (m.kind === 'timeline') return timelineRows(m, task, state, notation);
   if (m.kind === 'array') {

@@ -88,6 +88,8 @@ export const WHOLE_OPS_CODES = [
 export const WHOLE_SUM_CODES = ['written-as-said', 'first-digit-only', 'wrong-place-changed', 'left-aligned', 'trade-not-reduced', 'zeros-to-tens', 'zero-nine-only'] as const;
 /** Codes registered with the decimals that whole numbers use too (docs/96 §2.1), with rules of their own in lib/sums.ts and lib/diagnose/whole-ops.ts. */
 export const WHOLE_OPS_SHARED_CODES = ['zero-placeholder', 'smaller-from-larger'] as const;
+/** Word problems drawn as bar models (docs/97 §2.1; rules in lib/diagnose/story.ts); the same domain. */
+export const STORY_CODES = ['model-mismatch', 'keyword-operation', 'longer-bar-swapped', 'first-step-only', 'all-numbers-added', 'asked-for-other', 'units-miscounted'] as const;
 /** Telling time and durations (docs/20 §2.1; rules in lib/diagnose/time.ts). */
 export const TIME_CODES = [
   'hands-swapped',
@@ -188,7 +190,7 @@ export const VOLUME_SHARED_CODES = ['unit-factor-wrong'] as const;
 export const MISCONCEPTION_DOMAINS = {
   fractions: FRACTION_CODES,
   measure: MEASURE_CODES,
-  'whole-ops': [...WHOLE_OPS_CODES, ...WHOLE_SUM_CODES, ...WHOLE_OPS_SHARED_CODES],
+  'whole-ops': [...WHOLE_OPS_CODES, ...WHOLE_SUM_CODES, ...STORY_CODES, ...WHOLE_OPS_SHARED_CODES],
   time: TIME_CODES,
   decimals: [...DECIMAL_CODES, ...DECIMAL_SHARED_CODES],
   'measure-reading': [...MEASURE_READING_CODES, ...MEASURE_READING_SHARED_CODES],
@@ -200,7 +202,7 @@ export const MISCONCEPTION_DOMAINS = {
 } as const;
 export type MisconceptionDomain = keyof typeof MISCONCEPTION_DOMAINS;
 /** Misconceptions the feedback is designed around, each registered once in its home domain (docs/19 §3.0 G5); one flat list, every code unique. */
-export const MISCONCEPTIONS = [...FRACTION_CODES, ...MEASURE_CODES, ...WHOLE_OPS_CODES, ...WHOLE_SUM_CODES, ...TIME_CODES, ...DECIMAL_CODES, ...MEASURE_READING_CODES, ...NETS_CODES, ...DATA_CODES, ...SYMMETRY_CODES, ...ANGLES_CODES, ...VOLUME_CODES] as const;
+export const MISCONCEPTIONS = [...FRACTION_CODES, ...MEASURE_CODES, ...WHOLE_OPS_CODES, ...WHOLE_SUM_CODES, ...STORY_CODES, ...TIME_CODES, ...DECIMAL_CODES, ...MEASURE_READING_CODES, ...NETS_CODES, ...DATA_CODES, ...SYMMETRY_CODES, ...ANGLES_CODES, ...VOLUME_CODES] as const;
 export const misconception = z.enum(MISCONCEPTIONS);
 export type MisconceptionCode = (typeof MISCONCEPTIONS)[number];
 
@@ -247,6 +249,7 @@ export const TASK_KINDS = [
   'complete-symmetric',
   'build-cubes',
   'draw-iso',
+  'label-model',
 ] as const;
 /** Task kinds on the square grid (docs/21 §3.2). */
 export const GRID_KINDS = ['count-squares', 'trace-perimeter', 'draw-rectangle', 'split-figure'] as const;
@@ -272,9 +275,9 @@ export type TaskKind = (typeof TASK_KINDS)[number];
 
 /**
  * Model views a step may switch between (the VIEW group). `clock` and `timeline` are the time lesson's (docs/20 §3, model A3); `decimal-grid`, `place-value` and `money` the decimals' (docs/29 A6; their number line is `numberline`);
- * `instrument` the measuring lesson's and `straight` its dial or jug drawn as the straight number line it is (docs/32 §3.7); `net` the nets lesson's (docs/39 §3.7); `cubes` the volume lesson's (docs/81 §3.1).
+ * `instrument` the measuring lesson's and `straight` its dial or jug drawn as the straight number line it is (docs/32 §3.7); `net` the nets lesson's (docs/39 §3.7); `cubes` the volume lesson's (docs/81 §3.1); `amounts` the word problems' (docs/97 §3.1).
  */
-export const MODEL_VIEWS = ['bar', 'circle', 'numberline', 'wall', 'barmodel', 'grid', 'array', 'blocks', 'clock', 'timeline', 'decimal-grid', 'place-value', 'money', 'instrument', 'straight', 'net', 'chart', 'angle', 'cubes'] as const;
+export const MODEL_VIEWS = ['bar', 'circle', 'numberline', 'wall', 'barmodel', 'grid', 'array', 'blocks', 'clock', 'timeline', 'decimal-grid', 'place-value', 'money', 'instrument', 'straight', 'net', 'chart', 'angle', 'cubes', 'amounts'] as const;
 export const modelView = z.enum(MODEL_VIEWS);
 export type ModelView = (typeof MODEL_VIEWS)[number];
 
@@ -1446,7 +1449,62 @@ const chartModel = chartSpec
   .strict();
 export type ChartModelSpec = z.output<typeof chartModel>;
 
-const baseModels = z.discriminatedUnion('kind', [barModel, circleModel, numberLineModel, wallModel, barModelDiagram, gridModel, arrayModel, blocksModel, clockModel, timelineModel, decimalGridModel, placeValueModel, moneyModel, instrumentModel, netModel, chartModel, angleModel, cubesModel]);
+/* Whole amounts drawn as bars (docs/97 §3.1) */
+export const AMOUNT_SHOWS = ['known', 'ask', 'found'] as const;
+/** How an amount is written on the drawing: the number (`known`), `?` (`ask`), the number in a dashed frame (`found`); left out, not written. */
+const amountShow = z.enum(AMOUNT_SHOWS);
+const amountValue = z.number().int().min(1).max(WHOLE_MAX);
+const amountBar = z
+  .object({
+    id: kebabId,
+    /** Its name, on its left (above it on a phone). */
+    label: bilingual.optional(),
+    /** One of: a whole bar, parts end to end, or so many equal units (their size is the drawing's `each`). */
+    v: amountValue.optional(),
+    parts: z.array(z.object({ id: kebabId, label: bilingual.optional(), v: amountValue, show: amountShow.optional() }).strict()).min(2).max(4).optional(),
+    units: z.number().int().min(1).max(12).optional(),
+    /** The amount of the whole bar. */
+    show: amountShow.optional(),
+    /** `ask`: the number of units is what is missing (the first and the last are drawn, dots between them). */
+    count: amountShow.optional(),
+  })
+  .strict();
+const amountPicture = z.object({
+  /** One bar and its parts · two bars from the same line on the left · two amounts side by side, not a model yet. */
+  type: z.enum(['part-whole', 'comparison', 'loose']),
+  bars: z.array(amountBar).min(1).max(2),
+  /** What one unit is. */
+  each: z.object({ v: amountValue, show: amountShow.optional() }).strict().optional(),
+  /** What the units are, after their number: `? bags`, `? times`. */
+  groups: bilingual.optional(),
+  /** Two bars: the piece the longer one has past the shorter · the stretch that is the same · both together. Worked out, never written in the data. */
+  difference: amountShow.optional(),
+  same: amountShow.optional(),
+  total: amountShow.optional(),
+  /** A dashed bar under the drawing: the amount a slip gives, at the same scale. */
+  ghost: z.object({ v: amountValue, label: bilingual.optional() }).strict().optional(),
+  /** A dashed frame round one bar's units: only these were counted. */
+  ring: kebabId.optional(),
+  /** The drawing that does not fit the question (dashed). */
+  off: z.boolean().optional(),
+});
+const amountsModel = amountPicture
+  .extend({
+    kind: z.literal('amounts'),
+    /** What is counted (`buns`): for the spoken description. */
+    unit: bilingual.optional(),
+    /** A second drawing beside the first. */
+    pair: amountPicture.strict().optional(),
+    /** The four questions beside the drawing. */
+    asks: z.boolean().optional(),
+  })
+  .strict();
+export type AmountShow = (typeof AMOUNT_SHOWS)[number];
+export type AmountPicture = z.output<typeof amountPicture>;
+export type AmountBar = z.output<typeof amountBar>;
+export type AmountsModelSpec = z.output<typeof amountsModel>;
+
+const baseModels = z.discriminatedUnion('kind', [barModel, circleModel, numberLineModel, wallModel, barModelDiagram, gridModel, arrayModel, blocksModel, clockModel, timelineModel, decimalGridModel, placeValueModel, moneyModel, instrumentModel, netModel, chartModel, angleModel, cubesModel, amountsModel]);
 const isDecimalLine = (v: unknown): boolean => !!v && typeof v === 'object' && (v as { kind?: unknown }).kind === 'numberline' && (v as { scale?: unknown }).scale === 'decimal';
 /** A model: by `kind`, the number line by `scale` too (a decimal line has decimal ends and a decimal step). */
 export const model = z.unknown().transform((v, ctx): z.output<typeof baseModels> | DecimalLineSpec => {
@@ -1536,6 +1594,8 @@ export const inputSpec = z
     given: z.enum(['area', 'perimeter']).optional(),
     /** A printed number sentence with a box for each `?`, in order: `"? + ? = ?"`. */
     sentence: z.string().min(1).optional(),
+    /** A word problem in steps (docs/97 §2.2): what each box is, printed before it. */
+    boxNames: z.array(bilingual).min(1).max(3).optional(),
     /** Per written fraction, the box the child fills (the rest is printed): `2/3 = ?/12 = 8/?` → `["n", "d"]`. */
     blanks: z.array(z.enum(['n', 'd', 'w'])).optional(),
     /** The fraction the answer is renamed from (diagnoses additive / one-sided renaming). */
@@ -1640,6 +1700,8 @@ const base = z.object({
   model,
   /** The task in one sentence (tray; EN ≤ 120 characters, ZH ≤ 40). */
   prompt: bilingual,
+  /** A word problem (docs/97 §3.2): at most three sentences, `{k:350}` a number it gives, `{q:…}` its question. */
+  story: bilingual.optional(),
   /** How to think about it (reader inspector, 2–3 sentences). */
   guide: bilingual,
   /** 1–3 levels: where to look, which method, almost the answer. */
@@ -1928,6 +1990,14 @@ const evenOutFields = z.object({
   answer: inputSpec,
 });
 
+/* A bar model filled in (docs/97 §3.3): the numbers and the ? the model writes are the cards; its places start empty. */
+const labelModelFields = z.object({
+  /** The bars' names are cards too (whose bar is the longer one?). */
+  names: z.boolean().optional(),
+  /** Then the missing amount is worked out. */
+  then: inputSpec.optional(),
+});
+
 export const taskSchema = z.discriminatedUnion('kind', [
   base.extend({ kind: z.literal('shade') }).merge(shadeFields).strict(),
   base.extend({ kind: z.literal('cut') }).merge(cutFields).strict(),
@@ -1972,6 +2042,7 @@ export const taskSchema = z.discriminatedUnion('kind', [
   base.extend({ kind: z.literal('complete-symmetric') }).merge(completeSymmetricFields).strict(),
   base.extend({ kind: z.literal('build-cubes') }).merge(buildCubesFields).strict(),
   base.extend({ kind: z.literal('draw-iso') }).merge(drawIsoFields).strict(),
+  base.extend({ kind: z.literal('label-model') }).merge(labelModelFields).strict(),
 ]);
 export type Task = z.output<typeof taskSchema>;
 export type TaskOf<K extends TaskKind> = Extract<Task, { kind: K }>;
@@ -2032,6 +2103,8 @@ export const beatSchema = z
     equation: z.string().min(1).optional(),
     /** A number sentence with words in it (`area = length × breadth`), one per language; instead of `equation`. */
     words: bilingual.optional(),
+    /** The word problem the drawing is of (docs/97 §3.2), over it; `{k:350}`, `{q:…}` as in a task. */
+    story: bilingual.optional(),
     /** The transition from the previous beat. */
     move: z.enum(BEAT_MOVES).optional(),
     /** One or two sentences (also the voice text): what to see on the model now. */

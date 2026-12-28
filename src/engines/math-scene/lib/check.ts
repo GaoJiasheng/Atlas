@@ -7,7 +7,7 @@
  * else is `code: null` and gets the task's fallback. `not-simplest` is the
  * near miss: equal, but not in lowest terms (`near: true`, not counted as a try).
  */
-import type { InputSpec, MisconceptionCode, Model, Task, TaskOf } from '../schema';
+import type { AmountPicture, InputSpec, MisconceptionCode, Model, Task, TaskOf } from '../schema';
 import { compare, equal, equivalent, isSimplest, sign, toImproper, valueOnLine, type Frac } from './fraction';
 import { inputSpecOf, partsFor, phasesOf, taskFigure, tileKeys, type Phase, type Sym, type TaskState } from './state';
 import { boundaryEdges, isHalfKey, parseCut, piecesAfter, rectOf } from './grid';
@@ -28,6 +28,9 @@ import { checkNetInput, checkNetModel, isNetTask, netAnswered } from './net-task
 import { angleAnswered, checkAngleInput, checkAngleModel, isAngleTask } from './angle-tasks';
 import { checkDataPhase, dataAnswered, isDataTask } from './data-tasks';
 import { columnAnswer, columnRight, diagnoseColumn } from './sum-tasks';
+import { diagnoseLabels, isStoryTask, labelDone, labelRight } from './story-tasks';
+import { diagnoseStory } from './diagnose/story';
+import { isAmounts } from './amounts';
 import { checkCubeModel, checkVolumeInput, cubeAnswered, isVolumeTask } from './cube-tasks';
 import { checkSymModel, symAnswered } from './symmetry-tasks';
 
@@ -561,6 +564,15 @@ function checkSetClock(task: TaskOf<'set-clock'>, state: TaskState): CheckResult
   return { ok: false, code };
 }
 
+/** The numbers of a word problem: the last one answers it (a slip is looked for there), those before are the steps on the way. */
+function checkStoryInput(model: AmountPicture, spec: InputSpec, written: readonly Written[] | null, codes: readonly MisconceptionCode[]): CheckResult {
+  if (!written) return NOT_YET;
+  const want = answerValues(spec).map((a) => ('n' in a ? a.n : NaN));
+  const got = written.map((w) => (w.kind === 'whole' ? w.n : NaN));
+  if (got.every((n, i) => n === want[i])) return OK;
+  return { ok: false, code: diagnoseStory(codes, model, want.at(-1)!, got.at(-1)!) };
+}
+
 /** Check one phase of a task. */
 export function checkPhase(task: Task, state: TaskState, phase: Phase): CheckResult {
   // Line symmetry (docs/79 §3.2–3.3): a completed figure is compared with its partners; a choice is the generic one.
@@ -600,6 +612,12 @@ export function checkPhase(task: Task, state: TaskState, phase: Phase): CheckRes
     }
     const r = checkMeasureModel(task, state, declaredCodes(task));
     if (r) return r;
+  }
+  // A word problem (docs/97 §3.3–3.4): a drawing filled in, a number read against its drawing; a choice is the generic one.
+  if (isStoryTask(task)) {
+    if (task.kind === 'label-model' && phase === 'model') return !labelDone(task, state) ? NOT_YET : labelRight(task, state) ? OK : { ok: false, code: diagnoseLabels(task, state, declaredCodes(task)) };
+    const spec = phase === 'input' ? inputSpecOf(task) : null;
+    if (spec && isAmounts(task.model)) return checkStoryInput(task.model, spec, readWritten(spec, state.input), declaredCodes(task));
   }
   if (phase === 'input') {
     const spec = inputSpecOf(task);
@@ -723,6 +741,8 @@ export function answered(task: Task, state: TaskState): boolean {
       return state.trades > 0;
     case 'work-column':
       return columnAnswer(task, state) !== null;
+    case 'label-model':
+      return labelDone(task, state);
     case 'share':
       return state.dealt.H + state.dealt.T + state.dealt.O > 0;
     case 'set-clock':

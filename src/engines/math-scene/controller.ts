@@ -42,6 +42,7 @@ import { angleActionLabel } from './lib/angle-description';
 import { cubeActionLabel, volumeWritten } from './lib/cube-description';
 import { isVolumeTask } from './lib/volume-kind';
 import { columnLabel } from './lib/sum-tasks';
+import { labelLabel } from './lib/story-tasks';
 
 export interface Current {
   chapter: string | null;
@@ -222,6 +223,9 @@ function describe(task: Task, action: Action, s: TaskState): string {
     case 'wdigit':
     case 'wat':
       return columnLabel(task, s);
+    case 'hold':
+    case 'fit':
+      return labelLabel(task, s);
     case 'clock':
       return `CLOCK ${faceLabel(clockShown(task, s.clock))}${task.kind === 'set-clock' && task.ampm ? (clockShown(task, s.clock) >= HALF_DAY ? ' PM' : ' AM') : ''}`;
     case 'hop':
@@ -280,6 +284,8 @@ export function answerLabel(task: Task, s: TaskState): string {
       return task.model.kind === 'place-value' ? describe(task, { do: 'dtrade', trade: 'O>t' }, s) : describe(task, { do: 'trade', trade: 'O>T' }, s);
     case 'work-column':
       return columnLabel(task, s);
+    case 'label-model':
+      return labelLabel(task, s);
     case 'shade-decimal':
       return describe(task, { do: 'dfill', th: 0 }, s);
     case 'round-on-line':

@@ -22,6 +22,7 @@ import { workSum } from './sum-tasks';
 import { sumResult } from './sums';
 import { clockShown } from './clock';
 import { formatFrac, lcm, over, toImproper, toMixed, type Frac } from './fraction';
+import { isStoryTask, storyLines } from './story-tasks';
 import { inputSpecOf, modelValue, phasesOf, taskFigure, type TaskState } from './state';
 import { askOf, measured } from './diagnose/measure';
 import { cutPieces } from './check';
@@ -268,6 +269,8 @@ export function workingLines(task: Task, state: TaskState, locale: Locale, done 
   if (isVolumeTask(task)) return volumeLines(task, state, locale, done);
   // A line of symmetry drawn on the grid: the line is the answer, there is no number sentence.
   if (task.kind === 'draw-segment') return [];
+  // A word problem: its working once it is done (which operation it takes is the question).
+  if (isStoryTask(task)) return storyLines(task, done);
   if (isMeasureTask(task)) return measureLines(task, state, locale, done).filter(Boolean);
   if (task.model.kind === 'grid') return gridLines(task, state, locale, done).filter(Boolean);
   if (isDecimalTask(task)) return decimalLines(task, state, locale, done).filter(Boolean);

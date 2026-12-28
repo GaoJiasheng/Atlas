@@ -7,8 +7,8 @@
  * the background chapter shows one specimen fraction ({3/4}) in every view.
  */
 import { Suspense, useLayoutEffect } from 'react';
-import { SPECIMEN_CHART, SPECIMEN_TOWERS, SPECIMEN_GRID, SPECIMEN_ARRAY, SPECIMEN_BLOCKS, SPECIMEN_CLOCK, SPECIMEN_DIAL, SPECIMEN_NET, SPECIMEN_DECIMAL, SPECIMEN_ANGLE, SPECIMEN_CUBES } from './specimens';
-import { BarModel, CircleModel, NumberLine, Rows, BarModelDiagram, CutBar, ArrayModel, BlocksModel, PlaceMat, WholeLine, DecimalTask, DecimalGrid, ClockModel, Timeline, InstrumentModel, NetModel, ChartModel, AngleModel, CubesModel } from './lazy-models';
+import { SPECIMEN_CHART, SPECIMEN_TOWERS, SPECIMEN_GRID, SPECIMEN_ARRAY, SPECIMEN_BLOCKS, SPECIMEN_CLOCK, SPECIMEN_DIAL, SPECIMEN_NET, SPECIMEN_DECIMAL, SPECIMEN_ANGLE, SPECIMEN_CUBES, SPECIMEN_AMOUNTS } from './specimens';
+import { BarModel, CircleModel, NumberLine, Rows, BarModelDiagram, CutBar, ArrayModel, BlocksModel, PlaceMat, WholeLine, DecimalTask, DecimalGrid, ClockModel, Timeline, InstrumentModel, NetModel, ChartModel, AngleModel, CubesModel, AmountsModel } from './lazy-models';
 import type { ReactNode } from 'react';
 import type { Locale } from '../../core/types';
 import { t, tx } from '../../../i18n';
@@ -51,6 +51,7 @@ import { describeNet } from '../lib/net-description';
 import { describeAngle } from '../lib/angle-description';
 import { angleItems, fitScale } from '../lib/angle';
 import { describeCubes } from '../lib/cube-description';
+import { describeAmounts } from '../lib/amount-description';
 import { sharedCubeUnit } from '../lib/cubes-layout';
 import { cubeItems } from '../lib/volume-kind';
 
@@ -140,6 +141,7 @@ function StageModel(p: StageContentProps) {
 function Specimen(p: StageContentProps & { view: ModelView }) {
   const { box, locale, defs } = p;
   if (p.view === 'angle') return <AngleModel model={SPECIMEN_ANGLE} box={box} defs={defs} locale={locale} label={t(locale, 'math.specimen.angle')} />;
+  if (p.view === 'amounts') return <AmountsModel model={SPECIMEN_AMOUNTS} box={box} locale={locale} label={t(locale, 'math.specimen.amounts')} />;
   if (p.view === 'cubes') return <CubesModel model={SPECIMEN_CUBES} box={box} defs={defs} locale={locale} label={t(locale, 'math.specimen.cubes')} maxH={p.net?.maxH} />;
   if (p.view === 'chart') return <ChartModel model={p.specimenModel?.kind === 'chart' ? p.specimenModel : SPECIMEN_CHART} box={box} locale={locale} label={t(locale, p.specimenModel === SPECIMEN_TOWERS ? 'math.specimen.towers' : 'math.specimen.chart')} />;
   if (p.view === 'net') return <NetModel model={SPECIMEN_NET} box={box} defs={defs} locale={locale} label={t(locale, 'math.specimen.net')} fold={p.net?.fold ?? null} turn={p.net?.turn ?? null} maxH={p.net?.maxH} onShow={p.net?.onShow} />;
@@ -228,6 +230,9 @@ function TaskModel(p: StageContentProps & { task: Task; state: TaskState; view: 
   /* unit cubes, a cuboid, a tank (docs/81 §3.1): stack cubes, finish a drawing on dot paper, or a picture to work from */
   if (!pictures && m.kind === 'cubes') return <CubesModel model={m} box={area} defs={defs} locale={locale} label={label} maxH={p.net?.maxH} task={task} state={state} editable={editable} act={act} ghost={ghost} />;
 
+  /* a word problem's bars (docs/97 §3.1): a drawing to read, or to fill in */
+  if (!pictures && m.kind === 'amounts') return <AmountsModel model={m} box={area} locale={locale} label={label} task={task} state={state} done={!!run?.done} editable={editable} act={act} ghost={ghost} />;
+
   /* an instrument (docs/32 §3.4): read it, set it, count its parts, or a picture beside the numbers compared, ordered, written */
   if (!pictures && m.kind === 'instrument') {
     return <InstrumentModel model={m} box={area} defs={defs} locale={locale} label={label} task={task} state={state} editable={editable} act={act} ghost={ghost} straight={p.view === 'straight'} />;
@@ -303,6 +308,8 @@ function TaskModel(p: StageContentProps & { task: Task; state: TaskState; view: 
                     ? (o.text ? plainText(tx(o.text, locale), locale) : describeAngle(o.model, locale))
                   : o.model?.kind === 'cubes'
                     ? `${o.text ? `${plainText(tx(o.text, locale), locale)}: ` : ''}${cubeItems(o.model).map((x) => describeCubes(x, locale)).join(' ')}`
+                  : o.model?.kind === 'amounts'
+                    ? describeAmounts(o.model, locale)
                   : o.model?.kind === 'clock'
                     ? facesOf(o.model).map((f) => describeClock(f, locale)).join(' · ')
                   : o.text
@@ -704,6 +711,7 @@ export function MiniModel({ defs, model, box, locale }: { defs: string; model: T
   if (model.kind === 'timeline') return <Timeline defs={defs} box={box} model={model} locale={locale} label={label} />;
   if (model.kind === 'numberline' && model.scale === 'whole') return <WholeLine x={box.x + 10} y={box.y + box.h / 2} w={box.w - 20} model={model} locale={locale} label={label} />;
   if (isDecimalModel(model)) return <DecimalModel model={model} box={box} defs={defs} label={label} locale={locale} move={null} />;
+  if (model.kind === 'amounts') return <AmountsModel model={model} box={box} locale={locale} label="" mini />;
   if (model.kind === 'circle') {
     const r = Math.max(10, Math.min(box.w, box.h) / 2 - 4);
     const idx = (s: number | number[] | undefined) => (s === undefined ? [] : Array.isArray(s) ? s : Array.from({ length: s }, (_, i) => i));

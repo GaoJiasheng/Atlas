@@ -21,6 +21,7 @@ import { NET_ACTIONS, netClear, netInitial, netReduce, type NetAction, type NetS
 import { ANGLE_ACTIONS, angleClear, angleInitial, angleReduce, measureInputSpec, type AngleAction, type AngleState } from './angle-tasks';
 import { DATA_ACTIONS, dataInitial, dataReduce, type DataAction, type DataState } from './data-tasks';
 import { CUBE_ACTIONS, cubeClear, cubeInitial, cubeReduce, type CubeAction, type CubeState } from './cube-tasks';
+import { STORY_ACTIONS, storyClear, storyInitial, storyReduce, type StoryAction, type StoryState } from './story-tasks';
 import { COLUMN_ACTIONS, columnClear, columnInitial, columnReduce, type ColumnAction, type ColumnState } from './sum-tasks';
 import { SYM_ACTIONS, symClear, symInitial, symReduce, type SymAction, type SymState } from './symmetry-tasks';
 
@@ -102,10 +103,12 @@ export type Action =
   | CubeAction
   /** The column method (docs/96 §3.2): a trade, a digit written, the place worked at. */
   | ColumnAction
+  /** A bar model filled in (docs/97 §3.3): a card taken in hand, put on a place. */
+  | StoryAction
   /** Angles (docs/76 §3.2): the protractor moved and turned, an arm turned, a dot picked. */
   | AngleAction;
 
-export interface TaskState extends DecimalState, MeasureState, NetState, DataState, SymState, AngleState, CubeState, ColumnState {
+export interface TaskState extends DecimalState, MeasureState, NetState, DataState, SymState, AngleState, CubeState, ColumnState, StoryState {
   /** Equal parts per whole (bar / circle), intervals per whole (number line); 0 = not cut yet. */
   parts: number;
   wholes: number;
@@ -177,6 +180,7 @@ export function phasesOf(task: Task): Phase[] {
     case 'fold':
     case 'split':
     case 'merge':
+    case 'label-model':
       return task.then ? ['model', 'input'] : ['model'];
     case 'count-squares':
     case 'trace-perimeter':
@@ -244,6 +248,7 @@ export function initialState(task: Task): TaskState {
     ...symInitial(),
     ...cubeInitial(task),
     ...columnInitial(),
+    ...storyInitial(task),
     parts: baseParts(task),
     wholes: m.kind === 'bar' ? (m.wholes ?? 1) : m.kind === 'numberline' && m.scale !== 'decimal' ? m.to - m.from : 1,
     shaded: bar ? indices(m.shaded) : [],
@@ -358,6 +363,7 @@ export function reduce(task: Task, state: TaskState, action: Action): TaskState 
   if (SYM_ACTIONS.has(action.do)) return symReduce(task, state, action as SymAction);
   if (CUBE_ACTIONS.has(action.do)) return cubeReduce(task, state, action as CubeAction);
   if (COLUMN_ACTIONS.has(action.do)) return columnReduce(task, state, action as ColumnAction);
+  if (STORY_ACTIONS.has(action.do)) return storyReduce(task, state, action as StoryAction);
   switch (action.do) {
     case 'shade': {
       const total = state.parts * state.wholes;
@@ -446,6 +452,7 @@ export function reduce(task: Task, state: TaskState, action: Action): TaskState 
       if (task.kind === 'complete-symmetric') return symClear(state);
       if (task.kind === 'build-cubes' || task.kind === 'draw-iso') return cubeClear(task, state);
       if (task.kind === 'work-column') return columnClear(state);
+      if (task.kind === 'label-model') return storyClear(task, state);
       if (task.kind === 'duration') return state.hops.length ? { ...state, hops: [] } : state;
       if (task.kind === 'group' || task.kind === 'skip-count' || task.kind === 'regroup' || task.kind === 'share') {
         const start = initialState(task);
