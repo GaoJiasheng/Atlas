@@ -439,6 +439,26 @@
       "0000000000000000"
     ]
   },
+  "flush-toilet": {
+    "mask": [
+      "0000000000344420",
+      "0000000004ffffd1",
+      "0000000003ffffc0",
+      "0000000003ffffc0",
+      "0000000002efffb0",
+      "0123333211efffa0",
+      "1ceffffee8dfff90",
+      "0dffffffffffff70",
+      "0affffffffffff70",
+      "05ffffffffffff30",
+      "01cfffffffffff20",
+      "003efffffffa5410",
+      "0005ffffff700000",
+      "0003ffffff400000",
+      "000affffffc10000",
+      "0004444444410000"
+    ]
+  },
   "forces": {
     "mask": [
       "0000000000000000",

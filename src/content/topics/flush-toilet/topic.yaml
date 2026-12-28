@@ -10,5 +10,6 @@ engine: space-scene
 stage: model3d
 theme: paper
 sensitivity: open
-status: draft
+status: published
+illustration: flush-toilet
 note: { en: "Generic design study · one common kind in Singapore · building height and tunnel depth shortened", zh: "通用设计研究 · 新加坡常见的一种 · 楼高和隧道深度已缩短" }
