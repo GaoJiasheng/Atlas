@@ -10,6 +10,7 @@ const ENGINES = [
 ] as const;
 const LAND = { width: 1180, height: 820 };
 const PORT = { width: 820, height: 1180 };
+const MINI = { width: 744, height: 1133 };
 
 test.use({ hasTouch: true, isMobile: true, viewport: LAND, serviceWorkers: 'block' });
 
@@ -38,10 +39,11 @@ const asApp = (page: Page) =>
   });
 
 for (const { slug } of ENGINES)
-  for (const viewport of [LAND, PORT])
+  for (const viewport of [LAND, PORT, MINI])
     test(`${slug} ${viewport.width}×${viewport.height}: one 60 px bar, 44 px controls, 12 px text`, async ({ page }) => {
       await page.setViewportSize(viewport);
       await open(page, slug);
+      if (viewport !== LAND) await expect(page.locator('.atlas-scene')).toHaveAttribute('data-left', 'collapsed');
       expect((await page.locator('.atlas-topbar').boundingBox())!.height).toBeLessThanOrEqual(61);
       await expect(page.locator('.atlas-topbar__title')).toBeVisible();
       await expect(page.locator('.atlas-topbar :is(.atlas-chips, small, kbd)').filter({ visible: true })).toHaveCount(0);
