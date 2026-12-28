@@ -34,7 +34,7 @@ const ANCHOR_CLEAR = 6;
 const FIRST_LINE = 9;
 
 /** What a layout costs, in design px of leader length: a few px of leader are never worth a change of side. */
-const COST = { hidden: 1000, pinnedHidden: 3000, throughPlacard: 220, crossedLeaders: 120, coveredMark: 45, offPreferred: 30, sideChange: 40 };
+const COST = { hidden: 1000, pinnedHidden: 3000, throughPlacard: 220, crossedLeaders: 120, coveredMark: 45, offPreferred: 30, sideChange: 150 };
 /** A mark this close to a placard is under its text. */
 const MARK_CLEAR = 5;
 /** Side changes tried on one crowded layout (`update()` runs on map frames). */
@@ -207,8 +207,8 @@ function layoutCost(shown: readonly LeaderInput[], slots: ReadonlyMap<string, Le
 /**
  * A crowded layout (a placard missing or over marks, a leader through another placard, leaders crossed) is tidied by moving one
  * placard at a time to the other side of its anchor while that makes it better; a clean one is returned as it is.
- * The sides of the last frame are tried too and changing them costs a little, so placards do not flicker between
- * two layouts that are about as good while the camera moves.
+ * The sides of the last frame are tried too and leaving one costs more than a few covered marks, so placards do not
+ * flicker between two layouts that are about as good while the camera moves.
  */
 function tidySides(shown: readonly LeaderInput[], flippable: readonly LeaderInput[], start: ReadonlyMap<string, Side>, place: (sides: ReadonlyMap<string, Side>) => Map<string, LeaderSlot | null>, band: LeaderBand): Map<string, LeaderSlot | null> {
   const measure = (sides: ReadonlyMap<string, Side>) => {
