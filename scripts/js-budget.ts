@@ -179,10 +179,15 @@ function firstScreenModules(engine: string, data: any, html = '', deepLinks = tr
       if (file.rig && data.training) for (const name of ['Mannequin', 'WireBody', 'Hands', 'Equipment']) add(`stages/model3d/${name}.tsx`);
     }
   } else if (engine === 'math-scene') {
-    const model = data.lesson?.steps[0]?.beats[0]?.model;
-    const kind = model?.kind ?? data.lesson?.steps[0]?.views[0] ?? 'bar';
-    const models: Record<string, string> = { bar: 'BarModel', circle: 'CircleModel', numberline: model?.scale === 'whole' ? 'WholeLine' : model?.scale === 'decimal' ? 'DecimalLine' : 'NumberLine', wall: 'Rows', barmodel: 'BarModelDiagram', array: 'ArrayModel', blocks: 'BlocksModel', 'decimal-grid': 'DecimalGrid', 'place-value': 'PlaceValueChart', money: 'MoneyModel', instrument: 'Instrument', clock: 'ClockModel', timeline: 'Timeline', net: 'NetModel' };
-    if (models[kind]) add(`stage/${models[kind]}.tsx`);
+    const step = data.lesson?.steps[0], first = step?.beats[0];
+    // `grid` is in the stage itself; every other drawing is fetched on its own.
+    const moduleOf = (kind: string, model?: any) => ({ bar: 'BarModel', circle: 'CircleModel', numberline: model?.scale === 'whole' ? 'WholeLine' : model?.scale === 'decimal' ? 'DecimalLine' : 'NumberLine', wall: 'Rows', barmodel: 'BarModelDiagram', array: 'ArrayModel', blocks: 'BlocksModel', 'decimal-grid': 'DecimalGrid', 'place-value': 'PlaceValueChart', money: 'MoneyModel', instrument: 'Instrument', clock: 'ClockModel', timeline: 'Timeline', net: 'NetModel', chart: 'ChartModel', angle: 'AngleModel', cubes: 'CubesModel', grid: 'GridModel' } as Record<string, string>)[kind];
+    // A second model under the first is on the same first frame.
+    for (const model of first ? [first.model, first.under].filter(Boolean) : [undefined]) {
+      const kind = model?.kind ?? step?.views?.[0] ?? 'bar', name = moduleOf(kind, model);
+      if (!name) throw new Error(`No module known for the lesson drawing "${kind}": add it here, or it goes uncounted`);
+      add(`stage/${name}.tsx`);
+    }
   }
   return modules;
 }
