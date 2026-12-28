@@ -125,4 +125,5 @@ references do not turn the generic studies into measured specimen models.
 ## Feather and fossil bone (2026-11-10)
 
 - The comparison feather (`myna-feather`) is rebuilt as an original procedural flight feather: an asymmetric vane, narrow on the leading side, with 64 barbs at about 40 degrees to the shaft, three splits between barbs, a rounded tip, and a pale shaft that tapers to the tip and runs on as a bare quill. No reference image was traced. It stays a generic modern feather, not a named specimen [S10, S90].
-- Fossil bone parts (`bone-sample`, `buried-bone`, `pore-shell`, the bone in `fossil-bed`) use the `mat-crust` mineral brown instead of the living-bone ivory, so they hold their outline on the paper sheet. The living bird, museum mounts and skeleton keep `bone`.
+- Fossil bone parts (`bone-sample`, `buried-bone`, `pore-shell`, the bone in `fossil-bed`) use the `mat-crust` mineral brown instead of the living-bone ivory, so they hold their outline on the paper sheet. The living bird keeps `bone`.
+- The direct-record modules of the invented skeleton (2026-12-28) use the matte `powder` family with `mat-bone-tan`: still an ivory bone, but with shaded edges that read on the paper sheet. Comparison (`cold`) and inferred (`neutral`) colours are unchanged.

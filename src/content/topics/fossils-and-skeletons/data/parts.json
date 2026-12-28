@@ -2033,8 +2033,8 @@
       },
       "mesh": "sk-skull",
       "material": {
-        "color": "tissue",
-        "tint": "token:bone"
+        "color": "powder",
+        "tint": "token:mat-bone-tan"
       }
     },
     {
@@ -2073,8 +2073,8 @@
       },
       "mesh": "sk-jaw",
       "material": {
-        "color": "tissue",
-        "tint": "token:bone"
+        "color": "powder",
+        "tint": "token:mat-bone-tan"
       }
     },
     {
@@ -2160,8 +2160,8 @@
       },
       "mesh": "sk-trunk",
       "material": {
-        "color": "tissue",
-        "tint": "token:bone"
+        "color": "powder",
+        "tint": "token:mat-bone-tan"
       }
     },
     {
@@ -2244,8 +2244,8 @@
       },
       "mesh": "sk-pelvis",
       "material": {
-        "color": "tissue",
-        "tint": "token:bone"
+        "color": "powder",
+        "tint": "token:mat-bone-tan"
       }
     },
     {
@@ -2284,8 +2284,8 @@
       },
       "mesh": "sk-arm-l",
       "material": {
-        "color": "tissue",
-        "tint": "token:bone"
+        "color": "powder",
+        "tint": "token:mat-bone-tan"
       }
     },
     {
@@ -2364,8 +2364,8 @@
       },
       "mesh": "sk-leg-l",
       "material": {
-        "color": "tissue",
-        "tint": "token:bone"
+        "color": "powder",
+        "tint": "token:mat-bone-tan"
       }
     },
     {
@@ -2404,8 +2404,8 @@
       },
       "mesh": "sk-leg-r",
       "material": {
-        "color": "tissue",
-        "tint": "token:bone"
+        "color": "powder",
+        "tint": "token:mat-bone-tan"
       }
     },
     {

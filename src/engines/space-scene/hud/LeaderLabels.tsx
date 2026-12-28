@@ -27,6 +27,7 @@
  *    entry is one placard for the whole group (group name, anchored at the
  *    bounding centre of its visible parts)
  *  - a beat on show (chapter axis, `,` / `.`, beat line): its `labels` (else the chapter's)
+ *  - a beat's `keepClear`: unlabelled parts its placards stay off too
  *  - PRESENTATION: the beat's `labels` (else the chapter's) only, at most 6,
  *    20 % larger, not capped by camera distance, and shown with the HUD
  *    hidden (they keep clear of the caption card and the title block only)
@@ -377,13 +378,14 @@ export function LeaderLabels({ file, chapters, bridge, ui }: { file: PartsFile; 
       // Readouts drawn on the stage move with the model: taken afresh each frame.
       const avoid: ScreenRect[] = [];
       for (const b of bridge.energyBars.values()) if (b.shown) avoid.push(energyBarsRect(b, f.width, f.height));
+      const clear = beat?.keepClear?.flatMap((id) => bridge.anchors.get(id) ?? []).filter((a) => a.shown);
       // Frame titles are hard barriers, even when a crowded view loses a label.
       const accept = (p: LeaderPlace, i: LeaderItem) => inset!.clear(p, i.ax, i.ay);
       const places = solo
         ? items.flatMap((i) => placePhoneLabel(i, inset ? { ...f, accept } : f) ?? [])
         : inset
-          ? layoutLeaders(items, { ...f, avoid, obstacles: [...f.obstacles, ...inset.bodies], beside: inset.frames, accept })
-          : layoutLeaders(items, { ...f, avoid });
+          ? layoutLeaders(items, { ...f, avoid, clear, obstacles: [...f.obstacles, ...inset.bodies], beside: inset.frames, accept })
+          : layoutLeaders(items, { ...f, avoid, clear });
       let moving = false;
       placed.clear();
       const k = Math.min(1, dt * 10);
@@ -453,7 +455,7 @@ export function LeaderLabels({ file, chapters, bridge, ui }: { file: PartsFile; 
     return () => {
       bridge.listeners.delete(layout);
     };
-  }, [bridge, candidates, selected, focus, labelsOn, presenting, solo, listed, file.views.insets]);
+  }, [bridge, beat, candidates, selected, focus, labelsOn, presenting, solo, listed, file.views.insets]);
 
   if (!labelsOn) return null;
   return (
