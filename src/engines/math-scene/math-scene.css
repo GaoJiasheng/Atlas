@@ -1077,6 +1077,7 @@
 /* The column's answer: a box for each place, joined up like the places of a number. */
 .ms-sumboxes {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 4px;
 }
@@ -2438,8 +2439,14 @@
 }
 /* The column lesson's mat (docs/96 §3.1): the second number hot, what a trade made signal with a heavier edge, a line through
    what is taken away; the blocks ease between beats, a trade's ten slide to the next place as the one they make appears. */
-.ms-mat__count--digit {
-  font-size: 22px;
+.ms-pm :is(.ms-mat__head, .ms-mat__head--zh) {
+  font-size: calc(max(var(--type-min), 11px) * var(--pm-type, 1));
+}
+.ms-pm .ms-mat__count {
+  font-size: calc(15px * var(--pm-type, 1));
+}
+.ms-pm .ms-mat__count--digit {
+  font-size: calc(22px * var(--pm-type, 1));
 }
 .ms-mat__rule {
   stroke: var(--hair);
@@ -2448,7 +2455,7 @@
 }
 .ms-mat__rowname {
   fill: var(--ink-2);
-  font: 600 max(var(--type-min), 12px) / 1 var(--font-hud);
+  font: 600 calc(max(var(--type-min), 12px) * var(--pm-type, 1)) / 1 var(--font-hud);
   /* A narrow first column: the name runs on over the line beside it. */
   paint-order: stroke;
   stroke: var(--bg);
@@ -2456,7 +2463,7 @@
 }
 .ms-mat__digit {
   fill: var(--ink);
-  font: 600 26px / 1 var(--font-mono);
+  font: 600 calc(26px * var(--pm-type, 1)) / 1 var(--font-mono);
 }
 .ms-mat__digit[data-off] {
   fill: var(--ink-2);

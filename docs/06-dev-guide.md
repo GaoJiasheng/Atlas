@@ -2494,7 +2494,7 @@ scripts/math/check-pool.ts   题库草稿自证：pnpm tsx scripts/math/check-po
 ### 位值与竖式（docs/96 §3，E-PV1–E-PV5）
 
 - **一个状态**（`lib/sums.ts`，纯函数）：`blocks` 模型写 `sum: { op: + | −, a, b, trades, fresh?, done?, pooled?, at?, slips?, back? }`，方块、位值表、竖式都由 `sumState(sum)` 算出：每一位现在几块、竖式上方的小数字、划掉的数字、已写的得数。`trades` 从个位写起，`O>T`、`T>H`、`H>Th` 是满十进一，`T>O`、`H>T`、`Th>H` 是拆开；换不了的步骤、位次不对的 `done` 校验报错。
-- **模型**：`blocks` 新增 `look: blocks | discs`（圆片上写 1000 / 100 / 10 / 1）、`rows`（一行一个数，比大小）、`off`（从 0 数的那一行画成虚线：漏写了一位的数）、`mat: false`（只画竖式）和千位 `Th`。`isPlaceMat(model, task)`（`lib/sum-tasks.ts`）为真时由 `stage/PlaceMat.tsx` 画，按需加载；乘除课的 `blocks` 仍走原来的组件，画面不变。布局 `stage/place-mat-layout.ts`（纯函数，有单测）：竖式放方块旁边或下面，取方块和数字都大的那种；方块小于 9 px 时（手机）只按这一拍台上有的块留位置，"拿走"那一行等有东西才出现。
+- **模型**：`blocks` 新增 `look: blocks | discs`（圆片上写 1000 / 100 / 10 / 1）、`rows`（一行一个数，比大小）、`off`（从 0 数的那一行画成虚线：漏写了一位的数）、`mat: false`（只画竖式）和千位 `Th`。`isPlaceMat(model, task)`（`lib/sum-tasks.ts`）为真时由 `stage/PlaceMat.tsx` 画，按需加载；乘除课的 `blocks` 仍走原来的组件，画面不变。摆什么、摆在哪由 `stage/place-mat-scene.ts` 的 `matView` 算（纯函数；`tests/math-scene/place-mat-scene.test.ts` 逐个方块核对不出自己的格子），布局 `stage/place-mat-layout.ts`（纯函数，有单测）：竖式放方块旁边或下面，取方块和数字都大的那种；方块小于 9 px 时（手机）只按这一拍台上有的块留位置，"拿走"那一行等有东西才出现。
 - **错法竖式**：`slips: [码]` 在旁边的虚线框里画出按这个码算出的整道竖式（数由 `slipValue` 算，小数字由 `slipMarks`），标题"再看一看"。
 - **题型 `work-column`**：没有自己的字段，全部来自 `model.sum`（只给 `op, a, b`）、`look`、`mat`。托盘 `tray/SumControls.tsx`：换的按钮（`data-trade`）、每一位一个格（`data-place`）、数字键；也可以直接点台上那一列来换。键盘：数字写进当前位并移到左边一位，← → 换位，Backspace 删，T 在当前位换一次。不换也能写得数；`sample` 是得数，如 `"57"`。
 - **`regroup` 的 `goal`**：拆到指定的样子（`{ H: 4, T: 10 }`）；没有 `goal` 时照旧是换到每一位不满 10。
