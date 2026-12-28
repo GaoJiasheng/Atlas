@@ -498,7 +498,7 @@ stages/geo/controller.ts   命令式驱动 MapLibre：图层、斜线填充、�
 stages/geo/style.ts        MapLibre 样式（纯函数，有单测）：底图、1:10m 东南亚、岛尺度陆地、区域图版（陆地 / 河流 / 纸边）、数据图层
 stages/geo/rivers.ts       区域图版的河名（HTML marker，沿河倾斜，跟 N 开关）
 stages/geo/territory.ts    领土名称（谁占着哪里，跟关键帧淡入淡出、按屏幕面积分级、避让）；纯算法在 lib/territory.ts（polylabel、分级、配对、贪心放置，有单测）
-stages/geo/leaders.ts      引线标注（两列、避让、逐帧投影）
+stages/geo/leaders.ts      引线标注（两列、避让、逐帧投影）；摆放在 lib/leader-layout.ts（纯函数，有单测）：先按锚点归列；挤在一起（有标签放不下、引线穿过别的标签或互相交叉、标签压住没点名的事件标记）时逐个试着换到锚点另一侧，更好才换，上一帧的侧有迟滞
 timeline/Timeline.tsx      唯一的底部条（bottomBar）：泳道开关 · 标尺 · 状态串，下方可展开三条泳道（PRESENT 在顶栏）
 hud/HudPanels.tsx          card 参与与面积条带卡（可展开、行可点）、perf 读数
 hud/shared.tsx             useSize / usePlayheadT / useUnit / 斜线图案 / 章节时间窗

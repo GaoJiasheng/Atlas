@@ -54,7 +54,7 @@ import type { CatalogueEntry, CatalogueIndex } from '../../catalogueSchema';
 import type { DatedLayerLoaded } from '../../lib/datedLayers';
 import { kits } from '../../kits';
 import { routeColor } from '../../lib/route-color';
-import { createLeaders, intersects, type LeaderItem } from './leaders';
+import { createLeaders, intersects, type LeaderItem, type LeaderMark } from './leaders';
 import { markerFocus, type MarkerFocus } from '../../lib/markers';
 import { createTerritoryLabels, nameKey } from './territory';
 import type { DatedLayerStats, DatedMapLayer } from './datedLayers';
@@ -924,8 +924,13 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
     const on = layersOn();
     const hl = new Set(highlight());
     const items: LeaderItem[] = [];
+    const marks: LeaderMark[] = [];
+    const focus = beatFocus();
     if (on.has('battles')) {
       for (const ef of frame.events) {
+        // Marks a beat has faded back do not hold placards off.
+        const mark = markerFocus(focus, ef.active, false) >= 0.45 ? model.events.find((x) => x.event.id === ef.id)!.event : null;
+        if (mark && hasMapAnchor(mark)) marks.push(mark);
         if (!ef.active && !hl.has(ef.id)) continue;
         // A beat labels only what it names; one that names nothing keeps the events under way.
         if ((presenting || (inBeat() && hl.size > 0)) && !hl.has(ef.id)) continue;
@@ -1009,7 +1014,7 @@ export function createGeoController(options: GeoControllerOptions): GeoControlle
         });
       }
     }
-    leaders.setItems(presenting ? items.filter((i) => i.pinned).slice(0, PRESENTATION_MAX_LABELS) : items);
+    leaders.setItems(presenting ? items.filter((i) => i.pinned).slice(0, PRESENTATION_MAX_LABELS) : items, marks);
   };
 
   /* ---------- place names (modern countries, borders on; HTML markers, max 8, greedy de-overlap) ---------- */

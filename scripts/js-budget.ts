@@ -19,9 +19,9 @@ import { firstFrameModules as timeFirstFrameModules, timeView } from '../src/eng
 // is left above each peak. The 400 KB SpaceScene goal remains open.
 // 2026-12-28: a glossary without `{…}` tokens no longer brings the lessons' typesetter (-6.5 KB for every 3D and map
 // topic with one), and TimeScene fetches its dated layers, catalogues and rivers only for topics that have them and its
-// detail cards on the reader's first press. Map topics were 451.71 and are now 438.5-443.82; a rotation map is now
+// detail cards on the reader's first press. Map topics were 451.71 and are now 439.3-444.61; a rotation map is now
 // counted with its own map code, not the historical one. SpaceScene peaks at 469.90 (sample-space).
-export const BUDGET_KB: Readonly<Record<string, number>> = { 'space-scene': 473, 'math-scene': 300, 'time-scene': 446, simulation: 300 };
+export const BUDGET_KB: Readonly<Record<string, number>> = { 'space-scene': 473, 'math-scene': 300, 'time-scene': 447, simulation: 300 };
 export interface Chunk { imports: string[]; dynamicImports: string[]; modules: string[] }
 export interface BudgetResult { topic: string; locale?: string; engine: string; gzipKB: number; budgetKB: number; files: string[] }
 
