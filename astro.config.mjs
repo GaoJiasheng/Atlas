@@ -17,6 +17,12 @@ import { engineClientModules } from './src/engines/core/loading-build.ts';
 const rawBase = process.env.ATLAS_BASE ?? '/';
 const base = rawBase.startsWith('/') ? rawBase : `/${rawBase}`;
 
+/**
+ * Part of every script's file name. `/_astro/*` is cached for a year, so when a wrong answer has been cached under a
+ * name (2026-12-28: the root page, served for scripts a Cloudflare edge did not have yet), change this and deploy.
+ */
+const SCRIPT_NAMES = '2026-12-28b';
+
 /** PWA scope / start_url must carry the base, with a trailing slash. */
 const pwaBase = base.endsWith('/') ? base : `${base}/`;
 
@@ -77,7 +83,7 @@ export default defineConfig({
         // worker: the HTTP cache keeps clips (immutable names), the index always revalidates.
         globPatterns: ['**/*.{html,js,css,svg,png,webmanifest}'],
         // The app's entry page (/play, docs/94) is not on the website at all.
-        globIgnores: ['geo/**', 'models/**', 'topics/**/data.json', 'narration/**', 'play/**', '*/play/**'],
+        globIgnores: ['geo/**', 'models/**', 'topics/**/data.json', 'narration/**', 'play/**', '*/play/**', '404.html'],
         // Deep links carry scene state in the query string (?ch=...&t=...).
         ignoreURLParametersMatching: [/.*/],
         navigateFallback: null,
@@ -150,7 +156,7 @@ export default defineConfig({
       minify: 'terser',
       terserOptions: { compress: { passes: 2 }, maxWorkers: 2 },
     },
-    plugins: [tailwindcss(), topicJsBuild(), uiWordChunks(), engineClientModules()],
+    plugins: [tailwindcss(), topicJsBuild(), uiWordChunks(), engineClientModules(), { name: 'atlas:script-names', augmentChunkHash: () => SCRIPT_NAMES }],
   },
   devToolbar: { enabled: false },
 });

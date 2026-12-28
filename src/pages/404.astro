@@ -1,0 +1,25 @@
+---
+/**
+ * Any address the site does not have. Without this file Cloudflare Pages answers with the root page and status 200,
+ * for a missing script too, and that answer is then cached as the script (docs/07).
+ */
+import { siteBase } from '../i18n';
+
+const base = siteBase();
+---
+<!doctype html>
+<html lang="en" style="background:#e9e4d8">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found · 找不到这一页 · Atlas</title>
+  </head>
+  <body style="margin:0;padding:12vh 24px;background:#e9e4d8;color:#2a2824;font:18px/1.6 system-ui,sans-serif">
+    <main style="max-width:32rem;margin:auto">
+      <h1 style="font-size:1.6rem;line-height:1.3">This page does not exist.<br /><span lang="zh-Hans">找不到这一页。</span></h1>
+      <p><a style="display:inline-block;padding:10px 0;color:inherit" href={`${base}/en/`}>See all topics</a></p>
+      <p><a style="display:inline-block;padding:10px 0;color:inherit" lang="zh-Hans" href={`${base}/zh/`}>查看全部主题</a></p>
+    </main>
+  </body>
+</html>

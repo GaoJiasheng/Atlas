@@ -2,6 +2,8 @@
 
 **现状（2026-10-08 已上线）**：Pages 项目 `atlas`（经典 Pages，CLI 部署，未连 GitHub），生产地址 `https://atlas-565.pages.dev`，自定义域 `https://atlas.gavin.pub`。更新线上：`git push` 后 `pnpm run deploy`。wrangler 4.148 第一次建项目需要 `--force` 走经典 Pages，之后不用。
 
+**部署后的检查（2026-12-28 起，`pnpm run deploy` 自动跑）**：`scripts/check-live.ts` 逐个向线上要这次构建的脚本和样式。当天出过一次事故：部署切换的几十秒里，边缘节点还没有新脚本，网站又没有 404 页，Pages 就拿首页当脚本返回（状态 200），被按 `/_astro/*` 的一年缓存存住，3D 和地图主题打不开。现在有 `src/pages/404.astro`，缺文件返回 404 且不缓存。检查若报「cached wrongly」，改 `astro.config.mjs` 的 `SCRIPT_NAMES`（所有脚本换名）再部署一次。
+
 Atlas 是纯静态站点（`pnpm build` → `dist/`），没有服务端、没有 API。推荐 Cloudflare Pages。
 
 ## A. Cloudflare Pages（GitHub 集成，推荐）
