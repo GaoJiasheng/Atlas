@@ -107,11 +107,24 @@ const GeologyPlate = lazy(() => deepTimeUi().then((m) => ({ default: m.GeologyPl
 const BeatFigure = lazy(() => import('./BeatFigure'));
 /* Rotation map topics only (docs/72 E-CD2): the PLATE readout, detail and index load with the map chunk. */
 const RotationPanels = lazy(() => import('./rotation-ui'));
-/* Details only a pick shows: fetched on the reader's first press or key (TimeSceneReady), so a pick finds them loaded. */
-const inspectors = () => import('./inspectors');
-const EventInspector = lazy(() => inspectors().then((m) => ({ default: m.EventInspector })));
-const EntityInspector = lazy(() => inspectors().then((m) => ({ default: m.EntityInspector })));
-const CatalogueInspector = lazy(() => inspectors().then((m) => ({ default: m.CatalogueInspector })));
+/* Details only a pick shows: fetched on the reader's first press or key, or with the pick itself (a link that opens on
+   one). Held here, not in `lazy`: React keeps a Suspense fallback up for 300 ms, which would hold the first card back. */
+type Inspectors = typeof import('./inspectors');
+let inspectors: Inspectors | null = null;
+
+function useInspectors(picked: boolean): Inspectors | null {
+  const [loaded, setLoaded] = useState(inspectors);
+  useEffect(() => {
+    if (loaded) return;
+    let live = true;
+    const load = () => void import('./inspectors').then((m) => { inspectors = m; if (live) setLoaded(m); }).catch(() => {});
+    if (picked) load();
+    window.addEventListener('pointerdown', load, true);
+    window.addEventListener('keydown', load, true);
+    return () => { live = false; window.removeEventListener('pointerdown', load, true); window.removeEventListener('keydown', load, true); };
+  }, [loaded, picked]);
+  return loaded;
+}
 
 export default function TimeSceneView(props: EngineViewProps) {
   const source = props.data as TimeSceneGeoData;
@@ -875,19 +888,11 @@ function TimeSceneReady({ topic, data, chapters, locale }: EngineViewProps) {
   ]);
   useSceneControls(controls);
 
-  // Plain captures: the first press or key anywhere starts the detail module, well before the pick it may lead to.
-  useEffect(() => {
-    const warm = () => { stop(); void inspectors().catch(() => {}); };
-    const stop = () => { window.removeEventListener('pointerdown', warm, true); window.removeEventListener('keydown', warm, true); };
-    window.addEventListener('pointerdown', warm, true);
-    window.addEventListener('keydown', warm, true);
-    return stop;
-  }, []);
-
   const CatalogueIndex = kits.catalogue?.CatalogueIndex;
   const DatedLayerPlate = kits.dated?.DatedLayerPlate;
   const selectedEvent = selected ? geo.events.find((e) => e.id === selected) ?? null : null;
   const pickedEntity = selectedEntity ? geo.entities.find((e) => e.id === selectedEntity) ?? null : null;
+  const details = useInspectors(!!(selectedEvent || pickedEntity || pickedCatalogue));
   const indexIds = (chapters.find((c) => c.id === currentChapter)?.state as TimeChapterState | undefined)?.index ?? [];
 
   const geologyProps = deepTime ? {
@@ -988,12 +993,10 @@ function TimeSceneReady({ topic, data, chapters, locale }: EngineViewProps) {
 
       {indexSpec && CatalogueIndex && <SceneSlot name="readerEnd"><CatalogueIndex entries={catalogueEntries} locale={locale} pick={pick} onSelect={selectCatalogue} onRows={countRows} /></SceneSlot>}
       {catalogueLayers.some((layer) => layers.includes(layer.id) && layer.status === 'error') && <SceneSlot name="readerTop"><p role="status">{locale === 'en' ? 'Layer could not be loaded' : '图层未能载入'}</p></SceneSlot>}
-      {pickedCatalogue && selectedLayer && <SceneSlot name="readerTop"><Suspense fallback={null}><CatalogueInspector entry={pickedCatalogue} layer={selectedLayer.def} locale={locale} onClose={() => selectCatalogue(null)} /></Suspense></SceneSlot>}
+      {details && pickedCatalogue && selectedLayer && <SceneSlot name="readerTop"><details.CatalogueInspector entry={pickedCatalogue} layer={selectedLayer.def} locale={locale} onClose={() => selectCatalogue(null)} /></SceneSlot>}
       <SceneSlot name="readerTop">
-        <Suspense fallback={null}>
-          {selectedEvent && <EventInspector event={selectedEvent} model={model} locale={locale} onClose={closeEvent} />}
-          {pickedEntity && <EntityInspector entity={pickedEntity} model={model} playhead={playhead} locale={locale} onClose={closeEntity} />}
-        </Suspense>
+        {details && selectedEvent && <details.EventInspector event={selectedEvent} model={model} locale={locale} onClose={closeEvent} />}
+        {details && pickedEntity && <details.EntityInspector entity={pickedEntity} model={model} playhead={playhead} locale={locale} onClose={closeEntity} />}
       </SceneSlot>
     </div>
   );
