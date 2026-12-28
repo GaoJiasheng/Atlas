@@ -214,3 +214,45 @@ test.describe('bar models for word problems', () => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
   });
 });
+
+/** Beat after beat, as a child turns them: bars and blocks slide from one to the next, and the sum must end up clear of them. */
+for (const [slug, size, drawing] of [
+  ['bar-model-problems', { width: 1920, height: 1080 }, '.ms-amounts'],
+  ['bar-model-problems', { width: 1180, height: 820 }, '.ms-amounts'],
+  ['bar-model-problems', { width: 820, height: 1180 }, '.ms-amounts'],
+  ['place-value', { width: 1180, height: 820 }, '.ms-beat'],
+] as const)
+  test(`${slug}: at ${size.width}×${size.height} no number sentence lies on its drawing`, async ({ page }) => {
+    test.setTimeout(150_000);
+    await page.setViewportSize(size);
+    await page.goto(`/en/topics/${slug}/`);
+    await page.waitForFunction(() => window.__atlas?.ready, null, { timeout: 30_000 });
+    await page.evaluate(() => window.__atlas!.ready);
+    const seen = new Set<string>();
+    let met = 0;
+    const presenting = size.width === 1920;
+    const beats = await page.evaluate(() => window.__atlas!.beats().length);
+    for (let i = 0; i < 70; i++) {
+      if (presenting) {
+        if (i >= beats) break;
+        await page.evaluate((n) => window.__atlas!.goToBeat(n), i);
+      } else await page.keyboard.press('.');
+      const r = await page.evaluate(async (selector) => {
+        const svg = document.querySelector('.ms-svg')!;
+        await new Promise((done) => setTimeout(done, 60));
+        const moving = () => svg.getAnimations({ subtree: true }).filter((a) => a.playState === 'running' && a.effect?.getTiming().iterations !== Infinity);
+        for (let k = 0; k < 5 && moving().length; k++) await Promise.allSettled(moving().map((a) => a.finished));
+        const g = svg.querySelector(selector);
+        const line = document.querySelector('.ms-equation > span');
+        if (!g || !line) return null;
+        await Promise.allSettled((line.closest('.ms-equation-panel')?.getAnimations() ?? []).map((a) => a.finished));
+        const [a, b] = [g.getBoundingClientRect(), line.getBoundingClientRect()];
+        return { at: `${location.search} ${line.textContent}`, over: Math.round(Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top)), text: line.textContent };
+      }, drawing);
+      if (!r) continue;
+      if (!seen.has(r.at)) met++;
+      seen.add(r.at);
+      expect.soft(r.over, `${r.at}: "${r.text}" over the drawing by px`).toBeLessThanOrEqual(0);
+    }
+    expect(met).toBeGreaterThan(12);
+  });

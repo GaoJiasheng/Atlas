@@ -64,6 +64,8 @@ export interface Picture {
   /** The line down from the end of the shorter bar. */
   edge: { x: number; y1: number; y2: number } | null;
   size: { w: number; h: number };
+  /** Where the drawing ends, once its bars have come to rest. */
+  foot: number;
 }
 export interface LayoutOptions {
   /** A card's small picture. */
@@ -147,7 +149,7 @@ export function layoutAmounts(p: AmountPicture, box: Rect, o: LayoutOptions): Pi
   const scale = Math.min(o.scale ?? Infinity, f.w / longestOf(p) - (p.type === 'loose' ? 28 / longestOf(p) : 0));
   const cmp = comparedOf(p);
   const { size, nameSize } = f;
-  const out: Picture = { segs: [], marks: [], names: [], nameSize: f.nameSize, braces: [], boxes: [], dots: [], edge: null, size: { w: 0, h: 0 } };
+  const out: Picture = { segs: [], marks: [], names: [], nameSize: f.nameSize, braces: [], boxes: [], dots: [], edge: null, size: { w: 0, h: 0 }, foot: 0 };
   const nameH = o.nameSlots ? TOUCH + 6 : nameSize + 8;
   const small = o.mini ? 6 : 10;
 
@@ -277,5 +279,6 @@ export function layoutAmounts(p: AmountPicture, box: Rect, o: LayoutOptions): Pi
     if (p.ghost.label) out.names.push(nameAbove ? { key: 'ghost', text: o.text(p.ghost.label), x: x0, y: top - 6, anchor: 'start' } : { key: 'ghost', text: o.text(p.ghost.label), x: x0 - 12, y: top + barH / 2 + nameSize * 0.35, anchor: 'end' });
   }
   out.size = { w: drawnW, h: total };
+  out.foot = box.y + Math.max(0, (box.h - total) / 2) + total;
   return out;
 }

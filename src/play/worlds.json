@@ -35,7 +35,7 @@
     {
       "id": "math",
       "groups": [
-        { "name": { "en": "Numbers and data", "zh": "数和数据" }, "topics": ["fractions", "decimals", "multiplication-division", "average", "graphs"] },
+        { "name": { "en": "Numbers and data", "zh": "数和数据" }, "topics": ["place-value", "fractions", "decimals", "multiplication-division", "bar-model-problems", "average", "graphs"] },
         { "name": { "en": "Shapes and measuring", "zh": "图形和测量" }, "topics": ["angles", "symmetry", "nets-and-solids", "area-perimeter", "volume", "measuring", "telling-time"] }
       ]
     },

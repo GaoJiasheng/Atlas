@@ -473,8 +473,10 @@ export default function MathSceneView({ data, chapters, locale }: EngineViewProp
     const g = drawingRef.current;
     // A net's sentence stays at the foot (its drawing moves as it folds): no measuring every frame.
     if (!g || !equation || netModel?.kind === 'net') return;
-    const bb = g.getBBox();
-    const top = Math.round(Math.min(modelBox.y + modelBox.h, Math.max(modelBox.y, bb.y + bb.height + 10)));
+    // Bars that slide to their places say where they will end; measured now, they would be on their way.
+    const foot = fitting ? null : g.querySelector('[data-foot]')?.getAttribute('data-foot');
+    const bb = foot ? null : g.getBBox();
+    const top = Math.round(Math.min(modelBox.y + modelBox.h, Math.max(modelBox.y, (bb ? bb.y + bb.height : Number(foot)) + 10)));
     if (top !== equationTop) setEquationTop(top);
   });
   // The sentence's box: at least the model's width, as wide as its text needs where the HUD leaves room at that height

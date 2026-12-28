@@ -51,8 +51,10 @@ export function AmountsModel(p: AmountsModelProps) {
   const scale = Math.min(...pictures.map((x, i) => ownScale(x, boxes[i]!, o)));
   const drawn = pictures.map((x, i) => layoutAmounts(x, boxes[i]!, { ...o, scale: pictures.length > 1 ? scale : undefined }));
   const listY = beside ? area.y + area.h / 2 - 1.5 * LINE : Math.min(area.y + area.h, area.y + (area.h + drawn[0]!.size.h) / 2) + 14 + LINE / 2;
+  // The bars slide to their places: whoever writes under the drawing (the number sentence) reads where it will end.
+  const foot = Math.max(...drawn.map((d) => d.foot), drawn.length > 1 && across ? area.y + area.h * 0.82 : 0, model.asks ? listY + (QUESTIONS.length - 1) * LINE + 6 : 0);
   return (
-    <g className="ms-amounts" role={filling ? 'group' : mini ? undefined : 'img'} aria-label={mini ? undefined : `${p.label} ${filling ? '' : describeAmounts(model, locale)}`.trim()} data-mini={mini || undefined}>
+    <g className="ms-amounts" data-foot={mini ? undefined : Math.round(foot)} role={filling ? 'group' : mini ? undefined : 'img'} aria-label={mini ? undefined : `${p.label} ${filling ? '' : describeAmounts(model, locale)}`.trim()} data-mini={mini || undefined}>
       {drawn.map((d, i) => (
         <PictureView key={i} d={d} off={pictures[i]!.off} filling={filling} {...p} />
       ))}
