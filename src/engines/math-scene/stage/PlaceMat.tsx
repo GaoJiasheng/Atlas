@@ -24,7 +24,7 @@ import { DOWN, expOf, slipMarks, slipValue, sumPlaces, sumSpan, sumState, tradeD
 import { answerPlaces, columnCounts, liveSum } from '../lib/sum-tasks';
 import { placeValueWords } from '../lib/words';
 import type { Rect } from './layout';
-import { DEPTH, layoutPlaceMat, MARK_H, ROW_H, slotAt, type Look, type MatRowSpec } from './place-mat-layout';
+import { DEPTH, layoutPlaceMat, MARK_H, ROW_H, slotAt, type Look, type MatRowSpec, type PlaceMatSpec } from './place-mat-layout';
 
 const WORTH: Record<PlaceKey, number> = { Th: 1000, H: 100, T: 10, O: 1 };
 const HEAD: Record<PlaceKey, string> = { Th: 'TH', H: 'H', T: 'T', O: 'O' };
@@ -94,6 +94,19 @@ interface Scene {
   lit: PlaceKey | null;
 }
 
+/** Below this a block (or a disc's print) is hard to count. */
+const COUNTABLE: Record<Look, number> = { blocks: 9, discs: 26 };
+
+/** The rows as full as they are at this step, an empty last one left out. */
+function onMatNow(scene: Scene): Scene['rows'] {
+  const rows = scene.rows.map((r, i) => {
+    const most = { ...standard(0) };
+    for (const p of scene.pieces) if (p.row === i) most[p.place] = Math.max(most[p.place], p.index + 1);
+    return { ...r, most };
+  });
+  return total(rows.at(-1)!.most) === 0 ? rows.slice(0, -1) : rows;
+}
+
 /** The mat of a sum: its rows, and each block's place in them. */
 function sumScene(s: SumSpec, v: SumState, live: boolean, names: { away: string; left: string; back: string }): Scene {
   const span = sumSpan(s);
@@ -109,7 +122,7 @@ function sumScene(s: SumSpec, v: SumState, live: boolean, names: { away: string;
       .filter((x) => x.place === p)
       .forEach((x, i) => pieces.push({ id: `gone-${x.id}`, place: p, row: 0, index: (s.op === '−' ? seen.all : 0) + i, from: x.from, gone: { to: x.to, step: x.step } }));
     const made = here.filter((x) => x.row === 'a' && x.from === 'new').length;
-    const parts = [seen.a - made, made, seen.b].filter((n) => n > 0);
+    const parts = [seen.a - made, seen.b, made].filter((n) => n > 0);
     counts[p] = s.op === '+' && seen.all === 0 && parts.length > 0 ? parts.join(' + ') : String(seen.all);
   }
   const [upper, lower] = span.rows as [Counts, Counts];
@@ -175,9 +188,9 @@ function Column({ s, at, cells, cell, written, above, struck, lit, slip, boxes, 
   const y0 = at.y + 5;
   const colX = (e: number) => x0 + (cells - 1 - e) * cell;
   const rowY = (r: number) => y0 + (r === 0 ? 0 : MARK_H * cell + (r - 1) * ROW_H * cell);
-  const big = Math.round(cell * 0.7);
+  const big = Math.max(13, Math.round(cell * 0.7));
   const digit = (e: number, r: number, d: string | number, cls: string, key: string) => (
-    <text key={key} className={cls} x={colX(e) + cell / 2} y={rowY(r) + (r === 0 ? MARK_H : ROW_H) * cell * (r === 0 ? 0.88 : 0.74)} textAnchor="middle" style={{ fontSize: r === 0 ? Math.max(11, Math.round(cell * 0.44)) : big }}>
+    <text key={key} className={cls} x={colX(e) + cell / 2} y={rowY(r) + (r === 0 ? MARK_H : ROW_H) * cell * (r === 0 ? 0.88 : 0.74)} textAnchor="middle" style={{ fontSize: r === 0 ? Math.max(12, Math.round(cell * 0.44)) : big }}>
       {d}
     </text>
   );
@@ -248,7 +261,12 @@ export function PlaceMat({ box, model: m, locale, label, move, task = null, stat
   const boxes = working && !done && s ? answerPlaces(s) : null;
   const slips = s ? s.slips.map((code) => ({ code, value: slipValue(code, s) ?? 0 })) : [];
   const cells = s ? Math.max(sumPlaces(s).length, boxes?.length ?? 0, ...slips.map((x) => String(x.value).length)) + 1 : 0;
-  const L = layoutPlaceMat({ look, places: scene.places, rows: scene.rows, mat: m.mat, column: s ? { cells, boxes: 1 + slips.length } : null }, box, mini);
+  const spec: PlaceMatSpec = { look, places: scene.places, rows: scene.rows, mat: m.mat, column: s ? { cells, boxes: 1 + slips.length } : null };
+  const roomy = layoutPlaceMat(spec, box, mini);
+  // The mat keeps room for every step of the sum, so nothing jumps between beats. Where that makes the blocks too small to
+  // count (a phone), it keeps room for what is on it now, and the row of what is taken away comes when something is.
+  const tight = m.mat && s && roomy.u < COUNTABLE[look] ? layoutPlaceMat({ ...spec, rows: onMatNow(scene) }, box, mini) : null;
+  const L = tight && tight.u > roomy.u ? tight : roomy;
   const { u, mat } = L;
   const Thing = look === 'discs' ? Disc : Block;
   const topOf = (p: Piece) => {
@@ -282,7 +300,7 @@ export function PlaceMat({ box, model: m, locale, label, move, task = null, stat
             <text className="ms-mat__head" x={mid} y={mat.y + 16} textAnchor="middle">
               {HEAD[p]}
               <tspan className="ms-mat__head--zh" dx={3} lang="zh-Hans">
-                {t('zh', `math.blocks.${p}`)}
+                {t('zh', `math.pv.${p}`)}
               </tspan>
             </text>
           ) : (
@@ -291,7 +309,7 @@ export function PlaceMat({ box, model: m, locale, label, move, task = null, stat
                 {t('en', `math.blocks.${p}`).toLocaleUpperCase('en')}
               </text>
               <text className="ms-mat__head ms-mat__head--zh" x={mid} y={mat.y + 31} textAnchor="middle" lang="zh-Hans">
-                {t('zh', `math.blocks.${p}`)}
+                {t('zh', `math.pv.${p}`)}
               </text>
             </>
           )}
@@ -303,7 +321,7 @@ export function PlaceMat({ box, model: m, locale, label, move, task = null, stat
         </g>,
       );
     }
-    scene.rows.forEach((r, i) => {
+    scene.rows.slice(0, L.rows.length).forEach((r, i) => {
       const at = L.rows[i]!;
       if (i > 0) out.push(<line key={`rule${i}`} className="ms-mat__rule" x1={mat.x} x2={mat.x + mat.w} y1={mat.y + at.top} y2={mat.y + at.top} />);
       if (r.name)
@@ -398,7 +416,7 @@ export function PlaceMat({ box, model: m, locale, label, move, task = null, stat
   }
   const words = s && view && m.mat ? placeValueWords(countList(view.mat), locale) : '';
   return (
-    <g className="ms-blocks ms-pm" role={live ? 'group' : 'img'} aria-label={[label, words].filter(Boolean).join(' · ')} data-look={look} data-move={move ?? undefined}>
+    <g className="ms-blocks ms-pm" style={{ '--pm-line': `${Math.min(0.9, u * 0.09)}px`, '--pm-new': `${Math.min(1.8, u * 0.15)}px` } as CSSProperties} role={live ? 'group' : 'img'} aria-label={[label, words].filter(Boolean).join(' · ')} data-look={look} data-u={m.mat ? u : undefined} data-move={move ?? undefined}>
       {out}
     </g>
   );

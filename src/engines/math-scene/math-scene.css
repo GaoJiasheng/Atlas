@@ -1080,6 +1080,23 @@
   align-items: center;
   gap: 4px;
 }
+/* A trade's name in full, and as the heads of a narrow mat write it (a phone). */
+.ms-trade__short {
+  display: none;
+}
+@media (max-width: 759px) {
+  .ms-trade__long,
+  .ms-sumboxes > .ms-input__eq {
+    display: none;
+  }
+  .ms-trade__short {
+    display: inline;
+  }
+  .ms-input--sum .ms-btn {
+    padding-inline: 10px;
+    white-space: nowrap;
+  }
+}
 .ms-sumboxes > .ms-input__eq {
   margin-right: 4px;
   white-space: nowrap;
@@ -2432,6 +2449,10 @@
 .ms-mat__rowname {
   fill: var(--ink-2);
   font: 600 max(var(--type-min), 12px) / 1 var(--font-hud);
+  /* A narrow first column: the name runs on over the line beside it. */
+  paint-order: stroke;
+  stroke: var(--bg);
+  stroke-width: 4;
 }
 .ms-mat__digit {
   fill: var(--ink);
@@ -2443,14 +2464,14 @@
 .ms-pm__thing :is(.ms-block__body, .ms-disc__body) {
   fill: color-mix(in srgb, var(--cold) 30%, var(--panel-solid));
   stroke: var(--ink);
-  stroke-width: 0.9;
+  stroke-width: var(--pm-line, 0.9px);
 }
 .ms-pm__thing[data-from='b'] :is(.ms-block__body, .ms-disc__body) {
   fill: color-mix(in srgb, var(--hot) 34%, var(--panel-solid));
 }
 .ms-pm__thing[data-from='new'] :is(.ms-block__body, .ms-disc__body) {
   fill: color-mix(in srgb, var(--signal) 42%, var(--panel-solid));
-  stroke-width: 1.8;
+  stroke-width: var(--pm-new, 1.8px);
 }
 .ms-pm__thing[data-off] :is(.ms-block__body, .ms-disc__body) {
   fill: none;

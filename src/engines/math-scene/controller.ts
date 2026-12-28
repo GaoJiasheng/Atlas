@@ -366,7 +366,7 @@ export function createController(lesson: Lesson, scene: SceneStore<MathSceneExt>
     (code && task.feedback.wrong.find((w) => w.when === code)?.say) || task.feedback.fallback;
 
   const phaseText = (task: Task, phase: string): BilingualText => {
-    if (phase === 'input') return both(inputSpecOf(task)?.form === 'decimal' ? 'math.phase.write' : 'math.phase.input');
+    if (phase === 'input') return both(['decimal', 'whole'].includes(inputSpecOf(task)?.form ?? '') ? 'math.phase.write' : 'math.phase.input');
     if (phase === 'mark') return both(task.kind === 'build-sum' && task.op === '-' ? 'math.phase.cross' : 'math.phase.shade');
     return both('math.phase.next');
   };

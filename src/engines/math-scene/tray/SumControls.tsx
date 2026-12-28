@@ -12,7 +12,7 @@ import { t } from '../../../i18n';
 import type { PlaceKey, Task, Trade } from '../schema';
 import type { Controller } from '../controller';
 import type { TaskState } from '../lib/state';
-import { canTrade, topPlace } from '../lib/blocks';
+import { canTrade, topPlace, tradeOf } from '../lib/blocks';
 import { expOf, tradeDown, UP } from '../lib/sums';
 import { answerPlaces, columnCounts, tradeAt, tradeChoices, workSum } from '../lib/sum-tasks';
 import { Keypad } from './inputs/boxes';
@@ -25,6 +25,21 @@ const LABEL: Record<Trade, Parameters<typeof t>[1]> = {
   'H>T': 'math.tray.breakHT',
   'T>O': 'math.tray.breakTO',
 };
+
+/** `Break 1 ten into 10 ones`; on a phone `1 T → 10 O`, as the heads of its mat are written. */
+function TradeName({ trade, locale }: { trade: Trade; locale: Locale }) {
+  const { from, to, take, give } = tradeOf(trade);
+  const head = (p: PlaceKey) => (locale === 'zh' ? t('zh', `math.blocks.${p}`) : p.toUpperCase());
+  const long = t(locale, LABEL[trade]);
+  return (
+    <>
+      <span className="ms-trade__long">{long}</span>
+      <span className="ms-trade__short" aria-label={long}>
+        {`${take} ${head(from)} → ${give} ${head(to)}`}
+      </span>
+    </>
+  );
+}
 
 export const hasSumControls = (task: Task): boolean => task.kind === 'work-column' || (task.kind === 'regroup' && !!task.goal && task.model.kind === 'blocks');
 
@@ -44,7 +59,7 @@ export function SumControls({ task, state, ctl, locale, locked }: { task: Task; 
       <div className="ms-tray__row ms-tray__row--wrap">
         {down.map((x) => (
           <button key={x} type="button" className="ms-btn" data-trade={x} disabled={!canTrade(state.mat, x)} onClick={() => ctl.act({ do: 'trade', trade: x })}>
-            {T(LABEL[x])}
+            <TradeName trade={x} locale={locale} />
           </button>
         ))}
         <button type="button" className="ms-btn ms-btn--ghost" disabled={state.trades === 0} onClick={() => ctl.act({ do: 'clear' })}>
@@ -89,7 +104,7 @@ export function SumControls({ task, state, ctl, locale, locked }: { task: Task; 
       <div className="ms-tray__row ms-tray__row--wrap">
         {tradeChoices(sum).map((x) => (
           <button key={x} type="button" className="ms-btn" data-trade={x} disabled={!canTrade(held, x)} aria-keyshortcuts={tradeAt(sum, state.wtrades, at) === x ? 'T' : undefined} onClick={() => ctl.act({ do: 'wtrade', trade: x })}>
-            {T(LABEL[x])}
+            <TradeName trade={x} locale={locale} />
             {tradeAt(sum, state.wtrades, at) === x && <kbd>T</kbd>}
           </button>
         ))}
@@ -120,6 +135,9 @@ export function SumControls({ task, state, ctl, locale, locked }: { task: Task; 
             }}
           />
         ))}
+        <button type="button" className="ms-btn ms-btn--ghost" disabled={state.wtrades.length === 0 && Object.keys(state.wdigits).length === 0} onClick={() => ctl.act({ do: 'clear' })}>
+          {T('math.tray.again')}
+        </button>
       </div>
       <Keypad press={press} locked={locked} locale={locale} />
     </div>

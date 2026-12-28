@@ -2491,6 +2491,17 @@ scripts/math/check-pool.ts   题库草稿自证：pnpm tsx scripts/math/check-po
 - **上色**：`.ms-cube`、`.ms-iso` 用 `data-hue`，不用 `data-tone`：图表的 `[data-tone] > path` 会盖掉面的明暗。
 - **测试**：`tests/math-scene/{cubes,diagnose-volume,volume-lesson}.test.ts`；e2e `tests-e2e/volume.spec.ts`。
 
+### 位值与竖式（docs/96 §3，E-PV1–E-PV5）
+
+- **一个状态**（`lib/sums.ts`，纯函数）：`blocks` 模型写 `sum: { op: + | −, a, b, trades, fresh?, done?, pooled?, at?, slips?, back? }`，方块、位值表、竖式都由 `sumState(sum)` 算出：每一位现在几块、竖式上方的小数字、划掉的数字、已写的得数。`trades` 从个位写起，`O>T`、`T>H`、`H>Th` 是满十进一，`T>O`、`H>T`、`Th>H` 是拆开；换不了的步骤、位次不对的 `done` 校验报错。
+- **模型**：`blocks` 新增 `look: blocks | discs`（圆片上写 1000 / 100 / 10 / 1）、`rows`（一行一个数，比大小）、`off`（从 0 数的那一行画成虚线：漏写了一位的数）、`mat: false`（只画竖式）和千位 `Th`。`isPlaceMat(model, task)`（`lib/sum-tasks.ts`）为真时由 `stage/PlaceMat.tsx` 画，按需加载；乘除课的 `blocks` 仍走原来的组件，画面不变。布局 `stage/place-mat-layout.ts`（纯函数，有单测）：竖式放方块旁边或下面，取方块和数字都大的那种；方块小于 9 px 时（手机）只按这一拍台上有的块留位置，"拿走"那一行等有东西才出现。
+- **错法竖式**：`slips: [码]` 在旁边的虚线框里画出按这个码算出的整道竖式（数由 `slipValue` 算，小数字由 `slipMarks`），标题"再看一看"。
+- **题型 `work-column`**：没有自己的字段，全部来自 `model.sum`（只给 `op, a, b`）、`look`、`mat`。托盘 `tray/SumControls.tsx`：换的按钮（`data-trade`）、每一位一个格（`data-place`）、数字键；也可以直接点台上那一列来换。键盘：数字写进当前位并移到左边一位，← → 换位，Backspace 删，T 在当前位换一次。不换也能写得数；`sample` 是得数，如 `"57"`。
+- **`regroup` 的 `goal`**：拆到指定的样子（`{ H: 4, T: 10 }`）；没有 `goal` 时照旧是换到每一位不满 10。
+- **误解**（`whole-ops` 域，`diagnoseSum`）：`written-as-said`、`first-digit-only`、`wrong-place-changed`、`left-aligned`、`trade-not-reduced`、`zeros-to-tens`、`zero-nine-only`，加共用的 `zero-placeholder`、`smaller-from-larger`、`carry-not-added`、`digits-concatenated`、`operation-swapped`、`tens-as-ones`。退位差为 5 时 `smaller-from-larger` 和 `trade-not-reduced` 得同一个数，一题写了这两条校验报错。
+- **HUD**：右上卡 PLACE VALUE 到千位时四格，小测里要读的数写 `?`；PLATE：MODEL BLOCKS / DISCS / COLUMN · Th · H · T · O · TRADES。背景章标本：234。
+- **测试**：`tests/math-scene/{sums,diagnose-sums,place-mat-layout,place-value-lesson}.test.ts`；e2e `tests-e2e/place-value.spec.ts`。
+
 ### 舞台、阅读面板、HUD（docs/08 §2 全引擎 HUD 铁律）
 
 - **舞台**：讲解拍由 `BeatModel` 画（只读）；结构变了（模型种类、份数）整幅重挂载并按 `move` 播放过渡，只有标记变了时逐份过渡。模型的空间（`stage/layout.ts freeRect`，纯函数有单测）取几块里最大的（按面积、宽至多算 2.2 × 高）：两列之间整高、两列之下整宽、**短的一列之下、长的一列旁边**（1024 × 768 阅读面板开着时：右列只有卡片，模型在卡片下、左列旁边）；舞台宽 < 860 px（阅读面板开在旁边的 1024–1279 px 屏）时控制面板像手机一样折成 "TOOLS AND KEY" 按钮，右列变短，模型约 334 × 360 px（以前夹在两列之间只有 48 px 宽，每拍的算式都溢出）。模型下方一行算式（`.ms-equation`，贴在模型包围盒下方）：讲解拍 = `equation`，小测 = `workingLines` 的最后一行（不先说答案），练习不显示；**算式框不再等于模型宽**：至少模型宽，要更宽时取那一高度上 HUD 面板之间的空当（`spanAt`，尽量以模型为中心），还放不下才把字缩小（至多到 72 %），再放不下才折行，从不溢出、不被裁（`.ms-equation-measure` 是量字宽用的隐形副本）。

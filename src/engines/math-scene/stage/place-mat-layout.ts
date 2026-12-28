@@ -63,7 +63,8 @@ export function roomFor(look: Look, p: PlaceKey, set: Setting, n: number, u: num
 function settingsFor(look: Look, p: PlaceKey, most: number, per: number): Setting {
   if (look === 'discs') return { per, fan: false };
   if (p === 'O') return { per: 5, fan: false };
-  if (p === 'T') return { per: per === 5 ? 10 : 20, fan: false };
+  // No more to a line than the fullest row has: both rows pushed together then fill two lines, inside their column.
+  if (p === 'T') return { per: Math.min(per === 5 ? 10 : 20, Math.max(most, 5)), fan: false };
   return { per: Math.max(1, most), fan: most > 2 };
 }
 
@@ -111,10 +112,10 @@ export const SLIP_HEAD = 20;
 export const LABEL_H = 18;
 export const DIGITS_H = 32;
 
-const MAX = { blocks: 18, discs: 42 } as const;
+const MAX = { blocks: 24, discs: 48 } as const;
 const MIN = { blocks: 3, discs: 9 } as const;
-const MAX_CELL = 46;
-const MIN_CELL = 15;
+const MAX_CELL = 52;
+const MIN_CELL = 18;
 
 interface Mat {
   w: number;
@@ -173,16 +174,16 @@ export function layoutPlaceMat(s: PlaceMatSpec, box: Rect, mini = false): PlaceM
   const worth = s.look === 'discs' ? 1.1 : 3.2;
   let best: { score: number; mat: Mat | null; u: number; compact: boolean; cell: number; stacked: boolean; beside: boolean } | null = null;
   const consider = (score: number, rest: Omit<NonNullable<typeof best>, 'score'>) => {
-    if (!best || score > best.score) best = { score, ...rest };
+    if (!best || score > best.score) best = { ...rest, score };
   };
   /** The largest mat in w × h, over the ways to set it out. */
   const largest = (w: number, h: number): { mat: Mat; u: number; compact: boolean; score: number } | null => {
     let top: { mat: Mat; u: number; compact: boolean; score: number } | null = null;
     for (const compact of [false, true])
-      for (const per of s.look === 'discs' ? [5, 4, 3, 2] : [5, 20]) {
+      for (const per of s.look === 'discs' ? [5, 4, 3, 2] : [20, 5]) {
         for (let u = maxU; u >= MIN[s.look]; u--) {
-          // Rows of five, and the full names over the columns, are worth a slightly smaller block.
-          const score = u * worth * (compact ? 0.9 : 1) * (s.look === 'discs' && per < 5 ? 0.62 + per * 0.05 : 1);
+          // Rows of five, tens in one line, and the full names over the columns, are worth a slightly smaller block.
+          const score = u * worth * (compact ? 0.9 : 1) * (s.look === 'discs' ? (per < 5 ? 0.62 + per * 0.05 : 1) : per === 5 ? 0.88 : 1);
           if (top && score <= top.score) break;
           const mat = matAt(s, u, per, compact);
           if (mat.w > w || mat.h > h) continue;

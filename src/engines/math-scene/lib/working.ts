@@ -8,7 +8,7 @@ import { isDataTask } from './data-kind';
 import { dataLines } from './data-working';
 import type { Locale } from '../../core/types';
 import { t } from '../../../i18n';
-import type { InputSpec, Task } from '../schema';
+import type { TaskOf, InputSpec, Task } from '../schema';
 import { answersOf, readInput, segments, splitAnswers, usesValueBoxes } from './check';
 import { answerValues, durationBoxes, readWritten, type Written } from './forms';
 import { formatClock, formatDuration, DEFAULT_NOTATION, sep12, sep24, ampmText, isFracValue, type AnswerValue, type Notation } from './value';
@@ -210,8 +210,13 @@ export function answerTokens(task: Task): string {
   return sentence.replace(/\?/g, () => tokens[i++] ?? '?');
 }
 
-/** The blocks of a `regroup`, ones first: down to a goal, only the places used; else to hundreds at least. */
-const regroupList = (task: Task, state: TaskState): number[] => (task.kind === 'regroup' && task.goal) || state.mat.Th ? countList(state.mat) : [state.mat.O, state.mat.T, state.mat.H];
+/** The blocks of a `regroup`: down to a goal (the number is known) as `300 = 200 + 90 + 10`, else in words. */
+function regroupLine(task: TaskOf<'regroup'>, state: TaskState, locale: Locale): string {
+  const { Th, H, T, O } = state.mat;
+  if (!task.goal) return placeValueWords(Th ? countList(state.mat) : [O, T, H], locale);
+  const parts = [Th * 1000, H * 100, T * 10, O].filter((v) => v > 0);
+  return parts.length > 1 ? `${blockTotal(state.mat)} = ${parts.join(' + ')}` : String(parts[0] ?? 0);
+}
 
 /** The number sentence of a whole-number or time task: what the child made or wrote, never the answer before it is done. */
 function valueLines(task: Task, state: TaskState, locale: Locale, done: boolean, notation: Notation): string[] {
@@ -245,7 +250,7 @@ function valueLines(task: Task, state: TaskState, locale: Locale, done: boolean,
       return [c.axis === 'rows' ? `${task.rows} × ${task.cols} = ${c.at} × ${task.cols} + ${task.rows - c.at} × ${task.cols}` : `${task.rows} × ${task.cols} = ${task.rows} × ${c.at} + ${task.rows} × ${task.cols - c.at}`];
     }
     case 'regroup':
-      return [placeValueWords(regroupList(task, state), locale)];
+      return [regroupLine(task, state, locale)];
     case 'share': {
       const d = state.dealt;
       if (d.H + d.T + d.O === 0) return [`${task.value} ÷ ${task.k}`];
@@ -278,7 +283,7 @@ export function workingLines(task: Task, state: TaskState, locale: Locale, done 
       if (task.kind === 'arrange' && state.arr) return [`${state.arr[0]} × ${state.arr[1]} = ${state.arr[0] * state.arr[1]}`];
       if (task.kind === 'skip-count') return [`${task.count} × ${task.size} = ${task.count * task.size}`];
       if (task.kind === 'group') return [`${task.total} ÷ ${task.k} = ${Math.floor(task.total / task.k)}${task.total % task.k ? ` r ${task.total % task.k}` : ''}`];
-      if (task.kind === 'regroup') return [`${placeValueWords(regroupList(task, state), locale)} = ${blockTotal(state.mat)}`];
+      if (task.kind === 'regroup') return [task.goal ? regroupLine(task, state, locale) : `${regroupLine(task, state, locale)} = ${blockTotal(state.mat)}`];
     }
     return valueLines(task, state, locale, done, notation).filter(Boolean);
   }

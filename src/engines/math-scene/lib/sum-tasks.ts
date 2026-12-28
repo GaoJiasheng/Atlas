@@ -109,11 +109,11 @@ export function diagnoseColumn(task: Task, s: ColumnState, codes: readonly Misco
   return sum && n !== null ? diagnoseSum(codes, sum, n) : null;
 }
 
-/** Mono caption of the working: `COLUMN 6 _ 4 · TRADES 1`. */
+/** Mono caption of the working: `COLUMN 6_4 · TRADES 1`. */
 export function columnLabel(task: Task, s: ColumnState): string {
   const sum = workSum(task);
   if (!sum) return 'COLUMN';
-  const digits = answerPlaces(sum).map((p) => s.wdigits[p] ?? '_').reverse().join(' ').replace(/^(_ )+(?=\d)/, '');
+  const digits = answerPlaces(sum).map((p) => s.wdigits[p] ?? '_').reverse().join('').replace(/^_+(?=\d)/, '');
   return `COLUMN ${digits} · TRADES ${s.wtrades.length}`;
 }
 
