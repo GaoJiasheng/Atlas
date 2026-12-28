@@ -226,7 +226,8 @@ export function OrbitCard({ file, reader = false }: { file: PartsFile; reader?: 
     () => orbit?.config.solarYear.table?.days.map((r, i) => `${20 + (i / 364) * 260},${105 - ((r.daylight_minutes - 720) / 15) * 90}`).join(' ') ?? '',
     [orbit],
   );
-  if (!orbit || !sim || reader !== narrow) return null;
+  // On touch the card opens from its tab at any width, so it always has its content; with a mouse a narrow page has it in the reader only.
+  if (!orbit || !sim || (reader ? !narrow : narrow && !matchMedia('(pointer: coarse)').matches)) return null;
   const s = orbit.snapshot,
     c = orbit.config,
     zh = locale === 'zh',

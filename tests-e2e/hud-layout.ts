@@ -159,6 +159,97 @@ export function touchIssues(page: Page): Promise<string[]> {
   });
 }
 
+/** Smallest text in a dense diagram drawn in viewBox units (docs/95 §3); everything else on touch is 12 px. */
+export const DIAGRAM_MIN = 11;
+
+/**
+ * Text in an open card (or any `root`), HTML and SVG: does it leave its own box or the root, touch a neighbouring text or
+ * cross a line of the drawing? `min` is the smallest effective size of SVG text, after the drawing's own scale.
+ */
+export function textIssues(page: Page, root = '.atlas-card'): Promise<{ issues: string[]; min: number | null; texts: number }> {
+  return page.evaluate((selector) => {
+    const issues = new Set<string>();
+    let min: number | null = null;
+    type Box = { l: number; t: number; r: number; b: number };
+    const items: { el: Element; own: Element; text: string; box: Box }[] = [];
+    const visible = (el: Element, stop: Element) => {
+      if (!el.checkVisibility()) return false; // Inside a closed <details>.
+      for (let e: Element | null = el; e; e = e === stop ? null : e.parentElement) {
+        const cs = getComputedStyle(e);
+        if (cs.display === 'none' || cs.visibility === 'hidden' || Number.parseFloat(cs.opacity) < 0.05 || cs.clipPath === 'inset(50%)') return false;
+      }
+      return true;
+    };
+    const painted = (el: Element) => {
+      const cs = getComputedStyle(el);
+      return [cs.fill, cs.stroke].some((c) => c !== 'none' && c !== 'transparent' && !/, 0\)$/.test(c));
+    };
+    /** The letters themselves: about 0.72 em high in the middle of the line. */
+    const letters = (r: DOMRect, px: number): Box => ({ l: r.left, r: r.right, t: (r.top + r.bottom) / 2 - px * 0.36, b: (r.top + r.bottom) / 2 + px * 0.36 });
+    for (const host of document.querySelectorAll(selector)) {
+      // The part of the card its scrolling ancestors leave in view, sideways.
+      const whole = host.getBoundingClientRect();
+      const edge = { left: whole.left, right: whole.right, top: whole.top, bottom: whole.bottom, width: whole.width, height: whole.height };
+      for (let e = host.parentElement; e; e = e.parentElement)
+        if (getComputedStyle(e).overflowX !== 'visible') {
+          const r = e.getBoundingClientRect();
+          Object.assign(edge, { left: Math.max(edge.left, r.left), right: Math.min(edge.right, r.right) });
+        }
+      if (edge.width < 2 || edge.height < 2 || !visible(host, document.documentElement)) continue;
+      const first = items.length;
+      const add = (el: Element, own: Element, text: string, r: DOMRect, px: number) => {
+        const box = letters(r, px);
+        items.push({ el, own, text: text.slice(0, 28), box });
+        const o = own.getBoundingClientRect();
+        if (own !== host && (r.left < o.left - 1 || r.right > o.right + 1 || box.t < o.top - 1 || box.b > o.bottom + 1)) issues.add(`leaves its box: "${text.slice(0, 28)}"`);
+        const scrolls = (() => {
+          for (let e: Element | null = el; e; e = e.parentElement) if (/auto|scroll/.test(getComputedStyle(e).overflowY) && e.scrollHeight > e.clientHeight + 1) return true;
+          return false;
+        })();
+        if (r.left < edge.left - 1 || r.right > edge.right + 1 || (!scrolls && (box.t < edge.top - 1 || box.b > edge.bottom + 1))) issues.add(`leaves the card: "${text.slice(0, 28)}"`);
+      };
+      for (const el of host.querySelectorAll<SVGTextElement>('svg text')) {
+        const text = el.textContent!.trim();
+        const r = el.getBoundingClientRect();
+        if (!text || r.width < 0.5 || !visible(el, host) || !painted(el)) continue;
+        const m = el.getScreenCTM()!;
+        const scale = Math.hypot(m.b, m.d);
+        const sizes = [el, ...el.querySelectorAll('tspan, textPath')].map((e) => Number.parseFloat(getComputedStyle(e).fontSize) * scale);
+        min = Math.min(min ?? 99, ...sizes);
+        if (el.querySelector('textPath')) continue; // Set along a curve: its box is not its shape.
+        // Its own box: the painted rect of its group that holds one of its ends or its middle.
+        const y = (r.top + r.bottom) / 2;
+        const own = [...(el.parentElement?.querySelectorAll(':scope > rect') ?? [])].find((e) => {
+          const b = e.getBoundingClientRect();
+          return painted(e) && b.top <= y && b.bottom >= y && [r.left + 1, (r.left + r.right) / 2, r.right - 1].some((x) => b.left <= x && b.right >= x);
+        });
+        add(el, own ?? host, text, r, Math.max(...sizes));
+      }
+      const walker = document.createTreeWalker(host, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) {
+        const text = walker.currentNode.textContent!.trim();
+        const el = walker.currentNode.parentElement!;
+        if (!text || el.closest('svg, script, style') || !visible(el, host)) continue;
+        const range = document.createRange();
+        range.selectNodeContents(walker.currentNode);
+        const own = el.closest('button, a, dt, dd, td, th, li, p, h3, figcaption, summary') ?? host;
+        for (const r of range.getClientRects()) if (r.width > 0.5) add(el, host.contains(own) ? own : host, text, r, Number.parseFloat(getComputedStyle(el).fontSize));
+      }
+      const mine = items.slice(first);
+      const lines = [...host.querySelectorAll('svg line')].filter((e) => visible(e, host) && painted(e)).map((e) => e.getBoundingClientRect());
+      for (const [i, a] of mine.entries()) {
+        for (const b of mine.slice(i + 1)) {
+          if (a.el === b.el || a.el.contains(b.el) || b.el.contains(a.el)) continue;
+          if (Math.min(a.box.r, b.box.r) - Math.max(a.box.l, b.box.l) > -1 && Math.min(a.box.b, b.box.b) - Math.max(a.box.t, b.box.t) > 0) issues.add(`touches: "${a.text}" × "${b.text}"`);
+        }
+        for (const l of lines)
+          if (a.el instanceof SVGElement && Math.min(a.box.r, l.right) - Math.max(a.box.l, l.left) > (l.width > 1 ? 1 : -0.5) && Math.min(a.box.b, l.bottom) - Math.max(a.box.t, l.top) > (l.height > 1 ? 1 : -0.5)) issues.add(`crosses a line: "${a.text}"`);
+      }
+    }
+    return { issues: [...issues], min: min === null ? null : Math.round(min * 10) / 10, texts: items.length };
+  }, root);
+}
+
 /** Seed before navigation in e2e, except the explicit first-run case. */
 export async function seedGuideSeen(page: Page): Promise<void> {
   await page.addInitScript(() => { try { localStorage.setItem('atlas:guide-seen', '1'); } catch { /* blocked storage */ } });

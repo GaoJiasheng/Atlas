@@ -38,6 +38,7 @@ export const OPEN_FOLDS: HudFolds = {
   legendsOpen: true,
   leftColumn: 'open',
 };
+const TOUCH_PORTRAIT_FOLDS: HudOverrides = { leftColumn: 'collapsed', cardOpen: false, legendsOpen: false };
 /** Phones (< 760 CSS px): the left column is a short header (title + the rail's chip row), not a column. */
 export const PHONE_MAX_WIDTH = 759;
 /** Touch screens from this width are tablets for the top bar and the portrait fold (an iPad mini is 744 px; docs/95). */
@@ -56,15 +57,15 @@ export interface HudRoom {
   meetsShare: boolean;
   steps: ('legends' | 'card' | 'metadata' | 'left' | 'reader-width')[];
 }
-/** `touch`: a coarse pointer. Held upright, such a screen starts with the left column folded (docs/95): it would cover
- * half the stage, and the chapter axis already changes chapters. */
+/** `touch`: a coarse pointer. Held upright, such a tablet starts with the left column, the card and the panels folded, at
+ * any width (docs/95): open they cover half the stage, and the chapter axis already changes chapters. */
 export function solveHudRoom(viewport: { width: number; height: number; touch?: boolean }, sizes: HudMeasurements, manual: HudOverrides = {}): HudRoom {
   const { width: w, height: h } = viewport;
   const drawer = usesReaderDrawer(w, h);
   // On a phone the left block sits above the stage instead of beside it: it never narrows the
   // stage and is never folded automatically (the rail's chip row is the phone's chapter list).
   const phone = w <= PHONE_MAX_WIDTH;
-  const folds: HudFolds = { ...OPEN_FOLDS, ...(viewport.touch && h > w && w >= TABLET_MIN_WIDTH ? { leftColumn: 'collapsed' as const } : {}), ...manual };
+  const folds: HudFolds = { ...OPEN_FOLDS, ...(viewport.touch && h > w && w >= TABLET_MIN_WIDTH ? TOUCH_PORTRAIT_FOLDS : {}), ...manual };
   let readerWidth = Math.max(340, sizes.reader);
   const steps: HudRoom['steps'] = [];
   const rect = (): FreeStage => {
