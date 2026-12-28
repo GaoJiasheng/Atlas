@@ -1,0 +1,412 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "text": {
+        "en": "Atlas design study for this topic: one general adult Tyrannosaurus rex, modelled 1:1 in metres from published measurements (docs/98). Head, thigh bone, lower leg and total length follow the skeleton called Sue; neck, shoulder and arms follow MOR 555. Design values: hip joint 3.0 m and top of the hip bones about 3.7 m above the ground; mouth opening 45°; tooth crown 15 cm of a 30 cm tooth; 58 teeth; 40 tail bones; toes about 0.6 m; new teeth half as tall as the old ones; size of the eye and of the brain space; skin outline, scale size and colour.",
+        "zh": "本主题的 Atlas 设计研究：一头通用的成年霸王龙，按公开发表的测量值用米为单位 1 : 1 建模（docs/98）。头、大腿骨、小腿和全长取自苏（Sue）的骨架，颈、肩和前肢取自 MOR 555。设计值：髋关节离地 3.0 m，髋骨顶端约 3.7 m；张嘴 45°；30 cm 的牙里牙冠占 15 cm；58 颗牙；40 节尾椎；脚趾约 0.6 m；新牙为旧牙的一半高；眼球和脑腔的大小；皮肤外形、鳞片大小和颜色。"
+      },
+      "note": {
+        "en": "Not a measurement and not one real animal: two skeletons are mixed, and soft parts are drawn. Worked out here: weight = force ÷ 9.81, to the nearest 10 kg; km/h = m/s × 3.6; time for 100 m = 100 ÷ speed; 2.1 kg a day × 365 = 767 kg, which holds only for the years of fastest growth; hip height 3.96 m = 13 feet.",
+        "zh": "不是实测值，也不是某一头真实的动物：骨架比例混用了两具，软组织是画出来的。这里的换算：重量 = 力 ÷ 9.81，取到 10 kg；km/h = m/s × 3.6；走 100 m 的时间 = 100 ÷ 速度；每天 2.1 kg × 365 = 767 kg，只适用于长得最快的那几年；髋高 3.96 m = 13 英尺。"
+      },
+      "design": true
+    },
+    {
+      "id": "S2",
+      "text": {
+        "en": "Hutchinson, Bates, Molnar, Allen & Makovicky 2011, A computational analysis of limb and body dimensions in Tyrannosaurus rex, PLoS ONE 6(10): e26037. Lengths of five skeletons (Sue 12.29 m, Carnegie 11.88 m, Stan 11.78 m, MOR 555 11.60 m, and the smaller Jane), leg segments, body weights and balance point from solid models.",
+        "zh": "Hutchinson、Bates、Molnar、Allen 与 Makovicky，2011，《霸王龙四肢与身体尺寸的计算分析》，PLoS ONE 6(10): e26037。五具骨架的长度（苏 12.29 m、卡内基 11.88 m、斯坦 11.78 m、MOR 555 11.60 m，以及较小的简），后肢各段长度，由立体模型得出的体重和重心。"
+      },
+      "url": "https://doi.org/10.1371/journal.pone.0026037",
+      "note": {
+        "en": "Read in full 2026-12-28. Adults come out at about 6,000–8,000 kg, Sue at perhaps 9,500 kg. The authors warn that tails may have been made too long.",
+        "zh": "2026-12-28 读过全文。成年个体约 6,000–8,000 kg，苏可能约 9,500 kg。作者提醒尾巴可能被拼长。"
+      }
+    },
+    {
+      "id": "S3",
+      "text": {
+        "en": "Field Museum, Chicago, SUE the T. rex: more than 40 feet long, 13 feet tall at the hip, 250 of about 380 bones found, belly ribs.",
+        "zh": "芝加哥菲尔德博物馆，“霸王龙苏”：长 40 英尺以上，髋部高 13 英尺，约 380 块骨头中找到了 250 块，有腹肋。"
+      },
+      "url": "https://www.fieldmuseum.org/blog/sue-t-rex",
+      "note": {
+        "en": "Web page read 2026-12-28. The page does not say which point of the hip was measured.",
+        "zh": "2026-12-28 读取网页。网页没有说明髋高量的是哪一点。"
+      }
+    },
+    {
+      "id": "S4",
+      "text": {
+        "en": "Gignac & Erickson 2017, The biomechanics behind extreme osteophagy in Tyrannosaurus rex, Scientific Reports 7: 2012. Seven skulls 111.5–136.5 cm long (Sue 127.5 × 90.2 cm); adult bite force 18,014–34,522 N; bite marks and broken bone in fossil dung.",
+        "zh": "Gignac 与 Erickson，2017，《霸王龙极端食骨行为背后的生物力学》，Scientific Reports 7: 2012。七个头骨长 111.5–136.5 cm（苏 127.5 × 90.2 cm）；成年个体咬力 18,014–34,522 N；咬痕，以及粪化石里的碎骨。"
+      },
+      "url": "https://doi.org/10.1038/s41598-017-02161-w",
+      "note": {
+        "en": "Read in full 2026-12-28.",
+        "zh": "2026-12-28 读过全文。"
+      }
+    },
+    {
+      "id": "S5",
+      "text": {
+        "en": "Bates & Falkingham 2012, Estimating maximum bite performance in Tyrannosaurus rex using multi-body dynamics, Biology Letters 8: 660–664. 35,000–57,000 N at a single back tooth.",
+        "zh": "Bates 与 Falkingham，2012，《用多体动力学估算霸王龙的最大咬力》，Biology Letters 8: 660–664。单颗后牙 35,000–57,000 N。"
+      },
+      "url": "https://doi.org/10.1098/rsbl.2012.0056",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S6",
+      "text": {
+        "en": "Australian Museum, Tyrannosaurus rex: 60 teeth, up to 30 cm long including the root; jaws up to 1.2 m; lived 68–66 million years ago.",
+        "zh": "澳大利亚博物馆，“霸王龙”：60 颗牙，连牙根最长 30 cm；颌长 1.2 m；生活在 6,800 万至 6,600 万年前。"
+      },
+      "url": "https://australian.museum/learn/dinosaurs/fact-sheets/tyrannosaurus-rex/",
+      "note": {
+        "en": "Web page read 2026-12-28. Its top speed of 40 km/h is not used: it does not agree with S10 and S11.",
+        "zh": "2026-12-28 读取网页。网页上的最高时速没有采用，因为与 S10、S11 不符。"
+      }
+    },
+    {
+      "id": "S7",
+      "text": {
+        "en": "Carnegie Museum of Natural History, Tyrannosaurus rex: nearly 60 teeth, up to 6 inches; three-toed feet; 13 feet at the hips.",
+        "zh": "卡内基自然历史博物馆，“霸王龙”：近 60 颗牙，最长 6 英寸；三趾的脚；髋高 13 英尺。"
+      },
+      "url": "https://carnegiemnh.org/tyrannosaurs-rex/",
+      "note": {
+        "en": "Web page read 2026-12-28. The page does not say whether the 6 inches include the root.",
+        "zh": "2026-12-28 读取网页。网页没有说明 6 英寸是否包括牙根。"
+      }
+    },
+    {
+      "id": "S8",
+      "text": {
+        "en": "Padian 2022, Why tyrannosaurid forelimbs were so short: An integrative hypothesis, Acta Palaeontologica Polonica 67(1). MOR 555: humerus 37 cm, ulna 20 cm, fingers 22 and 25 cm, femur 130 cm, shoulder blade 127 cm, neck 45 + 75 + 60 cm; the hands reach neither the mouth nor each other; short arms may have been bitten less when several animals fed together.",
+        "zh": "Padian，2022，《暴龙科前肢为何这么短：一个综合假说》，Acta Palaeontologica Polonica 67(1)。MOR 555：肱骨 37 cm、尺骨 20 cm、两指 22 和 25 cm、股骨 130 cm、肩胛 127 cm、颈 45 + 75 + 60 cm；手够不到嘴，两手也碰不到一起；几头一起进食时，短前肢也许不容易被咬到。"
+      },
+      "url": "https://www.app.pan.pl/article/item/app009212021.html",
+      "note": {
+        "en": "Read in full 2026-12-28.",
+        "zh": "2026-12-28 读过全文。"
+      }
+    },
+    {
+      "id": "S9",
+      "text": {
+        "en": "van Bijlert, van Soest & Schulp 2021, Natural Frequency Method: estimating the preferred walking speed of Tyrannosaurus rex based on tail natural frequency, Royal Society Open Science 8: 201441. 1.28 m/s, range 0.80–1.64 m/s.",
+        "zh": "van Bijlert、van Soest 与 Schulp，2021，《固有频率法：由尾巴的固有频率估计霸王龙的舒适步速》，Royal Society Open Science 8: 201441。1.28 m/s，范围 0.80–1.64 m/s。"
+      },
+      "url": "https://doi.org/10.1098/rsos.201441",
+      "note": {
+        "en": "Read in full 2026-12-28.",
+        "zh": "2026-12-28 读过全文。"
+      }
+    },
+    {
+      "id": "S10",
+      "text": {
+        "en": "Sellers, Pond, Brassey, Manning & Bates 2017, Investigating the running abilities of Tyrannosaurus rex using stress-constrained multibody dynamic analysis, PeerJ 5: e3420. 7.7 m/s when the strength of the bones is ignored; with it, the adult can only walk.",
+        "zh": "Sellers、Pond、Brassey、Manning 与 Bates，2017，《用受应力约束的多体动力学分析研究霸王龙的奔跑能力》，PeerJ 5: e3420。不计骨头强度时 7.7 m/s；计入以后，成年个体只能走。"
+      },
+      "url": "https://doi.org/10.7717/peerj.3420",
+      "note": {
+        "en": "Read in full 2026-12-28.",
+        "zh": "2026-12-28 读过全文。"
+      }
+    },
+    {
+      "id": "S11",
+      "text": {
+        "en": "Falkingham 2025, Reconstructing dinosaur locomotion, Biology Letters 21: 20240441. A review: for Tyrannosaurus a slow run at most.",
+        "zh": "Falkingham，2025，《复原恐龙的运动》，Biology Letters 21: 20240441。综述：霸王龙最多慢跑。"
+      },
+      "url": "https://doi.org/10.1098/rsbl.2024.0441",
+      "note": {
+        "en": "Read in full 2026-12-28.",
+        "zh": "2026-12-28 读过全文。"
+      }
+    },
+    {
+      "id": "S12",
+      "text": {
+        "en": "Bell et al. 2017, Tyrannosauroid integument reveals conflicting patterns of gigantism and feather evolution, Biology Letters 13: 20170092. Skin fossils of Tyrannosaurus and close relatives are scaly.",
+        "zh": "Bell 等，2017，《暴龙超科的体表揭示巨型化与羽毛演化的矛盾样式》，Biology Letters 13: 20170092。霸王龙和近亲的皮肤化石是鳞片状的。"
+      },
+      "url": "https://doi.org/10.1098/rsbl.2017.0092",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S13",
+      "text": {
+        "en": "Cullen et al. 2023, Theropod dinosaur facial reconstruction and the importance of soft tissues in paleobiology, Science 379: 1348–1352. The teeth were probably covered by tissue outside the mouth when it was shut.",
+        "zh": "Cullen 等，2023，《兽脚类恐龙的面部复原与软组织在古生物学中的重要性》，Science 379: 1348–1352。闭上嘴时，牙很可能被口外的组织盖住。"
+      },
+      "url": "https://doi.org/10.1126/science.abo7877",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S14",
+      "text": {
+        "en": "Xu et al. 2012, A gigantic feathered dinosaur from the Lower Cretaceous of China, Nature 484: 92–95. Yutyrannus, an early relative, had long thread-like feathers.",
+        "zh": "徐星等，2012，《中国下白垩统的巨型带羽毛恐龙》，Nature 484: 92–95。早期近亲羽王龙有长丝状的羽毛。"
+      },
+      "url": "https://doi.org/10.1038/nature10906",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S15",
+      "text": {
+        "en": "Flores et al. 2026, The body temperature of Tyrannosaurus rex, Science Advances 12: eaeb7653. From isotopes in three teeth: 36.3 ± 2.5 °C.",
+        "zh": "Flores 等，2026，《霸王龙的体温》，Science Advances 12: eaeb7653。由三颗牙的同位素得出：36.3 ± 2.5 °C。"
+      },
+      "url": "https://doi.org/10.1126/sciadv.aeb7653",
+      "note": {
+        "en": "The abstract and part of the text were read (2026-12-28).",
+        "zh": "读过摘要和部分正文（2026-12-28）。"
+      }
+    },
+    {
+      "id": "S16",
+      "text": {
+        "en": "Zelenitsky, Therrien & Kobayashi 2009, Olfactory acuity in theropods: palaeobiological and evolutionary implications, Proceedings of the Royal Society B 276: 667–673. The part of the brain for smell is large for the body in tyrannosaurs.",
+        "zh": "Zelenitsky、Therrien 与小林快次，2009，《兽脚类的嗅觉敏锐度》，Proceedings of the Royal Society B 276: 667–673。暴龙类管嗅觉的部分相对身体来说较大。"
+      },
+      "url": "https://doi.org/10.1098/rspb.2008.1075",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S17",
+      "text": {
+        "en": "Witmer & Ridgely 2009, New insights into the brain, braincase, and ear region of tyrannosaurs, The Anatomical Record 292: 1266–1296. Scans of the brain space and inner ear: quick linked movements of head and eyes, low sounds, and older estimates of the smell bulbs that were too large.",
+        "zh": "Witmer 与 Ridgely，2009，《暴龙类脑、脑颅与耳区的新认识》，The Anatomical Record 292: 1266–1296。扫描脑腔和内耳：头眼快速协调，低沉的声音，以及过去偏大的嗅球估计。"
+      },
+      "url": "https://doi.org/10.1002/ar.20983",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S18",
+      "text": {
+        "en": "Erickson et al. 2004, Gigantism and comparative life-history parameters of tyrannosaurid dinosaurs, Nature 430: 772–775. Up to 2.1 kg a day; full size in about two decades; up to 28 years old.",
+        "zh": "Erickson 等，2004，《暴龙科恐龙的巨型化与生活史参数比较》，Nature 430: 772–775。最快每天长 2.1 kg；约二十年长成；最大活到 28 岁。"
+      },
+      "url": "https://doi.org/10.1038/nature02699",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S19",
+      "text": {
+        "en": "Woodward, Myhrvold & Horner 2026, Prolonged growth and extended subadult development in the Tyrannosaurus rex species complex, PeerJ 14: e20469. From 17 specimens: about 35 to 40 years to full size, at most about 361 kg a year.",
+        "zh": "Woodward、Myhrvold 与 Horner，2026，《霸王龙复合种的漫长生长与延长的亚成年期》，PeerJ 14: e20469。由 17 具标本得出：约 35 到 40 年长到最大，最快每年约 361 kg。"
+      },
+      "url": "https://doi.org/10.7717/peerj.20469",
+      "note": {
+        "en": "Read in full 2026-12-28.",
+        "zh": "2026-12-28 读过全文。"
+      }
+    },
+    {
+      "id": "S20",
+      "text": {
+        "en": "Longrich et al. 2026, Hatchlings of Tyrannosaurus rex and the evolution of dinosaur reproductive strategies, Biology 15: 1090. About 0.7 m and 2.5 kg, estimated from one foot bone; no complete skeleton and no confirmed egg.",
+        "zh": "Longrich 等，2026，《霸王龙的幼体与恐龙繁殖策略的演化》，Biology 15: 1090。由一块脚掌骨估计长约 0.7 m、重约 2.5 kg；没有完整骨架，也没有确认的蛋。"
+      },
+      "url": "https://doi.org/10.3390/biology15131090",
+      "note": {
+        "en": "Read in full 2026-12-28.",
+        "zh": "2026-12-28 读过全文。"
+      }
+    },
+    {
+      "id": "S21",
+      "text": {
+        "en": "Woodward et al. 2020, Growing up Tyrannosaurus rex, Science Advances 6: eaax6250. Two smaller skeletons read as young Tyrannosaurus.",
+        "zh": "Woodward 等，2020，《霸王龙的成长》，Science Advances 6: eaax6250。把两具较小的骨架看作年轻的霸王龙。"
+      },
+      "url": "https://doi.org/10.1126/sciadv.aax6250",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S22",
+      "text": {
+        "en": "Zanno & Napoli 2025, Nanotyrannus and Tyrannosaurus coexisted at the close of the Cretaceous, Nature, 10.1038/s41586-025-09801-6. Nanotyrannus as a separate dinosaur.",
+        "zh": "Zanno 与 Napoli，2025，《矮暴龙与霸王龙在白垩纪末共存》，Nature，10.1038/s41586-025-09801-6。认为矮暴龙是另一类恐龙。"
+      },
+      "url": "https://doi.org/10.1038/s41586-025-09801-6",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used. A correction was published in 2026.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。2026 年发表过更正。"
+      }
+    },
+    {
+      "id": "S23",
+      "text": {
+        "en": "Griffin et al. 2026, A diminutive tyrannosaur lived alongside Tyrannosaurus rex, Science 391: 300–305. The animal of the first Nanotyrannus skull was close to fully grown.",
+        "zh": "Griffin 等，2026，《一种小型暴龙与霸王龙同时生活》，Science 391: 300–305。第一件矮暴龙头骨的主人已接近长成。"
+      },
+      "url": "https://doi.org/10.1126/science.adx8706",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S24",
+      "text": {
+        "en": "Caspar et al. 2024, How smart was T. rex?, The Anatomical Record, 10.1002/ar.25459. Questions working out intelligence from counts of brain cells.",
+        "zh": "Caspar 等，2024，《霸王龙有多聪明？》，The Anatomical Record，10.1002/ar.25459。质疑由脑细胞数目推算智力的做法。"
+      },
+      "url": "https://doi.org/10.1002/ar.25459",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S25",
+      "text": {
+        "en": "Jensen et al. 2026, T. rex cognition was T. rex-like, The Anatomical Record 309: 2541–2559. An answer to Caspar et al. 2024.",
+        "zh": "Jensen 等，2026，《霸王龙的认知就是霸王龙的样子》，The Anatomical Record 309: 2541–2559。对 Caspar 等 2024 的回应。"
+      },
+      "url": "https://doi.org/10.1002/ar.70074",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S26",
+      "text": {
+        "en": "Persons, Currie & Erickson 2020, An older and exceptionally large adult specimen of Tyrannosaurus rex, The Anatomical Record 303: 656–672. The skeleton called Scotty, estimated to be the heaviest.",
+        "zh": "Persons、Currie 与 Erickson，2020，《一件年老且特别大的成年霸王龙标本》，The Anatomical Record 303: 656–672。名叫斯科蒂的骨架，估计最重。"
+      },
+      "url": "https://doi.org/10.1002/ar.24118",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S27",
+      "text": {
+        "en": "Brink et al. 2015, Developmental and evolutionary novelty in the serrated teeth of theropod dinosaurs, Scientific Reports 5: 12338. Folds inside the tooth between the serrations.",
+        "zh": "Brink 等，2015，《兽脚类恐龙锯齿状牙齿的发育与演化新特征》，Scientific Reports 5: 12338。锯齿之间，牙的内部有褶。"
+      },
+      "url": "https://doi.org/10.1038/srep12338",
+      "note": {
+        "en": "Read in full 2026-12-28.",
+        "zh": "2026-12-28 读过全文。"
+      }
+    },
+    {
+      "id": "S28",
+      "text": {
+        "en": "D'Emic et al. 2019, Evolution of high tooth replacement rates in theropod dinosaurs, PLoS ONE 14(11): e0224734. Three other theropods measured; the thick teeth of Tyrannosaurus are said to be replaced more slowly.",
+        "zh": "D'Emic 等，2019，《兽脚类恐龙高换牙率的演化》，PLoS ONE 14(11): e0224734。测量了另外三种兽脚类；文中提到霸王龙粗壮的牙换得较慢。"
+      },
+      "url": "https://doi.org/10.1371/journal.pone.0224734",
+      "note": {
+        "en": "The abstract and discussion were read (2026-12-28); a correction is published as 10.1371/journal.pone.0226897. No number of days is given for Tyrannosaurus.",
+        "zh": "读过摘要与讨论（2026-12-28）；更正见 10.1371/journal.pone.0226897。没有写霸王龙的天数。"
+      }
+    },
+    {
+      "id": "S29",
+      "text": {
+        "en": "Scherer et al. 2026, Drivers and mechanisms of convergent forelimb reduction in non-avian theropod dinosaurs, Proceedings of the Royal Society B 293: 20260528. Arms became short in at least five groups, together with stronger skulls.",
+        "zh": "Scherer 等，2026，《非鸟兽脚类恐龙前肢趋同缩短的动因与机制》，Proceedings of the Royal Society B 293: 20260528。至少五个类群的前肢各自变短，同时头骨变得更强壮。"
+      },
+      "url": "https://doi.org/10.1098/rspb.2026.0528",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S30",
+      "text": {
+        "en": "Persons & Currie 2011, The tail of Tyrannosaurus: reassessing the size and locomotive importance of the M. caudofemoralis in non-avian theropods, The Anatomical Record 294: 119–131. A large muscle from the tail to the thigh bone.",
+        "zh": "Persons 与 Currie，2011，《霸王龙的尾巴：重新评估尾股肌的大小与运动作用》，The Anatomical Record 294: 119–131。从尾巴连到大腿骨的大块肌肉。"
+      },
+      "url": "https://doi.org/10.1002/ar.21290",
+      "note": {
+        "en": "Only the abstract was read (2026-12-28); nothing beyond it is used.",
+        "zh": "只读了摘要（2026-12-28），引用不超出摘要。"
+      }
+    },
+    {
+      "id": "S31",
+      "text": {
+        "en": "World Health Organization, Growth reference 5–19 years, height for age: median at 9 years 132.5 cm for girls and 132.6 cm for boys.",
+        "zh": "世界卫生组织，《5–19 岁生长参考》，年龄别身高：9 岁中位数，女 132.5 cm，男 132.6 cm。"
+      },
+      "url": "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/height-for-age",
+      "note": {
+        "en": "Both tables read 2026-12-28.",
+        "zh": "2026-12-28 读过女、男两份表。"
+      }
+    },
+    {
+      "id": "S32",
+      "text": {
+        "en": "Land Transport Guru, page on a double-decker bus used in Singapore: 11,995 × 2,550 × 4,300 mm.",
+        "zh": "Land Transport Guru，新加坡一款双层巴士的页面：11,995 × 2,550 × 4,300 mm。"
+      },
+      "url": "https://landtransportguru.net/?p=132923",
+      "note": {
+        "en": "A site run by enthusiasts, read 2026-12-28. No page of the maker or the transport authority with these figures could be read.",
+        "zh": "爱好者网站，2026-12-28 读取。没有读到厂商或交通部门写有这些数字的页面。"
+      }
+    },
+    {
+      "id": "S33",
+      "text": {
+        "en": "Persons & Currie 2016, An approach to scoring cursorial limb proportions in carnivorous dinosaurs, Scientific Reports 6: 19828, table 2. MOR 555: thigh bone 1,280 mm, shin bone 1,150 mm, middle foot bone 670 mm.",
+        "zh": "Persons 与 Currie，2016，《食肉恐龙奔跑型肢体比例的评分方法》，Scientific Reports 6: 19828，表 2。MOR 555：股骨 1,280 mm、胫骨 1,150 mm、第三跖骨 670 mm。"
+      },
+      "url": "https://doi.org/10.1038/srep19828",
+      "note": {
+        "en": "Table 2 read 2026-12-28. Used only to split Sue's lower leg between shin and foot.",
+        "zh": "2026-12-28 读过表 2。只用来把苏的小腿总长分给小腿和脚。"
+      }
+    },
+    {
+      "id": "S34",
+      "text": {
+        "en": "Lautenschlager 2015, Estimating cranial musculoskeletal constraints in theropod dinosaurs, Royal Society Open Science 2: 150495. How far the jaw muscles could stretch: Tyrannosaurus could open its mouth by more than 60°.",
+        "zh": "Lautenschlager，2015，《估算兽脚类恐龙头部肌骨的限制》，Royal Society Open Science 2: 150495。咬肌能拉长多少：霸王龙张嘴可超过 60°。"
+      },
+      "url": "https://doi.org/10.1098/rsos.150495",
+      "note": {
+        "en": "Read in full 2026-12-28.",
+        "zh": "2026-12-28 读过全文。"
+      }
+    }
+  ]
+}

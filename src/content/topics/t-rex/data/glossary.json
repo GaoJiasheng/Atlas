@@ -1,0 +1,148 @@
+{
+  "terms": [
+    {
+      "id": "theropod",
+      "term": {
+        "en": "Theropod",
+        "zh": "兽脚类"
+      },
+      "definition": {
+        "en": "A large group of dinosaurs that walked on two back legs. Most of them ate meat. Tyrannosaurus rex belongs to it, and so do birds.",
+        "zh": "恐龙里的一大类，用两条后腿走路，大多吃肉。霸王龙属于这一类，鸟也是。"
+      }
+    },
+    {
+      "id": "tyrannosaurus",
+      "term": {
+        "en": "Tyrannosaurus rex",
+        "zh": "霸王龙"
+      },
+      "definition": {
+        "en": "The scientific name of the animal in this topic. It is made of Greek and Latin words for “tyrant”, “lizard” and “king”. The Chinese name in some books is 暴龙.",
+        "zh": "本主题讲的动物，学名 Tyrannosaurus rex。名字由希腊文和拉丁文的“暴君”“蜥蜴”“国王”三个词组成，有些书叫它“暴龙”。"
+      },
+      "see": [
+        "theropod"
+      ]
+    },
+    {
+      "id": "cast",
+      "term": {
+        "en": "Cast",
+        "zh": "复制件"
+      },
+      "definition": {
+        "en": "A copy of a bone made in a mould. Museums use casts for bones that are missing or too heavy to hang up.",
+        "zh": "用模子做出来的骨头复制品。缺少的骨头，或者太重、挂不起来的骨头，博物馆就用复制件代替。"
+      }
+    },
+    {
+      "id": "serration",
+      "term": {
+        "en": "Serration",
+        "zh": "锯齿"
+      },
+      "definition": {
+        "en": "One of the tiny points along the edge of a tooth, like the points on a bread knife.",
+        "zh": "牙边上一个个细小的尖，像面包刀刀口上的那种。"
+      }
+    },
+    {
+      "id": "vertebra",
+      "term": {
+        "en": "Vertebra",
+        "zh": "椎骨"
+      },
+      "definition": {
+        "en": "One of the bones that make up the backbone, from the neck to the tip of the tail.",
+        "zh": "组成脊椎的一节节骨头，从脖子一直排到尾巴尖。"
+      }
+    },
+    {
+      "id": "femur",
+      "term": {
+        "en": "Femur",
+        "zh": "股骨"
+      },
+      "definition": {
+        "en": "The thigh bone, the bone between the hip and the knee.",
+        "zh": "大腿骨，髋和膝盖之间的那根骨头。"
+      },
+      "see": [
+        "ilium"
+      ]
+    },
+    {
+      "id": "ilium",
+      "term": {
+        "en": "Ilium",
+        "zh": "髂骨"
+      },
+      "definition": {
+        "en": "The large flat bone at the top of the hip. The legs hang below it.",
+        "zh": "髋部最上面的大片扁骨，后腿就连在它下面。"
+      }
+    },
+    {
+      "id": "balance-point",
+      "term": {
+        "en": "Balance point",
+        "zh": "重心"
+      },
+      "definition": {
+        "en": "The point where the weight of a whole body is balanced. An animal stays up when its feet are under this point.",
+        "zh": "整个身体的重量在这一点上保持平衡。脚踩在重心下方，身体才不会倒。"
+      }
+    },
+    {
+      "id": "endocast",
+      "term": {
+        "en": "Endocast",
+        "zh": "脑腔内模"
+      },
+      "definition": {
+        "en": "The shape of the hollow inside the skull where the brain was. It can be a natural filling of rock or a shape made on a computer.",
+        "zh": "头骨里原来装脑子的空腔的形状。可以是石头填出来的，也可以在电脑里做出来。"
+      },
+      "see": [
+        "olfactory-bulb"
+      ]
+    },
+    {
+      "id": "olfactory-bulb",
+      "term": {
+        "en": "Olfactory bulb",
+        "zh": "嗅球"
+      },
+      "definition": {
+        "en": "The part at the front of the brain that receives signals about smells.",
+        "zh": "脑子最前面、接收气味信号的部分。"
+      }
+    },
+    {
+      "id": "growth-line",
+      "term": {
+        "en": "Growth line",
+        "zh": "生长线"
+      },
+      "definition": {
+        "en": "A thin line inside a bone, left when growth slowed down for part of a year. Counting the lines helps to work out an age.",
+        "zh": "骨头里的细线，一年中有一段时间长得慢，就会留下一条。数一数这些线，可以帮助估计年龄。"
+      }
+    },
+    {
+      "id": "nanotyrannus",
+      "term": {
+        "en": "Nanotyrannus",
+        "zh": "矮暴龙"
+      },
+      "definition": {
+        "en": "A smaller meat-eating dinosaur from the same time. For years its skeletons were often read as young Tyrannosaurus.",
+        "zh": "同一时期一种较小的食肉恐龙。有很多年，它的骨架常被当作年轻的霸王龙。"
+      },
+      "see": [
+        "tyrannosaurus"
+      ]
+    }
+  ]
+}
