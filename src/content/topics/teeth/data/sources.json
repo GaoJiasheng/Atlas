@@ -3,12 +3,445 @@
     {
       "id": "S1",
       "text": {
-        "en": "Atlas design study for this topic (generic, no brand, model or specimen; docs/NN §1.2). Design values: overall size 1.2 × 0.6 × 0.6 m, speed 1,200 rpm. Simulated operating point: inputs and results.",
-        "zh": "本主题的 Atlas 设计研究（通用对象，不对应任何品牌、型号或标本；docs/NN §1.2）。设计值：外形 1.2 × 0.6 × 0.6 m，转速 1,200 rpm。模拟运行点：输入与结果。"
+        "en": "Atlas design study for this topic (docs/99). Drawn for teaching, not measured: one jaw size for every age; milk, wisdom, cut, changing and animal teeth; root lengths of milk teeth, taken from the crown-to-root share of one measured tooth [S21]; crown height and root length of the lateral incisors, first premolars and second molars; the four steps of the shortening root; the shapes of the decay stages; the thickness of plaque, cementum and ligament. Simulated results: the number of teeth at each age, and which side of the mineral balance is ahead.",
+        "zh": "本主题的 Atlas 设计研究（docs/99）。以下是为教学画的，不是量出来的：各年龄共用一种颌骨大小；乳牙、智齿、剖开的牙、换牙标本和动物的牙；乳牙的牙根长，按一颗量过的牙的冠根比例推算 [S21]；侧门牙、第一前磨牙和第二磨牙的冠高与根长；牙根变短的四步；蛀牙各步的形状；菌斑、牙骨质和韧带的厚度。模拟结果：各年龄的牙数，以及矿物质失去和补回哪边占先。"
       },
       "note": {
-        "en": "Not a measurement. Each design value sits inside the typical range of the sources listed here; inputs and arithmetic are in the notes of those sources.",
-        "zh": "不是实测值。每个设计值都落在这里所列来源的典型范围内；输入数据与算法写在那些来源的说明里。"
+        "en": "Tooth counts: every tooth changes at the middle of its usual age range in [S3] and [S4], left and right together, and no adult tooth comes in before the milk tooth it replaces has gone. Mineral balance: a direction taken from [S10] and [S14], with no score and no time.",
+        "zh": "牙数的算法：每颗牙都在 [S3]、[S4] 的常见年龄范围正中更换，左右同时；恒牙不早于它接替的乳牙掉落。矿物质的平衡：只按 [S10]、[S14] 给出方向，没有分数，也没有时间。"
+      },
+      "design": true
+    },
+    {
+      "id": "S2",
+      "text": {
+        "en": "OpenStax, Anatomy and Physiology 2e, section 23.3: number and kinds of teeth, enamel, dentine, cementum, pulp, periodontal ligament, wisdom teeth.",
+        "zh": "OpenStax《解剖与生理学》第 2 版 23.3 节：牙的数目和种类，牙釉质、牙本质、牙骨质、牙髓、牙周韧带，智齿。"
+      },
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S3",
+      "text": {
+        "en": "American Dental Association, Primary Tooth Development (2012): usual ages at which milk teeth come in and fall out.",
+        "zh": "美国牙科协会《乳牙的发育》（2012）：乳牙长出和掉落的常见年龄。"
+      },
+      "url": "https://www.mouthhealthy.org/",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S4",
+      "text": {
+        "en": "New Jersey Department of Health, Tooth Eruption chart, with data from the American Dental Association: usual ages for milk and adult teeth.",
+        "zh": "新泽西州卫生部《牙齿萌出》图表，数据来自美国牙科协会：乳牙和恒牙的常见年龄。"
+      },
+      "url": "https://www.nj.gov/health/fhs/oral/documents/tooth_eruption_chart.pdf",
+      "note": {
+        "en": "Read 2026-12-28. A table used in the United States; no table for children in Singapore was found.",
+        "zh": "2026-12-28 读取。这是美国使用的表；没有找到新加坡儿童的对应表格。"
+      }
+    },
+    {
+      "id": "S5",
+      "text": {
+        "en": "HealthHub (Health Promotion Board, Singapore), Growing Kid: Help Your Child Smile for Life, reviewed 2022-12-19: brushing, toothpaste, sealants, dental visits.",
+        "zh": "HealthHub（新加坡保健促进局）《Help Your Child Smile for Life》，2022-12-19 审阅：刷牙、牙膏、窝沟封闭、看牙医。"
+      },
+      "url": "https://www.healthhub.sg/well-being-and-lifestyle/child-and-teens-health/growing-kid-help-your-child-smile-for-life",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S6",
+      "text": {
+        "en": "HealthHub (Health Promotion Board, Singapore), When Do Baby Teeth Start Falling Out, reviewed 2022-11-15: order and age of tooth loss, what to do, when to see a dentist.",
+        "zh": "HealthHub（新加坡保健促进局）《When Do Baby Teeth Start Falling Out》，2022-11-15 审阅：掉牙的顺序和年龄、怎么办、什么时候看牙医。"
+      },
+      "url": "https://www.healthhub.sg/live-healthy/when-do-baby-teeth-start-falling-out",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S7",
+      "text": {
+        "en": "Harokopakis-Hajishengallis, Physiologic root resorption in primary teeth, Journal of Oral Science 49 (2007): cells dissolve the milk root; the process is set off around the adult tooth below; milk teeth without a successor also come out in the end.",
+        "zh": "Harokopakis-Hajishengallis《乳牙的生理性牙根吸收》，Journal of Oral Science 49（2007）：由细胞分解乳牙牙根；这个过程由下方恒牙周围的组织引发；没有接替者的乳牙最后也会掉。"
+      },
+      "url": "https://doi.org/10.2334/josnusd.49.1",
+      "note": {
+        "en": "Abstract read 2026-12-28.",
+        "zh": "2026-12-28 读取摘要。"
+      }
+    },
+    {
+      "id": "S8",
+      "text": {
+        "en": "Enax et al., Dentistry Journal 14 (2026) 387: mineral content of enamel and how minerals are lost.",
+        "zh": "Enax 等，Dentistry Journal 14（2026）387：牙釉质的矿物质含量，以及矿物质怎样流失。"
+      },
+      "url": "https://doi.org/10.3390/dj14060387",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S9",
+      "text": {
+        "en": "Zhang et al., BMC Oral Health (2026): enamel thickness on the biting surface of molars, 0.93–1.93 mm, thinnest in the central groove.",
+        "zh": "Zhang 等，BMC Oral Health（2026）：磨牙咬合面的牙釉质厚 0.93–1.93 mm，中央沟最薄。"
+      },
+      "url": "https://doi.org/10.1186/s12903-025-07624-5",
+      "note": {
+        "en": "Abstract read 2026-12-28.",
+        "zh": "2026-12-28 读取摘要。"
+      }
+    },
+    {
+      "id": "S10",
+      "text": {
+        "en": "National Institute of Dental and Craniofacial Research (US), The Tooth Decay Process: plaque, acid, saliva, white spots, cavities.",
+        "zh": "美国国家牙科与颅面研究所《蛀牙的过程》：菌斑、酸、唾液、白斑、蛀洞。"
+      },
+      "url": "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S11",
+      "text": {
+        "en": "Gouvernement du Québec, Tooth decay: the stages, and what is felt at each one.",
+        "zh": "加拿大魁北克省政府《蛀牙》：各个阶段，以及每个阶段的感觉。"
+      },
+      "url": "https://www.quebec.ca/en/health/health-issues/a-z/tooth-decay/description",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S12",
+      "text": {
+        "en": "PUB, Singapore's national water agency, Drinking Water: fluoride added since 1957; legal maximum 0.7 mg/L; World Health Organization guideline 1.5 mg/L.",
+        "zh": "新加坡公用事业局《饮用水》：1957 年起加入氟化物；法定上限 0.7 mg/L；世界卫生组织的指导值 1.5 mg/L。"
+      },
+      "url": "https://www.pub.gov.sg/Public/WaterLoop/Water-Quality/Drinking-Water",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S13",
+      "text": {
+        "en": "PUB, Singapore Drinking Water Quality, January to December 2025: fluoride 0.35–0.56 mg/L, average 0.45 mg/L.",
+        "zh": "新加坡公用事业局《新加坡饮用水水质》2025 年 1 至 12 月：氟化物 0.35–0.56 mg/L，平均 0.45 mg/L。"
+      },
+      "url": "https://www.pub.gov.sg/-/media/PUB/PDF/SG-Drinking-Water-Quality.pdf",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S14",
+      "text": {
+        "en": "World Health Organization, Oral health fact sheet: brushing twice a day, fluoride toothpaste of 1,000 to 1,500 ppm, free sugars and acid.",
+        "zh": "世界卫生组织《口腔健康》概况：每天刷牙两次，含氟 1,000 至 1,500 ppm 的牙膏，游离糖与酸。"
+      },
+      "url": "https://www.who.int/news-room/fact-sheets/detail/oral-health",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S15",
+      "text": {
+        "en": "World Health Organization, Sugars and dental caries fact sheet: free sugars under 10 per cent of energy, better under 5 per cent.",
+        "zh": "世界卫生组织《糖与龋齿》概况：游离糖低于总能量的 10 %，最好低于 5 %。"
+      },
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S16",
+      "text": {
+        "en": "Cochrane review CD010856 (2024), Does adding fluoride to water supplies prevent tooth decay: a slight benefit in milk teeth today, smaller than before 1975; uncertain for adult teeth.",
+        "zh": "Cochrane 系统评价 CD010856（2024）《自来水加氟能预防蛀牙吗》：今天对乳牙可能有一点效果，比 1975 年以前小；对恒牙不确定。"
+      },
+      "url": "https://www.cochrane.org/evidence/CD010856_does-adding-fluoride-water-supplies-prevent-tooth-decay",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S17",
+      "text": {
+        "en": "NHS Scotland, Centre for Excellence chart for permanent teeth: age when each tooth comes in and when its root is complete.",
+        "zh": "苏格兰国民保健署的恒牙图表：每颗恒牙长出的年龄和牙根长好的年龄。"
+      },
+      "url": "https://www.cem.scot.nhs.uk/adult/teeth.pdf",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S18",
+      "text": {
+        "en": "Kalabalık et al., Diagnostics 16 (2026) 3661: crown height, root length and width of adult teeth from scans.",
+        "zh": "Kalabalık 等，Diagnostics 16（2026）3661：用扫描量出的恒牙冠高、根长和宽度。"
+      },
+      "url": "https://doi.org/10.3390/diagnostics16213661",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S19",
+      "text": {
+        "en": "Hadziabdic et al., Acta Medica Academica (2023): size of the crown and root of 176 extracted wisdom teeth.",
+        "zh": "Hadziabdic 等，Acta Medica Academica（2023）：176 颗拔下的智齿的牙冠和牙根大小。"
+      },
+      "url": "https://doi.org/10.5644/ama2006-124.407",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S20",
+      "text": {
+        "en": "Lu et al., Frontiers in Pediatrics (2022) 1010423: width, depth and height of milk-tooth crowns, children in northwest China.",
+        "zh": "Lu 等，Frontiers in Pediatrics（2022）1010423：中国西北儿童乳牙牙冠的宽、厚、高。"
+      },
+      "url": "https://doi.org/10.3389/fped.2022.1010423",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S21",
+      "text": {
+        "en": "Li et al., European Archives of Paediatric Dentistry (2025): 101 upper middle milk incisors from Beijing, 15.76 ± 0.89 mm long.",
+        "zh": "Li 等，European Archives of Paediatric Dentistry（2025）：北京 101 颗上中乳门牙，全长 15.76 ± 0.89 mm。"
+      },
+      "url": "https://doi.org/10.1007/s40368-025-01058-x",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S22",
+      "text": {
+        "en": "Uslu-Akcam and Yıldız, BMC Oral Health 25 (2025): widths of adult tooth crowns in 200 people.",
+        "zh": "Uslu-Akcam 与 Yıldız，BMC Oral Health 25（2025）：200 人的恒牙牙冠宽度。"
+      },
+      "url": "https://doi.org/10.1186/s12903-025-06188-8",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S23",
+      "text": {
+        "en": "Smithsonian Institution, Q?rius object 11023650, shark jaw: rows of replacement teeth, as many as 30,000 in a lifetime.",
+        "zh": "史密森学会 Q?rius 藏品 11023650，鲨鱼颌：一排排接替的牙，一生可多达 30,000 颗。"
+      },
+      "url": "https://qrius.si.edu/browse/object/11023650",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S24",
+      "text": {
+        "en": "Smithsonian's National Zoo, Beaver: front teeth that keep growing, worn by gnawing, orange from iron in the enamel.",
+        "zh": "史密森国家动物园《河狸》：门牙一直生长，啃咬使它磨短，牙釉质含铁而呈橙色。"
+      },
+      "url": "https://nationalzoo.si.edu/animals/beaver",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S25",
+      "text": {
+        "en": "San Diego Zoo, Elephant: four molars at a time, each the size of a brick and about 2.3 kg; tusks are incisors.",
+        "zh": "圣迭戈动物园《大象》：同时有四颗磨牙，每颗像一块砖，约 2.3 kg；象牙是门牙。"
+      },
+      "url": "https://animals.sandiegozoo.org/animals/elephant",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S26",
+      "text": {
+        "en": "Wu et al., Specialized stem cell niche enables repetitive renewal of alligator teeth, PNAS 110 (2013): a working tooth, a replacement tooth and dental lamina at each place; renewal all through life.",
+        "zh": "Wu 等《特化的干细胞微环境使短吻鳄的牙反复更新》，PNAS 110（2013）：每个牙位有正在用的牙、接替的牙和牙板；一生都能更新。"
+      },
+      "url": "https://doi.org/10.1073/pnas.1213202110",
+      "note": {
+        "en": "Abstract read 2026-12-28.",
+        "zh": "2026-12-28 读取摘要。"
+      }
+    },
+    {
+      "id": "S27",
+      "text": {
+        "en": "Unterbrink et al., Dentistry Journal 14 (2026) 421: enamel is the hardest tissue; cells cannot repair it after the tooth comes in, but minerals can return.",
+        "zh": "Unterbrink 等，Dentistry Journal 14（2026）421：牙釉质是最硬的组织；牙长出后不能靠细胞修复，但可以补回矿物质。"
+      },
+      "url": "https://doi.org/10.3390/dj14070421",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S28",
+      "text": {
+        "en": "National Dental Centre Singapore, Tooth Avulsion: what to do when a tooth is knocked out.",
+        "zh": "新加坡国家牙科中心《牙齿脱位》：牙被撞掉时怎么办。"
+      },
+      "url": "https://www.ndcs.com.sg/tests-procedures/tooth-avulsion",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S29",
+      "text": {
+        "en": "HealthHub (Singapore), Guide to Oral Care for Toddlers, reviewed 2026-06-17: swallowed toothpaste and marks on teeth, snacks.",
+        "zh": "HealthHub（新加坡）《幼儿口腔护理指南》，2026-06-17 审阅：吞下牙膏与牙面斑纹、零食。"
+      },
+      "url": "https://www.healthhub.sg/well-being-and-lifestyle/personal-care/guide-to-oral-care-for-toddler",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S30",
+      "text": {
+        "en": "National Institute of Dental and Craniofacial Research (US), Fluoride: strengthens enamel and helps lost minerals return.",
+        "zh": "美国国家牙科与颅面研究所《氟化物》：加强牙釉质，帮助补回失去的矿物质。"
+      },
+      "url": "https://www.nidcr.nih.gov/health-info/fluoride",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S31",
+      "text": {
+        "en": "Smithsonian's National Zoo, Asian Elephant: six sets of molars that move in from the back; tusks are upper incisors.",
+        "zh": "史密森国家动物园《亚洲象》：六组磨牙从后往前更替；象牙是上门牙。"
+      },
+      "url": "https://nationalzoo.si.edu/animals/asian-elephant",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S32",
+      "text": {
+        "en": "Srot et al., ACS Nano (2024): iron in rodent enamel and its resistance to acid.",
+        "zh": "Srot 等，ACS Nano（2024）：啮齿动物牙釉质里的铁与耐酸性。"
+      },
+      "url": "https://doi.org/10.1021/acsnano.4c00578",
+      "note": {
+        "en": "Abstract read 2026-12-28.",
+        "zh": "2026-12-28 读取摘要。"
+      }
+    },
+    {
+      "id": "S33",
+      "text": {
+        "en": "Z-Anatomy, the open source atlas of anatomy, CC BY-SA 4.0, based on BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 Japan: shapes of the 28 adult teeth, resized and recoloured.",
+        "zh": "Z-Anatomy 开源解剖图谱，CC BY-SA 4.0，源自 BodyParts3D，© 日本生命科学综合数据库中心，CC BY-SA 2.1 Japan：28 颗恒牙的形状，已调整大小和颜色。"
+      },
+      "url": "https://github.com/LluisV/Z-Anatomy",
+      "note": {
+        "en": "One adult body; left teeth used, right teeth mirrored.",
+        "zh": "取自一名成年人；用左侧的牙，右侧为镜像。"
+      }
+    },
+    {
+      "id": "S34",
+      "text": {
+        "en": "Mortazavi and Baharvand, Imaging Science in Dentistry 46 (2016): the ligament around the root and its width.",
+        "zh": "Mortazavi 与 Baharvand，Imaging Science in Dentistry 46（2016）：牙根周围的韧带和它的宽度。"
+      },
+      "url": "https://doi.org/10.5624/isd.2016.46.4.229",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S35",
+      "text": {
+        "en": "Animal Diversity Web, University of Michigan, Castor canadensis: upper incisors at least 5 mm wide.",
+        "zh": "密歇根大学 Animal Diversity Web，美洲河狸：上门牙至少宽 5 mm。"
+      },
+      "url": "https://animaldiversity.org/accounts/Castor_canadensis/",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S36",
+      "text": {
+        "en": "University of Southern California, news of the alligator tooth study (2013): one tooth may be replaced up to 50 times; people replace theirs once.",
+        "zh": "南加州大学关于短吻鳄牙齿研究的新闻（2013）：一颗牙最多可换 50 次；人只换一次。"
+      },
+      "url": "https://hscnews.usc.edu/?p=186",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
+      }
+    },
+    {
+      "id": "S37",
+      "text": {
+        "en": "Kamat et al., Journal of Oral and Maxillofacial Pathology 17 (2013): the shedding of human milk teeth as natural resorption, and the cells (odontoclasts) that take tooth tissue apart.",
+        "zh": "Kamat 等，Journal of Oral and Maxillofacial Pathology 17（2013）：人的乳牙脱落是自然的吸收过程，以及分解牙组织的细胞（破牙细胞）。"
+      },
+      "url": "https://doi.org/10.4103/0973-029X.119736",
+      "note": {
+        "en": "Read 2026-12-28.",
+        "zh": "2026-12-28 读取。"
       }
     }
   ]

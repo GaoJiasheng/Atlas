@@ -8,7 +8,7 @@ import { MILK, neckLine, whole, WISDOM, type Form } from './forms';
 import { branch, clamp, hex, map, mix, mixC, smin, smooth, split, surface, type Field, type Soup, type V3 } from './solid';
 
 export const COLOUR = {
-  adultCrown: hex('#efe4c9'), adultRoot: hex('#cbb185'), milkCrown: hex('#fbfaf6'), milkRoot: hex('#dcc9a4'),
+  adultCrown: hex('#eadab4'), adultRoot: hex('#cbb185'), milkCrown: hex('#fbfaf6'), milkRoot: hex('#dcc9a4'),
   gum: hex('#cda79f'), gumDeep: hex('#bd968d'),
 };
 const ORDER = ['central', 'lateral', 'canine', 'premolar-1', 'premolar-2', 'molar-1', 'molar-2'] as const;
@@ -126,7 +126,7 @@ export function jawTeeth(jaw: 'upper' | 'lower') {
     if (dot(out, [p[0], 0, p[2] + 25]) < 0) out = [-out[0], 0, -out[2]];
     const lean = i < 3 ? 0.16 : 0.03;
     const upv = unit(add([0, up, 0], out, lean)), along = unit(add(flat, upv, -dot(flat, upv)));
-    const seat: Seat = { neck: add(p, [0, up * (i < 3 ? 0.4 : 0.2), 0]), up: upv, along, out: unit(add(out, upv, -dot(out, upv))) };
+    const seat: Seat = { neck: add(p, [0, up * (i < 3 ? 0.2 : -0.9), 0]), up: upv, along, out: unit(add(out, upv, -dot(out, upv))) };
     return drawn(`${jaw}-${n}`, form, seat, COLOUR.milkCrown, COLOUR.milkRoot, 0.42);
   });
   return { grown: [...grown, third], milk, heirs, room, total };
@@ -141,10 +141,10 @@ export function gum(jaw: 'upper' | 'lower', grown: Tooth[]): Soup {
   const last = grown[7]!.seat.neck, end = (s: number): V3 => [s * last[0], last[1], last[2] - 5];
   const path = [end(-1), ...line, end(1)];
   const at = (d: number) => path.map((p): V3 => [p[0], p[1] - up * d, p[2]]);
-  const crest = branch(at(2.2), path.map((_, i) => { const w = seats[Math.min(13, Math.abs(i - 7.5) * 2 - 1)]?.w ?? 10; return clamp(w * 0.56, 3.6, 5.9); }));
-  const body = branch(at(8), path.map(() => 5.2));
-  const swell = seats.map((s) => branch([add(s.n, s.u, -3.2), add(s.n, s.u, -10), add(s.n, s.u, -s.r)], [s.w * 0.36 + 1.3, s.w * 0.3 + 1.2, 2.4]));
-  const f: Field = (x, y, z) => { let d = smin(crest(x, y, z), body(x, y, z), 5); for (const g of swell) d = smin(d, g(x, y, z), 2.5); return d; };
+  const crest = branch(at(1.7), path.map((_, i) => { const w = seats[Math.min(13, Math.abs(i - 7.5) * 2 - 1)]?.w ?? 10; return clamp(w * 0.56, 3.6, 5.9); }));
+  const body = branch(at(9.6), path.map(() => 6.1));
+  const swell = seats.map((s) => branch([add(s.n, s.u, -3.2), add(s.n, s.u, -10), add(s.n, s.u, -s.r)], [s.w * 0.36 + 1.3, s.w * 0.3 + 1.2, 1.2]));
+  const f: Field = (x, y, z) => { let d = smin(crest(x, y, z), body(x, y, z), 5); for (const g of swell) d = smin(d, g(x, y, z), 3.5); return d; };
   const pick = (k: number) => path.map((p) => p[k]!), ys = pick(1);
   const lo: V3 = [Math.min(...pick(0)) - 9, Math.min(...ys) - (up > 0 ? 21 : 6), Math.min(...pick(2)) - 9], hi: V3 = [Math.max(...pick(0)) + 9, Math.max(...ys) + (up > 0 ? 6 : 21), Math.max(...pick(2)) + 9];
   const mid = ys.reduce((a, b) => a + b, 0) / ys.length;

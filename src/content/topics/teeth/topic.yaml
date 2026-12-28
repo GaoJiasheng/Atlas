@@ -1,16 +1,14 @@
-# Teeth. Content spec first: skill atlas-space-topic, references/spec-template.md (docs/12 is the aircon example).
+# Teeth. Content spec: docs/99-teeth-content-spec.md.
 id: teeth
 title: { en: "Teeth", zh: "牙齿" }
-subtitle: { en: "What is inside and how it works", zh: "里面有什么、怎样工作" }
+subtitle: { en: "Two sets, what is inside, and how teeth change", zh: "两套牙、牙的里面、怎样换牙" }
 subject: biology
-moe: []
+tags: [biology, singapore, beyond-syllabus]
+moe: ["MOE 2023 Primary Science P4 Human System (Digestive System), p. 53: teeth are part of the mouth; the detail here goes beyond the syllabus"]
 mode: space
 engine: space-scene
 stage: model3d
 theme: paper
 sensitivity: open
 status: draft
-# The title block's statement line (replaces "Educational visualization"). A generic machine:
-# note: { en: "Generic design study · not a specific brand or model", zh: "通用设计研究 · 不代表任何品牌或型号" }
-# An organism:
-# note: { en: "Model study · schematic proportions · not a specific specimen", zh: "模型研究 · 示意比例 · 不对应具体标本" }
+note: { en: "Ages are typical ranges · the jaw is drawn at one size · adult teeth: Z-Anatomy / BodyParts3D, CC BY-SA 4.0", zh: "年龄为常见范围 · 颌骨只画一种大小 · 恒牙：Z-Anatomy / BodyParts3D，CC BY-SA 4.0" }

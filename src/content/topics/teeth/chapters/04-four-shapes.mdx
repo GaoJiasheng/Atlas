@@ -1,0 +1,115 @@
+---
+id: four-shapes
+order: 4
+title: { en: "Four Shapes, Four Jobs", zh: "四种形状，四种工作" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: null
+  run: false
+  cutaway: none
+  layers: [milk-teeth, adult-teeth]
+  hide: []
+  labels: [adult-upper-central, adult-upper-canine, adult-lower-molar-1]
+  camera: { position: [0.7, 0.4, 5.2], target: [0, 0.06, -0.1], fov: 30 }
+  sim:
+    set: { age: 21 }
+  summary: { en: "Incisors cut, canines tear, premolars crush and molars grind.", zh: "门牙切断，犬牙撕开，前磨牙压碎，磨牙磨细。" }
+  beats:
+    - pose: teeth-apart
+      hide: [adult-upper-central, adult-upper-central-r, adult-upper-lateral, adult-upper-lateral-r, adult-upper-canine, adult-upper-canine-r, adult-upper-premolar-1, adult-upper-premolar-1-r, adult-upper-premolar-2, adult-upper-premolar-2-r, adult-upper-molar-1, adult-upper-molar-1-r, adult-upper-molar-2, adult-upper-molar-2-r, adult-upper-molar-3, adult-upper-molar-3-r, adult-lower-central-r, adult-lower-lateral, adult-lower-lateral-r, adult-lower-canine-r, adult-lower-premolar-1-r, adult-lower-premolar-2, adult-lower-premolar-2-r, adult-lower-molar-1-r, adult-lower-molar-2, adult-lower-molar-2-r, adult-lower-molar-3, adult-lower-molar-3-r, gum-upper, gum-lower]
+      camera: { position: [0.25, 0.35, 4.6], target: [0, 0.02, 1.3], fov: 30 }
+      labels: [adult-lower-central, adult-lower-canine, adult-lower-premolar-1, adult-lower-molar-1]
+      caption: { en: "Adult teeth come in four kinds. From left to right: an incisor, a canine, a premolar and a molar, each with its root.", zh: "恒牙有四种。从左到右是门牙、犬牙、前磨牙和磨牙，都连着牙根。" }
+    - pose: jaws-together
+      run: true
+      camera: { position: [0.35, 0.5, 3.6], target: [0, 0.2, 0.2], fov: 30 }
+      labels: [adult-upper-central, adult-lower-central]
+      highlight: { signal: [adult-upper-central, adult-upper-central-r, adult-upper-lateral, adult-upper-lateral-r, adult-lower-central, adult-lower-central-r, adult-lower-lateral, adult-lower-lateral-r], cold: [] }
+      caption: { en: "Incisors have a thin, flat edge. The upper and lower ones pass each other and cut food. There are eight.", zh: "门牙的边缘又薄又平。上下门牙一错开，就把食物切断。一共八颗。" }
+    - camera: { position: [1.9, 0.5, 3.4], target: [0.2, 0.12, 0], fov: 30 }
+      labels: [adult-upper-canine, adult-lower-canine]
+      highlight: { signal: [adult-upper-canine, adult-upper-canine-r, adult-lower-canine, adult-lower-canine-r], cold: [] }
+      caption: { en: "Beside them are the canines. Each has one point for tearing food. There are four.", zh: "旁边是犬牙，各有一个尖，用来撕开食物。一共四颗。" }
+    - camera: { position: [3.3, 0.4, 2.2], target: [0.3, 0.12, -0.3], fov: 30 }
+      labels: [adult-upper-premolar-2, adult-lower-premolar-1]
+      highlight: { signal: [adult-upper-premolar-1, adult-upper-premolar-1-r, adult-upper-premolar-2, adult-upper-premolar-2-r, adult-lower-premolar-1, adult-lower-premolar-1-r, adult-lower-premolar-2, adult-lower-premolar-2-r], cold: [] }
+      caption: { en: "Next come the premolars, which crush food. There are eight. Milk teeth do not include this kind.", zh: "再往后是前磨牙，用来压碎食物，一共八颗。乳牙里没有这一种。" }
+    - pose: jaws-together
+      run: true
+      camera: { position: [3.7, 0.8, 1.2], target: [0.3, 0.2, -0.5], fov: 30 }
+      labels: [adult-upper-molar-1, adult-lower-molar-1, adult-lower-molar-3]
+      highlight: { signal: [adult-upper-molar-1, adult-upper-molar-1-r, adult-upper-molar-2, adult-upper-molar-2-r, adult-upper-molar-3, adult-upper-molar-3-r, adult-lower-molar-1, adult-lower-molar-1-r, adult-lower-molar-2, adult-lower-molar-2-r, adult-lower-molar-3, adult-lower-molar-3-r], cold: [] }
+      caption: { en: "Molars have wide, bumpy tops that grind food as the lower jaw moves. With the wisdom teeth there are twelve.", zh: "磨牙的顶面宽，高低不平，下颌一动就把食物磨细。连智齿一共十二颗。" }
+  index:
+    parts: [adult-upper-central, adult-lower-lateral, adult-upper-canine, adult-lower-premolar-1, adult-upper-premolar-2, adult-upper-molar-1, adult-lower-molar-2, adult-upper-molar-3]
+---
+
+<Lang en>
+
+Bite an apple and notice which teeth you use. The front ones cut a piece off. Then your tongue moves the piece to the back, where it is ground up. Each kind of tooth has a shape that suits its job.
+
+<FlyTo preset="front">Look at the front.</FlyTo> The <Num s="S2">eight</Num> <Term id="incisor">incisors</Term> have a thin, straight edge. The upper ones close just in front of the lower ones, and the edges slide past each other like scissors.
+
+Beside them stand the <Num s="S2">four</Num> <Term id="canine">canines</Term>, one in each corner of the mouth. A canine has a single point that can hold and tear food.
+
+Behind each canine are two <Term id="premolar">premolars</Term>, <Num s="S2">eight</Num> in all. They crush food. Young children do not have any: the milk set goes straight from the canine to the molars. When the milk molars fall out, premolars take their places.
+
+<FlyTo preset="back-teeth">At the back</FlyTo> are the <Term id="molar">molars</Term>, <Num s="S2">12</Num> of them with the wisdom teeth. Their wide tops have raised points with grooves in between. When the lower jaw moves, food is ground between the upper and lower tops.
+
+Select the four teeth in the first step to see them out of the jaw. The hidden part differs too. In this model, incisors and canines have one root, lower molars have two and upper molars have three.
+
+<More title={{ en: "How long is the hidden part", zh: "藏起来的部分有多长" }}>
+
+The root is usually longer than the crown. In one study, upper canines had crowns of about <Num s="S18">8.3 to 8.6 mm</Num> and roots of about <Num s="S18">16.6 to 17.8 mm</Num>. For lower middle incisors the figures were <Num s="S18">7.9 to 8.3 mm</Num> and <Num s="S18">12.8 to 12.9 mm</Num>. These are averages for groups of adults, and single teeth can be longer or shorter.
+
+</More>
+
+<More title={{ en: "Why molar grooves need care", zh: "磨牙的沟为什么要留意" }}>
+
+The enamel at the bottom of the grooves is the thinnest on the biting surface [S9], and decay often starts there [S5]. A dentist can cover the grooves with a thin layer called a sealant [S5].
+
+</More>
+
+<More title={{ en: "Food after the mouth", zh: "食物离开口以后" }}>
+
+Chewing is the start of digestion. <TopicLink slug="digestive-system" ch="mouth-and-gullet-chapter">Mouth and gullet</TopicLink> follows the food from there.
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+咬一口苹果，留意用的是哪几颗牙。前面的牙咬下一块，舌头再把它送到后面磨细。牙的形状不同，做的事也不同。
+
+<FlyTo preset="front">先看前面。</FlyTo><Num s="S2">八颗</Num><Term id="incisor">门牙</Term>的边缘又薄又直。合上口时，上门牙刚好在下门牙的前面，两道边缘擦过去，像剪刀一样。
+
+门牙旁边是<Num s="S2">四颗</Num><Term id="canine">犬牙</Term>，口的四个转角各有一颗。犬牙只有一个尖，可以咬住食物，把它撕开。
+
+每颗犬牙后面有两颗<Term id="premolar">前磨牙</Term>，一共<Num s="S2">八颗</Num>，用来压碎食物。前磨牙比磨牙小，顶上有两个不高的尖。小孩子没有前磨牙，乳牙从犬牙直接到乳磨牙。乳磨牙掉了，接替的就是前磨牙。
+
+<FlyTo preset="back-teeth">最后面</FlyTo>是<Term id="molar">磨牙</Term>，连智齿一共 <Num s="S2">12 颗</Num>。它们的顶面宽，有突起，也有沟。下颌移动时，食物就在上下两个顶面之间磨细。
+
+演示的第一步把四种牙从颌里拿出来，并排放着。藏在里面的部分也不一样：在这个模型里，门牙和犬牙只有一个牙根，下颌磨牙有两个，上颌磨牙有三个。
+
+<More title={{ en: "How long is the hidden part", zh: "藏起来的部分有多长" }}>
+
+牙根通常比牙冠长。在一项研究里，上犬牙的牙冠高约 <Num s="S18">8.3 到 8.6 mm</Num>，牙根长约 <Num s="S18">16.6 到 17.8 mm</Num>。下中门牙分别是 <Num s="S18">7.9 到 8.3 mm</Num> 和 <Num s="S18">12.8 到 12.9 mm</Num>。这些是几组成人的平均值，单独一颗牙可以更长或更短。
+
+</More>
+
+<More title={{ en: "Why molar grooves need care", zh: "磨牙的沟为什么要留意" }}>
+
+咬合面上，沟底的牙釉质最薄 [S9]，蛀牙常从那里开始 [S5]。牙医可以用薄薄的一层材料把沟盖住，叫窝沟封闭 [S5]。
+
+</More>
+
+<More title={{ en: "Food after the mouth", zh: "食物离开口以后" }}>
+
+咀嚼是消化的开头。食物接着去哪里，见<TopicLink slug="digestive-system" ch="mouth-and-gullet-chapter">口与食道</TopicLink>。
+
+</More>
+
+</Lang>

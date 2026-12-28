@@ -1,0 +1,107 @@
+---
+id: inside-a-tooth
+order: 2
+title: { en: "Inside a Tooth", zh: "牙的里面" }
+sensitive: false
+state:
+  view: assembled
+  explode: 0
+  part: cut-enamel
+  run: false
+  cutaway: none
+  layers: [cut-tooth]
+  hide: [cut-front, plaque-film]
+  labels: [cut-enamel, cut-dentine, cut-pulp]
+  camera: { position: [3.5, 0.45, 8.4], target: [2.8, 0, 0], fov: 30 }
+  summary: { en: "A tooth has a hard outer layer, a thick middle layer and soft living tissue in the centre.", zh: "一颗牙外面有坚硬的一层，中间是厚厚的一层，正中是柔软的活组织。" }
+  beats:
+    - part: cut-front
+      hide: [plaque-film]
+      camera: { position: [4.6, 1.3, 8.8], target: [2.8, -0.25, 0], fov: 30 }
+      labels: [cut-front, cut-gum, cut-jawbone]
+      caption: { en: "This is a lower molar, six times life size. The white crown shows in the mouth. The root sits in the jawbone.", zh: "这是一颗下颌磨牙，放大了六倍。白色的牙冠露在口里，牙根埋在颌骨里。" }
+    - part: cut-enamel
+      camera: { position: [3.3, 1.4, 5.4], target: [2.8, 0.7, 0], fov: 30 }
+      labels: [cut-enamel]
+      caption: { en: "With the front half taken away, the outer layer, tinted pale blue here, is enamel, the hardest material in the body. On top it is about 1 to 2 millimetres thick.", zh: "拿开前半边，最外面的一层是牙釉质，图里涂成淡蓝色。它是人体最硬的材料。咬合面上大约 1 到 2 毫米厚。" }
+    - part: cut-dentine
+      labels: [cut-dentine, cut-enamel]
+      caption: { en: "Under the enamel is dentine. It makes up most of the tooth, and it is softer than enamel.", zh: "牙釉质下面是牙本质。牙的大部分都是它，它比牙釉质软。" }
+    - part: cut-pulp
+      labels: [cut-pulp, cut-dentine]
+      caption: { en: "In the middle is the pulp. It has blood vessels and nerves, and it runs down inside each root.", zh: "正中是牙髓，里面有血管和神经，沿着每个牙根往下伸。" }
+    - part: cut-ligament
+      camera: { position: [4.9, -0.5, 4.6], target: [3.25, -0.65, 0], fov: 30 }
+      labels: [cut-ligament, cut-cementum, cut-jawbone]
+      caption: { en: "The root is not joined straight to the bone. A thin ligament, drawn wider here, lies between them and holds the tooth in place.", zh: "牙根没有直接和骨长在一起。中间隔着薄薄的韧带，把牙固定住。图里画得宽一些。" }
+  index:
+    parts: [cut-enamel, cut-dentine, cut-pulp, cut-cementum, cut-ligament, cut-gum, cut-jawbone]
+---
+
+<Lang en>
+
+In a mirror you can only see part of each tooth. That part is the <Term id="crown">crown</Term>. The rest is the <Term id="root">root</Term>, which sits in the jawbone. <FlyTo preset="cut-tooth-view">The model cuts a molar open</FlyTo> and draws it six times as large as life.
+
+The outside of the crown is <Term id="enamel">enamel</Term>. It is the hardest material in the human body. On the biting surface of a molar it is between <Num s="S9">0.93 and 1.93 mm</Num> thick, and the thinnest place is the bottom of the groove. Enamel covers the crown and stops at the root.
+
+Finished enamel has no living cells in it. If a piece breaks off, it does not grow back. A bone can mend itself, but enamel cannot.
+
+Under the enamel is <Term id="dentine">dentine</Term>. It is softer than enamel and makes up most of the tooth. In the middle is the <Term id="pulp">pulp</Term>, a soft tissue with blood vessels and nerves. They enter through the tip of each root.
+
+The root has a different covering, a thin layer called cementum. Between the cementum and the bone is a ligament made of many short fibres. It holds the tooth in its socket, and the push of a bite passes through it to the bone. In a real mouth this gap is less than <Num s="S34">half a millimetre</Num> wide.
+
+<More title={{ en: "Almost all mineral", zh: "几乎全是矿物质" }}>
+
+About <Num s="S8">96 per cent</Num> of the weight of enamel is mineral. That makes it very hard, but also means that acid can take minerals out of it. How this happens is in the chapter on decay.
+
+Being hard is one of several useful properties of a material. <TopicLink slug="materials" ch="strength">Strength</TopicLink> is another.
+
+</More>
+
+<More title={{ en: "Teeth are not bones", zh: "牙不是骨头" }}>
+
+Teeth and bones are both hard and both contain minerals, but bone is full of living cells and is rebuilt all the time. <TopicLink slug="bones-and-joints" ch="living-bone">Living bone</TopicLink> shows how. Enamel has no cells once the tooth is finished [S27].
+
+</More>
+
+<More title={{ en: "Milk teeth have thinner enamel", zh: "乳牙的牙釉质较薄" }}>
+
+Milk teeth are smaller than adult teeth. Their enamel is thinner, and their roots are thinner and shorter [S6].
+
+</More>
+
+</Lang>
+
+<Lang zh>
+
+照镜子时，每颗牙只看得见一部分，这部分叫<Term id="crown">牙冠</Term>。其余的是<Term id="root">牙根</Term>，埋在颌骨里。<FlyTo preset="cut-tooth-view">模型把一颗磨牙剖开</FlyTo>，并放大到六倍。
+
+牙冠最外面是<Term id="enamel">牙釉质</Term>，它是人体最硬的材料。磨牙咬合面上的牙釉质厚 <Num s="S9">0.93 到 1.93 mm</Num>，沟底最薄。牙釉质只盖住牙冠，到牙根就没有了。它在牙冠的侧面越往下越薄，到牙颈的地方结束。
+
+长好的牙釉质里没有活的细胞。缺了一块，就长不回来。骨头断了能自己长好，牙釉质不能。
+
+牙釉质下面是<Term id="dentine">牙本质</Term>，比牙釉质软，占了牙的大部分。正中是<Term id="pulp">牙髓</Term>，这是柔软的组织，有血管和神经，它们从每个牙根的尖端进来。
+
+牙根外面包的是另一层，叫牙骨质，很薄。牙骨质和骨之间有一层韧带，由许多短纤维组成，把牙固定在牙槽里。咬东西时，力就经过牙根和韧带传到颌骨。真实的缝隙不到<Num s="S34">半毫米</Num>宽。
+
+<More title={{ en: "Almost all mineral", zh: "几乎全是矿物质" }}>
+
+牙釉质的重量里，约 <Num s="S8">96 %</Num> 是矿物质。所以它很硬，可是酸也能把里面的矿物质溶出来。讲蛀牙的那一章会说明经过。
+
+硬只是材料的一种性质，<TopicLink slug="materials" ch="strength">强度</TopicLink>是另一种。
+
+</More>
+
+<More title={{ en: "Teeth are not bones", zh: "牙不是骨头" }}>
+
+牙和骨都很硬，也都含矿物质。骨里有许多活的细胞，一直在更新，见<TopicLink slug="bones-and-joints" ch="living-bone">活的骨</TopicLink>。牙釉质长好以后，里面没有细胞 [S27]。
+
+</More>
+
+<More title={{ en: "Milk teeth have thinner enamel", zh: "乳牙的牙釉质较薄" }}>
+
+乳牙比恒牙小，牙釉质较薄，牙根也又细又短 [S6]。
+
+</More>
+
+</Lang>

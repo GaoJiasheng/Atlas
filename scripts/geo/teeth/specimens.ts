@@ -9,9 +9,9 @@ import { branch, cap, clamp, curveBranch, ellipsoid, hex, join, keep, map, mix, 
 
 export type Pieces = Record<string, Soup>;
 const C = {
-  enamel: hex('#f6f1e4'), enamelBack: hex('#ece4d0'), dentine: hex('#dcbd85'), pulp: hex('#c48a80'), cementum: hex('#a98a5c'), ligament: hex('#8ea3a3'),
-  gum: COLOUR.gum, gumCut: hex('#d7b4ac'), bone: hex('#e3d8c0'), marrow: hex('#c9b795'), soft: hex('#d3b3a6'),
-  spot: hex('#ffffff'), decay: hex('#9b8977'), decayCore: hex('#756758'), plaque: hex('#c3bd8f'),
+  enamel: hex('#efe8d8'), enamelCut: hex('#b9c8d1'), enamelBack: hex('#d2dce2'), dentine: hex('#cfa766'), pulp: hex('#b57268'), cementum: hex('#93713f'), ligament: hex('#6f9093'),
+  gum: COLOUR.gum, gumCut: hex('#c49a90'), bone: hex('#cfc09e'), marrow: hex('#ae9870'), soft: hex('#d3b3a6'),
+  spot: hex('#ffffff'), decay: hex('#86735f'), decayCore: hex('#5f5245'), plaque: hex('#aaa566'),
 };
 const flip = (s: Soup) => map(s, (p) => p, (n) => [-n[0], -n[1], -n[2]], true);
 const box = (lo: V3, hi: V3, r: number): Field => (x, y, z) => smax(smax(Math.max(lo[0] - x, x - hi[0]), Math.max(lo[1] - y, y - hi[1]), r), Math.max(lo[2] - z, z - hi[2]), r);
@@ -55,7 +55,7 @@ export function cutTooth() {
   const back = keep(all, behind), inner = keep(surface(D, [-7, -14, -8], [7, 9, 1], step, C.dentine), behind);
   const pore = pores(1.15, 0.52);
   const region: Region[] = [
-    { inside: [T, below], outside: [D], paint: C.enamel },
+    { inside: [T, below], outside: [D], paint: C.enamelCut },
     { inside: [D], outside: [P], paint: C.dentine },
     { inside: [P], paint: C.pulp },
     { inside: [T, neck], outside: [D], paint: C.cementum },
@@ -122,7 +122,7 @@ export function changing() {
     if (left > 0) out[`loose-root-${k}`] = s;
     else {
       const a = 0.62, co = Math.cos(a), si = Math.sin(a), rot = (p: V3): V3 => [p[0] * co - p[1] * si, p[0] * si + p[1] * co, p[2]];
-      out[`loose-root-${k}`] = map(s, (p) => { const q = rot(p); return [q[0] - 7.2, q[1] + 7.6, q[2]]; }, rot);
+      out[`loose-root-${k}`] = map(s, (p) => { const q = rot(p); return [q[0] - 8.6, q[1] + 4.6, q[2]]; }, rot);
     }
   }
   const grown: Form = { kind: 'incisor', size: [5.69, 6.25, 8.1], neck: [0.72, 0.84], root: 4.4, rise: 0.9 };
@@ -134,7 +134,7 @@ export function changing() {
   const outline = (x: number, y: number) => { const g = smooth(-26, -4, y); return Math.max(-mix(8.2, 5.6, g) - x, x - mix(8.6, 6.4, g)); };
   const body: Field = (x, y, z) => smax(smax(outline(x, y), -26.4 - y, 2.2), -z - 6, 1.2);
   const crest: Field = (x, y) => y + 2.2 + 0.03 * x * x, top: Field = (x, y) => y - 0.5 + 0.05 * x * x;
-  const lane = branch([[X, base - 2.4, 0], [X, base + 2, 0], [X, -8, 0], [X * 0.4, 3, 0]], [4.2, 4.3, 3.6, 2.6]);
+  const lane = branch([[X, base - 2.4, 0], [X, base + 2, 0], [X, -8, 0], [X * 0.4, 3, 0]], [4.3, 4.4, 4.3, 3.0]);
   const socket: Field = (x, y, z) => M(x, y, z) - 0.35, crypt = (x: number, y: number, z: number) => A(x, y, z) - 0.5;
   const start: Field = (x, y, z) => Math.min(socket(x, y, z), crypt(x, y, z)), path: Field = (x, y, z) => Math.min(lane(x, y, z), start(x, y, z));
   const pore = pores(1.5, 0.5);
@@ -144,7 +144,7 @@ export function changing() {
     { inside: [body, crest, path], outside: [start, pore], paint: C.bone }, { inside: [body, crest, path, pore], outside: [start], paint: C.marrow },
   ], [-9, -27.5], [9, 2], 0.25) as [Soup, Soup, Soup, Soup, Soup];
   const behind: Field = (_x, _y, z) => z;
-  const jaw: Field = (x, y, z) => Math.max(body(x, y, z), crest(x, y, z), -path(x, y, z)), gumBand: Field = (x, y, z) => Math.max(body(x, y, z), top(x, y, z), -crest(x, y, z), -M(x, y, z));
+  const jaw: Field = (x, y, z) => Math.max(body(x, y, z), crest(x, y, z) - 0.7, -path(x, y, z)), gumBand: Field = (x, y, z) => Math.max(body(x, y, z), top(x, y, z), -crest(x, y, z), -M(x, y, z));
   const plug: Field = (x, y, z) => Math.max(body(x, y, z), crest(x, y, z), path(x, y, z), -start(x, y, z));
   const paint = (p: V3): V3 => (path(...p) < 0.4 ? C.soft : C.bone);
   out['changing-jawbone'] = join(cB, cM, cG, keep(surface(jaw, [-10, -28, -7], [10, 2, 0.6], 0.36, paint), behind), keep(surface(gumBand, [-10, -5, -7], [10, 2, 0.6], 0.3, C.gum), behind));
@@ -185,7 +185,7 @@ export function animals(human: Soup) {
   const shell: Field = (x, y, z) => { const u = x / (EL / 2), h = EH * (0.5 - 0.2 * Math.max(0, u) ** 2), deep = EH * (0.52 - 0.24 * u * u + 0.05 * u); return smax(smax(Math.abs(z + 5 * u * u) - (EB / 2) * (1 - 0.22 * Math.abs(u) ** 3), Math.abs(x) - EL / 2, 14), Math.max(y - h, -y - deep), 10); };
   const wave = (x: number, z: number) => Math.cos(((x + 2.4 * Math.cos(z * 0.09)) / EL) * plates * 2 * Math.PI);
   const ridge: Field = (x, y, z) => shell(x, y, z) - (2.1 * wave(x, z) - 1) * mix(0.35, 1.25, smooth(20, 52, y));
-  const cement = hex('#b89c70'), loop = hex('#efe6d0'), core = hex('#d4b47c');
+  const cement = hex('#94784a'), loop = hex('#ece2ca'), core = hex('#b98f50');
   out['elephant-molar'] = surface(ridge, [-122, -72, -46], [122, 70, 44], 2.1, (p, n) => { const w = wave(p[0], p[2]), t = smooth(0.35, 0.8, n[1]) * smooth(25, 40, p[1]); return mixC(cement, w > 0.72 ? core : w > 0.05 ? loop : cement, t); });
 
   // Human first molar beside it, standing on its roots.
@@ -198,7 +198,7 @@ export function animals(human: Soup) {
   const big = cone(5.4, -17, 16, 2.4), hollow = cone(3.9, -18, 1, 0.3), small = cone(2.5, -17.2, -7, 0.4), bud = ellipsoid([5.9, -18.6, 0], [1.5, 1.9, 1.6]);
   const shellT: Field = (x, y, z) => Math.max(big(x, y, z), -hollow(x, y, z)), behind: Field = (_x, _y, z) => z;
   const jaw = box([-15, -27, -9], [15, -1, 30], 2), sock: Field = (x, y, z) => Math.min(big(x, y, z) - 0.9, branch([[0, -17.5, 0], [5.6, -18.6, 0]], [4.4, 2.9])(x, y, z)), por = pores(2.1, 0.46);
-  const croc = hex('#ece3ca'), crocCut = hex('#dcc597');
+  const croc = hex('#d9cba6'), crocCut = hex('#c2a264');
   const [wT, wB, wM] = cap([{ inside: [big], outside: [hollow], paint: crocCut }, { inside: [jaw], outside: [sock, por], paint: C.bone }, { inside: [jaw, por], outside: [sock], paint: C.marrow }], [-16, -28], [16, 17], 0.3) as [Soup, Soup, Soup];
   out['alligator-family'] = join(wT, keep(surface(shellT, [-7, -18.5, -7], [9, 17, 1], 0.36, croc), behind), surface(small, [-3.5, -18, -3.5], [4, -6, 3.5], 0.26, hex('#fbf8ee')), surface(bud, [3.6, -21.5, -2.4], [8.2, -16, 2.4], 0.26, hex('#c99a8c')));
   out['alligator-jaw'] = join(wB, wM, keep(surface((x, y, z) => Math.max(jaw(x, y, z), -sock(x, y, z)), [-17, -29, -11], [17, 1, 1], 0.6, (p) => (sock(...p) < 0.7 ? C.soft : C.bone)), behind));
