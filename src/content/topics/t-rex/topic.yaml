@@ -11,5 +11,6 @@ engine: space-scene
 stage: model3d
 theme: paper
 sensitivity: open
-status: draft
+status: published
+illustration: t-rex
 note: { en: "A general adult, built from published measurements · skin, muscles and colour are inferred", zh: "一般的成年个体，按公开测量值制作 · 皮肤、肌肉和颜色为推断" }
