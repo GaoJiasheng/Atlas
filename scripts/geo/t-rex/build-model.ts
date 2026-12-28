@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import { Document, NodeIO, type Extension, type Material } from '@gltf-transform/core';
 import { dedup, meshopt } from '@gltf-transform/functions';
 import { MeshoptEncoder } from 'meshoptimizer';
-import { bounds, type Mesh, type P3 } from '../kits/bone-field';
+import { bounds, clamp, curve, type Mesh, type P3 } from '../kits/bone-field';
 import { boxUV, child, pebbleNormals, singleTooth } from './extras';
 import { M, SKULL_PITCH } from './measurements';
 import { J, legEntries, REST, step, STEPS } from './pose';
@@ -22,6 +22,16 @@ const near = (name: string, got: number, want: number, tol: number) => { if (Mat
 const round = (v: number) => Math.round(v * 1e4) / 1e4, r3 = (p: P3) => p.map(round) as P3;
 
 const bones = skeleton(.93);
+// Bones are shaded one by one; surfaces that face the inside of the trunk also lie in the shade of the others.
+const mid = curve([[-7, 3.2], [-2, 2.9], [0, 2.7], [1.2, 2.45], [2.6, 2.6], [3.3, 3.2], [6, 3.7]]);
+for (const id of ['ribs', 'back', 'hips', 'shoulder', 'shoulder-l', 'tail-front', 'tail-back', 'neck']) {
+  const m = bones[id]!;
+  for (let i = 0; i < m.position.length; i += 3) {
+    const y = m.position[i + 1]! - mid(m.position[i]!), z = m.position[i + 2]!, inward = -(y * m.normal[i + 1]! + z * m.normal[i + 2]!) / Math.max(.05, Math.hypot(y, z));
+    const shade = 1 - .46 * clamp(inward, 0, 1) - .14 * clamp(-m.normal[i + 1]!, 0, 1);
+    for (let k = 0; k < 3; k++) m.color[i + k]! *= shade;
+  }
+}
 const soft: Record<string, Mesh> = {
   'eye-socket-eye': eye(700, 1), 'eye-socket-eye-l': eye(700, -1), 'tail-muscle': tailMuscle(1500, 1), 'tail-muscle-l': tailMuscle(1500, -1),
   'brain-cavity': brainCavity(5000), hatchling: hatchling(5000, PLACES.hatchling), child: child(PLACES.child), 'single-tooth': singleTooth(PLACES.tooth), 'body-skin': skin(34000),

@@ -21,9 +21,10 @@ export function solve(side: 1 | -1, x: number, y: number, foot: number, toe: num
   const shank = Math.atan2(ankle[0] - knee[0], knee[1] - ankle[1]);
   return { femur: femur / rad, shank: shank / rad, foot, toe, hip, knee, ankle, ball };
 }
-/** Rest: standing with one foot a little ahead, so both legs can be seen from the side. */
-export const REST = { right: solve(1, .46, 0, 27, 0), left: solve(-1, .10, 0, 17, 0) };
-export function restLegs() { REST.right = solve(1, .46, 0, 27, 0); REST.left = solve(-1, .10, 0, 17, 0); return REST; }
+/** Rest: standing in an open step, both soles flat and .7 m apart. The far foot is the front one: seen from ahead of the side, the legs then draw apart. */
+const stand = () => ({ right: solve(1, -.10, 0, 14, 0), left: solve(-1, .60, 0, 23, 0) });
+export const REST = stand();
+export function restLegs() { return Object.assign(REST, stand()); }
 
 const round = (v: number) => Math.round(v * 1e5) / 1e5;
 /** Pose entry that takes a segment from its rest joint and angle to a new one. */

@@ -11,8 +11,8 @@ state:
   cutaway: none
   layers: [head, trunk-arms, hips-legs, tail, beside]
   hide: [replacement-tooth, brain-cavity, eye-socket-eye, tail-muscle, single-tooth, scent]
-  labels: [skull, hips, tail-back, child]
-  camera: { position: [2.2, 3.3, 21.5], target: [-0.75, 2.05, 0], fov: 30 }
+  labels: []
+  camera: { position: [4.6, 3.3, 21.0], target: [-0.75, 2.05, 0], fov: 30 }
   sim:
     set: { beside: child }
     try:
@@ -30,15 +30,15 @@ state:
           - { id: less, label: { en: "Fewer times", zh: "倍数变小" }, means: less }
   summary: { en: "An adult Tyrannosaurus rex was about as long as a double-decker bus, and its hips were about as high as three nine-year-olds.", zh: "一头成年霸王龙和一辆双层巴士差不多长，髋部有三个九岁孩子那么高。" }
   beats:
-    - labels: [skull, hips, tail-back, child]
+    - labels: []
       caption: { en: "Fossils show: an adult Tyrannosaurus rex was about 12 metres long from its nose to the tip of its tail. The grey outline is a nine-year-old child, 1.33 metres tall.", zh: "化石显示：一头成年霸王龙从鼻尖到尾巴尖长约 12 米。灰色剪影是一个九岁孩子，高 1.33 米。" }
     - camera: { position: [3.4, 1.4, 10.4], target: [0.6, 1.75, 0], fov: 38 }
       pose: child-at-hip
-      labels: [hips, child, thigh-bone]
+      labels: [hips]
       caption: { en: "Fossils show: the hips were very high. One museum gives about 4 metres for the skeleton called Sue. Three nine-year-olds, one on top of another, would reach that far.", zh: "化石显示：它的髋部很高。一家博物馆给出的数是约 4 米，量的是名叫“苏”的骨架，差不多是三个九岁孩子叠起来的高度。" }
-    - camera: { position: [4.6, 4.6, 24.5], target: [-0.65, 2.05, -1.2], fov: 30 }
+    - camera: { position: [5.4, 4.4, 24.3], target: [-0.65, 2.05, -1.2], fov: 30 }
       sim: { set: { beside: bus } }
-      labels: [bus, skull, tail-back]
+      labels: [bus]
       caption: { en: "Fossils show: from end to end it was about as long as a double-decker bus. Half of that length is tail.", zh: "化石显示：从头到尾，它和一辆双层巴士差不多长。其中一半是尾巴。" }
     - camera: { position: [9.8, 3.4, 17.2], target: [-0.35, 2.1, 0], fov: 30 }
       layers: [head, trunk-arms, hips-legs, tail, beside, skin]

@@ -11,7 +11,7 @@ const read = (name) => JSON.parse(readFileSync(join(here, name), 'utf8'));
 const text = read('part-text.json'), rig = read('rig.json');
 const t = ([en, zh]) => ({ en, zh });
 
-const BONE = { color: 'plastic', tint: '#d8ccb0' }, TOOTH = { color: 'plastic', tint: '#e2d3ab' };
+const BONE = { color: 'plastic', tint: 'token:mat-bone-tan' }, TOOTH = { color: 'plastic', tint: '#e2d3ab' };
 const paired = new Set(['eye-socket-eye', 'shoulder', 'upper-arm', 'forearm', 'hand', 'thigh-bone', 'shin-bones', 'upper-foot', 'toes', 'tail-muscle']);
 const parts = [];
 const add = (id, group, more) => {
@@ -45,9 +45,9 @@ add('tail-muscle', 'tail', { material: { color: 'plastic', tint: '#a5604e' }, ex
 add('single-tooth', 'beside', { material: TOOTH, clip: false });
 add('child', 'beside', { material: { color: 'plastic', tint: '#5d6a70' }, clip: false });
 
-// The bus: a plain two-storey body, 11.995 × 2.55 × 4.30 m, its front level with the animal's nose.
+// The bus, in the quiet blue-grey of the child's outline so that the bones stand out in front of it: a plain two-storey body, 11.995 × 2.55 × 4.30 m, its front level with the animal's nose.
 const [BL, BH, BW] = [11.995, 4.3, 2.55], x1 = rig.points.snout, cx = x1 - BL / 2, cz = -3.35, r = (v) => Math.round(v * 1e4) / 1e4;
-const BODY = '#a9a79e', GLASS = '#4c565a', DARK = '#3b3d3d';
+const BODY = '#7e8a8f', GLASS = '#657177', DARK = '#4d5659';
 const slab = (x, y, z, w, h, d, bevel, tint) => ({ kind: 'bevelBox', size: [w, h, d], bevel, at: [r(x), r(y), r(z)], color: 'enamel', tint });
 const side = cz + BW / 2;
 const bus = [
@@ -67,7 +67,7 @@ add('body-skin', 'skin', { material: { color: 'plastic', tint: '#7d7363' }, expl
 
 const group = (id, en, zh, color, more = {}) => ({ id, name: { en, zh }, color, ...more });
 const cam = (position, target, fov) => ({ position, target, fov });
-const HERO = cam([2.2, 3.3, 21.5], [-0.75, 2.05, 0], 30);
+const HERO = cam([4.6, 3.3, 21.0], [-0.75, 2.05, 0], 30);
 const N = rig.points.nostril, preset = (id, en, zh, camera, view) => ({ id, label: { en, zh }, camera, ...(view ? { view } : {}) });
 const label = (en, zh) => ({ en, zh });
 const number = (id, en, zh, unit, decimals, tag) => ({ id, label: { en, zh }, kind: 'number', unit, decimals, tag });

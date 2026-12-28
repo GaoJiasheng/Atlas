@@ -11,8 +11,8 @@ state:
   cutaway: none
   layers: [head, trunk-arms, hips-legs, tail]
   hide: [replacement-tooth, brain-cavity, eye-socket-eye, tail-muscle, scent]
-  labels: [hips, thigh-bone, shin-bones, upper-foot, toes, tail-front]
-  camera: { position: [2.2, 3.3, 21.5], target: [-0.75, 2.05, 0], fov: 30 }
+  labels: [toes]
+  camera: { position: [4.6, 3.3, 21.0], target: [-0.75, 2.05, 0], fov: 30 }
   sim:
     set: { pace: middle }
     try:
@@ -25,9 +25,9 @@ state:
       labels: [thigh-bone, shin-bones, upper-foot, hips]
       caption: { en: "Fossils show: the bones of one back leg add up to about 3.3 metres. The thigh bone alone is 1.31 metres long.", zh: "化石显示：一条后腿的各段骨头加起来约 3.3 米，光是大腿骨就长 1.31 米。" }
     - camera: { position: [2.35, 1.0, 2.9], target: [0.42, 0.26, 0.2], fov: 32 }
-      labels: [toes, upper-foot]
+      labels: [toes]
       caption: { en: "Fossils show: three large toes carry the weight. The heel is up in the air, so the upper foot looks like another piece of leg.", zh: "化石显示：三根大脚趾承受着重量。脚跟悬在空中，所以脚掌骨看上去像是腿的又一段。" }
-    - labels: [tail-front, hips, skull, ribs]
+    - labels: [tail-front]
       pose: step-3
       caption: { en: "Worked out from the bones: the tail did not drag on the ground. It balanced the head and chest on the other side of the hips.", zh: "据推算：尾巴不拖在地上。以髋部为中心，它和另一边的头、胸保持平衡。" }
     - camera: { position: [-3.6, 3.5, 7.6], target: [-0.95, 2.75, 0], fov: 30 }
@@ -36,7 +36,7 @@ state:
       caption: { en: "Worked out from the bones: a large muscle ran from the tail to the thigh bone. When it shortened, it pulled the leg back.", zh: "据推算：有一大块肌肉从尾巴连到大腿骨。它一缩短，就把腿往后拉。" }
     - camera: { position: [3.4, 2.6, 16.5], target: [-0.1, 1.95, 0], fov: 30 }
       pose: step-1
-      labels: [toes, thigh-bone, tail-front]
+      labels: [toes]
       caption: { en: "Worked out from the bones: at an easy walk it moved about 4.6 kilometres in an hour, close to a person’s strolling pace.", zh: "据推算：它舒舒服服地走，一小时约走 4.6 公里，和人散步差不多快。" }
     - camera: { position: [2.9, 1.5, 6.6], target: [0.2, 0.92, 0], fov: 30 }
       pose: step-2
