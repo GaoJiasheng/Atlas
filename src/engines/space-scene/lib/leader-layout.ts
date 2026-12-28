@@ -405,7 +405,8 @@ function bestPlace(
         if (side !== natural) cost += W_WRONG_SIDE;
         if (item.prev && item.prev.side === side) cost += W_PREV_Y * Math.abs(item.prev.y0 - y0) + W_PREV_X * Math.abs(item.prev.x0 - x0);
         if (cost >= bestCost) continue;
-        for (const r of f.clear ?? []) cost += (overlap(box, r) / area) * W_FOCUS;
+        // A share of the smaller box: hiding a small planet costs as much as sitting on a big stage.
+        for (const r of f.clear ?? []) cost += (overlap(box, r) / Math.max(1, Math.min(area, (r.x1 - r.x0) * (r.y1 - r.y0)))) * W_FOCUS;
         for (const o of items) {
           if (!o.bounds) continue;
           const a = overlap(box, o.bounds);

@@ -137,6 +137,9 @@ describe('layoutLeaders', () => {
     expect(moved!.id).toBe('a');
     expect(inside(moved!, stage)).toBe(false);
     expect(kept).toEqual(b);
+    // A part much smaller than the card counts just as much.
+    const planet: ScreenRect = { x0: a!.x0 + 70, y0: a!.y0 + 15, x1: a!.x0 + 80, y1: a!.y0 + 25 };
+    expect(inside(layoutLeaders(items, { ...f, clear: [planet] })[0]!, planet)).toBe(false);
   });
 
   it('leaves out a placard with no legal place (anchor boxed in by HUD blocks)', () => {
