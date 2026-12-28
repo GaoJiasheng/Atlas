@@ -6432,7 +6432,8 @@
                 "T>O"
               ],
               "at": "H"
-            }
+            },
+            "mat": false
           },
           "options": [
             {
@@ -6458,7 +6459,7 @@
             "zh": "1000 − 376 里，百位上面的 9 是从哪里来的？"
           },
           "guide": {
-            "en": "Follow the blocks: what was in the hundreds place first?",
+            "en": "Think of the blocks: what was in the hundreds place first?",
             "zh": "跟着方块想：百位上一开始有几个？"
           },
           "hints": [
