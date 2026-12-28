@@ -491,6 +491,8 @@ pnpm shoot sample-time --shots mine.json hero    # 自定义截图表（{name: {
 index.ts              descriptor（扩展字段 t / highlight，未变）
 schema.ts             zod（构建期），客户端只 import type
 View.tsx              组装：GeoStage + 底部条 + 参与卡 + 控制面板 + 事件 / 实体详情；store ↔ 播放头同步；控件注册（地理预设、模式、演示节拍）
+kits.ts / first-frame.ts   只有部分主题用的地图与 HUD 代码（带日期图层、目录、河流），宿主在视图渲染前取齐；first-frame 给预加载与 js-budget 列首帧模块。新加按主题数据才用的功能放进 kit，不要静态 import 进 View / controller
+inspectors.ts              点选后才显示的详情卡，读者第一次按下时取
 stages/geo/GeoStage.tsx    React 壳，懒加载 controller（MapLibre 在这个 chunk 里），提供引线标签层、比例尺和宿主 leaders svg
 stages/geo/controller.ts   命令式驱动 MapLibre：图层、斜线填充、流线、事件环、领土名称、国名、比例尺、REFERENCE、镜头、主题
 stages/geo/style.ts        MapLibre 样式（纯函数，有单测）：底图、1:10m 东南亚、岛尺度陆地、区域图版（陆地 / 河流 / 纸边）、数据图层

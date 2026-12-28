@@ -62,18 +62,13 @@ import { formatTime } from './lib/format';
 import { GeoStage } from './stages/geo/GeoStage';
 import type { GeoController } from './stages/geo/controller';
 import { Timeline, formatReadout } from './timeline/Timeline';
-import { EventInspector } from './EventInspector';
-import { EntityInspector } from './EntityInspector';
 import { ChapterIndex } from './ChapterIndex';
 import { eventSelectionPatch } from './lib/reader';
 import { timeHudAvailability, timeLayerRows } from './lib/hud';
 import { BandCard, PerfReadout, useFps } from './hud/HudPanels';
-import { CatalogueInspector } from './CatalogueInspector';
-import { CatalogueIndex } from './CatalogueIndex';
-import { catalogueItems, catalogueVisible, resolveCataloguePick, visibleCatalogue, type CatalogueLayer } from './lib/catalogue';
+import type { CatalogueLayer } from './lib/catalogue';
 import { eventImpacts } from './lib/impacts';
-import { datedLayerLegendKind, datedLayerState } from './lib/datedLayers';
-import { DatedLayerPlate } from './hud/DatedLayerPlate';
+import { kits } from './kits';
 import { HudFold } from './hud/HudFold';
 import type { DatedLayerIndex } from './lib/datedLayers';
 import { BLOC_CSS, entityCssColor } from './colors';
@@ -112,6 +107,11 @@ const GeologyPlate = lazy(() => deepTimeUi().then((m) => ({ default: m.GeologyPl
 const BeatFigure = lazy(() => import('./BeatFigure'));
 /* Rotation map topics only (docs/72 E-CD2): the PLATE readout, detail and index load with the map chunk. */
 const RotationPanels = lazy(() => import('./rotation-ui'));
+/* Details only a pick shows: fetched on the reader's first press or key (TimeSceneReady), so a pick finds them loaded. */
+const inspectors = () => import('./inspectors');
+const EventInspector = lazy(() => inspectors().then((m) => ({ default: m.EventInspector })));
+const EntityInspector = lazy(() => inspectors().then((m) => ({ default: m.EntityInspector })));
+const CatalogueInspector = lazy(() => inspectors().then((m) => ({ default: m.CatalogueInspector })));
 
 export default function TimeSceneView(props: EngineViewProps) {
   const source = props.data as TimeSceneGeoData;
@@ -393,19 +393,19 @@ function TimeSceneReady({ topic, data, chapters, locale }: EngineViewProps) {
   const countRows = useCallback((count: number) => { renderedRows.current = count; }, []);
   // Only catalogue layers re-render the view at a count boundary; plain dated layers (HDB blocks) keep scrubbing cheap.
   const catalogueIndexes = useMemo(() => datedIndexes.filter(({ id }) => topic.datedLayers?.some((def) => def.id === id && def.catalogue)), [datedIndexes, topic.datedLayers]);
-  const boundary = useSyncExternalStore(playhead.subscribe, () => catalogueIndexes.map(({ index }) => datedLayerState(index, playhead.get()).signature).join('|'), () => '');
+  const boundary = useSyncExternalStore(playhead.subscribe, () => catalogueIndexes.map(({ index }) => kits.dated!.datedLayerState(index, playhead.get()).signature).join('|'), () => '');
   const chapterState = chapters.find((chapter) => chapter.id === currentChapter)?.state as TimeChapterState | undefined;
   const figure = activeBeat === null ? undefined : chapterState?.beats?.[activeBeat]?.figure;
   const indexSpec = anchor?.tick !== null && anchor?.tick !== undefined ? chapterState?.beats?.[anchor.tick]?.catalogueIndex ?? chapterState?.catalogueIndex : chapterState?.catalogueIndex;
   useEffect(() => controller?.setCatalogueIndex?.(indexSpec), [controller, indexSpec]);
-  const catalogueEntries = useMemo(() => catalogueItems(catalogueLayers, layers, playhead.get(), indexSpec), [catalogueLayers, layers, playhead, indexSpec, boundary]);
+  const catalogueEntries = useMemo(() => indexSpec && kits.catalogue ? kits.catalogue.catalogueItems(catalogueLayers, layers, playhead.get(), indexSpec) : [], [catalogueLayers, layers, playhead, indexSpec, boundary]);
   const selectedLayer = pick ? catalogueLayers.find((layer) => layer.entries.some((entry) => entry.id === pick)) : undefined;
   const pickedCatalogue = selectedLayer?.status === 'ready' ? selectedLayer.entries.find((entry) => entry.id === pick) : undefined;
   const selectCatalogue = useCallback((id: string | null): boolean => {
     if (presentation.isPresenting()) return false;
     if (id === null) { pendingCatalogueSelection.current = null; store.getState().patch({ pick: null }); restoreHighlight(); return true; }
     const current = store.getState();
-    const layer = catalogueLayers.find((layer) => current.layers.includes(layer.id) && layer.status !== 'error' && layer.features.features.some((feature) => feature.properties?.id === id && catalogueVisible(layer.def, feature, playhead.get())));
+    const layer = catalogueLayers.find((layer) => current.layers.includes(layer.id) && layer.status !== 'error' && layer.features.features.some((feature) => feature.properties?.id === id && kits.catalogue?.catalogueVisible(layer.def, feature, playhead.get())));
     const entry = layer?.entries.find((entry) => entry.id === id);
     if (!layer) return false;
     setSelected(null);
@@ -426,7 +426,8 @@ function TimeSceneReady({ topic, data, chapters, locale }: EngineViewProps) {
       return;
     }
     const state = store.getState();
-    const resolution = resolveCataloguePick(pick, state.pick ?? null, topic.datedLayers ?? [], state.layers, catalogueLayers, playhead.get());
+    // A topic without a catalogue has nothing a linked `pick` could name.
+    const resolution = kits.catalogue ? kits.catalogue.resolveCataloguePick(pick, state.pick ?? null, topic.datedLayers ?? [], state.layers, catalogueLayers, playhead.get()) : 'invalid';
     if (resolution === 'cancelled' || resolution === 'waiting') return;
     if (resolution === 'invalid') {
       const restore = resolvedPick.current === pick || pendingCatalogueSelection.current === pick;
@@ -610,7 +611,7 @@ function TimeSceneReady({ topic, data, chapters, locale }: EngineViewProps) {
     if (coastToday && territoryOn) items.push({ id: 'coast-today', label: bi('time.legend.coastToday'), color: 'var(--ink)', kind: 'line-dashed' });
     for (const layer of topic.datedLayers ?? []) {
       if (!layers.includes(layer.id)) continue;
-      items.push({ id: `dated-layer-${layer.id}`, label: layer.temporal?.mode === 'reference' ? { en: `${layer.label.en} · REF. ${layer.temporal.release}`, zh: `${layer.label.zh} · REF. ${layer.temporal.release}` } : layer.label, color: layer.color ?? entityCssColor(geo.entities.find((e) => e.id === layer.holder)), kind: datedLayerLegendKind(layer) });
+      items.push({ id: `dated-layer-${layer.id}`, label: layer.temporal?.mode === 'reference' ? { en: `${layer.label.en} · REF. ${layer.temporal.release}`, zh: `${layer.label.zh} · REF. ${layer.temporal.release}` } : layer.label, color: layer.color ?? entityCssColor(geo.entities.find((e) => e.id === layer.holder)), kind: kits.dated!.datedLayerLegendKind(layer) });
     }
     if (topic.datedLayers?.some((layer) => layer.kind === 'point' && layer.recent !== false && layer.temporal?.mode !== 'reference' && layers.includes(layer.id)))
       items.push({ id: 'dated-recent', label: bi('time.legend.datedRecent'), color: 'var(--signal)', kind: 'ring' });
@@ -793,7 +794,7 @@ function TimeSceneReady({ topic, data, chapters, locale }: EngineViewProps) {
           detailCount: selected || selectedEntity ? 1 : 0,
         }),
         selectCatalogue,
-        catalogueState: () => ({ pick: store.getState().pick ?? null, layers: Object.fromEntries((topic.datedLayers ?? []).filter((def) => def.catalogue && (store.getState().layers.includes(def.id) || catalogueLayers.some((layer) => layer.id === def.id))).map((def) => { const layer = catalogueLayers.find((loaded) => loaded.id === def.id); return [def.id, { status: layer?.status ?? 'loading', visible: layer && store.getState().layers.includes(def.id) ? visibleCatalogue(layer, playhead.get()).length : 0 }]; })), indexCount: catalogueEntries.length, renderedRows: renderedRows.current, selectedScreen: pickedCatalogue ? controllerRef.current?.catalogueScreen?.(pickedCatalogue.at) ?? null : null }),
+        catalogueState: () => ({ pick: store.getState().pick ?? null, layers: Object.fromEntries((topic.datedLayers ?? []).filter((def) => def.catalogue && (store.getState().layers.includes(def.id) || catalogueLayers.some((layer) => layer.id === def.id))).map((def) => { const layer = catalogueLayers.find((loaded) => loaded.id === def.id); return [def.id, { status: layer?.status ?? 'loading', visible: layer && store.getState().layers.includes(def.id) ? kits.catalogue!.visibleCatalogue(layer, playhead.get()).length : 0 }]; })), indexCount: catalogueEntries.length, renderedRows: renderedRows.current, selectedScreen: pickedCatalogue ? controllerRef.current?.catalogueScreen?.(pickedCatalogue.at) ?? null : null }),
         impacts: (eventId: string) => eventImpacts(geo.events, eventId),
         ...(deepTime ? { geology: () => ({
           reconstruction: controllerRef.current?.reconstructionStats?.() ?? reconstructionStats,
@@ -874,6 +875,17 @@ function TimeSceneReady({ topic, data, chapters, locale }: EngineViewProps) {
   ]);
   useSceneControls(controls);
 
+  // Plain captures: the first press or key anywhere starts the detail module, well before the pick it may lead to.
+  useEffect(() => {
+    const warm = () => { stop(); void inspectors().catch(() => {}); };
+    const stop = () => { window.removeEventListener('pointerdown', warm, true); window.removeEventListener('keydown', warm, true); };
+    window.addEventListener('pointerdown', warm, true);
+    window.addEventListener('keydown', warm, true);
+    return stop;
+  }, []);
+
+  const CatalogueIndex = kits.catalogue?.CatalogueIndex;
+  const DatedLayerPlate = kits.dated?.DatedLayerPlate;
   const selectedEvent = selected ? geo.events.find((e) => e.id === selected) ?? null : null;
   const pickedEntity = selectedEntity ? geo.entities.find((e) => e.id === selectedEntity) ?? null : null;
   const indexIds = (chapters.find((c) => c.id === currentChapter)?.state as TimeChapterState | undefined)?.index ?? [];
@@ -944,7 +956,7 @@ function TimeSceneReady({ topic, data, chapters, locale }: EngineViewProps) {
       <SceneSlot name="perf">
         <PerfReadout read={readStats} />
       </SceneSlot>
-      {(topic.readouts || topic.datedLayers?.some((layer) => layer.count || layer.sum)) && (
+      {DatedLayerPlate && (topic.readouts || topic.datedLayers?.some((layer) => layer.count || layer.sum)) && (
         <SceneSlot name="plate">
           <DatedLayerPlate selectedSummary={pickedCatalogue?.title} catalogueLayers={catalogueLayers} readouts={topic.readouts} definitions={topic.datedLayers ?? []} indexes={datedIndexes} layers={layers} playhead={playhead} locale={locale} />
         </SceneSlot>
@@ -974,12 +986,14 @@ function TimeSceneReady({ topic, data, chapters, locale }: EngineViewProps) {
         <ChapterIndex ids={indexIds} events={geo.events} selected={selected} locale={locale} disabled={presenting} onSelect={selectIndexedEvent} />
       </SceneSlot>
 
-      {indexSpec && <SceneSlot name="readerEnd"><CatalogueIndex entries={catalogueEntries} locale={locale} pick={pick} onSelect={selectCatalogue} onRows={countRows} /></SceneSlot>}
+      {indexSpec && CatalogueIndex && <SceneSlot name="readerEnd"><CatalogueIndex entries={catalogueEntries} locale={locale} pick={pick} onSelect={selectCatalogue} onRows={countRows} /></SceneSlot>}
       {catalogueLayers.some((layer) => layers.includes(layer.id) && layer.status === 'error') && <SceneSlot name="readerTop"><p role="status">{locale === 'en' ? 'Layer could not be loaded' : '图层未能载入'}</p></SceneSlot>}
-      {pickedCatalogue && selectedLayer && <SceneSlot name="readerTop"><CatalogueInspector entry={pickedCatalogue} layer={selectedLayer.def} locale={locale} onClose={() => selectCatalogue(null)} /></SceneSlot>}
+      {pickedCatalogue && selectedLayer && <SceneSlot name="readerTop"><Suspense fallback={null}><CatalogueInspector entry={pickedCatalogue} layer={selectedLayer.def} locale={locale} onClose={() => selectCatalogue(null)} /></Suspense></SceneSlot>}
       <SceneSlot name="readerTop">
-        {selectedEvent && <EventInspector event={selectedEvent} model={model} locale={locale} onClose={closeEvent} />}
-        {pickedEntity && <EntityInspector entity={pickedEntity} model={model} playhead={playhead} locale={locale} onClose={closeEntity} />}
+        <Suspense fallback={null}>
+          {selectedEvent && <EventInspector event={selectedEvent} model={model} locale={locale} onClose={closeEvent} />}
+          {pickedEntity && <EntityInspector entity={pickedEntity} model={model} playhead={playhead} locale={locale} onClose={closeEntity} />}
+        </Suspense>
       </SceneSlot>
     </div>
   );

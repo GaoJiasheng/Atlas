@@ -75,14 +75,17 @@ import { InfoPanel } from '../widgets/InfoPanel';
 import { ChapterBodies } from '../widgets/ChapterBodies';
 import { QuizCard } from '../widgets/QuizCard';
 import { SourcePopover, topicSources } from '../widgets/SourcePopover';
-import { topicGlossary } from './reader-data';
+import { glossaryCardModule, topicGlossary } from './reader-data';
 import type { GlossaryCardProps } from '../widgets/GlossaryCard';
+import type { GlossaryTerm } from '../../content/schema/glossary';
 
 // The glossary card stays out of the first frame. The host fetches it once the scene is idle, so a first
 // tap renders it directly instead of waiting on a Suspense reveal (React holds those for ~300 ms).
+// A page is one topic, so one of the two card modules is ever loaded (`glossaryCardModule`).
 let loadedGlossaryCard: ComponentType<GlossaryCardProps> | null = null;
-const loadGlossaryCard = () => import('../widgets/GlossaryCard').then(m => (loadedGlossaryCard = m.GlossaryCard));
-const LazyGlossaryCard = lazy(() => loadGlossaryCard().then(card => ({ default: card })));
+const loadGlossaryCard = (terms: readonly GlossaryTerm[]) =>
+  (glossaryCardModule(terms) === 'widgets/GlossaryCardRich.tsx' ? import('../widgets/GlossaryCardRich') : import('../widgets/GlossaryCard'))
+    .then(m => (loadedGlossaryCard = m.GlossaryCard));
 
 export interface SceneHostProps extends SceneProps {
   /**
@@ -222,7 +225,7 @@ function SceneHostContent(props: SceneHostProps) {
   useEffect(() => {
     let cancelled = false;
     loadEngineData(dataUrl).then(async loaded => {
-      await prepareEngineData(topic.engine, loaded);
+      await prepareEngineData(topic.engine, loaded, topic);
       return loaded;
     }).then(
       (loaded) => {
@@ -238,7 +241,7 @@ function SceneHostContent(props: SceneHostProps) {
     return () => {
       cancelled = true;
     };
-  }, [dataUrl, store, defaultsFor, topic.engine]);
+  }, [dataUrl, store, defaultsFor, topic]);
   const dataReady = dataState.status === 'ready';
 
   // Camera preset tracking (FREE CAMERA after user moves). Subscribes before the deep link below.
@@ -402,7 +405,7 @@ function SceneHostContent(props: SceneHostProps) {
   const hasGlossary = glossary.length > 0;
   // Chosen once: switching from the lazy wrapper to the loaded card later would remount an open card.
   const glossaryCard = useRef<ComponentType<GlossaryCardProps> | null>(null);
-  if (glossaryOpen !== null && !glossaryCard.current) glossaryCard.current = loadedGlossaryCard ?? LazyGlossaryCard;
+  if (glossaryOpen !== null && !glossaryCard.current) glossaryCard.current = loadedGlossaryCard ?? lazy(() => loadGlossaryCard(glossary).then(card => ({ default: card })));
   const GlossaryCard = glossaryCard.current;
   useEffect(() => {
     const el = sceneRef.current;
@@ -508,15 +511,15 @@ function SceneHostContent(props: SceneHostProps) {
     void viewMounted.promise.then(() => {
       if (!live) return;
       if (typeof window.requestIdleCallback === 'function') {
-        const id = window.requestIdleCallback(() => void loadGlossaryCard(), { timeout: 4000 });
+        const id = window.requestIdleCallback(() => void loadGlossaryCard(glossary), { timeout: 4000 });
         cancel = () => window.cancelIdleCallback(id);
       } else {
-        const id = window.setTimeout(() => void loadGlossaryCard(), 500);
+        const id = window.setTimeout(() => void loadGlossaryCard(glossary), 500);
         cancel = () => window.clearTimeout(id);
       }
     });
     return () => { live = false; cancel(); };
-  }, [hasGlossary, viewMounted]);
+  }, [hasGlossary, glossary, viewMounted]);
   const stageRef = useRef<HTMLDivElement>(null);
   useEffect(
     () =>

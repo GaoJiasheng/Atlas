@@ -21,11 +21,11 @@
  * no JSX file needed). The lesson's notation reaches the time tokens through
  * `NotationContext` (the MathScene view provides it).
  */
-import { createContext, createElement, Fragment, useContext, type ReactNode } from 'react';
+import { createContext, createElement, useContext, type ReactNode } from 'react';
 import { clockWords, decimalWords, durationWords, fractionWords, measureWords, moneyWords, type FracSlots } from '../engines/math-scene/lib/words';
 import { clockText, compoundText, compoundWords, DEFAULT_NOTATION, durationText, measureText, parseClock, parseCompound, parseDuration, parseMeasure, type ClockMode, type Compound, type DurUnit, type Measure, type Notation } from '../engines/math-scene/lib/value';
 import { parseDecimal, type Decimal } from '../engines/math-scene/lib/decimal';
-import { groupRuns, splitGlue } from './frac-glue';
+import { NumberRun, splitNumbers, typeset } from './number-text';
 
 export type RichPart =
   | { text: string }
@@ -51,22 +51,9 @@ const MEASURE = /^u:(.+)$/;
 
 const slot = (s: string): number | null => (s === '?' ? null : Number(s));
 
-/** Money (`$2.35`, `$7`) and decimals (`0.35`, `0.666…`) in plain text. */
-const NUMBERS = /\$(\d{1,5})(?:\.(\d{2}))?|(?<![\d.])(\d{1,5}\.\d{1,6})(…)?(?![\d.])/g;
-
 /** Plain text split into its runs, decimals and amounts. */
-function numbersIn(text: string): RichPart[] {
-  const out: RichPart[] = [];
-  let last = 0;
-  for (const m of text.matchAll(NUMBERS)) {
-    if (m.index > last) out.push({ text: text.slice(last, m.index) });
-    if (m[1] !== undefined) out.push({ money: Number(m[1]) * 100 + (m[2] ? Number(m[2]) : 0), raw: m[0] });
-    else out.push({ dec: parseDecimal(m[3]!)!, raw: m[0], more: !!m[4] });
-    last = m.index + m[0].length;
-  }
-  if (last < text.length) out.push({ text: text.slice(last) });
-  return out;
-}
+const numbersIn = (text: string): RichPart[] =>
+  splitNumbers(text).map((p) => ('dec' in p ? { dec: parseDecimal(p.dec)!, raw: p.raw, more: p.more } : p));
 
 /** One `{…}` token's content as a part, or `null` when it is not a token (or a bad one). */
 function tokenPart(body: string): Exclude<RichPart, { text: string }> | null {
@@ -212,7 +199,7 @@ function ValueToken({ part, locale, line }: { part: Exclude<RichPart, { text: st
             : 'compound' in part
               ? compoundWords(part.compound, locale)
               : measureWords(part.measure, locale);
-  return createElement('span', { className: 'atlas-value', 'aria-label': words }, shown(part, locale, notation, line));
+  return createElement(NumberRun, { words }, shown(part, locale, notation, line));
 }
 
 /**
@@ -223,20 +210,5 @@ function ValueToken({ part, locale, line }: { part: Exclude<RichPart, { text: st
 export function renderRich(text: string, locale: 'en' | 'zh', opts: { line?: boolean } = {}): ReactNode {
   const line = !!opts.line;
   const parts = tidySpaces(parseRich(text), line ? 'en' : locale);
-  if (parts.length === 1 && 'text' in parts[0]!) return parts[0].text;
-  const items: { node: ReactNode; glued: boolean }[] = [];
-  const isToken = (p: RichPart | undefined) => p !== undefined && !('text' in p);
-  parts.forEach((p, i) => {
-    if ('frac' in p) items.push({ node: fracNode(p.frac, locale, `f${i}`), glued: true });
-    else if (!('text' in p)) items.push({ node: createElement(ValueToken, { key: `v${i}`, part: p, locale, line }), glued: true });
-    else
-      splitGlue(p.text, isToken(parts[i - 1]), isToken(parts[i + 1])).forEach((piece, k) =>
-        items.push({ node: createElement(Fragment, { key: `t${i}.${k}` }, piece.text), glued: piece.glue }),
-      );
-  });
-  return createElement(
-    Fragment,
-    null,
-    groupRuns(items).map((g, i) => (Array.isArray(g) ? createElement('span', { key: `g${i}`, className: 'atlas-nowrap' }, g) : g)),
-  );
+  return typeset(parts, (p, i) => ('frac' in p ? fracNode(p.frac, locale, `f${i}`) : createElement(ValueToken, { key: `v${i}`, part: p, locale, line })));
 }

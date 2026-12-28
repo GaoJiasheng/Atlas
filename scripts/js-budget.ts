@@ -7,15 +7,21 @@ import { resolve, dirname, relative } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { pathToFileURL } from 'node:url';
 import ts from 'typescript';
-import { topicGlossary } from '../src/engines/core/reader-data';
+import type { TopicMeta } from '../src/content/schema/topic';
+import { glossaryCardModule, topicGlossary } from '../src/engines/core/reader-data';
 import { firstFrameModules } from '../src/engines/space-scene/first-frame';
+import { firstFrameModules as timeFirstFrameModules, timeView } from '../src/engines/time-scene/first-frame';
 
 // space-scene is a ratchet (docs/02 target 300 KB): lowered as the 3D stage is split further, never raised.
 // 2026-11-12: everything a plain visit loads is counted, including the glossary card and its rich-text renderer that
 // the host fetches once the view is idle (about 9 KB; uncounted before). SpaceScene then peaks at 474.43 KB
 // (sample-space; real topics ≤ 465.93) and TimeScene at 449.05 KB, with no code added to TimeScene: about 3 KB
 // is left above each peak. The 400 KB SpaceScene goal remains open.
-export const BUDGET_KB: Readonly<Record<string, number>> = { 'space-scene': 477, 'math-scene': 300, 'time-scene': 452, simulation: 300 };
+// 2026-12-28: a glossary without `{…}` tokens no longer brings the lessons' typesetter (-6.5 KB for every 3D and map
+// topic with one), and TimeScene fetches its dated layers, catalogues and rivers only for topics that have them and its
+// detail cards on the reader's first press. Map topics were 451.71 and are now 438.5-443.82; a rotation map is now
+// counted with its own map code, not the historical one. SpaceScene peaks at 469.90 (sample-space).
+export const BUDGET_KB: Readonly<Record<string, number>> = { 'space-scene': 473, 'math-scene': 300, 'time-scene': 446, simulation: 300 };
 export interface Chunk { imports: string[]; dynamicImports: string[]; modules: string[] }
 export interface BudgetResult { topic: string; locale?: string; engine: string; gzipKB: number; budgetKB: number; files: string[] }
 
@@ -38,6 +44,22 @@ export function assertBudgets(results: readonly BudgetResult[]) {
 }
 
 const decode = (s: string) => s.replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&amp;', '&');
+/** An island's serialised props (Astro writes `[0, value]` for plain values and objects, `[1, items]` for arrays). */
+function revive(cell: [number, unknown]): unknown {
+  const [type, value] = cell;
+  if (type === 1) return (value as [number, unknown][]).map(revive);
+  return value && typeof value === 'object' ? reviveProps(value as Record<string, [number, unknown]>) : value;
+}
+const reviveProps = (props: Record<string, [number, unknown]>) => Object.fromEntries(Object.entries(props).map(([key, cell]) => [key, revive(cell)]));
+/** The topic page's own SceneHost props: what the browser selects modules from. */
+export function pageProps(html: string): { topic: TopicMeta; chapters: { state?: { beats?: { figure?: unknown }[] } }[] } {
+  for (const [, props] of html.matchAll(/<astro-island\b[^>]*?\sprops="([^"]*)"/g)) {
+    const parsed = JSON.parse(decode(props!)) as Record<string, [number, unknown]>;
+    if (parsed.topic && parsed.chapters) return reviveProps(parsed) as ReturnType<typeof pageProps>;
+  }
+  throw new Error('No topic island on the page');
+}
+
 function asset(url: string): string {
   const at = url.indexOf('_astro/');
   if (at < 0) throw new Error(`Expected local built JS: ${url}`);
@@ -107,11 +129,8 @@ export function measureBudgets(dist = 'dist', topics?: readonly string[], { firs
     const descriptor = moduleChunk(`${engine}/index.ts`);
     if (descriptor) roots.add(descriptor);
     let entry = moduleChunk(`${engine}/View.tsx`) ?? engineEntries.get(engine);
-    if (engine === 'time-scene') {
-      const mode = html.match(/temporalMode&quot;:\[0,&quot;([^&]+)&quot;/)?.[1];
-      const view = mode === 'climatology' ? 'ClimatologyView' : mode === 'geography' ? 'GeographyView' : null;
-      if (view) entry = moduleChunk(`time-scene/${view}.tsx`) ?? Object.keys(graph).find((id) => id.startsWith(`_astro/${view}.`));
-    }
+    const time = engine === 'time-scene' ? pageProps(html) : null;
+    if (time) entry = moduleChunk(`time-scene/${timeView(time.topic)}`);
     if (!entry) throw new Error(`Missing built engine entry: ${engine}`);
     roots.add(entry);
     if (engine === 'space-scene') {
@@ -119,20 +138,17 @@ export function measureBudgets(dist = 'dist', topics?: readonly string[], { firs
       if (!stage) throw new Error('Missing Model3DStage');
       roots.add(stage);
     }
-    if (engine === 'time-scene') {
-      const mode = html.match(/temporalMode&quot;:\[0,&quot;([^&]+)&quot;/)?.[1];
-      const name = mode === 'climatology' || mode === 'geography' ? 'stages/geo/climatologyController' : data.deepTime?.reconstruction ? 'reconstruction-map' : 'stages/geo/controller';
-      const controller = moduleChunk(`time-scene/${name}.ts`) ?? Object.keys(graph).find(id => id.startsWith(`_astro/${name.split('/').at(-1)}.`));
-      if (!controller) throw new Error(`Missing map controller for ${topic}`);
-      roots.add(controller);
-      if (data.deepTime) for (const name of ['ModernInset', 'deep-time-transport']) {
-        const id = Object.keys(graph).find(id => id.startsWith(`_astro/${name}.`));
-        if (id) roots.add(id);
+    if (time) {
+      for (const path of timeFirstFrameModules(time.topic, { figure: !!time.chapters[0]?.state?.beats?.[0]?.figure })) {
+        // Never skipped: a lazy part the topic selects and this script cannot find would go uncounted.
+        const id = moduleChunk(`time-scene/${path}`);
+        if (!id) throw new Error(`Missing built module time-scene/${path} for ${topic}`);
+        roots.add(id);
       }
     }
     // Selected conditional feature roots are added below; never count unrelated dynamic imports.
     // The host fetches the glossary card (and its rich-text renderer) on its own once the view has mounted.
-    const loads = [...firstScreenModules(engine, data, html, !firstVisit), ...(!firstVisit && topicGlossary(data).length ? ['widgets/GlossaryCard.tsx'] : [])];
+    const loads = [...firstScreenModules(engine, data, html, !firstVisit), ...(!firstVisit && topicGlossary(data).length ? [glossaryCardModule(topicGlossary(data))] : [])];
     for (const suffix of loads) {
       const id = moduleChunk(suffix);
       if (id) roots.add(id); // In an older/eager build it is already in the entry closure.

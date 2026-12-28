@@ -3,7 +3,12 @@ import type { FeatureCollection } from 'geojson';
 import type { DatedLayerDef } from '../../../content/schema/topic';
 import type { CatalogueEntry, CatalogueIndex } from '../catalogueSchema';
 import type { CatalogueLayer } from './catalogue';
-import { readablePlateBoundary } from './plateBoundary';
+
+/** A catalogue's records. Plate boundaries are titled in codes: the names that spell them out load beside their text. */
+export async function readCatalogue(file: string, fetchEntries: () => Promise<CatalogueEntry[]>): Promise<CatalogueEntry[]> {
+  const [entries, names] = await Promise.all([fetchEntries(), file.startsWith('ph-catalogue-plate-') ? import('./plateBoundary') : null]);
+  return names ? entries.map(names.readablePlateBoundary) : entries;
+}
 
 export function createCatalogueLoader(
   definitions: readonly DatedLayerDef[],
@@ -36,7 +41,7 @@ export function createCatalogueLoader(
     publish();
     void fetchEntries(layer.def).then((entries) => {
       if (disposed) return;
-      layer.entries = layer.def.catalogue!.file.startsWith('ph-catalogue-plate-') ? entries.map(readablePlateBoundary) : entries;
+      layer.entries = entries;
       textReady.add(id);
       update(layer);
     }).catch(() => {
