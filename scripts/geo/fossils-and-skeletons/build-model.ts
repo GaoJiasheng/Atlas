@@ -76,9 +76,10 @@ add('ash-high','age-section',[box([0,1.6,0],[2.8,.15,1.6],'token:ink-2')]);
 add('dated-crystal','age-section',[extrude([1.1,1.94,.5],[[-.15,-.19],[.02,-.28],[.21,-.1],[.19,.14],[.01,.3],[-.17,.10]],.27,[],'token:cold',{rotation:[0,25,0]})],{clip:false});
 
 // T. rex: original teaching reconstruction, never an individual specimen inventory.
-const basis={direct:bone,comparison:'token:cold',inferred:'token:neutral'};
+// Direct records: a powder-matte tan bone, dark enough to hold its outline on the paper sheet.
+const basis={direct:'token:mat-bone-tan',comparison:'token:cold',inferred:'token:neutral'};
 function sk(id:string,level:keyof typeof basis,geometry:Primitive[],dir:V,dist:number,connects:string[]=[]) {
- geometry.forEach(p=>{p.color='tissue';p.tint=basis[level];});
+ geometry.forEach(p=>{p.color=level==='direct'?'powder':'tissue';p.tint=basis[level];});
  return add(id,'skeleton',geometry,{explode:{dir,dist},connects});
 }
 const { skull: skullGeo, jaw: jawGeo } = theropodSkull();

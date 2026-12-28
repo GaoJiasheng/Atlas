@@ -66,7 +66,9 @@ describe('chapter 07 sauropod osteology',()=>{
    if(p.id.endsWith('-study'))delete p.material;
    if(p.id==='study-plinth')for(const g of [p.primitive,...p.extra])g.at[0]=0;
    // Later authorised changes: the comparison feather was remodelled as a flight feather, and
-   // fossil bone is drawn in a mineral brown instead of the living-bone ivory.
+   // fossil bone is drawn in a mineral brown instead of the living-bone ivory; the direct-record
+   // skeleton modules use a matte tan bone that reads on the paper sheet.
+   if(p.group==='skeleton'&&p.material?.tint==='token:mat-bone-tan')p.material={color:'tissue',tint:'token:bone'};
    if(p.id==='myna-feather'){delete p.primitive;delete p.extra;}
    if(['bone-sample','buried-bone','pore-shell','fossil-bed'].includes(p.id))for(const g of [p.primitive,...(p.extra??[])])if(g.tint==='token:mat-crust')g.tint='token:bone';
   }
