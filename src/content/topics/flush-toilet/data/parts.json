@@ -321,7 +321,7 @@
      1,
      0
     ],
-    "dist": 0.3
+    "dist": 0.45
    },
    "connects": [
     "cistern-body"
@@ -452,7 +452,7 @@
      1,
      0
     ],
-    "dist": 0.42
+    "dist": 0.52
    },
    "connects": [
     "flush-valve"
@@ -577,7 +577,7 @@
      1,
      0
     ],
-    "dist": 0.42
+    "dist": 0.52
    },
    "connects": [
     "flush-valve"
@@ -4158,11 +4158,11 @@
    ],
    "explode": {
     "dir": [
-     0,
      1,
+     0.35,
      0
     ],
-    "dist": 0.55
+    "dist": 0.38
    },
    "connects": [
     "pan-body",
@@ -4407,11 +4407,11 @@
    },
    "explode": {
     "dir": [
-     0,
      1,
+     0.8,
      0
     ],
-    "dist": 0.62
+    "dist": 0.55
    },
    "connects": [
     "seat"
@@ -10654,7 +10654,8 @@
     "stop-valve",
     "inlet-hose",
     "fill-valve"
-   ]
+   ],
+   "flat": true
   },
   {
    "id": "flush-water",
@@ -11076,7 +11077,8 @@
     "flushway",
     "rim-channel",
     "bowl"
-   ]
+   ],
+   "flat": true
   },
   {
    "id": "trap-over",
@@ -11302,7 +11304,8 @@
     "bowl",
     "trapway",
     "outlet-connector"
-   ]
+   ],
+   "flat": true
   },
   {
    "id": "branch-water",
@@ -11337,7 +11340,8 @@
    "parts": [
     "discharge-pipe",
     "main-stack"
-   ]
+   ],
+   "flat": true
   },
   {
    "id": "stack-water",
@@ -11557,7 +11561,8 @@
    "parts": [
     "main-stack",
     "inspection-chamber"
-   ]
+   ],
+   "flat": true
   },
   {
    "id": "sewer-water",
@@ -11710,7 +11715,8 @@
     "public-sewer",
     "drop-shaft",
     "deep-tunnel"
-   ]
+   ],
+   "flat": true
   },
   {
    "id": "vent-air",
@@ -11807,7 +11813,8 @@
     "secondary-stack",
     "cross-vent",
     "main-stack"
-   ]
+   ],
+   "flat": true
   },
   {
    "id": "drain-air",
@@ -11868,7 +11875,8 @@
     "main-stack",
     "discharge-pipe",
     "trapway"
-   ]
+   ],
+   "flat": true
   },
   {
    "id": "drain-air-in",
@@ -11965,7 +11973,8 @@
     "discharge-pipe",
     "trapway",
     "bowl"
-   ]
+   ],
+   "flat": true
   }
  ],
  "animations": [
@@ -12430,7 +12439,11 @@
      0
     ],
     "fov": 44
-   }
+   },
+   "layers": [
+    "block",
+    "underground"
+   ]
   },
   {
    "id": "ground-view",
@@ -12450,7 +12463,11 @@
      0
     ],
     "fov": 32
-   }
+   },
+   "layers": [
+    "block",
+    "underground"
+   ]
   }
  ],
  "poses": {

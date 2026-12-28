@@ -87,13 +87,13 @@ part('cistern-body', 'cistern', bevel(box(cx1, cx1 + 0.009, 0.405, 0.76, -0.1575
   ],
   connects: ['cistern-lid', 'pan-body'], shell: true, castShadow: true, labelPoint: [cx1, 0.7, -0.08],
 });
-part('cistern-lid', 'cistern', bevel(box(cx0 - 0.014, cx1 + 0.014, 0.76, 0.78, -0.1625, 0.1625), 0.006, CHINA), { explode: { dir: [0, 1, 0], dist: 0.3 }, connects: ['cistern-body'], shell: true, castShadow: true, labelPoint: [C.x + 0.03, 0.78, -0.12] });
+part('cistern-lid', 'cistern', bevel(box(cx0 - 0.014, cx1 + 0.014, 0.76, 0.78, -0.1625, 0.1625), 0.006, CHINA), { explode: { dir: [0, 1, 0], dist: 0.45 }, connects: ['cistern-body'], shell: true, castShadow: true, labelPoint: [C.x + 0.03, 0.78, -0.12] });
 {
   // Two halves of one disc, the full flush the larger.
   const split = -0.007, rad = 0.023, a = Math.acos(split / rad);
   const seg = (from, to) => Array.from({ length: 19 }, (_, i) => { const t = from + ((to - from) * i) / 18; return [C.x + rad * Math.cos(t), rad * Math.sin(t)]; });
-  part('full-button', 'cistern', prism(seg(-a + 0.05, a - 0.05), 0.777, 0.787, 'stainless'), { explode: { dir: [0, 1, 0], dist: 0.42 }, connects: ['flush-valve'], castShadow: false });
-  part('half-button', 'cistern', prism(seg(a + 0.06, 2 * Math.PI - a - 0.06), 0.777, 0.787, 'stainless'), { explode: { dir: [0, 1, 0], dist: 0.42 }, connects: ['flush-valve'], castShadow: false });
+  part('full-button', 'cistern', prism(seg(-a + 0.05, a - 0.05), 0.777, 0.787, 'stainless'), { explode: { dir: [0, 1, 0], dist: 0.52 }, connects: ['flush-valve'], castShadow: false });
+  part('half-button', 'cistern', prism(seg(a + 0.06, 2 * Math.PI - a - 0.06), 0.777, 0.787, 'stainless'), { explode: { dir: [0, 1, 0], dist: 0.52 }, connects: ['flush-valve'], castShadow: false });
 }
 part('cistern-water', 'cistern', { kind: 'box', size: [C.w, 0.2, C.d], at: R([C.x, C.floor + 0.1, 0]), ...mat(WATER) }, { connects: ['float', 'flush-valve'], castShadow: false, labelPoint: [C.x + 0.045, 0.5, -0.02] });
 const VALVE_Z = -0.106;
@@ -197,8 +197,8 @@ part('trap-water', 'pan', liquid(RISER, LEG), { connects: ['trap-bend-water', 't
 }
 {
   const ringOf = (y0, y1) => prism(ellipse(0.1, 0, 0.225, 0.178), y0, y1, WHITE, [ellipse(0.118, 0, 0.142, 0.104)], 0.004);
-  part('seat', 'pan', ringOf(0.403, 0.419), { extra: [cyl('z', 0.008, 0.2, [-0.128, 0.418, 0], WHITE)], explode: { dir: [0, 1, 0], dist: 0.55 }, connects: ['pan-body', 'seat-cover'], castShadow: true, labelPoint: [0.2, 0.419, -0.13] });
-  part('seat-cover', 'pan', prism(ellipse(0.1, 0, 0.228, 0.181), 0.421, 0.434, WHITE, undefined, 0.005), { explode: { dir: [0, 1, 0], dist: 0.62 }, connects: ['seat'], castShadow: true });
+  part('seat', 'pan', ringOf(0.403, 0.419), { extra: [cyl('z', 0.008, 0.2, [-0.128, 0.418, 0], WHITE)], explode: { dir: [1, 0.35, 0], dist: 0.38 }, connects: ['pan-body', 'seat-cover'], castShadow: true, labelPoint: [0.2, 0.419, -0.13] });
+  part('seat-cover', 'pan', prism(ellipse(0.1, 0, 0.228, 0.181), 0.421, 0.434, WHITE, undefined, 0.005), { explode: { dir: [1, 0.8, 0], dist: 0.55 }, connects: ['seat'], castShadow: true });
 }
 part('paper', 'pan', bevel(box(-0.028, 0.028, -0.0008, 0.0008, -0.035, 0.012), 0.0006, PAPER), {
   extra: [{ ...bevel(box(-0.02, 0.03, 0.004, 0.0056, -0.022, 0.02), 0.0006, PAPER), rotation: [6, 35, 9] }, { ...bevel(box(-0.03, 0.014, -0.0054, -0.0038, -0.02, 0.026), 0.0006, PAPER), rotation: [-8, -20, -7] }],
@@ -369,7 +369,7 @@ const flows = [
   ], speed: 0.5, color: AIR, count: 420, size: 1.2, spread: 0.012, parts: ['roof-vent', 'secondary-stack', 'cross-vent', 'main-stack'] },
   { id: 'drain-air', group: 'pipe-smell', path: [[MAIN.x, 0.02, -0.01], [-0.62, 0.12, -0.01], [-0.53, 0.185, -0.01], [-0.4, 0.195, -0.01], [-0.3, 0.205, -0.01], [-0.23, 0.236, -0.01], [CROWN, 0.25, -0.01], [CROWN + 0.03, 0.24, -0.01], [LEG - 0.004, 0.212, -0.01]], speed: 0.12, color: SMELL, count: 130, size: 0.6, spread: 0.012, parts: ['main-stack', 'discharge-pipe', 'trapway'] },
   { id: 'drain-air-in', group: 'pipe-smell', path: [[MAIN.x, 0.02, -0.006], [-0.62, 0.12, -0.006], [-0.53, 0.185, -0.006], [-0.4, 0.195, -0.006], [-0.3, 0.205, -0.006], [-0.23, 0.236, -0.006], [CROWN, 0.25, -0.006], [LEG - 0.01, 0.225, -0.006], [LEG, 0.18, -0.006], [LEG + 0.018, 0.1475, -0.004], [LEG + 0.045, 0.1448, -0.002], [SUMP - 0.066, 0.1448, -0.002], [SUMP - 0.045, 0.165, -0.006], [SUMP - 0.02, 0.24, -0.01], [0.06, 0.36, -0.01], [0.09, 0.52, -0.01]], speed: 0.12, color: SMELL, count: 200, size: 0.6, spread: 0.0035, parts: ['main-stack', 'discharge-pipe', 'trapway', 'bowl'] },
-].map((f) => ({ ...f, ...(f.path ? { path: f.path.map((p) => R(p)) } : { paths: f.paths.map((q) => ({ ...q, path: q.path.map((p) => R(p)) })) }) }));
+].map((f) => ({ ...f, flat: true, ...(f.path ? { path: f.path.map((p) => R(p)) } : { paths: f.paths.map((q) => ({ ...q, path: q.path.map((p) => R(p)) })) }) }));
 
 // ---------- animation and poses ----------
 const animations = [{
@@ -436,7 +436,7 @@ const data = {
     { id: 'trap-view', camera: cam([-0.04, 0.24, 0.98], [-0.09, 0.185, 0], 26) },
     { id: 'block-view', camera: cam([3.4, 0.6, 18], [-0.6, -1.1, 0], 44) },
     { id: 'ground-view', camera: cam([-0.4, -5.2, 10.5], [-3.6, -6.6, 0], 32) },
-  ].map((p) => ({ id: p.id, label: text.presets[p.id], camera: p.camera })),
+  ].map((p) => ({ id: p.id, label: text.presets[p.id], camera: p.camera, ...(['block-view', 'ground-view'].includes(p.id) ? { layers: ['block', 'underground'] } : {}) })),
   poses,
   sim: {
     kind: 'table',

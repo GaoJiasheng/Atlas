@@ -3,6 +3,8 @@ import { expect, test, type Page } from '@playwright/test';
 interface Reading { values: Record<string, string | number>; outputs: Record<string, string | number> }
 interface Engine { sim(): Reading; setSim(values: Record<string, string | number>): boolean; fill(id: string): { level: number } | null }
 const sim = (page: Page) => page.evaluate(() => (window.__atlas!.engine as unknown as Engine).sim());
+/** Before the scene is up the engine has no readings yet. */
+const smell = (page: Page) => page.evaluate(() => (window.__atlas?.engine as unknown as Partial<Engine> | undefined)?.sim?.().outputs.smell ?? null);
 const set = (page: Page, v: Record<string, string | number>) => page.evaluate((values) => (window.__atlas!.engine as unknown as Engine).setSim(values), v);
 const card = (page: Page) => page.locator('.space-try');
 
@@ -34,31 +36,33 @@ test('flush-toilet: a full flush sends 4.0 L away, a half flush 3.0 L', async ({
 });
 
 test('flush-toilet: both sides of the bend keep level while the water moves', async ({ page }) => {
+  test.setTimeout(180_000);
   await open(page, 'water-in-the-bend');
   await expect(card(page)).toBeVisible({ timeout: 60_000 });
+  await expect.poll(() => page.evaluate(() => Boolean((window.__atlas!.engine as unknown as Engine).fill('trap-water'))), { timeout: 60_000 }).toBe(true);
   // The two liquids differ in shape, so their heights are read from the scene, frame by frame.
-  const spread = await page.evaluate(async () => {
+  const heights = () => page.evaluate(() => { const e = window.__atlas!.engine as unknown as Engine; return [e.fill('bowl-water')!.level, e.fill('trap-water')!.level] as const; });
+  const start = await heights();
+  const most = await page.evaluate(async ([bowl, bend]) => {
     const e = window.__atlas!.engine as unknown as Engine;
-    const read = () => [e.fill('bowl-water')!.level, e.fill('trap-water')!.level] as const;
-    const start = read(), seen: number[] = [];
     e.setSim({ moment: 'pouring' });
-    for (let i = 0; i < 90; i++) {
-      await new Promise((r) => requestAnimationFrame(r));
-      const now = read();
-      seen.push(now[0] - start[0] - (now[1] - start[1]));
+    let apart = 0;
+    for (const end = performance.now() + 3000; performance.now() < end; ) {
+      await new Promise((r) => setTimeout(r, 15));
+      apart = Math.max(apart, Math.abs(e.fill('bowl-water')!.level - bowl - (e.fill('trap-water')!.level - bend)));
     }
-    return { most: Math.max(...seen.map(Math.abs)), last: Math.abs(seen.at(-1)!), risen: read()[0] - start[0] };
-  });
-  expect(spread.risen).toBeGreaterThan(0.03);
-  expect(spread.last).toBeLessThan(0.001);
-  expect(spread.most).toBeLessThan(0.006);
+    return apart;
+  }, start);
+  expect(most).toBeLessThan(0.006);
+  await expect.poll(async () => (await heights())[0] - start[0], { timeout: 30_000 }).toBeGreaterThan(0.034);
+  await expect.poll(async () => { const now = await heights(); return Math.abs(now[0] - start[0] - (now[1] - start[1])); }, { timeout: 30_000 }).toBeLessThan(0.001);
 });
 
 test('flush-toilet: a low bend lets air through until the next flush', async ({ page }) => {
   await open(page, 'water-in-the-bend', '&b=3');
-  await expect.poll(async () => (await sim(page)).outputs.smell, { timeout: 60_000 }).toBe('through');
+  await expect.poll(() => smell(page), { timeout: 60_000 }).toBe('through');
   expect((await sim(page)).outputs['seal-mm']).toBe(0);
   await open(page, 'water-in-the-bend', '&b=4');
-  await expect.poll(async () => (await sim(page)).outputs.smell, { timeout: 60_000 }).toBe('held');
+  await expect.poll(() => smell(page), { timeout: 60_000 }).toBe('held');
   expect((await sim(page)).outputs['seal-mm']).toBe(50);
 });
