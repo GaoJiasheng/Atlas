@@ -162,6 +162,7 @@ test.describe('fractions (MathScene)', () => {
     await open(page, '/en/topics/fractions/?ch=equal-parts');
     await force(page, 'equal-parts', 1);
     await expect.poll(async () => (await info(page)).id).toBe('kueh-equal-parts');
+    await expect(page.locator('.ms-svg .ms-option').nth(2)).toBeVisible(); // the pictures are fetched on their own
     const names = await page.locator('.ms-svg .ms-option').evaluateAll((els) => els.map((e) => e.getAttribute('aria-label')));
     expect(names[0]).toBe('Picture A: a kueh cut into 4 equal parts');
     expect(names[1]).toContain('corner to corner');

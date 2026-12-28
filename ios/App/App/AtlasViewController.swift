@@ -146,8 +146,15 @@ final class AtlasViewController: CAPBridgeViewController, WKScriptMessageHandler
           synth.getVoices(); // WebKit enumerates voices asynchronously on iPadOS 26.
         }
         document.addEventListener('DOMContentLoaded', () => {
-          const update = () => window.webkit.messageHandlers.atlasTheme.postMessage(document.documentElement.dataset.theme || 'paper');
-          new MutationObserver(update).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+          const root = document.documentElement;
+          // Clock and battery sit on a topic's coloured top bar while it shows (docs/95), else on the page.
+          const update = () => {
+            const bar = root.dataset.world && document.querySelector('.atlas-scene')?.dataset.hud !== 'off'
+              ? getComputedStyle(root).getPropertyValue('--bar-ink').trim().toLowerCase() : '';
+            const light = bar ? bar === '#ffffff' || bar === '#fff' : root.dataset.theme === 'cinema';
+            window.webkit.messageHandlers.atlasTheme.postMessage(light ? 'light' : 'dark');
+          };
+          new MutationObserver(update).observe(root, {attributes: true, attributeFilter: ['data-theme', 'data-hud'], subtree: true});
           update();
         });
         """
@@ -200,7 +207,7 @@ final class AtlasViewController: CAPBridgeViewController, WKScriptMessageHandler
     }
 
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
-        statusBarStyle = (message.body as? String) == "cinema" ? .lightContent : .darkContent
+        statusBarStyle = (message.body as? String) == "light" ? .lightContent : .darkContent
         setNeedsStatusBarAppearanceUpdate()
     }
 }
