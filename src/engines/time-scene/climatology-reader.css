@@ -13,7 +13,7 @@
 }
 .clim-beatline b {
   display: block;
-  font: 11px var(--font-mono);
+  font: max(var(--type-min), 11px) var(--font-mono);
   letter-spacing: 0.08em;
   margin-bottom: 6px;
 }

@@ -145,7 +145,7 @@
 .ms-whole-no,
 .ms-dim text {
   fill: var(--ink-2);
-  font: 500 11px / 1 var(--font-hud);
+  font: 500 max(var(--type-min), 11px) / 1 var(--font-hud);
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -253,7 +253,7 @@
 .ms-equiv text,
 .ms-aligned text {
   fill: var(--ink-3);
-  font: 500 11px / 1 var(--font-mono);
+  font: 500 max(var(--type-min), 11px) / 1 var(--font-mono);
 }
 .ms-aligned line {
   stroke: var(--ink-2);
@@ -452,7 +452,7 @@
 }
 .ms-cut__ruler text {
   fill: var(--ink-3);
-  font: 500 10px / 1 var(--font-mono);
+  font: 500 max(var(--type-min), 10px) / 1 var(--font-mono);
 }
 .ms-cut__line line {
   stroke: var(--ink);
@@ -646,7 +646,7 @@
 .ms-grid__walk-no,
 .ms-grid__walk-count {
   fill: var(--signal);
-  font: 600 10.5px / 1 var(--font-mono);
+  font: 600 max(var(--type-min), 10.5px) / 1 var(--font-mono);
 }
 .ms-grid__walk-count {
   font-size: 15px;
@@ -682,7 +682,7 @@
   font: 500 14px / 1 var(--font-hud);
 }
 .ms-grid__corner {
-  font-size: 11px;
+  font-size: max(var(--type-min), 11px);
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -873,7 +873,7 @@
     color var(--dur-fast) var(--ease-out);
 }
 .ms-btn kbd {
-  font: 500 11px / 1 var(--font-mono);
+  font: 500 max(var(--type-min), 11px) / 1 var(--font-mono);
   color: var(--ink-3);
 }
 .ms-btn--ghost {
@@ -1128,7 +1128,7 @@
   border-bottom: 1px solid var(--line);
 }
 .ms-areacard__row dt {
-  font: 500 10.5px / 1.2 var(--font-hud);
+  font: 500 max(var(--type-min), 10.5px) / 1.2 var(--font-hud);
   letter-spacing: 0.1em;
   color: var(--ink-2);
 }
@@ -1389,7 +1389,7 @@
 .ms-summary__table th {
   padding: 4px 8px;
   border-bottom: 1px solid var(--line);
-  font: 500 11px / 1 var(--font-hud);
+  font: 500 max(var(--type-min), 11px) / 1 var(--font-hud);
   letter-spacing: 0.12em;
   text-align: left;
   text-transform: uppercase;
@@ -1429,7 +1429,7 @@
   width: 100%;
 }
 .ms-card-body__lead {
-  font: 600 calc(10.4 * var(--u)) / 1.3 var(--font-hud);
+  font: 600 max(var(--type-min), calc(10.4 * var(--u))) / 1.3 var(--font-hud);
   letter-spacing: 0.08em;
   color: var(--ink-2);
 }
@@ -1538,7 +1538,7 @@
   border: 1px solid var(--hair);
   background: var(--panel);
   color: var(--ink-2);
-  font: 500 11px / 1 var(--font-hud);
+  font: 500 max(var(--type-min), 11px) / 1 var(--font-hud);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   cursor: pointer;
@@ -1716,9 +1716,9 @@
 .ms-beatline__no {
   display: block;
   margin-bottom: 4px;
-  font: 600 calc(10.5px * var(--kb, 1)) / 1.2 var(--font-mono);
+  font: 600 max(var(--type-min), calc(10.5px * var(--kb, 1))) / 1.2 var(--font-mono);
   letter-spacing: 0.08em;
-  color: var(--signal);
+  color: var(--here);
 }
 .ms-beatline__nav {
   display: inline-flex;
@@ -1757,6 +1757,15 @@
     color: var(--signal);
   }
 }
+@media (pointer: coarse) {
+  .ms-beatline__btn {
+    width: var(--hit);
+    height: var(--hit);
+  }
+  .ms-beatline__btn::after {
+    display: none;
+  }
+}
 .ms-beatline__btn:focus-visible {
   outline: 2px solid var(--signal);
   outline-offset: 2px;
@@ -1775,8 +1784,8 @@
   gap: 6px;
 }
 .atlas-reader-top .ms-tray__where {
-  font-size: 11px;
-  color: var(--signal);
+  font-size: max(var(--type-min), 11px);
+  color: var(--here);
 }
 .atlas-reader-top .ms-tray__prompt {
   font-size: calc(17px * var(--kb, 1));
@@ -1827,7 +1836,7 @@
   color: var(--ink-2);
 }
 .ms-attempts b {
-  font: 600 10.5px / 1.4 var(--font-hud);
+  font: 600 max(var(--type-min), 10.5px) / 1.4 var(--font-hud);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-3);
@@ -1850,7 +1859,7 @@
 }
 .ms-index__head {
   margin: 4px 0 0;
-  font: 600 10.5px / 1.2 var(--font-hud);
+  font: 600 max(var(--type-min), 10.5px) / 1.2 var(--font-hud);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-3);
@@ -1873,7 +1882,7 @@
   color: var(--ink-2);
 }
 .ms-index__lo b {
-  font: 600 11px / 1 var(--font-mono);
+  font: 600 max(var(--type-min), 11px) / 1 var(--font-mono);
   letter-spacing: 0.04em;
   color: var(--ink);
 }
@@ -1902,7 +1911,7 @@
   color: var(--signal);
   border: 1px solid currentColor;
   border-radius: 50%;
-  font: 600 10px / 1 var(--font-mono);
+  font: 600 max(var(--type-min), 10px) / 1 var(--font-mono);
 }
 .atlas-beat-link[aria-current="step"] {
   border-color: var(--signal);
@@ -1928,7 +1937,7 @@
   border: 0;
   background: transparent;
   color: var(--ink);
-  font: 600 calc(10.5 * var(--u)) / 1 var(--font-hud);
+  font: 600 max(var(--type-min), calc(10.5 * var(--u))) / 1 var(--font-hud);
   letter-spacing: 0.14em;
   text-align: left;
   cursor: pointer;
@@ -1961,13 +1970,13 @@
   border-bottom: 1px solid var(--hair);
 }
 .ms-plate__row dt {
-  font: 500 calc(10 * var(--u)) / 1.6 var(--font-hud);
+  font: 500 max(var(--type-min), calc(10 * var(--u))) / 1.6 var(--font-hud);
   letter-spacing: 0.1em;
   color: var(--ink-3);
 }
 .ms-plate__row dd {
   margin: 0;
-  font: 500 calc(11.5 * var(--u)) / 1.5 var(--font-mono);
+  font: 500 max(var(--type-min), calc(11.5 * var(--u))) / 1.5 var(--font-mono);
   color: var(--ink);
 }
 .ms-plate__row[data-on] dd {
@@ -2008,7 +2017,7 @@
   border: 0;
   background: none;
   color: var(--ink-3);
-  font-size: calc(10 * var(--u));
+  font-size: max(var(--type-min), calc(10 * var(--u)));
   letter-spacing: 0.14em;
   pointer-events: none;
 }
@@ -2372,11 +2381,11 @@
 }
 .ms-mat__head {
   fill: var(--ink-2);
-  font: 600 10.5px / 1 var(--font-mono);
+  font: 600 max(var(--type-min), 10.5px) / 1 var(--font-mono);
   letter-spacing: 0.12em;
 }
 .ms-mat__head--zh {
-  font: 500 11px / 1 var(--font-hud);
+  font: 500 max(var(--type-min), 11px) / 1 var(--font-hud);
   letter-spacing: 0;
 }
 .ms-mat__count,
@@ -2493,7 +2502,7 @@
   color: var(--ink);
 }
 .ms-pv__name {
-  font: 500 9.5px / 1.2 var(--font-mono);
+  font: 500 max(var(--type-min), 9.5px) / 1.2 var(--font-mono);
   color: var(--ink-2);
   letter-spacing: 0.08em;
   text-align: center;
@@ -2717,7 +2726,7 @@
 .ms-tl__band-name,
 .ms-tl__edge text {
   fill: var(--ink-2);
-  font: 600 11px / 1 var(--font-mono);
+  font: 600 max(var(--type-min), 11px) / 1 var(--font-mono);
   letter-spacing: 0.1em;
 }
 .ms-tl__edge line {
@@ -2726,7 +2735,7 @@
 }
 .ms-tl__ampm {
   fill: var(--ink-2);
-  font-size: 11px;
+  font-size: max(var(--type-min), 11px);
 }
 .ms-tl__num24 {
   fill: var(--cold);
@@ -2908,7 +2917,7 @@
 }
 .ms-dgrid__label {
   fill: var(--ink-2);
-  font: 500 11px / 1 var(--font-mono);
+  font: 500 max(var(--type-min), 11px) / 1 var(--font-mono);
 }
 .ms-dgrid__ring,
 .ms-dgrid__leader {
@@ -2971,11 +2980,11 @@
 }
 .ms-pvc__head {
   fill: var(--ink-2);
-  font: 600 10.5px / 1 var(--font-mono);
+  font: 600 max(var(--type-min), 10.5px) / 1 var(--font-mono);
   letter-spacing: 0.1em;
 }
 .ms-pvc__head--zh {
-  font: 500 11px / 1 var(--font-hud);
+  font: 500 max(var(--type-min), 11px) / 1 var(--font-hud);
   letter-spacing: 0;
 }
 .ms-pvc__rule {
@@ -3112,7 +3121,7 @@
 }
 .ms-dline__half text {
   fill: var(--ink-3);
-  font: 500 11px / 1 var(--font-mono);
+  font: 500 max(var(--type-min), 11px) / 1 var(--font-mono);
 }
 .ms-dline__mark circle {
   fill: var(--panel-solid);
@@ -3314,7 +3323,7 @@
   color: var(--ink);
 }
 .ms-dcard__name {
-  font: 500 8.5px / 1.25 var(--font-mono);
+  font: 500 max(var(--type-min), 8.5px) / 1.25 var(--font-mono);
   color: var(--ink-2);
   letter-spacing: 0.04em;
   text-align: center;
@@ -4209,11 +4218,11 @@ path.ms-glyph--cord {
   display: inline-flex;
   flex-direction: column;
   color: var(--ink-2);
-  font: 600 11px / 1.1 var(--font-mono);
+  font: 600 max(var(--type-min), 11px) / 1.1 var(--font-mono);
   letter-spacing: 0.08em;
 }
 .ms-net-tools__name small {
-  font: 500 10px / 1.1 var(--font-hud);
+  font: 500 max(var(--type-min), 10px) / 1.1 var(--font-hud);
   letter-spacing: 0;
 }
 .ms-net-tools input[type="range"] {
@@ -4801,7 +4810,7 @@ path.ms-glyph--cord {
 .ms-angle__dots { outline: none; }
 .ms-angle__cursor { fill: none; stroke: transparent; stroke-width: 2; pointer-events: none; }
 /* The dot under the keyboard cursor, said aloud (aria-live): read, never painted. */
-.ms-angle__said { fill: transparent; stroke: none; font-size: 1px; pointer-events: none; }
+.ms-angle__said { fill: transparent; stroke: none; font-size: max(var(--type-min), 1px); pointer-events: none; }
 .ms-angle__dots:focus-visible .ms-angle__cursor { stroke: var(--signal); }
 .ms-angle__picked { fill: color-mix(in srgb, var(--signal) 24%, transparent); stroke: var(--signal); stroke-width: 2; pointer-events: none; }
 
@@ -4883,7 +4892,7 @@ path.ms-glyph--cord {
 .ms-cube__front { fill: var(--ink-muted); font-size: 14px; }
 .ms-cube__desk path { fill: none; stroke: var(--ink-muted); stroke-width: 0.9; stroke-dasharray: 4 3; }
 .ms-cube__desk text { fill: var(--ink-muted); font-size: 14px; }
-.ms-cube__said { fill: transparent; stroke: none; font-size: 1px; pointer-events: none; }
+.ms-cube__said { fill: transparent; stroke: none; font-size: max(var(--type-min), 1px); pointer-events: none; }
 
 /* The tank: thin glass edges, the three behind dashed. */
 .ms-tank__glass { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; stroke-linecap: round; }

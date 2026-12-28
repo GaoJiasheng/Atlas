@@ -3,7 +3,7 @@
 .cd-names[hidden] { display: none; }
 .cd-name {
   position: absolute; left: 0; top: 0;
-  font: 500 calc(10.5 * var(--u, 1px)) / 1.2 var(--font-hud);
+  font: 500 max(var(--type-min), calc(10.5 * var(--u, 1px))) / 1.2 var(--font-hud);
   letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap;
   color: var(--ink-2);
   text-shadow: 0 0 calc(3 * var(--u, 1px)) var(--bg), 0 0 calc(6 * var(--u, 1px)) var(--bg);

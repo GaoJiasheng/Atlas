@@ -6,7 +6,9 @@
  * bottom-panel frames engines fill through slots (the three panels fold into
  * one 28 px bar). Mode switches are not in the top bar, except PRESENT: engines
  * place the others in their control panel (`widgets/ControlPanel.tsx`, stage
- * overlay). Sizes are in design pixels scaled by `--u` (see scene.css).
+ * overlay). On a touch screen the bar is one 60 px row: back, title, View ▾,
+ * PRESENT, More ▾ (docs/95); both forms are in the markup and CSS shows one, so
+ * the server-rendered page is right before any script runs. Sizes are in design pixels scaled by `--u` (see scene.css).
  */
 import { lazy, Suspense, useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode, type RefObject } from 'react';
 import { useStore } from 'zustand';
@@ -29,6 +31,9 @@ import {
 import type { SlotName } from './context';
 import { t, tx, type BilingualText, type UiKey } from '../../i18n';
 import { GlobalToggles } from '../widgets/GlobalToggles';
+import { Dropdown } from '../widgets/Dropdown';
+import { useThemeMenu } from '../widgets/ThemeToggle';
+import { langItems, pickLang } from '../widgets/LangToggle';
 
 /** Fetched when first opened: it is not part of the first frame. */
 const ControlsGuide = lazy(() => import('./ControlsGuide').then((m) => ({ default: m.ControlsGuide })));
@@ -100,6 +105,32 @@ const pad2 = (n: number) => String(n).padStart(2, '0');
 /* Top bar                                                             */
 /* ------------------------------------------------------------------ */
 
+/** The touch bar's "More" menu: stage only, help, look, language. */
+function MoreMenu({ locale, path, stageOnly, actions }: { locale: Locale; path: string; stageOnly: boolean; actions: HudActions }) {
+  const look = useThemeMenu(locale);
+  const langs = langItems(locale, path);
+  const mark = (items: typeof langs, id: string, heading: string) => items.map((item, i) => ({ ...item, checked: item.id === id, ...(i === 0 ? { heading } : {}) }));
+  return (
+    <Dropdown
+      variant="touch"
+      label={t(locale, 'hud.more')}
+      text="⋯"
+      items={[
+        { id: 'stage', label: t(locale, 'hud.stageOnly'), kind: 'switch', checked: stageOnly },
+        { id: 'guide', label: t(locale, 'guide.short'), kind: 'command' },
+        ...mark(look.items, look.selectedId, t(locale, 'theme.label')),
+        ...mark(langs, locale, t(locale, 'lang.label')),
+      ]}
+      onPick={(item, event) => {
+        if (item.id === 'stage') actions.setStageOnly(!stageOnly);
+        else if (item.id === 'guide') actions.setGuide(true);
+        else if (item.href) pickLang(locale, item, event);
+        else look.pick(item.id);
+      }}
+    />
+  );
+}
+
 export interface TopBarProps {
   topic: TopicMeta;
   chapters: readonly Chapter[];
@@ -163,6 +194,7 @@ export function TopBar({ topic, chapters, chapter, chapterNumber, locale, path, 
               ATLAS · {upper(tr(`subject.${topic.subject}` as UiKey))}
             </span>
           </a>
+          <span className="atlas-topbar__title">{tx(topic.title, locale)}</span>
           {chapters.length > 1 && (
             <nav className="atlas-chips" aria-label={tr('hud.chapterNav')}>
               {chapters.map((c) => {
@@ -211,6 +243,16 @@ export function TopBar({ topic, chapters, chapter, chapterNumber, locale, path, 
                 })}
               </HudGroup>
             )}
+            {presets.length > 0 && (
+              <Dropdown
+                variant="touch"
+                label={tr('hud.view')}
+                text={tr('hud.view')}
+                items={presets.map((p) => ({ id: p.id, label: tx(p.label, locale) }))}
+                selectedId={active}
+                onPick={(item) => actions.setPreset(item.id)}
+              />
+            )}
             {present && (
               <button
                 type="button"
@@ -224,7 +266,7 @@ export function TopBar({ topic, chapters, chapter, chapterNumber, locale, path, 
                   blurAfterPointer(e);
                 }}
               >
-                <i aria-hidden="true">▶</i> {upper(t(locale, 'present.button'))}
+                <i aria-hidden="true">▶</i> {t(locale, 'present.button')}
                 <small lang={locale === 'zh' ? 'en' : 'zh-Hans'}>{upper(t(locale === 'zh' ? 'en' : 'zh', 'present.button'))}</small>
               </button>
             )}
@@ -240,6 +282,7 @@ export function TopBar({ topic, chapters, chapter, chapterNumber, locale, path, 
             <i aria-hidden="true">?</i>
           </button>
         </GlobalToggles>
+        <MoreMenu locale={locale} path={path} stageOnly={stageOnly} actions={actions} />
       </div>
       <div className="atlas-topbar__sub">
         <p className="atlas-status" role="status">

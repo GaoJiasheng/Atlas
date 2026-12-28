@@ -54,13 +54,15 @@ export interface HudRoom {
   meetsShare: boolean;
   steps: ('legends' | 'card' | 'metadata' | 'left' | 'reader-width')[];
 }
-export function solveHudRoom(viewport: { width: number; height: number }, sizes: HudMeasurements, manual: HudOverrides = {}): HudRoom {
+/** `touch`: a coarse pointer. Held upright, such a screen starts with the left column folded (docs/95): it would cover
+ * half the stage, and the chapter axis already changes chapters. */
+export function solveHudRoom(viewport: { width: number; height: number; touch?: boolean }, sizes: HudMeasurements, manual: HudOverrides = {}): HudRoom {
   const { width: w, height: h } = viewport;
   const drawer = usesReaderDrawer(w, h);
   // On a phone the left block sits above the stage instead of beside it: it never narrows the
   // stage and is never folded automatically (the rail's chip row is the phone's chapter list).
   const phone = w <= PHONE_MAX_WIDTH;
-  const folds: HudFolds = { ...OPEN_FOLDS, ...manual };
+  const folds: HudFolds = { ...OPEN_FOLDS, ...(viewport.touch && h > w && !phone ? { leftColumn: 'collapsed' as const } : {}), ...manual };
   let readerWidth = Math.max(340, sizes.reader);
   const steps: HudRoom['steps'] = [];
   const rect = (): FreeStage => {
@@ -99,7 +101,7 @@ export function solveHudRoom(viewport: { width: number; height: number }, sizes:
   attempt('card', 'cardOpen', () => {
     folds.cardOpen = false;
   });
-  if (!phone) {
+  if (!phone && folds.leftColumn !== 'collapsed') {
     attempt('metadata', 'leftColumn', () => {
       folds.leftColumn = 'compact';
     });
