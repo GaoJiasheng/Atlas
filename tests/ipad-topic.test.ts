@@ -61,9 +61,10 @@ describe('a topic page in the app wears its world', () => {
   });
 
   it('takes every colour from a token and touches nothing without a world', () => {
-    expect(css.replace(/\/\*[\s\S]*?\*\//g, '')).not.toMatch(/#[0-9a-f]{3,8}\b|rgb|hsl/i);
+    expect(css.replace(/\/\*[\s\S]*?\*\//g, '')).not.toMatch(/#[0-9a-f]{3,8}\b|\brgb|\bhsl/i);
     const selectors = css.replace(/\/\*[\s\S]*?\*\//g, '').match(/[^{}]+(?=\{)/g)!.map((s) => s.trim()).filter((s) => !s.startsWith('@'));
-    for (const s of selectors) expect(s).toMatch(/^:root(?::is\()?\[data-world/);
+    // The self-playing topic (docs/101) has its own elements, which exist in the app only.
+    for (const s of selectors) expect(s).toMatch(/^(?::root(?::is\()?\[data-(?:world|story)|\.atlas-present\[data-story\]|\.atlas-story)/);
     // The signal colour keeps its meaning: maps, models, links and data never change.
     expect(css).not.toContain('--signal');
   });
