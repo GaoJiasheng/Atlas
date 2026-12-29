@@ -43,7 +43,7 @@ A large model does not fit on one GPU, so the work is split across all eight, an
 
 Speed is counted in <Term id="flops">FLOPS</Term>, calculations per second. NVIDIA claims <Num s="S2">72 petaFLOPS</Num> for the whole server, dense, using 4-bit numbers, a low <Term id="precision">precision</Term>, and twice that for "sparse" work that skips zeros. Real training runs well below such peaks.
 
-<Figure src="figures/b200-gpu-module" alt={{ en: "Pencil drawing of a GPU module: two large dies in the centre surrounded by memory stacks, on a small circuit board with a connector below.", zh: "GPU 模块的铅笔画：小电路板中央两块大裸片，周围是显存堆，下面是连接器。" }} caption={{ en: "A GPU module, drawn for this topic: two dies and their memory stacks on one package. Illustration, not to scale; the memory layout is simplified.", zh: "为本主题画的 GPU 模块：一个封装上的两块裸片和显存堆。示意图，不按比例；显存排布做了简化。" }} />
+<Figure src="figures/b200-gpu-module" alt={{ en: "One metal frame holds two large chips side by side. Four small memory stacks sit above them and four below. Two connectors run along the near edge of the board.", zh: "金属框里并排放着两块大硅片，上下各有四叠显存。电路板靠近我们这一边有两个连接器。" }} caption={{ en: "The two silicon dies and all eight memory stacks fit in one GPU package.", zh: "两块硅片和八叠显存封装在一起，组成一块 GPU。" }} />
 
 <More title={{ en: "Two dies, one GPU", zh: "两块裸片，一块 GPU" }}>
 
@@ -81,7 +81,7 @@ Each GPU's <Num s="S7">18</Num> links carry <Num s="S7">100 GB/s</Num> each, <Nu
 
 计算速度用<Term id="flops">FLOPS</Term>（每秒浮点运算次数）来衡量。NVIDIA 称整台服务器在稠密计算、用 4 位数字时可达 <Num s="S2">72 PFLOPS</Num>。4 位是很低的<Term id="precision">数值精度</Term>；对能跳过零的"稀疏"计算，它给的数字再翻一倍。真实的训练远远达不到这样的峰值。
 
-<Figure src="figures/b200-gpu-module" alt={{ en: "Pencil drawing of a GPU module: two large dies in the centre surrounded by memory stacks, on a small circuit board with a connector below.", zh: "GPU 模块的铅笔画：小电路板中央两块大裸片，周围是显存堆，下面是连接器。" }} caption={{ en: "A GPU module, drawn for this topic: two dies and their memory stacks on one package. Illustration, not to scale; the memory layout is simplified.", zh: "为本主题画的 GPU 模块：一个封装上的两块裸片和显存堆。示意图，不按比例；显存排布做了简化。" }} />
+<Figure src="figures/b200-gpu-module" alt={{ en: "One metal frame holds two large chips side by side. Four small memory stacks sit above them and four below. Two connectors run along the near edge of the board.", zh: "金属框里并排放着两块大硅片，上下各有四叠显存。电路板靠近我们这一边有两个连接器。" }} caption={{ en: "The two silicon dies and all eight memory stacks fit in one GPU package.", zh: "两块硅片和八叠显存封装在一起，组成一块 GPU。" }} />
 
 <More title={{ en: "Two dies, one GPU", zh: "两块裸片，一块 GPU" }}>
 
