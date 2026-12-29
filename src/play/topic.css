@@ -204,6 +204,10 @@
   border: 0;
   border-radius: 20px;
 }
+/* Deep time: the caption gives the age, and the card keeps its map and what is on it. Its switches are under Explore. */
+:root[data-story] .atlas-scene :is(.ts-recon-readout, .ts-modern-evidence :is(.ts-modern__views, .ts-modern__modes, .ts-modern__counts)) {
+  display: none;
+}
 @media (min-width: 760px) {
   :root[data-story] :is(.space-stage-panel, .clim-present-key, .ts-modern-evidence) {
     top: var(--story-corner);

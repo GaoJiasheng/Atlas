@@ -262,6 +262,8 @@ test('a topic whose evidence loads first starts by itself too', async ({ page })
   await page.setViewportSize(LAND);
   await story(page, '/zh/topics/dinosaur-earth/');
   expect(await beat(page)).toMatchObject({ beat: 0, autoplay: true });
+  // Its age readout is the caption's.
+  await expect(page.locator('.ts-recon-readout')).toBeHidden();
 });
 
 test('a beat’s drawing and a maths page keep clear of the story’s buttons', async ({ page }) => {
