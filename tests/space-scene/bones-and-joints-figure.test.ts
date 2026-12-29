@@ -168,7 +168,8 @@ describe('bones and joints: protected-organs figure geometry', () => {
     let coloured = 0;
     for (let i = 0; i < data.length; i += 4) {
       if (data[i + 3] === 0) transparent++;
-      else if (data[i] !== data[i + 1] || data[i + 1] !== data[i + 2]) coloured++;
+      // Lossy WebP may round a channel by 2.
+      else if (Math.max(data[i]!, data[i + 1]!, data[i + 2]!) - Math.min(data[i]!, data[i + 1]!, data[i + 2]!) > 2) coloured++;
     }
     expect(coloured).toBe(0);
     expect(transparent).toBeGreaterThan(0);

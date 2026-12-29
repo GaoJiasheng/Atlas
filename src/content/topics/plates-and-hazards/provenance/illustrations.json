@@ -22,20 +22,20 @@
     },
     {
       "file": "public/illustrations/figures/plates-and-hazards-fault-offset.webp",
-      "bytes": 130990,
-      "sha256": "be7ec3db6c05e5fcd53b22c23ee0d50a5cbfc77e8c3f90e37901c617db37d82f",
+      "bytes": 105408,
+      "sha256": "edb008c90c7c4ba2a5a4b75837759cc9f170048ac0ce154c456facb41a868c8f",
       "width": 1200,
       "height": 900,
-      "transparentPixels": 575351,
+      "transparentPixels": 511285,
       "colouredPixels": 0
     },
     {
       "file": "public/illustrations/figures/plates-and-hazards-tsunami-shoaling.webp",
-      "bytes": 118264,
-      "sha256": "4977515ab55206af1706cd4adf4407976bcbb2ef0e77c602f51b18d096666247",
+      "bytes": 117546,
+      "sha256": "50fb99628f73a2192c1020db30f645a2f2247f57bdfd98927fc305cec0be99d9",
       "width": 1200,
       "height": 900,
-      "transparentPixels": 457720,
+      "transparentPixels": 504066,
       "colouredPixels": 0
     }
   ]

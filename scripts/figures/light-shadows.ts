@@ -10,6 +10,20 @@ import { cast, line, pts, random, svg, writePlate, type Point } from './graphite
 export type Vec3=readonly[number,number,number];
 export const CAN={x:475,radius:52,length:170};
 export const SCREEN=850;
+/** Measured original plate coordinates; both opaque discs are the same part. */
+export const DISTANCE={nearSourceX:644.5,farSourceX:314.5,screenX:1057,objectX:809.5,radius:33,nearY:268,farY:648,pixelsPerCm:8.25} as const;
+export const distanceShadowRadius=(sourceX:number)=>DISTANCE.radius*(DISTANCE.screenX-sourceX)/(DISTANCE.objectX-sourceX);
+export function assertDistance():void {
+ assert.equal(DISTANCE.radius*2,66);
+ assert.equal((DISTANCE.screenX-DISTANCE.objectX)/DISTANCE.pixelsPerCm,30);
+ assert.equal((DISTANCE.objectX-DISTANCE.nearSourceX)/DISTANCE.pixelsPerCm,20);
+ assert.equal((DISTANCE.objectX-DISTANCE.farSourceX)/DISTANCE.pixelsPerCm,60);
+ assert(distanceShadowRadius(DISTANCE.nearSourceX)>distanceShadowRadius(DISTANCE.farSourceX));
+ for(const x of [DISTANCE.nearSourceX,DISTANCE.farSourceX]){
+  const R=distanceShadowRadius(x);
+  assert(Math.abs(R/(DISTANCE.screenX-x)-DISTANCE.radius/(DISTANCE.objectX-x))<1e-12);
+ }
+}
 export const project=([,y,z]:Vec3):Vec3=>[SCREEN,y,z];
 /** Same affine view for both arrangements and for their calculated shadows. */
 export const view=([x,y,z]:Vec3):Point=>[x+.72*y, -z-.28*y];
@@ -80,10 +94,11 @@ function torch():string {
  const foot=poly([[95,-40,-133],[205,-40,-133],[205,40,-133],[95,40,-133]],'url(#metal)')+
  poly([[95,-40,-133],[205,-40,-133],[205,-40,-142],[95,-40,-142]],'#777777')+
  poly([[130,-12,-133],[170,-12,-133],[170,-12,-30],[130,-12,-30]],'url(#metal)')+poly([[130,-12,-133],[170,-12,-133],[170,-12,-30],[130,-12,-30]],'url(#cross)','none',0);
- return foot+tube(75,35,176,35)+lines+tube(176,35,250,110)+
- [80,86,165,173,244,250].map(x=>poly(ring(x,x>200?110:36),'none','#505050',1)).join('')+
- poly(ring(251,104),'#f0f0f0','#5b5b5b',1.2)+`<g opacity=".18">${poly(ring(252,98),'url(#hatch)','none',0)}</g>`+
- poly(ring(253,94),'none','#b4b4b4',.6)+
+ // Ordinary cylindrical torch head, matching the distance experiment.
+ return foot+tube(75,35,176,35)+lines+tube(176,35,250,42)+
+ [80,86,165,173,244,250].map(x=>poly(ring(x,x>200?42:36),'none','#505050',1)).join('')+
+ poly(ring(251,39),'#f0f0f0','#5b5b5b',1.2)+`<g opacity=".18">${poly(ring(252,36),'url(#hatch)','none',0)}</g>`+
+ poly(ring(253,34),'none','#b4b4b4',.6)+
  poly([[128,-15,34],[157,-15,34],[157,8,34],[128,8,34]],'url(#metal)','#666666',.8);
 }
 
@@ -99,7 +114,7 @@ export function shadowsSvg():string {
   }).join('');
   const support=poly([[425,-50,-135],[530,-50,-135],[530,50,-135],[425,50,-135]],'url(#metal)')+poly([[425,-50,-135],[530,-50,-135],[530,-50,-144],[425,-50,-144]],'#777777')+poly([[450,-18,-135],[494,-18,-135],[494,-18,-50],[450,-18,-50]],'url(#metal)')+poly([[450,-18,-135],[494,-18,-135],[494,-18,-50],[450,-18,-50]],'url(#cross)','none',0);
   return `<g transform="translate(45 ${245+index*400})">`+
-   cast(485,145,475,39)+screen+poly(sh,'#646464','none',0)+poly(sh,'url(#cross)','none',0)+
+   screen+poly(sh,'#646464','none',0)+poly(sh,'url(#cross)','none',0)+
    line([view([SCREEN,-150,-132]),view([SCREEN+8,-150,-132]),view([SCREEN+8,-150,132]),view([SCREEN,-150,132])],'#777777',2)+
    rays+support+can(axis)+torch()+'</g>';
  }).join(''));

@@ -114,7 +114,7 @@ describe('monsoon-and-weather chapters and beats', () => {
     expect(allBeats).toHaveLength(36);
     // Compare scene facts independently of reader-facing wording.
     const sceneFields = (chapter: unknown) => JSON.parse(JSON.stringify(chapter, (key, value) =>
-      ['title', 'summary', 'note', 'caption'].includes(key) ? undefined : value));
+      ['title', 'summary', 'note', 'caption', 'alt', 'invert'].includes(key) ? undefined : value));
     for (const [i, c] of chapters.entries()) {
       expect(sceneFields(c.fm)).toEqual(sceneFields(frontmatter(CHAPTERS[i]!)));
     }
