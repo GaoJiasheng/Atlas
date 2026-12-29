@@ -547,16 +547,26 @@ function SceneHostContent(props: SceneHostProps) {
     const fallBack = window.setTimeout(() => {
       if (!hud.getState().controls.beats?.current()) actions.setHud(true);
     }, STORY_START_MS);
-    void viewMounted.promise.then(() => {
+    let unsubscribe = () => {};
+    const play = () => {
       const beats = hud.getState().controls.beats;
-      if (!live || !beats || beats.current()) return;
+      if (!live || !beats) return;
+      unsubscribe();
+      if (beats.current()) return;
       const { chapter: at, beat } = store.getState().snapshot() as SceneSnapshot & { beat?: number | null };
       const list = beats.list();
       const index = list.findIndex((b) => b.chapter === at && b.index === (beat ?? 0));
       beats.go(Math.max(0, index), { instant: true, after: window.__atlas?.ready ?? Promise.resolve() });
+    };
+    // An engine view that loads its own evidence first (deep time) registers its beats some time after it mounts.
+    void viewMounted.promise.then(() => {
+      if (!live) return;
+      unsubscribe = hud.subscribe(play);
+      play();
     });
     return () => {
       live = false;
+      unsubscribe();
       window.clearTimeout(fallBack);
     };
   }, [hud, store, actions, viewMounted]);

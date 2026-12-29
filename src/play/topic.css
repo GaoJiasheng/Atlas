@@ -195,6 +195,53 @@
   text-align: center;
   font-size: 12px;
 }
+/* Blocks the engines put top right (a chart, a microscope, a key, the evidence): under Explore. On a narrow screen
+   they dock above the caption, clear of Sound and Next. */
+:root[data-story] {
+  --story-corner: calc(max(16px, var(--safe-top)) + 64px);
+}
+:root[data-story] :is(.space-stage-panel, .clim-present-key, .ts-modern-evidence) {
+  border: 0;
+  border-radius: 20px;
+}
+@media (min-width: 760px) {
+  :root[data-story] :is(.space-stage-panel, .clim-present-key, .ts-modern-evidence) {
+    top: var(--story-corner);
+  }
+  /* The evidence card is a tall one: it ends above Sound. */
+  :root[data-story] .ts-modern-evidence {
+    max-height: calc(100% - var(--story-corner) - 246px);
+  }
+  :root[data-story] .space-stage-panel {
+    max-height: calc(100% - var(--caption-top, 0px) - var(--story-corner) - var(--panel-gap));
+  }
+}
+@media (max-width: 759px) {
+  :root[data-story] :is(.space-stage-panel, .ts-beat-plate) {
+    left: 10px;
+    right: 98px;
+  }
+}
+/* A beat with a drawing: here the drawing is the page. */
+:root[data-story] .ts-beat-plate {
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 20px;
+  box-shadow: 0 6px 24px color-mix(in srgb, var(--ink) 16%, transparent);
+}
+:root[data-story] .ts-beat-plate .ts-beat-figure__caption {
+  font-size: 15px;
+}
+@media (min-width: 760px) {
+  :root[data-story] .ts-beat-plate {
+    width: min(46%, 620px);
+  }
+}
+@media (orientation: portrait) and (min-width: 760px) {
+  :root[data-story] .ts-beat-plate {
+    width: min(64%, 620px);
+  }
+}
 .atlas-story {
   pointer-events: none;
   text-shadow: none;

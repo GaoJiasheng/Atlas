@@ -257,6 +257,32 @@ for (const { slug } of ENGINES)
       }
     });
 
+// Its evidence loads after the view mounts, so its beats come late.
+test('a topic whose evidence loads first starts by itself too', async ({ page }) => {
+  await page.setViewportSize(LAND);
+  await story(page, '/zh/topics/dinosaur-earth/');
+  expect(await beat(page)).toMatchObject({ beat: 0, autoplay: true });
+});
+
+test('a beat’s drawing and a maths page keep clear of the story’s buttons', async ({ page }) => {
+  const clear = (selector: string) =>
+    page.evaluate((sel) => {
+      const buttons = ['.atlas-story__home', '.atlas-story__explore', '.atlas-story__side', '.atlas-present__foot'].map((s) => document.querySelector(s)!.getBoundingClientRect());
+      const parts = [...document.querySelectorAll(sel)].map((e) => e.getBoundingClientRect()).filter((r) => r.width > 0 && r.height > 0);
+      return parts.length > 0 && parts.every((r) => buttons.every((b) => r.right <= b.left || b.right <= r.left || r.bottom <= b.top || b.bottom <= r.top));
+    }, selector);
+  for (const viewport of [LAND, PORT]) {
+    await page.setViewportSize(viewport);
+    await story(page, '/zh/topics/monsoon-and-weather/?ch=thunder-and-shelter&b=3');
+    await expect(page.locator('.ts-beat-plate')).toBeVisible();
+    await expect.poll(() => clear('.ts-beat-plate')).toBe(true);
+    await story(page, '/en/topics/place-value/');
+    const i = await page.evaluate(() => window.__atlas!.beats().length - 1);
+    await page.evaluate((n) => window.__atlas!.goToBeat(n, { instant: true }), Math.floor(i / 2));
+    await expect.poll(() => clear('.ms-mat__head')).toBe(true);
+  }
+});
+
 test('a story turns its own pages, waits while the stage is touched, and Next goes on at once', async ({ page }) => {
   test.setTimeout(90_000);
   await story(page, '/en/topics/aircon/');

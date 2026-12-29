@@ -80,15 +80,18 @@ export interface StoryControlsProps {
   onExplore(): void;
 }
 
-/** Everything a child needs while a topic plays. `data-story-control`: a tap here does not hold the pages. */
+/**
+ * Everything a child needs while a topic plays. `data-story-control`: a tap here does not hold the pages.
+ * `data-hud-panel`: the engines lay their labels and drawings clear of the corner buttons.
+ */
 export function StoryControls({ locale, sound, last, onNext, onAgain, onSound, onExplore }: StoryControlsProps) {
   const tr = useT();
   return (
     <div className="atlas-story" data-story-control="">
-      <a className="atlas-story__home" href={localeHref(locale, '/')} aria-label={tr('story.home')}>
+      <a className="atlas-story__home" data-hud-panel="present-home" href={localeHref(locale, '/')} aria-label={tr('story.home')}>
         <Icon name="home" />
       </a>
-      <button type="button" className="atlas-story__explore" onClick={onExplore}>
+      <button type="button" className="atlas-story__explore" data-hud-panel="present-explore" onClick={onExplore}>
         <Icon name="explore" />
         <span>{tr('story.explore')}</span>
       </button>
