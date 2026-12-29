@@ -20,6 +20,7 @@ import { withBase } from '../../../i18n';
 import { onVoicesChanged, primeSpeech, voiceFor, voiceLog } from '../../../lib/speech';
 import { loadNarrator, narratorNow } from '../../../lib/narration-load';
 import { AUTOPLAY_KEY, readSwitch, VOICE_KEY, writeSwitch } from './autoplay';
+import { inApp, markStory, readSound, writeSound } from './story';
 import { beatInfos, buildBeats, current, presentationStatus, startIndex, stepIndex, type Beat, type BeatBase } from './beats';
 import type { PresentationAdapter } from './adapter';
 import { Presentation } from './Presentation';
@@ -35,7 +36,7 @@ export interface PresentationApi<B extends BeatBase> {
   /** Synchronous check for store subscriptions and the ESC chain. */
   isPresenting(): boolean;
   /** Enter (if needed) and show beat `index`, or the current chapter's first beat. */
-  start(index: number | null, instant: boolean): void;
+  start(index: number | null, instant: boolean, after?: Promise<unknown>): void;
   /** Leave and restore the scene; `restoreHud` = bring the HUD back too (P, the PRESENT button, ESC). */
   stop(restoreHud: boolean): void;
   /** Status-line text of the `presentation` mode (`PRESENTATION 03/40`). */
@@ -54,6 +55,8 @@ export function usePresentation<B extends BeatBase, S>(adapter: PresentationAdap
   const beats = useMemo(() => buildBeats(chapters, (c) => adapterRef.current.beatsOf(c)), [chapters]);
   const [beat, setBeat] = useState<{ index: number; serial: number; instant: boolean; settled: Promise<void> | null; gate: Promise<void> | null } | null>(null);
   const serial = useRef(0);
+  /** In the iPad app the presentation is the story (story.tsx): it turns its own pages, reads aloud, and has its own few controls. */
+  const [story] = useState(inApp);
   const presenting = beat !== null;
   const presentingRef = useRef(false);
   const beatRef = useRef<number | null>(null);
@@ -68,14 +71,16 @@ export function usePresentation<B extends BeatBase, S>(adapter: PresentationAdap
     }
   }, []);
   const show = useCallback(
-    (i: number, instant: boolean) => {
+    (i: number, instant: boolean, after?: Promise<unknown>) => {
       const b = beats[i];
       if (!b) return;
       beatRef.current = i;
       const a = adapterRef.current;
       const applied = a.applyBeat(b, { instant });
-      const settled = a.afterCameraSettle ? a.afterCameraSettle() : applied instanceof Promise ? applied : null;
-      setBeat({ index: i, serial: ++serial.current, instant, settled, gate: a.gate?.(b) ?? null });
+      const camera = a.afterCameraSettle ? a.afterCameraSettle() : applied instanceof Promise ? applied : null;
+      // A page that opens on this beat: it counts as settled once the stage has something to show.
+      const settled = after ? Promise.all([after, camera]).then(() => undefined) : camera;
+      setBeat({ index: i, serial: ++serial.current, instant: instant && !after, settled, gate: a.gate?.(b) ?? null });
       stopAudio();
       const clip = b.audio ? audio.current.get(b.audio) : undefined;
       // Autoplay may be refused until the reader has interacted; the beat works without sound.
@@ -90,18 +95,25 @@ export function usePresentation<B extends BeatBase, S>(adapter: PresentationAdap
       beatRef.current = null;
       setBeat(null);
       stopAudio();
+      const chapter = store.getState().chapter;
       if (saved.current) adapterRef.current.restoreState(saved.current.state);
+      if (story) {
+        markStory(false, topic.id);
+        // The child asked for more about this chapter, not about where the story began.
+        if (chapter && chapter !== store.getState().chapter) store.getState().goToChapter(chapter, { instant: true });
+      }
       if (restoreHud) hud.setState({ hud: true });
     },
-    [hud, stopAudio],
+    [hud, stopAudio, store, story, topic.id],
   );
   const start = useCallback(
-    (requested: number | null, instant: boolean) => {
+    (requested: number | null, instant: boolean, after?: Promise<unknown>) => {
       if (beats.length === 0) return;
       if (!presentingRef.current) {
         adapterRef.current.onEnter?.();
         saved.current = { state: adapterRef.current.saveState() };
         presentingRef.current = true;
+        if (story) markStory(true, topic.id);
         hud.setState({ hud: false });
         // Preload the narration of every beat that has one.
         for (const b of beats) {
@@ -111,9 +123,9 @@ export function usePresentation<B extends BeatBase, S>(adapter: PresentationAdap
           audio.current.set(b.audio, clip);
         }
       }
-      show(startIndex(beats, store.getState().chapter, requested), instant);
+      show(startIndex(beats, store.getState().chapter, requested), instant, after);
     },
-    [beats, store, hud, show],
+    [beats, store, hud, show, story, topic.id],
   );
   const isPresenting = useCallback(() => presentingRef.current, []);
   const step = useCallback(
@@ -126,9 +138,11 @@ export function usePresentation<B extends BeatBase, S>(adapter: PresentationAdap
     [beats.length, show],
   );
 
-  /* AUTO-PLAY: off by default, remembered for the session. */
-  const [autoplay, setAutoplayState] = useState(false);
-  useEffect(() => setAutoplayState(readSwitch(AUTOPLAY_KEY)), []);
+  /* AUTO-PLAY: off by default, remembered for the session; a story always turns its own pages. */
+  const [autoplay, setAutoplayState] = useState(story);
+  useEffect(() => {
+    if (!story) setAutoplayState(readSwitch(AUTOPLAY_KEY));
+  }, [story]);
   const autoplayRef = useRef(autoplay);
   autoplayRef.current = autoplay;
   const setAutoplay = useCallback((on: boolean) => {
@@ -137,13 +151,14 @@ export function usePresentation<B extends BeatBase, S>(adapter: PresentationAdap
   }, []);
   /*
    * VOICE: the caption is narrated with recorded clips where the topic has them, else the
-   * browser's speech synthesis (lib/narration.ts). Off by default, remembered for the session.
+   * browser's speech synthesis (lib/narration.ts). Off by default, remembered for the session; in a
+   * story it is on unless the app's sound is off.
    * Available when the device has a voice or the topic has clips in this language; the clip
    * index is fetched only while presenting with Voice wanted (or to learn whether a device
    * without a voice can narrate at all).
    */
   const [voiceWanted, setVoiceWanted] = useState(false);
-  useEffect(() => setVoiceWanted(readSwitch(VOICE_KEY)), []);
+  useEffect(() => setVoiceWanted(story ? readSound() : readSwitch(VOICE_KEY)), [story]);
   const [systemVoice, setSystemVoice] = useState(false);
   useEffect(() => {
     const update = () => setSystemVoice(voiceFor(locale) !== null);
@@ -171,8 +186,9 @@ export function usePresentation<B extends BeatBase, S>(adapter: PresentationAdap
   const voiceRef = useRef(false);
   voiceRef.current = voiceWanted;
   const setVoice = useCallback((on: boolean) => {
-    if (on && !voiceAvailableRef.current) return false;
-    writeSwitch(VOICE_KEY, on);
+    if (story) writeSound(on);
+    else if (on && !voiceAvailableRef.current) return false;
+    else writeSwitch(VOICE_KEY, on);
     if (on) {
       // Inside the click: iOS / Safari only speak and play sound after a gesture.
       primeSpeech();
@@ -180,7 +196,7 @@ export function usePresentation<B extends BeatBase, S>(adapter: PresentationAdap
     }
     setVoiceWanted(on);
     return true;
-  }, []);
+  }, [story]);
 
   // ESC / H / "show HUD" bring the HUD back: that ends the presentation.
   useEffect(
@@ -211,7 +227,7 @@ export function usePresentation<B extends BeatBase, S>(adapter: PresentationAdap
   const controls = useMemo<NonNullable<SceneControls['beats']>>(
     () => ({
       list: () => beatInfos(beats),
-      go: (i, { instant }) => start(i, instant),
+      go: (i, { instant, after }) => start(i, instant, after),
       current: () => current(beats, beatRef.current, { autoplay: autoplayRef.current, voice: voiceRef.current }),
       setAutoplay,
       setVoice,
@@ -250,6 +266,7 @@ export function usePresentation<B extends BeatBase, S>(adapter: PresentationAdap
       voice={voiceWanted && voiceAvailable}
       voiceAvailable={voiceAvailable}
       onVoice={setVoice}
+      story={story ? { sound: voiceWanted, onExplore: () => stop(true) } : undefined}
     />
   ) : null;
 

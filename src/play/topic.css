@@ -130,6 +130,187 @@
     color: var(--bar-ink);
   }
 }
+/* ------------------------------------------------------------------ */
+/* A topic that plays itself (docs/101, core/presentation/story.tsx):   */
+/* the caption at the bottom, Sound and Next beside it, the way home    */
+/* and Explore in the top corners. Nothing else on the stage.           */
+/* ------------------------------------------------------------------ */
+:root[data-story] .atlas-topbar,
+:root[data-story] .atlas-hud-restore,
+.atlas-present[data-story] .atlas-present__title {
+  display: none;
+}
+.atlas-present[data-story] {
+  --side: 92px;
+  --edge: 16px;
+}
+.atlas-present[data-story] .atlas-present__foot {
+  left: max(var(--edge), var(--safe-left));
+  right: calc(max(var(--edge), var(--safe-right)) + var(--side) + 12px);
+  bottom: max(var(--edge), var(--safe-bottom));
+  width: auto;
+  padding: 14px 24px 8px;
+  gap: 8px;
+  transform: none;
+  border: 0;
+  border-radius: 24px;
+  background: color-mix(in srgb, var(--paper) 96%, transparent);
+  box-shadow: 0 6px 24px color-mix(in srgb, var(--ink) 16%, transparent);
+  cursor: default;
+}
+.atlas-present[data-story] .atlas-present__chapter {
+  padding-bottom: 0;
+  border: 0;
+}
+.atlas-present[data-story] .atlas-present__chapter span {
+  font-size: 16px;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: var(--here);
+}
+.atlas-present[data-story] .atlas-present__chapter :is(i, em, b) {
+  font-size: 13px;
+}
+.atlas-present[data-story] .atlas-present__caption {
+  --caption-size: clamp(20px, 2.1vw, 25px);
+  font-family: var(--font-hud);
+}
+/* The bar: a 44 px target per chapter around its line and number. */
+.atlas-present[data-story] .atlas-present__seg {
+  min-height: var(--hit);
+}
+.atlas-present[data-story] .atlas-present__chap {
+  justify-content: center;
+  height: var(--hit);
+}
+.atlas-present[data-story] .atlas-present__chap::after {
+  content: none;
+}
+.atlas-present[data-story] .atlas-present__line {
+  height: 6px;
+  margin-top: 0;
+  border-radius: 3px;
+}
+.atlas-present[data-story] .atlas-present__no {
+  text-align: center;
+  font-size: 12px;
+}
+.atlas-story {
+  pointer-events: none;
+  text-shadow: none;
+}
+.atlas-story :is(a, button) {
+  pointer-events: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--bar-ink);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.atlas-story svg {
+  display: block;
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.atlas-story__home,
+.atlas-story__explore {
+  position: absolute;
+  top: max(var(--edge), var(--safe-top));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  border-radius: 26px;
+  background: var(--bar);
+}
+.atlas-story__home {
+  left: max(var(--edge), var(--safe-left));
+  width: 52px;
+}
+.atlas-story button.atlas-story__explore {
+  right: max(var(--edge), var(--safe-right));
+  gap: 6px;
+  padding: 0 20px 0 14px;
+  background: var(--play-white);
+  color: var(--bar-on-white);
+  font: 600 17px / 1 var(--font-hud);
+}
+.atlas-story__explore svg {
+  width: 24px;
+  height: 24px;
+}
+.atlas-story__side {
+  position: absolute;
+  right: max(var(--edge), var(--safe-right));
+  bottom: max(var(--edge), var(--safe-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: var(--side);
+}
+.atlas-story__btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+}
+.atlas-story__btn i {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--play-white);
+  color: var(--bar-on-white);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--ink) 18%, transparent);
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+.atlas-story__btn:active i {
+  transform: scale(0.92);
+}
+.atlas-story__btn--next i {
+  width: 84px;
+  height: 84px;
+  background: var(--bar);
+  color: var(--bar-ink);
+}
+.atlas-story__btn--next svg {
+  width: 42px;
+  height: 42px;
+}
+.atlas-story__btn[aria-pressed="false"] i {
+  background: var(--panel-solid);
+  color: var(--ink-3);
+}
+.atlas-story .atlas-story__btn span {
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--paper) 90%, transparent);
+  color: var(--ink);
+  font: 600 14px / 1 var(--font-hud);
+}
+.atlas-story :is(a, button):focus-visible {
+  outline: 3px solid var(--here);
+  outline-offset: 3px;
+}
+@media (max-width: 759px) {
+  .atlas-present[data-story] {
+    --side: 72px;
+    --edge: 10px;
+  }
+  .atlas-story__btn--next i {
+    width: 68px;
+    height: 68px;
+  }
+}
+
 /* On a phone the way back is a chevron beside the subject's name, without the disc. */
 @media (pointer: coarse) and (min-width: 600px) {
   :root[data-world] .atlas-brand {

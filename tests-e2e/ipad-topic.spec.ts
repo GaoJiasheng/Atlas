@@ -1,8 +1,9 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { expect, type Page } from '@playwright/test';
+import { FAKE_SPEECH } from './fake-speech';
 import { DIAGRAM_MIN, hudLayoutIssues, hudTest as test, textIssues, touchIssues } from './hud-layout';
 
-/** Topic pages on an iPad (docs/95): one top bar, menus, the portrait fold, and the world's colour in the app only. */
+/** Topic pages on an iPad (docs/95): one top bar, menus, the portrait fold; in the app only, the world's colour and the topic that plays itself (docs/101). */
 const ENGINES = [
   { slug: 'aircon', world: 'machine' },
   { slug: 'ww2', world: 'time' },
@@ -194,10 +195,13 @@ for (const { slug, world } of ENGINES)
       };
       requestAnimationFrame(look);
     });
+    await page.addInitScript(FAKE_SPEECH);
     const errors: string[] = [];
     page.on('pageerror', (e) => errors.push(e.message));
     await open(page, slug, 'zh');
     await expect(page.locator('html')).toHaveAttribute('data-world', world);
+    await page.locator('.atlas-story__explore').tap();
+    await expect(page.locator('.atlas-topbar')).toBeVisible();
     expect(await page.evaluate(() => (window as unknown as { firstBar: string }).firstBar)).not.toBe('');
     const paint = await page.evaluate(() => {
       const probe = document.body.appendChild(document.createElement('i'));
@@ -222,12 +226,119 @@ for (const { slug, world } of ENGINES)
     await expect(page).toHaveURL(/\/zh\/play\//);
   });
 
+const beat = async (page: Page) => (await state(page)).presentation;
+const story = async (page: Page, path: string) => {
+  await asApp(page);
+  await page.addInitScript(FAKE_SPEECH);
+  await ready(page, path);
+  await expect(page.locator('.atlas-present[data-story]')).toBeVisible();
+};
+
+for (const { slug } of ENGINES)
+  for (const viewport of [LAND, PORT, MINI])
+    test(`in the app ${slug} ${viewport.width} opens playing: caption, Next, Sound, home, Explore and nothing else`, async ({ page }) => {
+      await page.setViewportSize(viewport);
+      await story(page, `/en/topics/${slug}/`);
+      const first = await page.evaluate(() => window.__atlas!.beats()[0]!.chapter);
+      expect(await beat(page)).toMatchObject({ chapter: first, beat: 0, autoplay: true, voice: true });
+      await expect.poll(() => page.evaluate(() => (window as unknown as { __spoken: string[] }).__spoken.filter((t) => t.trim()).length)).toBeGreaterThan(0);
+      await expect(page.locator(':is(.atlas-topbar, .atlas-hud-restore, .atlas-guide, .atlas-present__opts)').filter({ visible: true })).toHaveCount(0);
+      await expect(page.locator('.atlas-story :is(a, button)')).toHaveCount(4);
+      expect(await touchIssues(page)).toEqual([]);
+      const boxes = await page.evaluate(() =>
+        ['.atlas-present__foot', '.atlas-story__side', '.atlas-story__home', '.atlas-story__explore'].map((s) => {
+          const r = document.querySelector(s)!.getBoundingClientRect();
+          return { s, l: r.left, t: r.top, r: r.right, b: r.bottom };
+        }),
+      );
+      for (const [i, a] of boxes.entries()) {
+        expect(a.l >= 0 && a.t >= 0 && a.r <= viewport.width && a.b <= viewport.height, a.s).toBe(true);
+        for (const c of boxes.slice(i + 1)) expect(a.r <= c.l || c.r <= a.l || a.b <= c.t || c.b <= a.t, `${a.s} ${c.s}`).toBe(true);
+      }
+    });
+
+test('a story turns its own pages, waits while the stage is touched, and Next goes on at once', async ({ page }) => {
+  test.setTimeout(90_000);
+  await story(page, '/en/topics/aircon/');
+  await page.evaluate(() => window.__atlas!.setVoice(false));
+  await expect.poll(async () => (await beat(page))?.beat, { timeout: 30_000 }).toBe(1);
+  await page.locator('.atlas-story__btn--next').tap();
+  await expect.poll(async () => (await beat(page))?.beat).toBe(2);
+  // Kept busy on the stage for longer than any page lasts, the page stays; left alone, it turns.
+  const dwell = await page.evaluate(() => document.querySelector('.atlas-present__caption')!.textContent!.length);
+  expect(dwell).toBeGreaterThan(0);
+  for (let i = 0; i < 7; i++) {
+    await page.touchscreen.tap(560, 330);
+    await page.waitForTimeout(2_000);
+  }
+  expect((await beat(page))?.beat).toBe(2);
+  expect((await beat(page))?.autoplay).toBe(true);
+  await expect.poll(async () => (await beat(page))?.beat, { timeout: 30_000 }).toBe(3);
+});
+
+test('the sound switch is the home page’s, and is remembered', async ({ page }) => {
+  await story(page, '/zh/topics/aircon/');
+  const sound = page.locator('.atlas-story__btn').first();
+  await expect(sound).toHaveAttribute('aria-pressed', 'true');
+  await sound.tap();
+  await expect(sound).toHaveAttribute('aria-pressed', 'false');
+  expect(await beat(page)).toMatchObject({ voice: false, autoplay: true });
+  expect(await page.evaluate(() => localStorage.getItem('atlas:play:mute'))).toBe('1');
+  await page.reload();
+  await expect(sound).toHaveAttribute('aria-pressed', 'false');
+  await expect.poll(async () => (await beat(page))?.voice).toBe(false);
+  expect(await page.evaluate(() => (window as unknown as { __spoken: string[] }).__spoken.filter((t) => t.trim()))).toEqual([]);
+  await sound.tap();
+  await expect.poll(async () => (await beat(page))?.voice).toBe(true);
+});
+
+for (const { slug } of ENGINES)
+  test(`Explore opens the full ${slug} page on the same chapter and stays until the next visit; Present plays on`, async ({ page }) => {
+    await story(page, `/en/topics/${slug}/`);
+    const target = await page.evaluate(() => window.__atlas!.beats().find((b, i, all) => i > 0 && b.chapter !== all[0]!.chapter)!.chapter);
+    await page.locator('.atlas-present__chap').nth(await page.evaluate((id) => [...new Set(window.__atlas!.beats().map((b) => b.chapter))].indexOf(id), target)).tap();
+    await expect.poll(async () => (await beat(page))?.chapter).toBe(target);
+    await page.locator('.atlas-story__explore').tap();
+    await expect(page.locator('.atlas-topbar')).toBeVisible();
+    await expect(page.locator('.atlas-present')).toHaveCount(0);
+    await expect.poll(async () => (await state(page)).chapter).toBe(target);
+    await page.reload();
+    await page.waitForFunction(() => window.__atlas);
+    await page.evaluate(() => window.__atlas!.ready);
+    await expect(page.locator('.atlas-topbar')).toBeVisible();
+    expect(await beat(page)).toBeNull();
+    await page.locator('.hud-btn--present').tap();
+    await expect(page.locator('.atlas-story__home')).toBeVisible();
+    await expect(page.locator('.atlas-topbar')).toBeHidden();
+    await page.locator('.atlas-story__explore').tap();
+    await page.locator('.atlas-brand').tap();
+    await expect(page).toHaveURL(/\/en\/play\//);
+    await expect.poll(() => page.evaluate(() => sessionStorage.getItem('atlas:explore'))).toBeNull();
+    await ready(page, `/en/topics/${slug}/`);
+    await expect(page.locator('.atlas-story__home')).toBeVisible();
+  });
+
+test('the last page offers the start again and the way home', async ({ page }) => {
+  await story(page, '/en/topics/average/');
+  const n = await page.evaluate(() => window.__atlas!.beats().length);
+  await page.evaluate((i) => window.__atlas!.goToBeat(i, { instant: true }), n - 1);
+  const next = page.locator('.atlas-story__btn--next');
+  await expect(next).toHaveText('Again');
+  await next.tap();
+  await expect(next).toHaveText('Next');
+  expect((await beat(page))?.beat).toBe(0);
+  await page.locator('.atlas-story__home').tap();
+  await expect(page).toHaveURL(/\/en\/play\//);
+});
+
 test('the website stays as it is: no world, no app colours, no request for them', async ({ page }) => {
   const asked: string[] = [];
   page.on('request', (r) => asked.push(new URL(r.url()).pathname));
   for (const { slug } of ENGINES) {
     await open(page, slug);
     await expect(page.locator('html')).not.toHaveAttribute('data-world');
+    await expect(page.locator('html')).not.toHaveAttribute('data-story');
+    expect(await beat(page)).toBeNull();
     expect(
       await page.evaluate(() => {
         const cs = getComputedStyle(document.documentElement);

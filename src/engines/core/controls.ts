@@ -198,7 +198,8 @@ export interface SceneControls {
   /** Presentation beats (`__atlas.beats()` / `goToBeat()`); `go` enters the presentation when needed. */
   beats?: {
     list(): BeatInfo[];
-    go(index: number, options: InstantOption): void;
+    /** `after`: the page opens on this beat; narration and auto-play wait for it (the stage is drawn). */
+    go(index: number, options: InstantOption & { after?: Promise<unknown> }): void;
     /** The beat on show (`__atlas.state().presentation`, with the auto-play switch when the engine has one); `null` when no presentation is running. */
     current(): { chapter: string; beat: number; autoplay?: boolean; voice?: boolean } | null;
     /** Auto-play switch of the presentation (`__atlas.setAutoplay`); omit when the engine has none. */

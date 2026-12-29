@@ -103,6 +103,22 @@ final class AtlasStickers: CAPPlugin, CAPBridgedPlugin {
     }
 }
 
+/// The screen stays on while a topic plays itself (docs/101): minutes without a touch are normal then.
+@objc(AtlasAwake)
+final class AtlasAwake: CAPPlugin, CAPBridgedPlugin {
+    let identifier = "AtlasAwake"
+    let jsName = "AtlasAwake"
+    let pluginMethods: [CAPPluginMethod] = [CAPPluginMethod(name: "set", returnType: CAPPluginReturnPromise)]
+
+    @objc func set(_ call: CAPPluginCall) {
+        let on = call.getBool("on", false)
+        DispatchQueue.main.async {
+            UIApplication.shared.isIdleTimerDisabled = on
+            call.resolve()
+        }
+    }
+}
+
 final class AtlasViewController: CAPBridgeViewController, WKScriptMessageHandler, WKUIDelegate {
     override func router() -> Router { AtlasDirectoryRouter() }
 
@@ -124,6 +140,7 @@ final class AtlasViewController: CAPBridgeViewController, WKScriptMessageHandler
         bridge?.registerPluginInstance(AtlasOfflineNavigation())
         bridge?.registerPluginInstance(AtlasOfflineHTTP())
         bridge?.registerPluginInstance(AtlasStickers())
+        bridge?.registerPluginInstance(AtlasAwake())
         webView?.uiDelegate = self
         statusBarStyle = .darkContent
         webView?.scrollView.bounces = false

@@ -17,6 +17,9 @@
  * clicking the stage never does. The card takes pointer input on its own area
  * only. Rendered by `usePresentation` (the engine places its `element` on
  * its stage); styles `.atlas-present*` in styles/scene.css.
+ *
+ * In the iPad app (`story`, docs/101) it runs by itself: the switches and the ⌄ give way to `StoryControls`, the bar has
+ * one button per chapter, only the Next button turns the page, and a touch on the stage holds it for a few seconds.
  */
 import { useEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode } from 'react';
 import { useT } from '../context';
@@ -30,6 +33,7 @@ import { chapterSpans, type Beat } from './beats';
 import { chapterAnnouncement, narrationParts } from './narration';
 import { pageStep } from '../scroll-cue';
 import { useScrollCue } from '../useScrollCue';
+import { STORY_RESUME_MS, StoryControls } from './story';
 
 const pad2 = (n: number) => String(n).padStart(2, '0');
 /** A press on the card that moves more than this (px) is a drag or a scroll, not a click to the next beat. */
@@ -70,6 +74,8 @@ export interface PresentationProps {
   voice: boolean;
   voiceAvailable: boolean;
   onVoice(on: boolean): void;
+  /** The iPad app's self-playing story: whether its sound is wanted, and the way to the full page. */
+  story?: { sound: boolean; onExplore(): void } | undefined;
 }
 
 export function Presentation({
@@ -96,6 +102,7 @@ export function Presentation({
   voice,
   voiceAvailable,
   onVoice,
+  story,
 }: PresentationProps) {
   const tr = useT();
   const b = beats[index]!;
@@ -148,6 +155,7 @@ export function Presentation({
   const onCardClick = (e: MouseEvent<HTMLDivElement>) => {
     const p = press.current;
     press.current = null;
+    if (story) return;
     if (e.target instanceof Element && e.target.closest('button, label, input, a, nav, [data-present-actions]')) return;
     if (!p || Math.hypot(e.clientX - p.x, e.clientY - p.y) > ADVANCE_SLOP) return;
     onStep(1);
@@ -175,6 +183,26 @@ export function Presentation({
     };
   }, [gate, serial]);
   const last = index >= beats.length - 1;
+  /* A story goes on by itself once the child has left the stage alone for a while. */
+  const inStory = story !== undefined;
+  useEffect(() => {
+    if (!inStory) return;
+    let timer = 0;
+    const touch = (e: Event) => {
+      if (e.target instanceof Element && e.target.closest('[data-story-control], .atlas-present__bar')) return;
+      if (e.type === 'pointermove' && (e as PointerEvent).buttons === 0) return;
+      if (!gateOpen.current) return;
+      setHeld(true);
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => setHeld(false), STORY_RESUME_MS);
+    };
+    const events = ['pointerdown', 'pointermove', 'wheel'] as const;
+    for (const type of events) window.addEventListener(type, touch, { capture: true, passive: true });
+    return () => {
+      window.clearTimeout(timer);
+      for (const type of events) window.removeEventListener(type, touch, { capture: true });
+    };
+  }, [inStory]);
 
   /*
    * VOICE: once the beat has settled, narrate the caption (a beat's `audio` clip takes priority):
@@ -218,6 +246,11 @@ export function Presentation({
     let narration: Narration | null = null;
     let cancelled = false;
     const lang = locale === 'zh' ? 'zh' : 'en';
+    // The beat a presentation opens on has not been fetched ahead by the one before it.
+    void loadNarrator().then(async (n) => {
+      await n.loadIndex(topicId);
+      if (!cancelled) n.preload(topicId, lang, narrationParts(announcement, captionText, true, locale));
+    });
     const cancelWait = afterSettle(instant, settled, () => {
       sp.state = 'speaking';
       const parts = narrationParts(announcement, captionText, firstOfChapter || sp.chapter !== chapterIndex, locale);
@@ -296,6 +329,7 @@ export function Presentation({
       } else dwell = window.setTimeout(advance, autoplayDwell([...captionText].length));
     }
     const hold = (e: Event) => {
+      if (inStory) return;
       if (e.target instanceof Element && e.target.closest('.atlas-present__auto')) return;
       if (!gateOpen.current) return;
       setHeld(true);
@@ -313,10 +347,10 @@ export function Presentation({
       window.removeEventListener('keydown', hold, true);
       window.removeEventListener('wheel', hold, true);
     };
-  }, [autoplay, held, last, index, instant, settled, gate, audio, captionText, spoken, onStep, voiceOn]);
+  }, [autoplay, held, last, index, instant, settled, gate, audio, captionText, spoken, onStep, voiceOn, inStory]);
   const otherTitle = locale === 'zh' ? title.en : title.zh;
   return (
-    <div className="atlas-present" data-instant={instant || undefined} data-free={free || undefined}>
+    <div className="atlas-present" data-instant={instant || undefined} data-free={free || undefined} data-story={inStory || undefined}>
       <div className="atlas-present__hit" aria-hidden="true" />
       <p className="atlas-present__title" data-hud-panel="present-title">
         <small>{tr('present.title').toLocaleUpperCase('en')}</small>
@@ -332,19 +366,21 @@ export function Presentation({
         }}
         onClick={onCardClick}
       >
-        <button
-          type="button"
-          className="atlas-present__tuck"
-          aria-expanded={!tucked}
-          aria-label={tr(tucked ? 'present.untuck' : 'present.tuck')}
-          title={tr(tucked ? 'present.untuck' : 'present.tuck')}
-          onClick={(e) => {
-            setTuckedAt(tucked ? -1 : serial);
-            if (e.detail > 0) e.currentTarget.blur();
-          }}
-        >
-          <i aria-hidden="true" />
-        </button>
+        {!story && (
+          <button
+            type="button"
+            className="atlas-present__tuck"
+            aria-expanded={!tucked}
+            aria-label={tr(tucked ? 'present.untuck' : 'present.tuck')}
+            title={tr(tucked ? 'present.untuck' : 'present.tuck')}
+            onClick={(e) => {
+              setTuckedAt(tucked ? -1 : serial);
+              if (e.detail > 0) e.currentTarget.blur();
+            }}
+          >
+            <i aria-hidden="true" />
+          </button>
+        )}
         <p className="atlas-present__chapter">
           <i>{isBackground(chapter) ? tr('chapter.background') : `${pad2(numberOf(b.chapterIndex))} / ${pad2(storyTotal)}`}</i>
           {chapter && <span>{tx(chapter.title, locale)}</span>}
@@ -386,7 +422,7 @@ export function Presentation({
                 const label = <span className="atlas-present__no">{markOf(ci)}</span>;
                 return (
                   <li key={c.id} className="atlas-present__seg" data-state={state}>
-                    {state === 'current' && count > 1 ? (
+                    {state === 'current' && count > 1 && !story ? (
                       <>
                         <div className="atlas-present__ticks">
                           {Array.from({ length: count }, (_, k) => (
@@ -417,7 +453,7 @@ export function Presentation({
                         title={`${markOf(ci)} · ${tx(c.title, locale)}`}
                         onClick={go(first)}
                       >
-                        <i className="atlas-present__line" />
+                        <i className="atlas-present__line" style={story && state === 'current' ? { backgroundSize: `${((b.index + 1) / count) * 100}% 100%, auto` } : undefined} />
                         {label}
                       </button>
                     )}
@@ -426,37 +462,42 @@ export function Presentation({
               })}
             </ol>
           </nav>
-          <div className="atlas-present__opts">
-            <label className="atlas-present__auto" title={tr('present.autoplayHint')} data-held={(autoplay && held) || undefined}>
-              <input
-                type="checkbox"
-                checked={autoplay}
-                onChange={(e) => onAutoplay(e.currentTarget.checked)}
-                onClick={(e) => {
-                  if (e.detail > 0) e.currentTarget.blur();
-                }}
-              />
-              <span>{tr('present.autoplay')}</span>
-            </label>
-            <label
-              className="atlas-present__auto atlas-present__voice"
-              title={voiceAvailable ? tr('present.voiceHint') : tr('present.voiceNone')}
-              data-disabled={!voiceAvailable || undefined}
-            >
-              <input
-                type="checkbox"
-                checked={voice}
-                disabled={!voiceAvailable}
-                onChange={(e) => onVoice(e.currentTarget.checked)}
-                onClick={(e) => {
-                  if (e.detail > 0) e.currentTarget.blur();
-                }}
-              />
-              <span>{tr('present.voice')}</span>
-            </label>
-          </div>
+          {!story && (
+            <div className="atlas-present__opts">
+              <label className="atlas-present__auto" title={tr('present.autoplayHint')} data-held={(autoplay && held) || undefined}>
+                <input
+                  type="checkbox"
+                  checked={autoplay}
+                  onChange={(e) => onAutoplay(e.currentTarget.checked)}
+                  onClick={(e) => {
+                    if (e.detail > 0) e.currentTarget.blur();
+                  }}
+                />
+                <span>{tr('present.autoplay')}</span>
+              </label>
+              <label
+                className="atlas-present__auto atlas-present__voice"
+                title={voiceAvailable ? tr('present.voiceHint') : tr('present.voiceNone')}
+                data-disabled={!voiceAvailable || undefined}
+              >
+                <input
+                  type="checkbox"
+                  checked={voice}
+                  disabled={!voiceAvailable}
+                  onChange={(e) => onVoice(e.currentTarget.checked)}
+                  onClick={(e) => {
+                    if (e.detail > 0) e.currentTarget.blur();
+                  }}
+                />
+                <span>{tr('present.voice')}</span>
+              </label>
+            </div>
+          )}
         </div>
       </div>
+      {story && (
+        <StoryControls locale={locale} sound={story.sound} last={last} onNext={() => onStep(1)} onAgain={() => onGo(0)} onSound={onVoice} onExplore={story.onExplore} />
+      )}
     </div>
   );
 }

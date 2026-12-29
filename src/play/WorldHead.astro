@@ -3,6 +3,7 @@
  * In the iPad app a topic page takes its world's colour (docs/95). This runs in <head>: the mark on <html> and a
  * stylesheet the parser waits for, so the first paint is already right. Outside the app (`capacitor:`) it does
  * nothing, and a topic in no world gets no script at all: the plain look.
+ * `data-story`: the page opens playing (docs/101), unless the child had this topic's full page open in this session.
  */
 import { withBase } from '../i18n';
 import data from './worlds.json';
@@ -10,9 +11,12 @@ import data from './worlds.json';
 const { topic } = Astro.props as { topic: string };
 const world = data.worlds.find((w) => w.groups.some((g) => (g.topics as string[]).includes(topic)))?.id;
 ---
-{world && <script is:inline define:vars={{ world, css: withBase('/play/topic.css') }}>
+{world && <script is:inline define:vars={{ world, topic, css: withBase('/play/topic.css') }}>
   if (location.protocol === 'capacitor:') {
     document.documentElement.dataset.world = world;
+    var explored = null;
+    try { explored = sessionStorage.getItem('atlas:explore'); } catch (e) {}
+    if (explored !== topic) document.documentElement.dataset.story = '';
     document.write('<link rel="stylesheet" href="' + css + '">');
   }
 </script>}
