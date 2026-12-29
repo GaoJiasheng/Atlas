@@ -48,7 +48,7 @@ function StagePlate({ figure, locale, presenting, onLayout }: Props) {
     const stage = el.parentElement!;
     const scene = el.closest('.atlas-scene');
     const card = presenting ? scene?.querySelector('[data-hud-panel="present"]') : null;
-    // Another presentation block in the same corner (a climate key, deep-time evidence): the plate goes under it.
+    // Another presentation block in the same corner (a climate key, deep-time evidence, Explore in the iPad app's story): the plate goes under it.
     const above = presenting ? [...(scene?.querySelectorAll('[data-hud-panel^="present-"]') ?? [])].filter((b) => b !== el && b.getAttribute('data-hud-panel') !== 'present-title') : [];
     const restore = scene?.querySelector('.atlas-hud-restore');
     const fit = () => {

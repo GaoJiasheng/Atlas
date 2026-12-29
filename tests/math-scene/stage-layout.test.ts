@@ -149,4 +149,18 @@ describe('freeRect beside a folded edge tab (phone)', () => {
     expect(r.x + r.w).toBe(332);
     expect(r.h).toBe(476);
   });
+
+  it('stays centred and clear of the corner buttons of the iPad app’s story (docs/101)', () => {
+    const corners = [
+      { x: 16, y: 16, w: 52, h: 52, side: 'left' as const },
+      { x: 1049, y: 16, w: 115, h: 52, side: 'right' as const },
+    ];
+    for (const [w, floor] of [[1180, 640], [820, 980]] as const) {
+      const r = freeRect(w, floor, [corners[0]!, { ...corners[1]!, x: w - 131 }], 'present');
+      expect(r.x + r.w / 2).toBe(w / 2);
+      expect(r.y >= 68 || (r.x >= 68 && r.x + r.w <= w - 131)).toBe(true);
+    }
+    // The website's presentation: only the title block, as before.
+    expect(freeRect(1920, 800, [{ x: 24, y: 20, w: 300, h: 60, side: 'left' }], 'present')).toEqual({ x: 14, y: 94, w: 1892, h: 706 });
+  });
 });

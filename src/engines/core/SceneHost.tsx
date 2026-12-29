@@ -68,6 +68,7 @@ import { UI_LOAD_ERROR } from '../../i18n/ui-error';
 import { applyTheme, resolveTheme } from '../../theme/theme';
 import { getHudPreferences, setHudPreferences, setReaderExpanded, setPanelsExpanded, setCardExpanded, setPlateExpanded, claimFirstGuide, setThemeOverride, useThemeOverride } from '../../lib/prefs';
 import { useHudRoom } from './useHudRoom';
+import { opensAsStory } from './presentation/story';
 import { usesReaderDrawer } from './hud-room';
 import { FoldHeader } from '../widgets/FoldHeader';
 import { ChapterRail } from '../widgets/ChapterRail';
@@ -104,6 +105,9 @@ const PHONE_MAX = 759;
 
 /** HUD type never drops below this share of its 1080p size (`--kt`, legibility floor). */
 const HUD_TYPE_FLOOR = 0.8;
+
+/** In the iPad app a topic that has not started playing by now (ms) shows its controls instead. */
+const STORY_START_MS = 15_000;
 
 /** How long the collapsed reader's handle flashes after a chapter change (two pulses). */
 const READER_FLASH_MS = 900;
@@ -338,6 +342,7 @@ function SceneHostContent(props: SceneHostProps) {
     [chapters, hud],
   );
   useEffect(() => {
+    if (opensAsStory()) hud.setState({ hud: false });
     const prefs = getHudPreferences();
     hud.setState({ ...prefs.manual, manual: prefs.manual });
     // The background opens once unless this reader already has a manual choice.
@@ -534,6 +539,37 @@ function SceneHostContent(props: SceneHostProps) {
       }),
     [store, hud, actions, chapters, viewMounted],
   );
+
+  /* The iPad app opens a topic playing (docs/101), on the beat its address names; a page that cannot play shows its controls. */
+  useEffect(() => {
+    if (!opensAsStory()) return;
+    let live = true;
+    const fallBack = window.setTimeout(() => {
+      if (!hud.getState().controls.beats?.current()) actions.setHud(true);
+    }, STORY_START_MS);
+    let unsubscribe = () => {};
+    const play = () => {
+      const beats = hud.getState().controls.beats;
+      if (!live || !beats) return;
+      unsubscribe();
+      if (beats.current()) return;
+      const { chapter: at, beat } = store.getState().snapshot() as SceneSnapshot & { beat?: number | null };
+      const list = beats.list();
+      const index = list.findIndex((b) => b.chapter === at && b.index === (beat ?? 0));
+      beats.go(Math.max(0, index), { instant: true, after: window.__atlas?.ready ?? Promise.resolve() });
+    };
+    // An engine view that loads its own evidence first (deep time) registers its beats some time after it mounts.
+    void viewMounted.promise.then(() => {
+      if (!live) return;
+      unsubscribe = hud.subscribe(play);
+      play();
+    });
+    return () => {
+      live = false;
+      unsubscribe();
+      window.clearTimeout(fallBack);
+    };
+  }, [hud, store, actions, viewMounted]);
 
   return (
     <SceneContext.Provider value={context}>

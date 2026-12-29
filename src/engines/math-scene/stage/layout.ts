@@ -5,7 +5,8 @@
  * answer controls live in the reading panel; below 1024 px, where the reader
  * is a sheet over the stage, they sit on the stage above the dock instead
  * (`docked`: the tray is the floor). HUD hidden: the whole stage; presenting:
- * the caption card is the floor and the title block an obstacle.
+ * the caption card is the floor and the title block (or the story's corner
+ * buttons) an obstacle.
  */
 import { useEffect, useLayoutEffect, useRef, useState, type RefObject } from 'react';
 
@@ -82,8 +83,11 @@ function measure(root: HTMLElement, mode: LayoutMode, tray: HTMLElement | null):
   if (scene && mode === 'present') {
     const card = scene.querySelector('[data-hud-panel="present"]');
     if (card && visible(card)) floor = Math.min(floor, card.getBoundingClientRect().top - S.top - PAD);
-    const title = scene.querySelector('[data-hud-panel="present-title"]');
-    if (title && visible(title)) obstacles.push({ r: title.getBoundingClientRect(), side: 'left' });
+    // The title block; in the iPad app's story the two corner buttons instead.
+    for (const [name, side] of [['present-title', 'left'], ['present-home', 'left'], ['present-explore', 'right']] as const) {
+      const el = scene.querySelector(`[data-hud-panel="${name}"]`);
+      if (el && visible(el)) obstacles.push({ r: el.getBoundingClientRect(), side });
+    }
   }
   // In stage coordinates from here on.
   const panels: Panel[] = obstacles.map(({ r, side, tab }) => ({ x: r.left - S.left, y: r.top - S.top, w: r.width, h: r.height, side, ...(tab ? { tab } : {}) }));
@@ -109,12 +113,14 @@ export function freeRect(W: number, floor: number, panels: readonly Panel[], mod
   const leftEdge = Math.max(PAD, ...lefts.map((o) => o.x + o.w + PAD));
   const rightEdge = Math.min(W - PAD, ...rights.map((o) => o.x - PAD));
   const bottomOf = (os: readonly Panel[]) => Math.max(top, ...os.map((o) => o.y + o.h + under));
-  // Presenting, only the title block stands in the way: keep the model centred on the screen.
-  const right = mode === 'present' ? Math.min(rightEdge, W - leftEdge) : rightEdge;
+  // Presenting, only the corners are taken: keep the model centred on the screen.
+  const present = mode === 'present';
+  const left = present ? Math.max(leftEdge, W - rightEdge) : leftEdge;
+  const right = present ? Math.min(rightEdge, W - leftEdge) : rightEdge;
   const rect = (x: number, y: number, x2: number): Rect => ({ x, y, w: Math.max(0, x2 - x), h: Math.max(0, floor - y) });
   const candidates: Rect[] = [
     // Between the two columns, the full height.
-    rect(leftEdge, top, right),
+    rect(left, top, right),
     // Under both columns, the full width.
     rect(PAD, bottomOf(panels), W - PAD),
   ];

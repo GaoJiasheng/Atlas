@@ -40,7 +40,11 @@ import { isAngleTask } from './angle-tasks';
 import { isVolumeTask } from './volume-kind';
 import { volumeAnswerText, volumeLines } from './cube-description';
 
-const tok = (f: Frac) => `{${formatFrac(f)}}`;
+/** A fraction token; a whole number is written plainly (the tokens hold fractions only). */
+const tok = (f: Frac) => {
+  const text = formatFrac(f);
+  return text.includes('/') ? `{${text}}` : text;
+};
 const SYM = { '<': '<', '=': '=', '>': '>' } as const;
 
 function counted(count: number, parts: number, wholes: number, done: boolean): string[] {

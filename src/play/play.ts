@@ -14,6 +14,8 @@ import { ERAS, fill, leadTopic, SAY, WORLDS, type Words } from './worlds';
 const PREFS = { world: 'atlas:play:world', mute: 'atlas:play:mute' } as const;
 /** Session marks: the page has been seen since the app started; the sticker to colour on the way back. */
 const SESSION = { started: 'atlas:play:started', fresh: 'atlas:play:fresh' } as const;
+/** A topic opened from here plays itself again (docs/101), also the one whose full page was open last. */
+const EXPLORED = 'atlas:explore';
 
 const get = (store: Storage, key: string): string | null => {
   try {
@@ -365,5 +367,6 @@ export function initPlay(root: HTMLElement): void {
     setTimeout(() => wash.remove(), 1900);
   }
   put(sessionStorage, SESSION.started, '1');
+  put(sessionStorage, EXPLORED, null);
   root.dataset.ready = '';
 }
