@@ -22,12 +22,14 @@ Gavin 2026-12-29：入口已经好了，但进了主题还要动手才有东西�
 - **仔细看**留在孩子正看的那一章，并记住（sessionStorage `atlas:explore` = 主题 id）：刷新、换语言不会又跳回自动讲。那里的"演示"按钮接着自己讲。回到首页就清掉，所以从首页点进任何主题，永远是自己讲。
 - 讲的时候屏幕不变暗（原生插件 `AtlasAwake`）。
 - 15 秒还没讲起来（设备画不出来），就露出完整页面，不留空白。
+- 右上角的图表、插图、证据卡都让到“仔细看”下面，不压在“声音”上；地图和模型的标签、数学的图也避开角上的按钮。带插图的拍，插图放大。
 
 ## 3. 怎么实现
 
 - `src/play/WorldHead.astro` 的内联脚本只在 App 里（`capacitor:`）给 `<html>` 写 `data-world`，再按 `atlas:explore` 写 `data-story`。没有归到世界的主题（示例）不自动讲。
 - `src/engines/core/presentation/story.tsx`：判断、开关的存取、那几个按钮。`usePresentation` 用 `inApp()` 决定默认值（自动播放、朗读开），`Presentation` 收到 `story` 就换掉勾选框。
-- `SceneHost`：引擎挂好后从地址里的那一拍开始，等 `__atlas.ready`（舞台画出来）才开始读。
+- `SceneHost`：引擎挂好后从地址里的那一拍开始，等 `__atlas.ready`（舞台画出来）才开始读。有的主题先装证据数据、节拍登记得晚（恐龙时代的地球），就等它登记。
+- 角上的按钮带 `data-hud-panel="present-…"`，各引擎排标签时把它们当障碍物。
 - 样式在 `src/play/topic.css`（网站不加载）。
 
 ## 4. 检查

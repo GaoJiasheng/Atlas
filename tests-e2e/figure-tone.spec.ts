@@ -39,7 +39,7 @@ for(const locale of ['en','zh']) {
   }
   await page.goto(`/${locale}/`);
   const covers=page.locator('.plate__figure img[data-invert="false"]');
-  await expect(covers).toHaveCount(3);
+  await expect(covers).toHaveCount(4);
   await page.evaluate(()=>document.documentElement.dataset.theme='cinema');
   for(const image of await covers.all())await expect(image).toHaveCSS('mix-blend-mode','normal');
   await expect(page.locator('.plate__figure img[src$="fractions.webp"]')).toHaveCSS('mix-blend-mode','screen');
